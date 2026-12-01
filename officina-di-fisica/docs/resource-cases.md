@@ -1,5 +1,7 @@
 # Casi degli strumenti e raccolte per microcorsi
 
+> **R&D 2 dicembre:** il contratto di caso esistente è il punto di partenza per gli artefatti didattici portabili; confrontare con il Creator di Ardesia Next e gli host esterni. [Inventario e compito tutor gold](RECOVERY-MAP-20261202.md) · [radar](RESEARCH-RADAR-20261202.md). Non introdurre un nuovo ledger, non alterare versione/identità o permessi, nessuna generazione live arbitraria. Estensione ad altri strumenti e nuove superfici sono ipotesi da collaudare.
+
 ## Scopo e confini
 
 Il docente può aprire uno strumento durante una spiegazione, salvarne un caso e
