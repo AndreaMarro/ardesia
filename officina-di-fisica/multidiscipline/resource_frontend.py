@@ -11,6 +11,11 @@ import posixpath
 import re
 
 
+
+# Tutor live use: preserve the verified model and exact composition anchors.
+# Future renderer/host extensions must not copy physics or weaken hook checks.
+# See docs/START-HERE-20261202.md and docs/RECOVERY-MAP-20261202.md;
+# rerun composition and browser-resources on the actual resulting tree.
 _BENCH = Path(__file__).resolve().parent.parent / "static/js/banchi/banco.js"
 _IMPORT = re.compile(r"""(\bfrom\s+|\bimport\(\s*)(['"])(\.\.?/[^'"]+)(\2)""")
 _HOOKS = (
