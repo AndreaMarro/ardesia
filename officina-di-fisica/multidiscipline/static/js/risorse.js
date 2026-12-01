@@ -1,6 +1,10 @@
 import { api, esc, main, state, head, crumb, link, go } from '/js/ui.js';
 import { caseRoute, decodeCase, caseFromState } from './risorse-stato.js';
 
+
+// Product invariant: preserve the origin of the case through lesson/practice,
+// keep free exploration distinct from evidence, and keep tutor navigation fast.
+// See docs/LAUNCH-20261202.md, docs/resource-cases.md and tests/browser-resources.mjs.
 const endpoint = '/v1/resource-cases';
 const href = route => '#' + route;
 const alive = route => location.hash === route;
