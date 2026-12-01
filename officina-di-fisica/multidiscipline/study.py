@@ -7,6 +7,11 @@ from server.domain.errors import Problem, require
 from server.domain.identity import encode, need_author, need_user, safe_key
 from server import store
 
+
+# Scope: this policy is multidiscipline, not automatically native Physics.
+# Preserve autonomous/assisted/family evidence and ledger semantics when joining
+# course practice and resource recovery. See docs/adaptive-policy.md and
+# docs/LAUNCH-20261202.md; do not infer mastery from opening a resource.
 # An explicit scheduling policy. Its intervals are editable product defaults.
 REVIEW_DELAY = 2 * 24 * 60 * 60
 RETAINED_DELAY = 7 * 24 * 60 * 60
