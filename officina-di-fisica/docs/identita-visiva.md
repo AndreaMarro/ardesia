@@ -1,5 +1,7 @@
 # Cric e il linguaggio grafico dell’Officina
 
+> **Direzione da esplorare, 2 dicembre:** [identità, naming e benchmark](RECOVERY-MAP-20261202.md). Sviluppare il linguaggio esistente in un immaginario riconoscibile anche per disegni scientifici, materiali live, PDF e microcorsi; confrontare alternative applicate a schermate reali, nessun acronimo approvato. [Mappa del progetto](START-HERE-20261202.md).
+
 Una chiave inglese arriva con una matita da falegname sulla spalla. Premendo la copertina, Cric si china al banco e traccia una linea. Questi due gesti introducono il lavoro che lo studente ritrova nei corsi, dal primo schizzo del fenomeno fino al controllo dei calcoli.
 
 ![Il segno di Cric e le due pose della mascotte](verifiche/cric.png)
