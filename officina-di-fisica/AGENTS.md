@@ -1,0 +1,3 @@
+# Istruzioni agenti — Officina di Fisica / CRIC
+
+Leggere prima [docs/START-HERE-20261202.md](docs/START-HERE-20261202.md) e le istruzioni root applicabili. Il canone di prodotto è il branch officina-di-fisica; main non è sinonimo di CRIC. Questa mappa aggiunge la direttiva del 2 dicembre e non sostituisce le autorità o i gate già definiti. Prima di editare: git status/ref, ownership, PR concorrenti, SHA delle prove. Conservare un solo ledger, accessi, edizioni, pubblicazione, modelli scientifici e regole ZERO-LLM. Nessun DRAFT approvato implicitamente, nessun bypass o deploy non autorizzato. Scrivere decisioni e prove nella documentazione esistente, linkare codice/test e issue. Per nuova chat usare l'ordine di lettura nel documento START-HERE. 
