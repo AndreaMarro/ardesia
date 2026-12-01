@@ -1,5 +1,7 @@
 # Cric — handoff di prodotto per Astra, Claude o un altro agente
 
+> **Aggiornamento operativo 2 dicembre 2026:** prima di riprendere, leggere [START HERE](START-HERE-20261202.md) e [lancio](LAUNCH-20261202.md). La candidata ha gate scientifico SUCCESS secondo #366/#367; il pilot con persone non è prerequisito del lancio del 10 dicembre. Approvazione editoriale e gate umani restano distinti. Le informazioni storiche sotto rimangono riferite al 27 novembre. Radar e inventario sono collegati nell'indice.
+
 Data: **27 novembre 2026**, fuso di riferimento Europe/Rome.
 
 Questo è il punto d’ingresso per continuare il lavoro senza dipendere dalla chat o da un provider. La consegna è nella [PR pubblica in bozza #366](https://github.com/AndreaMarro/ardesia/pull/366), branch `feat/cric-resource-learning-20261127`. Il codice e le prove sono l’autorità sul comportamento effettivo. I risultati scientifici rimangono nei rispettivi registri; questo documento non li sostituisce.
