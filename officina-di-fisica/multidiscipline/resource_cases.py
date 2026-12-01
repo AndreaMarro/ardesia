@@ -15,6 +15,11 @@ from server import store
 from server.domain.errors import Problem, require
 from server.domain.identity import encode, need_user, safe_key
 
+
+# CRIC: preserve case/model identity and version, permissions, revocation and
+# separation from learning evidence. Portability is a research opportunity, not
+# a second persistence authority. See docs/resource-cases.md and
+# docs/RECOVERY-MAP-20261202.md; tests/test_resource_cases.py covers the contract.
 SCHEMA_NAME = "cric.resource-case/1"
 ROOT = Path(__file__).resolve().parents[1]
 RESOURCE_ID = "LAB3D-04"
