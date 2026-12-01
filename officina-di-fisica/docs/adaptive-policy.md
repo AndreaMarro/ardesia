@@ -1,5 +1,7 @@
 # Studio adattivo: policy, evidenze e continuità del quaderno
 
+> **2 dicembre — collegamento al lancio:** [rubrica, flussi e criteri P0](LAUNCH-20261202.md). Il consumer effettivo di Fisica deve essere verificato separatamente da multidiscipline. Conservare storia, famiglie, accessi e distinzione tra lettura e prova autonoma; nessuna promozione di una percentuale di mastery non dimostrata.
+
 ## Ambito e decisione di prodotto
 
 La policy `cric-discipline-policy-2` riguarda le discipline installate nel modulo `multidiscipline`. Usa gli eventi reali del quaderno, le competenze, i prerequisiti e il programma scelto. È deterministica, non richiede un modello linguistico e non modifica le regole di valutazione del corpus di Fisica.
