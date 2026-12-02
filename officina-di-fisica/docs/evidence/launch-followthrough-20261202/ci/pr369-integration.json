@@ -1,0 +1,94 @@
+{
+  "schema": "cric.ordinary-integration-receipt/1",
+  "repository": "AndreaMarro/ardesia",
+  "observedAtUTC": "2026-12-02T12:53:38Z",
+  "decision": "Single ordinary merge of #369, preserving the verified base and including the direct parent head of #368. No squash, rebase, force, admin override, publication or deployment.",
+  "decisionComment": "https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7345544885",
+  "premerge": {
+    "base": "dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e",
+    "head": "baefdfd46e10d04e9a1d5b15006659140b038643",
+    "includedHead": "4153d7a7f080d4bbe9f3d74205a5ee208006a0be",
+    "tree": "fc7400d470f627c650d76eb1bfd7a9bc25f14171",
+    "mergeCheckout": "9e51f178f41b4fdc98e34d7d8eb6152119fb5c7f",
+    "observedUtc": "2026-12-02T12:50:41Z",
+    "countsPerPR": {
+      "success": 24,
+      "skipped": 1
+    },
+    "workflowsPerPR": 6,
+    "bodySha256": "5541c4b9e978a452c2a286690ee7107e3088e59f69933427b85d63fe21eea469",
+    "workflowSelection": "Latest created run per workflow_id; only the earlier check suite for metadata workflow 396013825 excluded from current counts and preserved as history.",
+    "reviewsObserved": [],
+    "inlineCommentsObserved": [],
+    "pr368ReceiptSha256": "3f3ccca94461ceceaef5d3344a09336bdaefacf7fb454a03d6585595d60243f9",
+    "pr369ReceiptSha256": "9b29ea05dd850c953d12514ebaca64b1330df4868c21731914c209637c999af2"
+  },
+  "binding": {
+    "at": {
+      "current_time": "2026-12-02 12:53:23 UTC"
+    },
+    "canonical": "dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e",
+    "pr368": {
+      "head": "4153d7a7f080d4bbe9f3d74205a5ee208006a0be",
+      "base": "dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e"
+    },
+    "pr369": {
+      "head": "baefdfd46e10d04e9a1d5b15006659140b038643",
+      "base": "dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e",
+      "merge": "9e51f178f41b4fdc98e34d7d8eb6152119fb5c7f"
+    }
+  },
+  "result": {
+    "sha": "3c31fe930efe7ab6cc62a15d8894df9735bdc234",
+    "merged": true,
+    "message": "Pull Request successfully merged"
+  },
+  "canonical": {
+    "sha": "3c31fe930efe7ab6cc62a15d8894df9735bdc234",
+    "tree": "fc7400d470f627c650d76eb1bfd7a9bc25f14171",
+    "parents": [
+      "dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e",
+      "baefdfd46e10d04e9a1d5b15006659140b038643"
+    ]
+  },
+  "localGitProof": {
+    "canonical": "3c31fe930efe7ab6cc62a15d8894df9735bdc234",
+    "tree": "fc7400d470f627c650d76eb1bfd7a9bc25f14171",
+    "parents": [
+      "dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e",
+      "baefdfd46e10d04e9a1d5b15006659140b038643"
+    ],
+    "ancestry": {
+      "4153d7a7f080d4bbe9f3d74205a5ee208006a0be": true,
+      "baefdfd46e10d04e9a1d5b15006659140b038643": true
+    },
+    "worktreeStatus": "",
+    "fetchCorrection": "First explicit branch fetch updated FETCH_HEAD only. Explicit remote-tracking refspec then updated origin/officina-di-fisica fast-forward; no local branch moved."
+  },
+  "disposition": [
+    {
+      "pr": 368,
+      "state": "closed",
+      "merged": true,
+      "mergedAt": "2026-12-02T12:53:27Z",
+      "githubMergeCommitSha": "4153d7a7f080d4bbe9f3d74205a5ee208006a0be",
+      "method": "GitHub recognized indirect integration after #369; no manual closure"
+    },
+    {
+      "pr": 369,
+      "state": "closed",
+      "merged": true,
+      "mergedAt": "2026-12-02T12:53:25Z",
+      "githubMergeCommitSha": "3c31fe930efe7ab6cc62a15d8894df9735bdc234",
+      "method": "ordinary merge via GitHub API with expected head SHA"
+    }
+  ],
+  "postMerge": "Separate push workflow observation required. Initial product and corpus runs were in progress; this receipt does not declare them PASS or the public site current.",
+  "separation": {
+    "humanEditorialApproval": "NOT_RUN",
+    "newlyPublishedContent": 0,
+    "realPayments": "NOT_RUN",
+    "deployment": "NOT_RUN",
+    "pedagogicalEffectiveness": "NOT_MEASURED"
+  }
+}

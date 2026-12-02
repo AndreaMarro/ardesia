@@ -1,0 +1,254 @@
+{
+  "schema": "cric.post-merge-observation/1",
+  "phase": "in_progress",
+  "terminal": false,
+  "observedAtUTC": "2026-12-02 12:55:01 UTC",
+  "writtenAtUTC": "2026-12-02 12:57:14 UTC",
+  "observer": "/root/verify_ai_sources",
+  "repository": "AndreaMarro/ardesia",
+  "remoteMode": "GET only; no rerun, dispatch, deployment, code or policy mutation by this observer",
+  "frozenPreMergeReceipts": [
+    {
+      "path": "review/pr368-ci-20261202.json",
+      "sha256": "3f3ccca94461ceceaef5d3344a09336bdaefacf7fb454a03d6585595d60243f9"
+    },
+    {
+      "path": "review/pr369-ci-20261202.json",
+      "sha256": "9b29ea05dd850c953d12514ebaca64b1330df4868c21731914c209637c999af2"
+    }
+  ],
+  "preMergeHashesRecheckedUnchanged": true,
+  "prs": [
+    {
+      "number": 368,
+      "url": "https://github.com/AndreaMarro/ardesia/pull/368",
+      "state": "closed",
+      "merged": true,
+      "mergedAt": "2026-12-02T12:53:27Z",
+      "mergeCommitSha": "4153d7a7f080d4bbe9f3d74205a5ee208006a0be",
+      "head": "4153d7a7f080d4bbe9f3d74205a5ee208006a0be",
+      "base": "dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e"
+    },
+    {
+      "number": 369,
+      "url": "https://github.com/AndreaMarro/ardesia/pull/369",
+      "state": "closed",
+      "merged": true,
+      "mergedAt": "2026-12-02T12:53:25Z",
+      "mergeCommitSha": "3c31fe930efe7ab6cc62a15d8894df9735bdc234",
+      "head": "baefdfd46e10d04e9a1d5b15006659140b038643",
+      "base": "dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e"
+    }
+  ],
+  "git": {
+    "canonicalRef": "refs/heads/officina-di-fisica",
+    "canonicalCommit": "3c31fe930efe7ab6cc62a15d8894df9735bdc234",
+    "expectedCommit": "3c31fe930efe7ab6cc62a15d8894df9735bdc234",
+    "actualTree": "fc7400d470f627c650d76eb1bfd7a9bc25f14171",
+    "expectedTree": "fc7400d470f627c650d76eb1bfd7a9bc25f14171",
+    "treeMatchesTestedConvergentCandidate": true,
+    "parents": [
+      "dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e",
+      "baefdfd46e10d04e9a1d5b15006659140b038643"
+    ],
+    "includedAncestorChain": [
+      "3c31fe930efe7ab6cc62a15d8894df9735bdc234",
+      "baefdfd46e10d04e9a1d5b15006659140b038643",
+      "4153d7a7f080d4bbe9f3d74205a5ee208006a0be",
+      "dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e"
+    ],
+    "ancestryMethod": "Current merge parents read; immutable baef and 4153 parent objects were independently read before merge. GitHub now reports PR368 merged at its included head, and PR369 merged at the canonical merge commit."
+  },
+  "workflowDiscovery": {
+    "endpoint": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs?head_sha=3c31fe930efe7ab6cc62a15d8894df9735bdc234&per_page=100",
+    "actualPushRunsObserved": 2,
+    "prOnlyWrapperUsed": false
+  },
+  "workflows": [
+    {
+      "id": 46885680603,
+      "name": "Cric corpus engineering",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46885680603",
+      "event": "push",
+      "branch": "officina-di-fisica",
+      "headSha": "3c31fe930efe7ab6cc62a15d8894df9735bdc234",
+      "path": ".github/workflows/cric-corpus.yml",
+      "attempt": 1,
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "id": 46885680524,
+      "name": "Officina di Fisica",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46885680524",
+      "event": "push",
+      "branch": "officina-di-fisica",
+      "headSha": "3c31fe930efe7ab6cc62a15d8894df9735bdc234",
+      "path": ".github/workflows/officina-di-fisica.yml",
+      "attempt": 1,
+      "status": "in_progress",
+      "conclusion": null
+    }
+  ],
+  "checkSummary": {
+    "total": 14,
+    "success": 0,
+    "pending": 14,
+    "failure": 0
+  },
+  "checks": [
+    {
+      "id": 143476092138,
+      "name": "Simulazioni C2 · webkit",
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46885680524/job/143476092138"
+    },
+    {
+      "id": 143476092089,
+      "name": "Simulazioni C5 · webkit",
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46885680524/job/143476092089"
+    },
+    {
+      "id": 143476092032,
+      "name": "Simulazioni C1 · chromium",
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46885680524/job/143476092032"
+    },
+    {
+      "id": 143476092009,
+      "name": "Simulazioni C6 · webkit",
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46885680524/job/143476092009"
+    },
+    {
+      "id": 143476091961,
+      "name": "Simulazioni C2 · chromium",
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46885680524/job/143476091961"
+    },
+    {
+      "id": 143476091943,
+      "name": "Simulazioni C5 · chromium",
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46885680524/job/143476091943"
+    },
+    {
+      "id": 143476091932,
+      "name": "Simulazioni C4 · webkit",
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46885680524/job/143476091932"
+    },
+    {
+      "id": 143476091871,
+      "name": "Simulazioni C3 · chromium",
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46885680524/job/143476091871"
+    },
+    {
+      "id": 143476091833,
+      "name": "Simulazioni C6 · chromium",
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46885680524/job/143476091833"
+    },
+    {
+      "id": 143476091791,
+      "name": "Simulazioni C3 · webkit",
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46885680524/job/143476091791"
+    },
+    {
+      "id": 143476091741,
+      "name": "Simulazioni C4 · chromium",
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46885680524/job/143476091741"
+    },
+    {
+      "id": 143476091673,
+      "name": "Simulazioni C1 · webkit",
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46885680524/job/143476091673"
+    },
+    {
+      "id": 143476091395,
+      "name": "collaudo",
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46885680524/job/143476091395"
+    },
+    {
+      "id": 143476091056,
+      "name": "evidence",
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46885680603/job/143476091056"
+    }
+  ],
+  "https": {
+    "status": "NOT_RUN_BY_PATH_FILTER",
+    "fileCount": 56,
+    "prChangedFiles": 56,
+    "renames": 0,
+    "matchedPaths": [],
+    "comparisonStatus": "ahead",
+    "expectedBranch": "officina-di-fisica",
+    "pathRules": [
+      "officina-di-fisica/content/**",
+      "officina-di-fisica/api/**",
+      "officina-di-fisica/vercel.json",
+      "officina-di-fisica/tests/browser-pubblicazione.mjs",
+      ".github/workflows/officina-https.yml"
+    ],
+    "workflowUrl": "https://github.com/AndreaMarro/ardesia/blob/3c31fe930efe7ab6cc62a15d8894df9735bdc234/.github/workflows/officina-https.yml",
+    "meaning": "No actual changed path returned by the canonical-base comparison matches the HTTPS push path filters. No HTTPS run observed for this SHA; classify NOT_RUN_BY_PATH_FILTER, not PASS or a failed current check.",
+    "manualDispatchPerformed": false,
+    "manualDispatchExpectedCommit": "Current workflow only sets OFFICINA_COMMIT_ATTESO for push events; manual dispatch would not by itself pin the expected deployed SHA.",
+    "publicDeploymentValidation": "NOT_RUN for this canonical commit; no current public-version claim."
+  },
+  "previousHTTPSFailure": {
+    "source": "review/pr366-terminal-20261202/post-merge-receipt.json",
+    "commit": "dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e",
+    "servedCommitAtThatRun": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+    "status": "Historical FAILURE remains preserved; not a current failure or success attributed to 3c31."
+  },
+  "sourceDiff": {
+    "base": "dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e",
+    "head": "3c31fe930efe7ab6cc62a15d8894df9735bdc234",
+    "fileCount": 56,
+    "changedNativeContentEditorialServerStaticPaths": []
+  },
+  "currentPushEvidence": {
+    "checkoutLog": "PENDING",
+    "focusedUsability26": "PENDING; pre-merge evidence not substituted",
+    "focusedCommerce11": "PENDING; pre-merge evidence not substituted",
+    "corpusBoundary": "PENDING; pre-merge evidence not substituted",
+    "artifacts": "PENDING"
+  },
+  "snapshots": [
+    {
+      "phase": "in_progress",
+      "observedAtUTC": "2026-12-02 12:55:01 UTC",
+      "success": 0,
+      "pending": 14,
+      "failure": 0,
+      "runIds": [
+        46885680524,
+        46885680603
+      ],
+      "https": "NOT_RUN_BY_PATH_FILTER"
+    }
+  ],
+  "status": "IN_PROGRESS: two actual push workflows running on exact canonical commit; HTTPS not triggered by changed paths."
+}

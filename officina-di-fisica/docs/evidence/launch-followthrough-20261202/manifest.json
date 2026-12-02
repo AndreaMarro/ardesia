@@ -17,18 +17,77 @@
       "publishedSha256": "92f426ccb018c7ff2b23669be592172e9578235a99c65f52bc8649221dd1e912",
       "removedTrailingLF": 1,
       "unchangedPrefix": true
+    },
+    {
+      "path": "ci/pr368-before-integration.json",
+      "archiveEntry": "originals/ci/pr368-before-integration.json",
+      "originalSha256": "3f3ccca94461ceceaef5d3344a09336bdaefacf7fb454a03d6585595d60243f9",
+      "publishedSha256": "1143916d1fa5750dc838ac13e4c11fd7031ac788e7ea88dacffcc1cb3422d0bb",
+      "removedTrailingLF": 1,
+      "unchangedPrefix": true
+    },
+    {
+      "path": "ci/pr369-before-integration.json",
+      "archiveEntry": "originals/ci/pr369-before-integration.json",
+      "originalSha256": "9b29ea05dd850c953d12514ebaca64b1330df4868c21731914c209637c999af2",
+      "publishedSha256": "644390f38427a7a19a6c3dceca89fd292443072bf7a82564f1bbb1f802ecabae",
+      "removedTrailingLF": 1,
+      "unchangedPrefix": true
+    },
+    {
+      "path": "ci/pr369-post-merge-initial.json",
+      "archiveEntry": "originals/ci/pr369-post-merge-initial.json",
+      "originalSha256": "15dbfee59dd2b10054d62408762b31e387ec99164fe3bedc377fb4db570bdb2c",
+      "publishedSha256": "b7cc3c61bb38b56437b73b072b815987913ab7564ef19dc29efbd9adaf6ef848",
+      "removedTrailingLF": 1,
+      "unchangedPrefix": true
     }
   ],
   "artifacts": [
     {
       "path": "README.md",
-      "bytes": 8418,
-      "sha256": "f4b4a0cce5cc7c6ed0ee154c98c8b144ce95d03b17a6131d8d9051680da4f717"
+      "bytes": 12721,
+      "sha256": "105e4177b686bcc4ffa014b22bb2bb06312c010a6f9cb57d14d5520c4ce3fbc0"
     },
     {
       "path": "ci/pr366-post-merge-terminal.json",
       "bytes": 17647,
       "sha256": "92f426ccb018c7ff2b23669be592172e9578235a99c65f52bc8649221dd1e912"
+    },
+    {
+      "path": "ci/pr368-before-integration.json",
+      "bytes": 23405,
+      "sha256": "1143916d1fa5750dc838ac13e4c11fd7031ac788e7ea88dacffcc1cb3422d0bb"
+    },
+    {
+      "path": "ci/pr369-before-integration.json",
+      "bytes": 26873,
+      "sha256": "644390f38427a7a19a6c3dceca89fd292443072bf7a82564f1bbb1f802ecabae"
+    },
+    {
+      "path": "ci/pr369-integration.json",
+      "bytes": 3839,
+      "sha256": "6711f3eebe297e13ca9ca9ebb0d43adadade71a747dd25f540f223c5895a69c9"
+    },
+    {
+      "path": "ci/pr369-post-merge-initial.json",
+      "bytes": 9325,
+      "sha256": "b7cc3c61bb38b56437b73b072b815987913ab7564ef19dc29efbd9adaf6ef848"
+    },
+    {
+      "path": "current-interop/README.md",
+      "bytes": 9064,
+      "sha256": "0aae8d501a35b7100e65888dddd711533203b650e36e896073d9536929fe4c30"
+    },
+    {
+      "path": "current-interop/fingerprints.json",
+      "bytes": 8476,
+      "sha256": "8d902a02e45f63f38f38fb9b9b0bbf820e5f41c1416175a9f1663ed9fe336f29"
+    },
+    {
+      "path": "documentation-review-1353.md",
+      "bytes": 3997,
+      "sha256": "90464e45ed5e66a39de7403e194c1f511393d45a00ac256a3f197ff991c68876"
     },
     {
       "path": "entry-comparison.json",
@@ -116,6 +175,11 @@
       "sha256": "c02966ee7002a8104d6eacc1ca6e3365eccc763294c27e03b16e7f8f60d247a3"
     },
     {
+      "path": "integration-plan-368-369.md",
+      "bytes": 6879,
+      "sha256": "011527bd8bf3bd414c190a878af04c3729956f66a45d9dd5a7ef7b1dd6595d5b"
+    },
+    {
       "path": "platform-benchmark/README.md",
       "bytes": 8854,
       "sha256": "be380b3f6f0fb8e51fe8d1c266117a0928901ff4932ec12c0c18d768fadd7770"
@@ -127,13 +191,21 @@
     },
     {
       "path": "raw-before-eof-normalization.zip",
-      "bytes": 17832,
-      "sha256": "d687f1b5f621be490d8c3d037ef7498abd5de4e1bee03d9c2ea15bb0d73128b2"
+      "bytes": 77918,
+      "sha256": "a7a7e09bb63cadefe8cd6aeedf8c95eb8acf2af49459b86656e9589b6d26aee7"
     }
   ],
   "selfHashPolicy": "Manifest excluded from its own artifact list; original reviewer manifests retain original provenance.",
   "sourceReadback": {
     "platforms": "Root opened all five primary URLs and located Maven inclusion/free-resource sections and UWorld distractor rationale.",
     "rootVisualReview": "Two new Q071 PNGs and two implementation screenshots read; no inferred efficacy."
+  },
+  "updatedScope": "Integrated #368 and #369 with frozen pre-merge receipts and an explicit initial post-merge observation. Current MCP inventory and dated documentary review added; no deployment or content publication.",
+  "integration": {
+    "canonical": "3c31fe930efe7ab6cc62a15d8894df9735bdc234",
+    "tree": "fc7400d470f627c650d76eb1bfd7a9bc25f14171",
+    "receipt": "ci/pr369-integration.json",
+    "initialPostMerge": "ci/pr369-post-merge-initial.json",
+    "https": "NOT_RUN_BY_PATH_FILTER"
   }
 }

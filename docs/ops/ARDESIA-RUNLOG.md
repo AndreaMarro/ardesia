@@ -2095,3 +2095,58 @@ letti dai run correnti prima di integrare. Priorità successive: quattro
 difetti UX, campioni di qualità per offerta reale, ordine/accesso autorizzato,
 integrazione solo con gate esatti. PR DRAFT, canone e branch concorrenti
 preservati; nessun deploy o approvazione editoriale/pedagogica implicita.
+
+## 2026-12-02 — 13:53 Europe/Rome: CRIC, banchi live e promessa commerciale integrati
+
+**Fatto:** merge ordinario della [#369](https://github.com/AndreaMarro/ardesia/pull/369)
+nel canone `officina-di-fisica`, SHA
+`3c31fe930efe7ab6cc62a15d8894df9735bdc234`; tree
+`fc7400d470f627c650d76eb1bfd7a9bc25f14171`, uguale alla candidata e al
+merge checkout verificato. La head #368 è parent diretto di #369;
+l'ancestry è stata verificata sul canone anche con Git. GitHub ha segnato
+#368 come MERGED indirettamente, senza chiusura manuale. La decisione del
+merge unico e la verifica di entrambi i gate sono registrate in
+[#367](https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7346079496).
+
+**Prove prima dell'integrazione:** per entrambe 24 check correnti SUCCESS,
+un CodeRabbit SKIPPED e sei workflow correnti SUCCESS. Sono preservati il
+FAIL metadata iniziale #368 e il PASS metadata precedente #369; non sono
+contati come gate correnti. Il body corrente #369 coincide con il digest
+verificato dopo l'esplicitazione della convergenza. I log della candidata
+completa riportano 26/26 controlli usability e 11/11 commerciali PASS.
+Corpus: 219 anteprime senza errori, 991 pubblicati invariati,
+humanApproval NOT_RUN, newlyPublished 0, nessun DRAFT sorgente/figura nel
+pacchetto. [Ricevute pre-merge e integrazione](../../officina-di-fisica/docs/evidence/launch-followthrough-20261202/README.md).
+
+**Cambiamenti:** comandi del banco mobile vicini alla scena, tavola
+leggibile con scorrimento locale accessibile, Istante con nome/unità coerenti,
+uso libero senza falso avanzamento guidato. Checkout distinto per digitale,
+combinata e incontri; ricevuta fedele a descrizione e condizioni congelate
+nell'ordine, anche dopo cambi dell'offerta. Nessuna seconda autorità di
+modello, accessi o ledger. I FAIL intermedi reali e le rispettive correzioni
+rimangono nei dossier.
+
+**Ricerca e qualità:** campione C2-Q071/E015/L008 identificato; una
+consultazione ha localizzato il passaggio Q costante → banco a Δp costante
+non esplicitato, la soluzione breve migliorabile e una figura E015 troppo
+piccola nel lettore mobile. Preparati testo breve/completo e due figure
+originali, con controcalcolo e review indipendente: proposta, non edizione
+adottata o pubblicata. Benchmark su cinque fonti ufficiali
+Lessonspace/Maven/UWorld e inventario di 18 file dell'MCP editoriale esistente.
+Nessuna prova di piattaforme esterne, provider o efficacia pedagogica inventata.
+
+**Post-merge ancora in osservazione:** prodotto 46885680524 e corpus
+46885680603 sulla nuova SHA. Il workflow HTTPS non è partito per i filtri di
+percorso: NOT_RUN, distinto dal precedente FAIL della versione pubblica su
+#366. Anche il dispatch attuale lascia vuota la SHA attesa; la prossima
+prova deve vincolare esplicitamente `OFFICINA_COMMIT_ATTESO`. Nessun deploy, pagamento reale o approvazione editoriale. La lettura
+delle branch protection è limitata da 403; nessun bypass o deduzione che le
+protection siano assenti. Il primo fetch Git aveva aggiornato solo FETCH_HEAD;
+il refspec esplicito ha poi riallineato origin/officina-di-fisica in fast-forward,
+senza muovere i branch locali del lavoro verificato.
+
+**Memoria:** aggiornati l'ingresso originario, NEXT e questo RUNLOG nel ramo
+documentale; il codice si continua dal canone effettivo, non dal runtime
+storico di questo ramo. I dossier includono manifest, originali raw e
+normalizzazioni EOF esplicite. Prossimi passi: esiti push; dati dell'offerta
+erogabile; campione e raccordo; distribuzione/lettore; un solo riuso tutor/MCP.

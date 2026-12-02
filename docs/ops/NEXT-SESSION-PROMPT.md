@@ -1,38 +1,63 @@
-## CRIC — consegna del 2 dicembre 2026, candidata congelata
+## CRIC — consegna del 2 dicembre 2026, integrazione verificata
 
-Leggere la [mappa centrale](../../officina-di-fisica/docs/START-HERE-20261202.md),
-la [PR #366](https://github.com/AndreaMarro/ardesia/pull/366), l'ultimo commento
-di [#367](https://github.com/AndreaMarro/ardesia/issues/367) e lo
-[snapshot CI](../../officina-di-fisica/docs/evidence/collection-continuity-20261202/ci/final-handoff-20261202.json).
+Leggere [START HERE](../../officina-di-fisica/docs/START-HERE-20261202.md),
+il [dossier di raccordo](../../officina-di-fisica/docs/evidence/launch-followthrough-20261202/README.md)
+e [#367](https://github.com/AndreaMarro/ardesia/issues/367).
+Questo ramo documentale conserva il raccordo; il runtime di partenza è il
+canone remoto `officina-di-fisica`, rilevato a
+`3c31fe930efe7ab6cc62a15d8894df9735bdc234`. Prima di lavorare ricontrollare
+head, writer, PR e gate, secondo le istruzioni applicabili.
 
-**Codice e dossier funzionale:** candidata e branch
-`fix/cric-collection-continuity-20261202` a
-`c3c62503e0c99b4b7d467c36907e44c364aa57e9`, tree
-`3f28f19adb5af444fcb5e692262116294ffd1dff`. Questo ramo
-`docs/cric-launch-radar-20261202` conserva lo snapshot precedente del codice
-e le note di raccordo: per lavorare al prodotto partire dalla candidata
-effettiva, dopo aver riconciliato head, writer, stato e istruzioni.
-[Passaggio operativo completo nella candidata](https://github.com/AndreaMarro/ardesia/blob/c3c62503e0c99b4b7d467c36907e44c364aa57e9/docs/ops/NEXT-SESSION-PROMPT.md).
+**Integrato alle 13:53 Europe/Rome:** un solo merge ordinario della #369
+include la head #368. GitHub ha registrato anche #368 come MERGED
+indirettamente; nessuna chiusura manuale. Tree canonico, candidata completa
+e merge checkout provato coincidono: `fc7400d470f627c650d76eb1bfd7a9bc25f14171`.
+Entrambe le PR avevano 24 check correnti SUCCESS, un CodeRabbit SKIPPED e
+sei workflow correnti SUCCESS. Lo storico metadata è preservato, senza
+attribuirgli approvazione umana. [Ricevute e ancestry](../../officina-di-fisica/docs/evidence/launch-followthrough-20261202/ci/pr369-integration.json).
 
-Alle **02:05:59 Europe/Rome** CI generale SUCCESS, incluso hygiene; prodotto,
-corpus e HTTPS ancora in corso. La ricevuta distingue head PR, merge checkout,
-job conclusi e pendenti. Leggere lo stato attuale prima di dichiarare altri
-SUCCESS o integrare. Il precedente errore whitespace è documentato e
-corretto; non modificare i gate né attribuire prove a SHA non eseguite.
+La continuità caso → studio → pratica → ritorno (#366), i quattro difetti
+del banco live (#368) e la fedeltà della promessa/ricevuta (#369) sono nel
+canone. La CI della candidata completa ha eseguito 26/26 controlli usability
+e 11/11 commerciali PASS. I due workflow push sulla nuova SHA sono ancora
+in osservazione; il loro esito non si eredita dalla PR. Il workflow HTTPS
+non è scattato per questi percorsi: **NOT_RUN sulla nuova SHA**, nessuna
+distribuzione verificata o deploy implicito. L'ultimo test HTTPS documentato
+su #366 aveva rilevato una versione pubblica precedente.
 
-**Nuova opportunità tutor:** [formule MathLive/MathJax da Studio, con SHA,
-limiti e prossimo esperimento](../../officina-di-fisica/docs/RECOVERY-MAP-20261202.md#recupero-autenticato-del-2-dicembre-2026--formule-per-le-lezioni-live).
-La ricognizione autenticata supera il precedente limite dei GET pubblici
-404. Test solo letti, nessun porting o riuso approvato.
+### Prossimi cinque passi
 
-**Priorità operative:** completare i quattro difetti UX già localizzati;
-campioni eccellenti per ogni offerta effettivamente erogabile; percorso
-ordine → accesso → contenuto del corso; verifiche e autorizzazioni distinte.
-Lancio il 10 dicembre secondo il mandato, senza introdurre un pilot umano
-come prerequisito commerciale. Conservare libertà dei tutor, un solo ledger,
-ZERO-LLM essenziale e integrazioni MCP disaccoppiate.
+1. **Chiudere le evidenze integrate.** Leggere [prodotto 46885680524](https://github.com/AndreaMarro/ardesia/actions/runs/46885680524)
+   e [corpus 46885680603](https://github.com/AndreaMarro/ardesia/actions/runs/46885680603),
+   poi aggiornare ricevuta e mappa. #368/#369 non vanno reintegrate.
+2. **Offerta erogabile.** Completare la [scheda commerciale canonica](https://github.com/AndreaMarro/ardesia/blob/officina-di-fisica/officina-di-fisica/docs/COMMERCIAL-READINESS-20261202.md)
+   con corso/edizioni autorizzate, tipo, prezzo, tutor, date, posti e condizioni.
+   Le ipotesi 39/55 EUR non sono prezzi approvati; le prove usano 1 EUR
+   fittizio. Verificare che promessa, ordine, ricevuta e accessi coincidano.
+3. **Campione eccellente.** Partire da [Q071/E015/L008 e proposta originale](../../officina-di-fisica/docs/evidence/launch-followthrough-20261202/gold-proposal/README.md):
+   raccordare Q costante al caso pertinente, conservare risposta rapida e
+   approfondimento, misurare figure nel lettore. Proposta esaminata, non
+   nuova edizione già adottata/pubblicata; scienza, pedagogia e decisione
+   editoriale restano distinte.
+4. **Distribuzione e contenitori.** Seguire la [procedura esistente](https://github.com/AndreaMarro/ardesia/blob/officina-di-fisica/officina-di-fisica/docs/verifica-prodotto/pubblicazione-vercel.md)
+   sulla SHA scelta e sulla destinazione autorizzata; verificare poi HTTPS
+   esplicitamente, senza presumere che il push dei consumer lo attivi.
+   Anche il dispatch attuale lascia vuota la SHA attesa: la prova deve
+   impostare `OFFICINA_COMMIT_ATTESO` e registrare la versione servita.
+   Prossimo incremento UI: indice del lettore mobile e ritorno al corso,
+   con baseline e conservazione del lavoro.
+5. **Tutor e interoperabilità.** Leggere [capacità MCP effettive](../../officina-di-fisica/docs/evidence/launch-followthrough-20261202/current-interop/README.md),
+   [benchmark mirato](../../officina-di-fisica/docs/evidence/launch-followthrough-20261202/platform-benchmark/README.md)
+   e recuperi Next/Studio del canone. Scegliere un solo esperimento isolato;
+   verificare licenze, riapertura, errori, rete e permessi. Riutilizzare il
+   Core esistente, mantenere ZERO-LLM essenziale e nessun nuovo contenitore
+   obbligatorio per insegnare.
 
-Le sezioni seguenti sono memoria storica: non sostituiscono lo stato attuale.
+La data guida è il **10 dicembre 2026**, con una promessa concretamente
+mantenibile. Nessun pilot umano aggiunto come prerequisito commerciale,
+nessuna approvazione DRAFT o efficacia pedagogica dedotta dai test tecnici.
+JEV/Timestral restano da identificare; le chat storiche non sono state
+recuperate. Le sezioni seguenti sono memoria storica, non ownership attuale.
 
 ---
 

@@ -1,0 +1,629 @@
+{
+  "schema": "cric.pull-request-ci-observation/1",
+  "observedAtUTC": "2026-12-02 12:42:33 UTC",
+  "observer": "/root/verify_ai_sources",
+  "repository": "AndreaMarro/ardesia",
+  "remoteMode": "GET only; no rerun, merge, metadata change, or policy modification by this agent",
+  "pr": {
+    "number": 368,
+    "url": "https://github.com/AndreaMarro/ardesia/pull/368",
+    "state": "open",
+    "draft": false,
+    "merged": false,
+    "mergeable": true,
+    "mergeableState": "clean",
+    "headRef": "fix/cric-live-bench-20261202",
+    "headSha": "4153d7a7f080d4bbe9f3d74205a5ee208006a0be",
+    "baseRef": "officina-di-fisica",
+    "baseSha": "dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e",
+    "changedFiles": 36,
+    "ownerMetadata": "AndreaMarro"
+  },
+  "git": {
+    "expectedHead": "4153d7a7f080d4bbe9f3d74205a5ee208006a0be",
+    "expectedBase": "dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e",
+    "expectedTree": "2dd7619122a8540052cb358ef44bfca9f807af71",
+    "headTree": "2dd7619122a8540052cb358ef44bfca9f807af71",
+    "headMatchesExpected": true,
+    "treeMatchesExpected": true,
+    "syntheticMerge": {
+      "sha": "ea555ce104591ad2717fc87b0d53b57818eb9e49",
+      "tree": "2dd7619122a8540052cb358ef44bfca9f807af71",
+      "parents": [
+        "dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e",
+        "4153d7a7f080d4bbe9f3d74205a5ee208006a0be"
+      ]
+    },
+    "mergeTreeMatchesHead": true,
+    "checkoutLogVerification": {
+      "jobId": 143434212591,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46873688791/job/143434212591",
+      "conclusion": "success",
+      "actualCheckout": "ea555ce104591ad2717fc87b0d53b57818eb9e49",
+      "tree": "2dd7619122a8540052cb358ef44bfca9f807af71",
+      "matchesHeadTree": true,
+      "logExcerpt": [
+        "2026-12-02T11:41:49.8443843Z HEAD is now at ea555ce Merge 4153d7a7f080d4bbe9f3d74205a5ee208006a0be into dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e",
+        "2026-12-02T11:41:49.8698287Z ea555ce104591ad2717fc87b0d53b57818eb9e49",
+        "2026-12-02T11:53:05.1610951Z Artifact download URL: https://github.com/AndreaMarro/ardesia/actions/runs/46873688791/artifacts/15600971465"
+      ]
+    },
+    "finalObjectAndRefRecheckAtUTC": "2026-12-02 12:42:33 UTC"
+  },
+  "workflows": [
+    {
+      "id": 46874040172,
+      "name": "pr-contract",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46874040172",
+      "event": "pull_request",
+      "headSha": "4153d7a7f080d4bbe9f3d74205a5ee208006a0be",
+      "headBranch": "fix/cric-live-bench-20261202",
+      "status": "completed",
+      "conclusion": "success",
+      "attempt": 1
+    },
+    {
+      "id": 46873688804,
+      "name": "Officina V2 - Controlli didattici",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46873688804",
+      "event": "pull_request",
+      "headSha": "4153d7a7f080d4bbe9f3d74205a5ee208006a0be",
+      "headBranch": "fix/cric-live-bench-20261202",
+      "status": "completed",
+      "conclusion": "success",
+      "attempt": 1
+    },
+    {
+      "id": 46873688782,
+      "name": "marketing-static",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46873688782",
+      "event": "pull_request",
+      "headSha": "4153d7a7f080d4bbe9f3d74205a5ee208006a0be",
+      "headBranch": "fix/cric-live-bench-20261202",
+      "status": "completed",
+      "conclusion": "success",
+      "attempt": 1
+    },
+    {
+      "id": 46873689075,
+      "name": "ci",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46873689075",
+      "event": "pull_request",
+      "headSha": "4153d7a7f080d4bbe9f3d74205a5ee208006a0be",
+      "headBranch": "fix/cric-live-bench-20261202",
+      "status": "completed",
+      "conclusion": "success",
+      "attempt": 1
+    },
+    {
+      "id": 46873688791,
+      "name": "Officina di Fisica",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46873688791",
+      "event": "pull_request",
+      "headSha": "4153d7a7f080d4bbe9f3d74205a5ee208006a0be",
+      "headBranch": "fix/cric-live-bench-20261202",
+      "status": "completed",
+      "conclusion": "success",
+      "attempt": 1
+    },
+    {
+      "id": 46873688854,
+      "name": "Cric corpus engineering",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46873688854",
+      "event": "pull_request",
+      "headSha": "4153d7a7f080d4bbe9f3d74205a5ee208006a0be",
+      "headBranch": "fix/cric-live-bench-20261202",
+      "status": "completed",
+      "conclusion": "success",
+      "attempt": 1
+    }
+  ],
+  "checks": [
+    {
+      "id": 143435436724,
+      "name": "PR contract (owner + acceptance + evidence)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46874040172/job/143435436724"
+    },
+    {
+      "id": 143434253507,
+      "name": "CodeRabbit",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://coderabbit.ai?utm_source=cr_app&utm_medium=github"
+    },
+    {
+      "id": 143434214509,
+      "name": "hygiene (NUL + secrets + boundary + whitespace)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46873689075/job/143434214509"
+    },
+    {
+      "id": 143434214123,
+      "name": "studio (typecheck + test + build)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46873689075/job/143434214123"
+    },
+    {
+      "id": 143434214083,
+      "name": "web (typecheck + test + build)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46873689075/job/143434214083"
+    },
+    {
+      "id": 143434214048,
+      "name": "study-api (HTTP + shared Core)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46873689075/job/143434214048"
+    },
+    {
+      "id": 143434214046,
+      "name": "e2e golden path (advisory)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46873689075/job/143434214046"
+    },
+    {
+      "id": 143434213879,
+      "name": "study-mcp (official SDK stdio + HTTP)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46873689075/job/143434213879"
+    },
+    {
+      "id": 143434213633,
+      "name": "engine (pytest)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46873689075/job/143434213633"
+    },
+    {
+      "id": 143434213593,
+      "name": "Simulazioni C5 · webkit",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46873688791/job/143434213593"
+    },
+    {
+      "id": 143434213333,
+      "name": "Simulazioni C6 · webkit",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46873688791/job/143434213333"
+    },
+    {
+      "id": 143434213306,
+      "name": "Simulazioni C2 · webkit",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46873688791/job/143434213306"
+    },
+    {
+      "id": 143434213243,
+      "name": "Simulazioni C4 · webkit",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46873688791/job/143434213243"
+    },
+    {
+      "id": 143434213240,
+      "name": "Simulazioni C3 · chromium",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46873688791/job/143434213240"
+    },
+    {
+      "id": 143434213175,
+      "name": "Simulazioni C1 · chromium",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46873688791/job/143434213175"
+    },
+    {
+      "id": 143434213130,
+      "name": "Simulazioni C5 · chromium",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46873688791/job/143434213130"
+    },
+    {
+      "id": 143434213123,
+      "name": "Simulazioni C4 · chromium",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46873688791/job/143434213123"
+    },
+    {
+      "id": 143434213082,
+      "name": "Struttura del metodo e integrità dei contenuti",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46873688804/job/143434213082"
+    },
+    {
+      "id": 143434213020,
+      "name": "Simulazioni C1 · webkit",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46873688791/job/143434213020"
+    },
+    {
+      "id": 143434212985,
+      "name": "Simulazioni C2 · chromium",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46873688791/job/143434212985"
+    },
+    {
+      "id": 143434212944,
+      "name": "Simulazioni C3 · webkit",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46873688791/job/143434212944"
+    },
+    {
+      "id": 143434212933,
+      "name": "Simulazioni C6 · chromium",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46873688791/job/143434212933"
+    },
+    {
+      "id": 143434212696,
+      "name": "marketing",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46873688782/job/143434212696"
+    },
+    {
+      "id": 143434212591,
+      "name": "collaudo",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46873688791/job/143434212591"
+    },
+    {
+      "id": 143434212018,
+      "name": "evidence",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46873688854/job/143434212018"
+    }
+  ],
+  "reviews": {
+    "observedAtUTC": "2026-12-02 12:42:33 UTC",
+    "submittedReviews": [],
+    "threads": [],
+    "meaning": "No submitted GitHub review or inline thread observed; this is not approval and does not establish absence of required policy."
+  },
+  "historicalFailures": [
+    {
+      "runId": 46873688869,
+      "jobId": 143434213080,
+      "workflow": "pr-contract",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46873688869/job/143434213080",
+      "conclusion": "failure",
+      "error": "PR contract: FAIL — owner: GitHub login required",
+      "ownerObserved": "ChatGPT /root",
+      "ruleSource": "https://github.com/AndreaMarro/ardesia/blob/4153d7a7f080d4bbe9f3d74205a5ee208006a0be/bin/ci/pr_contract_gate.py",
+      "rule": "Optional leading @ stripped; text must be nonempty and non-placeholder; full match [A-Za-z0-9](?:[A-Za-z0-9-]{0,37}[A-Za-z0-9])?; double hyphen disallowed.",
+      "violation": "Whitespace and slash in the owner metadata value.",
+      "logExcerpt": [
+        "2026-12-02T11:41:51.1180730Z PR contract: FAIL — owner: GitHub login required",
+        "2026-12-02T11:41:51.1364473Z ##[error]Process completed with exit code 1."
+      ],
+      "remediationObserved": true,
+      "remediation": {
+        "method": "PR owner metadata changed to AndreaMarro; normal pull_request.edited event; runtime head and tree unchanged.",
+        "newRunId": 46874040172,
+        "newJobId": 143435436724,
+        "conclusion": "success",
+        "logExcerpt": [
+          "2026-12-02T11:44:06.6285383Z PR contract: OK (current GitHub metadata at fetch; head 4153d7a7f080d4bbe9f3d74205a5ee208006a0be; body sha256 cb3871f8d386bfe5654a2cd057219cd303b4d4475b460ca5d9de961981514e5c; execution, review and integration remain separate)"
+        ]
+      }
+    }
+  ],
+  "metadataWorkflow": {
+    "source": "https://github.com/AndreaMarro/ardesia/blob/4153d7a7f080d4bbe9f3d74205a5ee208006a0be/.github/workflows/pr-contract.yml",
+    "editedEventTriggersValidation": true,
+    "note": "A normal PR body edit is a supported trigger; this observer has made no edit or rerun."
+  },
+  "status": "TERMINAL current checks: 24 SUCCESS, 1 CodeRabbit SKIPPED, 0 pending/failure. PR remains open; historical metadata FAILURE preserved.",
+  "separation": {
+    "basePR366": "The base has a separate HTTPS failure due to public commit mismatch; its prior and post-merge results are not attributed to PR368.",
+    "publicDistribution": "No deploy or actual public verification of PR368 observed/performed.",
+    "scienceAndPublication": "Technical checks are not pedagogical validation or DRAFT publication approval."
+  },
+  "sources": {
+    "headGit": "https://api.github.com/repos/AndreaMarro/ardesia/git/commits/4153d7a7f080d4bbe9f3d74205a5ee208006a0be",
+    "mergeGit": "https://api.github.com/repos/AndreaMarro/ardesia/git/commits/ea555ce104591ad2717fc87b0d53b57818eb9e49",
+    "actionsRuns": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs?head_sha=4153d7a7f080d4bbe9f3d74205a5ee208006a0be&per_page=100",
+    "checkRuns": "https://api.github.com/repos/AndreaMarro/ardesia/commits/4153d7a7f080d4bbe9f3d74205a5ee208006a0be/check-runs?per_page=100"
+  },
+  "currentChecksObservedAtUTC": "2026-12-02 12:42:33 UTC",
+  "latestSelection": {
+    "workflows": "Latest run per workflow path and event on the exact expected head; prior failure retained separately.",
+    "checks": "Latest ID per check name and app; a newer pending check is not replaced by an older success."
+  },
+  "checkSummary": {
+    "total": 25,
+    "success": 24,
+    "skipped": 1,
+    "pending": 0,
+    "failure": 0,
+    "rawCheckCountIncludingHistorical": 26
+  },
+  "collaudoArtifact": {
+    "id": 15600971465,
+    "name": "officina-ea555ce104591ad2717fc87b0d53b57818eb9e49",
+    "bytes": 42600281,
+    "sha256": "sha256:1e439bf19c3fd423e11c3e5a019e7ba11a52aeb3d95ac5e352629f10c03aa298",
+    "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46873688791/artifacts/15600971465",
+    "downloadedOrIndependentlyHashed": false
+  },
+  "ciSnapshots": [
+    {
+      "observedAt": "2026-12-02 11:44:59 UTC",
+      "head": "4153d7a7f080d4bbe9f3d74205a5ee208006a0be",
+      "counts": {
+        "total": 25,
+        "success": 10,
+        "skipped": 1,
+        "pending": 14,
+        "failed": 0
+      }
+    },
+    {
+      "observedAt": "2026-12-02 11:47:04 UTC",
+      "head": "4153d7a7f080d4bbe9f3d74205a5ee208006a0be",
+      "counts": {
+        "total": 25,
+        "success": 16,
+        "skipped": 1,
+        "pending": 8,
+        "failed": 0
+      }
+    },
+    {
+      "observedAt": "2026-12-02 11:49:10 UTC",
+      "head": "4153d7a7f080d4bbe9f3d74205a5ee208006a0be",
+      "counts": {
+        "total": 25,
+        "success": 19,
+        "skipped": 1,
+        "pending": 5,
+        "failed": 0
+      }
+    },
+    {
+      "observedAt": "2026-12-02 11:51:16 UTC",
+      "head": "4153d7a7f080d4bbe9f3d74205a5ee208006a0be",
+      "counts": {
+        "total": 25,
+        "success": 19,
+        "skipped": 1,
+        "pending": 5,
+        "failed": 0
+      }
+    },
+    {
+      "observedAt": "2026-12-02 11:53:22 UTC",
+      "head": "4153d7a7f080d4bbe9f3d74205a5ee208006a0be",
+      "counts": {
+        "total": 25,
+        "success": 20,
+        "skipped": 1,
+        "pending": 4,
+        "failed": 0
+      }
+    },
+    {
+      "observedAt": "2026-12-02 11:55:28 UTC",
+      "head": "4153d7a7f080d4bbe9f3d74205a5ee208006a0be",
+      "counts": {
+        "total": 25,
+        "success": 20,
+        "skipped": 1,
+        "pending": 4,
+        "failed": 0
+      }
+    },
+    {
+      "observedAt": "2026-12-02 11:57:34 UTC",
+      "head": "4153d7a7f080d4bbe9f3d74205a5ee208006a0be",
+      "counts": {
+        "total": 25,
+        "success": 20,
+        "skipped": 1,
+        "pending": 4,
+        "failed": 0
+      }
+    },
+    {
+      "observedAt": "2026-12-02 11:59:39 UTC",
+      "head": "4153d7a7f080d4bbe9f3d74205a5ee208006a0be",
+      "counts": {
+        "total": 25,
+        "success": 20,
+        "skipped": 1,
+        "pending": 4,
+        "failed": 0
+      }
+    }
+  ],
+  "mainWorkflowEvidence": {
+    "id": 46873688791,
+    "conclusion": "success",
+    "checkCount": 13,
+    "all13JobChecksSuccessful": true
+  },
+  "focusedSuiteEvidence": {
+    "method": "Parsed the actual pretty-printed JSON report blocks in the decoded collaudo job log, after removing per-line timestamps. Not inferred from overall job success; no rerun or artifact download performed.",
+    "jobId": 143434212591,
+    "jobUrl": "https://github.com/AndreaMarro/ardesia/actions/runs/46873688791/job/143434212591",
+    "suites": [
+      {
+        "suite": "resource-usability",
+        "found": true,
+        "status": "PASS",
+        "browser": "158.0.8127.36",
+        "checks": [
+          {
+            "label": "LAB3D-04 at 320px: radius and scene within a single mobile working area",
+            "status": "PASS"
+          },
+          {
+            "label": "LAB3D-04 at 320px: readable diagram text with local keyboard scrolling",
+            "status": "PASS"
+          },
+          {
+            "label": "LAB3D-04 at 320px: one complete accessible instant caption",
+            "status": "PASS"
+          },
+          {
+            "label": "LAB3D-04 at 320px: free use has no guided progress or page overflow",
+            "status": "PASS"
+          },
+          {
+            "label": "LAB3D-04 at 390px: radius and scene within a single mobile working area",
+            "status": "PASS"
+          },
+          {
+            "label": "LAB3D-04 at 390px: readable diagram text with local keyboard scrolling",
+            "status": "PASS"
+          },
+          {
+            "label": "LAB3D-04 at 390px: one complete accessible instant caption",
+            "status": "PASS"
+          },
+          {
+            "label": "LAB3D-04 at 390px: free use has no guided progress or page overflow",
+            "status": "PASS"
+          },
+          {
+            "label": "LAB3D-01 at 390px: radius and scene within a single mobile working area",
+            "status": "PASS"
+          },
+          {
+            "label": "LAB3D-01 at 390px: readable diagram text with local keyboard scrolling",
+            "status": "PASS"
+          },
+          {
+            "label": "LAB3D-01 at 390px: free use has no guided progress or page overflow",
+            "status": "PASS"
+          },
+          {
+            "label": "diagram remains keyboard scrollable after a parameter redraw",
+            "status": "PASS"
+          },
+          {
+            "label": "mobile to desktop keeps nodes, values, view and active input",
+            "status": "PASS"
+          },
+          {
+            "label": "desktop placement completes after leaving the live parameter",
+            "status": "PASS"
+          },
+          {
+            "label": "desktop to mobile keeps nodes, values, view and active input",
+            "status": "PASS"
+          },
+          {
+            "label": "mobile placement completes after leaving the live parameter",
+            "status": "PASS"
+          },
+          {
+            "label": "concentration resize to desktop preserves the live controls",
+            "status": "PASS"
+          },
+          {
+            "label": "concentration desktop placement completes on leaving controls",
+            "status": "PASS"
+          },
+          {
+            "label": "concentration resize to mobile preserves the live controls",
+            "status": "PASS"
+          },
+          {
+            "label": "concentration mobile placement completes on leaving controls",
+            "status": "PASS"
+          },
+          {
+            "label": "concentration Escape restores controls and opener focus",
+            "status": "PASS"
+          },
+          {
+            "label": "resizing an unconfirmed instant preserves the draft without committing the scene",
+            "status": "PASS"
+          },
+          {
+            "label": "free explanation navigation keeps progress semantics separate",
+            "status": "PASS"
+          },
+          {
+            "label": "native guided bench retains prediction and five-phase navigation",
+            "status": "PASS"
+          },
+          {
+            "label": "no browser JavaScript errors",
+            "status": "PASS"
+          },
+          {
+            "label": "runtime files stable throughout the measured browser run",
+            "status": "PASS"
+          }
+        ],
+        "checkCount": 26,
+        "allChecksPass": true,
+        "reportPath": "/home/runner/work/ardesia/ardesia/officina-di-fisica/var/arch/browser/resource-usability/resource-usability-report.json",
+        "logStart": "2026-12-02T11:46:04.6366194Z",
+        "logEnd": "2026-12-02T11:46:04.6402101Z"
+      }
+    ],
+    "limits": "Observed CI browser cases. No physical-device, human learning, actual bank-transfer/payment or editorial-approval claim."
+  },
+  "terminal": true,
+  "corpusWorkflowEvidence": {
+    "id": 46873688854,
+    "jobId": 143434212018,
+    "conclusion": "success",
+    "completedAt": "2026-12-02T12:39:15Z",
+    "logRead": true,
+    "artifact": {
+      "id": 15604700663,
+      "name": "cric-corpus-ea555ce104591ad2717fc87b0d53b57818eb9e49",
+      "bytes": 99616271,
+      "sha256": "sha256:74c1b55f27d3412b5555b18eb7cd3163cce29c2d773e14faa7f3a072a2e22d6e",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46873688854/artifacts/15604700663",
+      "downloadedOrIndependentlyHashed": false
+    }
+  },
+  "publicationBoundary": {
+    "source": "https://github.com/AndreaMarro/ardesia/actions/runs/46873688854/job/143434212018",
+    "humanApproval": "NOT_RUN",
+    "newlyPublished": 0,
+    "revisedDrafts": 3312,
+    "unchangedPublished": 991,
+    "coexistenceDrafts": 3329,
+    "previewBatches": 219,
+    "rendered": 219,
+    "failed": 0,
+    "registrySha256": "e83e2ca0ef40f4d02f881d992c3b349d2f771ab00d7b0bdec7c81fad99d7e308",
+    "draftSourcesInRelease": 0,
+    "draftFiguresInRelease": 0,
+    "logExcerpt": [
+      "2026-12-02T11:58:58.6842028Z {\"batches\":206,\"browserCases\":9936,\"humanApproval\":\"NOT_RUN\",\"newlyPublished\":0,\"revisedDrafts\":3312}",
+      "2026-12-02T11:59:17.9723115Z {\"drafts\":3329,\"unchangedPublished\":991}",
+      "2026-12-02T12:39:00.5101064Z {\"batches\":219,\"workers\":4,\"reused\":0,\"rendered\":219,\"failed\":0,\"registrySha256\":\"e83e2ca0ef40f4d02f881d992c3b349d2f771ab00d7b0bdec7c81fad99d7e308\"}",
+      "2026-12-02T12:39:06.4541305Z {'draftSourcesInRelease': 0, 'draftFiguresInRelease': 0}"
+    ],
+    "scope": "Actual current CI log evidence; no human editorial approval or pedagogical efficacy claim."
+  },
+  "integrationReadiness": "Own technical gate snapshot complete at exact head/base/tree. Coordinator's adopted single-merge convergence sequence also requires PR369 current gates terminal and a final ordinary integration recheck; this observer did not merge or alter policy."
+}

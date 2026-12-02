@@ -8,19 +8,41 @@ e il [coordinamento #367](https://github.com/AndreaMarro/ardesia/issues/367).
 
 ## Stato dell'integrazione
 
-Rilevazione delle 13:20 Europe/Rome; ricontrollare prima di intervenire.
+**#368 e #369 integrate il 2 dicembre alle 13:53 Europe/Rome.** Il canone effettivo è `3c31fe930efe7ab6cc62a15d8894df9735bdc234`, tree `fc7400d470f627c650d76eb1bfd7a9bc25f14171`. Le ricevute pre-merge restano congelate; la CI push è un controllo separato, ancora in corso al momento di questo aggiornamento.
 
 | Incremento | Stato osservato e prova |
 |---|---|
 | Continuità caso → studio → pratica → ritorno, #366 | Integrata con merge ordinario `dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e`; prodotto e corpus post-merge SUCCESS. [Ricevuta terminale](ci/pr366-post-merge-terminal.json): 14 check SUCCESS e 5 FAILURE del controllo HTTPS, nessun pendente. Il sito osservato serviva ancora `5d1dc8d…`; il gate della versione non è stato aggirato. |
-| Banchi live su mobile, #368 | [PR #368](https://github.com/AndreaMarro/ardesia/pull/368), head `4153d7a7f080d4bbe9f3d74205a5ee208006a0be`, tree `2dd7619122a8540052cb358ef44bfca9f807af71`. Dossier locale e review pubblicati; CI remota ancora in corso alla rilevazione. |
-| Checkout e ricevuta fedeli all'offerta, #369 | [PR #369](https://github.com/AndreaMarro/ardesia/pull/369), head `baefdfd46e10d04e9a1d5b15006659140b038643`, tree `fc7400d470f627c650d76eb1bfd7a9bc25f14171`, dipendente da #368. Dossier locale e review pubblicati; CI della nuova head distinta e ancora in corso. |
+| Banchi live su mobile, #368 | [PR #368](https://github.com/AndreaMarro/ardesia/pull/368), head `4153d7a7f080d4bbe9f3d74205a5ee208006a0be`, tree `2dd7619122a8540052cb358ef44bfca9f807af71`. [Ricevuta terminale prima dell’integrazione](ci/pr368-before-integration.json): 24 check correnti SUCCESS, un CodeRabbit SKIPPED, nessun pendente o failure corrente. Il fallimento metadata iniziale è conservato nello storico. GitHub ha registrato il merge indiretto dopo #369 alle 13:53:27; nessuna chiusura manuale. |
+| Checkout e ricevuta fedeli all'offerta, #369 | [PR #369](https://github.com/AndreaMarro/ardesia/pull/369), head `baefdfd46e10d04e9a1d5b15006659140b038643`, tree `fc7400d470f627c650d76eb1bfd7a9bc25f14171`, dipendente da #368. [Ricevuta terminale pre-merge](ci/pr369-before-integration.json): 24 check correnti SUCCESS, un CodeRabbit SKIPPED, sei workflow correnti SUCCESS. Merge ordinario `3c31fe9…` alle 13:53:25, con la head #368 già inclusa. [Riconciliazione e prova di ancestry](ci/pr369-integration.json). |
 
 I dossier delle due correzioni sono nelle rispettive candidate:
 [banchi live](https://github.com/AndreaMarro/ardesia/blob/4153d7a7f080d4bbe9f3d74205a5ee208006a0be/officina-di-fisica/docs/evidence/live-bench-usability-20261202/README.md)
 e [promessa commerciale](https://github.com/AndreaMarro/ardesia/blob/baefdfd46e10d04e9a1d5b15006659140b038643/officina-di-fisica/docs/evidence/commerce-promise-20261202/README.md).
 Le loro prove hanno SHA, ambiente e limiti propri. Le correzioni non approvano
 DRAFT, prezzi, calendario o distribuzione.
+
+## Decisione di integrazione del 2 dicembre, 13:34 Europe/Rome
+
+La [review indipendente del grafo](integration-plan-368-369.md) conferma
+`dc54 → 4153 → baef`: la candidata #369 contiene entrambe le correzioni.
+Il suo collaudo ha eseguito entrambe le suite, con 26/26 controlli usability
+e 11/11 commerciali PASS. La sequenza aggiornata attende **tutti i gate
+correnti di entrambe le PR**, inclusi i due corpus e il nuovo pr-contract,
+poi integra ordinariamente la candidata completa #369 sulla base rimasta
+invariata. Questa decisione sostituisce l'indicazione precedente di due merge
+separati; il body della PR e la [issue #367](https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7345544885)
+la registrano esplicitamente. Non sono state spostate le head o indeboliti gate.
+
+Dopo il merge effettivo verificare SHA, tree, ancestry, CI push e disposition
+reale di #368. Non presumere l'autochiusura e non chiudere una PR sulla sola
+ancestry di un ramo ancora non integrato. La lettura delle protection ha
+restituito 403: è un limite del connettore, non prova dell'assenza di policy.
+L'operazione prevista resta un merge ordinario, senza bypass.
+
+**Esito:** la sequenza è stata eseguita dopo i gate terminali di entrambe. Il [riscontro del coordinatore](ci/pr369-integration.json) prova tree e ancestry sul canone effettivo; [#367](https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7346079496) registra l’integrazione. Non ripetere i due incrementi o la loro integrazione. I workflow push sulla nuova SHA sono osservati separatamente.
+
+**Copertura HTTPS:** sulla nuova SHA il workflow non è partito (**NOT_RUN**). La prima ricevuta confronta i 56 file del diff con i cinque filtri del workflow: i consumer multidisciplinari modificati non vi rientrano. Questo non è un PASS pubblico; il precedente FAIL HTTPS #366 resta storico. Dopo distribuzione autorizzata della SHA scelta servirà un controllo HTTPS esplicito, non la supposizione che il push lo abbia eseguito. Il semplice `workflow_dispatch` attuale non imposta `OFFICINA_COMMIT_ATTESO`: la prova deve registrare la SHA attesa ed eseguire il consumer con quel vincolo, oltre a leggere la SHA esposta da `/api/health`. Workflow e script sono stati riletti; nessun dispatch effettuato.
 
 ## Il campione di qualità ora ha un'identità e una proposta esaminabile
 
@@ -76,11 +98,27 @@ ricerche preservate, Studio/Lavagna riallineati, snapshot CI storico mantenuto.
 JEV/Timestral restano da identificare con una fonte certa; le chat storiche
 non sono state rese disponibili dal connettore nella ricognizione precedente.
 
+## MCP e provider: partire dalle capacità effettive
+
+La [ricognizione architetturale](current-interop/README.md) legge 18 file
+della candidata esatta: adattatore MCP stdio editoriale, ricerca/lettura e
+validazione di selezioni, trasporti Ollama/Chat Completions invocati dalla CLI.
+La sorgente è il seed o una biblioteca esportata; non una delega live della
+sessione studente, e lo snapshot non riceve automaticamente revoche future.
+Il ritorno all'autorità HTTP ricontrolla la versione prima della nuova bozza.
+
+La mappa distingue questa base riusabile dai tool per casi tutor, da MCP Apps
+visuali, da trasporto remoto HTTP/OAuth e dagli adattatori specifici
+Responses/Anthropic/Gemini. Queste ultime capacità non risultano implementate
+nei moduli esaminati. I test sono stati letti, non rieseguiti nella ricognizione;
+nessuna chiamata a provider. L'unico esperimento proposto usa search/read su
+biblioteca C2 autorizzata, senza nuova dipendenza per il lancio.
+
 ## Cinque passi per l'agente successivo
 
 | Priorità | Primo passo, dipendenza e accettazione |
 |---|---|
-| Integrazione esatta | Leggere #368/#369 e #367; rispettare la dipendenza e le head, verificare merge tree e gate, integrare ordinariamente quando pronti e osservare la base integrata. Se già merged, usare il nuovo canone e non ripetere il lavoro. |
+| Chiusura dei controlli integrati | Partire da `3c31fe9…` e leggere le nuove ricevute push: [prodotto 46885680524](https://github.com/AndreaMarro/ardesia/actions/runs/46885680524), [corpus 46885680603](https://github.com/AndreaMarro/ardesia/actions/runs/46885680603). Non attribuire a una SHA o a un sito nuovo le prove precedenti. #368/#369 sono integrate; verificare comunque eventuali avanzamenti concorrenti. |
 | Promessa erogabile | Completare la [scheda commerciale](https://github.com/AndreaMarro/ardesia/blob/baefdfd46e10d04e9a1d5b15006659140b038643/officina-di-fisica/docs/COMMERCIAL-READINESS-20261202.md) con ID/edizioni autorizzate, tipo, prezzo, tutor, date, posti e condizioni. Accettazione: offerta, ordine, ricevuta e accesso coincidono sulla destinazione autorizzata; nessun pagamento reale di prova. |
 | Campione eccellente | Esaminare Q071/E015/L008 e la proposta qui allegata. Preparare una nuova edizione e il raccordo al caso Q costante senza cambiare v1, default nativo o caso del tutor. Accettazione: stesso vincolo, spiegazione breve/completa coerente, figure leggibili e ritorno senza perdita del lavoro; approvazione/pubblicazione separate. |
 | Distribuzione e contenitori | Preparare il pacchetto della SHA scelta secondo la [procedura esistente](https://github.com/AndreaMarro/ardesia/blob/baefdfd46e10d04e9a1d5b15006659140b038643/officina-di-fisica/docs/verifica-prodotto/pubblicazione-vercel.md); collaudo HTTPS solo dopo distribuzione autorizzata della stessa SHA. Nel prossimo incremento UI misurare indice del lettore, spiegazione e ritorno al corso, con baseline. |
@@ -97,8 +135,7 @@ una visita locale in un collaudo HTTPS o una CI su un'altra SHA.
 Il [manifest](manifest.json) registra gli artefatti, le copie e le eventuali
 normalizzazioni terminali. Gli originali con LF finale in eccesso sono
 conservati byte-identici nell'[archivio raw](raw-before-eof-normalization.zip).
-Nessun file applicativo, edizione, approvazione o distribuzione è modificato
-da questa consegna documentale.
+La [review documentaria](documentation-review-1353.md) riguarda il precedente manifest `e1d1c56…`, con #368 terminale e #369 ancora in corso; le ricevute #369 e l’esito di integrazione sono aggiunte successive. Nessun file applicativo, edizione, approvazione o distribuzione è modificato da questa consegna documentale.
 
 I manifest interni delle ricognizioni conservano la provenienza e le impronte
 degli originali del reviewer. Per le copie pubblicate dopo normalizzazione
