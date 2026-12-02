@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "checks": [
+    "Free tool, keyboard parameters, 2D view and presentation controls without prediction gating",
+    "Self-contained model case reopens with identical parameters, time and view in a second browser context",
+    "Public resource case is usable before login, with account access required for personal saves",
+    "Saved case persists across navigation/reload; a different account cannot read its private record",
+    "Collection → lesson → example → native practice → wrong answer → recovery → exact live case; reload and browser history preserve the reference without granting access",
+    "Teacher collection persists, shares only intended content, and student opens the same case and its real lesson",
+    "Revocation denies the old shared collection and reactivation creates a different token",
+    "Logout in another tab removes private collection and saved-case content from existing tabs",
+    "320/390px layouts and WCAG automated audits; ledger unchanged by tool/collection/reading navigation, with only explicit native practice recorded"
+  ],
+  "audits": 7
+}

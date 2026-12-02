@@ -1,0 +1,167 @@
+{
+  "recordedAt": "2026-12-02T01:32:15.600928+01:00",
+  "repository": "AndreaMarro/ardesia",
+  "branch": "fix/cric-collection-continuity-20261202",
+  "baseCommit": "0b1011119cc3816cc65e249e58b78227140046ca",
+  "implementationCommit": "2194392c56e5a715b7087272f84b19ea4080a1bc",
+  "status": "LOCAL_VERIFIED_PR_UPDATED_CI_HYGIENE_SUCCESSOR_PREPARED",
+  "binding": "Browser/unit runs were performed on the working tree before implementation commit. These are the committed tested file hashes; all runtime fingerprints from the independent review match. The CI entry-point addition received a syntax check; full product CI was not run locally.",
+  "changedImplementationFiles": {
+    "officina-di-fisica/multidiscipline/frontend.py": "00108431b0832a23c491b99e45e9d9d926cfd59267c83580bba59da945635fc5",
+    "officina-di-fisica/multidiscipline/static/js/risorse-contesto.js": "80b6e62f9bf9d78db694dfc7fdd207f872931cb9809786cc4c96a52143fe3c94",
+    "officina-di-fisica/multidiscipline/static/js/risorse.js": "0dc343e936ab0fe4e71339592500a119bbb26bcbbabad187b5d8dd4a74742022",
+    "officina-di-fisica/multidiscipline/static/risorse.css": "920b07841bfaf1e401b62c8c3a64db686d81849c05b1d7b190c5c3ff46221609",
+    "officina-di-fisica/tests/browser-architecture.mjs": "8faa7b35bc920c1d7be7813e8196888136f8218dc215a257f5df5c0a69629c8f",
+    "officina-di-fisica/tests/browser-resource-native-context.mjs": "0595a343998055d2eab3f32ad11ed1b7a63f7d9f3040083511db2b5aadded2f6",
+    "officina-di-fisica/tests/browser-resources.mjs": "880e8c757ceb08ad8c9bcb969af1757707a6667e5f1195189815e17453adfe48",
+    "officina-di-fisica/tests/resource-context.test.js": "066ee9cbbf091e323b8c58f23ea260dca11e565a099e53c4a906db538894e12a",
+    "officina-di-fisica/tests/test_resource_composition.py": "eef6f86564520aa1eb3aa806e21f3d585f965165cd07240dd9894514fd05f5b6"
+  },
+  "unchangedNativeTrees": {
+    "officina-di-fisica/static": {
+      "baseTree": "ce5c24b52e8fccd82c70f53e2137350120388dfa",
+      "implementationTree": "ce5c24b52e8fccd82c70f53e2137350120388dfa",
+      "byteIdentical": true
+    },
+    "officina-di-fisica/content": {
+      "baseTree": "a65d5053d839384a4011e991d8c235ee3b09b213",
+      "implementationTree": "a65d5053d839384a4011e991d8c235ee3b09b213",
+      "byteIdentical": true
+    },
+    "officina-di-fisica/server": {
+      "baseTree": "fab1b19eb1e95b1a8a94faafc5e75ebaad3e3f27",
+      "implementationTree": "fab1b19eb1e95b1a8a94faafc5e75ebaad3e3f27",
+      "byteIdentical": true
+    },
+    "officina-di-fisica/editorial": {
+      "baseTree": "1305fe33624f429db7b88c870c37c88128fa98e4",
+      "implementationTree": "1305fe33624f429db7b88c870c37c88128fa98e4",
+      "byteIdentical": true
+    }
+  },
+  "environment": {
+    "node": "v24.22.3",
+    "python": "Python 3.12.16",
+    "browser": "Chromium 158.0.8127.0",
+    "browserSource": "@sparticuz/chromium 158.0.0, temporary external test installation; no product dependency or lockfile change",
+    "mode": "local temporary SQLite / ASTRA_HOSTED=0"
+  },
+  "checks": [
+    {
+      "command": "npm test",
+      "status": "PASS",
+      "tests": 291,
+      "evidence": "javascript.log"
+    },
+    {
+      "command": "npm run test:contracts",
+      "status": "PASS",
+      "tests": 2,
+      "includes": "TypeScript compilation and official MCP client contract tests, not host compatibility",
+      "evidence": "contracts.log"
+    },
+    {
+      "command": "CRIC_COMPOSITION_REFS=7c29ccc18ad3b42ceecfca509ef57f786bd2c496,4e9a37eb120b2bd4a4c8876f5dc52d6471cfd7aa python3 -m unittest tests.test_resource_cases tests.test_resource_composition -v",
+      "status": "PASS",
+      "tests": 16,
+      "evidence": "python-resources.log",
+      "limit": "Composition/JS syntax on exact native refs; not scientific or browser certification of the advanced runtime."
+    },
+    {
+      "command": "ASTRA_CHROME=/tmp/chromium node tests/browser-resources.mjs",
+      "status": "PASS",
+      "checks": 9,
+      "audits": 7,
+      "evidence": "green/report.json"
+    },
+    {
+      "command": "ASTRA_CHROME=/tmp/chromium node tests/browser-resource-native-context.mjs",
+      "status": "PASS",
+      "checks": 4,
+      "evidence": "native/report.json"
+    },
+    {
+      "command": "Independent targeted browser review",
+      "status": "PASS",
+      "evidence": "review/current_context_review_report.json"
+    },
+    {
+      "command": "node --check tests/browser-architecture.mjs",
+      "status": "PASS"
+    },
+    {
+      "command": "git diff --check; compare native trees with base",
+      "status": "PASS",
+      "limit": "Working-change check at implementation time; did not include the whole PR against its canonical base. Later PR-wide CI found inherited whitespace; see follow-up receipt."
+    }
+  ],
+  "remainingGates": {
+    "fullProductCI": "IN_PROGRESS_ON_bd5609b04835ba4bf3599e5a54b776f5dfc51bb3_SUCCESSOR_REQUIRES_OWN_RUN",
+    "scientificCorpusValidation": "IN_PROGRESS_ON_FIRST_PUBLISHED_HEAD_NO_NEW_CREDIT",
+    "humanEditorialApproval": "UNCHANGED_NOT_GRANTED",
+    "pedagogicalEffectiveness": "NOT_MEASURED",
+    "publication": "NOT_PERFORMED",
+    "canonicalIntegration": "NOT_PERFORMED",
+    "webkitForNewJourneys": "NOT_RUN"
+  },
+  "remoteWrite": {
+    "status": "GITHUB_EXISTING_PR_AND_ISSUE_UPDATED",
+    "observations": [
+      "git push --dry-run could not read Username with terminal prompts disabled",
+      "GitHub REST POST returned HTTP 401 Requires authentication",
+      "GitHub connector absent; cloud browser GitHub session signed out",
+      "Later tool availability update exposed authenticated GitHub connector, repository permissions.push true; created exact matching tree, commit and isolated branch."
+    ],
+    "performed": {
+      "issueComment": true,
+      "merge": false,
+      "deploy": false,
+      "codeBranchPublication": true,
+      "gitCliPush": false,
+      "pullRequestCreated": false,
+      "pullRequestUpdated": true
+    },
+    "initialStatus": "BLOCKED_AUTHENTICATION",
+    "firstPublishedDossierCommit": "bd5609b04835ba4bf3599e5a54b776f5dfc51bb3",
+    "firstPublishedDossierTree": "a90ef493aff4793573869b5b2dff43dab65b58f0",
+    "issueComment": "https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7330971701"
+  },
+  "evidenceFiles": {
+    "CI-PUBLICATION-20261202.md": "ae53bf7267cfe28275e3c1e0ac81896b67d2e6a838591708bfbce56b6b15e48a",
+    "README.md": "30296db85d2045101238ad2b44835defb64df9ebfefe77ea767ed4a16da5ac6f",
+    "ci/ci46781693121-whitespace-failure.json": "c4ebb0d35f07719390c288fe269570d8031333dfd7afb204e56df13cdcf44523",
+    "ci/local-whitespace-correction.json": "22c4c3dbcc40f19bd303c703a508dc582b0ff81b395097473cc54559fd763717",
+    "ci/old-head-long-runs-once.json": "cffaf6be13935d06bb973f2fbb7e739f757577c67fcf08b9ee6674558d335a34",
+    "contracts.log": "434b02847091446723658348872f9b3cce25ece3b636a4f0a980e3d21c9eef93",
+    "documentation-links.json": "142926237c9c7e56edaa328a30464c1331ed081fc5cd10f5dffb70c3c2cee3eb",
+    "github-update.md": "7aa6a4c94da5cbf581fc775277b34afb7010f37501b62a2ab29ced4e300a60d4",
+    "green/browser.log": "1c252d296729446452cc2f4a512799a00f169ef550d62b988c25dbcd112f9a1e",
+    "green/lesson-desktop.png": "c4a290230c1cb8e5589b7beefa2131673b33b476aca91a11d40353b56617fe78",
+    "green/recovery-390.png": "86509faab8ef120608cb8ee47064bb01f77022d2b1e3be8a86a45c2d8a6a41ce",
+    "green/report.json": "b5823898ff842f51d0a6381be27cff19ea2ef550df98162de8bc1fbf0bf9ab0b",
+    "intermediate/browser-environment-failure.json": "0b0f9acea90fb6bf232dce47f97e1c07d31c7d0219b82ead36dcd24327f3ce16",
+    "intermediate/native-clock-reset-assumption.json": "981125ab0d99922e5f89a78df6468da2c30cf0bcb2e0343c9f03f36a533c6264",
+    "intermediate/reload-before-routing-completed.json": "fec373a19d90183bc70bd2eef14c5f933dc92f2194e718505c445f2b8a3fe1f9",
+    "intermediate/unindexed-reload-assumption.json": "dad77e9d4fe45834341063386fc935e0abc36a0cbaf7b3c3138723418c62943e",
+    "javascript.log": "a2cc40a8641713ed676bb50d7fb8b2c4a4536e3af3edb341bbc6237a09ad17f1",
+    "native/draft-restored.png": "2a810d6b2fed520b11a9c029532dc810c615f21a186a60e497562091de807a97",
+    "native/report.json": "0560b8a668d369613ea2b9437e59857d0400c55c619ff6bc81448ee14ec9f8bd",
+    "python-resources.log": "493a59b5428690f970f4d9287323128f4d7e3db011a324e047fecc3ac90d2f91",
+    "red/browser.log": "a48072a66ccd7032b9234a3f88e394db808022b68990f2b65c109414d4f45aea",
+    "red/lesson-without-return.png": "5b1cc28e590be3ce8f704b2e17648d441fb91d7019e46d35fc76651eb4d769f4",
+    "red/report.json": "7e28bf0ff497c5031fcc5ae9d0b23509b83ca6ba09cc3cde34b178de262bc9de",
+    "remote-ancestry.json": "9434111c31524ceceb12e15c5f38951b2620e562c3735e9444f8ef73f7bc4ac9",
+    "remote-state.json": "031cd42896268400889f34ef40aeae4a76673621af9e7dc1246a24cbca82b388",
+    "research-source-index.json": "b4558da9c91fe1b984296049667408ea25bcf7313f79bfa04dda42f885bc6dbe",
+    "review/close_reference_receipt.md": "c4ef044a65318caf77d274b9e79a38263e6d7b2d0210e143cf3df7e84064b506",
+    "review/close_reference_reproduction.mjs": "dab83def049fefffe394485cb7123412ed5dfe22b3afecf69600f55058d8a51b",
+    "review/current_context_review.mjs": "f134408957317c3f7b7f3394d9ebc3b69a4909424895f0f28969a6508f74ac80",
+    "review/current_context_review_report.json": "d3fc06aaf8691f5635425966a6249572235b503bdecc598972df7fdd97a5d66c",
+    "review/independent_review.md": "2470cd8cc05d18096cc79330dc0e6fbd9111f38d879be53ba56113ddbb3e1974"
+  },
+  "publicImplementationCommit": "f997c703d90e0ffcaf539ea479b2de3345c6c0a7",
+  "publicImplementationTree": "e8a5fe01dc7030d9cdd00854079269f292fd726a",
+  "publicTreeEqualsLocal": true,
+  "followUpRecordedAt": "2026-12-02T01:55:24.230714+01:00",
+  "publicationFollowUp": "CI-PUBLICATION-20261202.md"
+}

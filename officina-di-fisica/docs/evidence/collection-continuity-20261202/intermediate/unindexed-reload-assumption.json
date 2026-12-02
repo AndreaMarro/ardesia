@@ -1,0 +1,46 @@
+{
+  "checks": [
+    "Free tool, keyboard parameters, 2D view and presentation controls without prediction gating",
+    "Self-contained model case reopens with identical parameters, time and view in a second browser context",
+    "Public resource case is usable before login, with account access required for personal saves",
+    "Saved case persists across navigation/reload; a different account cannot read its private record"
+  ],
+  "audits": [
+    {
+      "label": "resource-directory-desktop",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 23
+    },
+    {
+      "label": "free-tool-desktop",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 28
+    },
+    {
+      "label": "collection-desktop",
+      "violations": [],
+      "incomplete": [
+        "label-content-name-mismatch"
+      ],
+      "passes": 29
+    },
+    {
+      "label": "contextual-lesson-desktop",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "passes": 20
+    }
+  ],
+  "errors": [],
+  "status": "FAIL",
+  "browser": "158.0.8127.0",
+  "failure": "locator.waitFor: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('heading', { name: 'Rivediamo il ragionamento', exact: true }) to be visible\u001b[22m\n\n    at /workspace/scratch/4b0b9a73354c/ardesia-cric/officina-di-fisica/tests/browser-resources.mjs:281:84"
+}
