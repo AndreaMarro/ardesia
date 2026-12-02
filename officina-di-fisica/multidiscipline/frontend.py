@@ -54,6 +54,15 @@ _PRACTICE = (
      "      replaceStudyRoute('prova/' + encodeURIComponent(id) + '/' + idx);"),
 )
 _ACCOUNT = (
+    ('<p class="small">Ordine ${esc(o.id)} · ${date(o.stamp)}</p>',
+     '<p class="small">Ordine ${esc(o.id)} · ${date(o.stamp)}</p>${orderSnapshot(s)}'),
+    ('''${contents ? '<p class="small">' + contents + '</p>' : ''}''',
+     '${digitalOfferContents(c, state.courses, contents)}'),
+    ('<h3>Dall’ordine all’accesso</h3>', '<h3>Dall’ordine alla conferma</h3>'),
+    ('<li>I materiali acquistati compaiono nel tuo studio.</li>',
+     '<li data-order-benefit>Il riepilogo indica gli incontri e i materiali compresi nell’offerta scelta.</li>'),
+    ('    const show = () => {',
+     '    const show = () => {\n      updateOfferPromise(main, selector.value, mock);'),
     ("  const recent = s.lastRuns.filter((r) => !r.finished);",
      "  const recent = s.lastRuns.filter((r) => !r.finished);\n"
      "  const additional = await (await import('/multidiscipline/js/discipline.js')).disciplineNotebookLinks().catch(() => '');"),
@@ -94,12 +103,15 @@ def compose_asset(name: str) -> bytes:
                   "import { beginStudyNavigation, decorateStudyLinks, clearStudyContext } from '/multidiscipline/js/risorse-contesto.js';\n" + source)
     if name == "js/practice.js":
         source = "import { studyPath, replaceStudyRoute } from '/multidiscipline/js/risorse-contesto.js';\n" + source
+    if name == "js/account.js":
+        source = "import { orderSnapshot, digitalOfferContents, updateOfferPromise } from '/multidiscipline/js/commerce-promise.js';\n" + source
     return source.encode("utf-8")
 
 
 # Only these browser assets are accessible on HTTP and included in the static hosting output.
 FILES = ("discipline.css", "risorse.css", "js/discipline-ingresso.js", "js/discipline.js", "js/discipline-grafici.js",
-         "js/discipline-pratica.js", "js/discipline-esame.js", "js/risorse.js", "js/risorse-stato.js", "js/risorse-contesto.js")
+         "js/discipline-pratica.js", "js/discipline-esame.js", "js/risorse.js", "js/risorse-stato.js", "js/risorse-contesto.js",
+         "js/risorse-usabilita.js", "js/commerce-promise.js")
 PUBLIC_ASSETS = (*_CHANGES, *FILES, "js/risorse-banco.js")
 
 

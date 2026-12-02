@@ -1,0 +1,113 @@
+{
+  "status": "FAIL",
+  "checks": [
+    {
+      "label": "C6 digital inclusions come from the course authority and disappear for meetings",
+      "status": "FAIL",
+      "message": "Expected values to be strictly equal:\n\n0 !== 1\n"
+    },
+    {
+      "label": "meetings checkout promises the purchased meetings without digital access",
+      "status": "FAIL",
+      "message": "The input did not match the regular expression /materiali digitali non sono inclusi/i. Input:\n\n'Dall’ordine all’accessoIl riepilogo fissa l’offerta e l’importo.Ritrovi identificativo e istruzioni nel tuo account.Andrea controlla l’accredito e registra la conferma.I materiali acquistati compaiono nel tuo studio.'\n"
+    },
+    {
+      "label": "combined checkout promises digital materials and the described meetings",
+      "status": "FAIL",
+      "message": "The input did not match the regular expression /materiali digitali/i. Input:\n\n'Dall’ordine all’accessoIl riepilogo fissa l’offerta e l’importo.Ritrovi identificativo e istruzioni nel tuo account.Andrea controlla l’accredito e registra la conferma.I materiali acquistati compaiono nel tuo studio.'\n"
+    },
+    {
+      "label": "pending receipt exposes its recorded inclusions and terms as literal text",
+      "status": "FAIL",
+      "message": "Expected values to be strictly equal:\n\n0 !== 1\n"
+    },
+    {
+      "label": "offer changes preserve the original receipt instead of replacing its contract",
+      "status": "FAIL",
+      "message": "Expected values to be strictly equal:\n\n0 !== 1\n"
+    },
+    {
+      "label": "each account sees only its own order",
+      "status": "PASS"
+    },
+    {
+      "label": "manual confirmation grants only the combined digital access",
+      "status": "PASS"
+    },
+    {
+      "label": "confirmed receipt remains exact, escaped and usable at 390px",
+      "status": "FAIL",
+      "message": "Expected values to be strictly equal:\n\n0 !== 1\n"
+    },
+    {
+      "label": "no browser JavaScript errors or injected handler",
+      "status": "PASS"
+    },
+    {
+      "label": "runtime stays unchanged during the consumer proof",
+      "status": "PASS"
+    }
+  ],
+  "errors": [],
+  "startedAt": "2026-12-02T11:41:47.291Z",
+  "mode": "verifica",
+  "head": "bb19c0e87a8e1514c63c04433ca139cdb6e962c9",
+  "testSourceSha256": "cf34c78fbe3b51a25cfde133137561164df718c188ec4e7747a419a33ce9e2a8",
+  "fingerprintsBefore": {
+    "static/js/account.js": "74256853e630c17c5ac4f33b2cb898351e20cc4f0a4d47fa1e626fbd78a0ba65",
+    "server/application/orders.py": "b75b317b163eb41fd8628a16445cc95def20a570640c3b389dadebe49e01c636",
+    "server/adapters/orders.py": "71e374176da5ec20d0b1aa91296d5b3ba694c05546aba046882dbe138ff22b3e",
+    "server/store.py": "ec6b25e347ab5c432ea4e1a01657d167583f63f10393d669084709dc683f02a8",
+    "content/catalog.json": "d748fc64cf4e8eec21791fc92009d73f7831da795116c74d82522f26827f1050",
+    "multidiscipline/frontend.py": "cabc50f30989b8c02325e0e01e07c5ca46783ed52040af725201a1135a2f2a30",
+    "multidiscipline/static/discipline.css": "d16cdf1aad03b37bbe5462d69ba5a40593452aa950dd97dee834ca37418fb09b"
+  },
+  "browser": "158.0.8127.0",
+  "includedCourseIds": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+  ],
+  "orderEvidence": {
+    "digital": {
+      "offer": "combinata",
+      "cents": 100,
+      "mode": "verifica",
+      "snapshot": {
+        "courseTitle": "Fluidi",
+        "description": "Due incontri di prova e materiali del percorso.\nTesto letterale: <img data-commerce-probe src=\"/probe\" onerror=\"globalThis.__commerceProbe=1\"> & \"domande\".",
+        "holder": "",
+        "iban": "",
+        "label": "Materiali e incontri",
+        "reference": "Officina AM-BF3E2114BE",
+        "terms": "Esercitazione con importo fittizio. Nessun bonifico da effettuare."
+      }
+    },
+    "meetings": {
+      "offer": "incontri",
+      "cents": 100,
+      "mode": "verifica",
+      "snapshot": {
+        "courseTitle": "Fluidi",
+        "description": "Solo incontri sintetici di collaudo; nessun materiale digitale incluso.",
+        "holder": "",
+        "iban": "",
+        "label": "Incontri dal vivo",
+        "reference": "Officina AM-DD7EEE8569",
+        "terms": "Esercitazione con importo fittizio. Nessun bonifico da effettuare."
+      }
+    }
+  },
+  "fingerprintsAfter": {
+    "static/js/account.js": "74256853e630c17c5ac4f33b2cb898351e20cc4f0a4d47fa1e626fbd78a0ba65",
+    "server/application/orders.py": "b75b317b163eb41fd8628a16445cc95def20a570640c3b389dadebe49e01c636",
+    "server/adapters/orders.py": "71e374176da5ec20d0b1aa91296d5b3ba694c05546aba046882dbe138ff22b3e",
+    "server/store.py": "ec6b25e347ab5c432ea4e1a01657d167583f63f10393d669084709dc683f02a8",
+    "content/catalog.json": "d748fc64cf4e8eec21791fc92009d73f7831da795116c74d82522f26827f1050",
+    "multidiscipline/frontend.py": "cabc50f30989b8c02325e0e01e07c5ca46783ed52040af725201a1135a2f2a30",
+    "multidiscipline/static/discipline.css": "d16cdf1aad03b37bbe5462d69ba5a40593452aa950dd97dee834ca37418fb09b"
+  },
+  "completedAt": "2026-12-02T11:41:50.345Z"
+}

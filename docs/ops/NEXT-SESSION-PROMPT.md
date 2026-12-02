@@ -1,74 +1,67 @@
-## CRIC — ripresa dopo l'incremento del 2 dicembre 2026
+## CRIC — ripresa del 2 dicembre 2026, promessa e continuità
 
-Per questo incarico leggere prima la
-[mappa CRIC](../../officina-di-fisica/docs/START-HERE-20261202.md),
-[mandato di lancio](../../officina-di-fisica/docs/LAUNCH-20261202.md),
-[#367](https://github.com/AndreaMarro/ardesia/issues/367) e la head corrente
-della [PR #366](https://github.com/AndreaMarro/ardesia/pull/366).
-Poi generare lo stato come prescritto da `AGENTS.md` e riconciliare branch,
-writer e check effettivi. Le sezioni successive sono memoria storica del
-25 novembre, non lo stato aggiornato di CRIC.
+Leggere [START HERE](../../officina-di-fisica/docs/START-HERE-20261202.md),
+[mandato del 2 dicembre](../../officina-di-fisica/docs/LAUNCH-20261202.md) e
+[#367](https://github.com/AndreaMarro/ardesia/issues/367), poi rigenerare lo stato
+secondo `AGENTS.md`. Questo è uno snapshot: verificare head, writer, merge tree
+e check effettivi prima di intervenire.
 
-**Incremento:** raccolta/caso → lezione → esempio → pratica → recupero → stesso
-caso; riferimento preservato con reload, history, bozze native e accessi.
-Base `0b1011119cc3816cc65e249e58b78227140046ca`, codice locale
-`2194392c56e5a715b7087272f84b19ea4080a1bc`, codice pubblico
-`f997c703d90e0ffcaf539ea479b2de3345c6c0a7`, tree identico
-`e8a5fe01dc7030d9cdd00854079269f292fd726a`. Branch isolato
-`fix/cric-collection-continuity-20261202`.
-[Ricevuta, impronte, RED/GREEN e review](../../officina-di-fisica/docs/evidence/collection-continuity-20261202/README.md).
-291 test JS, TypeScript/2 contratti, 16 test Python, percorso browser con
-9 controlli/7 audit e 4 scenari nativi PASS. È verifica tecnica locale;
-leggere lo stato remoto prima di dichiarare CI o integrazione. Nessun nuovo
-credito scientifico, approvazione editoriale o pubblicazione di DRAFT.
+**Continuità integrata:** #366 nel canone `officina-di-fisica`, commit
+`dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e`, tree identico alla candidata con
+31/31 check e 9/9 workflow PR SUCCESS. Caso → lezione → pratica → recupero →
+ritorno è nel canone; non rifare il lavoro dai branch storici.
 
-Il blocco iniziale di autenticazione CLI è stato superato con il connettore
-GitHub disponibile nella sessione. Non chiedere nuovamente autorizzazione a
-scrivere: il mandato la contiene. Non trasferire credenziali alla shell;
-pubblicare attraverso il collegamento autorizzato e confrontare i tree.
+**Banchi live:** [PR #368](https://github.com/AndreaMarro/ardesia/pull/368),
+head pubblicata `4153d7a7f080d4bbe9f3d74205a5ee208006a0be`,
+`fix/cric-live-bench-20261202`. Comandi mobile, tavola leggibile, Istante e uso
+libero: [26 controlli browser, RED e review](../../officina-di-fisica/docs/evidence/live-bench-usability-20261202/README.md).
+Il contratto metadata ha inizialmente fallito perché l'owner conteneva il
+nome dell'agente; corretto con il login reale AndreaMarro, senza cambiare head
+o gate. Non trasformare il metadata PASS in approvazione umana.
 
-**CI e pubblicazione:** #366 e #367 sono stati aggiornati e il ramo di
-partenza contiene il collegamento al successore. Il primo run sulla head
-pubblica `bd5609b…` ha rilevato tre spazi finali nei documenti ereditati;
-correzione circoscritta e FAIL conservato nella
-[ricevuta CI](../../officina-di-fisica/docs/evidence/collection-continuity-20261202/CI-PUBLICATION-20261202.md).
-Verificare l'intero diff rispetto alla base della PR, non soltanto il diff
-del lavoro corrente. Leggere i nuovi run sulla nuova head e distinguere
-head PR, merge checkout, verifica tecnica e approvazioni di pubblicazione.
+**Promessa e ricevuta:** `fix/cric-offer-receipt-20261202` discende dalla head
+pubblica di #368. [Contratto](../../officina-di-fisica/docs/commerce-promise.md)
+e [dossier](../../officina-di-fisica/docs/evidence/commerce-promise-20261202/README.md):
+11/11 browser, sei test di composizione, review indipendente. La ricevuta
+conserva lo snapshot; checkout coerente con digitale/combinata/incontri e
+inclusioni reali. Server, ledger, accessi e materiali non cambiano. La nuova
+PR è collegata da #367: integrarla dopo #368, senza attribuirle i check della
+PR precedente. Prezzo sempre 1 EUR fittizio nelle prove, nessun pagamento reale.
+
+**Distribuzione distinta:** il workflow HTTPS post-merge #366 ha fallito
+perché il sito serviva `5d1dc8d…` invece di `dc54a9a…`. Quel workflow non
+esegue deploy. Leggere la [procedura Vercel](../../officina-di-fisica/docs/verifica-prodotto/pubblicazione-vercel.md)
+e le ricevute aggiornate da #367; non aggirare il controllo della versione.
+Il corpus DRAFT e l'approvazione editoriale restano separati dal merge.
 
 ### Prossime azioni, in ordine
 
-1. **Consolidare la candidata esatta.** Leggere head/check della #366 e ultimo
-   commento #367, confrontare branch isolato e ricevuta; completare eventuali
-   aggiornamenti senza duplicare la PR o cancellare il lavoro concorrente.
-   Accettazione: documenti e codice raggiungibili, CI obbligatoria riferita
-   alla head/merge tree, eventuale integrazione ordinaria e controllo
-   post-merge. I vecchi PASS non si trasferiscono per dichiarazione.
-2. **Chiudere i quattro difetti UX residui con ownership per file.** Controlli
-   mobile vicino alla scena, etichette della tavola, nome accessibile
-   dell'istante, contatore guidato nell'uso libero. Primo passo: usare gli
-   screenshot del dossier come baseline; nel lettore valutare anche l'indice
-   lungo su mobile. Prova: consumer reale 320/390 px e desktop, tastiera,
-   contrasto/nome accessibile e ritorno senza perdita di stato.
-3. **Rendere verificabile la promessa commerciale.** Identificare gli ID e le
-   edizioni realmente pubblicabili per ciascuna offerta; applicare la rubrica
-   breve/completa a un campione eccellente, con figure e controlli indipendenti.
-   Riconciliare il ramo scientifico avanzato con il suo responsabile prima
-   di importare contenuti. Accettazione: materiale disponibile, verifiche
-   scientifiche/pedagogiche ed approvazione editoriale distinte e documentate.
-4. **Provare offerta → ordine → accesso → studio.** Preparare programma,
-   esempio, inclusioni, calendario/capienza/prezzo da confermare, e una prova
-   completa con fixture autorizzate, annullamento, revoca e cambio sessione.
-   Nessun pagamento reale. Il 10 dicembre deve essere mantenibile ciò che
-   viene venduto, coerentemente con il secondo appello dell'11 gennaio.
-5. **Riuso tutor e interoperabilità, senza sottrarre il P0 al lancio.** Usare
-   [radar](../../officina-di-fisica/docs/RESEARCH-RADAR-20261202.md) e
-   [recupero](../../officina-di-fisica/docs/RECOVERY-MAP-20261202.md): stesso
-   caso Poiseuille affiancato a penna/PDF di Next oppure adapter MCP, unico
-   modello e accessi. Primo passo: fixture sintetica e confronto sul compito
-   live; accettazione con stato riaperto, latenza misurata e diritti corretti.
-   Annunci AI, test sintetici PointerEvents e protocolli non certificano host
-   esterni o una Pencil fisica. JEV/Timestral restano da identificare.
+1. **Chiudere le candidate esatte.** Verificare PR #368 e il successore
+   commerciale, dipendenza, CI e review; integrare ordinariamente solo dopo
+   i gate, poi verificare tree e CI sulla base integrata. Se già merged,
+   partire dal canone corrente. Aggiornare anche il punto d'ingresso nel ramo
+   documentale senza usarlo come base runtime. Nessun force o bypass.
+2. **Offerta erogabile.** Completare la [scheda](../../officina-di-fisica/docs/COMMERCIAL-READINESS-20261202.md#6-scheda-dei-dati-da-definire-per-lofferta-di-lancio)
+   per ciascun corso con materiali autorizzati, tipo di offerta, tutor,
+   calendario, capienza, prezzo e condizioni. Le ipotesi 39/55 EUR non sono
+   configurazione approvata. Accettazione: promessa e inventario coincidono;
+   ordine, accesso e riapertura sulla destinazione autorizzata, senza spese.
+3. **Campione eccellente.** Applicare la rubrica breve/completa a ID ed edizione
+   precisi, con controcalcolo, grafici e disegni. Separare scienza, pedagogia,
+   approvazione e pubblicazione. Riconciliare ownership e provenienza del ramo
+   scientifico avanzato prima di importare; nessun conteggio DRAFT vale come
+   catalogo già vendibile.
+4. **Distribuzione e contenitori.** Preparare il pacchetto del commit scelto,
+   seguire i passaggi autorizzati della procedura e verificare la SHA esposta.
+   Nel prossimo incremento UI misurare l'indice lungo del lettore mobile e
+   il flusso esercizio → spiegazione → ripresa → corso, preservando il lavoro
+   e il caso originario. Accettazione con baseline e consumer reale.
+5. **Riuso tutor e MCP.** [Radar](../../officina-di-fisica/docs/RESEARCH-RADAR-20261202.md)
+   e [recupero](../../officina-di-fisica/docs/RECOVERY-MAP-20261202.md) includono
+   Next penna/PDF e Studio LaTeX/SVG autenticato. Provare un solo adapter
+   isolato con riapertura, errori e rete assente; un solo modello e stato,
+   ZERO-LLM nelle funzioni essenziali. Licenze e host da verificare prima di
+   adottare. JEV/Timestral non identificati con fonte certa.
 
 ---
 

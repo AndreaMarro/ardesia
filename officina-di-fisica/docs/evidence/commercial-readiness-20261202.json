@@ -1,0 +1,335 @@
+{
+  "schema": "cric.commercial-readiness-readonly/1",
+  "observedAtUTC": "2026-12-02T11:29:41.023549+00:00",
+  "base": "dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e",
+  "headAtFinish": "dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e",
+  "branch": "fix/cric-live-bench-20261202",
+  "method": "Static source reading and JSON enumeration only. No database opened, no payment or order, no new test run.",
+  "seed": {
+    "courses": [
+      {
+        "id": "C1",
+        "title": "Strumenti e Meccanica",
+        "includes": [],
+        "directCounts": {
+          "lesson": 10,
+          "example": 23,
+          "question": 100,
+          "bench": 2,
+          "experiment": 42,
+          "lab": 1,
+          "method": 2
+        },
+        "directNonExamQuestions": 100,
+        "directExamQuestions": 0,
+        "reachableDistinctMaterials": 180
+      },
+      {
+        "id": "C2",
+        "title": "Fluidi",
+        "includes": [],
+        "directCounts": {
+          "lesson": 10,
+          "example": 21,
+          "question": 100,
+          "bench": 2,
+          "experiment": 41,
+          "lab": 1,
+          "method": 2
+        },
+        "directNonExamQuestions": 100,
+        "directExamQuestions": 0,
+        "reachableDistinctMaterials": 177
+      },
+      {
+        "id": "C3",
+        "title": "Termodinamica",
+        "includes": [],
+        "directCounts": {
+          "lesson": 10,
+          "example": 23,
+          "question": 100,
+          "bench": 2,
+          "experiment": 36,
+          "lab": 1,
+          "method": 2
+        },
+        "directNonExamQuestions": 100,
+        "directExamQuestions": 0,
+        "reachableDistinctMaterials": 174
+      },
+      {
+        "id": "C4",
+        "title": "Elettricità e Magnetismo",
+        "includes": [],
+        "directCounts": {
+          "lesson": 10,
+          "example": 21,
+          "question": 100,
+          "bench": 2,
+          "experiment": 29,
+          "lab": 1,
+          "method": 2
+        },
+        "directNonExamQuestions": 100,
+        "directExamQuestions": 0,
+        "reachableDistinctMaterials": 165
+      },
+      {
+        "id": "C5",
+        "title": "Onde, Ottica e Radiazioni",
+        "includes": [],
+        "directCounts": {
+          "lesson": 10,
+          "example": 22,
+          "question": 100,
+          "bench": 2,
+          "experiment": 27,
+          "lab": 1,
+          "method": 2
+        },
+        "directNonExamQuestions": 100,
+        "directExamQuestions": 0,
+        "reachableDistinctMaterials": 164
+      },
+      {
+        "id": "C6",
+        "title": "Fisica completa",
+        "includes": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5"
+        ],
+        "directCounts": {
+          "lesson": 6,
+          "example": 7,
+          "question": 106,
+          "experiment": 6
+        },
+        "directNonExamQuestions": 13,
+        "directExamQuestions": 93,
+        "reachableDistinctMaterials": 985
+      }
+    ],
+    "distinctMaterials": 985,
+    "courseRecords": 6,
+    "recordsTotal": 991,
+    "kinds": {
+      "lesson": 56,
+      "example": 117,
+      "question": 606,
+      "bench": 10,
+      "experiment": 181,
+      "lab": 5,
+      "method": 10
+    },
+    "contentFiles": [
+      {
+        "path": "officina-di-fisica/content/C1.json",
+        "sha256": "0a79b1212adbef650733d655d1de2d5ffd7af5eb2be2bde50710a0a1721ab0cf"
+      },
+      {
+        "path": "officina-di-fisica/content/C2.json",
+        "sha256": "7f2d3cf84a46d5d0086fd9cd6318b923ee073febc110a52fbc8f682edd995b23"
+      },
+      {
+        "path": "officina-di-fisica/content/C3.json",
+        "sha256": "44cb7679671a99a5da654133d4f1c12a542acf1a4688987121bcd5a776a262e0"
+      },
+      {
+        "path": "officina-di-fisica/content/C4.json",
+        "sha256": "19d52336dd1024113f45f33a03e4d71e262ee6357477948124c7fecec855c67c"
+      },
+      {
+        "path": "officina-di-fisica/content/C5.json",
+        "sha256": "dac4490e6a900f5da191bf7a1f5b8463ddc57c8bbaa36cb7a4a375c70fa77422"
+      },
+      {
+        "path": "officina-di-fisica/content/C6.json",
+        "sha256": "3f39318c261ec6ed7e68e06f2776dbfb6bce847ccd71cef6354cc5554699ac0c"
+      },
+      {
+        "path": "officina-di-fisica/content/banchi.json",
+        "sha256": "c0494a9091cca33b7631b68df1cb7b472c63d0e5481e7dbd391ae1b46e326bdf"
+      },
+      {
+        "path": "officina-di-fisica/content/catalog.json",
+        "sha256": "d748fc64cf4e8eec21791fc92009d73f7831da795116c74d82522f26827f1050"
+      },
+      {
+        "path": "officina-di-fisica/content/esempi-di-copertura.json",
+        "sha256": "a2db79961bac47ce346d482990d1fb47105151d0650de9c4e05c5b7a5e311d82"
+      },
+      {
+        "path": "officina-di-fisica/content/esperienze-C1.json",
+        "sha256": "84d13bd2658be3b0ce2a55bf7dc698d64ceae151b09deafeabd71507a41d70e3"
+      },
+      {
+        "path": "officina-di-fisica/content/esperienze-C2.json",
+        "sha256": "33a38d74b953889eccce3281c4413060aa6af14f6a7c022d5049b927137656c1"
+      },
+      {
+        "path": "officina-di-fisica/content/esperienze-C3.json",
+        "sha256": "2738799d5195ca5eda77c4dce1cdc79f708237e5660bb9cabcc7fac4f80ea3ff"
+      },
+      {
+        "path": "officina-di-fisica/content/esperienze-C4.json",
+        "sha256": "b56b6df61c44009e1508cf0e2cb7992b936db985e37f8c21fc9afd51b811e58d"
+      },
+      {
+        "path": "officina-di-fisica/content/esperienze-C5.json",
+        "sha256": "7fff6e6703886003c45695e95b3361f8e09875da4b080ae17e6aa26d33f9bd84"
+      },
+      {
+        "path": "officina-di-fisica/content/esperienze-C6.json",
+        "sha256": "6e6877e96bd91712fbcc15e530486c31a4c8087227e1292b9093876b465c292c"
+      },
+      {
+        "path": "officina-di-fisica/content/labs.json",
+        "sha256": "b8f94d6ee2b4794bea54b51f53e339da53ee635d4074d546a6afb15e732e61ab"
+      },
+      {
+        "path": "officina-di-fisica/content/lotto-001.json",
+        "sha256": "71c563d3ea98f92602f04d1956df968bf125b85fad72521bd6742d8070e53e2a"
+      },
+      {
+        "path": "officina-di-fisica/content/metodo.json",
+        "sha256": "dae8291fb86b18ca1324a3c926b1bfaf5b618ab01d3ce44e9fcd5218bf93842a"
+      }
+    ]
+  },
+  "commercialDefaults": {
+    "settings": "{}",
+    "mode": "verifica",
+    "offerCents": 100,
+    "types": [
+      "digitale",
+      "incontri",
+      "combinata"
+    ],
+    "digitalAccessGrantedBy": [
+      "digitale",
+      "combinata"
+    ],
+    "structuredCohortScheduleCapacityFound": false,
+    "productionConfigurationRead": false
+  },
+  "mandateHypotheses": {
+    "C1-C5": {
+      "euro": 39,
+      "sessions": 4,
+      "minutesPerSession": 90
+    },
+    "C6": {
+      "euro": 55,
+      "sessions": 6,
+      "minutesPerSession": 90
+    },
+    "students": [
+      6,
+      10
+    ]
+  },
+  "findings": [
+    {
+      "id": "COM-01",
+      "type": "source-read",
+      "finding": "Checkout access copy does not vary for incontri, although that offer does not grant digital access."
+    },
+    {
+      "id": "COM-02",
+      "type": "source-read",
+      "finding": "orderView omits snapshot.description and snapshot.terms retained by the order authority."
+    },
+    {
+      "id": "COM-03",
+      "type": "source-read",
+      "finding": "C6 is Fisica completa and includes C1-C5; a ripasso-only description is incomplete."
+    }
+  ],
+  "proposedIncrement": "Offer-specific checkout copy and immutable snapshot inclusions/terms visible in the notebook, without changing ledger/access or enabling sales.",
+  "reviewedSourceFiles": [
+    {
+      "path": "officina-di-fisica/server/application/orders.py",
+      "sha256": "b75b317b163eb41fd8628a16445cc95def20a570640c3b389dadebe49e01c636",
+      "identicalToReviewedBase": true
+    },
+    {
+      "path": "officina-di-fisica/server/adapters/orders.py",
+      "sha256": "71e374176da5ec20d0b1aa91296d5b3ba694c05546aba046882dbe138ff22b3e",
+      "identicalToReviewedBase": true
+    },
+    {
+      "path": "officina-di-fisica/server/domain/orders.py",
+      "sha256": "40b438616b8e7c46bcb60244c506b990f541528711f6ef20e18280c49136bb2e",
+      "identicalToReviewedBase": true
+    },
+    {
+      "path": "officina-di-fisica/server/store.py",
+      "sha256": "ec6b25e347ab5c432ea4e1a01657d167583f63f10393d669084709dc683f02a8",
+      "identicalToReviewedBase": true
+    },
+    {
+      "path": "officina-di-fisica/server/domain/catalog.py",
+      "sha256": "a469d450ebeb90b184a1962d0ff5cc526df41e1d2b3ec9e351b2134ad93f6bbb",
+      "identicalToReviewedBase": true
+    },
+    {
+      "path": "officina-di-fisica/server/application/publication.py",
+      "sha256": "d6a8885720bfa4c7f19d6e43082cdf67ce5a9c1cbee6e0ceffdac0aacf7203a8",
+      "identicalToReviewedBase": true
+    },
+    {
+      "path": "officina-di-fisica/server/adapters/publication.py",
+      "sha256": "5c652b4d48350164af45059ac35050c0e34bb0b67515e79005dd7d2458d15cde",
+      "identicalToReviewedBase": true
+    },
+    {
+      "path": "officina-di-fisica/server/web.py",
+      "sha256": "4fa905a4cdc02e6b9866fe2cb658a9f19225a17956187d35ca5ea98053d1d903",
+      "identicalToReviewedBase": true
+    },
+    {
+      "path": "officina-di-fisica/multidiscipline/editions.py",
+      "sha256": "dc1507d212d00ba50e98c0814558c57c7ca1fc5085f06cb49d0d3c6adebba034",
+      "identicalToReviewedBase": true
+    },
+    {
+      "path": "officina-di-fisica/multidiscipline/web.py",
+      "sha256": "889819d39da0753cdea14ea2ffb9abd3408350d212e38d2e1b50af7722cec40d",
+      "identicalToReviewedBase": true
+    },
+    {
+      "path": "officina-di-fisica/static/js/account.js",
+      "sha256": "74256853e630c17c5ac4f33b2cb898351e20cc4f0a4d47fa1e626fbd78a0ba65",
+      "identicalToReviewedBase": true
+    },
+    {
+      "path": "officina-di-fisica/tests/test_workflows.py",
+      "sha256": "5048307af5931e18a577d7993721009c1b24b8cab9f36819070eadf1b3846d33",
+      "identicalToReviewedBase": true
+    },
+    {
+      "path": "officina-di-fisica/tests/browser.mjs",
+      "sha256": "2bdd9dabd680981358b76e6539d07e9a0ef3b451b3b9617e41a86222538f3486",
+      "identicalToReviewedBase": true
+    },
+    {
+      "path": "officina-di-fisica/docs/LAUNCH-20261202.md",
+      "sha256": "74dfce1eddacdba0c2c2784df99076c6e9995c7f4f55ba17f021e8925c3914f8",
+      "identicalToReviewedBase": false
+    },
+    {
+      "path": "officina-di-fisica/tools/corpus_engineering/release_check.py",
+      "sha256": "cb363d66302535147d0c1f33aaf3e9b6b66641d4fa2647b977d922a98b40a6f7",
+      "identicalToReviewedBase": true
+    }
+  ],
+  "reportFile": {
+    "path": "/workspace/scratch/4b0b9a73354c/review/commercial-readiness-20261202.md",
+    "sha256": "04517ee3f395a49d14e53b3e615bc7c4c88c70b6aedbf879f6c1ce2dc7914fc6"
+  },
+  "allApplicationBusinessFilesMatchBase": true
+}

@@ -15,6 +15,45 @@ competenze. La pratica dello studente continua a usare i percorsi e i registri
 esistenti. I contenuti scientifici DRAFT non diventano accessibili attraverso
 questa integrazione.
 
+## Uso live su telefono — incremento 2 dicembre 2026
+
+Nel consumer **Uso libero**, viste, proiezione e tempo precedono la scena sui
+viewport fino a 650 px; letture e parametri la seguono, prima della spiegazione.
+Sono gli stessi nodi e gli stessi handler del banco nativo. Tornando a una
+larghezza maggiore ritrovano le posizioni originali. Se un gruppo contiene il
+controllo attivo, il riordino attende l'uscita dal gruppo: cambiare viewport non
+deve confermare l'istante che il tutor sta ancora scrivendo. Il valore viene
+confermato dal normale comportamento del campo, senza eventi sintetici.
+
+La tavola conserva geometria e renderer scientifici; ha dimensione minima
+430 × 198 più il padding nativo, così le etichette da 14 px non vengono
+rimpicciolite per farla entrare nel telefono. Se necessario scorre **solo la
+tavola**, con regione nominata e raggiungibile da tastiera; l'istruzione di
+scorrimento, anche come descrizione accessibile, compare soltanto quando serve.
+È una scelta circoscritta di leggibilità: non equivale a ridisegnare tutte le
+figure né a una certificazione di accessibilità complessiva.
+
+La didascalia «Istante (s)» resta una sola etichetta visibile e accessibile,
+con l'unità aggiornata dal banco. Il contatore di fase mostra «Uso libero ·
+Esplora/Comprendi/…» senza frazione di completamento. Le fasi e i disegni della
+spiegazione restano disponibili; il percorso guidato nativo conserva previsione
+e contatore. Nessun cambiamento a casi, accessi, ledger o criterio di padronanza.
+
+Implementazione: [helper di fruizione](../multidiscipline/static/js/risorse-usabilita.js),
+[consumer](../multidiscipline/static/js/risorse.js),
+[hook composti](../multidiscipline/resource_frontend.py),
+[stili](../multidiscipline/static/risorse.css).
+Il cleanup è richiamato dal dispose nativo, anche su `pagehide`, e rimuove
+listener/observer senza ricollocare campi in corso di modifica durante la
+distruzione. Le ancore di composizione restano univoche e falliscono se il
+runtime nativo cambia senza revisione.
+
+[Prova browser](../tests/browser-resource-usability.mjs) e
+[dossier con confronto, regressione intermedia e limiti](evidence/live-bench-usability-20261202/README.md).
+Il dossier distingue integrazione #366, nuova verifica locale, CI sulla nuova
+head e versione effettivamente pubblicata; nessun PASS si trasferisce per nome
+del branch.
+
 ## Contratto del caso
 
 Il server espone lo schema `cric.resource-case/1` con questi campi:

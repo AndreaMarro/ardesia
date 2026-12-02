@@ -1,6 +1,7 @@
 import { api, esc, main, state, head, crumb, link, go } from '/js/ui.js';
 import { caseRoute, decodeCase, caseFromState } from './risorse-stato.js';
 import { studyContext, withStudyContext } from './risorse-contesto.js';
+import { installResourceUsability } from './risorse-usabilita.js';
 
 
 // Product invariant: preserve the origin of the case through lesson/practice,
@@ -71,13 +72,16 @@ async function tool(id, token, saved, origin) {
     initial = checked.case;
   }
   let handle;
+  let cleanupUsability;
   const { benchPage } = await import('./risorse-banco.js');
   if (!alive(route)) return;
   const dispose = await benchPage(id, undefined, undefined, {
     explore: true, initialCase: initial, onReady: value => { handle = value; },
+    onDispose: () => cleanupUsability?.(),
   });
   if (!alive(route) || !handle) { dispose?.(); return; }
   const room = main.querySelector('.bench-room');
+  cleanupUsability = installResourceUsability(room);
   main.querySelector('.crumb').innerHTML = '<a href="#risorse">Risorse</a><span aria-hidden="true">›</span><span>Uso libero</span>';
   room.querySelector('.bench-head .meta').textContent = item.course + ' · Uso libero';
   const toolbar = document.createElement('section');

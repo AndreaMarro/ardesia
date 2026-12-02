@@ -2157,3 +2157,129 @@ ancora in corso; nessuna conclusione finale inventata o trasferita al successore
 [Ricevuta, log e istruzioni di ripresa](../../officina-di-fisica/docs/evidence/collection-continuity-20261202/CI-PUBLICATION-20261202.md).
 Aggiornate mappa centrale e NEXT-SESSION-PROMPT; la nuova head e i nuovi run
 vanno letti su #366/#367. Nessun merge canonico, deploy o approvazione DRAFT.
+
+
+### 2026-12-02 — CRIC: #366 integrata e quattro correzioni dei banchi live
+
+**Integrazione effettiva:** riletta #366 con head `c3c62503e0c99b4b7d467c36907e44c364aa57e9`,
+base `7c29ccc18ad3b42ceecfca509ef57f786bd2c496`, 31/31 check e 9/9 workflow PR
+SUCCESS. Review indipendente, nessun thread aperto o gate aggirato. Applicata
+l'autorizzazione ordinaria vigente: PR resa pronta e merge alle 12:05 Europe/Rome,
+commit `dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e`; tree `3f28f19adb5af444fcb5e692262116294ffd1dff`
+identico alla candidata e al checkout di merge verificato. Nessun DRAFT approvato
+o pubblicato. Il post-merge HTTPS fallisce su tutti i cinque ambienti perché il
+sito serve `5d1dc8d…`, non il commit atteso: la procedura di distribuzione è un
+passaggio separato, non contiene un deploy automatico nel workflow di collaudo.
+Il workflow prodotto push ha 13/13 job SUCCESS; leggere la ricevuta datata per
+il corpus ancora in corso al checkpoint, senza trasformarlo in PASS.
+
+**Incremento successore**, isolato da `dc54a9a…` in `fix/cric-live-bench-20261202`:
+comandi e misure vicino alla scena sul telefono, tavola a scala leggibile con
+pan locale, didascalia/nome dell'Istante coerenti, contatore libero senza falsa
+frazione. Solo composizione e consumer risorse: stessi nodi, handler, modelli,
+contenuti, accessi e ledger. Root proprietario del runtime/docs; autore dei test,
+reviewer e osservatore CI distinti. Ownership comunicata in
+[#367](https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7343587466).
+
+**Prove:** RED sulla base integrata (raggio oltre 1.100 px sotto la scena,
+font effettivi 9–11 px, Istante su tre righe, Esplora 3/5). GREEN finale
+26/26 controlli Chromium 158, 320/390 px e desktop, secondo banco,
+Concentrazione/Escape, identità dei nodi, bozza numerica, focus e percorso
+guidato preservati. Distanza scena→raggio 399,5/375,0 px, font 14 px e nessun
+overflow della pagina. 291 test JS, TypeScript/2 contratti, 16 test Python PASS;
+composizione anche contro le SHA esatte 7c29 e 4e9a, soltanto hook/sintassi,
+senza certificare l'intero runtime avanzato. Prove risorse 9 controlli/7 audit
+e contesto nativo 4 scenari PASS prima della sola correzione ARIA finale;
+la suite di usabilità successiva copre il helper finale. Non trasferire queste
+prove locali alla CI della nuova head, che ha i propri esiti remoti.
+
+**Errori utili conservati:** la prima patch confermava un istante ancora in
+scrittura durante il resize. Corretto differendo il riordino fino all'uscita dal
+gruppo attivo, senza sopprimere o sintetizzare change. La review AX ha trovato
+una descrizione di pan rimasta attiva anche con hint nascosto; ora visibilità
+e aria-describedby cambiano insieme. Il FAIL intermedio e le impronte delle
+prove restano nel [dossier](../../officina-di-fisica/docs/evidence/live-bench-usability-20261202/README.md).
+Il browser di prova è esterno al package; lockfile e dipendenze del prodotto
+sono invariati. Nessun nuovo motore, servizio o provider AI richiesto.
+
+**Ricerca collegata alla decisione:** PhET per controllo/focus durante la
+lezione; W3C per nomi dei campi, reflow e scorrimento locale; Khan Academy per
+aiuti e per l'integrazione delle simulazioni PhET negli articoli/esercizi
+annunciata il 12 novembre. Fonti ufficiali e limiti nel
+[radar](../../officina-di-fisica/docs/RESEARCH-RADAR-20261202.md).
+Non sono prove di efficacia o vendite CRIC. Aggiornati START HERE, contratto
+risorse, target, handoff, CANON INDEX e NEXT; i vecchi snapshot rimangono datati.
+
+**Prossimi passi** e accettazione in [NEXT](NEXT-SESSION-PROMPT.md): chiudere
+PR/CI esatte e osservazione post-merge; riconciliare offerta e materiali
+pubblicabili; campione editoriale eccellente; distribuzione autorizzata e
+lettore mobile; confronto tutor/MCP circoscritto. Il prodotto complessivo non
+è dichiarato pronto al lancio in base a questa sola correzione.
+
+Ricognizione commerciale aggiuntiva, in sola lettura: C6 è Fisica completa
+con C1–C5 inclusi; soli incontri non concedono materiali. Individuati riepilogo
+checkout non distinto per tipo e omissione di inclusioni/condizioni dalla
+ricevuta, benché conservate nello snapshot. [Mappa di autorità, conteggi e
+prova proposta](../../officina-di-fisica/docs/COMMERCIAL-READINESS-20261202.md).
+Nessun ordine reale, prezzo confermato o configurazione pubblica presunta.
+
+Hygiene prima della pubblicazione: git diff --cached --check ha rilevato una
+riga vuota finale in quattro documenti/ricevute nuovi, dopo il primo controllo
+che non comprendeva ancora gli untracked. Nessun errore spedito alla CI:
+originali preservati byte-identici in raw-before-eof-normalization.zip,
+normalizzati soltanto gli EOF e aggiornato il manifest. Il diff completo
+contro dc54 passa il controllo; 282 collegamenti locali verificati.
+
+## 2 dicembre 2026 — promessa commerciale, ricevuta e raccordo delle ricerche
+
+**Incremento:** `fix/cric-offer-receipt-20261202`, dipendente dalla PR #368
+(head pubblicata 4153d7a7). I banchi live restano una PR autonoma già in CI;
+non è stata spostata la sua head per includere questa seconda modifica.
+La ricognizione commerciale aveva trovato una promessa generica di materiali
+anche per soli incontri e l'omissione di inclusioni/condizioni dalla ricevuta.
+Il server conservava già lo snapshot e distingueva correttamente gli accessi.
+
+**Decisione e risultato:** cinque hook esatti nel compositore chiamano un
+modulo di sola presentazione. Il checkout distingue i tre tipi di offerta;
+la ricevuta visualizza descrizione e condizioni originali con escaping e
+righe conservate; le inclusioni dei corsi nel checkout derivano dal catalogo.
+Non ricostruire il contratto storico dal catalogo corrente. Nessun secondo
+account, database, ledger, prenotazione o motore editoriale. Sottoalberi nativi
+static/server/content/editorial identici alla base.
+
+**Prove:** baseline RED con sei asserzioni sui tre difetti di presentazione;
+GREEN 11/11 in Chromium 158, con server e SQLite temporanei, due account,
+conferma manuale, materiale C2-L002, isolamento e cambio account nello stesso
+browser. Sei test di composizione; il reviewer ne ha rieseguiti due e
+confrontato impronte e autorità native. Dossier [commerce-promise](../../officina-di-fisica/docs/evidence/commerce-promise-20261202/README.md).
+I report sono precedenti al commit locale: le impronte del runtime li legano
+ai file successivamente committati, non al solo campo head della base.
+L'allineamento dalla base locale bb19 alla pubblica 4153 usa cherry-pick dei
+soli incrementi, preservando i branch originari e senza riscrivere il remoto.
+
+**Limiti concreti:** verifica a 1 EUR fittizio, nessun IBAN o pagamento reale.
+La modifica dei prezzi configurati nella fixture non prova un checkout a
+prezzo reale: il default di verifica resta 1 EUR. Nessuna approvazione DRAFT,
+nuova verifica scientifica o pubblicazione. Prezzo, calendario, capienza e
+materiali del lancio sono ancora da fissare nella [scheda commerciale](../../officina-di-fisica/docs/COMMERCIAL-READINESS-20261202.md).
+Lo stato CI della nuova head va letto nella sua PR, collegata da #367.
+
+**Errore corretto nella PR precedente:** il primo gate metadata di #368 ha
+rifiutato il campo owner non conforme al formato GitHub. Corretto il solo
+body con AndreaMarro, head invariata, gate successivo verde; il fallimento
+iniziale resta nel registro. Il contratto verifica tracciabilità, non test
+eseguiti o approvazione umana. Il controllo HTTPS dopo #366 ha rilevato il
+sito ancora sul vecchio commit; non sono stati avviati deploy o rerun ciechi.
+
+**Ricerche recuperate:** l'addendum autenticato Studio/Lavagna esisteva sul
+ramo documentale 7f816f0 ma non nella candidata integrata. Riallineato nella
+[RECOVERY MAP](../../officina-di-fisica/docs/RECOVERY-MAP-20261202.md#recupero-del-raccordo-documentale-2-dicembre):
+MathLive → LaTeX → MathJax/SVG è candidato a un esperimento tutor circoscritto.
+Nessun sorgente privato copiato, test non eseguiti, renderer CDN e licenza
+ancora da chiarire. Il 404 pubblico non dimostrava assenza dei repository.
+
+**Prossimi cinque task**, primo passo, dipendenze e accettazione sono nel
+[NEXT aggiornato](NEXT-SESSION-PROMPT.md): chiusura esatta delle PR; offerta
+erogabile; campione eccellente e corpus autorizzato; distribuzione/contenitori;
+riuso tutor/MCP isolato. START HERE, mandato, target e handoff collegano codice,
+prove e limiti. Nessun risultato tecnico singolo certifica il lancio completo.

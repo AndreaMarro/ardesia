@@ -1,0 +1,234 @@
+{
+  "schema": "cric.commerce-promise-local-proof/1",
+  "createdAtUTC": "2026-12-02T11:49:51.111306+00:00",
+  "branch": "fix/cric-offer-receipt-20261202",
+  "base": "bb19c0e87a8e1514c63c04433ca139cdb6e962c9",
+  "head": "fa0905b0733aed2a7617e9114a79e8834801c2b9",
+  "tree": "8e5f12d34c3fc55cd92af9354574fc59ba562b05",
+  "scope": "Composed commercial presentation only; no server/default/pricing/publication change, no remote write.",
+  "parentPRDependency": 368,
+  "pendingCoordinatorFile": "officina-di-fisica/docs/RECOVERY-MAP-20261202.md (intentionally not committed)",
+  "verification": {
+    "browser": "158.0.8127.0",
+    "startedAt": "2026-12-02T11:47:12.562Z",
+    "completedAt": "2026-12-02T11:47:16.164Z",
+    "status": "PASS",
+    "checkCount": 11,
+    "browserExitCode": 0,
+    "unitCommand": "python3 -m unittest tests.test_commerce_composition tests.test_resource_composition -v",
+    "unitTests": 6,
+    "unitExitCode": 0,
+    "unitSubtests": "Each of five commerce anchors checked missing and duplicated.",
+    "scientificTestsRun": false,
+    "mode": "verifica",
+    "orderCents": 100,
+    "realPaymentOrProductionAccess": false,
+    "runtimeStableDuringBrowser": true,
+    "testFileMatchesRecordedSha": true
+  },
+  "files": [
+    {
+      "path": "officina-di-fisica/docs/commerce-promise.md",
+      "sha256": "2395e9abdd9ac3b0b834bca679ca7bb7bb34b22402c01228ca0b6d57896963cf",
+      "workingFileMatchesCommit": true
+    },
+    {
+      "path": "officina-di-fisica/multidiscipline/frontend.py",
+      "sha256": "564f64ec0dd2ef70be8a9d8d2346a5a735b12f51fde1008df513971c1bf71df9",
+      "workingFileMatchesCommit": true
+    },
+    {
+      "path": "officina-di-fisica/multidiscipline/static/discipline.css",
+      "sha256": "ed05024f6ecb1ae64fbc5bd456bab20c2ef0c54ecfeb646409aaf0f5786088ca",
+      "workingFileMatchesCommit": true
+    },
+    {
+      "path": "officina-di-fisica/multidiscipline/static/js/commerce-promise.js",
+      "sha256": "baae1620607d0cf1a634d62c207d9499d2b6bda0e7a2eeb9918fd2b10c9c3080",
+      "workingFileMatchesCommit": true
+    },
+    {
+      "path": "officina-di-fisica/tests/browser-architecture.mjs",
+      "sha256": "639e7fe992d9d4bbfc57eafdd8d6af97353a057d2ffa4cc69c0af250b6966d9a",
+      "workingFileMatchesCommit": true
+    },
+    {
+      "path": "officina-di-fisica/tests/browser-commerce-promise.mjs",
+      "sha256": "b7d1c2f6c64510532f8806e5887413a224504f5a5588ab112c30bc6cd85d3eb1",
+      "workingFileMatchesCommit": true
+    },
+    {
+      "path": "officina-di-fisica/tests/test_commerce_composition.py",
+      "sha256": "f541e59f987ffd72b73e0cb5476257e1d7fe7e62c40022529e845d78fe753df2",
+      "workingFileMatchesCommit": true
+    }
+  ],
+  "runtimeProof": [
+    {
+      "path": "static/js/account.js",
+      "measuredSha256": "74256853e630c17c5ac4f33b2cb898351e20cc4f0a4d47fa1e626fbd78a0ba65",
+      "commitMatchesMeasuredRuntime": true
+    },
+    {
+      "path": "server/application/orders.py",
+      "measuredSha256": "b75b317b163eb41fd8628a16445cc95def20a570640c3b389dadebe49e01c636",
+      "commitMatchesMeasuredRuntime": true
+    },
+    {
+      "path": "server/adapters/orders.py",
+      "measuredSha256": "71e374176da5ec20d0b1aa91296d5b3ba694c05546aba046882dbe138ff22b3e",
+      "commitMatchesMeasuredRuntime": true
+    },
+    {
+      "path": "server/store.py",
+      "measuredSha256": "ec6b25e347ab5c432ea4e1a01657d167583f63f10393d669084709dc683f02a8",
+      "commitMatchesMeasuredRuntime": true
+    },
+    {
+      "path": "content/catalog.json",
+      "measuredSha256": "d748fc64cf4e8eec21791fc92009d73f7831da795116c74d82522f26827f1050",
+      "commitMatchesMeasuredRuntime": true
+    },
+    {
+      "path": "multidiscipline/frontend.py",
+      "measuredSha256": "564f64ec0dd2ef70be8a9d8d2346a5a735b12f51fde1008df513971c1bf71df9",
+      "commitMatchesMeasuredRuntime": true
+    },
+    {
+      "path": "multidiscipline/static/discipline.css",
+      "measuredSha256": "ed05024f6ecb1ae64fbc5bd456bab20c2ef0c54ecfeb646409aaf0f5786088ca",
+      "commitMatchesMeasuredRuntime": true
+    },
+    {
+      "path": "multidiscipline/static/js/commerce-promise.js",
+      "measuredSha256": "baae1620607d0cf1a634d62c207d9499d2b6bda0e7a2eeb9918fd2b10c9c3080",
+      "commitMatchesMeasuredRuntime": true
+    }
+  ],
+  "nativeSubtrees": [
+    {
+      "path": "static",
+      "baseTree": "ce5c24b52e8fccd82c70f53e2137350120388dfa",
+      "headTree": "ce5c24b52e8fccd82c70f53e2137350120388dfa",
+      "identical": true
+    },
+    {
+      "path": "server",
+      "baseTree": "fab1b19eb1e95b1a8a94faafc5e75ebaad3e3f27",
+      "headTree": "fab1b19eb1e95b1a8a94faafc5e75ebaad3e3f27",
+      "identical": true
+    },
+    {
+      "path": "content",
+      "baseTree": "a65d5053d839384a4011e991d8c235ee3b09b213",
+      "headTree": "a65d5053d839384a4011e991d8c235ee3b09b213",
+      "identical": true
+    },
+    {
+      "path": "editorial",
+      "baseTree": "1305fe33624f429db7b88c870c37c88128fa98e4",
+      "headTree": "1305fe33624f429db7b88c870c37c88128fa98e4",
+      "identical": true
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "green-attempt-1/commerce-promise-report.json",
+      "bytes": 4361,
+      "sha256": "c7746ba5066fa12edde6ecbde1603bff22a849a6744ecac6e1b94bb5767bf5b0"
+    },
+    {
+      "path": "green-attempt-1/commerce-promise-server.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "green-attempt-1/confirmed-receipt-390.png",
+      "bytes": 79267,
+      "sha256": "0079505951ab8300245afd05911fe033a3d638b57498bb6bffe45eb88330dc43"
+    },
+    {
+      "path": "green-attempt-1/meetings-checkout-390.png",
+      "bytes": 60783,
+      "sha256": "83bed2ca3d33f02575cd46347ddf34e06fa2a8f23c93d4c4762255dd99aec120"
+    },
+    {
+      "path": "green-final/browser.log",
+      "bytes": 1488,
+      "sha256": "9d3caeabac528a201842416a1da6962e07feffd9999e6415245861d2f37fdb0d"
+    },
+    {
+      "path": "green-final/commerce-promise-report.json",
+      "bytes": 4492,
+      "sha256": "68ad4ac046bc1ce9315acd9e7abab01f8c6bb7b4296d06561a13257c2074f179"
+    },
+    {
+      "path": "green-final/commerce-promise-server.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "green-final/confirmed-receipt-390.png",
+      "bytes": 79816,
+      "sha256": "b349da25ead1a27e0163e12c56c837b6b806052ae46de559e3a469fd41ffe355"
+    },
+    {
+      "path": "green-final/meetings-checkout-390.png",
+      "bytes": 61865,
+      "sha256": "01adbe2dce25672bc68dde79e579e63a199f73fd9489161f00ab27533b7ea862"
+    },
+    {
+      "path": "red/commerce-promise-report.json",
+      "bytes": 5082,
+      "sha256": "9c920b66cc69edd060f7af1fd231a70a5bc0f2149b1cfe2037de6fe85a5af36d"
+    },
+    {
+      "path": "red/commerce-promise-server.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "red/meetings-checkout-390.png",
+      "bytes": 62851,
+      "sha256": "f4285a0a93d742084e23588a5c702e839f07fe2f2ea178bd8c39dd0fb02eb24d"
+    },
+    {
+      "path": "unit-composition.log",
+      "bytes": 1183,
+      "sha256": "881fe0b66d4958fb3da773ceeb09cc1acd443e73f701a47e79d51eac4bf2533c"
+    },
+    {
+      "path": "review.md",
+      "bytes": 9374,
+      "sha256": "7e73597e09d1a220ae9770383b11298088223121d5f172ef29e218a7c1e9cff5"
+    },
+    {
+      "path": "HANDOFF.md",
+      "bytes": 4603,
+      "sha256": "1f1b31dd901ea65b07d8639b6048c02f3f795648360c715871fd088a8a0744b7"
+    }
+  ],
+  "notes": [
+    "Browser report.head is the base visible before the commit. The runtimeProof fields bind the measured implementation to the committed files.",
+    "Current configured price changes in verifica mode do not alter the displayed 1 EUR fictitious amount. Only snapshot preservation and literal display were tested.",
+    "The baseline contains six failing assertions for three presentation gaps, not six distinct server defects.",
+    "Default fake terms are persisted by the existing server; the test does not certify real offer conditions or bank reconciliation."
+  ],
+  "independentReview": {
+    "path": "review.md",
+    "sha256": "7e73597e09d1a220ae9770383b11298088223121d5f172ef29e218a7c1e9cff5",
+    "conclusion": "No open findings in the fingerprinted local runtime.",
+    "reviewer": "trace_collection_continuity",
+    "executedDirectly": "2 commerce composition unit tests PASS; source and fingerprint comparisons",
+    "browserEvidence": "Read author GREEN report; no independent browser rerun",
+    "versionNote": "The review describes the pre-commit working tree; its listed seven file hashes match the files subsequently committed as fa0905b."
+  },
+  "authorVisualReview": {
+    "artifacts": [
+      "green-final/confirmed-receipt-390.png",
+      "green-final/meetings-checkout-390.png"
+    ],
+    "observed": "Literal escaped HTML and terms remain readable; meetings checkout states digital materials are excluded.",
+    "scope": "Existing two Chromium 390 px captures; no additional browser execution."
+  }
+}

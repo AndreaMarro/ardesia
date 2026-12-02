@@ -1,0 +1,113 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "label": "C6 digital inclusions come from the course authority and disappear for meetings",
+      "status": "PASS"
+    },
+    {
+      "label": "meetings checkout promises the purchased meetings without digital access",
+      "status": "PASS"
+    },
+    {
+      "label": "combined checkout promises digital materials and the described meetings",
+      "status": "PASS"
+    },
+    {
+      "label": "pending receipt exposes its recorded inclusions and terms as literal text",
+      "status": "PASS"
+    },
+    {
+      "label": "offer changes preserve the original receipt instead of replacing its contract",
+      "status": "PASS"
+    },
+    {
+      "label": "each account sees only its own order",
+      "status": "PASS"
+    },
+    {
+      "label": "manual confirmation grants only the combined digital access",
+      "status": "PASS"
+    },
+    {
+      "label": "confirmed receipt remains exact, escaped and usable at 390px",
+      "status": "PASS"
+    },
+    {
+      "label": "switching accounts in the same browser removes the previous purchase details",
+      "status": "PASS"
+    },
+    {
+      "label": "no browser JavaScript errors or injected handler",
+      "status": "PASS"
+    },
+    {
+      "label": "runtime stays unchanged during the consumer proof",
+      "status": "PASS"
+    }
+  ],
+  "errors": [],
+  "startedAt": "2026-12-02T11:47:12.562Z",
+  "mode": "verifica",
+  "head": "bb19c0e87a8e1514c63c04433ca139cdb6e962c9",
+  "testSourceSha256": "b7d1c2f6c64510532f8806e5887413a224504f5a5588ab112c30bc6cd85d3eb1",
+  "fingerprintsBefore": {
+    "static/js/account.js": "74256853e630c17c5ac4f33b2cb898351e20cc4f0a4d47fa1e626fbd78a0ba65",
+    "server/application/orders.py": "b75b317b163eb41fd8628a16445cc95def20a570640c3b389dadebe49e01c636",
+    "server/adapters/orders.py": "71e374176da5ec20d0b1aa91296d5b3ba694c05546aba046882dbe138ff22b3e",
+    "server/store.py": "ec6b25e347ab5c432ea4e1a01657d167583f63f10393d669084709dc683f02a8",
+    "content/catalog.json": "d748fc64cf4e8eec21791fc92009d73f7831da795116c74d82522f26827f1050",
+    "multidiscipline/frontend.py": "564f64ec0dd2ef70be8a9d8d2346a5a735b12f51fde1008df513971c1bf71df9",
+    "multidiscipline/static/discipline.css": "ed05024f6ecb1ae64fbc5bd456bab20c2ef0c54ecfeb646409aaf0f5786088ca",
+    "multidiscipline/static/js/commerce-promise.js": "baae1620607d0cf1a634d62c207d9499d2b6bda0e7a2eeb9918fd2b10c9c3080"
+  },
+  "browser": "158.0.8127.0",
+  "includedCourseIds": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+  ],
+  "orderEvidence": {
+    "digital": {
+      "offer": "combinata",
+      "cents": 100,
+      "mode": "verifica",
+      "snapshot": {
+        "courseTitle": "Fluidi",
+        "description": "Due incontri di prova e materiali del percorso.\nTesto letterale: <img data-commerce-probe src=\"/probe\" onerror=\"globalThis.__commerceProbe=1\"> & \"domande\".",
+        "holder": "",
+        "iban": "",
+        "label": "Materiali e incontri",
+        "reference": "Officina AM-634206FA80",
+        "terms": "Esercitazione con importo fittizio. Nessun bonifico da effettuare."
+      }
+    },
+    "meetings": {
+      "offer": "incontri",
+      "cents": 100,
+      "mode": "verifica",
+      "snapshot": {
+        "courseTitle": "Fluidi",
+        "description": "Solo incontri sintetici di collaudo; nessun materiale digitale incluso.",
+        "holder": "",
+        "iban": "",
+        "label": "Incontri dal vivo",
+        "reference": "Officina AM-3EA15A82C0",
+        "terms": "Esercitazione con importo fittizio. Nessun bonifico da effettuare."
+      }
+    }
+  },
+  "fingerprintsAfter": {
+    "static/js/account.js": "74256853e630c17c5ac4f33b2cb898351e20cc4f0a4d47fa1e626fbd78a0ba65",
+    "server/application/orders.py": "b75b317b163eb41fd8628a16445cc95def20a570640c3b389dadebe49e01c636",
+    "server/adapters/orders.py": "71e374176da5ec20d0b1aa91296d5b3ba694c05546aba046882dbe138ff22b3e",
+    "server/store.py": "ec6b25e347ab5c432ea4e1a01657d167583f63f10393d669084709dc683f02a8",
+    "content/catalog.json": "d748fc64cf4e8eec21791fc92009d73f7831da795116c74d82522f26827f1050",
+    "multidiscipline/frontend.py": "564f64ec0dd2ef70be8a9d8d2346a5a735b12f51fde1008df513971c1bf71df9",
+    "multidiscipline/static/discipline.css": "ed05024f6ecb1ae64fbc5bd456bab20c2ef0c54ecfeb646409aaf0f5786088ca",
+    "multidiscipline/static/js/commerce-promise.js": "baae1620607d0cf1a634d62c207d9499d2b6bda0e7a2eeb9918fd2b10c9c3080"
+  },
+  "completedAt": "2026-12-02T11:47:16.164Z"
+}

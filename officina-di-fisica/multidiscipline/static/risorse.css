@@ -46,6 +46,13 @@
 .resource-bench .lab-path[hidden], .resource-bench [data-predict][hidden] { display: none; }
 .resource-bench .bench-head h1 { font-size: clamp(2.1rem,4.3vw,4.4rem); }
 .resource-bench .bench-nav { flex-wrap: wrap; }
+/* Preserve the native 430 × 198 drawing and its 14px labels at scale >= 1.
+   Only the diagram scrolls; the page and the explanation continue to reflow. */
+.resource-bench [data-drawing] { overflow: auto; overscroll-behavior-x: contain; }
+.resource-bench [data-drawing]:focus-visible { outline-offset: -4px; }
+.resource-bench [data-drawing] > .bench-diagram { min-width: calc(430px + 1rem); min-height: calc(198px + 1rem); }
+.resource-diagram-help { margin: 0; padding: .5rem .85rem; font: .82rem/1.4 var(--sans); background: #faf7ed; }
+.resource-bench .bench-instrument > .settings-drawer { padding: 0 .75rem .6rem; }
 .lab-focus-dialog:has(.resource-bench), .lab-focus-dialog:has(.bench-work) { max-width: min(96vw,100rem); width: 96vw; max-height: 95vh; overflow: auto; }
 .lab-focus-dialog > .bench-work { margin: 0; padding: .8rem; align-items: start; }
 .lab-focus-dialog .bench-side { min-width: 0; }

@@ -33,6 +33,9 @@ _HOOKS = (
     ("    desiredView = 'orbit',", "    desiredView = options.initialCase?.view ?? 'orbit',"),
     ('  function goStep(next) {',
      '  function goStep(next) {\n    if (options.explore && next < 0) next = 0;'),
+    ("      get('[data-count]').textContent = momenti[stage + 1] + ' · ' + (stage + 2) + '/5';",
+     "      get('[data-count]').textContent = options.explore ? 'Uso libero · ' + momenti[stage + 1] : momenti[stage + 1] + ' · ' + (stage + 2) + '/5';"),
+    ('    disposed = true;', '    disposed = true;\n    options.onDispose?.();'),
     ("      get('[data-math-art]').innerHTML = disegnoPasso(pilot, mathStep, p, s, t, instant(), explanation[0], model);\n    }",
      "      get('[data-math-art]').innerHTML = disegnoPasso(pilot, mathStep, p, s, t, instant(), explanation[0], model);\n    }\n"
      "    // Labelled SVG groups need an explicit naming-compatible role. Apply\n"
