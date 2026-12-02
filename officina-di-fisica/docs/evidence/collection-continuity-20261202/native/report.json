@@ -1,0 +1,66 @@
+{
+  "startedAt": "2026-12-02T00:28:35.578Z",
+  "checks": [
+    "C1-Q027 starts through the UI; answer -2 opens the 7 s formative recovery, indexes /0 and preserves case reference plus local recovery on reload",
+    "C2-Q071 numeric draft → native LAB3D-04 → Torna all’attività preserves value, full origin/query and authorized run without submitting",
+    "Guest is denied the run (401) and another account is denied it (404); the same guest can reopen only the public model case",
+    "Deliberate mast Risorse → search → new material → new practice clears the prior reference without reloading the app"
+  ],
+  "errors": [],
+  "status": "PASS",
+  "scope": "Composed native practice, formative recovery, draft round trip, access isolation and deliberate navigation boundary",
+  "notChecked": [
+    "Editorial approval",
+    "Scientific corpus validation",
+    "Pedagogical effectiveness",
+    "Production deployment",
+    "Cross-tab logout (covered separately)"
+  ],
+  "browser": "158.0.8127.0",
+  "head": "0b1011119cc3816cc65e249e58b78227140046ca",
+  "case": {
+    "model": {
+      "id": "tubo",
+      "sha256": "370b6a08725c6ecdb738c1dbe7870445412a642dec8178148d80ae21ba096347"
+    },
+    "parameters": {
+      "dp": 80,
+      "flow": 1,
+      "length": 20,
+      "mode": "pressure",
+      "mu": 4,
+      "probe": 0.5,
+      "r": 2.2
+    },
+    "resource": {
+      "id": "LAB3D-04",
+      "sha256": "8ae50513b622237e934f2c232f5957f9733544c945d979166b68374ef845f60b",
+      "version": 1
+    },
+    "schema": "cric.resource-case/1",
+    "time": 0.1,
+    "view": "diagram"
+  },
+  "formativeRoute": "prova/W6Sky9vvmKFTsm9TXDpr/0?caso=eyJzY2hlbWEiOiJjcmljLnJlc291cmNlLWNhc2UvMSIsInJlc291cmNlIjp7ImlkIjoiTEFCM0QtMDQiLCJ2ZXJzaW9uIjoxLCJzaGEyNTYiOiI4YWU1MDUxM2I2MjIyMzdlOTM0ZjJjMjMyZjU5NTdmOTczMzU0NGM5NDVkOTc5MTY2YjY4Mzc0ZWY4NDVmNjBiIn0sIm1vZGVsIjp7ImlkIjoidHVibyIsInNoYTI1NiI6IjM3MGI2YTA4NzI1YzZlY2RiNzM4YzFkYmU3ODcwNDQ1NDEyYTY0MmRlYzgxNzgxNDhkODBhZTIxYmEwOTYzNDcifSwicGFyYW1ldGVycyI6eyJkcCI6ODAsImZsb3ciOjEsImxlbmd0aCI6MjAsIm1vZGUiOiJwcmVzc3VyZSIsIm11Ijo0LCJwcm9iZSI6MC41LCJyIjoyLjJ9LCJ0aW1lIjowLjEsInZpZXciOiJkaWFncmFtIn0",
+  "ledgerBefore": {
+    "attempts": {
+      "count": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "lab_events": {
+      "count": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+  },
+  "ledgerAfter": {
+    "attempts": {
+      "count": 1,
+      "sha256": "7455d1494f12058d115d710412184f760937b97e7705f36eb789e97cc923e50a"
+    },
+    "lab_events": {
+      "count": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+  },
+  "finishedAt": "2026-12-02T00:28:40.415Z"
+}

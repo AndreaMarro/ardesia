@@ -37,3 +37,50 @@ Lettura diretta di estratti indicizzati, non esecuzione. Riferimenti a commit im
 
 ### Esperimento comparativo minimo (P1/R&D, non blocca P0)
 Stesso caso Poiseuille e stesso compito live: aprire, cambiare R a pressione fissata, osservare Q/velocità, annotare, salvare, riaprire/condividere e ritornare alla spiegazione. A: web CRIC esistente; B: wrapper/oggetto Creator; C: adapter MCP Apps ispirato a Kirchhoff; D: artefatto Claude desktop; E: eventuale spike nativo. Per ogni modalità misurare azioni, tempo apertura, latenza p50/p95, perdita di stato, esattezza numerica, permessi, funzionamento senza LLM e possibilità di export. Un solo modello scientifico e un solo ledger; non introdurre schema universale fino a prova di riuso. In assenza di ambiente o account dichiarare BLOCKED. Non modificare la candidata #366 per questi spike.
+
+## Recupero mirato del 2 dicembre — penna e PDF, oltre i README
+
+**Accesso e provenienza.** I GET pubblici senza credenziali a `api.github.com/repos/AndreaMarro/ardesia-studio` e `api.github.com/repos/AndreaMarro/ardesia-lavagna` hanno restituito HTTP 404. Non dimostrano inesistenza né permettono di confermare branch, codice o licenza: le relative righe dell'inventario restano una ricognizione precedente, non una verifica rinnovata. Come fonte alternativa già documentata è stato letto **Ardesia Next, `main` a `26e414777970d1eaddedc7069b78d4a9f6f738f2`**, confermato dal GET del branch; albero Git non troncato. Di seguito lettura di sorgenti e test, **nessuna esecuzione o nuova misura di fluidità**.
+
+| Componente effettivo | Evidenza nel codice e nei test | Trasferibilità e limiti |
+| --- | --- | --- |
+| [Geometria della penna](https://github.com/AndreaMarro/ardesia-next/blob/26e414777970d1eaddedc7069b78d4a9f6f738f2/apps/web/src/components/board-geometry.ts) | Coordinate mondo e zoom ancorato, pressione conservata nei campioni, tracciato SVG derivato, segmentazione dei gesti lunghi, gomma sui segmenti effettivi. Geometria originale a capsule; nessun import `perfect-freehand` nel file. [Unit test](https://github.com/AndreaMarro/ardesia-next/blob/26e414777970d1eaddedc7069b78d4a9f6f738f2/apps/web/src/components/board-geometry.test.ts) per zoom, pressione, segmentazione e gomma; [test browser](https://github.com/AndreaMarro/ardesia-next/blob/26e414777970d1eaddedc7069b78d4a9f6f738f2/e2e/spatial-board.spec.ts) per riapertura, eventi accorpati, touch/penna e perdita rete. | Buon candidato per un nucleo geometrico isolato: il file importa soltanto un tipo dei contratti. Il [consumer Board](https://github.com/AndreaMarro/ardesia-next/blob/26e414777970d1eaddedc7069b78d4a9f6f738f2/apps/web/src/components/Board.tsx) ha invece UI Preact/compat, contratti e interfacce di recupero Remote Client; non trapiantarlo insieme allo stato dell'app. I test dichiarano PointerEvents sintetici, non latenza o palm rejection di una Pencil fisica. |
+| [Apertura PDF](https://github.com/AndreaMarro/ardesia-next/blob/26e414777970d1eaddedc7069b78d4a9f6f738f2/apps/web/src/materials/pdf-engine.ts) e [renderer](https://github.com/AndreaMarro/ardesia-next/blob/26e414777970d1eaddedc7069b78d4a9f6f738f2/apps/web/src/materials/render.ts) | PDF.js legacy e worker locali, input in byte, XFA disabilitato; il task viene distrutto se il documento richiede password. Renderer caricato su richiesta, coda di decodifica, limiti di raster, annullamento e cleanup. [Test della coda](https://github.com/AndreaMarro/ardesia-next/blob/26e414777970d1eaddedc7069b78d4a9f6f738f2/apps/web/src/materials/render-queue.test.ts) e [test browser materiali](https://github.com/AndreaMarro/ardesia-next/blob/26e414777970d1eaddedc7069b78d4a9f6f738f2/e2e/materials.spec.ts) contengono asserzioni su limiti, originali, ancoraggio delle annotazioni, riapertura offline e import interrotto. | Il decoder può essere valutato separatamente dal caricamento degli asset. Servono worker, CMap, font/WASM same-origin e strumenti di build compatibili; il consumer usa tipi `MaterialData` e API browser. La persistenza/offline del sistema Next non viene trasferita importando il decoder. Non importare Core, auth, DB o `/api/m3`; non dichiarare supportati PDF protetti da password. |
+
+**Licenze e dipendenze.** [Documentazione delle dipendenze](https://github.com/AndreaMarro/ardesia-next/blob/26e414777970d1eaddedc7069b78d4a9f6f738f2/docs/dependencies.md) e [registro delle licenze](https://github.com/AndreaMarro/ardesia-next/blob/26e414777970d1eaddedc7069b78d4a9f6f738f2/docs/sources/dependency-licenses.json) dichiarano codice nuovo `UNLICENSED`: la visibilità pubblica osservata non lo rende open source. Prima di copiare codice distinguere titolarità del componente, dipendenze e diritti dei materiali. Preact 11.2.0 usa compat per le API React; PDF.js 6.5.438 è Apache-2.0, con core-js 3.51.0 MIT e supporti/notices da preservare; la [licenza PDF.js distribuita](https://github.com/AndreaMarro/ardesia-next/blob/26e414777970d1eaddedc7069b78d4a9f6f738f2/apps/web/public/licenses/pdfjs/LICENSE) è presente. Un helper di poche righe non elimina il costo del decoder, worker e asset.
+
+**Prossimo esperimento P1, NOT_RUN:** in un prototipo isolato con PDF originale sintetico, affiancare il caso Poiseuille CRIC a una superficie di annotazione; scrivere, fare zoom, spostare la pagina e tornare ai controlli del caso. Misurare azioni, perdita del punto di lavoro e tempi sul dispositivo del tutor; verificare campioni/pressione e ancoraggio dopo riapertura della fixture, annullamento di un PDF in coda e originale byte-identico. Confrontare con la lavagna già usata dal tutor prima di introdurre un contenitore nuovo. Il caso conserva [contratto e autorità CRIC](resource-cases.md); eventuale persistenza di penna/PDF richiede un confine esplicito, non un'estensione implicita di `cric.resource-case/1` o un secondo archivio autorevole. Solo dopo questa prova decidere quali helper riusare; nessuna modifica al prodotto o approvazione di contenuti deriva dalla presente lettura.
+
+## Materiali di conversazione recuperati il 2 dicembre
+
+Sono stati resi leggibili i tre allegati forniti dall'utente e letti nei
+passaggi pertinenti. Sono versioni del mandato, senza date o URL di chat:
+non attestano la lettura di conversazioni degli ultimi tre giorni né
+l'attribuzione di ogni frase all'utente. Il tentativo mirato con
+`personal_context` ha restituito «Personal context is unavailable for this
+conversation»: **nessuna chat storica recuperata**. I testi completi non
+vengono ricopiati nel repository; le impronte permettono di riconoscere le
+fonti fornite alla sessione.
+
+| Allegato | Byte | SHA-256 |
+| --- | --- | --- |
+| `Testo incollato(3).txt` | 12.834 | `2e0a06df1050b818414a93c6687175582f7d995c0e4f8cfa3f3374e20e1f3efa` |
+| `Testo incollato(4).txt` | 57.443 | `39f45736b9b8d09955c8962cf956cf65547c2a5c12a8200e8cd9e952e8f8577f` |
+| `Testo incollato(5).txt` | 84.619 | `d8daab38fb0ad297c011b0d0e7113a6807a5ca499f067abb5c3a70048b41ae02` |
+
+Il testo più esteso, §12.2–12.3, suggerisce una vista privata del docente e
+una vista pulita per lo studente, e la possibilità di Ardesia come ambiente
+professionale autonomo collegato a CRIC. Il §12 descrive valore quotidiano
+del tutor anche fuori dai microcorsi; il §12.8 richiede di confrontare cambio
+improvviso di argomento, ripresa del contesto e provider indisponibile. Sono
+precisazioni utili al confronto live già proposto: non cambiano la centralità
+commerciale del lancio né aggiungono automaticamente nuove funzioni al P0.
+Il §18 conferma la separazione fra generazione, verifica, orchestrazione e
+pubblicazione; non conferisce un'approvazione dei materiali.
+
+**JEV e Timestral restano non identificati:** compaiono in elenchi di progetti
+e nomi di documenti suggeriti, senza definizione, URL o alias. Il §17 del file
+(5) associa Millman a idee per strumenti circuitali e Andrea OS all'automazione
+del lavoro del tutor; sono descrizioni del materiale fornito, non identità
+di repository verificate. Il prossimo recupero deve cercare un riferimento
+concreto prima di proporre adozioni o attribuire capacità a questi nomi.

@@ -2061,3 +2061,76 @@ Le sezioni seguenti sono snapshot storici.
 ## Consolidamento pubblico e clone pulito — 2026-11-25T16:31:21.179264+00:00
 
 Artefatto completo 456352 adottato e pushato in4a15046f; primo trasferimento HTTP408 fallito, retry HTTP/1.1 e buffer256MiB realmente riuscito. Registrati3312, compiled3152, nuovaCIpreparatoria da avviare. La correzione del test per clone pulito è ora recuperata con SHA: Root ha superato altri 7 + 7 test in 3,974 s e 17,643 s, con entrambi i Markdown fisicamente assenti e poi ripristinati byte-identici. I documenti frozen restano conservati verbatim nello ZIP, senza alterarne whitespace/SHA. La review tecnica distinta del trasporto ha inoltre superato 7 controprove isolate, con Node simulato e nessun nuovo credito UI.
+
+
+## 2 dicembre 2026 — CRIC, continuità del caso e ricerca per il lancio
+
+Mandato recuperato da START-HERE-20261202 e issue #367; letto il raccordo con
+PR #366, il dossier precedente e i gate separati. Canone osservato 7c29ccc,
+candidata 5a590742, documentazione 0b1011119, scientifico 4e9a37e; PR #365 e #340
+ancora aperte DRAFT. Snapshot e limiti di osservabilità in
+[remote-state](../../officina-di-fisica/docs/evidence/collection-continuity-20261202/remote-state.json).
+Il clone era shallow: un esito locale negativo di `merge-base --is-ancestor`
+non dimostrava divergenza. Il confronto remoto ha confermato la documentazione
+18 commit avanti alla candidata, zero indietro e merge-base 5a590742.
+
+Incremento scelto e implementato: conservare riferimento al caso e alla
+raccolta lungo lezione/esempio/pratica/correzione/recupero. Codice/test locali
+2194392c56e5a715b7087272f84b19ea4080a1bc; pubblicati tramite API Git in
+f997c703d90e0ffcaf539ea479b2de3345c6c0a7 con tree identico
+e8a5fe01dc7030d9cdd00854079269f292fd726a, parent 0b1011119. Il nuovo modulo
+composto mantiene history, confini di navigazione e due ritorni; il checkpoint
+formativo è composto con hook univoci. Unica istanza ui.js, nessun grant o
+ledger aggiuntivo. Alberi static/content/server/editorial byte-identici alla
+base. Il ramo isolato è fix/cric-collection-continuity-20261202.
+
+Verifica reale: RED iniziale per ritorno assente; GREEN finale: 9 controlli e
+7 audit automatici Chromium 158.0.8127.0 senza violazioni rilevate, incomplete
+conservati. Altri 4 scenari nativi: C1-Q027 formativo/reload, bozza C2-Q071 e
+banco/ritorno, isolamento guest/altro account, uscita verso ricerca senza
+contaminare la nuova pratica. 291 test JS, TypeScript/2 contratti, 16 test Python PASS;
+hook/sintassi provati anche sulle due SHA native esatte, senza certificare il
+runtime scientifico avanzato. La nuova suite nativa entra nel runner CI
+esistente. Review indipendente su hash runtime stabili, nessun blocker residuo
+nel perimetro. [Ricevuta completa](../../officina-di-fisica/docs/evidence/collection-continuity-20261202/README.md).
+
+Errori e apprendimenti: il Chromium di sistema era un wrapper senza binario;
+il runtime di test è stato installato fuori dal package, senza cambiare
+lockfile. Il test ampliato presumeva erroneamente che una run non indicizzata
+riaprisse il quesito già risposto e che cambiare parametri conservasse sempre
+il tempo: corretto il test rispettando il comportamento nativo, prove negative
+conservate. La review ha riprodotto perdita della bozza con un pulsante
+opzionale di chiusura del riferimento: rimosso, invece di introdurre una
+seconda gestione della cache del router. I link inizialmente si aggiornavano
+solo al clic sinistro: coperti pointerdown e menu, verificato clic centrale.
+
+Ricerca ampliata con fonti ufficiali: calendario 10 dicembre/11 gennaio e
+posizionamento dopo il primo appello; rubrica delle spiegazioni e prudenza
+sulle metriche di apprendimento; AlphaTest come offerta dichiarata, non prova
+di vendite o confronto qualitativo; OpenAI/Claude/Gemini con confini fra API,
+client, storage, costi e host MCP. Recuperati sorgenti penna/PDF di Next alla
+SHA 26e4147, test presenti e licenze; GET pubblici studio/lavagna 404 conservati
+senza dedurne inesistenza. Nessun trasferimento di Core/auth/DB, nessuna nuova
+dipendenza AI in runtime. [Radar](../../officina-di-fisica/docs/RESEARCH-RADAR-20261202.md),
+[recupero](../../officina-di-fisica/docs/RECOVERY-MAP-20261202.md).
+
+Il primo accesso scrittura era realmente bloccato (CLI senza credenziali,
+REST 401, connettore assente, browser disconnesso). Un successivo aggiornamento
+degli strumenti ha reso disponibile il collegamento GitHub autenticato con
+permesso push: usate le API Git e confrontati i tree; non richieste nuove
+credenziali o autorizzazioni. Leggere PR #366/issue #367 per la candidata e la CI
+successive; codice pubblicato non significa merge, deploy o promozione DRAFT.
+Nessuna autoapprovazione scientifica/editoriale e nessun credito pedagogico.
+
+Prossimi passi prioritizzati, con accettazione in
+[NEXT](NEXT-SESSION-PROMPT.md): (1) consolidare nuova head e gate esatti nella
+stessaPR #366; (2) quattro difetti UX residui e indice mobile; (3) perimetro
+pubblicabile e campioni eccellenti; (4) offerta/ordine/accesso con fixture e
+condizioni reali; (5) confronto tutor penna/PDF/MCP sullo stesso caso, subordinato
+al P0. Non ripetere prove invariate o importare il ramo scientifico senza
+provenienza e ownership. La prontezza complessiva del lancio resta da dimostrare.
+
+Recuperati anche i tre allegati Testo incollato(3/4/5), con impronte nella
+mappa recupero: precisazioni su vista docente/studente e autonomia Ardesia.
+Nessuna chat storica recuperata (personal_context indisponibile); JEV e
+Timestral ancora privi di definizione o URL. Nessun mandato inventato.

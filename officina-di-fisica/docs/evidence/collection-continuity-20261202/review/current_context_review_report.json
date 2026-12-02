@@ -1,0 +1,62 @@
+{
+  "startedAt": "2026-12-02T00:27:18.493Z",
+  "scope": "Independent targeted browser review; no full-suite or scientific approval",
+  "root": "/workspace/scratch/4b0b9a73354c/ardesia-cric/officina-di-fisica",
+  "baseCommit": "0b1011119cc3816cc65e249e58b78227140046ca",
+  "runtimeBefore": {
+    "multidiscipline/static/js/risorse-contesto.js": "80b6e62f9bf9d78db694dfc7fdd207f872931cb9809786cc4c96a52143fe3c94",
+    "multidiscipline/static/js/risorse.js": "0dc343e936ab0fe4e71339592500a119bbb26bcbbabad187b5d8dd4a74742022",
+    "multidiscipline/static/js/risorse-stato.js": "d8bb7d97c501cc7566d118f059b3f234a6783b1e27468a4bf3f20c5758fcb849",
+    "multidiscipline/frontend.py": "00108431b0832a23c491b99e45e9d9d926cfd59267c83580bba59da945635fc5",
+    "multidiscipline/static/risorse.css": "920b07841bfaf1e401b62c8c3a64db686d81849c05b1d7b190c5c3ff46221609",
+    "static/js/app.js": "c60ab19545fe57a15063af5d0c273c65155520a47ff89b1b749f116e2c7bb6c2",
+    "static/js/practice.js": "6a03afdaf10568ed865e20565be8adaaad1e410b3952e0221a132c9e5d3d0628",
+    "static/js/ui.js": "77e5f000f5e1a1fe028fff32dad97be29ad72b46d753787a19ad36164cb98f27"
+  },
+  "checks": [
+    {
+      "name": "Native practice draft survives contextual bank detour, with optional close button absent",
+      "draftBefore": "12345",
+      "draftAfter": "12345"
+    },
+    {
+      "name": "Logout in another tab clears current lesson reference and protected content; private collection remains unauthorized",
+      "hasReference": false,
+      "hasReader": false,
+      "hasCaseQuery": false,
+      "collectionStatus": 401
+    },
+    {
+      "name": "Logout clears both outer and encoded native bank origin context, then reauthorizes the lesson",
+      "nestedBefore": {
+        "outer": true,
+        "inner": true
+      },
+      "nestedAfter": {
+        "outer": false,
+        "inner": false
+      }
+    },
+    {
+      "name": "Middle-click departure snapshots live parameters",
+      "expectedRadius": 2.4,
+      "reopenedRadius": 2.4
+    }
+  ],
+  "findings": [],
+  "errors": [],
+  "status": "PASS",
+  "browser": "158.0.8127.0",
+  "runtimeAfter": {
+    "multidiscipline/static/js/risorse-contesto.js": "80b6e62f9bf9d78db694dfc7fdd207f872931cb9809786cc4c96a52143fe3c94",
+    "multidiscipline/static/js/risorse.js": "0dc343e936ab0fe4e71339592500a119bbb26bcbbabad187b5d8dd4a74742022",
+    "multidiscipline/static/js/risorse-stato.js": "d8bb7d97c501cc7566d118f059b3f234a6783b1e27468a4bf3f20c5758fcb849",
+    "multidiscipline/frontend.py": "00108431b0832a23c491b99e45e9d9d926cfd59267c83580bba59da945635fc5",
+    "multidiscipline/static/risorse.css": "920b07841bfaf1e401b62c8c3a64db686d81849c05b1d7b190c5c3ff46221609",
+    "static/js/app.js": "c60ab19545fe57a15063af5d0c273c65155520a47ff89b1b749f116e2c7bb6c2",
+    "static/js/practice.js": "6a03afdaf10568ed865e20565be8adaaad1e410b3952e0221a132c9e5d3d0628",
+    "static/js/ui.js": "77e5f000f5e1a1fe028fff32dad97be29ad72b46d753787a19ad36164cb98f27"
+  },
+  "runtimeStable": true,
+  "finishedAt": "2026-12-02T00:27:24.690Z"
+}

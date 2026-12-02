@@ -1,5 +1,7 @@
 # Cric — handoff di prodotto per Astra, Claude o un altro agente
 
+> **Incremento successivo del 2 dicembre, verificato localmente:** `fix/cric-collection-continuity-20261202`, codice/test `2194392c56e5a715b7087272f84b19ea4080a1bc`, base `0b1011119cc3816cc65e249e58b78227140046ca`. Corretto il riferimento raccolta/caso lungo lezione, esempio, pratica e recupero, con prove su bozze native, reload, history, revoca e cambio sessione. [Ricevuta, review, screenshot e limiti](evidence/collection-continuity-20261202/README.md). **Codice pubblicato su GitHub** in `f997c703d90e0ffcaf539ea479b2de3345c6c0a7`, con tree identico al locale. Il connettore autenticato ha superato il blocco iniziale della CLI; seguire #366/#367 e la ricevuta per lo stato della candidata. Leggere [START HERE](START-HERE-20261202.md) e [NEXT](../../docs/ops/NEXT-SESSION-PROMPT.md) prima degli snapshot storici. La nuova head deve avere i propri gate remoti.
+
 > **Aggiornamento operativo 2 dicembre 2026:** prima di riprendere, leggere [START HERE](START-HERE-20261202.md) e [lancio](LAUNCH-20261202.md). La candidata ha gate scientifico SUCCESS secondo #366/#367; il pilot con persone non è prerequisito del lancio del 10 dicembre. Approvazione editoriale e gate umani restano distinti. Le informazioni storiche sotto rimangono riferite al 27 novembre. Radar e inventario sono collegati nell'indice.
 
 Data: **27 novembre 2026**, fuso di riferimento Europe/Rome.
@@ -82,6 +84,7 @@ Dettagli: [contratto dei casi e delle raccolte](resource-cases.md), [policy adat
 | `multidiscipline/resource_frontend.py` | Compone il banco per l’uso libero con hook controllati, senza copiare i modelli fisici |
 | `multidiscipline/static/js/risorse.js` | Catalogo, uso libero, salvataggio, raccolte e condivisione |
 | `multidiscipline/static/js/risorse-stato.js` | Collegamenti che contengono solo lo stato del caso |
+| `multidiscipline/static/js/risorse-contesto.js` | Incremento 2 dicembre: riferimento pubblico durante lo studio, history, confini di navigazione e ritorni; nessun grant o tentativo |
 | `multidiscipline/static/risorse.css` | Disposizione e adattamento alle dimensioni dello schermo |
 | `multidiscipline/resource_cases.py` | Validazione, persistenza, idempotenza, revisioni e permessi dei casi |
 | `multidiscipline/study.py` | Evidenze, ricevute, prerequisiti e decisione del prossimo passo |
@@ -90,6 +93,7 @@ Dettagli: [contratto dei casi e delle raccolte](resource-cases.md), [policy adat
 | `multidiscipline/web.py` | Dispatcher HTTP comune e guard per schede con sessione cambiata |
 | `multidiscipline/contracts/` | JSON Schema e OpenAPI dei nuovi contratti |
 | `tests/browser-resources.mjs` | Percorso risorsa/caso/raccolta e verifiche del browser |
+| `tests/browser-resource-native-context.mjs` | Incremento 2 dicembre: checkpoint formativo, bozza/banco/ritorno, isolamento e uscita dal riferimento; richiamato dalla CI di prodotto |
 | `tests/browser-discipline.mjs` | Studio, correzione, riapertura e programmi |
 | `tests/test_resource_cases.py` | Persistenza, autorizzazioni, revoca, compatibilità e concorrenza |
 | `tests/test_resource_composition.py` | Hook, import condivisi, asset e confronto con runtime scientifici esatti |

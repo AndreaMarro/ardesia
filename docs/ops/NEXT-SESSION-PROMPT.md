@@ -1,3 +1,68 @@
+## CRIC — ripresa dopo l'incremento del 2 dicembre 2026
+
+Per questo incarico leggere prima la
+[mappa CRIC](../../officina-di-fisica/docs/START-HERE-20261202.md),
+[mandato di lancio](../../officina-di-fisica/docs/LAUNCH-20261202.md),
+[#367](https://github.com/AndreaMarro/ardesia/issues/367) e la head corrente
+della [PR #366](https://github.com/AndreaMarro/ardesia/pull/366).
+Poi generare lo stato come prescritto da `AGENTS.md` e riconciliare branch,
+writer e check effettivi. Le sezioni successive sono memoria storica del
+25 novembre, non lo stato aggiornato di CRIC.
+
+**Incremento:** raccolta/caso → lezione → esempio → pratica → recupero → stesso
+caso; riferimento preservato con reload, history, bozze native e accessi.
+Base `0b1011119cc3816cc65e249e58b78227140046ca`, codice locale
+`2194392c56e5a715b7087272f84b19ea4080a1bc`, codice pubblico
+`f997c703d90e0ffcaf539ea479b2de3345c6c0a7`, tree identico
+`e8a5fe01dc7030d9cdd00854079269f292fd726a`. Branch isolato
+`fix/cric-collection-continuity-20261202`.
+[Ricevuta, impronte, RED/GREEN e review](../../officina-di-fisica/docs/evidence/collection-continuity-20261202/README.md).
+291 test JS, TypeScript/2 contratti, 16 test Python, percorso browser con
+9 controlli/7 audit e 4 scenari nativi PASS. È verifica tecnica locale;
+leggere lo stato remoto prima di dichiarare CI o integrazione. Nessun nuovo
+credito scientifico, approvazione editoriale o pubblicazione di DRAFT.
+
+Il blocco iniziale di autenticazione CLI è stato superato con il connettore
+GitHub disponibile nella sessione. Non chiedere nuovamente autorizzazione a
+scrivere: il mandato la contiene. Non trasferire credenziali alla shell;
+pubblicare attraverso il collegamento autorizzato e confrontare i tree.
+
+### Prossime azioni, in ordine
+
+1. **Consolidare la candidata esatta.** Leggere head/check della #366 e ultimo
+   commento #367, confrontare branch isolato e ricevuta; completare eventuali
+   aggiornamenti senza duplicare la PR o cancellare il lavoro concorrente.
+   Accettazione: documenti e codice raggiungibili, CI obbligatoria riferita
+   alla head/merge tree, eventuale integrazione ordinaria e controllo
+   post-merge. I vecchi PASS non si trasferiscono per dichiarazione.
+2. **Chiudere i quattro difetti UX residui con ownership per file.** Controlli
+   mobile vicino alla scena, etichette della tavola, nome accessibile
+   dell'istante, contatore guidato nell'uso libero. Primo passo: usare gli
+   screenshot del dossier come baseline; nel lettore valutare anche l'indice
+   lungo su mobile. Prova: consumer reale 320/390 px e desktop, tastiera,
+   contrasto/nome accessibile e ritorno senza perdita di stato.
+3. **Rendere verificabile la promessa commerciale.** Identificare gli ID e le
+   edizioni realmente pubblicabili per ciascuna offerta; applicare la rubrica
+   breve/completa a un campione eccellente, con figure e controlli indipendenti.
+   Riconciliare il ramo scientifico avanzato con il suo responsabile prima
+   di importare contenuti. Accettazione: materiale disponibile, verifiche
+   scientifiche/pedagogiche ed approvazione editoriale distinte e documentate.
+4. **Provare offerta → ordine → accesso → studio.** Preparare programma,
+   esempio, inclusioni, calendario/capienza/prezzo da confermare, e una prova
+   completa con fixture autorizzate, annullamento, revoca e cambio sessione.
+   Nessun pagamento reale. Il 10 dicembre deve essere mantenibile ciò che
+   viene venduto, coerentemente con il secondo appello dell'11 gennaio.
+5. **Riuso tutor e interoperabilità, senza sottrarre il P0 al lancio.** Usare
+   [radar](../../officina-di-fisica/docs/RESEARCH-RADAR-20261202.md) e
+   [recupero](../../officina-di-fisica/docs/RECOVERY-MAP-20261202.md): stesso
+   caso Poiseuille affiancato a penna/PDF di Next oppure adapter MCP, unico
+   modello e accessi. Primo passo: fixture sintetica e confronto sul compito
+   live; accettazione con stato riaperto, latenza misurata e diritti corretti.
+   Annunci AI, test sintetici PointerEvents e protocolli non certificano host
+   esterni o una Pencil fisica. JEV/Timestral restano da identificare.
+
+---
+
 ## Stato operativo — 3.312 quesiti revisionati, mandato incompleto
 
 Aggiornato 2026-11-25T16:14:35.144444+00:00; snapshot `4a15046fda85be6904df29031cc2aa89a0c17139`. **3.312/4.606 quesiti scientificamente revisionati (71,9%). Restano 1.294 quesiti: 688 Ardesia e 606 Cric.** Attività complete nella feature: **246/385; ne restano 139** (C2: 41, C3: 36, C4: 29, C5: 27, C6: 6). Approvazioni umane: 0; nuove pubblicazioni nell’app: 0. Le 93 domande d’esame restano protette nell’app. Le 100 revisioni Pro rimangono NOT_IDENTIFIED; i 199 controlli tecnici recuperati non equivalgono a revisioni complete.

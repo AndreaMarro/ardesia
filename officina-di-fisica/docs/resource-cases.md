@@ -113,6 +113,64 @@ copia autonoma di quei parametri: revocare la raccolta non cancella gli stati
 pubblici già copiati. Anche un link diretto passa dalla validazione dell'edizione
 quando viene riaperto.
 
+## Continuità del riferimento nello studio — incremento 2 dicembre 2026
+
+Il consumer composto conserva il caso di partenza durante **lezione → esempio →
+pratica nativa → correzione → recupero**, con due ritorni espliciti in testa alla
+pagina: «Torna al caso» e, quando presente, «Torna alla raccolta». La raccolta può
+essere privata o condivisa; il server rilegge i diritti alla riapertura. La
+ricevuta tecnica, le prove negative e i limiti sono nel
+[dossier di continuità](evidence/collection-continuity-20261202/README.md).
+
+Il frammento di navigazione ha forma
+`#materiale/C2-L007/C2?caso=<caso-base64url>&raccolta=<route-codificata>`.
+`caso` usa il contratto pubblico `cric.resource-case/1` già esistente; `raccolta`
+è facoltativa e ammette solo `raccolta/rcol-…` oppure `condivisione/<token>`.
+Questi parametri appartengono al fragment del client: **non sono credenziali,
+grant, un nuovo schema del caso o un'associazione persistente fra caso e
+tentativo**. La route della raccolta condivisa resta comunque un collegamento
+da condividere intenzionalmente; il token non va inviato a provider AI o
+telemetria per conservare il contesto. Titoli, note private e identità non
+vengono aggiunti al link. Il normale pulsante «Collegamento a questo caso»
+continua a produrre la sola copia autonoma dei parametri, senza raccolta.
+
+Il riferimento percorre solo `materiale`, `corso`, `allenamento`, `prova`,
+`banco`, `lab` e `laboratori`. Uscire verso navigazione generale, quaderno,
+accesso/acquisto o un altro contenitore lo termina; il cambio sessione lo
+azzera. La cronologia distingue un ingresso senza riferimento da uno
+contestuale: non usa una preferenza globale «ultima raccolta». Un link
+esplicito a un altro caso sostituisce il riferimento precedente; dati malformati,
+duplicati o fuori limite lo eliminano senza bloccare la route nativa. Ricarica
+e apertura in un'altra scheda conservano i dati presenti nel link, subordinati
+agli accessi. Non è una sincronizzazione del quaderno fra dispositivi.
+
+Quando si lascia lo strumento, i link verso lo studio acquisiscono le
+condizioni effettive, comprese le modifiche non salvate. L'acquisizione copre
+attivazione da tastiera, clic e apertura del menu/nuova scheda; non blocca
+l'animazione all'ingresso nello strumento. Il modello nativo continua a gestire
+il proprio tempo, incluso l'azzeramento quando un parametro lo richiede.
+«Torna al caso» riapre quel riferimento, non aggiorna il caso salvato nella
+raccolta. La revoca impedisce di riaprire la raccolta ma non cancella una copia
+di parametri pubblici già ottenuta.
+
+Il contesto è fuori dal `main` che la pratica ridisegna a ogni risposta. Il
+parser riceve la route nativa, mentre i link di ritorno del banco mantengono la
+route completa codificata; le bozze restano gestite dal meccanismo nativo. Il
+checkpoint formativo usa una composizione esplicita di `practice.js` per
+conservare il riferimento quando aggiorna l'indice con `replaceState`. Gli
+import di `ui.js` mantengono un'unica istanza. Nessuna lettura, navigazione o
+esplorazione crea un tentativo; soltanto la pratica esplicitamente avviata usa
+le autorità preesistenti.
+
+Codice: [risorse-contesto.js](../multidiscipline/static/js/risorse-contesto.js),
+[risorse.js](../multidiscipline/static/js/risorse.js),
+[composizione](../multidiscipline/frontend.py). Prove:
+[confini delle route](../tests/resource-context.test.js),
+[percorso reale](../tests/browser-resources.mjs),
+[compatibilità con pratica e banco](../tests/browser-resource-native-context.mjs).
+La prima verifica completa riguarda LAB3D-04 e il percorso C2; non certifica
+altri modelli, l'adeguatezza pedagogica dei collegamenti o un host MCP esterno.
+
 ## Verifica riproducibile
 
 Da `officina-di-fisica/`:

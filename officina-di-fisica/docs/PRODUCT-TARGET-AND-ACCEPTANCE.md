@@ -2,6 +2,8 @@
 
 > **Addendum 2 dicembre:** [lancio, promessa, rubrica didattica e P0](LAUNCH-20261202.md) · [mappa agenti](START-HERE-20261202.md). La verifica con persone rimane necessaria per affermazioni empiriche, ma non precede necessariamente il lancio commerciale. I criteri tecnici/scientifici, l'approvazione umana dei materiali e le autorizzazioni non vengono allentati.
 
+> **Avanzamento tecnico del 2 dicembre:** la continuità del riferimento ha una correzione locale verificata in `2194392c56e5a715b7087272f84b19ea4080a1bc`, con [prove proprie](evidence/collection-continuity-20261202/README.md). Questo aggiorna il lavoro residuo sul caso Poiseuille/C2, senza riscrivere la tabella storica sotto: adeguatezza pedagogica dei collegamenti, altri modelli/discipline, quattro difetti UX e integrazione remota restano distinti. La correzione tecnica non approva né pubblica materiali.
+
 Riferimento: consegna del **27 novembre 2026**, da leggere insieme a [HANDOFF-ASTRA-CLAUDE.md](HANDOFF-ASTRA-CLAUDE.md). Questo documento definisce il risultato da ottenere e come riconoscerlo. Le head, le prove della candidata e i registri scientifici devono essere ricontrollati prima di lavorare: gli stati qui descritti sono uno snapshot, non un’autorizzazione al rilascio. Il collaudo di prodotto sulla head `5a590742` è terminato con successo; report e limiti visivi sono nel [dossier delle prove](evidence/resource-learning-5a590742/README.md).
 
 ## 1. Risultato atteso
