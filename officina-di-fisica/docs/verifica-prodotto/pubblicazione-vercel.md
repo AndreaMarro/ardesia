@@ -30,7 +30,50 @@ Per assegnare o cambiare le credenziali dell'autore, usare `ASTRA_HOSTED=1 ASTRA
 
 Dalla cartella dell'app sul commit pulito, collegare il progetto corretto con `vercel link --project officina-di-fisica`. Distribuire con `vercel deploy --target=preview`. Verificare la ricerca, due identità distinte, la ripresa del tentativo, il recupero e la rigenerazione di un PDF. Per la produzione usare `vercel deploy --prod --skip-domain -e OFFICINA_COMMIT=<SHA>` e verificare sul deployment esatto `/api/health`, il commit e il percorso autenticato. `vercel promote <URL-verificato>` assegna il dominio pubblico. Lo stesso comando può riassegnare la distribuzione precedente compatibile mantenendo l'archivio durevole.
 
-Con `OFFICINA_BASE_URL=https://officina-di-fisica.vercel.app` eseguire `node tests/browser-pubblicazione.mjs chromium`, `firefox` o `webkit`. I profili `--telefono`, `--tablet` e `--senza-webgl` esercitano il layout e l'alternativa piana. Con `chromium --webgl` il test richiede anche un canvas attivo e misura i pixel che cambiano fra l’inversione del moto e l’arrivo. La suite registra dimensioni, motore, letture dello strumento, focus e screenshot. La pipeline HTTPS esercita anche Edge sul runner Windows. I profili touch locali usano emulazione. La riuscita di una navigazione non misura l'apprendimento.
+Per il collaudo di una distribuzione impostare `OFFICINA_BASE_URL`, `OFFICINA_COMMIT_ATTESO` con la SHA completa della release autorizzata da verificare e `OFFICINA_TEST_COMMIT` con la SHA del codice del test. Eseguire `node tests/browser-pubblicazione.mjs chromium`, `firefox` o `webkit`. I profili `--telefono`, `--tablet` e `--senza-webgl` esercitano il layout e l'alternativa piana. Con `chromium --webgl` il test richiede anche un canvas attivo e misura i pixel che cambiano fra l’inversione del moto e l’arrivo. La suite registra dimensioni, motore, letture dello strumento, focus e screenshot. La pipeline HTTPS esercita anche Edge sul runner Windows. I profili touch locali usano emulazione. La riuscita di una navigazione non misura l'apprendimento.
+
+### Versione attesa, smoke e provenienza del test — 2 dicembre 2026
+
+Il [workflow HTTPS](../../../.github/workflows/officina-https.yml) mantiene
+separate due prove:
+
+| Avvio | Contratto | Cosa può dimostrare un PASS |
+| --- | --- | --- |
+| Push canonico nei percorsi già configurati | `release`, SHA attesa uguale alla SHA del push | Il dominio dichiarava quella versione prima e dopo il percorso misurato. Se il deploy non è ancora avvenuto, il controllo fallisce dopo l'attesa limitata. |
+| Avvio manuale | `release`, input obbligatorio `expected_commit` | Il percorso sulla distribuzione esplicitamente richiesta, non soltanto sulla versione trovata online. L'input identifica la release; il branch selezionato identifica il codice del test. |
+| Pull request nei percorsi già configurati | `smoke`, nessuna SHA attesa | Il percorso sulla release pubblica osservata. Non verifica la distribuzione della candidata PR. |
+
+Da terminale la modalità predefinita è `release`. Sostituire il valore tra
+virgolette con la SHA completa della distribuzione già autorizzata:
+
+```sh
+OFFICINA_BASE_URL=https://officina-di-fisica.vercel.app \
+OFFICINA_COMMIT_ATTESO="<SHA della distribuzione da verificare>" \
+OFFICINA_TEST_COMMIT="$(git rev-parse HEAD)" \
+node tests/browser-pubblicazione.mjs chromium
+```
+
+Una SHA assente, abbreviata o malformata è un errore di configurazione prima
+di importare i driver browser o aprire il quaderno di prova. Il modo `smoke`
+richiede `OFFICINA_HTTPS_MODE=smoke` esplicito e rifiuta una SHA attesa;
+push e dispatch non possono degradare a smoke. Non usare uno smoke come
+condizione sufficiente per promuovere una distribuzione.
+
+La ricevuta JSON conserva tipo di verifica, esito e fase, SHA attesa, prima
+e ultima SHA osservata prima del percorso, SHA riletta dopo il percorso,
+SHA dichiarata del codice del test e impronte SHA-256 dei due file eseguiti.
+Se il test locale non riceve `OFFICINA_TEST_COMMIT`, il campo resta `null`:
+le impronte dei file sono comunque presenti, senza inventare una provenienza
+Git. In caso di errore si conserva una ricevuta FAIL; i campi delle osservazioni
+non effettuate rimangono `null`. `/api/health` espone il valore `OFFICINA_COMMIT`
+configurato nel deployment: il confronto non sostituisce la verifica della
+provenienza degli asset o del tree distribuito.
+
+I filtri PR/push restano invariati. In particolare, una modifica soltanto al
+consumer `multidiscipline/**` non fa partire questo workflow: assenza di run
+significa NOT_RUN. Il workflow prodotto verifica il codice applicativo con
+prove proprie. Nessun trigger di deploy, promozione o approvazione editoriale
+è aggiunto da questa correzione. [Contratto locale, RED/GREEN e limiti](../evidence/https-version-20261202/README.md).
 
 ## Evidenze sul dominio pubblico
 

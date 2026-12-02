@@ -16,6 +16,11 @@ on:
       - 'officina-di-fisica/tests/browser-pubblicazione.mjs'
       - '.github/workflows/officina-https.yml'
   workflow_dispatch:
+    inputs:
+      expected_commit:
+        description: 'SHA completa della distribuzione autorizzata da verificare sul dominio HTTPS'
+        required: true
+        type: string
 
 permissions:
   contents: read
@@ -39,7 +44,10 @@ jobs:
     env:
       OFFICINA_BASE_URL: https://officina-di-fisica.vercel.app
       ASTRA_EVIDENCE: prove-https
-      OFFICINA_COMMIT_ATTESO: ${{ github.event_name == 'push' && github.sha || '' }}
+      # PR: smoke della release osservata, non prova del codice candidato.
+      OFFICINA_HTTPS_MODE: ${{ github.event_name == 'pull_request' && 'smoke' || 'release' }}
+      OFFICINA_COMMIT_ATTESO: ${{ github.event_name == 'push' && github.sha || inputs.expected_commit || '' }}
+      OFFICINA_TEST_COMMIT: ${{ github.sha }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         if: runner.os != 'Windows'
@@ -53,7 +61,7 @@ jobs:
         run: |
           $ErrorActionPreference = 'Stop'
           New-Item -ItemType Directory -Force -Path officina-di-fisica/tests | Out-Null
-          foreach ($file in @('package.json','package-lock.json','tests/browser-pubblicazione.mjs')) {
+          foreach ($file in @('package.json','package-lock.json','tests/browser-pubblicazione.mjs','tests/https-release-contract.mjs')) {
             $url = "https://raw.githubusercontent.com/$env:GITHUB_REPOSITORY/$env:GITHUB_SHA/officina-di-fisica/$file"
             Invoke-WebRequest -Uri $url -OutFile "officina-di-fisica/$file"
           }
