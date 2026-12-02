@@ -1,5 +1,14 @@
 # START HERE — CRIC: continua dal canone di prodotto
 
+
+## Prosecuzione corrente — lettore, HTTPS e campione completo
+
+Il [raccordo aggiornato](evidence/reader-followthrough-20261202/README.md) collega [#370](https://github.com/AndreaMarro/ardesia/pull/370), [#371](https://github.com/AndreaMarro/ardesia/pull/371), prove e limiti. In questo snapshot le PR sono ancora aperte. Dopo una partenza ritardata, per #371 sono comparsi due gruppi di esecuzioni sulla stessa head: distinguere i run correnti da quelli annullati dalla concorrenza. La candidata non è ancora dichiarata integrata. [Mappa della candidata](https://github.com/AndreaMarro/ardesia/blob/f4e43d92f2568f452ea17f3b9a4c81f31f5f7dbc/officina-di-fisica/docs/START-HERE-20261202.md).
+
+La [proposta Q071 completa](evidence/gold-complete-20261202/README.md) ha ora anche una [prova del consumer studente](evidence/gold-student-consumer-20261202/README.md) successiva e distinta: nove passaggi, nove formule, due figure e due limiti concreti del ritorno. Importazione/promozione solo nella fixture temporanea; nessuna nuova edizione reale o approvazione umana. [Review](evidence/gold-student-consumer-20261202/independent-review.md), [mappa del futuro ritorno run/C6](evidence/reader-followthrough-20261202/recovery-return-plan-20261202.md).
+
+Il canone osservato resta 3c31fe9…; #366/#368/#369 sono integrate. Le sezioni seguenti documentano la precedente consegna e non assegnano gli esiti ai nuovi commit. I riepiloghi pertinenti delle chat recenti sono stati recuperati; non sono trascrizioni integrali e non approvano le ipotesi commerciali. Il runtime di questo ramo documentale resta storico.
+
 **Apri la [mappa del branch `officina-di-fisica`](https://github.com/AndreaMarro/ardesia/blob/officina-di-fisica/officina-di-fisica/docs/START-HERE-20261202.md) e il [coordinamento in #367](https://github.com/AndreaMarro/ardesia/issues/367).** Sono i punti di ingresso per riprendere il lavoro. Questo ramo `docs/cric-launch-radar-20261202` conserva uno snapshot storico: non usarne il runtime come base per nuove implementazioni o attribuirgli le prove dei successori.
 
 Per le prove terminali d’integrazione, il campione Q071, il confronto con le piattaforme e l’inventario delle capacità MCP effettive, leggere anche il [dossier di raccordo del 2 dicembre](evidence/launch-followthrough-20261202/README.md). Le proposte editoriali lì raccolte non sono nuove edizioni già pubblicate nell’app.

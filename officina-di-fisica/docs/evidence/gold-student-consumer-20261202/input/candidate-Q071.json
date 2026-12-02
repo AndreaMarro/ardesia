@@ -1,0 +1,149 @@
+{
+  "id": "C2-Q071",
+  "kind": "question",
+  "course": "C2",
+  "section": "Fluidi in movimento",
+  "order": 71,
+  "title": "La pompa mantiene la portata",
+  "skill": "C2-L008",
+  "prerequisites": [
+    "C2-L008"
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Risposta rapida. Servono 81/16 della caduta di pressione iniziale, circa 5,06 volte. A portata costante, Δp è inversamente proporzionale alla quarta potenza del raggio."
+    },
+    {
+      "type": "formula",
+      "text": "\\frac{\\Delta p_2}{\\Delta p_1}=\\left(\\frac{r_1}{r_2}\\right)^4=\\left(\\frac{3}{2}\\right)^4=\\frac{81}{16}"
+    },
+    {
+      "type": "text",
+      "text": "Il tubo si restringe: per mantenere la stessa portata la pompa deve aumentare la caduta di pressione. Il risultato, maggiore di uno, ha il verso atteso."
+    },
+    {
+      "type": "text",
+      "text": "Capisci perché. 1. Distingui ciò che imponi da ciò che cambia. La pompa fissa Q. Restano uguali anche la lunghezza L e la viscosità η. Il raggio diminuisce e la caduta di pressione necessaria è la grandezza da trovare."
+    },
+    {
+      "type": "figure",
+      "src": "/asset/e7a5e7dcd3b275caccaa4eff52b44df6a0b89b07d5edacbc19ca2a482ab13325",
+      "text": "Due prove separate alla stessa scala: raggio iniziale 3 mm e finale 2 mm. Q, L e viscosità sono costanti; la caduta di pressione finale è 81/16 di quella iniziale. Le sezioni non sono due tratti consecutivi dello stesso tubo."
+    },
+    {
+      "type": "text",
+      "text": "2. Isola la grandezza richiesta. La legge di Poiseuille lega portata, geometria, viscosità e caduta di pressione:"
+    },
+    {
+      "type": "formula",
+      "text": "Q=\\frac{\\pi r^4}{8\\eta L}\\,\\Delta p"
+    },
+    {
+      "type": "formula",
+      "text": "\\Delta p=\\frac{8\\eta LQ}{\\pi r^4}"
+    },
+    {
+      "type": "text",
+      "text": "Il fattore 8ηLQ/π è lo stesso nelle due prove. Quando dividi il valore finale per quello iniziale, quel fattore si semplifica:"
+    },
+    {
+      "type": "formula",
+      "text": "\\frac{\\Delta p_2}{\\Delta p_1}=\\frac{8\\eta LQ/(\\pi r_2^4)}{8\\eta LQ/(\\pi r_1^4)}=\\frac{r_1^4}{r_2^4}"
+    },
+    {
+      "type": "text",
+      "text": "3. Leggi bene l’ordine del rapporto. Compare r₁/r₂, perché il raggio è al denominatore della pressione. Usare r₂/r₁ darebbe il reciproco e prevederebbe una pressione minore nel tubo più stretto, con Q invariata."
+    },
+    {
+      "type": "text",
+      "text": "4. Calcola senza calcolatrice. Prima elevi al quadrato il rapporto 3/2, poi elevi ancora al quadrato:"
+    },
+    {
+      "type": "formula",
+      "text": "\\left(\\frac32\\right)^2=\\frac94,\\qquad\\left(\\frac94\\right)^2=\\frac{81}{16}"
+    },
+    {
+      "type": "text",
+      "text": "Entrambi i raggi sono espressi in millimetri: l’unità si elimina nel rapporto. Anche il rapporto delle pressioni è senza unità."
+    },
+    {
+      "type": "text",
+      "text": "5. Collega il risultato al modello. La resistenza idraulica aumenta quando il raggio diminuisce:"
+    },
+    {
+      "type": "formula",
+      "text": "R_h=\\frac{8\\eta L}{\\pi r^4},\\qquad\\Delta p=R_hQ"
+    },
+    {
+      "type": "text",
+      "text": "In queste due prove R_h aumenta di 81/16. Per far passare lo stesso volume di fluido ogni secondo, serve un aumento dello stesso fattore di Δp. La sola riduzione dell’area non basta a ricavare questo risultato: la quarta potenza appartiene al modello di moto viscoso nel tubo."
+    },
+    {
+      "type": "figure",
+      "src": "/asset/8bdbc013aeaf3999d4a9af9250550c722f974780cf87afce6438462648c409c5",
+      "text": "Rapporto delle cadute di pressione in funzione del rapporto dei raggi, a portata costante. Curva y = x⁻⁴; punto del quesito (2/3; 81/16) e controllo (1; 1). Entrambi gli assi sono adimensionali."
+    },
+    {
+      "type": "text",
+      "text": "Come leggere il grafico. In ascissa c’è x = r₂/r₁, in ordinata y = Δp₂/Δp₁. Il punto del quesito è (2/3; 81/16). Il punto (1; 1) è il controllo: se il raggio non cambia, non cambia la caduta richiesta. Qui la curva è decrescente."
+    },
+    {
+      "type": "text",
+      "text": "Controlla il tuo ragionamento. Se hai ottenuto 16/81, controlla quale rapporto è richiesto e quale variabile la pompa mantiene fissa. Quel numero da solo non rivela il ragionamento che hai seguito."
+    },
+    {
+      "type": "text",
+      "text": "Se hai usato 9/4, il quadrato descrive il rapporto inverso delle aree; nel modello di Poiseuille la resistenza dipende dalla quarta potenza. Se hai usato 3/2, controlla di non aver trattato come lineare una dipendenza che qui non lo è."
+    },
+    {
+      "type": "text",
+      "text": "Se hai previsto che Q diminuisca, stai considerando un confronto diverso: quello a Δp fissata. In questo quesito la pompa impone invece Q costante."
+    },
+    {
+      "type": "text",
+      "text": "Dove vale il modello. Il confronto richiede tubo rigido, diritto e orizzontale, sezione circolare e raggio uniforme lungo ciascun tratto, condizioni stazionarie, flusso laminare pienamente sviluppato, fluido newtoniano incomprimibile e aderenza alla parete. Il risultato non si estende automaticamente a una situazione che esce da queste ipotesi."
+    },
+    {
+      "type": "text",
+      "text": "Consolida il procedimento. Mantieni Q, L e η costanti e dimezza il raggio. Prima di leggere il conto, chiediti se la caduta di pressione deve aumentare o diminuire. Il rapporto richiesto è 16:"
+    },
+    {
+      "type": "formula",
+      "text": "\\frac{\\Delta p_2}{\\Delta p_1}=\\left(\\frac{r_1}{r_1/2}\\right)^4=2^4=16"
+    },
+    {
+      "type": "text",
+      "text": "Cambia una condizione. Torna ai raggi 3→2 mm, ma questa volta mantieni Δp costante: ora cambia Q. È il tipo di confronto trattato nella lezione e nell’esempio «Mezzo raggio, nuova portata». Con gli stessi raggi di questo quesito, il rapporto delle portate diventa:"
+    },
+    {
+      "type": "formula",
+      "text": "\\frac{Q_2}{Q_1}=\\left(\\frac{r_2}{r_1}\\right)^4=\\left(\\frac23\\right)^4"
+    },
+    {
+      "type": "formula",
+      "text": "\\frac{Q_2}{Q_1}=\\frac{16}{81}"
+    },
+    {
+      "type": "text",
+      "text": "Prima di confrontare due prove, dichiara sempre quale grandezza controlli. Nell’esempio della lezione il raggio è invece dimezzato e si trova Q₂/Q₁ = 1/16: cambiano sia il vincolo rispetto alla pompa sia il rapporto numerico dei raggi."
+    }
+  ],
+  "difficulty": 2,
+  "prompt": "Una pompa mantiene una portata positiva e costante di un fluido. Lunghezza del tubo e viscosità non cambiano. Il raggio passa da 3 mm a 2 mm. Assumendo valido il modello di Poiseuille in entrambe le prove, quanto vale il rapporto tra la caduta di pressione finale e quella iniziale, Δp₂/Δp₁?",
+  "family": "la-pompa-mantiene-la-portata",
+  "answer": {
+    "type": "numeric",
+    "value": 5.0625,
+    "unit": "",
+    "tolerance": 0.006
+  },
+  "hints": [
+    "Ora è Q la grandezza bloccata, non il salto di pressione."
+  ],
+  "error": {
+    "category": "modello",
+    "message": "Scrivi quale variabile è fissata: qui la pompa mantiene Q costante. Isola Δp e confronta le due prove; il raggio si trova alla quarta potenza al denominatore.",
+    "target": "C2-L008"
+  }
+}

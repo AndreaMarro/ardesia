@@ -1,0 +1,567 @@
+{
+  "status": "PRODUCT_SUCCESS_CORPUS_PENDING",
+  "observedAt": "2026-12-02 16:57:31 UTC",
+  "repository": "AndreaMarro/ardesia",
+  "pr": 370,
+  "head": "d2e51e1e336a0af14afbd055e80656a8ac400e98",
+  "base": "3c31fe930efe7ab6cc62a15d8894df9735bdc234",
+  "mergeCheckout": "ee5a8c1b9e772c08471de5b97e0b0b3e50e15039",
+  "tree": "4bfcb13bee22d75336120231415dae8d779d0301",
+  "productRun": {
+    "id": 46925108624,
+    "name": "Officina di Fisica",
+    "node_id": "WFR_kwLOS9Y9lc8AAAAK7PRVkA",
+    "head_branch": "fix/cric-https-version-20261202",
+    "head_sha": "d2e51e1e336a0af14afbd055e80656a8ac400e98",
+    "path": ".github/workflows/officina-di-fisica.yml",
+    "display_title": "CRIC: verifica HTTPS della versione richiesta",
+    "run_number": 92,
+    "event": "pull_request",
+    "status": "completed",
+    "conclusion": "success",
+    "workflow_id": 425978743,
+    "check_suite_id": 126903631232,
+    "check_suite_node_id": "CS_kwDOS9Y9lc8AAAAdjAu9gA",
+    "url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/46925108624",
+    "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/46925108624",
+    "pull_requests": [
+      {
+        "url": "https://api.github.com/repos/AndreaMarro/ardesia/pulls/370",
+        "id": 5610488169,
+        "number": 370,
+        "head": {
+          "ref": "fix/cric-https-version-20261202",
+          "sha": "d2e51e1e336a0af14afbd055e80656a8ac400e98",
+          "repo": {
+            "id": 1272331669,
+            "url": "https://api.github.com/repos/AndreaMarro/ardesia",
+            "name": "ardesia"
+          }
+        },
+        "base": {
+          "ref": "officina-di-fisica",
+          "sha": "3c31fe930efe7ab6cc62a15d8894df9735bdc234",
+          "repo": {
+            "id": 1272331669,
+            "url": "https://api.github.com/repos/AndreaMarro/ardesia",
+            "name": "ardesia"
+          }
+        }
+      }
+    ],
+    "created_at": "2026-12-02T16:23:46Z",
+    "updated_at": "2026-12-02T16:54:03Z",
+    "actor": {
+      "login": "AndreaMarro",
+      "id": 63306494,
+      "node_id": "MDQ6VXNlcjYzMzA2NDk0",
+      "avatar_url": "https://avatars.githubusercontent.com/u/63306494?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/AndreaMarro",
+      "html_url": "https://github.com/AndreaMarro",
+      "followers_url": "https://api.github.com/users/AndreaMarro/followers",
+      "following_url": "https://api.github.com/users/AndreaMarro/following{/other_user}",
+      "gists_url": "https://api.github.com/users/AndreaMarro/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/AndreaMarro/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/AndreaMarro/subscriptions",
+      "organizations_url": "https://api.github.com/users/AndreaMarro/orgs",
+      "repos_url": "https://api.github.com/users/AndreaMarro/repos",
+      "events_url": "https://api.github.com/users/AndreaMarro/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/AndreaMarro/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "run_attempt": 1,
+    "referenced_workflows": [],
+    "run_started_at": "2026-12-02T16:23:46Z",
+    "triggering_actor": {
+      "login": "AndreaMarro",
+      "id": 63306494,
+      "node_id": "MDQ6VXNlcjYzMzA2NDk0",
+      "avatar_url": "https://avatars.githubusercontent.com/u/63306494?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/AndreaMarro",
+      "html_url": "https://github.com/AndreaMarro",
+      "followers_url": "https://api.github.com/users/AndreaMarro/followers",
+      "following_url": "https://api.github.com/users/AndreaMarro/following{/other_user}",
+      "gists_url": "https://api.github.com/users/AndreaMarro/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/AndreaMarro/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/AndreaMarro/subscriptions",
+      "organizations_url": "https://api.github.com/users/AndreaMarro/orgs",
+      "repos_url": "https://api.github.com/users/AndreaMarro/repos",
+      "events_url": "https://api.github.com/users/AndreaMarro/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/AndreaMarro/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "jobs_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/46925108624/jobs",
+    "logs_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/46925108624/logs",
+    "check_suite_url": "https://api.github.com/repos/AndreaMarro/ardesia/check-suites/126903631232",
+    "artifacts_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/46925108624/artifacts",
+    "cancel_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/46925108624/cancel",
+    "rerun_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/46925108624/rerun",
+    "previous_attempt_url": null,
+    "workflow_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/workflows/425978743",
+    "head_commit": {
+      "id": "d2e51e1e336a0af14afbd055e80656a8ac400e98",
+      "tree_id": "4bfcb13bee22d75336120231415dae8d779d0301",
+      "message": "CRIC: vincola la verifica HTTPS alla versione richiesta\n\nDispatch con SHA esplicita, smoke PR distinto, ricevute di versione e 19 controlli del contratto. Nessun deploy o allargamento dei trigger. Review indipendente e limiti nel dossier https-version-20261202.",
+      "timestamp": "2026-12-02T16:21:18Z",
+      "author": {
+        "name": "Andrea Marro",
+        "email": "63306494+AndreaMarro@users.noreply.github.com"
+      },
+      "committer": {
+        "name": "Andrea Marro",
+        "email": "63306494+AndreaMarro@users.noreply.github.com"
+      }
+    },
+    "repository": {
+      "id": 1272331669,
+      "node_id": "R_kgDOS9Y9lQ",
+      "name": "ardesia",
+      "full_name": "AndreaMarro/ardesia",
+      "private": false,
+      "owner": {
+        "login": "AndreaMarro",
+        "id": 63306494,
+        "node_id": "MDQ6VXNlcjYzMzA2NDk0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/63306494?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/AndreaMarro",
+        "html_url": "https://github.com/AndreaMarro",
+        "followers_url": "https://api.github.com/users/AndreaMarro/followers",
+        "following_url": "https://api.github.com/users/AndreaMarro/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AndreaMarro/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/AndreaMarro/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AndreaMarro/subscriptions",
+        "organizations_url": "https://api.github.com/users/AndreaMarro/orgs",
+        "repos_url": "https://api.github.com/users/AndreaMarro/repos",
+        "events_url": "https://api.github.com/users/AndreaMarro/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/AndreaMarro/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "html_url": "https://github.com/AndreaMarro/ardesia",
+      "description": "ARDESIA monorepo — piattaforma docenti local-first (engine+studio+tools) + docs. Bootstrap additivo storia-preservata.",
+      "fork": false,
+      "url": "https://api.github.com/repos/AndreaMarro/ardesia",
+      "forks_url": "https://api.github.com/repos/AndreaMarro/ardesia/forks",
+      "keys_url": "https://api.github.com/repos/AndreaMarro/ardesia/keys{/key_id}",
+      "collaborators_url": "https://api.github.com/repos/AndreaMarro/ardesia/collaborators{/collaborator}",
+      "teams_url": "https://api.github.com/repos/AndreaMarro/ardesia/teams",
+      "hooks_url": "https://api.github.com/repos/AndreaMarro/ardesia/hooks",
+      "issue_events_url": "https://api.github.com/repos/AndreaMarro/ardesia/issues/events{/number}",
+      "events_url": "https://api.github.com/repos/AndreaMarro/ardesia/events",
+      "assignees_url": "https://api.github.com/repos/AndreaMarro/ardesia/assignees{/user}",
+      "branches_url": "https://api.github.com/repos/AndreaMarro/ardesia/branches{/branch}",
+      "tags_url": "https://api.github.com/repos/AndreaMarro/ardesia/tags",
+      "blobs_url": "https://api.github.com/repos/AndreaMarro/ardesia/git/blobs{/sha}",
+      "git_tags_url": "https://api.github.com/repos/AndreaMarro/ardesia/git/tags{/sha}",
+      "git_refs_url": "https://api.github.com/repos/AndreaMarro/ardesia/git/refs{/sha}",
+      "trees_url": "https://api.github.com/repos/AndreaMarro/ardesia/git/trees{/sha}",
+      "statuses_url": "https://api.github.com/repos/AndreaMarro/ardesia/statuses/{sha}",
+      "languages_url": "https://api.github.com/repos/AndreaMarro/ardesia/languages",
+      "stargazers_url": "https://api.github.com/repos/AndreaMarro/ardesia/stargazers",
+      "contributors_url": "https://api.github.com/repos/AndreaMarro/ardesia/contributors",
+      "subscribers_url": "https://api.github.com/repos/AndreaMarro/ardesia/subscribers",
+      "subscription_url": "https://api.github.com/repos/AndreaMarro/ardesia/subscription",
+      "commits_url": "https://api.github.com/repos/AndreaMarro/ardesia/commits{/sha}",
+      "git_commits_url": "https://api.github.com/repos/AndreaMarro/ardesia/git/commits{/sha}",
+      "comments_url": "https://api.github.com/repos/AndreaMarro/ardesia/comments{/number}",
+      "issue_comment_url": "https://api.github.com/repos/AndreaMarro/ardesia/issues/comments{/number}",
+      "contents_url": "https://api.github.com/repos/AndreaMarro/ardesia/contents/{+path}",
+      "compare_url": "https://api.github.com/repos/AndreaMarro/ardesia/compare/{base}...{head}",
+      "merges_url": "https://api.github.com/repos/AndreaMarro/ardesia/merges",
+      "archive_url": "https://api.github.com/repos/AndreaMarro/ardesia/{archive_format}{/ref}",
+      "downloads_url": "https://api.github.com/repos/AndreaMarro/ardesia/downloads",
+      "issues_url": "https://api.github.com/repos/AndreaMarro/ardesia/issues{/number}",
+      "pulls_url": "https://api.github.com/repos/AndreaMarro/ardesia/pulls{/number}",
+      "milestones_url": "https://api.github.com/repos/AndreaMarro/ardesia/milestones{/number}",
+      "notifications_url": "https://api.github.com/repos/AndreaMarro/ardesia/notifications{?since,all,participating}",
+      "labels_url": "https://api.github.com/repos/AndreaMarro/ardesia/labels{/name}",
+      "releases_url": "https://api.github.com/repos/AndreaMarro/ardesia/releases{/id}",
+      "deployments_url": "https://api.github.com/repos/AndreaMarro/ardesia/deployments"
+    },
+    "head_repository": {
+      "id": 1272331669,
+      "node_id": "R_kgDOS9Y9lQ",
+      "name": "ardesia",
+      "full_name": "AndreaMarro/ardesia",
+      "private": false,
+      "owner": {
+        "login": "AndreaMarro",
+        "id": 63306494,
+        "node_id": "MDQ6VXNlcjYzMzA2NDk0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/63306494?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/AndreaMarro",
+        "html_url": "https://github.com/AndreaMarro",
+        "followers_url": "https://api.github.com/users/AndreaMarro/followers",
+        "following_url": "https://api.github.com/users/AndreaMarro/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AndreaMarro/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/AndreaMarro/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AndreaMarro/subscriptions",
+        "organizations_url": "https://api.github.com/users/AndreaMarro/orgs",
+        "repos_url": "https://api.github.com/users/AndreaMarro/repos",
+        "events_url": "https://api.github.com/users/AndreaMarro/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/AndreaMarro/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "html_url": "https://github.com/AndreaMarro/ardesia",
+      "description": "ARDESIA monorepo — piattaforma docenti local-first (engine+studio+tools) + docs. Bootstrap additivo storia-preservata.",
+      "fork": false,
+      "url": "https://api.github.com/repos/AndreaMarro/ardesia",
+      "forks_url": "https://api.github.com/repos/AndreaMarro/ardesia/forks",
+      "keys_url": "https://api.github.com/repos/AndreaMarro/ardesia/keys{/key_id}",
+      "collaborators_url": "https://api.github.com/repos/AndreaMarro/ardesia/collaborators{/collaborator}",
+      "teams_url": "https://api.github.com/repos/AndreaMarro/ardesia/teams",
+      "hooks_url": "https://api.github.com/repos/AndreaMarro/ardesia/hooks",
+      "issue_events_url": "https://api.github.com/repos/AndreaMarro/ardesia/issues/events{/number}",
+      "events_url": "https://api.github.com/repos/AndreaMarro/ardesia/events",
+      "assignees_url": "https://api.github.com/repos/AndreaMarro/ardesia/assignees{/user}",
+      "branches_url": "https://api.github.com/repos/AndreaMarro/ardesia/branches{/branch}",
+      "tags_url": "https://api.github.com/repos/AndreaMarro/ardesia/tags",
+      "blobs_url": "https://api.github.com/repos/AndreaMarro/ardesia/git/blobs{/sha}",
+      "git_tags_url": "https://api.github.com/repos/AndreaMarro/ardesia/git/tags{/sha}",
+      "git_refs_url": "https://api.github.com/repos/AndreaMarro/ardesia/git/refs{/sha}",
+      "trees_url": "https://api.github.com/repos/AndreaMarro/ardesia/git/trees{/sha}",
+      "statuses_url": "https://api.github.com/repos/AndreaMarro/ardesia/statuses/{sha}",
+      "languages_url": "https://api.github.com/repos/AndreaMarro/ardesia/languages",
+      "stargazers_url": "https://api.github.com/repos/AndreaMarro/ardesia/stargazers",
+      "contributors_url": "https://api.github.com/repos/AndreaMarro/ardesia/contributors",
+      "subscribers_url": "https://api.github.com/repos/AndreaMarro/ardesia/subscribers",
+      "subscription_url": "https://api.github.com/repos/AndreaMarro/ardesia/subscription",
+      "commits_url": "https://api.github.com/repos/AndreaMarro/ardesia/commits{/sha}",
+      "git_commits_url": "https://api.github.com/repos/AndreaMarro/ardesia/git/commits{/sha}",
+      "comments_url": "https://api.github.com/repos/AndreaMarro/ardesia/comments{/number}",
+      "issue_comment_url": "https://api.github.com/repos/AndreaMarro/ardesia/issues/comments{/number}",
+      "contents_url": "https://api.github.com/repos/AndreaMarro/ardesia/contents/{+path}",
+      "compare_url": "https://api.github.com/repos/AndreaMarro/ardesia/compare/{base}...{head}",
+      "merges_url": "https://api.github.com/repos/AndreaMarro/ardesia/merges",
+      "archive_url": "https://api.github.com/repos/AndreaMarro/ardesia/{archive_format}{/ref}",
+      "downloads_url": "https://api.github.com/repos/AndreaMarro/ardesia/downloads",
+      "issues_url": "https://api.github.com/repos/AndreaMarro/ardesia/issues{/number}",
+      "pulls_url": "https://api.github.com/repos/AndreaMarro/ardesia/pulls{/number}",
+      "milestones_url": "https://api.github.com/repos/AndreaMarro/ardesia/milestones{/number}",
+      "notifications_url": "https://api.github.com/repos/AndreaMarro/ardesia/notifications{?since,all,participating}",
+      "labels_url": "https://api.github.com/repos/AndreaMarro/ardesia/labels{/name}",
+      "releases_url": "https://api.github.com/repos/AndreaMarro/ardesia/releases{/id}",
+      "deployments_url": "https://api.github.com/repos/AndreaMarro/ardesia/deployments"
+    }
+  },
+  "job": {
+    "id": 143617548643,
+    "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46925108624/job/143617548643",
+    "node": "22.23.5",
+    "totalNodeTests": 310,
+    "passedNodeTests": 310,
+    "failedNodeTests": 0,
+    "httpsContractCases": {
+      "count": 19,
+      "logLines": [
+        "2026-12-02T16:25:10.2171257Z ok 252 - preflight rejects missing expected SHA before attempting browser launch",
+        "2026-12-02T16:25:10.2190166Z ok 253 - preflight rejects malformed expected SHA before attempting browser launch",
+        "2026-12-02T16:25:10.2193321Z ok 254 - preflight rejects unknown verification mode before attempting browser launch",
+        "2026-12-02T16:25:10.2196552Z ok 255 - preflight rejects manual dispatch downgraded to smoke before attempting browser launch",
+        "2026-12-02T16:25:10.2199358Z ok 256 - preflight rejects push downgraded to smoke before attempting browser launch",
+        "2026-12-02T16:25:10.2202273Z ok 257 - preflight rejects smoke combined with an expected SHA before attempting browser launch",
+        "2026-12-02T16:25:10.2205435Z ok 258 - preflight rejects malformed test source SHA before attempting browser launch",
+        "2026-12-02T16:25:10.2208362Z ok 259 - a valid release contract reaches the tripwire and records expected versus test commit",
+        "2026-12-02T16:25:10.2229559Z ok 260 - PR smoke must be explicit and does not attest the candidate commit",
+        "2026-12-02T16:25:10.2232723Z ok 261 - default CLI mode requires an exact SHA and never normalizes its value",
+        "2026-12-02T16:25:10.2235331Z ok 262 - health accepts only a successful response with a complete commit",
+        "2026-12-02T16:25:10.2237513Z ok 263 - health rejects HTTP failure",
+        "2026-12-02T16:25:10.2239699Z ok 264 - health rejects invalid JSON",
+        "2026-12-02T16:25:10.2241700Z ok 265 - health rejects missing commit",
+        "2026-12-02T16:25:10.2247987Z ok 266 - health rejects malformed commit",
+        "2026-12-02T16:25:10.2250588Z ok 267 - a pending release can converge to the explicitly expected commit",
+        "2026-12-02T16:25:10.2253527Z ok 268 - a stale release fails at the bounded deadline with both commits retained",
+        "2026-12-02T16:25:10.2255966Z ok 269 - explicit smoke observes once without waiting for the test source commit",
+        "2026-12-02T16:25:10.2258266Z ok 270 - a release changing during the path fails the final comparison"
+      ]
+    },
+    "contractTests": 2,
+    "checkoutLog": "2026-12-02T16:24:15.9872260Z HEAD is now at ee5a8c1 Merge d2e51e1e336a0af14afbd055e80656a8ac400e98 into 3c31fe930efe7ab6cc62a15d8894df9735bdc234",
+    "npmTestSummary": [
+      "2026-12-02T16:25:10.5915497Z # tests 310",
+      "2026-12-02T16:25:10.5915620Z # pass 310",
+      "2026-12-02T16:25:10.5915680Z # fail 0",
+      "2026-12-02T16:25:12.0482470Z # tests 2",
+      "2026-12-02T16:25:12.0484008Z # pass 2",
+      "2026-12-02T16:25:12.0484220Z # fail 0"
+    ]
+  },
+  "usability": {
+    "status": "PASS",
+    "browser": "158.0.8127.88",
+    "checks": [
+      {
+        "label": "LAB3D-04 at 320px: radius and scene within a single mobile working area",
+        "status": "PASS"
+      },
+      {
+        "label": "LAB3D-04 at 320px: readable diagram text with local keyboard scrolling",
+        "status": "PASS"
+      },
+      {
+        "label": "LAB3D-04 at 320px: one complete accessible instant caption",
+        "status": "PASS"
+      },
+      {
+        "label": "LAB3D-04 at 320px: free use has no guided progress or page overflow",
+        "status": "PASS"
+      },
+      {
+        "label": "LAB3D-04 at 390px: radius and scene within a single mobile working area",
+        "status": "PASS"
+      },
+      {
+        "label": "LAB3D-04 at 390px: readable diagram text with local keyboard scrolling",
+        "status": "PASS"
+      },
+      {
+        "label": "LAB3D-04 at 390px: one complete accessible instant caption",
+        "status": "PASS"
+      },
+      {
+        "label": "LAB3D-04 at 390px: free use has no guided progress or page overflow",
+        "status": "PASS"
+      },
+      {
+        "label": "LAB3D-01 at 390px: radius and scene within a single mobile working area",
+        "status": "PASS"
+      },
+      {
+        "label": "LAB3D-01 at 390px: readable diagram text with local keyboard scrolling",
+        "status": "PASS"
+      },
+      {
+        "label": "LAB3D-01 at 390px: free use has no guided progress or page overflow",
+        "status": "PASS"
+      },
+      {
+        "label": "diagram remains keyboard scrollable after a parameter redraw",
+        "status": "PASS"
+      },
+      {
+        "label": "mobile to desktop keeps nodes, values, view and active input",
+        "status": "PASS"
+      },
+      {
+        "label": "desktop placement completes after leaving the live parameter",
+        "status": "PASS"
+      },
+      {
+        "label": "desktop to mobile keeps nodes, values, view and active input",
+        "status": "PASS"
+      },
+      {
+        "label": "mobile placement completes after leaving the live parameter",
+        "status": "PASS"
+      },
+      {
+        "label": "concentration resize to desktop preserves the live controls",
+        "status": "PASS"
+      },
+      {
+        "label": "concentration desktop placement completes on leaving controls",
+        "status": "PASS"
+      },
+      {
+        "label": "concentration resize to mobile preserves the live controls",
+        "status": "PASS"
+      },
+      {
+        "label": "concentration mobile placement completes on leaving controls",
+        "status": "PASS"
+      },
+      {
+        "label": "concentration Escape restores controls and opener focus",
+        "status": "PASS"
+      },
+      {
+        "label": "resizing an unconfirmed instant preserves the draft without committing the scene",
+        "status": "PASS"
+      },
+      {
+        "label": "free explanation navigation keeps progress semantics separate",
+        "status": "PASS"
+      },
+      {
+        "label": "native guided bench retains prediction and five-phase navigation",
+        "status": "PASS"
+      },
+      {
+        "label": "no browser JavaScript errors",
+        "status": "PASS"
+      },
+      {
+        "label": "runtime files stable throughout the measured browser run",
+        "status": "PASS"
+      }
+    ],
+    "report": "/home/runner/work/ardesia/ardesia/officina-di-fisica/var/arch/browser/resource-usability/resource-usability-report.json"
+  },
+  "commerce": {
+    "status": "PASS",
+    "browser": "158.0.8127.88",
+    "checks": [
+      {
+        "label": "C6 digital inclusions come from the course authority and disappear for meetings",
+        "status": "PASS"
+      },
+      {
+        "label": "meetings checkout promises the purchased meetings without digital access",
+        "status": "PASS"
+      },
+      {
+        "label": "combined checkout promises digital materials and the described meetings",
+        "status": "PASS"
+      },
+      {
+        "label": "pending receipt exposes its recorded inclusions and terms as literal text",
+        "status": "PASS"
+      },
+      {
+        "label": "offer changes preserve the original receipt instead of replacing its contract",
+        "status": "PASS"
+      },
+      {
+        "label": "each account sees only its own order",
+        "status": "PASS"
+      },
+      {
+        "label": "manual confirmation grants only the combined digital access",
+        "status": "PASS"
+      },
+      {
+        "label": "confirmed receipt remains exact, escaped and usable at 390px",
+        "status": "PASS"
+      },
+      {
+        "label": "switching accounts in the same browser removes the previous purchase details",
+        "status": "PASS"
+      },
+      {
+        "label": "no browser JavaScript errors or injected handler",
+        "status": "PASS"
+      },
+      {
+        "label": "runtime stays unchanged during the consumer proof",
+        "status": "PASS"
+      }
+    ],
+    "report": "/home/runner/work/ardesia/ardesia/officina-di-fisica/var/arch/browser/commerce-promise/commerce-promise-report.json"
+  },
+  "artifacts": [
+    {
+      "id": 15634300169,
+      "name": "officina-ee5a8c1b9e772c08471de5b97e0b0b3e50e15039",
+      "providerDigest": "sha256:61dd7a6767496d31e451bd75722b93ab45ac92fbb22cc4ecc92dd8c5962db857",
+      "size": 42945887,
+      "expired": false
+    },
+    {
+      "id": 15633560152,
+      "name": "misure-C2-webkit",
+      "providerDigest": "sha256:d6fafc6dfdf8c37aad208da2cbb128eba2ab6b91a707a2f85f396e20f419de85",
+      "size": 1094,
+      "expired": false
+    },
+    {
+      "id": 15632841478,
+      "name": "misure-C3-webkit",
+      "providerDigest": "sha256:4e8a294b5cdfb3c04013808c3e685268497bb35d207d9ed89a7ead4deb4cc6b6",
+      "size": 986,
+      "expired": false
+    },
+    {
+      "id": 15632760080,
+      "name": "misure-C4-webkit",
+      "providerDigest": "sha256:28c8c9a8fe58ab37ac81c0ab8e5e92b4cd446bbed5d4ce92185ddfbb6854104c",
+      "size": 826,
+      "expired": false
+    },
+    {
+      "id": 15631288576,
+      "name": "misure-C2-chromium",
+      "providerDigest": "sha256:91e5172c4c8762d07d07fc7d023bd4f8e31f1edef491a5ec48716cdc7f02b7f8",
+      "size": 1094,
+      "expired": false
+    },
+    {
+      "id": 15630859182,
+      "name": "misure-C6-webkit",
+      "providerDigest": "sha256:b0cea48f04a0552e139bb67343d099c130f2e74120c293ecfafbd2483774c1b0",
+      "size": 384,
+      "expired": false
+    },
+    {
+      "id": 15630748202,
+      "name": "misure-C1-chromium",
+      "providerDigest": "sha256:80bc86e3fc7fb8c4318f92952d64b185c53623e49813f3dcf64f61a4efd3a6f1",
+      "size": 1101,
+      "expired": false
+    },
+    {
+      "id": 15630719922,
+      "name": "misure-C3-chromium",
+      "providerDigest": "sha256:cb9f0bc1e1c23906daf4f3809fb85cf63d514f8e976d08c1909d9bfced03f016",
+      "size": 986,
+      "expired": false
+    },
+    {
+      "id": 15629988139,
+      "name": "misure-C5-webkit",
+      "providerDigest": "sha256:d2f1d91ea356cc5260834aaaa4d92e7ec0554a3825c44624dc2c0ed0f65c883a",
+      "size": 815,
+      "expired": false
+    },
+    {
+      "id": 15629829568,
+      "name": "misure-C5-chromium",
+      "providerDigest": "sha256:323bb18aba47b3cfd41773a4c3b5aa211ea3d5a6433e13961fd2be73c8bc3f01",
+      "size": 815,
+      "expired": false
+    },
+    {
+      "id": 15629829196,
+      "name": "misure-C6-chromium",
+      "providerDigest": "sha256:22f136ffb420f287bfa078d277f2f15542c4aaf6484faac8feb194342dd2df27",
+      "size": 384,
+      "expired": false
+    },
+    {
+      "id": 15629558632,
+      "name": "misure-C4-chromium",
+      "providerDigest": "sha256:c4a237e730123cf3ff6d1d0fe789054c871aa51100e59791ea3e78b1f508ffa9",
+      "size": 826,
+      "expired": false
+    },
+    {
+      "id": 15629423979,
+      "name": "misure-C1-webkit",
+      "providerDigest": "sha256:f5dec4783860b3336a14f91ea0af079f4076ea5fb75fcd0d10e542715529e13f",
+      "size": 1101,
+      "expired": false
+    }
+  ],
+  "artifactBytesDownloaded": false,
+  "corpus": {
+    "run": 46925108622,
+    "status": "in_progress",
+    "conclusion": null
+  },
+  "limits": [
+    "Product workflow succeeded on the PR merge checkout, not a future canonical merge.",
+    "No deployed candidate claimed; HTTPS smoke is separately frozen in pr370-ci-readonly-20261202.json.",
+    "Artifact digests were read from provider/logs; archives were not downloaded or independently hashed.",
+    "No GitHub mutation, rerun, dispatch, merge or deployment performed."
+  ]
+}

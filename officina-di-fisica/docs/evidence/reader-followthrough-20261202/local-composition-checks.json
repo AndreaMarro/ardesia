@@ -1,0 +1,45 @@
+{
+  "scope": "Summary transcribed from the actual root console results; not a complete raw test log and not remote CI.",
+  "executionLocalCommit": "4258fda1bd27e43b1286f69095e5b306795bc130",
+  "deliveredLocalCommit": "ae25a7262087c90a24c9dae1be61eaf7b9dca2e1",
+  "deliveredRemoteCommit": "f4e43d92f2568f452ea17f3b9a4c81f31f5f7dbc",
+  "deliveredTree": "8780e3540e7571e1d0b87fc2446312fab47dba9f",
+  "parentRemoteCommit": "d2e51e1e336a0af14afbd055e80656a8ac400e98",
+  "commands": [
+    {
+      "command": "python3 -m unittest tests.test_reader_index_composition tests.test_resource_composition tests.test_commerce_composition -v",
+      "passed": 8,
+      "seconds": 1.145,
+      "exitCode": 0
+    },
+    {
+      "command": "npm test",
+      "tests": 310,
+      "passed": 310,
+      "failed": 0,
+      "skipped": 0,
+      "durationMs": 1531.10553,
+      "exitCode": 0
+    }
+  ],
+  "postTestChange": "Only four documentation files changed gold hyperlinks from a556e75 to ae50e9d; runtime and test bytes unchanged.",
+  "deliveryChecks": {
+    "localLinksResolved": 105,
+    "historicalRunlogPrefixBytesPreserved": 436876,
+    "historicalNextSuffixBytesPreserved": 126621,
+    "nativeSubtreesUnchanged": [
+      "officina-di-fisica/static",
+      "officina-di-fisica/server",
+      "officina-di-fisica/content",
+      "officina-di-fisica/editorial"
+    ]
+  },
+  "runtimeFingerprints": {
+    "officina-di-fisica/multidiscipline/frontend.py": "ca3236d1e1e5ac6c56f682f2097a1b24771e5c108ced0e19383976148a108bad",
+    "officina-di-fisica/multidiscipline/static/js/lettore-indice.js": "b7a04998ca01f0917fa975cb339bede09c963f7b5355598acf3923f26d33ae61",
+    "officina-di-fisica/tests/browser-reader-index.mjs": "163d2dde988396e6924e3854f99a553f0c0e1ea5d7e77a7adb0af7e369e7c6fe",
+    "officina-di-fisica/tests/browser-architecture.mjs": "5fc9b952ec97016a5023e001b817ddfdd7066abea41018fa6af49080cbabedb7",
+    "officina-di-fisica/tests/https-release-contract.mjs": "5376d45f290cc793ae517b27e4d0b41e95a56d6592ff38cd0310c8b1c426eced",
+    "officina-di-fisica/tests/https-release.test.js": "fc9bad763283dcac1742e96e25f354405ca50ac4d8a62a756d7fa264ff908336"
+  }
+}

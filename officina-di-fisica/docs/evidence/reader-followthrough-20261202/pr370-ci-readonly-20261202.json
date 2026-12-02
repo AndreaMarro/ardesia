@@ -1,0 +1,636 @@
+{
+  "observedAt": "2026-12-02 16:27:39 UTC",
+  "repository": "AndreaMarro/ardesia",
+  "pr": 370,
+  "status": "HTTPS_SMOKE_SUCCESS_OTHER_CHECKS_PENDING",
+  "head": {
+    "sha": "d2e51e1e336a0af14afbd055e80656a8ac400e98",
+    "tree": "4bfcb13bee22d75336120231415dae8d779d0301"
+  },
+  "merge": {
+    "sha": "ee5a8c1b9e772c08471de5b97e0b0b3e50e15039",
+    "tree": "4bfcb13bee22d75336120231415dae8d779d0301",
+    "parents": [
+      "3c31fe930efe7ab6cc62a15d8894df9735bdc234",
+      "d2e51e1e336a0af14afbd055e80656a8ac400e98"
+    ]
+  },
+  "mergeability": {
+    "state": "open",
+    "draft": false,
+    "mergeable": true,
+    "mergeableState": "unstable",
+    "head": "d2e51e1e336a0af14afbd055e80656a8ac400e98",
+    "base": "3c31fe930efe7ab6cc62a15d8894df9735bdc234"
+  },
+  "checks": [
+    {
+      "name": "CodeRabbit",
+      "id": 143617578314,
+      "suite": 126903422538,
+      "status": "completed",
+      "conclusion": "skipped",
+      "startedAt": "2026-12-02T16:23:52Z",
+      "completedAt": "2026-12-02T16:23:52Z",
+      "url": "https://github.com/AndreaMarro/ardesia/runs/143617578314"
+    },
+    {
+      "name": "Simulazioni C2 · chromium",
+      "id": 143617549480,
+      "suite": 126903631232,
+      "status": "in_progress",
+      "conclusion": null,
+      "startedAt": "2026-12-02T16:23:50Z",
+      "completedAt": null,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46925108624/job/143617549480"
+    },
+    {
+      "name": "Simulazioni C3 · webkit",
+      "id": 143617549477,
+      "suite": 126903631232,
+      "status": "in_progress",
+      "conclusion": null,
+      "startedAt": "2026-12-02T16:23:50Z",
+      "completedAt": null,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46925108624/job/143617549477"
+    },
+    {
+      "name": "Simulazioni C6 · webkit",
+      "id": 143617549454,
+      "suite": 126903631232,
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-02T16:23:50Z",
+      "completedAt": "2026-12-02T16:26:09Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46925108624/job/143617549454"
+    },
+    {
+      "name": "Simulazioni C4 · chromium",
+      "id": 143617549449,
+      "suite": 126903631232,
+      "status": "in_progress",
+      "conclusion": null,
+      "startedAt": "2026-12-02T16:23:50Z",
+      "completedAt": null,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46925108624/job/143617549449"
+    },
+    {
+      "name": "Simulazioni C3 · chromium",
+      "id": 143617549446,
+      "suite": 126903631232,
+      "status": "in_progress",
+      "conclusion": null,
+      "startedAt": "2026-12-02T16:23:50Z",
+      "completedAt": null,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46925108624/job/143617549446"
+    },
+    {
+      "name": "Simulazioni C6 · chromium",
+      "id": 143617549383,
+      "suite": 126903631232,
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-02T16:23:50Z",
+      "completedAt": "2026-12-02T16:25:58Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46925108624/job/143617549383"
+    },
+    {
+      "name": "Simulazioni C5 · chromium",
+      "id": 143617549298,
+      "suite": 126903631232,
+      "status": "in_progress",
+      "conclusion": null,
+      "startedAt": "2026-12-02T16:23:50Z",
+      "completedAt": null,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46925108624/job/143617549298"
+    },
+    {
+      "name": "Simulazioni C1 · chromium",
+      "id": 143617549258,
+      "suite": 126903631232,
+      "status": "in_progress",
+      "conclusion": null,
+      "startedAt": "2026-12-02T16:23:50Z",
+      "completedAt": null,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46925108624/job/143617549258"
+    },
+    {
+      "name": "Simulazioni C1 · webkit",
+      "id": 143617549254,
+      "suite": 126903631232,
+      "status": "in_progress",
+      "conclusion": null,
+      "startedAt": "2026-12-02T16:23:50Z",
+      "completedAt": null,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46925108624/job/143617549254"
+    },
+    {
+      "name": "Simulazioni C4 · webkit",
+      "id": 143617549238,
+      "suite": 126903631232,
+      "status": "in_progress",
+      "conclusion": null,
+      "startedAt": "2026-12-02T16:23:50Z",
+      "completedAt": null,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46925108624/job/143617549238"
+    },
+    {
+      "name": "Simulazioni C2 · webkit",
+      "id": 143617549219,
+      "suite": 126903631232,
+      "status": "in_progress",
+      "conclusion": null,
+      "startedAt": "2026-12-02T16:23:50Z",
+      "completedAt": null,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46925108624/job/143617549219"
+    },
+    {
+      "name": "PR contract (owner + acceptance + evidence)",
+      "id": 143617549210,
+      "suite": 126903631270,
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-02T16:23:49Z",
+      "completedAt": "2026-12-02T16:24:05Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46925108651/job/143617549210"
+    },
+    {
+      "name": "engine (pytest)",
+      "id": 143617549136,
+      "suite": 126903631230,
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-02T16:23:49Z",
+      "completedAt": "2026-12-02T16:26:20Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46925108619/job/143617549136"
+    },
+    {
+      "name": "web (typecheck + test + build)",
+      "id": 143617549131,
+      "suite": 126903631230,
+      "status": "in_progress",
+      "conclusion": null,
+      "startedAt": "2026-12-02T16:23:49Z",
+      "completedAt": null,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46925108619/job/143617549131"
+    },
+    {
+      "name": "Simulazioni C5 · webkit",
+      "id": 143617549120,
+      "suite": 126903631232,
+      "status": "in_progress",
+      "conclusion": null,
+      "startedAt": "2026-12-02T16:23:50Z",
+      "completedAt": null,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46925108624/job/143617549120"
+    },
+    {
+      "name": "study-api (HTTP + shared Core)",
+      "id": 143617549008,
+      "suite": 126903631230,
+      "status": "in_progress",
+      "conclusion": null,
+      "startedAt": "2026-12-02T16:23:49Z",
+      "completedAt": null,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46925108619/job/143617549008"
+    },
+    {
+      "name": "study-mcp (official SDK stdio + HTTP)",
+      "id": 143617548995,
+      "suite": 126903631230,
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-02T16:23:50Z",
+      "completedAt": "2026-12-02T16:24:30Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46925108619/job/143617548995"
+    },
+    {
+      "name": "hygiene (NUL + secrets + boundary + whitespace)",
+      "id": 143617548990,
+      "suite": 126903631230,
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-02T16:23:50Z",
+      "completedAt": "2026-12-02T16:25:39Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46925108619/job/143617548990"
+    },
+    {
+      "name": "e2e golden path (advisory)",
+      "id": 143617548981,
+      "suite": 126903631230,
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-02T16:23:49Z",
+      "completedAt": "2026-12-02T16:24:50Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46925108619/job/143617548981"
+    },
+    {
+      "name": "Struttura del metodo e integrità dei contenuti",
+      "id": 143617548865,
+      "suite": 126903631289,
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-02T16:23:49Z",
+      "completedAt": "2026-12-02T16:24:14Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46925108665/job/143617548865"
+    },
+    {
+      "name": "studio (typecheck + test + build)",
+      "id": 143617548740,
+      "suite": 126903631230,
+      "status": "in_progress",
+      "conclusion": null,
+      "startedAt": "2026-12-02T16:23:50Z",
+      "completedAt": null,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46925108619/job/143617548740"
+    },
+    {
+      "name": "evidence",
+      "id": 143617548650,
+      "suite": 126903631237,
+      "status": "in_progress",
+      "conclusion": null,
+      "startedAt": "2026-12-02T16:23:50Z",
+      "completedAt": null,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46925108622/job/143617548650"
+    },
+    {
+      "name": "collaudo",
+      "id": 143617548643,
+      "suite": 126903631232,
+      "status": "in_progress",
+      "conclusion": null,
+      "startedAt": "2026-12-02T16:23:51Z",
+      "completedAt": null,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46925108624/job/143617548643"
+    },
+    {
+      "name": "marketing",
+      "id": 143617548527,
+      "suite": 126903631155,
+      "status": "in_progress",
+      "conclusion": null,
+      "startedAt": "2026-12-02T16:23:50Z",
+      "completedAt": null,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46925108562/job/143617548527"
+    },
+    {
+      "name": "percorso (macos-15, webkit, webkit)",
+      "id": 143617548486,
+      "suite": 126903631111,
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-02T16:23:50Z",
+      "completedAt": "2026-12-02T16:25:08Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46925108530/job/143617548486"
+    },
+    {
+      "name": "percorso (ubuntu-24.04, chromium, chromium, --webgl)",
+      "id": 143617548389,
+      "suite": 126903631111,
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-02T16:23:49Z",
+      "completedAt": "2026-12-02T16:24:54Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46925108530/job/143617548389"
+    },
+    {
+      "name": "percorso (ubuntu-24.04, firefox, firefox)",
+      "id": 143617548356,
+      "suite": 126903631111,
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-02T16:23:50Z",
+      "completedAt": "2026-12-02T16:24:45Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46925108530/job/143617548356"
+    },
+    {
+      "name": "percorso (windows-2025, edge, msedge)",
+      "id": 143617548330,
+      "suite": 126903631111,
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-02T16:23:50Z",
+      "completedAt": "2026-12-02T16:26:18Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46925108530/job/143617548330"
+    },
+    {
+      "name": "percorso (windows-2025, firefox, firefox)",
+      "id": 143617548115,
+      "suite": 126903631111,
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-02T16:23:50Z",
+      "completedAt": "2026-12-02T16:24:35Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46925108530/job/143617548115"
+    }
+  ],
+  "totals": {
+    "success": 13,
+    "skipped": 1,
+    "pending": 16,
+    "failure": 0
+  },
+  "https": {
+    "run": 46925108530,
+    "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46925108530",
+    "jobs": [
+      {
+        "id": 143617548389,
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46925108530/job/143617548389",
+        "proof": {
+          "profile": "linux-chromium-1440-banco",
+          "url": "https://officina-di-fisica.vercel.app",
+          "status": "PASS",
+          "stage": "complete",
+          "startedAt": "2026-12-02T16:24:40.778Z",
+          "trigger": "pull_request",
+          "mode": "smoke",
+          "expectedCommit": null,
+          "testCommit": "ee5a8c1b9e772c08471de5b97e0b0b3e50e15039",
+          "testSourcesSha256": {
+            "browser-pubblicazione.mjs": "124ec9377f2e49661254b5f51fea3fbf831c0f0ee8c4262c440f23232a76e160",
+            "https-release-contract.mjs": "5376d45f290cc793ae517b27e4d0b41e95a56d6592ff38cd0310c8b1c426eced"
+          },
+          "observedCommits": {
+            "first": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+            "beforePath": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+            "afterPath": "5d1dc8dc7b601aef959d10d564c75462be74708d"
+          },
+          "verification": "OBSERVED_RELEASE_SMOKE",
+          "release": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+          "os": "Linux 7.0.0-1018-aws",
+          "engine": "chromium",
+          "version": "148.0.7778.96",
+          "viewport": {
+            "width": 1440,
+            "height": 960
+          },
+          "emulatedTouch": false,
+          "reducedMotion": true,
+          "render": "WebGL2",
+          "changedPixels": 0.034858298167456184,
+          "states": [
+            "A 4 s · posizione +12 m · distanza percorsa 12 m",
+            "A 9 s · posizione +2 m · distanza percorsa 22 m",
+            "A 10 s · posizione 0 m · distanza percorsa 24 m",
+            "A 11 s · posizione −2 m · distanza percorsa 26 m"
+          ],
+          "keyboardFocus": true,
+          "restoredAnswer": true,
+          "pageErrors": [],
+          "recordedAt": "2026-12-02T16:24:50.980Z"
+        },
+        "node": "2026-12-02T16:24:05.3482457Z node: v22.23.5"
+      },
+      {
+        "id": 143617548356,
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46925108530/job/143617548356",
+        "proof": {
+          "profile": "linux-firefox-1440-banco",
+          "url": "https://officina-di-fisica.vercel.app",
+          "status": "PASS",
+          "stage": "complete",
+          "startedAt": "2026-12-02T16:24:29.452Z",
+          "trigger": "pull_request",
+          "mode": "smoke",
+          "expectedCommit": null,
+          "testCommit": "ee5a8c1b9e772c08471de5b97e0b0b3e50e15039",
+          "testSourcesSha256": {
+            "browser-pubblicazione.mjs": "124ec9377f2e49661254b5f51fea3fbf831c0f0ee8c4262c440f23232a76e160",
+            "https-release-contract.mjs": "5376d45f290cc793ae517b27e4d0b41e95a56d6592ff38cd0310c8b1c426eced"
+          },
+          "observedCommits": {
+            "first": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+            "beforePath": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+            "afterPath": "5d1dc8dc7b601aef959d10d564c75462be74708d"
+          },
+          "verification": "OBSERVED_RELEASE_SMOKE",
+          "release": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+          "os": "Linux 7.0.0-1020-azure",
+          "engine": "firefox",
+          "version": "150.0.2",
+          "viewport": {
+            "width": 1440,
+            "height": 960
+          },
+          "emulatedTouch": false,
+          "reducedMotion": true,
+          "render": "tavola 2D",
+          "states": [
+            "A 4 s · posizione +12 m · distanza percorsa 12 m",
+            "A 9 s · posizione +2 m · distanza percorsa 22 m",
+            "A 10 s · posizione 0 m · distanza percorsa 24 m",
+            "A 11 s · posizione −2 m · distanza percorsa 26 m"
+          ],
+          "keyboardFocus": true,
+          "restoredAnswer": true,
+          "pageErrors": [],
+          "recordedAt": "2026-12-02T16:24:39.756Z"
+        },
+        "node": "2026-12-02T16:24:05.4922209Z node: v22.23.5"
+      },
+      {
+        "id": 143617548115,
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46925108530/job/143617548115",
+        "proof": {
+          "profile": "win32-firefox-1440-banco",
+          "url": "https://officina-di-fisica.vercel.app",
+          "status": "PASS",
+          "stage": "complete",
+          "startedAt": "2026-12-02T16:24:16.863Z",
+          "trigger": "pull_request",
+          "mode": "smoke",
+          "expectedCommit": null,
+          "testCommit": "ee5a8c1b9e772c08471de5b97e0b0b3e50e15039",
+          "testSourcesSha256": {
+            "browser-pubblicazione.mjs": "124ec9377f2e49661254b5f51fea3fbf831c0f0ee8c4262c440f23232a76e160",
+            "https-release-contract.mjs": "5376d45f290cc793ae517b27e4d0b41e95a56d6592ff38cd0310c8b1c426eced"
+          },
+          "observedCommits": {
+            "first": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+            "beforePath": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+            "afterPath": "5d1dc8dc7b601aef959d10d564c75462be74708d"
+          },
+          "verification": "OBSERVED_RELEASE_SMOKE",
+          "release": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+          "os": "Windows_NT 10.0.26100",
+          "engine": "firefox",
+          "version": "150.0.2",
+          "viewport": {
+            "width": 1440,
+            "height": 960
+          },
+          "emulatedTouch": false,
+          "reducedMotion": true,
+          "render": "tavola 2D",
+          "states": [
+            "A 4 s · posizione +12 m · distanza percorsa 12 m",
+            "A 9 s · posizione +2 m · distanza percorsa 22 m",
+            "A 10 s · posizione 0 m · distanza percorsa 24 m",
+            "A 11 s · posizione −2 m · distanza percorsa 26 m"
+          ],
+          "keyboardFocus": true,
+          "restoredAnswer": true,
+          "pageErrors": [],
+          "recordedAt": "2026-12-02T16:24:31.024Z"
+        },
+        "node": "2026-12-02T16:23:57.6251819Z node: v22.23.5"
+      },
+      {
+        "id": 143617548330,
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46925108530/job/143617548330",
+        "proof": {
+          "profile": "win32-edge-1440-banco",
+          "url": "https://officina-di-fisica.vercel.app",
+          "status": "PASS",
+          "stage": "complete",
+          "startedAt": "2026-12-02T16:25:58.883Z",
+          "trigger": "pull_request",
+          "mode": "smoke",
+          "expectedCommit": null,
+          "testCommit": "ee5a8c1b9e772c08471de5b97e0b0b3e50e15039",
+          "testSourcesSha256": {
+            "browser-pubblicazione.mjs": "124ec9377f2e49661254b5f51fea3fbf831c0f0ee8c4262c440f23232a76e160",
+            "https-release-contract.mjs": "5376d45f290cc793ae517b27e4d0b41e95a56d6592ff38cd0310c8b1c426eced"
+          },
+          "observedCommits": {
+            "first": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+            "beforePath": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+            "afterPath": "5d1dc8dc7b601aef959d10d564c75462be74708d"
+          },
+          "verification": "OBSERVED_RELEASE_SMOKE",
+          "release": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+          "os": "Windows_NT 10.0.26100",
+          "engine": "edge",
+          "version": "158.0.4370.45",
+          "viewport": {
+            "width": 1440,
+            "height": 960
+          },
+          "emulatedTouch": false,
+          "reducedMotion": true,
+          "render": "tavola 2D",
+          "states": [
+            "A 4 s · posizione +12 m · distanza percorsa 12 m",
+            "A 9 s · posizione +2 m · distanza percorsa 22 m",
+            "A 10 s · posizione 0 m · distanza percorsa 24 m",
+            "A 11 s · posizione −2 m · distanza percorsa 26 m"
+          ],
+          "keyboardFocus": true,
+          "restoredAnswer": true,
+          "pageErrors": [],
+          "recordedAt": "2026-12-02T16:26:12.749Z"
+        },
+        "node": "2026-12-02T16:23:59.4804865Z node: v22.23.5"
+      },
+      {
+        "id": 143617548486,
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46925108530/job/143617548486",
+        "proof": {
+          "profile": "darwin-webkit-1440-banco",
+          "url": "https://officina-di-fisica.vercel.app",
+          "status": "PASS",
+          "stage": "complete",
+          "startedAt": "2026-12-02T16:24:40.583Z",
+          "trigger": "pull_request",
+          "mode": "smoke",
+          "expectedCommit": null,
+          "testCommit": "ee5a8c1b9e772c08471de5b97e0b0b3e50e15039",
+          "testSourcesSha256": {
+            "browser-pubblicazione.mjs": "124ec9377f2e49661254b5f51fea3fbf831c0f0ee8c4262c440f23232a76e160",
+            "https-release-contract.mjs": "5376d45f290cc793ae517b27e4d0b41e95a56d6592ff38cd0310c8b1c426eced"
+          },
+          "observedCommits": {
+            "first": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+            "beforePath": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+            "afterPath": "5d1dc8dc7b601aef959d10d564c75462be74708d"
+          },
+          "verification": "OBSERVED_RELEASE_SMOKE",
+          "release": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+          "os": "Darwin 24.6.0",
+          "engine": "webkit",
+          "version": "26.4",
+          "viewport": {
+            "width": 1440,
+            "height": 960
+          },
+          "emulatedTouch": false,
+          "reducedMotion": true,
+          "render": "WebGL2",
+          "states": [
+            "A 4 s · posizione +12 m · distanza percorsa 12 m",
+            "A 9 s · posizione +2 m · distanza percorsa 22 m",
+            "A 10 s · posizione 0 m · distanza percorsa 24 m",
+            "A 11 s · posizione −2 m · distanza percorsa 26 m"
+          ],
+          "keyboardFocus": true,
+          "restoredAnswer": true,
+          "pageErrors": [],
+          "recordedAt": "2026-12-02T16:25:00.715Z"
+        },
+        "node": "2026-12-02T16:24:20.0949070Z node: v22.23.5"
+      }
+    ],
+    "artifacts": [
+      {
+        "id": 15631352456,
+        "name": "https-macos-15-webkit",
+        "providerDigest": "sha256:acf0ac924748d059d294ae9298fba48a711833b060028e3ff7b52880cba01be7",
+        "size": 571050,
+        "expired": false
+      },
+      {
+        "id": 15631047484,
+        "name": "https-windows-2025-edge",
+        "providerDigest": "sha256:c63d58a0de9c8cad84599289aeb9cbea84e194013dbedf6ad57deea5b491785b",
+        "size": 397584,
+        "expired": false
+      },
+      {
+        "id": 15630207423,
+        "name": "https-ubuntu-24.04-firefox",
+        "providerDigest": "sha256:6d97e67932db73ac1a71566e9f4710edf09d9fd14bbdda1ca0e1c712a1d713a9",
+        "size": 506054,
+        "expired": false
+      },
+      {
+        "id": 15629987785,
+        "name": "https-ubuntu-24.04-chromium",
+        "providerDigest": "sha256:6a6c44fe37d36ee7a790c14f71c0c4639780f9be60a5e82c361f802a8c21cdae",
+        "size": 379559,
+        "expired": false
+      },
+      {
+        "id": 15628863941,
+        "name": "https-windows-2025-firefox",
+        "providerDigest": "sha256:ec0484b6260001cfc066b1dd7d5b05271a9a8247cc212d2518c959159702d2f2",
+        "size": 359870,
+        "expired": false
+      }
+    ],
+    "artifactBytesDownloaded": false
+  },
+  "reviews": [],
+  "reviewThreads": [],
+  "inlineComments": [],
+  "ruleAccess": {
+    "branchProtection": {
+      "status": 403,
+      "reason": "Resource not accessible by integration"
+    },
+    "branchRules": {
+      "status": 400,
+      "reason": "Endpoint not allowed by connector"
+    },
+    "interpretation": "Not an assertion that the branch has no protection; do not infer merge authorization from mergeable=true."
+  },
+  "findings": [],
+  "limitations": [
+    "Only currently completed jobs can be called successful.",
+    "Smoke is on observed release 5d1dc8dc7b601aef959d10d564c75462be74708d, not deployment of candidate d2e51.",
+    "The exact-release dispatch path was not triggered.",
+    "Artifact digests are provider/log values, not independently recomputed ZIP digests.",
+    "No mutation, rerun, dispatch, merge or deployment performed."
+  ]
+}
