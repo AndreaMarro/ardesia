@@ -1,0 +1,786 @@
+{
+  "scope": "One consultation journey: E015 → Q071 entry → native Poiseuille bench → same entry, without starting a run or submitting work.",
+  "startedAtUTC": "2026-12-02T12:05:31.977Z",
+  "observations": {
+    "example": {
+      "route": "#materiale/C2-E015/C2",
+      "figureWidthCSS": 361.890625,
+      "intrinsicViewBoxWidth": 580,
+      "svgLabelFontUserUnits": 17,
+      "effectiveLabelFontCSS": 10.60713900862069,
+      "figureAlt": "Confronta i due raggi. La figura rappresenta due prove a Δp uguale; non sono due tratti consecutivi dello stesso tubo.",
+      "hasStepControl": true,
+      "pageOverflowPx": 0,
+      "visibleText": "Percorsi\n›\nFluidi\n›\nEsempio svolto\nINDICE DEL MODULO\nESEMPIO SVOLTO · C2-E015\nMezzo raggio, nuova portata\n\nUn tubo laminare porta 4,8 mL/s di liquido. Lo si sostituisce con un tubo di uguale lunghezza e metà raggio; viscosità e caduta di pressione sono invariate. Quanto vale la nuova portata?\n\nTesto e ascolto\nUn passaggio alla volta\nConfronta i due raggi. La figura rappresenta due prove a Δp uguale; non sono due tratti consecutivi dello stesso tubo.\n\nScrivi Poiseuille nei due stati. Il fattore πΔp/(8ηL) è comune e si elimina nel rapporto.\n\n𝑄\n2\n𝑄\n1\n=\n(\n𝑟\n2\n𝑟\n1\n)\n4\n=\n(\n1\n2\n)\n4\n=\n1\n×\n1\n×\n1\n×\n1\n2\n×\n2\n×\n2\n×\n2\n=\n1\n16\nQ\n1\n\t​\n\nQ\n2\n\t​\n\n\t​\n\n=(\nr\n1\n\t​\n\nr\n2\n\t​\n\n\t​\n\n)\n4\n=(\n2\n1\n\t​\n\n)\n4\n=\n2×2×2×2\n1×1×1×1\n\t​\n\n=\n16\n1\n\t​\n\n𝑄\n2\n=\n𝑄\n1\n/\n16\n=\n4,8\n/\n16\n=\n0,30\nm\nL\n/\ns\nQ\n2\n\t​\n\n=Q\n1\n\t​\n\n/16=4,8/16=0,30mL/s\n\nLa portata diventa il 6,25% della precedente. Nel laboratorio dimezza il raggio lasciando invariati pressione, lunghezza e viscosità: verifica il rapporto fra le due portate ottenute.\n\nOsserva in 3D · Poiseuille nel capillare Quanto conta il raggio a pressione fissata e a portata fissata?\n→\nSegna come letta\nProva un problema\nLa quarta potenza Laboratorio\n→\nLezione successiva Decidere come sono collegati i condotti\n→"
+    },
+    "questionEntry": {
+      "route": "#materiale/C2-Q071/C2",
+      "benchHref": "#banco/LAB3D-04/materiale%2FC2-Q071%2FC2",
+      "text": "Fluidi\n›\nEsercizio\nProva a rispondere\nInizia il quesito\nOsserva in 3D · Poiseuille nel capillare Quanto conta il raggio a pressione fissata e a portata fissata?\n→"
+    },
+    "bench": {
+      "route": "#banco/LAB3D-04/materiale%2FC2-Q071%2FC2",
+      "mode": "pressure",
+      "prediction": "In regime laminare dimezzi il raggio a pressione, lunghezza e viscosità costanti. Quanto flusso rimane?",
+      "controlsHidden": true,
+      "returnHref": "#materiale/C2-Q071/C2",
+      "text": "Simulazioni 3D\n›\nC2 · Fluidi\nBANCO 04 · FLUIDI\nPoiseuille nel capillare\n\nQuanto conta il raggio a pressione fissata e a portata fissata?\n\n1\nPrevedi\n2\nOsserva\n3\nEsplora\n4\nComprendi\n5\nVerifica\nPreparazione della vista…\nConcentrazione\nObliqua\nAlto\nLaterale\nTavola 2D\n↺ Ripristina vista\nLegenda e gesti\nPRIMA DI OSSERVARE\nFai una previsione\nIn regime laminare dimezzi il raggio a pressione, lunghezza e viscosità costanti. Quanto flusso rimane?\nLa metà\nUn quarto\nUn sedicesimo\nConfronta con il banco →\nTorna all’attività\nLezione associata"
+    },
+    "returnRoute": "#materiale/C2-Q071/C2"
+  },
+  "errors": [],
+  "requests": [],
+  "head": "69e7ff78904728af4b4d2360f4390a215e8dc1b9",
+  "fingerprintsBefore": {
+    "content/C2.json": "7f2d3cf84a46d5d0086fd9cd6318b923ee073febc110a52fbc8f682edd995b23",
+    "content/banchi.json": "c0494a9091cca33b7631b68df1cb7b472c63d0e5481e7dbd391ae1b46e326bdf",
+    "content/labs.json": "b8f94d6ee2b4794bea54b51f53e339da53ee635d4074d546a6afb15e732e61ab",
+    "static/figures/C2-raggio.svg": "edfcf1d6ba50e668f509b138b751154ce5bf1be7c81ad58561316ae072a02178",
+    "static/js/app.js": "c60ab19545fe57a15063af5d0c273c65155520a47ff89b1b749f116e2c7bb6c2",
+    "static/js/practice.js": "6a03afdaf10568ed865e20565be8adaaad1e410b3952e0221a132c9e5d3d0628",
+    "static/js/lettura.js": "8d46cfee6c59121932262b35bfe33f1867ae5f7f7a7d4f2c6f3f83fa8f934c07",
+    "static/js/banchi/collegamenti.js": "23755d6085231531bab2cd86c9791e307e7cad132c96be4f6fdcbaabe6f0e5b7",
+    "static/js/banchi/banco.js": "8200aa5adf026372699790c21f60e0cf3f5fffcb705ef5ee36f609ac3c1e3ed9",
+    "static/js/banchi/modelli/tubo.js": "ebe96bda5301f124182d7bd6ee3042b9ecad61b46689ea26a093deac784c3cd6",
+    "multidiscipline/frontend.py": "564f64ec0dd2ef70be8a9d8d2346a5a735b12f51fde1008df513971c1bf71df9",
+    "multidiscipline/resource_frontend.py": "6220a97ef36a6f390db133ce6a56a868ae3212d65f14a136408045ce931d078c"
+  },
+  "installationBefore": {
+    "records": [
+      {
+        "id": "C2-Q071",
+        "live": 1,
+        "draft": null,
+        "payloadSha256": "89234011a4e2f83a5ecdfa0f862f4fec72a82e087904ae06b5830293ead22007",
+        "review": "edizione Astra · controlli automatici",
+        "payload": {
+          "answer": {
+            "tolerance": 0.006,
+            "type": "numeric",
+            "unit": "",
+            "value": 5.0625
+          },
+          "blocks": [
+            {
+              "text": "\\Delta p=8\\eta LQ/(\\pi r^4)\\quad\\Rightarrow\\quad\\Delta p_2/\\Delta p_1=(3/2)^4=81/16\\simeq5{,}06",
+              "type": "formula"
+            },
+            {
+              "text": "La pompa deve compensare l’aumento di resistenza del tubo più stretto.",
+              "type": "text"
+            }
+          ],
+          "course": "C2",
+          "difficulty": 2,
+          "error": {
+            "category": "modello",
+            "message": "Scrivi quale variabile è fissata prima di confrontare le due prove.",
+            "target": "lab:C2"
+          },
+          "family": "la-pompa-mantiene-la-portata",
+          "hints": [
+            "Ora è Q la grandezza bloccata, non il salto di pressione."
+          ],
+          "id": "C2-Q071",
+          "kind": "question",
+          "order": 71,
+          "prerequisites": [
+            "C2-L008"
+          ],
+          "prompt": "Una pompa fornisce portata costante. A parità di lunghezza e viscosità il raggio di un tubo di Poiseuille passa da 3 mm a 2 mm. Quanto vale Δp₂/Δp₁?",
+          "review": "edizione Astra · controlli automatici",
+          "section": "Fluidi in movimento",
+          "skill": "C2-L008",
+          "title": "La pompa mantiene la portata",
+          "version": 1
+        }
+      },
+      {
+        "id": "C2-L008",
+        "live": 1,
+        "draft": null,
+        "payloadSha256": "807eb4b7e9e47a018ae11a13284a126551360aee9de63038dd54203cf5199fc5",
+        "review": "edizione Astra · controlli automatici",
+        "payload": {
+          "blocks": [
+            {
+              "text": "In un tubo reale lungo e orizzontale, mantenere una portata richiede lavoro continuo contro gli attriti interni. Una pressione maggiore a monte esercita questo lavoro. Poniamo Δp = p ingresso − p uscita e Q positiva nel verso del flusso. Per un tubo diritto, rigido e circolare, con raggio uniforme, fluido incomprimibile newtoniano, moto laminare stazionario pienamente sviluppato e aderenza alla parete, la legge di Hagen–Poiseuille fornisce la portata.",
+              "type": "text"
+            },
+            {
+              "text": "Q=\\frac{\\pi r^4}{8\\eta L}\\,\\Delta p,\\qquad R_h=\\frac{\\Delta p}{Q}=\\frac{8\\eta L}{\\pi r^4}",
+              "type": "formula"
+            },
+            {
+              "text": "r e L sono in metri, η in Pa·s, Δp in Pa, Q in m³/s e R_h in Pa·s/m³. La quarta potenza ha due origini: a caduta di pressione e lunghezza fissate la velocità media cresce come r², e l’area cresce a sua volta come r².",
+              "type": "text"
+            },
+            {
+              "src": "/figures/C2-raggio.svg",
+              "text": "Le due sezioni appartengono a tubi confrontati alla stessa Δp, alla stessa viscosità e alla stessa lunghezza. Quello di destra ha metà raggio.",
+              "type": "figure"
+            },
+            {
+              "text": "\\frac{Q_2}{Q_1}=\\frac{r_2^4}{r_1^4}=\\left(\\frac{r_2}{r_1}\\right)^4,\\qquad r_2=\\frac{r_1}{2}\\;\\Rightarrow\\;\\frac{Q_2}{Q_1}=\\frac1{16}",
+              "type": "formula"
+            },
+            {
+              "text": "La portata finale è un sedicesimo di quella iniziale. Qui il salto di pressione è mantenuto uguale: nel laboratorio scegli la stessa Δp per le due prove, dimezza il raggio, poi confronta le letture. Se invece una pompa imponesse la stessa portata, per quel raggio dimezzato servirebbe una caduta di pressione sedici volte maggiore. Identificare la grandezza controllata cambia la risposta. Le condotte fisiologiche possono pulsare e deformarsi; il sangue ha una reologia più complessa. Questa legge isola gli effetti delle variabili in un modello.",
+              "type": "text"
+            }
+          ],
+          "course": "C2",
+          "coverage": [
+            "Legge di Hagen–Poiseuille",
+            "Ruolo di raggio, lunghezza, viscosità e salto di pressione",
+            "Resistenza idraulica",
+            "Limiti dei modelli fisiologici"
+          ],
+          "id": "C2-L008",
+          "kind": "lesson",
+          "order": 8,
+          "prerequisites": [
+            "C2-L005",
+            "C2-L007"
+          ],
+          "review": "edizione Astra · controlli automatici",
+          "section": "Fluidi in movimento",
+          "skill": "C2-L008",
+          "title": "Perché il raggio conta quattro volte",
+          "version": 1
+        }
+      },
+      {
+        "id": "C2-E015",
+        "live": 1,
+        "draft": null,
+        "payloadSha256": "781816878c70cff4dccbf317157134c5ed0cfe9b9918fc7a1d9817e5ba30ad3b",
+        "review": "edizione Astra · controlli automatici",
+        "payload": {
+          "blocks": [
+            {
+              "src": "/figures/C2-raggio.svg",
+              "text": "Confronta i due raggi. La figura rappresenta due prove a Δp uguale; non sono due tratti consecutivi dello stesso tubo.",
+              "type": "figure"
+            },
+            {
+              "text": "Scrivi Poiseuille nei due stati. Il fattore πΔp/(8ηL) è comune e si elimina nel rapporto.",
+              "type": "text"
+            },
+            {
+              "text": "\\frac{Q_2}{Q_1}=\\left(\\frac{r_2}{r_1}\\right)^4=\\left(\\frac12\\right)^4=\\frac{1\\times1\\times1\\times1}{2\\times2\\times2\\times2}=\\frac1{16}",
+              "type": "formula"
+            },
+            {
+              "text": "Q_2=Q_1/16=4{,}8/16=0{,}30\\,\\mathrm{mL/s}",
+              "type": "formula"
+            },
+            {
+              "text": "La portata diventa il 6,25% della precedente. Nel laboratorio dimezza il raggio lasciando invariati pressione, lunghezza e viscosità: verifica il rapporto fra le due portate ottenute.",
+              "type": "text"
+            }
+          ],
+          "course": "C2",
+          "difficulty": 2,
+          "family": "mezzo-raggio-nuova-portata",
+          "id": "C2-E015",
+          "kind": "example",
+          "order": 15,
+          "prerequisites": [
+            "C2-L008"
+          ],
+          "prompt": "Un tubo laminare porta 4,8 mL/s di liquido. Lo si sostituisce con un tubo di uguale lunghezza e metà raggio; viscosità e caduta di pressione sono invariate. Quanto vale la nuova portata?",
+          "review": "edizione Astra · controlli automatici",
+          "section": "Fluidi in movimento",
+          "skill": "C2-L008",
+          "title": "Mezzo raggio, nuova portata",
+          "version": 1
+        }
+      },
+      {
+        "id": "LAB-C2",
+        "live": 1,
+        "draft": null,
+        "payloadSha256": "902c29082e6121b402814117068b55a582b60f14fa26e1406d8ac89069500f34",
+        "review": "edizione Astra · controlli automatici",
+        "payload": {
+          "blocks": [
+            {
+              "text": "Un fluido newtoniano incomprimibile scorre in un tubo cilindrico rigido lungo 25 cm. Il moto è stazionario, laminare e pienamente sviluppato. La viscosità è uniforme; alla parete la velocità si annulla. Usiamo una densità di 1 000 kg/m³ per controllare il numero di Reynolds.",
+              "type": "text"
+            },
+            {
+              "text": "Q=\\frac{\\pi r^4\\Delta p}{8\\eta L},\\qquad v(s)=\\frac{\\Delta p}{4\\eta L}(r^2-s^2)",
+              "type": "formula"
+            }
+          ],
+          "course": "C2",
+          "id": "LAB-C2",
+          "interpretation": "Dimezzare il raggio moltiplica la portata per (1/2)⁴ = 1/16. La differenza di pressione entra invece alla prima potenza. Il disegno mostra la sezione longitudinale e il profilo di velocità normalizzato; la scala trasversale è ampliata.",
+          "kind": "lab",
+          "model": "C2",
+          "observation": "Parti dal raggio di 1 mm. Annota la portata, imposta 0,5 mm e dividi il secondo valore per il primo. Riporta il raggio a 1 mm e raddoppia la differenza di pressione.",
+          "order": 2,
+          "prediction": "Se dimezzi il raggio lasciando invariati pressione, lunghezza e viscosità, quale frazione della portata iniziale uscirà dal tubo?",
+          "prerequisites": [],
+          "review": "edizione Astra · controlli automatici",
+          "section": "Laboratorio",
+          "skill": "C2-L008",
+          "title": "La quarta potenza",
+          "version": 1
+        }
+      },
+      {
+        "id": "LAB3D-04",
+        "live": 1,
+        "draft": null,
+        "payloadSha256": "8ae50513b622237e934f2c232f5957f9733544c945d979166b68374ef845f60b",
+        "review": "edizione Astra · controlli automatici",
+        "payload": {
+          "assessment": [
+            {
+              "prompt": "Un tubo porta 32 mL/s. A pressione fissata dimezzi il raggio mantenendo valide le ipotesi. Qual è la nuova portata?",
+              "unit": "mL/s",
+              "value": 2,
+              "worked": "Q₂/Q₁ = (R₂/R₁)⁴ = 1/16. La portata diventa 32/16 = 2 mL/s."
+            },
+            {
+              "prompt": "La pompa mantiene Q costante. Se raddoppi il raggio di un capillare che richiedeva 160 Pa, quanti pascal servono?",
+              "unit": "Pa",
+              "value": 10,
+              "worked": "Isolando Δp ottieni 8μLQ/(πR⁴). Il nuovo denominatore è 16 volte maggiore, quindi 160/16 = 10 Pa."
+            }
+          ],
+          "blocks": [],
+          "course": "C2",
+          "id": "LAB3D-04",
+          "kind": "bench",
+          "model": "tubo",
+          "mur": "3.4",
+          "order": 4,
+          "prediction": {
+            "correct": 2,
+            "options": [
+              "La metà",
+              "Un quarto",
+              "Un sedicesimo"
+            ],
+            "question": "In regime laminare dimezzi il raggio a pressione, lunghezza e viscosità costanti. Quanto flusso rimane?",
+            "why": "A pressione fissata Q è proporzionale a R⁴. Dimezzando R compare il fattore (1/2)⁴ = 1/16."
+          },
+          "prerequisites": [
+            "C2-L007"
+          ],
+          "related": [
+            "C2-L007",
+            "C2-L008",
+            "C2-E014",
+            "C2-E015",
+            "C2-E016",
+            "C2-Q071",
+            "C2-Q075",
+            "C2-Q076",
+            "C2-L005",
+            "C2-E013",
+            "C2-Q062",
+            "C2-Q063",
+            "C2-Q064",
+            "C2-Q065",
+            "C2-Q066",
+            "C2-Q067",
+            "C2-Q068",
+            "C2-Q072",
+            "C2-Q073",
+            "C2-Q074",
+            "C2-Q078",
+            "C6-L02",
+            "C6-L04",
+            "C1-L001"
+          ],
+          "review": "edizione Astra · controlli automatici",
+          "section": "Laboratori 3D",
+          "skill": "C2-L007",
+          "summary": "Quanto conta il raggio a pressione fissata e a portata fissata?",
+          "title": "Poiseuille nel capillare",
+          "topics": [
+            {
+              "anchor": "Segna un piano immaginario di traverso a u",
+              "lesson": "C2-L005",
+              "question": "Che volume attraversa la sezione in un secondo?",
+              "topic": "Flusso e portata volumetrica"
+            },
+            {
+              "anchor": "In un condotto più stretto la velocità med",
+              "lesson": "C2-L005",
+              "question": "Qual è il rapporto tra velocità al centro e velocità media?",
+              "topic": "Velocità media di sezione"
+            },
+            {
+              "anchor": "Un confronto di scala utile, come approfon",
+              "lesson": "C2-L007",
+              "question": "Quale regolazione porta fuori dal dominio laminare?",
+              "topic": "Flussi laminari e turbolenti"
+            },
+            {
+              "anchor": "In un tubo diritto e circolare un flusso l",
+              "lesson": "C2-L007",
+              "question": "Durante lo scorrimento dei traccianti cambia il profilo a parametri fissi?",
+              "topic": "Regime stazionario"
+            },
+            {
+              "anchor": "Fai scorrere lentamente una lastra sopra u",
+              "lesson": "C2-L007",
+              "question": "A pressione fissata, una viscosità doppia come modifica il flusso?",
+              "topic": "Viscosità dinamica"
+            },
+            {
+              "anchor": "Il gradiente dice quanto cambia la velocit",
+              "lesson": "C2-L007",
+              "question": "Dove cambia di più la velocità passando a uno strato vicino?",
+              "topic": "Gradiente di velocità"
+            },
+            {
+              "anchor": "In un tubo diritto e circolare un flusso l",
+              "lesson": "C2-L007",
+              "question": "Dove si trovano la velocità massima e la velocità nulla?",
+              "topic": "Profilo parabolico laminare"
+            },
+            {
+              "anchor": "In un tubo reale lungo e orizzontale, mant",
+              "lesson": "C2-L008",
+              "question": "Quali grandezze determinano Q in un capillare?",
+              "topic": "Legge di Hagen–Poiseuille"
+            },
+            {
+              "anchor": "r e L sono in metri, η in Pa·s, Δp in Pa, ",
+              "lesson": "C2-L008",
+              "question": "Raddoppiare il raggio ha lo stesso effetto che dimezzare la lunghezza?",
+              "topic": "Ruolo di raggio, lunghezza, viscosità e salto di pressione"
+            },
+            {
+              "anchor": "La portata finale è un sedicesimo di quell",
+              "lesson": "C2-L008",
+              "question": "Quale pressione deve fornire la pompa per mantenere la portata?",
+              "topic": "Resistenza idraulica"
+            },
+            {
+              "anchor": "La portata finale è un sedicesimo di quell",
+              "lesson": "C2-L008",
+              "question": "Quando il banco segnala che il profilo laminare perde validità?",
+              "topic": "Limiti dei modelli fisiologici"
+            },
+            {
+              "anchor": "Per un liquido incomprimibile con velocità",
+              "lesson": "C6-L02",
+              "question": "Come passi dal profilo di velocità alla portata che attraversa la sezione?",
+              "topic": "Collegamento U3, U4 e U6 · trasporti, densità di flusso e bilanci in regime stazionario"
+            },
+            {
+              "anchor": "Dimezzare una grandezza può dimezzare un r",
+              "lesson": "C6-L04",
+              "question": "Come distingui una legge di quarta potenza da una proporzione lineare?",
+              "topic": "Collegamento U2, U3, U4 e U7 · proporzioni, leggi di potenza, esponenziali"
+            },
+            {
+              "anchor": "La dimensione descrive il tipo di grandezz",
+              "lesson": "C1-L001",
+              "question": "Che raggio in metri corrisponde alla lettura del calibro in millimetri?",
+              "topic": "Conversioni tra unità"
+            },
+            {
+              "anchor": "In regime stazionario nessuna regione accu",
+              "lesson": "C2-L005",
+              "question": "A regime stazionario, quanto volume entra mentre un uguale volume esce?",
+              "topic": "Conservazione della massa"
+            }
+          ],
+          "version": 1
+        }
+      }
+    ],
+    "learningCounts": {
+      "attempts": 0,
+      "lab_events": 0,
+      "reads": 0,
+      "runs": 0
+    }
+  },
+  "browser": "158.0.8127.0",
+  "demoSessionStatus": 200,
+  "installationAfter": {
+    "records": [
+      {
+        "id": "C2-Q071",
+        "live": 1,
+        "draft": null,
+        "payloadSha256": "89234011a4e2f83a5ecdfa0f862f4fec72a82e087904ae06b5830293ead22007",
+        "review": "edizione Astra · controlli automatici",
+        "payload": {
+          "answer": {
+            "tolerance": 0.006,
+            "type": "numeric",
+            "unit": "",
+            "value": 5.0625
+          },
+          "blocks": [
+            {
+              "text": "\\Delta p=8\\eta LQ/(\\pi r^4)\\quad\\Rightarrow\\quad\\Delta p_2/\\Delta p_1=(3/2)^4=81/16\\simeq5{,}06",
+              "type": "formula"
+            },
+            {
+              "text": "La pompa deve compensare l’aumento di resistenza del tubo più stretto.",
+              "type": "text"
+            }
+          ],
+          "course": "C2",
+          "difficulty": 2,
+          "error": {
+            "category": "modello",
+            "message": "Scrivi quale variabile è fissata prima di confrontare le due prove.",
+            "target": "lab:C2"
+          },
+          "family": "la-pompa-mantiene-la-portata",
+          "hints": [
+            "Ora è Q la grandezza bloccata, non il salto di pressione."
+          ],
+          "id": "C2-Q071",
+          "kind": "question",
+          "order": 71,
+          "prerequisites": [
+            "C2-L008"
+          ],
+          "prompt": "Una pompa fornisce portata costante. A parità di lunghezza e viscosità il raggio di un tubo di Poiseuille passa da 3 mm a 2 mm. Quanto vale Δp₂/Δp₁?",
+          "review": "edizione Astra · controlli automatici",
+          "section": "Fluidi in movimento",
+          "skill": "C2-L008",
+          "title": "La pompa mantiene la portata",
+          "version": 1
+        }
+      },
+      {
+        "id": "C2-L008",
+        "live": 1,
+        "draft": null,
+        "payloadSha256": "807eb4b7e9e47a018ae11a13284a126551360aee9de63038dd54203cf5199fc5",
+        "review": "edizione Astra · controlli automatici",
+        "payload": {
+          "blocks": [
+            {
+              "text": "In un tubo reale lungo e orizzontale, mantenere una portata richiede lavoro continuo contro gli attriti interni. Una pressione maggiore a monte esercita questo lavoro. Poniamo Δp = p ingresso − p uscita e Q positiva nel verso del flusso. Per un tubo diritto, rigido e circolare, con raggio uniforme, fluido incomprimibile newtoniano, moto laminare stazionario pienamente sviluppato e aderenza alla parete, la legge di Hagen–Poiseuille fornisce la portata.",
+              "type": "text"
+            },
+            {
+              "text": "Q=\\frac{\\pi r^4}{8\\eta L}\\,\\Delta p,\\qquad R_h=\\frac{\\Delta p}{Q}=\\frac{8\\eta L}{\\pi r^4}",
+              "type": "formula"
+            },
+            {
+              "text": "r e L sono in metri, η in Pa·s, Δp in Pa, Q in m³/s e R_h in Pa·s/m³. La quarta potenza ha due origini: a caduta di pressione e lunghezza fissate la velocità media cresce come r², e l’area cresce a sua volta come r².",
+              "type": "text"
+            },
+            {
+              "src": "/figures/C2-raggio.svg",
+              "text": "Le due sezioni appartengono a tubi confrontati alla stessa Δp, alla stessa viscosità e alla stessa lunghezza. Quello di destra ha metà raggio.",
+              "type": "figure"
+            },
+            {
+              "text": "\\frac{Q_2}{Q_1}=\\frac{r_2^4}{r_1^4}=\\left(\\frac{r_2}{r_1}\\right)^4,\\qquad r_2=\\frac{r_1}{2}\\;\\Rightarrow\\;\\frac{Q_2}{Q_1}=\\frac1{16}",
+              "type": "formula"
+            },
+            {
+              "text": "La portata finale è un sedicesimo di quella iniziale. Qui il salto di pressione è mantenuto uguale: nel laboratorio scegli la stessa Δp per le due prove, dimezza il raggio, poi confronta le letture. Se invece una pompa imponesse la stessa portata, per quel raggio dimezzato servirebbe una caduta di pressione sedici volte maggiore. Identificare la grandezza controllata cambia la risposta. Le condotte fisiologiche possono pulsare e deformarsi; il sangue ha una reologia più complessa. Questa legge isola gli effetti delle variabili in un modello.",
+              "type": "text"
+            }
+          ],
+          "course": "C2",
+          "coverage": [
+            "Legge di Hagen–Poiseuille",
+            "Ruolo di raggio, lunghezza, viscosità e salto di pressione",
+            "Resistenza idraulica",
+            "Limiti dei modelli fisiologici"
+          ],
+          "id": "C2-L008",
+          "kind": "lesson",
+          "order": 8,
+          "prerequisites": [
+            "C2-L005",
+            "C2-L007"
+          ],
+          "review": "edizione Astra · controlli automatici",
+          "section": "Fluidi in movimento",
+          "skill": "C2-L008",
+          "title": "Perché il raggio conta quattro volte",
+          "version": 1
+        }
+      },
+      {
+        "id": "C2-E015",
+        "live": 1,
+        "draft": null,
+        "payloadSha256": "781816878c70cff4dccbf317157134c5ed0cfe9b9918fc7a1d9817e5ba30ad3b",
+        "review": "edizione Astra · controlli automatici",
+        "payload": {
+          "blocks": [
+            {
+              "src": "/figures/C2-raggio.svg",
+              "text": "Confronta i due raggi. La figura rappresenta due prove a Δp uguale; non sono due tratti consecutivi dello stesso tubo.",
+              "type": "figure"
+            },
+            {
+              "text": "Scrivi Poiseuille nei due stati. Il fattore πΔp/(8ηL) è comune e si elimina nel rapporto.",
+              "type": "text"
+            },
+            {
+              "text": "\\frac{Q_2}{Q_1}=\\left(\\frac{r_2}{r_1}\\right)^4=\\left(\\frac12\\right)^4=\\frac{1\\times1\\times1\\times1}{2\\times2\\times2\\times2}=\\frac1{16}",
+              "type": "formula"
+            },
+            {
+              "text": "Q_2=Q_1/16=4{,}8/16=0{,}30\\,\\mathrm{mL/s}",
+              "type": "formula"
+            },
+            {
+              "text": "La portata diventa il 6,25% della precedente. Nel laboratorio dimezza il raggio lasciando invariati pressione, lunghezza e viscosità: verifica il rapporto fra le due portate ottenute.",
+              "type": "text"
+            }
+          ],
+          "course": "C2",
+          "difficulty": 2,
+          "family": "mezzo-raggio-nuova-portata",
+          "id": "C2-E015",
+          "kind": "example",
+          "order": 15,
+          "prerequisites": [
+            "C2-L008"
+          ],
+          "prompt": "Un tubo laminare porta 4,8 mL/s di liquido. Lo si sostituisce con un tubo di uguale lunghezza e metà raggio; viscosità e caduta di pressione sono invariate. Quanto vale la nuova portata?",
+          "review": "edizione Astra · controlli automatici",
+          "section": "Fluidi in movimento",
+          "skill": "C2-L008",
+          "title": "Mezzo raggio, nuova portata",
+          "version": 1
+        }
+      },
+      {
+        "id": "LAB-C2",
+        "live": 1,
+        "draft": null,
+        "payloadSha256": "902c29082e6121b402814117068b55a582b60f14fa26e1406d8ac89069500f34",
+        "review": "edizione Astra · controlli automatici",
+        "payload": {
+          "blocks": [
+            {
+              "text": "Un fluido newtoniano incomprimibile scorre in un tubo cilindrico rigido lungo 25 cm. Il moto è stazionario, laminare e pienamente sviluppato. La viscosità è uniforme; alla parete la velocità si annulla. Usiamo una densità di 1 000 kg/m³ per controllare il numero di Reynolds.",
+              "type": "text"
+            },
+            {
+              "text": "Q=\\frac{\\pi r^4\\Delta p}{8\\eta L},\\qquad v(s)=\\frac{\\Delta p}{4\\eta L}(r^2-s^2)",
+              "type": "formula"
+            }
+          ],
+          "course": "C2",
+          "id": "LAB-C2",
+          "interpretation": "Dimezzare il raggio moltiplica la portata per (1/2)⁴ = 1/16. La differenza di pressione entra invece alla prima potenza. Il disegno mostra la sezione longitudinale e il profilo di velocità normalizzato; la scala trasversale è ampliata.",
+          "kind": "lab",
+          "model": "C2",
+          "observation": "Parti dal raggio di 1 mm. Annota la portata, imposta 0,5 mm e dividi il secondo valore per il primo. Riporta il raggio a 1 mm e raddoppia la differenza di pressione.",
+          "order": 2,
+          "prediction": "Se dimezzi il raggio lasciando invariati pressione, lunghezza e viscosità, quale frazione della portata iniziale uscirà dal tubo?",
+          "prerequisites": [],
+          "review": "edizione Astra · controlli automatici",
+          "section": "Laboratorio",
+          "skill": "C2-L008",
+          "title": "La quarta potenza",
+          "version": 1
+        }
+      },
+      {
+        "id": "LAB3D-04",
+        "live": 1,
+        "draft": null,
+        "payloadSha256": "8ae50513b622237e934f2c232f5957f9733544c945d979166b68374ef845f60b",
+        "review": "edizione Astra · controlli automatici",
+        "payload": {
+          "assessment": [
+            {
+              "prompt": "Un tubo porta 32 mL/s. A pressione fissata dimezzi il raggio mantenendo valide le ipotesi. Qual è la nuova portata?",
+              "unit": "mL/s",
+              "value": 2,
+              "worked": "Q₂/Q₁ = (R₂/R₁)⁴ = 1/16. La portata diventa 32/16 = 2 mL/s."
+            },
+            {
+              "prompt": "La pompa mantiene Q costante. Se raddoppi il raggio di un capillare che richiedeva 160 Pa, quanti pascal servono?",
+              "unit": "Pa",
+              "value": 10,
+              "worked": "Isolando Δp ottieni 8μLQ/(πR⁴). Il nuovo denominatore è 16 volte maggiore, quindi 160/16 = 10 Pa."
+            }
+          ],
+          "blocks": [],
+          "course": "C2",
+          "id": "LAB3D-04",
+          "kind": "bench",
+          "model": "tubo",
+          "mur": "3.4",
+          "order": 4,
+          "prediction": {
+            "correct": 2,
+            "options": [
+              "La metà",
+              "Un quarto",
+              "Un sedicesimo"
+            ],
+            "question": "In regime laminare dimezzi il raggio a pressione, lunghezza e viscosità costanti. Quanto flusso rimane?",
+            "why": "A pressione fissata Q è proporzionale a R⁴. Dimezzando R compare il fattore (1/2)⁴ = 1/16."
+          },
+          "prerequisites": [
+            "C2-L007"
+          ],
+          "related": [
+            "C2-L007",
+            "C2-L008",
+            "C2-E014",
+            "C2-E015",
+            "C2-E016",
+            "C2-Q071",
+            "C2-Q075",
+            "C2-Q076",
+            "C2-L005",
+            "C2-E013",
+            "C2-Q062",
+            "C2-Q063",
+            "C2-Q064",
+            "C2-Q065",
+            "C2-Q066",
+            "C2-Q067",
+            "C2-Q068",
+            "C2-Q072",
+            "C2-Q073",
+            "C2-Q074",
+            "C2-Q078",
+            "C6-L02",
+            "C6-L04",
+            "C1-L001"
+          ],
+          "review": "edizione Astra · controlli automatici",
+          "section": "Laboratori 3D",
+          "skill": "C2-L007",
+          "summary": "Quanto conta il raggio a pressione fissata e a portata fissata?",
+          "title": "Poiseuille nel capillare",
+          "topics": [
+            {
+              "anchor": "Segna un piano immaginario di traverso a u",
+              "lesson": "C2-L005",
+              "question": "Che volume attraversa la sezione in un secondo?",
+              "topic": "Flusso e portata volumetrica"
+            },
+            {
+              "anchor": "In un condotto più stretto la velocità med",
+              "lesson": "C2-L005",
+              "question": "Qual è il rapporto tra velocità al centro e velocità media?",
+              "topic": "Velocità media di sezione"
+            },
+            {
+              "anchor": "Un confronto di scala utile, come approfon",
+              "lesson": "C2-L007",
+              "question": "Quale regolazione porta fuori dal dominio laminare?",
+              "topic": "Flussi laminari e turbolenti"
+            },
+            {
+              "anchor": "In un tubo diritto e circolare un flusso l",
+              "lesson": "C2-L007",
+              "question": "Durante lo scorrimento dei traccianti cambia il profilo a parametri fissi?",
+              "topic": "Regime stazionario"
+            },
+            {
+              "anchor": "Fai scorrere lentamente una lastra sopra u",
+              "lesson": "C2-L007",
+              "question": "A pressione fissata, una viscosità doppia come modifica il flusso?",
+              "topic": "Viscosità dinamica"
+            },
+            {
+              "anchor": "Il gradiente dice quanto cambia la velocit",
+              "lesson": "C2-L007",
+              "question": "Dove cambia di più la velocità passando a uno strato vicino?",
+              "topic": "Gradiente di velocità"
+            },
+            {
+              "anchor": "In un tubo diritto e circolare un flusso l",
+              "lesson": "C2-L007",
+              "question": "Dove si trovano la velocità massima e la velocità nulla?",
+              "topic": "Profilo parabolico laminare"
+            },
+            {
+              "anchor": "In un tubo reale lungo e orizzontale, mant",
+              "lesson": "C2-L008",
+              "question": "Quali grandezze determinano Q in un capillare?",
+              "topic": "Legge di Hagen–Poiseuille"
+            },
+            {
+              "anchor": "r e L sono in metri, η in Pa·s, Δp in Pa, ",
+              "lesson": "C2-L008",
+              "question": "Raddoppiare il raggio ha lo stesso effetto che dimezzare la lunghezza?",
+              "topic": "Ruolo di raggio, lunghezza, viscosità e salto di pressione"
+            },
+            {
+              "anchor": "La portata finale è un sedicesimo di quell",
+              "lesson": "C2-L008",
+              "question": "Quale pressione deve fornire la pompa per mantenere la portata?",
+              "topic": "Resistenza idraulica"
+            },
+            {
+              "anchor": "La portata finale è un sedicesimo di quell",
+              "lesson": "C2-L008",
+              "question": "Quando il banco segnala che il profilo laminare perde validità?",
+              "topic": "Limiti dei modelli fisiologici"
+            },
+            {
+              "anchor": "Per un liquido incomprimibile con velocità",
+              "lesson": "C6-L02",
+              "question": "Come passi dal profilo di velocità alla portata che attraversa la sezione?",
+              "topic": "Collegamento U3, U4 e U6 · trasporti, densità di flusso e bilanci in regime stazionario"
+            },
+            {
+              "anchor": "Dimezzare una grandezza può dimezzare un r",
+              "lesson": "C6-L04",
+              "question": "Come distingui una legge di quarta potenza da una proporzione lineare?",
+              "topic": "Collegamento U2, U3, U4 e U7 · proporzioni, leggi di potenza, esponenziali"
+            },
+            {
+              "anchor": "La dimensione descrive il tipo di grandezz",
+              "lesson": "C1-L001",
+              "question": "Che raggio in metri corrisponde alla lettura del calibro in millimetri?",
+              "topic": "Conversioni tra unità"
+            },
+            {
+              "anchor": "In regime stazionario nessuna regione accu",
+              "lesson": "C2-L005",
+              "question": "A regime stazionario, quanto volume entra mentre un uguale volume esce?",
+              "topic": "Conservazione della massa"
+            }
+          ],
+          "version": 1
+        }
+      }
+    ],
+    "learningCounts": {
+      "attempts": 0,
+      "lab_events": 0,
+      "reads": 0,
+      "runs": 0
+    }
+  },
+  "fingerprintsAfter": {
+    "content/C2.json": "7f2d3cf84a46d5d0086fd9cd6318b923ee073febc110a52fbc8f682edd995b23",
+    "content/banchi.json": "c0494a9091cca33b7631b68df1cb7b472c63d0e5481e7dbd391ae1b46e326bdf",
+    "content/labs.json": "b8f94d6ee2b4794bea54b51f53e339da53ee635d4074d546a6afb15e732e61ab",
+    "static/figures/C2-raggio.svg": "edfcf1d6ba50e668f509b138b751154ce5bf1be7c81ad58561316ae072a02178",
+    "static/js/app.js": "c60ab19545fe57a15063af5d0c273c65155520a47ff89b1b749f116e2c7bb6c2",
+    "static/js/practice.js": "6a03afdaf10568ed865e20565be8adaaad1e410b3952e0221a132c9e5d3d0628",
+    "static/js/lettura.js": "8d46cfee6c59121932262b35bfe33f1867ae5f7f7a7d4f2c6f3f83fa8f934c07",
+    "static/js/banchi/collegamenti.js": "23755d6085231531bab2cd86c9791e307e7cad132c96be4f6fdcbaabe6f0e5b7",
+    "static/js/banchi/banco.js": "8200aa5adf026372699790c21f60e0cf3f5fffcb705ef5ee36f609ac3c1e3ed9",
+    "static/js/banchi/modelli/tubo.js": "ebe96bda5301f124182d7bd6ee3042b9ecad61b46689ea26a093deac784c3cd6",
+    "multidiscipline/frontend.py": "564f64ec0dd2ef70be8a9d8d2346a5a735b12f51fde1008df513971c1bf71df9",
+    "multidiscipline/resource_frontend.py": "6220a97ef36a6f390db133ce6a56a868ae3212d65f14a136408045ce931d078c"
+  },
+  "status": "OBSERVED",
+  "completedAtUTC": "2026-12-02T12:05:33.619Z"
+}

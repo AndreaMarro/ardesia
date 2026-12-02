@@ -1,0 +1,92 @@
+{
+  "schema": "cric.historical-entry-comparison/1",
+  "createdAtUTC": "2026-12-02T11:59:55.831918+00:00",
+  "historicalRef": "7f816f01176d511f75e3c788e712177534661c62",
+  "comparisonRef": "0ea34276f646ffa404e9d36e93ae54093db34ca7",
+  "publicBaseRef": "4153d7a7f080d4bbe9f3d74205a5ee208006a0be",
+  "remoteStateChecked": false,
+  "runtimeTestsRun": false,
+  "worktreeOrRemoteWrites": false,
+  "files": [
+    {
+      "path": "officina-di-fisica/docs/START-HERE-20261202.md",
+      "historicalSha256": "a15a26349461773260603d5bacc8874ad408614db26dc144e58a1701b103a10f",
+      "successorSha256": "bf365ddbab146a7a607ee15f5fef48e9a75bdd2aef3ab278c2ce139f53369ead",
+      "historicalLines": 35,
+      "successorLines": 70
+    },
+    {
+      "path": "officina-di-fisica/docs/LAUNCH-20261202.md",
+      "historicalSha256": "f2d8267ec156cb3d1b16c06847376ad2468a8743ce9c865fcb31316cf7a0e73d",
+      "successorSha256": "6969627c4972a21d6bbe983133befcf5c0f92763256cdd5831fdf29d7a886e1d",
+      "historicalLines": 48,
+      "successorLines": 93
+    },
+    {
+      "path": "officina-di-fisica/docs/RESEARCH-RADAR-20261202.md",
+      "historicalSha256": "bcc6cd7d9b4ffe35c7e41b0a1959cb089736778f4bd4aea873964e6335b4fc29",
+      "successorSha256": "c306cdc7b771f39ed3350398d58692a44d236922f9ae3ab5822b6ad598c9690d",
+      "historicalLines": 55,
+      "successorLines": 109
+    },
+    {
+      "path": "officina-di-fisica/docs/RECOVERY-MAP-20261202.md",
+      "historicalSha256": "2e3551a5175b7137aad3fb763825cd72e17d9cc2a5ca31a685a4fbf82526717b",
+      "successorSha256": "a6b179816be8021c958c95141832ac07f063aaab020ef9d0bca4bcc230e346a7",
+      "historicalLines": 60,
+      "successorLines": 112
+    },
+    {
+      "path": "docs/ops/NEXT-SESSION-PROMPT.md",
+      "historicalSha256": "29e9e76113f5e9bc6f5c23f91e724c2a4e7446093054eecdb9c2d709366a099e",
+      "successorSha256": "3825e0282d7dcec919bcea5725631d01243ce79259f6e8b158f5dbac3a758f35",
+      "historicalLines": 917,
+      "successorLines": 945
+    },
+    {
+      "path": "docs/ops/ARDESIA-RUNLOG.md",
+      "historicalSha256": "7ef1bb696364d41175ec504be37409237958a79daedd3966e81560aa16e3dcf6",
+      "successorSha256": "0e1aa9ec2eb6a074fc4dffc419bcf91c8f55417e7b8f67359421813c37f3cf6b",
+      "historicalLines": 2097,
+      "successorLines": 2231
+    }
+  ],
+  "researchRadarHistoricalPrefixPreserved": true,
+  "studioAddendumPreservedVerbatim": true,
+  "strategicUrlsOnlyHistorical": [
+    "https://github.com/AndreaMarro/ardesia/blob/c3c62503e0c99b4b7d467c36907e44c364aa57e9/officina-di-fisica/docs/RECOVERY-MAP-20261202.md"
+  ],
+  "historicalDocsMissingFromSuccessor": [
+    "officina-di-fisica/docs/evidence/collection-continuity-20261202/ci/final-handoff-20261202.json"
+  ],
+  "missingSnapshot": {
+    "path": "officina-di-fisica/docs/evidence/collection-continuity-20261202/ci/final-handoff-20261202.json",
+    "sha256": "93fa8dc60c3d72864e6534ef1ddc3851e179f401ebf46117044145979ff05641",
+    "observation_window": {
+      "started_at": "2026-12-02 00:56:50 UTC",
+      "final_snapshot_at": "2026-12-02 01:05:59 UTC",
+      "elapsed_seconds": 549
+    },
+    "final_observation": {
+      "observed_failed_jobs": 0,
+      "observed_failed_steps": 0,
+      "ci": "completed / success; all seven jobs passed",
+      "product": "in_progress; eight of thirteen jobs succeeded; collaudo step8 active; WebKit C2-C5 step5 browser installation active",
+      "corpus": "in_progress; evidence step5 scientific counterchecks and canonical import without publication active",
+      "https": "in_progress; four of five jobs succeeded; Firefox step6 browser installation active",
+      "scope": "Read-only connector queries and local Git reads only. No CI rerun, new job, remote mutation, repository edit, branch change or gate change. Only this scratch receipt was written.",
+      "pending_limit": "Snapshot is evidence of the statuses observed at the stated time. In-progress jobs and workflows have no final conclusion and must not be reported as PASS."
+    }
+  },
+  "draftArtifacts": [
+    {
+      "path": "START-HERE-proposed.md",
+      "sha256": "bc080ece0e7bf936d8e4f1d8f0b60c49cf75de36b563c284c7167161e2f313b9"
+    },
+    {
+      "path": "review.md",
+      "sha256": "eabf744e8edc0889e3aae7eee52508e33b9b3b1cb92afa8046e72d8c30739698"
+    }
+  ],
+  "conclusion": "No unique strategic research identified in the compared linked documents after the Studio recovery. One historical CI snapshot remains only in the original branch; preserve its immutable permalink. Update the old entry to route to canonical branch and current PR coordination."
+}

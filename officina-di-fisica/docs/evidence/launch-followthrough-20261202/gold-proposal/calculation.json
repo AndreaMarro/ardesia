@@ -1,0 +1,56 @@
+{
+  "status": "EDITORIAL_PROPOSAL_NOT_APPROVED_NOT_PUBLISHED",
+  "question": "C2-Q071 v1; future edition proposed, original unchanged",
+  "exactPressureRatio": "81/16",
+  "decimalPressureRatio": 5.0625,
+  "circleRadiiSvgUnits": [
+    66,
+    44
+  ],
+  "svgViewBoxWidth": 360,
+  "minimumOrdinaryLabelSizeSvgUnits": 18,
+  "effectiveMinimumAt284CssWidth": 14.2,
+  "graph": {
+    "x": "r2/r1",
+    "y": "dp2/dp1",
+    "equation": "y=x**-4",
+    "rangeX": [
+      0.5,
+      1.5
+    ],
+    "rangeY": [
+      0,
+      16
+    ],
+    "exactHighlightedPoint": [
+      "2/3",
+      "81/16"
+    ]
+  },
+  "syntheticModelScenario": [
+    {
+      "radius_mm": 3,
+      "flow_ml_s": 1,
+      "length_cm": 20,
+      "viscosity_mPa_s": 4,
+      "density_kg_m3": 1000,
+      "dp_Pa": 25.150410760200746,
+      "Re": 53.05164769729844
+    },
+    {
+      "radius_mm": 2,
+      "flow_ml_s": 1,
+      "length_cm": 20,
+      "viscosity_mPa_s": 4,
+      "density_kg_m3": 1000,
+      "dp_Pa": 127.32395447351625,
+      "Re": 79.57747154594766
+    }
+  ],
+  "limitations": [
+    "Analytic calculation and original proposal only, not a product test.",
+    "No runtime model, content edition or publication record modified.",
+    "CSS width assumption is explicit; actual reader rendering remains to verify.",
+    "The physical scenario is synthetic and is not a physiological claim."
+  ]
+}

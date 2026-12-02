@@ -1,0 +1,136 @@
+{
+  "schema": "cric.platform-benchmark/1",
+  "assembled_at_utc": "2026-12-02T12:17:07.119611+00:00",
+  "researcher": "trace_collection_continuity",
+  "method": "Official public source search and page text retrieval; read-only local code/radar inspection.",
+  "selected_source_count": 5,
+  "sources_per_platform": {
+    "Lessonspace": 2,
+    "Maven": 2,
+    "UWorld": 1
+  },
+  "not_performed": [
+    "accounts or login",
+    "purchases",
+    "private browser access",
+    "platform interaction benchmark",
+    "CRIC tests",
+    "repository edits",
+    "integration or deployment"
+  ],
+  "sources": [
+    {
+      "id": "L1",
+      "platform": "Lessonspace",
+      "title": "Can I prep a lesson beforehand?",
+      "url": "https://help.thelessonspace.com/en/articles/15621808-can-i-prep-a-lesson-beforehand",
+      "publication_date_displayed": "2026-06-24",
+      "consulted_on_utc": "2026-12-02",
+      "minimal_excerpt": "Your Space will always autosave",
+      "locate": "Steps 2–5; Lock a Space; Read-Only mode; Disallow changes on a tab",
+      "evidence_type": "Official public help article; documented behavior, not an authenticated hands-on test."
+    },
+    {
+      "id": "L2",
+      "platform": "Lessonspace",
+      "title": "Whiteboard Tools and Features",
+      "url": "https://help.thelessonspace.com/en/articles/15655189-whiteboard-tools-and-features",
+      "publication_date_displayed": null,
+      "relative_update_displayed": "Updated over a week ago",
+      "consulted_on_utc": "2026-12-02",
+      "minimal_excerpt": "Select, move, resize and rotate objects",
+      "locate": "Whiteboard toolbar; Equation tool; Download your whiteboard",
+      "evidence_type": "Official public help article; documented tools/export, no device or collaboration performance test."
+    },
+    {
+      "id": "M1",
+      "platform": "Maven",
+      "title": "AI Evals For Engineers & PMs",
+      "url": "https://maven.com/parlance-labs/evals",
+      "publication_date_displayed": null,
+      "consulted_on_utc": "2026-12-02",
+      "minimal_excerpt": "Free resources",
+      "locate": "Live cohort panel; What's included; Course syllabus; Free resources",
+      "evidence_type": "Official platform-hosted public offer; observed page content/links only, not purchase or resource retrieval behind an email step."
+    },
+    {
+      "id": "M2",
+      "platform": "Maven",
+      "title": "Checklist: Opening your cohort for enrollment",
+      "url": "https://help.maven.com/en/articles/9760439-checklist-opening-your-cohort-for-enrollment",
+      "publication_date_displayed": "2026-07-03",
+      "consulted_on_utc": "2026-12-02",
+      "minimal_excerpt": "Students will only be able to see the titles",
+      "locate": "Confirm important dates; Review syllabus content; final enrollment action",
+      "evidence_type": "Official public instructor guide; documented distinction among enrollment, portal access and content release."
+    },
+    {
+      "id": "U1",
+      "platform": "UWorld",
+      "title": "Esempi pubblici AP Physics 1",
+      "url": "https://collegeprep.uworld.com/ap/ap-physics-1/practice-tests-and-questions/",
+      "publication_date_displayed": null,
+      "consulted_on_utc": "2026-12-02",
+      "minimal_excerpt": "forgetting the factor of one half",
+      "locate": "Kinematics Practice Test, first explanation; option-specific rationales and final takeaway",
+      "evidence_type": "Official public sample-question page; inspected explanation text, not the signed-in QBank interface or learning outcomes."
+    }
+  ],
+  "local_context": {
+    "repository": "/workspace/scratch/4b0b9a73354c/ardesia-cric-commerce",
+    "head_at_read": "69e7ff78904728af4b4d2360f4390a215e8dc1b9",
+    "files": [
+      {
+        "path": "officina-di-fisica/docs/RESEARCH-RADAR-20261202.md",
+        "sha256": "c306cdc7b771f39ed3350398d58692a44d236922f9ae3ab5822b6ad598c9690d"
+      },
+      {
+        "path": "officina-di-fisica/multidiscipline/static/js/risorse.js",
+        "sha256": "0af6058d097c5be9d9bef2177f105b9152359ce872bf79d2f09e4ae811ac3086"
+      },
+      {
+        "path": "officina-di-fisica/multidiscipline/static/js/risorse-stato.js",
+        "sha256": "d8bb7d97c501cc7566d118f059b3f234a6783b1e27468a4bf3f20c5758fcb849"
+      },
+      {
+        "path": "officina-di-fisica/static/js/app.js",
+        "sha256": "c60ab19545fe57a15063af5d0c273c65155520a47ff89b1b749f116e2c7bb6c2"
+      },
+      {
+        "path": "officina-di-fisica/static/js/account.js",
+        "sha256": "74256853e630c17c5ac4f33b2cb898351e20cc4f0a4d47fa1e626fbd78a0ba65"
+      },
+      {
+        "path": "officina-di-fisica/multidiscipline/static/js/commerce-promise.js",
+        "sha256": "baae1620607d0cf1a634d62c207d9499d2b6bda0e7a2eeb9918fd2b10c9c3080"
+      },
+      {
+        "path": "officina-di-fisica/static/js/practice.js",
+        "sha256": "6a03afdaf10568ed865e20565be8adaaad1e410b3952e0221a132c9e5d3d0628"
+      },
+      {
+        "path": "officina-di-fisica/multidiscipline/static/js/discipline-pratica.js",
+        "sha256": "acae7c13db6882221730951124192724e956e65240862aa0dd0fba8a8cf530f9"
+      },
+      {
+        "path": "officina-di-fisica/tests/browser-resources.mjs",
+        "sha256": "880e8c757ceb08ad8c9bcb969af1757707a6667e5f1195189815e17453adfe48"
+      },
+      {
+        "path": "officina-di-fisica/tests/browser-commerce-promise.mjs",
+        "sha256": "b7d1c2f6c64510532f8806e5887413a224504f5a5588ab112c30bc6cd85d3eb1"
+      },
+      {
+        "path": "officina-di-fisica/tests/browser-discipline.mjs",
+        "sha256": "336c050700d7f703395a646d5b27dcc80179edc6470cce6460ecc4c7e76de67e"
+      }
+    ]
+  },
+  "distinction": "Platform statements are documentary observations. CRIC decisions and acceptance criteria are reviewer proposals; none is a measured outcome or new P0 assignment.",
+  "no_comparative_claims": [
+    "No absolute platform ranking",
+    "No sales or conversion inferred",
+    "No pedagogical efficacy inferred",
+    "No provider-specific integration recommended"
+  ]
+}

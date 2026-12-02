@@ -1,0 +1,224 @@
+{
+  "schema": "cric.gold-sample-readonly-audit/1",
+  "createdAtUTC": "2026-12-02T12:09:41.022366+00:00",
+  "observedHead": "69e7ff78904728af4b4d2360f4390a215e8dc1b9",
+  "publicComparisonBase": "4153d7a7f080d4bbe9f3d74205a5ee208006a0be",
+  "browser": "158.0.8127.0",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "scenarioCount": 1,
+  "scenarioStatus": "OBSERVED",
+  "applicationRequestsAfterDemoSessionSetup": [],
+  "learningCountsBefore": {
+    "attempts": 0,
+    "lab_events": 0,
+    "reads": 0,
+    "runs": 0
+  },
+  "learningCountsAfter": {
+    "attempts": 0,
+    "lab_events": 0,
+    "reads": 0,
+    "runs": 0
+  },
+  "runtimeStable": true,
+  "versionedRecords": [
+    {
+      "id": "C2-Q071",
+      "version": 1,
+      "live": 1,
+      "draft": null,
+      "payloadSha256": "89234011a4e2f83a5ecdfa0f862f4fec72a82e087904ae06b5830293ead22007",
+      "reviewField": "edizione Astra · controlli automatici"
+    },
+    {
+      "id": "C2-L008",
+      "version": 1,
+      "live": 1,
+      "draft": null,
+      "payloadSha256": "807eb4b7e9e47a018ae11a13284a126551360aee9de63038dd54203cf5199fc5",
+      "reviewField": "edizione Astra · controlli automatici"
+    },
+    {
+      "id": "C2-E015",
+      "version": 1,
+      "live": 1,
+      "draft": null,
+      "payloadSha256": "781816878c70cff4dccbf317157134c5ed0cfe9b9918fc7a1d9817e5ba30ad3b",
+      "reviewField": "edizione Astra · controlli automatici"
+    },
+    {
+      "id": "LAB-C2",
+      "version": 1,
+      "live": 1,
+      "draft": null,
+      "payloadSha256": "902c29082e6121b402814117068b55a582b60f14fa26e1406d8ac89069500f34",
+      "reviewField": "edizione Astra · controlli automatici"
+    },
+    {
+      "id": "LAB3D-04",
+      "version": 1,
+      "live": 1,
+      "draft": null,
+      "payloadSha256": "8ae50513b622237e934f2c232f5957f9733544c945d979166b68374ef845f60b",
+      "reviewField": "edizione Astra · controlli automatici"
+    }
+  ],
+  "boundedArithmetic": {
+    "operation": "Fraction(3,2)**4",
+    "exact": "81/16",
+    "decimal": 5.0625,
+    "scope": "Algebraic consistency check of the selected ratio only; not a new scientific suite."
+  },
+  "sources": [
+    {
+      "path": "officina-di-fisica/content/C2.json",
+      "sha256": "7f2d3cf84a46d5d0086fd9cd6318b923ee073febc110a52fbc8f682edd995b23",
+      "matchesPublicBase4153": true,
+      "matchesMeasuredRuntime": true
+    },
+    {
+      "path": "officina-di-fisica/content/banchi.json",
+      "sha256": "c0494a9091cca33b7631b68df1cb7b472c63d0e5481e7dbd391ae1b46e326bdf",
+      "matchesPublicBase4153": true,
+      "matchesMeasuredRuntime": true
+    },
+    {
+      "path": "officina-di-fisica/content/labs.json",
+      "sha256": "b8f94d6ee2b4794bea54b51f53e339da53ee635d4074d546a6afb15e732e61ab",
+      "matchesPublicBase4153": true,
+      "matchesMeasuredRuntime": true
+    },
+    {
+      "path": "officina-di-fisica/static/figures/C2-raggio.svg",
+      "sha256": "edfcf1d6ba50e668f509b138b751154ce5bf1be7c81ad58561316ae072a02178",
+      "matchesPublicBase4153": true,
+      "matchesMeasuredRuntime": true
+    },
+    {
+      "path": "officina-di-fisica/static/js/app.js",
+      "sha256": "c60ab19545fe57a15063af5d0c273c65155520a47ff89b1b749f116e2c7bb6c2",
+      "matchesPublicBase4153": true,
+      "matchesMeasuredRuntime": true
+    },
+    {
+      "path": "officina-di-fisica/static/js/practice.js",
+      "sha256": "6a03afdaf10568ed865e20565be8adaaad1e410b3952e0221a132c9e5d3d0628",
+      "matchesPublicBase4153": true,
+      "matchesMeasuredRuntime": true
+    },
+    {
+      "path": "officina-di-fisica/static/js/lettura.js",
+      "sha256": "8d46cfee6c59121932262b35bfe33f1867ae5f7f7a7d4f2c6f3f83fa8f934c07",
+      "matchesPublicBase4153": true,
+      "matchesMeasuredRuntime": true
+    },
+    {
+      "path": "officina-di-fisica/static/js/banchi/collegamenti.js",
+      "sha256": "23755d6085231531bab2cd86c9791e307e7cad132c96be4f6fdcbaabe6f0e5b7",
+      "matchesPublicBase4153": true,
+      "matchesMeasuredRuntime": true
+    },
+    {
+      "path": "officina-di-fisica/static/js/banchi/banco.js",
+      "sha256": "8200aa5adf026372699790c21f60e0cf3f5fffcb705ef5ee36f609ac3c1e3ed9",
+      "matchesPublicBase4153": true,
+      "matchesMeasuredRuntime": true
+    },
+    {
+      "path": "officina-di-fisica/static/js/banchi/modelli/tubo.js",
+      "sha256": "ebe96bda5301f124182d7bd6ee3042b9ecad61b46689ea26a093deac784c3cd6",
+      "matchesPublicBase4153": true,
+      "matchesMeasuredRuntime": true
+    },
+    {
+      "path": "officina-di-fisica/multidiscipline/frontend.py",
+      "sha256": "564f64ec0dd2ef70be8a9d8d2346a5a735b12f51fde1008df513971c1bf71df9",
+      "matchesPublicBase4153": false,
+      "matchesMeasuredRuntime": true
+    },
+    {
+      "path": "officina-di-fisica/multidiscipline/resource_frontend.py",
+      "sha256": "6220a97ef36a6f390db133ce6a56a868ae3212d65f14a136408045ce931d078c",
+      "matchesPublicBase4153": true,
+      "matchesMeasuredRuntime": true
+    },
+    {
+      "path": "officina-di-fisica/server/store.py",
+      "sha256": "ec6b25e347ab5c432ea4e1a01657d167583f63f10393d669084709dc683f02a8",
+      "matchesPublicBase4153": true,
+      "matchesMeasuredRuntime": null
+    },
+    {
+      "path": "officina-di-fisica/server/domain/identity.py",
+      "sha256": "49b2da3c41ea173d5c472b12de359003f07c7b367a6a1bc39125b52c48b8e5f2",
+      "matchesPublicBase4153": true,
+      "matchesMeasuredRuntime": null
+    },
+    {
+      "path": "officina-di-fisica/static/js/metodo.js",
+      "sha256": "5e086ed5c8ee8dff92a76880cf0e443467034f133bbf0538efb5b744a899d9eb",
+      "matchesPublicBase4153": true,
+      "matchesMeasuredRuntime": null
+    },
+    {
+      "path": "officina-di-fisica/static/js/grafico-metodo.js",
+      "sha256": "23c98f884e3007e9401c766e02b286b06243e2b0acaa7bc347c03fb4f238b904",
+      "matchesPublicBase4153": true,
+      "matchesMeasuredRuntime": null
+    },
+    {
+      "path": "officina-di-fisica/static/style.css",
+      "sha256": "fefcace756714d571e0126c114649f748bdb96520c94f6b2394cc8dbb9513fb3",
+      "matchesPublicBase4153": true,
+      "matchesMeasuredRuntime": null
+    },
+    {
+      "path": "officina-di-fisica/docs/LAUNCH-20261202.md",
+      "sha256": "9830fb16b5329d8beb4bcaa24b8dd6bf54ae23ff2c0e050b915e8ef829a92206",
+      "matchesPublicBase4153": false,
+      "matchesMeasuredRuntime": null
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "audit.md",
+      "bytes": 8746,
+      "sha256": "e5e9dee8f7f8f64a4b9d8ed2bc9258a740f8fc3d766c5026ec6a5851d7637730"
+    },
+    {
+      "path": "consultation.json",
+      "bytes": 37588,
+      "sha256": "595276128cc6773f50ce6cff82d611ab364a52c4baf5e4c33ec6204bced7aeb3"
+    },
+    {
+      "path": "consultation.mjs",
+      "bytes": 7801,
+      "sha256": "9364caa0bc3f2e8b504aa5aa5c8411c3719b6cb85514b54937445ee5edc55f6f"
+    },
+    {
+      "path": "example-C2-E015-390.png",
+      "bytes": 98711,
+      "sha256": "11e04b178d34017f47e89d9876ca3d08f01a6cfa071e30c394209d7a0664c84d"
+    },
+    {
+      "path": "question-to-bench-390.png",
+      "bytes": 58959,
+      "sha256": "3e9245dfd98023c4432434425faf929f978a15d3c12992d499d8f857ff94df73"
+    },
+    {
+      "path": "server.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "limitations": [
+    "Fresh disposable seed, not online installation or editorial approval.",
+    "Question feedback was read in source, not submitted in browser.",
+    "Bench screenshot shows initial prediction while renderer is preparing; no judgment about rendering readiness.",
+    "Only E015 at 390 px visually inspected; other viewports/hosts not measured.",
+    "Advanced scientific corpus not opened or modified."
+  ]
+}

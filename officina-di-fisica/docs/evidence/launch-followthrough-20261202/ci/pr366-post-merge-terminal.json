@@ -1,0 +1,440 @@
+{
+  "schema": "cric.post-merge-observation/1",
+  "observedAtUTC": "2026-12-02 12:05:14 UTC",
+  "observer": "/root/verify_ai_sources",
+  "repository": "AndreaMarro/ardesia",
+  "remoteMode": "GET only; no deploy, rerun, policy change, mutation or local test",
+  "pr": {
+    "number": 366,
+    "url": "https://github.com/AndreaMarro/ardesia/pull/366",
+    "state": "closed",
+    "merged": true,
+    "mergedAt": "2026-12-02T11:05:00Z",
+    "mergeCommit": "dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e"
+  },
+  "git": {
+    "canonicalRef": "refs/heads/officina-di-fisica",
+    "canonicalCommit": "dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e",
+    "expectedCommit": "dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e",
+    "actualTree": "3f28f19adb5af444fcb5e692262116294ffd1dff",
+    "expectedTree": "3f28f19adb5af444fcb5e692262116294ffd1dff",
+    "treeMatches": true,
+    "parents": [
+      "7c29ccc18ad3b42ceecfca509ef57f786bd2c496",
+      "c3c62503e0c99b4b7d467c36907e44c364aa57e9"
+    ],
+    "nativeSubtrees": [
+      {
+        "path": "officina-di-fisica/static",
+        "baseSha": "ce5c24b52e8fccd82c70f53e2137350120388dfa",
+        "mergedSha": "ce5c24b52e8fccd82c70f53e2137350120388dfa",
+        "identical": true
+      },
+      {
+        "path": "officina-di-fisica/content",
+        "baseSha": "a65d5053d839384a4011e991d8c235ee3b09b213",
+        "mergedSha": "a65d5053d839384a4011e991d8c235ee3b09b213",
+        "identical": true
+      },
+      {
+        "path": "officina-di-fisica/server",
+        "baseSha": "fab1b19eb1e95b1a8a94faafc5e75ebaad3e3f27",
+        "mergedSha": "fab1b19eb1e95b1a8a94faafc5e75ebaad3e3f27",
+        "identical": true
+      },
+      {
+        "path": "officina-di-fisica/editorial",
+        "baseSha": "1305fe33624f429db7b88c870c37c88128fa98e4",
+        "mergedSha": "1305fe33624f429db7b88c870c37c88128fa98e4",
+        "identical": true
+      }
+    ],
+    "canonicalRefRecheckedAtUTC": "2026-12-02 12:05:14 UTC"
+  },
+  "workflowDiscovery": {
+    "endpoint": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs?head_sha=dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e&per_page=100",
+    "total": 3,
+    "note": "Actual push runs; the PR-only wrapper was not used."
+  },
+  "workflows": [
+    {
+      "id": 46867655518,
+      "name": "Officina di Fisica",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46867655518",
+      "event": "push",
+      "branch": "officina-di-fisica",
+      "headSha": "dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e",
+      "path": ".github/workflows/officina-di-fisica.yml",
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 46867655002,
+      "name": "Officina HTTPS multipiattaforma",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46867655002",
+      "event": "push",
+      "branch": "officina-di-fisica",
+      "headSha": "dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e",
+      "path": ".github/workflows/officina-https.yml",
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure"
+    },
+    {
+      "id": 46867655223,
+      "name": "Cric corpus engineering",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46867655223",
+      "event": "push",
+      "branch": "officina-di-fisica",
+      "headSha": "dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e",
+      "path": ".github/workflows/cric-corpus.yml",
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "checkSummary": {
+    "total": 19,
+    "success": 14,
+    "failure": 5,
+    "pending": 0,
+    "allSuccessful": false
+  },
+  "pendingChecks": [],
+  "failures": [
+    {
+      "id": 143413167756,
+      "name": "percorso (ubuntu-24.04, firefox, firefox)",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46867655002/job/143413167756",
+      "conclusion": "failure",
+      "logMethod": "github_fetch_workflow_job_logs; decoded log read",
+      "logExcerpt": [
+        "2026-12-02T11:10:05.3904140Z AssertionError [ERR_ASSERTION]: La distribuzione del ramo ufficiale deve precedere il collaudo HTTPS.",
+        "2026-12-02T11:10:05.3908875Z   actual: '5d1dc8dc7b601aef959d10d564c75462be74708d',",
+        "2026-12-02T11:10:05.3909431Z   expected: 'dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e',"
+      ]
+    },
+    {
+      "id": 143413167487,
+      "name": "percorso (macos-15, webkit, webkit)",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46867655002/job/143413167487",
+      "conclusion": "failure",
+      "logMethod": "github_fetch_workflow_job_logs; decoded log read",
+      "logExcerpt": [
+        "2026-12-02T11:10:45.1943940Z AssertionError [ERR_ASSERTION]: La distribuzione del ramo ufficiale deve precedere il collaudo HTTPS.",
+        "2026-12-02T11:10:45.1958260Z   actual: '5d1dc8dc7b601aef959d10d564c75462be74708d',",
+        "2026-12-02T11:10:45.1958760Z   expected: 'dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e',"
+      ]
+    },
+    {
+      "id": 143413167469,
+      "name": "percorso (windows-2025, firefox, firefox)",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46867655002/job/143413167469",
+      "conclusion": "failure",
+      "logMethod": "github_fetch_workflow_job_logs; decoded log read",
+      "logExcerpt": [
+        "2026-12-02T11:09:43.7794319Z AssertionError [ERR_ASSERTION]: La distribuzione del ramo ufficiale deve precedere il collaudo HTTPS.",
+        "2026-12-02T11:09:43.7798470Z   actual: '5d1dc8dc7b601aef959d10d564c75462be74708d',",
+        "2026-12-02T11:09:43.7798936Z   expected: 'dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e',"
+      ]
+    },
+    {
+      "id": 143413167259,
+      "name": "percorso (windows-2025, edge, msedge)",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46867655002/job/143413167259",
+      "conclusion": "failure",
+      "logMethod": "github_fetch_workflow_job_logs; decoded log read",
+      "logExcerpt": [
+        "2026-12-02T11:11:21.5139698Z AssertionError [ERR_ASSERTION]: La distribuzione del ramo ufficiale deve precedere il collaudo HTTPS.",
+        "2026-12-02T11:11:21.5148433Z   actual: '5d1dc8dc7b601aef959d10d564c75462be74708d',",
+        "2026-12-02T11:11:21.5149250Z   expected: 'dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e',"
+      ]
+    },
+    {
+      "id": 143413167204,
+      "name": "percorso (ubuntu-24.04, chromium, chromium, --webgl)",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46867655002/job/143413167204",
+      "conclusion": "failure",
+      "logMethod": "github_fetch_workflow_job_logs; decoded log read",
+      "logExcerpt": [
+        "2026-12-02T11:09:51.8696353Z AssertionError [ERR_ASSERTION]: La distribuzione del ramo ufficiale deve precedere il collaudo HTTPS.",
+        "2026-12-02T11:09:51.8698705Z   actual: '5d1dc8dc7b601aef959d10d564c75462be74708d',",
+        "2026-12-02T11:09:51.8699016Z   expected: 'dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e',"
+      ]
+    }
+  ],
+  "materialIssue": {
+    "category": "HTTPS deployment commit mismatch",
+    "publicUrl": "https://officina-di-fisica.vercel.app",
+    "observedServedCommit": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+    "expectedCommit": "dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e",
+    "meaning": "The public HTTPS job fails before validating the expected merged deployment. This does not by itself establish a runtime regression in the new tree.",
+    "resolutionPerformed": false
+  },
+  "publicationBoundary": {
+    "source": "https://github.com/AndreaMarro/ardesia/actions/runs/46867655223/job/143413168335",
+    "method": "Read actual post-merge corpus log and successful boundary step. Independently verified merged tree equals reviewed tree and native content/editorial subtrees are unchanged.",
+    "humanApproval": "NOT_RUN",
+    "newlyPublished": 0,
+    "revisedDrafts": 3312,
+    "unchangedPublished": 991,
+    "coexistenceDrafts": 3329,
+    "previewBatches": 219,
+    "rendered": 219,
+    "failed": 0,
+    "registrySha256": "e83e2ca0ef40f4d02f881d992c3b349d2f771ab00d7b0bdec7c81fad99d7e308",
+    "draftSourcesInRelease": 0,
+    "draftFiguresInRelease": 0,
+    "logExcerpt": [
+      "2026-12-02T11:22:30.5044125Z {\"batches\":206,\"browserCases\":9936,\"humanApproval\":\"NOT_RUN\",\"newlyPublished\":0,\"revisedDrafts\":3312}",
+      "2026-12-02T11:22:51.1486004Z {\"drafts\":3329,\"unchangedPublished\":991}",
+      "2026-12-02T12:02:16.1272817Z {\"batches\":219,\"workers\":4,\"reused\":0,\"rendered\":219,\"failed\":0,\"registrySha256\":\"e83e2ca0ef40f4d02f881d992c3b349d2f771ab00d7b0bdec7c81fad99d7e308\"}",
+      "2026-12-02T12:02:23.1232605Z {'draftSourcesInRelease': 0, 'draftFiguresInRelease': 0}"
+    ],
+    "scope": "Technical CI evidence and source-tree invariants. No human editorial approval, learning-effectiveness claim, deployment, or unobserved external publication state asserted."
+  },
+  "status": "TERMINAL: technical workflows SUCCESS; public HTTPS workflow FAILURE due to deployed-commit mismatch.",
+  "pollHistory": [
+    {
+      "observedAt": "2026-12-02 11:08:50 UTC",
+      "state": "Three actual push workflows started on exact merged SHA."
+    },
+    {
+      "observedAt": "2026-12-02 11:11:07 UTC",
+      "state": "HTTPS material failure first observed; four failed jobs; mismatch subsequently confirmed in all five logs."
+    },
+    {
+      "observedAt": "2026-12-02 11:19:06 UTC",
+      "state": "Main technical workflow SUCCESS; corpus pending; HTTPS FAILURE."
+    },
+    {
+      "observedAt": "2026-12-02 12:03:51 UTC",
+      "state": "Corpus SUCCESS first observed."
+    },
+    {
+      "observedAt": "2026-12-02 12:05:14 UTC",
+      "state": "All three workflow runs and all 19 check runs terminal; canonical ref rechecked."
+    }
+  ],
+  "workflowAnalysis": {
+    "source": "https://github.com/AndreaMarro/ardesia/blob/dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e/.github/workflows/officina-https.yml",
+    "trigger": "push on officina-di-fisica with path filters; also pull_request and manual dispatch",
+    "permissions": "contents: read",
+    "operation": "Tests public HTTPS; no deployment/promotion step or dependency on a deployment job.",
+    "expectedCommit": "Set to github.sha for push, empty for PR/manual dispatch.",
+    "testSource": "https://github.com/AndreaMarro/ardesia/blob/dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e/officina-di-fisica/tests/browser-pubblicazione.mjs",
+    "healthPreflight": "Reads /api/health.commit, waits up to four minutes polling every three seconds, then asserts expected SHA before authenticated route tests.",
+    "deploymentProcedureSource": "https://github.com/AndreaMarro/ardesia/blob/dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e/officina-di-fisica/docs/verifica-prodotto/pubblicazione-vercel.md",
+    "documentedDeploymentProcedure": "Separate operator flow: preview, production deployment without public-domain assignment, exact deployment health/SHA/session verification, then promote verified URL.",
+    "externalConfiguration": "Vercel Git integration settings and current deployment configuration were not inspected; no inference that automatic deployment is enabled or disabled."
+  },
+  "technicalJobs": [
+    {
+      "runId": 46867655518,
+      "jobId": 143413169863,
+      "name": "collaudo",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "runId": 46867655223,
+      "jobId": 143413168335,
+      "name": "evidence",
+      "status": "completed",
+      "conclusion": "success",
+      "completedAt": "2026-12-02T12:02:30Z",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Sorgenti immutabili e strumenti solo editoriali",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Controprove scientifiche e importazione canonica senza pubblicazione",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Riproduzione del checkpoint di tutti i 4606 ID",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Ripresa delle anteprime vincolata alle prove terminali",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Anteprime private e controllo delle formule a tre larghezze",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Boundary del pacchetto distribuito",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Evidenze tecniche delle anteprime editoriali DRAFT",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    }
+  ],
+  "mainWorkflowEvidence": {
+    "id": 46867655518,
+    "conclusion": "success",
+    "all13JobsSuccessful": true,
+    "jobs": [
+      {
+        "id": 143413169863,
+        "name": "collaudo",
+        "conclusion": "success",
+        "completedAt": "2026-12-02T11:18:51Z"
+      },
+      {
+        "id": 143413170086,
+        "name": "Simulazioni C6 · chromium",
+        "conclusion": "success",
+        "completedAt": "2026-12-02T11:07:06Z"
+      },
+      {
+        "id": 143413170236,
+        "name": "Simulazioni C5 · webkit",
+        "conclusion": "success",
+        "completedAt": "2026-12-02T11:08:56Z"
+      },
+      {
+        "id": 143413170307,
+        "name": "Simulazioni C2 · chromium",
+        "conclusion": "success",
+        "completedAt": "2026-12-02T11:12:26Z"
+      },
+      {
+        "id": 143413170360,
+        "name": "Simulazioni C1 · webkit",
+        "conclusion": "success",
+        "completedAt": "2026-12-02T11:09:48Z"
+      },
+      {
+        "id": 143413170361,
+        "name": "Simulazioni C3 · chromium",
+        "conclusion": "success",
+        "completedAt": "2026-12-02T11:11:00Z"
+      },
+      {
+        "id": 143413170404,
+        "name": "Simulazioni C2 · webkit",
+        "conclusion": "success",
+        "completedAt": "2026-12-02T11:09:45Z"
+      },
+      {
+        "id": 143413170501,
+        "name": "Simulazioni C3 · webkit",
+        "conclusion": "success",
+        "completedAt": "2026-12-02T11:09:49Z"
+      },
+      {
+        "id": 143413170580,
+        "name": "Simulazioni C4 · webkit",
+        "conclusion": "success",
+        "completedAt": "2026-12-02T11:08:51Z"
+      },
+      {
+        "id": 143413170582,
+        "name": "Simulazioni C4 · chromium",
+        "conclusion": "success",
+        "completedAt": "2026-12-02T11:09:16Z"
+      },
+      {
+        "id": 143413170616,
+        "name": "Simulazioni C1 · chromium",
+        "conclusion": "success",
+        "completedAt": "2026-12-02T11:10:41Z"
+      },
+      {
+        "id": 143413170634,
+        "name": "Simulazioni C5 · chromium",
+        "conclusion": "success",
+        "completedAt": "2026-12-02T11:10:02Z"
+      },
+      {
+        "id": 143413195525,
+        "name": "Simulazioni C6 · webkit",
+        "conclusion": "success",
+        "completedAt": "2026-12-02T11:08:49Z"
+      }
+    ],
+    "collaudoLog": {
+      "id": 143413169863,
+      "read": true,
+      "checkoutCommit": "dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e",
+      "excerpt": [
+        "2026-12-02T11:05:22.4996113Z dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e",
+        "2026-12-02T11:06:13.7481368Z Ran 102 tests in 28.915s",
+        "2026-12-02T11:18:42.3497068Z SHA256 digest of uploaded artifact is 92a4240685d86afd9bd0ff52c8e53ae03ad664a7ca2fe1aee6e55c0a4bc382ae",
+        "2026-12-02T11:18:42.8068958Z Artifact download URL: https://github.com/AndreaMarro/ardesia/actions/runs/46867655518/artifacts/15597506988"
+      ]
+    },
+    "artifact": {
+      "id": 15597506988,
+      "name": "officina-dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e",
+      "bytes": 41150113,
+      "sha256": "sha256:92a4240685d86afd9bd0ff52c8e53ae03ad664a7ca2fe1aee6e55c0a4bc382ae",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46867655518/artifacts/15597506988",
+      "downloadedOrIndependentlyHashed": false
+    }
+  },
+  "terminal": true,
+  "corpusWorkflowEvidence": {
+    "id": 46867655223,
+    "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46867655223",
+    "conclusion": "success",
+    "jobId": 143413168335,
+    "logRead": true,
+    "actualCheckout": "dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e",
+    "checkoutExcerpt": [
+      "2026-12-02T11:05:24.0674794Z dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e"
+    ],
+    "artifact": {
+      "id": 15601053708,
+      "name": "cric-corpus-dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e",
+      "bytes": 99405599,
+      "sha256": "sha256:470bc6fc61facbda4a78bf3284313a153ecde41e769180d0c5a7ab8590181d5f",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46867655223/artifacts/15601053708",
+      "downloadedOrIndependentlyHashed": false
+    }
+  }
+}

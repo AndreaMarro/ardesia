@@ -1,0 +1,139 @@
+{
+  "schema": "cric.launch-followthrough-evidence/1",
+  "date": "2026-12-02",
+  "timezone": "Europe/Rome",
+  "scope": "Documentary handoff and original editorial proposal; no runtime, content-edition, approval or deployment mutation.",
+  "runtimeEquivalence": {
+    "localHead": "69e7ff78904728af4b4d2360f4390a215e8dc1b9",
+    "publishedHead": "baefdfd46e10d04e9a1d5b15006659140b038643",
+    "tree": "fc7400d470f627c650d76eb1bfd7a9bc25f14171",
+    "verifiedBy": "root; fetched remote git tree equals local tree"
+  },
+  "normalization": [
+    {
+      "path": "ci/pr366-post-merge-terminal.json",
+      "archiveEntry": "originals/ci/pr366-post-merge-terminal.json",
+      "originalSha256": "065cc0b8351115fa972bc3f3d31f3d8bdc69073efa93c3de9dacff909cf8f607",
+      "publishedSha256": "92f426ccb018c7ff2b23669be592172e9578235a99c65f52bc8649221dd1e912",
+      "removedTrailingLF": 1,
+      "unchangedPrefix": true
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "README.md",
+      "bytes": 8418,
+      "sha256": "f4b4a0cce5cc7c6ed0ee154c98c8b144ce95d03b17a6131d8d9051680da4f717"
+    },
+    {
+      "path": "ci/pr366-post-merge-terminal.json",
+      "bytes": 17647,
+      "sha256": "92f426ccb018c7ff2b23669be592172e9578235a99c65f52bc8649221dd1e912"
+    },
+    {
+      "path": "entry-comparison.json",
+      "bytes": 4584,
+      "sha256": "43957fc075b73a69bcbd47eba859b8e0b6c6a6f9d9f26ba1e332331079ae0049"
+    },
+    {
+      "path": "gold-audit/audit.md",
+      "bytes": 8746,
+      "sha256": "e5e9dee8f7f8f64a4b9d8ed2bc9258a740f8fc3d766c5026ec6a5851d7637730"
+    },
+    {
+      "path": "gold-audit/consultation.json",
+      "bytes": 37588,
+      "sha256": "595276128cc6773f50ce6cff82d611ab364a52c4baf5e4c33ec6204bced7aeb3"
+    },
+    {
+      "path": "gold-audit/consultation.mjs",
+      "bytes": 7801,
+      "sha256": "9364caa0bc3f2e8b504aa5aa5c8411c3719b6cb85514b54937445ee5edc55f6f"
+    },
+    {
+      "path": "gold-audit/example-C2-E015-390.png",
+      "bytes": 98711,
+      "sha256": "11e04b178d34017f47e89d9876ca3d08f01a6cfa071e30c394209d7a0664c84d"
+    },
+    {
+      "path": "gold-audit/manifest.json",
+      "bytes": 7669,
+      "sha256": "1868ddaa3f0cc0ccdfca1e819e377c395eff5f33c373e838f1cf24b6fad8230c"
+    },
+    {
+      "path": "gold-audit/question-to-bench-390.png",
+      "bytes": 58959,
+      "sha256": "3e9245dfd98023c4432434425faf929f978a15d3c12992d499d8f857ff94df73"
+    },
+    {
+      "path": "gold-audit/server.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "gold-proposal/README.md",
+      "bytes": 7283,
+      "sha256": "913586ea3c3825566621f7ac3221d49eabc52837c8d98d1231eee73ebb2564ff"
+    },
+    {
+      "path": "gold-proposal/calculation.json",
+      "bytes": 1362,
+      "sha256": "8d910e8f76aee5dae3813771a32e3a47349801a1076f3f7f1f1d899c237d2739"
+    },
+    {
+      "path": "gold-proposal/generate.py",
+      "bytes": 6758,
+      "sha256": "c68ff9fe43b1eac0bc3d3f2018415ba20c4c5e40251d9f2646a42f2ee2da487e"
+    },
+    {
+      "path": "gold-proposal/q071-pressione.csv",
+      "bytes": 3990,
+      "sha256": "0e55b6e61456445ce8ad37009c2ae33e328d0b0dc4fb4898a16e44fc02b02e34"
+    },
+    {
+      "path": "gold-proposal/q071-pressione.png",
+      "bytes": 23511,
+      "sha256": "820c02fdabcaf90b5534004a642b53dede1b550bc5de8766be4a0acbeedf3068"
+    },
+    {
+      "path": "gold-proposal/q071-pressione.svg",
+      "bytes": 8082,
+      "sha256": "f8934d9b3f5986c132e1d1a66a9553e93902f0b59fb6bfac44f78096da24eed6"
+    },
+    {
+      "path": "gold-proposal/q071-sezioni.png",
+      "bytes": 20586,
+      "sha256": "5b3ab049996b55363ef91dfe8fd92ba438985e22a431b52f25cb3ce018a1dd96"
+    },
+    {
+      "path": "gold-proposal/q071-sezioni.svg",
+      "bytes": 2190,
+      "sha256": "e7a5e7dcd3b275caccaa4eff52b44df6a0b89b07d5edacbc19ca2a482ab13325"
+    },
+    {
+      "path": "gold-proposal/review.md",
+      "bytes": 7107,
+      "sha256": "c02966ee7002a8104d6eacc1ca6e3365eccc763294c27e03b16e7f8f60d247a3"
+    },
+    {
+      "path": "platform-benchmark/README.md",
+      "bytes": 8854,
+      "sha256": "be380b3f6f0fb8e51fe8d1c266117a0928901ff4932ec12c0c18d768fadd7770"
+    },
+    {
+      "path": "platform-benchmark/sources.json",
+      "bytes": 6003,
+      "sha256": "30ede7daf23e2f6034c69b28c483cedf386627fbe71f92c20ee0a81946b63527"
+    },
+    {
+      "path": "raw-before-eof-normalization.zip",
+      "bytes": 17832,
+      "sha256": "d687f1b5f621be490d8c3d037ef7498abd5de4e1bee03d9c2ea15bb0d73128b2"
+    }
+  ],
+  "selfHashPolicy": "Manifest excluded from its own artifact list; original reviewer manifests retain original provenance.",
+  "sourceReadback": {
+    "platforms": "Root opened all five primary URLs and located Maven inclusion/free-resource sections and UWorld distractor rationale.",
+    "rootVisualReview": "Two new Q071 PNGs and two implementation screenshots read; no inferred efficacy."
+  }
+}

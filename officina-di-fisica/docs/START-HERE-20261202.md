@@ -2,6 +2,8 @@
 
 **Apri la [mappa del branch `officina-di-fisica`](https://github.com/AndreaMarro/ardesia/blob/officina-di-fisica/officina-di-fisica/docs/START-HERE-20261202.md) e il [coordinamento in #367](https://github.com/AndreaMarro/ardesia/issues/367).** Sono i punti di ingresso per riprendere il lavoro. Questo ramo `docs/cric-launch-radar-20261202` conserva uno snapshot storico: non usarne il runtime come base per nuove implementazioni o attribuirgli le prove dei successori.
 
+Per le prove terminali d’integrazione, il campione Q071 e i confronti con le piattaforme, leggere anche il [dossier di raccordo del 2 dicembre](evidence/launch-followthrough-20261202/README.md). Le proposte editoriali lì raccolte non sono nuove edizioni già pubblicate nell’app.
+
 ## Dove leggere adesso
 
 | Ambito | Riferimento |
@@ -14,7 +16,7 @@
 
 Prima di scrivere, verificare head, attività concorrenti, ownership e dipendenze delle PR. Un risultato appartiene alla SHA e al tree documentati: integrazione tecnica, distribuzione online, valutazione pedagogica e approvazione/pubblicazione dei contenuti restano verifiche distinte. Conservare una sola autorità per stato, accessi e pubblicazione, il funzionamento essenziale ZERO-LLM, la libertà dei tutor e i contratti interoperabili già esistenti.
 
-## Ultima rilevazione di integrazione — 2 dicembre, 13:05 Europe/Rome
+## Ultima rilevazione di integrazione — 2 dicembre, 13:20 Europe/Rome
 
 Il canone è `dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e` dopo il merge ordinario
 di #366. [Prodotto](https://github.com/AndreaMarro/ardesia/actions/runs/46867655518)
