@@ -1,7 +1,7 @@
 {
-  "scope": "Root transport check; original 47-file proposal and independent review copied without mutation. No scientific/corpus/publication status assigned by transport.",
+  "scope": "Root transport check. The original 47-file author proposal is unchanged; the independent review copy has 19 relative destinations adapted to its published folder. No scientific/corpus/publication status assigned by transport.",
   "originalManifestSha256": "ba96df612eef0a35beb6e7d526b91f35f0b37dd81b11c50ac3616060906eb458",
-  "independentReviewSha256": "91add510dd740a1096b1206b24bbe7ace885c5542fb114da7a0c7e242187aac9",
+  "independentReviewSha256": "e0b64ffe9291dd91391fc7fc6965c5e5fb69ac7a1a93105059f15084fc63f1ae",
   "artifacts": [
     {
       "path": "README.md",
@@ -125,8 +125,8 @@
     },
     {
       "path": "independent-review.md",
-      "bytes": 12750,
-      "sha256": "91add510dd740a1096b1206b24bbe7ace885c5542fb114da7a0c7e242187aac9"
+      "bytes": 12726,
+      "sha256": "e0b64ffe9291dd91391fc7fc6965c5e5fb69ac7a1a93105059f15084fc63f1ae"
     },
     {
       "path": "manifest.json",
@@ -243,5 +243,13 @@
       "bytes": 3864,
       "sha256": "14e8639cd559cf4cb38d564086c33acdd7e00ba705817f290b9ab1dbfe164b6d"
     }
-  ]
+  ],
+  "independentReviewSourceSha256": "91add510dd740a1096b1206b24bbe7ace885c5542fb114da7a0c7e242187aac9",
+  "reviewTransportCorrection": {
+    "sourceCommit": "a556e75befdc9caf6a9d4aa0a17c199f844d6974",
+    "sourcePath": "officina-di-fisica/docs/evidence/gold-complete-20261202/independent-review.md",
+    "changedRelativeDestinations": 19,
+    "reviewTextAndResults": "unchanged; location note appended",
+    "reason": "original reviewer file was adjacent to the dossier, published copy is inside it"
+  }
 }
