@@ -2230,3 +2230,48 @@ La [verifica statica dei consumer](../../officina-di-fisica/docs/evidence/reader
 [Corpus terminale e tre workflow del push](../../officina-di-fisica/docs/evidence/reader-followthrough-20261202/canonical-b8ec983-ci-terminal-20261202.json), su b8ec983453eb553846fbc5d5fe46679c554faf8e: prodotto SUCCESS, corpus SUCCESS, HTTPS FAILURE. [Rilettura indipendente del coordinatore](../../officina-di-fisica/docs/evidence/reader-followthrough-20261202/canonical-b8ec983-root-terminal-20261202.json) conferma 19 check totali, 14 SUCCESS e cinque FAILURE, nessun pendente/cancellato. Corpus: checkout effettivo, 924 unitari, 36 riprese e 219/219 anteprime; 991 pubblicati invariati, humanApproval NOT_RUN, newlyPublished 0, confine pacchetto DRAFT 0 sorgenti/0 figure. La ricevuta distingue il listing temporaneamente obsoleto degli step dalla lettura finale dedicata e dai log conclusivi. Gli artifact e i loro digest sono identificati come dichiarati dal provider.
 
 Il FAILURE HTTPS resta reale: health dichiara 5d1dc8d invece della SHA attesa b8ec983; nessun percorso demo successivo al mismatch. Nessun deploy, pagamento reale o pubblicazione editoriale. Ref canonica invariata, unica PR aperta #340 DRAFT; il ramo scientifico avanzato resta nella sua SHA distinta. Le mappe correnti sostituiscono le precedenti indicazioni di attesa, conservando gli snapshot e le prove negative.
+
+## 2 dicembre 2026, 23:56 Europe/Rome — avvio e consegna Sol/Astra
+
+Richiesta: avviare il lavoro e preparare un prompt breve per proseguire
+criticamente il piano GitHub. Ownership annunciata in
+[#367](https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7361352454):
+sola ricognizione e memoria nel ramo documentale, base e6f118bc.
+I ref remoti sono b8ec983 (prodotto), e6f118bc (documenti), 4e9a37e
+(scientifico); sola #340 DRAFT aperta alla lettura.
+
+**Risultato:** [ricevuta propria](../../officina-di-fisica/docs/evidence/reader-followthrough-20261202/resume-sol-astra-20261202.json).
+Health letto direttamente e metadata del deployment Vercel corrente indicano
+5d1dc8d; confronto GitHub 540 commit verso b8ec983. La query Vercel per metadata
+SHA b8ec983 non trova deployment. Riletti i tre run push: prodotto/corpus
+SUCCESS, HTTPS FAILURE con cinque job falliti. Il mismatch precede il
+percorso demo: non attribuire errori a un percorso che non è stato eseguito.
+Nessun nuovo test browser, modifica runtime, deploy o approvazione editoriale.
+
+**Decisione:** dare ad Astra priorità e integrazione e a Sol un solo P0
+run/C6, dopo verifica dell'ownership. Il codice parte dal canone, le prove
+successive sono nel ramo documentale. Scartata la promozione motivata dal
+solo numero di commit e la ripetizione del fix lettore già integrato.
+START e NEXT chiariscono la precedenza delle ricevute sulla mappa canonica
+che conserva ancora lo snapshot precedente alla chiusura #370/#371.
+
+**Limite dell'ambiente:** il generatore di stato è stato eseguito con exit 0.
+Il checkout è sparse e di un solo ramo; gh non autenticato lascia PR/check
+UNAVAILABLE. Le letture correnti sono quindi quelle del connector GitHub.
+Il deploy del generatore riguarda Ardesia Lavagna, non CRIC; i conteggi di
+file mancanti nello sparse checkout non misurano la copertura del prodotto.
+Una prima selezione locale del ramo con tracking non configurato è fallita;
+indice e worktree coincidevano esattamente con e6f118bc e la selezione è
+stata completata sulla SHA esplicita, senza modifiche applicative.
+
+**Prossimi cinque task**, con dettaglio e fonti nel [NEXT](NEXT-SESSION-PROMPT.md):
+1. Sol: riprodurre run C6 a più quesiti; accettare soltanto ritorno allo stesso
+   indice/edizione con accessi e registri preservati, dopo verifica writer.
+2. Astra: completare scheda commerciale da decisioni e materiale autorizzato;
+   accettare promessa/ordine/ricevuta/accessi coerenti.
+3. Astra: preparare candidata e rollback dalla procedura esistente; accettare
+   provenienza e HTTPS sulla SHA/destinazione autorizzate.
+4. Riconciliare Q071 con l'edizione avanzata; accettare revisione e pubblicazione
+   distinte nel flusso editoriale esistente.
+5. Dopo i P0, scegliere un solo riuso Studio/MCP; accettare uso tutor,
+   salvataggio e ritorno reali con le autorità esistenti.

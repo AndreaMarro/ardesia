@@ -1,0 +1,152 @@
+{
+  "schema": 1,
+  "collected_at_utc": "2026-12-02T22:56:15Z",
+  "timezone": "Europe/Rome",
+  "scope": "Independent read-only reconciliation for Sol/Astra handoff; no new runtime test or release.",
+  "repository": "AndreaMarro/ardesia",
+  "canonical": {
+    "branch": "officina-di-fisica",
+    "commit": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+    "tree": "8780e3540e7571e1d0b87fc2446312fab47dba9f",
+    "source": "https://api.github.com/repos/AndreaMarro/ardesia/branches/officina-di-fisica"
+  },
+  "documentation_base": {
+    "branch": "docs/cric-launch-radar-20261202",
+    "commit": "e6f118bc5ec7c04010f9bcfd41a7689383dd8fe7",
+    "tree": "69cdf71522c11582cb23c8b1b84ff2d6ee5bdfe9"
+  },
+  "advanced_scientific_branch": {
+    "branch": "review/cric-converged-runtime",
+    "commit": "4e9a37eb120b2bd4a4c8876f5dc52d6471cfd7aa"
+  },
+  "public_health": {
+    "url": "https://officina-di-fisica.vercel.app/api/health",
+    "command": "curl --max-time 20 --silent --show-error --fail-with-body https://officina-di-fisica.vercel.app/api/health",
+    "exit_code": 0,
+    "response": {
+      "commit": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+      "edition": "1.1.0",
+      "product": "officina-di-fisica"
+    }
+  },
+  "compare": {
+    "base": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+    "head": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+    "status": "ahead",
+    "ahead_by": 540,
+    "behind_by": 0,
+    "total_commits": 540,
+    "source": "https://api.github.com/repos/AndreaMarro/ardesia/compare/5d1dc8dc7b601aef959d10d564c75462be74708d...b8ec983453eb553846fbc5d5fe46679c554faf8e?per_page=1"
+  },
+  "vercel": {
+    "project": "officina-di-fisica",
+    "latest_deployment": {
+      "id": "dpl_ECuzyuYTFAtkE2iohMWQy7dTr6Wa",
+      "state": "READY",
+      "target": "production",
+      "github_commit_sha": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+      "source": "https://vercel.com/andreas-projects-6d4e9791/officina-di-fisica/ECuzyuYTFAtkE2iohMWQy7dTr6Wa"
+    },
+    "canonical_sha_metadata_query_result_count": 0,
+    "limit": "Provider metadata and health response agree; deployed asset provenance was not independently reconstructed."
+  },
+  "push_runs": [
+    {
+      "id": 46934411194,
+      "name": "Officina HTTPS multipiattaforma",
+      "status": "completed",
+      "conclusion": "failure",
+      "head_sha": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46934411194"
+    },
+    {
+      "id": 46934411212,
+      "name": "Officina di Fisica",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46934411212"
+    },
+    {
+      "id": 46934411202,
+      "name": "Cric corpus engineering",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46934411202"
+    }
+  ],
+  "https_jobs": [
+    {
+      "id": 143651967747,
+      "name": "percorso (windows-2025, firefox, firefox)",
+      "conclusion": "failure",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46934411194/job/143651967747"
+    },
+    {
+      "id": 143651967925,
+      "name": "percorso (ubuntu-24.04, chromium, chromium, --webgl)",
+      "conclusion": "failure",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46934411194/job/143651967925"
+    },
+    {
+      "id": 143651967939,
+      "name": "percorso (windows-2025, edge, msedge)",
+      "conclusion": "failure",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46934411194/job/143651967939"
+    },
+    {
+      "id": 143651967947,
+      "name": "percorso (ubuntu-24.04, firefox, firefox)",
+      "conclusion": "failure",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46934411194/job/143651967947"
+    },
+    {
+      "id": 143651967979,
+      "name": "percorso (macos-15, webkit, webkit)",
+      "conclusion": "failure",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46934411194/job/143651967979"
+    }
+  ],
+  "https_classification": {
+    "failure_phase": "release-version-mismatch",
+    "expected_commit": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+    "observed_commit": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+    "demo_path": "NOT_RUN",
+    "evidence": "canonical-b8ec983-https-terminal-20261202.json",
+    "classification_source": "Previously recorded receipt, corroborated by current live health and Vercel metadata; not a new browser run."
+  },
+  "open_pull_requests": [
+    {
+      "number": 340,
+      "title": "Officina di Fisica · tre direzioni di prodotto da provare",
+      "draft": true,
+      "head": "design/officina-tre-direzioni-1",
+      "sha": "abb25af1a5c48a7ebd9b3ad9e0b22fcb3332f5ad",
+      "url": "https://github.com/AndreaMarro/ardesia/pull/340"
+    }
+  ],
+  "local_state_generator": {
+    "command": "python3 bin/state/project_state.py",
+    "exit_code": 0,
+    "pull_requests": "UNAVAILABLE",
+    "required_checks": "UNAVAILABLE",
+    "limitations": [
+      "gh is not authenticated in this checkout; current PRs and runs were read through the GitHub connector.",
+      "Sparse single-branch checkout lacks origin/main and some app files; missing-file counts do not measure CRIC coverage.",
+      "Generator's deployment target is ardesia-lavagna, not CRIC; the live CRIC observation above is distinct."
+    ]
+  },
+  "coordination": "https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7361352454",
+  "not_checked": [
+    "New authenticated browser journey",
+    "Database compatibility across release and rollback",
+    "Full deployed-asset provenance",
+    "Commercial configuration or real orders",
+    "Editorial approvals",
+    "Presence of unannounced external writers"
+  ],
+  "runtime_changes": 0,
+  "deployments_created": 0,
+  "new_editorial_publications": 0
+}

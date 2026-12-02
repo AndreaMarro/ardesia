@@ -1,3 +1,74 @@
+## CRIC — ripresa operativa con Sol e Astra, 2 dicembre 2026
+
+**Ingresso:** [START HERE](../../officina-di-fisica/docs/START-HERE-20261202.md)
+e [#367](https://github.com/AndreaMarro/ardesia/issues/367). Leggere la direttiva
+di lancio del 2 dicembre e i collegamenti pertinenti; confrontare decisioni
+vigenti, codice e ricevute. Le analisi già concluse non vanno ripetute per
+il solo cambio di agente. Questa sezione precede gli snapshot sotto, che
+restano conservati integralmente.
+
+**Nuova ricognizione, non nuovo collaudo del prodotto:**
+[ricevuta](../../officina-di-fisica/docs/evidence/reader-followthrough-20261202/resume-sol-astra-20261202.json).
+Canone b8ec983; pubblico 5d1dc8d; confronto GitHub 540 commit.
+Prodotto/corpus push SUCCESS e HTTPS FAILURE restano distinti.
+Il deployment Vercel corrente concorda con health; nessun deployment con
+metadata b8ec983 trovato nel progetto. La provenienza di ogni asset e la
+compatibilità del database attraverso promozione/rollback non sono state
+verificate in questo avvio. #370/#371 sono già integrate; #340 DRAFT è
+l'unica PR aperta osservata. Riconciliare ancora ref e writer prima di editare.
+
+### Ripartizione raccomandata e cinque risultati da chiudere
+
+**Astra è il responsabile unico di priorità e integrazione; Sol riceve un
+incremento delimitato alla volta.** I ruoli sono una raccomandazione
+organizzativa, non un'assegnazione già eseguita a processi esterni.
+
+1. **Sol: continuità run/C6, primo incremento eseguibile.** Partire dal canone
+   aggiornato, verificare ownership e riprodurre lo scenario 1 della
+   [mappa esistente](../../officina-di-fisica/docs/evidence/reader-followthrough-20261202/recovery-return-plan-20261202.md).
+   Chiudere i cinque scenari: stessa run/indice/edizione/risposta e corso C6,
+   ritorno annidato dal banco, uscita deliberata, sessione e revoca, regressioni
+   delle bozze e modalità sigillate. Il semplice ritorno non crea tentativi,
+   esposizioni o padronanza. Riferimento privato separato dai link pubblici.
+   Prova nel consumer composto, review e gate proporzionati sulla SHA esatta.
+2. **Astra: offerta realmente erogabile.** Completare la
+   [scheda canonica §6](https://github.com/AndreaMarro/ardesia/blob/officina-di-fisica/officina-di-fisica/docs/COMMERCIAL-READINESS-20261202.md)
+   con la proposta concreta di tipo, inclusioni, calendario, capienza,
+   prezzo e materiali autorizzati. Recuperare prima le decisioni già prese;
+   sottoporre soltanto le scelte ancora mancanti. Accettazione: promessa,
+   ordine, ricevuta e accessi coerenti, senza confondere fixture con vendite.
+3. **Astra: candidata di rilascio.** Usare la
+   [procedura esistente](https://github.com/AndreaMarro/ardesia/blob/officina-di-fisica/officina-di-fisica/docs/verifica-prodotto/pubblicazione-vercel.md):
+   SHA e perimetro precisi, archivi isolati, compatibilità, sessione conservata,
+   percorso autorizzato e rollback. I cinque HTTPS falliti attestano mismatch
+   di versione, non cinque difetti del percorso non eseguito. Accettazione:
+   versione attesa/servita coerente prima e dopo il percorso, provenienza e
+   autorizzazione della destinazione verificate. Conservare il FAIL storico.
+4. **Qualità del campione e perimetro editoriale.** Riconciliare v1, proposta
+   Q071 e v2 nel ramo scientifico prima di assegnare versioni. Primo passo:
+   [confronto edizioni e prove già svolte](../../officina-di-fisica/docs/evidence/gold-complete-20261202/README.md).
+   Accettazione: scienza, spiegazione breve/completa, figure e recupero
+   coerenti nell'edizione scelta; approvazione e pubblicazione nei registri
+   esistenti, distinte dalla promozione temporanea nelle fixture.
+5. **Riuso tutor/MCP dopo i P0.** Leggere la
+   [mappa del consumer Studio](../../officina-di-fisica/docs/evidence/reader-followthrough-20261202/tutor-consumer-boundary-20261202.md)
+   prima di ripetere lo spike MathLive. Scegliere un solo collegamento con
+   host, autorizzazioni, salvataggio, riapertura e ritorno definiti.
+   Accettazione: capacità realmente richiamabile dal tutor con le autorità
+   esistenti; nessun secondo compositore o ledger.
+
+Conservare semplicità, qualità didattica, libertà del tutor, ZERO-LLM essenziale,
+MCP Core e contratti sostituibili. Le ricerche più ampie restano nel radar:
+non diventano tutte prerequisiti del 10 dicembre. Il ramo documentale conserva
+la memoria, mentre gli incrementi applicativi partono da `officina-di-fisica`.
+Il coordinamento deve verificare le autorizzazioni già vigenti, senza inventare
+nuovi gate o trasformare suggerimenti in approvazioni.
+
+<!-- CRIC-SOL-ASTRA-20261202-CURRENT-END -->
+
+---
+
+
 ## CRIC — integrazione del lettore e consegna corrente, 2 dicembre 2026
 
 Leggere [START HERE](../../officina-di-fisica/docs/START-HERE-20261202.md), il [raccordo aggiornato](../../officina-di-fisica/docs/evidence/reader-followthrough-20261202/README.md) e [#367](https://github.com/AndreaMarro/ardesia/issues/367). Il nuovo codice parte dal canone remoto `officina-di-fisica`, ora `b8ec983453eb553846fbc5d5fe46679c554faf8e`, tree `8780e3540e7571e1d0b87fc2446312fab47dba9f`. Questo ramo documentale conserva prove e ricerca, non un runtime aggiornato.

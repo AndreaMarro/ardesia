@@ -1,5 +1,46 @@
 # START HERE — CRIC: continua dal canone di prodotto
 
+## Ripresa Sol/Astra — 2 dicembre 2026, 23:56 Europe/Rome
+
+Il proprietario chiede di proseguire criticamente il piano con Sol e Astra.
+**Per la consegna corrente leggere questo ramo documentale e gli ultimi
+commenti di [#367](https://github.com/AndreaMarro/ardesia/issues/367); per
+scrivere codice partire da `officina-di-fisica`.** La mappa dentro il canone
+contiene ancora uno snapshot anteriore alla chiusura di #370/#371: resta utile
+per trovare i moduli, ma il suo stato non prevale sulle ricevute successive.
+Non importare nel prodotto il runtime storico di questo ramo.
+
+La [nuova ricevuta di ricognizione](evidence/reader-followthrough-20261202/resume-sol-astra-20261202.json)
+collega osservazioni effettuate in questa sessione:
+
+- Canone `b8ec983453eb553846fbc5d5fe46679c554faf8e`; #370/#371 già integrate.
+  Prodotto e corpus push SUCCESS; HTTPS FAILURE sui cinque profili.
+- Il dominio pubblico, letto direttamente, dichiara ancora `5d1dc8dc7b601aef959d10d564c75462be74708d`.
+  La stessa SHA è nei metadata del deployment Vercel corrente; la ricerca
+  di deployment con metadata b8ec983 non restituisce risultati.
+  Il [confronto GitHub](https://github.com/AndreaMarro/ardesia/compare/5d1dc8dc7b601aef959d10d564c75462be74708d...b8ec983453eb553846fbc5d5fe46679c554faf8e)
+  misura **540 commit**, non 540 funzionalità mancanti.
+- Il fallimento HTTPS documentato è un disallineamento di versione prima
+  del percorso demo, che resta NOT_RUN. Rileggere la ricevuta e preparare
+  una candidata verificabile; il numero di commit non autorizza il rilascio.
+- Il ramo scientifico resta a `4e9a37e`; la sola PR aperta osservata è #340
+  DRAFT. Un elenco PR non esclude writer esterni non annunciati.
+
+**Primo lavoro implementativo raccomandato a Sol:** il
+[ritorno spiegazione → stessa run/C6](evidence/reader-followthrough-20261202/recovery-return-plan-20261202.md),
+dopo verifica dell'ownership, con baseline reale, stesso quesito/edizione,
+giro annidato nel banco, sessione/revoca e assenza di nuovi tentativi impliciti.
+**Astra coordina priorità, review e integrazione**, continuando in parallelo
+offerta erogabile, perimetro editoriale e preparazione del rilascio.
+È una ripartizione proposta per le prossime chat, non una dichiarazione di
+agenti già al lavoro sul runtime. [NEXT: incarichi e accettazione](../../docs/ops/NEXT-SESSION-PROMPT.md).
+
+Questo avvio ha verificato lo scarto online e raccordato le consegne; non
+ha corretto il consumer run/C6 o distribuito una nuova versione. I segnali
+su servizi esterni vanno collegati a dipendenze dimostrate prima di introdurre
+migrazioni nel piano CRIC. Le sezioni seguenti conservano le prove precedenti.
+
+
 
 ## Prosecuzione corrente — integrazione del lettore e prove complete
 
