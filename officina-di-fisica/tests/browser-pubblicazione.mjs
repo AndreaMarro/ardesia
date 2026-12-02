@@ -1,63 +1,77 @@
 // Exercise the published HTTPS routes using an isolated demonstration notebook.
 import assert from 'node:assert/strict';
-import { mkdir, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
 import os from 'node:os';
 import path from 'node:path';
-import { chromium, firefox, webkit } from 'playwright';
-import { PNG } from 'pngjs';
+import { releaseContract, readRelease, awaitRelease, assertStableRelease } from './https-release-contract.mjs';
 
 const base = process.env.OFFICINA_BASE_URL;
-assert.equal(new URL(base).protocol, 'https:');
 const name = process.argv[2] || 'chromium';
 const mobile = process.argv.includes('--telefono'), tablet = process.argv.includes('--tablet');
 const flat = process.argv.includes('--senza-webgl');
 const requireGL = process.argv.includes('--webgl');
 const viewport = mobile ? {width: 320, height: 780} : tablet ? {width: 820, height: 1180} : {width: 1440, height: 960};
-const engine = {chromium, firefox, webkit, edge: chromium}[name];
 const output = process.env.ASTRA_EVIDENCE || 'prove-https';
 const profile = [os.platform(), name, viewport.width, flat ? 'tavola' : 'banco'].join('-');
 await mkdir(output, {recursive:true});
-const options = name === 'edge' ? {channel:'msedge'} : {};
-if (requireGL) options.args = ['--enable-unsafe-swiftshader'];
-const browser = await engine.launch(options);
-const context = await browser.newContext({viewport, hasTouch: mobile || tablet, isMobile: (mobile || tablet) && name !== 'firefox',
-  reducedMotion:'reduce', locale:'it-IT'});
-if (flat) await context.addInitScript(() => {
-  const normal = HTMLCanvasElement.prototype.getContext;
-  HTMLCanvasElement.prototype.getContext = function(type, ...args) {
-    return type.includes('webgl') ? null : normal.call(this, type, ...args);
-  };
-});
-const page = await context.newPage();
-page.setDefaultTimeout(25000);
+const testSourcesSha256 = Object.fromEntries(await Promise.all(
+  ['browser-pubblicazione.mjs', 'https-release-contract.mjs'].map(async file =>
+    [file, createHash('sha256').update(await readFile(new URL(file, import.meta.url))).digest('hex')])));
+const evidence = {profile, url:base, status:'FAIL', stage:'configuration', startedAt:new Date().toISOString(),
+  trigger:process.env.GITHUB_EVENT_NAME || 'local',
+  mode:process.env.OFFICINA_HTTPS_MODE || 'release',
+  expectedCommit:process.env.OFFICINA_COMMIT_ATTESO || null,
+  testCommit:process.env.OFFICINA_TEST_COMMIT || null, testSourcesSha256,
+  observedCommits:{first:null, beforePath:null, afterPath:null}};
+let browser, context, page, demoAttempted = false;
 const errors = [], requests = [];
-page.on('response', response => {
-  if (response.status()>=400 && response.url().startsWith(base+'/api/')) {
-    const family = new URL(response.url()).pathname.split('/').slice(0,3).join('/');
-    requests.push([family,response.status()]);
-  }
-});
-page.on('pageerror', error => errors.push(error.message));
+const saveEvidence = () => {
+  evidence.recordedAt = new Date().toISOString();
+  return writeFile(path.join(output, profile+'.json'), JSON.stringify(evidence,null,2)+'\n');
+};
 async function capture(state) {
   await page.screenshot({path:path.join(output, profile+'-'+state+'.png'), animations:'disabled'});
   const excess = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
   assert.ok(excess <= 1, 'Scorrimento laterale di '+excess+' px');
 }
 try {
-  const readRelease = async () => (await (await context.request.get(base+'/api/health')).json()).commit;
-  const expected = process.env.OFFICINA_COMMIT_ATTESO;
-  let release = await readRelease();
-  if (expected) {
-    assert.match(expected, /^[a-f0-9]{40}$/);
-    const deadline = Date.now() + 4 * 60_000;
-    while (release !== expected && Date.now() < deadline) {
-      await new Promise(resolve => setTimeout(resolve, 3000));
-      release = await readRelease();
+  Object.assign(evidence, releaseContract(process.env));
+  assert.equal(new URL(base).protocol, 'https:');
+  assert.ok(['chromium', 'firefox', 'webkit', 'edge'].includes(name), 'Browser non supportato.');
+  evidence.stage = 'browser';
+  // Invalid release configuration cannot import browser drivers or open a demo.
+  const {chromium, firefox, webkit} = await import('playwright');
+  const {PNG} = await import('pngjs');
+  const engine = {chromium, firefox, webkit, edge:chromium}[name];
+  const options = name === 'edge' ? {channel:'msedge'} : {};
+  if (requireGL) options.args = ['--enable-unsafe-swiftshader'];
+  browser = await engine.launch(options);
+  context = await browser.newContext({viewport, hasTouch:mobile || tablet, isMobile:(mobile || tablet) && name !== 'firefox',
+    reducedMotion:'reduce', locale:'it-IT'});
+  if (flat) await context.addInitScript(() => {
+    const normal = HTMLCanvasElement.prototype.getContext;
+    HTMLCanvasElement.prototype.getContext = function(type, ...args) {
+      return type.includes('webgl') ? null : normal.call(this, type, ...args);
+    };
+  });
+  page = await context.newPage();
+  page.setDefaultTimeout(25000);
+  page.on('response', response => {
+    if (response.status() >= 400 && response.url().startsWith(base+'/api/')) {
+      const family = new URL(response.url()).pathname.split('/').slice(0,3).join('/');
+      requests.push([family,response.status()]);
     }
-    assert.equal(release, expected, 'La distribuzione del ramo ufficiale deve precedere il collaudo HTTPS.');
-  }
-  assert.match(release,/^[a-f0-9]{40}$/);
+  });
+  page.on('pageerror', error => errors.push(error.message));
+  evidence.stage = 'release';
+  const release = await awaitRelease(evidence, () => readRelease(context.request, base), {observed:commit => {
+    evidence.observedCommits.first ??= commit;
+    evidence.observedCommits.beforePath = commit;
+  }});
+  evidence.stage = 'path';
   const headers = {'X-Astra-Request':'1'};
+  demoAttempted = true;
   const demo = await context.request.post(base+'/api/demo',{headers,data:{}});
   assert.equal(demo.status(),200);
   const searchResponse = await context.request.get(base+'/api/v1/catalog/search?q=lente');
@@ -124,18 +138,22 @@ try {
   assert.equal(await search.inputValue(),'lente');
   await page.waitForFunction(() => document.activeElement?.getAttribute('href')?.startsWith('#banco/SIM-C5-L10-02/'));
   assert.deepEqual(errors,[]);
-  assert.equal(await readRelease(),release,'Il dominio ha cambiato distribuzione durante la misura.');
-  const evidence = {profile,url:base,release,os:os.type()+' '+os.release(),engine:name,version:browser.version(),viewport,
-    emulatedTouch:mobile||tablet,reducedMotion:true,render,changedPixels,states,keyboardFocus:true,restoredAnswer:true,pageErrors:errors};
-  await writeFile(path.join(output,profile+'.json'),JSON.stringify(evidence,null,2)+'\n');
+  evidence.stage = 'release-after-path';
+  evidence.observedCommits.afterPath = await readRelease(context.request, base);
+  assertStableRelease(release, evidence.observedCommits.afterPath);
+  Object.assign(evidence, {status:'PASS', stage:'complete', release, os:os.type()+' '+os.release(),engine:name,version:browser.version(),viewport,
+    emulatedTouch:mobile||tablet,reducedMotion:true,render,changedPixels,states,keyboardFocus:true,restoredAnswer:true,pageErrors:errors});
+  await saveEvidence();
   console.log(JSON.stringify(evidence));
 } catch (failure) {
-  const state = await page.evaluate(() => ({heading:document.querySelector('main h1')?.textContent,
+  const state = page ? await page.evaluate(() => ({heading:document.querySelector('main h1')?.textContent,
     focus:document.activeElement?.id, response:document.querySelector('#campo-riscontro')?.textContent,
-    alert:document.querySelector('[role=alert]')?.textContent, excerpt:document.querySelector('main')?.innerText?.slice(-290)}));
-  console.error(JSON.stringify({profile,state,errors,requests}));
+    alert:document.querySelector('[role=alert]')?.textContent, excerpt:document.querySelector('main')?.innerText?.slice(-290)})).catch(() => null) : null;
+  Object.assign(evidence, {status:'FAIL', failure:failure.message, state, errors, requests});
+  await saveEvidence();
+  console.error(JSON.stringify(evidence));
   throw failure;
 } finally {
-  await context.request.post(base+'/api/logout',{headers:{'X-Astra-Request':'1'},data:{}}).catch(()=>{});
-  await browser.close();
+  if (demoAttempted) await context.request.post(base+'/api/logout',{headers:{'X-Astra-Request':'1'},data:{}}).catch(()=>{});
+  await browser?.close();
 }

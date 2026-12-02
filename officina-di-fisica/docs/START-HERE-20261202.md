@@ -8,54 +8,59 @@ Date, SHA e risultati sotto sono snapshot: prima di scrivere riconciliare
 head remote, writer e controlli. Conservare ZERO-LLM, una sola autorità per
 stato/accessi/pubblicazione, e la distinzione tra verifica e approvazione.
 
-## Stato consolidato e ultimo incremento
+## Stato consolidato e incrementi del 2 dicembre
 
-**La PR #366 è stata integrata** il 2 dicembre alle 12:05 Europe/Rome con
-merge ordinario `dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e`.
-La candidata `c3c62503e0c99b4b7d467c36907e44c364aa57e9` aveva 31/31 check e
-9/9 workflow PR SUCCESS; head, checkout di merge verificato e merge canonico
-condividono il tree `3f28f19adb5af444fcb5e692262116294ffd1dff`.
-[Verifica indipendente prima del merge](evidence/live-bench-usability-20261202/integration/pr366-before-merge.json)
-e [ricevuta post-merge datata](evidence/live-bench-usability-20261202/integration/pr366-post-merge.json).
-Il controllo HTTPS ha rilevato che il sito pubblico serviva ancora `5d1dc8d…`:
-non confondere il codice integrato con una distribuzione verificata. La
-procedura di pubblicazione è separata e i gate non sono stati aggirati.
+**Canone riletto: 3c31fe930efe7ab6cc62a15d8894df9735bdc234**, tree
+fc7400d470f627c650d76eb1bfd7a9bc25f14171. Le PR #366, #368 e #369 sono
+integrate. La candidata completa #369 includeva la head #368; GitHub ha
+riconosciuto anche il suo merge indiretto. I 14 check push avviati sul canone
+sono SUCCESS: 26 controlli dei banchi live, 11 commerciali e 219 anteprime
+del corpus; 991 pubblicati invariati, humanApproval NOT_RUN, newlyPublished 0.
+[Ricevute della chiusura precedente](https://github.com/AndreaMarro/ardesia/blob/f7d8da4ad21161af299565cb665bf387a2802b70/officina-di-fisica/docs/evidence/launch-followthrough-20261202/README.md) e
+[risultato post-merge esatto](https://github.com/AndreaMarro/ardesia/blob/f7d8da4ad21161af299565cb665bf387a2802b70/officina-di-fisica/docs/evidence/launch-followthrough-20261202/ci/pr369-post-merge-final.json).
+Questi PASS non si trasferiscono agli incrementi seguenti.
 
-**Incremento successore: fruizione dei banchi live**, branch isolato
-`fix/cric-live-bench-20261202`, dalla base canonica `dc54a9a…`.
-Corretti nel consumer composto i quattro difetti residui: comandi mobile
-vicino alla scena, tavola leggibile, didascalia/nome dell'Istante e contatore
-nell'uso libero. Verifica browser locale 26/26, con RED precedente e
-regressione intermedia conservati; codice nativo, modelli e contenuti invariati.
-Leggere [contratto](resource-cases.md#uso-live-su-telefono--incremento-2-dicembre-2026),
-[dossier con review, immagini, comandi e limiti](evidence/live-bench-usability-20261202/README.md)
-e [PR #368](https://github.com/AndreaMarro/ardesia/pull/368) per lo stato
-corrente della head pubblicata `4153d7a7f080d4bbe9f3d74205a5ee208006a0be`.
-Il risultato non attesta efficacia pedagogica, approvazione editoriale,
-compatibilità di tutti i dispositivi o prontezza commerciale complessiva.
+**Lettore responsive:** il difetto riprodotto è l'indice che resta esteso
+dopo un passaggio da desktop a mobile; l'arrivo diretto da telefono aveva già
+il default corretto. La correzione conserva il controllo nativo, la scelta
+manuale, il focus e il passaggio corrente dopo il banco. A 320/390 px il
+titolo passa da 771 a 335 CSS px nel caso misurato. [Dossier](evidence/reader-index-20261202/README.md):
+10/10 scenari mirati, quattro regressioni native, otto test Python e 291
+Node locali. Le prime fixture errate, la baseline corretta e la revisione
+indipendente restano consultabili. Nessun dato di apprendimento aggiunto dal
+test mirato, nessuna nuova preferenza o duplicazione del lettore.
 
-**Incremento commerciale successivo:** `fix/cric-offer-receipt-20261202`,
-dipendente da #368. Il checkout distingue digitale, combinata e soli incontri;
-la ricevuta conserva inclusioni e condizioni dello snapshot originale;
-le inclusioni tra corsi vengono dal catalogo effettivo. [Contratto](commerce-promise.md)
-e [dossier RED/GREEN con review](evidence/commerce-promise-20261202/README.md):
-11/11 controlli browser con due account sintetici, conferma manuale e accesso
-differenziato; sei test di composizione. Nessuna modifica alle autorità native
-di ordini, accessi o pubblicazione. La prova usa 1 EUR fittizio, non verifica
-un pagamento reale né approva prezzi, calendario o capienza. Riconciliare la
-PR e i suoi gate da [#367](https://github.com/AndreaMarro/ardesia/issues/367)
-prima di dichiarare integrazione o distribuzione.
+**Verifica HTTPS della versione:** [PR #370](https://github.com/AndreaMarro/ardesia/pull/370),
+head d2e51e1e336a0af14afbd055e80656a8ac400e98. Il dispatch richiede la SHA
+attesa; lo smoke PR dichiara invece la release effettivamente osservata.
+[Dossier e controprove](evidence/https-version-20261202/README.md).
+Il successore del lettore viene composto sulla head #370 senza modificare
+quella PR: integrazione soltanto dopo i gate della candidata completa e la
+riconciliazione di ancestry/tree. Stato, PR successore e ricevute correnti
+sono collegati da [#367](https://github.com/AndreaMarro/ardesia/issues/367).
+Nessun deploy implicito. Un PASS smoke non attesta la distribuzione della
+nuova versione; il push pin deve fallire se il dominio serve una SHA diversa.
 
-La [mappa di recupero](RECOVERY-MAP-20261202.md#recupero-del-raccordo-documentale-2-dicembre)
-riporta anche la ricognizione autenticata di Studio e Lavagna, rimasta nel
-ramo documentale: il compositore LaTeX/SVG è un candidato a un esperimento
-isolato per i tutor, non una funzione già trasferita in CRIC.
+**Campione Q071 completo:** [proposta e istruzioni di adozione](https://github.com/AndreaMarro/ardesia/blob/ae50e9d1517ba0a79e31dc32ffc94f0e21eb1a1b/officina-di-fisica/docs/evidence/gold-complete-20261202/README.md),
+[revisione distinta](https://github.com/AndreaMarro/ardesia/blob/ae50e9d1517ba0a79e31dc32ffc94f0e21eb1a1b/officina-di-fisica/docs/evidence/gold-complete-20261202/independent-review.md). Sono 29 blocchi, nove
+formule e due figure, realmente provati nel banco autore a 320/390 px senza
+salvare una bozza. Formula breve, derivazione, ipotesi, grafico e confronto
+Q costante/Δp costante; formato numerico, ID e famiglia canonici conservati.
+Esiste già una v2 a scelta multipla nel ramo scientifico avanzato: riconciliarla
+prima dell'adozione, senza inventare una seconda v2 o ereditare i suoi PASS.
+Nessuna versione assegnata, approvazione umana o pubblicazione. Il consumer
+studente della nuova soluzione è NOT_RUN. I file originali e i tentativi
+precedenti sono conservati con manifest, confronto per campo e screenshot.
 
-La precedente continuità **caso → lezione → pratica → recupero → ritorno** è
-ora nel ramo di prodotto tramite #366. Il [dossier storico](evidence/collection-continuity-20261202/README.md)
-conserva provenienza, primi FAIL e controlli; i suoi riferimenti a PR DRAFT,
-blocchi di autenticazione e CI in corso descrivono quelle rilevazioni.
-Non ripartire dai vecchi branch di lavoro né rifare le correzioni già integrate.
+**Continuità della memoria:** in questa ripresa sono stati recuperati anche
+riepiloghi pertinenti delle chat degli ultimi tre giorni; non sono trascrizioni
+integrali. Confermano il mandato e la distinzione tra ipotesi e offerta
+approvata, senza definire nuovi prezzi, calendario o capienza. La
+[mappa di recupero](RECOVERY-MAP-20261202.md#recupero-del-raccordo-documentale-2-dicembre)
+e le [provenienze Next/Studio](https://github.com/AndreaMarro/ardesia/blob/f7d8da4ad21161af299565cb665bf387a2802b70/officina-di-fisica/docs/evidence/launch-followthrough-20261202/reuse-provenance/README.md)
+restano il punto di partenza del riuso tutor/MCP. Nessun porting o secondo
+stato applicativo introdotto. Il ramo documentale conserva prove e ricerca;
+la base del prossimo codice deve essere il canone effettivo.
 
 ## Ordine di lettura minimo
 1. [Nuova direttiva di lancio, P0 e criteri](LAUNCH-20261202.md): 10 dicembre 2026; il pilot umano non è prerequisito commerciale, il gate editoriale resta.
@@ -71,6 +76,9 @@ Non ripartire dai vecchi branch di lavoro né rifare le correzioni già integrat
 | Fruizione del banco live | [contratto](resource-cases.md#uso-live-su-telefono--incremento-2-dicembre-2026), [dossier](evidence/live-bench-usability-20261202/README.md) | [helper](../multidiscipline/static/js/risorse-usabilita.js), [composizione](../multidiscipline/resource_frontend.py), [stili](../multidiscipline/static/risorse.css) | [browser-resource-usability](../tests/browser-resource-usability.mjs): 320/390 px, font effettivo, bozza Istante, resize, concentrazione, percorso guidato |
 | Strumenti live/casi portabili | [resource-cases](resource-cases.md), [recupero](RECOVERY-MAP-20261202.md) | [resource_cases.py](../multidiscipline/resource_cases.py), [resource_frontend.py](../multidiscipline/resource_frontend.py), [risorse-stato.js](../multidiscipline/static/js/risorse-stato.js), [modello tubo](../static/js/banchi/modelli/tubo.js) | [test_resource_cases](../tests/test_resource_cases.py), [test_resource_composition](../tests/test_resource_composition.py), [browser-resources](../tests/browser-resources.mjs); condivisione, stessa versione, revoca, stato |
 | Qualità di spiegazioni, rapidità e profondità | [rubrica e gold](LAUNCH-20261202.md), [identità](identita-visiva.md) | [lettore](../static/js/lettura.js), [README](../README.md); individuare i consumer del quesito e l'edizione pubblicabile prima di editare | [lettura.test.js](../tests/lettura.test.js); esempio breve/completo, controcalcolo, grafici/figure, prova di trasferimento |
+| Lettura mobile e ritorno dal banco | [contratto](verifica-prodotto/lettura.md#indice-responsive-nel-consumer-cric--2-dicembre-2026), [dossier](evidence/reader-index-20261202/README.md) | [helper indice](../multidiscipline/static/js/lettore-indice.js), [composizione](../multidiscipline/frontend.py) | [browser](../tests/browser-reader-index.mjs), [ancore](../tests/test_reader_index_composition.py); resize, tastiera, focus, stessa copia e nessun ledger implicito |
+| Spiegazione completa Q071 | [proposta](https://github.com/AndreaMarro/ardesia/blob/ae50e9d1517ba0a79e31dc32ffc94f0e21eb1a1b/officina-di-fisica/docs/evidence/gold-complete-20261202/README.md), [confronto canonico/avanzato](https://github.com/AndreaMarro/ardesia/blob/ae50e9d1517ba0a79e31dc32ffc94f0e21eb1a1b/officina-di-fisica/docs/evidence/gold-complete-20261202/comparison/field-comparison.json) | [payload non versionato](https://github.com/AndreaMarro/ardesia/blob/ae50e9d1517ba0a79e31dc32ffc94f0e21eb1a1b/officina-di-fisica/docs/evidence/gold-complete-20261202/candidate-Q071.json), [review](https://github.com/AndreaMarro/ardesia/blob/ae50e9d1517ba0a79e31dc32ffc94f0e21eb1a1b/officina-di-fisica/docs/evidence/gold-complete-20261202/independent-review.md) | [preview autore](https://github.com/AndreaMarro/ardesia/blob/ae50e9d1517ba0a79e31dc32ffc94f0e21eb1a1b/officina-di-fisica/docs/evidence/gold-complete-20261202/preview/report.json); nuova adozione e prova studente ancora da svolgere |
+| Versione pubblica verificabile | [procedura](verifica-prodotto/pubblicazione-vercel.md), [dossier](evidence/https-version-20261202/README.md) | [contratto HTTPS](../tests/https-release-contract.mjs), [consumer](../tests/browser-pubblicazione.mjs), [workflow](../../.github/workflows/officina-https.yml) | [controprove](../tests/https-release.test.js); distinguere test, release osservata e SHA attesa |
 | Continuità, diario e adattatività | [adaptive-policy](adaptive-policy.md), #343 e #365 | [study.py](../multidiscipline/study.py), [pack.py](../multidiscipline/pack.py), [editions.py](../multidiscipline/editions.py) | [browser-discipline](../tests/browser-discipline.mjs), [contratti](../multidiscipline/contracts/); distinguere Fisica nativa da multidiscipline, non duplicare ledger |
 | Riferimento al caso lungo lo studio | [contratto](resource-cases.md), [ricevuta 2 dicembre](evidence/collection-continuity-20261202/README.md) | [risorse-contesto.js](../multidiscipline/static/js/risorse-contesto.js), [composizione pratica](../multidiscipline/frontend.py) | [test route](../tests/resource-context.test.js), [browser risorse](../tests/browser-resources.mjs), [pratica nativa](../tests/browser-resource-native-context.mjs); query, history, bozze, revoca, sessione e ledger |
 | Accessi, corsi, acquisto | [ricognizione e dati da confermare](COMMERCIAL-READINESS-20261202.md), [contratto della promessa](commerce-promise.md), [guida autore](guida-autore.md) | [presentazione](../multidiscipline/static/js/commerce-promise.js), [composizione](../multidiscipline/frontend.py), [autorità ordini](../server/application/orders.py), [edizioni](../multidiscipline/editions.py) | [browser-commerce-promise](../tests/browser-commerce-promise.mjs), [test composizione](../tests/test_commerce_composition.py), [dossier](evidence/commerce-promise-20261202/README.md): snapshot, tipi di offerta, isolamento e cambio account; nessun pagamento reale |
@@ -79,7 +87,7 @@ Non ripartire dai vecchi branch di lavoro né rifare le correzioni già integrat
 | MCP e provider AI | [radar](RESEARCH-RADAR-20261202.md), [recupero](RECOVERY-MAP-20261202.md), [contratti attuali](discipline-e-convergenza.md) | [contratti](../multidiscipline/contracts/); [MCP Next](https://github.com/AndreaMarro/ardesia-next/blob/main/packages/mcp-core/README.md), [Creator ADR](https://github.com/AndreaMarro/ardesia-next/blob/main/docs/adr/0015-open-creator-studio.md) | test isolati read-only, scope/revoca, modello e permessi; nessun vincolo provider e nessuna integrazione già certificata |
 
 ## Registro aperto e proprietà
-- P0: perimetro pubblicabile/approvazioni; flussi essenziali, esempio gold, offerta realmente erogabile e live; integrazione coerente del corpus solo con evidenza esatta. La continuità è integrata con #366; i banchi live (#368) e la fedeltà della ricevuta hanno prove proprie. Leggere le relative PR prima di dichiararne CI, integrazione o distribuzione. La correzione commerciale non configura prezzi, calendario e capienza. Il lettore mobile mantiene inoltre un indice lungo: confrontarlo nel prossimo intervento sui contenitori.
+- P0: perimetro pubblicabile/approvazioni; flussi essenziali, esempio gold, offerta realmente erogabile e live; integrazione coerente del corpus solo con evidenza esatta. La continuità è integrata con #366; i banchi live (#368) e la fedeltà della ricevuta hanno prove proprie. Leggere le relative PR prima di dichiararne CI, integrazione o distribuzione. La correzione commerciale non configura prezzi, calendario e capienza. Il difetto responsive dell’indice è riprodotto e corretto nel nuovo incremento, con gate propri. Resta distinto il ritorno esplicito dalla spiegazione alla run e al contenitore C6: preservare autorità della run e contesto privato, senza inserirli nel link pubblico del caso.
 - P1: secondo caso riproducibile, export e integrazione leggera tutor, preferenze, ricerca di mercato e confronto di strumenti.
 - R&D: artifact portabile (contratto esistente + Creator), desktop/voce/MCP Apps, alternative locali/cloud, altre discipline. JEV/Timestral non identificati con certezza; ampliare l'inventario.
 - Aggiornare decisioni, prove, rischio e link nelle issue/PR e doc esistenti. Annotazioni nel codice devono indicare invarianti e rimandare alla fonte; non trasformare commenti in un backlog duplicato. Per riprendere il nuovo incremento leggere anche [NEXT-SESSION-PROMPT](../../docs/ops/NEXT-SESSION-PROMPT.md) e l'ultima voce del [RUNLOG](../../docs/ops/ARDESIA-RUNLOG.md), distinguendo consegna locale e remoto.

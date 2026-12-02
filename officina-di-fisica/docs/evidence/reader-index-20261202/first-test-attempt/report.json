@@ -1,0 +1,239 @@
+{
+  "startedAt": "2026-12-02T16:10:28.223Z",
+  "status": "FAIL",
+  "checks": [
+    {
+      "label": "Desktop to mobile closes the untouched index without changing links or case",
+      "status": "FAIL",
+      "message": "The index must follow the mobile layout after resize\n\ntrue !== false\n"
+    },
+    {
+      "label": "The existing layout boundary is 640/641 CSS px",
+      "status": "FAIL",
+      "message": "Expected values to be strictly equal:\n\ntrue !== false\n"
+    },
+    {
+      "label": "Enter and Space preserve deliberate disclosure across viewport changes",
+      "status": "FAIL",
+      "message": "Expected values to be strictly equal:\n\nfalse !== true\n"
+    },
+    {
+      "label": "A focused index link remains visible until focus leaves the index",
+      "status": "FAIL",
+      "message": "Expected values to be strictly equal:\n\nfalse !== true\n"
+    },
+    {
+      "label": "A pending close respects the latest viewport and summary activation",
+      "status": "FAIL",
+      "message": "Expected values to be strictly equal:\n\nfalse !== true\n"
+    },
+    {
+      "label": "Retained reading steps and focus survive two bench returns; automatic resize still works",
+      "status": "FAIL",
+      "message": "locator.click: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.reader a[href^=\"#banco/LAB3D-04/\"]').first()\u001b[22m\n\u001b[2m    - locator resolved to <a href=\"#banco/LAB3D-04/materiale%2FC2-L008%2FC2%3Fcaso%3DeyJzY2hlbWEiOiJjcmljLnJlc291cmNlLWNhc2UvMSIsInJlc291cmNlIjp7ImlkIjoiTEFCM0QtMDQiLCJ2ZXJzaW9uIjoxLCJzaGEyNTYiOiI4YWU1MDUxM2I2MjIyMzdlOTM0ZjJjMjMyZjU5NTdmOTczMzU0NGM5NDVkOTc5MTY2YjY4Mzc0ZWY4NDVmNjBiIn0sIm1vZGVsIjp7ImlkIjoidHVibyIsInNoYTI1NiI6IjM3MGI2YTA4NzI1YzZlY2RiNzM4YzFkYmU3ODcwNDQ1NDEyYTY0MmRlYzgxNzgxNDhkODBhZTIxYmEwOTYzNDcifSwicGFyYW1ldGVycyI6eyJkcCI6ODAsImZsb3ciOjEsImxlbmd0aCI6MjAsIm1vZGUiOiJwcmVzc3VyZSIsIm11Ijo0LCJwcm9iZSI6MC41LCJyIj…>…</a>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    29 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+    },
+    {
+      "label": "A deliberate disclosure survives the native bench fragment round trip",
+      "status": "FAIL",
+      "message": "Expected values to be strictly equal:\n\ntrue !== false\n"
+    },
+    {
+      "label": "Leaving the reader retires its responsive behavior and preserves the course route",
+      "status": "FAIL",
+      "message": "Expected values to be strictly equal:\n\n1 !== 0\n"
+    },
+    {
+      "label": "Reader concentration and print retain all editorial blocks",
+      "status": "FAIL",
+      "message": "locator.check: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByLabel('Concentrazione', { exact: true })\u001b[22m\n"
+    },
+    {
+      "label": "Navigation, resizing and disclosure write no learning result or edition",
+      "status": "PASS"
+    }
+  ],
+  "measurements": [
+    {
+      "label": "desktop-initial",
+      "width": 1280,
+      "open": true,
+      "titleTop": 234.09375,
+      "indexHeight": 585.5625,
+      "overflow": 0,
+      "links": [
+        {
+          "href": "#materiale/C2-L001/C2?caso=eyJzY2hlbWEiOiJjcmljLnJlc291cmNlLWNhc2UvMSIsInJlc291cmNlIjp7ImlkIjoiTEFCM0QtMDQiLCJ2ZXJzaW9uIjoxLCJzaGEyNTYiOiI4YWU1MDUxM2I2MjIyMzdlOTM0ZjJjMjMyZjU5NTdmOTczMzU0NGM5NDVkOTc5MTY2YjY4Mzc0ZWY4NDVmNjBiIn0sIm1vZGVsIjp7ImlkIjoidHVibyIsInNoYTI1NiI6IjM3MGI2YTA4NzI1YzZlY2RiNzM4YzFkYmU3ODcwNDQ1NDEyYTY0MmRlYzgxNzgxNDhkODBhZTIxYmEwOTYzNDcifSwicGFyYW1ldGVycyI6eyJkcCI6ODAsImZsb3ciOjEsImxlbmd0aCI6MjAsIm1vZGUiOiJwcmVzc3VyZSIsIm11Ijo0LCJwcm9iZSI6MC41LCJyIjoyLjJ9LCJ0aW1lIjowLCJ2aWV3IjoiZGlhZ3JhbSJ9",
+          "current": null
+        },
+        {
+          "href": "#materiale/C2-L002/C2?caso=eyJzY2hlbWEiOiJjcmljLnJlc291cmNlLWNhc2UvMSIsInJlc291cmNlIjp7ImlkIjoiTEFCM0QtMDQiLCJ2ZXJzaW9uIjoxLCJzaGEyNTYiOiI4YWU1MDUxM2I2MjIyMzdlOTM0ZjJjMjMyZjU5NTdmOTczMzU0NGM5NDVkOTc5MTY2YjY4Mzc0ZWY4NDVmNjBiIn0sIm1vZGVsIjp7ImlkIjoidHVibyIsInNoYTI1NiI6IjM3MGI2YTA4NzI1YzZlY2RiNzM4YzFkYmU3ODcwNDQ1NDEyYTY0MmRlYzgxNzgxNDhkODBhZTIxYmEwOTYzNDcifSwicGFyYW1ldGVycyI6eyJkcCI6ODAsImZsb3ciOjEsImxlbmd0aCI6MjAsIm1vZGUiOiJwcmVzc3VyZSIsIm11Ijo0LCJwcm9iZSI6MC41LCJyIjoyLjJ9LCJ0aW1lIjowLCJ2aWV3IjoiZGlhZ3JhbSJ9",
+          "current": null
+        },
+        {
+          "href": "#materiale/C2-L003/C2?caso=eyJzY2hlbWEiOiJjcmljLnJlc291cmNlLWNhc2UvMSIsInJlc291cmNlIjp7ImlkIjoiTEFCM0QtMDQiLCJ2ZXJzaW9uIjoxLCJzaGEyNTYiOiI4YWU1MDUxM2I2MjIyMzdlOTM0ZjJjMjMyZjU5NTdmOTczMzU0NGM5NDVkOTc5MTY2YjY4Mzc0ZWY4NDVmNjBiIn0sIm1vZGVsIjp7ImlkIjoidHVibyIsInNoYTI1NiI6IjM3MGI2YTA4NzI1YzZlY2RiNzM4YzFkYmU3ODcwNDQ1NDEyYTY0MmRlYzgxNzgxNDhkODBhZTIxYmEwOTYzNDcifSwicGFyYW1ldGVycyI6eyJkcCI6ODAsImZsb3ciOjEsImxlbmd0aCI6MjAsIm1vZGUiOiJwcmVzc3VyZSIsIm11Ijo0LCJwcm9iZSI6MC41LCJyIjoyLjJ9LCJ0aW1lIjowLCJ2aWV3IjoiZGlhZ3JhbSJ9",
+          "current": null
+        },
+        {
+          "href": "#materiale/C2-L004/C2?caso=eyJzY2hlbWEiOiJjcmljLnJlc291cmNlLWNhc2UvMSIsInJlc291cmNlIjp7ImlkIjoiTEFCM0QtMDQiLCJ2ZXJzaW9uIjoxLCJzaGEyNTYiOiI4YWU1MDUxM2I2MjIyMzdlOTM0ZjJjMjMyZjU5NTdmOTczMzU0NGM5NDVkOTc5MTY2YjY4Mzc0ZWY4NDVmNjBiIn0sIm1vZGVsIjp7ImlkIjoidHVibyIsInNoYTI1NiI6IjM3MGI2YTA4NzI1YzZlY2RiNzM4YzFkYmU3ODcwNDQ1NDEyYTY0MmRlYzgxNzgxNDhkODBhZTIxYmEwOTYzNDcifSwicGFyYW1ldGVycyI6eyJkcCI6ODAsImZsb3ciOjEsImxlbmd0aCI6MjAsIm1vZGUiOiJwcmVzc3VyZSIsIm11Ijo0LCJwcm9iZSI6MC41LCJyIjoyLjJ9LCJ0aW1lIjowLCJ2aWV3IjoiZGlhZ3JhbSJ9",
+          "current": null
+        },
+        {
+          "href": "#materiale/C2-L005/C2?caso=eyJzY2hlbWEiOiJjcmljLnJlc291cmNlLWNhc2UvMSIsInJlc291cmNlIjp7ImlkIjoiTEFCM0QtMDQiLCJ2ZXJzaW9uIjoxLCJzaGEyNTYiOiI4YWU1MDUxM2I2MjIyMzdlOTM0ZjJjMjMyZjU5NTdmOTczMzU0NGM5NDVkOTc5MTY2YjY4Mzc0ZWY4NDVmNjBiIn0sIm1vZGVsIjp7ImlkIjoidHVibyIsInNoYTI1NiI6IjM3MGI2YTA4NzI1YzZlY2RiNzM4YzFkYmU3ODcwNDQ1NDEyYTY0MmRlYzgxNzgxNDhkODBhZTIxYmEwOTYzNDcifSwicGFyYW1ldGVycyI6eyJkcCI6ODAsImZsb3ciOjEsImxlbmd0aCI6MjAsIm1vZGUiOiJwcmVzc3VyZSIsIm11Ijo0LCJwcm9iZSI6MC41LCJyIjoyLjJ9LCJ0aW1lIjowLCJ2aWV3IjoiZGlhZ3JhbSJ9",
+          "current": null
+        },
+        {
+          "href": "#materiale/C2-L006/C2?caso=eyJzY2hlbWEiOiJjcmljLnJlc291cmNlLWNhc2UvMSIsInJlc291cmNlIjp7ImlkIjoiTEFCM0QtMDQiLCJ2ZXJzaW9uIjoxLCJzaGEyNTYiOiI4YWU1MDUxM2I2MjIyMzdlOTM0ZjJjMjMyZjU5NTdmOTczMzU0NGM5NDVkOTc5MTY2YjY4Mzc0ZWY4NDVmNjBiIn0sIm1vZGVsIjp7ImlkIjoidHVibyIsInNoYTI1NiI6IjM3MGI2YTA4NzI1YzZlY2RiNzM4YzFkYmU3ODcwNDQ1NDEyYTY0MmRlYzgxNzgxNDhkODBhZTIxYmEwOTYzNDcifSwicGFyYW1ldGVycyI6eyJkcCI6ODAsImZsb3ciOjEsImxlbmd0aCI6MjAsIm1vZGUiOiJwcmVzc3VyZSIsIm11Ijo0LCJwcm9iZSI6MC41LCJyIjoyLjJ9LCJ0aW1lIjowLCJ2aWV3IjoiZGlhZ3JhbSJ9",
+          "current": null
+        },
+        {
+          "href": "#materiale/C2-L007/C2?caso=eyJzY2hlbWEiOiJjcmljLnJlc291cmNlLWNhc2UvMSIsInJlc291cmNlIjp7ImlkIjoiTEFCM0QtMDQiLCJ2ZXJzaW9uIjoxLCJzaGEyNTYiOiI4YWU1MDUxM2I2MjIyMzdlOTM0ZjJjMjMyZjU5NTdmOTczMzU0NGM5NDVkOTc5MTY2YjY4Mzc0ZWY4NDVmNjBiIn0sIm1vZGVsIjp7ImlkIjoidHVibyIsInNoYTI1NiI6IjM3MGI2YTA4NzI1YzZlY2RiNzM4YzFkYmU3ODcwNDQ1NDEyYTY0MmRlYzgxNzgxNDhkODBhZTIxYmEwOTYzNDcifSwicGFyYW1ldGVycyI6eyJkcCI6ODAsImZsb3ciOjEsImxlbmd0aCI6MjAsIm1vZGUiOiJwcmVzc3VyZSIsIm11Ijo0LCJwcm9iZSI6MC41LCJyIjoyLjJ9LCJ0aW1lIjowLCJ2aWV3IjoiZGlhZ3JhbSJ9",
+          "current": null
+        },
+        {
+          "href": "#materiale/C2-L008/C2?caso=eyJzY2hlbWEiOiJjcmljLnJlc291cmNlLWNhc2UvMSIsInJlc291cmNlIjp7ImlkIjoiTEFCM0QtMDQiLCJ2ZXJzaW9uIjoxLCJzaGEyNTYiOiI4YWU1MDUxM2I2MjIyMzdlOTM0ZjJjMjMyZjU5NTdmOTczMzU0NGM5NDVkOTc5MTY2YjY4Mzc0ZWY4NDVmNjBiIn0sIm1vZGVsIjp7ImlkIjoidHVibyIsInNoYTI1NiI6IjM3MGI2YTA4NzI1YzZlY2RiNzM4YzFkYmU3ODcwNDQ1NDEyYTY0MmRlYzgxNzgxNDhkODBhZTIxYmEwOTYzNDcifSwicGFyYW1ldGVycyI6eyJkcCI6ODAsImZsb3ciOjEsImxlbmd0aCI6MjAsIm1vZGUiOiJwcmVzc3VyZSIsIm11Ijo0LCJwcm9iZSI6MC41LCJyIjoyLjJ9LCJ0aW1lIjowLCJ2aWV3IjoiZGlhZ3JhbSJ9",
+          "current": "location"
+        },
+        {
+          "href": "#materiale/C2-L009/C2?caso=eyJzY2hlbWEiOiJjcmljLnJlc291cmNlLWNhc2UvMSIsInJlc291cmNlIjp7ImlkIjoiTEFCM0QtMDQiLCJ2ZXJzaW9uIjoxLCJzaGEyNTYiOiI4YWU1MDUxM2I2MjIyMzdlOTM0ZjJjMjMyZjU5NTdmOTczMzU0NGM5NDVkOTc5MTY2YjY4Mzc0ZWY4NDVmNjBiIn0sIm1vZGVsIjp7ImlkIjoidHVibyIsInNoYTI1NiI6IjM3MGI2YTA4NzI1YzZlY2RiNzM4YzFkYmU3ODcwNDQ1NDEyYTY0MmRlYzgxNzgxNDhkODBhZTIxYmEwOTYzNDcifSwicGFyYW1ldGVycyI6eyJkcCI6ODAsImZsb3ciOjEsImxlbmd0aCI6MjAsIm1vZGUiOiJwcmVzc3VyZSIsIm11Ijo0LCJwcm9iZSI6MC41LCJyIjoyLjJ9LCJ0aW1lIjowLCJ2aWV3IjoiZGlhZ3JhbSJ9",
+          "current": null
+        },
+        {
+          "href": "#materiale/C2-L010/C2?caso=eyJzY2hlbWEiOiJjcmljLnJlc291cmNlLWNhc2UvMSIsInJlc291cmNlIjp7ImlkIjoiTEFCM0QtMDQiLCJ2ZXJzaW9uIjoxLCJzaGEyNTYiOiI4YWU1MDUxM2I2MjIyMzdlOTM0ZjJjMjMyZjU5NTdmOTczMzU0NGM5NDVkOTc5MTY2YjY4Mzc0ZWY4NDVmNjBiIn0sIm1vZGVsIjp7ImlkIjoidHVibyIsInNoYTI1NiI6IjM3MGI2YTA4NzI1YzZlY2RiNzM4YzFkYmU3ODcwNDQ1NDEyYTY0MmRlYzgxNzgxNDhkODBhZTIxYmEwOTYzNDcifSwicGFyYW1ldGVycyI6eyJkcCI6ODAsImZsb3ciOjEsImxlbmd0aCI6MjAsIm1vZGUiOiJwcmVzc3VyZSIsIm11Ijo0LCJwcm9iZSI6MC41LCJyIjoyLjJ9LCJ0aW1lIjowLCJ2aWV3IjoiZGlhZ3JhbSJ9",
+          "current": null
+        }
+      ]
+    },
+    {
+      "label": "desktop-to-390",
+      "width": 390,
+      "open": true,
+      "titleTop": 771.328125,
+      "indexHeight": 477.90625,
+      "overflow": 0,
+      "links": [
+        {
+          "href": "#materiale/C2-L001/C2?caso=eyJzY2hlbWEiOiJjcmljLnJlc291cmNlLWNhc2UvMSIsInJlc291cmNlIjp7ImlkIjoiTEFCM0QtMDQiLCJ2ZXJzaW9uIjoxLCJzaGEyNTYiOiI4YWU1MDUxM2I2MjIyMzdlOTM0ZjJjMjMyZjU5NTdmOTczMzU0NGM5NDVkOTc5MTY2YjY4Mzc0ZWY4NDVmNjBiIn0sIm1vZGVsIjp7ImlkIjoidHVibyIsInNoYTI1NiI6IjM3MGI2YTA4NzI1YzZlY2RiNzM4YzFkYmU3ODcwNDQ1NDEyYTY0MmRlYzgxNzgxNDhkODBhZTIxYmEwOTYzNDcifSwicGFyYW1ldGVycyI6eyJkcCI6ODAsImZsb3ciOjEsImxlbmd0aCI6MjAsIm1vZGUiOiJwcmVzc3VyZSIsIm11Ijo0LCJwcm9iZSI6MC41LCJyIjoyLjJ9LCJ0aW1lIjowLCJ2aWV3IjoiZGlhZ3JhbSJ9",
+          "current": null
+        },
+        {
+          "href": "#materiale/C2-L002/C2?caso=eyJzY2hlbWEiOiJjcmljLnJlc291cmNlLWNhc2UvMSIsInJlc291cmNlIjp7ImlkIjoiTEFCM0QtMDQiLCJ2ZXJzaW9uIjoxLCJzaGEyNTYiOiI4YWU1MDUxM2I2MjIyMzdlOTM0ZjJjMjMyZjU5NTdmOTczMzU0NGM5NDVkOTc5MTY2YjY4Mzc0ZWY4NDVmNjBiIn0sIm1vZGVsIjp7ImlkIjoidHVibyIsInNoYTI1NiI6IjM3MGI2YTA4NzI1YzZlY2RiNzM4YzFkYmU3ODcwNDQ1NDEyYTY0MmRlYzgxNzgxNDhkODBhZTIxYmEwOTYzNDcifSwicGFyYW1ldGVycyI6eyJkcCI6ODAsImZsb3ciOjEsImxlbmd0aCI6MjAsIm1vZGUiOiJwcmVzc3VyZSIsIm11Ijo0LCJwcm9iZSI6MC41LCJyIjoyLjJ9LCJ0aW1lIjowLCJ2aWV3IjoiZGlhZ3JhbSJ9",
+          "current": null
+        },
+        {
+          "href": "#materiale/C2-L003/C2?caso=eyJzY2hlbWEiOiJjcmljLnJlc291cmNlLWNhc2UvMSIsInJlc291cmNlIjp7ImlkIjoiTEFCM0QtMDQiLCJ2ZXJzaW9uIjoxLCJzaGEyNTYiOiI4YWU1MDUxM2I2MjIyMzdlOTM0ZjJjMjMyZjU5NTdmOTczMzU0NGM5NDVkOTc5MTY2YjY4Mzc0ZWY4NDVmNjBiIn0sIm1vZGVsIjp7ImlkIjoidHVibyIsInNoYTI1NiI6IjM3MGI2YTA4NzI1YzZlY2RiNzM4YzFkYmU3ODcwNDQ1NDEyYTY0MmRlYzgxNzgxNDhkODBhZTIxYmEwOTYzNDcifSwicGFyYW1ldGVycyI6eyJkcCI6ODAsImZsb3ciOjEsImxlbmd0aCI6MjAsIm1vZGUiOiJwcmVzc3VyZSIsIm11Ijo0LCJwcm9iZSI6MC41LCJyIjoyLjJ9LCJ0aW1lIjowLCJ2aWV3IjoiZGlhZ3JhbSJ9",
+          "current": null
+        },
+        {
+          "href": "#materiale/C2-L004/C2?caso=eyJzY2hlbWEiOiJjcmljLnJlc291cmNlLWNhc2UvMSIsInJlc291cmNlIjp7ImlkIjoiTEFCM0QtMDQiLCJ2ZXJzaW9uIjoxLCJzaGEyNTYiOiI4YWU1MDUxM2I2MjIyMzdlOTM0ZjJjMjMyZjU5NTdmOTczMzU0NGM5NDVkOTc5MTY2YjY4Mzc0ZWY4NDVmNjBiIn0sIm1vZGVsIjp7ImlkIjoidHVibyIsInNoYTI1NiI6IjM3MGI2YTA4NzI1YzZlY2RiNzM4YzFkYmU3ODcwNDQ1NDEyYTY0MmRlYzgxNzgxNDhkODBhZTIxYmEwOTYzNDcifSwicGFyYW1ldGVycyI6eyJkcCI6ODAsImZsb3ciOjEsImxlbmd0aCI6MjAsIm1vZGUiOiJwcmVzc3VyZSIsIm11Ijo0LCJwcm9iZSI6MC41LCJyIjoyLjJ9LCJ0aW1lIjowLCJ2aWV3IjoiZGlhZ3JhbSJ9",
+          "current": null
+        },
+        {
+          "href": "#materiale/C2-L005/C2?caso=eyJzY2hlbWEiOiJjcmljLnJlc291cmNlLWNhc2UvMSIsInJlc291cmNlIjp7ImlkIjoiTEFCM0QtMDQiLCJ2ZXJzaW9uIjoxLCJzaGEyNTYiOiI4YWU1MDUxM2I2MjIyMzdlOTM0ZjJjMjMyZjU5NTdmOTczMzU0NGM5NDVkOTc5MTY2YjY4Mzc0ZWY4NDVmNjBiIn0sIm1vZGVsIjp7ImlkIjoidHVibyIsInNoYTI1NiI6IjM3MGI2YTA4NzI1YzZlY2RiNzM4YzFkYmU3ODcwNDQ1NDEyYTY0MmRlYzgxNzgxNDhkODBhZTIxYmEwOTYzNDcifSwicGFyYW1ldGVycyI6eyJkcCI6ODAsImZsb3ciOjEsImxlbmd0aCI6MjAsIm1vZGUiOiJwcmVzc3VyZSIsIm11Ijo0LCJwcm9iZSI6MC41LCJyIjoyLjJ9LCJ0aW1lIjowLCJ2aWV3IjoiZGlhZ3JhbSJ9",
+          "current": null
+        },
+        {
+          "href": "#materiale/C2-L006/C2?caso=eyJzY2hlbWEiOiJjcmljLnJlc291cmNlLWNhc2UvMSIsInJlc291cmNlIjp7ImlkIjoiTEFCM0QtMDQiLCJ2ZXJzaW9uIjoxLCJzaGEyNTYiOiI4YWU1MDUxM2I2MjIyMzdlOTM0ZjJjMjMyZjU5NTdmOTczMzU0NGM5NDVkOTc5MTY2YjY4Mzc0ZWY4NDVmNjBiIn0sIm1vZGVsIjp7ImlkIjoidHVibyIsInNoYTI1NiI6IjM3MGI2YTA4NzI1YzZlY2RiNzM4YzFkYmU3ODcwNDQ1NDEyYTY0MmRlYzgxNzgxNDhkODBhZTIxYmEwOTYzNDcifSwicGFyYW1ldGVycyI6eyJkcCI6ODAsImZsb3ciOjEsImxlbmd0aCI6MjAsIm1vZGUiOiJwcmVzc3VyZSIsIm11Ijo0LCJwcm9iZSI6MC41LCJyIjoyLjJ9LCJ0aW1lIjowLCJ2aWV3IjoiZGlhZ3JhbSJ9",
+          "current": null
+        },
+        {
+          "href": "#materiale/C2-L007/C2?caso=eyJzY2hlbWEiOiJjcmljLnJlc291cmNlLWNhc2UvMSIsInJlc291cmNlIjp7ImlkIjoiTEFCM0QtMDQiLCJ2ZXJzaW9uIjoxLCJzaGEyNTYiOiI4YWU1MDUxM2I2MjIyMzdlOTM0ZjJjMjMyZjU5NTdmOTczMzU0NGM5NDVkOTc5MTY2YjY4Mzc0ZWY4NDVmNjBiIn0sIm1vZGVsIjp7ImlkIjoidHVibyIsInNoYTI1NiI6IjM3MGI2YTA4NzI1YzZlY2RiNzM4YzFkYmU3ODcwNDQ1NDEyYTY0MmRlYzgxNzgxNDhkODBhZTIxYmEwOTYzNDcifSwicGFyYW1ldGVycyI6eyJkcCI6ODAsImZsb3ciOjEsImxlbmd0aCI6MjAsIm1vZGUiOiJwcmVzc3VyZSIsIm11Ijo0LCJwcm9iZSI6MC41LCJyIjoyLjJ9LCJ0aW1lIjowLCJ2aWV3IjoiZGlhZ3JhbSJ9",
+          "current": null
+        },
+        {
+          "href": "#materiale/C2-L008/C2?caso=eyJzY2hlbWEiOiJjcmljLnJlc291cmNlLWNhc2UvMSIsInJlc291cmNlIjp7ImlkIjoiTEFCM0QtMDQiLCJ2ZXJzaW9uIjoxLCJzaGEyNTYiOiI4YWU1MDUxM2I2MjIyMzdlOTM0ZjJjMjMyZjU5NTdmOTczMzU0NGM5NDVkOTc5MTY2YjY4Mzc0ZWY4NDVmNjBiIn0sIm1vZGVsIjp7ImlkIjoidHVibyIsInNoYTI1NiI6IjM3MGI2YTA4NzI1YzZlY2RiNzM4YzFkYmU3ODcwNDQ1NDEyYTY0MmRlYzgxNzgxNDhkODBhZTIxYmEwOTYzNDcifSwicGFyYW1ldGVycyI6eyJkcCI6ODAsImZsb3ciOjEsImxlbmd0aCI6MjAsIm1vZGUiOiJwcmVzc3VyZSIsIm11Ijo0LCJwcm9iZSI6MC41LCJyIjoyLjJ9LCJ0aW1lIjowLCJ2aWV3IjoiZGlhZ3JhbSJ9",
+          "current": "location"
+        },
+        {
+          "href": "#materiale/C2-L009/C2?caso=eyJzY2hlbWEiOiJjcmljLnJlc291cmNlLWNhc2UvMSIsInJlc291cmNlIjp7ImlkIjoiTEFCM0QtMDQiLCJ2ZXJzaW9uIjoxLCJzaGEyNTYiOiI4YWU1MDUxM2I2MjIyMzdlOTM0ZjJjMjMyZjU5NTdmOTczMzU0NGM5NDVkOTc5MTY2YjY4Mzc0ZWY4NDVmNjBiIn0sIm1vZGVsIjp7ImlkIjoidHVibyIsInNoYTI1NiI6IjM3MGI2YTA4NzI1YzZlY2RiNzM4YzFkYmU3ODcwNDQ1NDEyYTY0MmRlYzgxNzgxNDhkODBhZTIxYmEwOTYzNDcifSwicGFyYW1ldGVycyI6eyJkcCI6ODAsImZsb3ciOjEsImxlbmd0aCI6MjAsIm1vZGUiOiJwcmVzc3VyZSIsIm11Ijo0LCJwcm9iZSI6MC41LCJyIjoyLjJ9LCJ0aW1lIjowLCJ2aWV3IjoiZGlhZ3JhbSJ9",
+          "current": null
+        },
+        {
+          "href": "#materiale/C2-L010/C2?caso=eyJzY2hlbWEiOiJjcmljLnJlc291cmNlLWNhc2UvMSIsInJlc291cmNlIjp7ImlkIjoiTEFCM0QtMDQiLCJ2ZXJzaW9uIjoxLCJzaGEyNTYiOiI4YWU1MDUxM2I2MjIyMzdlOTM0ZjJjMjMyZjU5NTdmOTczMzU0NGM5NDVkOTc5MTY2YjY4Mzc0ZWY4NDVmNjBiIn0sIm1vZGVsIjp7ImlkIjoidHVibyIsInNoYTI1NiI6IjM3MGI2YTA4NzI1YzZlY2RiNzM4YzFkYmU3ODcwNDQ1NDEyYTY0MmRlYzgxNzgxNDhkODBhZTIxYmEwOTYzNDcifSwicGFyYW1ldGVycyI6eyJkcCI6ODAsImZsb3ciOjEsImxlbmd0aCI6MjAsIm1vZGUiOiJwcmVzc3VyZSIsIm11Ijo0LCJwcm9iZSI6MC41LCJyIjoyLjJ9LCJ0aW1lIjowLCJ2aWV3IjoiZGlhZ3JhbSJ9",
+          "current": null
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "scope": "Composed lesson index, viewport changes, focus, manual disclosure and native bench return",
+  "notChecked": [
+    "Physical device",
+    "Screen reader",
+    "Pedagogical effectiveness",
+    "Editorial approval",
+    "Public HTTPS deployment"
+  ],
+  "head": "3c31fe930efe7ab6cc62a15d8894df9735bdc234",
+  "fingerprintsBefore": {
+    "static/js/app.js": "c60ab19545fe57a15063af5d0c273c65155520a47ff89b1b749f116e2c7bb6c2",
+    "static/js/lettura.js": "8d46cfee6c59121932262b35bfe33f1867ae5f7f7a7d4f2c6f3f83fa8f934c07",
+    "static/js/preferenze-lettura.js": "a6eaa912f021f89e3e443d97990e8f4815fa7299f0ebeab62a48701b888cffdf",
+    "static/style.css": "fefcace756714d571e0126c114649f748bdb96520c94f6b2394cc8dbb9513fb3",
+    "multidiscipline/frontend.py": "564f64ec0dd2ef70be8a9d8d2346a5a735b12f51fde1008df513971c1bf71df9",
+    "multidiscipline/static/js/lettore-indice.js": null,
+    "tests/browser-reader-index.mjs": "7d0ca3cec1bca02895370e3c278ba35bc210d9009e58fd7433f6ae13c229d85c"
+  },
+  "browser": "158.0.8127.0",
+  "ledgerBefore": {
+    "reads": {
+      "count": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "attempts": {
+      "count": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "runs": {
+      "count": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "lab_events": {
+      "count": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "heads": {
+      "count": 991,
+      "sha256": "d4e9ed3731b3bc21cbbb469801012ecd871e961f1be6e84522dda3e474d1107f"
+    },
+    "versions": {
+      "count": 991,
+      "sha256": "212018af335156337c8b340bff04eefae90c1c12a3e46cd6bc7b8b54f54d5c63"
+    }
+  },
+  "ledgerAfter": {
+    "reads": {
+      "count": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "attempts": {
+      "count": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "runs": {
+      "count": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "lab_events": {
+      "count": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "heads": {
+      "count": 991,
+      "sha256": "d4e9ed3731b3bc21cbbb469801012ecd871e961f1be6e84522dda3e474d1107f"
+    },
+    "versions": {
+      "count": 991,
+      "sha256": "212018af335156337c8b340bff04eefae90c1c12a3e46cd6bc7b8b54f54d5c63"
+    }
+  },
+  "fingerprintsAfter": {
+    "static/js/app.js": "c60ab19545fe57a15063af5d0c273c65155520a47ff89b1b749f116e2c7bb6c2",
+    "static/js/lettura.js": "8d46cfee6c59121932262b35bfe33f1867ae5f7f7a7d4f2c6f3f83fa8f934c07",
+    "static/js/preferenze-lettura.js": "a6eaa912f021f89e3e443d97990e8f4815fa7299f0ebeab62a48701b888cffdf",
+    "static/style.css": "fefcace756714d571e0126c114649f748bdb96520c94f6b2394cc8dbb9513fb3",
+    "multidiscipline/frontend.py": "564f64ec0dd2ef70be8a9d8d2346a5a735b12f51fde1008df513971c1bf71df9",
+    "multidiscipline/static/js/lettore-indice.js": null,
+    "tests/browser-reader-index.mjs": "7d0ca3cec1bca02895370e3c278ba35bc210d9009e58fd7433f6ae13c229d85c"
+  },
+  "finishedAt": "2026-12-02T16:11:01.310Z"
+}

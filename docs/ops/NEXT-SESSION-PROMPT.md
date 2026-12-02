@@ -1,3 +1,60 @@
+## CRIC — ripresa aggiornata: lettore, versione HTTPS e campione completo
+
+Snapshot del 2 dicembre 2026. Leggere [START HERE](../../officina-di-fisica/docs/START-HERE-20261202.md)
+e [#367](https://github.com/AndreaMarro/ardesia/issues/367); verificare head,
+writer, check, ancestry e tree prima di scrivere. Canone osservato 3c31fe9…:
+#366/#368/#369 integrate, 14 check push SUCCESS sulla relativa SHA.
+Il mandato resta il lancio del **10 dicembre 2026**, con microcorsi realmente
+erogabili, spiegazioni eccellenti, percorsi semplici e tutor liberi.
+
+Il nuovo lettore ha prove locali 10/10 più quattro regressioni native; il
+contratto HTTPS è nella [#370](https://github.com/AndreaMarro/ardesia/pull/370),
+con 19 controprove locali e smoke PR separato dalla release attesa. Il
+successore del lettore include quella head come parent: la composizione ha
+bisogno dei propri gate, non eredita la CI della dipendenza. [Dossier lettore](../../officina-di-fisica/docs/evidence/reader-index-20261202/README.md)
+e [HTTPS](../../officina-di-fisica/docs/evidence/https-version-20261202/README.md).
+La [proposta completa Q071](https://github.com/AndreaMarro/ardesia/blob/ae50e9d1517ba0a79e31dc32ffc94f0e21eb1a1b/officina-di-fisica/docs/evidence/gold-complete-20261202/README.md) ha preview autore, confronto
+con la v2 avanzata e review distinta; non è una nuova edizione pubblicabile.
+
+### Prossimi cinque task, con primo passo e accettazione
+
+1. **Chiudere l'incremento esatto.** Rileggere #370, il successore collegato
+   da #367 e la head canonica. Se già integrati, non rifare merge o fix.
+   Dipendenze: check terminali reali, review distinta, assenza di writer
+   concorrenti e confronto del tree. Accettazione: merge ordinario e ricevuta
+   sulla nuova SHA; prodotto/corpus separati da HTTPS. Nessun force o bypass.
+2. **Rendere concreta l'offerta del lancio.** Aprire la [scheda commerciale](../../officina-di-fisica/docs/COMMERCIAL-READINESS-20261202.md#6-scheda-dei-dati-da-definire-per-lofferta-di-lancio).
+   Primo passo: associare ogni offerta a corso, materiali autorizzati, tipo,
+   tutor, date, capienza, prezzo e condizioni confermati. I riepiloghi delle
+   chat recenti non approvano le ipotesi 39/55 EUR. Accettazione: inventario
+   e promessa coincidono; prova ordine/accesso autorizzata senza spese.
+3. **Adottare il campione eccellente nella sola autorità editoriale.** Leggere
+   il [confronto Q071](https://github.com/AndreaMarro/ardesia/blob/ae50e9d1517ba0a79e31dc32ffc94f0e21eb1a1b/officina-di-fisica/docs/evidence/gold-complete-20261202/comparison/field-comparison.json) e la [review](https://github.com/AndreaMarro/ardesia/blob/ae50e9d1517ba0a79e31dc32ffc94f0e21eb1a1b/officina-di-fisica/docs/evidence/gold-complete-20261202/independent-review.md).
+   Primo passo: rileggere l'archivio destinatario e riconciliare il formato
+   numerico con cric-c2-l008 avanzato. Dipendenze: base reale, revisione del
+   payload completo e asset, scelta editoriale esplicita. Accettazione:
+   bozza attraverso l'importatore esistente e consumer studente verificato;
+   approvazione e pubblicazione rimangono passaggi distinti.
+4. **Distribuzione e continuità del percorso.** Per il rilascio, seguire la
+   [procedura](../../officina-di-fisica/docs/verifica-prodotto/pubblicazione-vercel.md)
+   autorizzata e il nuovo confronto SHA: nessun deploy autorizzato dal solo
+   merge. Per il prossimo incremento UI, riprodurre pratica → spiegazione
+   → ritorno al quesito e al corso C6. Dipendenze: accesso alla run, stesso
+   tentativo/bozza e contesto privato; nessun ID privato nel caso pubblico.
+   Accettazione con consumer reale, account diverso/ospite e ritorno integro.
+5. **Un solo riuso tutor/MCP isolato.** Partire dalle [provenienze Next/Studio](https://github.com/AndreaMarro/ardesia/blob/f7d8da4ad21161af299565cb665bf387a2802b70/officina-di-fisica/docs/evidence/launch-followthrough-20261202/reuse-provenance/README.md)
+   e dal radar esistente. Primo esperimento: MathLive con font locali →
+   LaTeX → KaTeX CRIC, preservando il testo dopo errore. Dipendenze: licenze,
+   host e rete assente; un solo modello/stato, essenziale ZERO-LLM.
+   Accettazione: apertura, edit, errore e riapertura provati senza sostituire
+   renderer o aggiungere un provider obbligatorio. JEV/Timestral non identificati
+   con certezza: non inventare un'associazione.
+
+Le sezioni seguenti sono snapshot storici. Le vecchie istruzioni che parlano
+ancora di #366/#368/#369 da integrare non sono lo stato corrente.
+
+---
+
 ## CRIC — ripresa del 2 dicembre 2026, promessa e continuità
 
 Leggere [START HERE](../../officina-di-fisica/docs/START-HERE-20261202.md),

@@ -1,0 +1,68 @@
+{
+  "status": "PASS_LOCAL_CONTRACT_ONLY",
+  "observedAt": "2026-12-02T16:13:39.023799+00:00",
+  "baseCommit": "3c31fe930efe7ab6cc62a15d8894df9735bdc234",
+  "node": "v24.22.3",
+  "python": "Python 3.12.16",
+  "yamlVersion": "6.0.3",
+  "tests": 19,
+  "passed": 19,
+  "failed": 0,
+  "sourceSha256": {
+    "tests/browser-pubblicazione.mjs": "124ec9377f2e49661254b5f51fea3fbf831c0f0ee8c4262c440f23232a76e160",
+    "tests/https-release-contract.mjs": "5376d45f290cc793ae517b27e4d0b41e95a56d6592ff38cd0310c8b1c426eced",
+    "tests/https-release.test.js": "fc9bad763283dcac1742e96e25f354405ca50ac4d8a62a756d7fa264ff908336"
+  },
+  "workflowSha256": "2e58696dac99c9e9a805835265f5d3725fdd9637df7d6a8c928957a8b05cc519",
+  "checks": [
+    {
+      "command": [
+        "node",
+        "--test",
+        "tests/https-release.test.js"
+      ],
+      "exitCode": 0,
+      "stdout": "✔ preflight rejects missing expected SHA before attempting browser launch (191.605995ms)\n✔ preflight rejects malformed expected SHA before attempting browser launch (126.632072ms)\n✔ preflight rejects unknown verification mode before attempting browser launch (145.951332ms)\n✔ preflight rejects manual dispatch downgraded to smoke before attempting browser launch (123.632953ms)\n✔ preflight rejects push downgraded to smoke before attempting browser launch (136.755544ms)\n✔ preflight rejects smoke combined with an expected SHA before attempting browser launch (118.514146ms)\n✔ preflight rejects malformed test source SHA before attempting browser launch (170.840686ms)\n✔ a valid release contract reaches the tripwire and records expected versus test commit (112.689883ms)\n✔ PR smoke must be explicit and does not attest the candidate commit (89.884788ms)\n✔ default CLI mode requires an exact SHA and never normalizes its value (1.298625ms)\n✔ health accepts only a successful response with a complete commit (0.441738ms)\n✔ health rejects HTTP failure (0.600565ms)\n✔ health rejects invalid JSON (0.116864ms)\n✔ health rejects missing commit (0.177755ms)\n✔ health rejects malformed commit (0.119548ms)\n✔ a pending release can converge to the explicitly expected commit (0.264724ms)\n✔ a stale release fails at the bounded deadline with both commits retained (0.540876ms)\n✔ explicit smoke observes once without waiting for the test source commit (0.227829ms)\n✔ a release changing during the path fails the final comparison (0.198406ms)\nℹ tests 19\nℹ suites 0\nℹ pass 19\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 1350.52521\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tests/browser-pubblicazione.mjs"
+      ],
+      "exitCode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "tests/https-release-contract.mjs"
+      ],
+      "exitCode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": "PyYAML semantic comparison against baseline workflow",
+      "exitCode": 0,
+      "observations": [
+        "PR/push path and branch filters unchanged",
+        "Permissions unchanged",
+        "Five-browser matrix unchanged",
+        "Dispatch expected_commit required"
+      ]
+    }
+  ],
+  "notChecked": [
+    "No real browser run",
+    "No public HTTPS request",
+    "No GitHub workflow execution",
+    "No Windows/macOS or Node22 execution",
+    "No deployed assets/tree verification",
+    "No deploy or promotion",
+    "No scientific/pedagogical/content-publication approval"
+  ]
+}
