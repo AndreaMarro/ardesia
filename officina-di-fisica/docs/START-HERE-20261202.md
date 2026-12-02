@@ -29,9 +29,27 @@ nell'uso libero. Verifica browser locale 26/26, con RED precedente e
 regressione intermedia conservati; codice nativo, modelli e contenuti invariati.
 Leggere [contratto](resource-cases.md#uso-live-su-telefono--incremento-2-dicembre-2026),
 [dossier con review, immagini, comandi e limiti](evidence/live-bench-usability-20261202/README.md)
-e #367 per la relativa PR e lo stato corrente della nuova head.
+e [PR #368](https://github.com/AndreaMarro/ardesia/pull/368) per lo stato
+corrente della head pubblicata `4153d7a7f080d4bbe9f3d74205a5ee208006a0be`.
 Il risultato non attesta efficacia pedagogica, approvazione editoriale,
 compatibilità di tutti i dispositivi o prontezza commerciale complessiva.
+
+**Incremento commerciale successivo:** `fix/cric-offer-receipt-20261202`,
+dipendente da #368. Il checkout distingue digitale, combinata e soli incontri;
+la ricevuta conserva inclusioni e condizioni dello snapshot originale;
+le inclusioni tra corsi vengono dal catalogo effettivo. [Contratto](commerce-promise.md)
+e [dossier RED/GREEN con review](evidence/commerce-promise-20261202/README.md):
+11/11 controlli browser con due account sintetici, conferma manuale e accesso
+differenziato; sei test di composizione. Nessuna modifica alle autorità native
+di ordini, accessi o pubblicazione. La prova usa 1 EUR fittizio, non verifica
+un pagamento reale né approva prezzi, calendario o capienza. Riconciliare la
+PR e i suoi gate da [#367](https://github.com/AndreaMarro/ardesia/issues/367)
+prima di dichiarare integrazione o distribuzione.
+
+La [mappa di recupero](RECOVERY-MAP-20261202.md#recupero-del-raccordo-documentale-2-dicembre)
+riporta anche la ricognizione autenticata di Studio e Lavagna, rimasta nel
+ramo documentale: il compositore LaTeX/SVG è un candidato a un esperimento
+isolato per i tutor, non una funzione già trasferita in CRIC.
 
 La precedente continuità **caso → lezione → pratica → recupero → ritorno** è
 ora nel ramo di prodotto tramite #366. Il [dossier storico](evidence/collection-continuity-20261202/README.md)
@@ -55,13 +73,13 @@ Non ripartire dai vecchi branch di lavoro né rifare le correzioni già integrat
 | Qualità di spiegazioni, rapidità e profondità | [rubrica e gold](LAUNCH-20261202.md), [identità](identita-visiva.md) | [lettore](../static/js/lettura.js), [README](../README.md); individuare i consumer del quesito e l'edizione pubblicabile prima di editare | [lettura.test.js](../tests/lettura.test.js); esempio breve/completo, controcalcolo, grafici/figure, prova di trasferimento |
 | Continuità, diario e adattatività | [adaptive-policy](adaptive-policy.md), #343 e #365 | [study.py](../multidiscipline/study.py), [pack.py](../multidiscipline/pack.py), [editions.py](../multidiscipline/editions.py) | [browser-discipline](../tests/browser-discipline.mjs), [contratti](../multidiscipline/contracts/); distinguere Fisica nativa da multidiscipline, non duplicare ledger |
 | Riferimento al caso lungo lo studio | [contratto](resource-cases.md), [ricevuta 2 dicembre](evidence/collection-continuity-20261202/README.md) | [risorse-contesto.js](../multidiscipline/static/js/risorse-contesto.js), [composizione pratica](../multidiscipline/frontend.py) | [test route](../tests/resource-context.test.js), [browser risorse](../tests/browser-resources.mjs), [pratica nativa](../tests/browser-resource-native-context.mjs); query, history, bozze, revoca, sessione e ledger |
-| Accessi, corsi, acquisto | [ricognizione concreta e prossimo P0](COMMERCIAL-READINESS-20261202.md), [lancio](LAUNCH-20261202.md), [guida autore](guida-autore.md), [discipline e convergenza](discipline-e-convergenza.md) | [web.py](../multidiscipline/web.py), [editions.py](../multidiscipline/editions.py); verificare il consumer reale e le autorità esistenti | scenari sintetici ordine/accesso/revoca/cambio sessione e prova autorizzata end-to-end; nessun pagamento reale |
+| Accessi, corsi, acquisto | [ricognizione e dati da confermare](COMMERCIAL-READINESS-20261202.md), [contratto della promessa](commerce-promise.md), [guida autore](guida-autore.md) | [presentazione](../multidiscipline/static/js/commerce-promise.js), [composizione](../multidiscipline/frontend.py), [autorità ordini](../server/application/orders.py), [edizioni](../multidiscipline/editions.py) | [browser-commerce-promise](../tests/browser-commerce-promise.mjs), [test composizione](../tests/test_commerce_composition.py), [dossier](evidence/commerce-promise-20261202/README.md): snapshot, tipi di offerta, isolamento e cambio account; nessun pagamento reale |
 | Stato scientifico e integrazione | [#364](https://github.com/AndreaMarro/ardesia/pull/364), [#365](https://github.com/AndreaMarro/ardesia/pull/365), [#366](https://github.com/AndreaMarro/ardesia/pull/366), [#367](https://github.com/AndreaMarro/ardesia/issues/367) | [verifica_convergenza.py](../tools/verifica_convergenza.py), [registro](resource-learning-validation-20261127.json) | [dossier](evidence/resource-learning-5a590742/README.md); CI SHA/tree esatti, approvazione umana distinta |
 | Identità e nome CRIC | [identità attuale](identita-visiva.md), [recupero](RECOVERY-MAP-20261202.md) | [compositore](../tools/componi_identita.py), [segno](../static/identita/segno.svg), [stili](../static/style.css) | prove su home, quesito, diagramma, offerte, mobile; contrasto, riconoscibilità, niente naming imposto |
 | MCP e provider AI | [radar](RESEARCH-RADAR-20261202.md), [recupero](RECOVERY-MAP-20261202.md), [contratti attuali](discipline-e-convergenza.md) | [contratti](../multidiscipline/contracts/); [MCP Next](https://github.com/AndreaMarro/ardesia-next/blob/main/packages/mcp-core/README.md), [Creator ADR](https://github.com/AndreaMarro/ardesia-next/blob/main/docs/adr/0015-open-creator-studio.md) | test isolati read-only, scope/revoca, modello e permessi; nessun vincolo provider e nessuna integrazione già certificata |
 
 ## Registro aperto e proprietà
-- P0: perimetro pubblicabile/approvazioni; flussi essenziali, esempio gold, prova corso/checkout e live; integrazione coerente del corpus solo con evidenza esatta. La continuità è integrata con #366; le quattro correzioni del banco hanno ora prove proprie nel nuovo incremento. Leggere la relativa PR prima di dichiararne CI, integrazione o distribuzione. Il lettore mobile mantiene inoltre un indice lungo: confrontarlo nel prossimo intervento sui contenitori.
+- P0: perimetro pubblicabile/approvazioni; flussi essenziali, esempio gold, offerta realmente erogabile e live; integrazione coerente del corpus solo con evidenza esatta. La continuità è integrata con #366; i banchi live (#368) e la fedeltà della ricevuta hanno prove proprie. Leggere le relative PR prima di dichiararne CI, integrazione o distribuzione. La correzione commerciale non configura prezzi, calendario e capienza. Il lettore mobile mantiene inoltre un indice lungo: confrontarlo nel prossimo intervento sui contenitori.
 - P1: secondo caso riproducibile, export e integrazione leggera tutor, preferenze, ricerca di mercato e confronto di strumenti.
 - R&D: artifact portabile (contratto esistente + Creator), desktop/voce/MCP Apps, alternative locali/cloud, altre discipline. JEV/Timestral non identificati con certezza; ampliare l'inventario.
 - Aggiornare decisioni, prove, rischio e link nelle issue/PR e doc esistenti. Annotazioni nel codice devono indicare invarianti e rimandare alla fonte; non trasformare commenti in un backlog duplicato. Per riprendere il nuovo incremento leggere anche [NEXT-SESSION-PROMPT](../../docs/ops/NEXT-SESSION-PROMPT.md) e l'ultima voce del [RUNLOG](../../docs/ops/ARDESIA-RUNLOG.md), distinguendo consegna locale e remoto.

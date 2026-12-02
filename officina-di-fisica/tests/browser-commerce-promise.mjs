@@ -1,0 +1,216 @@
+// Real composed checkout/receipt, synthetic accounts and a disposable SQLite server.
+// Every order remains in verifica mode: no real bank details, payment or outside service.
+// ASTRA_CHROME=/path/to/chromium ASTRA_RESULTS=/tmp/commerce node tests/browser-commerce-promise.mjs
+import assert from 'node:assert/strict';
+import {spawn,spawnSync} from 'node:child_process';
+import {createHash,randomBytes} from 'node:crypto';
+import {once} from 'node:events';
+import fs from 'node:fs/promises';
+import {tmpdir} from 'node:os';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {chromium} from 'playwright';
+
+const root=fileURLToPath(new URL('../',import.meta.url));
+const storage=await fs.mkdtemp(path.join(tmpdir(),'cric-commerce-promise-'));
+const evidence=path.resolve(process.env.ASTRA_RESULTS || path.join(root,'var/arch/browser/commerce-promise'));
+await fs.mkdir(evidence,{recursive:true});
+const env={...process.env,ASTRA_DATA:storage,ASTRA_HOSTED:'0',PYTHONDONTWRITEBYTECODE:'1'};
+const boot='from server.store import initialize; from multidiscipline.web import Handler; from http.server import ThreadingHTTPServer; initialize(); s=ThreadingHTTPServer(("127.0.0.1",0),Handler); print(s.server_port,flush=True); s.serve_forever()';
+const service=spawn('python3',['-uc',boot],{cwd:root,env,stdio:['ignore','pipe','pipe']});
+const logs=[];service.stderr.on('data',chunk=>logs.push(String(chunk)));
+const report={status:'RUNNING',checks:[],errors:[],startedAt:new Date().toISOString(),mode:'verifica'};
+report.head=spawnSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).stdout.trim();
+report.testSourceSha256=createHash('sha256').update(await fs.readFile(fileURLToPath(import.meta.url))).digest('hex');
+let browser,url;
+const originalDescription='Due incontri di prova e materiali del percorso.\nTesto letterale: <img data-commerce-probe src="/probe" onerror="globalThis.__commerceProbe=1"> & "domande".';
+const meetingsDescription='Solo incontri sintetici di collaudo; nessun materiale digitale incluso.';
+const updatedDescription='Nuove inclusioni di prova: non sostituiscono quelle dell’ordine precedente.';
+
+async function check(label,run) {
+  try {await run();report.checks.push({label,status:'PASS'});}
+  catch(error) {report.checks.push({label,status:'FAIL',message:error.message});}
+}
+async function api(context,route,data,expected=200) {
+  const response=data===undefined?await context.request.get(url+route):await context.request.post(url+route,{headers:{'X-Astra-Request':'1'},data});
+  assert.equal(response.status(),expected,route+': '+await response.text());
+  return response.json();
+}
+async function go(page,route,selector) {
+  await page.goto(url+'/#'+route);
+  await page.locator(selector).first().waitFor({state:'visible'});
+  await page.waitForFunction(()=>!document.querySelector('main')?.hasAttribute('aria-busy'));
+}
+async function pageFor(context) {
+  const page=await context.newPage();page.setDefaultTimeout(15000);
+  page.on('pageerror',error=>report.errors.push(error.message));return page;
+}
+async function shot(page,name) {
+  await page.evaluate(()=>document.fonts.ready);
+  await page.screenshot({path:path.join(evidence,name+'.png'),fullPage:true,animations:'disabled'});
+}
+async function fingerprints() {
+  const files=['static/js/account.js','server/application/orders.py','server/adapters/orders.py','server/store.py','content/catalog.json','multidiscipline/frontend.py','multidiscipline/static/discipline.css'];
+  const helper='multidiscipline/static/js/commerce-promise.js';
+  try {await fs.access(path.join(root,helper));files.push(helper);} catch {}
+  return Object.fromEntries(await Promise.all(files.map(async file=>[file,createHash('sha256').update(await fs.readFile(path.join(root,file))).digest('hex')])));
+}
+async function receipt(page,order) {
+  await go(page,'studio','.order');
+  const card=page.locator('.order').filter({hasText:order.id});
+  await card.waitFor();return card;
+}
+
+try {
+  report.fingerprintsBefore=await fingerprints();
+  const [port]=await once(service.stdout,'data');url='http://127.0.0.1:'+Number(String(port).trim());
+  browser=await chromium.launch({...(process.env.ASTRA_CHROME?{executablePath:process.env.ASTRA_CHROME}:{}),args:['--enable-unsafe-swiftshader']});
+  report.browser=browser.version();
+  const buyer=await browser.newContext({viewport:{width:1280,height:900},reducedMotion:'reduce'});
+  const meetings=await browser.newContext({viewport:{width:390,height:844},reducedMotion:'reduce'});
+  const owner=await browser.newContext({viewport:{width:1280,height:900},reducedMotion:'reduce'});
+  await api(buyer,'/api/register',{email:'materiali@example.invalid',password:'Collaudo-cric-2026!'});
+  await api(meetings,'/api/register',{email:'incontri@example.invalid',password:'Collaudo-cric-2026!'});
+  const ticket=randomBytes(32).toString('base64url');
+  const prepared=spawnSync('python3',['-c',"from server.store import *;import sys\nwith connect() as db:db.execute('INSERT INTO tickets VALUES(?,?)',(sys.argv[1],NOW()+180))",createHash('sha256').update(ticket).digest('hex')],{cwd:root,env,encoding:'utf8'});
+  assert.equal(prepared.status,0,prepared.stderr);
+  const admin=await pageFor(owner),page=await pageFor(buyer),live=await pageFor(meetings);
+  await go(admin,'autore-accesso/'+ticket,'main h1');
+  await admin.waitForURL('**/#autore');
+  const config={mode:'verifica',prices:{'C2|combinata':'39.00','C2|incontri':'39.00'},descriptions:{'C2|combinata':originalDescription,'C2|incontri':meetingsDescription},terms:'Configurazione fittizia: nessun pagamento reale.'};
+  await api(owner,'/api/author/commerce',config);
+  assert.equal((await api(buyer,'/api/state')).mode,'verifica');
+  await api(buyer,'/api/item/C2-L002',undefined,403);
+  await api(meetings,'/api/item/C2-L002',undefined,403);
+
+  await go(page,'acquisto/C6','#order');
+  const c6=(await api(buyer,'/api/course/C6')).course;
+  const catalog=(await api(buyer,'/api/state')).courses;
+  report.includedCourseIds=c6.includes;
+  await check('C6 digital inclusions come from the course authority and disappear for meetings',async()=>{
+    const included=page.locator('[data-digital-inclusions]');
+    assert.equal(await included.count(),1);
+    for(const id of c6.includes) {
+      const title=catalog.find(c=>c.id===id).title;
+      assert.equal(await included.getByRole('link',{name:title,exact:true}).getAttribute('href'),'#corso/'+id);
+    }
+    await page.locator('[name=offer]').selectOption('incontri');
+    assert.equal(await included.isVisible(),false);
+    await page.locator('[name=offer]').selectOption('combinata');
+    assert.ok(await included.isVisible());
+  });
+  await go(live,'acquisto/C2','#order');
+  await live.locator('[name=offer]').selectOption('incontri');
+  await check('meetings checkout promises the purchased meetings without digital access',async()=>{
+    assert.match(await live.locator('aside').textContent(),/materiali digitali non sono inclusi/i);
+    assert.equal(await live.locator('[data-digital-inclusions]').isVisible(),false);
+    assert.equal(await live.locator('#off-desc').textContent(),meetingsDescription);
+  });
+  await shot(live,'meetings-checkout-390');
+  await live.locator('#order input[type=checkbox]').check();
+  await live.locator('#order button.solid').click();
+  await live.waitForURL('**/#studio');
+  const liveOrder=(await api(meetings,'/api/studio')).orders[0];
+
+  await go(page,'acquisto/C2','#order');
+  await page.locator('[name=offer]').selectOption('combinata');
+  await check('combined checkout promises digital materials and the described meetings',async()=>{
+    assert.match(await page.locator('aside').textContent(),/materiali digitali/i);
+    assert.match(await page.locator('aside').textContent(),/incontri/i);
+    assert.ok(await page.locator('[data-digital-inclusions]').isVisible());
+    assert.equal(await page.locator('#off-desc').textContent(),originalDescription);
+  });
+  await page.locator('#order input[type=checkbox]').check();
+  await page.locator('#order button.solid').click();
+  await page.waitForURL('**/#studio');
+  const digitalOrder=(await api(buyer,'/api/studio')).orders[0];
+  for(const order of [liveOrder,digitalOrder]) {
+    assert.equal(order.mode,'verifica');assert.equal(order.cents,100);assert.equal(order.state,'in attesa');
+    assert.equal(order.snapshot.iban,'');
+  }
+  await check('pending receipt exposes its recorded inclusions and terms as literal text',async()=>{
+    const card=await receipt(page,digitalOrder);
+    assert.equal(await card.locator('[data-order-description]').count(),1);
+    assert.equal(await card.locator('[data-order-description]').textContent(),digitalOrder.snapshot.description);
+    assert.equal(await card.locator('[data-order-terms]').textContent(),digitalOrder.snapshot.terms);
+    assert.equal(await card.locator('img[data-commerce-probe],script').count(),0);
+    assert.equal(await page.evaluate(()=>globalThis.__commerceProbe),undefined);
+    assert.match(await card.textContent(),/1,00\s*€/);
+  });
+  const oldSnapshot=JSON.stringify(digitalOrder.snapshot);
+  await api(owner,'/api/author/commerce',{...config,prices:{'C2|combinata':'99.00','C2|incontri':'55.00'},descriptions:{'C2|combinata':updatedDescription,'C2|incontri':'Altri incontri fittizi.'},terms:'Condizioni correnti cambiate dopo l’ordine.'});
+  assert.equal((await api(buyer,'/api/course/C2')).offers.find(o=>o.key==='combinata').description,updatedDescription);
+  await check('offer changes preserve the original receipt instead of replacing its contract',async()=>{
+    const stored=(await api(buyer,'/api/studio')).orders.find(o=>o.id===digitalOrder.id);
+    assert.equal(JSON.stringify(stored.snapshot),oldSnapshot);assert.equal(stored.cents,100);
+    const card=await receipt(page,stored);
+    assert.equal(await card.locator('[data-order-description]').count(),1);
+    assert.equal(await card.locator('[data-order-description]').textContent(),digitalOrder.snapshot.description);
+    assert.equal(await card.locator('[data-order-terms]').textContent(),digitalOrder.snapshot.terms);
+    assert.equal((await card.textContent()).includes(updatedDescription),false);
+  });
+  await check('each account sees only its own order',async()=>{
+    assert.deepEqual((await api(buyer,'/api/studio')).orders.map(o=>o.id),[digitalOrder.id]);
+    assert.deepEqual((await api(meetings,'/api/studio')).orders.map(o=>o.id),[liveOrder.id]);
+  });
+  await check('manual confirmation grants only the combined digital access',async()=>{
+    for(const order of [liveOrder,digitalOrder]) {
+      await go(admin,'amministrazione','.check-order');
+      const form=admin.locator('.check-order[data-order="'+order.id+'"]');
+      await form.locator('[name=amount]').fill('1.00');
+      await form.locator('input[type=checkbox]').check();
+      await form.locator('button').click();
+      await form.waitFor({state:'detached'});
+    }
+    await api(buyer,'/api/item/C2-L002');
+    await api(meetings,'/api/item/C2-L002',undefined,403);
+    await go(page,'materiale/C2-L002/C2','.reader');
+    await go(live,'materiale/C2-L002/C2','main h1');
+    assert.equal(await live.locator('.reader').count(),0);
+    assert.match(await live.locator('main h1').textContent(),/Accesso al materiale/);
+  });
+  await check('confirmed receipt remains exact, escaped and usable at 390px',async()=>{
+    await page.setViewportSize({width:390,height:844});
+    const card=await receipt(page,digitalOrder);
+    assert.equal(await card.locator('.stamp').textContent(),'confermato');
+    assert.equal(await card.locator('[data-order-description]').count(),1);
+    assert.equal(await card.locator('[data-order-description]').textContent(),digitalOrder.snapshot.description);
+    assert.equal(await card.locator('[data-order-terms]').textContent(),digitalOrder.snapshot.terms);
+    assert.equal(await card.locator('img[data-commerce-probe],script').count(),0);
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+    await shot(page,'confirmed-receipt-390');
+  });
+  await check('switching accounts in the same browser removes the previous purchase details',async()=>{
+    await page.getByRole('button',{name:'Esci',exact:true}).click();
+    await page.waitForURL('**/#home');
+    assert.equal((await page.locator('main').textContent()).includes(digitalOrder.id),false);
+    await go(page,'accedi/entra/studio','#auth');
+    await page.getByLabel('Email',{exact:true}).fill('incontri@example.invalid');
+    await page.getByLabel('Password',{exact:true}).fill('Collaudo-cric-2026!');
+    await page.locator('#auth button.solid').click();
+    await page.waitForURL('**/#studio');
+    const own=page.locator('.order').filter({hasText:liveOrder.id});
+    await own.waitFor();
+    assert.equal(await own.locator('[data-order-description]').textContent(),liveOrder.snapshot.description);
+    const content=await page.locator('main').textContent();
+    assert.equal(content.includes(digitalOrder.id),false);
+    assert.equal(content.includes(originalDescription),false);
+  });
+  await check('no browser JavaScript errors or injected handler',async()=>{
+    assert.deepEqual(report.errors,[]);assert.equal(await page.evaluate(()=>globalThis.__commerceProbe),undefined);
+  });
+  report.orderEvidence={digital:{offer:digitalOrder.offer,cents:digitalOrder.cents,mode:digitalOrder.mode,snapshot:digitalOrder.snapshot},meetings:{offer:liveOrder.offer,cents:liveOrder.cents,mode:liveOrder.mode,snapshot:liveOrder.snapshot}};
+  report.fingerprintsAfter=await fingerprints();
+  await check('runtime stays unchanged during the consumer proof',async()=>assert.deepEqual(report.fingerprintsAfter,report.fingerprintsBefore));
+  report.status=report.checks.some(c=>c.status==='FAIL')?'FAIL':'PASS';
+} catch(error) {report.status='ERROR';report.failure=error.stack;}
+finally {
+  report.completedAt=new Date().toISOString();
+  if(browser) await browser.close();
+  if(service.exitCode===null && service.signalCode===null) {const ended=once(service,'exit');service.kill();await ended;}
+  await fs.rm(storage,{recursive:true,force:true});
+  await fs.writeFile(path.join(evidence,'commerce-promise-report.json'),JSON.stringify(report,null,2)+'\n');
+  await fs.writeFile(path.join(evidence,'commerce-promise-server.log'),logs.join(''));
+}
+console.log(JSON.stringify({status:report.status,browser:report.browser,checks:report.checks,failure:report.failure,report:path.join(evidence,'commerce-promise-report.json')},null,2));
+if(report.status!=='PASS') process.exitCode=1;

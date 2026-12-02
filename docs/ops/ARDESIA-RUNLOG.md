@@ -2229,3 +2229,57 @@ che non comprendeva ancora gli untracked. Nessun errore spedito alla CI:
 originali preservati byte-identici in raw-before-eof-normalization.zip,
 normalizzati soltanto gli EOF e aggiornato il manifest. Il diff completo
 contro dc54 passa il controllo; 282 collegamenti locali verificati.
+
+## 2 dicembre 2026 — promessa commerciale, ricevuta e raccordo delle ricerche
+
+**Incremento:** `fix/cric-offer-receipt-20261202`, dipendente dalla PR #368
+(head pubblicata 4153d7a7). I banchi live restano una PR autonoma già in CI;
+non è stata spostata la sua head per includere questa seconda modifica.
+La ricognizione commerciale aveva trovato una promessa generica di materiali
+anche per soli incontri e l'omissione di inclusioni/condizioni dalla ricevuta.
+Il server conservava già lo snapshot e distingueva correttamente gli accessi.
+
+**Decisione e risultato:** cinque hook esatti nel compositore chiamano un
+modulo di sola presentazione. Il checkout distingue i tre tipi di offerta;
+la ricevuta visualizza descrizione e condizioni originali con escaping e
+righe conservate; le inclusioni dei corsi nel checkout derivano dal catalogo.
+Non ricostruire il contratto storico dal catalogo corrente. Nessun secondo
+account, database, ledger, prenotazione o motore editoriale. Sottoalberi nativi
+static/server/content/editorial identici alla base.
+
+**Prove:** baseline RED con sei asserzioni sui tre difetti di presentazione;
+GREEN 11/11 in Chromium 158, con server e SQLite temporanei, due account,
+conferma manuale, materiale C2-L002, isolamento e cambio account nello stesso
+browser. Sei test di composizione; il reviewer ne ha rieseguiti due e
+confrontato impronte e autorità native. Dossier [commerce-promise](../../officina-di-fisica/docs/evidence/commerce-promise-20261202/README.md).
+I report sono precedenti al commit locale: le impronte del runtime li legano
+ai file successivamente committati, non al solo campo head della base.
+L'allineamento dalla base locale bb19 alla pubblica 4153 usa cherry-pick dei
+soli incrementi, preservando i branch originari e senza riscrivere il remoto.
+
+**Limiti concreti:** verifica a 1 EUR fittizio, nessun IBAN o pagamento reale.
+La modifica dei prezzi configurati nella fixture non prova un checkout a
+prezzo reale: il default di verifica resta 1 EUR. Nessuna approvazione DRAFT,
+nuova verifica scientifica o pubblicazione. Prezzo, calendario, capienza e
+materiali del lancio sono ancora da fissare nella [scheda commerciale](../../officina-di-fisica/docs/COMMERCIAL-READINESS-20261202.md).
+Lo stato CI della nuova head va letto nella sua PR, collegata da #367.
+
+**Errore corretto nella PR precedente:** il primo gate metadata di #368 ha
+rifiutato il campo owner non conforme al formato GitHub. Corretto il solo
+body con AndreaMarro, head invariata, gate successivo verde; il fallimento
+iniziale resta nel registro. Il contratto verifica tracciabilità, non test
+eseguiti o approvazione umana. Il controllo HTTPS dopo #366 ha rilevato il
+sito ancora sul vecchio commit; non sono stati avviati deploy o rerun ciechi.
+
+**Ricerche recuperate:** l'addendum autenticato Studio/Lavagna esisteva sul
+ramo documentale 7f816f0 ma non nella candidata integrata. Riallineato nella
+[RECOVERY MAP](../../officina-di-fisica/docs/RECOVERY-MAP-20261202.md#recupero-del-raccordo-documentale-2-dicembre):
+MathLive → LaTeX → MathJax/SVG è candidato a un esperimento tutor circoscritto.
+Nessun sorgente privato copiato, test non eseguiti, renderer CDN e licenza
+ancora da chiarire. Il 404 pubblico non dimostrava assenza dei repository.
+
+**Prossimi cinque task**, primo passo, dipendenze e accettazione sono nel
+[NEXT aggiornato](NEXT-SESSION-PROMPT.md): chiusura esatta delle PR; offerta
+erogabile; campione eccellente e corpus autorizzato; distribuzione/contenitori;
+riuso tutor/MCP isolato. START HERE, mandato, target e handoff collegano codice,
+prove e limiti. Nessun risultato tecnico singolo certifica il lancio completo.

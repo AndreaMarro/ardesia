@@ -45,3 +45,51 @@ L’installazione nuova carica il seed come edizione live; un’installazione es
 **Accettazione riproducibile successiva:** fixture C2 `combinata` con descrizione identificabile; ordine di verifica; modifica della descrizione corrente; ricevuta ancora fedele allo snapshot originale; conferma sintetica → accesso a `C2-L002`. Un secondo account con soli `incontri` resta senza quell’accesso. Tutto con server/SQLite temporanei. In parallelo preparare per l’owner una scheda concreta dei dati mancanti di ciascuna offerta: prezzo, date, posti, inclusioni e condizioni. Nessuna ipotesi diventa pubblica per effetto di questa correzione.
 
 **Prove esistenti, soltanto lette qui:** [test_workflows.py](https://github.com/AndreaMarro/ardesia/blob/dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e/officina-di-fisica/tests/test_workflows.py) copre duplicati, importi difformi, annullamento, audit e distinzione incontri/combinata; [browser.mjs](https://github.com/AndreaMarro/ardesia/blob/dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e/officina-di-fisica/tests/browser.mjs) contiene acquisto C1 di verifica → conferma autore → lezione protetta. Non sono nuovi PASS di questa ricognizione, né una prova di vendita reale.
+
+## 5. Incremento realizzato dopo la ricognizione
+
+La proposta del §4 è stata implementata nel consumer composto sul branch
+`fix/cric-offer-receipt-20261202`, dipendente dalla [PR #368](https://github.com/AndreaMarro/ardesia/pull/368).
+Il [contratto](commerce-promise.md) collega il modulo di presentazione e i
+cinque hook controllati; il [dossier](evidence/commerce-promise-20261202/README.md)
+conserva RED, GREEN, immagini, review indipendente e impronte del runtime.
+La ricognizione delle sezioni precedenti resta riferita alla sua base, non
+viene riscritta come se avesse eseguito queste prove.
+
+**Risultato locale:** 11/11 controlli browser con server e SQLite temporanei;
+sei test di composizione. Inclusioni e condizioni restano quelle dell'ordine
+anche quando l'offerta corrente cambia; i soli incontri non promettono né
+concedono materiali; C6 mostra nel checkout le inclusioni dal catalogo. Il
+cambio account nello stesso browser non conserva le ricevute precedenti.
+La prova rimane in modalità verifica a 1 EUR fittizio, non è un accredito o
+una prova del prezzo reale. Stato remoto e integrazione vanno riconciliati
+nella PR collegata da [#367](https://github.com/AndreaMarro/ardesia/issues/367).
+
+**Decisione:** riusare snapshot, account, ordine e concessione esistenti.
+Non aggiungere le inclusioni correnti alla ricevuta storica, perché non sono
+un campo dello snapshot; non trasformare la dicitura sugli incontri in una
+prenotazione automatica. `static`, `server`, `content` ed `editorial` mantengono
+i sottoalberi della base. Non sono state approvate o pubblicate bozze.
+
+## 6. Scheda dei dati da definire per l'offerta di lancio
+
+Usare questa scheda per preparare la configurazione dell'autorità esistente,
+non come copy pubblico già approvato. Le ipotesi sotto provengono dal mandato,
+non dalla produzione; il numero dei materiali del §2 non certifica l'intera
+promessa didattica.
+
+| Percorso del catalogo | Ipotesi documentata per gli incontri | Dati ancora da fissare prima di esporre l'offerta |
+|---|---|---|
+| C1–C5, cinque microcorsi tematici | 4 × 90 minuti; 39 EUR; 6–10 studenti per gruppo | Per ciascun corso: tipo digitale/incontri/combinata, prezzo per quel tipo, date e orari, tutor, posti effettivamente gestibili, ID/edizioni dei materiali e campione approvato, condizioni |
+| C6, Fisica completa, include C1–C5 | 6 × 90 minuti; 55 EUR; 6–10 studenti per gruppo | Distinguere il perimetro digitale incluso dagli incontri effettivi; confermare gli stessi dati sopra e il modo di evitare sovrapromesse sulla copertura |
+
+Primo passo concreto: confrontare questa scheda con il programma live del
+tutor e l'inventario delle edizioni autorizzate; registrare la decisione
+commerciale, poi compilare `settings['commerce']` attraverso il banco autore.
+Calendario e disponibilità devono essere espressi nelle inclusioni/condizioni
+realmente applicabili: il prodotto non assegna posti automaticamente. Una
+modalità reale priva dei dati richiesti deve restare chiusa come già previsto
+dal server. Dopo la configurazione, verificare il riepilogo autorizzato,
+lo snapshot, l'accesso e la riapertura sull'installazione di destinazione,
+senza usare un pagamento reale come test. Nessun dato bancario o personale
+va copiato in questo documento.

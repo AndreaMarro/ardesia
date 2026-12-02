@@ -1,0 +1,745 @@
+{
+  "schema": "cric.commerce-promise-evidence/1",
+  "assembled_at_utc": "2026-12-02T12:01:52.285100+00:00",
+  "assembled_by": "trace_collection_continuity",
+  "scope": "Evidence assembly only inside this dossier; no runtime edit, commit, remote write or browser rerun.",
+  "identity": {
+    "branch": "fix/cric-offer-receipt-20261202",
+    "checkout_before_dossier_commit": "0ea34276f646ffa404e9d36e93ae54093db34ca7",
+    "checkout_tree_before_dossier": "08a56dbe74cd50c621867ab7a4c502c9bb230f23",
+    "report_precommit_head": "bb19c0e87a8e1514c63c04433ca139cdb6e962c9",
+    "original_author_commit": "fa0905b0733aed2a7617e9114a79e8834801c2b9",
+    "original_author_tree": "8e5f12d34c3fc55cd92af9354574fc59ba562b05",
+    "realigned_implementation_commit": "32810565228ca34e4ff25a7d49d87ec7817e91e0",
+    "upstream_public_head_reported_by_coordinator": "4153d7a7f080d4bbe9f3d74205a5ee208006a0be",
+    "remote_status_rechecked_for_this_dossier": false,
+    "publication_or_deploy_attested": false
+  },
+  "source_root": "repository root; source_files paths are relative to that root",
+  "artifact_root": "this dossier; artifact paths are relative to it",
+  "artifact_selection": {
+    "intermediate_green_included": false,
+    "red_screenshot_included": false,
+    "final_screenshot_count": 2,
+    "prealignment_manifest_is_historical": true,
+    "prealignment_manifest_may_reference_unselected_artifacts": true
+  },
+  "reports": {
+    "red": {
+      "path": "red/commerce-promise-report.json",
+      "status": "FAIL",
+      "head_recorded": "bb19c0e87a8e1514c63c04433ca139cdb6e962c9",
+      "head_meaning": "Git HEAD visible before committing the working implementation; measured sources are bound separately by hash.",
+      "test_source_sha256": "cf34c78fbe3b51a25cfde133137561164df718c188ec4e7747a419a33ce9e2a8",
+      "started_at_utc": "2026-12-02T11:41:47.291Z",
+      "completed_at_utc": "2026-12-02T11:41:50.345Z",
+      "browser": "158.0.8127.0",
+      "check_count": 10,
+      "passed": 4,
+      "failed": 6,
+      "page_errors": []
+    },
+    "green_final": {
+      "path": "green-final/commerce-promise-report.json",
+      "status": "PASS",
+      "head_recorded": "bb19c0e87a8e1514c63c04433ca139cdb6e962c9",
+      "head_meaning": "Git HEAD visible before committing the working implementation; measured sources are bound separately by hash.",
+      "test_source_sha256": "b7d1c2f6c64510532f8806e5887413a224504f5a5588ab112c30bc6cd85d3eb1",
+      "started_at_utc": "2026-12-02T11:47:12.562Z",
+      "completed_at_utc": "2026-12-02T11:47:16.164Z",
+      "browser": "158.0.8127.0",
+      "check_count": 11,
+      "passed": 11,
+      "failed": 0,
+      "page_errors": []
+    }
+  },
+  "test_version_note": {
+    "red_test_source_file_archived_here": false,
+    "green_test_source_matches_current": true,
+    "green_adds_same_browser_account_switch_check": true,
+    "red_and_green_test_hashes_differ": true
+  },
+  "verification_attribution": {
+    "author": "verify_launch_learning",
+    "author_browser_exit_codes_reported": {
+      "red": 1,
+      "green_final": 0
+    },
+    "author_unit_tests": {
+      "log": "unit-composition.txt",
+      "command": "python3 -m unittest tests.test_commerce_composition tests.test_resource_composition -v",
+      "run_from": "officina-di-fisica",
+      "count": 6,
+      "elapsed_seconds": 1.077,
+      "result": "OK",
+      "exit_code_reported": 0,
+      "scope": "2 commerce tests and 4 existing resource composition tests; no new run against an external scientific candidate."
+    },
+    "reviewer_original_review": {
+      "path": "review.md",
+      "conclusion": "No open findings in the fingerprinted local runtime.",
+      "direct_execution": "2 commerce composition unit tests PASS; composition and source/fingerprint checks.",
+      "browser": "Read author report and inspected capture; no independent browser rerun."
+    },
+    "dossier_assembly_checks": {
+      "seven_patch_sources_equal_across_commits": true,
+      "eight_green_runtime_fingerprints_match_checkout": true,
+      "green_before_after_fingerprints_equal": true,
+      "green_test_source_matches_checkout": true,
+      "four_native_subtrees_unchanged": true,
+      "prior_usability_dossier_diff_from_checkout_empty": true,
+      "selected_raw_copies_verified": true,
+      "zip_rebuilt_twice_identically": true,
+      "zip_members_match_originals": true
+    }
+  },
+  "equivalence": [
+    {
+      "path": "officina-di-fisica/docs/commerce-promise.md",
+      "sha256": "2395e9abdd9ac3b0b834bca679ca7bb7bb34b22402c01228ca0b6d57896963cf",
+      "matches_original_manifest": true,
+      "matches_original_author_commit": true,
+      "matches_realigned_implementation_commit": true,
+      "matches_checkout_commit": true
+    },
+    {
+      "path": "officina-di-fisica/multidiscipline/frontend.py",
+      "sha256": "564f64ec0dd2ef70be8a9d8d2346a5a735b12f51fde1008df513971c1bf71df9",
+      "matches_original_manifest": true,
+      "matches_original_author_commit": true,
+      "matches_realigned_implementation_commit": true,
+      "matches_checkout_commit": true
+    },
+    {
+      "path": "officina-di-fisica/multidiscipline/static/discipline.css",
+      "sha256": "ed05024f6ecb1ae64fbc5bd456bab20c2ef0c54ecfeb646409aaf0f5786088ca",
+      "matches_original_manifest": true,
+      "matches_original_author_commit": true,
+      "matches_realigned_implementation_commit": true,
+      "matches_checkout_commit": true
+    },
+    {
+      "path": "officina-di-fisica/multidiscipline/static/js/commerce-promise.js",
+      "sha256": "baae1620607d0cf1a634d62c207d9499d2b6bda0e7a2eeb9918fd2b10c9c3080",
+      "matches_original_manifest": true,
+      "matches_original_author_commit": true,
+      "matches_realigned_implementation_commit": true,
+      "matches_checkout_commit": true
+    },
+    {
+      "path": "officina-di-fisica/tests/browser-architecture.mjs",
+      "sha256": "639e7fe992d9d4bbfc57eafdd8d6af97353a057d2ffa4cc69c0af250b6966d9a",
+      "matches_original_manifest": true,
+      "matches_original_author_commit": true,
+      "matches_realigned_implementation_commit": true,
+      "matches_checkout_commit": true
+    },
+    {
+      "path": "officina-di-fisica/tests/browser-commerce-promise.mjs",
+      "sha256": "b7d1c2f6c64510532f8806e5887413a224504f5a5588ab112c30bc6cd85d3eb1",
+      "matches_original_manifest": true,
+      "matches_original_author_commit": true,
+      "matches_realigned_implementation_commit": true,
+      "matches_checkout_commit": true
+    },
+    {
+      "path": "officina-di-fisica/tests/test_commerce_composition.py",
+      "sha256": "f541e59f987ffd72b73e0cb5476257e1d7fe7e62c40022529e845d78fe753df2",
+      "matches_original_manifest": true,
+      "matches_original_author_commit": true,
+      "matches_realigned_implementation_commit": true,
+      "matches_checkout_commit": true
+    }
+  ],
+  "native_subtrees": [
+    {
+      "path": "officina-di-fisica/static",
+      "trees_by_commit": {
+        "bb19c0e87a8e1514c63c04433ca139cdb6e962c9": "ce5c24b52e8fccd82c70f53e2137350120388dfa",
+        "4153d7a7f080d4bbe9f3d74205a5ee208006a0be": "ce5c24b52e8fccd82c70f53e2137350120388dfa",
+        "0ea34276f646ffa404e9d36e93ae54093db34ca7": "ce5c24b52e8fccd82c70f53e2137350120388dfa"
+      },
+      "identical": true
+    },
+    {
+      "path": "officina-di-fisica/server",
+      "trees_by_commit": {
+        "bb19c0e87a8e1514c63c04433ca139cdb6e962c9": "fab1b19eb1e95b1a8a94faafc5e75ebaad3e3f27",
+        "4153d7a7f080d4bbe9f3d74205a5ee208006a0be": "fab1b19eb1e95b1a8a94faafc5e75ebaad3e3f27",
+        "0ea34276f646ffa404e9d36e93ae54093db34ca7": "fab1b19eb1e95b1a8a94faafc5e75ebaad3e3f27"
+      },
+      "identical": true
+    },
+    {
+      "path": "officina-di-fisica/content",
+      "trees_by_commit": {
+        "bb19c0e87a8e1514c63c04433ca139cdb6e962c9": "a65d5053d839384a4011e991d8c235ee3b09b213",
+        "4153d7a7f080d4bbe9f3d74205a5ee208006a0be": "a65d5053d839384a4011e991d8c235ee3b09b213",
+        "0ea34276f646ffa404e9d36e93ae54093db34ca7": "a65d5053d839384a4011e991d8c235ee3b09b213"
+      },
+      "identical": true
+    },
+    {
+      "path": "officina-di-fisica/editorial",
+      "trees_by_commit": {
+        "bb19c0e87a8e1514c63c04433ca139cdb6e962c9": "1305fe33624f429db7b88c870c37c88128fa98e4",
+        "4153d7a7f080d4bbe9f3d74205a5ee208006a0be": "1305fe33624f429db7b88c870c37c88128fa98e4",
+        "0ea34276f646ffa404e9d36e93ae54093db34ca7": "1305fe33624f429db7b88c870c37c88128fa98e4"
+      },
+      "identical": true
+    }
+  ],
+  "source_files": [
+    {
+      "path": "officina-di-fisica/content/catalog.json",
+      "role": "measured native authority",
+      "bytes": 1244,
+      "sha256": "d748fc64cf4e8eec21791fc92009d73f7831da795116c74d82522f26827f1050",
+      "matches_checkout_commit": true,
+      "green_measured_sha256": "d748fc64cf4e8eec21791fc92009d73f7831da795116c74d82522f26827f1050",
+      "matches_green_measurement": true
+    },
+    {
+      "path": "officina-di-fisica/docs/commerce-promise.md",
+      "role": "contract",
+      "bytes": 3396,
+      "sha256": "2395e9abdd9ac3b0b834bca679ca7bb7bb34b22402c01228ca0b6d57896963cf",
+      "matches_checkout_commit": true
+    },
+    {
+      "path": "officina-di-fisica/multidiscipline/frontend.py",
+      "role": "changed runtime",
+      "bytes": 8164,
+      "sha256": "564f64ec0dd2ef70be8a9d8d2346a5a735b12f51fde1008df513971c1bf71df9",
+      "matches_checkout_commit": true,
+      "green_measured_sha256": "564f64ec0dd2ef70be8a9d8d2346a5a735b12f51fde1008df513971c1bf71df9",
+      "matches_green_measurement": true
+    },
+    {
+      "path": "officina-di-fisica/multidiscipline/resource_frontend.py",
+      "role": "composition dependency",
+      "bytes": 4533,
+      "sha256": "6220a97ef36a6f390db133ce6a56a868ae3212d65f14a136408045ce931d078c",
+      "matches_checkout_commit": true
+    },
+    {
+      "path": "officina-di-fisica/multidiscipline/static/discipline.css",
+      "role": "changed runtime",
+      "bytes": 10010,
+      "sha256": "ed05024f6ecb1ae64fbc5bd456bab20c2ef0c54ecfeb646409aaf0f5786088ca",
+      "matches_checkout_commit": true,
+      "green_measured_sha256": "ed05024f6ecb1ae64fbc5bd456bab20c2ef0c54ecfeb646409aaf0f5786088ca",
+      "matches_green_measurement": true
+    },
+    {
+      "path": "officina-di-fisica/multidiscipline/static/js/commerce-promise.js",
+      "role": "changed runtime",
+      "bytes": 2226,
+      "sha256": "baae1620607d0cf1a634d62c207d9499d2b6bda0e7a2eeb9918fd2b10c9c3080",
+      "matches_checkout_commit": true,
+      "green_measured_sha256": "baae1620607d0cf1a634d62c207d9499d2b6bda0e7a2eeb9918fd2b10c9c3080",
+      "matches_green_measurement": true
+    },
+    {
+      "path": "officina-di-fisica/multidiscipline/web.py",
+      "role": "composed HTTP consumer",
+      "bytes": 5737,
+      "sha256": "889819d39da0753cdea14ea2ffb9abd3408350d212e38d2e1b50af7722cec40d",
+      "matches_checkout_commit": true
+    },
+    {
+      "path": "officina-di-fisica/server/adapters/orders.py",
+      "role": "measured native authority",
+      "bytes": 1868,
+      "sha256": "71e374176da5ec20d0b1aa91296d5b3ba694c05546aba046882dbe138ff22b3e",
+      "matches_checkout_commit": true,
+      "green_measured_sha256": "71e374176da5ec20d0b1aa91296d5b3ba694c05546aba046882dbe138ff22b3e",
+      "matches_green_measurement": true
+    },
+    {
+      "path": "officina-di-fisica/server/application/orders.py",
+      "role": "measured native authority",
+      "bytes": 6751,
+      "sha256": "b75b317b163eb41fd8628a16445cc95def20a570640c3b389dadebe49e01c636",
+      "matches_checkout_commit": true,
+      "green_measured_sha256": "b75b317b163eb41fd8628a16445cc95def20a570640c3b389dadebe49e01c636",
+      "matches_green_measurement": true
+    },
+    {
+      "path": "officina-di-fisica/server/store.py",
+      "role": "measured native authority",
+      "bytes": 8477,
+      "sha256": "ec6b25e347ab5c432ea4e1a01657d167583f63f10393d669084709dc683f02a8",
+      "matches_checkout_commit": true,
+      "green_measured_sha256": "ec6b25e347ab5c432ea4e1a01657d167583f63f10393d669084709dc683f02a8",
+      "matches_green_measurement": true
+    },
+    {
+      "path": "officina-di-fisica/server/web.py",
+      "role": "native HTTP authority",
+      "bytes": 36369,
+      "sha256": "4fa905a4cdc02e6b9866fe2cb658a9f19225a17956187d35ca5ea98053d1d903",
+      "matches_checkout_commit": true
+    },
+    {
+      "path": "officina-di-fisica/static/js/account.js",
+      "role": "measured native authority",
+      "bytes": 16822,
+      "sha256": "74256853e630c17c5ac4f33b2cb898351e20cc4f0a4d47fa1e626fbd78a0ba65",
+      "matches_checkout_commit": true,
+      "green_measured_sha256": "74256853e630c17c5ac4f33b2cb898351e20cc4f0a4d47fa1e626fbd78a0ba65",
+      "matches_green_measurement": true
+    },
+    {
+      "path": "officina-di-fisica/static/js/app.js",
+      "role": "native router/session reference",
+      "bytes": 31527,
+      "sha256": "c60ab19545fe57a15063af5d0c273c65155520a47ff89b1b749f116e2c7bb6c2",
+      "matches_checkout_commit": true
+    },
+    {
+      "path": "officina-di-fisica/static/js/recupero/bozza.js",
+      "role": "native session notification reference",
+      "bytes": 3440,
+      "sha256": "c9f99a8a23029db6bbecc1580a8a2a021bba13b4699dcb3881fb406eda279061",
+      "matches_checkout_commit": true
+    },
+    {
+      "path": "officina-di-fisica/static/js/ui.js",
+      "role": "shared UI singleton",
+      "bytes": 8678,
+      "sha256": "77e5f000f5e1a1fe028fff32dad97be29ad72b46d753787a19ad36164cb98f27",
+      "matches_checkout_commit": true
+    },
+    {
+      "path": "officina-di-fisica/tests/browser-architecture.mjs",
+      "role": "test",
+      "bytes": 16707,
+      "sha256": "639e7fe992d9d4bbfc57eafdd8d6af97353a057d2ffa4cc69c0af250b6966d9a",
+      "matches_checkout_commit": true
+    },
+    {
+      "path": "officina-di-fisica/tests/browser-commerce-promise.mjs",
+      "role": "test",
+      "bytes": 14531,
+      "sha256": "b7d1c2f6c64510532f8806e5887413a224504f5a5588ab112c30bc6cd85d3eb1",
+      "matches_checkout_commit": true,
+      "green_test_source_sha256": "b7d1c2f6c64510532f8806e5887413a224504f5a5588ab112c30bc6cd85d3eb1",
+      "matches_green_test_source": true
+    },
+    {
+      "path": "officina-di-fisica/tests/test_commerce_composition.py",
+      "role": "test",
+      "bytes": 2398,
+      "sha256": "f541e59f987ffd72b73e0cb5476257e1d7fe7e62c40022529e845d78fe753df2",
+      "matches_checkout_commit": true
+    },
+    {
+      "path": "officina-di-fisica/tests/test_resource_composition.py",
+      "role": "existing composition test",
+      "bytes": 5715,
+      "sha256": "eef6f86564520aa1eb3aa806e21f3d585f965165cd07240dd9894514fd05f5b6",
+      "matches_checkout_commit": true
+    }
+  ],
+  "normalization": {
+    "reason": "Preserve raw evidence while avoiding new blank lines at EOF in tracked readable copies.",
+    "archive": "raw-before-eof-normalization.zip",
+    "archive_format": {
+      "compression": "ZIP_STORED",
+      "member_order": "lexicographic",
+      "timestamp": [
+        1980,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "create_system": 3,
+      "unix_mode": "100644",
+      "extra": "empty",
+      "comment": "empty"
+    },
+    "files": [
+      {
+        "source_path": "/workspace/scratch/4b0b9a73354c/review/commerce-promise/green-final/browser.log",
+        "published_path": "green-final/browser-output.txt",
+        "archive_entry": "originals/green-final/browser.log",
+        "raw_bytes": 1488,
+        "raw_sha256": "9d3caeabac528a201842416a1da6962e07feffd9999e6415245861d2f37fdb0d",
+        "published_bytes": 1487,
+        "published_sha256": "c9527eea74478f81d04de94477db99b2669cf61772bb13cededf506f76790aac",
+        "change": "Remove exactly one trailing LF; all other bytes identical.",
+        "original_check": {
+          "command": [
+            "git",
+            "diff",
+            "--no-index",
+            "--check",
+            "/dev/null",
+            "/workspace/scratch/4b0b9a73354c/review/commerce-promise/green-final/browser.log"
+          ],
+          "exit_code": 3,
+          "stdout": "/workspace/scratch/4b0b9a73354c/review/commerce-promise/green-final/browser.log:52: new blank line at EOF.\n",
+          "stderr": ""
+        }
+      },
+      {
+        "source_path": "/workspace/scratch/4b0b9a73354c/review/commerce-promise/unit-composition.log",
+        "published_path": "unit-composition.txt",
+        "archive_entry": "originals/unit-composition.log",
+        "raw_bytes": 1183,
+        "raw_sha256": "881fe0b66d4958fb3da773ceeb09cc1acd443e73f701a47e79d51eac4bf2533c",
+        "published_bytes": 1182,
+        "published_sha256": "9d992eb6db653c28ea6c4bf870a1011c1f87a2ad1fea7096f1bfb3663047fd88",
+        "change": "Remove exactly one trailing LF; all other bytes identical.",
+        "original_check": {
+          "command": [
+            "git",
+            "diff",
+            "--no-index",
+            "--check",
+            "/dev/null",
+            "/workspace/scratch/4b0b9a73354c/review/commerce-promise/unit-composition.log"
+          ],
+          "exit_code": 3,
+          "stdout": "/workspace/scratch/4b0b9a73354c/review/commerce-promise/unit-composition.log:12: new blank line at EOF.\n",
+          "stderr": ""
+        }
+      }
+    ],
+    "other_selected_copies_byte_identical": true
+  },
+  "original_text_checks": [
+    {
+      "source": "red/commerce-promise-report.json",
+      "command": [
+        "git",
+        "diff",
+        "--no-index",
+        "--check",
+        "/dev/null",
+        "/workspace/scratch/4b0b9a73354c/review/commerce-promise/red/commerce-promise-report.json"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "source": "red/commerce-promise-server.log",
+      "command": [
+        "git",
+        "diff",
+        "--no-index",
+        "--check",
+        "/dev/null",
+        "/workspace/scratch/4b0b9a73354c/review/commerce-promise/red/commerce-promise-server.log"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "source": "green-final/commerce-promise-report.json",
+      "command": [
+        "git",
+        "diff",
+        "--no-index",
+        "--check",
+        "/dev/null",
+        "/workspace/scratch/4b0b9a73354c/review/commerce-promise/green-final/commerce-promise-report.json"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "source": "green-final/commerce-promise-server.log",
+      "command": [
+        "git",
+        "diff",
+        "--no-index",
+        "--check",
+        "/dev/null",
+        "/workspace/scratch/4b0b9a73354c/review/commerce-promise/green-final/commerce-promise-server.log"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "source": "green-final/browser.log",
+      "command": [
+        "git",
+        "diff",
+        "--no-index",
+        "--check",
+        "/dev/null",
+        "/workspace/scratch/4b0b9a73354c/review/commerce-promise/green-final/browser.log"
+      ],
+      "exit_code": 3,
+      "stdout": "/workspace/scratch/4b0b9a73354c/review/commerce-promise/green-final/browser.log:52: new blank line at EOF.\n",
+      "stderr": ""
+    },
+    {
+      "source": "unit-composition.log",
+      "command": [
+        "git",
+        "diff",
+        "--no-index",
+        "--check",
+        "/dev/null",
+        "/workspace/scratch/4b0b9a73354c/review/commerce-promise/unit-composition.log"
+      ],
+      "exit_code": 3,
+      "stdout": "/workspace/scratch/4b0b9a73354c/review/commerce-promise/unit-composition.log:12: new blank line at EOF.\n",
+      "stderr": ""
+    },
+    {
+      "source": "review.md",
+      "command": [
+        "git",
+        "diff",
+        "--no-index",
+        "--check",
+        "/dev/null",
+        "/workspace/scratch/4b0b9a73354c/review/commerce-promise/review.md"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "source": "HANDOFF.md",
+      "command": [
+        "git",
+        "diff",
+        "--no-index",
+        "--check",
+        "/dev/null",
+        "/workspace/scratch/4b0b9a73354c/review/commerce-promise/HANDOFF.md"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "source": "manifest.json",
+      "command": [
+        "git",
+        "diff",
+        "--no-index",
+        "--check",
+        "/dev/null",
+        "/workspace/scratch/4b0b9a73354c/review/commerce-promise/manifest.json"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "published_text_checks_before_manifest": [
+    {
+      "path": "red/commerce-promise-report.json",
+      "exit_code": 1,
+      "whitespace_diagnostics": []
+    },
+    {
+      "path": "red/server-stderr.txt",
+      "exit_code": 1,
+      "whitespace_diagnostics": []
+    },
+    {
+      "path": "green-final/commerce-promise-report.json",
+      "exit_code": 1,
+      "whitespace_diagnostics": []
+    },
+    {
+      "path": "green-final/server-stderr.txt",
+      "exit_code": 1,
+      "whitespace_diagnostics": []
+    },
+    {
+      "path": "green-final/browser-output.txt",
+      "exit_code": 1,
+      "whitespace_diagnostics": []
+    },
+    {
+      "path": "unit-composition.txt",
+      "exit_code": 1,
+      "whitespace_diagnostics": []
+    },
+    {
+      "path": "review.md",
+      "exit_code": 1,
+      "whitespace_diagnostics": []
+    },
+    {
+      "path": "HANDOFF.md",
+      "exit_code": 1,
+      "whitespace_diagnostics": []
+    },
+    {
+      "path": "provenance/prealignment-manifest.json",
+      "exit_code": 1,
+      "whitespace_diagnostics": []
+    },
+    {
+      "path": "README.md",
+      "exit_code": 1,
+      "whitespace_diagnostics": []
+    }
+  ],
+  "check_exit_code_note": "git diff --no-index --check returns 1 for an added-file difference without whitespace diagnostics, and 3 when this difference also contains whitespace errors. Empty diagnostics and absence of bit 2 were required.",
+  "artifacts": [
+    {
+      "path": "HANDOFF.md",
+      "bytes": 4603,
+      "sha256": "1f1b31dd901ea65b07d8639b6048c02f3f795648360c715871fd088a8a0744b7",
+      "provenance": {
+        "source_path": "/workspace/scratch/4b0b9a73354c/review/commerce-promise/HANDOFF.md",
+        "source_bytes": 4603,
+        "source_sha256": "1f1b31dd901ea65b07d8639b6048c02f3f795648360c715871fd088a8a0744b7",
+        "treatment": "byte-identical copy"
+      }
+    },
+    {
+      "path": "README.md",
+      "bytes": 8302,
+      "sha256": "ddcc55305cdb6cf8d94e4a6ecd0e7a0670b8a6228e6a69b30e5209c8a9122f1c",
+      "provenance": {
+        "author": "trace_collection_continuity",
+        "treatment": "New dossier receipt; no modification to selected raw evidence."
+      }
+    },
+    {
+      "path": "green-final/browser-output.txt",
+      "bytes": 1487,
+      "sha256": "c9527eea74478f81d04de94477db99b2669cf61772bb13cededf506f76790aac",
+      "provenance": {
+        "source_path": "/workspace/scratch/4b0b9a73354c/review/commerce-promise/green-final/browser.log",
+        "source_bytes": 1488,
+        "source_sha256": "9d3caeabac528a201842416a1da6962e07feffd9999e6415245861d2f37fdb0d",
+        "treatment": "derived: exactly one final LF removed; full raw in ZIP"
+      }
+    },
+    {
+      "path": "green-final/commerce-promise-report.json",
+      "bytes": 4492,
+      "sha256": "68ad4ac046bc1ce9315acd9e7abab01f8c6bb7b4296d06561a13257c2074f179",
+      "provenance": {
+        "source_path": "/workspace/scratch/4b0b9a73354c/review/commerce-promise/green-final/commerce-promise-report.json",
+        "source_bytes": 4492,
+        "source_sha256": "68ad4ac046bc1ce9315acd9e7abab01f8c6bb7b4296d06561a13257c2074f179",
+        "treatment": "byte-identical copy"
+      }
+    },
+    {
+      "path": "green-final/confirmed-receipt-390.png",
+      "bytes": 79816,
+      "sha256": "b349da25ead1a27e0163e12c56c837b6b806052ae46de559e3a469fd41ffe355",
+      "provenance": {
+        "source_path": "/workspace/scratch/4b0b9a73354c/review/commerce-promise/green-final/confirmed-receipt-390.png",
+        "source_bytes": 79816,
+        "source_sha256": "b349da25ead1a27e0163e12c56c837b6b806052ae46de559e3a469fd41ffe355",
+        "treatment": "byte-identical copy"
+      }
+    },
+    {
+      "path": "green-final/meetings-checkout-390.png",
+      "bytes": 61865,
+      "sha256": "01adbe2dce25672bc68dde79e579e63a199f73fd9489161f00ab27533b7ea862",
+      "provenance": {
+        "source_path": "/workspace/scratch/4b0b9a73354c/review/commerce-promise/green-final/meetings-checkout-390.png",
+        "source_bytes": 61865,
+        "source_sha256": "01adbe2dce25672bc68dde79e579e63a199f73fd9489161f00ab27533b7ea862",
+        "treatment": "byte-identical copy"
+      }
+    },
+    {
+      "path": "green-final/server-stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "provenance": {
+        "source_path": "/workspace/scratch/4b0b9a73354c/review/commerce-promise/green-final/commerce-promise-server.log",
+        "source_bytes": 0,
+        "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "treatment": "byte-identical copy"
+      }
+    },
+    {
+      "path": "provenance/prealignment-manifest.json",
+      "bytes": 9082,
+      "sha256": "fdf6bd3e3f2937480482f0808340778977d2dbccc2e109c37ec1ace99f7c26e6",
+      "provenance": {
+        "source_path": "/workspace/scratch/4b0b9a73354c/review/commerce-promise/manifest.json",
+        "source_bytes": 9082,
+        "source_sha256": "fdf6bd3e3f2937480482f0808340778977d2dbccc2e109c37ec1ace99f7c26e6",
+        "treatment": "byte-identical copy"
+      }
+    },
+    {
+      "path": "raw-before-eof-normalization.zip",
+      "bytes": 2971,
+      "sha256": "c03b1a37d68d6459fab44f4429e92ef79ede64bb797ab5d4981f19412d7fd992",
+      "provenance": {
+        "treatment": "Deterministic container of the two exact raw originals with EOF whitespace warnings."
+      }
+    },
+    {
+      "path": "red/commerce-promise-report.json",
+      "bytes": 5082,
+      "sha256": "9c920b66cc69edd060f7af1fd231a70a5bc0f2149b1cfe2037de6fe85a5af36d",
+      "provenance": {
+        "source_path": "/workspace/scratch/4b0b9a73354c/review/commerce-promise/red/commerce-promise-report.json",
+        "source_bytes": 5082,
+        "source_sha256": "9c920b66cc69edd060f7af1fd231a70a5bc0f2149b1cfe2037de6fe85a5af36d",
+        "treatment": "byte-identical copy"
+      }
+    },
+    {
+      "path": "red/server-stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "provenance": {
+        "source_path": "/workspace/scratch/4b0b9a73354c/review/commerce-promise/red/commerce-promise-server.log",
+        "source_bytes": 0,
+        "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "treatment": "byte-identical copy"
+      }
+    },
+    {
+      "path": "review.md",
+      "bytes": 9374,
+      "sha256": "7e73597e09d1a220ae9770383b11298088223121d5f172ef29e218a7c1e9cff5",
+      "provenance": {
+        "source_path": "/workspace/scratch/4b0b9a73354c/review/commerce-promise/review.md",
+        "source_bytes": 9374,
+        "source_sha256": "7e73597e09d1a220ae9770383b11298088223121d5f172ef29e218a7c1e9cff5",
+        "treatment": "byte-identical copy"
+      }
+    },
+    {
+      "path": "unit-composition.txt",
+      "bytes": 1182,
+      "sha256": "9d992eb6db653c28ea6c4bf870a1011c1f87a2ad1fea7096f1bfb3663047fd88",
+      "provenance": {
+        "source_path": "/workspace/scratch/4b0b9a73354c/review/commerce-promise/unit-composition.log",
+        "source_bytes": 1183,
+        "source_sha256": "881fe0b66d4958fb3da773ceeb09cc1acd443e73f701a47e79d51eac4bf2533c",
+        "treatment": "derived: exactly one final LF removed; full raw in ZIP"
+      }
+    }
+  ],
+  "self_hash_policy": "This manifest is excluded from artifacts and source_files. README does not embed its hash; raw ZIP contains only the two source logs, with no manifest.",
+  "limits": [
+    "Always verifica mode, 100 fictitious cents, no IBAN; configured price mutation does not change the exposed verification price.",
+    "Fake terms come from the existing server; no real checkout, bank transfer, payment reconciliation or production data was tested.",
+    "Hash equivalence binds measured files to the realigned patch; it is not a new browser run on the realigned commit.",
+    "No CI, merge, production deployment, scientific efficacy, editorial approval, pricing, schedule or capacity conclusion is transferred.",
+    "Historical empty snapshot fields are omitted; current course includes are not reconstructed in receipts.",
+    "Browser evidence is Chromium 158.0.8127.0; account switch covers the tested UI path, not exhaustive cross-tab behavior."
+  ]
+}

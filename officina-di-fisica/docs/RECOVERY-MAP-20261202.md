@@ -84,3 +84,29 @@ e nomi di documenti suggeriti, senza definizione, URL o alias. Il §17 del file
 del lavoro del tutor; sono descrizioni del materiale fornito, non identità
 di repository verificate. Il prossimo recupero deve cercare un riferimento
 concreto prima di proporre adozioni o attribuire capacità a questi nomi.
+
+## Recupero del raccordo documentale, 2 dicembre
+
+Questo addendum riprende la ricognizione già registrata nel ramo documentale
+[7f816f0](https://github.com/AndreaMarro/ardesia/blob/7f816f01176d511f75e3c788e712177534661c62/officina-di-fisica/docs/RECOVERY-MAP-20261202.md).
+Era successiva alla candidata poi integrata con #366: viene riallineata qui
+per evitare che le opportunità restino soltanto nel vecchio punto di ingresso.
+Non è una nuova esecuzione dei test o un porting. I riferimenti pubblici 404
+precedenti restano lo storico di quel canale, non la conclusione aggiornata.
+
+### Recupero autenticato del 2 dicembre 2026 — formule per le lezioni live
+
+Una seconda verifica, tramite il connettore GitHub autenticato, ha consentito di leggere `AndreaMarro/ardesia-studio` e `AndreaMarro/ardesia-lavagna`. Entrambi risultano privati e archiviati. I precedenti GET pubblici 404 documentano il limite di quel canale, non l'assenza dei repository.
+
+Revisioni osservate:
+
+- **Studio:** `main` → `839e009b5fd8a52f9b89afe6eaad814bbaa677ec`; [README letto](https://github.com/AndreaMarro/ardesia-studio/blob/839e009b5fd8a52f9b89afe6eaad814bbaa677ec/README.md).
+- **Lavagna:** `main` → `82b5d5df5c4a51237816a96d2ffc4bb1ac26792a`; `README.md` restituisce 404 anche con accesso autenticato. Nessuna ulteriore ricognizione: questo esito non dimostra l'assenza di componenti recuperabili.
+
+**Candidato concreto:** il [compositore di formule di Studio](https://github.com/AndreaMarro/ardesia-studio/blob/839e009b5fd8a52f9b89afe6eaad814bbaa677ec/src/MathComposer.tsx) usa MathLive e consegna il LaTeX mediante callback; un [helper dedicato](https://github.com/AndreaMarro/ardesia-studio/blob/839e009b5fd8a52f9b89afe6eaad814bbaa677ec/src/latexToImage.ts) lo converte in SVG con MathJax. Sono candidati a un adattamento circoscritto per i tutor, attraverso il formato LaTeX e l'API della lavagna esistente. Non serve trasferire autenticazione, database o stato di stanza del progetto precedente. Il collegamento effettivo alla lavagna attuale resta da realizzare e verificare.
+
+**Evidenza e limiti:** letti i [cinque test del compositore](https://github.com/AndreaMarro/ardesia-studio/blob/839e009b5fd8a52f9b89afe6eaad814bbaa677ec/src/__tests__/MathComposer.test.tsx), che simulano MathLive e controllano soprattutto struttura e interazioni elementari. Nessun test eseguito; rendering reale, inserimento sul canvas e continuità senza rete non sono verificati. Il codice dipende da CDN per renderer/font e non espone un recupero completo dopo errori di caricamento. Nel tree completo e nel manifest di Studio non è stata individuata una licenza del repository; le licenze delle dipendenze non la sostituiscono. I permalink privati richiedono accesso autorizzato; qui non sono riprodotti sorgenti.
+
+**Prossimo esperimento, non eseguito:** collegare il compositore all'API di lavagna già presente, usando una formula del campione di Fisica. Verificare composizione, inserimento unico, spostamento, ridimensionamento, esportazione e riapertura; ripetere con rete indisponibile e callback fallita. Misurare passaggi e tempo del tutor, mantenendo un'unica autorità per contenuti e stato. Verificare le licenze e la disponibilità locale di renderer/font prima del porting. L'esperimento resta isolato dai P0 del lancio.
+
+Questa è un'opportunità di recupero documentata, non una funzionalità CRIC implementata o validata. La lettura dei due file principali e dei metadati è stata ripetuta anche dal coordinatore; i test e la ricerca di licenza sono una ricognizione indipendente in sola lettura.
