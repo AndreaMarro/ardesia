@@ -68,13 +68,15 @@ class Handler(PhysicsHandler):
         return super().authorized_request(path, data, write, token, mutable)
 
     def route(self, db, user, parts, data, post, token):
+        reviewed_order = post and parts == ["api", "orders"] and "reviewedOffer" in data
         personal_write = post and (
             (parts[:3] == ["api", "v1", "disciplines"] and parts[-1] in ("events", "context"))
-            or (parts[:3] == ["api", "v1", "resource-cases"] and parts[3:] != ["validate"]))
+            or (parts[:3] == ["api", "v1", "resource-cases"] and parts[3:] != ["validate"])
+            or parts == ["api", "orders"])
         scope = self.headers.get("X-Officina-Session") if personal_write else None
-        if scope is not None:
+        if reviewed_order or scope is not None:
             store.need_user(user)
-            store.require(hmac.compare_digest(scope.encode(), draft_scope(token).encode()),
+            store.require(scope and hmac.compare_digest(scope.encode(), draft_scope(token).encode()),
                           "L’accesso è cambiato. Riapri la pagina prima di salvare.", 409)
         if parts[:3] == ["api", "v1", "resource-cases"]:
             return resource_cases.route(db, user, parts[3:], data, post)
@@ -105,20 +107,31 @@ class Handler(PhysicsHandler):
             result["mode"] = configuration.get("mode", "verifica")
             return result
         if post and parts == ["api", "orders"]:
+            previous = None
+            if reviewed_order:
+                reviewed = data["reviewedOffer"]
+                course, offer = data.get("course"), data.get("offer", "digitale")
+                store.require(isinstance(reviewed, dict) and reviewed.get("mode") in ("reale", "verifica")
+                              and isinstance(course, str) and isinstance(offer, str), "Riepilogo non valido.")
+                previous = SQLiteOrders(db).existing(user["id"], course, offer, reviewed["mode"])
             if isinstance(data.get("course"), str) and data["course"].startswith("D~"):
                 order = orders.create(DisciplineOrders(db), user, editions.sale_courses(db), data)
             else:
                 order = super().route(db, user, parts, data, post, token)
             # Compare the receipt inside the original transaction. A mismatch rolls back
             # both the new order and its audit event. Older clients omit reviewedOffer.
-            if "reviewedOffer" in data:
+            if reviewed_order:
                 snapshot = order["snapshot"]
                 actual = {"mode": order["mode"], "cents": order["cents"], "title": snapshot["courseTitle"],
                           "label": snapshot["label"], "description": snapshot.get("description", ""),
                           "terms": snapshot.get("terms", "") if order["mode"] == "reale" else ""}
-                store.require(data["reviewedOffer"] == actual,
-                              "Il riepilogo è cambiato. Ricarica la pagina per rivedere l’offerta. "
-                              "Ritrovi eventuali ordini precedenti nel tuo studio.", 409)
+                if reviewed != actual and previous and previous["id"] == order["id"]:
+                    message = ("Hai già un ordine in attesa con condizioni diverse. Puoi consultarlo "
+                               "nel tuo studio e annullarlo prima di accettare la nuova offerta."
+                               if order["state"] == "in attesa" else
+                               "Hai già un ordine confermato con condizioni diverse. Trovi la ricevuta nel tuo studio.")
+                    raise store.Problem(message, 409)
+                store.require(reviewed == actual, "Il riepilogo è cambiato. Ricarica la pagina per rivedere l’offerta.", 409)
             return order
         return super().route(db, user, parts, data, post, token)
 

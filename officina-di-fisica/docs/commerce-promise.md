@@ -37,8 +37,8 @@ l’accesso al materiale protetto solo per l’offerta combinata. Controlla test
 HTML mostrato letteralmente, layout a 390 px, isolamento e cambio account nello
 stesso browser. È richiamato dal runner browser già in CI.
 
-La fixture usa **sempre modalità verifica e 1 € fittizio**, senza coordinate
-bancarie. La variazione dei valori configurati 39→99 non modifica il prezzo
+La prima parte della fixture usa **modalità verifica e 1 € fittizio**, senza coordinate
+bancarie. La variazione dei valori configurati 39→99 mantiene il prezzo
 esposto in questa modalità: la prova attesta conservazione dell’importo fittizio
 e dello snapshot, non un checkout o un accredito bancario reale. Le condizioni
 visualizzate sono esattamente quelle fittizie fissate dal server.
@@ -55,4 +55,8 @@ incremento non conferma prezzi, calendario, capienza, prontezza commerciale
 complessiva o approvazione delle bozze scientifiche: valgono il
 [mandato di lancio](LAUNCH-20261202.md) e le relative autorità.
 
-Dal 3 dicembre il checkout composto usa la modalità restituita con le offerte e invia i dati del riepilogo accettato. Il server confronta modalità, prezzo, titolo, tipo, inclusioni e condizioni con la ricevuta nella stessa transazione dell’ordine. Una difformità risponde 409 prima del commit. Anche il riuso di un ordine precedente passa dal confronto. Le integrazioni preesistenti possono continuare a omettere il campo opzionale `reviewedOffer`. Per i corsi chiusi la pagina conserva l’anteprima disponibile. [Collaudo del checkout](../tests/browser-commerce-promise.mjs) · [Scheda di lancio](COMMERCIAL-READINESS-20261202.md).
+Dal 3 dicembre il checkout composto usa la modalità restituita con le offerte. La conferma vale per l’offerta selezionata e per la sessione che ha aperto il riepilogo. Scegliere un’altra offerta azzera la spunta. Il client invia `reviewedOffer` insieme a `X-Officina-Session`. Il server verifica la sessione e confronta modalità, prezzo, titolo, tipo, inclusioni e condizioni con la ricevuta nella transazione dell’ordine. Una difformità risponde 409 prima del commit. Gli altri client possono continuare a inviare il formato dell’ordine preesistente.
+
+Lo studio riapre una ricevuta identica. Se esiste già un ordine a condizioni diverse, il checkout conduce alla ricevuta. Chi ha un ordine pendente può annullarlo esplicitamente e accettare la nuova offerta. Un ordine confermato conserva le condizioni originarie. Per i corsi chiusi la pagina conserva l’anteprima disponibile.
+
+La seconda parte del collaudo imposta il bonifico soltanto nel database temporaneo con dati sintetici. Verifica esposizione, ricezione dell’importo, accessi, cambio di offerta, ordine pendente e due schede con cambi di account e rinnovi silenziosi della sessione. [Collaudo del checkout](../tests/browser-commerce-promise.mjs) · [Scheda di lancio](COMMERCIAL-READINESS-20261202.md).

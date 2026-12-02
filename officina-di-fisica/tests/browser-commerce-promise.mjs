@@ -263,6 +263,97 @@ try {
     assert.equal(await card.locator('[data-order-description]').textContent(), order.snapshot.description);
     assert.equal(await card.locator('[data-order-terms]').textContent(), order.snapshot.terms);
   });
+  const pending = await browser.newContext();
+  const pendingPage = await pageFor(pending);
+  const credentials = email => ({email, password:'Collaudo-cric-2026!'});
+  await api(pending, '/api/register', credentials('pendente@example.invalid'));
+  async function accept(page) {
+    const form = page.locator('#order');
+    await form.locator('[name=accepted]').check();
+    const response = page.waitForResponse(r => r.url() === url + '/api/orders' && r.request().method() === 'POST');
+    await form.locator('button.solid').click();
+    return response;
+  }
+  await check('a changed offer opens the pending receipt and requires explicit cancellation before replacement', async () => {
+    await go(pendingPage, 'acquisto/C2', '#order');
+    const first = await (await accept(pendingPage)).json();
+    assert.equal(first.cents, 3900);
+    await pendingPage.waitForURL('**/#studio');
+    await go(pendingPage, 'acquisto/C2', '#order');
+    assert.equal((await (await accept(pendingPage)).json()).id, first.id);
+    await pendingPage.waitForURL('**/#studio');
+    const changed = {...oneCourse, terms:'Condizioni della seconda edizione di prova.',
+      prices:{'C2|incontri':'21.00', 'C2|combinata':'44.00'},
+      descriptions:{...oneCourse.descriptions, 'C2|incontri':meetingsDescription}};
+    await api(owner, '/api/author/commerce', changed);
+    await go(pendingPage, 'acquisto/C2', '#order');
+    await pendingPage.locator('[name=offer]').selectOption('combinata');
+    assert.equal((await accept(pendingPage)).status(), 409);
+    await pendingPage.getByText(/hai già un ordine in attesa/i).first().waitFor();
+    await pendingPage.getByRole('link', {name:'Consulta i tuoi ordini'}).click();
+    const saved = pendingPage.locator('.order').filter({hasText:first.id});
+    assert.equal(await saved.locator('[data-order-terms]').textContent(), first.snapshot.terms);
+    pendingPage.once('dialog', dialog => dialog.accept());
+    await saved.getByRole('button', {name:'Annulla ordine'}).click();
+    await saved.getByText('annullato', {exact:true}).waitFor();
+    await go(pendingPage, 'acquisto/C2', '#order');
+    await pendingPage.locator('[name=offer]').selectOption('combinata');
+    const replacement = await (await accept(pendingPage)).json();
+    assert.notEqual(replacement.id, first.id);
+    assert.equal(replacement.cents, 4400);
+    assert.equal(replacement.snapshot.terms, changed.terms);
+    assert.equal((await api(pending, '/api/studio')).orders.length, 2);
+  });
+  await check('a confirmed prior receipt is reachable without an instruction to cancel', async () => {
+    await go(student, 'acquisto/C2', '#order');
+    await student.locator('[name=offer]').selectOption('combinata');
+    assert.equal((await accept(student)).status(), 409);
+    await student.getByText(/hai già un ordine confermato/i).first().waitFor();
+    await student.getByRole('link', {name:'Consulta i tuoi ordini'}).click();
+    assert.equal(await student.locator('.order .stamp').textContent(), 'confermato');
+    assert.equal(await student.locator('.order [data-cancel]').count(), 0);
+  });
+  const shared = await browser.newContext();
+  const secondAccount = await browser.newContext();
+  const checkout = await pageFor(shared), switcher = await pageFor(shared);
+  const accountA = credentials('scheda-a@example.invalid'), accountB = credentials('scheda-b@example.invalid');
+  await api(shared, '/api/register', accountA);
+  await api(secondAccount, '/api/register', accountB);
+  await check('changing the selected offer clears consent and requires a new review', async () => {
+    await go(checkout, 'acquisto/C2', '#order');
+    const selector = checkout.locator('[name=offer]'), consent = checkout.locator('[name=accepted]');
+    await selector.selectOption('incontri');
+    await consent.check();
+    await selector.selectOption('combinata');
+    assert.equal(await consent.isChecked(), false);
+    assert.equal(await consent.evaluate(input => input.validity.valueMissing), true);
+    await checkout.locator('#order button.solid').click();
+    assert.deepEqual((await api(shared, '/api/studio')).orders, []);
+  });
+  await check('an ordinary cross-tab login discards the consent shown to the previous account', async () => {
+    await checkout.locator('[name=accepted]').check();
+    await checkout.evaluate(() => { window.priorCheckout = true; });
+    await go(switcher, 'accedi/entra/studio', '#auth');
+    await switcher.getByLabel('Email', {exact:true}).fill(accountB.email);
+    await switcher.getByLabel('Password', {exact:true}).fill(accountB.password);
+    await switcher.locator('#auth button.solid').click();
+    await switcher.waitForURL('**/#studio');
+    await checkout.waitForFunction(() => !window.priorCheckout && !!document.querySelector('#order [name=accepted]'));
+    assert.equal(await checkout.locator('[name=accepted]').isChecked(), false);
+    assert.equal((await api(shared, '/api/state')).user.email, accountB.email);
+    assert.deepEqual((await api(secondAccount, '/api/studio')).orders, []);
+  });
+  await check('a missed session signal blocks the mounted form under a different or renewed login', async () => {
+    for (const active of [accountA, accountA]) {
+      await go(checkout, 'acquisto/C2', '#order');
+      await checkout.locator('[name=accepted]').check();
+      await api(shared, '/api/login', active);
+      assert.equal((await accept(checkout)).status(), 409);
+      await checkout.getByText(/l’accesso è cambiato/i).first().waitFor();
+      assert.deepEqual((await api(shared, '/api/studio')).orders, []);
+    }
+    assert.deepEqual((await api(secondAccount, '/api/studio')).orders, []);
+  });
   await check('no browser JavaScript errors or injected handler',async()=>{
     assert.deepEqual(report.errors,[]);assert.equal(await page.evaluate(()=>globalThis.__commerceProbe),undefined);
   });

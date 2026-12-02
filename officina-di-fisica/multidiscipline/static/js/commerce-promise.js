@@ -33,6 +33,8 @@ export function digitalOfferContents(course, courses, contents) {
 }
 
 export function updateOfferPromise(container, offer, verification) {
+  const consent = container.querySelector('#order [name=accepted]');
+  if (consent) consent.checked = false;
   const digital = offer === 'digitale' || offer === 'combinata';
   container.querySelector('[data-digital-inclusions]').hidden = !digital;
   const after = verification ? 'Dopo la conferma dell’ordine di verifica' : 'Dopo la conferma dell’accredito';

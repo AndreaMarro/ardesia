@@ -72,7 +72,7 @@ _APP = (
       closePage = await (await import('/multidiscipline/js/risorse.js')).resourcePage(page, ...parts);
     }"""),
     (r"^(?:materiale\/|prova\/|studio\/diario(?:\/|$))",
-     r"^(?:disciplina\/|discipline$|materiale\/|prova\/|studio(?:\/|$)|caso\/|raccolte$|raccolta\/|strumento\/|condivisione\/)"),
+     r"^(?:disciplina\/|discipline$|acquisto\/|materiale\/|prova\/|studio(?:\/|$)|caso\/|raccolte$|raccolta\/|strumento\/|condivisione\/)"),
 )
 _PRACTICE = (
     ('diagnosis = `<div class="callout">', 'diagnosis = `<div class="callout" data-recovery-diagnosis>'),
@@ -91,15 +91,19 @@ _PRACTICE = (
      "      replaceStudyRoute('prova/' + encodeURIComponent(id) + '/' + idx);"),
 )
 _ACCOUNT = (
+    ("export async function checkout(id) {", "export async function checkout(id) {\n  const checkoutSession = state.draftSession;"),
     ("const mock = state.mode === 'verifica'", "const mock = data.mode === 'verifica'"),
     ("{ course: id, offer: f.get('offer'), accepted: f.has('accepted') }",
      "{ course: id, offer: f.get('offer'), accepted: f.has('accepted'), "
-     "reviewedOffer: reviewedOffer(data, f.get('offer'), mock) }"),
+     "reviewedOffer: reviewedOffer(data, f.get('offer'), mock) }, {'X-Officina-Session': checkoutSession || ''}"),
     ('<p class="small">Ordine ${esc(o.id)} · ${date(o.stamp)}</p>',
      '<p class="small">Ordine ${esc(o.id)} · ${date(o.stamp)}</p>${orderSnapshot(s)}'),
     ('''${contents ? '<p class="small">' + contents + '</p>' : ''}''',
      '${digitalOfferContents(c, state.courses, contents)}'),
     ('<h3>Dall’ordine all’accesso</h3>', '<h3>Dall’ordine alla conferma</h3>'),
+    ("</li></ol>${data.owned ? link('Apri il percorso'",
+     "</li></ol>${state.user && state.user.role !== 'lettore' ? link('Consulta i tuoi ordini', 'studio') : ''}"
+     "${data.owned ? link('Apri il percorso'"),
     ('<li>I materiali acquistati compaiono nel tuo studio.</li>',
      '<li data-order-benefit>Il riepilogo indica gli incontri e i materiali compresi nell’offerta scelta.</li>'),
     ('    const show = () => {',
