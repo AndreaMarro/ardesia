@@ -1,6 +1,20 @@
 # CRIC — raccordo di lettore, HTTPS e qualità della spiegazione
 
-Snapshot del 2 dicembre 2026. **Le PR #370 e #371 sono ancora aperte** in questa rilevazione; il canone osservato resta 3c31fe930efe7ab6cc62a15d8894df9735bdc234. Leggere [#367](https://github.com/AndreaMarro/ardesia/issues/367) e le ricevute più recenti prima di assumere integrazione o distribuzione.
+Aggiornamento del 2 dicembre 2026, dopo le 18:44 Europe/Rome. **#371 è MERGED ordinariamente e #370 è MERGED indirettamente.** Il canone remoto è b8ec983453eb553846fbc5d5fe46679c554faf8e, tree 8780e3540e7571e1d0b87fc2446312fab47dba9f. [Ricevuta del merge](pr371-merge-receipt.json), [verifica del coordinatore prima del merge](pr371-root-premerge.json), [#367](https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7353608976). Le sezioni sulle mancate partenze e sulle due ondate conservano le rilevazioni precedenti.
+
+## Gate terminali e verifica del canone
+
+Le [ricevute #370](pr370-ci-terminal-20261202.json) e [#371](pr371-ci-terminal-20261202.json) attestano ciascuna sette workflow correnti SUCCESS e 29 check Actions SUCCESS. CodeRabbit SKIPPED e suite esterne senza check non sono contati come review o collaudi riusciti. Per #371 i nove successi e le venti cancellazioni della prima ondata sono nella [ricevuta precedente](pr371-ci-superseded-terminal-20261202.json), distinta dal risultato corrente.
+
+Il [prodotto della candidata completa](pr371-product-terminal-20261202.json) ha eseguito il checkout bb9ecdd81fec34406dfc5a639a7f005040b000ce: 310 test JavaScript, 106 Python, dieci scenari del lettore, 26 controlli usability e 11 commerce, oltre alle dodici simulazioni. Corpus: 924 unitari, 36 controlli di ripresa e 219/219 anteprime; 991 pubblicati invariati, humanApproval NOT_RUN e newlyPublished 0, nessun sorgente/figura DRAFT nel pacchetto. Il successivo virtuale 731fb7c e il merge canonico hanno stesso tree e parent pertinenti; non sono il commit materialmente eseguito nei log pre-merge.
+
+**[Prodotto push SUCCESS sulla nuova SHA](canonical-b8ec983-product-terminal-20261202.json):** [run 46934411212](https://github.com/AndreaMarro/ardesia/actions/runs/46934411212), concluso alle 18:57:07 Europe/Rome, checkout effettivo b8ec983. Nuova esecuzione: 310 test JavaScript, 106 Python, due contratti, 10 scenari del lettore, 26 usability, 11 commerce e tutte le dodici simulazioni riuscite. Il [corpus 46934411202](https://github.com/AndreaMarro/ardesia/actions/runs/46934411202) è ancora in verifica in questo snapshot. Gli esiti pre-merge non si trasferiscono alla nuova esecuzione.
+
+**[HTTPS push terminale FAILURE](canonical-b8ec983-https-terminal-20261202.json)**, run [46934411194](https://github.com/AndreaMarro/ardesia/actions/runs/46934411194), concluso alle 18:50:28 Europe/Rome. Tutti e cinque i profili leggono `expectedCommit=testCommit=b8ec983…`, mentre health dichiara `first=beforePath=5d1dc8d…`; `afterPath=null` perché il percorso demo non viene avviato. È uno scarto reale rispetto alla versione attesa, non un PASS e non un errore osservato nel percorso che non è stato eseguito. I cinque verbali negativi, gli hash dei test e gli artifact sono conservati. La lettura della SHA dichiarata non certifica individualmente tutti gli asset. Nessun deploy o rerun per trasformare l'esito in verde.
+
+La [lettura dei ruleset](branch-rulesets-readonly-20261202.json) non sostituisce l'accesso alle classic branch protection, ancora limitato da 403. Il merge ha usato l'API ordinaria, senza bypass, force o cambi di regole.
+
+Il [confronto Git locale successivo al fetch](pr371-local-integration.json) verifica entrambe le head antenate del canone e i subtree nativi invariati. Configurazione HTTPS assente o malformata è fermata prima dell'import dei driver; una SHA valida ma diversa viene confrontata con health in un browser/context già aperto, prima dell'apertura del quaderno demo e del percorso. Non descrivere entrambi i casi come mancato avvio di qualsiasi browser.
 
 ## Candidate e prove
 
@@ -29,6 +43,20 @@ La successiva vista Actions filtrata per branch mostrava 0 workflow run results.
 ## Aggiornamento: workflow osservati sulla candidata immutata
 
 Dopo le precedenti rilevazioni sono comparsi due gruppi di esecuzioni, creati alle 16:59:53 e 17:00:46 UTC, sulla stessa head f4e43d9. [Snapshot con i metadati di tutti i check restituiti](pr371-two-wave-snapshot-20261202.json). I workflow con concurrency e cancel-in-progress hanno annullato la prima esecuzione quando è arrivata la successiva. Le cancellazioni rimangono nel registro; non sono successi né errori del prodotto. I run privi di quella policy possono coesistere. Prima del merge ricostruire il run corrente per ogni workflow e verificarne l'esito terminale: non sommare indistintamente questi check e non dedurre quale riapertura abbia prodotto ogni gruppo senza evidenza dell'evento.
+
+## Ricerca commerciale collegata alle decisioni esistenti
+
+[Benchmark italiano: campione, spiegazioni e supporto](italian-offer-benchmark-20261202.md), con [indice delle quattro fonti](italian-offer-benchmark-20261202.sources.json). Integra il [confronto Lessonspace, Maven e UWorld](../launch-followthrough-20261202/platform-benchmark/README.md); nessun contenuto dei pacchetti precedenti viene riscritto. Le tre raccomandazioni riguardano il campione rappresentativo, le inclusioni del servizio e la mappa programma/contenuti/edizione. Non sono prove di vendite o confronti sperimentali di apprendimento.
+
+La [readiness commerciale già adottata](https://github.com/AndreaMarro/ardesia/blob/3c31fe930efe7ab6cc62a15d8894df9735bdc234/officina-di-fisica/docs/COMMERCIAL-READINESS-20261202.md), sezioni 5–6, resta l'autorità sulle decisioni e sui dati da confermare. Il riepilogo e la ricevuta sono già corretti da #369: questa ricerca non riapre quel lavoro. Individuale, gruppo e registrazioni sono descrizioni delle inclusioni, non nuovi tipi di offerta; gli incontri da soli non concedono materiali. C6 resta Fisica completa con C1–C5. La proposta di copertura non crea un secondo schema o accessi retroattivi.
+
+## Riuso tutor verificato in ambiente isolato
+
+Il primo [esperimento MathLive → LaTeX → renderer nativo CRIC](../tutor-mathlive-spike-20261202/README.md) è ora **OBSERVED nel prototipo isolato**, con [review indipendente](../tutor-mathlive-spike-20261202/independent-review.md). Input conservato con renderer mancante e callback rifiutata prima dell'accettazione; recupero e assenza di doppia ricezione della stessa revisione nella memoria della pagina. Un input da tastiera automatizzato modifica la formula dopo la perdita di rete; il renderer nativo la visualizza senza ulteriori richieste. Tutte le 29 richieste iniziali sono locali.
+
+Questo risultato supera il precedente NOT_RUN del solo esperimento minimo, senza trasferire il risultato a lavagna, canvas o applicazione composta. Avvio completamente offline, persistenza/reload, callback fallita dopo effetti, tastiera touch e scorrevolezza per il tutor restano NOT_RUN. Nessun sorgente privato Studio copiato, nessuna dipendenza o autorità di stato introdotta nel prodotto. Pacchetto di 68 file originale, review e manifest di consegna restano distinti. La [nota di consegna](../tutor-mathlive-spike-20261202/delivery-note.md) documenta la sola normalizzazione degli spazi finali nella copia leggibile della licenza: i suoi byte originali sono conservati in base64, gli altri 67 file sono identici.
+
+La [ricerca mirata su JEV e Timestral](unresolved-names-check-20261202.md) conserva anche la successiva rilettura riuscita di riepiloghi delle chat pertinenti. I due nomi restano NOT_IDENTIFIED; nessuna capacità viene attribuita per somiglianza del nome.
 
 ## Ripresa
 

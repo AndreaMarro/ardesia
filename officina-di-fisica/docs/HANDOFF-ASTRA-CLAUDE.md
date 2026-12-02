@@ -1,3 +1,16 @@
+## Aggiornamento corrente — lettore integrato e prove complete, 2 dicembre 2026
+
+Prima della memoria storica sotto, leggere [START HERE](START-HERE-20261202.md), [raccordo corrente](evidence/reader-followthrough-20261202/README.md), [NEXT](../../docs/ops/NEXT-SESSION-PROMPT.md) e [#367](https://github.com/AndreaMarro/ardesia/issues/367). Il canone remoto è b8ec983453eb553846fbc5d5fe46679c554faf8e, tree 8780e3540e7571e1d0b87fc2446312fab47dba9f: #371 MERGED ordinariamente, #370 MERGED indirettamente. I [gate pre-merge](evidence/reader-followthrough-20261202/pr371-ci-terminal-20261202.json) sono terminali; anche il [prodotto push sulla nuova SHA è SUCCESS](evidence/reader-followthrough-20261202/canonical-b8ec983-product-terminal-20261202.json), mentre il corpus è ancora in verifica in questo snapshot. [HTTPS è terminale FAILURE](evidence/reader-followthrough-20261202/canonical-b8ec983-https-terminal-20261202.json): cinque profili leggono health a 5d1dc8d invece della SHA attesa; nessun percorso demo eseguito.
+
+Il lettore responsive è integrato; il prossimo intervento distinto è il [ritorno a run/C6](evidence/reader-followthrough-20261202/recovery-return-plan-20261202.md). Q071 ha ora una [prova completa nel consumer studente](evidence/gold-student-consumer-20261202/README.md) e [review](evidence/gold-student-consumer-20261202/independent-review.md), con promozione soltanto nella fixture temporanea. La candidata avanzata omonima va riconciliata prima dell'adozione editoriale.
+
+Il [confronto italiano](evidence/reader-followthrough-20261202/italian-offer-benchmark-20261202.md) sostiene tre proposte per rendere verificabile la promessa; non approva prezzi o condizioni. Il [primo esperimento tutor MathLive/KaTeX](evidence/tutor-mathlive-spike-20261202/README.md) ha prove locali e [review](evidence/tutor-mathlive-spike-20261202/independent-review.md), senza integrazione canvas, persistenza o rilascio. [Riepiloghi di chat e nomi irrisolti](evidence/reader-followthrough-20261202/unresolved-names-check-20261202.md) distinguono recupero riuscito, limiti e ipotesi.
+
+Questo ramo contiene la documentazione aggiornata ma un runtime storico: partire dal canone effettivo per il codice. Le sezioni seguenti mantengono le proprie date, SHA e verifiche; il vecchio gate scientifico non certifica la nuova proposta Q071 o il nuovo prototipo tutor. Conservare ZERO-LLM essenziale, un solo Core e le autorità esistenti, libertà operativa del tutor e distinzione tra verifica e pubblicazione.
+
+<!-- CRIC-READER-HANDOFF-CURRENT-END -->
+
+---
 # Cric — handoff di prodotto per Astra, Claude o un altro agente
 
 > **Aggiornamento operativo 2 dicembre 2026:** prima di riprendere, leggere [START HERE](START-HERE-20261202.md) e [lancio](LAUNCH-20261202.md). La candidata ha gate scientifico SUCCESS secondo #366/#367; il pilot con persone non è prerequisito del lancio del 10 dicembre. Approvazione editoriale e gate umani restano distinti. Le informazioni storiche sotto rimangono riferite al 27 novembre. Radar e inventario sono collegati nell'indice.

@@ -1,0 +1,980 @@
+{
+  "status": "OBSERVED",
+  "startedAt": "2026-12-02T17:32:33.169Z",
+  "scope": "Isolated MathLive/LaTeX/native CRIC KaTeX, synthetic receiver only",
+  "coldOfflineOrPwa": "NOT_RUN",
+  "canvasIntegration": "NOT_RUN",
+  "scientificValidation": "NOT_RUN",
+  "callbackFailureScope": "Synchronous rejection BEFORE acceptance; ambiguous post-commit failures NOT_RUN",
+  "requests": [
+    {
+      "method": "GET",
+      "url": "/?without-katex=1",
+      "offlineStage": false
+    },
+    {
+      "method": "GET",
+      "url": "/style.css",
+      "offlineStage": false
+    },
+    {
+      "method": "GET",
+      "url": "/spike.mjs",
+      "offlineStage": false
+    },
+    {
+      "method": "GET",
+      "url": "/mathlive/mathlive.mjs",
+      "offlineStage": false
+    },
+    {
+      "method": "GET",
+      "url": "/cric/static/js/ui.js",
+      "offlineStage": false
+    },
+    {
+      "method": "GET",
+      "url": "/cric/static/js/recupero/bozza.js",
+      "offlineStage": false
+    },
+    {
+      "method": "GET",
+      "url": "/cric/static/js/recupero/cinematica.js",
+      "offlineStage": false
+    },
+    {
+      "method": "GET",
+      "url": "/mathlive/fonts/KaTeX_Main-Regular.woff2",
+      "offlineStage": false
+    },
+    {
+      "method": "GET",
+      "url": "/mathlive/fonts/KaTeX_Main-BoldItalic.woff2",
+      "offlineStage": false
+    },
+    {
+      "method": "GET",
+      "url": "/mathlive/fonts/KaTeX_Main-Bold.woff2",
+      "offlineStage": false
+    },
+    {
+      "method": "GET",
+      "url": "/mathlive/fonts/KaTeX_Main-Italic.woff2",
+      "offlineStage": false
+    },
+    {
+      "method": "GET",
+      "url": "/mathlive/fonts/KaTeX_Math-Italic.woff2",
+      "offlineStage": false
+    },
+    {
+      "method": "GET",
+      "url": "/mathlive/fonts/KaTeX_Math-BoldItalic.woff2",
+      "offlineStage": false
+    },
+    {
+      "method": "GET",
+      "url": "/mathlive/fonts/KaTeX_AMS-Regular.woff2",
+      "offlineStage": false
+    },
+    {
+      "method": "GET",
+      "url": "/mathlive/fonts/KaTeX_Caligraphic-Regular.woff2",
+      "offlineStage": false
+    },
+    {
+      "method": "GET",
+      "url": "/mathlive/fonts/KaTeX_Caligraphic-Bold.woff2",
+      "offlineStage": false
+    },
+    {
+      "method": "GET",
+      "url": "/mathlive/fonts/KaTeX_Fraktur-Regular.woff2",
+      "offlineStage": false
+    },
+    {
+      "method": "GET",
+      "url": "/mathlive/fonts/KaTeX_Fraktur-Bold.woff2",
+      "offlineStage": false
+    },
+    {
+      "method": "GET",
+      "url": "/mathlive/fonts/KaTeX_SansSerif-Regular.woff2",
+      "offlineStage": false
+    },
+    {
+      "method": "GET",
+      "url": "/mathlive/fonts/KaTeX_SansSerif-Bold.woff2",
+      "offlineStage": false
+    },
+    {
+      "method": "GET",
+      "url": "/mathlive/fonts/KaTeX_SansSerif-Italic.woff2",
+      "offlineStage": false
+    },
+    {
+      "method": "GET",
+      "url": "/mathlive/fonts/KaTeX_Script-Regular.woff2",
+      "offlineStage": false
+    },
+    {
+      "method": "GET",
+      "url": "/mathlive/fonts/KaTeX_Typewriter-Regular.woff2",
+      "offlineStage": false
+    },
+    {
+      "method": "GET",
+      "url": "/mathlive/fonts/KaTeX_Size1-Regular.woff2",
+      "offlineStage": false
+    },
+    {
+      "method": "GET",
+      "url": "/mathlive/fonts/KaTeX_Size2-Regular.woff2",
+      "offlineStage": false
+    },
+    {
+      "method": "GET",
+      "url": "/mathlive/fonts/KaTeX_Size3-Regular.woff2",
+      "offlineStage": false
+    },
+    {
+      "method": "GET",
+      "url": "/mathlive/fonts/KaTeX_Size4-Regular.woff2",
+      "offlineStage": false
+    },
+    {
+      "method": "GET",
+      "url": "/cric/static/vendor/katex.min.css",
+      "offlineStage": false
+    },
+    {
+      "method": "GET",
+      "url": "/cric/static/vendor/katex.min.js",
+      "offlineStage": false
+    }
+  ],
+  "responses": [
+    {
+      "url": "/?without-katex=1",
+      "status": 200
+    },
+    {
+      "url": "/style.css",
+      "status": 200
+    },
+    {
+      "url": "/spike.mjs",
+      "status": 200
+    },
+    {
+      "url": "/cric/static/js/ui.js",
+      "status": 200
+    },
+    {
+      "url": "/cric/static/js/recupero/bozza.js",
+      "status": 200
+    },
+    {
+      "url": "/cric/static/js/recupero/cinematica.js",
+      "status": 200
+    },
+    {
+      "url": "/mathlive/mathlive.mjs",
+      "status": 200
+    },
+    {
+      "url": "/mathlive/fonts/KaTeX_Main-BoldItalic.woff2",
+      "status": 200
+    },
+    {
+      "url": "/mathlive/fonts/KaTeX_Main-Regular.woff2",
+      "status": 200
+    },
+    {
+      "url": "/mathlive/fonts/KaTeX_Main-Bold.woff2",
+      "status": 200
+    },
+    {
+      "url": "/mathlive/fonts/KaTeX_Math-Italic.woff2",
+      "status": 200
+    },
+    {
+      "url": "/mathlive/fonts/KaTeX_Main-Italic.woff2",
+      "status": 200
+    },
+    {
+      "url": "/mathlive/fonts/KaTeX_AMS-Regular.woff2",
+      "status": 200
+    },
+    {
+      "url": "/mathlive/fonts/KaTeX_Caligraphic-Regular.woff2",
+      "status": 200
+    },
+    {
+      "url": "/mathlive/fonts/KaTeX_Math-BoldItalic.woff2",
+      "status": 200
+    },
+    {
+      "url": "/mathlive/fonts/KaTeX_Fraktur-Bold.woff2",
+      "status": 200
+    },
+    {
+      "url": "/mathlive/fonts/KaTeX_Fraktur-Regular.woff2",
+      "status": 200
+    },
+    {
+      "url": "/mathlive/fonts/KaTeX_Caligraphic-Bold.woff2",
+      "status": 200
+    },
+    {
+      "url": "/mathlive/fonts/KaTeX_SansSerif-Regular.woff2",
+      "status": 200
+    },
+    {
+      "url": "/mathlive/fonts/KaTeX_SansSerif-Italic.woff2",
+      "status": 200
+    },
+    {
+      "url": "/mathlive/fonts/KaTeX_Script-Regular.woff2",
+      "status": 200
+    },
+    {
+      "url": "/mathlive/fonts/KaTeX_Typewriter-Regular.woff2",
+      "status": 200
+    },
+    {
+      "url": "/mathlive/fonts/KaTeX_Size1-Regular.woff2",
+      "status": 200
+    },
+    {
+      "url": "/mathlive/fonts/KaTeX_Size2-Regular.woff2",
+      "status": 200
+    },
+    {
+      "url": "/mathlive/fonts/KaTeX_Size3-Regular.woff2",
+      "status": 200
+    },
+    {
+      "url": "/mathlive/fonts/KaTeX_Size4-Regular.woff2",
+      "status": 200
+    },
+    {
+      "url": "/mathlive/fonts/KaTeX_SansSerif-Bold.woff2",
+      "status": 200
+    },
+    {
+      "url": "/cric/static/vendor/katex.min.css",
+      "status": 200
+    },
+    {
+      "url": "/cric/static/vendor/katex.min.js",
+      "status": 200
+    }
+  ],
+  "externalRequests": [],
+  "requestFailures": [],
+  "pageErrors": [],
+  "consoleErrors": [],
+  "actions": [
+    {
+      "action": "navigate",
+      "target": "/?without-katex=1",
+      "externalRequestsBlockedBeforeNavigation": true
+    },
+    {
+      "action": "fill",
+      "target": "#latex",
+      "value": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p"
+    },
+    {
+      "action": "click",
+      "target": "#deliver"
+    },
+    {
+      "action": "click",
+      "target": "#load-renderer"
+    },
+    {
+      "action": "check",
+      "target": "#fail-callback"
+    },
+    {
+      "action": "click",
+      "target": "#deliver"
+    },
+    {
+      "action": "uncheck",
+      "target": "#fail-callback"
+    },
+    {
+      "action": "click",
+      "target": "#deliver"
+    },
+    {
+      "action": "click",
+      "target": "#deliver"
+    },
+    {
+      "action": "browser-network-offline",
+      "afterLocalAssetsAndFontsLoaded": true
+    },
+    {
+      "action": "click",
+      "target": "#formula"
+    },
+    {
+      "action": "focus",
+      "target": "#formula"
+    },
+    {
+      "action": "mathlive-keyboard",
+      "keys": "Control+End, +0"
+    },
+    {
+      "action": "click",
+      "target": "#deliver"
+    },
+    {
+      "action": "click",
+      "target": "#deliver"
+    }
+  ],
+  "states": [
+    {
+      "stage": "composed_mathlive_before_renderer",
+      "revision": 1,
+      "acceptedRevision": -1,
+      "pending": false,
+      "raw": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p",
+      "latex": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p",
+      "received": [],
+      "audit": [
+        {
+          "event": "textarea-input",
+          "revision": 1,
+          "raw": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p",
+          "mathfield": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p"
+        }
+      ],
+      "renderer": null,
+      "status": "Fixture pronta senza renderer.",
+      "statusKind": "ready",
+      "nativeKatexNodes": 0,
+      "katexErrors": 0,
+      "online": true
+    },
+    {
+      "stage": "renderer_missing_input_preserved",
+      "revision": 1,
+      "acceptedRevision": -1,
+      "pending": false,
+      "raw": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p",
+      "latex": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p",
+      "received": [],
+      "audit": [
+        {
+          "event": "textarea-input",
+          "revision": 1,
+          "raw": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p",
+          "mathfield": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p"
+        },
+        {
+          "event": "handoff-attempt",
+          "operation": 1,
+          "latex": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p"
+        },
+        {
+          "event": "handoff-error",
+          "operation": 1,
+          "latex": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p",
+          "message": "Renderer non disponibile. LaTeX conservato: carica il renderer locale e riprova."
+        }
+      ],
+      "renderer": null,
+      "status": "Renderer non disponibile. LaTeX conservato: carica il renderer locale e riprova.",
+      "statusKind": "error",
+      "nativeKatexNodes": 0,
+      "katexErrors": 0,
+      "online": true
+    },
+    {
+      "stage": "callback_rejected_input_preserved",
+      "revision": 1,
+      "acceptedRevision": -1,
+      "pending": false,
+      "raw": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p",
+      "latex": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p",
+      "received": [],
+      "audit": [
+        {
+          "event": "textarea-input",
+          "revision": 1,
+          "raw": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p",
+          "mathfield": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p"
+        },
+        {
+          "event": "handoff-attempt",
+          "operation": 1,
+          "latex": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p"
+        },
+        {
+          "event": "handoff-error",
+          "operation": 1,
+          "latex": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p",
+          "message": "Renderer non disponibile. LaTeX conservato: carica il renderer locale e riprova."
+        },
+        {
+          "event": "handoff-attempt",
+          "operation": 1,
+          "latex": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p"
+        },
+        {
+          "event": "handoff-error",
+          "operation": 1,
+          "latex": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p",
+          "message": "Callback di prova indisponibile: valore non accettato"
+        }
+      ],
+      "renderer": "0.16.47",
+      "status": "Callback di prova indisponibile: valore non accettato",
+      "statusKind": "error",
+      "nativeKatexNodes": 1,
+      "katexErrors": 0,
+      "online": true
+    },
+    {
+      "stage": "recovered_once_and_repeated_action",
+      "revision": 1,
+      "acceptedRevision": 1,
+      "pending": false,
+      "raw": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p",
+      "latex": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p",
+      "received": [
+        {
+          "operation": 1,
+          "latex": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p"
+        }
+      ],
+      "audit": [
+        {
+          "event": "textarea-input",
+          "revision": 1,
+          "raw": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p",
+          "mathfield": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p"
+        },
+        {
+          "event": "handoff-attempt",
+          "operation": 1,
+          "latex": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p"
+        },
+        {
+          "event": "handoff-error",
+          "operation": 1,
+          "latex": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p",
+          "message": "Renderer non disponibile. LaTeX conservato: carica il renderer locale e riprova."
+        },
+        {
+          "event": "handoff-attempt",
+          "operation": 1,
+          "latex": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p"
+        },
+        {
+          "event": "handoff-error",
+          "operation": 1,
+          "latex": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p",
+          "message": "Callback di prova indisponibile: valore non accettato"
+        },
+        {
+          "event": "handoff-attempt",
+          "operation": 1,
+          "latex": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p"
+        },
+        {
+          "event": "handoff-accepted",
+          "operation": 1,
+          "latex": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p"
+        },
+        {
+          "event": "duplicate-prevented",
+          "operation": 1
+        }
+      ],
+      "renderer": "0.16.47",
+      "status": "Questa revisione è già stata ricevuta una sola volta.",
+      "statusKind": "ready",
+      "nativeKatexNodes": 1,
+      "katexErrors": 0,
+      "online": true
+    },
+    {
+      "stage": "mathlive_edited_after_network_loss",
+      "revision": 3,
+      "acceptedRevision": 1,
+      "pending": false,
+      "raw": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p+0",
+      "latex": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p+0",
+      "received": [
+        {
+          "operation": 1,
+          "latex": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p"
+        }
+      ],
+      "audit": [
+        {
+          "event": "textarea-input",
+          "revision": 1,
+          "raw": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p",
+          "mathfield": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p"
+        },
+        {
+          "event": "handoff-attempt",
+          "operation": 1,
+          "latex": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p"
+        },
+        {
+          "event": "handoff-error",
+          "operation": 1,
+          "latex": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p",
+          "message": "Renderer non disponibile. LaTeX conservato: carica il renderer locale e riprova."
+        },
+        {
+          "event": "handoff-attempt",
+          "operation": 1,
+          "latex": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p"
+        },
+        {
+          "event": "handoff-error",
+          "operation": 1,
+          "latex": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p",
+          "message": "Callback di prova indisponibile: valore non accettato"
+        },
+        {
+          "event": "handoff-attempt",
+          "operation": 1,
+          "latex": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p"
+        },
+        {
+          "event": "handoff-accepted",
+          "operation": 1,
+          "latex": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p"
+        },
+        {
+          "event": "duplicate-prevented",
+          "operation": 1
+        },
+        {
+          "event": "mathfield-input",
+          "revision": 2,
+          "latex": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p+0"
+        },
+        {
+          "event": "mathfield-input",
+          "revision": 3,
+          "latex": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p+0"
+        }
+      ],
+      "renderer": "0.16.47",
+      "status": "Questa revisione è già stata ricevuta una sola volta.",
+      "statusKind": "ready",
+      "nativeKatexNodes": 1,
+      "katexErrors": 0,
+      "online": false
+    },
+    {
+      "stage": "offline_handoff_and_duplicate_prevented",
+      "revision": 3,
+      "acceptedRevision": 3,
+      "pending": false,
+      "raw": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p+0",
+      "latex": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p+0",
+      "received": [
+        {
+          "operation": 1,
+          "latex": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p"
+        },
+        {
+          "operation": 3,
+          "latex": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p+0"
+        }
+      ],
+      "audit": [
+        {
+          "event": "textarea-input",
+          "revision": 1,
+          "raw": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p",
+          "mathfield": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p"
+        },
+        {
+          "event": "handoff-attempt",
+          "operation": 1,
+          "latex": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p"
+        },
+        {
+          "event": "handoff-error",
+          "operation": 1,
+          "latex": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p",
+          "message": "Renderer non disponibile. LaTeX conservato: carica il renderer locale e riprova."
+        },
+        {
+          "event": "handoff-attempt",
+          "operation": 1,
+          "latex": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p"
+        },
+        {
+          "event": "handoff-error",
+          "operation": 1,
+          "latex": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p",
+          "message": "Callback di prova indisponibile: valore non accettato"
+        },
+        {
+          "event": "handoff-attempt",
+          "operation": 1,
+          "latex": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p"
+        },
+        {
+          "event": "handoff-accepted",
+          "operation": 1,
+          "latex": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p"
+        },
+        {
+          "event": "duplicate-prevented",
+          "operation": 1
+        },
+        {
+          "event": "mathfield-input",
+          "revision": 2,
+          "latex": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p+0"
+        },
+        {
+          "event": "mathfield-input",
+          "revision": 3,
+          "latex": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p+0"
+        },
+        {
+          "event": "handoff-attempt",
+          "operation": 3,
+          "latex": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p+0"
+        },
+        {
+          "event": "handoff-accepted",
+          "operation": 3,
+          "latex": "Q=\\frac{\\pi r^4}{8\\eta L}\\Delta p+0"
+        },
+        {
+          "event": "duplicate-prevented",
+          "operation": 3
+        }
+      ],
+      "renderer": "0.16.47",
+      "status": "Questa revisione è già stata ricevuta una sola volta.",
+      "statusKind": "ready",
+      "nativeKatexNodes": 1,
+      "katexErrors": 0,
+      "online": false
+    }
+  ],
+  "screenshots": [
+    "renderer-missing.png",
+    "callback-rejected.png",
+    "recovered-980.png",
+    "recovered-390.png",
+    "offline-edited-390.png"
+  ],
+  "playwrightVersion": "1.60.0",
+  "assetProvenanceSha256": "5423568b8089da14eb0603b3c4aa8f52576ab79ff3fedd61d8931d9df1562d1e",
+  "driverSha256": "52bd9a2324be29154b65c26a5a310a8f645548663ead23864f75ddf9f59844f6",
+  "browser": "158.0.8127.0",
+  "fonts": [
+    {
+      "family": "KaTeX_AMS",
+      "status": "unloaded"
+    },
+    {
+      "family": "KaTeX_Caligraphic",
+      "status": "unloaded"
+    },
+    {
+      "family": "KaTeX_Caligraphic",
+      "status": "unloaded"
+    },
+    {
+      "family": "KaTeX_Fraktur",
+      "status": "unloaded"
+    },
+    {
+      "family": "KaTeX_Fraktur",
+      "status": "unloaded"
+    },
+    {
+      "family": "KaTeX_Main",
+      "status": "unloaded"
+    },
+    {
+      "family": "KaTeX_Main",
+      "status": "unloaded"
+    },
+    {
+      "family": "KaTeX_Main",
+      "status": "unloaded"
+    },
+    {
+      "family": "KaTeX_Main",
+      "status": "unloaded"
+    },
+    {
+      "family": "KaTeX_Math",
+      "status": "unloaded"
+    },
+    {
+      "family": "KaTeX_Math",
+      "status": "unloaded"
+    },
+    {
+      "family": "KaTeX_SansSerif",
+      "status": "unloaded"
+    },
+    {
+      "family": "KaTeX_SansSerif",
+      "status": "unloaded"
+    },
+    {
+      "family": "KaTeX_SansSerif",
+      "status": "unloaded"
+    },
+    {
+      "family": "KaTeX_Script",
+      "status": "unloaded"
+    },
+    {
+      "family": "KaTeX_Size1",
+      "status": "unloaded"
+    },
+    {
+      "family": "KaTeX_Size2",
+      "status": "unloaded"
+    },
+    {
+      "family": "KaTeX_Size3",
+      "status": "unloaded"
+    },
+    {
+      "family": "KaTeX_Size4",
+      "status": "unloaded"
+    },
+    {
+      "family": "KaTeX_Typewriter",
+      "status": "unloaded"
+    },
+    {
+      "family": "KaTeX_Main",
+      "status": "loaded"
+    },
+    {
+      "family": "KaTeX_Main",
+      "status": "loaded"
+    },
+    {
+      "family": "KaTeX_Main",
+      "status": "loaded"
+    },
+    {
+      "family": "KaTeX_Main",
+      "status": "loaded"
+    },
+    {
+      "family": "KaTeX_Math",
+      "status": "loaded"
+    },
+    {
+      "family": "KaTeX_Math",
+      "status": "loaded"
+    },
+    {
+      "family": "KaTeX_AMS",
+      "status": "loaded"
+    },
+    {
+      "family": "KaTeX_Caligraphic",
+      "status": "loaded"
+    },
+    {
+      "family": "KaTeX_Caligraphic",
+      "status": "loaded"
+    },
+    {
+      "family": "KaTeX_Fraktur",
+      "status": "loaded"
+    },
+    {
+      "family": "KaTeX_Fraktur",
+      "status": "loaded"
+    },
+    {
+      "family": "KaTeX_SansSerif",
+      "status": "loaded"
+    },
+    {
+      "family": "KaTeX_SansSerif",
+      "status": "loaded"
+    },
+    {
+      "family": "KaTeX_SansSerif",
+      "status": "loaded"
+    },
+    {
+      "family": "KaTeX_Script",
+      "status": "loaded"
+    },
+    {
+      "family": "KaTeX_Typewriter",
+      "status": "loaded"
+    },
+    {
+      "family": "KaTeX_Size1",
+      "status": "loaded"
+    },
+    {
+      "family": "KaTeX_Size2",
+      "status": "loaded"
+    },
+    {
+      "family": "KaTeX_Size3",
+      "status": "loaded"
+    },
+    {
+      "family": "KaTeX_Size4",
+      "status": "loaded"
+    }
+  ],
+  "fontReuseObservation": "MathLive font faces were loaded locally before KaTeX CSS; this formula needed no separate CRIC font request. Both asset sets are pinned, but only requested files were exercised.",
+  "measurements": [
+    {
+      "width": 980,
+      "pageOverflow": 0,
+      "formulaCount": 1,
+      "formulaOverflow": 0,
+      "mathliveHostWidth": 840
+    },
+    {
+      "width": 390,
+      "pageOverflow": 0,
+      "formulaCount": 1,
+      "formulaOverflow": 0,
+      "mathliveHostWidth": 362
+    }
+  ],
+  "offlineStage": true,
+  "focusBeforeKeyboard": {
+    "activeTag": "MATH-FIELD",
+    "activeId": "formula",
+    "readOnly": false,
+    "disabled": false,
+    "hasFocus": true
+  },
+  "externalRequestCount": 0,
+  "localFontRequests": [
+    {
+      "method": "GET",
+      "url": "/mathlive/fonts/KaTeX_Main-Regular.woff2",
+      "offlineStage": false
+    },
+    {
+      "method": "GET",
+      "url": "/mathlive/fonts/KaTeX_Main-BoldItalic.woff2",
+      "offlineStage": false
+    },
+    {
+      "method": "GET",
+      "url": "/mathlive/fonts/KaTeX_Main-Bold.woff2",
+      "offlineStage": false
+    },
+    {
+      "method": "GET",
+      "url": "/mathlive/fonts/KaTeX_Main-Italic.woff2",
+      "offlineStage": false
+    },
+    {
+      "method": "GET",
+      "url": "/mathlive/fonts/KaTeX_Math-Italic.woff2",
+      "offlineStage": false
+    },
+    {
+      "method": "GET",
+      "url": "/mathlive/fonts/KaTeX_Math-BoldItalic.woff2",
+      "offlineStage": false
+    },
+    {
+      "method": "GET",
+      "url": "/mathlive/fonts/KaTeX_AMS-Regular.woff2",
+      "offlineStage": false
+    },
+    {
+      "method": "GET",
+      "url": "/mathlive/fonts/KaTeX_Caligraphic-Regular.woff2",
+      "offlineStage": false
+    },
+    {
+      "method": "GET",
+      "url": "/mathlive/fonts/KaTeX_Caligraphic-Bold.woff2",
+      "offlineStage": false
+    },
+    {
+      "method": "GET",
+      "url": "/mathlive/fonts/KaTeX_Fraktur-Regular.woff2",
+      "offlineStage": false
+    },
+    {
+      "method": "GET",
+      "url": "/mathlive/fonts/KaTeX_Fraktur-Bold.woff2",
+      "offlineStage": false
+    },
+    {
+      "method": "GET",
+      "url": "/mathlive/fonts/KaTeX_SansSerif-Regular.woff2",
+      "offlineStage": false
+    },
+    {
+      "method": "GET",
+      "url": "/mathlive/fonts/KaTeX_SansSerif-Bold.woff2",
+      "offlineStage": false
+    },
+    {
+      "method": "GET",
+      "url": "/mathlive/fonts/KaTeX_SansSerif-Italic.woff2",
+      "offlineStage": false
+    },
+    {
+      "method": "GET",
+      "url": "/mathlive/fonts/KaTeX_Script-Regular.woff2",
+      "offlineStage": false
+    },
+    {
+      "method": "GET",
+      "url": "/mathlive/fonts/KaTeX_Typewriter-Regular.woff2",
+      "offlineStage": false
+    },
+    {
+      "method": "GET",
+      "url": "/mathlive/fonts/KaTeX_Size1-Regular.woff2",
+      "offlineStage": false
+    },
+    {
+      "method": "GET",
+      "url": "/mathlive/fonts/KaTeX_Size2-Regular.woff2",
+      "offlineStage": false
+    },
+    {
+      "method": "GET",
+      "url": "/mathlive/fonts/KaTeX_Size3-Regular.woff2",
+      "offlineStage": false
+    },
+    {
+      "method": "GET",
+      "url": "/mathlive/fonts/KaTeX_Size4-Regular.woff2",
+      "offlineStage": false
+    }
+  ],
+  "servedAssetsUnchanged": true,
+  "browserAndServerClosed": true,
+  "completedAt": "2026-12-02T17:32:34.799Z"
+}

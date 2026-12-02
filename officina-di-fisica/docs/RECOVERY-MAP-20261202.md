@@ -1,6 +1,16 @@
 # CRIC — inventario interprogetto e riuso, 2 dicembre 2026
 [Indice](START-HERE-20261202.md) · [Lancio](LAUNCH-20261202.md) · [Radar](RESEARCH-RADAR-20261202.md). Ricognizione GitHub: 35 repository visibili dalla lista owner AndreaMarro; non equivale a verifica di tutti i branch o di tutte le chat. Le osservazioni sotto derivano dalla lettura dei README pubblici; non sono nuovi test.
 
+## Aggiornamento del recupero delle conversazioni
+
+La [ricerca mirata su JEV e Timestral](evidence/reader-followthrough-20261202/unresolved-names-check-20261202.md) conserva il tentativo delegato indisponibile e la successiva rilettura riuscita del coordinatore, alle 18:19 Europe/Rome del 2 dicembre. Sono stati recuperati riepiloghi pertinenti con date e ruoli, senza trascrizioni integrali o URL di chat. I due nomi restano NOT_IDENTIFIED; le ipotesi commerciali presenti in vecchie risposte dell'assistente non diventano dati approvati. Nessuna informazione estranea al progetto viene riportata nel dossier.
+
+## Primo esperimento tutor — risultato successivo alla ricognizione
+
+Il passaggio minimo [MathLive locale → LaTeX → KaTeX nativo CRIC](evidence/tutor-mathlive-spike-20261202/README.md) è stato eseguito in un prototipo isolato, con [review distinta](evidence/tutor-mathlive-spike-20261202/independent-review.md). Formula conservata dopo i due errori controllati; recupero e modifica da tastiera dopo perdita di rete, a risorse già caricate. Il dossier fissa dipendenze, codice del renderer, impronte, tentativi e limiti. Nessun porting di sorgenti privati Studio o modifica al prodotto.
+
+Il precedente NOT_RUN resta la fotografia della proposta; il nuovo esito riguarda soltanto la fattibilità locale. La futura connessione alla lavagna deve verificare accettazione del consumer reale, effetti già eseguiti con conferma perduta, persistenza/riapertura e interazione del tutor. Canvas, export, prima apertura offline e prestazioni non sono stati provati. Conservare il Core e i contratti esistenti: il registro in memoria del dimostratore non è un nuovo ledger applicativo.
+
 | Repository e fonte | Capacità dichiarata / idea recuperabile | Disposizione proposta |
 |---|---|---|
 | [Ardesia Next](https://github.com/AndreaMarro/ardesia-next/blob/main/README.md), [AGENTS](https://github.com/AndreaMarro/ardesia-next/blob/main/AGENTS.md) | Creator dichiarativo (controlli, risultati, grafici, scene), versione/licenza/provenienza/import-export, MCP Core stdio, lavagna/dock, lavoro personale offline | Primo candidato da verificare, non importare Core, DB, auth o app. Leggere [ADR Creator](https://github.com/AndreaMarro/ardesia-next/blob/main/docs/adr/0015-open-creator-studio.md), [MCP](https://github.com/AndreaMarro/ardesia-next/blob/main/packages/mcp-core/README.md), [offline](https://github.com/AndreaMarro/ardesia-next/blob/main/docs/adr/0010-own-lessons-offline.md); provare portabilità con un caso Poiseuille e preservare identità/edizione. M3 e remoto non automaticamente accettati. Rispettare cursor claim; nessuna scrittura in Next in questo incremento. |

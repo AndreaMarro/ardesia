@@ -1,0 +1,64 @@
+{
+  "consultedDate": "2026-12-02",
+  "timezone": "Europe/Rome",
+  "decision": "officina-di-fisica/docs/evidence/launch-followthrough-20261202/reuse-provenance/README.md: Un solo esperimento minimo proposto",
+  "nativeCommit": "3c31fe930efe7ab6cc62a15d8894df9735bdc234",
+  "nativeFilesAndHashes": "asset-provenance.json",
+  "nativeRendererUrl": "https://github.com/AndreaMarro/ardesia/blob/3c31fe930efe7ab6cc62a15d8894df9735bdc234/officina-di-fisica/static/js/ui.js",
+  "mathlive": {
+    "version": "0.110.0",
+    "license": "MIT",
+    "registry": "https://registry.npmjs.org/mathlive/-/mathlive-0.110.0.tgz",
+    "integrity": "sha512-UOpJsQ6h1eeN0xZULGTl1MwUB/lZLCDuzKeHvKEh7Zra8U/rtgDNrssj5PZdJtBTIV48AfEhtv6rv47AeMOxJA==",
+    "archiveSha256": "3d8ce458805388d65b2a6743eafbb712afbdd77793255f0a010b20d27513217d"
+  },
+  "katexVersionObserved": "0.16.47",
+  "playwrightVersionObserved": "1.60.0",
+  "chromiumVersionObserved": "158.0.8127.0",
+  "docs": [
+    {
+      "url": "https://mathlive.io/mathfield/guides/integration/",
+      "webReference": "turn722253210view0",
+      "usedFor": "Public package/local asset organization and MathfieldElement creation; current documentation, package API exercised at 0.110.0"
+    },
+    {
+      "url": "https://mathlive.io/mathfield/guides/interacting/",
+      "webReference": "turn292272708view1",
+      "usedFor": "value/setValue and input events; no compute engine used"
+    },
+    {
+      "url": "https://mathlive.io/mathfield/api/",
+      "webReference": "turn671348008search0",
+      "usedFor": "fontsDirectory, soundsDirectory and optional compute engine"
+    }
+  ],
+  "licenses": [
+    {
+      "component": "MathLive 0.110.0",
+      "source": "npm package LICENSE.txt",
+      "file": "licenses/MathLive-LICENSE.txt",
+      "declaredLicense": "MIT",
+      "sha256": "3caebd18611959ca725ab976a004d408017eb1d7093d6c9b9b09c5a4790eaff8"
+    },
+    {
+      "component": "KaTeX and local package assets from CRIC",
+      "source": "native static/vendor/KaTeX-LICENSE at pinned commit",
+      "file": "licenses/KaTeX-LICENSE",
+      "declaredLicense": "MIT",
+      "sha256": "766ccc1f306c885aa45542a9846bbd0a505b27a0374f146778171c2254ce18e3"
+    }
+  ],
+  "privateStudioSourceCopied": false,
+  "providerCalls": false,
+  "runtimeOrLockChanges": false,
+  "limitations": [
+    "No font failure injection",
+    "No missing CSS failure injection",
+    "No cold-offline or PWA test",
+    "No virtual keyboard, touch focus or physical tutor device assessment",
+    "No callback failure after side effects or cross-reload idempotency",
+    "No canvas/whiteboard integration, export or persistence",
+    "No scientific/pedagogical/content publication approval",
+    "No whole-LaTeX compatibility or performance benchmark"
+  ]
+}

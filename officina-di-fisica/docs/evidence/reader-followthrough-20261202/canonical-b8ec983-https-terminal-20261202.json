@@ -1,0 +1,626 @@
+{
+  "status": "TERMINAL_HTTPS_FAILURE_EXPECTED_RELEASE_NOT_DISTRIBUTED",
+  "observedAt": "2026-12-02 17:51:40 UTC",
+  "repository": "AndreaMarro/ardesia",
+  "canonicalCommit": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+  "tree": "8780e3540e7571e1d0b87fc2446312fab47dba9f",
+  "parents": [
+    "3c31fe930efe7ab6cc62a15d8894df9735bdc234",
+    "f4e43d92f2568f452ea17f3b9a4c81f31f5f7dbc"
+  ],
+  "run": {
+    "id": 46934411194,
+    "name": "Officina HTTPS multipiattaforma",
+    "node_id": "WFR_kwLOS9Y9lc8AAAAK7YJHug",
+    "head_branch": "officina-di-fisica",
+    "head_sha": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+    "path": ".github/workflows/officina-https.yml",
+    "display_title": "Merge pull request #371: CRIC reader continuity and HTTPS version con…",
+    "run_number": 22,
+    "event": "push",
+    "status": "completed",
+    "conclusion": "failure",
+    "workflow_id": 428351104,
+    "check_suite_id": 126927902723,
+    "check_suite_node_id": "CS_kwDOS9Y9lc8AAAAdjX4YAw",
+    "url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/46934411194",
+    "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/46934411194",
+    "pull_requests": [],
+    "created_at": "2026-12-02T17:44:19Z",
+    "updated_at": "2026-12-02T17:50:28Z",
+    "actor": {
+      "login": "AndreaMarro",
+      "id": 63306494,
+      "node_id": "MDQ6VXNlcjYzMzA2NDk0",
+      "avatar_url": "https://avatars.githubusercontent.com/u/63306494?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/AndreaMarro",
+      "html_url": "https://github.com/AndreaMarro",
+      "followers_url": "https://api.github.com/users/AndreaMarro/followers",
+      "following_url": "https://api.github.com/users/AndreaMarro/following{/other_user}",
+      "gists_url": "https://api.github.com/users/AndreaMarro/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/AndreaMarro/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/AndreaMarro/subscriptions",
+      "organizations_url": "https://api.github.com/users/AndreaMarro/orgs",
+      "repos_url": "https://api.github.com/users/AndreaMarro/repos",
+      "events_url": "https://api.github.com/users/AndreaMarro/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/AndreaMarro/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "run_attempt": 1,
+    "referenced_workflows": [],
+    "run_started_at": "2026-12-02T17:44:19Z",
+    "triggering_actor": {
+      "login": "AndreaMarro",
+      "id": 63306494,
+      "node_id": "MDQ6VXNlcjYzMzA2NDk0",
+      "avatar_url": "https://avatars.githubusercontent.com/u/63306494?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/AndreaMarro",
+      "html_url": "https://github.com/AndreaMarro",
+      "followers_url": "https://api.github.com/users/AndreaMarro/followers",
+      "following_url": "https://api.github.com/users/AndreaMarro/following{/other_user}",
+      "gists_url": "https://api.github.com/users/AndreaMarro/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/AndreaMarro/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/AndreaMarro/subscriptions",
+      "organizations_url": "https://api.github.com/users/AndreaMarro/orgs",
+      "repos_url": "https://api.github.com/users/AndreaMarro/repos",
+      "events_url": "https://api.github.com/users/AndreaMarro/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/AndreaMarro/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "jobs_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/46934411194/jobs",
+    "logs_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/46934411194/logs",
+    "check_suite_url": "https://api.github.com/repos/AndreaMarro/ardesia/check-suites/126927902723",
+    "artifacts_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/46934411194/artifacts",
+    "cancel_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/46934411194/cancel",
+    "rerun_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/46934411194/rerun",
+    "previous_attempt_url": null,
+    "workflow_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/workflows/428351104",
+    "head_commit": {
+      "id": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+      "tree_id": "8780e3540e7571e1d0b87fc2446312fab47dba9f",
+      "message": "Merge pull request #371: CRIC reader continuity and HTTPS version contract\n\nIntegrate the verified reader candidate, including PR #370 by ancestry.\n\nBoth candidates completed 29 current Actions checks successfully; prior cancelled runs and observed-release HTTPS smoke remain separate evidence. Preserve native runtime, editorial publication authority and existing access/ledger contracts.",
+      "timestamp": "2026-12-02T17:44:09Z",
+      "author": {
+        "name": "Andrea Marro",
+        "email": "63306494+AndreaMarro@users.noreply.github.com"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com"
+      }
+    },
+    "repository": {
+      "id": 1272331669,
+      "node_id": "R_kgDOS9Y9lQ",
+      "name": "ardesia",
+      "full_name": "AndreaMarro/ardesia",
+      "private": false,
+      "owner": {
+        "login": "AndreaMarro",
+        "id": 63306494,
+        "node_id": "MDQ6VXNlcjYzMzA2NDk0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/63306494?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/AndreaMarro",
+        "html_url": "https://github.com/AndreaMarro",
+        "followers_url": "https://api.github.com/users/AndreaMarro/followers",
+        "following_url": "https://api.github.com/users/AndreaMarro/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AndreaMarro/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/AndreaMarro/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AndreaMarro/subscriptions",
+        "organizations_url": "https://api.github.com/users/AndreaMarro/orgs",
+        "repos_url": "https://api.github.com/users/AndreaMarro/repos",
+        "events_url": "https://api.github.com/users/AndreaMarro/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/AndreaMarro/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "html_url": "https://github.com/AndreaMarro/ardesia",
+      "description": "ARDESIA monorepo — piattaforma docenti local-first (engine+studio+tools) + docs. Bootstrap additivo storia-preservata.",
+      "fork": false,
+      "url": "https://api.github.com/repos/AndreaMarro/ardesia",
+      "forks_url": "https://api.github.com/repos/AndreaMarro/ardesia/forks",
+      "keys_url": "https://api.github.com/repos/AndreaMarro/ardesia/keys{/key_id}",
+      "collaborators_url": "https://api.github.com/repos/AndreaMarro/ardesia/collaborators{/collaborator}",
+      "teams_url": "https://api.github.com/repos/AndreaMarro/ardesia/teams",
+      "hooks_url": "https://api.github.com/repos/AndreaMarro/ardesia/hooks",
+      "issue_events_url": "https://api.github.com/repos/AndreaMarro/ardesia/issues/events{/number}",
+      "events_url": "https://api.github.com/repos/AndreaMarro/ardesia/events",
+      "assignees_url": "https://api.github.com/repos/AndreaMarro/ardesia/assignees{/user}",
+      "branches_url": "https://api.github.com/repos/AndreaMarro/ardesia/branches{/branch}",
+      "tags_url": "https://api.github.com/repos/AndreaMarro/ardesia/tags",
+      "blobs_url": "https://api.github.com/repos/AndreaMarro/ardesia/git/blobs{/sha}",
+      "git_tags_url": "https://api.github.com/repos/AndreaMarro/ardesia/git/tags{/sha}",
+      "git_refs_url": "https://api.github.com/repos/AndreaMarro/ardesia/git/refs{/sha}",
+      "trees_url": "https://api.github.com/repos/AndreaMarro/ardesia/git/trees{/sha}",
+      "statuses_url": "https://api.github.com/repos/AndreaMarro/ardesia/statuses/{sha}",
+      "languages_url": "https://api.github.com/repos/AndreaMarro/ardesia/languages",
+      "stargazers_url": "https://api.github.com/repos/AndreaMarro/ardesia/stargazers",
+      "contributors_url": "https://api.github.com/repos/AndreaMarro/ardesia/contributors",
+      "subscribers_url": "https://api.github.com/repos/AndreaMarro/ardesia/subscribers",
+      "subscription_url": "https://api.github.com/repos/AndreaMarro/ardesia/subscription",
+      "commits_url": "https://api.github.com/repos/AndreaMarro/ardesia/commits{/sha}",
+      "git_commits_url": "https://api.github.com/repos/AndreaMarro/ardesia/git/commits{/sha}",
+      "comments_url": "https://api.github.com/repos/AndreaMarro/ardesia/comments{/number}",
+      "issue_comment_url": "https://api.github.com/repos/AndreaMarro/ardesia/issues/comments{/number}",
+      "contents_url": "https://api.github.com/repos/AndreaMarro/ardesia/contents/{+path}",
+      "compare_url": "https://api.github.com/repos/AndreaMarro/ardesia/compare/{base}...{head}",
+      "merges_url": "https://api.github.com/repos/AndreaMarro/ardesia/merges",
+      "archive_url": "https://api.github.com/repos/AndreaMarro/ardesia/{archive_format}{/ref}",
+      "downloads_url": "https://api.github.com/repos/AndreaMarro/ardesia/downloads",
+      "issues_url": "https://api.github.com/repos/AndreaMarro/ardesia/issues{/number}",
+      "pulls_url": "https://api.github.com/repos/AndreaMarro/ardesia/pulls{/number}",
+      "milestones_url": "https://api.github.com/repos/AndreaMarro/ardesia/milestones{/number}",
+      "notifications_url": "https://api.github.com/repos/AndreaMarro/ardesia/notifications{?since,all,participating}",
+      "labels_url": "https://api.github.com/repos/AndreaMarro/ardesia/labels{/name}",
+      "releases_url": "https://api.github.com/repos/AndreaMarro/ardesia/releases{/id}",
+      "deployments_url": "https://api.github.com/repos/AndreaMarro/ardesia/deployments"
+    },
+    "head_repository": {
+      "id": 1272331669,
+      "node_id": "R_kgDOS9Y9lQ",
+      "name": "ardesia",
+      "full_name": "AndreaMarro/ardesia",
+      "private": false,
+      "owner": {
+        "login": "AndreaMarro",
+        "id": 63306494,
+        "node_id": "MDQ6VXNlcjYzMzA2NDk0",
+        "avatar_url": "https://avatars.githubusercontent.com/u/63306494?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/AndreaMarro",
+        "html_url": "https://github.com/AndreaMarro",
+        "followers_url": "https://api.github.com/users/AndreaMarro/followers",
+        "following_url": "https://api.github.com/users/AndreaMarro/following{/other_user}",
+        "gists_url": "https://api.github.com/users/AndreaMarro/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/AndreaMarro/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/AndreaMarro/subscriptions",
+        "organizations_url": "https://api.github.com/users/AndreaMarro/orgs",
+        "repos_url": "https://api.github.com/users/AndreaMarro/repos",
+        "events_url": "https://api.github.com/users/AndreaMarro/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/AndreaMarro/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "html_url": "https://github.com/AndreaMarro/ardesia",
+      "description": "ARDESIA monorepo — piattaforma docenti local-first (engine+studio+tools) + docs. Bootstrap additivo storia-preservata.",
+      "fork": false,
+      "url": "https://api.github.com/repos/AndreaMarro/ardesia",
+      "forks_url": "https://api.github.com/repos/AndreaMarro/ardesia/forks",
+      "keys_url": "https://api.github.com/repos/AndreaMarro/ardesia/keys{/key_id}",
+      "collaborators_url": "https://api.github.com/repos/AndreaMarro/ardesia/collaborators{/collaborator}",
+      "teams_url": "https://api.github.com/repos/AndreaMarro/ardesia/teams",
+      "hooks_url": "https://api.github.com/repos/AndreaMarro/ardesia/hooks",
+      "issue_events_url": "https://api.github.com/repos/AndreaMarro/ardesia/issues/events{/number}",
+      "events_url": "https://api.github.com/repos/AndreaMarro/ardesia/events",
+      "assignees_url": "https://api.github.com/repos/AndreaMarro/ardesia/assignees{/user}",
+      "branches_url": "https://api.github.com/repos/AndreaMarro/ardesia/branches{/branch}",
+      "tags_url": "https://api.github.com/repos/AndreaMarro/ardesia/tags",
+      "blobs_url": "https://api.github.com/repos/AndreaMarro/ardesia/git/blobs{/sha}",
+      "git_tags_url": "https://api.github.com/repos/AndreaMarro/ardesia/git/tags{/sha}",
+      "git_refs_url": "https://api.github.com/repos/AndreaMarro/ardesia/git/refs{/sha}",
+      "trees_url": "https://api.github.com/repos/AndreaMarro/ardesia/git/trees{/sha}",
+      "statuses_url": "https://api.github.com/repos/AndreaMarro/ardesia/statuses/{sha}",
+      "languages_url": "https://api.github.com/repos/AndreaMarro/ardesia/languages",
+      "stargazers_url": "https://api.github.com/repos/AndreaMarro/ardesia/stargazers",
+      "contributors_url": "https://api.github.com/repos/AndreaMarro/ardesia/contributors",
+      "subscribers_url": "https://api.github.com/repos/AndreaMarro/ardesia/subscribers",
+      "subscription_url": "https://api.github.com/repos/AndreaMarro/ardesia/subscription",
+      "commits_url": "https://api.github.com/repos/AndreaMarro/ardesia/commits{/sha}",
+      "git_commits_url": "https://api.github.com/repos/AndreaMarro/ardesia/git/commits{/sha}",
+      "comments_url": "https://api.github.com/repos/AndreaMarro/ardesia/comments{/number}",
+      "issue_comment_url": "https://api.github.com/repos/AndreaMarro/ardesia/issues/comments{/number}",
+      "contents_url": "https://api.github.com/repos/AndreaMarro/ardesia/contents/{+path}",
+      "compare_url": "https://api.github.com/repos/AndreaMarro/ardesia/compare/{base}...{head}",
+      "merges_url": "https://api.github.com/repos/AndreaMarro/ardesia/merges",
+      "archive_url": "https://api.github.com/repos/AndreaMarro/ardesia/{archive_format}{/ref}",
+      "downloads_url": "https://api.github.com/repos/AndreaMarro/ardesia/downloads",
+      "issues_url": "https://api.github.com/repos/AndreaMarro/ardesia/issues{/number}",
+      "pulls_url": "https://api.github.com/repos/AndreaMarro/ardesia/pulls{/number}",
+      "milestones_url": "https://api.github.com/repos/AndreaMarro/ardesia/milestones{/number}",
+      "notifications_url": "https://api.github.com/repos/AndreaMarro/ardesia/notifications{?since,all,participating}",
+      "labels_url": "https://api.github.com/repos/AndreaMarro/ardesia/labels{/name}",
+      "releases_url": "https://api.github.com/repos/AndreaMarro/ardesia/releases{/id}",
+      "deployments_url": "https://api.github.com/repos/AndreaMarro/ardesia/deployments"
+    }
+  },
+  "summary": {
+    "platforms": 5,
+    "success": 0,
+    "failure": 5,
+    "mode": "release",
+    "verification": "PINNED_RELEASE",
+    "stage": "release",
+    "expectedCommit": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+    "testCommit": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+    "observedFirstAndBeforePath": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+    "observedAfterPath": null,
+    "pathExercised": false,
+    "releaseAttested": false
+  },
+  "checks": [
+    {
+      "id": 143651967979,
+      "name": "percorso (macos-15, webkit, webkit)",
+      "status": "completed",
+      "conclusion": "failure",
+      "headSha": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+      "suiteId": 126927902723,
+      "startedAt": "2026-12-02T17:44:22Z",
+      "completedAt": "2026-12-02T17:49:11Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46934411194/job/143651967979"
+    },
+    {
+      "id": 143651967947,
+      "name": "percorso (ubuntu-24.04, firefox, firefox)",
+      "status": "completed",
+      "conclusion": "failure",
+      "headSha": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+      "suiteId": 126927902723,
+      "startedAt": "2026-12-02T17:44:21Z",
+      "completedAt": "2026-12-02T17:49:02Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46934411194/job/143651967947"
+    },
+    {
+      "id": 143651967939,
+      "name": "percorso (windows-2025, edge, msedge)",
+      "status": "completed",
+      "conclusion": "failure",
+      "headSha": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+      "suiteId": 126927902723,
+      "startedAt": "2026-12-02T17:44:21Z",
+      "completedAt": "2026-12-02T17:50:27Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46934411194/job/143651967939"
+    },
+    {
+      "id": 143651967925,
+      "name": "percorso (ubuntu-24.04, chromium, chromium, --webgl)",
+      "status": "completed",
+      "conclusion": "failure",
+      "headSha": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+      "suiteId": 126927902723,
+      "startedAt": "2026-12-02T17:44:22Z",
+      "completedAt": "2026-12-02T17:49:01Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46934411194/job/143651967925"
+    },
+    {
+      "id": 143651967747,
+      "name": "percorso (windows-2025, firefox, firefox)",
+      "status": "completed",
+      "conclusion": "failure",
+      "headSha": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+      "suiteId": 126927902723,
+      "startedAt": "2026-12-02T17:44:21Z",
+      "completedAt": "2026-12-02T17:48:52Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46934411194/job/143651967747"
+    }
+  ],
+  "jobProofs": [
+    {
+      "jobId": 143651967979,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46934411194/job/143651967979",
+      "proofs": [
+        {
+          "profile": "darwin-webkit-1440-banco",
+          "url": "https://officina-di-fisica.vercel.app",
+          "status": "FAIL",
+          "stage": "release",
+          "startedAt": "2026-12-02T17:45:03.225Z",
+          "trigger": "push",
+          "mode": "release",
+          "expectedCommit": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+          "testCommit": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+          "testSourcesSha256": {
+            "browser-pubblicazione.mjs": "124ec9377f2e49661254b5f51fea3fbf831c0f0ee8c4262c440f23232a76e160",
+            "https-release-contract.mjs": "5376d45f290cc793ae517b27e4d0b41e95a56d6592ff38cd0310c8b1c426eced"
+          },
+          "observedCommits": {
+            "first": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+            "beforePath": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+            "afterPath": null
+          },
+          "verification": "PINNED_RELEASE",
+          "failure": "La distribuzione attesa deve precedere il collaudo HTTPS.\n+ actual - expected\n\n+ '5d1dc8dc7b601aef959d10d564c75462be74708d'\n- 'b8ec983453eb553846fbc5d5fe46679c554faf8e'\n",
+          "state": {
+            "focus": ""
+          },
+          "errors": [],
+          "requests": [],
+          "recordedAt": "2026-12-02T17:49:06.975Z"
+        }
+      ],
+      "logExcerpts": [
+        "2026-12-02T17:44:25.6264630Z b8ec983453eb553846fbc5d5fe46679c554faf8e",
+        "2026-12-02T17:44:45.6135760Z [command]/opt/homebrew/bin/git log -1 --format=%H",
+        "2026-12-02T17:44:45.6219720Z b8ec983453eb553846fbc5d5fe46679c554faf8e",
+        "2026-12-02T17:44:47.4513040Z node: v22.23.5",
+        "2026-12-02T17:49:07.0860480Z ##[error]Process completed with exit code 1."
+      ]
+    },
+    {
+      "jobId": 143651967947,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46934411194/job/143651967947",
+      "proofs": [
+        {
+          "profile": "linux-firefox-1440-banco",
+          "url": "https://officina-di-fisica.vercel.app",
+          "status": "FAIL",
+          "stage": "release",
+          "startedAt": "2026-12-02T17:44:57.429Z",
+          "trigger": "push",
+          "mode": "release",
+          "expectedCommit": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+          "testCommit": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+          "testSourcesSha256": {
+            "browser-pubblicazione.mjs": "124ec9377f2e49661254b5f51fea3fbf831c0f0ee8c4262c440f23232a76e160",
+            "https-release-contract.mjs": "5376d45f290cc793ae517b27e4d0b41e95a56d6592ff38cd0310c8b1c426eced"
+          },
+          "observedCommits": {
+            "first": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+            "beforePath": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+            "afterPath": null
+          },
+          "verification": "PINNED_RELEASE",
+          "failure": "La distribuzione attesa deve precedere il collaudo HTTPS.\n+ actual - expected\n\n+ '5d1dc8dc7b601aef959d10d564c75462be74708d'\n- 'b8ec983453eb553846fbc5d5fe46679c554faf8e'\n",
+          "state": {
+            "focus": ""
+          },
+          "errors": [],
+          "requests": [],
+          "recordedAt": "2026-12-02T17:48:58.927Z"
+        }
+      ],
+      "logExcerpts": [
+        "2026-12-02T17:44:24.2852479Z b8ec983453eb553846fbc5d5fe46679c554faf8e",
+        "2026-12-02T17:44:36.3695865Z [command]/usr/bin/git log -1 --format=%H",
+        "2026-12-02T17:44:36.3728784Z b8ec983453eb553846fbc5d5fe46679c554faf8e",
+        "2026-12-02T17:44:36.9429246Z node: v22.23.5",
+        "2026-12-02T17:48:59.0347918Z ##[error]Process completed with exit code 1."
+      ]
+    },
+    {
+      "jobId": 143651967939,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46934411194/job/143651967939",
+      "proofs": [
+        {
+          "profile": "win32-edge-1440-banco",
+          "url": "https://officina-di-fisica.vercel.app",
+          "status": "FAIL",
+          "stage": "release",
+          "startedAt": "2026-12-02T17:46:22.036Z",
+          "trigger": "push",
+          "mode": "release",
+          "expectedCommit": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+          "testCommit": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+          "testSourcesSha256": {
+            "browser-pubblicazione.mjs": "124ec9377f2e49661254b5f51fea3fbf831c0f0ee8c4262c440f23232a76e160",
+            "https-release-contract.mjs": "5376d45f290cc793ae517b27e4d0b41e95a56d6592ff38cd0310c8b1c426eced"
+          },
+          "observedCommits": {
+            "first": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+            "beforePath": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+            "afterPath": null
+          },
+          "verification": "PINNED_RELEASE",
+          "failure": "La distribuzione attesa deve precedere il collaudo HTTPS.\n+ actual - expected\n\n+ '5d1dc8dc7b601aef959d10d564c75462be74708d'\n- 'b8ec983453eb553846fbc5d5fe46679c554faf8e'\n",
+          "state": {
+            "focus": ""
+          },
+          "errors": [],
+          "requests": [],
+          "recordedAt": "2026-12-02T17:50:24.528Z"
+        }
+      ],
+      "logExcerpts": [
+        "2026-12-02T17:44:29.6198043Z node: v22.23.5\r",
+        "2026-12-02T17:50:24.8573105Z ##[error]Process completed with exit code 1.\r"
+      ]
+    },
+    {
+      "jobId": 143651967925,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46934411194/job/143651967925",
+      "proofs": [
+        {
+          "profile": "linux-chromium-1440-banco",
+          "url": "https://officina-di-fisica.vercel.app",
+          "status": "FAIL",
+          "stage": "release",
+          "startedAt": "2026-12-02T17:44:56.469Z",
+          "trigger": "push",
+          "mode": "release",
+          "expectedCommit": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+          "testCommit": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+          "testSourcesSha256": {
+            "browser-pubblicazione.mjs": "124ec9377f2e49661254b5f51fea3fbf831c0f0ee8c4262c440f23232a76e160",
+            "https-release-contract.mjs": "5376d45f290cc793ae517b27e4d0b41e95a56d6592ff38cd0310c8b1c426eced"
+          },
+          "observedCommits": {
+            "first": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+            "beforePath": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+            "afterPath": null
+          },
+          "verification": "PINNED_RELEASE",
+          "failure": "La distribuzione attesa deve precedere il collaudo HTTPS.\n+ actual - expected\n\n+ '5d1dc8dc7b601aef959d10d564c75462be74708d'\n- 'b8ec983453eb553846fbc5d5fe46679c554faf8e'\n",
+          "state": {
+            "focus": ""
+          },
+          "errors": [],
+          "requests": [],
+          "recordedAt": "2026-12-02T17:48:57.357Z"
+        }
+      ],
+      "logExcerpts": [
+        "2026-12-02T17:44:24.7382910Z b8ec983453eb553846fbc5d5fe46679c554faf8e",
+        "2026-12-02T17:44:36.2708501Z [command]/usr/bin/git log -1 --format=%H",
+        "2026-12-02T17:44:36.2741712Z b8ec983453eb553846fbc5d5fe46679c554faf8e",
+        "2026-12-02T17:44:36.8068560Z node: v22.23.5",
+        "2026-12-02T17:48:57.3935165Z ##[error]Process completed with exit code 1."
+      ]
+    },
+    {
+      "jobId": 143651967747,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46934411194/job/143651967747",
+      "proofs": [
+        {
+          "profile": "win32-firefox-1440-banco",
+          "url": "https://officina-di-fisica.vercel.app",
+          "status": "FAIL",
+          "stage": "release",
+          "startedAt": "2026-12-02T17:44:47.278Z",
+          "trigger": "push",
+          "mode": "release",
+          "expectedCommit": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+          "testCommit": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+          "testSourcesSha256": {
+            "browser-pubblicazione.mjs": "124ec9377f2e49661254b5f51fea3fbf831c0f0ee8c4262c440f23232a76e160",
+            "https-release-contract.mjs": "5376d45f290cc793ae517b27e4d0b41e95a56d6592ff38cd0310c8b1c426eced"
+          },
+          "observedCommits": {
+            "first": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+            "beforePath": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+            "afterPath": null
+          },
+          "verification": "PINNED_RELEASE",
+          "failure": "La distribuzione attesa deve precedere il collaudo HTTPS.\n+ actual - expected\n\n+ '5d1dc8dc7b601aef959d10d564c75462be74708d'\n- 'b8ec983453eb553846fbc5d5fe46679c554faf8e'\n",
+          "state": {
+            "focus": ""
+          },
+          "errors": [],
+          "requests": [],
+          "recordedAt": "2026-12-02T17:48:50.030Z"
+        }
+      ],
+      "logExcerpts": [
+        "2026-12-02T17:44:29.2850853Z node: v22.23.5\r",
+        "2026-12-02T17:48:50.4993452Z ##[error]Process completed with exit code 1.\r"
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 15637275052,
+      "node_id": "MDg6QXJ0aWZhY3QxNTYzNzI3NTA1Mg==",
+      "name": "https-windows-2025-edge",
+      "size_in_bytes": 724,
+      "url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/artifacts/15637275052",
+      "archive_download_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/artifacts/15637275052/zip",
+      "expired": false,
+      "digest": "sha256:3f94501894be7bfe4048a1bbb077072aa5fd8e9c4d4c31868ec7b6099eba0a26",
+      "created_at": "2026-12-02T17:50:25Z",
+      "updated_at": "2026-12-02T17:50:25Z",
+      "expires_at": "2027-03-02T17:44:19Z",
+      "workflow_run": {
+        "id": 46934411194,
+        "repository_id": 1272331669,
+        "head_repository_id": 1272331669,
+        "head_branch": "officina-di-fisica",
+        "head_sha": "b8ec983453eb553846fbc5d5fe46679c554faf8e"
+      }
+    },
+    {
+      "id": 15636147008,
+      "node_id": "MDg6QXJ0aWZhY3QxNTYzNjE0NzAwOA==",
+      "name": "https-ubuntu-24.04-chromium",
+      "size_in_bytes": 737,
+      "url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/artifacts/15636147008",
+      "archive_download_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/artifacts/15636147008/zip",
+      "expired": false,
+      "digest": "sha256:59fae6c956836a58e54eda66eaf10bce13d67bdbcb24248386b2a0a4932c1f6d",
+      "created_at": "2026-12-02T17:48:58Z",
+      "updated_at": "2026-12-02T17:48:58Z",
+      "expires_at": "2027-03-02T17:44:19Z",
+      "workflow_run": {
+        "id": 46934411194,
+        "repository_id": 1272331669,
+        "head_repository_id": 1272331669,
+        "head_branch": "officina-di-fisica",
+        "head_sha": "b8ec983453eb553846fbc5d5fe46679c554faf8e"
+      }
+    },
+    {
+      "id": 15635532867,
+      "node_id": "MDg6QXJ0aWZhY3QxNTYzNTUzMjg2Nw==",
+      "name": "https-ubuntu-24.04-firefox",
+      "size_in_bytes": 734,
+      "url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/artifacts/15635532867",
+      "archive_download_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/artifacts/15635532867/zip",
+      "expired": false,
+      "digest": "sha256:9fbeb3b58e50a854bc930c139d11826dd0a663f1df3657662e6b29b0e7dec3bb",
+      "created_at": "2026-12-02T17:48:59Z",
+      "updated_at": "2026-12-02T17:48:59Z",
+      "expires_at": "2027-03-02T17:44:19Z",
+      "workflow_run": {
+        "id": 46934411194,
+        "repository_id": 1272331669,
+        "head_repository_id": 1272331669,
+        "head_branch": "officina-di-fisica",
+        "head_sha": "b8ec983453eb553846fbc5d5fe46679c554faf8e"
+      }
+    },
+    {
+      "id": 15634967531,
+      "node_id": "MDg6QXJ0aWZhY3QxNTYzNDk2NzUzMQ==",
+      "name": "https-windows-2025-firefox",
+      "size_in_bytes": 733,
+      "url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/artifacts/15634967531",
+      "archive_download_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/artifacts/15634967531/zip",
+      "expired": false,
+      "digest": "sha256:11b827cf6c1950c6963ce9ec6e1cff6cd028c395e59d9627d51ae9d18942fb5d",
+      "created_at": "2026-12-02T17:48:51Z",
+      "updated_at": "2026-12-02T17:48:51Z",
+      "expires_at": "2027-03-02T17:44:19Z",
+      "workflow_run": {
+        "id": 46934411194,
+        "repository_id": 1272331669,
+        "head_repository_id": 1272331669,
+        "head_branch": "officina-di-fisica",
+        "head_sha": "b8ec983453eb553846fbc5d5fe46679c554faf8e"
+      }
+    },
+    {
+      "id": 15634942543,
+      "node_id": "MDg6QXJ0aWZhY3QxNTYzNDk0MjU0Mw==",
+      "name": "https-macos-15-webkit",
+      "size_in_bytes": 734,
+      "url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/artifacts/15634942543",
+      "archive_download_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/artifacts/15634942543/zip",
+      "expired": false,
+      "digest": "sha256:d8b44b5a84267abed56666051afb10f461896e00cd216240cfb2f7babdb7585e",
+      "created_at": "2026-12-02T17:49:08Z",
+      "updated_at": "2026-12-02T17:49:08Z",
+      "expires_at": "2027-03-02T17:44:19Z",
+      "workflow_run": {
+        "id": 46934411194,
+        "repository_id": 1272331669,
+        "head_repository_id": 1272331669,
+        "head_branch": "officina-di-fisica",
+        "head_sha": "b8ec983453eb553846fbc5d5fe46679c554faf8e"
+      }
+    }
+  ],
+  "artifactBytesDownloaded": false,
+  "interpretation": [
+    "All five release checks failed because the health endpoint continued to declare 5d1dc8dc7b601aef959d10d564c75462be74708d instead of b8ec983453eb553846fbc5d5fe46679c554faf8e after the bounded wait.",
+    "This is a real distribution gate failure. It is not converted into PASS because the code correctly detects a mismatch.",
+    "The prior PR smoke passed against the observed older release. It never attested deployment of the candidate and is not contradictory to this push result.",
+    "Configuration was valid. Browser and request context were created before release polling. Failure occurred before the demo notebook and before the browser path; it is not a pre-browser-import configuration failure.",
+    "Each proof records afterPath null because the path was not reached. Empty captured requests/errors do not imply that no health HTTP request occurred.",
+    "The metadata health SHA is the deployment's declared release identity, not an independent hash of every public asset.",
+    "Linux and macOS logs expose the exact Git checkout. Windows loads the two test files by workflow SHA; its emitted testCommit and source hashes match the tested candidate bytes.",
+    "No deployment, rerun, dispatch, bypass or downgrade to smoke was performed by this observer. Deployment authorization remains separate from this failure.",
+    "Canonical product and corpus runs were still in progress when this HTTPS receipt was compiled; their later dispositions must be recorded independently."
+  ],
+  "relatedReceipt": {
+    "path": "pr371-ci-terminal-20261202.json",
+    "sha256": "d38c57246db4ce4f95e919052f5bd36dee6f78fe28f328a5a93074e1e9c4b54b",
+    "purpose": "Completed PR checks on an identical tree, distinguished from deployment verification."
+  }
+}

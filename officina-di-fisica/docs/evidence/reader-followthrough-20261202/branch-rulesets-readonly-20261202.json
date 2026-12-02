@@ -1,0 +1,133 @@
+{
+  "observedAt": "2026-12-02 17:17:53 UTC",
+  "repository": "AndreaMarro/ardesia",
+  "targetBranch": "officina-di-fisica",
+  "collection": {
+    "url": "https://api.github.com/repos/AndreaMarro/ardesia/rulesets?includes_parents=true&per_page=100",
+    "returned": 2,
+    "items": [
+      {
+        "id": 19704622,
+        "name": "archive convergence 20260724 immutable",
+        "target": "branch",
+        "source_type": "Repository",
+        "source": "AndreaMarro/ardesia",
+        "enforcement": "active",
+        "node_id": "RRS_lACqUmVwb3NpdG9yec5L1j2VzgEsqy4",
+        "_links": {
+          "self": {
+            "href": "https://api.github.com/repos/AndreaMarro/ardesia/rulesets/19704622"
+          },
+          "html": {
+            "href": "https://github.com/AndreaMarro/ardesia/rules/19704622"
+          }
+        },
+        "created_at": "2026-07-24T21:14:08.848+02:00",
+        "updated_at": "2026-07-24T21:14:08.878+02:00"
+      },
+      {
+        "id": 19595201,
+        "name": "founder tags immutable",
+        "target": "tag",
+        "source_type": "Repository",
+        "source": "AndreaMarro/ardesia",
+        "enforcement": "active",
+        "node_id": "RRS_lACqUmVwb3NpdG9yec5L1j2VzgEq_8E",
+        "_links": {
+          "self": {
+            "href": "https://api.github.com/repos/AndreaMarro/ardesia/rulesets/19595201"
+          },
+          "html": {
+            "href": "https://github.com/AndreaMarro/ardesia/rules/19595201"
+          }
+        },
+        "created_at": "2026-07-23T04:14:55.799+02:00",
+        "updated_at": "2026-07-23T04:14:55.817+02:00"
+      }
+    ]
+  },
+  "rulesets": [
+    {
+      "id": 19704622,
+      "name": "archive convergence 20260724 immutable",
+      "target": "branch",
+      "source_type": "Repository",
+      "source": "AndreaMarro/ardesia",
+      "enforcement": "active",
+      "conditions": {
+        "ref_name": {
+          "exclude": [],
+          "include": [
+            "refs/heads/archive/convergence-20260724-8a3fc6a"
+          ]
+        }
+      },
+      "rules": [
+        {
+          "type": "deletion"
+        },
+        {
+          "type": "non_fast_forward"
+        },
+        {
+          "type": "update"
+        }
+      ],
+      "node_id": "RRS_lACqUmVwb3NpdG9yec5L1j2VzgEsqy4",
+      "created_at": "2026-07-24T21:14:08.848+02:00",
+      "updated_at": "2026-07-24T21:14:08.878+02:00",
+      "bypass_actors": [],
+      "current_user_can_bypass": "never",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/AndreaMarro/ardesia/rulesets/19704622"
+        },
+        "html": {
+          "href": "https://github.com/AndreaMarro/ardesia/rules/19704622"
+        }
+      }
+    },
+    {
+      "id": 19595201,
+      "name": "founder tags immutable",
+      "target": "tag",
+      "source_type": "Repository",
+      "source": "AndreaMarro/ardesia",
+      "enforcement": "active",
+      "conditions": {
+        "ref_name": {
+          "exclude": [],
+          "include": [
+            "refs/tags/founder-*"
+          ]
+        }
+      },
+      "rules": [
+        {
+          "type": "deletion"
+        },
+        {
+          "type": "non_fast_forward"
+        }
+      ],
+      "node_id": "RRS_lACqUmVwb3NpdG9yec5L1j2VzgEq_8E",
+      "created_at": "2026-07-23T04:14:55.799+02:00",
+      "updated_at": "2026-07-23T04:14:55.817+02:00",
+      "bypass_actors": [],
+      "current_user_can_bypass": "never",
+      "_links": {
+        "self": {
+          "href": "https://api.github.com/repos/AndreaMarro/ardesia/rulesets/19595201"
+        },
+        "html": {
+          "href": "https://github.com/AndreaMarro/ardesia/rules/19595201"
+        }
+      }
+    }
+  ],
+  "finding": "The two returned repository rulesets target one immutable archival branch and founder-* tags. Neither condition matches refs/heads/officina-di-fisica.",
+  "limits": [
+    "This ruleset enumeration does not expose classic branch protection. Its earlier read returned 403 Resource not accessible by integration; absence of classic protection cannot be inferred.",
+    "No permissions or rules were changed. No bypass or merge was requested. Ordinary integration must still honor actual GitHub enforcement and repository policy."
+  ]
+}

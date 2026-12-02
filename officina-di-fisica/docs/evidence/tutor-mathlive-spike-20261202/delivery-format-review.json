@@ -1,0 +1,80 @@
+{
+  "status": "VERIFIED_REPRESENTATION_ONLY",
+  "reviewer": "reader_continuity_audit",
+  "reviewedAtUtc": "2026-12-02T18:03:20.576121+00:00",
+  "scope": "Independent static delivery-format review only; no rerun, product modification, content adoption or publication authorization.",
+  "sourceDirectory": "/workspace/scratch/4b0b9a73354c/review/tutor-mathlive-spike-20261202",
+  "deliveryDirectory": "/workspace/scratch/4b0b9a73354c/ardesia-cric-docs/officina-di-fisica/docs/evidence/tutor-mathlive-spike-20261202",
+  "sourceManifestSha256": "f6794c91bc4b3c06abe21f45072d3b7e280ddfe98489c77a79dec1d4dfadc3e4",
+  "deliveryManifestSha256": "96fe72ac7b20894e8bd3972d4e02fae224ad9bfd4df42cedc820d967004eebe2",
+  "deliveryNoteSha256": "3e274c9bb6f2fe836737594c2ac4f65ff4d6ca38a019437319cf0c57db5a32ad",
+  "originalFileCount": 68,
+  "unchangedExpandedOriginalFiles": 67,
+  "changedExpandedOriginalFiles": [
+    "licenses/MathLive-LICENSE.txt"
+  ],
+  "missingOriginalFiles": [],
+  "sourceManifestErrors": [],
+  "deliveryManifestRecoveryErrors": [],
+  "license": {
+    "path": "licenses/MathLive-LICENSE.txt",
+    "originalBytes": 1099,
+    "originalSha256": "3caebd18611959ca725ab976a004d408017eb1d7093d6c9b9b09c5a4790eaff8",
+    "readableBytes": 1088,
+    "readableSha256": "38fbce391c6c810f16b1124df6029cf507900fc20e088d7a8d65acb1d2dc6873",
+    "losslessOriginalJson": "licenses/MathLive-LICENSE.original.json",
+    "losslessOriginalJsonSha256": "39848cb01ae07497492bae213f8c88b8fc20cf0d14ddbd952e8f3bb93fc38c93",
+    "decodedOriginalSha256": "3caebd18611959ca725ab976a004d408017eb1d7093d6c9b9b09c5a4790eaff8",
+    "normalization": "Remove only ASCII space/tab immediately before a line ending or end of file; preserve all remaining bytes and line endings.",
+    "removedBytes": 11,
+    "changedLineNumbersOneBased": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      9,
+      12,
+      14,
+      16,
+      17,
+      18
+    ],
+    "originalLineCount": 19,
+    "readableLineCount": 19,
+    "completeTextPreservedExceptTrailingWhitespace": true
+  },
+  "independentReview": {
+    "path": "independent-review.md",
+    "originalLocalPath": "/workspace/scratch/4b0b9a73354c/review/tutor-mathlive-independent-review-20261202.md",
+    "bytes": 7595,
+    "sha256": "ab6e83450c1202b59b3e7dba07d5a3a9695a5e7e9e583b752ef352cc94e17ba5",
+    "byteIdentical": true
+  },
+  "checks": {
+    "source_manifest_matches_frozen_sha": true,
+    "source_manifest_entries_intact": true,
+    "all_original_files_present": true,
+    "only_readable_mathlive_license_changed": true,
+    "decoded_original_matches_source_bytes": true,
+    "decoded_original_matches_archive_metadata": true,
+    "original_license_matches_frozen_sha": true,
+    "readable_is_exact_trailing_space_tab_removal": true,
+    "line_structure_preserved": true,
+    "all_originals_recoverable_against_delivery_manifest": true,
+    "delivery_flags_match_observation": true,
+    "adaptation_sha_values_match": true,
+    "source_manifest_copy_unchanged": true,
+    "independent_review_unchanged": true,
+    "delivery_note_present": true
+  },
+  "method": "Read delivery-note and delivery-manifest; compare all 68 source files; decode base64 with validation; verify original SHA, exact whitespace-only transformation, line endings, every recoverable original hash and unchanged independent review. No experiment rerun.",
+  "limitations": [
+    "This receipt does not change or supersede the frozen experiment manifest or original independent review.",
+    "The source manifest applies to decoded original license bytes; the expanded readable license intentionally has a different hash.",
+    "The complete original package is recoverable in a separate copy by replacing the readable license with the decoded original bytes.",
+    "No browser, scientific, pedagogical, tutor usability or publication test was performed.",
+    "No authorization to adopt, deploy or publish product content follows from this verification.",
+    "No general legal assessment of license validity was performed."
+  ]
+}
