@@ -1,3 +1,41 @@
+## CRIC — consegna del 2 dicembre 2026, candidata congelata
+
+Leggere la [mappa centrale](../../officina-di-fisica/docs/START-HERE-20261202.md),
+la [PR #366](https://github.com/AndreaMarro/ardesia/pull/366), l'ultimo commento
+di [#367](https://github.com/AndreaMarro/ardesia/issues/367) e lo
+[snapshot CI](../../officina-di-fisica/docs/evidence/collection-continuity-20261202/ci/final-handoff-20261202.json).
+
+**Codice e dossier funzionale:** candidata e branch
+`fix/cric-collection-continuity-20261202` a
+`c3c62503e0c99b4b7d467c36907e44c364aa57e9`, tree
+`3f28f19adb5af444fcb5e692262116294ffd1dff`. Questo ramo
+`docs/cric-launch-radar-20261202` conserva lo snapshot precedente del codice
+e le note di raccordo: per lavorare al prodotto partire dalla candidata
+effettiva, dopo aver riconciliato head, writer, stato e istruzioni.
+[Passaggio operativo completo nella candidata](https://github.com/AndreaMarro/ardesia/blob/c3c62503e0c99b4b7d467c36907e44c364aa57e9/docs/ops/NEXT-SESSION-PROMPT.md).
+
+Alle **02:05:59 Europe/Rome** CI generale SUCCESS, incluso hygiene; prodotto,
+corpus e HTTPS ancora in corso. La ricevuta distingue head PR, merge checkout,
+job conclusi e pendenti. Leggere lo stato attuale prima di dichiarare altri
+SUCCESS o integrare. Il precedente errore whitespace è documentato e
+corretto; non modificare i gate né attribuire prove a SHA non eseguite.
+
+**Nuova opportunità tutor:** [formule MathLive/MathJax da Studio, con SHA,
+limiti e prossimo esperimento](../../officina-di-fisica/docs/RECOVERY-MAP-20261202.md#recupero-autenticato-del-2-dicembre-2026--formule-per-le-lezioni-live).
+La ricognizione autenticata supera il precedente limite dei GET pubblici
+404. Test solo letti, nessun porting o riuso approvato.
+
+**Priorità operative:** completare i quattro difetti UX già localizzati;
+campioni eccellenti per ogni offerta effettivamente erogabile; percorso
+ordine → accesso → contenuto del corso; verifiche e autorizzazioni distinte.
+Lancio il 10 dicembre secondo il mandato, senza introdurre un pilot umano
+come prerequisito commerciale. Conservare libertà dei tutor, un solo ledger,
+ZERO-LLM essenziale e integrazioni MCP disaccoppiate.
+
+Le sezioni seguenti sono memoria storica: non sostituiscono lo stato attuale.
+
+---
+
 ## Stato operativo — 3.312 quesiti revisionati, mandato incompleto
 
 Aggiornato 2026-11-25T16:14:35.144444+00:00; snapshot `4a15046fda85be6904df29031cc2aa89a0c17139`. **3.312/4.606 quesiti scientificamente revisionati (71,9%). Restano 1.294 quesiti: 688 Ardesia e 606 Cric.** Attività complete nella feature: **246/385; ne restano 139** (C2: 41, C3: 36, C4: 29, C5: 27, C6: 6). Approvazioni umane: 0; nuove pubblicazioni nell’app: 0. Le 93 domande d’esame restano protette nell’app. Le 100 revisioni Pro rimangono NOT_IDENTIFIED; i 199 controlli tecnici recuperati non equivalgono a revisioni complete.

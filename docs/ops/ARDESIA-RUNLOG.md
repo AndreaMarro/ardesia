@@ -2061,3 +2061,37 @@ Le sezioni seguenti sono snapshot storici.
 ## Consolidamento pubblico e clone pulito — 2026-11-25T16:31:21.179264+00:00
 
 Artefatto completo 456352 adottato e pushato in4a15046f; primo trasferimento HTTP408 fallito, retry HTTP/1.1 e buffer256MiB realmente riuscito. Registrati3312, compiled3152, nuovaCIpreparatoria da avviare. La correzione del test per clone pulito è ora recuperata con SHA: Root ha superato altri 7 + 7 test in 3,974 s e 17,643 s, con entrambi i Markdown fisicamente assenti e poi ripristinati byte-identici. I documenti frozen restano conservati verbatim nello ZIP, senza alterarne whitespace/SHA. La review tecnica distinta del trasporto ha inoltre superato 7 controprove isolate, con Node simulato e nessun nuovo credito UI.
+
+
+### 2026-12-02 — CRIC: consegna della candidata verificata e recupero formule live
+
+Codice della [PR #366](https://github.com/AndreaMarro/ardesia/pull/366) fermo a
+`c3c62503e0c99b4b7d467c36907e44c364aa57e9`, tree
+`3f28f19adb5af444fcb5e692262116294ffd1dff`. Il checkout locale è allineato e
+pulito; commit locale precedente `403e14f157266517e840fc318bb7c6e20d3b35d5`
+conservato su `archive/cric-local-verification-20261202`. Il clone single-branch
+ha ricevuto il refspec esatto del branch; nessun reset/rebase/force.
+Dossier implementazione, prove e rubriche nella
+[mappa della candidata](https://github.com/AndreaMarro/ardesia/blob/c3c62503e0c99b4b7d467c36907e44c364aa57e9/officina-di-fisica/docs/START-HERE-20261202.md).
+
+Alle **02:05:59 Europe/Rome** workflow generale CI SUCCESS, 7/7 job incluso
+hygiene. Checkout merge effettivo `df95480f3041cdfdb7a52f94f0dcc5259b473bd3`,
+verificato nei log di CI generale e prodotto. Prodotto 8/13 job riusciti,
+corpus e HTTPS ancora in corso; nessuna conclusione attribuita ai pendenti.
+[Snapshot indipendente completo](../../officina-di-fisica/docs/evidence/collection-continuity-20261202/ci/final-handoff-20261202.json).
+Il primo FAIL whitespace è conservato nel dossier della candidata; corrette
+anche le tre righe corrispondenti in questo ramo documentale.
+
+Nuova verifica GitHub autenticata: Studio e Lavagna accessibili, privati e
+archiviati. In Studio identificati compositore MathLive e helper LaTeX→SVG:
+candidato circoscritto per tutor live, test soltanto letti, CDN/error recovery
+e licenze da verificare prima del riuso. Sorgenti principali riletti dal
+coordinatore; nessun sorgente privato copiato e nessun porting eseguito.
+[Dettagli e revisioni](../../officina-di-fisica/docs/RECOVERY-MAP-20261202.md#recupero-autenticato-del-2-dicembre-2026--formule-per-le-lezioni-live).
+
+Aggiornati START-HERE e NEXT-SESSION-PROMPT. Questo seguito documentale non
+sposta la candidata #366 e non rilancia i suoi controlli; i nuovi stati vanno
+letti dai run correnti prima di integrare. Priorità successive: quattro
+difetti UX, campioni di qualità per offerta reale, ordine/accesso autorizzato,
+integrazione solo con gate esatti. PR DRAFT, canone e branch concorrenti
+preservati; nessun deploy o approvazione editoriale/pedagogica implicita.

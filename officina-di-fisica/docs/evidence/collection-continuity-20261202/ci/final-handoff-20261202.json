@@ -1,0 +1,559 @@
+{
+  "schema_version": 1,
+  "repository": "AndreaMarro/ardesia",
+  "pull_request": 366,
+  "observer": "independent read-only reviewer",
+  "observation_window": {
+    "started_at": "2026-12-02 00:56:50 UTC",
+    "final_snapshot_at": "2026-12-02 01:05:59 UTC",
+    "elapsed_seconds": 549
+  },
+  "requested_head_sha": "c3c62503e0c99b4b7d467c36907e44c364aa57e9",
+  "expected_tree": "3f28f19adb5af444fcb5e692262116294ffd1dff",
+  "verified_local_checkout": {
+    "observed_at": "2026-12-02 01:05:59 UTC",
+    "head": "c3c62503e0c99b4b7d467c36907e44c364aa57e9",
+    "tree": "3f28f19adb5af444fcb5e692262116294ffd1dff",
+    "branch": "fix/cric-collection-continuity-20261202",
+    "status": "",
+    "archive": "403e14f157266517e840fc318bb7c6e20d3b35d5",
+    "working_tree_clean": true
+  },
+  "ci_checkout": {
+    "merge_sha": "df95480f3041cdfdb7a52f94f0dcc5259b473bd3",
+    "head_sha": "c3c62503e0c99b4b7d467c36907e44c364aa57e9",
+    "base_sha": "7c29ccc18ad3b42ceecfca509ef57f786bd2c496",
+    "ref": "refs/remotes/pull/366/merge",
+    "verified_in_jobs": [
+      143126245373,
+      143126245338,
+      143126375381
+    ],
+    "log_evidence": {
+      "study_mcp": [
+        "2026-12-02T00:57:00.4933998Z HEAD is now at df95480 Merge c3c62503e0c99b4b7d467c36907e44c364aa57e9 into 7c29ccc18ad3b42ceecfca509ef57f786bd2c496",
+        "2026-12-02T00:57:00.5135120Z df95480f3041cdfdb7a52f94f0dcc5259b473bd3"
+      ],
+      "hygiene": [
+        "2026-12-02T00:57:55.2694714Z HEAD is now at df95480f3 Merge c3c62503e0c99b4b7d467c36907e44c364aa57e9 into 7c29ccc18ad3b42ceecfca509ef57f786bd2c496",
+        "2026-12-02T00:57:55.2889434Z [command]/usr/bin/git log -1 --format=%H",
+        "2026-12-02T00:57:55.2919212Z df95480f3041cdfdb7a52f94f0dcc5259b473bd3",
+        "2026-12-02T00:58:36.5686072Z git diff --check \"$base\" HEAD -- .",
+        "2026-12-02T00:58:36.5714632Z   BASE_REF: officina-di-fisica"
+      ],
+      "product": [
+        "2026-12-02T00:57:14.5483424Z HEAD is now at df95480 Merge c3c62503e0c99b4b7d467c36907e44c364aa57e9 into 7c29ccc18ad3b42ceecfca509ef57f786bd2c496",
+        "2026-12-02T00:57:14.5670339Z df95480f3041cdfdb7a52f94f0dcc5259b473bd3"
+      ]
+    },
+    "limit": "Actual merge checkout was verified in completed general-ci and product-job logs. The still-running corpus job was associated with the requested head by the commit workflow query; its own checkout log was not independently inspected."
+  },
+  "workflows": [
+    {
+      "id": 46783305504,
+      "name": "pr-contract",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46783305504"
+    },
+    {
+      "id": 46783151063,
+      "name": "marketing-static",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46783151063"
+    },
+    {
+      "id": 46783150926,
+      "name": "ci",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46783150926"
+    },
+    {
+      "id": 46783150929,
+      "name": "Cric corpus engineering",
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46783150929"
+    },
+    {
+      "id": 46783150934,
+      "name": "pr-contract",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46783150934"
+    },
+    {
+      "id": 46783150922,
+      "name": "Officina di Fisica",
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46783150922"
+    },
+    {
+      "id": 46783150944,
+      "name": "Officina HTTPS multipiattaforma",
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46783150944"
+    },
+    {
+      "id": 46783151078,
+      "name": "Officina V2 - Controlli didattici",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46783151078"
+    }
+  ],
+  "jobs": {
+    "ci": {
+      "run_id": 46783150926,
+      "jobs_observed_at": "2026-12-02 01:02:48 UTC",
+      "workflow_conclusion_confirmed_at": "2026-12-02 01:05:59 UTC",
+      "jobs": [
+        {
+          "id": 143126244857,
+          "name": "e2e golden path (advisory)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 143126245301,
+          "name": "web (typecheck + test + build)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 143126245338,
+          "name": "hygiene (NUL + secrets + boundary + whitespace)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 143126245373,
+          "name": "study-mcp (official SDK stdio + HTTP)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 143126245383,
+          "name": "engine (pytest)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 143126245396,
+          "name": "studio (typecheck + test + build)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 143126245487,
+          "name": "study-api (HTTP + shared Core)",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    "product": {
+      "run_id": 46783150922,
+      "observed_at": "2026-12-02 01:05:59 UTC",
+      "jobs": [
+        {
+          "id": 143126375170,
+          "name": "collaudo",
+          "status": "in_progress",
+          "conclusion": null,
+          "active_steps": [
+            {
+              "number": 8,
+              "name": "Contratti, accessibilità, confronto visivo e interazione"
+            }
+          ]
+        },
+        {
+          "id": 143126375300,
+          "name": "Simulazioni C3 · webkit",
+          "status": "in_progress",
+          "conclusion": null,
+          "active_steps": [
+            {
+              "number": 5,
+              "name": "Run npx playwright install --with-deps webkit"
+            }
+          ]
+        },
+        {
+          "id": 143126375372,
+          "name": "Simulazioni C1 · webkit",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 143126375381,
+          "name": "Simulazioni C6 · chromium",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 143126375486,
+          "name": "Simulazioni C6 · webkit",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 143126375575,
+          "name": "Simulazioni C2 · chromium",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 143126375581,
+          "name": "Simulazioni C1 · chromium",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 143126375675,
+          "name": "Simulazioni C2 · webkit",
+          "status": "in_progress",
+          "conclusion": null,
+          "active_steps": [
+            {
+              "number": 5,
+              "name": "Run npx playwright install --with-deps webkit"
+            }
+          ]
+        },
+        {
+          "id": 143126375693,
+          "name": "Simulazioni C4 · webkit",
+          "status": "in_progress",
+          "conclusion": null,
+          "active_steps": [
+            {
+              "number": 5,
+              "name": "Run npx playwright install --with-deps webkit"
+            }
+          ]
+        },
+        {
+          "id": 143126375789,
+          "name": "Simulazioni C4 · chromium",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 143126376003,
+          "name": "Simulazioni C5 · chromium",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 143126376064,
+          "name": "Simulazioni C3 · chromium",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 143126376078,
+          "name": "Simulazioni C5 · webkit",
+          "status": "in_progress",
+          "conclusion": null,
+          "active_steps": [
+            {
+              "number": 5,
+              "name": "Run npx playwright install --with-deps webkit"
+            }
+          ]
+        }
+      ]
+    },
+    "corpus": {
+      "run_id": 46783150929,
+      "observed_at": "2026-12-02 01:05:59 UTC",
+      "jobs": [
+        {
+          "id": 143126372422,
+          "name": "evidence",
+          "status": "in_progress",
+          "conclusion": null,
+          "active_steps": [
+            {
+              "number": 5,
+              "name": "Controprove scientifiche e importazione canonica senza pubblicazione"
+            }
+          ]
+        }
+      ]
+    },
+    "https": {
+      "run_id": 46783150944,
+      "observed_at": "2026-12-02 01:05:59 UTC",
+      "jobs": [
+        {
+          "id": 143126244623,
+          "name": "percorso (macos-15, webkit, webkit)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 143126245062,
+          "name": "percorso (ubuntu-24.04, firefox, firefox)",
+          "status": "in_progress",
+          "conclusion": null,
+          "active_steps": [
+            {
+              "number": 6,
+              "name": "Run npx playwright install --with-deps firefox"
+            }
+          ]
+        },
+        {
+          "id": 143126245083,
+          "name": "percorso (ubuntu-24.04, chromium, chromium, --webgl)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 143126245094,
+          "name": "percorso (windows-2025, edge, msedge)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 143126245112,
+          "name": "percorso (windows-2025, firefox, firefox)",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    }
+  },
+  "hygiene": {
+    "run_id": 46783150926,
+    "job_id": 143126245338,
+    "conclusion": "success",
+    "whitespace_step": {
+      "name": "whitespace errors (git diff --check)",
+      "status": "completed",
+      "conclusion": "success",
+      "number": 19
+    },
+    "command": "git diff --check \"$base\" HEAD -- .",
+    "base_ref": "officina-di-fisica",
+    "previous_failure_receipt": "ci46781693121-whitespace-failure.json",
+    "previous_failure_head_sha": "bd5609b04835ba4bf3599e5a54b776f5dfc51bb3",
+    "previously_reported_paths": [
+      "officina-di-fisica/AGENTS.md:3",
+      "officina-di-fisica/docs/RECOVERY-MAP-20261202.md:17",
+      "officina-di-fisica/docs/RESEARCH-RADAR-20261202.md:55"
+    ],
+    "observation": "The previously failing whitespace step completed successfully on the new merge checkout. General ci also completed successfully. No pass is assigned to still-running product/corpus/HTTPS workflows."
+  },
+  "timeline": [
+    {
+      "at": "2026-12-02 00:56:58 UTC",
+      "runs": [
+        {
+          "key": "product",
+          "counts": {}
+        },
+        {
+          "key": "corpus",
+          "counts": {}
+        },
+        {
+          "key": "ci",
+          "counts": {
+            "in_progress": 7
+          }
+        }
+      ]
+    },
+    {
+      "at": "2026-12-02 00:58:05 UTC",
+      "runs": [
+        {
+          "key": "product",
+          "counts": {
+            "in_progress": 13
+          }
+        },
+        {
+          "key": "corpus",
+          "counts": {
+            "in_progress": 1
+          }
+        },
+        {
+          "key": "ci",
+          "counts": {
+            "in_progress": 6,
+            "success": 1
+          }
+        }
+      ]
+    },
+    {
+      "at": "2026-12-02 00:59:11 UTC",
+      "runs": [
+        {
+          "key": "product",
+          "counts": {
+            "in_progress": 12,
+            "success": 1
+          }
+        },
+        {
+          "key": "corpus",
+          "counts": {
+            "in_progress": 1
+          }
+        },
+        {
+          "key": "ci",
+          "counts": {
+            "in_progress": 4,
+            "success": 3
+          }
+        }
+      ]
+    },
+    {
+      "at": "2026-12-02 01:00:36 UTC",
+      "runs": [
+        {
+          "key": "product",
+          "counts": {
+            "in_progress": 11,
+            "success": 2
+          }
+        },
+        {
+          "key": "corpus",
+          "counts": {
+            "in_progress": 1
+          }
+        },
+        {
+          "key": "ci",
+          "counts": {
+            "success": 6,
+            "in_progress": 1
+          }
+        }
+      ]
+    },
+    {
+      "at": "2026-12-02 01:01:12 UTC",
+      "runs": [
+        {
+          "key": "product",
+          "counts": {
+            "in_progress": 10,
+            "success": 3
+          }
+        },
+        {
+          "key": "corpus",
+          "counts": {
+            "in_progress": 1
+          }
+        },
+        {
+          "key": "ci",
+          "counts": {
+            "success": 6,
+            "in_progress": 1
+          }
+        }
+      ]
+    },
+    {
+      "at": "2026-12-02 01:02:48 UTC",
+      "runs": [
+        {
+          "key": "product",
+          "counts": {
+            "in_progress": 8,
+            "success": 5
+          }
+        },
+        {
+          "key": "corpus",
+          "counts": {
+            "in_progress": 1
+          }
+        },
+        {
+          "key": "ci",
+          "counts": {
+            "success": 7
+          }
+        }
+      ]
+    },
+    {
+      "at": "2026-12-02 01:04:26 UTC",
+      "runs": [
+        {
+          "key": "product",
+          "counts": {
+            "in_progress": 5,
+            "success": 8
+          }
+        },
+        {
+          "key": "corpus",
+          "counts": {
+            "in_progress": 1
+          }
+        },
+        {
+          "key": "https",
+          "counts": {
+            "success": 4,
+            "in_progress": 1
+          }
+        }
+      ]
+    },
+    {
+      "at": "2026-12-02 01:05:59 UTC",
+      "runs": [
+        {
+          "key": "product",
+          "counts": {
+            "in_progress": 5,
+            "success": 8
+          }
+        },
+        {
+          "key": "corpus",
+          "counts": {
+            "in_progress": 1
+          }
+        },
+        {
+          "key": "https",
+          "counts": {
+            "success": 4,
+            "in_progress": 1
+          }
+        }
+      ]
+    }
+  ],
+  "final_observation": {
+    "observed_failed_jobs": 0,
+    "observed_failed_steps": 0,
+    "ci": "completed / success; all seven jobs passed",
+    "product": "in_progress; eight of thirteen jobs succeeded; collaudo step8 active; WebKit C2-C5 step5 browser installation active",
+    "corpus": "in_progress; evidence step5 scientific counterchecks and canonical import without publication active",
+    "https": "in_progress; four of five jobs succeeded; Firefox step6 browser installation active",
+    "scope": "Read-only connector queries and local Git reads only. No CI rerun, new job, remote mutation, repository edit, branch change or gate change. Only this scratch receipt was written.",
+    "pending_limit": "Snapshot is evidence of the statuses observed at the stated time. In-progress jobs and workflows have no final conclusion and must not be reported as PASS."
+  }
+}
