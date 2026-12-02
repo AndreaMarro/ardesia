@@ -286,3 +286,5 @@ await import('./browser-resource-native-context.mjs');
 await import('./browser-resource-usability.mjs');
 // The commercial promise and receipt use the existing order/access authority.
 await import('./browser-commerce-promise.mjs');
+// The reader keeps its native index and retained DOM across responsive changes.
+await import('./browser-reader-index.mjs');

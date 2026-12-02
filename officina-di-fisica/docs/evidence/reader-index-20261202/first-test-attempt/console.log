@@ -1,0 +1,54 @@
+{
+  "status": "FAIL",
+  "checks": [
+    {
+      "label": "Desktop to mobile closes the untouched index without changing links or case",
+      "status": "FAIL",
+      "message": "The index must follow the mobile layout after resize\n\ntrue !== false\n"
+    },
+    {
+      "label": "The existing layout boundary is 640/641 CSS px",
+      "status": "FAIL",
+      "message": "Expected values to be strictly equal:\n\ntrue !== false\n"
+    },
+    {
+      "label": "Enter and Space preserve deliberate disclosure across viewport changes",
+      "status": "FAIL",
+      "message": "Expected values to be strictly equal:\n\nfalse !== true\n"
+    },
+    {
+      "label": "A focused index link remains visible until focus leaves the index",
+      "status": "FAIL",
+      "message": "Expected values to be strictly equal:\n\nfalse !== true\n"
+    },
+    {
+      "label": "A pending close respects the latest viewport and summary activation",
+      "status": "FAIL",
+      "message": "Expected values to be strictly equal:\n\nfalse !== true\n"
+    },
+    {
+      "label": "Retained reading steps and focus survive two bench returns; automatic resize still works",
+      "status": "FAIL",
+      "message": "locator.click: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.reader a[href^=\"#banco/LAB3D-04/\"]').first()\u001b[22m\n\u001b[2m    - locator resolved to <a href=\"#banco/LAB3D-04/materiale%2FC2-L008%2FC2%3Fcaso%3DeyJzY2hlbWEiOiJjcmljLnJlc291cmNlLWNhc2UvMSIsInJlc291cmNlIjp7ImlkIjoiTEFCM0QtMDQiLCJ2ZXJzaW9uIjoxLCJzaGEyNTYiOiI4YWU1MDUxM2I2MjIyMzdlOTM0ZjJjMjMyZjU5NTdmOTczMzU0NGM5NDVkOTc5MTY2YjY4Mzc0ZWY4NDVmNjBiIn0sIm1vZGVsIjp7ImlkIjoidHVibyIsInNoYTI1NiI6IjM3MGI2YTA4NzI1YzZlY2RiNzM4YzFkYmU3ODcwNDQ1NDEyYTY0MmRlYzgxNzgxNDhkODBhZTIxYmEwOTYzNDcifSwicGFyYW1ldGVycyI6eyJkcCI6ODAsImZsb3ciOjEsImxlbmd0aCI6MjAsIm1vZGUiOiJwcmVzc3VyZSIsIm11Ijo0LCJwcm9iZSI6MC41LCJyIj…>…</a>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    29 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+    },
+    {
+      "label": "A deliberate disclosure survives the native bench fragment round trip",
+      "status": "FAIL",
+      "message": "Expected values to be strictly equal:\n\ntrue !== false\n"
+    },
+    {
+      "label": "Leaving the reader retires its responsive behavior and preserves the course route",
+      "status": "FAIL",
+      "message": "Expected values to be strictly equal:\n\n1 !== 0\n"
+    },
+    {
+      "label": "Reader concentration and print retain all editorial blocks",
+      "status": "FAIL",
+      "message": "locator.check: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByLabel('Concentrazione', { exact: true })\u001b[22m\n"
+    },
+    {
+      "label": "Navigation, resizing and disclosure write no learning result or edition",
+      "status": "PASS"
+    }
+  ]
+}

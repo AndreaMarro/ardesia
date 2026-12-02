@@ -1,0 +1,63 @@
+FAIL: Desktop to mobile closes the untouched index without changing links or case
+FAIL: The existing layout boundary is 640/641 CSS px
+PASS: Enter and Space preserve deliberate disclosure across viewport changes
+FAIL: A focused index link remains visible until focus leaves the index
+PASS: A pending close respects the latest viewport and summary activation
+FAIL: Retained reading steps and focus survive two bench returns; automatic resize still works
+PASS: A deliberate disclosure survives the native bench fragment round trip
+PASS: Leaving the reader retires its responsive behavior and preserves the course route
+PASS: Reader concentration and print retain all editorial blocks
+PASS: Navigation, resizing and disclosure write no learning result or edition
+{
+  "status": "FAIL",
+  "checks": [
+    {
+      "label": "Desktop to mobile closes the untouched index without changing links or case",
+      "status": "FAIL",
+      "message": "The index must follow the mobile layout after resize\n\ntrue !== false\n",
+      "stack": "AssertionError [ERR_ASSERTION]: The index must follow the mobile layout after resize\n\ntrue !== false\n\n    at file:///workspace/scratch/4b0b9a73354c/ardesia-cric/officina-di-fisica/tests/browser-reader-index.mjs:100:14\n    at async check (file:///workspace/scratch/4b0b9a73354c/ardesia-cric/officina-di-fisica/tests/browser-reader-index.mjs:47:9)\n    at async file:///workspace/scratch/4b0b9a73354c/ardesia-cric/officina-di-fisica/tests/browser-reader-index.mjs:91:3"
+    },
+    {
+      "label": "The existing layout boundary is 640/641 CSS px",
+      "status": "FAIL",
+      "message": "Index at width 641\n\nfalse !== true\n",
+      "stack": "AssertionError [ERR_ASSERTION]: Index at width 641\n\nfalse !== true\n\n    at file:///workspace/scratch/4b0b9a73354c/ardesia-cric/officina-di-fisica/tests/browser-reader-index.mjs:109:35\n    at async check (file:///workspace/scratch/4b0b9a73354c/ardesia-cric/officina-di-fisica/tests/browser-reader-index.mjs:47:9)\n    at async file:///workspace/scratch/4b0b9a73354c/ardesia-cric/officina-di-fisica/tests/browser-reader-index.mjs:106:3"
+    },
+    {
+      "label": "Enter and Space preserve deliberate disclosure across viewport changes",
+      "status": "PASS"
+    },
+    {
+      "label": "A focused index link remains visible until focus leaves the index",
+      "status": "FAIL",
+      "message": "Expected values to be strictly equal:\n\ntrue !== false\n",
+      "stack": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\ntrue !== false\n\n    at file:///workspace/scratch/4b0b9a73354c/ardesia-cric/officina-di-fisica/tests/browser-reader-index.mjs:126:12\n    at async check (file:///workspace/scratch/4b0b9a73354c/ardesia-cric/officina-di-fisica/tests/browser-reader-index.mjs:47:9)\n    at async file:///workspace/scratch/4b0b9a73354c/ardesia-cric/officina-di-fisica/tests/browser-reader-index.mjs:122:3"
+    },
+    {
+      "label": "A pending close respects the latest viewport and summary activation",
+      "status": "PASS"
+    },
+    {
+      "label": "Retained reading steps and focus survive two bench returns; automatic resize still works",
+      "status": "FAIL",
+      "message": "The restored reader recalculates its automatic state\n\ntrue !== false\n",
+      "stack": "AssertionError [ERR_ASSERTION]: The restored reader recalculates its automatic state\n\ntrue !== false\n\n    at file:///workspace/scratch/4b0b9a73354c/ardesia-cric/officina-di-fisica/tests/browser-reader-index.mjs:153:14\n    at async check (file:///workspace/scratch/4b0b9a73354c/ardesia-cric/officina-di-fisica/tests/browser-reader-index.mjs:47:9)\n    at async file:///workspace/scratch/4b0b9a73354c/ardesia-cric/officina-di-fisica/tests/browser-reader-index.mjs:136:3"
+    },
+    {
+      "label": "A deliberate disclosure survives the native bench fragment round trip",
+      "status": "PASS"
+    },
+    {
+      "label": "Leaving the reader retires its responsive behavior and preserves the course route",
+      "status": "PASS"
+    },
+    {
+      "label": "Reader concentration and print retain all editorial blocks",
+      "status": "PASS"
+    },
+    {
+      "label": "Navigation, resizing and disclosure write no learning result or edition",
+      "status": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "source": "Coordinator reading of completed console output, not a copied full log",
+  "base": "3c31fe930efe7ab6cc62a15d8894df9735bdc234",
+  "commands": [
+    {
+      "command": "python3 -m unittest tests.test_reader_index_composition tests.test_resource_composition tests.test_commerce_composition -v",
+      "tests": 8,
+      "result": "OK",
+      "durationSeconds": 1.146
+    },
+    {
+      "command": "npm test",
+      "tests": 291,
+      "pass": 291,
+      "fail": 0,
+      "skipped": 0,
+      "exitCode": 0,
+      "durationMs": 1233.107756
+    }
+  ],
+  "nativeSubtreesUnchanged": true
+}

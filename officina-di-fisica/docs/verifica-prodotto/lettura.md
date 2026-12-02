@@ -67,3 +67,29 @@ Le schermate di confronto provengono dalla stessa lezione C6-L01. [Prima, Chromi
 ### Lettura e salvataggio con rete lenta
 
 Su `3080d0f1` il collaudo Linux ha osservato la lezione prima della composizione KaTeX. Su WebKit la ricarica ha talvolta riaperto il profilo precedente. Due controprove riproducono separatamente i casi trattenendo la risposta del modulo facoltativo e la conferma del salvataggio. La lezione compone subito le formule e attiva le azioni sul testo. Se il modulo facoltativo manca, restano disponibili i passaggi manuali. Ogni nuova modifica segnala **Salvataggio in corso…** fino alla conferma della stessa scelta. La prova ricarica la pagina dopo tale conferma e confronta il profilo restituito dal quaderno. [Collaudo Linux della candidata intermedia](https://github.com/AndreaMarro/ardesia/actions/runs/45209548578/job/137814502367)
+
+
+## Indice responsive nel consumer CRIC — 2 dicembre 2026
+
+Il lettore nativo possiede già un indice richiudibile, inizialmente chiuso
+fino a 640 CSS px. La [prova del consumer composto](../evidence/reader-index-20261202/README.md)
+riproduce il difetto nel cambio desktop → mobile: il default non veniva
+ricalcolato e l'indice rimaneva esteso sopra la lezione.
+
+Il [compositore](../../multidiscipline/frontend.py) installa
+[un helper circoscritto](../../multidiscipline/static/js/lettore-indice.js)
+sullo stesso controllo. Il default segue il breakpoint 640/641; un'attivazione
+esplicita del summary prevale per la pagina corrente, senza nuova preferenza
+persistente. Non nascondere mai automaticamente il focus: la chiusura attende
+l'uscita da tutto l'indice, incluso il summary. La navigazione sospende il
+listener; il ritorno dal banco lo reinstalla sul fragment originale, conservando
+scelta, passaggio, posizione e focus. Le microtask già accodate verificano
+il dispose e la connessione del DOM.
+
+Nessun clic sintetico, nuova lettura, tentativo o padronanza al resize.
+Concentrazione, stampa, link editoriali e contesto del caso restano esistenti.
+[Dieci scenari browser](../../tests/browser-reader-index.mjs),
+[ancore mancanti/ambigue](../../tests/test_reader_index_composition.py) e
+[review distinta](../evidence/reader-index-20261202/independent-review.md)
+sono prove di questo incremento; le verifiche storiche sopra conservano
+le proprie SHA e i propri limiti.

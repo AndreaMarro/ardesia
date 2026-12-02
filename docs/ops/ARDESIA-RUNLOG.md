@@ -2283,3 +2283,51 @@ ancora da chiarire. Il 404 pubblico non dimostrava assenza dei repository.
 erogabile; campione eccellente e corpus autorizzato; distribuzione/contenitori;
 riuso tutor/MCP isolato. START HERE, mandato, target e handoff collegano codice,
 prove e limiti. Nessun risultato tecnico singolo certifica il lancio completo.
+
+## 2 dicembre 2026 — indice del lettore, versione HTTPS e Q071 completo
+
+Ripresa da 3c31fe930efe7ab6cc62a15d8894df9735bdc234. Riconciliati #367,
+START del ramo documentale f7d8da4…, canone, PR e branch concorrenti.
+#366/#368/#369 già integrate; 14 check push SUCCESS sulla relativa SHA.
+Il ramo scientifico avanzato è ancora 4e9a37e…; #340 DRAFT preservata.
+Le ricevute della chiusura precedente vivono nel [dossier documentale](https://github.com/AndreaMarro/ardesia/blob/f7d8da4ad21161af299565cb665bf387a2802b70/officina-di-fisica/docs/evidence/launch-followthrough-20261202/README.md):
+non importare il runtime storico di quel ramo nel canone. La memoria
+precedente di questo RUNLOG è conservata byte per byte, senza normalizzazione.
+
+**Lettore:** riprodotto il difetto desktop → mobile dell'indice. L'arrivo
+mobile iniziale era già corretto. Helper consumer con media query, scelta
+manuale locale e focus differito; due hook nella composizione e nessuna
+modifica al lettore nativo o ai registri. Titolo a 320/390 da 771 a 335 CSS px.
+Baseline corretta 6 PASS/4 FAIL; GREEN 10/10. Altri quattro scenari nativi,
+otto test Python e 291 Node locali PASS, review indipendente. Primo test con
+errori di fixture conservato e non contato come dieci difetti di prodotto.
+[Dossier, impronte, immagini e limiti](../../officina-di-fisica/docs/evidence/reader-index-20261202/README.md).
+
+**HTTPS:** [#370](https://github.com/AndreaMarro/ardesia/pull/370), head d2e51e1…,
+richiede expected_commit nel dispatch; distingue release pin e smoke PR.
+Preflight prima del browser, SHA iniziale/finale e impronte del consumer;
+filtri, permessi, matrice e percorso preservati. Quattro RED e 19 GREEN
+locali. I cinque smoke PR hanno osservato la release 5d1dc8d…: PASS della
+release osservata, non distribuzione del canone. Il successore del lettore
+viene composto sulla head #370, senza spostarla; CI del successore, ancestry,
+tree e post-merge da rileggere prima dell'integrazione. Nessun deploy.
+
+**Q071:** recuperata byte per byte la proposta gold, confrontata la v1
+canonica numerica con la v2 avanzata a scelta multipla. [Nuova proposta completa](https://github.com/AndreaMarro/ardesia/blob/ae50e9d1517ba0a79e31dc32ffc94f0e21eb1a1b/officina-di-fisica/docs/evidence/gold-complete-20261202/README.md),
+[review](https://github.com/AndreaMarro/ardesia/blob/ae50e9d1517ba0a79e31dc32ffc94f0e21eb1a1b/officina-di-fisica/docs/evidence/gold-complete-20261202/independent-review.md), 29 blocchi/nove formule/due figure,
+preview autore reale a 320/390 senza save o publish. Due formule lunghe
+separate dopo ispezione; correzioni dell'enunciato Q positiva e del feedback
+con nuova prova; precedenti 44 file conservati nello ZIP. La review include
+controcalcolo e lettura delle figure, senza approvazione umana, credito corpus
+o pubblicazione. Il consumer studente della nuova soluzione resta NOT_RUN.
+Nessuna versione riservata: la futura adozione deve riconciliare cric-c2-l008,
+leggere la base reale e usare la stessa autorità editoriale.
+
+**Ricerca e memoria:** consultate fonti primarie HTML/MediaQueryList per il
+comportamento nativo, senza scambiare documentazione API con prova UI. Recuperati
+riepiloghi pertinenti delle chat degli ultimi tre giorni, non trascrizioni
+complete; nessun prezzo/data/capienza aggiuntivo approvato. Restano le ricerche
+mercato/AI, fonti e recuperi Next/Studio già collegati: nessuna nuova capacità
+provider o prova pedagogica dichiarata in questa ripresa. START, HANDOFF e
+NEXT raccordano codice, test, fonti, PR e cinque task con dipendenze/accettazione.
+Il ritorno dal recupero alla run/C6 è distinto dal ritorno al caso pubblico.

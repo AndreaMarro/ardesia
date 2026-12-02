@@ -26,6 +26,10 @@ _INDEX = (
     ("<span>Officina di Fisica <i>/", "<span>Cric <i>/"),
 )
 _APP = (
+    ("  const reading = main.querySelector('.lettura-contenuto');",
+     "  closePage = installReaderIndex(main);\n  const reading = main.querySelector('.lettura-contenuto');"),
+    ("      main.replaceChildren(prior.fragment);",
+     "      main.replaceChildren(prior.fragment);\n      closePage = installReaderIndex(main);"),
     ("  const [page = 'home', ...parts] = (location.hash.slice(1) || 'home').split('/').map(decodeURIComponent);",
      "  const [page = 'home', ...parts] = beginStudyNavigation().split('/').map(decodeURIComponent);"),
     ("  // Un collegamento già visibile può essere attivato durante il caricamento del lettore.",
@@ -99,7 +103,8 @@ def compose_asset(name: str) -> bytes:
     if name.endswith(".js"):
         source = _SHARED_IMPORT.sub(_resolve_import, source)
     if name == "js/app.js":
-        source = ("import { updateCover, updateSearch } from '/multidiscipline/js/discipline-ingresso.js';\n"
+        source = ("import { installReaderIndex } from '/multidiscipline/js/lettore-indice.js';\n"
+                  "import { updateCover, updateSearch } from '/multidiscipline/js/discipline-ingresso.js';\n"
                   "import { beginStudyNavigation, decorateStudyLinks, clearStudyContext } from '/multidiscipline/js/risorse-contesto.js';\n" + source)
     if name == "js/practice.js":
         source = "import { studyPath, replaceStudyRoute } from '/multidiscipline/js/risorse-contesto.js';\n" + source
@@ -111,7 +116,7 @@ def compose_asset(name: str) -> bytes:
 # Only these browser assets are accessible on HTTP and included in the static hosting output.
 FILES = ("discipline.css", "risorse.css", "js/discipline-ingresso.js", "js/discipline.js", "js/discipline-grafici.js",
          "js/discipline-pratica.js", "js/discipline-esame.js", "js/risorse.js", "js/risorse-stato.js", "js/risorse-contesto.js",
-         "js/risorse-usabilita.js", "js/commerce-promise.js")
+         "js/risorse-usabilita.js", "js/commerce-promise.js", "js/lettore-indice.js")
 PUBLIC_ASSETS = (*_CHANGES, *FILES, "js/risorse-banco.js")
 
 
