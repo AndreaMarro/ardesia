@@ -1,0 +1,21 @@
+{
+  "schema": "cric.documentation-correction/1",
+  "recordedAt": "2026-12-02T01:55:47.603730+01:00",
+  "parentLocal": "76564212912689666b2dccf152654b21bff6802d",
+  "parentPublic": "bd5609b04835ba4bf3599e5a54b776f5dfc51bb3",
+  "canonicalBase": "7c29ccc18ad3b42ceecfca509ef57f786bd2c496",
+  "correction": "Three trailing spaces removed; documentary receipts and navigation updated",
+  "runtimeAndTestHashes": "All 9 implementation file hashes match the original manifest; no changes to runtime/tests/native corpus in this successor",
+  "localLinks": {
+    "status": "PASS",
+    "count": 98,
+    "scope": "CI publication receipt, evidence README and central map; local file existence, fragments not validated"
+  },
+  "remoteCI": "Requires a fresh run after successor publication; prior failure is preserved",
+  "wholePRWhitespace": {
+    "command": "git diff --check 7c29ccc18ad3b42ceecfca509ef57f786bd2c496 -- .",
+    "status": "PASS",
+    "exitCode": 0,
+    "scope": "Entire staged/working tree diff against the canonical PR base, including documentation introduced by the dossier"
+  }
+}

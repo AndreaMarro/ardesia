@@ -2134,3 +2134,26 @@ Recuperati anche i tre allegati Testo incollato(3/4/5), con impronte nella
 mappa recupero: precisazioni su vista docente/studente e autonomia Ardesia.
 Nessuna chat storica recuperata (personal_context indisponibile); JEV e
 Timestral ancora privi di definizione o URL. Nessun mandato inventato.
+
+
+### 2026-12-02 — CRIC: candidata pubblicata, errore hygiene conservato e corretto
+
+Pubblicati codice `f997c703d90e0ffcaf539ea479b2de3345c6c0a7` e dossier
+`bd5609b04835ba4bf3599e5a54b776f5dfc51bb3` con tree identici ai commit locali
+verificati. Avanzati con controllo della head attesa il branch isolato e la
+candidata della PR #366; PR DRAFT, base canonica invariata. Rilette dopo la
+scrittura PR e [commento #367](https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7330971701).
+Il ramo documentale iniziale punta al nuovo dossier senza importare il runtime.
+
+CI generale 46781693121, merge checkout `ae3665bebc6ba46d295adcc9b74b267a2cd79d29`,
+hygiene step 19: FAIL exit 2 per trailing whitespace in AGENTS prodotto:3,
+RECOVERY-MAP:17, RESEARCH-RADAR:55. Errore riprodotto indipendentemente;
+corretti solo i tre spazi finali. Nessuna soglia o verifica rimossa. Il primo
+controllo locale non copriva tutto il diff della PR verso la base canonica:
+aggiunto tale confronto alla consegna. Alle 01:53 Europe/Rome, 12 simulazioni
+C1–C6 Chromium/WebKit riuscite sulla vecchia head, collaudo prodotto e corpus
+ancora in corso; nessuna conclusione finale inventata o trasferita al successore.
+
+[Ricevuta, log e istruzioni di ripresa](../../officina-di-fisica/docs/evidence/collection-continuity-20261202/CI-PUBLICATION-20261202.md).
+Aggiornate mappa centrale e NEXT-SESSION-PROMPT; la nuova head e i nuovi run
+vanno letti su #366/#367. Nessun merge canonico, deploy o approvazione DRAFT.

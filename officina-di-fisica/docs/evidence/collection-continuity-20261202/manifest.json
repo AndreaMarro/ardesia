@@ -4,7 +4,7 @@
   "branch": "fix/cric-collection-continuity-20261202",
   "baseCommit": "0b1011119cc3816cc65e249e58b78227140046ca",
   "implementationCommit": "2194392c56e5a715b7087272f84b19ea4080a1bc",
-  "status": "LOCAL_VERIFIED_PUBLISHED_BRANCH_CI_PENDING",
+  "status": "LOCAL_VERIFIED_PR_UPDATED_CI_HYGIENE_SUCCESSOR_PREPARED",
   "binding": "Browser/unit runs were performed on the working tree before implementation commit. These are the committed tested file hashes; all runtime fingerprints from the independent review match. The CI entry-point addition received a syntax check; full product CI was not run locally.",
   "changedImplementationFiles": {
     "officina-di-fisica/multidiscipline/frontend.py": "00108431b0832a23c491b99e45e9d9d926cfd59267c83580bba59da945635fc5",
@@ -91,12 +91,13 @@
     },
     {
       "command": "git diff --check; compare native trees with base",
-      "status": "PASS"
+      "status": "PASS",
+      "limit": "Working-change check at implementation time; did not include the whole PR against its canonical base. Later PR-wide CI found inherited whitespace; see follow-up receipt."
     }
   ],
   "remainingGates": {
-    "fullProductCI": "NOT_RUN_ON_NEW_HEAD",
-    "scientificCorpusValidation": "NOT_RERUN_NO_NEW_CREDIT",
+    "fullProductCI": "IN_PROGRESS_ON_bd5609b04835ba4bf3599e5a54b776f5dfc51bb3_SUCCESSOR_REQUIRES_OWN_RUN",
+    "scientificCorpusValidation": "IN_PROGRESS_ON_FIRST_PUBLISHED_HEAD_NO_NEW_CREDIT",
     "humanEditorialApproval": "UNCHANGED_NOT_GRANTED",
     "pedagogicalEffectiveness": "NOT_MEASURED",
     "publication": "NOT_PERFORMED",
@@ -104,7 +105,7 @@
     "webkitForNewJourneys": "NOT_RUN"
   },
   "remoteWrite": {
-    "status": "GITHUB_CONNECTOR_AVAILABLE_CODE_BRANCH_PUBLISHED",
+    "status": "GITHUB_EXISTING_PR_AND_ISSUE_UPDATED",
     "observations": [
       "git push --dry-run could not read Username with terminal prompts disabled",
       "GitHub REST POST returned HTTP 401 Requires authentication",
@@ -112,17 +113,25 @@
       "Later tool availability update exposed authenticated GitHub connector, repository permissions.push true; created exact matching tree, commit and isolated branch."
     ],
     "performed": {
-      "pullRequest": false,
-      "issueComment": false,
+      "issueComment": true,
       "merge": false,
       "deploy": false,
       "codeBranchPublication": true,
-      "gitCliPush": false
+      "gitCliPush": false,
+      "pullRequestCreated": false,
+      "pullRequestUpdated": true
     },
-    "initialStatus": "BLOCKED_AUTHENTICATION"
+    "initialStatus": "BLOCKED_AUTHENTICATION",
+    "firstPublishedDossierCommit": "bd5609b04835ba4bf3599e5a54b776f5dfc51bb3",
+    "firstPublishedDossierTree": "a90ef493aff4793573869b5b2dff43dab65b58f0",
+    "issueComment": "https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7330971701"
   },
   "evidenceFiles": {
-    "README.md": "b16291fbb83ba0d001f74817b3c0b48c4911e873fbfaa3c5efb5ef67fa7b9053",
+    "CI-PUBLICATION-20261202.md": "ae53bf7267cfe28275e3c1e0ac81896b67d2e6a838591708bfbce56b6b15e48a",
+    "README.md": "30296db85d2045101238ad2b44835defb64df9ebfefe77ea767ed4a16da5ac6f",
+    "ci/ci46781693121-whitespace-failure.json": "c4ebb0d35f07719390c288fe269570d8031333dfd7afb204e56df13cdcf44523",
+    "ci/local-whitespace-correction.json": "22c4c3dbcc40f19bd303c703a508dc582b0ff81b395097473cc54559fd763717",
+    "ci/old-head-long-runs-once.json": "cffaf6be13935d06bb973f2fbb7e739f757577c67fcf08b9ee6674558d335a34",
     "contracts.log": "434b02847091446723658348872f9b3cce25ece3b636a4f0a980e3d21c9eef93",
     "documentation-links.json": "142926237c9c7e56edaa328a30464c1331ed081fc5cd10f5dffb70c3c2cee3eb",
     "github-update.md": "7aa6a4c94da5cbf581fc775277b34afb7010f37501b62a2ab29ced4e300a60d4",
@@ -152,5 +161,7 @@
   },
   "publicImplementationCommit": "f997c703d90e0ffcaf539ea479b2de3345c6c0a7",
   "publicImplementationTree": "e8a5fe01dc7030d9cdd00854079269f292fd726a",
-  "publicTreeEqualsLocal": true
+  "publicTreeEqualsLocal": true,
+  "followUpRecordedAt": "2026-12-02T01:55:24.230714+01:00",
+  "publicationFollowUp": "CI-PUBLICATION-20261202.md"
 }

@@ -185,3 +185,12 @@ thread e nelle ricevute successive: la creazione del branch non equivale a
 integrazione canonica o deploy. Riutilizzare la PR di prodotto quando ownership
 e head lo consentono; non crearne una copia, non sovrascrivere lavoro concorrente
 e non attribuire i PASS storici alla nuova head.
+
+## Aggiornamento: candidata e controllo remoto
+
+La [ricevuta di pubblicazione e CI](CI-PUBLICATION-20261202.md) documenta
+l'aggiornamento effettivo della PR #366 e dell'issue #367, i tree equivalenti,
+il collegamento dal ramo documentale originario e il primo errore hygiene
+su tre spazi finali. La correzione mantiene il controllo e conserva il FAIL.
+Per lo stato successivo leggere la head e i run correnti della PR; questo
+dossier non attribuisce automaticamente gli esiti di una head alla seguente.

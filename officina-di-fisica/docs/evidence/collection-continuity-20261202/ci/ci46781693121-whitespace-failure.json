@@ -1,0 +1,84 @@
+{
+  "schema": "cric.ci-monitor-receipt/1",
+  "recorded_at": "2026-12-02 00:50:42 UTC",
+  "repository": "AndreaMarro/ardesia",
+  "pull_request": 366,
+  "scope": "Read-only monitor of superseded candidate; no rerun, branch, PR or workflow mutation",
+  "requested_head_sha": "bd5609b04835ba4bf3599e5a54b776f5dfc51bb3",
+  "implementation_sha": "f997c703d90e0ffcaf539ea479b2de3345c6c0a7",
+  "local_checkout": {
+    "head_sha": "76564212912689666b2dccf152654b21bff6802d",
+    "tree_sha": "a90ef493aff4793573869b5b2dff43dab65b58f0",
+    "status": "clean at initial inspection"
+  },
+  "actual_ci_checkout": {
+    "sha": "ae3665bebc6ba46d295adcc9b74b267a2cd79d29",
+    "ref": "refs/remotes/pull/366/merge",
+    "merge_head": "bd5609b04835ba4bf3599e5a54b776f5dfc51bb3",
+    "target_branch_sha": "7c29ccc18ad3b42ceecfca509ef57f786bd2c496",
+    "verified_from": [
+      "hygiene job checkout/project-state log",
+      "product C6 Chromium job checkout log143121242249",
+      "GitHub fetch_commit merge message"
+    ]
+  },
+  "failure": {
+    "run_id": 46781693121,
+    "workflow": "ci",
+    "job_id": 143121241967,
+    "job_name": "hygiene (NUL + secrets + boundary + whitespace)",
+    "status": "completed",
+    "conclusion": "failure",
+    "step_number": 19,
+    "step_name": "whitespace errors (git diff --check)",
+    "exit_code": 2,
+    "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46781693121/job/143121241967",
+    "command": "git diff --check \"$base\" HEAD -- .",
+    "base_ref": "officina-di-fisica",
+    "cause": "Trailing whitespace in three documentation lines inherited from the incoming dossier",
+    "paths": [
+      {
+        "path": "officina-di-fisica/AGENTS.md",
+        "line": 3
+      },
+      {
+        "path": "officina-di-fisica/docs/RECOVERY-MAP-20261202.md",
+        "line": 17
+      },
+      {
+        "path": "officina-di-fisica/docs/RESEARCH-RADAR-20261202.md",
+        "line": 55
+      }
+    ],
+    "log_excerpt": [
+      "2026-12-02T00:48:06.6182490Z verify: head_sha ae3665be letto dal repo reale; CURRENT.md 51 righe",
+      "2026-12-02T00:48:08.0041296Z   BASE_REF: officina-di-fisica",
+      "2026-12-02T00:48:08.2467126Z officina-di-fisica/AGENTS.md:3: trailing whitespace.",
+      "2026-12-02T00:48:08.2475364Z officina-di-fisica/docs/RECOVERY-MAP-20261202.md:17: trailing whitespace.",
+      "2026-12-02T00:48:08.2483725Z officina-di-fisica/docs/RESEARCH-RADAR-20261202.md:55: trailing whitespace.",
+      "2026-12-02T00:48:08.2506243Z ##[error]Process completed with exit code 2."
+    ]
+  },
+  "independent_local_reproduction": {
+    "command": "git diff --check 7c29ccc18ad3b42ceecfca509ef57f786bd2c496 HEAD -- officina-di-fisica/AGENTS.md officina-di-fisica/docs/RECOVERY-MAP-20261202.md officina-di-fisica/docs/RESEARCH-RADAR-20261202.md",
+    "exit_code": 2,
+    "same_three_errors": true
+  },
+  "last_other_status": {
+    "observed_at": "2026-12-02 00:50:00 UTC",
+    "product_run": 46781693182,
+    "product_status": "in_progress; collaudo step8; C6 Chromium/WebKit success; other matrix jobs still running",
+    "corpus_run": 46781693090,
+    "corpus_status": "in_progress; scientific counterchecks/canonical import step5",
+    "ci_run": 46781693121,
+    "ci_status": "web in_progress step14; hygiene failed; study-mcp, studio, engine, study-api, advisory e2e success",
+    "additional_success": [
+      "pr-contract46781948476",
+      "pr-contract46781693196",
+      "Officina V2 - Controlli didattici46781693179",
+      "Officina HTTPS multipiattaforma46781693185",
+      "marketing-static46781693108"
+    ]
+  },
+  "disposition": "Monitor stopped on root instruction; root will correct only the three non-frozen whitespace lines and publish an ordinary successor. This receipt remains a real failure for this exact checkout."
+}

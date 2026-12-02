@@ -27,6 +27,15 @@ GitHub disponibile nella sessione. Non chiedere nuovamente autorizzazione a
 scrivere: il mandato la contiene. Non trasferire credenziali alla shell;
 pubblicare attraverso il collegamento autorizzato e confrontare i tree.
 
+**CI e pubblicazione:** #366 e #367 sono stati aggiornati e il ramo di
+partenza contiene il collegamento al successore. Il primo run sulla head
+pubblica `bd5609b…` ha rilevato tre spazi finali nei documenti ereditati;
+correzione circoscritta e FAIL conservato nella
+[ricevuta CI](../../officina-di-fisica/docs/evidence/collection-continuity-20261202/CI-PUBLICATION-20261202.md).
+Verificare l'intero diff rispetto alla base della PR, non soltanto il diff
+del lavoro corrente. Leggere i nuovi run sulla nuova head e distinguere
+head PR, merge checkout, verifica tecnica e approvazioni di pubblicazione.
+
 ### Prossime azioni, in ordine
 
 1. **Consolidare la candidata esatta.** Leggere head/check della #366 e ultimo

@@ -1,6 +1,6 @@
 # START HERE — CRIC, microcorsi e strumenti tutor (2 dicembre 2026)
 
-**Per Astra, Sol, Claude, Gemini, Codex o nuove chat.** Questo indice integra, non riscrive, il dossier del 27 novembre e il raccordo del 1 dicembre. Il ramo originario era documentale; il successore locale descritto sotto contiene una correzione funzionale con prove proprie. Le date e le SHA indicano ciò che è stato osservato, non uno stato live. Prima di ogni lavoro: leggere le head correnti, gli eventuali writer, i gate e le istruzioni applicabili; nessun force/reset/deploy, nessuna promozione DRAFT implicita.
+**Per Astra, Sol, Claude, Gemini, Codex o nuove chat.** Questo indice integra, non riscrive, il dossier del 27 novembre e il raccordo del 1 dicembre. Il ramo originario era documentale; il successore di prodotto descritto sotto contiene una correzione funzionale con prove proprie. Le date e le SHA indicano ciò che è stato osservato, non uno stato live. Prima di ogni lavoro: leggere le head correnti, gli eventuali writer, i gate e le istruzioni applicabili; nessun force/reset/deploy, nessuna promozione DRAFT implicita.
 
 ## Ultimo incremento: caso → studio → ritorno
 
@@ -23,6 +23,13 @@ CI e integrazione canonica hanno il proprio stato separato. Ownership
 della correzione: coordinatore di questa sessione; i tre agenti hanno lavorato
 su ricerca, review e prova di compatibilità disgiunte. Nessuna scrittura sui
 rami scientifici, #365 o #340.
+
+**Pubblicazione e CI:** la candidata #366 è stata aggiornata alla head del
+dossier `bd5609b04835ba4bf3599e5a54b776f5dfc51bb3`; il primo controllo hygiene
+ha rilevato tre spazi finali nella documentazione, corretti nel successore.
+Leggere la [ricevuta di pubblicazione e CI](evidence/collection-continuity-20261202/CI-PUBLICATION-20261202.md),
+poi i check e l'ultimo commento della PR per la head attuale. Il FAIL e i
+SUCCESS precedenti restano associati alle rispettive SHA.
 
 ## Ordine di lettura minimo
 1. [Nuova direttiva di lancio, P0 e criteri](LAUNCH-20261202.md): 10 dicembre 2026; il pilot umano non è prerequisito commerciale, il gate editoriale resta.

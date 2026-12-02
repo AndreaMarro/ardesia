@@ -1,0 +1,123 @@
+{
+  "observed_at": "2026-12-02 00:53:10 UTC",
+  "head_sha": "bd5609b04835ba4bf3599e5a54b776f5dfc51bb3",
+  "checkout_sha": "ae3665bebc6ba46d295adcc9b74b267a2cd79d29",
+  "policy": "One read only of previous candidate; no wait, rerun or mutation",
+  "product": {
+    "run_id": 46781693182,
+    "status": "in_progress",
+    "conclusion": null,
+    "simulation_jobs": [
+      {
+        "id": 143121242045,
+        "name": "Simulazioni C1 · webkit",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 143121242063,
+        "name": "Simulazioni C5 · webkit",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 143121242093,
+        "name": "Simulazioni C1 · chromium",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 143121242160,
+        "name": "Simulazioni C2 · chromium",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 143121242161,
+        "name": "Simulazioni C3 · chromium",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 143121242206,
+        "name": "Simulazioni C4 · webkit",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 143121242211,
+        "name": "Simulazioni C6 · webkit",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 143121242218,
+        "name": "Simulazioni C4 · chromium",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 143121242233,
+        "name": "Simulazioni C5 · chromium",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 143121242249,
+        "name": "Simulazioni C6 · chromium",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 143121242251,
+        "name": "Simulazioni C3 · webkit",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 143121242314,
+        "name": "Simulazioni C2 · webkit",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "collaudo": {
+      "id": 143121241636,
+      "name": "collaudo",
+      "status": "in_progress",
+      "conclusion": null,
+      "active": [
+        {
+          "name": "Contratti, accessibilità, confronto visivo e interazione",
+          "status": "in_progress",
+          "conclusion": null,
+          "number": 8
+        }
+      ],
+      "failed": []
+    }
+  },
+  "corpus": {
+    "run_id": 46781693090,
+    "status": "in_progress",
+    "conclusion": null,
+    "jobs": [
+      {
+        "id": 143121241234,
+        "name": "evidence",
+        "status": "in_progress",
+        "conclusion": null,
+        "active": [
+          {
+            "name": "Controprove scientifiche e importazione canonica senza pubblicazione",
+            "status": "in_progress",
+            "conclusion": null,
+            "number": 5
+          }
+        ],
+        "failed": []
+      }
+    ]
+  },
+  "observation": "All twelve Chromium/WebKit C1-C6 matrix jobs succeeded. Product collaudo step 8 and corpus evidence step 5 remain running; neither workflow has a final conclusion and neither has an observed failed step. Previous hygiene failure remains separately recorded."
+}
