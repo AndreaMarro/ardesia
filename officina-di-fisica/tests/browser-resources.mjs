@@ -204,12 +204,131 @@ try {
   await learner.getByRole('heading',{name:'Microcorso · raggio e portata',exact:true}).waitFor();
   await learner.getByRole('link',{name:'Lezione collegata',exact:true}).click();
   await learner.locator('.reader').waitFor();
+  // The actual lesson used to render correctly while silently losing the tutor's collection.
+  const lessonReturn = learner.getByRole('link',{name:'Torna alla raccolta',exact:true});
+  await lessonReturn.waitFor();
+  assert.equal(await lessonReturn.getAttribute('href'),'#condivisione/'+shareToken);
+  assert.ok(await learner.getByRole('link',{name:'Torna al caso',exact:true}).isVisible());
+  await learner.reload();
+  await learner.locator('.reader').waitFor();
+  assert.equal(await lessonReturn.getAttribute('href'),'#condivisione/'+shareToken);
+  await audit(learner,'contextual-lesson-desktop');
+  await screenshot(learner,'06-lesson-reference');
+
+  // The fragment can be opened in another context, but grants no protected lesson access.
+  const contextualLesson = learner.url();
+  await visitor.goto(contextualLesson);
+  await visitor.getByRole('heading',{name:'Accesso al materiale',exact:true}).waitFor();
+  assert.equal(await visitor.locator('.reader').count(),0);
+  await visitor.getByRole('link',{name:'Torna al caso',exact:true}).click();
+  assert.deepEqual(await caseState(visitor),{r:2.2,time:0.1,view:'diagram'});
+
+  // Back/forward must restore each entry's own context, including no context.
+  const historyPage = await track(student);
+  await historyPage.goto(url+'/#materiale/C2-L007/C2');
+  await historyPage.locator('.reader').waitFor();
+  await historyPage.goto(sharedUrl);
+  await historyPage.getByRole('link',{name:'Lezione collegata',exact:true}).click();
+  await historyPage.getByRole('link',{name:'Torna alla raccolta',exact:true}).waitFor();
+  await historyPage.goBack();
+  await historyPage.getByRole('heading',{name:'Microcorso · raggio e portata',exact:true}).waitFor();
+  await historyPage.goBack();
+  await historyPage.locator('.reader').waitFor();
+  assert.equal(await historyPage.locator('[data-resource-study]').count(),0);
+  await historyPage.goForward();
+  await historyPage.getByRole('heading',{name:'Microcorso · raggio e portata',exact:true}).waitFor();
+  await historyPage.goForward();
+  await historyPage.getByRole('link',{name:'Torna alla raccolta',exact:true}).waitFor();
+
+  // Snapshot at departure, not just the saved case's original radius.
+  await learner.getByRole('link',{name:'Torna al caso',exact:true}).click();
+  assert.deepEqual(await caseState(learner),{r:2.2,time:0.1,view:'diagram'});
+  const liveRadius = learner.getByRole('slider',{name:/Raggio interno R/});
+  await liveRadius.press('ArrowRight');
+  await liveRadius.press('ArrowRight');
+  assert.equal(Number(await liveRadius.inputValue()),2.4);
+  const liveCase = await caseState(learner); // Parameter edits use the native clock reset.
+  const associatedLesson = learner.getByRole('link',{name:'Lezione associata',exact:true});
+  const [newTab] = await Promise.all([
+    student.waitForEvent('page'),
+    associatedLesson.click({button:'middle'}),
+  ]);
+  newTab.setDefaultTimeout(20000);
+  await newTab.getByRole('link',{name:'Torna al caso',exact:true}).click();
+  assert.deepEqual(await caseState(newTab),liveCase,'middle-click snapshots the live case');
+  await newTab.close();
+  await liveRadius.press('ArrowLeft');
+  await associatedLesson.dispatchEvent('contextmenu');
+  const copiedLesson = await associatedLesson.getAttribute('href');
+  const copiedCase = JSON.parse(Buffer.from(new URLSearchParams(copiedLesson.split('?')[1]).get('caso'),'base64url'));
+  assert.equal(copiedCase.parameters.r,2.3,'context menu exposes the current address, not its initial case');
+  await liveRadius.press('ArrowRight');
+  await learner.getByRole('link',{name:'Lezione associata',exact:true}).click();
+  await learner.getByRole('link',{name:'Segui un esempio',exact:true}).waitFor();
+  await learner.getByRole('link',{name:'Segui un esempio',exact:true}).click();
+  await learner.locator('.reader > .meta').getByText(/Esempio svolto/).waitFor();
+  assert.equal(await lessonReturn.getAttribute('href'),'#condivisione/'+shareToken);
+  const beforePractice = ledger();
+  assert.deepEqual(beforePractice,before,'exploration, sharing, lesson and example navigation create no learning evidence');
+  await learner.getByRole('button',{name:'Prova un problema',exact:true}).click();
+  await learner.locator('#response').waitFor();
+  assert.equal(await lessonReturn.getAttribute('href'),'#condivisione/'+shareToken);
+  const runId = new URL(learner.url()).hash.split('?')[0].split('/')[1];
+  const run = await api(student,'/api/run/'+runId);
+  const catalog = JSON.parse(await fs.readFile(path.join(root,'content/C2.json'),'utf8'));
+  // The native five-question selection is intentionally variable. Pick a real
+  // item with lesson recovery; lab recovery is a different existing journey.
+  const questionIndex = run.items.findIndex(q => catalog.find(source => source.id === q.id)?.error?.target === 'C2-L007');
+  assert.ok(questionIndex >= 0,'the real practice pool includes lesson recovery');
+  const question = run.items[questionIndex];
+  if (questionIndex !== 0) {
+    await learner.getByRole('button',{name:'Quesito '+(questionIndex+1),exact:true}).click();
+    await learner.waitForURL(current => current.hash.startsWith('#prova/'+runId+'/'+questionIndex+'?caso='));
+    await learner.locator('main:not([aria-busy]) #response').waitFor();
+  }
+  // Use the published fixture to choose a genuinely wrong option, independently
+  // of the UI under test. Numeric/text fixtures cannot equal this sentinel.
+  const source = catalog.find(q => q.id === question.id);
+  assert.ok(source,'practice uses the real C2 fixture');
+  if (question.type === 'choice') {
+    const wrong = question.options.find(option => option !== source.answer.value);
+    await learner.getByRole('radio',{name:wrong,exact:false}).check();
+  } else {
+    assert.notEqual(String(source.answer.value),'-999999');
+    await learner.locator('#response [name=value]').fill('-999999');
+  }
+  await learner.getByRole('button',{name:'Verifica risposta',exact:true}).click();
+  await learner.getByRole('heading',{name:'Rivediamo il ragionamento',exact:true}).waitFor();
+  assert.equal(await lessonReturn.getAttribute('href'),'#condivisione/'+shareToken,'answer redraw keeps the reference');
+  const afterPractice = ledger();
+  assert.ok(afterPractice.attempts.count > beforePractice.attempts.count,'the native practice records its real attempt');
+  // A bare native run resumes its next unanswered question. Select the
+  // answered item explicitly before checking its indexed reload destination.
+  await learner.getByRole('button',{name:'Quesito '+(questionIndex+1)+', registrato',exact:true}).click();
+  await learner.waitForURL(current => current.hash.startsWith('#prova/'+runId+'/'+questionIndex+'?caso='));
+  await learner.locator('main:not([aria-busy]) .feedback').waitFor();
+  await learner.reload();
+  await learner.getByRole('heading',{name:'Rivediamo il ragionamento',exact:true}).waitFor();
+  assert.equal(await lessonReturn.getAttribute('href'),'#condivisione/'+shareToken);
+  await learner.getByRole('link',{name:'Rileggi la spiegazione',exact:true}).click();
+  await learner.locator('.reader').waitFor();
+  await learner.setViewportSize({width:390,height:844});
+  await audit(learner,'contextual-recovery-390');
+  await screenshot(learner,'07-recovery-reference-390');
+  await learner.getByRole('link',{name:'Torna al caso',exact:true}).click();
+  assert.deepEqual(await caseState(learner),liveCase);
+  await learner.getByRole('link',{name:'Lezione associata',exact:true}).click();
+  await learner.locator('.reader').waitFor();
+  assert.deepEqual(ledger(),afterPractice,'recovery and returning to resources add no learning evidence');
+  report.ledgerBeforePractice=beforePractice;
+  report.ledgerAfterPractice=afterPractice;
+  report.checks.push('Collection → lesson → example → native practice → wrong answer → recovery → exact live case; reload and browser history preserve the reference without granting access');
   report.checks.push('Teacher collection persists, shares only intended content, and student opens the same case and its real lesson');
 
   await page.getByRole('button',{name:'Disattiva collegamento',exact:true}).click();
   await page.getByText('Collegamento disattivato. Il vecchio indirizzo non apre più la raccolta.',{exact:true}).waitFor();
   await api(student,endpoint + '/shared/' + shareToken,undefined,404);
-  await learner.goto(sharedUrl);
+  await learner.getByRole('link',{name:'Torna alla raccolta',exact:true}).click();
   await learner.locator('main').getByText(/non disponibile|non trovat|disattivat/i).first().waitFor();
   assert.equal(await learner.getByRole('link',{name:'Apri questo caso',exact:true}).count(),0);
   await page.getByRole('button',{name:'Attiva collegamento alla raccolta',exact:true}).click();
@@ -240,10 +359,10 @@ try {
   await api(owner,endpoint+'/cases/'+caseId,undefined,401);
   report.checks.push('Logout in another tab removes private collection and saved-case content from existing tabs');
   const after = ledger();
-  assert.deepEqual(after,before,'exploration, sharing and resource notes cannot create learning evidence');
+  assert.deepEqual(after,afterPractice,'further exploration, sharing and resource notes cannot create learning evidence');
   report.ledgerBefore=before;
   report.ledgerAfter=after;
-  report.checks.push('320px layouts and WCAG automated audit; learning evidence ledger unchanged by tool/collection use');
+  report.checks.push('320/390px layouts and WCAG automated audits; ledger unchanged by tool/collection/reading navigation, with only explicit native practice recorded');
   assert.deepEqual(report.errors,[]);
   report.status='PASS';
   console.log(JSON.stringify({status:report.status,checks:report.checks,audits:report.audits.length},null,2));

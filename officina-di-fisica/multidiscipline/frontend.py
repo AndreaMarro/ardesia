@@ -26,6 +26,11 @@ _INDEX = (
     ("<span>Officina di Fisica <i>/", "<span>Cric <i>/"),
 )
 _APP = (
+    ("  const [page = 'home', ...parts] = (location.hash.slice(1) || 'home').split('/').map(decodeURIComponent);",
+     "  const [page = 'home', ...parts] = beginStudyNavigation().split('/').map(decodeURIComponent);"),
+    ("  // Un collegamento già visibile può essere attivato durante il caricamento del lettore.",
+     "  decorateStudyLinks();\n  // Un collegamento già visibile può essere attivato durante il caricamento del lettore."),
+    ("function changedSession() {", "function changedSession() {\n  clearStudyContext();"),
     ("    corso: 'percorsi', materiale: 'percorsi', acquisto: 'percorsi', allenamento: 'percorsi',",
      "    percorsi: 'discipline', corso: 'discipline', materiale: 'discipline', acquisto: 'discipline', allenamento: 'discipline', laboratori: 'risorse',"),
     ("    prova: 'studio', lab: 'laboratori', banco: 'laboratori',", "    disciplina: 'discipline', strumento: 'risorse', caso: 'risorse', raccolte: 'risorse', raccolta: 'risorse', condivisione: 'risorse', prova: 'studio', lab: 'risorse', banco: 'risorse',"),
@@ -42,6 +47,12 @@ _APP = (
     (r"^(?:materiale\/|prova\/|studio\/diario(?:\/|$))",
      r"^(?:disciplina\/|discipline$|materiale\/|prova\/|studio(?:\/|$)|caso\/|raccolte$|raccolta\/|strumento\/|condivisione\/)"),
 )
+_PRACTICE = (
+    ("    if (q.formative && location.hash === '#prova/' + id)",
+     "    if (q.formative && studyPath(location.hash) === 'prova/' + id)"),
+    ("      history.replaceState(history.state, '', '#prova/' + encodeURIComponent(id) + '/' + idx);",
+     "      replaceStudyRoute('prova/' + encodeURIComponent(id) + '/' + idx);"),
+)
 _ACCOUNT = (
     ("  const recent = s.lastRuns.filter((r) => !r.finished);",
      "  const recent = s.lastRuns.filter((r) => !r.finished);\n"
@@ -57,17 +68,17 @@ _ACCOUNT = (
     ("</p>${state.courses\n      .map(\n        (course) =>",
      "</p>${state.courses.concat(a.disciplineCourses || [])\n      .map(\n        (course) =>"),
 )
-_CHANGES = {"index.html": _INDEX, "js/app.js": _APP, "js/account.js": _ACCOUNT}
+_CHANGES = {"index.html": _INDEX, "js/app.js": _APP, "js/account.js": _ACCOUNT, "js/practice.js": _PRACTICE}
 
 
 def _resolve_import(match):
     prefix, quote, name, _ = match.groups()
     # A shared module has a single browser URL and therefore a single ES module instance.
-    directory = _EXTENSION if name == "account.js" else "/js/"
+    directory = _EXTENSION if name in ("account.js", "practice.js") else "/js/"
     return prefix + quote + directory + name + quote
 
 
-@lru_cache(maxsize=3)
+@lru_cache(maxsize=4)
 def compose_asset(name: str) -> bytes:
     """Read the current legacy sources, apply each named hook exactly once, and leave the sources intact."""
     changes = _CHANGES[name]
@@ -79,13 +90,16 @@ def compose_asset(name: str) -> bytes:
     if name.endswith(".js"):
         source = _SHARED_IMPORT.sub(_resolve_import, source)
     if name == "js/app.js":
-        source = "import { updateCover, updateSearch } from '/multidiscipline/js/discipline-ingresso.js';\n" + source
+        source = ("import { updateCover, updateSearch } from '/multidiscipline/js/discipline-ingresso.js';\n"
+                  "import { beginStudyNavigation, decorateStudyLinks, clearStudyContext } from '/multidiscipline/js/risorse-contesto.js';\n" + source)
+    if name == "js/practice.js":
+        source = "import { studyPath, replaceStudyRoute } from '/multidiscipline/js/risorse-contesto.js';\n" + source
     return source.encode("utf-8")
 
 
 # Only these browser assets are accessible on HTTP and included in the static hosting output.
 FILES = ("discipline.css", "risorse.css", "js/discipline-ingresso.js", "js/discipline.js", "js/discipline-grafici.js",
-         "js/discipline-pratica.js", "js/discipline-esame.js", "js/risorse.js", "js/risorse-stato.js")
+         "js/discipline-pratica.js", "js/discipline-esame.js", "js/risorse.js", "js/risorse-stato.js", "js/risorse-contesto.js")
 PUBLIC_ASSETS = (*_CHANGES, *FILES, "js/risorse-banco.js")
 
 

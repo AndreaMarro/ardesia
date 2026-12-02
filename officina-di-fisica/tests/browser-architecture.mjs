@@ -279,3 +279,6 @@ await import('./browser-discipline.mjs');
 // Resource reuse has its own disposable accounts and database. Its report and
 // screenshots are kept under var/arch/browser for the existing CI artifact.
 await import('./browser-resources.mjs');
+// Guard the composed native checkpoint and unsent-draft detour as part of the
+// same product CI, with an independent disposable database and report.
+await import('./browser-resource-native-context.mjs');

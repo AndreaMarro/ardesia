@@ -30,7 +30,7 @@ class ResourceComposition(unittest.TestCase):
         node = shutil.which("node")
         self.assertIsNotNone(node)
         refs = ["working-tree", *filter(None, os.environ.get("CRIC_COMPOSITION_REFS", "").split(","))]
-        native_names = ("index.html", "js/app.js", "js/account.js", "js/banchi/banco.js")
+        native_names = ("index.html", "js/app.js", "js/account.js", "js/practice.js", "js/banchi/banco.js")
         for ref in refs:
             with self.subTest(ref=ref), tempfile.TemporaryDirectory(prefix="cric-native-hooks-") as folder:
                 native = Path(folder)

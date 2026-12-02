@@ -1,5 +1,6 @@
 import { api, esc, main, state, head, crumb, link, go } from '/js/ui.js';
 import { caseRoute, decodeCase, caseFromState } from './risorse-stato.js';
+import { studyContext, withStudyContext } from './risorse-contesto.js';
 
 
 // Product invariant: preserve the origin of the case through lesson/practice,
@@ -98,6 +99,20 @@ async function tool(id, token, saved, origin) {
   room.querySelector('footer').innerHTML = (back ? link('Torna alla raccolta', back) : link('Torna alle risorse', 'risorse')) +
     link('Percorso di studio', 'corso/' + item.course) + link('Le mie raccolte', 'raccolte');
   const snapshot = () => caseFromState(spec, handle.getState());
+  if (spec) {
+    // Snapshot when leaving, including live unsaved parameter changes. Public
+    // "Collegamento a questo caso" below intentionally stays collection-free.
+    const exits = room.querySelectorAll('a[href^="#materiale/"], a[href^="#banco/"], a[href^="#corso/"]');
+    const contextualize = value => {
+      const context = studyContext(value, back || '');
+      for (const exit of exits) exit.setAttribute('href', '#' + withStudyContext(exit.hash.slice(1), context));
+    };
+    contextualize(initial || spec.initialCase);
+    // Pointer/menu intent also covers a middle-click/new tab or copying the
+    // address: those actions need the live state but do not emit left-click.
+    for (const exit of exits) for (const event of ['pointerdown', 'contextmenu', 'click'])
+      exit.addEventListener(event, () => contextualize(snapshot()));
+  }
   const signIn = toolbar.querySelector('a[href^="#accedi/"]');
   if (signIn && spec) signIn.onclick = event => {
     event.preventDefault();
@@ -193,11 +208,12 @@ async function collections() {
 
 function collectionCases(cases, shared = false) {
   if (!cases.length) return '<p>La raccolta non contiene ancora casi.</p>';
+  const study = (route, item) => withStudyContext(route, studyContext(item.case, location.hash.slice(1)));
   return `<ol class="resource-collection-cases">${cases.map(item =>
     `<li><h2>${esc(item.title)}</h2>${item.note ? '<p>' + esc(item.note) + '</p>' : ''}
       ${item.available === false || !item.case ? notice(item.reason || 'Risorsa non disponibile con questo accesso.') :
-        `<div class="actions">${link('Apri questo caso', caseRoute(item.case) + '/' + encodeURIComponent(location.hash.slice(1)), true)}${link('Lezione collegata', 'materiale/' + item.resource.skill + '/' + item.resource.course)}
-        ${link('Continua nel percorso', 'corso/' + item.resource.course)}</div>`}</li>`).join('')}</ol>`;
+        `<div class="actions">${link('Apri questo caso', caseRoute(item.case) + '/' + encodeURIComponent(location.hash.slice(1)), true)}${link('Lezione collegata', study('materiale/' + item.resource.skill + '/' + item.resource.course, item))}
+        ${link('Continua nel percorso', study('corso/' + item.resource.course, item))}</div>`}</li>`).join('')}</ol>`;
 }
 
 async function collection(id, shared = false) {
