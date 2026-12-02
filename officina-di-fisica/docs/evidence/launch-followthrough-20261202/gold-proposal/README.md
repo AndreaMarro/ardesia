@@ -134,9 +134,22 @@ prima il cambio di vincolo; non presentarlo come esecuzione diretta di Q071.
 
 [generate.py](generate.py) genera figure originali e [dati della curva](q071-pressione.csv);
 [calculation.json](calculation.json) registra rapporti esatti, punti, scale,
-scenario e limiti. I testi ordinari più piccoli nelle SVG sono 18 unità su
-360 di larghezza: a 284 CSS px diventano 14,2 CSS px. È un vincolo locale di
-progetto, non una soglia normativa o una prova sul lettore integrato.
+scenario e limiti. I testi ordinari più piccoli nelle SVG sono ora 20 unità su
+360 di larghezza: a 284 CSS px diventano circa 15,78 CSS px. È un calcolo
+di progetto; la prova nel consumer e la soglia locale di 14 CSS px sono
+documentate separatamente, senza attestazione normativa.
+
+La prima [anteprima nel lettore reale](../gold-reader-preview/baseline/README.md)
+ha mostrato che il grafico originario scendeva a 13,099 CSS px a 320 px,
+con immagine di circa 262 px: l’ipotesi di una larghezza di 284 px non bastava.
+La revisione modifica soltanto i font da 18/19 a 20 unità SVG, senza cambiare
+testi, coordinate, curva, CSV, calcolo fisico o figura delle sezioni.
+La [ricevuta della revisione](../gold-reader-preview/corrected/README.md)
+riporta l’esito sullo stesso percorso autore → upload → anteprima, con dati
+effimeri; non attribuire questa prova a una nuova edizione pubblicata.
+La review matematica iniziale resta riferita alla proposta precedente alla
+revisione tipografica; il delta dei sorgenti e la verifica nel lettore hanno
+un proprio ambito di evidenza.
 Dimensione reale, contrasto, tastiera, alternative testuali e ritorno vanno
 verificati nel consumer destinatario.
 

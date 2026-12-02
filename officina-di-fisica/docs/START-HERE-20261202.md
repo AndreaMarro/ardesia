@@ -17,36 +17,47 @@ Per le prove terminali d’integrazione, il campione Q071, il confronto con le p
 
 Prima di scrivere, verificare head, attività concorrenti, ownership e dipendenze delle PR. Un risultato appartiene alla SHA e al tree documentati: integrazione tecnica, distribuzione online, valutazione pedagogica e approvazione/pubblicazione dei contenuti restano verifiche distinte. Conservare una sola autorità per stato, accessi e pubblicazione, il funzionamento essenziale ZERO-LLM, la libertà dei tutor e i contratti interoperabili già esistenti.
 
-## Ultima rilevazione di integrazione — 2 dicembre, 13:55 Europe/Rome
+## Consegna finale — 2 dicembre 2026
 
 Il canone è `3c31fe930efe7ab6cc62a15d8894df9735bdc234`, tree
-`fc7400d470f627c650d76eb1bfd7a9bc25f14171`, dopo il merge ordinario della
-**#369 alle 13:53:25**. GitHub ha riconosciuto **#368 MERGED indirettamente**
-alle 13:53:27; l’ancestry di entrambe le head è stata verificata sul canone
-effettivo. [Ricevuta d’integrazione](evidence/launch-followthrough-20261202/ci/pr369-integration.json)
-e [coordinamento](https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7346079496).
+`fc7400d470f627c650d76eb1bfd7a9bc25f14171`. #369 è MERGED con merge
+ordinario; #368 è MERGED indirettamente. Le due head sono antenate del
+canone effettivo e non vanno reintegrate.
 
-Prima del merge entrambe le PR avevano 24 check correnti SUCCESS,
-un CodeRabbit SKIPPED e sei workflow correnti SUCCESS. Le
-[ricevute #368](evidence/launch-followthrough-20261202/ci/pr368-before-integration.json)
-e [#369](evidence/launch-followthrough-20261202/ci/pr369-before-integration.json)
-restano congelate; il collaudo congiunto ha eseguito 26/26 controlli usability
-e 11/11 commerciali PASS. La decisione del merge unico ha sostituito la
-precedente sequenza di due integrazioni, preservando la base verificata.
+**CI post-merge terminale, riletta alle 14:37 Europe/Rome: 14/14 check
+SUCCESS, nessun pendente o failure nei due workflow avviati.**
+La [ricevuta finale](evidence/launch-followthrough-20261202/ci/pr369-post-merge-final.json)
+legge nei log della nuova SHA 26/26 controlli usability e 11/11 commerciali
+PASS; il corpus ha renderizzato 219/219 anteprime senza errori. I 991
+pubblicati restano invariati, humanApproval è NOT_RUN e newlyPublished è 0;
+nessun sorgente o figura DRAFT nel pacchetto. Ricevute pre-merge e iniziali
+restano congelate e distinte.
 
-La [prima ricevuta post-merge](evidence/launch-followthrough-20261202/ci/pr369-post-merge-initial.json)
-registra prodotto e corpus ancora in corso sulla nuova SHA: non ereditano
-i PASS delle PR. **HTTPS NOT_RUN sulla nuova SHA per i filtri di percorso**;
-anche il dispatch attuale lascia vuota la SHA attesa. La prova della
-distribuzione dovrà vincolare esplicitamente `OFFICINA_COMMIT_ATTESO` e
-registrare la versione servita. Il precedente FAIL HTTPS #366 è storico:
-non costituisce né un PASS né un nuovo test di `3c31`.
+**HTTPS NOT_RUN sulla nuova SHA per i filtri di percorso.** Il dispatch
+attuale lascia vuota la SHA attesa: la prova della distribuzione dovrà
+vincolare `OFFICINA_COMMIT_ATTESO` e registrare la versione servita.
+Il precedente FAIL HTTPS #366 è storico. Nessun deploy o pagamento reale
+è stato eseguito.
 
-Nessun deploy, pagamento reale o approvazione editoriale è implicito.
-Per riprendere leggere questo dossier, [NEXT](../../docs/ops/NEXT-SESSION-PROMPT.md),
-l’ultima voce del [RUNLOG](../../docs/ops/ARDESIA-RUNLOG.md), gli esiti correnti
-dei workflow e #367. Non reintegrare #368/#369 e non usare il runtime storico
-di questo ramo documentale come base.
+**Qualità del campione:** [testo e figure proposti per Q071](evidence/launch-followthrough-20261202/gold-proposal/README.md),
+con [baseline e revisione nell’anteprima autore reale](evidence/launch-followthrough-20261202/gold-reader-preview/README.md).
+La misura del grafico a 320 px passa da 13,099 a 14,555 CSS px; a 390
+raggiunge 18,218. Il delta è solo tipografico, con review indipendente.
+La prova riguarda le due figure nella copia di lavoro, non l’intero testo
+nuovo o una pagina studente pubblicata; v1 ed edizioni restano invariate.
+
+**Riuso concreto:** [MCP/provider già presenti](evidence/launch-followthrough-20261202/current-interop/README.md)
+e [Next/Studio: fonti, licenze dichiarate e dipendenze operative](evidence/launch-followthrough-20261202/reuse-provenance/README.md).
+Un solo esperimento proposto: MathLive con asset locali → LaTeX → KaTeX
+CRIC esistente; nessun porting o nuova dipendenza di lancio già adottati.
+
+Per riprendere: [dossier e cinque priorità](evidence/launch-followthrough-20261202/README.md),
+[NEXT](../../docs/ops/NEXT-SESSION-PROMPT.md), ultima voce del
+[RUNLOG](../../docs/ops/ARDESIA-RUNLOG.md) e [#367](https://github.com/AndreaMarro/ardesia/issues/367).
+Riconciliare i ref prima di scrivere. Alla rilevazione finale resta aperta
+soltanto #340 DRAFT; il ramo scientifico avanzato è ancora a `4e9a37e…`.
+Questo ramo è documentale: il nuovo lavoro applicativo parte dal canone,
+non dal suo runtime storico.
 
 ## Archivio di questo ingresso
 

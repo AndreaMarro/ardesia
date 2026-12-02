@@ -8,7 +8,7 @@ e il [coordinamento #367](https://github.com/AndreaMarro/ardesia/issues/367).
 
 ## Stato dell'integrazione
 
-**#368 e #369 integrate il 2 dicembre alle 13:53 Europe/Rome.** Il canone effettivo è `3c31fe930efe7ab6cc62a15d8894df9735bdc234`, tree `fc7400d470f627c650d76eb1bfd7a9bc25f14171`. Le ricevute pre-merge restano congelate; la CI push è un controllo separato, ancora in corso al momento di questo aggiornamento.
+**#368 e #369 integrate il 2 dicembre alle 13:53 Europe/Rome.** Il canone effettivo è `3c31fe930efe7ab6cc62a15d8894df9735bdc234`, tree `fc7400d470f627c650d76eb1bfd7a9bc25f14171`. Le ricevute pre-merge restano congelate. **CI push terminale sulla nuova SHA: 14 check SUCCESS, zero pendenti/failure**, nei due workflow effettivamente avviati. [Ricevuta finale post-merge](ci/pr369-post-merge-final.json), rilevata alle 14:37 Europe/Rome.
 
 | Incremento | Stato osservato e prova |
 |---|---|
@@ -40,7 +40,7 @@ ancestry di un ramo ancora non integrato. La lettura delle protection ha
 restituito 403: è un limite del connettore, non prova dell'assenza di policy.
 L'operazione prevista resta un merge ordinario, senza bypass.
 
-**Esito:** la sequenza è stata eseguita dopo i gate terminali di entrambe. Il [riscontro del coordinatore](ci/pr369-integration.json) prova tree e ancestry sul canone effettivo; [#367](https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7346079496) registra l’integrazione. Non ripetere i due incrementi o la loro integrazione. I workflow push sulla nuova SHA sono osservati separatamente.
+**Esito:** la sequenza è stata eseguita dopo i gate terminali di entrambe. Il [riscontro del coordinatore](ci/pr369-integration.json) prova tree e ancestry sul canone effettivo; [#367](https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7346079496) registra l’integrazione. Non ripetere i due incrementi o la loro integrazione. I workflow push sulla nuova SHA sono ora terminali: prodotto e corpus SUCCESS. La ricevuta finale legge nuovamente nei log 26/26 usability e 11/11 commerce PASS, 219/219 anteprime senza errori, 991 pubblicati invariati, humanApproval NOT_RUN e newlyPublished 0. Nessun sorgente o figura DRAFT nel pacchetto; il digest dell’artifact è quello del provider/log, non un hash di download indipendente.
 
 **Copertura HTTPS:** sulla nuova SHA il workflow non è partito (**NOT_RUN**). La prima ricevuta confronta i 56 file del diff con i cinque filtri del workflow: i consumer multidisciplinari modificati non vi rientrano. Questo non è un PASS pubblico; il precedente FAIL HTTPS #366 resta storico. Dopo distribuzione autorizzata della SHA scelta servirà un controllo HTTPS esplicito, non la supposizione che il push lo abbia eseguito. Il semplice `workflow_dispatch` attuale non imposta `OFFICINA_COMMIT_ATTESO`: la prova deve registrare la SHA attesa ed eseguire il consumer con quel vincolo, oltre a leggere la SHA esposta da `/api/health`. Workflow e script sono stati riletti; nessun dispatch effettuato.
 
@@ -74,6 +74,19 @@ dati e calcoli riproducibili.
 La [review indipendente](gold-proposal/review.md) ha confrontato algebra,
 geometria, CSV/SVG, PNG e il calcolo della funzione pura del modello nativo.
 La precisazione su tubo rigido, orizzontale e raggio uniforme è stata adottata.
+La successiva [anteprima reale delle due figure](gold-reader-preview/baseline/README.md)
+ha trovato il grafico a 13,099 CSS px a 320 px: la stima standalone non
+bastava. È stata preparata una revisione solo tipografica, con
+[review indipendente del delta e del PNG](gold-proposal/typography-review.md).
+La [controprova nello stesso pannello autore](gold-reader-preview/corrected/README.md)
+misura 14,555 CSS px a 320 e 18,218 a 390, senza overflow o clipping osservati.
+Dati, geometria e calcoli sono invariati; baseline e prime catture conservate.
+
+La prova usa il normale upload e il pulsante Anteprima su SQLite effimero;
+non salva nuove versioni, non applica l’intero testo nuovo e non è una prova
+della futura pagina studente pubblicata. Q071 live=1/draft=null e tutte le
+impronte di edizioni e runtime restano invariate. Il criterio di 14 CSS px
+è locale, non una certificazione di accessibilità. Le [istruzioni di lettura e replay](gold-reader-preview/README.md) distinguono script congelati, input delle due revisioni e nuova directory di lavoro, così le prove restano riprendibili senza sovrascriverle.
 **Proposta non approvata, non adottata come nuova edizione e non pubblicata
 nell'app.** Il riscontro matematico e la review non sono osservazione
 pedagogica con studenti o autorizzazione editoriale.
@@ -114,15 +127,37 @@ nei moduli esaminati. I test sono stati letti, non rieseguiti nella ricognizione
 nessuna chiamata a provider. L'unico esperimento proposto usa search/read su
 biblioteca C2 autorizzata, senza nuova dipendenza per il lancio.
 
+## Riuso tutor: provenienza e dipendenze chiuse prima dell’esperimento
+
+La [ricognizione mirata Next/Studio](reuse-provenance/README.md) collega
+46 file a commit e blob precisi: geometria della penna, decoder PDF, asset
+same-origin e shell offline, compositore MathLive e conversione SVG.
+L’offline PDF richiede anche supporti, cache e originale: il solo decoder
+non trasferisce questa capacità a CRIC. Gli avvisi dei componenti terzi sono
+stati letti separatamente; l’assenza di una licenza del repository di Andrea
+non è trattata come revoca della sua autorizzazione al proprio codice.
+
+In Studio il lock non fissa i byte dei font unpkg o del renderer MathJax
+caricati dai CDN. Il coordinatore ha riletto i due componenti principali,
+il decoder PDF Next e le due build degli asset/offline. Le dipendenze da rete
+e il mancato reset del loader sono rilievi sul codice, non prove browser.
+
+Il primo esperimento proposto resta unico e isolato: MathLive con versione
+ed asset locali fissati restituisce LaTeX al KaTeX già presente in CRIC.
+Il controllo client esistente non è sempre attivo né un’autorità scientifica.
+La prova dovrà conservare il LaTeX anche se font, renderer o inserimento
+falliscono; export SVG separato se richiesto dal consumer. Nessun porting,
+nuova dipendenza di lancio o compatibilità offline è dichiarata eseguita.
+
 ## Cinque passi per l'agente successivo
 
 | Priorità | Primo passo, dipendenza e accettazione |
 |---|---|
-| Chiusura dei controlli integrati | Partire da `3c31fe9…` e leggere le nuove ricevute push: [prodotto 46885680524](https://github.com/AndreaMarro/ardesia/actions/runs/46885680524), [corpus 46885680603](https://github.com/AndreaMarro/ardesia/actions/runs/46885680603). Non attribuire a una SHA o a un sito nuovo le prove precedenti. #368/#369 sono integrate; verificare comunque eventuali avanzamenti concorrenti. |
+| Base e ownership | Partire da `3c31fe9…`, leggere la [ricevuta terminale](ci/pr369-post-merge-final.json) e riconciliare avanzamenti/ownership prima del nuovo incremento. Alla rilevazione finale resta aperta soltanto #340 DRAFT; il ramo scientifico avanzato resta a `4e9a37e…`. #368/#369 sono integrate e i 14 check push avviati sono SUCCESS: non reintegrare né ripetere le prove senza un cambiamento o un rischio concreto. |
 | Promessa erogabile | Completare la [scheda commerciale](https://github.com/AndreaMarro/ardesia/blob/baefdfd46e10d04e9a1d5b15006659140b038643/officina-di-fisica/docs/COMMERCIAL-READINESS-20261202.md) con ID/edizioni autorizzate, tipo, prezzo, tutor, date, posti e condizioni. Accettazione: offerta, ordine, ricevuta e accesso coincidono sulla destinazione autorizzata; nessun pagamento reale di prova. |
 | Campione eccellente | Esaminare Q071/E015/L008 e la proposta qui allegata. Preparare una nuova edizione e il raccordo al caso Q costante senza cambiare v1, default nativo o caso del tutor. Accettazione: stesso vincolo, spiegazione breve/completa coerente, figure leggibili e ritorno senza perdita del lavoro; approvazione/pubblicazione separate. |
 | Distribuzione e contenitori | Preparare il pacchetto della SHA scelta secondo la [procedura esistente](https://github.com/AndreaMarro/ardesia/blob/baefdfd46e10d04e9a1d5b15006659140b038643/officina-di-fisica/docs/verifica-prodotto/pubblicazione-vercel.md); collaudo HTTPS solo dopo distribuzione autorizzata della stessa SHA. Nel prossimo incremento UI misurare indice del lettore, spiegazione e ritorno al corso, con baseline. |
-| Riuso tutor/MCP | Scegliere un solo esperimento isolato fra Next penna/PDF, Studio LaTeX/SVG e adapter di caso. Verificare licenza, errori, riapertura, permessi e rete assente. Unico modello/accessi/ledger, ZERO-LLM nelle funzioni essenziali, nessun nuovo contenitore obbligatorio per insegnare. |
+| Riuso tutor/MCP | Leggere prima [provenienza e limiti dei donor](reuse-provenance/README.md) e scegliere un solo esperimento isolato fra il compositore LaTeX, Next penna/PDF e adapter di caso. Verificare licenza, errori, riapertura, permessi e rete assente. Unico modello/accessi/ledger, ZERO-LLM nelle funzioni essenziali, nessun nuovo contenitore obbligatorio per insegnare. |
 
 ## Integrità e attribuzione
 

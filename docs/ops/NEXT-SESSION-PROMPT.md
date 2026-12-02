@@ -1,63 +1,62 @@
-## CRIC — consegna del 2 dicembre 2026, integrazione verificata
+## CRIC — consegna finale del 2 dicembre 2026
 
 Leggere [START HERE](../../officina-di-fisica/docs/START-HERE-20261202.md),
 il [dossier di raccordo](../../officina-di-fisica/docs/evidence/launch-followthrough-20261202/README.md)
 e [#367](https://github.com/AndreaMarro/ardesia/issues/367).
-Questo ramo documentale conserva il raccordo; il runtime di partenza è il
-canone remoto `officina-di-fisica`, rilevato a
-`3c31fe930efe7ab6cc62a15d8894df9735bdc234`. Prima di lavorare ricontrollare
-head, writer, PR e gate, secondo le istruzioni applicabili.
+Il codice si continua dal canone remoto `officina-di-fisica`, rilevato a
+`3c31fe930efe7ab6cc62a15d8894df9735bdc234`; questo ramo conserva il raccordo
+documentale. Riconciliare ref, writer, PR e prove prima del prossimo incremento.
 
-**Integrato alle 13:53 Europe/Rome:** un solo merge ordinario della #369
-include la head #368. GitHub ha registrato anche #368 come MERGED
-indirettamente; nessuna chiusura manuale. Tree canonico, candidata completa
-e merge checkout provato coincidono: `fc7400d470f627c650d76eb1bfd7a9bc25f14171`.
-Entrambe le PR avevano 24 check correnti SUCCESS, un CodeRabbit SKIPPED e
-sei workflow correnti SUCCESS. Lo storico metadata è preservato, senza
-attribuirgli approvazione umana. [Ricevute e ancestry](../../officina-di-fisica/docs/evidence/launch-followthrough-20261202/ci/pr369-integration.json).
+**Concluso:** #366 integrata; #369 integrata con merge ordinario e #368
+riconosciuta come MERGED indirettamente. Tree `fc7400d…` uguale alla
+candidata completa e al merge checkout provati. **CI push terminale sulla
+SHA canonica: 14/14 SUCCESS**, prodotto e corpus; i log ripetono 26/26
+usability e 11/11 commerce PASS. Corpus: 219/219 anteprime senza errori,
+991 pubblicati invariati, humanApproval NOT_RUN e newlyPublished 0.
+[Ricevuta finale](../../officina-di-fisica/docs/evidence/launch-followthrough-20261202/ci/pr369-post-merge-final.json).
+Non reintegrare #368/#369 né rieseguire prove senza cambiamenti o rischi concreti.
 
-La continuità caso → studio → pratica → ritorno (#366), i quattro difetti
-del banco live (#368) e la fedeltà della promessa/ricevuta (#369) sono nel
-canone. La CI della candidata completa ha eseguito 26/26 controlli usability
-e 11/11 commerciali PASS. I due workflow push sulla nuova SHA sono ancora
-in osservazione; il loro esito non si eredita dalla PR. Il workflow HTTPS
-non è scattato per questi percorsi: **NOT_RUN sulla nuova SHA**, nessuna
-distribuzione verificata o deploy implicito. L'ultimo test HTTPS documentato
-su #366 aveva rilevato una versione pubblica precedente.
+HTTPS è **NOT_RUN_BY_PATH_FILTER** su questa SHA; il dispatch attuale lascia
+vuota la SHA attesa. Il precedente FAIL HTTPS #366 resta storico. Nessuna
+distribuzione pubblica, approvazione DRAFT o efficacia pedagogica è implicita.
+Alla rilevazione finale resta aperta #340 DRAFT; il ramo scientifico avanzato
+è invariato a `4e9a37eb120b2bd4a4c8876f5dc52d6471cfd7aa`.
 
-### Prossimi cinque passi
+### Cinque prossimi passi, in ordine
 
-1. **Chiudere le evidenze integrate.** Leggere [prodotto 46885680524](https://github.com/AndreaMarro/ardesia/actions/runs/46885680524)
-   e [corpus 46885680603](https://github.com/AndreaMarro/ardesia/actions/runs/46885680603),
-   poi aggiornare ricevuta e mappa. #368/#369 non vanno reintegrate.
-2. **Offerta erogabile.** Completare la [scheda commerciale canonica](https://github.com/AndreaMarro/ardesia/blob/officina-di-fisica/officina-di-fisica/docs/COMMERCIAL-READINESS-20261202.md)
+1. **Offerta erogabile.** Completare la [scheda commerciale canonica](https://github.com/AndreaMarro/ardesia/blob/officina-di-fisica/officina-di-fisica/docs/COMMERCIAL-READINESS-20261202.md)
    con corso/edizioni autorizzate, tipo, prezzo, tutor, date, posti e condizioni.
    Le ipotesi 39/55 EUR non sono prezzi approvati; le prove usano 1 EUR
-   fittizio. Verificare che promessa, ordine, ricevuta e accessi coincidano.
-3. **Campione eccellente.** Partire da [Q071/E015/L008 e proposta originale](../../officina-di-fisica/docs/evidence/launch-followthrough-20261202/gold-proposal/README.md):
-   raccordare Q costante al caso pertinente, conservare risposta rapida e
-   approfondimento, misurare figure nel lettore. Proposta esaminata, non
-   nuova edizione già adottata/pubblicata; scienza, pedagogia e decisione
-   editoriale restano distinte.
-4. **Distribuzione e contenitori.** Seguire la [procedura esistente](https://github.com/AndreaMarro/ardesia/blob/officina-di-fisica/officina-di-fisica/docs/verifica-prodotto/pubblicazione-vercel.md)
-   sulla SHA scelta e sulla destinazione autorizzata; verificare poi HTTPS
-   esplicitamente, senza presumere che il push dei consumer lo attivi.
-   Anche il dispatch attuale lascia vuota la SHA attesa: la prova deve
-   impostare `OFFICINA_COMMIT_ATTESO` e registrare la versione servita.
-   Prossimo incremento UI: indice del lettore mobile e ritorno al corso,
-   con baseline e conservazione del lavoro.
-5. **Tutor e interoperabilità.** Leggere [capacità MCP effettive](../../officina-di-fisica/docs/evidence/launch-followthrough-20261202/current-interop/README.md),
-   [benchmark mirato](../../officina-di-fisica/docs/evidence/launch-followthrough-20261202/platform-benchmark/README.md)
-   e recuperi Next/Studio del canone. Scegliere un solo esperimento isolato;
-   verificare licenze, riapertura, errori, rete e permessi. Riutilizzare il
-   Core esistente, mantenere ZERO-LLM essenziale e nessun nuovo contenitore
-   obbligatorio per insegnare.
+   fittizio. Accettazione: promessa, ordine, ricevuta e accessi coincidono
+   sulla destinazione autorizzata.
+2. **Campione eccellente.** Esaminare [Q071 e proposta completa](../../officina-di-fisica/docs/evidence/launch-followthrough-20261202/gold-proposal/README.md).
+   La [prova delle due figure](../../officina-di-fisica/docs/evidence/launch-followthrough-20261202/gold-reader-preview/README.md)
+   ha trovato e risolto un limite tipografico: minimo del grafico 13,099→14,555
+   CSS px a 320, dati e geometria invariati. V1 resta immutata; il testo
+   nuovo non è stato applicato nella preview. Preparare una nuova edizione
+   e il raccordo al caso Q costante, con approvazione/pubblicazione distinte.
+3. **Distribuzione verificata.** Seguire la [procedura esistente](https://github.com/AndreaMarro/ardesia/blob/officina-di-fisica/officina-di-fisica/docs/verifica-prodotto/pubblicazione-vercel.md)
+   per la SHA e destinazione autorizzate; registrare SHA attesa/servita e
+   verificare il consumer HTTPS con `OFFICINA_COMMIT_ATTESO` valorizzata.
+   Non attribuire a un sito le prove della CI locale o un dispatch senza
+   vincolo di versione.
+4. **Contenitori e ritmo dello studio.** Misurare l'indice lungo del lettore
+   mobile e il percorso esercizio → spiegazione → ripresa → corso. Baseline
+   e consumer reale, ritorno senza perdita del lavoro, livelli breve/completo
+   dello stesso contenuto; nessun nuovo percorso obbligatorio per il tutor.
+5. **Un solo riuso tutor/MCP.** Leggere [capacità effettive](../../officina-di-fisica/docs/evidence/launch-followthrough-20261202/current-interop/README.md),
+   [provenienza Next/Studio](../../officina-di-fisica/docs/evidence/launch-followthrough-20261202/reuse-provenance/README.md)
+   e [benchmark](../../officina-di-fisica/docs/evidence/launch-followthrough-20261202/platform-benchmark/README.md).
+   Il compositore può restituire LaTeX al KaTeX CRIC; fissare gli asset locali,
+   conservare il testo dopo errori e provare il primo uso senza richieste
+   esterne necessarie. PDF/penna e SVG restano capacità da verificare
+   separatamente. Un solo Core, stato e autorità; ZERO-LLM essenziale.
 
-La data guida è il **10 dicembre 2026**, con una promessa concretamente
-mantenibile. Nessun pilot umano aggiunto come prerequisito commerciale,
-nessuna approvazione DRAFT o efficacia pedagogica dedotta dai test tecnici.
-JEV/Timestral restano da identificare; le chat storiche non sono state
-recuperate. Le sezioni seguenti sono memoria storica, non ownership attuale.
+Obiettivo del mandato: **10 dicembre 2026**, promessa concretamente mantenibile.
+Il pilot umano non è un prerequisito commerciale; scienza, pedagogia,
+verifica tecnica e autorizzazione editoriale restano distinte.
+JEV/Timestral non identificati con fonte certa; chat storiche non recuperate.
+Le sezioni seguenti sono memoria storica, non ownership attuale.
 
 ---
 

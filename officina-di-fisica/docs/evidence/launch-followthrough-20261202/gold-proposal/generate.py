@@ -76,11 +76,11 @@ px = lambda x: left + (x-0.5)*(right-left)
 py = lambda y: bottom - y/16*(bottom-top)
 for y in [0, 4, 8, 12, 16]:
     element(svg, "line", x1=left, y1=py(y), x2=right, y2=py(y), stroke=GRID, stroke_width=1)
-    label(svg, left-10, py(y)+6, str(y), size=18, anchor="end")
+    label(svg, left-10, py(y)+6, str(y), size=20, anchor="end")
 for x, name in [(0.5, "0,5"), (Fraction(2, 3), "2/3"), (1, "1"), (1.5, "1,5")]:
     xx=px(float(x))
     element(svg, "line", x1=xx, y1=bottom, x2=xx, y2=bottom+5, stroke=INK)
-    label(svg, xx, bottom+27, name, size=18)
+    label(svg, xx, bottom+27, name, size=20)
 element(svg, "path", d=f"M{left},{top}V{bottom}H{right}", fill="none", stroke=INK, stroke_width=2)
 samples=[(0.5+i/200, (0.5+i/200)**-4) for i in range(201)]
 element(svg, "polyline", points=" ".join(f"{px(x):.6f},{py(y):.6f}" for x,y in samples),
@@ -89,9 +89,9 @@ x, y = float(Fraction(2, 3)), float(ratio)
 element(svg, "path", d=f"M{left},{py(y)}H{px(x)}V{bottom}", fill="none", stroke=GREEN, stroke_width=1.6, stroke_dasharray="4 4")
 element(svg, "circle", cx=px(x), cy=py(y), r=5, fill=GREEN)
 element(svg, "path", d=f"M{px(x)+6},{py(y)-5}L163,174", fill="none", stroke=GREEN, stroke_width=1.6)
-label(svg, 168, 169, "81/16 ≈ 5,06", size=19, anchor="start")
+label(svg, 168, 169, "81/16 ≈ 5,06", size=20, anchor="start")
 element(svg, "circle", cx=px(1), cy=py(1), r=4, fill=VIOLET)
-label(svg, px(1)+11, py(1)-8, "(1; 1)", size=18, anchor="start")
+label(svg, px(1)+11, py(1)-8, "(1; 1)", size=20, anchor="start")
 label(svg, 200, 341, "Rapporto dei raggi r₂/r₁", size=20)
 label(svg, 18, 176, "Δp₂/Δp₁", size=20, transform="rotate(-90 18 176)")
 save(svg, "q071-pressione.svg")
@@ -114,8 +114,8 @@ verification={"status":"EDITORIAL_PROPOSAL_NOT_APPROVED_NOT_PUBLISHED",
               "question":"C2-Q071 v1; future edition proposed, original unchanged",
               "exactPressureRatio":"81/16", "decimalPressureRatio":float(ratio),
               "circleRadiiSvgUnits":[66,44], "svgViewBoxWidth":360,
-              "minimumOrdinaryLabelSizeSvgUnits":18,
-              "effectiveMinimumAt284CssWidth":18*284/360,
+              "minimumOrdinaryLabelSizeSvgUnits":20,
+              "effectiveMinimumAt284CssWidth":20*284/360,
               "graph":{"x":"r2/r1", "y":"dp2/dp1", "equation":"y=x**-4",
                        "rangeX":[0.5,1.5], "rangeY":[0,16], "exactHighlightedPoint":["2/3","81/16"]},
               "syntheticModelScenario":physical,

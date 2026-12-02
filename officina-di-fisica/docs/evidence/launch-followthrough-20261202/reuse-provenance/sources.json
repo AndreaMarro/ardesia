@@ -1,0 +1,737 @@
+{
+  "schema": "cric.reuse-provenance-note/1",
+  "observed_date": "2026-12-02",
+  "canon_commit": "3c31fe930efe7ab6cc62a15d8894df9735bdc234",
+  "scope": "Read-only targeted provenance for Next ink/PDF and Studio MathLive/MathJax; no code copies into product, test, install, provider or remote mutation.",
+  "evidence_limit": "Source/declaration inspection. No legal certification, distribution audit, CDN byte retrieval, rendering test or offline validation.",
+  "canonical_repository_mutated": false,
+  "source_repositories_mutated": false,
+  "tests_run": [],
+  "installations": [],
+  "provider_calls": [],
+  "tree_observations": [
+    {
+      "repository": "AndreaMarro/ardesia-next",
+      "ref": "26e414777970d1eaddedc7069b78d4a9f6f738f2",
+      "truncated": false,
+      "repository_license_declaration": "UNLICENSED in root package.json; not an obstacle inferred against owner-authorized reuse of own code",
+      "third_party_notices_read": true
+    },
+    {
+      "repository": "AndreaMarro/ardesia-studio",
+      "ref": "839e009b5fd8a52f9b89afe6eaad814bbaa677ec",
+      "truncated": false,
+      "repository_license_files_found": [],
+      "note": "No LICENSE/NOTICE/COPYING path in complete tree; package.json has no license key. This is not a revocation of Andrea's authorization for his own code."
+    }
+  ],
+  "upstream_refs": [
+    {
+      "repository": "arnog/mathlive",
+      "tag": "v0.110.0",
+      "tag_object": "8738965349c6f7e62a5952bf72b90b00fbd149ec",
+      "commit": "b0a4b033997d897970e40da9ad9a0ad90358a198"
+    },
+    {
+      "repository": "mathjax/MathJax-src",
+      "tag": "3.2.1",
+      "commit": "9f588aaf7ed8e7f38bfb636157bf29a94ee4804d",
+      "note": "Matches the installed mathjax-full declaration, not proof of the moving CDN @3 bytes."
+    },
+    {
+      "repository": "mozilla/pdf.js",
+      "commit": "0a4153349dc473ba950fc17941c5ca7eda43c1de",
+      "provenance": "Commit recorded in Next THIRD_PARTY_NOTICES",
+      "license_identical_to_next_copy": true
+    }
+  ],
+  "runtime_urls": [
+    {
+      "source_id": "studio_math",
+      "url": "https://unpkg.com/mathlive/fonts",
+      "exact_version_pinned": false,
+      "cdn_content_fetched": false
+    },
+    {
+      "source_id": "studio_svg",
+      "url": "https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js",
+      "exact_version_pinned": false,
+      "cdn_content_fetched": false
+    }
+  ],
+  "dependency_declarations": [
+    {
+      "source_id": "next_lock",
+      "name": "pdfjs-dist",
+      "version": "6.5.438",
+      "declared_license": "Apache-2.0",
+      "resolved": "https://registry.npmjs.org/pdfjs-dist/-/pdfjs-dist-6.5.438.tgz",
+      "integrity": "sha512-vg8Pw1x+AFKy4AMDvhuWl5cOYV8d698UoEANoFFhc79hqXDnZQqnOXoxw3HG907WHOg1JYOvLhP756boddFxpA=="
+    },
+    {
+      "source_id": "next_lock",
+      "name": "preact",
+      "version": "11.2.0",
+      "declared_license": "MIT",
+      "resolved": "https://registry.npmjs.org/preact/-/preact-11.2.0.tgz",
+      "integrity": "sha512-/HfHI/7N84e6GrWBJ3J280z3mLaRJiDcSvj/A+y/4AbLnND/1UlGHe1sR6oYuTGwId0nP7dqDU9OnLxMPZ7xBg=="
+    },
+    {
+      "source_id": "next_lock",
+      "name": "react",
+      "version": "19.3.1",
+      "declared_license": "MIT",
+      "resolved": "https://registry.npmjs.org/react/-/react-19.3.1.tgz",
+      "integrity": "sha512-QNhWdt7nrgVWWQG58QuGsAR3jv3Hbe4mb4vz7w2csnHavciZJgda1CPNaldF6eVxv90ud3jUXpKlHL69gO38yw=="
+    },
+    {
+      "source_id": "next_lock",
+      "name": "react-dom",
+      "version": "19.3.1",
+      "declared_license": "MIT",
+      "resolved": "https://registry.npmjs.org/react-dom/-/react-dom-19.3.1.tgz",
+      "integrity": "sha512-Y0bARz53lhEC1NMCASs0/j+faB/zqt3R8hpvg1e8+61ZVJ4UL0UdC4cBbXfZMcIuhrfgeILTLe+ZeBCavQPtKQ=="
+    },
+    {
+      "source_id": "studio_lock",
+      "name": "@cortex-js/compute-engine",
+      "version": "0.58.0",
+      "declared_license": "MIT",
+      "resolved": "https://registry.npmjs.org/@cortex-js/compute-engine/-/compute-engine-0.58.0.tgz",
+      "integrity": "sha512-N0+vXjVZfKwJS7ZIGvq41mojI55m5TrdDXveAXzNjzjZ9iNiNrdEzXL2EmrcP+9GCWCwTonrEeZWAIG78f3INg=="
+    },
+    {
+      "source_id": "studio_lock",
+      "name": "@excalidraw/excalidraw",
+      "version": "0.18.1",
+      "declared_license": "MIT",
+      "resolved": "https://registry.npmjs.org/@excalidraw/excalidraw/-/excalidraw-0.18.1.tgz",
+      "integrity": "sha512-6i5Gt7IDTOH//qa0Z315Ly5iVRhjWpu2whrlQFqkuwrkKUWgRsMk0P5qdE7bpyDpai7jeLeWYkyj1eVAfni1lw=="
+    },
+    {
+      "source_id": "studio_lock",
+      "name": "mathjax-full",
+      "version": "3.2.1",
+      "declared_license": "Apache-2.0",
+      "resolved": "https://registry.npmjs.org/mathjax-full/-/mathjax-full-3.2.1.tgz",
+      "integrity": "sha512-aUz9o16MGZdeiIBwZjAfUBTiJb7LRqzZEl1YOZ8zQMGYIyh1/nxRebxKxjDe9L+xcZCr2OHdzoFBMcd6VnLv9Q=="
+    },
+    {
+      "source_id": "studio_lock",
+      "name": "mathlive",
+      "version": "0.110.0",
+      "declared_license": "MIT",
+      "resolved": "https://registry.npmjs.org/mathlive/-/mathlive-0.110.0.tgz",
+      "integrity": "sha512-UOpJsQ6h1eeN0xZULGTl1MwUB/lZLCDuzKeHvKEh7Zra8U/rtgDNrssj5PZdJtBTIV48AfEhtv6rv47AeMOxJA=="
+    },
+    {
+      "source_id": "studio_lock",
+      "name": "pdfjs-dist",
+      "version": "6.0.227",
+      "declared_license": "Apache-2.0",
+      "resolved": "https://registry.npmjs.org/pdfjs-dist/-/pdfjs-dist-6.0.227.tgz",
+      "integrity": "sha512-/P6M4SXw+70waMVLUM7rdRtvo+dEzqE1t6W/zQNvBETo2MaRa5rrvCcAYdfWGiUzadTgM0lJmRApUrW0d9zgKg=="
+    },
+    {
+      "source_id": "studio_lock",
+      "name": "react",
+      "version": "19.2.7",
+      "declared_license": "MIT",
+      "resolved": "https://registry.npmjs.org/react/-/react-19.2.7.tgz",
+      "integrity": "sha512-HNe9WslTbXmFK8o8cmwgAeJFSBvt1bPdHCVKtaaV+WlAN36mpT4hcRpwbf3fY56ar2oIXzsBpOAiIRHAdY0OlQ=="
+    },
+    {
+      "source_id": "studio_lock",
+      "name": "react-dom",
+      "version": "19.2.7",
+      "declared_license": "MIT",
+      "resolved": "https://registry.npmjs.org/react-dom/-/react-dom-19.2.7.tgz",
+      "integrity": "sha512-t0BRVXvbiE/o20Hfw669rLbMCDWtYZLvmJigy2f0MxsXF+71pxhR3xOkspmsO8h3ZlNzyibAmtCa3l4lYKk6gQ=="
+    }
+  ],
+  "pdf_resource_notices": [
+    {
+      "distribution_path": "/pdf-runtime/cmaps/LICENSE",
+      "observed_text": "Adobe notice, redistribution conditions",
+      "source_id": "up_pdf_assetlicense_0",
+      "distribution_bytes_verified": false
+    },
+    {
+      "distribution_path": "/pdf-runtime/standard_fonts/LICENSE_FOXIT",
+      "observed_text": "PDFium notice, redistribution conditions",
+      "source_id": "up_pdf_assetlicense_1",
+      "distribution_bytes_verified": false
+    },
+    {
+      "distribution_path": "/pdf-runtime/standard_fonts/LICENSE_LIBERATION",
+      "observed_text": "GPL v2 with font embedding exception and additional license terms, as written in the file; no inferred CRIC compatibility decision",
+      "source_id": "up_pdf_assetlicense_2",
+      "distribution_bytes_verified": false
+    },
+    {
+      "distribution_path": "/pdf-runtime/wasm/LICENSE_JBIG2",
+      "observed_text": "PDFium notice and Apache-2.0 text",
+      "source_id": "up_pdf_assetlicense_3",
+      "distribution_bytes_verified": false
+    },
+    {
+      "distribution_path": "/pdf-runtime/wasm/LICENSE_PDFJS_JBIG2",
+      "observed_text": "Apache-2.0",
+      "source_id": "up_pdf_assetlicense_4",
+      "distribution_bytes_verified": false
+    },
+    {
+      "distribution_path": "/pdf-runtime/wasm/LICENSE_OPENJPEG",
+      "observed_text": "BSD 2-clause stated",
+      "source_id": "up_pdf_assetlicense_5",
+      "distribution_bytes_verified": false
+    },
+    {
+      "distribution_path": "/pdf-runtime/wasm/LICENSE_PDFJS_OPENJPEG",
+      "observed_text": "Two-condition redistribution text",
+      "source_id": "up_pdf_assetlicense_6",
+      "distribution_bytes_verified": false
+    },
+    {
+      "distribution_path": "/pdf-runtime/wasm/LICENSE_QCMS",
+      "observed_text": "MIT-form permission text",
+      "source_id": "up_pdf_assetlicense_7",
+      "distribution_bytes_verified": false
+    },
+    {
+      "distribution_path": "/pdf-runtime/wasm/LICENSE_PDFJS_QCMS",
+      "observed_text": "MIT",
+      "source_id": "up_pdf_assetlicense_8",
+      "distribution_bytes_verified": false
+    },
+    {
+      "distribution_path": "/pdf-runtime/wasm/LICENSE_QUICKJS",
+      "observed_text": "MIT-form permission text",
+      "source_id": "up_pdf_assetlicense_9",
+      "distribution_bytes_verified": false
+    },
+    {
+      "distribution_path": "/pdf-runtime/wasm/LICENSE_PDFJS_QUICKJS",
+      "observed_text": "MIT",
+      "source_id": "up_pdf_assetlicense_10",
+      "distribution_bytes_verified": false
+    }
+  ],
+  "unresolved": [
+    "The moving Studio CDN URLs do not identify the fetched MathJax/font bytes or their exact version.",
+    "MathLive v0.110.0 root declares MIT and build copies css/fonts plus LICENSE.txt; no additional LICENSE/NOTICE path was present in its complete tree. Font names alone do not establish another license or byte identity with CRIC fonts.",
+    "Next build code copies whole resource directories, including notices; no output bundle or cold/offline browser execution verified in this task.",
+    "PDF bytes/persistence and service worker delivery do not transfer with pdf-engine.ts.",
+    "KaTeX client checking returns empty text when the renderer is unavailable; not a scientific/editorial authority.",
+    "Studio cached loader rejection and consumer error catch observed in source only; no runtime retry test executed."
+  ],
+  "experiment": {
+    "status": "NOT_RUN",
+    "priority": "P1, not a launch dependency",
+    "name": "One isolated MathLive → LaTeX → existing CRIC KaTeX fixture",
+    "authority": "Use authorized tutor context and synthetic formula, preserve existing content/edition/access authority; no new Core/session/ledger or publication.",
+    "acceptance": [
+      "Freeze MathLive version, local fonts and readable notices in an asset manifest.",
+      "Block external requests before first composition; confirm no required CDN request, proper glyphs, identical LaTeX callback and existing KaTeX rendering.",
+      "Simulate unavailable local font/renderer/callback; preserve the LaTeX and expose unavailability instead of treating absent checking as success.",
+      "Do not claim full offline reload, PDF/pen performance, SVG export or scientific validation from this experiment."
+    ],
+    "optional_svg": "MathJax SVG export remains separately justified; not a mandatory second renderer."
+  },
+  "sources": [
+    {
+      "id": "next_package",
+      "repository": "AndreaMarro/ardesia-next",
+      "commit": "26e414777970d1eaddedc7069b78d4a9f6f738f2",
+      "path": "package.json",
+      "blob_sha": "98906cd8674584201105b6b3fbbac034a7998d03",
+      "source_url": "https://github.com/AndreaMarro/ardesia-next/blob/26e414777970d1eaddedc7069b78d4a9f6f738f2/package.json",
+      "read_method": "authenticated_github_connector_get",
+      "content_read": true,
+      "requires_private_repository_access": false
+    },
+    {
+      "id": "next_web_package",
+      "repository": "AndreaMarro/ardesia-next",
+      "commit": "26e414777970d1eaddedc7069b78d4a9f6f738f2",
+      "path": "apps/web/package.json",
+      "blob_sha": "a5673b2b06ebf168d0ecc2eebff3ca3a0cd2c79d",
+      "source_url": "https://github.com/AndreaMarro/ardesia-next/blob/26e414777970d1eaddedc7069b78d4a9f6f738f2/apps/web/package.json",
+      "read_method": "authenticated_github_connector_get",
+      "content_read": true,
+      "requires_private_repository_access": false
+    },
+    {
+      "id": "next_lock",
+      "repository": "AndreaMarro/ardesia-next",
+      "commit": "26e414777970d1eaddedc7069b78d4a9f6f738f2",
+      "path": "package-lock.json",
+      "blob_sha": "ee7e435f498450e8b1ea718786cc81c986c1945a",
+      "source_url": "https://github.com/AndreaMarro/ardesia-next/blob/26e414777970d1eaddedc7069b78d4a9f6f738f2/package-lock.json",
+      "read_method": "authenticated_github_connector_get",
+      "content_read": true,
+      "requires_private_repository_access": false
+    },
+    {
+      "id": "next_deps",
+      "repository": "AndreaMarro/ardesia-next",
+      "commit": "26e414777970d1eaddedc7069b78d4a9f6f738f2",
+      "path": "docs/dependencies.md",
+      "blob_sha": "e148c0d8edf0c80647f1bd4f91f97311ebddf1c0",
+      "source_url": "https://github.com/AndreaMarro/ardesia-next/blob/26e414777970d1eaddedc7069b78d4a9f6f738f2/docs/dependencies.md",
+      "read_method": "authenticated_github_connector_get",
+      "content_read": true,
+      "requires_private_repository_access": false
+    },
+    {
+      "id": "next_licenses",
+      "repository": "AndreaMarro/ardesia-next",
+      "commit": "26e414777970d1eaddedc7069b78d4a9f6f738f2",
+      "path": "docs/sources/dependency-licenses.json",
+      "blob_sha": "4b41286b9fd06b0b9b5d39f558417300d752f527",
+      "source_url": "https://github.com/AndreaMarro/ardesia-next/blob/26e414777970d1eaddedc7069b78d4a9f6f738f2/docs/sources/dependency-licenses.json",
+      "read_method": "authenticated_github_connector_get",
+      "content_read": true,
+      "requires_private_repository_access": false
+    },
+    {
+      "id": "next_geometry",
+      "repository": "AndreaMarro/ardesia-next",
+      "commit": "26e414777970d1eaddedc7069b78d4a9f6f738f2",
+      "path": "apps/web/src/components/board-geometry.ts",
+      "blob_sha": "c8c30e9b3ea51bdd4febcd6d22c7e5b76faaa28b",
+      "source_url": "https://github.com/AndreaMarro/ardesia-next/blob/26e414777970d1eaddedc7069b78d4a9f6f738f2/apps/web/src/components/board-geometry.ts",
+      "read_method": "authenticated_github_connector_get",
+      "content_read": true,
+      "requires_private_repository_access": false
+    },
+    {
+      "id": "next_board",
+      "repository": "AndreaMarro/ardesia-next",
+      "commit": "26e414777970d1eaddedc7069b78d4a9f6f738f2",
+      "path": "apps/web/src/components/Board.tsx",
+      "blob_sha": "39ad2ff96ed5cfb1c016567cf3d9b2e2e2cf816f",
+      "source_url": "https://github.com/AndreaMarro/ardesia-next/blob/26e414777970d1eaddedc7069b78d4a9f6f738f2/apps/web/src/components/Board.tsx",
+      "read_method": "authenticated_github_connector_get",
+      "content_read": true,
+      "requires_private_repository_access": false
+    },
+    {
+      "id": "next_pdf",
+      "repository": "AndreaMarro/ardesia-next",
+      "commit": "26e414777970d1eaddedc7069b78d4a9f6f738f2",
+      "path": "apps/web/src/materials/pdf-engine.ts",
+      "blob_sha": "b13b40e1338cfcd17a2cd7279d32b6c27d6e3880",
+      "source_url": "https://github.com/AndreaMarro/ardesia-next/blob/26e414777970d1eaddedc7069b78d4a9f6f738f2/apps/web/src/materials/pdf-engine.ts",
+      "read_method": "authenticated_github_connector_get",
+      "content_read": true,
+      "requires_private_repository_access": false
+    },
+    {
+      "id": "next_render",
+      "repository": "AndreaMarro/ardesia-next",
+      "commit": "26e414777970d1eaddedc7069b78d4a9f6f738f2",
+      "path": "apps/web/src/materials/render.ts",
+      "blob_sha": "82cbe4bdc39c1244d78233371f49fc160bfbee2c",
+      "source_url": "https://github.com/AndreaMarro/ardesia-next/blob/26e414777970d1eaddedc7069b78d4a9f6f738f2/apps/web/src/materials/render.ts",
+      "read_method": "authenticated_github_connector_get",
+      "content_read": true,
+      "requires_private_repository_access": false
+    },
+    {
+      "id": "next_build",
+      "repository": "AndreaMarro/ardesia-next",
+      "commit": "26e414777970d1eaddedc7069b78d4a9f6f738f2",
+      "path": "tools/build.mjs",
+      "blob_sha": "bbdcf09dac1ac689f2f11e4fe98d90593b985283",
+      "source_url": "https://github.com/AndreaMarro/ardesia-next/blob/26e414777970d1eaddedc7069b78d4a9f6f738f2/tools/build.mjs",
+      "read_method": "authenticated_github_connector_get",
+      "content_read": true,
+      "requires_private_repository_access": false
+    },
+    {
+      "id": "next_vite",
+      "repository": "AndreaMarro/ardesia-next",
+      "commit": "26e414777970d1eaddedc7069b78d4a9f6f738f2",
+      "path": "apps/web/vite.config.ts",
+      "blob_sha": "959b86091331fdc22f18d2af0aced17841054a84",
+      "source_url": "https://github.com/AndreaMarro/ardesia-next/blob/26e414777970d1eaddedc7069b78d4a9f6f738f2/apps/web/vite.config.ts",
+      "read_method": "authenticated_github_connector_get",
+      "content_read": true,
+      "requires_private_repository_access": false
+    },
+    {
+      "id": "next_offlinebuild",
+      "repository": "AndreaMarro/ardesia-next",
+      "commit": "26e414777970d1eaddedc7069b78d4a9f6f738f2",
+      "path": "tools/build-offline-shell.mjs",
+      "blob_sha": "1bf1885e4cf85ebe42f32f948125eeb41f5c504d",
+      "source_url": "https://github.com/AndreaMarro/ardesia-next/blob/26e414777970d1eaddedc7069b78d4a9f6f738f2/tools/build-offline-shell.mjs",
+      "read_method": "authenticated_github_connector_get",
+      "content_read": true,
+      "requires_private_repository_access": false
+    },
+    {
+      "id": "next_offline",
+      "repository": "AndreaMarro/ardesia-next",
+      "commit": "26e414777970d1eaddedc7069b78d4a9f6f738f2",
+      "path": "apps/web/offline-worker.js",
+      "blob_sha": "cfad60b7ea44c8c6f181971623d3d2be9801c514",
+      "source_url": "https://github.com/AndreaMarro/ardesia-next/blob/26e414777970d1eaddedc7069b78d4a9f6f738f2/apps/web/offline-worker.js",
+      "read_method": "authenticated_github_connector_get",
+      "content_read": true,
+      "requires_private_repository_access": false
+    },
+    {
+      "id": "next_pdflicense",
+      "repository": "AndreaMarro/ardesia-next",
+      "commit": "26e414777970d1eaddedc7069b78d4a9f6f738f2",
+      "path": "apps/web/public/licenses/pdfjs/LICENSE",
+      "blob_sha": "f433b1a53f5b830a205fd2df78e2b34974656c7b",
+      "source_url": "https://github.com/AndreaMarro/ardesia-next/blob/26e414777970d1eaddedc7069b78d4a9f6f738f2/apps/web/public/licenses/pdfjs/LICENSE",
+      "read_method": "authenticated_github_connector_get",
+      "content_read": true,
+      "requires_private_repository_access": false
+    },
+    {
+      "id": "next_corelicense",
+      "repository": "AndreaMarro/ardesia-next",
+      "commit": "26e414777970d1eaddedc7069b78d4a9f6f738f2",
+      "path": "apps/web/public/licenses/pdfjs/LICENSE_CORE_JS",
+      "blob_sha": "22bbc01bba570f0d6336db9a04f6c685afe98654",
+      "source_url": "https://github.com/AndreaMarro/ardesia-next/blob/26e414777970d1eaddedc7069b78d4a9f6f738f2/apps/web/public/licenses/pdfjs/LICENSE_CORE_JS",
+      "read_method": "authenticated_github_connector_get",
+      "content_read": true,
+      "requires_private_repository_access": false
+    },
+    {
+      "id": "next_notices",
+      "repository": "AndreaMarro/ardesia-next",
+      "commit": "26e414777970d1eaddedc7069b78d4a9f6f738f2",
+      "path": "apps/web/public/THIRD_PARTY_NOTICES.txt",
+      "blob_sha": "1f061f6b211cb157098023ca57a62adc88fdac29",
+      "source_url": "https://github.com/AndreaMarro/ardesia-next/blob/26e414777970d1eaddedc7069b78d4a9f6f738f2/apps/web/public/THIRD_PARTY_NOTICES.txt",
+      "read_method": "authenticated_github_connector_get",
+      "content_read": true,
+      "requires_private_repository_access": false
+    },
+    {
+      "id": "studio_package",
+      "repository": "AndreaMarro/ardesia-studio",
+      "commit": "839e009b5fd8a52f9b89afe6eaad814bbaa677ec",
+      "path": "package.json",
+      "blob_sha": "63a3417533e62cee8f38c2d38f8660f57bb4605a",
+      "source_url": "https://github.com/AndreaMarro/ardesia-studio/blob/839e009b5fd8a52f9b89afe6eaad814bbaa677ec/package.json",
+      "read_method": "authenticated_github_connector_get",
+      "content_read": true,
+      "requires_private_repository_access": true
+    },
+    {
+      "id": "studio_lock",
+      "repository": "AndreaMarro/ardesia-studio",
+      "commit": "839e009b5fd8a52f9b89afe6eaad814bbaa677ec",
+      "path": "package-lock.json",
+      "blob_sha": "92fe9d9ac2bd7d6d3c1f0c77b45aabae0c763d23",
+      "source_url": "https://github.com/AndreaMarro/ardesia-studio/blob/839e009b5fd8a52f9b89afe6eaad814bbaa677ec/package-lock.json",
+      "read_method": "authenticated_github_connector_get",
+      "content_read": true,
+      "requires_private_repository_access": true
+    },
+    {
+      "id": "studio_math",
+      "repository": "AndreaMarro/ardesia-studio",
+      "commit": "839e009b5fd8a52f9b89afe6eaad814bbaa677ec",
+      "path": "src/MathComposer.tsx",
+      "blob_sha": "c536dfa01461531a3a6fcf09ff9db60e5bf572be",
+      "source_url": "https://github.com/AndreaMarro/ardesia-studio/blob/839e009b5fd8a52f9b89afe6eaad814bbaa677ec/src/MathComposer.tsx",
+      "read_method": "authenticated_github_connector_get",
+      "content_read": true,
+      "requires_private_repository_access": true
+    },
+    {
+      "id": "studio_svg",
+      "repository": "AndreaMarro/ardesia-studio",
+      "commit": "839e009b5fd8a52f9b89afe6eaad814bbaa677ec",
+      "path": "src/latexToImage.ts",
+      "blob_sha": "cbcdf3ffbcdf2fcd621bc9df3f1c4fc3bef11860",
+      "source_url": "https://github.com/AndreaMarro/ardesia-studio/blob/839e009b5fd8a52f9b89afe6eaad814bbaa677ec/src/latexToImage.ts",
+      "read_method": "authenticated_github_connector_get",
+      "content_read": true,
+      "requires_private_repository_access": true
+    },
+    {
+      "id": "studio_room",
+      "repository": "AndreaMarro/ardesia-studio",
+      "commit": "839e009b5fd8a52f9b89afe6eaad814bbaa677ec",
+      "path": "src/Room.tsx",
+      "blob_sha": "c9088d250c615f6051e63700073768bd90366762",
+      "source_url": "https://github.com/AndreaMarro/ardesia-studio/blob/839e009b5fd8a52f9b89afe6eaad814bbaa677ec/src/Room.tsx",
+      "read_method": "authenticated_github_connector_get",
+      "content_read": true,
+      "requires_private_repository_access": true
+    },
+    {
+      "id": "up_mathlive_package",
+      "repository": "arnog/mathlive",
+      "commit": "b0a4b033997d897970e40da9ad9a0ad90358a198",
+      "path": "package.json",
+      "blob_sha": "df3a1fcb903db12d0f08d1614daa048577c1ab1a",
+      "source_url": "https://github.com/arnog/mathlive/blob/b0a4b033997d897970e40da9ad9a0ad90358a198/package.json",
+      "read_method": "authenticated_github_connector_get",
+      "content_read": true,
+      "requires_private_repository_access": false
+    },
+    {
+      "id": "up_mathlive_license",
+      "repository": "arnog/mathlive",
+      "commit": "b0a4b033997d897970e40da9ad9a0ad90358a198",
+      "path": "LICENSE.txt",
+      "blob_sha": "97ba1353dc3d2a84eb6e064a39b3e92664d7f09c",
+      "source_url": "https://github.com/arnog/mathlive/blob/b0a4b033997d897970e40da9ad9a0ad90358a198/LICENSE.txt",
+      "read_method": "authenticated_github_connector_get",
+      "content_read": true,
+      "requires_private_repository_access": false
+    },
+    {
+      "id": "up_mathlive_readme",
+      "repository": "arnog/mathlive",
+      "commit": "b0a4b033997d897970e40da9ad9a0ad90358a198",
+      "path": "README.md",
+      "blob_sha": "a2e28838a681e3fc592aacfd85acc8a3b9a40e50",
+      "source_url": "https://github.com/arnog/mathlive/blob/b0a4b033997d897970e40da9ad9a0ad90358a198/README.md",
+      "read_method": "authenticated_github_connector_get",
+      "content_read": true,
+      "requires_private_repository_access": false
+    },
+    {
+      "id": "up_mathlive_fonts",
+      "repository": "arnog/mathlive",
+      "commit": "b0a4b033997d897970e40da9ad9a0ad90358a198",
+      "path": "css/fonts.less",
+      "blob_sha": "e45eda09782c5372dedfddacb9f876e7040cc52d",
+      "source_url": "https://github.com/arnog/mathlive/blob/b0a4b033997d897970e40da9ad9a0ad90358a198/css/fonts.less",
+      "read_method": "authenticated_github_connector_get",
+      "content_read": true,
+      "requires_private_repository_access": false
+    },
+    {
+      "id": "up_mathlive_build",
+      "repository": "arnog/mathlive",
+      "commit": "b0a4b033997d897970e40da9ad9a0ad90358a198",
+      "path": "scripts/build.sh",
+      "blob_sha": "6903f0c27f29488e3745549b089a1021d8394526",
+      "source_url": "https://github.com/arnog/mathlive/blob/b0a4b033997d897970e40da9ad9a0ad90358a198/scripts/build.sh",
+      "read_method": "authenticated_github_connector_get",
+      "content_read": true,
+      "requires_private_repository_access": false
+    },
+    {
+      "id": "up_mathlive_buildmjs",
+      "repository": "arnog/mathlive",
+      "commit": "b0a4b033997d897970e40da9ad9a0ad90358a198",
+      "path": "scripts/build.mjs",
+      "blob_sha": "c8bcb2219f706968ca00fb296e7f91f9b6410106",
+      "source_url": "https://github.com/arnog/mathlive/blob/b0a4b033997d897970e40da9ad9a0ad90358a198/scripts/build.mjs",
+      "read_method": "authenticated_github_connector_get",
+      "content_read": true,
+      "requires_private_repository_access": false
+    },
+    {
+      "id": "up_mathlive_element",
+      "repository": "arnog/mathlive",
+      "commit": "b0a4b033997d897970e40da9ad9a0ad90358a198",
+      "path": "src/public/mathfield-element.ts",
+      "blob_sha": "cc6c78ef75efbf197f5e482c0c39afce502e945b",
+      "source_url": "https://github.com/arnog/mathlive/blob/b0a4b033997d897970e40da9ad9a0ad90358a198/src/public/mathfield-element.ts",
+      "read_method": "authenticated_github_connector_get",
+      "content_read": true,
+      "requires_private_repository_access": false
+    },
+    {
+      "id": "up_mathlive_entry",
+      "repository": "arnog/mathlive",
+      "commit": "b0a4b033997d897970e40da9ad9a0ad90358a198",
+      "path": "src/mathlive.ts",
+      "blob_sha": "fe881325bc6c2d4dddcd569c3c779f703dffd185",
+      "source_url": "https://github.com/arnog/mathlive/blob/b0a4b033997d897970e40da9ad9a0ad90358a198/src/mathlive.ts",
+      "read_method": "authenticated_github_connector_get",
+      "content_read": true,
+      "requires_private_repository_access": false
+    },
+    {
+      "id": "up_mathjax_license",
+      "repository": "mathjax/MathJax-src",
+      "commit": "9f588aaf7ed8e7f38bfb636157bf29a94ee4804d",
+      "path": "LICENSE",
+      "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "source_url": "https://github.com/mathjax/MathJax-src/blob/9f588aaf7ed8e7f38bfb636157bf29a94ee4804d/LICENSE",
+      "read_method": "authenticated_github_connector_get",
+      "content_read": true,
+      "requires_private_repository_access": false
+    },
+    {
+      "id": "up_pdflicense",
+      "repository": "mozilla/pdf.js",
+      "commit": "0a4153349dc473ba950fc17941c5ca7eda43c1de",
+      "path": "LICENSE",
+      "blob_sha": "f433b1a53f5b830a205fd2df78e2b34974656c7b",
+      "source_url": "https://github.com/mozilla/pdf.js/blob/0a4153349dc473ba950fc17941c5ca7eda43c1de/LICENSE",
+      "read_method": "authenticated_github_connector_get",
+      "content_read": true
+    },
+    {
+      "id": "up_pdf_assetlicense_0",
+      "repository": "mozilla/pdf.js",
+      "commit": "0a4153349dc473ba950fc17941c5ca7eda43c1de",
+      "path": "external/bcmaps/LICENSE",
+      "blob_sha": "b1ad168ad0dd09b578cafec31d2666049b4d8718",
+      "source_url": "https://github.com/mozilla/pdf.js/blob/0a4153349dc473ba950fc17941c5ca7eda43c1de/external/bcmaps/LICENSE",
+      "read_method": "authenticated_github_connector_get",
+      "content_read": true
+    },
+    {
+      "id": "up_pdf_assetlicense_1",
+      "repository": "mozilla/pdf.js",
+      "commit": "0a4153349dc473ba950fc17941c5ca7eda43c1de",
+      "path": "external/standard_fonts/LICENSE_FOXIT",
+      "blob_sha": "8b4ed6dddf22b2fcc9f7f520cd23613b49307fa0",
+      "source_url": "https://github.com/mozilla/pdf.js/blob/0a4153349dc473ba950fc17941c5ca7eda43c1de/external/standard_fonts/LICENSE_FOXIT",
+      "read_method": "authenticated_github_connector_get",
+      "content_read": true
+    },
+    {
+      "id": "up_pdf_assetlicense_2",
+      "repository": "mozilla/pdf.js",
+      "commit": "0a4153349dc473ba950fc17941c5ca7eda43c1de",
+      "path": "external/standard_fonts/LICENSE_LIBERATION",
+      "blob_sha": "213c182658826562cdcc02472a4e0869e225f64d",
+      "source_url": "https://github.com/mozilla/pdf.js/blob/0a4153349dc473ba950fc17941c5ca7eda43c1de/external/standard_fonts/LICENSE_LIBERATION",
+      "read_method": "authenticated_github_connector_get",
+      "content_read": true
+    },
+    {
+      "id": "up_pdf_assetlicense_3",
+      "repository": "mozilla/pdf.js",
+      "commit": "0a4153349dc473ba950fc17941c5ca7eda43c1de",
+      "path": "external/jbig2/LICENSE_JBIG2",
+      "blob_sha": "37a329c636c65ab5fde4e471dc0bdf9b61d313cd",
+      "source_url": "https://github.com/mozilla/pdf.js/blob/0a4153349dc473ba950fc17941c5ca7eda43c1de/external/jbig2/LICENSE_JBIG2",
+      "read_method": "authenticated_github_connector_get",
+      "content_read": true
+    },
+    {
+      "id": "up_pdf_assetlicense_4",
+      "repository": "mozilla/pdf.js",
+      "commit": "0a4153349dc473ba950fc17941c5ca7eda43c1de",
+      "path": "external/jbig2/LICENSE_PDFJS_JBIG2",
+      "blob_sha": "f1845baf6613d744626e975ec933de7cdde1f915",
+      "source_url": "https://github.com/mozilla/pdf.js/blob/0a4153349dc473ba950fc17941c5ca7eda43c1de/external/jbig2/LICENSE_PDFJS_JBIG2",
+      "read_method": "authenticated_github_connector_get",
+      "content_read": true
+    },
+    {
+      "id": "up_pdf_assetlicense_5",
+      "repository": "mozilla/pdf.js",
+      "commit": "0a4153349dc473ba950fc17941c5ca7eda43c1de",
+      "path": "external/openjpeg/LICENSE_OPENJPEG",
+      "blob_sha": "e8fa41040dfbe8be524cac5b1bb19d60c6eb0320",
+      "source_url": "https://github.com/mozilla/pdf.js/blob/0a4153349dc473ba950fc17941c5ca7eda43c1de/external/openjpeg/LICENSE_OPENJPEG",
+      "read_method": "authenticated_github_connector_get",
+      "content_read": true
+    },
+    {
+      "id": "up_pdf_assetlicense_6",
+      "repository": "mozilla/pdf.js",
+      "commit": "0a4153349dc473ba950fc17941c5ca7eda43c1de",
+      "path": "external/openjpeg/LICENSE_PDFJS_OPENJPEG",
+      "blob_sha": "623929b849547b81e8d1f025f66ac0e347e27b88",
+      "source_url": "https://github.com/mozilla/pdf.js/blob/0a4153349dc473ba950fc17941c5ca7eda43c1de/external/openjpeg/LICENSE_PDFJS_OPENJPEG",
+      "read_method": "authenticated_github_connector_get",
+      "content_read": true
+    },
+    {
+      "id": "up_pdf_assetlicense_7",
+      "repository": "mozilla/pdf.js",
+      "commit": "0a4153349dc473ba950fc17941c5ca7eda43c1de",
+      "path": "external/qcms/LICENSE_QCMS",
+      "blob_sha": "eec8246dfa81e83f19dae23f6c1fbf51720908c0",
+      "source_url": "https://github.com/mozilla/pdf.js/blob/0a4153349dc473ba950fc17941c5ca7eda43c1de/external/qcms/LICENSE_QCMS",
+      "read_method": "authenticated_github_connector_get",
+      "content_read": true
+    },
+    {
+      "id": "up_pdf_assetlicense_8",
+      "repository": "mozilla/pdf.js",
+      "commit": "0a4153349dc473ba950fc17941c5ca7eda43c1de",
+      "path": "external/qcms/LICENSE_PDFJS_QCMS",
+      "blob_sha": "9cf106272ac3b56b0c4c80218e8fc10a664ca5f4",
+      "source_url": "https://github.com/mozilla/pdf.js/blob/0a4153349dc473ba950fc17941c5ca7eda43c1de/external/qcms/LICENSE_PDFJS_QCMS",
+      "read_method": "authenticated_github_connector_get",
+      "content_read": true
+    },
+    {
+      "id": "up_pdf_assetlicense_9",
+      "repository": "mozilla/pdf.js",
+      "commit": "0a4153349dc473ba950fc17941c5ca7eda43c1de",
+      "path": "external/quickjs/LICENSE_QUICKJS",
+      "blob_sha": "2cf449dd3eea4291da7470bd322211b61981ccd8",
+      "source_url": "https://github.com/mozilla/pdf.js/blob/0a4153349dc473ba950fc17941c5ca7eda43c1de/external/quickjs/LICENSE_QUICKJS",
+      "read_method": "authenticated_github_connector_get",
+      "content_read": true
+    },
+    {
+      "id": "up_pdf_assetlicense_10",
+      "repository": "mozilla/pdf.js",
+      "commit": "0a4153349dc473ba950fc17941c5ca7eda43c1de",
+      "path": "external/quickjs/LICENSE_PDFJS_QUICKJS",
+      "blob_sha": "0417c6e580cc14211fe01ca0f27eb1501e237358",
+      "source_url": "https://github.com/mozilla/pdf.js/blob/0a4153349dc473ba950fc17941c5ca7eda43c1de/external/quickjs/LICENSE_PDFJS_QUICKJS",
+      "read_method": "authenticated_github_connector_get",
+      "content_read": true
+    },
+    {
+      "id": "canon_RECOVERY-MAP-20261202.md",
+      "repository": "AndreaMarro/ardesia",
+      "commit": "3c31fe930efe7ab6cc62a15d8894df9735bdc234",
+      "path": "officina-di-fisica/docs/RECOVERY-MAP-20261202.md",
+      "blob_sha": "a838ca011b6eba955461e61a7599f63a741259bd",
+      "sha256": "a6b179816be8021c958c95141832ac07f063aaab020ef9d0bca4bcc230e346a7",
+      "source_url": "https://github.com/AndreaMarro/ardesia/blob/3c31fe930efe7ab6cc62a15d8894df9735bdc234/officina-di-fisica/docs/RECOVERY-MAP-20261202.md",
+      "read_method": "local_git_checkout_read",
+      "content_read": true
+    },
+    {
+      "id": "canon_index.html",
+      "repository": "AndreaMarro/ardesia",
+      "commit": "3c31fe930efe7ab6cc62a15d8894df9735bdc234",
+      "path": "officina-di-fisica/static/index.html",
+      "blob_sha": "8ed6dfc224a85bebd0f92303a672b6dba4d624d0",
+      "sha256": "75bb11827a3680a81db97925d9be6b7448a43e2a5103f40dd3f7ddbf2c112231",
+      "source_url": "https://github.com/AndreaMarro/ardesia/blob/3c31fe930efe7ab6cc62a15d8894df9735bdc234/officina-di-fisica/static/index.html",
+      "read_method": "local_git_checkout_read",
+      "content_read": true
+    },
+    {
+      "id": "canon_ui.js",
+      "repository": "AndreaMarro/ardesia",
+      "commit": "3c31fe930efe7ab6cc62a15d8894df9735bdc234",
+      "path": "officina-di-fisica/static/js/ui.js",
+      "blob_sha": "97e43462ffee32c61e8857b148db57f2e99b6af5",
+      "sha256": "77e5f000f5e1a1fe028fff32dad97be29ad72b46d753787a19ad36164cb98f27",
+      "source_url": "https://github.com/AndreaMarro/ardesia/blob/3c31fe930efe7ab6cc62a15d8894df9735bdc234/officina-di-fisica/static/js/ui.js",
+      "read_method": "local_git_checkout_read",
+      "content_read": true
+    },
+    {
+      "id": "canon_editor.js",
+      "repository": "AndreaMarro/ardesia",
+      "commit": "3c31fe930efe7ab6cc62a15d8894df9735bdc234",
+      "path": "officina-di-fisica/static/js/editor.js",
+      "blob_sha": "4b6adee07a4ca98482227046fe62f8b61a43bf66",
+      "sha256": "7cc701964a5138bc93e3c5d4a6861eef7bda6a7965558864d8bde591c7b3f4ff",
+      "source_url": "https://github.com/AndreaMarro/ardesia/blob/3c31fe930efe7ab6cc62a15d8894df9735bdc234/officina-di-fisica/static/js/editor.js",
+      "read_method": "local_git_checkout_read",
+      "content_read": true
+    }
+  ]
+}
