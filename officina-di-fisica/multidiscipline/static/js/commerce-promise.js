@@ -11,6 +11,18 @@ export function orderSnapshot(snapshot) {
   return details ? `<div class="order-snapshot">${details}</div>` : '';
 }
 
+export function reviewedOffer(data, key, verification) {
+  const offer = data.offers.find(item => item.key === key);
+  return {
+    mode: verification ? 'verifica' : 'reale',
+    cents: offer.cents,
+    title: data.course.title,
+    label: offer.label,
+    description: offer.description,
+    terms: verification ? '' : data.terms,
+  };
+}
+
 export function digitalOfferContents(course, courses, contents) {
   const included = Array.isArray(course.includes) ? course.includes : [];
   const titles = new Map(courses.map(item => [item.id, item.title]));

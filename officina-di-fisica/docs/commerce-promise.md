@@ -54,3 +54,5 @@ nessun PASS si trasferisce automaticamente a una SHA successiva. Questo
 incremento non conferma prezzi, calendario, capienza, prontezza commerciale
 complessiva o approvazione delle bozze scientifiche: valgono il
 [mandato di lancio](LAUNCH-20261202.md) e le relative autorità.
+
+Dal 3 dicembre il checkout composto usa la modalità restituita con le offerte e invia i dati del riepilogo accettato. Il server confronta modalità, prezzo, titolo, tipo, inclusioni e condizioni con la ricevuta nella stessa transazione dell’ordine. Una difformità risponde 409 prima del commit. Anche il riuso di un ordine precedente passa dal confronto. Le integrazioni preesistenti possono continuare a omettere il campo opzionale `reviewedOffer`. Per i corsi chiusi la pagina conserva l’anteprima disponibile. [Collaudo del checkout](../tests/browser-commerce-promise.mjs) · [Scheda di lancio](COMMERCIAL-READINESS-20261202.md).

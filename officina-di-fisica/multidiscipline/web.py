@@ -16,10 +16,11 @@ from server.web import draft_scope
 
 from . import editions, resource_cases, study
 from .rational import compare
-from .frontend import public_asset
+from .frontend import SHARED_ASSETS, compose_asset, public_asset
 
 ROOT = Path(__file__).resolve().parent
 CONTRACTS = ROOT / "contracts"
+SHARED_ROUTES = {"/" + name: name for name in SHARED_ASSETS}
 
 
 class DisciplineOrders(SQLiteOrders):
@@ -47,11 +48,15 @@ class Handler(PhysicsHandler):
                 self.started = time.monotonic()
                 self.close_connection = True
                 return self.response({"error": "Richiesta troppo grande o vuota."}, 413)
-        if not write and (path == "/" or path.startswith("/multidiscipline/")):
+        if not write and (path == "/" or path.startswith("/multidiscipline/") or path in SHARED_ROUTES):
             self.started = time.monotonic()
-            name = "index.html" if path == "/" else path.removeprefix("/multidiscipline/")
             try:
-                data = public_asset(name)
+                if path in SHARED_ROUTES:
+                    name = SHARED_ROUTES[path]
+                    data = compose_asset(name)
+                else:
+                    name = "index.html" if path == "/" else path.removeprefix("/multidiscipline/")
+                    data = public_asset(name)
             except KeyError:
                 return self.response({"error": "Risorsa non trovata."}, 404)
             return self.response(data, mime=mimetypes.guess_type(name)[0] or "application/octet-stream")
@@ -87,14 +92,34 @@ class Handler(PhysicsHandler):
                     raise ValueError("Un percorso OpenAPI è già registrato dal runtime composto.")
                 result["paths"].update(paths)
             return result
-        if not post and len(parts) == 3 and parts[:2] == ["api", "course"] and parts[2].startswith("D~"):
-            course = next((c for c in editions.sale_courses(db) if c["id"] == parts[2]), None)
-            store.require(course, "Percorso non trovato.", 404)
-            return {"course": course, "items": [], "preview": [], "activities": [],
-                    "owned": store.entitled(db, user, [course], parts[2]), "offers": commerce.offers(db, parts[2]),
-                    "terms": store.config(db).get("terms", "")}
-        if post and parts == ["api", "orders"] and isinstance(data.get("course"), str) and data["course"].startswith("D~"):
-            return orders.create(DisciplineOrders(db), user, editions.sale_courses(db), data)
+        if not post and len(parts) == 3 and parts[:2] == ["api", "course"]:
+            configuration = store.config(db)
+            if parts[2].startswith("D~"):
+                course = next((c for c in editions.sale_courses(db) if c["id"] == parts[2]), None)
+                store.require(course, "Percorso non trovato.", 404)
+                result = {"course": course, "items": [], "preview": [], "activities": [],
+                          "owned": store.entitled(db, user, [course], parts[2]), "offers": commerce.offers(db, parts[2]),
+                          "terms": configuration.get("terms", "")}
+            else:
+                result = super().route(db, user, parts, data, post, token)
+            result["mode"] = configuration.get("mode", "verifica")
+            return result
+        if post and parts == ["api", "orders"]:
+            if isinstance(data.get("course"), str) and data["course"].startswith("D~"):
+                order = orders.create(DisciplineOrders(db), user, editions.sale_courses(db), data)
+            else:
+                order = super().route(db, user, parts, data, post, token)
+            # Compare the receipt inside the original transaction. A mismatch rolls back
+            # both the new order and its audit event. Older clients omit reviewedOffer.
+            if "reviewedOffer" in data:
+                snapshot = order["snapshot"]
+                actual = {"mode": order["mode"], "cents": order["cents"], "title": snapshot["courseTitle"],
+                          "label": snapshot["label"], "description": snapshot.get("description", ""),
+                          "terms": snapshot.get("terms", "") if order["mode"] == "reale" else ""}
+                store.require(data["reviewedOffer"] == actual,
+                              "Il riepilogo è cambiato. Ricarica la pagina per rivedere l’offerta. "
+                              "Ritrovi eventuali ordini precedenti nel tuo studio.", 409)
+            return order
         return super().route(db, user, parts, data, post, token)
 
     def author(self, db, user, parts, data, post):

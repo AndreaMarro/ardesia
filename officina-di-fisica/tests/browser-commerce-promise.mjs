@@ -1,5 +1,5 @@
 // Real composed checkout/receipt, synthetic accounts and a disposable SQLite server.
-// Every order remains in verifica mode: no real bank details, payment or outside service.
+// Includes a bank-transfer configuration in an isolated database. All accounts and details are synthetic.
 // ASTRA_CHROME=/path/to/chromium ASTRA_RESULTS=/tmp/commerce node tests/browser-commerce-promise.mjs
 import assert from 'node:assert/strict';
 import {spawn,spawnSync} from 'node:child_process';
@@ -19,7 +19,7 @@ const env={...process.env,ASTRA_DATA:storage,ASTRA_HOSTED:'0',PYTHONDONTWRITEBYT
 const boot='from server.store import initialize; from multidiscipline.web import Handler; from http.server import ThreadingHTTPServer; initialize(); s=ThreadingHTTPServer(("127.0.0.1",0),Handler); print(s.server_port,flush=True); s.serve_forever()';
 const service=spawn('python3',['-uc',boot],{cwd:root,env,stdio:['ignore','pipe','pipe']});
 const logs=[];service.stderr.on('data',chunk=>logs.push(String(chunk)));
-const report={status:'RUNNING',checks:[],errors:[],startedAt:new Date().toISOString(),mode:'verifica'};
+const report={status:'RUNNING',checks:[],errors:[],startedAt:new Date().toISOString(),modes:['verifica','reale'],storage:'disposable SQLite'};
 report.head=spawnSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).stdout.trim();
 report.testSourceSha256=createHash('sha256').update(await fs.readFile(fileURLToPath(import.meta.url))).digest('hex');
 let browser,url;
@@ -195,6 +195,73 @@ try {
     const content=await page.locator('main').textContent();
     assert.equal(content.includes(digitalOrder.id),false);
     assert.equal(content.includes(originalDescription),false);
+  });
+  const launch = await browser.newContext({viewport:{width:390,height:844}});
+  const student = await pageFor(launch);
+  await api(launch, '/api/register', {email:'coorte@example.invalid', password:'Collaudo-cric-2026!'});
+  await go(student, 'acquisto/C2', '#order');
+  await student.locator('[name=offer]').selectOption('combinata');
+  await student.locator('[name=accepted]').check();
+  const oneCourse = {
+    mode:'reale', holder:'Collaudo locale', iban:'IT78X0000000000000000000000',
+    terms:'Condizioni della coorte di prova.', reference:'Prova {ordine}',
+    prices:{'C2|combinata':'39.00'},
+    descriptions:{'C2|combinata':'Fluidi, materiali digitali C2 e quattro incontri di 90 minuti. ' +
+      '15, 17 e 22 dicembre 2026 e 5 gennaio 2027, ore 18.00–19.30 (Roma). Massimo 6 persone.'},
+  };
+  await api(owner, '/api/author/commerce', oneCourse);
+  const submitOrder = async () => {
+    const response = student.waitForResponse(r => r.url() === url + '/api/orders' && r.request().method() === 'POST');
+    await student.locator('#order button.solid').click();
+    return (await response).status();
+  };
+  await check('switching from verification to bank transfer requires fresh consent', async () => {
+    assert.equal(await submitOrder(), 409);
+    assert.equal((await api(launch, '/api/studio')).orders.length, 0);
+    await student.getByText(/ricarica la pagina/i).first().waitFor();
+  });
+  await check('closed course keeps its free sample and has no purchase invitation', async () => {
+    await go(student, 'corso/C3', '.course-title');
+    assert.equal((await api(launch, '/api/course/C3')).offers.length, 0);
+    assert.equal(await student.locator('a[href="#acquisto/C3"]').count(), 0);
+    await student.getByRole('link', {name:'Leggi un’anteprima'}).click();
+    await student.locator('.reader').waitFor();
+  });
+  await check('updated terms require another review even at the same price', async () => {
+    await go(student, 'acquisto/C2', '#order');
+    await student.locator('[name=accepted]').check();
+    oneCourse.terms = 'Condizioni aggiornate della coorte di prova.';
+    await api(owner, '/api/author/commerce', oneCourse);
+    assert.equal(await submitOrder(), 409);
+    assert.equal((await api(launch, '/api/studio')).orders.length, 0);
+  });
+  await check('one listed course delivers exactly the accepted offer after confirmed credit', async () => {
+    await go(student, 'corso/C2', '.course-title');
+    await student.getByRole('link', {name:'Acquista il percorso'}).click();
+    const form = student.locator('#order');
+    await form.waitFor();
+    assert.equal(await form.locator('option').count(), 1);
+    assert.match(await form.locator('option').textContent(), /39,00/);
+    await form.getByText(oneCourse.terms, {exact:true}).waitFor();
+    await form.locator('[name=accepted]').check();
+    assert.equal(await submitOrder(), 200);
+    await student.waitForURL('**/#studio');
+    const [order] = (await api(launch, '/api/studio')).orders;
+    assert.equal(order.offer, 'combinata');
+    assert.equal(order.cents, 3900);
+    assert.equal(order.snapshot.description, oneCourse.descriptions['C2|combinata']);
+    assert.equal(order.snapshot.terms, oneCourse.terms);
+    await api(launch, '/api/item/C2-L008', undefined, 403);
+    const confirm = amount => api(owner, '/api/order/'+order.id, {action:'confirm', verified:true, amount});
+    assert.equal((await confirm('38')).ok, false);
+    await api(launch, '/api/item/C2-L008', undefined, 403);
+    assert.equal((await confirm('39')).ok, true);
+    assert.equal((await confirm('39')).state, 'confermato');
+    await go(student, 'materiale/C2-L008/C2', '.reader');
+    await api(launch, '/api/item/C3-L02', undefined, 403);
+    const card = await receipt(student, order);
+    assert.equal(await card.locator('[data-order-description]').textContent(), order.snapshot.description);
+    assert.equal(await card.locator('[data-order-terms]').textContent(), order.snapshot.terms);
   });
   await check('no browser JavaScript errors or injected handler',async()=>{
     assert.deepEqual(report.errors,[]);assert.equal(await page.evaluate(()=>globalThis.__commerceProbe),undefined);
