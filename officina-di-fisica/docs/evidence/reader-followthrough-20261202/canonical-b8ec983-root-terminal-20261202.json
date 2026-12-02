@@ -1,0 +1,212 @@
+{
+  "observedAtUtc": "2026-12-02 18:27:54 UTC",
+  "repository": "AndreaMarro/ardesia",
+  "canonicalCommit": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+  "canonicalTree": "8780e3540e7571e1d0b87fc2446312fab47dba9f",
+  "docsCommitAtObservation": "0b5e0c445cccb556f16c8c64e4fb45990649fa22",
+  "counts": {
+    "success": 14,
+    "failure": 5,
+    "pending": 0,
+    "cancelled": 0
+  },
+  "total": 19,
+  "runs": [
+    {
+      "kind": "product",
+      "id": 46934411212,
+      "head_sha": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "run_attempt": 1,
+      "updated_at": "2026-12-02T17:57:07Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46934411212"
+    },
+    {
+      "kind": "corpus",
+      "id": 46934411202,
+      "head_sha": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "run_attempt": 1,
+      "updated_at": "2026-12-02T18:26:21Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46934411202"
+    },
+    {
+      "kind": "https",
+      "id": 46934411194,
+      "head_sha": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "failure",
+      "run_attempt": 1,
+      "updated_at": "2026-12-02T17:50:28Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46934411194"
+    }
+  ],
+  "jobs": [
+    {
+      "id": 143651967098,
+      "name": "collaudo",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T17:44:22Z",
+      "completed_at": "2026-12-02T17:57:06Z"
+    },
+    {
+      "id": 143651967285,
+      "name": "Simulazioni C6 · chromium",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T17:44:21Z",
+      "completed_at": "2026-12-02T17:46:00Z"
+    },
+    {
+      "id": 143651967311,
+      "name": "Simulazioni C3 · chromium",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T17:44:22Z",
+      "completed_at": "2026-12-02T17:51:35Z"
+    },
+    {
+      "id": 143651967315,
+      "name": "Simulazioni C6 · webkit",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T17:44:22Z",
+      "completed_at": "2026-12-02T17:47:00Z"
+    },
+    {
+      "id": 143651967333,
+      "name": "Simulazioni C5 · webkit",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T17:44:22Z",
+      "completed_at": "2026-12-02T17:48:17Z"
+    },
+    {
+      "id": 143651967346,
+      "name": "Simulazioni C3 · webkit",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T17:44:21Z",
+      "completed_at": "2026-12-02T17:48:13Z"
+    },
+    {
+      "id": 143651967360,
+      "name": "Simulazioni C4 · webkit",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T17:44:22Z",
+      "completed_at": "2026-12-02T17:47:48Z"
+    },
+    {
+      "id": 143651967362,
+      "name": "Simulazioni C5 · chromium",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T17:44:21Z",
+      "completed_at": "2026-12-02T17:49:46Z"
+    },
+    {
+      "id": 143651967363,
+      "name": "Simulazioni C2 · chromium",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T17:44:22Z",
+      "completed_at": "2026-12-02T17:51:02Z"
+    },
+    {
+      "id": 143651967392,
+      "name": "Simulazioni C4 · chromium",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T17:44:21Z",
+      "completed_at": "2026-12-02T17:48:09Z"
+    },
+    {
+      "id": 143651967425,
+      "name": "Simulazioni C1 · webkit",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T17:44:22Z",
+      "completed_at": "2026-12-02T17:48:30Z"
+    },
+    {
+      "id": 143651967433,
+      "name": "Simulazioni C2 · webkit",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T17:44:22Z",
+      "completed_at": "2026-12-02T17:48:58Z"
+    },
+    {
+      "id": 143651967467,
+      "name": "Simulazioni C1 · chromium",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T17:44:21Z",
+      "completed_at": "2026-12-02T17:49:39Z"
+    },
+    {
+      "id": 143651967668,
+      "name": "evidence",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T17:44:21Z",
+      "completed_at": "2026-12-02T18:26:17Z"
+    },
+    {
+      "id": 143651967747,
+      "name": "percorso (windows-2025, firefox, firefox)",
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T17:44:21Z",
+      "completed_at": "2026-12-02T17:48:52Z"
+    },
+    {
+      "id": 143651967925,
+      "name": "percorso (ubuntu-24.04, chromium, chromium, --webgl)",
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T17:44:22Z",
+      "completed_at": "2026-12-02T17:49:01Z"
+    },
+    {
+      "id": 143651967939,
+      "name": "percorso (windows-2025, edge, msedge)",
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T17:44:21Z",
+      "completed_at": "2026-12-02T17:50:27Z"
+    },
+    {
+      "id": 143651967947,
+      "name": "percorso (ubuntu-24.04, firefox, firefox)",
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T17:44:21Z",
+      "completed_at": "2026-12-02T17:49:02Z"
+    },
+    {
+      "id": 143651967979,
+      "name": "percorso (macos-15, webkit, webkit)",
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T17:44:22Z",
+      "completed_at": "2026-12-02T17:49:11Z"
+    }
+  ],
+  "openPRs": [
+    {
+      "number": 340,
+      "draft": true,
+      "head": "abb25af1a5c48a7ebd9b3ad9e0b22fcb3332f5ad"
+    }
+  ],
+  "interpretation": "Technical product and corpus success. Real HTTPS release mismatch failures remain failures; demo paths were not executed. No new deployment or editorial publication.",
+  "verification": "Coordinator independent API read of refs, runs and latest jobs; corpus counts and logs are in the separate detailed agent receipt."
+}

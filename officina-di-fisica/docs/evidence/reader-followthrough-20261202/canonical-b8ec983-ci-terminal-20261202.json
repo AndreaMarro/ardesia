@@ -1,0 +1,690 @@
+{
+  "status": "CANONICAL_PUSH_TERMINAL_PRODUCT_AND_CORPUS_SUCCESS_HTTPS_FAILURE",
+  "observedAt": "2026-12-02T18:26:53Z",
+  "compiledAt": "2026-12-02 18:28:30 UTC",
+  "repository": "AndreaMarro/ardesia",
+  "canonicalCommit": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+  "canonicalRefAtRead": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+  "tree": "8780e3540e7571e1d0b87fc2446312fab47dba9f",
+  "parents": [
+    "3c31fe930efe7ab6cc62a15d8894df9735bdc234",
+    "f4e43d92f2568f452ea17f3b9a4c81f31f5f7dbc"
+  ],
+  "event": "push",
+  "overall": {
+    "totalChecks": 19,
+    "success": 14,
+    "failure": 5,
+    "pending": 0,
+    "cancelled": 0,
+    "successScope": "Product collaudo +12 simulations and corpus evidence.",
+    "failureScope": "All five HTTPS platform checks failed the expected-versus-distributed version gate.",
+    "releaseAttested": false
+  },
+  "runs": [
+    {
+      "id": 46934411194,
+      "name": "Officina HTTPS multipiattaforma",
+      "path": ".github/workflows/officina-https.yml",
+      "workflowId": 428351104,
+      "suiteId": 126927902723,
+      "status": "completed",
+      "conclusion": "failure",
+      "event": "push",
+      "headBranch": "officina-di-fisica",
+      "headSha": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+      "runAttempt": 1,
+      "createdAt": "2026-12-02T17:44:19Z",
+      "updatedAt": "2026-12-02T17:50:28Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46934411194"
+    },
+    {
+      "id": 46934411202,
+      "name": "Cric corpus engineering",
+      "path": ".github/workflows/cric-corpus.yml",
+      "workflowId": 429351701,
+      "suiteId": 126927902734,
+      "status": "completed",
+      "conclusion": "success",
+      "event": "push",
+      "headBranch": "officina-di-fisica",
+      "headSha": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+      "runAttempt": 1,
+      "createdAt": "2026-12-02T17:44:19Z",
+      "updatedAt": "2026-12-02T18:26:21Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46934411202"
+    },
+    {
+      "id": 46934411212,
+      "name": "Officina di Fisica",
+      "path": ".github/workflows/officina-di-fisica.yml",
+      "workflowId": 425978743,
+      "suiteId": 126927902745,
+      "status": "completed",
+      "conclusion": "success",
+      "event": "push",
+      "headBranch": "officina-di-fisica",
+      "headSha": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+      "runAttempt": 1,
+      "createdAt": "2026-12-02T17:44:19Z",
+      "updatedAt": "2026-12-02T17:57:07Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46934411212"
+    }
+  ],
+  "checks": [
+    {
+      "id": 143651967979,
+      "name": "percorso (macos-15, webkit, webkit)",
+      "status": "completed",
+      "conclusion": "failure",
+      "headSha": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+      "suiteId": 126927902723,
+      "startedAt": "2026-12-02T17:44:22Z",
+      "completedAt": "2026-12-02T17:49:11Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46934411194/job/143651967979"
+    },
+    {
+      "id": 143651967947,
+      "name": "percorso (ubuntu-24.04, firefox, firefox)",
+      "status": "completed",
+      "conclusion": "failure",
+      "headSha": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+      "suiteId": 126927902723,
+      "startedAt": "2026-12-02T17:44:21Z",
+      "completedAt": "2026-12-02T17:49:02Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46934411194/job/143651967947"
+    },
+    {
+      "id": 143651967939,
+      "name": "percorso (windows-2025, edge, msedge)",
+      "status": "completed",
+      "conclusion": "failure",
+      "headSha": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+      "suiteId": 126927902723,
+      "startedAt": "2026-12-02T17:44:21Z",
+      "completedAt": "2026-12-02T17:50:27Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46934411194/job/143651967939"
+    },
+    {
+      "id": 143651967925,
+      "name": "percorso (ubuntu-24.04, chromium, chromium, --webgl)",
+      "status": "completed",
+      "conclusion": "failure",
+      "headSha": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+      "suiteId": 126927902723,
+      "startedAt": "2026-12-02T17:44:22Z",
+      "completedAt": "2026-12-02T17:49:01Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46934411194/job/143651967925"
+    },
+    {
+      "id": 143651967747,
+      "name": "percorso (windows-2025, firefox, firefox)",
+      "status": "completed",
+      "conclusion": "failure",
+      "headSha": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+      "suiteId": 126927902723,
+      "startedAt": "2026-12-02T17:44:21Z",
+      "completedAt": "2026-12-02T17:48:52Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46934411194/job/143651967747"
+    },
+    {
+      "id": 143651967668,
+      "name": "evidence",
+      "status": "completed",
+      "conclusion": "success",
+      "headSha": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+      "suiteId": 126927902734,
+      "startedAt": "2026-12-02T17:44:21Z",
+      "completedAt": "2026-12-02T18:26:17Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46934411202/job/143651967668"
+    },
+    {
+      "id": 143651967467,
+      "name": "Simulazioni C1 · chromium",
+      "status": "completed",
+      "conclusion": "success",
+      "headSha": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+      "suiteId": 126927902745,
+      "startedAt": "2026-12-02T17:44:21Z",
+      "completedAt": "2026-12-02T17:49:39Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46934411212/job/143651967467"
+    },
+    {
+      "id": 143651967433,
+      "name": "Simulazioni C2 · webkit",
+      "status": "completed",
+      "conclusion": "success",
+      "headSha": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+      "suiteId": 126927902745,
+      "startedAt": "2026-12-02T17:44:22Z",
+      "completedAt": "2026-12-02T17:48:58Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46934411212/job/143651967433"
+    },
+    {
+      "id": 143651967425,
+      "name": "Simulazioni C1 · webkit",
+      "status": "completed",
+      "conclusion": "success",
+      "headSha": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+      "suiteId": 126927902745,
+      "startedAt": "2026-12-02T17:44:22Z",
+      "completedAt": "2026-12-02T17:48:30Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46934411212/job/143651967425"
+    },
+    {
+      "id": 143651967392,
+      "name": "Simulazioni C4 · chromium",
+      "status": "completed",
+      "conclusion": "success",
+      "headSha": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+      "suiteId": 126927902745,
+      "startedAt": "2026-12-02T17:44:21Z",
+      "completedAt": "2026-12-02T17:48:09Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46934411212/job/143651967392"
+    },
+    {
+      "id": 143651967363,
+      "name": "Simulazioni C2 · chromium",
+      "status": "completed",
+      "conclusion": "success",
+      "headSha": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+      "suiteId": 126927902745,
+      "startedAt": "2026-12-02T17:44:22Z",
+      "completedAt": "2026-12-02T17:51:02Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46934411212/job/143651967363"
+    },
+    {
+      "id": 143651967362,
+      "name": "Simulazioni C5 · chromium",
+      "status": "completed",
+      "conclusion": "success",
+      "headSha": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+      "suiteId": 126927902745,
+      "startedAt": "2026-12-02T17:44:21Z",
+      "completedAt": "2026-12-02T17:49:46Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46934411212/job/143651967362"
+    },
+    {
+      "id": 143651967360,
+      "name": "Simulazioni C4 · webkit",
+      "status": "completed",
+      "conclusion": "success",
+      "headSha": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+      "suiteId": 126927902745,
+      "startedAt": "2026-12-02T17:44:22Z",
+      "completedAt": "2026-12-02T17:47:48Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46934411212/job/143651967360"
+    },
+    {
+      "id": 143651967346,
+      "name": "Simulazioni C3 · webkit",
+      "status": "completed",
+      "conclusion": "success",
+      "headSha": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+      "suiteId": 126927902745,
+      "startedAt": "2026-12-02T17:44:21Z",
+      "completedAt": "2026-12-02T17:48:13Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46934411212/job/143651967346"
+    },
+    {
+      "id": 143651967333,
+      "name": "Simulazioni C5 · webkit",
+      "status": "completed",
+      "conclusion": "success",
+      "headSha": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+      "suiteId": 126927902745,
+      "startedAt": "2026-12-02T17:44:22Z",
+      "completedAt": "2026-12-02T17:48:17Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46934411212/job/143651967333"
+    },
+    {
+      "id": 143651967315,
+      "name": "Simulazioni C6 · webkit",
+      "status": "completed",
+      "conclusion": "success",
+      "headSha": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+      "suiteId": 126927902745,
+      "startedAt": "2026-12-02T17:44:22Z",
+      "completedAt": "2026-12-02T17:47:00Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46934411212/job/143651967315"
+    },
+    {
+      "id": 143651967311,
+      "name": "Simulazioni C3 · chromium",
+      "status": "completed",
+      "conclusion": "success",
+      "headSha": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+      "suiteId": 126927902745,
+      "startedAt": "2026-12-02T17:44:22Z",
+      "completedAt": "2026-12-02T17:51:35Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46934411212/job/143651967311"
+    },
+    {
+      "id": 143651967285,
+      "name": "Simulazioni C6 · chromium",
+      "status": "completed",
+      "conclusion": "success",
+      "headSha": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+      "suiteId": 126927902745,
+      "startedAt": "2026-12-02T17:44:21Z",
+      "completedAt": "2026-12-02T17:46:00Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46934411212/job/143651967285"
+    },
+    {
+      "id": 143651967098,
+      "name": "collaudo",
+      "status": "completed",
+      "conclusion": "success",
+      "headSha": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+      "suiteId": 126927902745,
+      "startedAt": "2026-12-02T17:44:22Z",
+      "completedAt": "2026-12-02T17:57:06Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46934411212/job/143651967098"
+    }
+  ],
+  "corpus": {
+    "runId": 46934411202,
+    "jobId": 143651967668,
+    "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46934411202/job/143651967668",
+    "actualCheckout": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+    "node": "22.23.5",
+    "pythonTests": {
+      "tests": 924,
+      "durationSeconds": 581.928,
+      "status": "OK"
+    },
+    "resumeTests": {
+      "tests": 36,
+      "pass": 36,
+      "fail": 0
+    },
+    "revisionReport": {
+      "batches": 206,
+      "browserCases": 9936,
+      "humanApproval": "NOT_RUN",
+      "newlyPublished": 0,
+      "revisedDrafts": 3312
+    },
+    "coexistence": {
+      "drafts": 3329,
+      "unchangedPublished": 991
+    },
+    "checkpoint": {
+      "activities": 385,
+      "automaticArithmetic": {
+        "NOT_RUN": 4087,
+        "PASS": 519
+      },
+      "generation": "generations/69d765df1fc6958667faf8ca408bb8e351d9086db62ded40c091b7133781c798",
+      "manifestSha256": "4b0446801589392ded402bba19ec635a46ba7adbb5a83d55124a5be4c49b7d62",
+      "questionCount": 4606,
+      "schemaVersion": "1.0.0"
+    },
+    "renderedBrowserBatches": {
+      "batches": 219,
+      "workers": 4,
+      "reused": 0,
+      "rendered": 219,
+      "failed": 0,
+      "registrySha256": "e83e2ca0ef40f4d02f881d992c3b349d2f771ab00d7b0bdec7c81fad99d7e308"
+    },
+    "releaseBoundary": {
+      "draftSourcesInRelease": 0,
+      "draftFiguresInRelease": 0,
+      "innerReleaseZipSha256FromRunner": "bc4c77221bd3ad0356e0c4bfb7efcbb0d7d8e45461944302fd15cc08b46fa3c8",
+      "equalsPrRunnerReportedInnerReleaseZip": true
+    },
+    "browserPhase": {
+      "startedAtFromJobMetadata": "2026-12-02T18:00:26Z",
+      "terminalReportAtFromLog": "2026-12-02T18:26:04.9995837Z"
+    },
+    "logExcerpts": [
+      "2026-12-02T17:44:27.5646507Z b8ec983453eb553846fbc5d5fe46679c554faf8e",
+      "2026-12-02T17:44:34.3731809Z [command]/usr/bin/git log -1 --format=%H",
+      "2026-12-02T17:44:34.3751819Z b8ec983453eb553846fbc5d5fe46679c554faf8e",
+      "2026-12-02T17:44:38.2058590Z node: v22.23.5",
+      "2026-12-02T17:54:43.2786611Z Ran 924 tests in 581.928s",
+      "2026-12-02T17:54:43.2786893Z OK",
+      "2026-12-02T17:57:02.9156239Z {\"batches\":206,\"browserCases\":9936,\"humanApproval\":\"NOT_RUN\",\"newlyPublished\":0,\"revisedDrafts\":3312}",
+      "2026-12-02T17:57:17.7564211Z {\"drafts\":3329,\"unchangedPublished\":991}",
+      "2026-12-02T18:00:26.6087201Z # tests 36",
+      "2026-12-02T18:00:26.6087551Z # pass 36",
+      "2026-12-02T18:00:26.6087758Z # fail 0",
+      "2026-12-02T18:26:04.9995837Z {\"batches\":219,\"workers\":4,\"reused\":0,\"rendered\":219,\"failed\":0,\"registrySha256\":\"e83e2ca0ef40f4d02f881d992c3b349d2f771ab00d7b0bdec7c81fad99d7e308\"}",
+      "2026-12-02T18:26:10.7550044Z bc4c77221bd3ad0356e0c4bfb7efcbb0d7d8e45461944302fd15cc08b46fa3c8 corpus-release.zip",
+      "2026-12-02T18:26:10.7880716Z {'draftSourcesInRelease': 0, 'draftFiguresInRelease': 0}",
+      "2026-12-02T18:26:15.0426796Z SHA256 digest of uploaded artifact is 9b781c865db338bafe757d49efdf19f139c082374d3cbc4a0845f49c0a988cdc",
+      "2026-12-02T18:26:15.4710002Z Artifact cric-corpus-b8ec983453eb553846fbc5d5fe46679c554faf8e successfully finalized. Artifact ID 15640220785",
+      "2026-12-02T18:26:15.4711240Z Artifact cric-corpus-b8ec983453eb553846fbc5d5fe46679c554faf8e has been successfully uploaded! Final size is 99635856 bytes. Artifact ID is 15640220785",
+      "2026-12-02T18:26:15.7593510Z Cleaning up orphan processes"
+    ],
+    "artifacts": [
+      {
+        "id": 15640220785,
+        "node_id": "MDg6QXJ0aWZhY3QxNTY0MDIyMDc4NQ==",
+        "name": "cric-corpus-b8ec983453eb553846fbc5d5fe46679c554faf8e",
+        "size_in_bytes": 99635856,
+        "url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/artifacts/15640220785",
+        "archive_download_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/artifacts/15640220785/zip",
+        "expired": false,
+        "digest": "sha256:9b781c865db338bafe757d49efdf19f139c082374d3cbc4a0845f49c0a988cdc",
+        "created_at": "2026-12-02T18:26:15Z",
+        "updated_at": "2026-12-02T18:26:15Z",
+        "expires_at": "2026-12-16T18:26:11Z",
+        "workflow_run": {
+          "id": 46934411202,
+          "repository_id": 1272331669,
+          "head_repository_id": 1272331669,
+          "head_branch": "officina-di-fisica",
+          "head_sha": "b8ec983453eb553846fbc5d5fe46679c554faf8e"
+        }
+      }
+    ],
+    "finalDedicatedSteps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 1
+      },
+      {
+        "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 2
+      },
+      {
+        "name": "Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 3
+      },
+      {
+        "name": "Sorgenti immutabili e strumenti solo editoriali",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 4
+      },
+      {
+        "name": "Controprove scientifiche e importazione canonica senza pubblicazione",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 5
+      },
+      {
+        "name": "Riproduzione del checkpoint di tutti i 4606 ID",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 6
+      },
+      {
+        "name": "Ripresa delle anteprime vincolata alle prove terminali",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 7
+      },
+      {
+        "name": "Anteprime private e controllo delle formule a tre larghezze",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 8
+      },
+      {
+        "name": "Boundary del pacchetto distribuito",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 9
+      },
+      {
+        "name": "Evidenze tecniche delle anteprime editoriali DRAFT",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 10
+      },
+      {
+        "name": "Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 19
+      },
+      {
+        "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 20
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 21
+      }
+    ],
+    "apiConsistencyNote": {
+      "description": "The run/jobs listing returned terminal job SUCCESS with a stale steps array still showing preview in_progress. A separate purpose-built job-steps read returned every step completed SUCCESS; the final log and uploaded artifact independently expose completion. The stale snapshot is retained below without treating it as a new pending gate.",
+      "listingSnapshot": [
+        {
+          "id": 143651967668,
+          "status": "completed",
+          "conclusion": "success",
+          "startedAt": "2026-12-02T17:44:21Z",
+          "completedAt": "2026-12-02T18:26:17Z",
+          "steps": [
+            {
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 1,
+              "started_at": "2026-12-02T17:44:22Z",
+              "completed_at": "2026-12-02T17:44:24Z"
+            },
+            {
+              "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 2,
+              "started_at": "2026-12-02T17:44:24Z",
+              "completed_at": "2026-12-02T17:44:34Z"
+            },
+            {
+              "name": "Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 3,
+              "started_at": "2026-12-02T17:44:34Z",
+              "completed_at": "2026-12-02T17:44:38Z"
+            },
+            {
+              "name": "Sorgenti immutabili e strumenti solo editoriali",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 4,
+              "started_at": "2026-12-02T17:44:38Z",
+              "completed_at": "2026-12-02T17:44:51Z"
+            },
+            {
+              "name": "Controprove scientifiche e importazione canonica senza pubblicazione",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 5,
+              "started_at": "2026-12-02T17:44:51Z",
+              "completed_at": "2026-12-02T17:57:17Z"
+            },
+            {
+              "name": "Riproduzione del checkpoint di tutti i 4606 ID",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 6,
+              "started_at": "2026-12-02T17:57:17Z",
+              "completed_at": "2026-12-02T18:00:15Z"
+            },
+            {
+              "name": "Ripresa delle anteprime vincolata alle prove terminali",
+              "status": "completed",
+              "conclusion": "success",
+              "number": 7,
+              "started_at": "2026-12-02T18:00:15Z",
+              "completed_at": "2026-12-02T18:00:26Z"
+            },
+            {
+              "name": "Anteprime private e controllo delle formule a tre larghezze",
+              "status": "in_progress",
+              "conclusion": null,
+              "number": 8,
+              "started_at": "2026-12-02T18:00:26Z",
+              "completed_at": null
+            },
+            {
+              "name": "Boundary del pacchetto distribuito",
+              "status": "pending",
+              "conclusion": null,
+              "number": 9,
+              "started_at": null,
+              "completed_at": null
+            },
+            {
+              "name": "Evidenze tecniche delle anteprime editoriali DRAFT",
+              "status": "pending",
+              "conclusion": null,
+              "number": 10,
+              "started_at": null,
+              "completed_at": null
+            },
+            {
+              "name": "Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "status": "pending",
+              "conclusion": null,
+              "number": 19,
+              "started_at": null,
+              "completed_at": null
+            },
+            {
+              "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "pending",
+              "conclusion": null,
+              "number": 20,
+              "started_at": null,
+              "completed_at": null
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "https": {
+    "runId": 46934411194,
+    "conclusion": "failure",
+    "mode": "release",
+    "verification": "PINNED_RELEASE",
+    "stage": "release",
+    "expectedCommit": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+    "testCommit": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+    "observedFirstAndBeforePath": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+    "observedAfterPath": null,
+    "pathExercised": false,
+    "reason": "The observed public health SHA did not converge to the explicitly expected canonical SHA within the bounded wait."
+  },
+  "product": {
+    "runId": 46934411212,
+    "conclusion": "success",
+    "actualCheckout": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+    "node": "22.23.5",
+    "npmTests": 310,
+    "httpsContractTestsIncluded": 19,
+    "contractTests": 2,
+    "pythonTests": 106,
+    "readerChecks": 10,
+    "usabilityChecks": 26,
+    "commerceChecks": 11,
+    "simulationJobs": 12,
+    "browserForUsabilityAndCommerce": "158.0.8127.36"
+  },
+  "triggerScope": {
+    "observedPushWorkflows": 3,
+    "observedPushCheckRuns": 19,
+    "otherPrWorkflows": [
+      {
+        "path": ".github/workflows/ci.yml",
+        "pushBranches": [
+          "main"
+        ]
+      },
+      {
+        "path": ".github/workflows/marketing-01.yml",
+        "events": [
+          "pull_request",
+          "workflow_dispatch"
+        ]
+      },
+      {
+        "path": ".github/workflows/officina-v2-pr.yml",
+        "events": [
+          "pull_request"
+        ]
+      },
+      {
+        "path": ".github/workflows/pr-contract.yml",
+        "events": [
+          "pull_request"
+        ]
+      }
+    ],
+    "basis": "The four other PR workflow headers were read directly at b8ec983. They do not request push runs on officina-di-fisica. No missing workflow was retriggered or dispatched.",
+    "sourceHeaderExcerpts": [
+      {
+        "path": ".github/workflows/ci.yml",
+        "ref": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+        "url": "https://github.com/AndreaMarro/ardesia/blob/b8ec983453eb553846fbc5d5fe46679c554faf8e/.github/workflows/ci.yml",
+        "header": "name: ci\n\non:\n  pull_request:\n  push:\n    branches: [main]\n\npermissions:\n  contents: read\n\nconcurrency:\n  group: ci-${{ github.workflow }}-${{ github.ref }}\n  cancel-in-progress: true\n\njobs:\n  web:\n    name: web (typecheck + test + build)\n    runs-on: ubuntu-24.04\n    steps:\n      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5"
+      },
+      {
+        "path": ".github/workflows/marketing-01.yml",
+        "ref": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+        "url": "https://github.com/AndreaMarro/ardesia/blob/b8ec983453eb553846fbc5d5fe46679c554faf8e/.github/workflows/marketing-01.yml",
+        "header": "name: marketing-static\non:\n  pull_request:\n  workflow_dispatch:\npermissions:\n  contents: read\njobs:\n  marketing:\n    runs-on: ubuntu-24.04\n    steps:\n      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5\n        with:\n          persist-credentials: false\n      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020\n        with:\n          node-version: 26.5.1\n          cache: npm\n      - run: python3 -m unittest discover -s apps/marketing-01/tests -v\n      - run: python3 apps/marketing-01/build.py --review-examples\n      - run: npm ci --no-audit --no-fund"
+      },
+      {
+        "path": ".github/workflows/officina-v2-pr.yml",
+        "ref": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+        "url": "https://github.com/AndreaMarro/ardesia/blob/b8ec983453eb553846fbc5d5fe46679c554faf8e/.github/workflows/officina-v2-pr.yml",
+        "header": "name: Officina V2 - Controlli didattici\n\non:\n  pull_request:\n    paths:\n      - \"officina-di-fisica/content/**\"\n      - \"officina-di-fisica/static/**\"\n      - \"officina-di-fisica/server/**\"\n      - \"officina-di-fisica/tests/**\"\n      - \"officina-di-fisica/tools/audit_didattico.py\"\n      - \".github/workflows/officina-v2-pr.yml\"\n\npermissions:\n  contents: read\n\nconcurrency:\n  group: officina-v2-${{ github.event.pull_request.number }}\n  cancel-in-progress: true\n\njobs:"
+      },
+      {
+        "path": ".github/workflows/pr-contract.yml",
+        "ref": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+        "url": "https://github.com/AndreaMarro/ardesia/blob/b8ec983453eb553846fbc5d5fe46679c554faf8e/.github/workflows/pr-contract.yml",
+        "header": "name: pr-contract\n\non:\n  pull_request:\n    types: [opened, reopened, synchronize, edited, ready_for_review]\n\npermissions:\n  contents: read\n  pull-requests: read\n\nconcurrency:\n  group: pr-contract-${{ github.event.pull_request.number }}\n  cancel-in-progress: true\n\njobs:\n  metadata:\n    name: PR contract (owner + acceptance + evidence)\n    runs-on: ubuntu-latest\n    timeout-minutes: 3\n    steps:"
+      }
+    ]
+  },
+  "relatedReceipts": [
+    {
+      "path": "canonical-b8ec983-product-terminal-20261202.json",
+      "sha256": "7554820ad309f5ffe0fd73de1b818bdef58901be4ddcd2c6ef62b09a3e1e3d32",
+      "purpose": "Detailed canonical product log, emitted reader/usability/commerce proofs and 13 artifact metadata."
+    },
+    {
+      "path": "canonical-b8ec983-https-terminal-20261202.json",
+      "sha256": "0a9e336dd99c66292641519bd3d74e15f71e8aeecc2b2ed6bf10996c849f3dd5",
+      "purpose": "All five actual negative HTTPS proof JSON objects and artifact metadata; no downgrade or rerun."
+    },
+    {
+      "path": "pr371-ci-terminal-20261202.json",
+      "sha256": "d38c57246db4ce4f95e919052f5bd36dee6f78fe28f328a5a93074e1e9c4b54b",
+      "purpose": "Separate full PR terminal verification on the same tree but actual merge checkout bb9ecdd."
+    },
+    {
+      "path": "pr371-ci-superseded-terminal-20261202.json",
+      "sha256": "eb06ce5ce55026d8674f15f530a36e98ef9a8b748325472ebff833001c018d86",
+      "purpose": "Earlier PR wave cancellations and successes preserved independently."
+    }
+  ],
+  "limits": [
+    "All three observed push workflows are terminal; every run has run_attempt=1. The overall push is not all green because the five HTTPS release checks are genuine FAILURE.",
+    "Automated corpus science and technical evidence does not grant human, pedagogical or commercial publication approval. humanApproval stays NOT_RUN and newlyPublished stays 0.",
+    "Inner release ZIP checksums and outer uploaded artifact digests are different objects. Values are runner-reported and provider metadata; artifact bytes were not independently downloaded/rehashed.",
+    "Health SHA is the deployment's declared release identity, not an independent hash of all public assets. No candidate deployment is attested.",
+    "Browser/context creation preceded release polling; the HTTPS mismatch occurred before the demo notebook and before the browser path, not before every browser initialization.",
+    "This observer performed only read operations and local evidence writes during monitoring: no rerun, dispatch, cancellation, merge, head mutation or deployment."
+  ]
+}
