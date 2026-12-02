@@ -1,5 +1,7 @@
 # START HERE — CRIC, microcorsi e strumenti tutor (2 dicembre 2026)
 
+> **Successore del 2 dicembre 2026 — codice e prove pubblicati.** Continua dalla [mappa aggiornata nella candidata `bd5609b`](https://github.com/AndreaMarro/ardesia/blob/bd5609b04835ba4bf3599e5a54b776f5dfc51bb3/officina-di-fisica/docs/START-HERE-20261202.md), dalla [ricevuta dell'incremento](https://github.com/AndreaMarro/ardesia/blob/bd5609b04835ba4bf3599e5a54b776f5dfc51bb3/officina-di-fisica/docs/evidence/collection-continuity-20261202/README.md) e dal [passaggio in #367](https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7330971701). La [PR #366](https://github.com/AndreaMarro/ardesia/pull/366) è stata aggiornata: la continuità caso → lezione → pratica → recupero ha prove locali proprie; i nuovi gate remoti vanno letti sulla head effettiva. Questo ramo conserva lo snapshot documentale precedente e riceve soltanto questo rimando; non è la nuova candidata funzionale. Non attribuire i vecchi PASS al nuovo codice.
+
 **Per Astra, Sol, Claude, Gemini, Codex o nuove chat.** Questo indice integra, non riscrive, il dossier del 27 novembre e il raccordo del 1 dicembre. È un incremento di documentazione e annotazioni, non un nuovo runtime approvato. Le date e le SHA indicano ciò che è stato osservato, non uno stato live. Prima di ogni lavoro: leggere le head correnti, gli eventuali writer, i gate e le istruzioni applicabili; nessun force/reset/deploy, nessuna promozione DRAFT implicita.
 
 ## Ordine di lettura minimo
