@@ -1,0 +1,189 @@
+{
+  "status": "ERROR",
+  "startedAt": "2026-12-02T16:10:40.063Z",
+  "mode": "ephemeral local author preview, unsaved working copy",
+  "measurements": [],
+  "errors": [],
+  "requests": [
+    {
+      "method": "GET",
+      "path": "/api/state"
+    },
+    {
+      "method": "POST",
+      "path": "/api/owner"
+    },
+    {
+      "method": "GET",
+      "path": "/api/state"
+    },
+    {
+      "method": "GET",
+      "path": "/api/author/list"
+    },
+    {
+      "method": "GET",
+      "path": "/api/author/item/C2-Q071"
+    },
+    {
+      "method": "POST",
+      "path": "/api/author/upload"
+    },
+    {
+      "method": "POST",
+      "path": "/api/author/upload"
+    }
+  ],
+  "threshold": {
+    "minimumEffectiveFontCssPx": 14,
+    "status": "local proposal criterion, not a WCAG certification"
+  },
+  "scope": "Full unversioned candidate in real author UI; not saved, adopted, scientifically approved or published; no inherited corpus CI",
+  "commands": {
+    "run": "ASTRA_CHROME=/tmp/chromium node review/gold-complete-20261202/preview/preview.mjs"
+  },
+  "head": "3c31fe930efe7ab6cc62a15d8894df9735bdc234",
+  "nativeBaseline": "3c31fe930efe7ab6cc62a15d8894df9735bdc234",
+  "worktreeStatusAtStart": " M ../.github/workflows/officina-https.yml\n M tests/browser-pubblicazione.mjs\n?? docs/evidence/https-version-20261202/\n?? tests/https-release-contract.mjs\n?? tests/https-release.test.js\n",
+  "note": "Sibling agent may change workflow/tests in this checkout. Only actual runtime file bytes and clean baseline diff are bound here; no CI is attributed to its working diff.",
+  "fingerprintsBefore": {
+    "runtime": {
+      "app.py": "2eb3d91491b05e67c0649245864891a1385f998eb9f6cc2a59bcfca3f6aade26",
+      "static/js/editor.js": "7cc701964a5138bc93e3c5d4a6861eef7bda6a7965558864d8bde591c7b3f4ff",
+      "static/js/ui.js": "77e5f000f5e1a1fe028fff32dad97be29ad72b46d753787a19ad36164cb98f27",
+      "static/js/lettura.js": "8d46cfee6c59121932262b35bfe33f1867ae5f7f7a7d4f2c6f3f83fa8f934c07",
+      "static/js/app.js": "c60ab19545fe57a15063af5d0c273c65155520a47ff89b1b749f116e2c7bb6c2",
+      "static/js/account.js": "74256853e630c17c5ac4f33b2cb898351e20cc4f0a4d47fa1e626fbd78a0ba65",
+      "static/style.css": "fefcace756714d571e0126c114649f748bdb96520c94f6b2394cc8dbb9513fb3",
+      "static/index.html": "75bb11827a3680a81db97925d9be6b7448a43e2a5103f40dd3f7ddbf2c112231",
+      "server/editor.py": "5662186a96e8194bfb37f12c57f03703c445aed3d60974b42dfcb7753c8bd4b9",
+      "server/web.py": "4fa905a4cdc02e6b9866fe2cb658a9f19225a17956187d35ca5ea98053d1d903",
+      "server/store.py": "ec6b25e347ab5c432ea4e1a01657d167583f63f10393d669084709dc683f02a8",
+      "server/domain/authoring.py": "bc42796627ca84424576ba189058dd6f37ddbc694d929a6e900fafb0e26dfa94",
+      "server/application/publication.py": "d6a8885720bfa4c7f19d6e43082cdf67ce5a9c1cbee6e0ceffdac0aacf7203a8",
+      "multidiscipline/frontend.py": "564f64ec0dd2ef70be8a9d8d2346a5a735b12f51fde1008df513971c1bf71df9",
+      "multidiscipline/web.py": "889819d39da0753cdea14ea2ffb9abd3408350d212e38d2e1b50af7722cec40d",
+      "multidiscipline/resource_frontend.py": "6220a97ef36a6f390db133ce6a56a868ae3212d65f14a136408045ce931d078c",
+      "multidiscipline/static/discipline.css": "ed05024f6ecb1ae64fbc5bd456bab20c2ef0c54ecfeb646409aaf0f5786088ca",
+      "content/C2.json": "7f2d3cf84a46d5d0086fd9cd6318b923ee073febc110a52fbc8f682edd995b23"
+    },
+    "proposal": {
+      "README.md": "334091ec7ab594c55c2945877f4042da2c8b688bb07f152d714e9bea3547be08",
+      "generate.py": "aa2d421c413b89f1b88182e8c320c60c929d1a8829793f8c2e2c0bafd3b9c31a",
+      "q071-sezioni.svg": "e7a5e7dcd3b275caccaa4eff52b44df6a0b89b07d5edacbc19ca2a482ab13325",
+      "q071-pressione.svg": "8bdbc013aeaf3999d4a9af9250550c722f974780cf87afce6438462648c409c5",
+      "q071-sezioni.png": "5b3ab049996b55363ef91dfe8fd92ba438985e22a431b52f25cb3ce018a1dd96",
+      "q071-pressione.png": "63bdac1a621d1098b9280162c0c45fbfbea7a7a7f5997aea7c6f2b5c4067c223",
+      "calculation.json": "a90bdc1579b5a633ee15aeafa422a18805faeccad72015dbdb18832cdc5d2d64",
+      "q071-pressione.csv": "0e55b6e61456445ce8ad37009c2ae33e328d0b0dc4fb4898a16e44fc02b02e34"
+    }
+  },
+  "scriptSha256": "89ae7a84c3fc82acaae4428bb0957565e1fbe32396816124273219dc97b2b6da",
+  "browser": "158.0.8127.0",
+  "reference": {
+    "id": "C2-Q071",
+    "title": "La pompa mantiene la portata",
+    "base": 1,
+    "head": {
+      "draft": null,
+      "id": "C2-Q071",
+      "live": 1
+    },
+    "blocks": [
+      "formula",
+      "text"
+    ]
+  },
+  "databaseBefore": {
+    "head": {
+      "id": "C2-Q071",
+      "live": 1,
+      "draft": null
+    },
+    "versions": [
+      {
+        "version": 1,
+        "payloadSha256": "89234011a4e2f83a5ecdfa0f862f4fec72a82e087904ae06b5830293ead22007"
+      }
+    ],
+    "headsSha256": "c2f95c51703c28cb5a81c3e8422dae1033c7beced5c42cb6e1978647eaf033f3",
+    "allVersionsSha256": "230b5ea0d8416b143e93cbbd8b35b29ac10f8e64da0f9a68b7a78937f0e0424c",
+    "assets": 0,
+    "counts": {
+      "attempts": 0,
+      "runs": 0,
+      "reads": 0,
+      "lab_events": 0
+    }
+  },
+  "baseline": [
+    {
+      "viewport": {
+        "width": 320,
+        "height": 844
+      },
+      "page": {
+        "clientWidth": 320,
+        "scrollWidth": 320,
+        "overflow": 0
+      },
+      "preview": {
+        "width": 296,
+        "height": 1010.84375,
+        "left": 12,
+        "right": 308,
+        "clientWidth": 294,
+        "scrollWidth": 294,
+        "overflow": 0
+      },
+      "route": "#autore/modifica/C2-Q071"
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "page": {
+        "clientWidth": 390,
+        "scrollWidth": 390,
+        "overflow": 0
+      },
+      "preview": {
+        "width": 361.9375,
+        "height": 843.921875,
+        "left": 14.03125,
+        "right": 375.96875,
+        "clientWidth": 360,
+        "scrollWidth": 360,
+        "overflow": 0
+      },
+      "route": "#autore/modifica/C2-Q071"
+    }
+  ],
+  "preflight": {
+    "count": 1,
+    "errors": [],
+    "saved": false
+  },
+  "previewBase": 1,
+  "proposalAssignedVersion": null,
+  "uploads": [
+    {
+      "file": "q071-sezioni.svg",
+      "src": "/asset/e7a5e7dcd3b275caccaa4eff52b44df6a0b89b07d5edacbc19ca2a482ab13325",
+      "sha256": "e7a5e7dcd3b275caccaa4eff52b44df6a0b89b07d5edacbc19ca2a482ab13325",
+      "bytes": 2190,
+      "caption": "Due prove separate alla stessa scala: raggio iniziale 3 mm e finale 2 mm. Q, L e viscosità sono costanti; la caduta di pressione finale è 81/16 di quella iniziale. Le sezioni non sono due tratti consecutivi dello stesso tubo."
+    },
+    {
+      "file": "q071-pressione.svg",
+      "src": "/asset/8bdbc013aeaf3999d4a9af9250550c722f974780cf87afce6438462648c409c5",
+      "sha256": "8bdbc013aeaf3999d4a9af9250550c722f974780cf87afce6438462648c409c5",
+      "bytes": 8082,
+      "caption": "Rapporto delle cadute di pressione in funzione del rapporto dei raggi, a portata costante. Curva y = x⁻⁴; punto del quesito (2/3; 81/16) e controllo (1; 1). Entrambi gli assi sono adimensionali."
+    }
+  ],
+  "failure": "AssertionError [ERR_ASSERTION]: All student-facing fields and all27 blocks must reach the native author working copy\n+ actual - expected\n... Skipped lines\n\n  {\n    answer: {\n      tolerance: 0.006,\n      type: 'numeric',\n      unit: '',\n...\n    prompt: 'Una pompa mantiene costante la portata di un fluido. Lunghezza del tubo e viscosità non cambiano. Il raggio passa da 3 mm a 2 mm. Assumendo valido il modello di Poiseuille in entrambe le prove, quanto vale il rapporto tra la caduta di pressione finale e quella iniziale, Δp₂/Δp₁?',\n+   review: 'edizione Astra · controlli automatici',\n    section: 'Fluidi in movimento',\n    skill: 'C2-L008',\n    title: 'La pompa mantiene la portata'\n  }\n\n    at file:///workspace/scratch/4b0b9a73354c/review/gold-complete-20261202/preview/preview.mjs:99:9",
+  "temporaryDataRemoved": true,
+  "completedAt": "2026-12-02T16:10:43.754Z"
+}

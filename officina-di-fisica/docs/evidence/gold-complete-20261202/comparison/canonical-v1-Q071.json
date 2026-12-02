@@ -1,0 +1,40 @@
+{
+  "id": "C2-Q071",
+  "kind": "question",
+  "course": "C2",
+  "section": "Fluidi in movimento",
+  "order": 71,
+  "title": "La pompa mantiene la portata",
+  "skill": "C2-L008",
+  "prerequisites": [
+    "C2-L008"
+  ],
+  "version": 1,
+  "blocks": [
+    {
+      "type": "formula",
+      "text": "\\Delta p=8\\eta LQ/(\\pi r^4)\\quad\\Rightarrow\\quad\\Delta p_2/\\Delta p_1=(3/2)^4=81/16\\simeq5{,}06"
+    },
+    {
+      "type": "text",
+      "text": "La pompa deve compensare l’aumento di resistenza del tubo più stretto."
+    }
+  ],
+  "difficulty": 2,
+  "prompt": "Una pompa fornisce portata costante. A parità di lunghezza e viscosità il raggio di un tubo di Poiseuille passa da 3 mm a 2 mm. Quanto vale Δp₂/Δp₁?",
+  "family": "la-pompa-mantiene-la-portata",
+  "answer": {
+    "type": "numeric",
+    "value": 5.0625,
+    "unit": "",
+    "tolerance": 0.006
+  },
+  "hints": [
+    "Ora è Q la grandezza bloccata, non il salto di pressione."
+  ],
+  "error": {
+    "category": "modello",
+    "message": "Scrivi quale variabile è fissata prima di confrontare le due prove.",
+    "target": "lab:C2"
+  }
+}

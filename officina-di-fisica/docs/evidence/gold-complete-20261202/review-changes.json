@@ -1,0 +1,41 @@
+{
+  "scope": "Adoption of distinct review findings in an unversioned editorial proposal; no scientific approval or publication",
+  "oldManifestSha256": "6e671331d53f97a30ccf6e3522a67548a5472d5e499326b85e88dc97d29ad40d",
+  "frozenArchiveSha256": "42e626987484b379a06409a125b9e13ca6d76c674e99713818b1275b6c1b17a9",
+  "changedRecordFields": [
+    "blocks",
+    "prompt"
+  ],
+  "prompt": {
+    "before": "Una pompa mantiene costante la portata di un fluido. Lunghezza del tubo e viscosità non cambiano. Il raggio passa da 3 mm a 2 mm. Assumendo valido il modello di Poiseuille in entrambe le prove, quanto vale il rapporto tra la caduta di pressione finale e quella iniziale, Δp₂/Δp₁?",
+    "after": "Una pompa mantiene una portata positiva e costante di un fluido. Lunghezza del tubo e viscosità non cambiano. Il raggio passa da 3 mm a 2 mm. Assumendo valido il modello di Poiseuille in entrambe le prove, quanto vale il rapporto tra la caduta di pressione finale e quella iniziale, Δp₂/Δp₁?"
+  },
+  "changedBlocks": [
+    {
+      "index": 20,
+      "before": {
+        "type": "text",
+        "text": "Se hai usato 9/4, il quadrato descrive il rapporto inverso delle aree; nel modello di Poiseuille la resistenza dipende dalla quarta potenza. Se hai usato 3/2, hai trattato come lineare una dipendenza che qui non lo è."
+      },
+      "after": {
+        "type": "text",
+        "text": "Se hai usato 9/4, il quadrato descrive il rapporto inverso delle aree; nel modello di Poiseuille la resistenza dipende dalla quarta potenza. Se hai usato 3/2, controlla di non aver trattato come lineare una dipendenza che qui non lo è."
+      }
+    }
+  ],
+  "formulasFiguresAnswerUnchanged": true,
+  "nativeAndSourceGoldFingerprintsIdenticalToPriorRun": true,
+  "measuredFormulaCounts": [
+    9,
+    9
+  ],
+  "allFormulaOverflowZero": true,
+  "correctedScope": "This author preview does not mount step controls; native student practice may render a solution as kind worked. Student consumer of the new solution NOT_RUN.",
+  "guard": "Driver checks measured math box count equals candidate formula count before every overflow check.",
+  "newCandidateSha256": "0d254a9c33389b90b3c409838d39d561dff3fee7c9a0e21a60c062131a74c0a5",
+  "newReportSha256": "afb3e463ae8d397b416bb625299afd81897e13c53d9d7a41dc2f2da851ffc721",
+  "newDriverSha256": "068418fcb653e7b64e1a1446a054b5ee62e63cb4cdfbb9122132fbee1795a7b5",
+  "humanApproval": "NOT_RUN",
+  "publicationAction": "NONE",
+  "runtimeCheckoutRemovedAfterCleanStatus": true
+}

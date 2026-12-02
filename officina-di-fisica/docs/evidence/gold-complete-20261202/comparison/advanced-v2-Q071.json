@@ -1,0 +1,73 @@
+{
+  "id": "C2-Q071",
+  "kind": "question",
+  "course": "C2",
+  "section": "Fluidi in movimento",
+  "order": 71,
+  "title": "La pompa mantiene la portata",
+  "skill": "C2-L008",
+  "prerequisites": [
+    "C2-L008"
+  ],
+  "version": 2,
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Con portata controllata non tengo fissa la pressione: Δp=R_hQ e R_h cresce come r⁻⁴. Nel rapporto restano le quattro potenze del rapporto inverso dei raggi: (3/2)⁴=81/16. Il tubo più stretto richiede una maggiore caduta, coerente con un rapporto superiore a uno."
+    },
+    {
+      "type": "figure",
+      "src": "/asset/07e24f1d9f14e280584501d470bdf7b9d360d7882f8d9b190075f3e8438ce1cd",
+      "text": "Le sezioni circolari iniziali hanno raggi 3 mm e 2 mm nella stessa scala. Per la stessa portata, le barre della caduta di pressione hanno rapporto 81/16; le loro lunghezze condividono una scala propria, distinta da quella dei raggi."
+    },
+    {
+      "type": "formula",
+      "text": "\\Delta p=\\frac{8\\eta LQ}{\\pi r^4}"
+    },
+    {
+      "type": "formula",
+      "text": " \\frac{\\Delta p_B}{\\Delta p_A}=\\left(\\frac{r_A}{r_B}\\right)^4"
+    },
+    {
+      "type": "formula",
+      "text": " \\frac{\\Delta p_B}{\\Delta p_A}=\\frac{81}{16}"
+    },
+    {
+      "type": "text",
+      "text": "16/81 inverte le prove; 9/4 usa solo il quadrato, 3/2 solo la prima potenza. Sedici sarebbe il fattore per un raggio dimezzato, non per 3 mm che diventano 2 mm."
+    }
+  ],
+  "difficulty": 2,
+  "prompt": "Una pompa impone la stessa portata positiva in due tubi confrontati con lunghezza e viscosità uguali. Il raggio passa da 3 mm a 2 mm. Per fluido newtoniano incomprimibile, moto laminare stazionario sviluppato e tubi circolari rigidi aderenti, quanto vale Δp_B/Δp_A?",
+  "family": "la-pompa-mantiene-la-portata",
+  "answer": {
+    "type": "choice",
+    "options": [
+      "81/16",
+      "16/81",
+      "9/4",
+      "3/2",
+      "16"
+    ],
+    "value": "81/16"
+  },
+  "hints": [
+    "Scrivi prima quale grandezza mantiene la pompa e poi scegli il rapporto dei raggi.",
+    "Controlla il risultato nella relazione iniziale, con segni e unità coerenti."
+  ],
+  "error": {
+    "category": "algebra",
+    "message": "16/81 inverte le prove; 9/4 usa solo il quadrato, 3/2 solo la prima potenza. Sedici sarebbe il fattore per un raggio dimezzato, non per 3 mm che diventano 2 mm.",
+    "target": "C2-L008"
+  },
+  "baseVersion": 1,
+  "reuse": [
+    "C6"
+  ],
+  "coverage": [
+    "Raggio alla quarta e inverse",
+    "Resistenza, portata e conversioni",
+    "Potenza e limiti del profilo sviluppato"
+  ],
+  "review": "DRAFT; soluzione d’autore; revisione scientifica indipendente NOT_RUN; approvazione umana NOT_RUN"
+}
