@@ -1,0 +1,1057 @@
+{
+  "schema": "cric.independent-integration-review/1",
+  "observedAtUTC": "2026-12-02 10:58:22 UTC",
+  "reviewer": "/root/verify_launch_learning",
+  "task": "Read-only verification of current PR #366 technical integration prerequisites; no rerun, mutation, merge, or deployment.",
+  "repository": "AndreaMarro/ardesia",
+  "pr": {
+    "number": 366,
+    "url": "https://github.com/AndreaMarro/ardesia/pull/366",
+    "state": "open",
+    "draft": true,
+    "merged": false,
+    "mergeable": true,
+    "mergeable_state": "clean",
+    "head": "feat/cric-resource-learning-20261127",
+    "head_sha": "c3c62503e0c99b4b7d467c36907e44c364aa57e9",
+    "base": "officina-di-fisica",
+    "base_sha": "7c29ccc18ad3b42ceecfca509ef57f786bd2c496",
+    "merge_commit_sha": "df95480f3041cdfdb7a52f94f0dcc5259b473bd3",
+    "changed_files": 108
+  },
+  "git": {
+    "head": {
+      "sha": "c3c62503e0c99b4b7d467c36907e44c364aa57e9",
+      "tree": "3f28f19adb5af444fcb5e692262116294ffd1dff"
+    },
+    "testedMerge": {
+      "sha": "df95480f3041cdfdb7a52f94f0dcc5259b473bd3",
+      "tree": "3f28f19adb5af444fcb5e692262116294ffd1dff",
+      "parents": [
+        "7c29ccc18ad3b42ceecfca509ef57f786bd2c496",
+        "c3c62503e0c99b4b7d467c36907e44c364aa57e9"
+      ]
+    },
+    "headAndTestedMergeTreesIdentical": true,
+    "nativeSubtreesCompared": [
+      {
+        "path": "officina-di-fisica/static",
+        "baseTree": "ce5c24b52e8fccd82c70f53e2137350120388dfa",
+        "headTree": "ce5c24b52e8fccd82c70f53e2137350120388dfa",
+        "identical": true
+      },
+      {
+        "path": "officina-di-fisica/content",
+        "baseTree": "a65d5053d839384a4011e991d8c235ee3b09b213",
+        "headTree": "a65d5053d839384a4011e991d8c235ee3b09b213",
+        "identical": true
+      },
+      {
+        "path": "officina-di-fisica/server",
+        "baseTree": "fab1b19eb1e95b1a8a94faafc5e75ebaad3e3f27",
+        "headTree": "fab1b19eb1e95b1a8a94faafc5e75ebaad3e3f27",
+        "identical": true
+      },
+      {
+        "path": "officina-di-fisica/editorial",
+        "baseTree": "1305fe33624f429db7b88c870c37c88128fa98e4",
+        "headTree": "1305fe33624f429db7b88c870c37c88128fa98e4",
+        "identical": true
+      }
+    ],
+    "changedFiles": [
+      "docs/ops/ARDESIA-RUNLOG.md",
+      "docs/ops/NEXT-SESSION-PROMPT.md",
+      "officina-di-fisica/.gitignore",
+      "officina-di-fisica/.vercelignore",
+      "officina-di-fisica/AGENTS.md",
+      "officina-di-fisica/README.md",
+      "officina-di-fisica/api/index.py",
+      "officina-di-fisica/app.py",
+      "officina-di-fisica/docs/HANDOFF-ASTRA-CLAUDE.md",
+      "officina-di-fisica/docs/LAUNCH-20261202.md",
+      "officina-di-fisica/docs/PRODUCT-TARGET-AND-ACCEPTANCE.md",
+      "officina-di-fisica/docs/RECOVERY-MAP-20261202.md",
+      "officina-di-fisica/docs/RESEARCH-RADAR-20261202.md",
+      "officina-di-fisica/docs/START-HERE-20261202.md",
+      "officina-di-fisica/docs/adaptive-policy.md",
+      "officina-di-fisica/docs/analisi-programmi.md",
+      "officina-di-fisica/docs/discipline-e-convergenza.md",
+      "officina-di-fisica/docs/evidence/collection-continuity-20261202/CI-PUBLICATION-20261202.md",
+      "officina-di-fisica/docs/evidence/collection-continuity-20261202/README.md",
+      "officina-di-fisica/docs/evidence/collection-continuity-20261202/ci/ci46781693121-whitespace-failure.json",
+      "officina-di-fisica/docs/evidence/collection-continuity-20261202/ci/local-whitespace-correction.json",
+      "officina-di-fisica/docs/evidence/collection-continuity-20261202/ci/old-head-long-runs-once.json",
+      "officina-di-fisica/docs/evidence/collection-continuity-20261202/contracts.log",
+      "officina-di-fisica/docs/evidence/collection-continuity-20261202/documentation-links.json",
+      "officina-di-fisica/docs/evidence/collection-continuity-20261202/github-update.md",
+      "officina-di-fisica/docs/evidence/collection-continuity-20261202/green/browser.log",
+      "officina-di-fisica/docs/evidence/collection-continuity-20261202/green/lesson-desktop.png",
+      "officina-di-fisica/docs/evidence/collection-continuity-20261202/green/recovery-390.png",
+      "officina-di-fisica/docs/evidence/collection-continuity-20261202/green/report.json",
+      "officina-di-fisica/docs/evidence/collection-continuity-20261202/intermediate/browser-environment-failure.json",
+      "officina-di-fisica/docs/evidence/collection-continuity-20261202/intermediate/native-clock-reset-assumption.json",
+      "officina-di-fisica/docs/evidence/collection-continuity-20261202/intermediate/reload-before-routing-completed.json",
+      "officina-di-fisica/docs/evidence/collection-continuity-20261202/intermediate/unindexed-reload-assumption.json",
+      "officina-di-fisica/docs/evidence/collection-continuity-20261202/javascript.log",
+      "officina-di-fisica/docs/evidence/collection-continuity-20261202/manifest.json",
+      "officina-di-fisica/docs/evidence/collection-continuity-20261202/native/draft-restored.png",
+      "officina-di-fisica/docs/evidence/collection-continuity-20261202/native/report.json",
+      "officina-di-fisica/docs/evidence/collection-continuity-20261202/python-resources.log",
+      "officina-di-fisica/docs/evidence/collection-continuity-20261202/red/browser.log",
+      "officina-di-fisica/docs/evidence/collection-continuity-20261202/red/lesson-without-return.png",
+      "officina-di-fisica/docs/evidence/collection-continuity-20261202/red/report.json",
+      "officina-di-fisica/docs/evidence/collection-continuity-20261202/remote-ancestry.json",
+      "officina-di-fisica/docs/evidence/collection-continuity-20261202/remote-state.json",
+      "officina-di-fisica/docs/evidence/collection-continuity-20261202/research-source-index.json",
+      "officina-di-fisica/docs/evidence/collection-continuity-20261202/review/close_reference_receipt.md",
+      "officina-di-fisica/docs/evidence/collection-continuity-20261202/review/close_reference_reproduction.mjs",
+      "officina-di-fisica/docs/evidence/collection-continuity-20261202/review/current_context_review.mjs",
+      "officina-di-fisica/docs/evidence/collection-continuity-20261202/review/current_context_review_report.json",
+      "officina-di-fisica/docs/evidence/collection-continuity-20261202/review/independent_review.md",
+      "officina-di-fisica/docs/evidence/resource-learning-5a590742/01-resources.png",
+      "officina-di-fisica/docs/evidence/resource-learning-5a590742/02-reproducible-case.png",
+      "officina-di-fisica/docs/evidence/resource-learning-5a590742/03-collection.png",
+      "officina-di-fisica/docs/evidence/resource-learning-5a590742/04-case-320.png",
+      "officina-di-fisica/docs/evidence/resource-learning-5a590742/05-collection-320.png",
+      "officina-di-fisica/docs/evidence/resource-learning-5a590742/README.md",
+      "officina-di-fisica/docs/evidence/resource-learning-5a590742/architecture-report.json",
+      "officina-di-fisica/docs/evidence/resource-learning-5a590742/manifest.json",
+      "officina-di-fisica/docs/evidence/resource-learning-5a590742/report.json",
+      "officina-di-fisica/docs/identita-visiva.md",
+      "officina-di-fisica/docs/resource-cases.md",
+      "officina-di-fisica/docs/resource-learning-rehearsal-20261127.json",
+      "officina-di-fisica/docs/resource-learning-validation-20261127.json",
+      "officina-di-fisica/examples/discipline/catalog.json",
+      "officina-di-fisica/examples/discipline/courses/rettangoli.json",
+      "officina-di-fisica/multidiscipline/contracts/disciplines-v1.schema.json",
+      "officina-di-fisica/multidiscipline/contracts/paths.json",
+      "officina-di-fisica/multidiscipline/contracts/resource-case-paths.json",
+      "officina-di-fisica/multidiscipline/contracts/resource-cases-v1.schema.json",
+      "officina-di-fisica/multidiscipline/editions.py",
+      "officina-di-fisica/multidiscipline/frontend.py",
+      "officina-di-fisica/multidiscipline/pack.py",
+      "officina-di-fisica/multidiscipline/rational.py",
+      "officina-di-fisica/multidiscipline/resource_cases.py",
+      "officina-di-fisica/multidiscipline/resource_frontend.py",
+      "officina-di-fisica/multidiscipline/static/discipline.css",
+      "officina-di-fisica/multidiscipline/static/js/discipline-esame.js",
+      "officina-di-fisica/multidiscipline/static/js/discipline-grafici.js",
+      "officina-di-fisica/multidiscipline/static/js/discipline-ingresso.js",
+      "officina-di-fisica/multidiscipline/static/js/discipline-pratica.js",
+      "officina-di-fisica/multidiscipline/static/js/discipline.js",
+      "officina-di-fisica/multidiscipline/static/js/risorse-contesto.js",
+      "officina-di-fisica/multidiscipline/static/js/risorse-stato.js",
+      "officina-di-fisica/multidiscipline/static/js/risorse.js",
+      "officina-di-fisica/multidiscipline/static/risorse.css",
+      "officina-di-fisica/multidiscipline/study.py",
+      "officina-di-fisica/multidiscipline/web.py",
+      "officina-di-fisica/tests/browser-architecture.mjs",
+      "officina-di-fisica/tests/browser-discipline.mjs",
+      "officina-di-fisica/tests/browser-resource-native-context.mjs",
+      "officina-di-fisica/tests/browser-resources.mjs",
+      "officina-di-fisica/tests/browser.mjs",
+      "officina-di-fisica/tests/discipline-contracts.test.js",
+      "officina-di-fisica/tests/discipline-grafici.test.js",
+      "officina-di-fisica/tests/resource-context.test.js",
+      "officina-di-fisica/tests/resource-state.test.js",
+      "officina-di-fisica/tests/test_discipline_exports.py",
+      "officina-di-fisica/tests/test_discipline_study.py",
+      "officina-di-fisica/tests/test_rational_steps.py",
+      "officina-di-fisica/tests/test_resource_cases.py",
+      "officina-di-fisica/tests/test_resource_composition.py",
+      "officina-di-fisica/tools/benchmark_discipline.py",
+      "officina-di-fisica/tools/export_discipline.py",
+      "officina-di-fisica/tools/fascicolo_disciplina.py",
+      "officina-di-fisica/tools/package_discipline.py",
+      "officina-di-fisica/tools/package_release.py",
+      "officina-di-fisica/tools/pubblica_statici.py",
+      "officina-di-fisica/tools/verifica_convergenza.py",
+      "officina-di-fisica/vercel.json"
+    ]
+  },
+  "checks": {
+    "endpoint": "https://api.github.com/repos/AndreaMarro/ardesia/commits/c3c62503e0c99b4b7d467c36907e44c364aa57e9/check-runs?per_page=100",
+    "total_count": 31,
+    "returned_count": 31,
+    "allCompletedSuccess": true,
+    "items": [
+      {
+        "id": 143133252253,
+        "name": "PR contract (owner + acceptance + evidence)",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-02T01:11:30Z",
+        "completed_at": "2026-12-02T01:11:44Z",
+        "annotations": 1,
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46785201053/job/143133252253"
+      },
+      {
+        "id": 143126779410,
+        "name": "PR contract (owner + acceptance + evidence)",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-02T00:57:54Z",
+        "completed_at": "2026-12-02T00:58:11Z",
+        "annotations": 1,
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46783305504/job/143126779410"
+      },
+      {
+        "id": 143126376078,
+        "name": "Simulazioni C5 · webkit",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-02T00:57:04Z",
+        "completed_at": "2026-12-02T01:22:06Z",
+        "annotations": 0,
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46783150922/job/143126376078"
+      },
+      {
+        "id": 143126376064,
+        "name": "Simulazioni C3 · chromium",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-02T00:57:04Z",
+        "completed_at": "2026-12-02T01:02:58Z",
+        "annotations": 0,
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46783150922/job/143126376064"
+      },
+      {
+        "id": 143126376003,
+        "name": "Simulazioni C5 · chromium",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-02T00:57:03Z",
+        "completed_at": "2026-12-02T01:02:21Z",
+        "annotations": 0,
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46783150922/job/143126376003"
+      },
+      {
+        "id": 143126375789,
+        "name": "Simulazioni C4 · chromium",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-02T00:57:03Z",
+        "completed_at": "2026-12-02T01:00:57Z",
+        "annotations": 0,
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46783150922/job/143126375789"
+      },
+      {
+        "id": 143126375693,
+        "name": "Simulazioni C4 · webkit",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-02T00:57:03Z",
+        "completed_at": "2026-12-02T01:17:58Z",
+        "annotations": 0,
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46783150922/job/143126375693"
+      },
+      {
+        "id": 143126375675,
+        "name": "Simulazioni C2 · webkit",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-02T00:57:03Z",
+        "completed_at": "2026-12-02T01:29:08Z",
+        "annotations": 0,
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46783150922/job/143126375675"
+      },
+      {
+        "id": 143126375581,
+        "name": "Simulazioni C1 · chromium",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-02T00:57:03Z",
+        "completed_at": "2026-12-02T01:02:50Z",
+        "annotations": 0,
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46783150922/job/143126375581"
+      },
+      {
+        "id": 143126375575,
+        "name": "Simulazioni C2 · chromium",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-02T00:57:03Z",
+        "completed_at": "2026-12-02T01:03:48Z",
+        "annotations": 0,
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46783150922/job/143126375575"
+      },
+      {
+        "id": 143126375486,
+        "name": "Simulazioni C6 · webkit",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-02T00:57:03Z",
+        "completed_at": "2026-12-02T00:59:27Z",
+        "annotations": 0,
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46783150922/job/143126375486"
+      },
+      {
+        "id": 143126375381,
+        "name": "Simulazioni C6 · chromium",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-02T00:57:03Z",
+        "completed_at": "2026-12-02T00:58:56Z",
+        "annotations": 0,
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46783150922/job/143126375381"
+      },
+      {
+        "id": 143126375372,
+        "name": "Simulazioni C1 · webkit",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-02T00:57:03Z",
+        "completed_at": "2026-12-02T01:01:47Z",
+        "annotations": 0,
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46783150922/job/143126375372"
+      },
+      {
+        "id": 143126375300,
+        "name": "Simulazioni C3 · webkit",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-02T00:57:03Z",
+        "completed_at": "2026-12-02T01:17:46Z",
+        "annotations": 0,
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46783150922/job/143126375300"
+      },
+      {
+        "id": 143126375170,
+        "name": "collaudo",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-02T00:57:03Z",
+        "completed_at": "2026-12-02T01:09:29Z",
+        "annotations": 0,
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46783150922/job/143126375170"
+      },
+      {
+        "id": 143126372422,
+        "name": "evidence",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-02T00:57:02Z",
+        "completed_at": "2026-12-02T01:53:57Z",
+        "annotations": 0,
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46783150929/job/143126372422"
+      },
+      {
+        "id": 143126247876,
+        "name": "PR contract (owner + acceptance + evidence)",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-02T00:56:46Z",
+        "completed_at": "2026-12-02T00:57:03Z",
+        "annotations": 1,
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46783150934/job/143126247876"
+      },
+      {
+        "id": 143126245805,
+        "name": "Struttura del metodo e integrità dei contenuti",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-02T00:56:46Z",
+        "completed_at": "2026-12-02T00:57:19Z",
+        "annotations": 0,
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46783151078/job/143126245805"
+      },
+      {
+        "id": 143126245487,
+        "name": "study-api (HTTP + shared Core)",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-02T00:56:46Z",
+        "completed_at": "2026-12-02T01:00:21Z",
+        "annotations": 1,
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46783150926/job/143126245487"
+      },
+      {
+        "id": 143126245396,
+        "name": "studio (typecheck + test + build)",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-02T00:56:46Z",
+        "completed_at": "2026-12-02T01:00:10Z",
+        "annotations": 1,
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46783150926/job/143126245396"
+      },
+      {
+        "id": 143126245383,
+        "name": "engine (pytest)",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-02T00:56:45Z",
+        "completed_at": "2026-12-02T00:58:55Z",
+        "annotations": 1,
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46783150926/job/143126245383"
+      },
+      {
+        "id": 143126245373,
+        "name": "study-mcp (official SDK stdio + HTTP)",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-02T00:56:46Z",
+        "completed_at": "2026-12-02T00:57:23Z",
+        "annotations": 1,
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46783150926/job/143126245373"
+      },
+      {
+        "id": 143126245338,
+        "name": "hygiene (NUL + secrets + boundary + whitespace)",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-02T00:56:46Z",
+        "completed_at": "2026-12-02T00:58:39Z",
+        "annotations": 1,
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46783150926/job/143126245338"
+      },
+      {
+        "id": 143126245301,
+        "name": "web (typecheck + test + build)",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-02T00:56:46Z",
+        "completed_at": "2026-12-02T01:02:36Z",
+        "annotations": 1,
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46783150926/job/143126245301"
+      },
+      {
+        "id": 143126245112,
+        "name": "percorso (windows-2025, firefox, firefox)",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-02T00:56:46Z",
+        "completed_at": "2026-12-02T00:57:39Z",
+        "annotations": 0,
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46783150944/job/143126245112"
+      },
+      {
+        "id": 143126245094,
+        "name": "percorso (windows-2025, edge, msedge)",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-02T00:56:46Z",
+        "completed_at": "2026-12-02T00:59:10Z",
+        "annotations": 0,
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46783150944/job/143126245094"
+      },
+      {
+        "id": 143126245083,
+        "name": "percorso (ubuntu-24.04, chromium, chromium, --webgl)",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-02T00:56:46Z",
+        "completed_at": "2026-12-02T00:58:01Z",
+        "annotations": 0,
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46783150944/job/143126245083"
+      },
+      {
+        "id": 143126245062,
+        "name": "percorso (ubuntu-24.04, firefox, firefox)",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-02T00:56:46Z",
+        "completed_at": "2026-12-02T01:07:46Z",
+        "annotations": 0,
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46783150944/job/143126245062"
+      },
+      {
+        "id": 143126245032,
+        "name": "marketing",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-02T00:56:46Z",
+        "completed_at": "2026-12-02T00:59:48Z",
+        "annotations": 1,
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46783151063/job/143126245032"
+      },
+      {
+        "id": 143126244857,
+        "name": "e2e golden path (advisory)",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-02T00:56:46Z",
+        "completed_at": "2026-12-02T00:59:52Z",
+        "annotations": 1,
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46783150926/job/143126244857"
+      },
+      {
+        "id": 143126244623,
+        "name": "percorso (macos-15, webkit, webkit)",
+        "status": "completed",
+        "conclusion": "success",
+        "started_at": "2026-12-02T00:56:49Z",
+        "completed_at": "2026-12-02T00:57:43Z",
+        "annotations": 1,
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46783150944/job/143126244623"
+      }
+    ],
+    "legacyStatuses": {
+      "statuses": []
+    }
+  },
+  "workflows": [
+    {
+      "id": 46785201053,
+      "name": "pr-contract",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 46783305504,
+      "name": "pr-contract",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 46783150929,
+      "name": "Cric corpus engineering",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 46783150934,
+      "name": "pr-contract",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 46783151078,
+      "name": "Officina V2 - Controlli didattici",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 46783150944,
+      "name": "Officina HTTPS multipiattaforma",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 46783151063,
+      "name": "marketing-static",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 46783150926,
+      "name": "ci",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 46783150922,
+      "name": "Officina di Fisica",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "longRuns": [
+    {
+      "id": 46783150922,
+      "name": "Officina di Fisica",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "c3c62503e0c99b4b7d467c36907e44c364aa57e9",
+      "run_attempt": 1,
+      "event": "pull_request",
+      "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/46783150922",
+      "created_at": "2026-12-02T00:56:43Z",
+      "run_started_at": "2026-12-02T00:56:43Z",
+      "updated_at": "2026-12-02T01:29:09Z",
+      "path": ".github/workflows/officina-di-fisica.yml",
+      "jobs": [
+        {
+          "id": 143126375170,
+          "name": "collaudo",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 143126375300,
+          "name": "Simulazioni C3 · webkit",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 143126375372,
+          "name": "Simulazioni C1 · webkit",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 143126375381,
+          "name": "Simulazioni C6 · chromium",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 143126375486,
+          "name": "Simulazioni C6 · webkit",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 143126375575,
+          "name": "Simulazioni C2 · chromium",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 143126375581,
+          "name": "Simulazioni C1 · chromium",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 143126375675,
+          "name": "Simulazioni C2 · webkit",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 143126375693,
+          "name": "Simulazioni C4 · webkit",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 143126375789,
+          "name": "Simulazioni C4 · chromium",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 143126376003,
+          "name": "Simulazioni C5 · chromium",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 143126376064,
+          "name": "Simulazioni C3 · chromium",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 143126376078,
+          "name": "Simulazioni C5 · webkit",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "logURL": "https://github.com/AndreaMarro/ardesia/actions/runs/46783150922/job/143126375170",
+      "proof": [
+        {
+          "line": 105,
+          "text": "2026-12-02T00:57:05.9708126Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --filter=blob:none --depth=1 origin +df95480f3041cdfdb7a52f94f0dcc5259b473bd3:refs/remotes/pull/366/merge"
+        },
+        {
+          "line": 107,
+          "text": "2026-12-02T00:57:06.5642726Z  * [new ref]         df95480f3041cdfdb7a52f94f0dcc5259b473bd3 -> pull/366/merge"
+        },
+        {
+          "line": 240,
+          "text": "2026-12-02T00:57:15.0606984Z [command]/usr/bin/git log -1 --format=%H"
+        },
+        {
+          "line": 241,
+          "text": "2026-12-02T00:57:15.0645272Z df95480f3041cdfdb7a52f94f0dcc5259b473bd3"
+        },
+        {
+          "line": 2160,
+          "text": "2026-12-02T00:57:38.5772598Z # tests 291"
+        },
+        {
+          "line": 2162,
+          "text": "2026-12-02T00:57:38.5772970Z # pass 291"
+        },
+        {
+          "line": 2163,
+          "text": "2026-12-02T00:57:38.5773154Z # fail 0"
+        },
+        {
+          "line": 2189,
+          "text": "2026-12-02T00:57:40.7862194Z # fail 0"
+        },
+        {
+          "line": 2307,
+          "text": "2026-12-02T00:58:15.3962816Z Ran 102 tests in 34.373s"
+        },
+        {
+          "line": 3554,
+          "text": "2026-12-02T01:01:15.3262871Z   \"status\": \"PASS\","
+        },
+        {
+          "line": 3569,
+          "text": "2026-12-02T01:01:19.7807652Z   \"status\": \"PASS\","
+        },
+        {
+          "line": 3641,
+          "text": "2026-12-02T01:09:18.5787633Z officina-di-fisica.zip: OK"
+        },
+        {
+          "line": 3644,
+          "text": "2026-12-02T01:09:18.5886179Z   name: officina-df95480f3041cdfdb7a52f94f0dcc5259b473bd3"
+        },
+        {
+          "line": 3662,
+          "text": "2026-12-02T01:09:19.0944539Z Uploading artifact: officina-df95480f3041cdfdb7a52f94f0dcc5259b473bd3.zip"
+        },
+        {
+          "line": 3672,
+          "text": "2026-12-02T01:09:21.6359688Z Artifact officina-df95480f3041cdfdb7a52f94f0dcc5259b473bd3 successfully finalized. Artifact ID 15559265955"
+        },
+        {
+          "line": 3673,
+          "text": "2026-12-02T01:09:21.6361174Z Artifact officina-df95480f3041cdfdb7a52f94f0dcc5259b473bd3 has been successfully uploaded! Final size is 41161363 bytes. Artifact ID is 15559265955"
+        },
+        {
+          "line": 3674,
+          "text": "2026-12-02T01:09:21.6367256Z Artifact download URL: https://github.com/AndreaMarro/ardesia/actions/runs/46783150922/artifacts/15559265955"
+        }
+      ],
+      "excerpts": [
+        {
+          "from": 3550,
+          "to": 3580,
+          "lines": [
+            "2026-12-02T01:00:36.5128484Z     }",
+            "2026-12-02T01:00:36.5128789Z   ]",
+            "2026-12-02T01:00:36.5129106Z }",
+            "2026-12-02T01:01:15.3262480Z {",
+            "2026-12-02T01:01:15.3262871Z   \"status\": \"PASS\",",
+            "2026-12-02T01:01:15.3263297Z   \"checks\": [",
+            "2026-12-02T01:01:15.3264428Z     \"Free tool, keyboard parameters, 2D view and presentation controls without prediction gating\",",
+            "2026-12-02T01:01:15.3265683Z     \"Self-contained model case reopens with identical parameters, time and view in a second browser context\",",
+            "2026-12-02T01:01:15.3266514Z     \"Public resource case is usable before login, with account access required for personal saves\",",
+            "2026-12-02T01:01:15.3267287Z     \"Saved case persists across navigation/reload; a different account cannot read its private record\",",
+            "2026-12-02T01:01:15.3268631Z     \"Collection → lesson → example → native practice → wrong answer → recovery → exact live case; reload and browser history preserve the reference without granting access\",",
+            "2026-12-02T01:01:15.3269924Z     \"Teacher collection persists, shares only intended content, and student opens the same case and its real lesson\",",
+            "2026-12-02T01:01:15.3270859Z     \"Revocation denies the old shared collection and reactivation creates a different token\",",
+            "2026-12-02T01:01:15.3271691Z     \"Logout in another tab removes private collection and saved-case content from existing tabs\",",
+            "2026-12-02T01:01:15.3276158Z     \"320/390px layouts and WCAG automated audits; ledger unchanged by tool/collection/reading navigation, with only explicit native practice recorded\"",
+            "2026-12-02T01:01:15.3277033Z   ],",
+            "2026-12-02T01:01:15.3277265Z   \"audits\": 7",
+            "2026-12-02T01:01:15.3277463Z }",
+            "2026-12-02T01:01:19.7807356Z {",
+            "2026-12-02T01:01:19.7807652Z   \"status\": \"PASS\",",
+            "2026-12-02T01:01:19.7807993Z   \"checks\": [",
+            "2026-12-02T01:01:19.7808948Z     \"C1-Q027 starts through the UI; answer -2 opens the 7 s formative recovery, indexes /0 and preserves case reference plus local recovery on reload\",",
+            "2026-12-02T01:01:19.7810434Z     \"C2-Q071 numeric draft → native LAB3D-04 → Torna all’attività preserves value, full origin/query and authorized run without submitting\",",
+            "2026-12-02T01:01:19.7811623Z     \"Guest is denied the run (401) and another account is denied it (404); the same guest can reopen only the public model case\",",
+            "2026-12-02T01:01:19.7812610Z     \"Deliberate mast Risorse → search → new material → new practice clears the prior reference without reloading the app\"",
+            "2026-12-02T01:01:19.7813181Z   ]",
+            "2026-12-02T01:01:19.7813360Z }",
+            "2026-12-02T01:01:28.0759494Z PASS · chromium-desktop · WebGL2 · 3 stati accessibili controllati.",
+            "2026-12-02T01:01:33.3986888Z PASS · chromium-stretto · 2D · 3 stati accessibili controllati.",
+            "2026-12-02T01:01:40.7253257Z PASS · webkit-desktop · 2D · 3 stati accessibili controllati.",
+            "2026-12-02T01:01:47.0984947Z PASS · webkit-mobile · 2D · 3 stati accessibili controllati."
+          ]
+        },
+        {
+          "from": 3662,
+          "to": 3675,
+          "lines": [
+            "2026-12-02T01:09:19.0944539Z Uploading artifact: officina-df95480f3041cdfdb7a52f94f0dcc5259b473bd3.zip",
+            "2026-12-02T01:09:19.0985487Z Beginning upload of artifact content to blob storage",
+            "2026-12-02T01:09:20.2689086Z Uploaded bytes 8388608",
+            "2026-12-02T01:09:20.5042224Z Uploaded bytes 16777216",
+            "2026-12-02T01:09:20.7619805Z Uploaded bytes 25165824",
+            "2026-12-02T01:09:20.7976088Z Uploaded bytes 33554432",
+            "2026-12-02T01:09:21.0900615Z Uploaded bytes 41161363",
+            "2026-12-02T01:09:21.1524785Z Finished uploading artifact content to blob storage!",
+            "2026-12-02T01:09:21.1537210Z SHA256 digest of uploaded artifact is 2fcbf4600b270ef5c1fb8a17598dc291490b1d43debe66ce40f936d8a7c57674",
+            "2026-12-02T01:09:21.1539448Z Finalizing artifact upload",
+            "2026-12-02T01:09:21.6359688Z Artifact officina-df95480f3041cdfdb7a52f94f0dcc5259b473bd3 successfully finalized. Artifact ID 15559265955",
+            "2026-12-02T01:09:21.6361174Z Artifact officina-df95480f3041cdfdb7a52f94f0dcc5259b473bd3 has been successfully uploaded! Final size is 41161363 bytes. Artifact ID is 15559265955",
+            "2026-12-02T01:09:21.6367256Z Artifact download URL: https://github.com/AndreaMarro/ardesia/actions/runs/46783150922/artifacts/15559265955",
+            "2026-12-02T01:09:21.6554891Z ##[group]Run python3 tools/verifica_pdf.py"
+          ]
+        }
+      ],
+      "artifact": {
+        "id": 15559265955,
+        "name": "officina-df95480f3041cdfdb7a52f94f0dcc5259b473bd3",
+        "bytes": 41161363,
+        "sha256": "2fcbf4600b270ef5c1fb8a17598dc291490b1d43debe66ce40f936d8a7c57674",
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46783150922/artifacts/15559265955"
+      }
+    },
+    {
+      "id": 46783150929,
+      "name": "Cric corpus engineering",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "c3c62503e0c99b4b7d467c36907e44c364aa57e9",
+      "run_attempt": 1,
+      "event": "pull_request",
+      "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/46783150929",
+      "created_at": "2026-12-02T00:56:43Z",
+      "run_started_at": "2026-12-02T00:56:43Z",
+      "updated_at": "2026-12-02T01:53:57Z",
+      "path": ".github/workflows/cric-corpus.yml",
+      "jobs": [
+        {
+          "id": 143126372422,
+          "name": "evidence",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "logURL": "https://github.com/AndreaMarro/ardesia/actions/runs/46783150929/job/143126372422",
+      "proof": [
+        {
+          "line": 240,
+          "text": "2026-12-02T00:57:17.2341859Z HEAD is now at df95480 Merge c3c62503e0c99b4b7d467c36907e44c364aa57e9 into 7c29ccc18ad3b42ceecfca509ef57f786bd2c496"
+        },
+        {
+          "line": 242,
+          "text": "2026-12-02T00:57:17.2491717Z [command]/usr/bin/git log -1 --format=%H"
+        },
+        {
+          "line": 1319,
+          "text": "2026-12-02T01:11:03.5147770Z Ran 924 tests in 796.730s"
+        },
+        {
+          "line": 1322,
+          "text": "2026-12-02T01:14:15.5187899Z {\"batches\":206,\"browserCases\":9936,\"humanApproval\":\"NOT_RUN\",\"newlyPublished\":0,\"revisedDrafts\":3312}"
+        },
+        {
+          "line": 11783,
+          "text": "2026-12-02T01:53:42.8829852Z {\"batches\":219,\"workers\":4,\"reused\":0,\"rendered\":219,\"failed\":0,\"registrySha256\":\"e83e2ca0ef40f4d02f881d992c3b349d2f771ab00d7b0bdec7c81fad99d7e308\"}"
+        },
+        {
+          "line": 11794,
+          "text": "2026-12-02T01:53:49.8993974Z {'draftSourcesInRelease': 0, 'draftFiguresInRelease': 0}"
+        },
+        {
+          "line": 11836,
+          "text": "2026-12-02T01:53:55.3054166Z Artifact download URL: https://github.com/AndreaMarro/ardesia/actions/runs/46783150929/artifacts/15561586449"
+        }
+      ],
+      "excerpts": [
+        {
+          "from": 238,
+          "to": 245,
+          "lines": [
+            "2026-12-02T00:57:17.2340856Z Turn off this advice by setting config variable advice.detachedHead to false",
+            "2026-12-02T00:57:17.2341329Z ",
+            "2026-12-02T00:57:17.2341859Z HEAD is now at df95480 Merge c3c62503e0c99b4b7d467c36907e44c364aa57e9 into 7c29ccc18ad3b42ceecfca509ef57f786bd2c496",
+            "2026-12-02T00:57:17.2445286Z ##[endgroup]",
+            "2026-12-02T00:57:17.2491717Z [command]/usr/bin/git log -1 --format=%H",
+            "2026-12-02T00:57:17.2518085Z df95480f3041cdfdb7a52f94f0dcc5259b473bd3",
+            "2026-12-02T00:57:17.2526980Z ##[group]Removing auth",
+            "2026-12-02T00:57:17.2527613Z Removing SSH command configuration"
+          ]
+        },
+        {
+          "from": 1316,
+          "to": 1323,
+          "lines": [
+            "2026-12-02T01:11:03.5146041Z test_sixteen_statements_have_independent_results (test_vector_sum.VectorSum.test_sixteen_statements_have_independent_results) ... ok",
+            "2026-12-02T01:11:03.5146806Z ",
+            "2026-12-02T01:11:03.5147167Z ----------------------------------------------------------------------",
+            "2026-12-02T01:11:03.5147770Z Ran 924 tests in 796.730s",
+            "2026-12-02T01:11:03.5147934Z ",
+            "2026-12-02T01:11:03.5148029Z OK",
+            "2026-12-02T01:14:15.5187899Z {\"batches\":206,\"browserCases\":9936,\"humanApproval\":\"NOT_RUN\",\"newlyPublished\":0,\"revisedDrafts\":3312}",
+            "2026-12-02T01:14:36.4077500Z {\"drafts\":3329,\"unchangedPublished\":991}"
+          ]
+        },
+        {
+          "from": 11824,
+          "to": 11837,
+          "lines": [
+            "2026-12-02T01:53:52.8652083Z Uploaded bytes 50331648",
+            "2026-12-02T01:53:53.1954913Z Uploaded bytes 58720256",
+            "2026-12-02T01:53:53.5277437Z Uploaded bytes 67108864",
+            "2026-12-02T01:53:53.8755050Z Uploaded bytes 75497472",
+            "2026-12-02T01:53:54.2415962Z Uploaded bytes 83886080",
+            "2026-12-02T01:53:54.5950994Z Uploaded bytes 92274688",
+            "2026-12-02T01:53:54.9084158Z Uploaded bytes 99474528",
+            "2026-12-02T01:53:54.9272171Z Finished uploading artifact content to blob storage!",
+            "2026-12-02T01:53:54.9284965Z SHA256 digest of uploaded artifact is 6c0d7561f7dfa18499c8f231f3718f3c3dcd9bd90240b1244b77c0edc811ef63",
+            "2026-12-02T01:53:54.9287121Z Finalizing artifact upload",
+            "2026-12-02T01:53:55.3048571Z Artifact cric-corpus-df95480f3041cdfdb7a52f94f0dcc5259b473bd3 successfully finalized. Artifact ID 15561586449",
+            "2026-12-02T01:53:55.3049684Z Artifact cric-corpus-df95480f3041cdfdb7a52f94f0dcc5259b473bd3 has been successfully uploaded! Final size is 99474528 bytes. Artifact ID is 15561586449",
+            "2026-12-02T01:53:55.3054166Z Artifact download URL: https://github.com/AndreaMarro/ardesia/actions/runs/46783150929/artifacts/15561586449",
+            "2026-12-02T01:53:55.3312900Z Post job cleanup."
+          ]
+        }
+      ],
+      "artifact": {
+        "id": 15561586449,
+        "name": "cric-corpus-df95480f3041cdfdb7a52f94f0dcc5259b473bd3",
+        "bytes": 99474528,
+        "sha256": "6c0d7561f7dfa18499c8f231f3718f3c3dcd9bd90240b1244b77c0edc811ef63",
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46783150929/artifacts/15561586449"
+      }
+    }
+  ],
+  "reviews": {
+    "reviews": []
+  },
+  "reviewThreads": {
+    "review_threads": []
+  },
+  "repositoryMergeSettings": {
+    "full_name": "AndreaMarro/ardesia",
+    "default_branch": "main",
+    "archived": false,
+    "disabled": false,
+    "allow_merge_commit": true,
+    "allow_squash_merge": true,
+    "allow_rebase_merge": false,
+    "permissions": {
+      "admin": true,
+      "maintain": true,
+      "push": true,
+      "triage": true,
+      "pull": true
+    }
+  },
+  "branchPolicy": {
+    "name": "officina-di-fisica",
+    "sha": "7c29ccc18ad3b42ceecfca509ef57f786bd2c496",
+    "protected": false,
+    "protection": {
+      "enabled": false,
+      "required_status_checks": {
+        "enforcement_level": "off",
+        "contexts": [],
+        "checks": []
+      }
+    },
+    "administrationProtectionEndpoint": {
+      "error": "GitHub API error 403: {\"message\":\"Resource not accessible by integration\",\"documentation_url\":\"https://docs.github.com/rest/branches/branch-protection#get-branch-protection\",\"status\":\"403\"}",
+      "error_code": "FORBIDDEN",
+      "error_data": {
+        "message": "Resource not accessible by integration",
+        "documentation_url": "https://docs.github.com/rest/branches/branch-protection#get-branch-protection",
+        "status": "403"
+      }
+    },
+    "rulesets": [
+      {
+        "id": 19704622,
+        "name": "archive convergence 20260724 immutable",
+        "target": "branch",
+        "source_type": "Repository",
+        "source": "AndreaMarro/ardesia",
+        "enforcement": "active",
+        "conditions": {
+          "ref_name": {
+            "exclude": [],
+            "include": [
+              "refs/heads/archive/convergence-20260724-8a3fc6a"
+            ]
+          }
+        },
+        "rules": [
+          {
+            "type": "deletion"
+          },
+          {
+            "type": "non_fast_forward"
+          },
+          {
+            "type": "update"
+          }
+        ],
+        "node_id": "RRS_lACqUmVwb3NpdG9yec5L1j2VzgEsqy4",
+        "created_at": "2026-07-24T21:14:08.848+02:00",
+        "updated_at": "2026-07-24T21:14:08.878+02:00",
+        "bypass_actors": [],
+        "current_user_can_bypass": "never",
+        "_links": {
+          "self": {
+            "href": "https://api.github.com/repos/AndreaMarro/ardesia/rulesets/19704622"
+          },
+          "html": {
+            "href": "https://github.com/AndreaMarro/ardesia/rules/19704622"
+          }
+        }
+      },
+      {
+        "id": 19595201,
+        "name": "founder tags immutable",
+        "target": "tag",
+        "source_type": "Repository",
+        "source": "AndreaMarro/ardesia",
+        "enforcement": "active",
+        "conditions": {
+          "ref_name": {
+            "exclude": [],
+            "include": [
+              "refs/tags/founder-*"
+            ]
+          }
+        },
+        "rules": [
+          {
+            "type": "deletion"
+          },
+          {
+            "type": "non_fast_forward"
+          }
+        ],
+        "node_id": "RRS_lACqUmVwb3NpdG9yec5L1j2VzgEq_8E",
+        "created_at": "2026-07-23T04:14:55.799+02:00",
+        "updated_at": "2026-07-23T04:14:55.817+02:00",
+        "bypass_actors": [],
+        "current_user_can_bypass": "never",
+        "_links": {
+          "self": {
+            "href": "https://api.github.com/repos/AndreaMarro/ardesia/rulesets/19595201"
+          },
+          "html": {
+            "href": "https://github.com/AndreaMarro/ardesia/rules/19595201"
+          }
+        }
+      }
+    ],
+    "visibleRulesetsApplicableToCanonicalBranch": false
+  },
+  "scientificEditorialBoundary": {
+    "humanApproval": "NOT_RUN",
+    "newlyPublished": 0,
+    "revisedDrafts": 3312,
+    "unchangedPublished": 991,
+    "previewBatches": 219,
+    "rendered": 219,
+    "failed": 0,
+    "registrySha256": "e83e2ca0ef40f4d02f881d992c3b349d2f771ab00d7b0bdec7c81fad99d7e308",
+    "draftSourcesInRelease": 0,
+    "draftFiguresInRelease": 0
+  },
+  "decision": {
+    "recommendation": "Eligible for ordinary authorized code integration into officina-di-fisica at the reviewed exact head/base, after the GitHub draft-to-ready transition. No concrete technical blocker observed.",
+    "requiredBeforeMerge": [
+      "Re-read current head and base, because this is a snapshot.",
+      "Use ordinary supported merge with the expected head; no admin bypass, force, gate weakening, or publication of DRAFT content."
+    ],
+    "requiredAfterMerge": [
+      "Verify resulting canonical commit and tree, then post-merge canonical consumer checks before reporting canonical integration as verified."
+    ],
+    "limitations": [
+      "Read-only review of observed checks and logs, not a fresh local rerun or comprehensive re-review of all 108 changed files.",
+      "Protection administration endpoint is inaccessible to this integration (403). Public branch metadata and both visible ruleset conditions show no rule applying to officina-di-fisica.",
+      "GitHub reviews and inline threads are empty; existing scoped independent review is stored in the repository and its two findings were resolved.",
+      "This does not certify publication approval, human learning effectiveness, complete launch readiness, checkout/payment operation, actual external MCP hosts, or deployment.",
+      "Four remaining UX improvements and commercial/editorial launch criteria remain documented P0 work, not newly discovered blockers to this code increment."
+    ]
+  },
+  "sources": {
+    "pr": "https://github.com/AndreaMarro/ardesia/pull/366",
+    "rootAgents": "https://github.com/AndreaMarro/ardesia/blob/c3c62503e0c99b4b7d467c36907e44c364aa57e9/AGENTS.md",
+    "productAgents": "https://github.com/AndreaMarro/ardesia/blob/c3c62503e0c99b4b7d467c36907e44c364aa57e9/officina-di-fisica/AGENTS.md",
+    "mandate": "https://github.com/AndreaMarro/ardesia/blob/c3c62503e0c99b4b7d467c36907e44c364aa57e9/officina-di-fisica/docs/LAUNCH-20261202.md",
+    "existingReview": "https://github.com/AndreaMarro/ardesia/blob/c3c62503e0c99b4b7d467c36907e44c364aa57e9/officina-di-fisica/docs/evidence/collection-continuity-20261202/review/independent_review.md",
+    "headGit": "https://api.github.com/repos/AndreaMarro/ardesia/git/commits/c3c62503e0c99b4b7d467c36907e44c364aa57e9",
+    "mergeGit": "https://api.github.com/repos/AndreaMarro/ardesia/git/commits/df95480f3041cdfdb7a52f94f0dcc5259b473bd3",
+    "canonicalBranch": "https://api.github.com/repos/AndreaMarro/ardesia/branches/officina-di-fisica",
+    "rulesets": "https://api.github.com/repos/AndreaMarro/ardesia/rulesets"
+  }
+}

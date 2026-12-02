@@ -282,3 +282,5 @@ await import('./browser-resources.mjs');
 // Guard the composed native checkpoint and unsent-draft detour as part of the
 // same product CI, with an independent disposable database and report.
 await import('./browser-resource-native-context.mjs');
+// Mobile free-bench usability uses its own disposable server and data.
+await import('./browser-resource-usability.mjs');

@@ -1,0 +1,605 @@
+{
+  "schema": "cric.live-bench-usability-evidence/1",
+  "assembled_at_utc": "2026-12-02T11:30:08.460866+00:00",
+  "repository": "AndreaMarro/ardesia",
+  "base_commit": "dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e",
+  "branch": "fix/cric-live-bench-20261202",
+  "working_tree_head_at_receipt": "dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e",
+  "publication": {
+    "state": "LOCAL_UNPUBLISHED_AT_RECEIPT",
+    "new_remote_head": null,
+    "new_pull_request": null,
+    "new_ci_result": "NOT_OBSERVED",
+    "issue": "https://github.com/AndreaMarro/ardesia/issues/367",
+    "instruction": "Associate the eventual new head/PR and read its actual checks; do not transfer the base CI results to this working-tree patch."
+  },
+  "hash_policy": {
+    "algorithm": "SHA-256",
+    "artifacts_root": "officina-di-fisica/docs/evidence/live-bench-usability-20261202",
+    "source_paths_root": "repository",
+    "manifest_excludes_itself": true,
+    "self_reference": false,
+    "scope": "Artifacts physically present at assembly; original report summaries may mention scratch logs that are not copied."
+  },
+  "provenance": {
+    "reviewer_observed": {
+      "observer": "trace_collection_continuity",
+      "methods": [
+        "read current runtime diff against base and test source",
+        "read preserved raw reports",
+        "compare runtime fingerprints to final green report",
+        "compare protected paths to base",
+        "isolated Chromium accessibility-tree counterexample for hidden aria-describedby",
+        "inspect second-attempt mobile screenshot before the ARIA-only fix"
+      ],
+      "independently_executed_complete_suites": [],
+      "review": "review.md"
+    },
+    "coordinator_reported_validation": [
+      {
+        "suite": "npm test",
+        "status": "PASS",
+        "tests": 291,
+        "raw_log_in_dossier": null
+      },
+      {
+        "suite": "contracts",
+        "status": "PASS",
+        "typescript_compilation": "PASS",
+        "tests": 2,
+        "raw_log_in_dossier": null
+      },
+      {
+        "suite": "Python resources/composition",
+        "status": "PASS",
+        "tests": 16,
+        "composition_refs": [
+          "7c29ccc18ad3b42ceecfca509ef57f786bd2c496",
+          "4e9a37eb120b2bd4a4c8876f5dc52d6471cfd7aa"
+        ],
+        "scope": "Hook compatibility and JavaScript syntax on pinned native sources; not advanced-runtime or scientific validation.",
+        "raw_log_in_dossier": null
+      }
+    ],
+    "raw_browser_reports": [
+      {
+        "path": "red/resource-usability-report.json",
+        "status": "FAIL",
+        "reported_head": "dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e",
+        "started_at": "2026-12-02T11:12:47.984Z",
+        "completed_at": "2026-12-02T11:12:52.985Z",
+        "check_count": 21,
+        "failed_checks": [
+          "LAB3D-04 at 320px: radius and scene within a single mobile working area",
+          "LAB3D-04 at 320px: readable diagram text with local keyboard scrolling",
+          "LAB3D-04 at 320px: one complete accessible instant caption",
+          "LAB3D-04 at 320px: free use has no guided progress or page overflow",
+          "LAB3D-04 at 390px: radius and scene within a single mobile working area",
+          "LAB3D-04 at 390px: readable diagram text with local keyboard scrolling",
+          "LAB3D-04 at 390px: one complete accessible instant caption",
+          "LAB3D-04 at 390px: free use has no guided progress or page overflow",
+          "LAB3D-01 at 390px: radius and scene within a single mobile working area",
+          "LAB3D-01 at 390px: readable diagram text with local keyboard scrolling",
+          "LAB3D-01 at 390px: free use has no guided progress or page overflow",
+          "diagram remains keyboard scrollable after a parameter redraw",
+          "free explanation navigation keeps progress semantics separate"
+        ]
+      },
+      {
+        "path": "intermediate/premature-instant-change/resource-usability-report.json",
+        "status": "FAIL",
+        "reported_head": "dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e",
+        "started_at": "2026-12-02T11:15:54.871Z",
+        "completed_at": "2026-12-02T11:15:58.865Z",
+        "check_count": 22,
+        "failed_checks": [
+          "resizing an unconfirmed instant preserves the draft without committing the scene"
+        ]
+      },
+      {
+        "path": "green/resource-usability-report.json",
+        "status": "PASS",
+        "reported_head": "dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e",
+        "started_at": "2026-12-02T11:22:12.421Z",
+        "completed_at": "2026-12-02T11:22:16.612Z",
+        "check_count": 26,
+        "failed_checks": []
+      },
+      {
+        "path": "resources/report.json",
+        "status": "PASS",
+        "check_count": 9,
+        "audit_count": 7,
+        "execution": "coordinator; before ARIA-only final change"
+      },
+      {
+        "path": "native/report.json",
+        "status": "PASS",
+        "check_count": 4,
+        "execution": "coordinator; before ARIA-only final change"
+      }
+    ]
+  },
+  "final_green_binding": {
+    "report": "green/resource-usability-report.json",
+    "summary": "green/summary.json",
+    "browser": "158.0.8127.0",
+    "started_at": "2026-12-02T11:22:12.421Z",
+    "completed_at": "2026-12-02T11:22:16.612Z",
+    "check_count": 26,
+    "status": "PASS",
+    "test_source_sha256": "8495ecd85aef95e97ed79c7bf27bee703dc38cc65dae40ea21444e4decc2832e",
+    "runtime_before_after_identical": true,
+    "runtime_report_matches_current_files": true,
+    "head_field_meaning": "Base checkout SHA; tested working-tree modifications identified by the report and this manifest fingerprints."
+  },
+  "closed_findings": [
+    {
+      "id": "R1",
+      "status": "RESOLVED",
+      "issue": "Resizing a focused pending instant caused premature native change/commit.",
+      "failure_report": "intermediate/premature-instant-change/resource-usability-report.json",
+      "resolution": "Defer relocation until natural focusout; no synthetic or intercepted change; no control reparenting during cleanup.",
+      "proof": "green/resource-usability-report.json pendingInstant and explicit single Tab commit assertion"
+    },
+    {
+      "id": "R2",
+      "status": "RESOLVED",
+      "issue": "Hidden pan hint remained an accessible description on a desktop drawing with no horizontal overflow.",
+      "counterexample": "Isolated Chromium AX tree documented in review.md",
+      "resolution": "Remove aria-describedby when the hint is hidden and restore it when scrolling is needed.",
+      "proof": "Final green checks visible referenced hint and absent reference when horizontal scrolling is unnecessary."
+    }
+  ],
+  "preserved_boundaries": {
+    "paths_compared": [
+      "officina-di-fisica/static",
+      "officina-di-fisica/server",
+      "officina-di-fisica/core",
+      "officina-di-fisica/content",
+      "officina-di-fisica/editorial",
+      "officina-di-fisica/multidiscipline/resource_cases.py",
+      "officina-di-fisica/multidiscipline/static/js/risorse-contesto.js",
+      "officina-di-fisica/multidiscipline/static/js/risorse-stato.js"
+    ],
+    "changed_paths": [],
+    "result": "UNCHANGED_FROM_BASE",
+    "model_and_renderer": "native single source",
+    "ledger_authority": "unchanged",
+    "case_urls_context_and_permissions": "unchanged"
+  },
+  "previous_integration_snapshot": {
+    "source": "integration/pr366-post-merge.json",
+    "observed_at_utc": "2026-12-02 11:19:56 UTC",
+    "subject_commit": "dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e",
+    "subject_tree": "3f28f19adb5af444fcb5e692262116294ffd1dff",
+    "pr": 366,
+    "merged_at": "2026-12-02T11:05:00Z",
+    "workflows": [
+      {
+        "id": 46867655223,
+        "name": "Cric corpus engineering",
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46867655223"
+      },
+      {
+        "id": 46867655002,
+        "name": "Officina HTTPS multipiattaforma",
+        "status": "completed",
+        "conclusion": "failure",
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46867655002"
+      },
+      {
+        "id": 46867655518,
+        "name": "Officina di Fisica",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/46867655518"
+      }
+    ],
+    "product_jobs_succeeded": 13,
+    "https_served_commit": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+    "https_expected_commit": "dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e",
+    "https_meaning": "The public HTTPS job fails before validating the expected merged deployment. This does not by itself establish a runtime regression in the new tree.",
+    "not_a_result_for_this_increment": true
+  },
+  "source_files": [
+    {
+      "path": "officina-di-fisica/multidiscipline/frontend.py",
+      "category": "runtime",
+      "bytes": 7281,
+      "sha256": "cabc50f30989b8c02325e0e01e07c5ca46783ed52040af725201a1135a2f2a30",
+      "base_sha256": "00108431b0832a23c491b99e45e9d9d926cfd59267c83580bba59da945635fc5",
+      "unchanged_from_base": false
+    },
+    {
+      "path": "officina-di-fisica/multidiscipline/resource_frontend.py",
+      "category": "runtime",
+      "bytes": 4533,
+      "sha256": "6220a97ef36a6f390db133ce6a56a868ae3212d65f14a136408045ce931d078c",
+      "base_sha256": "cd5040539d03ecc9bb6cf5dfcc3d203e5b0bd3af58dcb8f7feb76c7d5141eab1",
+      "unchanged_from_base": false
+    },
+    {
+      "path": "officina-di-fisica/multidiscipline/static/js/risorse.js",
+      "category": "runtime",
+      "bytes": 23131,
+      "sha256": "0af6058d097c5be9d9bef2177f105b9152359ce872bf79d2f09e4ae811ac3086",
+      "base_sha256": "0dc343e936ab0fe4e71339592500a119bbb26bcbbabad187b5d8dd4a74742022",
+      "unchanged_from_base": false
+    },
+    {
+      "path": "officina-di-fisica/multidiscipline/static/js/risorse-usabilita.js",
+      "category": "runtime",
+      "bytes": 3961,
+      "sha256": "09f666f1f7c8e99e5243d375a59463a28e2ae1551498650570a37362071dd751",
+      "base_sha256": null,
+      "unchanged_from_base": false
+    },
+    {
+      "path": "officina-di-fisica/multidiscipline/static/risorse.css",
+      "category": "runtime",
+      "bytes": 6227,
+      "sha256": "34546f88d5f44ae29863031b0b9a9ef2324e4c3621c4ce994150bc5a4ed7790b",
+      "base_sha256": "920b07841bfaf1e401b62c8c3a64db686d81849c05b1d7b190c5c3ff46221609",
+      "unchanged_from_base": false
+    },
+    {
+      "path": "officina-di-fisica/tests/browser-resource-usability.mjs",
+      "category": "test_or_test_configuration",
+      "bytes": 20668,
+      "sha256": "8495ecd85aef95e97ed79c7bf27bee703dc38cc65dae40ea21444e4decc2832e",
+      "base_sha256": null,
+      "unchanged_from_base": false
+    },
+    {
+      "path": "officina-di-fisica/tests/browser-architecture.mjs",
+      "category": "test_or_test_configuration",
+      "bytes": 16580,
+      "sha256": "40f32a216571ae5fc9af852b5bdbbce73f810accb969f5c4b3ce37b061e9676c",
+      "base_sha256": "8faa7b35bc920c1d7be7813e8196888136f8218dc215a257f5df5c0a69629c8f",
+      "unchanged_from_base": false
+    },
+    {
+      "path": "officina-di-fisica/tests/browser-resources.mjs",
+      "category": "test_or_test_configuration",
+      "bytes": 24104,
+      "sha256": "880e8c757ceb08ad8c9bcb969af1757707a6667e5f1195189815e17453adfe48",
+      "base_sha256": "880e8c757ceb08ad8c9bcb969af1757707a6667e5f1195189815e17453adfe48",
+      "unchanged_from_base": true
+    },
+    {
+      "path": "officina-di-fisica/tests/browser-resource-native-context.mjs",
+      "category": "test_or_test_configuration",
+      "bytes": 13929,
+      "sha256": "0595a343998055d2eab3f32ad11ed1b7a63f7d9f3040083511db2b5aadded2f6",
+      "base_sha256": "0595a343998055d2eab3f32ad11ed1b7a63f7d9f3040083511db2b5aadded2f6",
+      "unchanged_from_base": true
+    },
+    {
+      "path": "officina-di-fisica/tests/test_resource_composition.py",
+      "category": "test_or_test_configuration",
+      "bytes": 5715,
+      "sha256": "eef6f86564520aa1eb3aa806e21f3d585f965165cd07240dd9894514fd05f5b6",
+      "base_sha256": "eef6f86564520aa1eb3aa806e21f3d585f965165cd07240dd9894514fd05f5b6",
+      "unchanged_from_base": true
+    },
+    {
+      "path": "officina-di-fisica/tests/test_resource_cases.py",
+      "category": "test_or_test_configuration",
+      "bytes": 19360,
+      "sha256": "562730b72072b267547e1db36422254e3e744e39818c69388f9b18225322a46f",
+      "base_sha256": "562730b72072b267547e1db36422254e3e744e39818c69388f9b18225322a46f",
+      "unchanged_from_base": true
+    },
+    {
+      "path": "officina-di-fisica/package.json",
+      "category": "test_or_test_configuration",
+      "bytes": 535,
+      "sha256": "1ceaf4e9313cebcd296324a6ee48eeb0dfd858e20fe0ff8efb4d97d0e90f76f9",
+      "base_sha256": "1ceaf4e9313cebcd296324a6ee48eeb0dfd858e20fe0ff8efb4d97d0e90f76f9",
+      "unchanged_from_base": true
+    },
+    {
+      "path": "officina-di-fisica/static/js/banchi/banco.js",
+      "category": "unchanged_guard",
+      "bytes": 34413,
+      "sha256": "8200aa5adf026372699790c21f60e0cf3f5fffcb705ef5ee36f609ac3c1e3ed9",
+      "base_sha256": "8200aa5adf026372699790c21f60e0cf3f5fffcb705ef5ee36f609ac3c1e3ed9",
+      "unchanged_from_base": true
+    },
+    {
+      "path": "officina-di-fisica/static/js/banchi/aula.js",
+      "category": "unchanged_guard",
+      "bytes": 4885,
+      "sha256": "44c74446d0d60b20e9dad05b32321f1000f026acdec386ca5aa2f74c20421967",
+      "base_sha256": "44c74446d0d60b20e9dad05b32321f1000f026acdec386ca5aa2f74c20421967",
+      "unchanged_from_base": true
+    },
+    {
+      "path": "officina-di-fisica/static/js/banchi/tavola.js",
+      "category": "unchanged_guard",
+      "bytes": 20492,
+      "sha256": "9082781b0fbf88f421742cf8f10f3f098f51e9aac131118a5691e1b6e11cc4a8",
+      "base_sha256": "9082781b0fbf88f421742cf8f10f3f098f51e9aac131118a5691e1b6e11cc4a8",
+      "unchanged_from_base": true
+    },
+    {
+      "path": "officina-di-fisica/static/js/banchi/modelli/tubo.js",
+      "category": "unchanged_guard",
+      "bytes": 3958,
+      "sha256": "ebe96bda5301f124182d7bd6ee3042b9ecad61b46689ea26a093deac784c3cd6",
+      "base_sha256": "ebe96bda5301f124182d7bd6ee3042b9ecad61b46689ea26a093deac784c3cd6",
+      "unchanged_from_base": true
+    },
+    {
+      "path": "officina-di-fisica/static/banchi.css",
+      "category": "unchanged_guard",
+      "bytes": 14338,
+      "sha256": "e7f77ff24d451bd5f77d2512d2ef2de089173e805a96e453dd7bf7dc2c5deed7",
+      "base_sha256": "e7f77ff24d451bd5f77d2512d2ef2de089173e805a96e453dd7bf7dc2c5deed7",
+      "unchanged_from_base": true
+    },
+    {
+      "path": "officina-di-fisica/multidiscipline/resource_cases.py",
+      "category": "unchanged_guard",
+      "bytes": 17223,
+      "sha256": "2ebeb586479615b96c49b6423ae5d6fc3f9de619ced8aa6061255e0c0ed38635",
+      "base_sha256": "2ebeb586479615b96c49b6423ae5d6fc3f9de619ced8aa6061255e0c0ed38635",
+      "unchanged_from_base": true
+    },
+    {
+      "path": "officina-di-fisica/multidiscipline/static/js/risorse-contesto.js",
+      "category": "unchanged_guard",
+      "bytes": 5918,
+      "sha256": "80b6e62f9bf9d78db694dfc7fdd207f872931cb9809786cc4c96a52143fe3c94",
+      "base_sha256": "80b6e62f9bf9d78db694dfc7fdd207f872931cb9809786cc4c96a52143fe3c94",
+      "unchanged_from_base": true
+    },
+    {
+      "path": "officina-di-fisica/multidiscipline/static/js/risorse-stato.js",
+      "category": "unchanged_guard",
+      "bytes": 1798,
+      "sha256": "d8bb7d97c501cc7566d118f059b3f234a6783b1e27468a4bf3f20c5758fcb849",
+      "base_sha256": "d8bb7d97c501cc7566d118f059b3f234a6783b1e27468a4bf3f20c5758fcb849",
+      "unchanged_from_base": true
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "README.md",
+      "kind": "receipt",
+      "provenance": "receipt author: trace_collection_continuity",
+      "bytes": 10842,
+      "sha256": "4d064653e7c289ddee7e78e893a657c562f2adadf62a3fe4422284042798ec8f",
+      "original_archive_member": "originals/README.md",
+      "normalization": "One final blank line removed; README also discloses the correction and raw archive."
+    },
+    {
+      "path": "green/resource-usability-LAB3D-01-390.png",
+      "kind": "browser_screenshot",
+      "provenance": "test author verify_launch_learning",
+      "bytes": 106438,
+      "sha256": "a4cb1ad8e2ea23b41bd9238ee1af87cb019a431d32d40acc1682d39820165338"
+    },
+    {
+      "path": "green/resource-usability-LAB3D-04-320.png",
+      "kind": "browser_screenshot",
+      "provenance": "test author verify_launch_learning",
+      "bytes": 135198,
+      "sha256": "4cf1034ed05f739e858abbc03198b5c359a4fd208dee6a9265db07a5f57449bd"
+    },
+    {
+      "path": "green/resource-usability-LAB3D-04-390.png",
+      "kind": "browser_screenshot",
+      "provenance": "test author verify_launch_learning",
+      "bytes": 134658,
+      "sha256": "b813c6f0cae37aee07449d4c9a8a569306d2208dee85309e5e3b670621e1df95"
+    },
+    {
+      "path": "green/resource-usability-concentration-390.png",
+      "kind": "browser_screenshot",
+      "provenance": "test author verify_launch_learning",
+      "bytes": 31382,
+      "sha256": "90dcfc50163d7d5cf76866b637be374a73d3c062537e9c1ff3b335d682acd19a"
+    },
+    {
+      "path": "green/resource-usability-desktop.png",
+      "kind": "browser_screenshot",
+      "provenance": "test author verify_launch_learning",
+      "bytes": 158692,
+      "sha256": "7c71bd5472387c3f0ef4b91fb35b055c774346de960b8080822e5bdaf3be5c9e"
+    },
+    {
+      "path": "green/resource-usability-report.json",
+      "kind": "raw_browser_report",
+      "provenance": "test author verify_launch_learning",
+      "bytes": 13055,
+      "sha256": "a05269bade107fddb206ddca51b8acb03d6dcb228fd55a9dbcfee68be15dc22a"
+    },
+    {
+      "path": "green/summary.json",
+      "kind": "test_author_summary",
+      "provenance": "verify_launch_learning; contains original scratch paths, including logs not copied here",
+      "bytes": 4299,
+      "sha256": "1a7435713570553ab73d756721caecc4638945898d3511550a2249b26b16dbee"
+    },
+    {
+      "path": "integration/pr366-before-merge.json",
+      "kind": "integration_snapshot",
+      "provenance": "verify_launch_learning before merge; verify_ai_sources after merge; copied by coordinator; EOF normalized, original archived",
+      "bytes": 46343,
+      "sha256": "278621f20a2a41ebf00535e8a062170544a93b00587987adcefa1228d1301381",
+      "original_archive_member": "originals/integration/pr366-before-merge.json",
+      "normalization": "One final blank line removed; all preceding bytes unchanged."
+    },
+    {
+      "path": "integration/pr366-post-merge.json",
+      "kind": "integration_snapshot",
+      "provenance": "verify_launch_learning before merge; verify_ai_sources after merge; copied by coordinator; EOF normalized, original archived",
+      "bytes": 17946,
+      "sha256": "4faeda443e81b2b14ba839670cad034c81cdc6081d4979e6723256f897a9e8da",
+      "original_archive_member": "originals/integration/pr366-post-merge.json",
+      "normalization": "One final blank line removed; all preceding bytes unchanged."
+    },
+    {
+      "path": "intermediate/premature-instant-change/resource-usability-report.json",
+      "kind": "raw_browser_report",
+      "provenance": "test author verify_launch_learning",
+      "bytes": 10995,
+      "sha256": "557c468077d752658d284cb64bd46d9224b15be8cd7fc1eef8972e4340605ea0"
+    },
+    {
+      "path": "native/report.json",
+      "kind": "raw_browser_report",
+      "provenance": "coordinator execution; before final ARIA-only patch",
+      "bytes": 2734,
+      "sha256": "0443088d29bdc0968a9a07f9133c5e5d299a5183fa6d32e001da67cc4d34d415"
+    },
+    {
+      "path": "raw-before-eof-normalization.zip",
+      "kind": "raw_originals_archive",
+      "provenance": "trace_collection_continuity; original document bytes from unpublished local commit bb19c0e87a8e1514c63c04433ca139cdb6e962c9",
+      "bytes": 85271,
+      "sha256": "e5dc97c10264ad1e34954ffeeef9d25b76527edd67a3afb159113fd4775a106a"
+    },
+    {
+      "path": "red/resource-usability-LAB3D-04-390.png",
+      "kind": "browser_screenshot",
+      "provenance": "test author verify_launch_learning",
+      "bytes": 129224,
+      "sha256": "611a07fff810d4ac23d716e7cb0de4aebc8b640b5dcc692e0ab5370aa6b09aa5"
+    },
+    {
+      "path": "red/resource-usability-report.json",
+      "kind": "raw_browser_report",
+      "provenance": "test author verify_launch_learning",
+      "bytes": 11427,
+      "sha256": "dca1d900a95be45e0706b45b27305c9e7e25e06ed60b18bb9adb8e9e999c6288"
+    },
+    {
+      "path": "resources/report.json",
+      "kind": "raw_browser_report",
+      "provenance": "coordinator execution; before final ARIA-only patch",
+      "bytes": 3370,
+      "sha256": "81a4cce931889c39e15741bfb39ef6bd8e502e92f0a07781a02f8af7c97d156d"
+    },
+    {
+      "path": "review.md",
+      "kind": "independent_review",
+      "provenance": "trace_collection_continuity; review content unchanged, EOF normalized; byte-identical original archived",
+      "bytes": 10705,
+      "sha256": "214be6ede0cb3609c271ce3f6805b56cdb370d0553f792b6f89d12e02123c61d",
+      "original_archive_member": "originals/review.md",
+      "normalization": "One final blank line removed; all preceding bytes unchanged."
+    }
+  ],
+  "limits": [
+    "No new CI observation for the usability increment.",
+    "No new deploy, human editorial approval or scientific validity claim.",
+    "Targeted Chromium and declared viewport coverage; not a full manual assistive-technology or human usability study.",
+    "Reviewer followed dispose/pagehide in code without a fresh complete BFCache or memory test.",
+    "Historical scratch names in review.md are preserved: green-final maps to green; green-attempt-1 maps to intermediate/premature-instant-change."
+  ],
+  "document_normalization": {
+    "at_utc": "2026-12-02T11:37:15.798320+00:00",
+    "source_local_commit": "bb19c0e87a8e1514c63c04433ca139cdb6e962c9",
+    "source_commit_publication_at_correction": "NOT_PUBLISHED",
+    "scope": "Four documents plus manifest and a deterministic archive; no runtime, tests, results or source_files changes.",
+    "reported_failure_command": "git diff --cached --check",
+    "independent_failure_reproduction": {
+      "command": "git diff --check dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e bb19c0e87a8e1514c63c04433ca139cdb6e962c9 -- officina-di-fisica/docs/evidence/live-bench-usability-20261202",
+      "exit_code": 2,
+      "output": "officina-di-fisica/docs/evidence/live-bench-usability-20261202/README.md:80: new blank line at EOF.\nofficina-di-fisica/docs/evidence/live-bench-usability-20261202/integration/pr366-before-merge.json:1058: new blank line at EOF.\nofficina-di-fisica/docs/evidence/live-bench-usability-20261202/integration/pr366-post-merge.json:511: new blank line at EOF.\nofficina-di-fisica/docs/evidence/live-bench-usability-20261202/review.md:145: new blank line at EOF.\n",
+      "stderr": ""
+    },
+    "archive": {
+      "path": "raw-before-eof-normalization.zip",
+      "bytes": 85271,
+      "sha256": "e5dc97c10264ad1e34954ffeeef9d25b76527edd67a3afb159113fd4775a106a",
+      "format": "ZIP_STORED",
+      "member_order": "lexicographic",
+      "member_timestamp": [
+        1980,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "create_system": 3,
+      "unix_mode": "100644",
+      "extra_fields": "empty",
+      "archive_and_member_comments": "empty",
+      "two_independent_in_memory_builds_byte_identical": true,
+      "extracted_members_match_originals": true,
+      "members": [
+        {
+          "source_path": "README.md",
+          "member": "originals/README.md",
+          "bytes": 9696,
+          "sha256": "18c9781170e098bd9715a5a7a8df7f79efc9a92b38592c3e4985bcd790b2d19b",
+          "matches_source_commit": true
+        },
+        {
+          "source_path": "integration/pr366-before-merge.json",
+          "member": "originals/integration/pr366-before-merge.json",
+          "bytes": 46344,
+          "sha256": "3b1bee2b16d484347643ce619d762223e79f1832de1cf0ec45207b1ca336fdd4",
+          "matches_source_commit": true
+        },
+        {
+          "source_path": "integration/pr366-post-merge.json",
+          "member": "originals/integration/pr366-post-merge.json",
+          "bytes": 17947,
+          "sha256": "ffb3b141e9f136d557acddcb4c2d023f3dbbc7316c8f6894b2cb9d3c65a1eb80",
+          "matches_source_commit": true
+        },
+        {
+          "source_path": "review.md",
+          "member": "originals/review.md",
+          "bytes": 10706,
+          "sha256": "83dd23e9cd0828a8ad1da6b3ea3d54ba2e938d7f668c089feca27b5a286f684f",
+          "matches_source_commit": true
+        }
+      ]
+    },
+    "readable_copies": [
+      {
+        "path": "README.md",
+        "bytes": 10842,
+        "sha256": "4d064653e7c289ddee7e78e893a657c562f2adadf62a3fe4422284042798ec8f",
+        "change": "EOF normalization plus disclosure paragraph/link"
+      },
+      {
+        "path": "integration/pr366-before-merge.json",
+        "bytes": 46343,
+        "sha256": "278621f20a2a41ebf00535e8a062170544a93b00587987adcefa1228d1301381",
+        "change": "EOF normalization only; exactly one trailing LF removed"
+      },
+      {
+        "path": "integration/pr366-post-merge.json",
+        "bytes": 17946,
+        "sha256": "4faeda443e81b2b14ba839670cad034c81cdc6081d4979e6723256f897a9e8da",
+        "change": "EOF normalization only; exactly one trailing LF removed"
+      },
+      {
+        "path": "review.md",
+        "bytes": 10705,
+        "sha256": "214be6ede0cb3609c271ce3f6805b56cdb370d0553f792b6f89d12e02123c61d",
+        "change": "EOF normalization only; exactly one trailing LF removed"
+      }
+    ],
+    "source_files_preserved": true,
+    "manifest_excludes_itself": true,
+    "whole_diff_check": {
+      "command": "git diff --check dc54a9ab1b00d9f638d8bd4362f7e3a4a930463e",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "scope": "entire working-tree diff, no path exclusions",
+      "checked_at_utc": "2026-12-02T11:37:15.814807+00:00"
+    }
+  }
+}
