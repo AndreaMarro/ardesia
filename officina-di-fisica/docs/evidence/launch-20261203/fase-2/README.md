@@ -12,6 +12,10 @@ La fase 2 ha scelto come organizzare la spiegazione, il lavoro del tutor e la pr
 
 Il [riscontro puntuale di 138 riferimenti](patrimonio/fonti-ricerca.json) conserva i 127 riscontri HTTP/Git immediati e i canali alternativi per gli altri undici. Un HTTP 202 o 403 non documenta la lettura del testo integrale. I limiti dei singoli studi e delle testimonianze sono indicati nel radar.
 
+Le [ricevute integrali sul canone e le quattro catture originali](review/ripetizione-canone.zip) sono conservate insieme. Le impronte sono ricontrollate dal verificatore del dossier.
+
+Il canone alla chiusura della ricerca è [`62d2c037`](https://github.com/AndreaMarro/ardesia/commit/62d2c03791b9bfa782383f2d3f9b5d421749b690). La [#377](https://github.com/AndreaMarro/ardesia/pull/377) aggiunge sei righe in AGENTS e nei test del diario e dei casi. Il runtime conserva gli stessi byte della base scientifica. Il tree è identico alla head provata della PR. Sul merge effettivo sono stati ripetuti i 15 passi C2, la lettura MCP e le 12 condizioni del lettore con sette controprove. La memoria F1 integrata è [`249dfe7e`](https://github.com/AndreaMarro/ardesia/commit/249dfe7ee0a10320ff1c10ddb0c98e4a554902de). [Ricevuta sul merge](review/canone-integrato.json)
+
 ## Revisione indipendente e rettifiche
 
 Astra ha integrato i contributi e controllato le rettifiche. Le verifiche effettuate da agenti separati sono review tecniche. La deliberazione editoriale e commerciale rimane ad Andrea.

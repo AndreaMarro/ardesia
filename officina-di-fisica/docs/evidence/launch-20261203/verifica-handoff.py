@@ -156,6 +156,13 @@ def verify_research(directory):
             for name, digest in digests.items():
                 check(hashlib.sha256(archive.read(name)).hexdigest() == digest,
                       f"Impronta errata nella ripetizione sul canone: {name}")
+    canonical = evidence("review/canone-integrato.json")
+    check(re.fullmatch(r"[0-9a-f]{40}", canonical["canoneProdotto"]) and canonical["canoneProdotto"] == canonical["mcp"]["head"],
+          "Ref della prova finale di prodotto assente o diversa dal client MCP")
+    check(len(canonical["lezione"]["passi"]) == 15 and not canonical["lezione"]["erroriPagina"]
+          and canonical["didattica"]["casi"] == len(comparisons) and canonical["didattica"]["controproveTotali"] == 7
+          and len(canonical["sha256ASTIdentici"]) == 2 and canonical["profiloScientifico"] == evidence("review/impronta-rinvii.json")["profiloDopoLoSpostamento"],
+          "Riesecuzione sul prodotto integrato incompleta")
     for name in ("tecnologia", "didattica", "design", "patrimonio"):
         artifact(directory, "review/" + name + ".md")
 
