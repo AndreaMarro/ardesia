@@ -8,6 +8,12 @@ Date, SHA e risultati sotto sono snapshot: prima di scrivere riconciliare
 head remote, writer e controlli. Conservare ZERO-LLM, una sola autorità per
 stato/accessi/pubblicazione, e la distinzione tra verifica e approvazione.
 
+## Ripresa del 3 dicembre
+
+La base di questo incremento è `b8ec983`. Le PR #366 e #368–#371 sono integrate. La cronologia sotto conserva letture riferite a commit precedenti. Per la SHA effettivamente integrata, la CI e il dominio leggere il [registro di coordinamento](https://github.com/AndreaMarro/ardesia/issues/367) e il [dossier del 3 dicembre](https://github.com/AndreaMarro/ardesia/tree/docs/cric-launch-radar-20261202/officina-di-fisica/docs/evidence/launch-20261203).
+
+Il [ritorno al quesito](../tests/browser-recovery-return.mjs) riapre la run autorizzata con corso, indice ed edizione. Il [checkout](commerce-promise.md) verifica che la ricevuta corrisponda al riepilogo accettato. La [scheda C2](COMMERCIAL-READINESS-20261202.md) propone una coorte, quattro date e un perimetro digitale preciso. Il [collaudo della distribuzione](verifica-prodotto/pubblicazione-vercel.md) distingue l’archivio della preview dal servizio pubblico. I contenuti in revisione seguono la filiera autore esistente.
+
 ## Stato consolidato e incrementi del 2 dicembre
 
 **Canone riletto: 3c31fe930efe7ab6cc62a15d8894df9735bdc234**, tree

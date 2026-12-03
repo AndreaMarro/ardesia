@@ -47,7 +47,8 @@ try {
   const options = name === 'edge' ? {channel:'msedge'} : {};
   if (requireGL) options.args = ['--enable-unsafe-swiftshader'];
   browser = await engine.launch(options);
-  context = await browser.newContext({viewport, hasTouch:mobile || tablet, isMobile:(mobile || tablet) && name !== 'firefox',
+  context = await browser.newContext({viewport, storageState:process.env.OFFICINA_PREVIEW_STORAGE_STATE,
+    hasTouch:mobile || tablet, isMobile:(mobile || tablet) && name !== 'firefox',
     reducedMotion:'reduce', locale:'it-IT'});
   if (flat) await context.addInitScript(() => {
     const normal = HTMLCanvasElement.prototype.getContext;
