@@ -1,6 +1,6 @@
 {
   "schema": "cric.fase1.integrazione.v1",
-  "rilevataUTC": "2026-12-03T12:13:42+00:00",
+  "rilevataUTC": "2026-12-03T12:34:39+00:00",
   "ambito": "Correzione tecnica del lettore nel prodotto. Le ricevute Mac sono su base/ricevuta.json e correzione/ricevuta.json. I controlli Ubuntu del dossier riportano la ref effettivamente aperta. Il rilascio del dominio ha una sua autorizzazione.",
   "pr": {
     "number": 375,
@@ -128,6 +128,14 @@
   "checkInformativi": "Il check esterno CodeRabbit può essere SKIPPED. Il gate tecnico usa test del repository e review eseguita sul codice, distinta da approvazione umana.",
   "prAperteAlRilevamento": [
     {
+      "baseRefName": "docs/cric-launch-radar-20261202",
+      "headRefOid": "695378fa8871716ffd018a12ac87240e57f0692f",
+      "isDraft": false,
+      "number": 376,
+      "title": "CRIC · Consegna della fase 1 e lezione C2 di riferimento",
+      "url": "https://github.com/AndreaMarro/ardesia/pull/376"
+    },
+    {
       "baseRefName": "officina-di-fisica",
       "headRefOid": "81d1d4557ba7fb9c30341843858a8d6eea17ed4a",
       "isDraft": false,
@@ -147,9 +155,9 @@
   "controlloDelDominio": [
     {
       "url": "https://officina-di-fisica.vercel.app/api/health",
-      "rilevataUTC": "2026-12-03T12:13:40+00:00",
+      "rilevataUTC": "2026-12-03T12:34:38+00:00",
       "http": 200,
-      "dateHeader": "Thu, 03 Dec 2026 12:13:42 GMT",
+      "dateHeader": "Thu, 03 Dec 2026 12:34:39 GMT",
       "sha256Risposta": "2f4c24ffa427dbb6fcc7b5bb7403d138a39caa64b342fe5da81f22e99a21c9a4",
       "valori": {
         "commit": "ac3084e015fea78e346527952bf7ecad6b064c0a",
@@ -159,9 +167,9 @@
     },
     {
       "url": "https://officina-di-fisica.vercel.app/api/course/C2",
-      "rilevataUTC": "2026-12-03T12:13:40+00:00",
+      "rilevataUTC": "2026-12-03T12:34:38+00:00",
       "http": 200,
-      "dateHeader": "Thu, 03 Dec 2026 12:13:41 GMT",
+      "dateHeader": "Thu, 03 Dec 2026 12:34:39 GMT",
       "sha256Risposta": "33e29f705812dd6c786f97752eac4cda32d012d019d3d41bd65ea1c873d4aa7e",
       "valori": {
         "mode": "verifica",
@@ -175,7 +183,7 @@
       "prova": "Il nuovo controllo del lettore riprodotto sulla base ha visto il link Poiseuille sotto E001. Dieci controlli esistenti riusciti, nuova asserzione fallita."
     },
     {
-      "revisione": "19f9647",
+      "revisione": "19f9647f7c661eca84be2b191bcae198b7abe5a6",
       "prova": "Il test indipendente del caso editoriale con un esempio C6 e la competenza di una lezione C2 ha rilevato un filtro aggiuntivo sul corso. Corretto nella revisione b4cb4293. Il primo pr-contract richiedeva inoltre il login GitHub di owner.",
       "fonte": "review/README.md"
     },
@@ -187,6 +195,7 @@
     }
   ],
   "review": {
+    "commentoPR": "https://github.com/AndreaMarro/ardesia/pull/375#issuecomment-7377866096",
     "rapporto": "review/README.md",
     "controlliLettore": 40,
     "controproveHook": 8,
@@ -201,5 +210,28 @@
     "esitoAtteso": "Tre letture v1 e tre osservazioni personali dopo il secondo login, ordine di verifica e diritti del Core, zero run e competenze attribuite alla semplice lettura.",
     "consegnaNativa": "BLOCCATA per il galleggiamento. La raccolta priva di casi restituisce 400 e la specifica del caso salvabile 404. La consegna via link e testo durante l’incontro è stata eseguita."
   },
-  "coordinamento": "https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7376832698"
+  "coordinamento": "https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7376832698",
+  "prDellaMemoria": "https://github.com/AndreaMarro/ardesia/pull/376",
+  "ripetizioneUbuntu": {
+    "sistema": "Ubuntu 24.04",
+    "node": "22",
+    "runURL": "https://github.com/AndreaMarro/ardesia/actions/runs/47104079402",
+    "jobURL": "https://github.com/AndreaMarro/ardesia/actions/runs/47104079402/job/144245092731",
+    "shaProdotto": "81d1d4557ba7fb9c30341843858a8d6eea17ed4a",
+    "treeProdotto": "f33be14ff88d8a6cfad8c8225db771542907b80e",
+    "esito": "Completato nella fixture",
+    "inizioUTC": "2026-12-03T12:17:53.649Z",
+    "fineUTC": "2026-12-03T12:18:14.041Z",
+    "tappeOsservate": 15,
+    "gesti": 103,
+    "atteseEspliciteMs": 6771,
+    "schermate": 4,
+    "ricevuta": "ubuntu/ricevuta.json",
+    "sha256Ricevuta": "6cbaed560b180acd130e34eb9ea37b6340378398d95a33682a0fb9df03e01ba2",
+    "artefattoGitHub": {
+      "id": 15716113708,
+      "digest": "sha256:69da36645c0186051e30f2c343ed9be473466fed4a4a9890365950e32ce712ed",
+      "bytes": 278572
+    }
+  }
 }

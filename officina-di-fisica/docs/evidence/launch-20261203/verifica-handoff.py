@@ -152,7 +152,10 @@ if any(path.startswith(phase + "/") for path in files):
     phase_pages.update({path: page(path) for path in files if path.startswith(phase + "/") and path.endswith(".md")})
     verify_science_archive(phase, json.loads(contents(baseline)))
     screenshots = 0
-    for stage in ("base", "correzione"):
+    stages = ["base", "correzione"]
+    if phase + "/ubuntu/ricevuta.json" in files:
+        stages.append("ubuntu")
+    for stage in stages:
         folder = phase + "/" + stage
         screenshots += verify_screenshots(folder, json.loads(artifact(folder, "ricevuta.json"))["screenshots"])
     review = phase + "/review"
