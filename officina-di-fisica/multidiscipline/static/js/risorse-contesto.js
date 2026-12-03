@@ -13,7 +13,10 @@ export function studyPath(route) {
   return String(route).replace(/^#/, '').split('?', 1)[0];
 }
 
+const assignedCase = /^assegnazione\/rdel-[a-f0-9]{32}\/(?:0|[1-9]\d*)$/;
+
 function normalized(context) {
+  if (assignedCase.test(context?.deliveryRoute)) return {deliveryRoute: context.deliveryRoute};
   if (!context || typeof context.caseToken !== 'string') return null;
   try {
     const value = decodeCase(context.caseToken);
@@ -30,6 +33,10 @@ export function studyContext(value, collection = '') {
 
 function contextIn(route) {
   const query = new URLSearchParams(String(route).split('?').slice(1).join('?'));
+  if (query.has('consegna')) {
+    const valid = query.getAll('consegna').length === 1 && !query.has('caso') && !query.has('raccolta');
+    return {explicit: true, context: valid ? normalized({deliveryRoute: query.get('consegna')}) : null};
+  }
   const explicit = query.has('caso') || query.has('raccolta');
   const context = query.getAll('caso').length === 1 && query.getAll('raccolta').length <= 1
     ? normalized({ caseToken: query.get('caso'), collection: query.get('raccolta') || '' }) : null;
@@ -41,6 +48,7 @@ export function withStudyContext(route, context) {
   if (!studyPages.test(path)) return route;
   const clean = normalized(context);
   if (!clean) return path;
+  if (clean.deliveryRoute) return path + '?' + new URLSearchParams({consegna: clean.deliveryRoute});
   const query = new URLSearchParams({ caso: clean.caseToken });
   if (clean.collection) query.set('raccolta', clean.collection);
   return path + '?' + query;
@@ -90,10 +98,15 @@ function renderReference() {
     link.setAttribute('href', '#' + route);
     nav.append(link);
   };
-  const back = caseRoute(decodeCase(current.caseToken)) +
-    (current.collection ? '/' + encodeURIComponent(current.collection) : '');
-  add('Torna al caso', back);
-  if (current.collection) add('Torna alla raccolta', current.collection);
+  if (current.deliveryRoute) {
+    add('Torna al caso', current.deliveryRoute);
+    add('Torna alla raccolta', current.deliveryRoute.slice(0, current.deliveryRoute.lastIndexOf('/')));
+  } else {
+    const back = caseRoute(decodeCase(current.caseToken)) +
+      (current.collection ? '/' + encodeURIComponent(current.collection) : '');
+    add('Torna al caso', back);
+    if (current.collection) add('Torna alla raccolta', current.collection);
+  }
   // Native practice replaces main on every answer. Keep its reference beside
   // main, without changing the scientific reader or creating another ledger.
   document.querySelector('main').before(nav);

@@ -42,9 +42,12 @@ _READER_LABS = (
   const labLinks = lessonItems.filter((item) => item.kind === 'lab')
     .map((item) => listLine(item.title, 'lab/' + item.id + '/' + course, 'Laboratorio')).join('');
   const experimentCount = lessonItems.filter((item) => item.kind === 'experiment').length;
+  const floatCase = ['C2-E007', 'C2-E008'].includes(r.id) && r.version === 1 && data.owned &&
+    lessonItems.some(item => item.id === 'SIM-C2-L004-03')
+    ? link('Apri il banco di galleggiamento', 'strumento/SIM-C2-L004-03//' + encodeURIComponent('materiale/' + r.id + '/' + course)) : '';
   const simulations = ['lesson', 'example'].includes(r.kind) && experimentCount
     ? '<div class="actions">' + link('Simulazioni 3D della lezione (' + experimentCount + ')',
-      'laboratori/' + course + '/' + lessonId) + '</div>' : '';"""),
+      'laboratori/' + course + '/' + lessonId) + floatCase + '</div>' : '';"""),
     ("${lab ? listLine(lab.title, 'lab/' + lab.id + '/' + course, 'Laboratorio') : ''}", "${labLinks}"),
 )
 _READER_BRIEF = (
@@ -59,18 +62,28 @@ _READER_BRIEF = (
     ("const authorPage = async (parts)",
      "import { presentExample } from '/multidiscipline/js/lettura-breve.js';\nconst authorPage = async (parts)"),
 )
+_FLOAT_BENCH = (
+    ("else if (page === 'banco') closePage = await (await import('./banchi/banco.js')).benchPage(...parts);",
+     """else if (page === 'banco') {
+      if (parts[0] === 'SIM-C2-L004-03')
+        closePage = await (await import('/multidiscipline/js/risorse.js')).guidedFloatBench(...parts);
+      else closePage = await (await import('/js/banchi/banco.js')).benchPage(...parts);
+    }"""),
+)
 _PHYSICS_HOST = (
     _COURSE_OFFER,
     *_READER_LABS,
     *_READER_BRIEF,
+    *_FLOAT_BENCH,
     ("  const originRoute = main.querySelector",
-     "  if (page === 'acquisto' || (page === 'studio' && !parts.length && state.mode === 'reale')) {\n"
+     "  if (['acquisto', 'strumento', 'caso', 'raccolte', 'raccolta', 'condivisione', 'assegnazione'].includes(page) || (page === 'studio' && !parts.length && state.mode === 'reale')) {\n"
      "    location.replace('/' + location.hash);\n    return;\n  }\n  const originRoute = main.querySelector"),
 )
 _APP = (
     _COURSE_OFFER,
     *_READER_LABS,
     *_READER_BRIEF,
+    *_FLOAT_BENCH,
     ("  const originRoute = main.querySelector",
      "  const returningToQuestion = await beginRecoveryNavigation();\n"
      "  if (here !== location.hash.slice(1)) return;\n  const originRoute = main.querySelector"),
@@ -102,7 +115,7 @@ _APP = (
      "    main.replaceChildren();\n    location.reload();\n  }"),
     ("    corso: 'percorsi', materiale: 'percorsi', acquisto: 'percorsi', allenamento: 'percorsi',",
      "    percorsi: 'discipline', corso: 'discipline', materiale: 'discipline', acquisto: 'discipline', allenamento: 'discipline', laboratori: 'risorse',"),
-    ("    prova: 'studio', lab: 'laboratori', banco: 'laboratori',", "    disciplina: 'discipline', strumento: 'risorse', caso: 'risorse', raccolte: 'risorse', raccolta: 'risorse', condivisione: 'risorse', prova: 'studio', lab: 'risorse', banco: 'risorse',"),
+    ("    prova: 'studio', lab: 'laboratori', banco: 'laboratori',", "    disciplina: 'discipline', strumento: 'risorse', caso: 'risorse', raccolte: 'risorse', raccolta: 'risorse', condivisione: 'risorse', assegnazione: 'risorse', prova: 'studio', lab: 'risorse', banco: 'risorse',"),
     ("  for (const a of document.querySelectorAll('.mast nav a')) {",
      "  updateSearch(page, parts[0]);\n  for (const a of document.querySelectorAll('.mast nav a, .mast-tools a')) {"),
     ("    if (page === 'home') home();", """    if (page === 'home') {
@@ -110,11 +123,11 @@ _APP = (
       await updateCover();
     } else if (page === 'discipline') await (await import('/multidiscipline/js/discipline.js')).directoryPage();
     else if (page === 'disciplina') focusOnArrival = await (await import('/multidiscipline/js/discipline.js')).disciplinePage(...parts);
-    else if (['risorse', 'strumento', 'caso', 'raccolte', 'raccolta', 'condivisione'].includes(page)) {
+    else if (['risorse', 'strumento', 'caso', 'raccolte', 'raccolta', 'condivisione', 'assegnazione'].includes(page)) {
       closePage = await (await import('/multidiscipline/js/risorse.js')).resourcePage(page, ...parts);
     }"""),
     (r"^(?:materiale\/|prova\/|studio\/diario(?:\/|$))",
-     r"^(?:disciplina\/|discipline$|acquisto\/|materiale\/|prova\/|studio(?:\/|$)|caso\/|raccolte$|raccolta\/|strumento\/|condivisione\/)"),
+     r"^(?:disciplina\/|discipline$|acquisto\/|materiale\/|prova\/|studio(?:\/|$)|caso\/|raccolte$|raccolta\/|strumento\/|condivisione\/|assegnazione\/)"),
 )
 _PRACTICE = (
     ('diagnosis = `<div class="callout">', 'diagnosis = `<div class="callout" data-recovery-diagnosis>'),
@@ -329,7 +342,7 @@ def compose_asset(name: str) -> bytes:
 FILES = ("discipline.css", "risorse.css", "js/discipline-ingresso.js", "js/discipline.js", "js/discipline-grafici.js",
          "js/discipline-pratica.js", "js/discipline-esame.js", "js/risorse.js", "js/risorse-stato.js", "js/risorse-contesto.js",
          "js/lettura-breve.js", "js/risorse-usabilita.js", "js/commerce-promise.js", "js/lettore-indice.js", "js/recupero-rientro.js",
-         "js/formule-focus.js", "js/ritmo-lettura.js", "js/figure-lettura.js")
+         "js/formule-focus.js", "js/ritmo-lettura.js", "js/figure-lettura.js", "js/galleggiamento.js", "js/consegna-raccolta.js", "js/carta-galleggiamento.js")
 PUBLIC_ASSETS = (*_CHANGES, *FILES, "js/risorse-banco.js")
 
 

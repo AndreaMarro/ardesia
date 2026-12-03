@@ -24,6 +24,10 @@ _HOOKS = (
     ('<select name="${a.key}">', '<select id="bp-${a.key}" name="${a.key}">'),
     ('export async function benchPage(id, origin, topicIndex) {',
      'export async function benchPage(id, origin, topicIndex, options = {}) {'),
+    ("  let model = activity?.model || (await import('./modelli/' + r.model + '.js'));",
+     "  let model = activity?.model || (await import('./modelli/' + r.model + '.js'));\n"
+     "  if (id === 'SIM-C2-L004-03')\n"
+     "    model = (await import('/multidiscipline/js/galleggiamento.js')).withBlockVolume(model);"),
     ("  const leaveFocus = concentrazione(get('.bench-instrument'));",
      "  const leaveFocus = concentrazione(get(options.explore ? '.bench-work' : '.bench-instrument'));"),
     ('    answered = false;', '    answered = !!options.explore;'),
@@ -61,6 +65,7 @@ _HOOKS = (
      "  if (options.initialCase?.view === 'diagram') chooseView('diagram');\n"
      "  options.onReady?.({\n"
      "    getState() { stop(); return { parameters: { ...p }, time: t, view }; },\n"
+     "    getReadings() { return model.readings(p, s, t); },\n"
      "    dispose,\n"
      "  });\n"
      "  return dispose;"),

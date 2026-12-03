@@ -50,3 +50,19 @@
     break-inside: avoid;
   }
 }
+
+.float-case-print { display: none; }
+@media print {
+  body:has(.float-case-print) { page: lettura; background: white; color: black; }
+  body:has(.float-case-print) :is(.mast, .crumb, .resource-study-context, .foot, .skip, #toast),
+  .bench-room:has(.float-case-print) > :not(.float-case-print) { display: none !important; }
+  .bench-room:has(.float-case-print) { margin: 0; padding: 0; border: 0; }
+  .float-case-print { display: block; color: black; font: 12pt/1.35 Arial, sans-serif; }
+  .float-case-print h1 { font: bold 22pt/1.1 Georgia, serif; margin: 4mm 0; }
+  .float-case-print h2 { font: bold 13pt/1.25 Arial, sans-serif; margin: 3mm 0 1mm; }
+  .float-case-print table { width: 100%; margin: 5mm 0; border-collapse: collapse; }
+  .float-case-print :is(td, th) { padding: 2mm; text-align: left; border-bottom: .5pt solid #767676; }
+  .float-case-print caption { text-align: left; font-weight: bold; }
+  .float-case-print .float-model-id { font-size: 8pt; overflow-wrap: anywhere; }
+  .float-case-print .float-notes { min-height: 36mm; border: 1pt solid #555; padding: 2mm 3mm; }
+}

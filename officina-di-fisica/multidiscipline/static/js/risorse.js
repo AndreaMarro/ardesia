@@ -1,6 +1,8 @@
 import { api, esc, main, state, head, crumb, link, go } from '/js/ui.js';
 import { caseRoute, decodeCase, caseFromState } from './risorse-stato.js';
 import { studyContext, withStudyContext } from './risorse-contesto.js';
+import { installFloatSheet } from './carta-galleggiamento.js';
+import { receivedList, assignmentEditor, assignedPage } from './consegna-raccolta.js';
 import { installResourceUsability } from './risorse-usabilita.js';
 
 
@@ -34,16 +36,27 @@ async function directory() {
       <p class="helper">L’uso libero apre subito i comandi. Puoi sempre passare all’attività guidata e alla lezione associata.</p>
       <div data-resource-list class="rows"></div><p data-resource-count role="status"></p></section>
     <div class="resource-footer-links">${link('Tutte le simulazioni di lezione', 'laboratori')}${link('Percorsi e microcorsi', 'discipline')}</div>`;
+  const benches = [...(state.benches || [])];
+  const field = main.querySelector('[data-resource-search]');
   const render = query => {
-    const matches = (state.benches || []).filter(b =>
+    const matches = benches.filter(b =>
       `${b.title} ${b.summary} ${b.course}`.toLocaleLowerCase('it').includes(query.toLocaleLowerCase('it')));
     main.querySelector('[data-resource-list]').innerHTML = matches.map(b =>
       `<a class="catalog-row" href="#strumento/${esc(b.id)}"><span class="code">${esc(b.course)}</span><strong>${esc(b.title)}</strong>
-       <span class="summary">${esc(b.summary)}${b.id === 'LAB3D-04' ? ' · Casi salvabili e condivisibili' : ''}</span><span class="arrow" aria-hidden="true">→</span></a>`).join('');
+       <span class="summary">${esc(b.summary)}${['LAB3D-04', 'SIM-C2-L004-03'].includes(b.id) ? ' · Casi salvabili e condivisibili' : ''}</span><span class="arrow" aria-hidden="true">→</span></a>`).join('');
     main.querySelector('[data-resource-count]').textContent = matches.length + (matches.length === 1 ? ' strumento' : ' strumenti');
   };
   render('');
-  main.querySelector('[data-resource-search]').oninput = event => render(event.target.value);
+  field.oninput = () => render(field.value);
+  try {
+    const spec = await api(endpoint + '/spec/SIM-C2-L004-03');
+    if (!field.isConnected) return;
+    benches.push({...spec.resource, summary: 'Regola volume e densità di un blocco in acqua.'});
+    render(field.value);
+  } catch (error) {
+    if (field.isConnected && ![401, 403, 404].includes(error.status))
+      main.querySelector('[data-resource-count]').textContent += ' Galleggiamento temporaneamente non disponibile.';
+  }
 }
 
 function revealLink(container, url, message) {
@@ -54,17 +67,19 @@ function revealLink(container, url, message) {
   input.select();
 }
 
-async function tool(id, token, saved, origin) {
+export const guidedFloatBench = (id, origin, topicIndex) => tool(id, null, null, null, {guided: true, origin, topicIndex});
+
+async function tool(id, token, saved, origin, options = {}) {
   const route = location.hash;
   const scope = state.draftSession;
   const item = await api('/item/' + encodeURIComponent(id));
   if (!alive(route)) return;
-  if (item.kind !== 'bench') throw Error('Scegli uno strumento dal catalogo delle risorse.');
+  if (item.kind !== 'bench' && !(item.kind === 'experiment' && id === 'SIM-C2-L004-03')) throw Error('Scegli uno strumento dal catalogo delle risorse.');
   let spec = null;
   try { spec = await api(endpoint + '/spec/' + encodeURIComponent(id)); }
   catch (error) { if (error.status !== 404) throw error; }
   if (!alive(route)) return;
-  let initial = saved?.case || (token ? decodeCase(token) : null);
+  let initial = saved?.case || options.payload || (token ? decodeCase(token) : null);
   if (initial && initial.resource.id !== id) throw Error('Il caso appartiene a un altro strumento.');
   if (initial) {
     const checked = await api(endpoint + '/validate', { case: initial });
@@ -72,35 +87,39 @@ async function tool(id, token, saved, origin) {
     initial = checked.case;
   }
   let handle;
-  let cleanupUsability;
+  let cleanupUsability, cleanupSheet;
   const { benchPage } = await import('./risorse-banco.js');
   if (!alive(route)) return;
-  const dispose = await benchPage(id, undefined, undefined, {
-    explore: true, initialCase: initial, onReady: value => { handle = value; },
-    onDispose: () => cleanupUsability?.(),
+  const dispose = await benchPage(id, options.origin, options.topicIndex, {
+    explore: !options.guided, initialCase: initial || (!options.guided && id === 'SIM-C2-L004-03' ? spec?.initialCase : null), onReady: value => { handle = value; },
+    onDispose: () => { cleanupUsability?.(); cleanupSheet?.(); },
   });
   if (!alive(route) || !handle) { dispose?.(); return; }
   const room = main.querySelector('.bench-room');
-  cleanupUsability = installResourceUsability(room);
-  main.querySelector('.crumb').innerHTML = '<a href="#risorse">Risorse</a><span aria-hidden="true">›</span><span>Uso libero</span>';
-  room.querySelector('.bench-head .meta').textContent = item.course + ' · Uso libero';
+  if (!options.guided) {
+    cleanupUsability = installResourceUsability(room);
+    main.querySelector('.crumb').innerHTML = '<a href="#risorse">Risorse</a><span aria-hidden="true">›</span><span>Uso libero</span>';
+    room.querySelector('.bench-head .meta').textContent = item.course + ' · Uso libero';
+  }
   const toolbar = document.createElement('section');
   toolbar.className = 'resource-toolbar';
   toolbar.setAttribute('aria-label', 'Usa e conserva questo caso');
-  toolbar.innerHTML = `${saved ? `<p class="resource-saved-title"><strong>${esc(saved.title)}</strong>${saved.note ? ' · ' + esc(saved.note) : ''}</p>` : ''}
+  toolbar.innerHTML = `${options.assignment ? '<p><strong>Istruzione del tutor</strong> · ' + esc(options.assignment.instruction) + '</p>' : ''}${saved ? `<p class="resource-saved-title"><strong>${esc(saved.title)}</strong>${saved.note ? ' · ' + esc(saved.note) : ''}</p>` : ''}
     <p>Modifica i parametri mentre spieghi o studi. L’esplorazione e le verifiche del banco non attestano una competenza autonoma.</p>
     <div class="actions">${spec ? '<button type="button" data-case-link>Collegamento a questo caso</button>' : ''}
-      ${link('Attività guidata', 'banco/' + id)}${link('Lezione associata', 'materiale/' + item.skill + '/' + item.course)}
+      ${options.guided ? '' : link('Attività guidata', 'banco/' + id)}${link('Lezione associata', 'materiale/' + item.skill + '/' + item.course)}
     </div><div class="resource-link-result" data-case-link-result hidden></div>
     ${spec ? state.user ? `<details class="resource-save"><summary>Salva nel quaderno e riusa in una raccolta</summary>
       <form data-save-case><label>Nome del caso<input name="title" required maxlength="120" value="${esc(saved?.title || item.title)}"></label>
       <label>Nota per ritrovarlo (facoltativa)<textarea name="note" rows="2" maxlength="2000">${esc(saved?.note || '')}</textarea></label>
       <button class="solid">Salva questo caso</button><p data-save-status role="status"></p></form></details>` :
       `<p>Per conservare casi e raccolte nel tuo quaderno, ${loginLink('strumento/' + id)}. Puoi usare subito il collegamento al caso.</p>` :
-      '<p class="helper">Questo strumento è disponibile per l’uso libero. Il salvataggio di casi è attivo, per ora, sul banco di Poiseuille.</p>'}`;
+      '<p class="helper">Questo strumento è disponibile per l’uso libero. Il salvataggio di casi è attivo, per ora, sui banchi di Poiseuille e galleggiamento.</p>'}`;
   room.querySelector('.bench-head').after(toolbar);
-  const back = typeof origin === 'string' && /^(?:raccolta\/rcol-[a-f0-9]{32}|condivisione\/[A-Za-z0-9_-]{20,100})$/.test(origin) ? origin : null;
-  room.querySelector('footer').innerHTML = (back ? link('Torna alla raccolta', back) : link('Torna alle risorse', 'risorse')) +
+  if (id === 'SIM-C2-L004-03' && spec) cleanupSheet = installFloatSheet(room, toolbar, spec, handle, options.assignment?.instruction);
+  const materialOrigin = typeof origin === 'string' && /^materiale\/C2-E00[78]\/(?:C2|C6)$/.test(origin) ? origin : null;
+  const back = options.assignment?.route || (typeof origin === 'string' && /^(?:raccolta\/rcol-[a-f0-9]{32}|condivisione\/[A-Za-z0-9_-]{20,100})$/.test(origin) ? origin : null);
+  if (!options.guided) room.querySelector('footer').innerHTML = (back ? link('Torna alla raccolta', back) : materialOrigin ? link('Torna al materiale', materialOrigin) : link('Torna alle risorse', 'risorse')) +
     link('Percorso di studio', 'corso/' + item.course) + link('Le mie raccolte', 'raccolte');
   const snapshot = () => caseFromState(spec, handle.getState());
   if (spec) {
@@ -108,7 +127,7 @@ async function tool(id, token, saved, origin) {
     // "Collegamento a questo caso" below intentionally stays collection-free.
     const exits = room.querySelectorAll('a[href^="#materiale/"], a[href^="#banco/"], a[href^="#corso/"]');
     const contextualize = value => {
-      const context = studyContext(value, back || '');
+      const context = options.assignment ? {deliveryRoute: back + '/' + options.assignment.position} : studyContext(value, back || '');
       for (const exit of exits) exit.setAttribute('href', '#' + withStudyContext(exit.hash.slice(1), context));
     };
     contextualize(initial || spec.initialCase);
@@ -177,11 +196,11 @@ async function collections() {
       loginLink('raccolte') + link('Esplora gli strumenti', 'risorse');
     return;
   }
-  const notebook = await api(endpoint + '/me');
+  const [notebook, deliveries] = await Promise.all([api(endpoint + '/me'), api(endpoint + '/deliveries')]);
   if (!alive(route)) return;
   main.innerHTML = shell('Le mie raccolte',
     'Prepara una selezione di casi per un microcorso o una spiegazione. Lo studente può riaprire gli stessi casi e proseguire nella lezione.') +
-    `<section aria-labelledby="collections-title"><h2 id="collections-title">Raccolte</h2>
+    `${receivedList(deliveries.received)}<section aria-labelledby="collections-title"><h2 id="collections-title">Raccolte</h2>
       ${notebook.totalCollections > notebook.collections.length ? '<p class="helper">Le ' + notebook.collections.length + ' raccolte più recenti su ' + notebook.totalCollections + '. Le altre restano raggiungibili dal loro collegamento.</p>' : ''}
       ${notebook.collections.length ? `<ul class="resource-saved-list">${notebook.collections.map(c =>
         `<li><div><a href="#raccolta/${esc(c.id)}">${esc(c.title)}</a><p>${esc(c.note || '')}</p></div><span>${c.shared ? 'Collegamento attivo' : 'Privata'}</span></li>`).join('')}</ul>` :
@@ -191,8 +210,15 @@ async function collections() {
       <label>Obiettivo o istruzione (facoltativi)<textarea name="note" maxlength="2000" rows="2" placeholder="Che cosa osservare e perché"></textarea></label>
       <button class="solid">Crea raccolta</button><p role="status"></p></form></details></section>
     <section class="resource-case-shelf" aria-labelledby="saved-cases-title"><h2 id="saved-cases-title">Casi salvati</h2>
-      ${notebook.totalCases > notebook.cases.length ? '<p class="helper">I ' + notebook.cases.length + ' casi più recenti su ' + notebook.totalCases + '. I precedenti restano nelle raccolte e nei collegamenti salvati.</p>' : ''}${savedCaseList(notebook.cases)}</section>
+      ${notebook.totalCases > notebook.cases.length ? '<p class="helper">I ' + notebook.cases.length + ' casi più recenti su ' + notebook.totalCases + '. I precedenti restano nelle raccolte e nei collegamenti salvati.</p>' : ''}${notebook.cases.length ? '<label>Cerca nei casi salvati<input type="search" data-saved-search></label>' : ''}<div data-saved-results>${savedCaseList(notebook.cases)}</div></section>
     ${link('Apri uno strumento', 'risorse')}`;
+  const search = main.querySelector('[data-saved-search]');
+  if (search) search.oninput = () => {
+    const query = search.value.trim().toLocaleLowerCase('it');
+    const found = notebook.cases.filter(entry => [entry.title, entry.resource?.id, entry.case?.parameters?.x]
+      .some(value => String(value ?? '').toLocaleLowerCase('it').includes(query)));
+    main.querySelector('[data-saved-results]').innerHTML = found.length ? savedCaseList(found) : '<p role="status">Nessun caso trovato.</p>';
+  };
   const form = main.querySelector('[data-new-collection]');
   let retry;
   form.onsubmit = async event => {
@@ -231,7 +257,7 @@ async function collection(id, shared = false) {
     (shared ? `<p class="helper">Esplorare un caso non registra una competenza. Per esercitarti e ritrovare le tue prove, prosegui nel percorso di studio.</p>${link('Il mio studio', 'studio')}` :
       '<section class="resource-collection-editor" data-collection-editor></section>');
   if (shared) return;
-  const notebook = await api(endpoint + '/me');
+  const [notebook, deliveries] = await Promise.all([api(endpoint + '/me'), api(endpoint + '/deliveries')]);
   if (!alive(route)) return;
   let order = data.cases.map(c => c.id);
   const byId = new Map([...data.cases, ...notebook.cases].map(c => [c.id, c]));
@@ -246,6 +272,7 @@ async function collection(id, shared = false) {
     <section class="resource-sharing" aria-labelledby="share-collection-title"><h2 id="share-collection-title">Collegamento per gli studenti</h2>
     <p>Attivandolo, chi riceve il collegamento può leggere il titolo e le istruzioni della raccolta, i nomi dei casi e le condizioni del modello. Le note personali dei casi restano nel tuo quaderno. L’accesso ai materiali segue i permessi della risorsa.</p>
     <button type="button" data-share-collection></button><div data-collection-link></div><p data-share-status role="status"></p></section>`;
+  assignmentEditor(editor, () => current, deliveries.sent, scope, requestId);
   const orderNode = editor.querySelector('[data-collection-order]');
   const renderOrder = focusIndex => {
     orderNode.innerHTML = order.map((caseId, i) => `<li><span>${esc(byId.get(caseId)?.title || caseId)}</span><div>
@@ -320,6 +347,7 @@ async function collection(id, shared = false) {
 
 export async function resourcePage(page, id, token, origin) {
   if (page === 'risorse') return directory();
+  if (page === 'assegnazione') return assignedPage(id, token, (payload, assignment) => tool(payload.resource.id, null, null, null, {payload, assignment}), shell);
   if (page === 'strumento') return tool(id, token, null, origin);
   if (page === 'raccolte') return collections();
   if (page === 'raccolta') return collection(id);
