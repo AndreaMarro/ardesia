@@ -3,8 +3,14 @@
 ## Ordine di lettura per una nuova chat
 
 1. **Leggi per intero il mandato di Andrea.** Il testo originale consegnato il 3 dicembre comprende 30 sezioni e 37 risultati attesi. [Apri il mandato integrale](MANDATO-CRIC-20261203.md)
-2. **Apri l’handoff.** Trovi le decisioni vigenti, l’incarico corrente su UX e identità, la mappa dal mandato al codice e ai test, e i materiali da scaricare. [Handoff operativo](HANDOFF-ASTRA-CLAUDE.md) · [Prompt riutilizzabile](HANDOFF-ASTRA-CLAUDE.md#prompt-per-una-nuova-chat)
+2. **Apri l’handoff.** Trovi le decisioni vigenti, l’incarico corrente sul lavoro del tutor, la mappa dal mandato al codice e ai test, e i materiali da scaricare. [Handoff operativo](HANDOFF-ASTRA-CLAUDE.md) · [Prompt riutilizzabile](HANDOFF-ASTRA-CLAUDE.md#prompt-per-una-nuova-chat)
 3. **Controlla ciò che può essere cambiato.** Leggi NEXT e gli ultimi commenti della #367, confronta le ref remote con la versione pubblica e controlla le PR aperte prima di prendere un modulo. Il codice parte da `officina-di-fisica`. La memoria è su `docs/cric-launch-radar-20261202`. [NEXT](../../docs/ops/NEXT-SESSION-PROMPT.md) · [Issue #367](https://github.com/AndreaMarro/ardesia/issues/367) · [Commento sul rilascio precedente](https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7375795338) · [Health pubblico](https://officina-di-fisica.vercel.app/api/health)
+
+## Dalla fase 4 al lavoro del tutor
+
+F4 ha integrato [4f17d7b8](https://github.com/AndreaMarro/ardesia/commit/4f17d7b8b173e6649a93566d7e59a41a2d77c040) sul ramo di prodotto. Tra C1-E018 e C6 la conferma conserva lettura continua o secondo passaggio e il focus sul comando. La ricarica ritrova la vista selezionata. E007 ed E003 v1 offrono una lettura breve con dettaglio a richiesta. Sul primo grafico C1-Q027 a 320 CSS px le sette etichette passano da 8,65 a 14,76 px. Andrea ha scelto il solo nome CRIC anche sulla scheda tutor. [Scheda tutor A4](evidence/launch-20261203/fase-4/scheda-tutor/Scheda-tutor-CRIC.pdf) · [Dossier e risultati F4](evidence/launch-20261203/fase-4/README.md) · [Ricevuta sul merge](evidence/launch-20261203/fase-4/regia/canone-integrato.json) · [PR prodotto #381](https://github.com/AndreaMarro/ardesia/pull/381) · [Consegna F4 nella #367](https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7390791338)
+
+Nel quaderno il tutor sceglie quale spiegazione aprire. Per F5 occorre trasferire il caso da 450 cm³ e 900 kg/m³ e riaprirlo sul banco con diritto. [Incarico autonomo F5](evidence/launch-20261203/fase-4/PROMPT-F5.md) · [Controprova indipendente](evidence/launch-20261203/fase-4/review/README.md) · [Figure, carta e nome](evidence/launch-20261203/fase-4/disegno/README.md)
 
 ## Dalla fase 3 alla fase 4
 
@@ -12,7 +18,7 @@ Il prodotto integrato in F3 è [`63fe9b69`](https://github.com/AndreaMarro/ardes
 
 La fase 3 ha verificato la didattica e le regole del diario su archivi sintetici. Il campione comprende entrambi i percorsi sul galleggiamento, il controllo dei gas e la separazione fra studio assistito, risposta autonoma e ripasso differito. Per E007, E003 e Q071 la versione disponibile al lettore resta v1. Le proposte v2 e la controprova sono nel dossier. [Dossier e risultati F3](evidence/launch-20261203/fase-3/README.md) · [Correzione del banco #379](https://github.com/AndreaMarro/ardesia/pull/379) · [Consegna F3 nella #367](https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7386707723)
 
-Il prossimo incarico è la [fase 4, UX e identità](HANDOFF-ASTRA-CLAUDE.md#prompt-per-una-nuova-chat). Le decisioni di accesso, la tutela dei tre esami C6 e la libertà di scelta del tutor si verificano sul prodotto corrente. [Matrice dei 37 risultati](HANDOFF-ASTRA-CLAUDE.md#dal-mandato-a-ciò-che-è-disponibile) · [Prontezza per corso](HANDOFF-ASTRA-CLAUDE.md#prontezza-dei-sei-corsi)
+L’incarico F4 era [UX e identità](https://github.com/AndreaMarro/ardesia/blob/3f5a97cc8e2c613fabbc2de4230b7054ce6de811/officina-di-fisica/docs/HANDOFF-ASTRA-CLAUDE.md#prompt-per-una-nuova-chat). Le decisioni di accesso, la tutela dei tre esami C6 e la libertà di scelta del tutor si verificano sul prodotto corrente. [Matrice dei 37 risultati](HANDOFF-ASTRA-CLAUDE.md#dal-mandato-a-ciò-che-è-disponibile) · [Prontezza per corso](HANDOFF-ASTRA-CLAUDE.md#prontezza-dei-sei-corsi)
 
 ### Passaggio precedente dalla ricerca alla didattica
 
@@ -24,7 +30,7 @@ Il canone alla chiusura della ricerca è [`62d2c037`](https://github.com/AndreaM
 
 Alla consegna, il canone di prodotto è `3d16757c`. Il merge ordinario della #375 ha lo stesso tree della head `81d1d455` provata su macOS e Ubuntu. Il dominio espone `ac3084e0` in modalità verifica. I 13 job del prodotto hanno superato il push integrato. Il collaudo generale è riuscito al secondo tentativo sulla stessa SHA. Il corpus ha verificato 9.936 casi browser e 219 anteprime, con zero nuove pubblicazioni. [Commit del canone](https://github.com/AndreaMarro/ardesia/commit/3d16757cc0760c046fe79fc894b7f3280222c3d2) · [CI prodotto sul push](https://github.com/AndreaMarro/ardesia/actions/runs/47109587668) · [CI corpus sul push](https://github.com/AndreaMarro/ardesia/actions/runs/47109587608) · [Ricevuta e stato del dominio](evidence/launch-20261203/fase-1/integrazione.json)
 
-La prova sintetica copre il primo incontro C2, dal campione gratuito al quaderno riaperto in un secondo browser. Il verbale conserva le schermate, le misure e i limiti riscontrati. L’handoff assegna individualmente i 37 risultati e riporta la prontezza dei sei corsi. La ricerca F2 ha ripreso questi difetti e li ha assegnati a F3, F4 e F5. [Prova della lezione](evidence/launch-20261203/fase-1/README.md) · [Matrice dei 37 risultati](HANDOFF-ASTRA-CLAUDE.md#dal-mandato-a-ciò-che-è-disponibile) · [Prontezza C1–C6](HANDOFF-ASTRA-CLAUDE.md#prontezza-dei-sei-corsi) · [Piano e decisioni aperte](LAUNCH-20261202.md#piano-a-ritroso-dal-10-dicembre) · [Prompt autonomo F4](HANDOFF-ASTRA-CLAUDE.md#prompt-per-una-nuova-chat) · [Consegna nella #367](https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7376832698)
+La prova sintetica copre il primo incontro C2, dal campione gratuito al quaderno riaperto in un secondo browser. Il verbale conserva le schermate, le misure e i limiti riscontrati. L’handoff assegna individualmente i 37 risultati e riporta la prontezza dei sei corsi. La ricerca F2 ha ripreso questi difetti e li ha assegnati a F3, F4 e F5. [Prova della lezione](evidence/launch-20261203/fase-1/README.md) · [Matrice dei 37 risultati](HANDOFF-ASTRA-CLAUDE.md#dal-mandato-a-ciò-che-è-disponibile) · [Prontezza C1–C6](HANDOFF-ASTRA-CLAUDE.md#prontezza-dei-sei-corsi) · [Piano e decisioni aperte](LAUNCH-20261202.md#piano-a-ritroso-dal-10-dicembre) · [Incarico F4 consegnato](https://github.com/AndreaMarro/ardesia/blob/3f5a97cc8e2c613fabbc2de4230b7054ce6de811/officina-di-fisica/docs/HANDOFF-ASTRA-CLAUDE.md#prompt-per-una-nuova-chat) · [Consegna nella #367](https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7376832698)
 
 ## Risultato verificato
 
@@ -164,4 +170,4 @@ Il [testo storico a `7f816f0`](https://github.com/AndreaMarro/ardesia/blob/7f816
 
 ## Prompt per una nuova chat
 
-La consegna attiva per la [fase 3 è nell’handoff](HANDOFF-ASTRA-CLAUDE.md#prompt-per-una-nuova-chat).
+La consegna attiva per la [fase 5 è nell’handoff](HANDOFF-ASTRA-CLAUDE.md#prompt-per-una-nuova-chat).

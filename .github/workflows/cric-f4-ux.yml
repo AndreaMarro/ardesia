@@ -1,0 +1,169 @@
+name: CRIC · UX e identità
+
+on:
+  pull_request:
+    paths:
+      - 'officina-di-fisica/docs/evidence/launch-20261203/fase-4/**'
+      - '.github/workflows/cric-f4-ux.yml'
+  push:
+    branches: [docs/cric-launch-radar-20261202]
+    paths:
+      - 'officina-di-fisica/docs/evidence/launch-20261203/fase-4/**'
+      - '.github/workflows/cric-f4-ux.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cric-f4-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  push-prodotto:
+    name: CI del merge di prodotto sulla SHA esatta
+    runs-on: ubuntu-24.04
+    timeout-minutes: 145
+    permissions:
+      contents: read
+      actions: read
+    env:
+      REGIA: officina-di-fisica/docs/evidence/launch-20261203/fase-4/regia
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          sparse-checkout: officina-di-fisica/docs/evidence/launch-20261203/fase-4/regia
+          persist-credentials: false
+
+      - name: Controlla evento push, SHA, esito e job del tentativo effettivo
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 "$REGIA/verifica-push.py" "$REGIA/ci-push.json" esito/ci-prodotto.json --attendi 135
+
+      - name: Conserva gli esiti terminali della CI del prodotto integrato
+        if: ${{ always() && hashFiles('esito/ci-prodotto.json') != '' }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: gate-push-prodotto-${{ github.run_attempt }}
+          path: esito/ci-prodotto.json
+          retention-days: 30
+          if-no-files-found: error
+
+  riconsegna:
+    name: Lettore, percorsi e figure su due browser
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      F4: memoria/officina-di-fisica/docs/evidence/launch-20261203/fase-4
+      APP: prodotto/officina-di-fisica
+
+    steps:
+      - name: Apri la memoria
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: memoria
+          sparse-checkout: |
+            officina-di-fisica/docs/evidence/launch-20261203/fase-4
+            officina-di-fisica/docs/evidence/launch-20261203/fase-3/scienza
+
+      - name: Verifica il tree documentale e leggi la SHA canonica
+        id: ref
+        run: |
+          python3 "$F4/../verifica-handoff.py" --ref HEAD
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, os, re
+          from pathlib import Path
+          sha = json.loads((Path(os.environ["F4"]) / 'regia/canone-integrato.json').read_text())['product']
+          assert re.fullmatch(r'[0-9a-f]{40}', sha)
+          print(f'sha={sha}')
+          PY
+
+      - name: Apri il prodotto alla SHA integrata
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: prodotto
+          ref: ${{ steps.ref.outputs.sha }}
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /officina-di-fisica/
+            !/officina-di-fisica/docs/
+            !/officina-di-fisica/editorial/
+            !/officina-di-fisica/distribuzione/
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '22'
+          package-manager-cache: false
+
+      - name: Prepara Chromium, WebKit e il lettore PDF
+        working-directory: prodotto/officina-di-fisica
+        run: |
+          npm ci --no-audit --no-fund
+          npx --no-install playwright install --with-deps chromium webkit
+          if ! command -v pdftotext >/dev/null; then sudo apt-get -y install poppler-utils; fi
+
+      - name: Ripeti salvataggio, rifiuto e cambio contesto
+        run: xvfb-run -a node "$F4/review/ritmo.mjs" "$APP" esito/ritmo gate
+
+      - name: Ripeti i tre confronti nel lettore Fisica
+        env:
+          F4_DOCUMENTO: /index.html
+          F4_SCENARI: continua,scelta-in-c6,passaggi-da-c6
+        run: xvfb-run -a node "$F4/review/ritmo.mjs" "$APP" esito/fisica gate
+
+      - name: Ricontrolla il diritto del compito in lavorazione
+        run: xvfb-run -a node "$F4/review/corso-distinto.mjs" "$APP" esito/diritti gate
+
+      - name: Ripeti i due compiti e i confini delle prove valutate
+        run: xvfb-run -a node "$F4/percorsi/prova-percorsi.mjs" "$APP" esito/percorsi dopo
+
+      - name: Ripeti lettore v1, anteprime autore v2 e sei stampe sul prodotto F4
+        env:
+          F3_CHROME: /usr/bin/google-chrome
+        run: |
+          F3="$F4/../fase-3"
+          xvfb-run -a node "$F3/scienza/prova-editoriale.mjs" "$APP" "$F3/scienza/esempi-proposti.astra.json" "$F3/../C2-Q071-per-revisione.astra.json" esito/edizioni
+
+      - name: Ripeti le misure di Campo, Passo e Margine
+        run: xvfb-run -a node "$F4/disegno/viste.mjs" "$APP" esito/disegno merge
+
+      - name: Ritorna da tastiera alla pista e al disegno con testo al 200 per cento
+        run: xvfb-run -a node "$F4/disegno/ritorno-figura.mjs" "$APP" esito/disegno merge
+
+      - name: Controprova indipendente sulle edizioni e sul primo grafico
+        run: xvfb-run -a node "$F4/review/gesti.mjs" "$APP" esito/gesti gate
+
+      - name: Controlla l’attribuzione delle prove
+        env:
+          SHA: ${{ steps.ref.outputs.sha }}
+        run: |
+          python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json, os
+          from pathlib import Path
+          def receipt(path):
+              return json.loads((Path('esito') / path).read_text())
+          sha = os.environ['SHA']
+          rhythm = receipt('ritmo/ricevuta.json')
+          route = receipt('percorsi/ricevuta-percorsi.json')
+          design = receipt('disegno/misure.json')
+          assert rhythm['sha'] == route['prodotto'] == design['sha'] == sha
+          assert receipt('diritti/corso-distinto.json')['sha'] == receipt('gesti/gesti.json')['sha'] == sha
+          keyboard = receipt('disegno/tastiera-pista.json')
+          assert keyboard['sha'] == sha and keyboard['status'] == 'PASS'
+          editions = receipt('edizioni/ricevuta-editoriale.json')
+          assert editions['prodotto'] == sha and len(editions['carta']) == 6 and not editions['erroriBrowser']
+          native = receipt('fisica/ricevuta.json')
+          assert native['sha'] == sha and not native['controlliFalliti']
+          assert not rhythm['controlliFalliti']
+          print(f"## UX e identità sul prodotto `{sha}`")
+          print(f"{sum(len(p['casi']) for p in rhythm['profili'])} scenari del ritmo su Chromium e WebKit.")
+          PY
+
+      - name: Conserva ricevute, framebuffer e stampa
+        if: ${{ always() && hashFiles('esito/**/*.json') != '' }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: ux-identita-f4-${{ github.run_attempt }}
+          path: esito
+          retention-days: 14
+          if-no-files-found: error

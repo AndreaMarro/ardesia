@@ -304,6 +304,120 @@ def verify_didactics(directory):
 
 
 
+def verify_ux(directory):
+    def evidence(path):
+        return json.loads(artifact(directory, path))
+
+    def digest(path):
+        return hashlib.sha256(artifact(directory, path)).hexdigest()
+
+    canonical = evidence("regia/canone-integrato.json")
+    first = evidence("regia/ingressi.json")
+    before = evidence("review/prima/ricevuta.json")
+    check(before["sha"] == first["product"] and len(before["controlliFalliti"]) > 0,
+          "Serve il controesempio sul prodotto di ingresso")
+    engines = {"chromium", "webkit"}
+    modes = {"continua", "continua-prima-del-commit", "scelta-in-c6", "passaggi-da-c6",
+             "rifiutata", "scaduta", "sostituita", "revocata", "revocata-dopo-montaggio"}
+    for stage, sha in (("head", canonical["head"]), ("merge", canonical["product"])):
+        check(re.fullmatch(r"[a-f0-9]{40}", sha), f"SHA prodotto F4 invalida in {stage}")
+        local = evidence("regia/" + stage + "/gate-locali.json")
+        check(local["sha"] == sha and local["tree"] == canonical["tree"] and len(local["gates"]) == 6
+              and all(g["exit"] == 0 for g in local["gates"]) and len(local["rientriVerificati"]) >= 8,
+              f"Gate del prodotto F4 incompleti in {stage}")
+        check(local["profiloScientifico"] == {"sha256": "1a3502eb7459884e9278fd10c11211d5dfae3fa89c4fe489e4c3d116c72a8bba",
+              "files": 421}, "Il profilo scientifico differisce dalla base F3")
+        review = evidence(f"review/{stage}/ricevuta.json")
+        check(review["sha"] == sha and review["tree"] == canonical["tree"] and not review["differenzaLocale"]
+              and not review["controlliFalliti"] and {r["motore"] for r in review["profili"]} == engines,
+              f"Controprova del ritmo F4 incompleta in {stage}")
+        for run in review["profili"]:
+            check({c["caso"] for c in run["casi"]} >= modes, "Casi ritmo mancanti")
+            for case in run["casi"]:
+                received, delivered = case["rispostaCore"], case["rispostaBrowser"]
+                check(received["sha256"] == delivered["sha256"] and received["http"] == delivered["http"]
+                      and (case["caso"] != "rifiutata" or delivered["http"] == 500)
+                      and (case["caso"] != "scaduta" or delivered["http"] == 401),
+                      "La risposta al browser deve corrispondere al POST del Core")
+        native = evidence(f"review/{stage}/fisica/ricevuta.json")
+        check(native["sha"] == sha and native["tree"] == canonical["tree"] and not native["controlliFalliti"]
+              and {p["motore"] for p in native["profili"]} == engines
+              and all({c["caso"] for c in p["casi"]} == {"continua", "scelta-in-c6", "passaggi-da-c6"}
+                      for p in native["profili"]), "Ritmo nel secondo ingresso Fisica")
+        access = evidence(f"review/{stage}/corso-distinto.json")
+        check(access["sha"] == sha and len(access["profili"]) == 4 and
+              {(p["motore"], p["dirittoRevocato"]) for p in access["profili"]} ==
+              {(b, c) for b in engines for c in ("C2", "C5")}, "Confronto fra diritto corrente e distinto")
+        for profile in access["profili"]:
+            retained = profile["dirittoRevocato"] == "C5"
+            check(profile["stessaRun"] and profile["stessoDocumento"] == retained
+                  and profile["rispostaDigitataConservata"] == retained and profile["tentativi"] == 0,
+                  "Continuità della risposta o confine del diritto del quesito")
+        editions = evidence(f"percorsi/{stage}/anteprima-autore.json")
+        check(editions["prodotto"] == sha and len(editions["lettore"]) == len(editions["editor"]) == len(editions["carta"]) == 6
+              and editions["prima"]["numeroLive"] == editions["dopoTutteLeProve"]["numeroLive"] == 991 and
+              editions["prima"]["improntaCatalogoLive"] == editions["dopoTutteLeProve"]["improntaCatalogoLive"]
+              and editions["ruoli"]["lettoreAccedeAEditor"] == 403 and not editions["erroriBrowser"], "Gate editoriale F4")
+        route = evidence(f"percorsi/{stage}/ricevuta-percorsi.json")
+        check(route["prodotto"] == sha and not route["modificheLocaliProdotto"] and not route["errori"]
+              and len(route["sessioni"]) == 16 and len(route["controlli"]) == 14, f"Percorsi F4 incompleti in {stage}")
+        phone = [s for s in route["sessioni"] if s["larghezza"] == 320]
+        check(len(phone) == 8 and all(s["risultatoNelFramebuffer"]["pressioniPaginaGiu"] ==
+              (1 if s["via"] == "integrale" else 0) for s in phone), "Risultato del compito a 320 CSS px")
+        gas = [s for s in route["sessioni"] if s["larghezza"] == 1280 and s["via"] == "integrale" and s["id"] == "C3-E003"]
+        check(len(gas) == 2 and all(s["risultatoNelFramebuffer"]["pressioniPaginaGiu"] == 0 for s in gas),
+              "Il risultato nel testo completo di E003 a 1280 deve rimanere subito raggiungibile")
+        for name, fingerprint in route["immagini"].items():
+            check(digest(f"percorsi/{stage}/" + name) == fingerprint, "Cattura del percorso di lettura")
+        exams = [p for p in route["verificheValutate"] if "fascicolo" in p]
+        check(len(exams) == 6 and len(route["verificheValutate"]) == 12 and
+              all(p["quesiti"] == 31 and p["aiuti"] == p["soluzioniIniziali"] == 0 for p in exams),
+              "Confini degli esami sigillati o del diario")
+        visual = evidence(f"disegno/{stage}/misure.json")
+        check(visual["sha"] == sha and visual["tree"] == canonical["tree"] and not visual["fileModificatiNelPackage"]
+              and visual["status"] == "PASS" and {r["engine"] for r in visual["browsers"]} == engines,
+              f"Resa grafica F4 in {stage}")
+        for run in visual["browsers"]:
+            narrow = [g for g in run["graph"] if g["label"] in ("iniziale-320", "ristretto-320")]
+            check(len(narrow) == 2 and all(g["viewport"] == g["documentWidth"] == 320 and len(g["labels"]) == 7
+                  and min(t["fontCSS"] for t in g["labels"]) >= 14 and g["timeUnitInk"]["height"] >= 12 for g in narrow),
+                  "Etichette dopo il ridimensionamento del primo Q027")
+        for shot in visual["captures"]:
+            check(digest(f"disegno/{stage}/" + shot["file"]) == shot["sha256"], "Impronta del framebuffer")
+        keyboard = evidence(f"disegno/{stage}/tastiera-pista.json")
+        check(keyboard["sha"] == sha and keyboard["status"] == "PASS" and
+              not keyboard["fileModificatiNelPackage"] and {r["engine"] for r in keyboard["journeys"]} == engines,
+              "Rientro alla pista e al disegno da tastiera")
+        sheets = evidence(f"disegno/{stage}/carte.json")
+        for name in ("E007", "Campo"):
+            sheet = sheets[name]
+            check(sheet["esito"] == "PASS" and len(sheet["dopoPoppler"]) == 5 and all(sheet["dopoPoppler"].values())
+                  and digest(f"disegno/{stage}/{name}-annotato.pdf") == sheet["sha256Annotato"], "Consegna A4")
+    pr = evidence("regia/ci-pr.json")
+    push = evidence("regia/ci-push.json")
+    check(pr["sha"] == canonical["head"] and pr["pullRequest"]["number"] == 381
+          and pr["pullRequest"]["headRefOid"] == canonical["head"]
+          and all(job["state"] in {"SUCCESS", "SKIPPED"} for job in pr["jobs"])
+          and len([job for job in pr["jobs"] if job["state"] == "SUCCESS"]) >= 20, "Gate della PR di prodotto")
+    workflows = {r["name"]: r for r in push["workflows"]}
+    check(push["sha"] == canonical["product"] and {"Officina di Fisica", "Cric corpus engineering"} <= workflows.keys()
+          and all(r["headSha"] == push["sha"] and r["databaseId"] and r["url"].endswith("/" + str(r["databaseId"]))
+                  for r in workflows.values()), "Run GitHub del push del merge effettivo")
+    check(ux + "/regia/verifica-push.py" in files and ".github/workflows/cric-f4-ux.yml" in files,
+          "Verifica degli esiti terminali degli esatti run push di prodotto")
+    sheet = evidence("scheda-tutor/verifica.json")
+    check(sheet["decisioneDiAndrea"] == "Usare il solo CRIC anche sulla scheda tutor" and sheet["pagine"] == 1
+          and sheet["formato"] == "A4" and len(sheet["etichetteEstratteConPoppler"]) == 7
+          and all(digest("scheda-tutor/" + name) == fingerprint for name, fingerprint in sheet["sha256"].items()),
+          "Scheda tutor scelta da Andrea e originali di stampa")
+    public = evidence("regia/pubblico-uscita.json")
+    check(public["healthBefore"] == public["healthAfter"] and
+          all(public["guestGET"][f"/api/course/C{i}"]["mode"] == "verifica" for i in range(1, 7)),
+          "Stato pubblico F4 da riconciliare")
+    check(canonical["product"] != canonical["head"] and canonical["parents"] == [first["product"], canonical["head"]],
+          "La ricevuta deve identificare entrambi i genitori del merge ordinario")
+
+
 handoff = docs + "/HANDOFF-ASTRA-CLAUDE.md"
 start = docs + "/START-HERE-20261202.md"
 radar = docs + "/RESEARCH-RADAR-20261202.md"
@@ -316,13 +430,15 @@ research = dossier + "/fase-2"
 has_research = research + "/README.md" in files
 didactics = dossier + "/fase-3"
 has_didactics = didactics + "/README.md" in files
+ux = dossier + "/fase-4"
+has_ux = ux + "/README.md" in files
 baseline = phase + "/baseline.json"
 phase_home = phase + "/README.md"
 phase_pages = {}
 phase_result = ""
 if any(path.startswith(phase + "/") for path in files):
     check(baseline in files and phase_home in files, "Baseline o verbale della fase 1 mancante")
-    header = ["N. e requisito", "Natura", f"Stato reale in F{3 if has_didactics else 2 if has_research else 1}", "Fonte", "Prova e perimetro", "Lacuna da chiudere",
+    header = ["N. e requisito", "Natura", f"Stato reale in F{4 if has_ux else 3 if has_didactics else 2 if has_research else 1}", "Fonte", "Prova e perimetro", "Lacuna da chiudere",
               "Dipendenze", "Responsabile", "Fase"]
     matrix = list(table_rows(coverage))
     check(header in matrix, "Intestazioni dei nove campi della matrice mancanti")
@@ -344,7 +460,7 @@ if any(path.startswith(phase + "/") for path in files):
             courses.append(course.group(1))
     check(courses == [f"C{i}" for i in range(1, 7)] and set(courses) == set(json.loads(artifact(phase, "catalogo.json"))["courses"]),
           "Le schede di prontezza C1–C6 e i corsi della ricevuta devono coincidere")
-    next_phase = 4 if has_didactics else 3 if has_research else 2
+    next_phase = 5 if has_ux else 4 if has_didactics else 3 if has_research else 2
     check(f"fase {next_phase}" in section(current, "Prompt per una nuova chat").casefold(),
           f"Prompt autonomo di fase {next_phase} mancante")
     launch = docs + "/LAUNCH-20261202.md"
@@ -394,7 +510,12 @@ if has_didactics:
     verify_didactics(didactics)
     entry_pages.update({p: page(p) for p in files if p.startswith(didactics + "/") and p.endswith(".md")})
     phase_result += " Fase 3: 27 confronti editoriali, 6 A4, 16 profili, 3 esami sigillati e 362 letture del banco verificati."
+if has_ux:
+    verify_ux(ux)
+    entry_pages.update({p: page(p) for p in files if p.startswith(ux + "/") and p.endswith(".md")})
+    phase_result += " Fase 4: salvataggi HTTP autentici, scelte di lettura, confini degli esami, framebuffer e A4 su head e merge verificati."
 checked = set()
+links_to_ux = set()
 links_to_phase = set()
 links_to_didactics = set()
 for path, text in entry_pages.items():
@@ -404,6 +525,8 @@ for path, text in entry_pages.items():
             continue
         target = posixpath.normpath(posixpath.join(posixpath.dirname(path), unquote(url.path))) if url.path else path
         check(target in files, f"Destinazione mancante da {path}: {href}")
+        if target == ux + "/README.md":
+            links_to_ux.add(path)
         if target == didactics + "/README.md":
             links_to_didactics.add(path)
         if target == phase_home:
@@ -423,5 +546,9 @@ if has_didactics:
     required = {handoff, start, next_page, launch, runlog, dossier + "/README.md"}
     check(required <= links_to_didactics,
           f"Collegamento alla prova F3 mancante da {', '.join(sorted(required - links_to_didactics))}")
+if has_ux:
+    required = {handoff, start, next_page, launch, runlog, dossier + "/README.md"}
+    check(required <= links_to_ux,
+          f"Collegamento alla prova F4 mancante da {', '.join(sorted(required - links_to_ux))}")
 print(f"Mandato integro, {len(chapters)} sezioni, {len(mapped)}/{len(outcomes)} risultati raccordati, "
       f"{len(checked)} collegamenti locali con destinazione verificata.{phase_result}")

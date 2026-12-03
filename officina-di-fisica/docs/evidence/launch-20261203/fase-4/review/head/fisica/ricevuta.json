@@ -1,0 +1,3560 @@
+{
+  "sha": "578c175358c0808d739aa28dfc6fce9f76699d91",
+  "tree": "5aae289b21a636ccb4f7404e56b32765b9a8869c",
+  "differenzaLocale": [],
+  "documento": "/index.html",
+  "avvioUTC": "2026-12-03T20:36:18.951Z",
+  "playwright": "1.60.0",
+  "sistema": "darwin",
+  "protocollo": "Archivio SQLite nuovo, HTTP locale e UI autentica. Gli orologi DOM/frame hanno origine nel documento. I tempi delle azioni hanno origine all’inizio di ciascuno scenario. Nessuna persona coinvolta.",
+  "profili": [
+    {
+      "motore": "chromium",
+      "versione": "148.0.7778.96",
+      "casi": [
+        {
+          "caso": "continua",
+          "azioni": [
+            {
+              "ms": 2240,
+              "gesto": "attiva con Invio Mostra tutto"
+            },
+            {
+              "ms": 2252,
+              "gesto": "POST intercettato prima del Core",
+              "richiesta": {
+                "pace": "continuous"
+              }
+            },
+            {
+              "ms": 2259,
+              "gesto": "il Core ha risposto al POST",
+              "http": 200
+            },
+            {
+              "ms": 2264,
+              "gesto": "GET indipendente della preferenza prima della consegna",
+              "http": 200,
+              "pace": "continuous"
+            },
+            {
+              "ms": 2264,
+              "gesto": "apre il medesimo materiale in C6"
+            },
+            {
+              "ms": 2416,
+              "gesto": "risposta HTTP autentica rilasciata al browser"
+            },
+            {
+              "ms": 2775,
+              "gesto": "ricarica la stessa voce della cronologia"
+            }
+          ],
+          "post": [
+            {
+              "ms": 2198,
+              "richiesta": {
+                "pace": "steps"
+              },
+              "http": 200
+            },
+            {
+              "ms": 2416,
+              "richiesta": {
+                "pace": "continuous"
+              },
+              "http": 200
+            }
+          ],
+          "letture": {
+            "partenza": {
+              "ms": 2236,
+              "hash": "#materiale/C1-E018/C1",
+              "corso": "C1",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-1-pace",
+              "blocchi": [
+                0,
+                1,
+                2
+              ],
+              "passo": "Passaggio 1 di 3",
+              "messaggio": "Preferenza salvata nel quaderno.",
+              "statiAccessibili": [
+                "Preferenza salvata nel quaderno.",
+                "Passaggio 1 di 3"
+              ],
+              "focus": {
+                "tag": "BUTTON",
+                "id": "",
+                "classe": "lettura-avanti solid",
+                "nome": "Avanti",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            "cambio-in-sospeso": {
+              "ms": 2254,
+              "hash": "#materiale/C1-E018/C1",
+              "corso": "C1",
+              "item": "C1-E018",
+              "preferenza": "continuous",
+              "pannello": "preferenze-lettore-1-pace",
+              "blocchi": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "passo": "",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…"
+              ],
+              "focus": {
+                "tag": "BUTTON",
+                "id": "",
+                "classe": "lettura-inizia",
+                "nome": "Un passaggio alla volta",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            "c6-prima": {
+              "ms": 2381,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "continuous",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "passo": "",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…"
+              ],
+              "focus": {
+                "tag": "MAIN",
+                "id": "main",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            "subito-prima-rilascio": {
+              "ms": 2414,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "continuous",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "passo": "",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…"
+              ],
+              "focus": {
+                "tag": "MAIN",
+                "id": "main",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            "dopo-risposta": {
+              "ms": 2767,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "continuous",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "passo": "",
+              "messaggio": "Preferenza salvata nel quaderno.",
+              "statiAccessibili": [
+                "Preferenza salvata nel quaderno."
+              ],
+              "focus": {
+                "tag": "MAIN",
+                "id": "main",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            "ricarica": {
+              "ms": 2999,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "continuous",
+              "pannello": "preferenze-lettore-1-pace",
+              "blocchi": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "passo": "",
+              "messaggio": "",
+              "statiAccessibili": [],
+              "focus": {
+                "tag": "MAIN",
+                "id": "main",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            }
+          },
+          "controlli": {
+            "byteAutentici": true,
+            "primoRenderingContinuo": true,
+            "continuitaDalPrimoFrame": true,
+            "rispostaERicarica": true,
+            "nessunEventoDidattico": true
+          },
+          "moduliServiti": {
+            "/js/preferenze-lettura.js": "66860118bc9691438be0372211810454049e505cdef25e1a2eb81c511641ee5c",
+            "/js/lettura.js": "7e7b638fa44219b0193fa97874b603ad2fa01ec90c130b8f1a50e82637f91fe0",
+            "/js/app.js": "c1849bab85f8be0fa8ddb473dabf62598e13bba22526f33605d819a85553474a"
+          },
+          "rispostaCore": {
+            "http": 200,
+            "byte": 75,
+            "sha256": "fafe1ac2ca32d3ad37be6f58f15e3de02a580435ea8d66544bafdf900d685a4d",
+            "corpo": {
+              "contrast": "paper",
+              "density": "standard",
+              "focus": false,
+              "pace": "continuous"
+            }
+          },
+          "primoFrame": {
+            "tipo": "frame",
+            "ms": 2170,
+            "hash": "#materiale/C1-E018/C6",
+            "corso": "C6",
+            "item": "C1-E018",
+            "preferenza": null,
+            "pannello": null,
+            "blocchi": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "passo": "",
+            "messaggio": "",
+            "statiAccessibili": [],
+            "focus": {
+              "tag": "BODY",
+              "id": "",
+              "classe": "",
+              "nome": "",
+              "visibile": true
+            },
+            "occupato": true,
+            "titolo": "Due carrelli si agganciano"
+          },
+          "primoFrameConControlli": {
+            "tipo": "frame",
+            "ms": 2181,
+            "hash": "#materiale/C1-E018/C6",
+            "corso": "C6",
+            "item": "C1-E018",
+            "preferenza": "continuous",
+            "pannello": "preferenze-lettore-2-pace",
+            "blocchi": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "passo": "",
+            "messaggio": "Salvataggio in corso…",
+            "statiAccessibili": [
+              "Salvataggio in corso…"
+            ],
+            "focus": {
+              "tag": "MAIN",
+              "id": "main",
+              "classe": "",
+              "nome": "",
+              "visibile": true
+            },
+            "occupato": false,
+            "titolo": "Due carrelli si agganciano"
+          },
+          "rispostaBrowser": {
+            "http": 200,
+            "byte": 75,
+            "sha256": "fafe1ac2ca32d3ad37be6f58f15e3de02a580435ea8d66544bafdf900d685a4d"
+          },
+          "verificaCore": {
+            "http": 200,
+            "pace": "continuous"
+          },
+          "tracciaDestinazione": [
+            {
+              "tipo": "dom",
+              "ms": 2170,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": null,
+              "pannello": null,
+              "blocchi": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "passo": "",
+              "messaggio": "",
+              "statiAccessibili": [],
+              "focus": {
+                "tag": "BODY",
+                "id": "",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": true,
+              "titolo": "Due carrelli si agganciano"
+            },
+            {
+              "tipo": "frame",
+              "ms": 2170,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": null,
+              "pannello": null,
+              "blocchi": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "passo": "",
+              "messaggio": "",
+              "statiAccessibili": [],
+              "focus": {
+                "tag": "BODY",
+                "id": "",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": true,
+              "titolo": "Due carrelli si agganciano"
+            },
+            {
+              "tipo": "dom",
+              "ms": 2173,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "continuous",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "passo": "",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…"
+              ],
+              "focus": {
+                "tag": "BODY",
+                "id": "",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": true,
+              "titolo": "Due carrelli si agganciano"
+            },
+            {
+              "tipo": "dom",
+              "ms": 2173,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "continuous",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "passo": "",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…"
+              ],
+              "focus": {
+                "tag": "MAIN",
+                "id": "main",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            {
+              "tipo": "frame",
+              "ms": 2181,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "continuous",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "passo": "",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…"
+              ],
+              "focus": {
+                "tag": "MAIN",
+                "id": "main",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            {
+              "tipo": "dom",
+              "ms": 2279,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "continuous",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "passo": "",
+              "messaggio": "Preferenza salvata nel quaderno.",
+              "statiAccessibili": [
+                "Preferenza salvata nel quaderno."
+              ],
+              "focus": {
+                "tag": "MAIN",
+                "id": "main",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            {
+              "tipo": "frame",
+              "ms": 2283,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "continuous",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "passo": "",
+              "messaggio": "Preferenza salvata nel quaderno.",
+              "statiAccessibili": [
+                "Preferenza salvata nel quaderno."
+              ],
+              "focus": {
+                "tag": "MAIN",
+                "id": "main",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            }
+          ],
+          "evidenze": {
+            "letture": 0,
+            "tentativi": 0,
+            "attivita": 0
+          },
+          "msDopoRilascio": 353
+        },
+        {
+          "caso": "scelta-in-c6",
+          "azioni": [
+            {
+              "ms": 475,
+              "gesto": "attiva con Invio Mostra tutto"
+            },
+            {
+              "ms": 481,
+              "gesto": "POST intercettato prima del Core",
+              "richiesta": {
+                "pace": "continuous"
+              }
+            },
+            {
+              "ms": 488,
+              "gesto": "il Core ha risposto al POST",
+              "http": 200
+            },
+            {
+              "ms": 491,
+              "gesto": "GET indipendente della preferenza prima della consegna",
+              "http": 200,
+              "pace": "continuous"
+            },
+            {
+              "ms": 491,
+              "gesto": "apre il medesimo materiale in C6"
+            },
+            {
+              "ms": 607,
+              "gesto": "sceglie Un passaggio alla volta nel lettore di arrivo"
+            },
+            {
+              "ms": 611,
+              "gesto": "sceglie esplicitamente Passaggio 2 con Avanti"
+            },
+            {
+              "ms": 638,
+              "gesto": "risposta HTTP autentica rilasciata al browser"
+            },
+            {
+              "ms": 979,
+              "gesto": "ricarica la stessa voce della cronologia"
+            }
+          ],
+          "post": [
+            {
+              "ms": 429,
+              "richiesta": {
+                "pace": "steps"
+              },
+              "http": 200
+            },
+            {
+              "ms": 638,
+              "richiesta": {
+                "pace": "continuous"
+              },
+              "http": 200
+            },
+            {
+              "ms": 672,
+              "richiesta": {
+                "pace": "steps"
+              },
+              "http": 200
+            }
+          ],
+          "letture": {
+            "partenza": {
+              "ms": 474,
+              "hash": "#materiale/C1-E018/C1",
+              "corso": "C1",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-1-pace",
+              "blocchi": [
+                0,
+                1,
+                2
+              ],
+              "passo": "Passaggio 1 di 3",
+              "messaggio": "Preferenza salvata nel quaderno.",
+              "statiAccessibili": [
+                "Preferenza salvata nel quaderno.",
+                "Passaggio 1 di 3"
+              ],
+              "focus": {
+                "tag": "BUTTON",
+                "id": "",
+                "classe": "lettura-avanti solid",
+                "nome": "Avanti",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            "cambio-in-sospeso": {
+              "ms": 483,
+              "hash": "#materiale/C1-E018/C1",
+              "corso": "C1",
+              "item": "C1-E018",
+              "preferenza": "continuous",
+              "pannello": "preferenze-lettore-1-pace",
+              "blocchi": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "passo": "",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…"
+              ],
+              "focus": {
+                "tag": "BUTTON",
+                "id": "",
+                "classe": "lettura-inizia",
+                "nome": "Un passaggio alla volta",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            "c6-prima": {
+              "ms": 604,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "continuous",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "passo": "",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…"
+              ],
+              "focus": {
+                "tag": "MAIN",
+                "id": "main",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            "scelta-p2": {
+              "ms": 618,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                3,
+                4
+              ],
+              "passo": "Passaggio 2 di 3",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…",
+                "Passaggio 2 di 3"
+              ],
+              "focus": {
+                "tag": "BUTTON",
+                "id": "",
+                "classe": "lettura-avanti solid",
+                "nome": "Avanti",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            "subito-prima-rilascio": {
+              "ms": 637,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                3,
+                4
+              ],
+              "passo": "Passaggio 2 di 3",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…",
+                "Passaggio 2 di 3"
+              ],
+              "focus": {
+                "tag": "BUTTON",
+                "id": "",
+                "classe": "lettura-avanti solid",
+                "nome": "Avanti",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            "dopo-risposta": {
+              "ms": 972,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                3,
+                4
+              ],
+              "passo": "Passaggio 2 di 3",
+              "messaggio": "Preferenza salvata nel quaderno.",
+              "statiAccessibili": [
+                "Preferenza salvata nel quaderno.",
+                "Passaggio 2 di 3"
+              ],
+              "focus": {
+                "tag": "BUTTON",
+                "id": "",
+                "classe": "lettura-avanti solid",
+                "nome": "Avanti",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            "ricarica": {
+              "ms": 1205,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-1-pace",
+              "blocchi": [
+                3,
+                4
+              ],
+              "passo": "Passaggio 2 di 3",
+              "messaggio": "",
+              "statiAccessibili": [
+                "Passaggio 2 di 3"
+              ],
+              "focus": {
+                "tag": "MAIN",
+                "id": "main",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            }
+          },
+          "controlli": {
+            "byteAutentici": true,
+            "primoRenderingContinuo": true,
+            "nessunFrameIntermedioPerso": true,
+            "secondoPassaggioDopoRisposta": true,
+            "focusDopoConferma": true,
+            "secondoPassaggioDopoReload": true,
+            "nessunEventoDidattico": true
+          },
+          "rispostaCore": {
+            "http": 200,
+            "byte": 75,
+            "sha256": "fafe1ac2ca32d3ad37be6f58f15e3de02a580435ea8d66544bafdf900d685a4d",
+            "corpo": {
+              "contrast": "paper",
+              "density": "standard",
+              "focus": false,
+              "pace": "continuous"
+            }
+          },
+          "primoFrame": {
+            "tipo": "frame",
+            "ms": 431,
+            "hash": "#materiale/C1-E018/C6",
+            "corso": "C6",
+            "item": "C1-E018",
+            "preferenza": null,
+            "pannello": null,
+            "blocchi": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "passo": "",
+            "messaggio": "",
+            "statiAccessibili": [],
+            "focus": {
+              "tag": "BODY",
+              "id": "",
+              "classe": "",
+              "nome": "",
+              "visibile": true
+            },
+            "occupato": true,
+            "titolo": "Due carrelli si agganciano"
+          },
+          "primoFrameConControlli": {
+            "tipo": "frame",
+            "ms": 444,
+            "hash": "#materiale/C1-E018/C6",
+            "corso": "C6",
+            "item": "C1-E018",
+            "preferenza": "continuous",
+            "pannello": "preferenze-lettore-2-pace",
+            "blocchi": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "passo": "",
+            "messaggio": "Salvataggio in corso…",
+            "statiAccessibili": [
+              "Salvataggio in corso…"
+            ],
+            "focus": {
+              "tag": "MAIN",
+              "id": "main",
+              "classe": "",
+              "nome": "",
+              "visibile": true
+            },
+            "occupato": false,
+            "titolo": "Due carrelli si agganciano"
+          },
+          "inizioP2DocumentoMs": 494,
+          "rispostaBrowser": {
+            "http": 200,
+            "byte": 75,
+            "sha256": "fafe1ac2ca32d3ad37be6f58f15e3de02a580435ea8d66544bafdf900d685a4d"
+          },
+          "verificaCore": {
+            "http": 200,
+            "pace": "steps"
+          },
+          "tracciaDestinazione": [
+            {
+              "tipo": "dom",
+              "ms": 431,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": null,
+              "pannello": null,
+              "blocchi": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "passo": "",
+              "messaggio": "",
+              "statiAccessibili": [],
+              "focus": {
+                "tag": "BODY",
+                "id": "",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": true,
+              "titolo": "Due carrelli si agganciano"
+            },
+            {
+              "tipo": "frame",
+              "ms": 431,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": null,
+              "pannello": null,
+              "blocchi": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "passo": "",
+              "messaggio": "",
+              "statiAccessibili": [],
+              "focus": {
+                "tag": "BODY",
+                "id": "",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": true,
+              "titolo": "Due carrelli si agganciano"
+            },
+            {
+              "tipo": "dom",
+              "ms": 433,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "continuous",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "passo": "",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…"
+              ],
+              "focus": {
+                "tag": "BODY",
+                "id": "",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": true,
+              "titolo": "Due carrelli si agganciano"
+            },
+            {
+              "tipo": "dom",
+              "ms": 434,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "continuous",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "passo": "",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…"
+              ],
+              "focus": {
+                "tag": "MAIN",
+                "id": "main",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            {
+              "tipo": "frame",
+              "ms": 444,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "continuous",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "passo": "",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…"
+              ],
+              "focus": {
+                "tag": "MAIN",
+                "id": "main",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            {
+              "tipo": "dom",
+              "ms": 486,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                0,
+                1,
+                2
+              ],
+              "passo": "Passaggio 1 di 3",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…",
+                "Passaggio 1 di 3"
+              ],
+              "focus": {
+                "tag": "BUTTON",
+                "id": "",
+                "classe": "lettura-avanti solid",
+                "nome": "Avanti",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            {
+              "tipo": "dom",
+              "ms": 491,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                3,
+                4
+              ],
+              "passo": "Passaggio 2 di 3",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…",
+                "Passaggio 2 di 3"
+              ],
+              "focus": {
+                "tag": "BUTTON",
+                "id": "",
+                "classe": "lettura-avanti solid",
+                "nome": "Avanti",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            {
+              "tipo": "frame",
+              "ms": 496,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                3,
+                4
+              ],
+              "passo": "Passaggio 2 di 3",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…",
+                "Passaggio 2 di 3"
+              ],
+              "focus": {
+                "tag": "BUTTON",
+                "id": "",
+                "classe": "lettura-avanti solid",
+                "nome": "Avanti",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            {
+              "tipo": "dom",
+              "ms": 575,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                3,
+                4
+              ],
+              "passo": "Passaggio 2 di 3",
+              "messaggio": "Preferenza salvata nel quaderno.",
+              "statiAccessibili": [
+                "Preferenza salvata nel quaderno.",
+                "Passaggio 2 di 3"
+              ],
+              "focus": {
+                "tag": "BUTTON",
+                "id": "",
+                "classe": "lettura-avanti solid",
+                "nome": "Avanti",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            {
+              "tipo": "frame",
+              "ms": 578,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                3,
+                4
+              ],
+              "passo": "Passaggio 2 di 3",
+              "messaggio": "Preferenza salvata nel quaderno.",
+              "statiAccessibili": [
+                "Preferenza salvata nel quaderno.",
+                "Passaggio 2 di 3"
+              ],
+              "focus": {
+                "tag": "BUTTON",
+                "id": "",
+                "classe": "lettura-avanti solid",
+                "nome": "Avanti",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            }
+          ],
+          "evidenze": {
+            "letture": 0,
+            "tentativi": 0,
+            "attivita": 0
+          },
+          "msDopoRilascio": 335
+        },
+        {
+          "caso": "passaggi-da-c6",
+          "azioni": [
+            {
+              "ms": 375,
+              "gesto": "attiva con Invio Un passaggio alla volta"
+            },
+            {
+              "ms": 394,
+              "gesto": "POST intercettato prima del Core",
+              "richiesta": {
+                "pace": "steps"
+              }
+            },
+            {
+              "ms": 402,
+              "gesto": "il Core ha risposto al POST",
+              "http": 200
+            },
+            {
+              "ms": 406,
+              "gesto": "GET indipendente della preferenza prima della consegna",
+              "http": 200,
+              "pace": "steps"
+            },
+            {
+              "ms": 406,
+              "gesto": "apre il medesimo materiale in C1"
+            },
+            {
+              "ms": 507,
+              "gesto": "sceglie esplicitamente Passaggio 2 con Avanti"
+            },
+            {
+              "ms": 536,
+              "gesto": "risposta HTTP autentica rilasciata al browser"
+            },
+            {
+              "ms": 875,
+              "gesto": "ricarica la stessa voce della cronologia"
+            }
+          ],
+          "post": [
+            {
+              "ms": 536,
+              "richiesta": {
+                "pace": "steps"
+              },
+              "http": 200
+            }
+          ],
+          "letture": {
+            "partenza": {
+              "ms": 374,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "continuous",
+              "pannello": "preferenze-lettore-1-pace",
+              "blocchi": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "passo": "",
+              "messaggio": "",
+              "statiAccessibili": [],
+              "focus": {
+                "tag": "MAIN",
+                "id": "main",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            "cambio-in-sospeso": {
+              "ms": 398,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-1-pace",
+              "blocchi": [
+                0,
+                1,
+                2
+              ],
+              "passo": "Passaggio 1 di 3",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…",
+                "Passaggio 1 di 3"
+              ],
+              "focus": {
+                "tag": "BUTTON",
+                "id": "",
+                "classe": "lettura-avanti solid",
+                "nome": "Avanti",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            "c1-prima": {
+              "ms": 504,
+              "hash": "#materiale/C1-E018/C1",
+              "corso": "C1",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                0,
+                1,
+                2
+              ],
+              "passo": "Passaggio 1 di 3",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…",
+                "Passaggio 1 di 3"
+              ],
+              "focus": {
+                "tag": "MAIN",
+                "id": "main",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            "scelta-p2": {
+              "ms": 513,
+              "hash": "#materiale/C1-E018/C1",
+              "corso": "C1",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                3,
+                4
+              ],
+              "passo": "Passaggio 2 di 3",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…",
+                "Passaggio 2 di 3"
+              ],
+              "focus": {
+                "tag": "BUTTON",
+                "id": "",
+                "classe": "lettura-avanti solid",
+                "nome": "Avanti",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            "subito-prima-rilascio": {
+              "ms": 534,
+              "hash": "#materiale/C1-E018/C1",
+              "corso": "C1",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                3,
+                4
+              ],
+              "passo": "Passaggio 2 di 3",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…",
+                "Passaggio 2 di 3"
+              ],
+              "focus": {
+                "tag": "BUTTON",
+                "id": "",
+                "classe": "lettura-avanti solid",
+                "nome": "Avanti",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            "dopo-risposta": {
+              "ms": 870,
+              "hash": "#materiale/C1-E018/C1",
+              "corso": "C1",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                3,
+                4
+              ],
+              "passo": "Passaggio 2 di 3",
+              "messaggio": "Preferenza salvata nel quaderno.",
+              "statiAccessibili": [
+                "Preferenza salvata nel quaderno.",
+                "Passaggio 2 di 3"
+              ],
+              "focus": {
+                "tag": "BUTTON",
+                "id": "",
+                "classe": "lettura-avanti solid",
+                "nome": "Avanti",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            "ricarica": {
+              "ms": 1103,
+              "hash": "#materiale/C1-E018/C1",
+              "corso": "C1",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-1-pace",
+              "blocchi": [
+                3,
+                4
+              ],
+              "passo": "Passaggio 2 di 3",
+              "messaggio": "",
+              "statiAccessibili": [
+                "Passaggio 2 di 3"
+              ],
+              "focus": {
+                "tag": "MAIN",
+                "id": "main",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            }
+          },
+          "controlli": {
+            "byteAutentici": true,
+            "primoRenderingPassaggi": true,
+            "nessunFrameIntermedioPerso": true,
+            "secondoPassaggioDopoRisposta": true,
+            "focusDopoConferma": true,
+            "secondoPassaggioDopoReload": true,
+            "nessunEventoDidattico": true
+          },
+          "rispostaCore": {
+            "http": 200,
+            "byte": 70,
+            "sha256": "9244190b2e5a70b0c42d129e275f4adbf922a9f489f6c0cba462c602514e0c9d",
+            "corpo": {
+              "contrast": "paper",
+              "density": "standard",
+              "focus": false,
+              "pace": "steps"
+            }
+          },
+          "primoFrame": {
+            "tipo": "frame",
+            "ms": 366,
+            "hash": "#materiale/C1-E018/C1",
+            "corso": "C1",
+            "item": "C1-E018",
+            "preferenza": "steps",
+            "pannello": "preferenze-lettore-2-pace",
+            "blocchi": [
+              0,
+              1,
+              2
+            ],
+            "passo": "Passaggio 1 di 3",
+            "messaggio": "Salvataggio in corso…",
+            "statiAccessibili": [
+              "Salvataggio in corso…",
+              "Passaggio 1 di 3"
+            ],
+            "focus": {
+              "tag": "MAIN",
+              "id": "main",
+              "classe": "",
+              "nome": "",
+              "visibile": true
+            },
+            "occupato": false,
+            "titolo": "Due carrelli si agganciano"
+          },
+          "primoFrameConControlli": {
+            "tipo": "frame",
+            "ms": 366,
+            "hash": "#materiale/C1-E018/C1",
+            "corso": "C1",
+            "item": "C1-E018",
+            "preferenza": "steps",
+            "pannello": "preferenze-lettore-2-pace",
+            "blocchi": [
+              0,
+              1,
+              2
+            ],
+            "passo": "Passaggio 1 di 3",
+            "messaggio": "Salvataggio in corso…",
+            "statiAccessibili": [
+              "Salvataggio in corso…",
+              "Passaggio 1 di 3"
+            ],
+            "focus": {
+              "tag": "MAIN",
+              "id": "main",
+              "classe": "",
+              "nome": "",
+              "visibile": true
+            },
+            "occupato": false,
+            "titolo": "Due carrelli si agganciano"
+          },
+          "inizioP2DocumentoMs": 412,
+          "rispostaBrowser": {
+            "http": 200,
+            "byte": 70,
+            "sha256": "9244190b2e5a70b0c42d129e275f4adbf922a9f489f6c0cba462c602514e0c9d"
+          },
+          "verificaCore": {
+            "http": 200,
+            "pace": "steps"
+          },
+          "tracciaDestinazione": [
+            {
+              "tipo": "dom",
+              "ms": 363,
+              "hash": "#materiale/C1-E018/C1",
+              "corso": "C1",
+              "item": "C1-E018",
+              "preferenza": null,
+              "pannello": null,
+              "blocchi": [
+                0,
+                1,
+                2
+              ],
+              "passo": "Passaggio 1 di 3",
+              "messaggio": "",
+              "statiAccessibili": [
+                "Passaggio 1 di 3"
+              ],
+              "focus": {
+                "tag": "BODY",
+                "id": "",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": true,
+              "titolo": "Due carrelli si agganciano"
+            },
+            {
+              "tipo": "dom",
+              "ms": 364,
+              "hash": "#materiale/C1-E018/C1",
+              "corso": "C1",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                0,
+                1,
+                2
+              ],
+              "passo": "Passaggio 1 di 3",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…",
+                "Passaggio 1 di 3"
+              ],
+              "focus": {
+                "tag": "BODY",
+                "id": "",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": true,
+              "titolo": "Due carrelli si agganciano"
+            },
+            {
+              "tipo": "dom",
+              "ms": 364,
+              "hash": "#materiale/C1-E018/C1",
+              "corso": "C1",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                0,
+                1,
+                2
+              ],
+              "passo": "Passaggio 1 di 3",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…",
+                "Passaggio 1 di 3"
+              ],
+              "focus": {
+                "tag": "MAIN",
+                "id": "main",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            {
+              "tipo": "frame",
+              "ms": 366,
+              "hash": "#materiale/C1-E018/C1",
+              "corso": "C1",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                0,
+                1,
+                2
+              ],
+              "passo": "Passaggio 1 di 3",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…",
+                "Passaggio 1 di 3"
+              ],
+              "focus": {
+                "tag": "MAIN",
+                "id": "main",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            {
+              "tipo": "dom",
+              "ms": 410,
+              "hash": "#materiale/C1-E018/C1",
+              "corso": "C1",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                3,
+                4
+              ],
+              "passo": "Passaggio 2 di 3",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…",
+                "Passaggio 2 di 3"
+              ],
+              "focus": {
+                "tag": "BUTTON",
+                "id": "",
+                "classe": "lettura-avanti solid",
+                "nome": "Avanti",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            {
+              "tipo": "frame",
+              "ms": 416,
+              "hash": "#materiale/C1-E018/C1",
+              "corso": "C1",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                3,
+                4
+              ],
+              "passo": "Passaggio 2 di 3",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…",
+                "Passaggio 2 di 3"
+              ],
+              "focus": {
+                "tag": "BUTTON",
+                "id": "",
+                "classe": "lettura-avanti solid",
+                "nome": "Avanti",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            {
+              "tipo": "dom",
+              "ms": 462,
+              "hash": "#materiale/C1-E018/C1",
+              "corso": "C1",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                3,
+                4
+              ],
+              "passo": "Passaggio 2 di 3",
+              "messaggio": "Preferenza salvata nel quaderno.",
+              "statiAccessibili": [
+                "Preferenza salvata nel quaderno.",
+                "Passaggio 2 di 3"
+              ],
+              "focus": {
+                "tag": "BUTTON",
+                "id": "",
+                "classe": "lettura-avanti solid",
+                "nome": "Avanti",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            {
+              "tipo": "frame",
+              "ms": 466,
+              "hash": "#materiale/C1-E018/C1",
+              "corso": "C1",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                3,
+                4
+              ],
+              "passo": "Passaggio 2 di 3",
+              "messaggio": "Preferenza salvata nel quaderno.",
+              "statiAccessibili": [
+                "Preferenza salvata nel quaderno.",
+                "Passaggio 2 di 3"
+              ],
+              "focus": {
+                "tag": "BUTTON",
+                "id": "",
+                "classe": "lettura-avanti solid",
+                "nome": "Avanti",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            }
+          ],
+          "evidenze": {
+            "letture": 0,
+            "tentativi": 0,
+            "attivita": 0
+          },
+          "msDopoRilascio": 336
+        }
+      ]
+    },
+    {
+      "motore": "webkit",
+      "versione": "26.4",
+      "casi": [
+        {
+          "caso": "continua",
+          "azioni": [
+            {
+              "ms": 1506,
+              "gesto": "attiva con Invio Mostra tutto"
+            },
+            {
+              "ms": 1517,
+              "gesto": "POST intercettato prima del Core",
+              "richiesta": {
+                "pace": "continuous"
+              }
+            },
+            {
+              "ms": 1534,
+              "gesto": "il Core ha risposto al POST",
+              "http": 200
+            },
+            {
+              "ms": 1541,
+              "gesto": "GET indipendente della preferenza prima della consegna",
+              "http": 200,
+              "pace": "continuous"
+            },
+            {
+              "ms": 1541,
+              "gesto": "apre il medesimo materiale in C6"
+            },
+            {
+              "ms": 1721,
+              "gesto": "risposta HTTP autentica rilasciata al browser"
+            },
+            {
+              "ms": 2075,
+              "gesto": "ricarica la stessa voce della cronologia"
+            }
+          ],
+          "post": [
+            {
+              "ms": 1441,
+              "richiesta": {
+                "pace": "steps"
+              },
+              "http": 200
+            },
+            {
+              "ms": 1720,
+              "richiesta": {
+                "pace": "continuous"
+              },
+              "http": 200
+            }
+          ],
+          "letture": {
+            "partenza": {
+              "ms": 1504,
+              "hash": "#materiale/C1-E018/C1",
+              "corso": "C1",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-1-pace",
+              "blocchi": [
+                0,
+                1,
+                2
+              ],
+              "passo": "Passaggio 1 di 3",
+              "messaggio": "Preferenza salvata nel quaderno.",
+              "statiAccessibili": [
+                "Preferenza salvata nel quaderno.",
+                "Passaggio 1 di 3"
+              ],
+              "focus": {
+                "tag": "BUTTON",
+                "id": "",
+                "classe": "lettura-avanti solid",
+                "nome": "Avanti",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            "cambio-in-sospeso": {
+              "ms": 1522,
+              "hash": "#materiale/C1-E018/C1",
+              "corso": "C1",
+              "item": "C1-E018",
+              "preferenza": "continuous",
+              "pannello": "preferenze-lettore-1-pace",
+              "blocchi": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "passo": "",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…"
+              ],
+              "focus": {
+                "tag": "BUTTON",
+                "id": "",
+                "classe": "lettura-inizia",
+                "nome": "Un passaggio alla volta",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            "c6-prima": {
+              "ms": 1683,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "continuous",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "passo": "",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…"
+              ],
+              "focus": {
+                "tag": "MAIN",
+                "id": "main",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            "subito-prima-rilascio": {
+              "ms": 1718,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "continuous",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "passo": "",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…"
+              ],
+              "focus": {
+                "tag": "MAIN",
+                "id": "main",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            "dopo-risposta": {
+              "ms": 2066,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "continuous",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "passo": "",
+              "messaggio": "Preferenza salvata nel quaderno.",
+              "statiAccessibili": [
+                "Preferenza salvata nel quaderno."
+              ],
+              "focus": {
+                "tag": "MAIN",
+                "id": "main",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            "ricarica": {
+              "ms": 2450,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "continuous",
+              "pannello": "preferenze-lettore-1-pace",
+              "blocchi": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "passo": "",
+              "messaggio": "",
+              "statiAccessibili": [],
+              "focus": {
+                "tag": "MAIN",
+                "id": "main",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            }
+          },
+          "controlli": {
+            "byteAutentici": true,
+            "primoRenderingContinuo": true,
+            "continuitaDalPrimoFrame": true,
+            "rispostaERicarica": true,
+            "nessunEventoDidattico": true
+          },
+          "moduliServiti": {
+            "/js/preferenze-lettura.js": "66860118bc9691438be0372211810454049e505cdef25e1a2eb81c511641ee5c",
+            "/js/lettura.js": "7e7b638fa44219b0193fa97874b603ad2fa01ec90c130b8f1a50e82637f91fe0",
+            "/js/app.js": "c1849bab85f8be0fa8ddb473dabf62598e13bba22526f33605d819a85553474a"
+          },
+          "rispostaCore": {
+            "http": 200,
+            "byte": 75,
+            "sha256": "fafe1ac2ca32d3ad37be6f58f15e3de02a580435ea8d66544bafdf900d685a4d",
+            "corpo": {
+              "contrast": "paper",
+              "density": "standard",
+              "focus": false,
+              "pace": "continuous"
+            }
+          },
+          "primoFrame": {
+            "tipo": "frame",
+            "ms": 718,
+            "hash": "#materiale/C1-E018/C6",
+            "corso": "C6",
+            "item": "C1-E018",
+            "preferenza": "continuous",
+            "pannello": "preferenze-lettore-2-pace",
+            "blocchi": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "passo": "",
+            "messaggio": "Salvataggio in corso…",
+            "statiAccessibili": [
+              "Salvataggio in corso…"
+            ],
+            "focus": {
+              "tag": "MAIN",
+              "id": "main",
+              "classe": "",
+              "nome": "",
+              "visibile": true
+            },
+            "occupato": false,
+            "titolo": "Due carrelli si agganciano"
+          },
+          "primoFrameConControlli": {
+            "tipo": "frame",
+            "ms": 718,
+            "hash": "#materiale/C1-E018/C6",
+            "corso": "C6",
+            "item": "C1-E018",
+            "preferenza": "continuous",
+            "pannello": "preferenze-lettore-2-pace",
+            "blocchi": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "passo": "",
+            "messaggio": "Salvataggio in corso…",
+            "statiAccessibili": [
+              "Salvataggio in corso…"
+            ],
+            "focus": {
+              "tag": "MAIN",
+              "id": "main",
+              "classe": "",
+              "nome": "",
+              "visibile": true
+            },
+            "occupato": false,
+            "titolo": "Due carrelli si agganciano"
+          },
+          "rispostaBrowser": {
+            "http": 200,
+            "byte": 75,
+            "sha256": "fafe1ac2ca32d3ad37be6f58f15e3de02a580435ea8d66544bafdf900d685a4d"
+          },
+          "verificaCore": {
+            "http": 200,
+            "pace": "continuous"
+          },
+          "tracciaDestinazione": [
+            {
+              "tipo": "dom",
+              "ms": 716,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": null,
+              "pannello": null,
+              "blocchi": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "passo": "",
+              "messaggio": "",
+              "statiAccessibili": [],
+              "focus": {
+                "tag": "BODY",
+                "id": "",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": true,
+              "titolo": "Due carrelli si agganciano"
+            },
+            {
+              "tipo": "dom",
+              "ms": 717,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "continuous",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "passo": "",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…"
+              ],
+              "focus": {
+                "tag": "BODY",
+                "id": "",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": true,
+              "titolo": "Due carrelli si agganciano"
+            },
+            {
+              "tipo": "dom",
+              "ms": 718,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "continuous",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "passo": "",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…"
+              ],
+              "focus": {
+                "tag": "MAIN",
+                "id": "main",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            {
+              "tipo": "frame",
+              "ms": 718,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "continuous",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "passo": "",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…"
+              ],
+              "focus": {
+                "tag": "MAIN",
+                "id": "main",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            {
+              "tipo": "dom",
+              "ms": 837,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "continuous",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "passo": "",
+              "messaggio": "Preferenza salvata nel quaderno.",
+              "statiAccessibili": [
+                "Preferenza salvata nel quaderno."
+              ],
+              "focus": {
+                "tag": "MAIN",
+                "id": "main",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            {
+              "tipo": "frame",
+              "ms": 844,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "continuous",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "passo": "",
+              "messaggio": "Preferenza salvata nel quaderno.",
+              "statiAccessibili": [
+                "Preferenza salvata nel quaderno."
+              ],
+              "focus": {
+                "tag": "MAIN",
+                "id": "main",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            }
+          ],
+          "evidenze": {
+            "letture": 0,
+            "tentativi": 0,
+            "attivita": 0
+          },
+          "msDopoRilascio": 348
+        },
+        {
+          "caso": "scelta-in-c6",
+          "azioni": [
+            {
+              "ms": 902,
+              "gesto": "attiva con Invio Mostra tutto"
+            },
+            {
+              "ms": 914,
+              "gesto": "POST intercettato prima del Core",
+              "richiesta": {
+                "pace": "continuous"
+              }
+            },
+            {
+              "ms": 920,
+              "gesto": "il Core ha risposto al POST",
+              "http": 200
+            },
+            {
+              "ms": 923,
+              "gesto": "GET indipendente della preferenza prima della consegna",
+              "http": 200,
+              "pace": "continuous"
+            },
+            {
+              "ms": 923,
+              "gesto": "apre il medesimo materiale in C6"
+            },
+            {
+              "ms": 1033,
+              "gesto": "sceglie Un passaggio alla volta nel lettore di arrivo"
+            },
+            {
+              "ms": 1039,
+              "gesto": "sceglie esplicitamente Passaggio 2 con Avanti"
+            },
+            {
+              "ms": 1081,
+              "gesto": "risposta HTTP autentica rilasciata al browser"
+            },
+            {
+              "ms": 1489,
+              "gesto": "ricarica la stessa voce della cronologia"
+            }
+          ],
+          "post": [
+            {
+              "ms": 862,
+              "richiesta": {
+                "pace": "steps"
+              },
+              "http": 200
+            },
+            {
+              "ms": 1081,
+              "richiesta": {
+                "pace": "continuous"
+              },
+              "http": 200
+            },
+            {
+              "ms": 1117,
+              "richiesta": {
+                "pace": "steps"
+              },
+              "http": 200
+            }
+          ],
+          "letture": {
+            "partenza": {
+              "ms": 901,
+              "hash": "#materiale/C1-E018/C1",
+              "corso": "C1",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-1-pace",
+              "blocchi": [
+                0,
+                1,
+                2
+              ],
+              "passo": "Passaggio 1 di 3",
+              "messaggio": "Preferenza salvata nel quaderno.",
+              "statiAccessibili": [
+                "Preferenza salvata nel quaderno.",
+                "Passaggio 1 di 3"
+              ],
+              "focus": {
+                "tag": "BUTTON",
+                "id": "",
+                "classe": "lettura-avanti solid",
+                "nome": "Avanti",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            "cambio-in-sospeso": {
+              "ms": 916,
+              "hash": "#materiale/C1-E018/C1",
+              "corso": "C1",
+              "item": "C1-E018",
+              "preferenza": "continuous",
+              "pannello": "preferenze-lettore-1-pace",
+              "blocchi": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "passo": "",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…"
+              ],
+              "focus": {
+                "tag": "BUTTON",
+                "id": "",
+                "classe": "lettura-inizia",
+                "nome": "Un passaggio alla volta",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            "c6-prima": {
+              "ms": 1030,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "continuous",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "passo": "",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…"
+              ],
+              "focus": {
+                "tag": "MAIN",
+                "id": "main",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            "scelta-p2": {
+              "ms": 1050,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                3,
+                4
+              ],
+              "passo": "Passaggio 2 di 3",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…",
+                "Passaggio 2 di 3"
+              ],
+              "focus": {
+                "tag": "BUTTON",
+                "id": "",
+                "classe": "lettura-avanti solid",
+                "nome": "Avanti",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            "subito-prima-rilascio": {
+              "ms": 1080,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                3,
+                4
+              ],
+              "passo": "Passaggio 2 di 3",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…",
+                "Passaggio 2 di 3"
+              ],
+              "focus": {
+                "tag": "BUTTON",
+                "id": "",
+                "classe": "lettura-avanti solid",
+                "nome": "Avanti",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            "dopo-risposta": {
+              "ms": 1482,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                3,
+                4
+              ],
+              "passo": "Passaggio 2 di 3",
+              "messaggio": "Preferenza salvata nel quaderno.",
+              "statiAccessibili": [
+                "Preferenza salvata nel quaderno.",
+                "Passaggio 2 di 3"
+              ],
+              "focus": {
+                "tag": "BUTTON",
+                "id": "",
+                "classe": "lettura-avanti solid",
+                "nome": "Avanti",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            "ricarica": {
+              "ms": 1747,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-1-pace",
+              "blocchi": [
+                3,
+                4
+              ],
+              "passo": "Passaggio 2 di 3",
+              "messaggio": "",
+              "statiAccessibili": [
+                "Passaggio 2 di 3"
+              ],
+              "focus": {
+                "tag": "MAIN",
+                "id": "main",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            }
+          },
+          "controlli": {
+            "byteAutentici": true,
+            "primoRenderingContinuo": true,
+            "nessunFrameIntermedioPerso": true,
+            "secondoPassaggioDopoRisposta": true,
+            "focusDopoConferma": true,
+            "secondoPassaggioDopoReload": true,
+            "nessunEventoDidattico": true
+          },
+          "rispostaCore": {
+            "http": 200,
+            "byte": 75,
+            "sha256": "fafe1ac2ca32d3ad37be6f58f15e3de02a580435ea8d66544bafdf900d685a4d",
+            "corpo": {
+              "contrast": "paper",
+              "density": "standard",
+              "focus": false,
+              "pace": "continuous"
+            }
+          },
+          "primoFrame": {
+            "tipo": "frame",
+            "ms": 515,
+            "hash": "#materiale/C1-E018/C6",
+            "corso": "C6",
+            "item": "C1-E018",
+            "preferenza": "continuous",
+            "pannello": "preferenze-lettore-2-pace",
+            "blocchi": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "passo": "",
+            "messaggio": "Salvataggio in corso…",
+            "statiAccessibili": [
+              "Salvataggio in corso…"
+            ],
+            "focus": {
+              "tag": "MAIN",
+              "id": "main",
+              "classe": "",
+              "nome": "",
+              "visibile": true
+            },
+            "occupato": false,
+            "titolo": "Due carrelli si agganciano"
+          },
+          "primoFrameConControlli": {
+            "tipo": "frame",
+            "ms": 515,
+            "hash": "#materiale/C1-E018/C6",
+            "corso": "C6",
+            "item": "C1-E018",
+            "preferenza": "continuous",
+            "pannello": "preferenze-lettore-2-pace",
+            "blocchi": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "passo": "",
+            "messaggio": "Salvataggio in corso…",
+            "statiAccessibili": [
+              "Salvataggio in corso…"
+            ],
+            "focus": {
+              "tag": "MAIN",
+              "id": "main",
+              "classe": "",
+              "nome": "",
+              "visibile": true
+            },
+            "occupato": false,
+            "titolo": "Due carrelli si agganciano"
+          },
+          "inizioP2DocumentoMs": 560,
+          "rispostaBrowser": {
+            "http": 200,
+            "byte": 75,
+            "sha256": "fafe1ac2ca32d3ad37be6f58f15e3de02a580435ea8d66544bafdf900d685a4d"
+          },
+          "verificaCore": {
+            "http": 200,
+            "pace": "steps"
+          },
+          "tracciaDestinazione": [
+            {
+              "tipo": "dom",
+              "ms": 512,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": null,
+              "pannello": null,
+              "blocchi": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "passo": "",
+              "messaggio": "",
+              "statiAccessibili": [],
+              "focus": {
+                "tag": "BODY",
+                "id": "",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": true,
+              "titolo": "Due carrelli si agganciano"
+            },
+            {
+              "tipo": "dom",
+              "ms": 514,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "continuous",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "passo": "",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…"
+              ],
+              "focus": {
+                "tag": "BODY",
+                "id": "",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": true,
+              "titolo": "Due carrelli si agganciano"
+            },
+            {
+              "tipo": "dom",
+              "ms": 514,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "continuous",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "passo": "",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…"
+              ],
+              "focus": {
+                "tag": "MAIN",
+                "id": "main",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            {
+              "tipo": "frame",
+              "ms": 515,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "continuous",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "passo": "",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…"
+              ],
+              "focus": {
+                "tag": "MAIN",
+                "id": "main",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            {
+              "tipo": "dom",
+              "ms": 549,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                0,
+                1,
+                2
+              ],
+              "passo": "Passaggio 1 di 3",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…",
+                "Passaggio 1 di 3"
+              ],
+              "focus": {
+                "tag": "BUTTON",
+                "id": "",
+                "classe": "lettura-avanti solid",
+                "nome": "Avanti",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            {
+              "tipo": "dom",
+              "ms": 557,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                3,
+                4
+              ],
+              "passo": "Passaggio 2 di 3",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…",
+                "Passaggio 2 di 3"
+              ],
+              "focus": {
+                "tag": "BUTTON",
+                "id": "",
+                "classe": "lettura-avanti solid",
+                "nome": "Avanti",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            {
+              "tipo": "frame",
+              "ms": 557,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                3,
+                4
+              ],
+              "passo": "Passaggio 2 di 3",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…",
+                "Passaggio 2 di 3"
+              ],
+              "focus": {
+                "tag": "BUTTON",
+                "id": "",
+                "classe": "lettura-avanti solid",
+                "nome": "Avanti",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            {
+              "tipo": "dom",
+              "ms": 657,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                3,
+                4
+              ],
+              "passo": "Passaggio 2 di 3",
+              "messaggio": "Preferenza salvata nel quaderno.",
+              "statiAccessibili": [
+                "Preferenza salvata nel quaderno.",
+                "Passaggio 2 di 3"
+              ],
+              "focus": {
+                "tag": "BUTTON",
+                "id": "",
+                "classe": "lettura-avanti solid",
+                "nome": "Avanti",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            {
+              "tipo": "frame",
+              "ms": 672,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                3,
+                4
+              ],
+              "passo": "Passaggio 2 di 3",
+              "messaggio": "Preferenza salvata nel quaderno.",
+              "statiAccessibili": [
+                "Preferenza salvata nel quaderno.",
+                "Passaggio 2 di 3"
+              ],
+              "focus": {
+                "tag": "BUTTON",
+                "id": "",
+                "classe": "lettura-avanti solid",
+                "nome": "Avanti",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            }
+          ],
+          "evidenze": {
+            "letture": 0,
+            "tentativi": 0,
+            "attivita": 0
+          },
+          "msDopoRilascio": 402
+        },
+        {
+          "caso": "passaggi-da-c6",
+          "azioni": [
+            {
+              "ms": 764,
+              "gesto": "attiva con Invio Un passaggio alla volta"
+            },
+            {
+              "ms": 790,
+              "gesto": "POST intercettato prima del Core",
+              "richiesta": {
+                "pace": "steps"
+              }
+            },
+            {
+              "ms": 796,
+              "gesto": "il Core ha risposto al POST",
+              "http": 200
+            },
+            {
+              "ms": 800,
+              "gesto": "GET indipendente della preferenza prima della consegna",
+              "http": 200,
+              "pace": "steps"
+            },
+            {
+              "ms": 800,
+              "gesto": "apre il medesimo materiale in C1"
+            },
+            {
+              "ms": 906,
+              "gesto": "sceglie esplicitamente Passaggio 2 con Avanti"
+            },
+            {
+              "ms": 939,
+              "gesto": "risposta HTTP autentica rilasciata al browser"
+            },
+            {
+              "ms": 1292,
+              "gesto": "ricarica la stessa voce della cronologia"
+            }
+          ],
+          "post": [
+            {
+              "ms": 938,
+              "richiesta": {
+                "pace": "steps"
+              },
+              "http": 200
+            }
+          ],
+          "letture": {
+            "partenza": {
+              "ms": 764,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "continuous",
+              "pannello": "preferenze-lettore-1-pace",
+              "blocchi": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "passo": "",
+              "messaggio": "",
+              "statiAccessibili": [],
+              "focus": {
+                "tag": "MAIN",
+                "id": "main",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            "cambio-in-sospeso": {
+              "ms": 792,
+              "hash": "#materiale/C1-E018/C6",
+              "corso": "C6",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-1-pace",
+              "blocchi": [
+                0,
+                1,
+                2
+              ],
+              "passo": "Passaggio 1 di 3",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…",
+                "Passaggio 1 di 3"
+              ],
+              "focus": {
+                "tag": "BUTTON",
+                "id": "",
+                "classe": "lettura-avanti solid",
+                "nome": "Avanti",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            "c1-prima": {
+              "ms": 903,
+              "hash": "#materiale/C1-E018/C1",
+              "corso": "C1",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                0,
+                1,
+                2
+              ],
+              "passo": "Passaggio 1 di 3",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…",
+                "Passaggio 1 di 3"
+              ],
+              "focus": {
+                "tag": "MAIN",
+                "id": "main",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            "scelta-p2": {
+              "ms": 914,
+              "hash": "#materiale/C1-E018/C1",
+              "corso": "C1",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                3,
+                4
+              ],
+              "passo": "Passaggio 2 di 3",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…",
+                "Passaggio 2 di 3"
+              ],
+              "focus": {
+                "tag": "BUTTON",
+                "id": "",
+                "classe": "lettura-avanti solid",
+                "nome": "Avanti",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            "subito-prima-rilascio": {
+              "ms": 938,
+              "hash": "#materiale/C1-E018/C1",
+              "corso": "C1",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                3,
+                4
+              ],
+              "passo": "Passaggio 2 di 3",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…",
+                "Passaggio 2 di 3"
+              ],
+              "focus": {
+                "tag": "BUTTON",
+                "id": "",
+                "classe": "lettura-avanti solid",
+                "nome": "Avanti",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            "dopo-risposta": {
+              "ms": 1286,
+              "hash": "#materiale/C1-E018/C1",
+              "corso": "C1",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                3,
+                4
+              ],
+              "passo": "Passaggio 2 di 3",
+              "messaggio": "Preferenza salvata nel quaderno.",
+              "statiAccessibili": [
+                "Preferenza salvata nel quaderno.",
+                "Passaggio 2 di 3"
+              ],
+              "focus": {
+                "tag": "BUTTON",
+                "id": "",
+                "classe": "lettura-avanti solid",
+                "nome": "Avanti",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            "ricarica": {
+              "ms": 1587,
+              "hash": "#materiale/C1-E018/C1",
+              "corso": "C1",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-1-pace",
+              "blocchi": [
+                3,
+                4
+              ],
+              "passo": "Passaggio 2 di 3",
+              "messaggio": "",
+              "statiAccessibili": [
+                "Passaggio 2 di 3"
+              ],
+              "focus": {
+                "tag": "MAIN",
+                "id": "main",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            }
+          },
+          "controlli": {
+            "byteAutentici": true,
+            "primoRenderingPassaggi": true,
+            "nessunFrameIntermedioPerso": true,
+            "secondoPassaggioDopoRisposta": true,
+            "focusDopoConferma": true,
+            "secondoPassaggioDopoReload": true,
+            "nessunEventoDidattico": true
+          },
+          "rispostaCore": {
+            "http": 200,
+            "byte": 70,
+            "sha256": "9244190b2e5a70b0c42d129e275f4adbf922a9f489f6c0cba462c602514e0c9d",
+            "corpo": {
+              "contrast": "paper",
+              "density": "standard",
+              "focus": false,
+              "pace": "steps"
+            }
+          },
+          "primoFrame": {
+            "tipo": "frame",
+            "ms": 447,
+            "hash": "#materiale/C1-E018/C1",
+            "corso": "C1",
+            "item": "C1-E018",
+            "preferenza": "steps",
+            "pannello": "preferenze-lettore-2-pace",
+            "blocchi": [
+              0,
+              1,
+              2
+            ],
+            "passo": "Passaggio 1 di 3",
+            "messaggio": "Salvataggio in corso…",
+            "statiAccessibili": [
+              "Salvataggio in corso…",
+              "Passaggio 1 di 3"
+            ],
+            "focus": {
+              "tag": "MAIN",
+              "id": "main",
+              "classe": "",
+              "nome": "",
+              "visibile": true
+            },
+            "occupato": false,
+            "titolo": "Due carrelli si agganciano"
+          },
+          "primoFrameConControlli": {
+            "tipo": "frame",
+            "ms": 447,
+            "hash": "#materiale/C1-E018/C1",
+            "corso": "C1",
+            "item": "C1-E018",
+            "preferenza": "steps",
+            "pannello": "preferenze-lettore-2-pace",
+            "blocchi": [
+              0,
+              1,
+              2
+            ],
+            "passo": "Passaggio 1 di 3",
+            "messaggio": "Salvataggio in corso…",
+            "statiAccessibili": [
+              "Salvataggio in corso…",
+              "Passaggio 1 di 3"
+            ],
+            "focus": {
+              "tag": "MAIN",
+              "id": "main",
+              "classe": "",
+              "nome": "",
+              "visibile": true
+            },
+            "occupato": false,
+            "titolo": "Due carrelli si agganciano"
+          },
+          "inizioP2DocumentoMs": 490,
+          "rispostaBrowser": {
+            "http": 200,
+            "byte": 70,
+            "sha256": "9244190b2e5a70b0c42d129e275f4adbf922a9f489f6c0cba462c602514e0c9d"
+          },
+          "verificaCore": {
+            "http": 200,
+            "pace": "steps"
+          },
+          "tracciaDestinazione": [
+            {
+              "tipo": "dom",
+              "ms": 445,
+              "hash": "#materiale/C1-E018/C1",
+              "corso": "C1",
+              "item": "C1-E018",
+              "preferenza": null,
+              "pannello": null,
+              "blocchi": [
+                0,
+                1,
+                2
+              ],
+              "passo": "Passaggio 1 di 3",
+              "messaggio": "",
+              "statiAccessibili": [
+                "Passaggio 1 di 3"
+              ],
+              "focus": {
+                "tag": "BODY",
+                "id": "",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": true,
+              "titolo": "Due carrelli si agganciano"
+            },
+            {
+              "tipo": "dom",
+              "ms": 447,
+              "hash": "#materiale/C1-E018/C1",
+              "corso": "C1",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                0,
+                1,
+                2
+              ],
+              "passo": "Passaggio 1 di 3",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…",
+                "Passaggio 1 di 3"
+              ],
+              "focus": {
+                "tag": "BODY",
+                "id": "",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": true,
+              "titolo": "Due carrelli si agganciano"
+            },
+            {
+              "tipo": "dom",
+              "ms": 447,
+              "hash": "#materiale/C1-E018/C1",
+              "corso": "C1",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                0,
+                1,
+                2
+              ],
+              "passo": "Passaggio 1 di 3",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…",
+                "Passaggio 1 di 3"
+              ],
+              "focus": {
+                "tag": "MAIN",
+                "id": "main",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            {
+              "tipo": "frame",
+              "ms": 447,
+              "hash": "#materiale/C1-E018/C1",
+              "corso": "C1",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                0,
+                1,
+                2
+              ],
+              "passo": "Passaggio 1 di 3",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…",
+                "Passaggio 1 di 3"
+              ],
+              "focus": {
+                "tag": "MAIN",
+                "id": "main",
+                "classe": "",
+                "nome": "",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            {
+              "tipo": "dom",
+              "ms": 488,
+              "hash": "#materiale/C1-E018/C1",
+              "corso": "C1",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                3,
+                4
+              ],
+              "passo": "Passaggio 2 di 3",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…",
+                "Passaggio 2 di 3"
+              ],
+              "focus": {
+                "tag": "BUTTON",
+                "id": "",
+                "classe": "lettura-avanti solid",
+                "nome": "Avanti",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            {
+              "tipo": "frame",
+              "ms": 493,
+              "hash": "#materiale/C1-E018/C1",
+              "corso": "C1",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                3,
+                4
+              ],
+              "passo": "Passaggio 2 di 3",
+              "messaggio": "Salvataggio in corso…",
+              "statiAccessibili": [
+                "Salvataggio in corso…",
+                "Passaggio 2 di 3"
+              ],
+              "focus": {
+                "tag": "BUTTON",
+                "id": "",
+                "classe": "lettura-avanti solid",
+                "nome": "Avanti",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            {
+              "tipo": "dom",
+              "ms": 543,
+              "hash": "#materiale/C1-E018/C1",
+              "corso": "C1",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                3,
+                4
+              ],
+              "passo": "Passaggio 2 di 3",
+              "messaggio": "Preferenza salvata nel quaderno.",
+              "statiAccessibili": [
+                "Preferenza salvata nel quaderno.",
+                "Passaggio 2 di 3"
+              ],
+              "focus": {
+                "tag": "BUTTON",
+                "id": "",
+                "classe": "lettura-avanti solid",
+                "nome": "Avanti",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            },
+            {
+              "tipo": "frame",
+              "ms": 543,
+              "hash": "#materiale/C1-E018/C1",
+              "corso": "C1",
+              "item": "C1-E018",
+              "preferenza": "steps",
+              "pannello": "preferenze-lettore-2-pace",
+              "blocchi": [
+                3,
+                4
+              ],
+              "passo": "Passaggio 2 di 3",
+              "messaggio": "Preferenza salvata nel quaderno.",
+              "statiAccessibili": [
+                "Preferenza salvata nel quaderno.",
+                "Passaggio 2 di 3"
+              ],
+              "focus": {
+                "tag": "BUTTON",
+                "id": "",
+                "classe": "lettura-avanti solid",
+                "nome": "Avanti",
+                "visibile": true
+              },
+              "occupato": false,
+              "titolo": "Due carrelli si agganciano"
+            }
+          ],
+          "evidenze": {
+            "letture": 0,
+            "tentativi": 0,
+            "attivita": 0
+          },
+          "msDopoRilascio": 348
+        }
+      ]
+    }
+  ],
+  "fineUTC": "2026-12-03T20:36:31.701Z",
+  "controlliFalliti": []
+}

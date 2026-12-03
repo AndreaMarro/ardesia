@@ -1,0 +1,681 @@
+{
+  "sha": "578c175358c0808d739aa28dfc6fce9f76699d91",
+  "fileModificatiNelPackage": [],
+  "replaySha256": "0764fe29c2467b492f9fdeb698ac3a2659c9e5a79aed77eb40986e4ca84b8bb2",
+  "stage": "candidata",
+  "utc": "2026-12-03T20:36:17.007Z",
+  "os": "25.0.0",
+  "viewport": [
+    320,
+    780
+  ],
+  "journeys": [
+    {
+      "engine": "chromium",
+      "version": "148.0.7778.96",
+      "from": {
+        "tag": "P",
+        "id": "campo-riscontro",
+        "name": "Modulo corretto, segno errato. Lo scarto è di 2 m. Da quale lato dello zero si ferma il carrello?",
+        "route": "#prova/gDYJjP0ke2E3-AFQ0NWe/0"
+      },
+      "sequences": {
+        "diagnosticaAllaPista": [
+          {
+            "key": "Tab",
+            "reached": true,
+            "trace": [
+              {
+                "tag": "BUTTON",
+                "id": "",
+                "name": "Rivedi questi 7 s sulla pista",
+                "route": "#prova/gDYJjP0ke2E3-AFQ0NWe/0"
+              }
+            ]
+          }
+        ],
+        "pistaAllaTabella": [
+          {
+            "key": "Tab",
+            "reached": true,
+            "trace": [
+              {
+                "tag": "BUTTON",
+                "id": "",
+                "name": "Pista",
+                "route": "#prova/gDYJjP0ke2E3-AFQ0NWe/0"
+              },
+              {
+                "tag": "BUTTON",
+                "id": "",
+                "name": "Tabella",
+                "route": "#prova/gDYJjP0ke2E3-AFQ0NWe/0"
+              }
+            ]
+          }
+        ],
+        "tabellaAllaPista": [
+          {
+            "key": "Shift+Tab",
+            "reached": true,
+            "trace": [
+              {
+                "tag": "BUTTON",
+                "id": "",
+                "name": "Pista",
+                "route": "#prova/gDYJjP0ke2E3-AFQ0NWe/0"
+              }
+            ]
+          }
+        ],
+        "pistaAlCursore": [
+          {
+            "key": "Tab",
+            "reached": true,
+            "trace": [
+              {
+                "tag": "BUTTON",
+                "id": "",
+                "name": "Tabella",
+                "route": "#prova/gDYJjP0ke2E3-AFQ0NWe/0"
+              },
+              {
+                "tag": "INPUT",
+                "id": "campo-tempo",
+                "name": "0",
+                "route": "#prova/gDYJjP0ke2E3-AFQ0NWe/0"
+              }
+            ]
+          }
+        ],
+        "pistaAllaRisposta": [
+          {
+            "key": "Tab",
+            "reached": true,
+            "trace": [
+              {
+                "tag": "BUTTON",
+                "id": "",
+                "name": "−1 s",
+                "route": "#prova/gDYJjP0ke2E3-AFQ0NWe/0"
+              },
+              {
+                "tag": "BUTTON",
+                "id": "",
+                "name": "Torna alla risposta",
+                "route": "#prova/gDYJjP0ke2E3-AFQ0NWe/0"
+              }
+            ]
+          }
+        ],
+        "rispostaAllaStessaFigura": [
+          {
+            "key": "Tab",
+            "reached": true,
+            "trace": [
+              {
+                "tag": "BUTTON",
+                "id": "",
+                "name": "Cambia segno",
+                "route": "#prova/gDYJjP0ke2E3-AFQ0NWe/0"
+              },
+              {
+                "tag": "BUTTON",
+                "id": "",
+                "name": "Verifica lo spostamento",
+                "route": "#prova/gDYJjP0ke2E3-AFQ0NWe/0"
+              },
+              {
+                "tag": "BUTTON",
+                "id": "",
+                "name": "Rivedi questi 7 s sulla pista",
+                "route": "#prova/gDYJjP0ke2E3-AFQ0NWe/0"
+              }
+            ]
+          }
+        ],
+        "formulaAlRichiamoE007": [
+          {
+            "key": "Tab",
+            "reached": true,
+            "trace": [
+              {
+                "tag": "BUTTON",
+                "id": "",
+                "name": "Rivedi la figura",
+                "route": "#materiale/C2-E007/C2"
+              }
+            ]
+          }
+        ]
+      },
+      "firstOpen": {
+        "focus": {
+          "tag": "H2",
+          "id": "campo-titolo-pista",
+          "name": "Misura la posizione",
+          "route": "#prova/gDYJjP0ke2E3-AFQ0NWe/0"
+        },
+        "figure": {
+          "top": 211,
+          "bottom": 371,
+          "height": 160,
+          "visibleHeight": 160
+        },
+        "answer": "+2",
+        "time": "0"
+      },
+      "fromTable": {
+        "focus": {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Pista",
+          "route": "#prova/gDYJjP0ke2E3-AFQ0NWe/0"
+        },
+        "figure": {
+          "top": 211,
+          "bottom": 371,
+          "height": 160,
+          "visibleHeight": 160
+        },
+        "answer": "+2",
+        "time": "0"
+      },
+      "secondOpen": {
+        "focus": {
+          "tag": "H2",
+          "id": "campo-titolo-pista",
+          "name": "Misura la posizione",
+          "route": "#prova/gDYJjP0ke2E3-AFQ0NWe/0"
+        },
+        "figure": {
+          "top": 211,
+          "bottom": 371,
+          "height": 160,
+          "visibleHeight": 160
+        },
+        "label": "Carrello a −2 m al secondo 11.",
+        "answer": "+2",
+        "time": "11"
+      },
+      "ritornoDallaProsaE007": [
+        {
+          "zoom": 100,
+          "prosa": {
+            "top": 654,
+            "bottom": 764,
+            "height": 110,
+            "visibleHeight": 110
+          },
+          "diagramma": {
+            "top": 198,
+            "bottom": 313,
+            "height": 115,
+            "visibleHeight": 115
+          },
+          "distanzaVerticale": 566,
+          "richiamiVisibili": false
+        },
+        {
+          "zoom": 200,
+          "prosa": {
+            "top": 363,
+            "bottom": 748,
+            "height": 385,
+            "visibleHeight": 385
+          },
+          "diagramma": {
+            "top": -734,
+            "bottom": -618,
+            "height": 115,
+            "visibleHeight": 0
+          },
+          "distanzaVerticale": 1482,
+          "richiamiVisibili": true,
+          "dopoInvio": {
+            "focus": {
+              "tag": "IMG",
+              "id": "figura-dello-svolgimento",
+              "name": "Il volume spostato è la parte sommersa. Il peso del blocco dipende dalla massa di tutto il blocco.",
+              "route": "#materiale/C2-E007/C2"
+            },
+            "figure": {
+              "top": 32,
+              "bottom": 148,
+              "height": 115,
+              "visibleHeight": 115
+            }
+          },
+          "richiamoInPassaggi": false,
+          "dettaglioBreveC6": {
+            "focus": {
+              "tag": "IMG",
+              "id": "figura-dello-svolgimento",
+              "name": "Il volume spostato è la parte sommersa. Il peso del blocco dipende dalla massa di tutto il blocco.",
+              "route": "#materiale/C2-E007/C6/breve-v1"
+            },
+            "figure": {
+              "top": 32,
+              "bottom": 148,
+              "height": 115,
+              "visibleHeight": 115
+            },
+            "dettaglioAperto": true
+          }
+        }
+      ]
+    },
+    {
+      "engine": "webkit",
+      "version": "26.4",
+      "from": {
+        "tag": "P",
+        "id": "campo-riscontro",
+        "name": "Modulo corretto, segno errato. Lo scarto è di 2 m. Da quale lato dello zero si ferma il carrello?",
+        "route": "#prova/9iPZmYSWjIzI6ICAqSmG/0"
+      },
+      "sequences": {
+        "diagnosticaAllaPista": [
+          {
+            "key": "Tab",
+            "reached": false,
+            "trace": [
+              {
+                "tag": "BODY",
+                "id": "",
+                "name": "Vai al contenuto\nCric\nAndrea Marro\nCerca\nIl mio studio\nPercorsi\nRisorse\nIl mio studio\n›\nAllenamento\nC1-Q027 · Recupero formativo\nTorna al qu",
+                "route": "#prova/9iPZmYSWjIzI6ICAqSmG/0"
+              },
+              {
+                "tag": "INPUT",
+                "id": "campo-valore",
+                "name": "+2",
+                "route": "#prova/9iPZmYSWjIzI6ICAqSmG/0"
+              },
+              {
+                "tag": "BODY",
+                "id": "",
+                "name": "Vai al contenuto\nCric\nAndrea Marro\nCerca\nIl mio studio\nPercorsi\nRisorse\nIl mio studio\n›\nAllenamento\nC1-Q027 · Recupero formativo\nTorna al qu",
+                "route": "#prova/9iPZmYSWjIzI6ICAqSmG/0"
+              }
+            ]
+          },
+          {
+            "key": "Alt+Tab",
+            "reached": true,
+            "trace": [
+              {
+                "tag": "BUTTON",
+                "id": "",
+                "name": "Rivedi questi 7 s sulla pista",
+                "route": "#prova/9iPZmYSWjIzI6ICAqSmG/0"
+              }
+            ]
+          }
+        ],
+        "pistaAllaTabella": [
+          {
+            "key": "Tab",
+            "reached": false,
+            "trace": [
+              {
+                "tag": "BODY",
+                "id": "",
+                "name": "Vai al contenuto\nCric\nAndrea Marro\nCerca\nIl mio studio\nPercorsi\nRisorse\nIl mio studio\n›\nAllenamento\nC1-Q027 · Recupero formativo\nTorna al qu",
+                "route": "#prova/9iPZmYSWjIzI6ICAqSmG/0"
+              },
+              {
+                "tag": "BODY",
+                "id": "",
+                "name": "Vai al contenuto\nCric\nAndrea Marro\nCerca\nIl mio studio\nPercorsi\nRisorse\nIl mio studio\n›\nAllenamento\nC1-Q027 · Recupero formativo\nTorna al qu",
+                "route": "#prova/9iPZmYSWjIzI6ICAqSmG/0"
+              }
+            ]
+          },
+          {
+            "key": "Alt+Tab",
+            "reached": true,
+            "trace": [
+              {
+                "tag": "BUTTON",
+                "id": "",
+                "name": "Pista",
+                "route": "#prova/9iPZmYSWjIzI6ICAqSmG/0"
+              },
+              {
+                "tag": "BUTTON",
+                "id": "",
+                "name": "Tabella",
+                "route": "#prova/9iPZmYSWjIzI6ICAqSmG/0"
+              }
+            ]
+          }
+        ],
+        "tabellaAllaPista": [
+          {
+            "key": "Shift+Tab",
+            "reached": false,
+            "trace": [
+              {
+                "tag": "BODY",
+                "id": "",
+                "name": "Vai al contenuto\nCric\nAndrea Marro\nCerca\nIl mio studio\nPercorsi\nRisorse\nIl mio studio\n›\nAllenamento\nC1-Q027 · Recupero formativo\nTorna al qu",
+                "route": "#prova/9iPZmYSWjIzI6ICAqSmG/0"
+              },
+              {
+                "tag": "BODY",
+                "id": "",
+                "name": "Vai al contenuto\nCric\nAndrea Marro\nCerca\nIl mio studio\nPercorsi\nRisorse\nIl mio studio\n›\nAllenamento\nC1-Q027 · Recupero formativo\nTorna al qu",
+                "route": "#prova/9iPZmYSWjIzI6ICAqSmG/0"
+              }
+            ]
+          },
+          {
+            "key": "Alt+Shift+Tab",
+            "reached": true,
+            "trace": [
+              {
+                "tag": "BUTTON",
+                "id": "",
+                "name": "Pista",
+                "route": "#prova/9iPZmYSWjIzI6ICAqSmG/0"
+              }
+            ]
+          }
+        ],
+        "pistaAlCursore": [
+          {
+            "key": "Tab",
+            "reached": false,
+            "trace": [
+              {
+                "tag": "BODY",
+                "id": "",
+                "name": "Vai al contenuto\nCric\nAndrea Marro\nCerca\nIl mio studio\nPercorsi\nRisorse\nIl mio studio\n›\nAllenamento\nC1-Q027 · Recupero formativo\nTorna al qu",
+                "route": "#prova/9iPZmYSWjIzI6ICAqSmG/0"
+              },
+              {
+                "tag": "BODY",
+                "id": "",
+                "name": "Vai al contenuto\nCric\nAndrea Marro\nCerca\nIl mio studio\nPercorsi\nRisorse\nIl mio studio\n›\nAllenamento\nC1-Q027 · Recupero formativo\nTorna al qu",
+                "route": "#prova/9iPZmYSWjIzI6ICAqSmG/0"
+              }
+            ]
+          },
+          {
+            "key": "Alt+Tab",
+            "reached": true,
+            "trace": [
+              {
+                "tag": "BUTTON",
+                "id": "",
+                "name": "Tabella",
+                "route": "#prova/9iPZmYSWjIzI6ICAqSmG/0"
+              },
+              {
+                "tag": "INPUT",
+                "id": "campo-tempo",
+                "name": "0",
+                "route": "#prova/9iPZmYSWjIzI6ICAqSmG/0"
+              }
+            ]
+          }
+        ],
+        "pistaAllaRisposta": [
+          {
+            "key": "Tab",
+            "reached": false,
+            "trace": [
+              {
+                "tag": "BODY",
+                "id": "",
+                "name": "Vai al contenuto\nCric\nAndrea Marro\nCerca\nIl mio studio\nPercorsi\nRisorse\nIl mio studio\n›\nAllenamento\nC1-Q027 · Recupero formativo\nTorna al qu",
+                "route": "#prova/9iPZmYSWjIzI6ICAqSmG/0"
+              },
+              {
+                "tag": "BODY",
+                "id": "",
+                "name": "Vai al contenuto\nCric\nAndrea Marro\nCerca\nIl mio studio\nPercorsi\nRisorse\nIl mio studio\n›\nAllenamento\nC1-Q027 · Recupero formativo\nTorna al qu",
+                "route": "#prova/9iPZmYSWjIzI6ICAqSmG/0"
+              }
+            ]
+          },
+          {
+            "key": "Alt+Tab",
+            "reached": true,
+            "trace": [
+              {
+                "tag": "BUTTON",
+                "id": "",
+                "name": "−1 s",
+                "route": "#prova/9iPZmYSWjIzI6ICAqSmG/0"
+              },
+              {
+                "tag": "BUTTON",
+                "id": "",
+                "name": "Torna alla risposta",
+                "route": "#prova/9iPZmYSWjIzI6ICAqSmG/0"
+              }
+            ]
+          }
+        ],
+        "rispostaAllaStessaFigura": [
+          {
+            "key": "Tab",
+            "reached": false,
+            "trace": [
+              {
+                "tag": "BODY",
+                "id": "",
+                "name": "Vai al contenuto\nCric\nAndrea Marro\nCerca\nIl mio studio\nPercorsi\nRisorse\nIl mio studio\n›\nAllenamento\nC1-Q027 · Recupero formativo\nTorna al qu",
+                "route": "#prova/9iPZmYSWjIzI6ICAqSmG/0"
+              },
+              {
+                "tag": "INPUT",
+                "id": "campo-valore",
+                "name": "+2",
+                "route": "#prova/9iPZmYSWjIzI6ICAqSmG/0"
+              },
+              {
+                "tag": "BODY",
+                "id": "",
+                "name": "Vai al contenuto\nCric\nAndrea Marro\nCerca\nIl mio studio\nPercorsi\nRisorse\nIl mio studio\n›\nAllenamento\nC1-Q027 · Recupero formativo\nTorna al qu",
+                "route": "#prova/9iPZmYSWjIzI6ICAqSmG/0"
+              }
+            ]
+          },
+          {
+            "key": "Alt+Tab",
+            "reached": true,
+            "trace": [
+              {
+                "tag": "BUTTON",
+                "id": "",
+                "name": "Cambia segno",
+                "route": "#prova/9iPZmYSWjIzI6ICAqSmG/0"
+              },
+              {
+                "tag": "BUTTON",
+                "id": "",
+                "name": "Verifica lo spostamento",
+                "route": "#prova/9iPZmYSWjIzI6ICAqSmG/0"
+              },
+              {
+                "tag": "BUTTON",
+                "id": "",
+                "name": "Rivedi questi 7 s sulla pista",
+                "route": "#prova/9iPZmYSWjIzI6ICAqSmG/0"
+              }
+            ]
+          }
+        ],
+        "formulaAlRichiamoE007": [
+          {
+            "key": "Tab",
+            "reached": false,
+            "trace": [
+              {
+                "tag": "BODY",
+                "id": "",
+                "name": "Vai al contenuto\nCric\nAndrea Marro\nCerca\nIl mio studio\nPercorsi\nRisorse\nPercorsi\n›\nFluidi\n›\nEsempio svolto\nINDICE DEL MODULO\nESEMPIO SVOLTO ",
+                "route": "#materiale/C2-E007/C2"
+              },
+              {
+                "tag": "SUMMARY",
+                "id": "",
+                "name": "INDICE DEL MODULO",
+                "route": "#materiale/C2-E007/C2"
+              },
+              {
+                "tag": "SUMMARY",
+                "id": "",
+                "name": "Testo e ascolto",
+                "route": "#materiale/C2-E007/C2"
+              },
+              {
+                "tag": "DIV",
+                "id": "",
+                "name": "Formula scorrevole",
+                "route": "#materiale/C2-E007/C2"
+              },
+              {
+                "tag": "DIV",
+                "id": "",
+                "name": "Formula scorrevole",
+                "route": "#materiale/C2-E007/C2"
+              }
+            ]
+          },
+          {
+            "key": "Alt+Tab",
+            "reached": true,
+            "trace": [
+              {
+                "tag": "BUTTON",
+                "id": "",
+                "name": "Rivedi la figura",
+                "route": "#materiale/C2-E007/C2"
+              }
+            ]
+          }
+        ]
+      },
+      "firstOpen": {
+        "focus": {
+          "tag": "H2",
+          "id": "campo-titolo-pista",
+          "name": "Misura la posizione",
+          "route": "#prova/9iPZmYSWjIzI6ICAqSmG/0"
+        },
+        "figure": {
+          "top": 211,
+          "bottom": 371,
+          "height": 160,
+          "visibleHeight": 160
+        },
+        "answer": "+2",
+        "time": "0"
+      },
+      "fromTable": {
+        "focus": {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Pista",
+          "route": "#prova/9iPZmYSWjIzI6ICAqSmG/0"
+        },
+        "figure": {
+          "top": 211,
+          "bottom": 371,
+          "height": 160,
+          "visibleHeight": 160
+        },
+        "answer": "+2",
+        "time": "0"
+      },
+      "secondOpen": {
+        "focus": {
+          "tag": "H2",
+          "id": "campo-titolo-pista",
+          "name": "Misura la posizione",
+          "route": "#prova/9iPZmYSWjIzI6ICAqSmG/0"
+        },
+        "figure": {
+          "top": 211,
+          "bottom": 371,
+          "height": 160,
+          "visibleHeight": 160
+        },
+        "label": "Carrello a −2 m al secondo 11.",
+        "answer": "+2",
+        "time": "11"
+      },
+      "ritornoDallaProsaE007": [
+        {
+          "zoom": 100,
+          "prosa": {
+            "top": 654,
+            "bottom": 764,
+            "height": 110,
+            "visibleHeight": 110
+          },
+          "diagramma": {
+            "top": 197,
+            "bottom": 312,
+            "height": 115,
+            "visibleHeight": 115
+          },
+          "distanzaVerticale": 567,
+          "richiamiVisibili": false
+        },
+        {
+          "zoom": 200,
+          "prosa": {
+            "top": 380,
+            "bottom": 764,
+            "height": 384,
+            "visibleHeight": 384
+          },
+          "diagramma": {
+            "top": -718,
+            "bottom": -603,
+            "height": 115,
+            "visibleHeight": 0
+          },
+          "distanzaVerticale": 1482,
+          "richiamiVisibili": true,
+          "dopoInvio": {
+            "focus": {
+              "tag": "IMG",
+              "id": "figura-dello-svolgimento",
+              "name": "Il volume spostato è la parte sommersa. Il peso del blocco dipende dalla massa di tutto il blocco.",
+              "route": "#materiale/C2-E007/C2"
+            },
+            "figure": {
+              "top": 16,
+              "bottom": 131,
+              "height": 115,
+              "visibleHeight": 115
+            }
+          },
+          "richiamoInPassaggi": false,
+          "dettaglioBreveC6": {
+            "focus": {
+              "tag": "IMG",
+              "id": "figura-dello-svolgimento",
+              "name": "Il volume spostato è la parte sommersa. Il peso del blocco dipende dalla massa di tutto il blocco.",
+              "route": "#materiale/C2-E007/C6/breve-v1"
+            },
+            "figure": {
+              "top": 16,
+              "bottom": 131,
+              "height": 115,
+              "visibleHeight": 115
+            },
+            "dettaglioAperto": true
+          }
+        }
+      ]
+    }
+  ],
+  "status": "PASS"
+}
