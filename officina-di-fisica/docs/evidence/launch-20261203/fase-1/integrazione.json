@@ -1,15 +1,15 @@
 {
   "schema": "cric.fase1.integrazione.v1",
-  "rilevataUTC": "2026-12-03T12:34:39+00:00",
+  "rilevataUTC": "2026-12-03T12:55:35+00:00",
   "ambito": "Correzione tecnica del lettore nel prodotto. Le ricevute Mac sono su base/ricevuta.json e correzione/ricevuta.json. I controlli Ubuntu del dossier riportano la ref effettivamente aperta. Il rilascio del dominio ha una sua autorizzazione.",
   "pr": {
     "number": 375,
     "url": "https://github.com/AndreaMarro/ardesia/pull/375",
     "baseRef": "officina-di-fisica",
     "headRef": "fix/cric-fase1-laboratorio-pertinente",
-    "state": "open",
-    "merged": false,
-    "mergedAtUTC": null
+    "state": "closed",
+    "merged": true,
+    "mergedAtUTC": "2026-12-03T12:50:28Z"
   },
   "ingressoProdotto": {
     "sha": "ac3084e015fea78e346527952bf7ecad6b064c0a",
@@ -37,18 +37,26 @@
     ],
     "url": "https://github.com/AndreaMarro/ardesia/commit/2ff66c1824825fe9fcf74373b17a09a25d4b6110"
   },
-  "merge": null,
+  "merge": {
+    "sha": "3d16757cc0760c046fe79fc894b7f3280222c3d2",
+    "tree": "f33be14ff88d8a6cfad8c8225db771542907b80e",
+    "parents": [
+      "ac3084e015fea78e346527952bf7ecad6b064c0a",
+      "81d1d4557ba7fb9c30341843858a8d6eea17ed4a"
+    ],
+    "url": "https://github.com/AndreaMarro/ardesia/commit/3d16757cc0760c046fe79fc894b7f3280222c3d2"
+  },
   "workflowDellaPR": [
     {
       "id": 47101379429,
       "name": "Cric corpus engineering",
       "event": "pull_request",
       "head_sha": "81d1d4557ba7fb9c30341843858a8d6eea17ed4a",
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "run_attempt": 1,
       "created_at": "2026-12-03T12:00:35Z",
-      "updated_at": "2026-12-03T12:00:38Z",
+      "updated_at": "2026-12-03T12:49:51Z",
       "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47101379429"
     },
     {
@@ -124,24 +132,41 @@
       "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47101379502"
     }
   ],
-  "gateDelPushIntegrato": [],
+  "gateDelPushIntegrato": [
+    {
+      "id": 47109587608,
+      "name": "Cric corpus engineering",
+      "event": "push",
+      "head_sha": "3d16757cc0760c046fe79fc894b7f3280222c3d2",
+      "status": "in_progress",
+      "conclusion": null,
+      "run_attempt": 1,
+      "created_at": "2026-12-03T12:50:32Z",
+      "updated_at": "2026-12-03T12:50:35Z",
+      "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47109587608"
+    },
+    {
+      "id": 47109587668,
+      "name": "Officina di Fisica",
+      "event": "push",
+      "head_sha": "3d16757cc0760c046fe79fc894b7f3280222c3d2",
+      "status": "in_progress",
+      "conclusion": null,
+      "run_attempt": 1,
+      "created_at": "2026-12-03T12:50:32Z",
+      "updated_at": "2026-12-03T12:50:44Z",
+      "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47109587668"
+    }
+  ],
   "checkInformativi": "Il check esterno CodeRabbit può essere SKIPPED. Il gate tecnico usa test del repository e review eseguita sul codice, distinta da approvazione umana.",
   "prAperteAlRilevamento": [
     {
       "baseRefName": "docs/cric-launch-radar-20261202",
-      "headRefOid": "695378fa8871716ffd018a12ac87240e57f0692f",
+      "headRefOid": "4646b6891836b0accba9b054f842cb7882c4b519",
       "isDraft": false,
       "number": 376,
       "title": "CRIC · Consegna della fase 1 e lezione C2 di riferimento",
       "url": "https://github.com/AndreaMarro/ardesia/pull/376"
-    },
-    {
-      "baseRefName": "officina-di-fisica",
-      "headRefOid": "81d1d4557ba7fb9c30341843858a8d6eea17ed4a",
-      "isDraft": false,
-      "number": 375,
-      "title": "CRIC · Collega lo studio ai laboratori della stessa lezione",
-      "url": "https://github.com/AndreaMarro/ardesia/pull/375"
     },
     {
       "baseRefName": "officina-di-fisica",
@@ -155,9 +180,9 @@
   "controlloDelDominio": [
     {
       "url": "https://officina-di-fisica.vercel.app/api/health",
-      "rilevataUTC": "2026-12-03T12:34:38+00:00",
+      "rilevataUTC": "2026-12-03T12:55:33+00:00",
       "http": 200,
-      "dateHeader": "Thu, 03 Dec 2026 12:34:39 GMT",
+      "dateHeader": "Thu, 03 Dec 2026 12:55:33 GMT",
       "sha256Risposta": "2f4c24ffa427dbb6fcc7b5bb7403d138a39caa64b342fe5da81f22e99a21c9a4",
       "valori": {
         "commit": "ac3084e015fea78e346527952bf7ecad6b064c0a",
@@ -167,9 +192,9 @@
     },
     {
       "url": "https://officina-di-fisica.vercel.app/api/course/C2",
-      "rilevataUTC": "2026-12-03T12:34:38+00:00",
+      "rilevataUTC": "2026-12-03T12:55:33+00:00",
       "http": 200,
-      "dateHeader": "Thu, 03 Dec 2026 12:34:39 GMT",
+      "dateHeader": "Thu, 03 Dec 2026 12:55:34 GMT",
       "sha256Risposta": "33e29f705812dd6c786f97752eac4cda32d012d019d3d41bd65ea1c873d4aa7e",
       "valori": {
         "mode": "verifica",
@@ -208,7 +233,223 @@
     "base": "base/ricevuta.json",
     "head": "correzione/ricevuta.json",
     "esitoAtteso": "Tre letture v1 e tre osservazioni personali dopo il secondo login, ordine di verifica e diritti del Core, zero run e competenze attribuite alla semplice lettura.",
-    "consegnaNativa": "BLOCCATA per il galleggiamento. La raccolta priva di casi restituisce 400 e la specifica del caso salvabile 404. La consegna via link e testo durante l’incontro è stata eseguita."
+    "consegnaNativa": "BLOCCATA per il galleggiamento. La raccolta priva di casi restituisce 400 e la specifica del caso salvabile 404. La consegna via link e testo durante l’incontro è stata eseguita.",
+    "ripetizioneMacSulMerge": {
+      "startedUtc": "2026-12-03T12:53:27.976Z",
+      "finishedUtc": "2026-12-03T12:54:34.061Z",
+      "verdict": "Completato nella fixture",
+      "product": {
+        "sha": "3d16757cc0760c046fe79fc894b7f3280222c3d2",
+        "tree": "f33be14ff88d8a6cfad8c8225db771542907b80e",
+        "health": {
+          "edition": "1.1.0",
+          "product": "officina-di-fisica"
+        },
+        "composedAssets": {
+          "/multidiscipline/js/app.js": "07dc5a0a7f729001d8e5ade199f5177c0a3e3f86eb7e97964651345ebc054201",
+          "/multidiscipline/js/account.js": "df788ff4bf9c9d1f3cae260085815b510c8b3e6f7d2f4a17564fb8cc91eaf4d1",
+          "/js/lettura.js": "7881bfe242167f90d567c6e39d0bbacfefc0ba159026bce206db27ef4b3a79f8",
+          "/js/banchi/banco.js": "8200aa5adf026372699790c21f60e0cf3f5fffcb705ef5ee36f609ac3c1e3ed9",
+          "/js/banchi/voci/modelli/C2.js": "a2bfb8da7c5f2ab29cd5afdd724e62192c7bd3cc5feea46e5b05f3b025561ea2"
+        }
+      },
+      "engines": {
+        "desktop": {
+          "name": "Chromium",
+          "version": "148.0.7778.96",
+          "viewport": "1366 × 900"
+        },
+        "secondo": {
+          "name": "WebKit",
+          "version": "26.4",
+          "viewport": "390 × 844",
+          "emulation": "viewport touch, nuovo archivio browser"
+        }
+      },
+      "physics": [
+        {
+          "actor": "studente · desktop",
+          "densityKgM3": 800,
+          "display": "Densità del blocco\n800 kg/m³\nFrazione immersa in equilibrio\n80 %\nVariazione dal riferimento\n55 %",
+          "totalCm3": 450,
+          "calculatedImmersedCm3": 360,
+          "calculatedEmergedCm3": 90
+        },
+        {
+          "actor": "tutor · desktop",
+          "densityKgM3": 800,
+          "display": "Densità del blocco\n800 kg/m³\nFrazione immersa in equilibrio\n80 %\nVariazione dal riferimento\n55 %",
+          "totalCm3": 450,
+          "calculatedImmersedCm3": 360,
+          "calculatedEmergedCm3": 90
+        },
+        {
+          "actor": "tutor · desktop",
+          "densityKgM3": 900,
+          "display": "Densità del blocco\n900 kg/m³\nFrazione immersa in equilibrio\n90 %\nVariazione dal riferimento\n65 %",
+          "totalCm3": 450,
+          "calculatedImmersedCm3": 405,
+          "calculatedEmergedCm3": 45
+        },
+        {
+          "actor": "studente · desktop",
+          "densityKgM3": 800,
+          "display": "Densità del blocco\n800 kg/m³\nFrazione immersa in equilibrio\n80 %\nVariazione dal riferimento\n55 %",
+          "totalCm3": 450,
+          "calculatedImmersedCm3": 360,
+          "calculatedEmergedCm3": 90
+        },
+        {
+          "actor": "studente · desktop",
+          "densityKgM3": 900,
+          "display": "Densità del blocco\n900 kg/m³\nFrazione immersa in equilibrio\n90 %\nVariazione dal riferimento\n65 %",
+          "totalCm3": 450,
+          "calculatedImmersedCm3": 405,
+          "calculatedEmergedCm3": 45
+        }
+      ],
+      "reopen": {
+        "savedDensity": 900,
+        "defaultAfterReopening": 250,
+        "display": "Densità del blocco\n250 kg/m³\nFrazione immersa in equilibrio\n25 %\nVariazione dal riferimento\n0 %",
+        "observationsAfter": 3
+      },
+      "sharing": {
+        "status": 400,
+        "reason": "Aggiungi almeno un caso prima di condividere la raccolta.",
+        "floatingBenchSpec": 404
+      },
+      "tappe": 15,
+      "letture": 3,
+      "note": 3,
+      "azioniOsservate": [
+        {
+          "tappa": 1,
+          "azione": "Apertura del campione dal link della guida; massa del liquido e unità",
+          "esito": "osservato",
+          "gesti": 1,
+          "atteseMs": 282,
+          "durataMs": 3400
+        },
+        {
+          "tappa": 2,
+          "azione": "Passaggio dal campione alla lezione pubblica e poi al cancello di L004",
+          "esito": "osservato",
+          "gesti": 2,
+          "atteseMs": 209,
+          "durataMs": 287
+        },
+        {
+          "tappa": 3,
+          "azione": "Creazione dello studente e richiesta di accesso nella sola modalità verifica",
+          "esito": "osservato",
+          "gesti": 8,
+          "atteseMs": 576,
+          "durataMs": 1502
+        },
+        {
+          "tappa": 4,
+          "azione": "Il tutor accede al registro autore locale e conferma il movimento sintetico",
+          "esito": "osservato",
+          "gesti": 8,
+          "atteseMs": 1061,
+          "durataMs": 1849
+        },
+        {
+          "tappa": 5,
+          "azione": "Rilettura del diritto e del materiale nel quaderno accreditato",
+          "esito": "osservato",
+          "gesti": 1,
+          "atteseMs": 839,
+          "durataMs": 1115
+        },
+        {
+          "tappa": 6,
+          "azione": "Dal corso alla prima lezione; il lettore segna L001 e L004 e apre il primo esempio",
+          "esito": "osservato",
+          "gesti": 8,
+          "atteseMs": 601,
+          "durataMs": 1300
+        },
+        {
+          "tappa": 7,
+          "azione": "Lo studente rende visibile il proprio errore nel quaderno del banco",
+          "esito": "osservato",
+          "gesti": 10,
+          "atteseMs": 306,
+          "durataMs": 9406
+        },
+        {
+          "tappa": 8,
+          "azione": "Il tutor ritorna a figura e bilancio di forze e separa i due passaggi di E007",
+          "esito": "osservato",
+          "gesti": 7,
+          "atteseMs": 821,
+          "durataMs": 1186
+        },
+        {
+          "tappa": 9,
+          "azione": "Il tutor cambia in diretta solo la densità del blocco da 800 a 900",
+          "esito": "osservato",
+          "gesti": 8,
+          "atteseMs": 323,
+          "durataMs": 8045
+        },
+        {
+          "tappa": 10,
+          "azione": "Il tutor salva la sua consegna e verifica il limite della condivisione nativa",
+          "esito": "osservato",
+          "gesti": 7,
+          "atteseMs": 475,
+          "durataMs": 881
+        },
+        {
+          "tappa": 11,
+          "azione": "Il tutor indica il link del lettore e detta la consegna; lo studente ne conserva una copia nel proprio quaderno",
+          "esito": "osservato",
+          "gesti": 12,
+          "atteseMs": 2541,
+          "durataMs": 6788
+        },
+        {
+          "tappa": 12,
+          "azione": "Lo studente esegue il problema di uscita e registra una correzione motivata",
+          "esito": "osservato",
+          "gesti": 12,
+          "atteseMs": 2053,
+          "durataMs": 12386
+        },
+        {
+          "tappa": 13,
+          "azione": "Riapertura delle osservazioni dopo ricarica completa del quaderno",
+          "esito": "osservato",
+          "gesti": 4,
+          "atteseMs": 1371,
+          "durataMs": 1801
+        },
+        {
+          "tappa": 14,
+          "azione": "Nuovo WebKit mobile vuoto, autenticazione indipendente e confronto delle ricevute",
+          "esito": "osservato",
+          "gesti": 10,
+          "atteseMs": 1564,
+          "durataMs": 5381
+        },
+        {
+          "tappa": 15,
+          "azione": "Controllo di isolamento della consegna, del diritto C2 e delle note",
+          "esito": "osservato",
+          "gesti": 5,
+          "atteseMs": 456,
+          "durataMs": 1690
+        }
+      ],
+      "quaderno": {
+        "runs": 0,
+        "skills": [],
+        "labCount": 3
+      }
+    }
   },
   "coordinamento": "https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7376832698",
   "prDellaMemoria": "https://github.com/AndreaMarro/ardesia/pull/376",
@@ -233,5 +474,59 @@
       "digest": "sha256:69da36645c0186051e30f2c343ed9be473466fed4a4a9890365950e32ce712ed",
       "bytes": 278572
     }
+  },
+  "regressioneNelConsumer": {
+    "prima": {
+      "sha": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+      "inizio": "2026-12-03T11:45:52.894Z",
+      "fine": "2026-12-03T11:46:33.481Z",
+      "esito": "FAIL",
+      "superati": 10,
+      "falliti": [
+        {
+          "label": "Il lettore propone i laboratori della competenza anche nel ripasso C6",
+          "status": "FAIL",
+          "message": "C2-E001 · Poiseuille\n\n1 !== 0\n",
+          "stack": "AssertionError [ERR_ASSERTION]: C2-E001 · Poiseuille\n\n1 !== 0"
+        }
+      ]
+    },
+    "dopo": {
+      "sha": "81d1d4557ba7fb9c30341843858a8d6eea17ed4a",
+      "inizio": "2026-12-03T12:11:14.856Z",
+      "fine": "2026-12-03T12:12:10.856Z",
+      "esito": "PASS",
+      "superati": 11,
+      "falliti": []
+    }
+  },
+  "disposizioneCI": {
+    "istanteDellaRicevuta": "2026-12-03T12:55:35+00:00",
+    "ricevutaFinale": "https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7376832698",
+    "push": "https://github.com/AndreaMarro/ardesia/commit/3d16757cc0760c046fe79fc894b7f3280222c3d2/checks",
+    "lettura": "Ogni stato JSON è lo snapshot al momento della lettura. I run del push sulla SHA e la consegna nella #367 riportano la conclusione definitiva verificata prima del merge della memoria."
+  },
+  "statoGeneratoDopoIlMerge": {
+    "comando": "python3 bin/state/project_state.py --print",
+    "quando": "2026-12-03T13:54:34+01:00",
+    "head": "3d16757cc0760c046fe79fc894b7f3280222c3d2",
+    "originMain": "456b7c7f",
+    "modificheLocali": 0
+  },
+  "corpusSulTreeDellaPR": {
+    "run": "https://github.com/AndreaMarro/ardesia/actions/runs/47101379429/job/144235733012",
+    "shaProdotto": "81d1d4557ba7fb9c30341843858a8d6eea17ed4a",
+    "tree": "f33be14ff88d8a6cfad8c8225db771542907b80e",
+    "testEseguiti": 924,
+    "lotti": 206,
+    "casiBrowser": 9936,
+    "bozzeRevisionate": 3312,
+    "nuovePubblicazioni": 0,
+    "humanApproval": "NOT_RUN",
+    "anteprimeRichieste": 219,
+    "anteprimeRese": 219,
+    "anteprimeRiutilizzate": 0,
+    "anteprimeFallite": 0,
+    "sha256Registro": "e83e2ca0ef40f4d02f881d992c3b349d2f771ab00d7b0bdec7c81fad99d7e308"
   }
 }

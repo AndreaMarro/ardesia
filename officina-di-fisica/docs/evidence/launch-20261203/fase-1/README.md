@@ -1,5 +1,7 @@
 # Fluidi · prova del primo incontro
 
+Alla consegna, il canone di prodotto è `3d16757c`. Il merge ordinario della #375 ha lo stesso tree della head `81d1d455` provata su macOS e Ubuntu. Il dominio espone `ac3084e0` in modalità verifica. I workflow del push integrato e il verbale della #367 conservano gli esiti definitivi. [Commit del canone](https://github.com/AndreaMarro/ardesia/commit/3d16757cc0760c046fe79fc894b7f3280222c3d2) · [CI prodotto sul push](https://github.com/AndreaMarro/ardesia/actions/runs/47109587668) · [CI corpus sul push](https://github.com/AndreaMarro/ardesia/actions/runs/47109587608) · [Ricevuta e stato del dominio](integrazione.json)
+
 Il primo incontro si è svolto fra un tutor sintetico e uno studente sintetico. Lo studente ha aperto il campione gratuito, registrato tre letture v1 e salvato nel proprio quaderno tre osservazioni distinte. Dopo una ricarica e su un secondo browser ha ritrovato l’errore originario, la consegna ricevuta e la correzione motivata. Il tutor ha cambiato l’esempio nel banco di galleggiamento durante la spiegazione. La distribuzione della consegna ha richiesto il collegamento al materiale e l’intervento del tutor. [Guida in quattro incontri](../guida-tutor-c2.md) · [Ricevuta della baseline](base/ricevuta.json) · [Ricevuta della correzione](correzione/ricevuta.json)
 
 Il quadro dei 37 risultati, le dipendenze verso il 10 dicembre e la versione servita dal dominio sono registrati nelle rispettive sedi. [Handoff](../../../HANDOFF-ASTRA-CLAUDE.md) · [Piano di lancio](../../../LAUNCH-20261202.md) · [Coordinamento #367](https://github.com/AndreaMarro/ardesia/issues/367)
@@ -42,6 +44,8 @@ Lo svolto E007 espone direttamente i valori in cm³ della prima riga. Per la var
 | **Riapertura della misura.** Salvare nel banco a 900 kg/m³, riaprire il quaderno e il materiale dopo un login pulito. | Il quaderno rende leggibili ID, previsione e testo. L’ultima nota conserva `x=900`. Dopo la riapertura il cursore torna a **250 kg/m³**, il banco mostra il 25% immerso e nel quaderno restano tre note. La lettura salva separatamente ID ed edizione, mentre l’osservazione registrata qui espone ID e parametri. | **F4/F5, UX e strumenti tutor.** Far ritrovare la misura e il materiale dalla stessa osservazione con un riferimento esplicito a versione e stato. Provare un modello compatibile, un modello cambiato e un accesso revocato. [Quaderno in WebKit](correzione/schermate/15-lavoro-su-secondo-contesto.png) · [Persistenza delle osservazioni](https://github.com/AndreaMarro/ardesia/blob/ac3084e015fea78e346527952bf7ecad6b064c0a/officina-di-fisica/server/web.py#L614-L641) |
 
 ## Tempi della simulazione
+
+Sulla stessa head `81d1d455`, il replay Ubuntu ha eseguito 103 gesti in 20,4 secondi, di cui 6,8 di attese esplicite. I tempi della tabella provengono dal Mac. Motore, carico, acquisizione delle schermate e ambiente di esecuzione influiscono sulle durate. [Ricevuta Ubuntu, tempi di ogni tappa](ubuntu/ricevuta.json)
 
 La ricevuta riporta per ciascuna azione tipo, nome e durata in millisecondi, oltre al tempo trascorso ad attendere controlli visibili. Le letture di verifica del Core, le catture e il tempo del motore browser sono compresi nella durata totale della tappa. Le azioni della fixture includono ingresso, registrazione, conferma sintetica e controprove.
 
