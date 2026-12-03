@@ -1,0 +1,45 @@
+{
+  "commit": "6aebfec3f607015420bbe0d4a70a41d4a44aa9ae",
+  "environment": "local app, temporary SQLite, Python 3.12, Chromium/Fontconfig",
+  "packageAndComposition": {
+    "status": "PASS",
+    "checks": [
+      "test_root_editorial_and_runtime_editorial_have_distinct_upload_rules",
+      "test_scientific_fallback_is_visible_in_the_hosted_renderer_environment",
+      "test_all_thirteen_packaged_books_return_release_bytes",
+      "test_new_published_edition_uses_its_durable_pdf_instead_of_the_package",
+      "test_signed_matching_handout_overrides_hosted_and_warm_pdf_without_writing",
+      "test_all_entry_points_compile_on_current_and_requested_native_sources",
+      "test_changed_and_ambiguous_native_hooks_fail_closed",
+      "test_native_and_requested_scientific_sources_compile",
+      "test_opt_in_source_does_not_change_native_files",
+      "test_commerce_hooks_leave_native_account_and_shared_state_unchanged",
+      "test_every_commercial_anchor_fails_closed_when_missing_or_ambiguous",
+      "test_pdf_tracks_changed_external_example_after_publication"
+    ]
+  },
+  "nativeAndMultidisciplineStudy": {
+    "status": "PASS",
+    "checks": [
+      "test_error_diary_across_courses_and_editions",
+      "test_error_diary_excludes_sealed_exam_until_delivery",
+      "test_recovery_collection_protects_exam_and_preserves_independent_evidence",
+      "test_a_second_new_item_in_an_already_solved_family_is_not_another_transfer",
+      "test_additive_install_legacy_rows_retry_reopen_and_rollback",
+      "test_evidence_concurrent_replays_and_delayed_novel_item",
+      "test_exhausted_delayed_review_keeps_an_honest_next_step",
+      "test_exhausted_errors_offer_recovery_without_fabricating_independence",
+      "test_family_identity_is_immutable_across_editions_and_metadata_is_validated",
+      "test_guest_projection_draft_boundaries_and_revoke",
+      "test_help_on_one_item_prevents_claiming_transfer_on_a_same_family_variant",
+      "test_historical_transfer_flags_are_preserved_and_separated_from_verified_families",
+      "test_new_discipline_by_configuration_and_broken_graph",
+      "test_projection_backfill_matches_online_updates",
+      "test_receipt_is_read_only_isolated_and_reopens_without_device_storage",
+      "test_recovery_prefers_an_unseen_item_in_another_unit_of_the_same_skill",
+      "test_selected_program_includes_relevant_prerequisites_and_excludes_other_courses",
+      "test_syllabus_references_are_checked_and_program_controls_next_step",
+      "test_transfer_needs_an_unseen_family_and_unknown_metadata_is_not_evidence"
+    ]
+  }
+}

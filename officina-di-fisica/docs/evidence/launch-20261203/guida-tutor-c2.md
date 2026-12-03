@@ -55,3 +55,16 @@ La lezione è erogabile con la v1. La spiegazione illustrata in nove passaggi ha
 | 85–90 | Ogni partecipante registra nel proprio quaderno il passaggio da riprendere. Usare un problema successivo svolto in autonomia per osservare il recupero. Le sole aperture del materiale misurano la consultazione. |
 
 I risultati numerici si ricavano dai problemi identificati sopra. Le scelte di tempo, gli esercizi di uscita e la conduzione della lezione sono proposte per il tutor. [Inventario e accessi](offerta-catalogo.json) · [Confronto HTTPS del testo di lezioni ed esempi](edizioni-c2-https.json)
+
+## Corrispondenza con il syllabus 2026/27
+
+Le quattro lezioni proposte selezionano obiettivi dell’unità didattica 3 di Fisica. La matrice del catalogo associa ciascun obiettivo a lezioni e problemi. Il PDF ministeriale archiviato in Git e quello scaricato dal MUR il 3 dicembre coincidono, SHA-256 `2650dee32028c3414d67952c4be63db511fa184b10395b921caa9b76adb4c60f`. [Syllabus ufficiale, pagina 3](https://www.mur.gov.it/sites/default/files/2026-06/Syllabus_FISICA_%20finale%202026.pdf#page=3) · [Matrice delle edizioni](https://github.com/AndreaMarro/ardesia/blob/6aebfec3f607015420bbe0d4a70a41d4a44aa9ae/officina-di-fisica/docs/inventario-copertura.csv)
+
+| Incontro | Obiettivo del percorso | Attività selezionata |
+|---|---|---|
+| 1 | Dalla misura di densità al bilancio delle forze su un corpo immerso | Separare massa e tara con E001. In E007 calcolare le frazioni immersa ed emersa. |
+| 2 | Dal volume per unità di tempo alla conservazione della massa | Con E009 ed E010 verificare portata e velocità nelle singole sezioni e alla biforcazione. |
+| 3 | Flusso laminare in un capillare con vincoli dichiarati | Con E015, LAB3D-04 e Q071 confrontare il cambiamento di portata a pressione imposta e il cambiamento di pressione a portata imposta. |
+| 4 | Serie e parallelo di resistenze idrauliche | Con E017 ed E018 ricostruire pressioni ai nodi e portate dei rami. |
+
+Per lo studio autonomo aggiuntivo il catalogo comprende anche manometria e Pascal (L002–L003), Bernoulli (L006) e fenomeni di superficie e capillarità (L010). Il programma annunciato per i quattro incontri è quello della tabella.
