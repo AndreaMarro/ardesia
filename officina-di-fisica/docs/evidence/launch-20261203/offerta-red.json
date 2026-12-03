@@ -1,0 +1,72 @@
+{
+  "status": "FAIL",
+  "head": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+  "startedAt": "2026-12-02T23:29:42.752Z",
+  "completedAt": "2026-12-02T23:29:54.428Z",
+  "checks": [
+    {
+      "label": "C6 digital inclusions come from the course authority and disappear for meetings",
+      "status": "PASS"
+    },
+    {
+      "label": "meetings checkout promises the purchased meetings without digital access",
+      "status": "PASS"
+    },
+    {
+      "label": "combined checkout promises digital materials and the described meetings",
+      "status": "PASS"
+    },
+    {
+      "label": "pending receipt exposes its recorded inclusions and terms as literal text",
+      "status": "PASS"
+    },
+    {
+      "label": "offer changes preserve the original receipt instead of replacing its contract",
+      "status": "PASS"
+    },
+    {
+      "label": "each account sees only its own order",
+      "status": "PASS"
+    },
+    {
+      "label": "manual confirmation grants only the combined digital access",
+      "status": "PASS"
+    },
+    {
+      "label": "confirmed receipt remains exact, escaped and usable at 390px",
+      "status": "PASS"
+    },
+    {
+      "label": "switching accounts in the same browser removes the previous purchase details",
+      "status": "PASS"
+    },
+    {
+      "label": "switching from verification to bank transfer requires fresh consent",
+      "status": "FAIL",
+      "message": "Expected values to be strictly equal:\n\n200 !== 409\n"
+    },
+    {
+      "label": "closed course keeps its free sample and has no purchase invitation",
+      "status": "FAIL",
+      "message": "Expected values to be strictly equal:\n\n1 !== 0\n"
+    },
+    {
+      "label": "updated terms require another review even at the same price",
+      "status": "FAIL",
+      "message": "Expected values to be strictly equal:\n\n200 !== 409\n"
+    },
+    {
+      "label": "one listed course delivers exactly the accepted offer after confirmed credit",
+      "status": "FAIL",
+      "message": "Expected values to be strictly equal:\n\n0 !== 1\n"
+    },
+    {
+      "label": "no browser JavaScript errors or injected handler",
+      "status": "PASS"
+    },
+    {
+      "label": "runtime stays unchanged during the consumer proof",
+      "status": "PASS"
+    }
+  ]
+}

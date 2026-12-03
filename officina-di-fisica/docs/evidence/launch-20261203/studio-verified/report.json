@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "startedAt": "2026-12-03T00:21:32.495Z",
+  "stage": "complete",
+  "checks": [
+    "CRIC shares only the public model snapshot, with a private saved case and a run in the same synthetic demo as negative controls.",
+    "A rectangle created in the live Studio board is linked using Excalidraw’s native link editor and saved by Studio.",
+    "Native .lesson contains the saved object and exactly one public link. Every ZIP entry is scanned for the private case/note, run, demo identity and session markers.",
+    "Cold reopen loads the saved Studio scene. Its link opens the parameterized CRIC case as a guest. Closing that view returns to the same scene and link."
+  ],
+  "scope": "Local native Studio board and public CRIC LAB3D-04 case",
+  "head": "0f8c53f3310efbb95975b8bc97eaa945c3430ab6",
+  "scriptSha256": "8b3c9b6b5ddf7b235b4ae1897787c2e6e2a2f924f3356aa7685e2c156c084507",
+  "browser": "148.0.7778.96",
+  "publicCase": {
+    "id": "LAB3D-04",
+    "version": 1,
+    "radius": 2.2,
+    "time": 0.1,
+    "view": "diagram"
+  },
+  "studioBuild": "0f8c53f3310efbb95975b8bc97eaa945c3430ab6",
+  "export": {
+    "filename": "cric-case-reuse-local.lesson",
+    "sha256": "aa163e02e9cfbeff42c9b1fe89b4cc221c05c411af21305c6b976d936a8cfe7d",
+    "filesScanned": 6,
+    "linkedElements": 1,
+    "artifact": "raw/board.excalidraw",
+    "privateMarkersAbsent": true
+  },
+  "coldReopen": {
+    "offscreenBeforeNativeFit": false,
+    "nativeFitUsed": true
+  },
+  "browserErrors": [],
+  "nonLoopbackRequests": [],
+  "finishedAt": "2026-12-03T00:21:58.569Z"
+}

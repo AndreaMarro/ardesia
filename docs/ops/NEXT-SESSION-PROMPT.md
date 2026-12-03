@@ -1,3 +1,12 @@
+## CRIC e microcorsi · 3 dicembre 2026
+
+Ripartire dal [dossier corrente](../../officina-di-fisica/docs/evidence/launch-20261203/README.md) e dalla [decisione proposta ad Andrea](../../officina-di-fisica/docs/evidence/launch-20261203/decisione-10-dicembre.md). Il runtime nasce dal ramo `officina-di-fisica`. Il ramo documentale conserva le ricevute. Le sezioni del 2 dicembre rimangono lo storico.
+
+1. Integrare le candidate mediante PR ordinaria. Registrare SHA reale, tree e gate push. Confrontare i 13 PDF della candidata, controllare titoli, segni e figure nelle edizioni rigenerate e ripetere il percorso protetto.
+2. Far confermare la coorte C2 da Andrea. Usare programma, date, capienza, canale e condizioni della scheda. Aprire solo la variante deliberata dopo la verifica di ricevuta e diritti sulla destinazione autorizzata.
+3. Per C2-Q071, sottoporre le due varianti al revisore. Accettare una nuova edizione pubblica solo dopo delibera. I quattro incontri possono usare la v1 esistente.
+4. Prima dell’assegnazione del dominio raccogliere autorizzazione CRIC, punto di recupero della produzione e risultato HTTPS sulla SHA integrata. Fino a quel momento indicare chiaramente la versione della demo pubblica.
+
 ## CRIC — ripresa operativa con Sol e Astra, 2 dicembre 2026
 
 **Ingresso:** [START HERE](../../officina-di-fisica/docs/START-HERE-20261202.md)

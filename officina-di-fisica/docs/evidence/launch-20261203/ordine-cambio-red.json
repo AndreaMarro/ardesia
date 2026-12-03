@@ -1,0 +1,25 @@
+{
+  "head": "bae0acbb1354c5c639f94f908a3078daa9f0436e",
+  "checks": [
+    {
+      "case": "review checkbox survives a change of offer",
+      "checkboxRemainsChecked": true,
+      "submittedOffer": "combinata",
+      "comparedOffer": "incontri",
+      "submissionStatus": 200
+    },
+    {
+      "case": "checkout opened by A creates a pending order under B after cross-tab login",
+      "acceptanceRetained": true,
+      "submissionStatus": 200,
+      "orderUnderB": true
+    }
+  ],
+  "browser": "148.0.7778.96",
+  "afterSwitch": {
+    "sameDocument": true,
+    "checkbox": true,
+    "sameCheckout": true
+  },
+  "status": "COUNTEREXAMPLES_REPRODUCED"
+}

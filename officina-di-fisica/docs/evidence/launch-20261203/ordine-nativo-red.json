@@ -1,0 +1,33 @@
+{
+  "head": "d24ea89473818142e055ea93b8c506d84f666337",
+  "checks": [
+    {
+      "nativeEntryStatus": 200,
+      "testedPath": "/index.html#acquisto/C2",
+      "accountSwitched": false,
+      "checkboxRetained": true,
+      "displayedMode": "verifica",
+      "scopeHeaderPresent": false,
+      "reviewedOfferPresent": false,
+      "postStatus": 200,
+      "createdMode": "reale",
+      "cents": 3900,
+      "pendingOrderUnder": "same account"
+    },
+    {
+      "nativeEntryStatus": 200,
+      "testedPath": "/index.html#acquisto/C2",
+      "accountSwitched": true,
+      "checkboxRetained": true,
+      "displayedMode": "verifica",
+      "scopeHeaderPresent": false,
+      "reviewedOfferPresent": false,
+      "postStatus": 200,
+      "createdMode": "reale",
+      "cents": 3900,
+      "pendingOrderUnder": "second account"
+    }
+  ],
+  "browser": "148.0.7778.96",
+  "status": "COUNTEREXAMPLES_REPRODUCED"
+}

@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "head": "0f8c53f3310efbb95975b8bc97eaa945c3430ab6",
+  "checks": [
+    "Reviewed orders require the session that displayed the offer",
+    "Two sessions concurrently submitting the same verification quote reuse one durable order and one audit event",
+    "A stale verification form cannot create a real order and rolls back both order and audit; a reviewed real offer creates a separate order",
+    "Historical clients still create the current offer and cannot see the previous student order; stale new quotes roll back while the stale retry of its own pending receipt stays idempotent",
+    "Closed offer creates no order. Confirmation is author-only and grants only the confirmed course to its owner at the receipt amount",
+    "D~ offers keep the legacy handler, native quote guard, pending withholding, author confirmation and discipline access isolation"
+  ],
+  "pendingCurrentOfferConflictMessage": "Hai già un ordine in attesa con condizioni diverse. Puoi consultarlo nel tuo studio e annullarlo prima di accettare la nuova offerta.",
+  "historicReceiptPreserved": true
+}

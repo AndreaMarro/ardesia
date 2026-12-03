@@ -1,0 +1,109 @@
+{
+  "status": "PASS",
+  "head": "0f8c53f3310efbb95975b8bc97eaa945c3430ab6",
+  "startedAt": "2026-12-03T00:16:16.479Z",
+  "completedAt": "2026-12-03T00:16:38.361Z",
+  "checks": [
+    {
+      "label": "C6 digital inclusions come from the course authority and disappear for meetings",
+      "status": "PASS"
+    },
+    {
+      "label": "meetings checkout promises the purchased meetings without digital access",
+      "status": "PASS"
+    },
+    {
+      "label": "combined checkout promises digital materials and the described meetings",
+      "status": "PASS"
+    },
+    {
+      "label": "pending receipt exposes its recorded inclusions and terms as literal text",
+      "status": "PASS"
+    },
+    {
+      "label": "offer changes preserve the original receipt instead of replacing its contract",
+      "status": "PASS"
+    },
+    {
+      "label": "each account sees only its own order",
+      "status": "PASS"
+    },
+    {
+      "label": "manual confirmation grants only the combined digital access",
+      "status": "PASS"
+    },
+    {
+      "label": "confirmed receipt remains exact, escaped and usable at 390px",
+      "status": "PASS"
+    },
+    {
+      "label": "switching accounts in the same browser removes the previous purchase details",
+      "status": "PASS"
+    },
+    {
+      "label": "a historical checkout bookmark opens the same reviewed verification form",
+      "status": "PASS"
+    },
+    {
+      "label": "an already-open historical browser cannot turn a verification consent into a real order",
+      "status": "PASS"
+    },
+    {
+      "label": "switching from verification to bank transfer requires fresh consent",
+      "status": "PASS"
+    },
+    {
+      "label": "closed course keeps its free sample and has no purchase invitation",
+      "status": "PASS"
+    },
+    {
+      "label": "historical course links respect closed and open offers on the composed host",
+      "status": "PASS"
+    },
+    {
+      "label": "updated terms require another review even at the same price",
+      "status": "PASS"
+    },
+    {
+      "label": "one listed course delivers exactly the accepted offer after confirmed credit",
+      "status": "PASS"
+    },
+    {
+      "label": "a changed offer opens the pending receipt and requires explicit cancellation before replacement",
+      "status": "PASS"
+    },
+    {
+      "label": "a confirmed prior receipt is reachable without an instruction to cancel",
+      "status": "PASS"
+    },
+    {
+      "label": "changing the selected offer clears consent and requires a new review",
+      "status": "PASS"
+    },
+    {
+      "label": "an ordinary cross-tab login discards the consent shown to the previous account",
+      "status": "PASS"
+    },
+    {
+      "label": "a missed session signal blocks the mounted form under a different or renewed login",
+      "status": "PASS"
+    },
+    {
+      "label": "no browser JavaScript errors or injected handler",
+      "status": "PASS"
+    },
+    {
+      "label": "runtime stays unchanged during the consumer proof",
+      "status": "PASS"
+    }
+  ],
+  "errors": [],
+  "browser": "148.0.7778.96",
+  "testSourceSha256": "4f490615dd558c92541baab04c70699851159a8bb15e37b161999c9a5c92343a",
+  "modes": [
+    "verifica",
+    "reale"
+  ],
+  "storage": "disposable SQLite",
+  "executedCheckout": "0f8c53f3310efbb95975b8bc97eaa945c3430ab6"
+}

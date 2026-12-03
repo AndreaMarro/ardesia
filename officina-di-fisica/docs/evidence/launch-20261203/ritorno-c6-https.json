@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "stage": "completed",
+  "startedAt": "2026-12-03T00:17:29.662Z",
+  "expectedCommit": "0f8c53f3310efbb95975b8bc97eaa945c3430ab6",
+  "observedCommits": {
+    "first": "0f8c53f3310efbb95975b8bc97eaa945c3430ab6",
+    "beforeDemo": "0f8c53f3310efbb95975b8bc97eaa945c3430ab6",
+    "afterPath": "0f8c53f3310efbb95975b8bc97eaa945c3430ab6"
+  },
+  "checks": [
+    "Versione attesa, ospite iniziale e quaderno demo di verifica confermati.",
+    "Spiegazione C2 nel contenitore e breadcrumb C6. Un solo ritorno. Nessuna run nell’URL della lezione.",
+    "Giro nel banco e ritorno alla stessa spiegazione con ripristino del focus.",
+    "Stessa attività, indice, quesito, edizione e risposta. Una sola creazione, una sola risposta già registrata e nessun POST lettura."
+  ],
+  "fixture": "Demo sintetico su preview protetta, sola modalità verifica",
+  "variant": "ordinary",
+  "origin": "https://officina-di-fisica-l3kz2y8g0-andreas-projects-6d4e9791.vercel.app",
+  "scriptSha256": "89da44ae64ea185b13d01dbfd86a970877d02c321c17ed0825d343e0e8eed3b5",
+  "matchingCorpusSha256": "7f2d3cf84a46d5d0086fd9cd6318b923ee073febc110a52fbc8f682edd995b23",
+  "browser": "148.0.7778.96",
+  "exercise": {
+    "item": "C2-Q052",
+    "edition": 1,
+    "index": 0,
+    "count": 5
+  },
+  "bench": "SIM-C2-L006-01",
+  "workedPosition": {
+    "status": "NON_APPLICABILE",
+    "reason": "Nessuna soluzione multipasso nel campione della run disponibile"
+  },
+  "counters": {
+    "runCreations": 1,
+    "runWrites": 1,
+    "explicitReadWrites": 0,
+    "otherLearningWrites": 0,
+    "readingPreferenceWrites": 0,
+    "authorizedReturnGets": 1
+  },
+  "logout": "PASS: nuova lettura stato come ospite",
+  "finishedAt": "2026-12-03T00:17:44.837Z"
+}

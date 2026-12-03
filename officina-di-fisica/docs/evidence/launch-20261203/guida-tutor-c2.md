@@ -1,0 +1,57 @@
+# Fluidi · quattro incontri da 90 minuti
+
+Questa traccia di erogazione usa i materiali C2 già presenti nel catalogo. Il docente può svolgere ogni attività alla lavagna, con carta e penna o sul banco CRIC. Ogni incontro lascia allo studente un problema da riaprire nel quaderno. La coorte, le date e la vendita sono proposte in attesa di conferma. [Scheda commerciale](https://github.com/AndreaMarro/ardesia/blob/0f8c53f3310efbb95975b8bc97eaa945c3430ab6/officina-di-fisica/docs/COMMERCIAL-READINESS-20261202.md)
+
+## 1 · Dalla misura al galleggiamento
+
+**Obiettivo.** Distinguere le grandezze riferite al recipiente, al campione e al fluido spostato.
+
+| Minuti | Attività |
+|---|---|
+| 0–10 | Far scrivere individualmente quale massa entra nella densità del liquido di C2-E001. Chiedere di indicare l’unità prima di calcolare. |
+| 10–30 | Aprire l’esempio gratuito. Sottrarre la tara dà 25,5 g. In 30,0 mL la densità è 0,850 g/mL, ossia 850 kg/m³. Usare il confronto con l’acqua per verificare l’ordine di grandezza. |
+| 30–55 | Passare da C2-L001 a C2-L004. Disegnare il peso del blocco e la spinta. Segnare in due colori il volume totale e il volume immerso. |
+| 55–80 | In C2-E007 il blocco da 450 cm³ ha densità 800 kg/m³. L’equilibrio in acqua richiede una frazione immersa 0,80. Risultano 360 cm³ immersi e 90 cm³ emersi. Far rifare l’ultimo passaggio a chi ha consegnato 360. |
+| 80–90 | Problema di uscita a voce o su carta. Con la stessa geometria e densità del blocco di 900 kg/m³ rimangono emersi 45 cm³. Chiedere di spiegare il verso della variazione. |
+
+[Esempio gratuito sul dominio pubblico](https://officina-di-fisica.vercel.app/#materiale/C2-E001/C2)
+
+## 2 · Portata e velocità in un ramo
+
+**Obiettivo.** Scegliere la sezione attraverso cui contare il volume e distinguere la portata totale da quella in ogni ramo.
+
+| Minuti | Attività |
+|---|---|
+| 0–15 | Riprendere il confronto tra massa e volume con un esempio scelto dal gruppo. Poi tracciare una superficie di controllo su C2-L005. |
+| 15–35 | In C2-E009 passano 120 mL in 40 s. I 3,0 mL/s equivalgono a 3,0 × 10⁻⁶ m³/s. Attraverso 15 mm² la velocità media è 0,20 m/s. Verificare che area per velocità dia volume per tempo. |
+| 35–65 | In C2-E010 quattro rami uguali ricevono un quarto della portata ciascuno. Con raggi di 2,0 e 1,5 mm e velocità d’ingresso di 0,45 m/s, ogni ramo dà 0,20 m/s. Disegnare le quattro sezioni prima di scrivere il bilancio. |
+| 65–85 | Chiedere a coppie quali informazioni mancherebbero se i rami fossero diversi. Il bilancio fissa la somma delle portate. La ripartizione richiede altri vincoli. |
+| 85–90 | Far indicare sul disegno la sezione a cui si riferisce ogni velocità e assegnare la nuova apertura di C2-E010 dal corso. |
+
+## 3 · Il raggio cambia. Quale grandezza resta fissata?
+
+**Obiettivo.** Distinguere una pompa a portata imposta da una sorgente a differenza di pressione imposta.
+
+| Minuti | Attività |
+|---|---|
+| 0–15 | Sulla lavagna segnare tubo cilindrico rigido, fluido newtoniano, moto laminare stazionario, stessa lunghezza e viscosità. C2-L008 collega resistenza e raggio. |
+| 15–35 | In C2-E015 la differenza di pressione è fissa. Dimezzando il raggio, la portata diventa 1/16 di quella iniziale, da 4,8 a 0,30 mL/s. |
+| 35–65 | Aprire LAB3D-04. Con raggi 3 e 2 mm tenere dapprima fissa la portata. La pressione richiesta cresce di (3/2)⁴ = 81/16, circa 5,06. Fissare poi la pressione allo stesso valore di confronto e ripetere i due raggi. La nuova portata è 16/81 della precedente. Controllare il regime in entrambe le configurazioni e usare pressioni positive. |
+| 65–82 | Far svolgere C2-Q071 v1 all’interno del quaderno. Chiedere quale grandezza è imposta e far giustificare il verso prima del numero. Il tutor può richiamare la lezione e rientrare nella stessa risposta. |
+| 82–90 | Problema di uscita. A portata fissa, raddoppiare il raggio richiede 1/16 della differenza di pressione. Chiedere di scrivere il rapporto finale/iniziale per esteso. |
+
+La lezione è erogabile con la v1. La spiegazione illustrata in nove passaggi ha una propria proposta editoriale. [Confronto fra le edizioni](../gold-complete-20261202/README.md) · [Prova delle due condizioni sul modello del tubo](q071.json)
+
+## 4 · Scegliere il modello e controllare il risultato
+
+**Obiettivo.** Distinguere circuiti in serie e in parallelo e verificare sia le pressioni sia la conservazione della portata.
+
+| Minuti | Attività |
+|---|---|
+| 0–15 | Recupero individuale differito. Riproporre un cambio del raggio e raccogliere prima la condizione scelta da ogni studente. |
+| 15–40 | In C2-E017 il salto totale è 18 kPa e le resistenze in serie valgono 2 e 4 kPa·s/mL. La portata è 3 mL/s. Il primo tratto perde 6 kPa e il nodo si trova a 16 kPa. Il secondo perde 12 kPa e chiude il bilancio a 4 kPa. |
+| 40–65 | In C2-E018 i due rami subiscono lo stesso salto di 12 kPa. Le resistenze 3 e 6 kPa·s/mL danno 4 e 2 mL/s. La portata totale è 6 mL/s, la resistenza equivalente 2 kPa·s/mL. Far disegnare i nodi comuni. |
+| 65–85 | Lasciare che lo studente scelga uno dei due problemi. Chiedere cosa cambierebbe a pompa e perché. Far verificare unità, segno e condizioni sulla scheda C2-L009. |
+| 85–90 | Ogni partecipante registra nel proprio quaderno il passaggio da riprendere. Usare un problema successivo svolto in autonomia per osservare il recupero. Le sole aperture del materiale misurano la consultazione. |
+
+I risultati numerici si ricavano dai problemi identificati sopra. Le scelte di tempo, gli esercizi di uscita e la conduzione della lezione sono proposte per il tutor. [Inventario e accessi](offerta-catalogo.json) · [Confronto HTTPS del testo di lezioni ed esempi](edizioni-c2-https.json)

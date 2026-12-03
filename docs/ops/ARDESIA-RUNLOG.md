@@ -2275,3 +2275,10 @@ stata completata sulla SHA esplicita, senza modifiche applicative.
    distinte nel flusso editoriale esistente.
 5. Dopo i P0, scegliere un solo riuso Studio/MCP; accettare uso tutor,
    salvataggio e ritorno reali con le autorità esistenti.
+
+
+## 3 dicembre 2026 · rientro C6, offerta C2 e prove di rilascio
+
+Nel checkout di prodotto derivato da b8ec983 sono stati completati il rientro dalla spiegazione alla stessa run e passaggio, il consenso per offerta e sessione e l’ingresso dal segnalibro storico. Inizialmente il checkout conservava la spunta al cambio di utente e il segnalibro saltava la revisione delle nuove condizioni. Entrambe le controprove sono registrate nel [dossier](../../officina-di-fisica/docs/evidence/launch-20261203/README.md). La preview iniziale restituiva 500 perché il glob editoriale includeva codice applicativo. Verificati successivamente gli upload e gli statici. Sul dominio Fisica e sulle prime preview la dispensa C6 risultava priva di testo. La candidata commerciale resta una proposta di una sola coorte C2; la variante Q071 è stata promossa soltanto su SQLite sintetico. Le fonti conservano snapshot, SHA e controlli negativi.
+
+Priorità successive, con dipendenze e criteri di accettazione, nel [NEXT](NEXT-SESSION-PROMPT.md). (1) Integrare e attestare i fascicoli e i gate sulla nuova base. (2) Deliberare coorte e condizioni. (3) Risolvere la variante Q071 nel banco autore. (4) Subordinare l’alias pubblico a consenso, punto di ripristino e verifica HTTPS della SHA.

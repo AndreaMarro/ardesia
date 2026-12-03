@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "utc": "2026-12-03T00:17:39.993006+00:00",
+  "fixture": "disposable local SQLite, synthetic identities and verification order",
+  "backup": "SQLite online backup, integrity_check ok, foreign_key_check empty",
+  "checks": [
+    "saved session and C2-Q071 v1 answer survive code update",
+    "unchanged database retains both earlier and later orders after reverting code",
+    "restoring backup into a separate directory retains the original order, entitlement and session",
+    "later C3 order absent at restored instant, unrelated material inaccessible, logout confirmed"
+  ]
+}
