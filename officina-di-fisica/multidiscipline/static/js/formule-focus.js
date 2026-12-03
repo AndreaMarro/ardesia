@@ -49,6 +49,9 @@ export function installFormulaKeyboardFocus(main) {
     if (records.some(({target,addedNodes,removedNodes}) =>
       target.closest?.(selector) || [...addedNodes,...removedNodes].some(hasFormula))) reconcile();
   }).observe(main,{childList:true,subtree:true});
+  // The reader dispatches this non-bubbling event after the visible step changes.
+  // Refresh within the same interaction, before focus or the next Tab can move.
+  main.addEventListener('lettura:passaggio', reconcile, true);
   document.fonts?.addEventListener('loadingdone',reconcile);
   reconcile();
 }
