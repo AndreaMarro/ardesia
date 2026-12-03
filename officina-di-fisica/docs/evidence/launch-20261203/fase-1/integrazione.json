@@ -1,6 +1,6 @@
 {
   "schema": "cric.fase1.integrazione.v1",
-  "rilevataUTC": "2026-12-03T13:19:53+00:00",
+  "rilevataUTC": "2026-12-03T13:56:08+00:00",
   "ambito": "Correzione tecnica del lettore nel prodotto. Le ricevute Mac sono su base/ricevuta.json e correzione/ricevuta.json. I controlli Ubuntu del dossier riportano la ref effettivamente aperta. Il rilascio del dominio ha una sua autorizzazione.",
   "pr": {
     "number": 375,
@@ -138,11 +138,11 @@
       "name": "Cric corpus engineering",
       "event": "push",
       "head_sha": "3d16757cc0760c046fe79fc894b7f3280222c3d2",
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "run_attempt": 1,
       "created_at": "2026-12-03T12:50:32Z",
-      "updated_at": "2026-12-03T12:50:35Z",
+      "updated_at": "2026-12-03T13:55:20Z",
       "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47109587608"
     },
     {
@@ -162,7 +162,7 @@
   "prAperteAlRilevamento": [
     {
       "baseRefName": "docs/cric-launch-radar-20261202",
-      "headRefOid": "75d7524df5774b8c5a4f9058d6fa4da5ea07abea",
+      "headRefOid": "73ddade29c71c19602b42a35c81f6c3d530635f3",
       "isDraft": false,
       "number": 376,
       "title": "CRIC · Consegna della fase 1 e lezione C2 di riferimento",
@@ -180,9 +180,9 @@
   "controlloDelDominio": [
     {
       "url": "https://officina-di-fisica.vercel.app/api/health",
-      "rilevataUTC": "2026-12-03T13:19:51+00:00",
+      "rilevataUTC": "2026-12-03T13:56:06+00:00",
       "http": 200,
-      "dateHeader": "Thu, 03 Dec 2026 13:19:51 GMT",
+      "dateHeader": "Thu, 03 Dec 2026 13:56:07 GMT",
       "sha256Risposta": "2f4c24ffa427dbb6fcc7b5bb7403d138a39caa64b342fe5da81f22e99a21c9a4",
       "valori": {
         "commit": "ac3084e015fea78e346527952bf7ecad6b064c0a",
@@ -192,9 +192,9 @@
     },
     {
       "url": "https://officina-di-fisica.vercel.app/api/course/C2",
-      "rilevataUTC": "2026-12-03T13:19:51+00:00",
+      "rilevataUTC": "2026-12-03T13:56:06+00:00",
       "http": 200,
-      "dateHeader": "Thu, 03 Dec 2026 13:19:52 GMT",
+      "dateHeader": "Thu, 03 Dec 2026 13:56:07 GMT",
       "sha256Risposta": "33e29f705812dd6c786f97752eac4cda32d012d019d3d41bd65ea1c873d4aa7e",
       "valori": {
         "mode": "verifica",
@@ -501,7 +501,7 @@
     }
   },
   "disposizioneCI": {
-    "istanteDellaRicevuta": "2026-12-03T13:19:53+00:00",
+    "istanteDellaRicevuta": "2026-12-03T13:56:08+00:00",
     "ricevutaFinale": "https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7376832698",
     "push": "https://github.com/AndreaMarro/ardesia/commit/3d16757cc0760c046fe79fc894b7f3280222c3d2/checks",
     "lettura": "Ogni stato JSON è lo snapshot al momento della lettura. I run del push sulla SHA e la consegna nella #367 riportano la conclusione definitiva verificata prima del merge della memoria."
@@ -528,28 +528,6 @@
     "anteprimeRiutilizzate": 0,
     "anteprimeFallite": 0,
     "sha256Registro": "e83e2ca0ef40f4d02f881d992c3b349d2f771ab00d7b0bdec7c81fad99d7e308"
-  },
-  "ubuntuSulMergeDelProdotto": {
-    "run": 47110460757,
-    "job": 144267544852,
-    "product": "3d16757cc0760c046fe79fc894b7f3280222c3d2",
-    "tree": "f33be14ff88d8a6cfad8c8225db771542907b80e",
-    "sha256Ricevuta": "6f4a1e99eeb55eb8547df20e54506381a75dc2eb8629e5fac5062d9cb9513512",
-    "artefatto": {
-      "id": 15721567372,
-      "digest": "sha256:8b80d4f86edaa18b20791e3730c0abb5329a2eb48046a5e99c8b0cf241d02e61"
-    },
-    "inizioUTC": "2026-12-03T12:56:44.010Z",
-    "fineUTC": "2026-12-03T12:57:05.170Z",
-    "tappe": 15,
-    "gesti": 103,
-    "atteseMs": 6813,
-    "note": 3,
-    "letture": 3,
-    "esitiAssegnati": [
-      0,
-      []
-    ]
   },
   "verificaRitmoTraC1eC6": {
     "prova": "C1-E018 su C1, Mostra tutto e passaggio immediato allo stesso esempio su C6.",
@@ -582,5 +560,152 @@
     "risultato": "Comportamento riprodotto sulla baseline e sul merge trattenendo la ricevuta della modifica. Il server ha salvato continuous, il pannello C6 mostra per breve tempo la preferenza precedente e converge sullo stesso elemento dopo la ricevuta. Nessuna perdita osservata.",
     "responsabile": "Astra con revisore UX e responsabile del lettore, F4",
     "provaAttesa": "Osservare il primo disegno del nuovo lettore, trattenere/consegnare la ricevuta, verificare sia continuous sia steps con cambio rapido di corso e nuovo contesto. Conservare identità, versione e preferenza del Core."
+  },
+  "ubuntuSulMergeDelProdotto": {
+    "run": 47110460757,
+    "job": 144267544852,
+    "product": "3d16757cc0760c046fe79fc894b7f3280222c3d2",
+    "tree": "f33be14ff88d8a6cfad8c8225db771542907b80e",
+    "sha256Ricevuta": "6f4a1e99eeb55eb8547df20e54506381a75dc2eb8629e5fac5062d9cb9513512",
+    "artefatto": {
+      "id": 15721567372,
+      "digest": "sha256:8b80d4f86edaa18b20791e3730c0abb5329a2eb48046a5e99c8b0cf241d02e61"
+    },
+    "inizioUTC": "2026-12-03T12:56:44.010Z",
+    "fineUTC": "2026-12-03T12:57:05.170Z",
+    "tappe": 15,
+    "gesti": 103,
+    "atteseMs": 6813,
+    "note": 3,
+    "letture": 3,
+    "esitiAssegnati": [
+      0,
+      []
+    ]
+  },
+  "verificaFinalePush": {
+    "rilevataUTC": "2026-12-03T13:56:10+00:00",
+    "sha": "3d16757cc0760c046fe79fc894b7f3280222c3d2",
+    "prodotto": {
+      "esito": "success",
+      "jobSuperati": 13,
+      "tentativo": 2,
+      "job": [
+        {
+          "id": 144270463558,
+          "name": "collaudo",
+          "conclusion": "success",
+          "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47109587668/job/144270463558",
+          "completed_at": "2026-12-03T13:12:29Z"
+        },
+        {
+          "id": 144270465940,
+          "name": "Simulazioni C1 · webkit",
+          "conclusion": "success",
+          "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47109587668/job/144270465940",
+          "completed_at": "2026-12-03T12:55:42Z"
+        },
+        {
+          "id": 144270467036,
+          "name": "Simulazioni C4 · chromium",
+          "conclusion": "success",
+          "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47109587668/job/144270467036",
+          "completed_at": "2026-12-03T12:55:08Z"
+        },
+        {
+          "id": 144270467300,
+          "name": "Simulazioni C2 · chromium",
+          "conclusion": "success",
+          "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47109587668/job/144270467300",
+          "completed_at": "2026-12-03T12:57:39Z"
+        },
+        {
+          "id": 144270467366,
+          "name": "Simulazioni C5 · chromium",
+          "conclusion": "success",
+          "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47109587668/job/144270467366",
+          "completed_at": "2026-12-03T12:54:49Z"
+        },
+        {
+          "id": 144270467532,
+          "name": "Simulazioni C5 · webkit",
+          "conclusion": "success",
+          "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47109587668/job/144270467532",
+          "completed_at": "2026-12-03T12:54:16Z"
+        },
+        {
+          "id": 144270467533,
+          "name": "Simulazioni C4 · webkit",
+          "conclusion": "success",
+          "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47109587668/job/144270467533",
+          "completed_at": "2026-12-03T12:54:27Z"
+        },
+        {
+          "id": 144270467750,
+          "name": "Simulazioni C6 · chromium",
+          "conclusion": "success",
+          "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47109587668/job/144270467750",
+          "completed_at": "2026-12-03T12:52:39Z"
+        },
+        {
+          "id": 144270467766,
+          "name": "Simulazioni C6 · webkit",
+          "conclusion": "success",
+          "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47109587668/job/144270467766",
+          "completed_at": "2026-12-03T12:52:51Z"
+        },
+        {
+          "id": 144270534181,
+          "name": "Simulazioni C3 · webkit",
+          "conclusion": "success",
+          "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47109587668/job/144270534181",
+          "completed_at": "2026-12-03T12:54:49Z"
+        },
+        {
+          "id": 144270537647,
+          "name": "Simulazioni C2 · webkit",
+          "conclusion": "success",
+          "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47109587668/job/144270537647",
+          "completed_at": "2026-12-03T12:55:52Z"
+        },
+        {
+          "id": 144270540216,
+          "name": "Simulazioni C3 · chromium",
+          "conclusion": "success",
+          "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47109587668/job/144270540216",
+          "completed_at": "2026-12-03T12:57:50Z"
+        },
+        {
+          "id": 144270545933,
+          "name": "Simulazioni C1 · chromium",
+          "conclusion": "success",
+          "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47109587668/job/144270545933",
+          "completed_at": "2026-12-03T12:57:05Z"
+        }
+      ]
+    },
+    "corpus": {
+      "esito": "success",
+      "jobURL": "https://github.com/AndreaMarro/ardesia/actions/runs/47109587608/job/144264437918",
+      "test": [
+        924
+      ],
+      "risultati": {
+        "batches": 206,
+        "browserCases": 9936,
+        "humanApproval": "NOT_RUN",
+        "newlyPublished": 0,
+        "revisedDrafts": 3312
+      },
+      "anteprime": {
+        "batches": 219,
+        "workers": 4,
+        "reused": 0,
+        "rendered": 219,
+        "failed": 0,
+        "registrySha256": "e83e2ca0ef40f4d02f881d992c3b349d2f771ab00d7b0bdec7c81fad99d7e308"
+      },
+      "fineUTC": "2026-12-03T13:55:19Z"
+    }
   }
 }
