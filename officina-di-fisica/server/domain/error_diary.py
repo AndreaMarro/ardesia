@@ -15,6 +15,8 @@ CATEGORIES = {
 
 def follow_up(error, skill_history):
     """Only a later, unaided answer in a different family constitutes a transfer observation."""
+    # Famiglie distinte forniscono un segnale tecnico. La validità didattica delle coppie
+    # si controlla sui problemi e sulle risposte raccolte: https://github.com/AndreaMarro/ardesia/blob/docs/cric-launch-radar-20261202/officina-di-fisica/docs/RESEARCH-RADAR-20261202.md
     transfer = delayed = None
     assisted = 0
     for attempt in skill_history:

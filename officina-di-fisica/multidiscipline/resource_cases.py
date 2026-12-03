@@ -83,6 +83,8 @@ def _model():
     return {"id": "tubo", "sha256": signature.hexdigest()}
 
 
+# Perimetro e prove di riapertura di casi versionati nei consumer tutor e studente:
+# https://github.com/AndreaMarro/ardesia/blob/docs/cric-launch-radar-20261202/officina-di-fisica/docs/RECOVERY-MAP-20261202.md
 def specification(db, user, resource_id):
     require(resource_id == RESOURCE_ID, "Questo strumento non supporta ancora i casi salvati.", 404)
     rows = store.published(db)
