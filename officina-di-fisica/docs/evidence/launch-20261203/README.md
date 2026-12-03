@@ -4,6 +4,8 @@ Il [verbale di fase 1](fase-1/README.md) collega il collaudo del primo incontro 
 
 Il mandato integrale, l’handoff con i 37 risultati e i materiali del rilascio sono raggiungibili dai seguenti ingressi. [Mandato](../../MANDATO-CRIC-20261203.md) · [Handoff e materiali](../../HANDOFF-ASTRA-CLAUDE.md#materiali-disponibili-su-github) · [Release di verifica](https://github.com/AndreaMarro/ardesia/releases/tag/cric-verifica-20261203-ac3084e0)
 
+La [ricerca e le decisioni della fase 2](fase-2/README.md) aggiungono confronto C1–C6, esperimenti e review. [Matrice e incarico F3](../../HANDOFF-ASTRA-CLAUDE.md#prompt-per-una-nuova-chat)
+
 ## Canone, preview e dominio pubblico
 
 Alle 10.49 di Roma del 3 dicembre il rilascio autorizzato ha allineato il dominio e il canone di quel momento a `ac3084e0` in modalità verifica. La [ricevuta di fase 1](fase-1/integrazione.json) registra la successiva integrazione sul canone. L’esecuzione HTTPS successiva alla promozione ha superato i cinque profili. Tra i tredici file scaricati dal quaderno pubblico, la dispensa C6 ha otto pagine e dodici titoli. Gli incassi sono sospesi. La tabella riporta i risultati dei push precedenti alla promozione. [Verbale del dominio e ripristino](pubblico/README.md) · [Cinque profili dopo il rilascio](https://github.com/AndreaMarro/ardesia/actions/runs/47080065985) · [Prove precedenti in preview](canone/README.md) · [ZIP sul canone](zip-canonico.json)

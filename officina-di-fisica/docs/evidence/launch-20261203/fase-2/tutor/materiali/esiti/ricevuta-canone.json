@@ -1,0 +1,329 @@
+{
+  "startedUtc": "2026-12-03T13:45:50.494Z",
+  "finishedUtc": "2026-12-03T13:47:03.461Z",
+  "product": {
+    "sha": "3d16757cc0760c046fe79fc894b7f3280222c3d2",
+    "tree": "f33be14ff88d8a6cfad8c8225db771542907b80e",
+    "health": {
+      "edition": "1.1.0",
+      "product": "officina-di-fisica"
+    },
+    "composedAssets": {
+      "/multidiscipline/js/app.js": "07dc5a0a7f729001d8e5ade199f5177c0a3e3f86eb7e97964651345ebc054201",
+      "/multidiscipline/js/account.js": "df788ff4bf9c9d1f3cae260085815b510c8b3e6f7d2f4a17564fb8cc91eaf4d1",
+      "/js/lettura.js": "7881bfe242167f90d567c6e39d0bbacfefc0ba159026bce206db27ef4b3a79f8",
+      "/js/banchi/banco.js": "8200aa5adf026372699790c21f60e0cf3f5fffcb705ef5ee36f609ac3c1e3ed9",
+      "/js/banchi/voci/modelli/C2.js": "a2bfb8da7c5f2ab29cd5afdd724e62192c7bd3cc5feea46e5b05f3b025561ea2"
+    }
+  },
+  "engines": {
+    "desktop": {
+      "name": "Chromium",
+      "version": "148.0.7778.96",
+      "viewport": "1366 × 900"
+    },
+    "secondo": {
+      "name": "WebKit",
+      "version": "26.4",
+      "viewport": "390 × 844",
+      "emulation": "viewport touch, nuovo archivio browser"
+    }
+  },
+  "access": {
+    "visitatore": {
+      "C2-E001": {
+        "http": 200,
+        "v": 1,
+        "kind": "example"
+      },
+      "C2-L001": {
+        "http": 200,
+        "v": 1,
+        "kind": "lesson"
+      },
+      "C2-L004": {
+        "http": 403
+      },
+      "C2-E007": {
+        "http": 403
+      },
+      "SIM-C2-L004-03": {
+        "http": 403
+      }
+    },
+    "account_prima_diritto": {
+      "C2-E001": {
+        "http": 200,
+        "v": 1,
+        "kind": "example"
+      },
+      "C2-L001": {
+        "http": 200,
+        "v": 1,
+        "kind": "lesson"
+      },
+      "C2-L004": {
+        "http": 403
+      },
+      "C2-E007": {
+        "http": 403
+      },
+      "SIM-C2-L004-03": {
+        "http": 403
+      }
+    },
+    "ordine_ancora_in_attesa": {
+      "C2-E001": {
+        "http": 200,
+        "v": 1,
+        "kind": "example"
+      },
+      "C2-L001": {
+        "http": 200,
+        "v": 1,
+        "kind": "lesson"
+      },
+      "C2-L004": {
+        "http": 403
+      },
+      "C2-E007": {
+        "http": 403
+      },
+      "SIM-C2-L004-03": {
+        "http": 403
+      }
+    },
+    "studente_con_C2": {
+      "C2-E001": {
+        "http": 200,
+        "v": 1,
+        "kind": "example"
+      },
+      "C2-L001": {
+        "http": 200,
+        "v": 1,
+        "kind": "lesson"
+      },
+      "C2-L004": {
+        "http": 200,
+        "v": 1,
+        "kind": "lesson"
+      },
+      "C2-E007": {
+        "http": 200,
+        "v": 1,
+        "kind": "example"
+      },
+      "SIM-C2-L004-03": {
+        "http": 200,
+        "v": 2,
+        "kind": "experiment"
+      }
+    },
+    "nuovo_contesto_anonimo": {
+      "C2-E001": {
+        "http": 200,
+        "v": 1,
+        "kind": "example"
+      },
+      "C2-L001": {
+        "http": 200,
+        "v": 1,
+        "kind": "lesson"
+      },
+      "C2-L004": {
+        "http": 403
+      },
+      "C2-E007": {
+        "http": 403
+      },
+      "SIM-C2-L004-03": {
+        "http": 403
+      }
+    },
+    "altro_account": {
+      "C2-E001": {
+        "http": 200,
+        "v": 1,
+        "kind": "example"
+      },
+      "C2-L001": {
+        "http": 200,
+        "v": 1,
+        "kind": "lesson"
+      },
+      "C2-L004": {
+        "http": 403
+      },
+      "C2-E007": {
+        "http": 403
+      },
+      "SIM-C2-L004-03": {
+        "http": 403
+      }
+    }
+  },
+  "sharing": {
+    "status": 400,
+    "reason": "Aggiungi almeno un caso prima di condividere la raccolta.",
+    "floatingBenchSpec": 404
+  },
+  "reopen": {
+    "savedDensity": 900,
+    "defaultAfterReopening": 250,
+    "display": "Densità del blocco\n250 kg/m³\nFrazione immersa in equilibrio\n25 %\nVariazione dal riferimento\n0 %",
+    "observationsAfter": 3
+  },
+  "verdict": "Completato nella fixture",
+  "pageErrors": [],
+  "physics": [
+    {
+      "actor": "studente · desktop",
+      "densityKgM3": 800,
+      "display": "Densità del blocco\n800 kg/m³\nFrazione immersa in equilibrio\n80 %\nVariazione dal riferimento\n55 %",
+      "totalCm3": 450,
+      "calculatedImmersedCm3": 360,
+      "calculatedEmergedCm3": 90
+    },
+    {
+      "actor": "tutor · desktop",
+      "densityKgM3": 800,
+      "display": "Densità del blocco\n800 kg/m³\nFrazione immersa in equilibrio\n80 %\nVariazione dal riferimento\n55 %",
+      "totalCm3": 450,
+      "calculatedImmersedCm3": 360,
+      "calculatedEmergedCm3": 90
+    },
+    {
+      "actor": "tutor · desktop",
+      "densityKgM3": 900,
+      "display": "Densità del blocco\n900 kg/m³\nFrazione immersa in equilibrio\n90 %\nVariazione dal riferimento\n65 %",
+      "totalCm3": 450,
+      "calculatedImmersedCm3": 405,
+      "calculatedEmergedCm3": 45
+    },
+    {
+      "actor": "studente · desktop",
+      "densityKgM3": 800,
+      "display": "Densità del blocco\n800 kg/m³\nFrazione immersa in equilibrio\n80 %\nVariazione dal riferimento\n55 %",
+      "totalCm3": 450,
+      "calculatedImmersedCm3": 360,
+      "calculatedEmergedCm3": 90
+    },
+    {
+      "actor": "studente · desktop",
+      "densityKgM3": 900,
+      "display": "Densità del blocco\n900 kg/m³\nFrazione immersa in equilibrio\n90 %\nVariazione dal riferimento\n65 %",
+      "totalCm3": 450,
+      "calculatedImmersedCm3": 405,
+      "calculatedEmergedCm3": 45
+    }
+  ],
+  "passi": [
+    {
+      "n": 1,
+      "azione": "Apertura del campione dal link della guida; massa del liquido e unità",
+      "durataMs": 4215,
+      "attesaEsplicitaMs": 270,
+      "gesti": 1
+    },
+    {
+      "n": 2,
+      "azione": "Passaggio dal campione alla lezione pubblica e poi al cancello di L004",
+      "durataMs": 1141,
+      "attesaEsplicitaMs": 1040,
+      "gesti": 2
+    },
+    {
+      "n": 3,
+      "azione": "Creazione dello studente e richiesta di accesso nella sola modalità verifica",
+      "durataMs": 1370,
+      "attesaEsplicitaMs": 583,
+      "gesti": 8
+    },
+    {
+      "n": 4,
+      "azione": "Il tutor accede al registro autore locale e conferma il movimento sintetico",
+      "durataMs": 1706,
+      "attesaEsplicitaMs": 1022,
+      "gesti": 8
+    },
+    {
+      "n": 5,
+      "azione": "Rilettura del diritto e del materiale nel quaderno accreditato",
+      "durataMs": 497,
+      "attesaEsplicitaMs": 182,
+      "gesti": 1
+    },
+    {
+      "n": 6,
+      "azione": "Dal corso alla prima lezione; il lettore segna L001 e L004 e apre il primo esempio",
+      "durataMs": 2012,
+      "attesaEsplicitaMs": 1078,
+      "gesti": 8
+    },
+    {
+      "n": 7,
+      "azione": "Lo studente rende visibile il proprio errore nel quaderno del banco",
+      "durataMs": 9806,
+      "attesaEsplicitaMs": 381,
+      "gesti": 10
+    },
+    {
+      "n": 8,
+      "azione": "Il tutor ritorna a figura e bilancio di forze e separa i due passaggi di E007",
+      "durataMs": 899,
+      "attesaEsplicitaMs": 627,
+      "gesti": 7
+    },
+    {
+      "n": 9,
+      "azione": "Il tutor cambia in diretta solo la densità del blocco da 800 a 900",
+      "durataMs": 6336,
+      "attesaEsplicitaMs": 333,
+      "gesti": 8
+    },
+    {
+      "n": 10,
+      "azione": "Il tutor salva la sua consegna e verifica il limite della condivisione nativa",
+      "durataMs": 993,
+      "attesaEsplicitaMs": 472,
+      "gesti": 7
+    },
+    {
+      "n": 11,
+      "azione": "Il tutor indica il link del lettore e detta la consegna; lo studente ne conserva una copia nel proprio quaderno",
+      "durataMs": 7247,
+      "attesaEsplicitaMs": 2869,
+      "gesti": 12
+    },
+    {
+      "n": 12,
+      "azione": "Lo studente esegue il problema di uscita e registra una correzione motivata",
+      "durataMs": 13687,
+      "attesaEsplicitaMs": 2301,
+      "gesti": 12
+    },
+    {
+      "n": 13,
+      "azione": "Riapertura delle osservazioni dopo ricarica completa del quaderno",
+      "durataMs": 1224,
+      "attesaEsplicitaMs": 728,
+      "gesti": 4
+    },
+    {
+      "n": 14,
+      "azione": "Nuovo WebKit mobile vuoto, autenticazione indipendente e confronto delle ricevute",
+      "durataMs": 5967,
+      "attesaEsplicitaMs": 1673,
+      "gesti": 10
+    },
+    {
+      "n": 15,
+      "azione": "Controllo di isolamento della consegna, del diritto C2 e delle note",
+      "durataMs": 2549,
+      "attesaEsplicitaMs": 1006,
+      "gesti": 5
+    }
+  ],
+  "ambito": "Nuovo replay F2 del runner F1 ripeti.mjs sul prodotto integrato. Archivio/file/account sintetici. Tempi di interazione automatizzata, inclusi attese e acquisizioni. Una sola esecuzione."
+}

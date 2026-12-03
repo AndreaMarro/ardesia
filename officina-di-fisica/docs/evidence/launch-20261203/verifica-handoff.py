@@ -4,6 +4,7 @@ from collections import Counter
 from functools import lru_cache
 import gzip
 import hashlib
+import io
 import json
 from pathlib import Path
 import posixpath
@@ -11,6 +12,7 @@ import re
 import struct
 import subprocess
 from urllib.parse import unquote, urlsplit
+from zipfile import ZipFile
 
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("--ref", default="HEAD", help="Commit o tree del ramo documentale")
@@ -106,6 +108,74 @@ check(len(mandate) == source["bytes"] and hashlib.sha256(mandate).hexdigest() ==
 chapters = re.findall(r"^## (\d+)\. ", mandate.decode(), re.M)
 check(chapters == list(map(str, range(1, source["sections"] + 1))), "Numerazione delle sezioni del mandato")
 
+def verify_research(directory):
+    def evidence(relative):
+        return json.loads(artifact(directory, relative))
+
+    reader = evidence("didattica/ricevuta-lettore.json")
+    comparisons = reader["cases"]
+    check(len(comparisons) == 12 and {case["variant"] for case in comparisons} == {"A", "B", "C"},
+          "Confronto delle alternative del lettore incompleto")
+    check(len(reader["controesempiC"]) == 3 and len(reader["esercitazione"]) == 4,
+          "Controprove di rientro, autonomia o esame mancanti")
+    local = evidence("tecnologia/benchmark-finale.json")
+    receipt = evidence("review/ricevuta-review-benchmark.json")
+    check(hashlib.sha256(artifact(directory, "tecnologia/benchmark-finale.json")).hexdigest() == receipt["ricevutaSHA256"],
+          "La review del benchmark non si riferisce ai risultati archiviati")
+    check(local["prodotto"] == reader["product"] == evidence("tecnologia/mcp-c2.json")["head"],
+          "Le prove F2 si riferiscono a versioni diverse del prodotto")
+    check(len(local["prove"]) == receipt["risposteRilette"] == 36 and len({row["caso"] for row in local["prove"]}) == 9,
+          "Casi di inferenza locale o revisione incompleti")
+    inventory = evidence("patrimonio/inventario.json")
+    readings = inventory["lettureGit"]
+    counts = inventory["perimetroAl3Dicembre2026"]
+    check(len({(r["repo"], r["path"]) for r in readings}) == counts["percorsiVerificati"] == 42
+          and len({r["blob"] for r in readings}) == counts["blobGitDistinti"] == 41
+          and len({r["repo"] for r in readings}) == counts["conFilePertinentiLetti"] == 21,
+          "Provenienza delle letture interprogetto incoerente")
+    check(sum(counts[key] for key in ("conFilePertinentiLetti", "solaRicognizioneRadice", "senzaCommitHTTP409"))
+          == counts["repositoryAccessibili"], "Copertura delle radici incoerente")
+    variants = evidence("tutor/materiali/esiti/ricevuta-confronto.json")
+    for item in variants["file"]:
+        data = artifact(directory + "/tutor/materiali/esiti", item["nome"])
+        check(len(data) == item["bytes"] and hashlib.sha256(data).hexdigest() == item["sha256"],
+              f"Impronta del confronto visivo diversa: {item['nome']}")
+    check(len(variants["compiti"]) == 3 and len(variants["layout"]) == 9 and not variants["errori"],
+          "Tre direzioni visive incomplete")
+    replay_path = "review/canone-integrato.json"
+    archive_path = "review/ripetizione-canone.zip"
+    replay_files = {replay_path, archive_path}
+    summary = page(directory + "/README.md")
+    linked = {name for name in replay_files if f"]({name})" in summary}
+    archived = {name for name in replay_files if directory + "/" + name in files}
+    check(linked == archived and (not archived or archived == replay_files),
+          "Rinvii, ricevuta e archivio del replay sul canone non corrispondono")
+    if archived:
+        replay = evidence(replay_path)
+        check(re.fullmatch(r"[0-9a-f]{40}", replay["canoneProdotto"])
+              and replay["canoneProdotto"] == replay["mcp"]["head"],
+              "Ref della prova finale di prodotto assente o diversa dal client MCP")
+        check(len(replay["lezione"]["passi"]) == 15 and not replay["lezione"]["erroriPagina"]
+              and replay["didattica"]["casi"] == len(comparisons) and replay["didattica"]["controproveTotali"] == 7
+              and len(replay["sha256ASTIdentici"]) == 2
+              and replay["profiloScientifico"] == evidence("review/impronta-rinvii.json")["profiloDopoLoSpostamento"],
+              "Riesecuzione sul prodotto integrato incompleta")
+        with ZipFile(io.BytesIO(artifact(directory, archive_path))) as archive:
+            digests = dict(replay["impronteRicevuteIntegrali"])
+            lesson = json.loads(archive.read("lezione/ricevuta.json"))
+            check(lesson["product"]["sha"] == replay["canoneProdotto"] and len(lesson["screenshots"]) == 4,
+                  "La ripetizione del primo incontro non corrisponde al canone")
+            for capture in lesson["screenshots"]:
+                digests["lezione/" + capture["file"]] = capture["sha256"]
+            check(len(digests) == 7 and sorted(archive.namelist()) == sorted(digests),
+                  "Ricevute o schermate mancanti nell’archivio della ripetizione")
+            for name, digest in digests.items():
+                check(hashlib.sha256(archive.read(name)).hexdigest() == digest,
+                      f"Impronta errata nella ripetizione sul canone: {name}")
+    for name in ("tecnologia", "didattica", "design", "patrimonio"):
+        artifact(directory, "review/" + name + ".md")
+
+
 handoff = docs + "/HANDOFF-ASTRA-CLAUDE.md"
 start = docs + "/START-HERE-20261202.md"
 radar = docs + "/RESEARCH-RADAR-20261202.md"
@@ -114,13 +184,15 @@ current = page(handoff).split("\n## Consegne precedenti", 1)[0]
 outcomes = re.findall(r"^(\d+)\. ", section(mandate.decode(), "29. Risultati attesi"), re.M)
 coverage = section(current, "Dal mandato a ciò che è disponibile")
 phase = dossier + "/fase-1"
+research = dossier + "/fase-2"
+has_research = research + "/README.md" in files
 baseline = phase + "/baseline.json"
 phase_home = phase + "/README.md"
 phase_pages = {}
 phase_result = ""
 if any(path.startswith(phase + "/") for path in files):
     check(baseline in files and phase_home in files, "Baseline o verbale della fase 1 mancante")
-    header = ["N. e requisito", "Natura", "Stato reale in F1", "Fonte", "Prova e perimetro", "Lacuna da chiudere",
+    header = ["N. e requisito", "Natura", ("Stato reale in F2" if has_research else "Stato reale in F1"), "Fonte", "Prova e perimetro", "Lacuna da chiudere",
               "Dipendenze", "Responsabile", "Fase"]
     matrix = list(table_rows(coverage))
     check(header in matrix, "Intestazioni dei nove campi della matrice mancanti")
@@ -142,7 +214,9 @@ if any(path.startswith(phase + "/") for path in files):
             courses.append(course.group(1))
     check(courses == [f"C{i}" for i in range(1, 7)] and set(courses) == set(json.loads(artifact(phase, "catalogo.json"))["courses"]),
           "Le schede di prontezza C1–C6 e i corsi della ricevuta devono coincidere")
-    check("fase 2" in section(current, "Prompt per una nuova chat").casefold(), "Prompt autonomo di fase 2 mancante")
+    next_phase = 3 if has_research else 2
+    check(f"fase {next_phase}" in section(current, "Prompt per una nuova chat").casefold(),
+          f"Prompt autonomo di fase {next_phase} mancante")
     launch = docs + "/LAUNCH-20261202.md"
     runlog = "docs/ops/ARDESIA-RUNLOG.md"
     phase_pages[launch] = section(page(launch), "Piano a ritroso dal 10 dicembre")
@@ -176,6 +250,16 @@ entry_pages = {
     dossier + "/pubblico/README.md": page(dossier + "/pubblico/README.md"),
     **phase_pages,
 }
+if has_research:
+    verify_research(research)
+    mapping = docs + "/RECOVERY-MAP-20261202.md"
+    entry_pages[mapping] = section(page(mapping), "Inventario verificato per la fase 2")
+    entry_pages[radar] = page(radar).split("\n## Ricognizioni precedenti del 2 dicembre", 1)[0]
+    entry_pages[launch] = page(launch).split("\n## Mandato originario", 1)[0]
+    entry_pages.update({p: page(p) for p in files if p.startswith(research + "/") and p.endswith(".md")})
+    opportunity_ids = re.findall(r"^\| OP-(\d+) ·", section(page(radar), "Registro delle opportunità"), re.M)
+    check(opportunity_ids == [f"{n:02d}" for n in range(1, 15)], "Registro OP-01–14 incompleto o duplicato")
+    phase_result += " Fase 2: 12 confronti lettore, 7 controprove, 36 risposte locali, 3 direzioni visive e inventario verificati."
 checked = set()
 links_to_phase = set()
 for path, text in entry_pages.items():

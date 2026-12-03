@@ -1,0 +1,19 @@
+{
+  "quandoUtc": "2026-12-03T13:54:28.875483+00:00",
+  "prodotto": "3d16757cc0760c046fe79fc894b7f3280222c3d2",
+  "ambiente": "loopback, SQLite temporaneo eliminato, modalità verifica, due identità sintetiche",
+  "importi": "100 centesimi fittizi, nessun pagamento",
+  "ripetizioneStesseCondizioni": {
+    "http": 200,
+    "stessoId": true
+  },
+  "replicaConDataDiversa": {
+    "http": 409,
+    "risposta": "Hai già un ordine confermato con condizioni diverse. Trovi la ricevuta nel tuo studio.",
+    "numeroRicevutePrima": 1,
+    "numeroRicevuteDopo": 1,
+    "ricevutaOriginariaIdentica": true,
+    "E007AncoraAccessibileHttp": 200
+  },
+  "limite": "Un utente, una variante, due date nella descrizione. Non verifica capacità, domanda, bonifico o coorti di altri utenti."
+}

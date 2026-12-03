@@ -1,3 +1,15 @@
+## CRIC · ingresso nella fase 3
+
+Leggi [START HERE](../../officina-di-fisica/docs/START-HERE-20261202.md), [matrice e prompt autonomo](../../officina-di-fisica/docs/HANDOFF-ASTRA-CLAUDE.md#prompt-per-una-nuova-chat), [priorità](../../officina-di-fisica/docs/RESEARCH-RADAR-20261202.md#decisioni-operative-per-le-fasi-37) e [consuntivo F2](../../officina-di-fisica/docs/evidence/launch-20261203/fase-2/README.md). Il [verbale F1](../../officina-di-fisica/docs/evidence/launch-20261203/fase-1/README.md) conserva i 15 passi, le immagini e le CI. I riferimenti di prodotto provato (`3d16757c`), servizio pubblico osservato (`ac3084e0`, verifica) e ramo della memoria hanno funzioni distinte. Rileggere GitHub prima delle modifiche.
+
+Il canone alla chiusura della ricerca è [`62d2c037`](https://github.com/AndreaMarro/ardesia/commit/62d2c03791b9bfa782383f2d3f9b5d421749b690). La [#377](https://github.com/AndreaMarro/ardesia/pull/377) aggiunge sei righe in AGENTS e nei test del diario e dei casi. Il runtime conserva gli stessi byte della base scientifica. Il tree è identico alla head provata della PR. Sul merge effettivo sono stati ripetuti i 15 passi C2, la lettura MCP e le 12 condizioni del lettore con sette controprove. La memoria F1 integrata è [`249dfe7e`](https://github.com/AndreaMarro/ardesia/commit/249dfe7ee0a10320ff1c10ddb0c98e4a554902de). [Ricevuta sul merge](../../officina-di-fisica/docs/evidence/launch-20261203/fase-2/review/canone-integrato.json)
+
+1. **F3 P0** · Su E007 e C3-E003 rendere visibili grandezza richiesta, modello, unità e controllo. Verificare entrambi i casi di densità, equilibrio neutro e la scala nell’A4; revisore scientifico distinto.
+2. **F3 P0** · Nel diario confrontare tentativo autonomo, assistito, studio svolto e richiamo differito. Giudicare la distanza concettuale di una coppia reale e provare il confine dell’esame C6. Conservare edizioni pubblicate e gate per le nuove.
+3. **F3 P1** · Mettere alla prova due spiegazioni e un compito di trasferimento nei sei percorsi, con rubrica e specifiche di accettazione. Concludere tramite documentazione, PR, review e prova effettiva sul canone. Segnalare ad Andrea le sole scelte inerenti a editoria ed erogazione quando pronte per la decisione.
+
+## Consegne precedenti
+
 ## CRIC · consegna della fase 1 e ingresso nella fase 2
 
 Alla consegna, il canone di prodotto è `3d16757c`. Il merge ordinario della #375 ha lo stesso tree della head `81d1d455` provata su macOS e Ubuntu. Il dominio espone `ac3084e0` in modalità verifica. I 13 job del prodotto hanno superato il push integrato. Il collaudo generale è riuscito al secondo tentativo sulla stessa SHA. Il corpus ha verificato 9.936 casi browser e 219 anteprime, con zero nuove pubblicazioni. [Commit del canone](https://github.com/AndreaMarro/ardesia/commit/3d16757cc0760c046fe79fc894b7f3280222c3d2) · [CI prodotto sul push](https://github.com/AndreaMarro/ardesia/actions/runs/47109587668) · [CI corpus sul push](https://github.com/AndreaMarro/ardesia/actions/runs/47109587608) · [Ricevuta e stato del dominio](../../officina-di-fisica/docs/evidence/launch-20261203/fase-1/integrazione.json)
@@ -7,8 +19,6 @@ Il primo incontro C2 è stato eseguito in un archivio sintetico. Lo studente ha 
 1. **F2, Astra e ricerca.** Rileggere ref, lavoro concorrente e ricevute. Collegare i risultati di ricerca ai problemi osservati e documentare fonti, controevidenze e decisioni con una prova discriminante. [Prompt autonomo F2](../../officina-di-fisica/docs/HANDOFF-ASTRA-CLAUDE.md#prompt-per-una-nuova-chat) · [Coordinamento #367](https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7376832698)
 2. **F3 e F4, didattica e UX.** Dal caso sintetico progettare la prova successiva con risposta prima dello svolgimento e variazione indipendente. Misurare l’accesso dal lettore e la ripresa sullo stesso compito. Verificare anche la prima lettura del pannello C6 quando è in arrivo la conferma di «Mostra tutto». [Controprova del ritmo](../../officina-di-fisica/docs/evidence/launch-20261203/fase-1/review/README.md#rientro-da-c1-a-c6-durante-il-salvataggio-del-ritmo-di-lettura) [Prova di riferimento](../../officina-di-fisica/docs/evidence/launch-20261203/fase-1/README.md) · [Piano e dipendenze](../../officina-di-fisica/docs/LAUNCH-20261202.md#piano-a-ritroso-dal-10-dicembre)
 3. **F5 e F6, tutor e servizio.** Confrontare link e raccolta nativa per il galleggiamento usando le stesse autorizzazioni. Portare ad Andrea la coorte C2 e il carico stimato, poi provare sei posti, settima richiesta e assistenza post-accredito. Usare Q071 v1 in attesa di un’eventuale decisione editoriale. [Alternative per Andrea](../../officina-di-fisica/docs/LAUNCH-20261202.md#decisioni-che-condizionano-la-coorte-c2) · [Registro della sessione](ARDESIA-RUNLOG.md#fase-1-cric-stato-e-lezione-di-riferimento)
-
-## Consegne precedenti
 
 ## CRIC e microcorsi · consegna dopo il rilascio del 3 dicembre
 

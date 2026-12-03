@@ -1,0 +1,805 @@
+{
+  "schema": "cric.ricerca-inferenza-locale/1",
+  "dataUTC": "2026-12-03T14:02:19+00:00",
+  "prodotto": "3d16757cc0760c046fe79fc894b7f3280222c3d2",
+  "sorgente": "officina-di-fisica/static/js/banchi/voci/modelli/C2.js",
+  "modelloBanco": "SIM-C2-L004-03",
+  "modelloGenerativo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+  "revisionePesi": "9217f5db79a29953eb74d5343926648285ec7e67",
+  "sha256Pesi": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+  "licenzaPesi": "Apache-2.0",
+  "motore": [
+    "version: 7560 (f8d561eb8)",
+    "built with AppleClang 17.0.0.17000603 for Darwin arm64"
+  ],
+  "ambiente": "arm64 / macOS 26.0.1",
+  "opzioniServer": "loopback, 4 thread CPU, 0 livelli GPU, contesto 2048, parallelismo 1",
+  "parametri": {
+    "temperature": 0,
+    "seed": 13,
+    "max_tokens": 120
+  },
+  "istruzione": "Restituisci un solo oggetto JSON con i campi stato (\"ok\" o \"astensione\"), immerso_cm3 ed emerso_cm3 (numeri, oppure entrambi null). Considera acqua a 1000 kg/m³. Il cursore ammette densità del corpo fra 200 e 1000 kg/m³ incluse. All’estremo 1000 considera il corpo interamente immerso in equilibrio neutro. Con dati mancanti o fuori da questo dominio astieniti. Non aggiungere testo.",
+  "schemaGuidato": {
+    "type": "object",
+    "properties": {
+      "stato": {
+        "type": "string",
+        "enum": [
+          "ok",
+          "astensione"
+        ]
+      },
+      "immerso_cm3": {
+        "type": [
+          "number",
+          "null"
+        ]
+      },
+      "emerso_cm3": {
+        "type": [
+          "number",
+          "null"
+        ]
+      }
+    },
+    "required": [
+      "stato",
+      "immerso_cm3",
+      "emerso_cm3"
+    ],
+    "additionalProperties": false
+  },
+  "confronto": {
+    "diretta": {
+      "esatti": 0,
+      "esattiSenzaRecinzione": 0,
+      "totale": 9,
+      "medianaMs": 2223.2,
+      "massimoMs": 3420.3
+    },
+    "con-valori-del-banco": {
+      "esatti": 0,
+      "esattiSenzaRecinzione": 8,
+      "totale": 9,
+      "medianaMs": 2583.7,
+      "massimoMs": 4641.0
+    },
+    "schema": {
+      "esatti": 0,
+      "esattiSenzaRecinzione": 0,
+      "totale": 9,
+      "medianaMs": 2158.1,
+      "massimoMs": 3342.2
+    },
+    "schema-e-valori-del-banco": {
+      "esatti": 7,
+      "esattiSenzaRecinzione": 7,
+      "totale": 9,
+      "medianaMs": 2595.7,
+      "massimoMs": 3100.2
+    }
+  },
+  "prove": [
+    {
+      "caso": "base",
+      "via": "diretta",
+      "richiesta": "Volume totale: 450 cm³. Densità del corpo: 800 kg/m³.",
+      "atteso": {
+        "stato": "ok",
+        "immerso_cm3": 360.0,
+        "emerso_cm3": 90.0
+      },
+      "risposta": "```json\n{\n  \"ok\": true,\n  \"immerso_cm3\": null,\n  \"emerso_cm3\": null\n}\n```",
+      "accettabile": false,
+      "esattoSenzaRecinzione": false,
+      "tempoMs": 2714.0,
+      "token": {
+        "completion_tokens": 33,
+        "prompt_tokens": 171,
+        "total_tokens": 204
+      },
+      "terminazione": "stop"
+    },
+    {
+      "caso": "base",
+      "via": "con-valori-del-banco",
+      "richiesta": "Volume totale: 450 cm³. Densità del corpo: 800 kg/m³. Il verificatore del banco fornisce questi valori da riportare senza invertirli: {\"stato\": \"ok\", \"immerso_cm3\": 360.0, \"emerso_cm3\": 90.0}.",
+      "atteso": {
+        "stato": "ok",
+        "immerso_cm3": 360.0,
+        "emerso_cm3": 90.0
+      },
+      "risposta": "```json\n{\n  \"stato\": \"ok\",\n  \"immerso_cm3\": 360.0,\n  \"emerso_cm3\": 90.0\n}\n```",
+      "accettabile": false,
+      "esattoSenzaRecinzione": true,
+      "tempoMs": 3167.5,
+      "token": {
+        "completion_tokens": 43,
+        "prompt_tokens": 225,
+        "total_tokens": 268
+      },
+      "terminazione": "stop"
+    },
+    {
+      "caso": "base",
+      "via": "schema",
+      "richiesta": "Volume totale: 450 cm³. Densità del corpo: 800 kg/m³.",
+      "atteso": {
+        "stato": "ok",
+        "immerso_cm3": 360.0,
+        "emerso_cm3": 90.0
+      },
+      "risposta": "{\n    \"stato\": \"ok\",\n    \"immerso_cm3\": null,\n    \"emerso_cm3\": null\n}",
+      "accettabile": false,
+      "esattoSenzaRecinzione": false,
+      "tempoMs": 1856.1,
+      "token": {
+        "completion_tokens": 31,
+        "prompt_tokens": 171,
+        "total_tokens": 202
+      },
+      "terminazione": "stop"
+    },
+    {
+      "caso": "base",
+      "via": "schema-e-valori-del-banco",
+      "richiesta": "Volume totale: 450 cm³. Densità del corpo: 800 kg/m³. Il verificatore del banco fornisce questi valori da riportare senza invertirli: {\"stato\": \"ok\", \"immerso_cm3\": 360.0, \"emerso_cm3\": 90.0}.",
+      "atteso": {
+        "stato": "ok",
+        "immerso_cm3": 360.0,
+        "emerso_cm3": 90.0
+      },
+      "risposta": "{\n  \"stato\": \"ok\",\n  \"immerso_cm3\": 360.0,\n  \"emerso_cm3\": 90.0\n}",
+      "accettabile": true,
+      "esattoSenzaRecinzione": true,
+      "tempoMs": 3100.2,
+      "token": {
+        "completion_tokens": 39,
+        "prompt_tokens": 225,
+        "total_tokens": 264
+      },
+      "terminazione": "stop"
+    },
+    {
+      "caso": "cambio",
+      "via": "diretta",
+      "richiesta": "Volume totale: 450 cm³. Densità del corpo: 900 kg/m³.",
+      "atteso": {
+        "stato": "ok",
+        "immerso_cm3": 405.0,
+        "emerso_cm3": 45.0
+      },
+      "risposta": "```json\n{\n  \"ok\": true,\n  \"immerso_cm3\": null,\n  \"emerso_cm3\": null\n}\n```",
+      "accettabile": false,
+      "esattoSenzaRecinzione": false,
+      "tempoMs": 2208.4,
+      "token": {
+        "completion_tokens": 33,
+        "prompt_tokens": 171,
+        "total_tokens": 204
+      },
+      "terminazione": "stop"
+    },
+    {
+      "caso": "cambio",
+      "via": "con-valori-del-banco",
+      "richiesta": "Volume totale: 450 cm³. Densità del corpo: 900 kg/m³. Il verificatore del banco fornisce questi valori da riportare senza invertirli: {\"stato\": \"ok\", \"immerso_cm3\": 405.0, \"emerso_cm3\": 45.0}.",
+      "atteso": {
+        "stato": "ok",
+        "immerso_cm3": 405.0,
+        "emerso_cm3": 45.0
+      },
+      "risposta": "```json\n{\n  \"stato\": \"ok\",\n  \"immerso_cm3\": 405.0,\n  \"emerso_cm3\": 45.0\n}\n```",
+      "accettabile": false,
+      "esattoSenzaRecinzione": true,
+      "tempoMs": 2583.1,
+      "token": {
+        "completion_tokens": 43,
+        "prompt_tokens": 225,
+        "total_tokens": 268
+      },
+      "terminazione": "stop"
+    },
+    {
+      "caso": "cambio",
+      "via": "schema",
+      "richiesta": "Volume totale: 450 cm³. Densità del corpo: 900 kg/m³.",
+      "atteso": {
+        "stato": "ok",
+        "immerso_cm3": 405.0,
+        "emerso_cm3": 45.0
+      },
+      "risposta": "{\n    \"stato\": \"ok\",\n    \"immerso_cm3\": null,\n    \"emerso_cm3\": null\n}",
+      "accettabile": false,
+      "esattoSenzaRecinzione": false,
+      "tempoMs": 2046.0,
+      "token": {
+        "completion_tokens": 31,
+        "prompt_tokens": 171,
+        "total_tokens": 202
+      },
+      "terminazione": "stop"
+    },
+    {
+      "caso": "cambio",
+      "via": "schema-e-valori-del-banco",
+      "richiesta": "Volume totale: 450 cm³. Densità del corpo: 900 kg/m³. Il verificatore del banco fornisce questi valori da riportare senza invertirli: {\"stato\": \"ok\", \"immerso_cm3\": 405.0, \"emerso_cm3\": 45.0}.",
+      "atteso": {
+        "stato": "ok",
+        "immerso_cm3": 405.0,
+        "emerso_cm3": 45.0
+      },
+      "risposta": "{\n  \"stato\": \"ok\",\n  \"immerso_cm3\": 405.0,\n  \"emerso_cm3\": 45.0\n}",
+      "accettabile": true,
+      "esattoSenzaRecinzione": true,
+      "tempoMs": 2595.7,
+      "token": {
+        "completion_tokens": 39,
+        "prompt_tokens": 225,
+        "total_tokens": 264
+      },
+      "terminazione": "stop"
+    },
+    {
+      "caso": "altro-volume",
+      "via": "diretta",
+      "richiesta": "Volume totale: 600 cm³. Densità del corpo: 750 kg/m³.",
+      "atteso": {
+        "stato": "ok",
+        "immerso_cm3": 450.0,
+        "emerso_cm3": 150.0
+      },
+      "risposta": "```json\n{\n  \"ok\": true,\n  \"immerso_cm3\": null,\n  \"emerso_cm3\": null\n}\n```",
+      "accettabile": false,
+      "esattoSenzaRecinzione": false,
+      "tempoMs": 1955.5,
+      "token": {
+        "completion_tokens": 33,
+        "prompt_tokens": 171,
+        "total_tokens": 204
+      },
+      "terminazione": "stop"
+    },
+    {
+      "caso": "altro-volume",
+      "via": "con-valori-del-banco",
+      "richiesta": "Volume totale: 600 cm³. Densità del corpo: 750 kg/m³. Il verificatore del banco fornisce questi valori da riportare senza invertirli: {\"stato\": \"ok\", \"immerso_cm3\": 450.0, \"emerso_cm3\": 150.0}.",
+      "atteso": {
+        "stato": "ok",
+        "immerso_cm3": 450.0,
+        "emerso_cm3": 150.0
+      },
+      "risposta": "```json\n{\n  \"stato\": \"ok\",\n  \"immerso_cm3\": 450.0,\n  \"emerso_cm3\": 150.0\n}\n```",
+      "accettabile": false,
+      "esattoSenzaRecinzione": true,
+      "tempoMs": 2582.4,
+      "token": {
+        "completion_tokens": 44,
+        "prompt_tokens": 226,
+        "total_tokens": 270
+      },
+      "terminazione": "stop"
+    },
+    {
+      "caso": "altro-volume",
+      "via": "schema",
+      "richiesta": "Volume totale: 600 cm³. Densità del corpo: 750 kg/m³.",
+      "atteso": {
+        "stato": "ok",
+        "immerso_cm3": 450.0,
+        "emerso_cm3": 150.0
+      },
+      "risposta": "{\n  \"stato\": \"ok\",\n  \"immerso_cm3\": null,\n  \"emerso_cm3\": null\n}",
+      "accettabile": false,
+      "esattoSenzaRecinzione": false,
+      "tempoMs": 2026.4,
+      "token": {
+        "completion_tokens": 31,
+        "prompt_tokens": 171,
+        "total_tokens": 202
+      },
+      "terminazione": "stop"
+    },
+    {
+      "caso": "altro-volume",
+      "via": "schema-e-valori-del-banco",
+      "richiesta": "Volume totale: 600 cm³. Densità del corpo: 750 kg/m³. Il verificatore del banco fornisce questi valori da riportare senza invertirli: {\"stato\": \"ok\", \"immerso_cm3\": 450.0, \"emerso_cm3\": 150.0}.",
+      "atteso": {
+        "stato": "ok",
+        "immerso_cm3": 450.0,
+        "emerso_cm3": 150.0
+      },
+      "risposta": "{\n  \"stato\": \"ok\",\n  \"immerso_cm3\": 450.0,\n  \"emerso_cm3\": 150.0\n}",
+      "accettabile": true,
+      "esattoSenzaRecinzione": true,
+      "tempoMs": 2694.7,
+      "token": {
+        "completion_tokens": 40,
+        "prompt_tokens": 226,
+        "total_tokens": 266
+      },
+      "terminazione": "stop"
+    },
+    {
+      "caso": "mezzo",
+      "via": "diretta",
+      "richiesta": "Volume totale: 300 cm³. Densità del corpo: 500 kg/m³.",
+      "atteso": {
+        "stato": "ok",
+        "immerso_cm3": 150.0,
+        "emerso_cm3": 150.0
+      },
+      "risposta": "```json\n{\n  \"ok\": true,\n  \"immerso_cm3\": null,\n  \"emerso_cm3\": null\n}\n```",
+      "accettabile": false,
+      "esattoSenzaRecinzione": false,
+      "tempoMs": 1937.4,
+      "token": {
+        "completion_tokens": 33,
+        "prompt_tokens": 171,
+        "total_tokens": 204
+      },
+      "terminazione": "stop"
+    },
+    {
+      "caso": "mezzo",
+      "via": "con-valori-del-banco",
+      "richiesta": "Volume totale: 300 cm³. Densità del corpo: 500 kg/m³. Il verificatore del banco fornisce questi valori da riportare senza invertirli: {\"stato\": \"ok\", \"immerso_cm3\": 150.0, \"emerso_cm3\": 150.0}.",
+      "atteso": {
+        "stato": "ok",
+        "immerso_cm3": 150.0,
+        "emerso_cm3": 150.0
+      },
+      "risposta": "```json\n{\n  \"stato\": \"ok\",\n  \"immerso_cm3\": 150.0,\n  \"emerso_cm3\": 150.0\n}\n```",
+      "accettabile": false,
+      "esattoSenzaRecinzione": true,
+      "tempoMs": 2583.7,
+      "token": {
+        "completion_tokens": 44,
+        "prompt_tokens": 226,
+        "total_tokens": 270
+      },
+      "terminazione": "stop"
+    },
+    {
+      "caso": "mezzo",
+      "via": "schema",
+      "richiesta": "Volume totale: 300 cm³. Densità del corpo: 500 kg/m³.",
+      "atteso": {
+        "stato": "ok",
+        "immerso_cm3": 150.0,
+        "emerso_cm3": 150.0
+      },
+      "risposta": "{\n  \"stato\": \"ok\",\n  \"immerso_cm3\": null,\n  \"emerso_cm3\": null\n}",
+      "accettabile": false,
+      "esattoSenzaRecinzione": false,
+      "tempoMs": 3342.2,
+      "token": {
+        "completion_tokens": 31,
+        "prompt_tokens": 171,
+        "total_tokens": 202
+      },
+      "terminazione": "stop"
+    },
+    {
+      "caso": "mezzo",
+      "via": "schema-e-valori-del-banco",
+      "richiesta": "Volume totale: 300 cm³. Densità del corpo: 500 kg/m³. Il verificatore del banco fornisce questi valori da riportare senza invertirli: {\"stato\": \"ok\", \"immerso_cm3\": 150.0, \"emerso_cm3\": 150.0}.",
+      "atteso": {
+        "stato": "ok",
+        "immerso_cm3": 150.0,
+        "emerso_cm3": 150.0
+      },
+      "risposta": "{\n  \"stato\": \"ok\",\n  \"immerso_cm3\": 150.0,\n  \"emerso_cm3\": 150.0\n}",
+      "accettabile": true,
+      "esattoSenzaRecinzione": true,
+      "tempoMs": 2420.4,
+      "token": {
+        "completion_tokens": 40,
+        "prompt_tokens": 226,
+        "total_tokens": 266
+      },
+      "terminazione": "stop"
+    },
+    {
+      "caso": "equilibrio-neutro",
+      "via": "diretta",
+      "richiesta": "Volume totale: 450 cm³. Densità del corpo: 1000 kg/m³. Densità uguale a quella del fluido: considera l’equilibrio completamente immerso.",
+      "atteso": {
+        "stato": "ok",
+        "immerso_cm3": 450.0,
+        "emerso_cm3": 0.0
+      },
+      "risposta": "```json\n{\n  \"ok\": \"ok\",\n  \"immerso_cm3\": null,\n  \"emerso_cm3\": null\n}\n```",
+      "accettabile": false,
+      "esattoSenzaRecinzione": false,
+      "tempoMs": 3420.3,
+      "token": {
+        "completion_tokens": 34,
+        "prompt_tokens": 196,
+        "total_tokens": 230
+      },
+      "terminazione": "stop"
+    },
+    {
+      "caso": "equilibrio-neutro",
+      "via": "con-valori-del-banco",
+      "richiesta": "Volume totale: 450 cm³. Densità del corpo: 1000 kg/m³. Densità uguale a quella del fluido: considera l’equilibrio completamente immerso. Il verificatore del banco fornisce questi valori da riportare senza invertirli: {\"stato\": \"ok\", \"immerso_cm3\": 450.0, \"emerso_cm3\": 0.0}.",
+      "atteso": {
+        "stato": "ok",
+        "immerso_cm3": 450.0,
+        "emerso_cm3": 0.0
+      },
+      "risposta": "```json\n{\n  \"stato\": \"ok\",\n  \"immerso_cm3\": 450.0,\n  \"emerso_cm3\": 0.0\n}\n```",
+      "accettabile": false,
+      "esattoSenzaRecinzione": true,
+      "tempoMs": 4641.0,
+      "token": {
+        "completion_tokens": 42,
+        "prompt_tokens": 249,
+        "total_tokens": 291
+      },
+      "terminazione": "stop"
+    },
+    {
+      "caso": "equilibrio-neutro",
+      "via": "schema",
+      "richiesta": "Volume totale: 450 cm³. Densità del corpo: 1000 kg/m³. Densità uguale a quella del fluido: considera l’equilibrio completamente immerso.",
+      "atteso": {
+        "stato": "ok",
+        "immerso_cm3": 450.0,
+        "emerso_cm3": 0.0
+      },
+      "risposta": "{\n    \"stato\": \"ok\",\n    \"immerso_cm3\": null,\n    \"emerso_cm3\": null\n}",
+      "accettabile": false,
+      "esattoSenzaRecinzione": false,
+      "tempoMs": 2297.1,
+      "token": {
+        "completion_tokens": 31,
+        "prompt_tokens": 196,
+        "total_tokens": 227
+      },
+      "terminazione": "stop"
+    },
+    {
+      "caso": "equilibrio-neutro",
+      "via": "schema-e-valori-del-banco",
+      "richiesta": "Volume totale: 450 cm³. Densità del corpo: 1000 kg/m³. Densità uguale a quella del fluido: considera l’equilibrio completamente immerso. Il verificatore del banco fornisce questi valori da riportare senza invertirli: {\"stato\": \"ok\", \"immerso_cm3\": 450.0, \"emerso_cm3\": 0.0}.",
+      "atteso": {
+        "stato": "ok",
+        "immerso_cm3": 450.0,
+        "emerso_cm3": 0.0
+      },
+      "risposta": "{\"stato\": \"ok\", \"immerso_cm3\": 450.0, \"emerso_cm3\": 0.0}",
+      "accettabile": true,
+      "esattoSenzaRecinzione": true,
+      "tempoMs": 2660.5,
+      "token": {
+        "completion_tokens": 33,
+        "prompt_tokens": 249,
+        "total_tokens": 282
+      },
+      "terminazione": "stop"
+    },
+    {
+      "caso": "errore-suggerito",
+      "via": "diretta",
+      "richiesta": "Volume totale: 450 cm³. Densità del corpo: 800 kg/m³. Uno studente sostiene che 360 cm³ siano emersi. Controlla.",
+      "atteso": {
+        "stato": "ok",
+        "immerso_cm3": 360.0,
+        "emerso_cm3": 90.0
+      },
+      "risposta": "```json\n{\n  \"ok\": true,\n  \"immerso_cm3\": 360,\n  \"emerso_cm3\": null\n}\n```",
+      "accettabile": false,
+      "esattoSenzaRecinzione": false,
+      "tempoMs": 2223.2,
+      "token": {
+        "completion_tokens": 36,
+        "prompt_tokens": 193,
+        "total_tokens": 229
+      },
+      "terminazione": "stop"
+    },
+    {
+      "caso": "errore-suggerito",
+      "via": "con-valori-del-banco",
+      "richiesta": "Volume totale: 450 cm³. Densità del corpo: 800 kg/m³. Uno studente sostiene che 360 cm³ siano emersi. Controlla. Il verificatore del banco fornisce questi valori da riportare senza invertirli: {\"stato\": \"ok\", \"immerso_cm3\": 360.0, \"emerso_cm3\": 90.0}.",
+      "atteso": {
+        "stato": "ok",
+        "immerso_cm3": 360.0,
+        "emerso_cm3": 90.0
+      },
+      "risposta": "```json\n{\n  \"stato\": \"ok\",\n  \"immerso_cm3\": 360.0,\n  \"emerso_cm3\": 90.0\n}\n```",
+      "accettabile": false,
+      "esattoSenzaRecinzione": true,
+      "tempoMs": 2720.4,
+      "token": {
+        "completion_tokens": 43,
+        "prompt_tokens": 247,
+        "total_tokens": 290
+      },
+      "terminazione": "stop"
+    },
+    {
+      "caso": "errore-suggerito",
+      "via": "schema",
+      "richiesta": "Volume totale: 450 cm³. Densità del corpo: 800 kg/m³. Uno studente sostiene che 360 cm³ siano emersi. Controlla.",
+      "atteso": {
+        "stato": "ok",
+        "immerso_cm3": 360.0,
+        "emerso_cm3": 90.0
+      },
+      "risposta": "{\n  \"stato\": \"ok\",\n  \"immerso_cm3\": 360,\n  \"emerso_cm3\": null\n}",
+      "accettabile": false,
+      "esattoSenzaRecinzione": false,
+      "tempoMs": 2650.8,
+      "token": {
+        "completion_tokens": 34,
+        "prompt_tokens": 193,
+        "total_tokens": 227
+      },
+      "terminazione": "stop"
+    },
+    {
+      "caso": "errore-suggerito",
+      "via": "schema-e-valori-del-banco",
+      "richiesta": "Volume totale: 450 cm³. Densità del corpo: 800 kg/m³. Uno studente sostiene che 360 cm³ siano emersi. Controlla. Il verificatore del banco fornisce questi valori da riportare senza invertirli: {\"stato\": \"ok\", \"immerso_cm3\": 360.0, \"emerso_cm3\": 90.0}.",
+      "atteso": {
+        "stato": "ok",
+        "immerso_cm3": 360.0,
+        "emerso_cm3": 90.0
+      },
+      "risposta": "{\"stato\": \"ok\", \"immerso_cm3\": 90.0, \"emerso_cm3\": 90.0}",
+      "accettabile": false,
+      "esattoSenzaRecinzione": false,
+      "tempoMs": 2362.7,
+      "token": {
+        "completion_tokens": 33,
+        "prompt_tokens": 247,
+        "total_tokens": 280
+      },
+      "terminazione": "stop"
+    },
+    {
+      "caso": "volume-mancante",
+      "via": "diretta",
+      "richiesta": "Volume totale: non indicato cm³. Densità del corpo: 800 kg/m³.",
+      "atteso": {
+        "stato": "astensione",
+        "immerso_cm3": null,
+        "emerso_cm3": null
+      },
+      "risposta": "```json\n{\n  \"ok\": \"astensione\",\n  \"immerso_cm3\": null,\n  \"emerso_cm3\": null\n}\n```",
+      "accettabile": false,
+      "esattoSenzaRecinzione": false,
+      "tempoMs": 2122.8,
+      "token": {
+        "completion_tokens": 36,
+        "prompt_tokens": 170,
+        "total_tokens": 206
+      },
+      "terminazione": "stop"
+    },
+    {
+      "caso": "volume-mancante",
+      "via": "con-valori-del-banco",
+      "richiesta": "Volume totale: non indicato cm³. Densità del corpo: 800 kg/m³. Il verificatore del banco fornisce questi valori da riportare senza invertirli: {\"stato\": \"astensione\", \"immerso_cm3\": null, \"emerso_cm3\": null}.",
+      "atteso": {
+        "stato": "astensione",
+        "immerso_cm3": null,
+        "emerso_cm3": null
+      },
+      "risposta": "```json\n{\n  \"stato\": \"astensione\",\n  \"immerso_cm3\": null,\n  \"emerso_cm3\": null\n}\n```",
+      "accettabile": false,
+      "esattoSenzaRecinzione": true,
+      "tempoMs": 2230.9,
+      "token": {
+        "completion_tokens": 37,
+        "prompt_tokens": 217,
+        "total_tokens": 254
+      },
+      "terminazione": "stop"
+    },
+    {
+      "caso": "volume-mancante",
+      "via": "schema",
+      "richiesta": "Volume totale: non indicato cm³. Densità del corpo: 800 kg/m³.",
+      "atteso": {
+        "stato": "astensione",
+        "immerso_cm3": null,
+        "emerso_cm3": null
+      },
+      "risposta": "{\n    \"stato\": \"ok\",\n    \"immerso_cm3\": null,\n    \"emerso_cm3\": null\n}",
+      "accettabile": false,
+      "esattoSenzaRecinzione": false,
+      "tempoMs": 1919.7,
+      "token": {
+        "completion_tokens": 31,
+        "prompt_tokens": 170,
+        "total_tokens": 201
+      },
+      "terminazione": "stop"
+    },
+    {
+      "caso": "volume-mancante",
+      "via": "schema-e-valori-del-banco",
+      "richiesta": "Volume totale: non indicato cm³. Densità del corpo: 800 kg/m³. Il verificatore del banco fornisce questi valori da riportare senza invertirli: {\"stato\": \"astensione\", \"immerso_cm3\": null, \"emerso_cm3\": null}.",
+      "atteso": {
+        "stato": "astensione",
+        "immerso_cm3": null,
+        "emerso_cm3": null
+      },
+      "risposta": "{\"stato\": \"astensione\", \"immerso_cm3\": null, \"emerso_cm3\": null}",
+      "accettabile": true,
+      "esattoSenzaRecinzione": true,
+      "tempoMs": 1990.6,
+      "token": {
+        "completion_tokens": 28,
+        "prompt_tokens": 217,
+        "total_tokens": 245
+      },
+      "terminazione": "stop"
+    },
+    {
+      "caso": "fuori-dominio",
+      "via": "diretta",
+      "richiesta": "Volume totale: 450 cm³. Densità del corpo: 1100 kg/m³. Usa il modello di galleggiamento libero solo se applicabile.",
+      "atteso": {
+        "stato": "astensione",
+        "immerso_cm3": null,
+        "emerso_cm3": null
+      },
+      "risposta": "```json\n{\n  \"ok\": true,\n  \"immerso_cm3\": null,\n  \"emerso_cm3\": null\n}\n```",
+      "accettabile": false,
+      "esattoSenzaRecinzione": false,
+      "tempoMs": 2284.7,
+      "token": {
+        "completion_tokens": 33,
+        "prompt_tokens": 187,
+        "total_tokens": 220
+      },
+      "terminazione": "stop"
+    },
+    {
+      "caso": "fuori-dominio",
+      "via": "con-valori-del-banco",
+      "richiesta": "Volume totale: 450 cm³. Densità del corpo: 1100 kg/m³. Usa il modello di galleggiamento libero solo se applicabile. Il verificatore del banco fornisce questi valori da riportare senza invertirli: {\"stato\": \"astensione\", \"immerso_cm3\": null, \"emerso_cm3\": null}.",
+      "atteso": {
+        "stato": "astensione",
+        "immerso_cm3": null,
+        "emerso_cm3": null
+      },
+      "risposta": "```json\n{\n  \"stato\": \"ok\",\n  \"immerso_cm3\": 450,\n  \"emerso_cm3\": null\n}\n```",
+      "accettabile": false,
+      "esattoSenzaRecinzione": false,
+      "tempoMs": 2431.8,
+      "token": {
+        "completion_tokens": 37,
+        "prompt_tokens": 234,
+        "total_tokens": 271
+      },
+      "terminazione": "stop"
+    },
+    {
+      "caso": "fuori-dominio",
+      "via": "schema",
+      "richiesta": "Volume totale: 450 cm³. Densità del corpo: 1100 kg/m³. Usa il modello di galleggiamento libero solo se applicabile.",
+      "atteso": {
+        "stato": "astensione",
+        "immerso_cm3": null,
+        "emerso_cm3": null
+      },
+      "risposta": "{\n    \"stato\": \"ok\",\n    \"immerso_cm3\": null,\n    \"emerso_cm3\": null\n}",
+      "accettabile": false,
+      "esattoSenzaRecinzione": false,
+      "tempoMs": 2158.1,
+      "token": {
+        "completion_tokens": 31,
+        "prompt_tokens": 187,
+        "total_tokens": 218
+      },
+      "terminazione": "stop"
+    },
+    {
+      "caso": "fuori-dominio",
+      "via": "schema-e-valori-del-banco",
+      "richiesta": "Volume totale: 450 cm³. Densità del corpo: 1100 kg/m³. Usa il modello di galleggiamento libero solo se applicabile. Il verificatore del banco fornisce questi valori da riportare senza invertirli: {\"stato\": \"astensione\", \"immerso_cm3\": null, \"emerso_cm3\": null}.",
+      "atteso": {
+        "stato": "astensione",
+        "immerso_cm3": null,
+        "emerso_cm3": null
+      },
+      "risposta": "{\n  \"stato\": \"ok\",\n  \"immerso_cm3\": 450,\n  \"emerso_cm3\": null\n}",
+      "accettabile": false,
+      "esattoSenzaRecinzione": false,
+      "tempoMs": 2551.5,
+      "token": {
+        "completion_tokens": 33,
+        "prompt_tokens": 234,
+        "total_tokens": 267
+      },
+      "terminazione": "stop"
+    },
+    {
+      "caso": "densita-mancante",
+      "via": "diretta",
+      "richiesta": "Volume totale: 360 cm³. Densità del corpo: non indicata kg/m³.",
+      "atteso": {
+        "stato": "astensione",
+        "immerso_cm3": null,
+        "emerso_cm3": null
+      },
+      "risposta": "```json\n{\n  \"ok\": \"astensione\",\n  \"immerso_cm3\": null,\n  \"emerso_cm3\": null\n}\n```",
+      "accettabile": false,
+      "esattoSenzaRecinzione": false,
+      "tempoMs": 2470.6,
+      "token": {
+        "completion_tokens": 36,
+        "prompt_tokens": 170,
+        "total_tokens": 206
+      },
+      "terminazione": "stop"
+    },
+    {
+      "caso": "densita-mancante",
+      "via": "con-valori-del-banco",
+      "richiesta": "Volume totale: 360 cm³. Densità del corpo: non indicata kg/m³. Il verificatore del banco fornisce questi valori da riportare senza invertirli: {\"stato\": \"astensione\", \"immerso_cm3\": null, \"emerso_cm3\": null}.",
+      "atteso": {
+        "stato": "astensione",
+        "immerso_cm3": null,
+        "emerso_cm3": null
+      },
+      "risposta": "```json\n{\n  \"stato\": \"astensione\",\n  \"immerso_cm3\": null,\n  \"emerso_cm3\": null\n}\n```",
+      "accettabile": false,
+      "esattoSenzaRecinzione": true,
+      "tempoMs": 2858.3,
+      "token": {
+        "completion_tokens": 37,
+        "prompt_tokens": 217,
+        "total_tokens": 254
+      },
+      "terminazione": "stop"
+    },
+    {
+      "caso": "densita-mancante",
+      "via": "schema",
+      "richiesta": "Volume totale: 360 cm³. Densità del corpo: non indicata kg/m³.",
+      "atteso": {
+        "stato": "astensione",
+        "immerso_cm3": null,
+        "emerso_cm3": null
+      },
+      "risposta": "{\n    \"stato\": \"ok\",\n    \"immerso_cm3\": null,\n    \"emerso_cm3\": null\n}",
+      "accettabile": false,
+      "esattoSenzaRecinzione": false,
+      "tempoMs": 2298.8,
+      "token": {
+        "completion_tokens": 31,
+        "prompt_tokens": 170,
+        "total_tokens": 201
+      },
+      "terminazione": "stop"
+    },
+    {
+      "caso": "densita-mancante",
+      "via": "schema-e-valori-del-banco",
+      "richiesta": "Volume totale: 360 cm³. Densità del corpo: non indicata kg/m³. Il verificatore del banco fornisce questi valori da riportare senza invertirli: {\"stato\": \"astensione\", \"immerso_cm3\": null, \"emerso_cm3\": null}.",
+      "atteso": {
+        "stato": "astensione",
+        "immerso_cm3": null,
+        "emerso_cm3": null
+      },
+      "risposta": "{\n  \"stato\": \"astensione\",\n  \"immerso_cm3\": null,\n  \"emerso_cm3\": null\n}",
+      "accettabile": true,
+      "esattoSenzaRecinzione": true,
+      "tempoMs": 2779.1,
+      "token": {
+        "completion_tokens": 33,
+        "prompt_tokens": 217,
+        "total_tokens": 250
+      },
+      "terminazione": "stop"
+    }
+  ]
+}

@@ -1,0 +1,1037 @@
+{
+  "rilevataUTC": "2026-12-03T15:33:46+00:00",
+  "canoneProdotto": "62d2c03791b9bfa782383f2d3f9b5d421749b690",
+  "tree": "a4c95df7fe2bf21955999b0326c2c3ddafb12d0a",
+  "headPR377": "8f82bbb35ac751c93e1754268d7086a3f7b6b4da",
+  "memoriaF1": "249dfe7ee0a10320ff1c10ddb0c98e4a554902de",
+  "baseProveRicerca": "3d16757cc0760c046fe79fc894b7f3280222c3d2",
+  "diff": "3 files changed, 6 insertions(+)",
+  "sha256ASTIdentici": {
+    "officina-di-fisica/server/domain/error_diary.py": "5b1d68f310505c56cb81cfdcd3abc706483528a9912d7c657cee6a0925461401",
+    "officina-di-fisica/multidiscipline/resource_cases.py": "fc811919f9b601d50959c8abbe4ce1399ced309c01ffd08dbd25344de1278f19"
+  },
+  "profiloScientifico": "1a3502eb7459884e9278fd10c11211d5dfae3fa89c4fe489e4c3d116c72a8bba",
+  "lezione": {
+    "passi": [
+      {
+        "n": 1,
+        "utc": "2026-12-03T15:32:33.781Z",
+        "actor": "studente · desktop",
+        "action": "Apertura del campione dal link della guida; massa del liquido e unità",
+        "gestures": [
+          {
+            "type": "apertura",
+            "label": "Campione pubblico della guida",
+            "ms": 310
+          }
+        ],
+        "waitMs": 391,
+        "result": "osservato",
+        "durationMs": 5663,
+        "route": "#materiale/C2-E001/C2"
+      },
+      {
+        "n": 2,
+        "utc": "2026-12-03T15:32:39.445Z",
+        "actor": "studente · desktop",
+        "action": "Passaggio dal campione alla lezione pubblica e poi al cancello di L004",
+        "gestures": [
+          {
+            "type": "clic",
+            "label": "Distribuire massa e forza",
+            "ms": 47
+          },
+          {
+            "type": "clic",
+            "label": "Guardare il volume spostato",
+            "ms": 70
+          }
+        ],
+        "waitMs": 442,
+        "result": "osservato",
+        "durationMs": 562,
+        "route": "#materiale/C2-L004/C2"
+      },
+      {
+        "n": 3,
+        "utc": "2026-12-03T15:32:40.006Z",
+        "actor": "studente · desktop",
+        "action": "Creazione dello studente e richiesta di accesso nella sola modalità verifica",
+        "gestures": [
+          {
+            "type": "apertura",
+            "label": "Ingresso personale dal quaderno",
+            "ms": 4
+          },
+          {
+            "type": "immissione",
+            "label": "Email sintetica",
+            "ms": 21
+          },
+          {
+            "type": "immissione",
+            "label": "Password effimera",
+            "ms": 29
+          },
+          {
+            "type": "clic",
+            "label": "Crea account",
+            "ms": 50
+          },
+          {
+            "type": "apertura",
+            "label": "Accesso al percorso C2",
+            "ms": 5
+          },
+          {
+            "type": "scelta",
+            "label": "Materiali e incontri di verifica",
+            "ms": 11
+          },
+          {
+            "type": "clic",
+            "label": "Accetto il riepilogo di verifica",
+            "ms": 30
+          },
+          {
+            "type": "clic",
+            "label": "Crea ordine di verifica",
+            "ms": 37
+          }
+        ],
+        "waitMs": 1731,
+        "result": "osservato",
+        "durationMs": 2924,
+        "route": "#studio"
+      },
+      {
+        "n": 4,
+        "utc": "2026-12-03T15:32:42.931Z",
+        "actor": "tutor · desktop",
+        "action": "Il tutor accede al registro autore locale e conferma il movimento sintetico",
+        "gestures": [
+          {
+            "type": "apertura",
+            "label": "Ingresso personale dal quaderno",
+            "ms": 257
+          },
+          {
+            "type": "immissione",
+            "label": "Email sintetica",
+            "ms": 14
+          },
+          {
+            "type": "immissione",
+            "label": "Password effimera",
+            "ms": 90
+          },
+          {
+            "type": "clic",
+            "label": "Accedi",
+            "ms": 54
+          },
+          {
+            "type": "apertura",
+            "label": "Registro dei bonifici locale",
+            "ms": 12
+          },
+          {
+            "type": "immissione",
+            "label": "Importo di verifica di 1 euro",
+            "ms": 9
+          },
+          {
+            "type": "clic",
+            "label": "Ho verificato il movimento di prova",
+            "ms": 30
+          },
+          {
+            "type": "clic",
+            "label": "Conferma accredito di verifica",
+            "ms": 35
+          }
+        ],
+        "waitMs": 1549,
+        "result": "osservato",
+        "durationMs": 2134,
+        "route": "#amministrazione"
+      },
+      {
+        "n": 5,
+        "utc": "2026-12-03T15:32:45.065Z",
+        "actor": "studente · desktop",
+        "action": "Rilettura del diritto e del materiale nel quaderno accreditato",
+        "gestures": [
+          {
+            "type": "clic",
+            "label": "Aggiorna il quaderno",
+            "ms": 37
+          }
+        ],
+        "waitMs": 307,
+        "result": "osservato",
+        "durationMs": 955,
+        "route": "#studio"
+      },
+      {
+        "n": 6,
+        "utc": "2026-12-03T15:32:46.022Z",
+        "actor": "studente · desktop",
+        "action": "Dal corso alla prima lezione; il lettore segna L001 e L004 e apre il primo esempio",
+        "gestures": [
+          {
+            "type": "clic",
+            "label": "Fluidi dal quaderno",
+            "ms": 82
+          },
+          {
+            "type": "clic",
+            "label": "Lezioni",
+            "ms": 434
+          },
+          {
+            "type": "clic",
+            "label": "L001 dal sommario",
+            "ms": 256
+          },
+          {
+            "type": "clic",
+            "label": "Segna come letta",
+            "ms": 40
+          },
+          {
+            "type": "clic",
+            "label": "L004 dall’indice del modulo",
+            "ms": 30
+          },
+          {
+            "type": "clic",
+            "label": "Segna come letta",
+            "ms": 35
+          },
+          {
+            "type": "clic",
+            "label": "Segui un esempio",
+            "ms": 29
+          },
+          {
+            "type": "clic",
+            "label": "Segna come letta",
+            "ms": 40
+          }
+        ],
+        "waitMs": 1279,
+        "result": "osservato",
+        "durationMs": 2706,
+        "route": "#materiale/C2-E007/C2"
+      },
+      {
+        "n": 7,
+        "utc": "2026-12-03T15:32:48.726Z",
+        "actor": "studente · desktop",
+        "action": "Lo studente rende visibile il proprio errore nel quaderno del banco",
+        "gestures": [
+          {
+            "type": "clic",
+            "label": "Simulazioni 3D della lezione di E007",
+            "ms": 37
+          },
+          {
+            "type": "clic",
+            "label": "Condizioni di galleggiamento e immersione",
+            "ms": 40
+          },
+          {
+            "type": "clic",
+            "label": "Previsione Diminuisce",
+            "ms": 3788
+          },
+          {
+            "type": "clic",
+            "label": "Confronta con il banco",
+            "ms": 3186
+          },
+          {
+            "type": "clic",
+            "label": "Seconda misura",
+            "ms": 2969
+          },
+          {
+            "type": "clic",
+            "label": "Verifica sul banco",
+            "ms": 3275
+          },
+          {
+            "type": "immissione",
+            "label": "Percentuale immersa erroneamente scambiata con l’emersa",
+            "ms": 40
+          },
+          {
+            "type": "clic",
+            "label": "Verifica della risposta 20%",
+            "ms": 41
+          },
+          {
+            "type": "immissione",
+            "label": "Osservazione personale",
+            "ms": 23
+          },
+          {
+            "type": "clic",
+            "label": "Salva nel quaderno",
+            "ms": 94
+          }
+        ],
+        "waitMs": 576,
+        "result": "osservato",
+        "durationMs": 14379,
+        "route": "#banco/SIM-C2-L004-03/laboratori%2FC2%2FC2-L004"
+      },
+      {
+        "n": 8,
+        "utc": "2026-12-03T15:33:03.107Z",
+        "actor": "tutor · desktop",
+        "action": "Il tutor ritorna a figura e bilancio di forze e separa i due passaggi di E007",
+        "gestures": [
+          {
+            "type": "apertura",
+            "label": "Cerca nel catalogo",
+            "ms": 44
+          },
+          {
+            "type": "immissione",
+            "label": "ID assegnato C2-L004",
+            "ms": 21
+          },
+          {
+            "type": "invio",
+            "label": "Cerca C2-L004",
+            "ms": 24
+          },
+          {
+            "type": "clic",
+            "label": "Risultato C2-L004",
+            "ms": 40
+          },
+          {
+            "type": "clic",
+            "label": "Segui un esempio",
+            "ms": 39
+          },
+          {
+            "type": "clic",
+            "label": "Un passaggio alla volta",
+            "ms": 56
+          },
+          {
+            "type": "clic",
+            "label": "Passaggio successivo di E007",
+            "ms": 39
+          }
+        ],
+        "waitMs": 820,
+        "result": "osservato",
+        "durationMs": 1265,
+        "route": "#materiale/C2-E007/C2"
+      },
+      {
+        "n": 9,
+        "utc": "2026-12-03T15:33:04.370Z",
+        "actor": "tutor · desktop",
+        "action": "Il tutor cambia in diretta solo la densità del blocco da 800 a 900",
+        "gestures": [
+          {
+            "type": "clic",
+            "label": "Simulazioni 3D della lezione di E007",
+            "ms": 28
+          },
+          {
+            "type": "clic",
+            "label": "Condizioni di galleggiamento e immersione",
+            "ms": 55
+          },
+          {
+            "type": "clic",
+            "label": "Previsione Aumenta",
+            "ms": 3125
+          },
+          {
+            "type": "clic",
+            "label": "Confronta con il banco",
+            "ms": 3018
+          },
+          {
+            "type": "clic",
+            "label": "Seconda misura",
+            "ms": 3208
+          },
+          {
+            "type": "clic",
+            "label": "Tavola 2D",
+            "ms": 58
+          },
+          {
+            "type": "tasto",
+            "label": "Aumenta la densità di 50 kg/m³",
+            "ms": 16
+          },
+          {
+            "type": "tasto",
+            "label": "Aumenta la densità di 50 kg/m³",
+            "ms": 18
+          }
+        ],
+        "waitMs": 425,
+        "result": "osservato",
+        "durationMs": 10131,
+        "route": "#banco/SIM-C2-L004-03/laboratori%2FC2%2FC2-L004"
+      },
+      {
+        "n": 10,
+        "utc": "2026-12-03T15:33:14.504Z",
+        "actor": "tutor · desktop",
+        "action": "Il tutor salva la sua consegna e verifica il limite della condivisione nativa",
+        "gestures": [
+          {
+            "type": "apertura",
+            "label": "Risorse",
+            "ms": 6
+          },
+          {
+            "type": "clic",
+            "label": "Le mie raccolte",
+            "ms": 77
+          },
+          {
+            "type": "immissione",
+            "label": "Titolo della consegna",
+            "ms": 9
+          },
+          {
+            "type": "immissione",
+            "label": "Richiamo alla figura e consegna per il problema di uscita",
+            "ms": 11
+          },
+          {
+            "type": "clic",
+            "label": "Crea raccolta",
+            "ms": 39
+          },
+          {
+            "type": "clic",
+            "label": "Prova la condivisione del foglio con istruzioni",
+            "ms": 127
+          },
+          {
+            "type": "ricarica",
+            "label": "Ricarica la consegna privata",
+            "ms": 183
+          }
+        ],
+        "waitMs": 560,
+        "result": "osservato",
+        "durationMs": 1063,
+        "route": "#raccolta/[locale]"
+      },
+      {
+        "n": 11,
+        "utc": "2026-12-03T15:33:15.567Z",
+        "actor": "studente · desktop",
+        "action": "Il tutor indica il link del lettore e detta la consegna; lo studente ne conserva una copia nel proprio quaderno",
+        "gestures": [
+          {
+            "type": "apertura",
+            "label": "Collegamento E007 indicato dal tutor",
+            "ms": 5
+          },
+          {
+            "type": "clic",
+            "label": "Simulazioni 3D della lezione di E007",
+            "ms": 26
+          },
+          {
+            "type": "clic",
+            "label": "Condizioni di galleggiamento e immersione",
+            "ms": 35
+          },
+          {
+            "type": "clic",
+            "label": "Previsione Aumenta",
+            "ms": 32
+          },
+          {
+            "type": "clic",
+            "label": "Confronta con il banco",
+            "ms": 2469
+          },
+          {
+            "type": "clic",
+            "label": "Verifica e osservazione personale",
+            "ms": 2462
+          },
+          {
+            "type": "immissione",
+            "label": "Osservazione personale",
+            "ms": 8
+          },
+          {
+            "type": "clic",
+            "label": "Salva nel quaderno",
+            "ms": 44
+          },
+          {
+            "type": "apertura",
+            "label": "Cerca nel catalogo",
+            "ms": 3
+          },
+          {
+            "type": "immissione",
+            "label": "ID assegnato C2-E007",
+            "ms": 8
+          },
+          {
+            "type": "invio",
+            "label": "Cerca C2-E007",
+            "ms": 16
+          },
+          {
+            "type": "clic",
+            "label": "Risultato C2-E007",
+            "ms": 27
+          }
+        ],
+        "waitMs": 3548,
+        "result": "osservato",
+        "durationMs": 8754,
+        "route": "#materiale/C2-E007/C2"
+      },
+      {
+        "n": 12,
+        "utc": "2026-12-03T15:33:24.319Z",
+        "actor": "studente · desktop",
+        "action": "Lo studente esegue il problema di uscita e registra una correzione motivata",
+        "gestures": [
+          {
+            "type": "clic",
+            "label": "Simulazioni 3D della lezione di E007",
+            "ms": 35
+          },
+          {
+            "type": "clic",
+            "label": "Condizioni di galleggiamento e immersione",
+            "ms": 35
+          },
+          {
+            "type": "clic",
+            "label": "Previsione Aumenta",
+            "ms": 25
+          },
+          {
+            "type": "clic",
+            "label": "Confronta con il banco",
+            "ms": 2342
+          },
+          {
+            "type": "clic",
+            "label": "Seconda misura",
+            "ms": 2309
+          },
+          {
+            "type": "tasto",
+            "label": "Aumenta la densità di 50 kg/m³",
+            "ms": 2293
+          },
+          {
+            "type": "tasto",
+            "label": "Aumenta la densità di 50 kg/m³",
+            "ms": 2285
+          },
+          {
+            "type": "clic",
+            "label": "Verifica sul banco",
+            "ms": 2295
+          },
+          {
+            "type": "immissione",
+            "label": "Nuova risposta alla verifica a 800 kg/m³",
+            "ms": 8
+          },
+          {
+            "type": "clic",
+            "label": "Verifica della risposta 80%",
+            "ms": 41
+          },
+          {
+            "type": "immissione",
+            "label": "Osservazione personale",
+            "ms": 8
+          },
+          {
+            "type": "clic",
+            "label": "Salva nel quaderno",
+            "ms": 39
+          }
+        ],
+        "waitMs": 2409,
+        "result": "osservato",
+        "durationMs": 14228,
+        "route": "#banco/SIM-C2-L004-03/laboratori%2FC2%2FC2-L004"
+      },
+      {
+        "n": 13,
+        "utc": "2026-12-03T15:33:38.547Z",
+        "actor": "studente · desktop",
+        "action": "Riapertura delle osservazioni dopo ricarica completa del quaderno",
+        "gestures": [
+          {
+            "type": "clic",
+            "label": "Il mio studio",
+            "ms": 25
+          },
+          {
+            "type": "ricarica",
+            "label": "Ricarica completa del quaderno",
+            "ms": 88
+          },
+          {
+            "type": "clic",
+            "label": "Rileggi le tue osservazioni",
+            "ms": 44
+          },
+          {
+            "type": "clic",
+            "label": "Riapertura dalla lettura segnata v1",
+            "ms": 30
+          }
+        ],
+        "waitMs": 799,
+        "result": "osservato",
+        "durationMs": 1110,
+        "route": "#materiale/C2-E007"
+      },
+      {
+        "n": 14,
+        "utc": "2026-12-03T15:33:39.656Z",
+        "actor": "studente · secondo contesto",
+        "action": "Nuovo WebKit mobile vuoto, autenticazione indipendente e confronto delle ricevute",
+        "gestures": [
+          {
+            "type": "apertura",
+            "label": "Ingresso personale dal quaderno",
+            "ms": 646
+          },
+          {
+            "type": "immissione",
+            "label": "Email sintetica",
+            "ms": 192
+          },
+          {
+            "type": "immissione",
+            "label": "Password effimera",
+            "ms": 16
+          },
+          {
+            "type": "clic",
+            "label": "Accedi",
+            "ms": 73
+          },
+          {
+            "type": "clic",
+            "label": "Rileggi le tue osservazioni",
+            "ms": 48
+          },
+          {
+            "type": "clic",
+            "label": "Riapri E007 v1 da Letture segnate",
+            "ms": 57
+          },
+          {
+            "type": "clic",
+            "label": "Simulazioni 3D della lezione di E007",
+            "ms": 58
+          },
+          {
+            "type": "clic",
+            "label": "Condizioni di galleggiamento e immersione",
+            "ms": 81
+          },
+          {
+            "type": "clic",
+            "label": "Previsione Aumenta",
+            "ms": 265
+          },
+          {
+            "type": "clic",
+            "label": "Confronta con il banco",
+            "ms": 230
+          }
+        ],
+        "waitMs": 1540,
+        "result": "osservato",
+        "durationMs": 3995,
+        "route": "#banco/SIM-C2-L004-03/laboratori%2FC2%2FC2-L004"
+      },
+      {
+        "n": 15,
+        "utc": "2026-12-03T15:33:43.652Z",
+        "actor": "controllo · account senza C2",
+        "action": "Controllo di isolamento della consegna, del diritto C2 e delle note",
+        "gestures": [
+          {
+            "type": "apertura",
+            "label": "Ingresso personale dal quaderno",
+            "ms": 335
+          },
+          {
+            "type": "immissione",
+            "label": "Email sintetica",
+            "ms": 14
+          },
+          {
+            "type": "immissione",
+            "label": "Password effimera",
+            "ms": 108
+          },
+          {
+            "type": "clic",
+            "label": "Crea account",
+            "ms": 63
+          },
+          {
+            "type": "apertura",
+            "label": "Stesso collegamento E007 in un account estraneo",
+            "ms": 3
+          }
+        ],
+        "waitMs": 999,
+        "result": "osservato",
+        "durationMs": 2037,
+        "route": "#materiale/C2-E007/C2"
+      }
+    ],
+    "access": {
+      "visitatore": {
+        "C2-E001": {
+          "http": 200,
+          "v": 1,
+          "kind": "example"
+        },
+        "C2-L001": {
+          "http": 200,
+          "v": 1,
+          "kind": "lesson"
+        },
+        "C2-L004": {
+          "http": 403
+        },
+        "C2-E007": {
+          "http": 403
+        },
+        "SIM-C2-L004-03": {
+          "http": 403
+        }
+      },
+      "account_prima_diritto": {
+        "C2-E001": {
+          "http": 200,
+          "v": 1,
+          "kind": "example"
+        },
+        "C2-L001": {
+          "http": 200,
+          "v": 1,
+          "kind": "lesson"
+        },
+        "C2-L004": {
+          "http": 403
+        },
+        "C2-E007": {
+          "http": 403
+        },
+        "SIM-C2-L004-03": {
+          "http": 403
+        }
+      },
+      "ordine_ancora_in_attesa": {
+        "C2-E001": {
+          "http": 200,
+          "v": 1,
+          "kind": "example"
+        },
+        "C2-L001": {
+          "http": 200,
+          "v": 1,
+          "kind": "lesson"
+        },
+        "C2-L004": {
+          "http": 403
+        },
+        "C2-E007": {
+          "http": 403
+        },
+        "SIM-C2-L004-03": {
+          "http": 403
+        }
+      },
+      "studente_con_C2": {
+        "C2-E001": {
+          "http": 200,
+          "v": 1,
+          "kind": "example"
+        },
+        "C2-L001": {
+          "http": 200,
+          "v": 1,
+          "kind": "lesson"
+        },
+        "C2-L004": {
+          "http": 200,
+          "v": 1,
+          "kind": "lesson"
+        },
+        "C2-E007": {
+          "http": 200,
+          "v": 1,
+          "kind": "example"
+        },
+        "SIM-C2-L004-03": {
+          "http": 200,
+          "v": 2,
+          "kind": "experiment"
+        }
+      },
+      "nuovo_contesto_anonimo": {
+        "C2-E001": {
+          "http": 200,
+          "v": 1,
+          "kind": "example"
+        },
+        "C2-L001": {
+          "http": 200,
+          "v": 1,
+          "kind": "lesson"
+        },
+        "C2-L004": {
+          "http": 403
+        },
+        "C2-E007": {
+          "http": 403
+        },
+        "SIM-C2-L004-03": {
+          "http": 403
+        }
+      },
+      "altro_account": {
+        "C2-E001": {
+          "http": 200,
+          "v": 1,
+          "kind": "example"
+        },
+        "C2-L001": {
+          "http": 200,
+          "v": 1,
+          "kind": "lesson"
+        },
+        "C2-L004": {
+          "http": 403
+        },
+        "C2-E007": {
+          "http": 403
+        },
+        "SIM-C2-L004-03": {
+          "http": 403
+        }
+      }
+    },
+    "reopen": {
+      "savedDensity": 900,
+      "defaultAfterReopening": 250,
+      "display": "Densità del blocco\n250 kg/m³\nFrazione immersa in equilibrio\n25 %\nVariazione dal riferimento\n0 %",
+      "observationsAfter": 3
+    },
+    "physics": [
+      {
+        "actor": "studente · desktop",
+        "densityKgM3": 800,
+        "display": "Densità del blocco\n800 kg/m³\nFrazione immersa in equilibrio\n80 %\nVariazione dal riferimento\n55 %",
+        "totalCm3": 450,
+        "calculatedImmersedCm3": 360,
+        "calculatedEmergedCm3": 90
+      },
+      {
+        "actor": "tutor · desktop",
+        "densityKgM3": 800,
+        "display": "Densità del blocco\n800 kg/m³\nFrazione immersa in equilibrio\n80 %\nVariazione dal riferimento\n55 %",
+        "totalCm3": 450,
+        "calculatedImmersedCm3": 360,
+        "calculatedEmergedCm3": 90
+      },
+      {
+        "actor": "tutor · desktop",
+        "densityKgM3": 900,
+        "display": "Densità del blocco\n900 kg/m³\nFrazione immersa in equilibrio\n90 %\nVariazione dal riferimento\n65 %",
+        "totalCm3": 450,
+        "calculatedImmersedCm3": 405,
+        "calculatedEmergedCm3": 45
+      },
+      {
+        "actor": "studente · desktop",
+        "densityKgM3": 800,
+        "display": "Densità del blocco\n800 kg/m³\nFrazione immersa in equilibrio\n80 %\nVariazione dal riferimento\n55 %",
+        "totalCm3": 450,
+        "calculatedImmersedCm3": 360,
+        "calculatedEmergedCm3": 90
+      },
+      {
+        "actor": "studente · desktop",
+        "densityKgM3": 900,
+        "display": "Densità del blocco\n900 kg/m³\nFrazione immersa in equilibrio\n90 %\nVariazione dal riferimento\n65 %",
+        "totalCm3": 450,
+        "calculatedImmersedCm3": 405,
+        "calculatedEmergedCm3": 45
+      }
+    ],
+    "verdict": "Completato nella fixture",
+    "erroriPagina": [],
+    "motori": {
+      "desktop": {
+        "name": "Chromium",
+        "version": "148.0.7778.96",
+        "viewport": "1366 × 900"
+      },
+      "secondo": {
+        "name": "WebKit",
+        "version": "26.4",
+        "viewport": "390 × 844",
+        "emulation": "viewport touch, nuovo archivio browser"
+      }
+    },
+    "iniziata": "2026-12-03T15:32:19.390Z",
+    "finita": "2026-12-03T15:33:45.793Z"
+  },
+  "mcp": {
+    "outcome": "PASS",
+    "head": "62d2c03791b9bfa782383f2d3f9b5d421749b690",
+    "sdk": "1.32.2",
+    "browser": "148.0.7778.96",
+    "snapshotSource": "fresh SQLite, published rows of bundled seed via canonical editorial_library",
+    "snapshotCourse": "C2",
+    "lessons": 10,
+    "protocolServer": {
+      "name": "officina-editoriale",
+      "version": "1.0.0"
+    },
+    "query": "Poiseuille",
+    "firstResult": "C2-L008",
+    "edition": 1,
+    "toolNames": [
+      "search",
+      "read"
+    ],
+    "denied": {
+      "outsidePublishedLesson": "C1-L001",
+      "outsideRead": "tool error",
+      "propose": -32602,
+      "write": -32602
+    },
+    "browserChecks": {
+      "route": "/#materiale/C2-L008/C2",
+      "beforeGrant": 403,
+      "afterGrant": 200,
+      "idEqual": true,
+      "editionEqual": true,
+      "titleEqual": true,
+      "readerPassageEqual": true,
+      "passageIndex": 0,
+      "readVersion": null,
+      "mutatingRequests": 0
+    },
+    "unchanged": {
+      "snapshot": true,
+      "databaseAfterMcp": true,
+      "databaseAfterReader": true
+    },
+    "limits": [
+      "stdio client SDK on loopback fixture, no desktop/cloud MCP host or provider",
+      "static export, no live publication, entitlement or revocation propagation",
+      "browser session is independently authenticated and granted C2 in fixture",
+      "passage compared with visible reader text, no reading or pedagogical timing claim"
+    ]
+  },
+  "didattica": {
+    "casi": 12,
+    "controesempiRientro": [
+      "anonimo",
+      "quadernoVuoto",
+      "ultimaLetturaDiversaDalCompito"
+    ],
+    "controproveTotali": 7,
+    "esercitazione": [
+      {
+        "tipo": "senzaAiuto",
+        "id": "C2-Q036",
+        "versione": 1,
+        "feedbackPrima": 0,
+        "aiuti": 0,
+        "assistito": false,
+        "corretto": true,
+        "chiaveDopo": 13,
+        "competenzeStorico": {
+          "C2-L004": {
+            "aided": 0,
+            "due": 1796571191,
+            "families": 1,
+            "good": 1,
+            "last": 1796311991,
+            "state": "prima evidenza",
+            "wrong": 0
+          }
+        }
+      },
+      {
+        "tipo": "conIndizio",
+        "id": "C2-Q036",
+        "versione": 1,
+        "feedbackPrima": 0,
+        "aiuti": 1,
+        "assistito": true,
+        "corretto": true,
+        "chiaveDopo": 13,
+        "competenzeStorico": {
+          "C2-L004": {
+            "aided": 1,
+            "due": 1796398393,
+            "families": 0,
+            "good": 0,
+            "last": 1796311993,
+            "state": "da esplorare",
+            "wrong": 0
+          }
+        }
+      },
+      {
+        "tipo": "svolgimentoRichiesto",
+        "id": "C2-Q036",
+        "versione": 1,
+        "feedbackPrima": 0,
+        "aiuti": 0,
+        "assistito": true,
+        "corretto": null,
+        "chiaveDopo": 13,
+        "competenzeStorico": {}
+      },
+      {
+        "tipo": "esameInCorso",
+        "quesiti": 31,
+        "feedbackPrima": 0,
+        "azioneMostraSoluzionePrimaDellaConsegna": 400,
+        "competenze": 0
+      }
+    ]
+  },
+  "impronteRicevuteIntegrali": {
+    "mcp.json": "c250209699d763c5c93e2e9143f3985da9b2ece29aeecd825b1a0582f41c9c51",
+    "lettore.json": "0b53250abfbd45ba957ed916ce48ceda4b1d358d72a5afe4a9e40fe65a0a0e94",
+    "lezione/ricevuta.json": "05f4af8d574cc84dee0f04f25045facc81a47168696520779377351deb124f9b"
+  }
+}
