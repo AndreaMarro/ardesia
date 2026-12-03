@@ -72,6 +72,7 @@ jobs:
           xvfb-run -a node tests/browser-recupero-campo.mjs
           xvfb-run -a node tests/browser-catalogo.mjs
           xvfb-run -a node tests/browser-diario.mjs
+          xvfb-run -a node tests/browser-ritmo.mjs
           xvfb-run -a node tests/browser-lettore.mjs
           xvfb-run -a node tests/browser-edizione-c4.mjs
           xvfb-run -a node tests/browser-edizioni.mjs

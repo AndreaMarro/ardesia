@@ -73,14 +73,31 @@ class Handler(PhysicsHandler):
         personal_write = post and (
             (parts[:3] == ["api", "v1", "disciplines"] and parts[-1] in ("events", "context"))
             or (parts[:3] == ["api", "v1", "resource-cases"] and parts[3:] != ["validate"])
-            or parts == ["api", "orders"])
+            or parts in (["api", "orders"], ["api", "read"]))
         scope = self.headers.get("X-Officina-Session") if personal_write else None
         if reviewed_order or scope is not None:
             store.need_user(user)
             store.require(scope and hmac.compare_digest(scope.encode(), draft_scope(token).encode()),
                           "L’accesso è cambiato. Riapri la pagina prima di salvare.", 409)
+        if post and parts == ["api", "read"] and "version" in data:
+            # The Core checks access and selects the live edition inside this transaction.
+            # A mismatch rolls back its write, retaining any previous reading receipt.
+            result = super().route(db, user, parts, data, post, token)
+            saved = db.execute("SELECT v FROM reads WHERE user=? AND id=?", (user["id"], data["id"])).fetchone()
+            store.require(type(data["version"]) is int and saved[0] == data["version"],
+                          "L’edizione è cambiata. Riapri il materiale prima di segnare la lettura.", 409)
+            return result
         if parts[:3] == ["api", "v1", "resource-cases"]:
             return resource_cases.route(db, user, parts[3:], data, post)
+        if not post and parts == ["figures", "C1-aree.svg"] and urlparse(self.path).query == "lettura=grande":
+            # Ask the Core for the authorised original before changing the typography.
+            raw, mime, headers = super().route(db, user, parts, data, post, token)
+            labels = b"""<style>
+              text { font-size: 29px }
+              text:nth-of-type(2) { transform: translateX(108px) }
+              text[text-anchor="middle"] { transform: translateY(14px) }
+            </style>"""
+            return raw.replace(b"</svg>", labels + b"</svg>"), mime, headers
         if parts[:3] == ["api", "v1", "disciplines"]:
             local = os.environ.get("ASTRA_HOSTED") != "1" and self.server.server_address[0] in ("127.0.0.1", "::1")
             return study.route(db, user, parts[3:], data, post, local)

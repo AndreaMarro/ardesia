@@ -47,9 +47,22 @@ _READER_LABS = (
       'laboratori/' + course + '/' + lessonId) + '</div>' : '';"""),
     ("${lab ? listLine(lab.title, 'lab/' + lab.id + '/' + course, 'Laboratorio') : ''}", "${labLinks}"),
 )
+_READER_BRIEF = (
+    ("async function material(id, course) {", "async function material(id, course, view) {\n  const readingSession = state.draftSession;"),
+    ("    await api('/read', { id });",
+     "    await api('/read', { id, version: r.version }, {'X-Officina-Session': readingSession || ''});\n"
+     "    if (!reading.isConnected || state.draftSession !== readingSession) return;"),
+    ("    toast('Lettura salvata nel tuo quaderno.');",
+     "    toast('Lettura di ' + r.id + ' v' + r.version + ' salvata nel quaderno.');"),
+    ("  if (r.kind === 'lesson') lessonBenches(reading, r);",
+     "  if (presentExample(reading, r, data, view)) return;\n  if (r.kind === 'lesson') lessonBenches(reading, r);"),
+    ("const authorPage = async (parts)",
+     "import { presentExample } from '/multidiscipline/js/lettura-breve.js';\nconst authorPage = async (parts)"),
+)
 _PHYSICS_HOST = (
     _COURSE_OFFER,
     *_READER_LABS,
+    *_READER_BRIEF,
     ("  const originRoute = main.querySelector",
      "  if (page === 'acquisto' || (page === 'studio' && !parts.length && state.mode === 'reale')) {\n"
      "    location.replace('/' + location.hash);\n    return;\n  }\n  const originRoute = main.querySelector"),
@@ -57,6 +70,7 @@ _PHYSICS_HOST = (
 _APP = (
     _COURSE_OFFER,
     *_READER_LABS,
+    *_READER_BRIEF,
     ("  const originRoute = main.querySelector",
      "  const returningToQuestion = await beginRecoveryNavigation();\n"
      "  if (here !== location.hash.slice(1)) return;\n  const originRoute = main.querySelector"),
@@ -119,6 +133,12 @@ _PRACTICE = (
      "      replaceStudyRoute('prova/' + encodeURIComponent(id) + '/' + idx);"),
 )
 _ACCOUNT = (
+    ("const studioCrumb = ()", "import { savedReading } from '/multidiscipline/js/lettura-breve.js';\nconst studioCrumb = ()"),
+    ("""              listLine(
+                index.get(r.id)?.title || r.id,
+                'materiale/' + r.id,
+                'v' + r.v + ' · ' + date(r.stamp),
+              ),""", "              savedReading(r, index.get(r.id), complete),"),
     ("export async function checkout(id) {", "export async function checkout(id) {\n  const checkoutSession = state.draftSession;"),
     ("const mock = state.mode === 'verifica'", "const mock = data.mode === 'verifica'"),
     ("{ course: id, offer: f.get('offer'), accepted: f.has('accepted') }",
@@ -157,6 +177,16 @@ _SHARED = {
          "import { installFormulaKeyboardFocus } from '/multidiscipline/js/formule-focus.js';\n\n"
          "export const main = document.querySelector('main');\n"
          "if (main) installFormulaKeyboardFocus(main);"),
+        ('''      if (b.type === 'figure')
+        return `<figure class="figure"><img loading="lazy" src="${esc(assetPath(b.src))}" alt="${text}"><figcaption>${text}</figcaption></figure>`;''',
+         '''      if (b.type === 'figure') {
+        const src = esc(assetPath(b.src));
+        const image = `<img loading="lazy" src="${src}" alt="${text}">`;
+        const drawing = src === '/figures/C1-aree.svg'
+          ? `<picture><source media="(max-width: 700px)" srcset="${src}?lettura=grande">${image}</picture>`
+          : image;
+        return `<figure class="figure">${drawing}<figcaption>${text}</figcaption></figure>`;
+      }'''),
     ),
     "style.css": (
         (".math .katex-display { margin: .52em 0; }",
@@ -174,24 +204,59 @@ _SHARED = {
         show(index);
     },
   };"""),
-        ("    installaPassaggi(container, record);", "    const controls = installaPassaggi(container, record);"),
+        ("export function installaPassaggi(container, record, onChange = () => {})",
+         "export function installaPassaggi(container, record, onChange = () => {}, onStep = () => {})"),
+        ("    show(current - 1);", "    show(current - 1);\n    onStep(current);"),
+        ("    show(current + 1);", "    show(current + 1);\n    onStep(current);"),
+        ("    if ((mode === 'steps') === !bar.hidden) return;",
+         "    if ((mode === 'steps') === !bar.hidden) return;\n    focus ||= tools.contains(document.activeElement);"),
+        ("export async function lettorePersonale(container, record) {",
+         "import { prepareReading } from '/multidiscipline/js/ritmo-lettura.js';\n\n"
+         "export async function lettorePersonale(container, record) {\n"
+         "  if (!container?.isConnected) return;\n"
+         "  const reading = prepareReading(container, record, installaPassaggi);"),
+        ("    installaPassaggi(container, record);",
+         "    const controls = reading ? reading.controls : installaPassaggi(container, record);"),
         ("    container.prepend(notice);\n    return;", "    container.prepend(notice);\n    return controls;"),
         ("  if (container?.isConnected) reader.installReader(container, record);",
-         "  if (container?.isConnected) return reader.installReader(container, record);"),
+         "  if (container?.isConnected) return reader.installReader(container, record, reading);"),
     ),
     "js/preferenze-lettura.js": (
-        ("  function apply(next) {", "  function apply(next, keepPosition = false) {"),
-        ("    if (controls) controls.setMode(next.pace);", "    if (controls && !keepPosition) controls.setMode(next.pace);"),
-        ("  writes.then(() => { if (scope && !serial && active()) apply(profile()); });",
-         """  let restoredPosition = false;
-  writes.then(() => { if (scope && !serial && active()) apply(profile(), restoredPosition); });
-  if (controls) return {
-    readingPosition: controls.readingPosition,
-    restoreReadingPosition(position) {
-      restoredPosition = true;
-      controls.restoreReadingPosition(position);
-    },
-  };"""),
+        ("let writes = Promise.resolve();\n", ""),
+        ("installReader(container, record)", "installReader(container, record, reading)"),
+        ("  let serial = 0;\n", ""),
+        ("  const controls = installaPassaggi(", "  const controls = reading ? reading.controls : installaPassaggi("),
+        ("    if (controls) controls.setMode(next.pace);", "    if (controls && !reading) controls.setMode(next.pace);"),
+        ("    const version = ++serial;\n", ""),
+        ("    suspended = false;\n    apply(profile());", "    suspended = false;\n    if (!reading) apply(profile());"),
+        ("""    if (!reset) apply({...selected, ...changes});
+    message.textContent = 'Salvataggio in corso…';
+    // Serialize this browser’s gestures. The server merges only changed fields across devices.
+    writes = writes.then(async () => {
+      const next = await api('/v1/me/reading-preferences', changes, {'X-Officina-Session':scope});
+      if (state.draftSession !== scope) return;
+      state.readingPreferences = next;
+      if (version === serial && active()) {
+        apply(next);
+        message.textContent = reset ? 'Preferenze ripristinate.' : 'Preferenza salvata nel quaderno.';
+      }
+    }).catch(error => {
+      if (version === serial && active()) {
+        apply(profile());
+        message.textContent = 'Preferenza non salvata. ' + error.message;
+      }
+    });""", "    reading.save(changes);"),
+        ("  apply(selected);\n  writes.then(() => { if (scope && !serial && active()) apply(profile()); });",
+         """  if (reading) {
+    panel.after(message);
+    reading.bind((value, note) => {
+      apply(value);
+      if (note !== undefined) message.textContent = note;
+    });
+    return reading.controls && reading;
+  }
+  apply(selected);
+  return controls;"""),
     ),
 }
 SHARED_ASSETS = tuple(_SHARED)
@@ -199,6 +264,14 @@ SHARED_ASSETS = tuple(_SHARED)
 # Preserve relative imports and the signed model. Only the displayed difference uses points.
 _HOST_MODULES = {
     "js/app.js": _PHYSICS_HOST,
+    "js/recupero/campo.js": (
+        ("export function montaRecupero(", "import { revealDrawing } from '/multidiscipline/js/figure-lettura.js';\n\nexport function montaRecupero("),
+        ("get('#campo-titolo-pista').focus();", "revealDrawing(get('#campo-titolo-pista'), get('.campo-quadro'));"),
+        ("button.onclick = () => choose(button.dataset.vista);", """button.onclick = () => {
+      choose(button.dataset.vista);
+      if (button.dataset.vista === 'pista') revealDrawing(button, get('.campo-quadro'));
+    };"""),
+    ),
     "js/banchi/voci/esperimento.js": (
         ("          stabile(s.y - y0),\n          m.unit === '1' ? '' : m.unit,",
          "          stabile(s.y - y0),\n          m.unit === '%' ? 'punti percentuali' : (m.unit === '1' ? '' : m.unit),"),
@@ -235,6 +308,8 @@ def physics_host_asset(name):
 def compose_asset(name: str) -> bytes:
     """Read the current legacy sources, apply each named hook exactly once, and leave the sources intact."""
     source = _apply_hooks(name, _SHARED[name] if name in _SHARED else _CHANGES[name])
+    if name == "style.css":
+        source += "\n" + (Path(__file__).parent / "static" / "impaginazione-lettore.css").read_text(encoding="utf-8")
     if name.endswith(".js"):
         source = _SHARED_IMPORT.sub(_resolve_import, source)
     if name == "js/app.js":
@@ -253,8 +328,8 @@ def compose_asset(name: str) -> bytes:
 # Only these browser assets are accessible on HTTP and included in the static hosting output.
 FILES = ("discipline.css", "risorse.css", "js/discipline-ingresso.js", "js/discipline.js", "js/discipline-grafici.js",
          "js/discipline-pratica.js", "js/discipline-esame.js", "js/risorse.js", "js/risorse-stato.js", "js/risorse-contesto.js",
-         "js/risorse-usabilita.js", "js/commerce-promise.js", "js/lettore-indice.js", "js/recupero-rientro.js",
-         "js/formule-focus.js")
+         "js/lettura-breve.js", "js/risorse-usabilita.js", "js/commerce-promise.js", "js/lettore-indice.js", "js/recupero-rientro.js",
+         "js/formule-focus.js", "js/ritmo-lettura.js", "js/figure-lettura.js")
 PUBLIC_ASSETS = (*_CHANGES, *FILES, "js/risorse-banco.js")
 
 

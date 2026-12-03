@@ -93,3 +93,9 @@ Concentrazione, stampa, link editoriali e contesto del caso restano esistenti.
 [review distinta](../evidence/reader-index-20261202/independent-review.md)
 sono prove di questo incremento; le verifiche storiche sopra conservano
 le proprie SHA e i propri limiti.
+
+## Ritmo tra corso e raccolta C6
+
+La preferenza del quaderno viene confermata dal Core. Durante un cambio di pagina i gesti ancora in attesa appartengono alla sessione che li ha inviati. I due ingressi serviti, CRIC e Fisica, preparano i passaggi prima del modulo facoltativo di ascolto. Il cursore di navigazione identifica materiale ed edizione e permette di ricaricare il passaggio scelto nella stessa scheda. La lettura registrata richiede il comando «Segna come letta».
+
+Il [test sul POST trattenuto](../../tests/browser-ritmo.mjs) trattiene la risposta HTTP dopo il salvataggio, apre C1-E018 da C6 e la consegna dopo il primo rendering. La [controprova e il dossier F4](https://github.com/AndreaMarro/ardesia/tree/docs/cric-launch-radar-20261202/officina-di-fisica/docs/evidence/launch-20261203/fase-4) coprono anche respinta, scadenza, cambio di quaderno e revoca. [Coordinamento #367](https://github.com/AndreaMarro/ardesia/issues/367)
