@@ -195,7 +195,16 @@ _SHARED = {
     ),
 }
 SHARED_ASSETS = tuple(_SHARED)
-PHYSICS_HOST_ASSETS = (*SHARED_ASSETS, "js/app.js")
+# Both bench entry points load the experiment module at its original nested URL.
+# Preserve relative imports and the signed model. Only the displayed difference uses points.
+_HOST_MODULES = {
+    "js/app.js": _PHYSICS_HOST,
+    "js/banchi/voci/esperimento.js": (
+        ("          stabile(s.y - y0),\n          m.unit === '1' ? '' : m.unit,",
+         "          stabile(s.y - y0),\n          m.unit === '%' ? 'punti percentuali' : (m.unit === '1' ? '' : m.unit),"),
+    ),
+}
+PHYSICS_HOST_ASSETS = (*SHARED_ASSETS, *_HOST_MODULES)
 
 
 def _resolve_import(match):
@@ -217,8 +226,8 @@ def _apply_hooks(name, changes):
 @lru_cache(maxsize=len(PHYSICS_HOST_ASSETS))
 def physics_host_asset(name):
     """Keep the original reader and practice client, with commerce handled by the composed host."""
-    if name == "js/app.js":
-        return _apply_hooks(name, _PHYSICS_HOST).encode("utf-8")
+    if name in _HOST_MODULES:
+        return _apply_hooks(name, _HOST_MODULES[name]).encode("utf-8")
     return compose_asset(name)
 
 
