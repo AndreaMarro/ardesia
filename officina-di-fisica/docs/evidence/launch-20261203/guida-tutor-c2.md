@@ -2,6 +2,8 @@
 
 Questa traccia di erogazione usa i materiali C2 già presenti nel catalogo. Il docente può svolgere ogni attività alla lavagna, con carta e penna o sul banco CRIC. Ogni incontro lascia allo studente un problema da riaprire nel quaderno. La coorte, le date e la vendita sono proposte in attesa di conferma. [Scheda commerciale](https://github.com/AndreaMarro/ardesia/blob/0f8c53f3310efbb95975b8bc97eaa945c3430ab6/officina-di-fisica/docs/COMMERCIAL-READINESS-20261202.md)
 
+[Guida stampabile per il tutor, una pagina per incontro](guida-tutor-c2-stampa.pdf)
+
 ## 1 · Dalla misura al galleggiamento
 
 **Obiettivo.** Distinguere le grandezze riferite al recipiente, al campione e al fluido spostato.
@@ -55,6 +57,17 @@ La lezione è erogabile con la v1. La spiegazione illustrata in nove passaggi ha
 | 85–90 | Ogni partecipante registra nel proprio quaderno il passaggio da riprendere. Usare un problema successivo svolto in autonomia per osservare il recupero. Le sole aperture del materiale misurano la consultazione. |
 
 I risultati numerici si ricavano dai problemi identificati sopra. Le scelte di tempo, gli esercizi di uscita e la conduzione della lezione sono proposte per il tutor. [Inventario e accessi](offerta-catalogo.json) · [Confronto HTTPS del testo di lezioni ed esempi](edizioni-c2-https.json)
+
+## Pagine da aprire durante gli incontri
+
+Nel corso C2, aprire la **Dispensa** (23 pagine) oppure gli **Esercizi** (51 pagine). Questi riferimenti sono numeri di pagina del PDF scaricato con il diritto al corso. Il quesito della pompa è il n. 31 nella sequenza stampata e conserva l’identificativo C2-Q071. [Impronte e posizioni verificate nei due file](pagine-c2.json)
+
+| Incontro | Dispensa | Esercizi |
+|---|---|---|
+| 1 · Densità e galleggiamento | p. 1 L001, p. 2 E001, p. 7 L004, p. 8 E007 | — |
+| 2 · Portata e velocità | p. 9 L005 ed E009, p. 10 E010 | — |
+| 3 · Il raggio cambia | p. 15 L008, p. 17 E015 | p. 14 Q071 da proporre, p. 42 svolgimento da aprire dopo la risposta |
+| 4 · Serie e parallelo | p. 18 L009, p. 19 E017, p. 20 E018 | — |
 
 ## Corrispondenza con il syllabus 2026/27
 

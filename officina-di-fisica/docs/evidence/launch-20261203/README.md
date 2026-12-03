@@ -38,3 +38,5 @@ Per il ritorno C6, impostare `CRIC_HTTPS_PACKAGE` alla directory `officina-di-fi
 La [candidata finale di PR](candidata-finale-pr373/README.md) include la sincronizzazione del focus quando si passa dalla lettura guidata a «Mostra tutto». Il gate precedente e il risultato indipendente sullo stesso esempio restano consultabili. La verifica del push canonico, quando conclusa, è riferita alla SHA di merge.
 
 Il primo merge ordinario è `6218d12380ab2e7c8df943f9b8f2f7b957780e7d`. I 29 contesti Actions correnti erano verdi. Il collaudo WebKit C1 è passato dopo il timeout durante l’installazione. Sul push i cinque profili HTTPS hanno osservato la demo `5d1dc8d` prima di aprire il quaderno. La verifica del prodotto e del corpus su questo push segue nelle ricevute terminali. [Merge #372](ci/merge-372.json) · [CI della PR](ci/pr-372-terminale.json) · [Tentativi WebKit](ci/pr-372-webkit-tentativi.json) · [Cinque profili pubblici](ci/https-push-372.json)
+
+Il [raccordo biblioteca MCP → lettore C2](mcp-c2/README.md) verifica l’esperimento proposto a dicembre con l’SDK ufficiale e una sessione studente distinta.

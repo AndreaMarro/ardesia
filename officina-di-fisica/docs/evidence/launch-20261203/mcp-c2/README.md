@@ -1,0 +1,7 @@
+# Dalla biblioteca del tutor alla lezione sui capillari
+
+Un tutor ha interrogato uno snapshot locale delle dieci lezioni C2 pubblicate nel seed, attraverso il client MCP SDK ufficiale 1.32.2 e la CLI editoriale esistente. «Poiseuille» restituisce come primo risultato C2-L008 v1. Nel lettore CRIC, con una sessione studente autorizzata separatamente, coincidono identificativo, versione, titolo e primo passaggio visibile. Prima del diritto C2 il servizio risponde 403, dopo l’assegnazione nella fixture risponde 200. [Ricevuta indipendente sulla candidata](candidata-pr373.json)
+
+Lo snapshot è esportato per C2. La lezione C1-L001, presente nel catalogo sorgente, rimane fuori dal perimetro esportato. Il client può usare solo `search` e `read`. Le chiamate di proposta e scrittura sono rifiutate. I digest del contenuto logico completo del database e del file esportato restano identici durante l’uso MCP. Anche l’apertura del lettore lascia invariato il quaderno. Ogni aggiornamento della biblioteca richiede una nuova esportazione. La prova riguarda il client SDK locale su stdio e un browser autentico. Nessun provider generativo è stato coinvolto. [Esperimento proposto il 2 dicembre](../../launch-followthrough-20261202/current-interop/README.md)
+
+Per ripeterla, eseguire il [runner](raccordo.mjs) con Node passando nell’ordine la directory del package di prodotto, la SHA completa del checkout pulito e il file JSON di destinazione. Il runner usa le dipendenze SDK e Playwright del package e crea un archivio temporaneo privato.
