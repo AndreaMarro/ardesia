@@ -293,9 +293,9 @@ async function material(id, course) {
         `<a class="${o.id === r.skill ? 'current' : ''}" ${o.id === r.skill ? 'aria-current="location"' : ''} href="#materiale/${esc(o.id)}/${esc(course)}">${esc(o.title)}</a>`,
     )
     .join('');
-  // C6 also lists the component courses. Use the record's lesson for relevance and keep the reader's course for navigation.
+  // C6 can reuse a lesson from another course. The skill identifies it within the current catalog.
   const lessonId = r.kind === 'lesson' ? r.id : r.skill;
-  const lessonItems = data.items.filter((item) => lessonId && item.skill === lessonId && item.course === r.course);
+  const lessonItems = data.items.filter((item) => item.skill && item.skill === lessonId);
   const labLinks = lessonItems.filter((item) => item.kind === 'lab')
     .map((item) => listLine(item.title, 'lab/' + item.id + '/' + course, 'Laboratorio')).join('');
   const experimentCount = lessonItems.filter((item) => item.kind === 'experiment').length;
