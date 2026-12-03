@@ -33,7 +33,8 @@ export function savedReading(read, current, completeCourse) {
 export function presentExample(reading, item, catalog, view) {
   if (!['lesson', 'example'].includes(item.kind)) return;
   const article = reading.closest('.reader');
-  article.querySelector('.meta').append(' · v' + item.version);
+  const meta = article.querySelector('.meta');
+  meta.append(' · v' + item.version);
   const selected = selection(item);
   const requested = /^breve-v([1-9]\d*)$/.exec(view || '')?.[1];
   if (!selected && !requested) return;
@@ -44,7 +45,6 @@ export function presentExample(reading, item, catalog, view) {
   }
   if (requested && (requested !== String(item.version) || !selected)) {
     const title = article.querySelector('h1');
-    const meta = article.querySelector('.meta');
     const notice = document.createElement('p');
     notice.className = 'notice';
     notice.setAttribute('role', 'status');
@@ -58,7 +58,11 @@ export function presentExample(reading, item, catalog, view) {
   }
   if (item.id === 'C2-E007' && item.version === 1) installFigureReturn(reading);
   if (!requested) {
-    reading.insertAdjacentHTML('beforebegin', `<p class="lettura-breve-invito"><a href="${esc(shortRoute(item, catalog.course.id))}">Leggi in breve</a></p>`);
+    const header = document.createElement('div');
+    header.className = 'lettura-breve-testata';
+    meta.before(header);
+    header.append(meta);
+    header.insertAdjacentHTML('beforeend', `<a class="lettura-breve-invito" href="${esc(shortRoute(item, catalog.course.id))}">Leggi in breve</a>`);
     return;
   }
   const section = document.createElement('section');

@@ -20,7 +20,7 @@
     --muted: #303030;
   }
 
-  .reader:has(.lettura-contenuto) > :is(.line-link, .lettura-breve-invito) { display: none; }
+  .reader:has(.lettura-contenuto) > .line-link, .reader .lettura-breve-invito { display: none; }
   .reader:has(.lettura-contenuto) > h1 { font-size: 23pt; margin: 2mm 0 4mm; }
   .reader .exercise-prompt { font-size: 13pt; margin: 2mm 0 4mm; }
   .reader .copy p { font: 11.5pt/1.4 var(--serif); margin: 2.5mm 0; }
