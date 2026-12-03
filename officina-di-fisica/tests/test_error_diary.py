@@ -8,6 +8,8 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class DiaryEvidence(unittest.TestCase):
+    # La distinzione fra famiglie richiede anche il confronto didattico dei problemi.
+    # https://github.com/AndreaMarro/ardesia/blob/docs/cric-launch-radar-20261202/officina-di-fisica/docs/RESEARCH-RADAR-20261202.md
     def test_transfer_and_due_need_independent_observations(self):
         def event(seq, stamp, family, correct=True, aided=False):
             return dict(seq=seq, stamp=stamp, family=family, correct=correct, aided=aided)
