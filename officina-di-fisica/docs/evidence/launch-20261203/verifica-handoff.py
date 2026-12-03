@@ -142,9 +142,25 @@ def verify_research(directory):
               f"Impronta del confronto visivo diversa: {item['nome']}")
     check(len(variants["compiti"]) == 3 and len(variants["layout"]) == 9 and not variants["errori"],
           "Tre direzioni visive incomplete")
-    if directory + "/review/canone-integrato.json" in files:
-        replay = evidence("review/canone-integrato.json")
-        with ZipFile(io.BytesIO(artifact(directory, "review/ripetizione-canone.zip"))) as archive:
+    replay_path = "review/canone-integrato.json"
+    archive_path = "review/ripetizione-canone.zip"
+    replay_files = {replay_path, archive_path}
+    summary = page(directory + "/README.md")
+    linked = {name for name in replay_files if f"]({name})" in summary}
+    archived = {name for name in replay_files if directory + "/" + name in files}
+    check(linked == archived and (not archived or archived == replay_files),
+          "Rinvii, ricevuta e archivio del replay sul canone non corrispondono")
+    if archived:
+        replay = evidence(replay_path)
+        check(re.fullmatch(r"[0-9a-f]{40}", replay["canoneProdotto"])
+              and replay["canoneProdotto"] == replay["mcp"]["head"],
+              "Ref della prova finale di prodotto assente o diversa dal client MCP")
+        check(len(replay["lezione"]["passi"]) == 15 and not replay["lezione"]["erroriPagina"]
+              and replay["didattica"]["casi"] == len(comparisons) and replay["didattica"]["controproveTotali"] == 7
+              and len(replay["sha256ASTIdentici"]) == 2
+              and replay["profiloScientifico"] == evidence("review/impronta-rinvii.json")["profiloDopoLoSpostamento"],
+              "Riesecuzione sul prodotto integrato incompleta")
+        with ZipFile(io.BytesIO(artifact(directory, archive_path))) as archive:
             digests = dict(replay["impronteRicevuteIntegrali"])
             lesson = json.loads(archive.read("lezione/ricevuta.json"))
             check(lesson["product"]["sha"] == replay["canoneProdotto"] and len(lesson["screenshots"]) == 4,
@@ -156,13 +172,6 @@ def verify_research(directory):
             for name, digest in digests.items():
                 check(hashlib.sha256(archive.read(name)).hexdigest() == digest,
                       f"Impronta errata nella ripetizione sul canone: {name}")
-    canonical = evidence("review/canone-integrato.json")
-    check(re.fullmatch(r"[0-9a-f]{40}", canonical["canoneProdotto"]) and canonical["canoneProdotto"] == canonical["mcp"]["head"],
-          "Ref della prova finale di prodotto assente o diversa dal client MCP")
-    check(len(canonical["lezione"]["passi"]) == 15 and not canonical["lezione"]["erroriPagina"]
-          and canonical["didattica"]["casi"] == len(comparisons) and canonical["didattica"]["controproveTotali"] == 7
-          and len(canonical["sha256ASTIdentici"]) == 2 and canonical["profiloScientifico"] == evidence("review/impronta-rinvii.json")["profiloDopoLoSpostamento"],
-          "Riesecuzione sul prodotto integrato incompleta")
     for name in ("tecnologia", "didattica", "design", "patrimonio"):
         artifact(directory, "review/" + name + ".md")
 
