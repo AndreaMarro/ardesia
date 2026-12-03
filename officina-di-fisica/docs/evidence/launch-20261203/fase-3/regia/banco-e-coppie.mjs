@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { confrontaScale } from './varianti-di-scala.mjs';
 import { spawn, execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { once } from 'node:events';
@@ -210,6 +211,7 @@ try {
     const browser=await engine.launch(); browsers.push(browser); report[engine.name()]=browser.version();
   }
   await instrument(browsers[0]); await questions(browsers[1]); await read(browsers[1]);
+  report.variantiDiScala=await confrontaScale(browsers[1],host,get,post);
   await writeFile(path.join(out,'ricevuta.json'),JSON.stringify(report,null,2)+'\n');
   console.log(report.product,report.verifica,report.prove.length,'prove,',report.figure.length,'figure,',report.lettore.length,'letture,',report.banco.length,'misure');
 } finally {

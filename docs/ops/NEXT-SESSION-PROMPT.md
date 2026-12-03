@@ -1,5 +1,7 @@
 ## CRIC · ingresso nella fase 4
 
+Il prodotto integrato in F3 è [`63fe9b69`](https://github.com/AndreaMarro/ardesia/commit/63fe9b69b9684defb8cb6aa7ffeaa810a8856233). Il replay dalla nuova ref riporta dati del banco, accessi e versioni su due browser. [Ricevuta del prodotto](../../officina-di-fisica/docs/evidence/launch-20261203/fase-3/regia/canone-integrato.json)
+
 Partire da [START HERE](../../officina-di-fisica/docs/START-HERE-20261202.md) e dal [prompt autonomo](../../officina-di-fisica/docs/HANDOFF-ASTRA-CLAUDE.md#prompt-per-una-nuova-chat). E007, Q071 ed E003 sono v1 disponibili con diritto. Le proposte corrette e la matrice sono nel [dossier F3](../../officina-di-fisica/docs/evidence/launch-20261203/fase-3/README.md). [Consuntivo F1](../../officina-di-fisica/docs/evidence/launch-20261203/fase-1/README.md) · [Ricerca e verbale F2](../../officina-di-fisica/docs/evidence/launch-20261203/fase-2/README.md) · [Consegna F3 nella #367](https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7386707723)
 
 1. **P0, frontend e revisore.** Riprodurre il salvataggio pendente su C1-E018 tra C1 e C6. Servono due contesti separati e la ricevuta temporizzata. Per accettare, ritmo e focus devono restare coerenti al primo disegno, dopo conferma, dopo rifiuto e dopo reload.

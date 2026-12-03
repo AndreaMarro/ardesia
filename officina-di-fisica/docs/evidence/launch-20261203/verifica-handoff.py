@@ -245,6 +245,14 @@ def verify_didactics(directory):
         check(len(run["figure"]) == 4 and len(run["prove"]) == 8 and
               len(run["lettore"]) == 2 and [(r["percentage"], r["difference"], r["differenceUnit"]) for r in run["banco"]]
               == [(80,55,unit), (90,65,unit)], f"Banco, prove o figure {run_folder}")
+        if directory + "/regia/scala-invertita.svg" in files:
+            extra = run["variantiDiScala"]
+            scale_oracle = evidence("review/scale-aggiuntive.json")
+            check(extra["displacement"] == scale_oracle["C1_stimolo_sintetico"]["spostamento_m"] == -2
+                  and extra["distance"] == scale_oracle["C1_stimolo_sintetico"]["cammino_m"] == 14
+                  and extra["periodSeconds"] == scale_oracle["C5-Q002_v1"]["periodo_s"] == 0.15
+                  and [(i["id"], i["revision"]) for i in extra["ordinary"]] == [("C1-Q023",2), ("C5-Q002",1)]
+                  and all(i["correct"] and not i["aided"] for i in extra["ordinary"]), "Varianti di scala per C1 e C5")
         verify_screenshots(directory + "/regia/" + run_folder, run["screenshots"])
         check(run["product"] == (product if run_folder == "base" else units["sha_prodotto"]),
               "La prova del banco e la verifica indipendente si riferiscono a versioni diverse")

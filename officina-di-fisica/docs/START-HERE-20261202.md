@@ -8,6 +8,8 @@
 
 ## Dalla fase 3 alla fase 4
 
+Il prodotto integrato in F3 è [`63fe9b69`](https://github.com/AndreaMarro/ardesia/commit/63fe9b69b9684defb8cb6aa7ffeaa810a8856233). Il replay dalla nuova ref riporta dati del banco, accessi e versioni su due browser. [Ricevuta del prodotto](evidence/launch-20261203/fase-3/regia/canone-integrato.json)
+
 La fase 3 ha verificato la didattica e le regole del diario su archivi sintetici. Il campione comprende entrambi i percorsi sul galleggiamento, il controllo dei gas e la separazione fra studio assistito, risposta autonoma e ripasso differito. Per E007, E003 e Q071 la versione disponibile al lettore resta v1. Le proposte v2 e la controprova sono nel dossier. [Dossier e risultati F3](evidence/launch-20261203/fase-3/README.md) · [Correzione del banco #379](https://github.com/AndreaMarro/ardesia/pull/379) · [Consegna F3 nella #367](https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7386707723)
 
 Il prossimo incarico è la [fase 4, UX e identità](HANDOFF-ASTRA-CLAUDE.md#prompt-per-una-nuova-chat). Le decisioni di accesso, la tutela dei tre esami C6 e la libertà di scelta del tutor si verificano sul prodotto corrente. [Matrice dei 37 risultati](HANDOFF-ASTRA-CLAUDE.md#dal-mandato-a-ciò-che-è-disponibile) · [Prontezza per corso](HANDOFF-ASTRA-CLAUDE.md#prontezza-dei-sei-corsi)

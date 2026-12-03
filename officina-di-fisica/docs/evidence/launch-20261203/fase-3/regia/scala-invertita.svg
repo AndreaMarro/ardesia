@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="200" viewBox="0 0 300 200" role="img" aria-labelledby="titolo descrizione">
+  <title id="titolo">Velocità con scala verticale crescente verso il basso</title>
+  <desc id="descrizione">Controprova sintetica. Sull’asse del tempo da sinistra a destra sono segnati 0, 3 e 11 secondi. L’asse verticale cresce verso il basso. Il primo segmento è a +2 m/s, il secondo è a −1 m/s.</desc>
+  <rect width="300" height="200" fill="white"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#222">
+    <text x="9" y="21" font-weight="bold">v (m/s)</text>
+    <text x="80" y="21">scala crescente verso il basso</text>
+    <path d="M46 35V156m-4-7 4 7 4-7 M44 95H277m-7-4 7 4-7 4" fill="none" stroke="#333" stroke-width="1.5"/>
+    <g fill="none" stroke-width="1" stroke="#555" stroke-dasharray="3 3">
+      <path d="M46 73H266 M46 139H106 M106 73V155 M266 73V155"/>
+    </g>
+    <g text-anchor="end">
+      <text x="37" y="78">−1</text>
+      <text x="37" y="100">0</text>
+      <text x="37" y="144">+2</text>
+    </g>
+    <g fill="none" stroke="#254b50" stroke-width="3.5" stroke-linecap="round">
+      <line id="prima" x1="46" y1="139" x2="106" y2="139"/>
+      <line id="seconda" x1="106" y1="73" x2="266" y2="73"/>
+    </g>
+    <g text-anchor="middle">
+      <text x="46" y="175">0</text><text x="106" y="175">3</text><text x="266" y="175">11</text>
+    </g>
+    <text x="232" y="195">t (s)</text>
+  </g>
+</svg>
