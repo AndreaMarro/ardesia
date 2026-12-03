@@ -288,3 +288,5 @@ await import('./browser-resource-usability.mjs');
 await import('./browser-commerce-promise.mjs');
 // The reader keeps its native index and retained DOM across responsive changes.
 await import('./browser-reader-index.mjs');
+// The composed recovery returns to the same authorized native run.
+await import('./browser-recovery-return.mjs');

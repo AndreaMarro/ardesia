@@ -3,8 +3,17 @@ import ipaddress
 import os
 from pathlib import Path
 import tempfile
+from server.adapters.cloud_chrome import VERSION as CHROMIUM_VERSION
 
-os.environ.update(ASTRA_HOSTED="1", ASTRA_HTTPS="1", ASTRA_DATA=str(Path(tempfile.gettempdir()) / "officina"))
+temporary = Path(tempfile.gettempdir())
+# The pinned serverless browser extracts its fallback fonts outside /tmp/fonts.
+os.environ.update(
+    ASTRA_HOSTED="1",
+    ASTRA_HTTPS="1",
+    ASTRA_DATA=str(temporary / "officina"),
+    FONTCONFIG_FILE=str(Path(__file__).resolve().parents[1] / "multidiscipline" / "fonts.conf"),
+    XDG_DATA_HOME=str(temporary / f"officina-chromium-{CHROMIUM_VERSION}" / "fonts"),
+)
 from multidiscipline.web import Handler
 
 
