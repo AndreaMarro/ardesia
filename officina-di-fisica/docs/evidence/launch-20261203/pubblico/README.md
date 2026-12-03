@@ -28,4 +28,26 @@ I 485 file caricati nel deployment di produzione corrispondono al tree dell’ap
 
 Il punto di recupero è il deployment `dpl_ECuzyuYTFAtkE2iohMWQy7dTr6Wa`, commit `5d1dc8dc7b601aef959d10d564c75462be74708d`. Prima del cambio è stata salvata una copia privata del database di produzione. Il ripristino in isolamento ha superato i controlli di integrità, chiavi esterne e conteggi di tutte le tabelle. Durante il collaudo il codice precedente ha riletto la risposta C1-Q027 v2 salvata prima e la C2-Q071 v1 scritta sulla candidata. Dopo il cambio lo stesso quaderno le ha riaperte dal dominio pubblico. Per un rientro del codice si riassegna il deployment precedente mantenendo il database corrente. [Ricevuta del ripristino e quattro letture del quaderno](ripristino.json) · [Procedura operativa](https://github.com/AndreaMarro/ardesia/blob/ac3084e015fea78e346527952bf7ecad6b064c0a/officina-di-fisica/docs/verifica-prodotto/pubblicazione-vercel.md)
 
+### Procedura per il ripristino
+
+Per tornare al codice precedente, un operatore autorizzato si posiziona nel progetto Vercel `officina-di-fisica`, rileva il commit corrente e riassegna il deployment verificato. Il comando di promozione cambia il dominio di produzione. La SHA attesa dopo il rientro è `5d1dc8dc7b601aef959d10d564c75462be74708d`. La lettura anonima deve restituire `verifica` e `ospite=true`.
+
+```sh
+curl -fsS https://officina-di-fisica.vercel.app/api/health
+vercel promote dpl_ECuzyuYTFAtkE2iohMWQy7dTr6Wa --scope andreas-projects-6d4e9791 --yes
+curl -fsS https://officina-di-fisica.vercel.app/api/health
+curl -fsS https://officina-di-fisica.vercel.app/api/state | jq '{mode, ospite: (.user == null)}'
+```
+
+Per provare il recupero dei dati in isolamento, il titolare mette a disposizione la copia privata e la relativa ricevuta. Dalla directory privata contenente i due file, verificare l’impronta e ripristinare in una directory nuova. L’atteso è `ok` per l’integrità e zero righe per le chiavi esterne. La sostituzione del database di produzione richiede la riconciliazione delle scritture successive. [Ricevuta pubblica senza dati di quaderno](ripristino.json)
+
+```sh
+jq -r '.sha256 + "  " + .file' ricevuta-privata.json | shasum -a 256 -c -
+umask 077
+cric_prova="$(mktemp -d "$PWD/verifica-XXXXXXXX")"
+sqlite3 'file:officina-pre-ac3084e0.sqlite3?mode=ro&immutable=1' ".backup '$cric_prova/archivio.sqlite3'"
+sqlite3 "file:$cric_prova/archivio.sqlite3?mode=ro&immutable=1" 'PRAGMA integrity_check'
+sqlite3 "file:$cric_prova/archivio.sqlite3?mode=ro&immutable=1" 'PRAGMA foreign_key_check'
+```
+
 La proposta per i sei posti della coorte C2 Fluidi e l’eventuale nuova edizione di C2-Q071 restano decisioni di Andrea. [Scheda del 10 dicembre](../decisione-10-dicembre.md) · [Coordinamento #367](https://github.com/AndreaMarro/ardesia/issues/367)

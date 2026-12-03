@@ -1,5 +1,7 @@
 # ARDESIA — Monorepo
 
+Per CRIC e microcorsi, il ramo documentale conserva il mandato di Andrea, le prove di rilascio e l’handoff. Il codice parte da `officina-di-fisica`. [START HERE per gli agenti](officina-di-fisica/docs/START-HERE-20261202.md) · [Issue #367](https://github.com/AndreaMarro/ardesia/issues/367)
+
 ## Officina di Fisica · sei corsi per Medicina
 
 In questo branch trovi il prodotto autonomo di Andrea Marro, con il banco studente, gli strumenti dell’autore e l’edizione stampabile 2026/27. Per avviarlo, scarica il pacchetto della sola Officina. [Cartella del progetto](officina-di-fisica/) · [Pacchetto e verifica di integrità](officina-di-fisica/distribuzione/) · [Manuale di Andrea](officina-di-fisica/docs/guida-autore.md)

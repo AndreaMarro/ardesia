@@ -1,5 +1,7 @@
 # Cric — obiettivo di prodotto e criteri di accettazione
 
+Per applicare questi criteri al rilascio del 10 dicembre, partire dal mandato e dalla tabella che collega ciascun risultato alle prove disponibili. [Mandato integrale](MANDATO-CRIC-20261203.md) · [Risultati e limiti verificati](HANDOFF-ASTRA-CLAUDE.md#dal-mandato-a-ciò-che-è-disponibile)
+
 > **Addendum 2 dicembre:** [lancio, promessa, rubrica didattica e P0](LAUNCH-20261202.md) · [mappa agenti](START-HERE-20261202.md). La verifica con persone rimane necessaria per affermazioni empiriche, ma non precede necessariamente il lancio commerciale. I criteri tecnici/scientifici, l'approvazione umana dei materiali e le autorizzazioni non vengono allentati.
 
 Riferimento: consegna del **27 novembre 2026**, da leggere insieme a [HANDOFF-ASTRA-CLAUDE.md](HANDOFF-ASTRA-CLAUDE.md). Questo documento definisce il risultato da ottenere e come riconoscerlo. Le head, le prove della candidata e i registri scientifici devono essere ricontrollati prima di lavorare: gli stati qui descritti sono uno snapshot, non un’autorizzazione al rilascio. Il collaudo di prodotto sulla head `5a590742` è terminato con successo; report e limiti visivi sono nel [dossier delle prove](evidence/resource-learning-5a590742/README.md).

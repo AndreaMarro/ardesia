@@ -1,5 +1,13 @@
 # CRIC e microcorsi · stato del 3 dicembre 2026
 
+## Ordine di lettura per una nuova chat
+
+1. **Leggi per intero il mandato di Andrea.** Il testo originale consegnato il 3 dicembre comprende 30 sezioni e 37 risultati attesi. [Apri il mandato integrale](MANDATO-CRIC-20261203.md)
+2. **Apri l’handoff.** Trovi le decisioni vigenti, il primo incarico autonomo, la mappa dal mandato al codice e ai test, e i materiali da scaricare. [Handoff operativo](HANDOFF-ASTRA-CLAUDE.md) · [Prompt riutilizzabile](HANDOFF-ASTRA-CLAUDE.md#prompt-per-una-nuova-chat)
+3. **Controlla ciò che può essere cambiato.** Leggi NEXT e gli ultimi commenti della #367, confronta le ref remote con la versione pubblica e controlla le PR aperte prima di prendere un modulo. Il codice parte da `officina-di-fisica`. La memoria è su `docs/cric-launch-radar-20261202`. [NEXT](../../docs/ops/NEXT-SESSION-PROMPT.md) · [Issue #367](https://github.com/AndreaMarro/ardesia/issues/367) · [Health pubblico](https://officina-di-fisica.vercel.app/api/health)
+
+## Risultato verificato
+
 Il dominio pubblico serve il commit `ac3084e0` del ramo `officina-di-fisica` in **modalità verifica**. Il 3 dicembre tutti e cinque i profili HTTPS hanno completato il percorso sulla SHA autorizzata. La dispensa C6 scaricata dal quaderno ha otto pagine. Il passaggio dalla spiegazione al banco e al quesito ha conservato la stessa risposta C6, anche dal secondo passaggio dello svolgimento. **Gli incassi restano sospesi.** [Sito pubblico](https://officina-di-fisica.vercel.app) · [Verbale del rilascio e ripristino](evidence/launch-20261203/pubblico/README.md) · [Cinque controlli HTTPS](https://github.com/AndreaMarro/ardesia/actions/runs/47080065985)
 
 Per il 10 dicembre è pronta per la conferma una coorte C2 Fluidi da sei posti, quattro incontri e 39 € a persona. La scheda precisa calendario, inclusioni, contatto, annullamenti e gestione dei posti. [Decisioni per Andrea](evidence/launch-20261203/decisione-10-dicembre.md) · [Guida tutor](evidence/launch-20261203/guida-tutor-c2.md) · [Prossimi passi](../../docs/ops/NEXT-SESSION-PROMPT.md) · [Coordinamento #367](https://github.com/AndreaMarro/ardesia/issues/367)
@@ -7,6 +15,9 @@ Per il 10 dicembre è pronta per la conferma una coorte C2 Fluidi da sei posti, 
 Il codice proviene dai merge ordinari del ritorno allo studio, della conferma d’ordine e della consegna dei fascicoli. Il ramo documentale conserva mandato, ricerche, prove in preview e risultati sul dominio. [Commit distribuito](https://github.com/AndreaMarro/ardesia/commit/ac3084e015fea78e346527952bf7ecad6b064c0a) · [PR #372](https://github.com/AndreaMarro/ardesia/pull/372) · [PR #373](https://github.com/AndreaMarro/ardesia/pull/373) · [Dossier](evidence/launch-20261203/README.md)
 
 ## Mandato e ricognizioni del 2 dicembre
+
+<details>
+<summary>Apri gli snapshot storici e le consegne del 2 dicembre</summary>
 
 # START HERE — CRIC: continua dal canone di prodotto
 
@@ -129,6 +140,8 @@ non dal suo runtime storico.
 
 Il [testo storico a `7f816f0`](https://github.com/AndreaMarro/ardesia/blob/7f816f01176d511f75e3c788e712177534661c62/officina-di-fisica/docs/START-HERE-20261202.md) resta consultabile, insieme allo [snapshot CI delle 02:05:59 del 2 dicembre, Europe/Rome](https://github.com/AndreaMarro/ardesia/blob/7f816f01176d511f75e3c788e712177534661c62/officina-di-fisica/docs/evidence/collection-continuity-20261202/ci/final-handoff-20261202.json). I riferimenti a candidata congelata, PR DRAFT e controlli in corso descrivono quella rilevazione; non assegnano il lavoro odierno.
 
+</details>
+
 ## Prompt per una nuova chat
 
-«Continua CRIC in AndreaMarro/ardesia. Leggi questo START HERE, il raccordo reader-followthrough-20261202, la issue #367 e le PR #370/#371 già integrate. Riconcilia canone remoto, writer e risultati push prima di scegliere la base; non ripartire dal runtime storico del ramo documentale. Leggi NEXT e il solo dossier pertinente: continuità run/C6, campione Q071, offerta o strumenti tutor. Segui il mandato del 2 dicembre: microcorsi acquistabili con promessa mantenibile al lancio, spiegazioni eccellenti, interfaccia semplice, libertà dei tutor, interoperabilità e sostenibilità. Conserva una sola autorità per stato, accessi e pubblicazione e il funzionamento essenziale ZERO-LLM. Lavora per incrementi verificabili e lascia codice, test, fonti, decisioni, SHA, esiti e limiti collegati. Le prove tecniche non autorizzano contenuti o distribuzione.»
+Il [prompt di inizializzazione nell’handoff](HANDOFF-ASTRA-CLAUDE.md#prompt-per-una-nuova-chat) punta a questo ingresso. Il [prompt precedente](https://github.com/AndreaMarro/ardesia/blob/a971a8558065f641e96314e62d9bce0621f81f4d/officina-di-fisica/docs/START-HERE-20261202.md#prompt-per-una-nuova-chat) conserva le istruzioni relative al 2 dicembre.

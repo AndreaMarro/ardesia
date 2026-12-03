@@ -1,6 +1,6 @@
 # Fluidi · quattro incontri da 90 minuti
 
-Questa traccia di erogazione usa i materiali C2 già presenti nel catalogo. Il docente può svolgere ogni attività alla lavagna, con carta e penna o sul banco CRIC. Ogni incontro lascia allo studente un problema da riaprire nel quaderno. La coorte, le date e la vendita sono proposte in attesa di conferma. [Scheda commerciale](https://github.com/AndreaMarro/ardesia/blob/0f8c53f3310efbb95975b8bc97eaa945c3430ab6/officina-di-fisica/docs/COMMERCIAL-READINESS-20261202.md)
+Questa traccia di erogazione usa i materiali C2 già presenti nel catalogo. Il docente può svolgere ogni attività alla lavagna, con carta e penna o sul banco CRIC. Ogni incontro lascia allo studente un problema da riaprire nel quaderno. La coorte, le date e la vendita sono proposte in attesa di conferma. [Scheda e condizioni correnti](decisione-10-dicembre.md) · [Uso della guida nell’handoff](../../HANDOFF-ASTRA-CLAUDE.md#primo-incarico-e-condizioni-per-procedere)
 
 [Guida stampabile per il tutor, una pagina per incontro](guida-tutor-c2-stampa.pdf)
 

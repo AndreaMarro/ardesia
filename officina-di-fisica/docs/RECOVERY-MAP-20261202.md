@@ -1,4 +1,7 @@
 # CRIC — inventario interprogetto e riuso, 2 dicembre 2026
+
+La sezione 17 del mandato richiede una fonte per ogni componente recuperabile. Nel dossier del 3 dicembre si trovano il caso effettivamente riaperto in Studio e il raccordo con il lettore C2 tramite il client MCP. [Mandato](MANDATO-CRIC-20261203.md#17-recupero-sistematico-dellintero-patrimonio-progettuale-precedente) · [Prova su Studio](evidence/launch-20261203/studio-cric-case.md) · [Prova MCP](evidence/launch-20261203/mcp-c2/README.md) · [Handoff](HANDOFF-ASTRA-CLAUDE.md)
+
 [Indice](START-HERE-20261202.md) · [Lancio](LAUNCH-20261202.md) · [Radar](RESEARCH-RADAR-20261202.md). Ricognizione GitHub: 35 repository visibili dalla lista owner AndreaMarro; non equivale a verifica di tutti i branch o di tutte le chat. Le osservazioni sotto derivano dalla lettura dei README pubblici; non sono nuovi test.
 
 ## Aggiornamento del recupero delle conversazioni

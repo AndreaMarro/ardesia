@@ -1,5 +1,7 @@
 # Decisioni per il 10 dicembre 2026
 
+La priorità commerciale dei microcorsi è fissata dal mandato. La decisione del 3 dicembre mantiene gli incassi sospesi. La proposta qui sotto è il punto di partenza per il confronto con Andrea. [Mandato](../../MANDATO-CRIC-20261203.md) · [Incarichi e dipendenze](../../HANDOFF-ASTRA-CLAUDE.md#primo-incarico-e-condizioni-per-procedere)
+
 ## Offerta pronta per la conferma di Andrea
 
 Una coorte di **C2 Fluidi**, fino a **6 persone**, a **39 € per partecipante per tutti e quattro gli incontri**. Quattro incontri da 90 minuti con Andrea Marro, proposti per il 15, 17 e 22 dicembre 2026 e il 5 gennaio 2027, dalle 18.00 alle 19.30 ora di Roma. Il lavoro affronta tara e galleggiamento, portata, resistenza viscosa e reti di condotti. Lo studente può rifare esercizi, esempi e banchi nel proprio quaderno. La comunicazione del 10 dicembre propone il recupero verso il secondo appello. [Programma utilizzabile dal docente](guida-tutor-c2.md) · [Scheda di prodotto](https://github.com/AndreaMarro/ardesia/blob/0f8c53f3310efbb95975b8bc97eaa945c3430ab6/officina-di-fisica/docs/COMMERCIAL-READINESS-20261202.md)
