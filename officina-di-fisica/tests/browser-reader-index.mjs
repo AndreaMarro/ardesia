@@ -88,6 +88,30 @@ try {
   page.on('pageerror',e=>report.errors.push(e.message));
   report.ledgerBefore=ledger();
 
+  await check('Il lettore propone i laboratori della competenza anche nel ripasso C6', async () => {
+    for (const [id, course, lesson, hasPoiseuille] of [
+      ['C2-E001', 'C2', 'C2-L001', false],
+      ['C2-E007', 'C2', 'C2-L004', false],
+      ['C2-L004', 'C2', 'C2-L004', false],
+      ['C2-E015', 'C2', 'C2-L008', true],
+      ['C2-L008', 'C6', 'C2-L008', true],
+      ['C2-E007', 'C6', 'C2-L004', false],
+    ]) {
+      await page.goto(url + '/#materiale/' + id + '/' + course);
+      const reader = page.locator('.reader');
+      await reader.locator('.meta').filter({hasText: id}).waitFor();
+      const lab = reader.locator('a[href="#lab/LAB-C2/' + course + '"]');
+      assert.equal(await lab.count(), Number(hasPoiseuille), id + ' · Poiseuille');
+      const simulations = reader.getByRole('link', {name: /Simulazioni 3D della lezione/});
+      assert.equal(await simulations.getAttribute('href'), '#laboratori/' + course + '/' + lesson);
+    }
+    await page.getByRole('link', {name: /Simulazioni 3D della lezione/}).click();
+    await page.locator('a[href^="#banco/SIM-C2-L004-03/"]').click();
+    await page.getByRole('heading', {name: 'Condizioni di galleggiamento e immersione', exact: true}).waitFor();
+    await page.goto(url + '/#corso/C2/attivita');
+    await page.getByRole('link', {name: /La quarta potenza/}).waitFor();
+  });
+
   await check('Desktop to mobile closes the untouched index without changing links or case',async()=>{
     await open(); const before=await measure('desktop-initial'); assert.equal(before.open,true);
     const measurements=[];

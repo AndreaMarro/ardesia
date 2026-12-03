@@ -209,7 +209,10 @@ try {
   assert.equal(report.firstRecovery.courseBreadcrumb, '#corso/C6/lezioni');
   assert.match(await recoveredReader().locator('.meta').first().textContent(), /C2-L006/);
   assert.match(await page.getByRole('link',{name:'Segui un esempio',exact:true}).getAttribute('href'), /^#materiale\/C2-[^/]+\/C6/);
-  assert.ok(await recoveredReader().locator('a[href^="#lab/"][href*="/C6"]').count());
+  const simulations = recoveredReader().getByRole('link', {name: /Simulazioni 3D della lezione/});
+  assert.equal((await simulations.getAttribute('href')).split('?')[0], '#laboratori/C6/C2-L006');
+  assert.equal(await recoveredReader().locator('a[href^="#lab/LAB-C2/"]').count(), 0,
+    'Bernoulli links to its own simulations, while Poiseuille belongs to C2-L008');
   assert.equal(await page.getByRole('link',{name:'Torna alla raccolta',exact:true}).getAttribute('href'), '#' + collectionRoute);
   assert.equal(await page.locator('[data-resource-study]').count(),1);
 
