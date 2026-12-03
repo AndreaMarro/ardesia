@@ -30,7 +30,8 @@ class ResourceComposition(unittest.TestCase):
         node = shutil.which("node")
         self.assertIsNotNone(node)
         refs = ["working-tree", *filter(None, os.environ.get("CRIC_COMPOSITION_REFS", "").split(","))]
-        native_names = ("index.html", "js/app.js", "js/account.js", "js/practice.js", "js/banchi/banco.js")
+        native_names = ("index.html", "js/app.js", "js/account.js", "js/practice.js", "js/banchi/banco.js",
+                        *frontend.SHARED_ASSETS)
         for ref in refs:
             with self.subTest(ref=ref), tempfile.TemporaryDirectory(prefix="cric-native-hooks-") as folder:
                 native = Path(folder)
@@ -44,8 +45,9 @@ class ResourceComposition(unittest.TestCase):
                     with patch.object(frontend, "_STATIC", native), patch.object(resource_frontend, "_BENCH", native / "js/banchi/banco.js"):
                         frontend.compose_asset.cache_clear()
                         resource_frontend.resource_bench_asset.cache_clear()
-                        for name in frontend.PUBLIC_ASSETS:
-                            asset = frontend.public_asset(name)
+                        for name in (*frontend.PUBLIC_ASSETS, *frontend.SHARED_ASSETS):
+                            asset = (frontend.compose_asset(name) if name in frontend.SHARED_ASSETS
+                                     else frontend.public_asset(name))
                             self.assertTrue(asset, name)
                             if name.endswith(".js"):
                                 parsed = subprocess.run([node, "--input-type=module", "--check"], input=asset, capture_output=True)

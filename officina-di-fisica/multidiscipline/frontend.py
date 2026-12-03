@@ -25,16 +25,48 @@ _INDEX = (
      '<a href="#studio">Il mio studio</a><a href="#discipline">Percorsi</a><a href="#risorse">Risorse</a>'),
     ("<span>Officina di Fisica <i>/", "<span>Cric <i>/"),
 )
+_COURSE_OFFER = (
+    "link(state.mode === 'verifica' ? 'Accesso e ordine di verifica' : 'Acquista il percorso', 'acquisto/' + id, true)",
+    "(data.offers.length ? link(data.mode === 'verifica' ? 'Accesso e ordine di verifica' : 'Acquista il percorso', "
+    "'acquisto/' + id, true) : '<span class=\"helper\">Iscrizioni chiuse</span>')",
+)
+_PHYSICS_HOST = (
+    _COURSE_OFFER,
+    ("  const originRoute = main.querySelector",
+     "  if (page === 'acquisto' || (page === 'studio' && !parts.length && state.mode === 'reale')) {\n"
+     "    location.replace('/' + location.hash);\n    return;\n  }\n  const originRoute = main.querySelector"),
+)
 _APP = (
+    _COURSE_OFFER,
+    ("  const originRoute = main.querySelector",
+     "  const returningToQuestion = await beginRecoveryNavigation();\n"
+     "  if (here !== location.hash.slice(1)) return;\n  const originRoute = main.querySelector"),
+    ("      href: source?.getAttribute('href'), user: state.user?.id};",
+     "      href: source?.getAttribute('href'), user: state.user?.id, session: state.draftSession};"),
+    ("here === returnPage.route && state.user?.id === returnPage.user;",
+     "here === returnPage.route && state.user?.id === returnPage.user && state.draftSession === returnPage.session;"),
+    ("    else if (page === 'materiale') await material(...parts);",
+     "    else if (page === 'materiale') { await material(...parts); renderRecoveryReturn(); }"),
+    ("    else if (page === 'lab') await labPage(...parts);",
+     "    else if (page === 'lab') { await labPage(...parts); renderRecoveryReturn(); }"),
+    ("      focusOnArrival = run.focus;",
+     "      focusOnArrival = run.focus || (returningToQuestion && main.querySelector('.pager [aria-current=step]'));"),
+    ("  return /^(?:materiale", "  return isRecoveryBench() || /^(?:materiale"),
     ("  const reading = main.querySelector('.lettura-contenuto');",
      "  closePage = installReaderIndex(main);\n  const reading = main.querySelector('.lettura-contenuto');"),
     ("      main.replaceChildren(prior.fragment);",
-     "      main.replaceChildren(prior.fragment);\n      closePage = installReaderIndex(main);"),
+     "      main.replaceChildren(prior.fragment);\n      closePage = installReaderIndex(main);\n      renderRecoveryReturn();"),
     ("  const [page = 'home', ...parts] = (location.hash.slice(1) || 'home').split('/').map(decodeURIComponent);",
      "  const [page = 'home', ...parts] = beginStudyNavigation().split('/').map(decodeURIComponent);"),
     ("  // Un collegamento già visibile può essere attivato durante il caricamento del lettore.",
      "  decorateStudyLinks();\n  // Un collegamento già visibile può essere attivato durante il caricamento del lettore."),
-    ("function changedSession() {", "function changedSession() {\n  clearStudyContext();"),
+    ("function changedSession() {", "function changedSession() {\n  const onRecoveryBench = isRecoveryBench();"
+     "\n  clearRecoveryReturn();\n  clearStudyContext();"),
+    ("!leavingSession && (privateActivity(location.hash)",
+     "!leavingSession && (onRecoveryBench || privateActivity(location.hash)"),
+    ("  if (event.persisted && privateActivity(location.hash)) location.reload();",
+     "  if (event.persisted && privateActivity(location.hash)) {\n"
+     "    main.replaceChildren();\n    location.reload();\n  }"),
     ("    corso: 'percorsi', materiale: 'percorsi', acquisto: 'percorsi', allenamento: 'percorsi',",
      "    percorsi: 'discipline', corso: 'discipline', materiale: 'discipline', acquisto: 'discipline', allenamento: 'discipline', laboratori: 'risorse',"),
     ("    prova: 'studio', lab: 'laboratori', banco: 'laboratori',", "    disciplina: 'discipline', strumento: 'risorse', caso: 'risorse', raccolte: 'risorse', raccolta: 'risorse', condivisione: 'risorse', prova: 'studio', lab: 'risorse', banco: 'risorse',"),
@@ -49,20 +81,38 @@ _APP = (
       closePage = await (await import('/multidiscipline/js/risorse.js')).resourcePage(page, ...parts);
     }"""),
     (r"^(?:materiale\/|prova\/|studio\/diario(?:\/|$))",
-     r"^(?:disciplina\/|discipline$|materiale\/|prova\/|studio(?:\/|$)|caso\/|raccolte$|raccolta\/|strumento\/|condivisione\/)"),
+     r"^(?:disciplina\/|discipline$|acquisto\/|materiale\/|prova\/|studio(?:\/|$)|caso\/|raccolte$|raccolta\/|strumento\/|condivisione\/)"),
 )
 _PRACTICE = (
+    ('diagnosis = `<div class="callout">', 'diagnosis = `<div class="callout" data-recovery-diagnosis>'),
+    ("Rileggi la spiegazione', target)", "Rileggi la spiegazione', target + '/' + run.course)"),
+    ("'materiale/' + q.prerequisites.find((k) => k !== q.skill))",
+     "'materiale/' + q.prerequisites.find((k) => k !== q.skill) + '/' + run.course)"),
+    ("    if (editable) main.querySelector('#response')",
+     "    let solutionReader;\n    if (!run.sealed) bindRecoveryLinks(id, idx, q, () => solutionReader);\n"
+     "    if (editable) main.querySelector('#response')"),
+    ("      await reader(main.querySelector('.feedback'), { kind: 'worked', blocks: q.solution });",
+     "      solutionReader = await reader(main.querySelector('.feedback'), { kind: 'worked', blocks: q.solution });\n"
+     "      if (!closed && !run.sealed) restoreRecoverySolution(id, idx, q, solutionReader);"),
     ("    if (q.formative && location.hash === '#prova/' + id)",
      "    if (q.formative && studyPath(location.hash) === 'prova/' + id)"),
     ("      history.replaceState(history.state, '', '#prova/' + encodeURIComponent(id) + '/' + idx);",
      "      replaceStudyRoute('prova/' + encodeURIComponent(id) + '/' + idx);"),
 )
 _ACCOUNT = (
+    ("export async function checkout(id) {", "export async function checkout(id) {\n  const checkoutSession = state.draftSession;"),
+    ("const mock = state.mode === 'verifica'", "const mock = data.mode === 'verifica'"),
+    ("{ course: id, offer: f.get('offer'), accepted: f.has('accepted') }",
+     "{ course: id, offer: f.get('offer'), accepted: f.has('accepted'), "
+     "reviewedOffer: reviewedOffer(data, f.get('offer'), mock) }, {'X-Officina-Session': checkoutSession || ''}"),
     ('<p class="small">Ordine ${esc(o.id)} · ${date(o.stamp)}</p>',
      '<p class="small">Ordine ${esc(o.id)} · ${date(o.stamp)}</p>${orderSnapshot(s)}'),
     ('''${contents ? '<p class="small">' + contents + '</p>' : ''}''',
      '${digitalOfferContents(c, state.courses, contents)}'),
     ('<h3>Dall’ordine all’accesso</h3>', '<h3>Dall’ordine alla conferma</h3>'),
+    ("</li></ol>${data.owned ? link('Apri il percorso'",
+     "</li></ol>${state.user && state.user.role !== 'lettore' ? link('Consulta i tuoi ordini', 'studio') : ''}"
+     "${data.owned ? link('Apri il percorso'"),
     ('<li>I materiali acquistati compaiono nel tuo studio.</li>',
      '<li data-order-benefit>Il riepilogo indica gli incontri e i materiali compresi nell’offerta scelta.</li>'),
     ('    const show = () => {',
@@ -82,6 +132,51 @@ _ACCOUNT = (
      "</p>${state.courses.concat(a.disciplineCourses || [])\n      .map(\n        (course) =>"),
 )
 _CHANGES = {"index.html": _INDEX, "js/app.js": _APP, "js/account.js": _ACCOUNT, "js/practice.js": _PRACTICE}
+_SHARED = {
+    "js/ui.js": (
+        ("export const main = document.querySelector('main');",
+         "import { installFormulaKeyboardFocus } from '/multidiscipline/js/formule-focus.js';\n\n"
+         "export const main = document.querySelector('main');\n"
+         "if (main) installFormulaKeyboardFocus(main);"),
+    ),
+    "style.css": (
+        (".math .katex-display { margin: .52em 0; }",
+         ".math .katex-display { margin: .52em 0; }\n"
+         ".math:focus-visible { outline: 3px solid var(--violet); outline-offset: -3px; }"),
+    ),
+    "js/lettura.js": (
+        ("  return { setMode };", """  return {
+    setMode,
+    readingPosition: () => ({ mode: bar.hidden ? 'continuous' : 'steps', index: current }),
+    restoreReadingPosition({ mode, index }) {
+      if (mode !== 'continuous' && mode !== 'steps') return;
+      setMode(mode);
+      if (mode === 'steps' && Number.isInteger(index) && index >= 0 && index < spans.length && index !== current)
+        show(index);
+    },
+  };"""),
+        ("    installaPassaggi(container, record);", "    const controls = installaPassaggi(container, record);"),
+        ("    container.prepend(notice);\n    return;", "    container.prepend(notice);\n    return controls;"),
+        ("  if (container?.isConnected) reader.installReader(container, record);",
+         "  if (container?.isConnected) return reader.installReader(container, record);"),
+    ),
+    "js/preferenze-lettura.js": (
+        ("  function apply(next) {", "  function apply(next, keepPosition = false) {"),
+        ("    if (controls) controls.setMode(next.pace);", "    if (controls && !keepPosition) controls.setMode(next.pace);"),
+        ("  writes.then(() => { if (scope && !serial && active()) apply(profile()); });",
+         """  let restoredPosition = false;
+  writes.then(() => { if (scope && !serial && active()) apply(profile(), restoredPosition); });
+  if (controls) return {
+    readingPosition: controls.readingPosition,
+    restoreReadingPosition(position) {
+      restoredPosition = true;
+      controls.restoreReadingPosition(position);
+    },
+  };"""),
+    ),
+}
+SHARED_ASSETS = tuple(_SHARED)
+PHYSICS_HOST_ASSETS = (*SHARED_ASSETS, "js/app.js")
 
 
 def _resolve_import(match):
@@ -91,32 +186,47 @@ def _resolve_import(match):
     return prefix + quote + directory + name + quote
 
 
-@lru_cache(maxsize=4)
-def compose_asset(name: str) -> bytes:
-    """Read the current legacy sources, apply each named hook exactly once, and leave the sources intact."""
-    changes = _CHANGES[name]
+def _apply_hooks(name, changes):
     source = (_STATIC / name).read_text(encoding="utf-8")
     for anchor, replacement in changes:
         if source.count(anchor) != 1:
             raise ValueError(f"Frontend hook in {name} needs review: {anchor[:70]!r}")
         source = source.replace(anchor, replacement, 1)
+    return source
+
+
+@lru_cache(maxsize=len(PHYSICS_HOST_ASSETS))
+def physics_host_asset(name):
+    """Keep the original reader and practice client, with commerce handled by the composed host."""
+    if name == "js/app.js":
+        return _apply_hooks(name, _PHYSICS_HOST).encode("utf-8")
+    return compose_asset(name)
+
+
+@lru_cache(maxsize=len(_CHANGES) + len(_SHARED))
+def compose_asset(name: str) -> bytes:
+    """Read the current legacy sources, apply each named hook exactly once, and leave the sources intact."""
+    source = _apply_hooks(name, _SHARED[name] if name in _SHARED else _CHANGES[name])
     if name.endswith(".js"):
         source = _SHARED_IMPORT.sub(_resolve_import, source)
     if name == "js/app.js":
         source = ("import { installReaderIndex } from '/multidiscipline/js/lettore-indice.js';\n"
                   "import { updateCover, updateSearch } from '/multidiscipline/js/discipline-ingresso.js';\n"
+                  "import { beginRecoveryNavigation, clearRecoveryReturn, isRecoveryBench, renderRecoveryReturn } from '/multidiscipline/js/recupero-rientro.js';\n"
                   "import { beginStudyNavigation, decorateStudyLinks, clearStudyContext } from '/multidiscipline/js/risorse-contesto.js';\n" + source)
     if name == "js/practice.js":
-        source = "import { studyPath, replaceStudyRoute } from '/multidiscipline/js/risorse-contesto.js';\n" + source
+        source = ("import { studyPath, replaceStudyRoute } from '/multidiscipline/js/risorse-contesto.js';\n"
+                  "import { bindRecoveryLinks, restoreRecoverySolution } from '/multidiscipline/js/recupero-rientro.js';\n" + source)
     if name == "js/account.js":
-        source = "import { orderSnapshot, digitalOfferContents, updateOfferPromise } from '/multidiscipline/js/commerce-promise.js';\n" + source
+        source = "import { orderSnapshot, digitalOfferContents, updateOfferPromise, reviewedOffer } from '/multidiscipline/js/commerce-promise.js';\n" + source
     return source.encode("utf-8")
 
 
 # Only these browser assets are accessible on HTTP and included in the static hosting output.
 FILES = ("discipline.css", "risorse.css", "js/discipline-ingresso.js", "js/discipline.js", "js/discipline-grafici.js",
          "js/discipline-pratica.js", "js/discipline-esame.js", "js/risorse.js", "js/risorse-stato.js", "js/risorse-contesto.js",
-         "js/risorse-usabilita.js", "js/commerce-promise.js", "js/lettore-indice.js")
+         "js/risorse-usabilita.js", "js/commerce-promise.js", "js/lettore-indice.js", "js/recupero-rientro.js",
+         "js/formule-focus.js")
 PUBLIC_ASSETS = (*_CHANGES, *FILES, "js/risorse-banco.js")
 
 
