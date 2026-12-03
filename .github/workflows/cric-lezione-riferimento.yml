@@ -103,9 +103,11 @@ jobs:
         env:
           PHASE: memoria/officina-di-fisica/docs/evidence/launch-20261203/fase-3
           APP: prodotto/officina-di-fisica
+          F3_CHROME: /usr/bin/google-chrome
           EXPECTED_SHA: ${{ steps.versione.outputs.sha }}
         run: |
           if ! command -v pdftotext >/dev/null; then sudo apt-get -y install poppler-utils; fi
+          "$F3_CHROME" --version
           mkdir -p esito-f3
           python3 "$PHASE/regia/copertura.py" "$APP" esito-f3/copertura.json
           python3 "$PHASE/review/oracolo.py" "$APP" > esito-f3/oracolo.json

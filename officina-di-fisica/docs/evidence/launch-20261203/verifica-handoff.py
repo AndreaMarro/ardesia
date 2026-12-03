@@ -248,7 +248,42 @@ def verify_didactics(directory):
         verify_screenshots(directory + "/regia/" + run_folder, run["screenshots"])
         check(run["product"] == (product if run_folder == "base" else units["sha_prodotto"]),
               "La prova del banco e la verifica indipendente si riferiscono a versioni diverse")
+    support = evidence("review/supporti.json")
+    check(support["letture_rieseguite"] == support["anteprime_confrontate"] == 6 and
+          support["png_identici_al_byte"] == 8 and support["pagine_PDF_identiche_testo_e_pixel_72dpi"] == 11,
+          "Controprova indipendente delle anteprime e degli estratti A4")
     artifact(directory + "/review", "revisione.md")
+    integrated_name = "regia/canone-integrato.json"
+    if directory + "/" + integrated_name in files:
+        integrated = evidence(integrated_name)
+        check(re.fullmatch(r"[a-f0-9]{40}", integrated["product"]) and
+              integrated["headProvata"] == units["sha_prodotto"] and integrated["numeroLive"] == 991 and
+              integrated["publicBefore"]["mode"] == integrated["publicAfter"]["mode"] == "verifica",
+              "Identità o perimetro del prodotto integrato")
+        bundle = integrated["archivio"]
+        raw = artifact(directory + "/regia", bundle["file"])
+        check(hashlib.sha256(raw).hexdigest() == bundle["sha256"], "Impronta del replay integrato")
+        with ZipFile(io.BytesIO(raw)) as archive:
+            hashes = bundle["sha256File"]
+            check(len(archive.namelist()) == len(hashes) and set(archive.namelist()) == set(hashes),
+                  "Artefatti mancanti o duplicati nel replay F3")
+            for name, digest in hashes.items():
+                check(hashlib.sha256(archive.read(name)).hexdigest() == digest, f"Replay F3 modificato: {name}")
+            bench = json.loads(archive.read("banco/ricevuta.json"))
+            book = json.loads(archive.read("diario/ricevuta-diario.json"))
+            volume = json.loads(archive.read("edizioni/ricevuta-editoriale.json"))
+            lesson = json.loads(archive.read("lezione/ricevuta.json"))
+            check(integrated["product"] == bench["product"] == book["prodotto"] == volume["prodotto"] == lesson["product"]["sha"]
+                  and integrated["passiLezioneF1"] == len(lesson["steps"]) == 15
+                  and integrated["figureMisurate"] == len(bench["figure"]) == 4
+                  and integrated["proveOrdinarie"] == len(bench["prove"]) == 8
+                  and integrated["identitaDiario"] == book["identitaDistinte"] == 16
+                  and integrated["schermateSigillate"] == sum(x["schermateQuesitoVisitate"] for x in book["confini"]["treSimulazioni"]) == 93
+                  and len(volume["carta"]) == 6, "Percorso rieseguito sul prodotto integrato incompleto")
+            for shot in bench["screenshots"]:
+                if shot["file"] in ("banco-800.png", "banco-900.png"):
+                    check(hashes["banco/" + shot["file"]] == shot["sha256"], "Cattura sul nuovo canone non corrispondente")
+
 
 
 handoff = docs + "/HANDOFF-ASTRA-CLAUDE.md"
@@ -343,6 +378,7 @@ if has_didactics:
     phase_result += " Fase 3: 27 confronti editoriali, 6 A4, 16 profili, 3 esami sigillati e 362 letture del banco verificati."
 checked = set()
 links_to_phase = set()
+links_to_didactics = set()
 for path, text in entry_pages.items():
     for href in re.findall(r"\[[^\]\n]+\]\(([^)\n]+)\)", text):
         url = urlsplit(href)
@@ -350,6 +386,8 @@ for path, text in entry_pages.items():
             continue
         target = posixpath.normpath(posixpath.join(posixpath.dirname(path), unquote(url.path))) if url.path else path
         check(target in files, f"Destinazione mancante da {path}: {href}")
+        if target == didactics + "/README.md":
+            links_to_didactics.add(path)
         if target == phase_home:
             links_to_phase.add(path)
         if url.fragment:
@@ -363,5 +401,9 @@ if phase_pages:
     expected_links = {handoff, start, next_page, launch, runlog, dossier + "/README.md"}
     check(expected_links <= links_to_phase,
           f"Collegamento al verbale di fase 1 mancante da {', '.join(sorted(expected_links - links_to_phase))}")
+if has_didactics:
+    required = {handoff, start, next_page, launch, runlog, dossier + "/README.md"}
+    check(required <= links_to_didactics,
+          f"Collegamento alla prova F3 mancante da {', '.join(sorted(required - links_to_didactics))}")
 print(f"Mandato integro, {len(chapters)} sezioni, {len(mapped)}/{len(outcomes)} risultati raccordati, "
       f"{len(checked)} collegamenti locali con destinazione verificata.{phase_result}")
