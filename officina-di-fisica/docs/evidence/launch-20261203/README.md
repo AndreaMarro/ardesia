@@ -1,10 +1,12 @@
 # Lancio del 10 dicembre · stato verificato il 3 dicembre
 
+Il [verbale di fase 1](fase-1/README.md) collega il collaudo del primo incontro C2, le schermate, i difetti e la correzione del lettore alla [baseline di ingresso](fase-1/baseline.json), al [catalogo verificato](fase-1/catalogo.json) e alla [consegna nella #367](https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7376832698).
+
 Il mandato integrale, l’handoff con i 37 risultati e i materiali del rilascio sono raggiungibili dai seguenti ingressi. [Mandato](../../MANDATO-CRIC-20261203.md) · [Handoff e materiali](../../HANDOFF-ASTRA-CLAUDE.md#materiali-disponibili-su-github) · [Release di verifica](https://github.com/AndreaMarro/ardesia/releases/tag/cric-verifica-20261203-ac3084e0)
 
 ## Canone, preview e dominio pubblico
 
-Dal 3 dicembre alle 10.49 ora di Roma, produzione e canone di prodotto servono `ac3084e0` in modalità verifica. L’esecuzione HTTPS successiva alla promozione ha superato i cinque profili. Tra i tredici file scaricati dal quaderno pubblico, la dispensa C6 ha otto pagine e dodici titoli. Gli incassi sono sospesi. La tabella riporta i risultati dei push precedenti alla promozione. [Verbale del dominio e ripristino](pubblico/README.md) · [Cinque profili dopo il rilascio](https://github.com/AndreaMarro/ardesia/actions/runs/47080065985) · [Prove precedenti in preview](canone/README.md) · [ZIP sul canone](zip-canonico.json)
+Alle 10.49 di Roma del 3 dicembre il rilascio autorizzato ha allineato il dominio e il canone di quel momento a `ac3084e0` in modalità verifica. La [ricevuta di fase 1](fase-1/integrazione.json) registra la successiva integrazione sul canone. L’esecuzione HTTPS successiva alla promozione ha superato i cinque profili. Tra i tredici file scaricati dal quaderno pubblico, la dispensa C6 ha otto pagine e dodici titoli. Gli incassi sono sospesi. La tabella riporta i risultati dei push precedenti alla promozione. [Verbale del dominio e ripristino](pubblico/README.md) · [Cinque profili dopo il rilascio](https://github.com/AndreaMarro/ardesia/actions/runs/47080065985) · [Prove precedenti in preview](canone/README.md) · [ZIP sul canone](zip-canonico.json)
 
 | PR | Merge ordinario | Prima del merge | Dopo il merge | Ricevute |
 |---|---|---|---|---|

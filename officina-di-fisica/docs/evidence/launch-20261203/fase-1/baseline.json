@@ -1,0 +1,430 @@
+{
+  "schema": "cric.fase1.baseline.v1",
+  "oggetto": "Fotogramma di ingresso, precedente alla correzione di questa fase. UTC nelle ricevute e ora Europe/Rome nei documenti.",
+  "refRemoteAllaPresaInCarico": {
+    "fonte": "git ls-remote --heads https://github.com/AndreaMarro/ardesia.git",
+    "numeroRefVisibili": 361,
+    "prodotto": {
+      "branch": "officina-di-fisica",
+      "sha": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+      "treeMonorepo": "2702d925c69fd6d660f48d46afa4b62b0b246245",
+      "treePackage": "bcb86267642935b72f10183896bef1b731474521",
+      "url": "https://github.com/AndreaMarro/ardesia/commit/ac3084e015fea78e346527952bf7ecad6b064c0a"
+    },
+    "memoria": {
+      "branch": "docs/cric-launch-radar-20261202",
+      "sha": "37862c5d76233ec6ac9e0b03b88bb3c6d9978d73",
+      "treeMonorepo": "7f1382ac67358a1e562b9e0fcb9030dd18c9f407",
+      "url": "https://github.com/AndreaMarro/ardesia/commit/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73"
+    },
+    "main": {
+      "sha": "456b7c7fff75c830ad4412fd15247abe8625dfc4",
+      "funzione": "Ingresso documentale #374",
+      "url": "https://github.com/AndreaMarro/ardesia/commit/456b7c7fff75c830ad4412fd15247abe8625dfc4"
+    },
+    "scientifico": {
+      "branch": "review/cric-converged-runtime",
+      "sha": "4e9a37eb120b2bd4a4c8876f5dc52d6471cfd7aa",
+      "treeMonorepo": "53da1ae524bd1ec423877fd0a7ce2497ce8b786d",
+      "esclusiviRispettoAlProdotto": 211,
+      "esclusiviProdottoRispettoAllaScienza": 51,
+      "mergeBase": "7c29ccc18ad3b42ceecfca509ef57f786bd2c496",
+      "url": "https://github.com/AndreaMarro/ardesia/compare/ac3084e015fea78e346527952bf7ecad6b064c0a...4e9a37eb120b2bd4a4c8876f5dc52d6471cfd7aa"
+    }
+  },
+  "coordinamento": {
+    "prIntegrate": [
+      {
+        "numero": 372,
+        "stato": "MERGED",
+        "base": "officina-di-fisica",
+        "head": "0f8c53f3310efbb95975b8bc97eaa945c3430ab6",
+        "merge": "6218d12380ab2e7c8df943f9b8f2f7b957780e7d",
+        "oraMergeUTC": "2026-12-03T01:22:19Z",
+        "cosaIntegra": "CRIC · Riprendere il quesito in C6 e confermare l’offerta letta",
+        "fonte": "https://github.com/AndreaMarro/ardesia/pull/372"
+      },
+      {
+        "numero": 373,
+        "stato": "MERGED",
+        "base": "officina-di-fisica",
+        "head": "03b068161b30c2c9960bcaacdbc87f9e43bc7637",
+        "merge": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+        "oraMergeUTC": "2026-12-03T02:06:28Z",
+        "cosaIntegra": "CRIC · dispense complete e formule leggibili in stampa e da tastiera",
+        "fonte": "https://github.com/AndreaMarro/ardesia/pull/373"
+      },
+      {
+        "numero": 374,
+        "stato": "MERGED",
+        "base": "main",
+        "head": "a0259236063318bc826f17af8187d1f4ac4c43d0",
+        "merge": "456b7c7fff75c830ad4412fd15247abe8625dfc4",
+        "oraMergeUTC": "2026-12-03T10:32:44Z",
+        "cosaIntegra": "Rendi raggiungibile l’handoff CRIC dalla home e dalle istruzioni agenti",
+        "fonte": "https://github.com/AndreaMarro/ardesia/pull/374"
+      }
+    ],
+    "prApertePrimaDellaFase1": [
+      {
+        "numero": 340,
+        "stato": "DRAFT",
+        "base": "officina-di-fisica",
+        "branch": "design/officina-tre-direzioni-1",
+        "head": "abb25af1a5c48a7ebd9b3ad9e0b22fcb3332f5ad",
+        "ultimoAggiornamentoUTC": "2026-12-01T15:43:40Z",
+        "argomento": "Officina di Fisica · tre direzioni di prodotto da provare",
+        "url": "https://github.com/AndreaMarro/ardesia/pull/340"
+      }
+    ],
+    "azioniInCorsoNellaLetturaDiIngresso": 0,
+    "limite": "GitHub rende visibili PR, commenti e run al momento della lettura. I checkout privati e le attività prive di annuncio non sono enumerabili da questi elenchi.",
+    "issue": {
+      "numero": 367,
+      "stato": "open",
+      "numeroCommentiLettiPrimaDellaPresaInCarico": 23,
+      "ultimaConsegnaPrecedente": "https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7375795338",
+      "puntoDiCambioDellaDecisionePubblica": "https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7374579365",
+      "presaInCarico": "https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7376832698",
+      "presaInCaricoUTC": "2026-12-03T11:32:06Z",
+      "responsabilita": "Astra coordina, rivede e integra. Simulazione C2, matrice 37 e prontezza/offerta hanno incarichi distinti. #340 resta al ramo design."
+    },
+    "statoGenerato": {
+      "quando": "2026-12-03T12:35:07+01:00",
+      "headLocale": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+      "dirtyCount": 0,
+      "comando": "python3 bin/state/project_state.py",
+      "limite": "origin/main assente nel checkout di prodotto. La sezione deploy del generatore riguarda ardesia-lavagna. Ref remota e servizio CRIC sono stati letti separatamente."
+    }
+  },
+  "versionePubblica": {
+    "osservatoInQuestaFase": {
+      "dominio": "https://officina-di-fisica.vercel.app",
+      "health": {
+        "commit": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+        "edition": "1.1.0",
+        "product": "officina-di-fisica"
+      },
+      "HTTP": 200,
+      "dataHeaderUTC": "2026-12-03T11:30:52Z",
+      "esameCatalogoDaUTC": "2026-12-03T11:34:57.634+00:00",
+      "esameCatalogoAUtc": "2026-12-03T11:35:03.977+00:00",
+      "schedeInVerifica": 6,
+      "variantiDa100CentesimiFittizi": 18,
+      "GETindividualiDaOspite": 17,
+      "dettaglioLocale": "catalogo.json",
+      "endpoint": "https://officina-di-fisica.vercel.app/api/health"
+    },
+    "rilascioStorico": {
+      "promozioneRilettaUTC": "2026-12-03T09:49:24.817298+00:00",
+      "deployment": "dpl_8Y86YtU1WgHjP4ndXwm8jp2MVcJK",
+      "precedente": "dpl_ECuzyuYTFAtkE2iohMWQy7dTr6Wa",
+      "shaPrecedente": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+      "modalita": "verifica, incassi sospesi",
+      "fonte": "https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/evidence/launch-20261203/pubblico/distribuzione.json",
+      "pdfInArchivioStoricoCorrispondenti": 13,
+      "pagineDispensaC6": 8,
+      "fonteAccessiPDF": "https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/evidence/launch-20261203/pubblico/accessi-e-fascicoli.json",
+      "ritornoC6": "https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/evidence/launch-20261203/pubblico/c6-svolgimento.json",
+      "ripristino": "https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/evidence/launch-20261203/pubblico/ripristino.json"
+    },
+    "releaseGitHub": {
+      "pubblicazioneUTC": "2026-12-03T10:29:51Z",
+      "tag": "cric-verifica-20261203-ac3084e0",
+      "target": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+      "prerelease": true,
+      "asset": [
+        {
+          "name": "CRIC-Fisica-20261203.zip",
+          "size": 44045476,
+          "digest": "sha256:f2f083277ba42bf48561336fd1e42c0006e1267d821833f4996a9f1df45e7c69"
+        },
+        {
+          "name": "Prove-HTTPS-47080065985.zip",
+          "size": 2131184,
+          "digest": "sha256:7f42b22afed8cd3f00ec780a35f7f302bfe0292cfe1b6198aaf312bc919775cf"
+        }
+      ],
+      "url": "https://github.com/AndreaMarro/ardesia/releases/tag/cric-verifica-20261203-ac3084e0",
+      "provaDiDownloadPrecedente": "https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/evidence/launch-20261203/consegna-github.json"
+    }
+  },
+  "ciProdottoAc3084": {
+    "workflow": [
+      {
+        "workflow": "Officina di Fisica",
+        "evento": "push",
+        "sha": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+        "stato": "completed",
+        "esito": "success",
+        "tentativo": 1,
+        "daUTC": "2026-12-03T02:06:32Z",
+        "aUTC": "2026-12-03T02:17:39Z",
+        "jobPerEsito": {
+          "success": 13
+        },
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038143"
+      },
+      {
+        "workflow": "Cric corpus engineering",
+        "evento": "push",
+        "sha": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+        "stato": "completed",
+        "esito": "success",
+        "tentativo": 1,
+        "daUTC": "2026-12-03T02:06:32Z",
+        "aUTC": "2026-12-03T02:49:16Z",
+        "jobPerEsito": {
+          "success": 1
+        },
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038208"
+      },
+      {
+        "workflow": "Officina HTTPS multipiattaforma",
+        "evento": "push",
+        "sha": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+        "stato": "completed",
+        "esito": "failure",
+        "tentativo": 1,
+        "daUTC": "2026-12-03T02:06:32Z",
+        "aUTC": "2026-12-03T02:12:40Z",
+        "jobPerEsito": {
+          "failure": 5
+        },
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038244"
+      },
+      {
+        "workflow": "Officina HTTPS multipiattaforma",
+        "evento": "workflow_dispatch",
+        "sha": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+        "stato": "completed",
+        "esito": "success",
+        "tentativo": 1,
+        "daUTC": "2026-12-03T09:50:42Z",
+        "aUTC": "2026-12-03T09:53:14Z",
+        "jobPerEsito": {
+          "success": 5
+        },
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47080065985"
+      }
+    ],
+    "pushPrimaDelDeploy": {
+      "profiliHTTPSFalliti": 5,
+      "shaOsservataPrimaDelPercorso": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+      "stadio": "release",
+      "percorsoDemo": "NOT_RUN",
+      "ricevuta": "https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/evidence/launch-20261203/ci/https-push-373.json"
+    },
+    "dispatchDopoIlDeploy": {
+      "profiliHTTPS": [
+        "darwin-webkit-1440-banco",
+        "linux-chromium-1440-banco",
+        "linux-firefox-1440-banco",
+        "win32-edge-1440-banco",
+        "win32-firefox-1440-banco"
+      ],
+      "completatiConSHAInizialeEFinaleAttesaERispostaEFocusRitrovati": 5,
+      "ricevuta": "https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/evidence/launch-20261203/pubblico/cinque-profili.json"
+    },
+    "corpusWorkflow": {
+      "testScientificEseguiti": 924,
+      "anteprimeLotti": 219,
+      "lottiFalliti": 0,
+      "oracoloAritmeticoAutomaticoSu4606": {
+        "NOT_RUN": 4087,
+        "PASS": 519
+      },
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038208/job/143948973586"
+    }
+  },
+  "corpus": {
+    "universoSorgente": {
+      "quesitiTotali": 4606,
+      "perOrigine": {
+        "ardesia": 4000,
+        "cric": 606
+      },
+      "altreAttivita": 385,
+      "relazioneConCatalogo": "I 606 quesiti Cric sono nel seed dei 991 record. I 385 altri record includono i sei corsi. I 4.000 quesiti sorgente Ardesia sono un insieme distinto.",
+      "manifestCheckpoint": "https://github.com/AndreaMarro/ardesia/blob/ac3084e015fea78e346527952bf7ecad6b064c0a/officina-di-fisica/editorial/corpus/generations/69d765df1fc6958667faf8ca408bb8e351d9086db62ded40c091b7133781c798/manifest.json",
+      "sha256Manifest": "4b0446801589392ded402bba19ec635a46ba7adbb5a83d55124a5be4c49b7d62",
+      "seedEConfrontoPubblico": "catalogo.json"
+    },
+    "registri": {
+      "prodotto": {
+        "ref": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+        "registry": "https://github.com/AndreaMarro/ardesia/blob/ac3084e015fea78e346527952bf7ecad6b064c0a/officina-di-fisica/editorial/batches/registry.json",
+        "sha256Registry": "e83e2ca0ef40f4d02f881d992c3b349d2f771ab00d7b0bdec7c81fad99d7e308",
+        "lottiQuesiti": 206,
+        "quesitiSorgenteConRevisioneRegistrata": 3312,
+        "quesitiSorgenteDaRivedere": 1294,
+        "quesitiSupplementariFuoriDenominatore": 0,
+        "lottiAttivita": 43,
+        "attivitaDistinteNelRegistro": 246,
+        "ritiriStoriciConChiusuraEsplicita": 6,
+        "ritiriApertiFraIDRegistrati": [],
+        "attivitaNelRegistroAlNettoDeiRitiriAperti": 246,
+        "attivitaFuoriRegistroSu385": 139,
+        "fonteRitiri": "https://github.com/AndreaMarro/ardesia/blob/ac3084e015fea78e346527952bf7ecad6b064c0a/officina-di-fisica/editorial/acceptance/withdrawals-v1.json",
+        "sha256RegistroRitiri": "7f9c348c3c893e8e162ce0560f56f21a7cf5f5db3f630532a4e80e5459d7d6f7"
+      },
+      "scientifico": {
+        "ref": "4e9a37eb120b2bd4a4c8876f5dc52d6471cfd7aa",
+        "registry": "https://github.com/AndreaMarro/ardesia/blob/4e9a37eb120b2bd4a4c8876f5dc52d6471cfd7aa/officina-di-fisica/editorial/batches/registry.json",
+        "sha256Registry": "fbed370bfed0e782c4b6e11f52bcdbaf3343a44022a8fcb7b6230648e84d7a74",
+        "lottiQuesiti": 303,
+        "quesitiSorgenteConRevisioneRegistrata": 4606,
+        "quesitiSorgenteDaRivedere": 0,
+        "quesitiSupplementariFuoriDenominatore": 5,
+        "lottiAttivita": 60,
+        "attivitaDistinteNelRegistro": 302,
+        "ritiriStoriciConChiusuraEsplicita": 26,
+        "ritiriApertiFraIDRegistrati": [],
+        "attivitaNelRegistroAlNettoDeiRitiriAperti": 302,
+        "attivitaFuoriRegistroSu385": 83,
+        "fonteRitiri": "https://github.com/AndreaMarro/ardesia/blob/4e9a37eb120b2bd4a4c8876f5dc52d6471cfd7aa/officina-di-fisica/editorial/acceptance/withdrawals-v1.json",
+        "sha256RegistroRitiri": "c7c149fdaa04e4bf829f3225633b9aec95f37511f70ef5d89757aed81beeb56b"
+      }
+    },
+    "letturaDelNetto": "Sottrazione per ID distinti dei soli ritiri ancora aperti nel ledger associato a ciascun registro. Una chiusura storica è riferita al runtime e al rapporto scientifico indicati in quella riga. I conteggi non attribuiscono approvazione umana, pubblicazione o efficacia.",
+    "attivitaNelCheckpointProdotto": {
+      "ACCOUNTED": 139,
+      "REVIEWED_EXISTING_EDITION": 229,
+      "REVISED_ACTIVITY_DRAFT": 17
+    },
+    "coexistenceProdotto": {
+      "fonte": "https://github.com/AndreaMarro/ardesia/blob/ac3084e015fea78e346527952bf7ecad6b064c0a/officina-di-fisica/editorial/reviews/registry-coexistence.json",
+      "sha256Ricevuta": "6c330326c6f6be2e434a04c2cafaec611f9a1f8298a76b09da65e8f695c09acb",
+      "dati": {
+        "registryFileSha256": "e83e2ca0ef40f4d02f881d992c3b349d2f771ab00d7b0bdec7c81fad99d7e308",
+        "packageCount": 219,
+        "candidateCount": 3329,
+        "firstImportSaved": 3329,
+        "repeatedImportSaved": 0,
+        "repeatedImportUnchanged": 3329,
+        "beforePublishedCount": 991,
+        "afterPublishedCount": 991,
+        "beforePublishedSha256": "99c8d805004c82ba63a19f7ad8c0825666ca813d4f15471b8df4db5657b7c9ee",
+        "afterPublishedSha256": "99c8d805004c82ba63a19f7ad8c0825666ca813d4f15471b8df4db5657b7c9ee",
+        "newPublications": 0,
+        "humanApproval": "NOT_RUN",
+        "learnerAttemptsBefore": 0,
+        "learnerAttemptsAfter": 0
+      },
+      "confronto": "La CI del push ha rieseguito il protocollo in SQLite temporanea e confrontato i byte con questa ricevuta. I 3.329 candidati sono 3.312 quesiti e 17 revisioni di attività."
+    },
+    "scienzaPrecedente": {
+      "replayQuesiti": {
+        "fonte": "https://github.com/AndreaMarro/ardesia/blob/4e9a37eb120b2bd4a4c8876f5dc52d6471cfd7aa/officina-di-fisica/editorial/reviews/full-question-science-replay-20261127/receipt.json",
+        "scope": "SCIENCE_ONLY",
+        "registrySha256": "a5228a2319967fa84e1c8cb379eb5c5d0f8bf2d13373abcd73e89cee770f5b68",
+        "runtimeSha256": "cb9fc66d96ecced2addff3df4dfbeb0b5834e73a13719a78ea964bc28a5ada49",
+        "lotti": 303,
+        "quesiti": 4606,
+        "humanApproval": "NOT_RUN",
+        "pubblicazione": "NONE"
+      },
+      "ricevutaUnaVoltaIndicataComeCorrente": {
+        "fonte": "https://github.com/AndreaMarro/ardesia/blob/4e9a37eb120b2bd4a4c8876f5dc52d6471cfd7aa/officina-di-fisica/editorial/reviews/registry-coexistence.json",
+        "sha256File": "76f6d13923385ef3cb187a83fa67ec16834fb075e8077414f048ef91511ebd4c",
+        "registrySha256Confrontato": "2c2678c530aa5aef6d4dbe8743eaaed0c077d963b2537cc236c2168fc929ac3f",
+        "commitDelRegistro": "744ff81f2de491d0f00b55e668fa42164ca0c8ae",
+        "attivitaNelRegistroProvato": 298,
+        "candidatiImportati": 4656,
+        "significato": "Committata sul ramo e ancora leggibile. Il registro al quale è legata ha 298 attività."
+      },
+      "provaA301": {
+        "fonte": "https://github.com/AndreaMarro/ardesia/blob/4e9a37eb120b2bd4a4c8876f5dc52d6471cfd7aa/officina-di-fisica/editorial/reviews/coexistence-53bd-301-20261127/actual-fresh-coexistence.json",
+        "registrySha256": "fe790ad90ba6589c0ef2705c0bc45788076044aef758066cae52887e916124be",
+        "candidatiImportati": 4659,
+        "pubblicatiPrimaEDopo": 991
+      },
+      "provaMirataDel302": {
+        "fonte": "https://github.com/AndreaMarro/ardesia/blob/4e9a37eb120b2bd4a4c8876f5dc52d6471cfd7aa/officina-di-fisica/editorial/reviews/c2-l00501-canonical-fe5d-delivery-b-20261127/canonical-integration.json",
+        "id": "SIM-C2-L005-01",
+        "primaImportazione": 1,
+        "ripetizione": 0,
+        "pubblicatiPrimaEDopo": 991
+      },
+      "checkpointETLVersionato": {
+        "sha256Manifest": "61ae9fa1b0bec26a70f942871ebb181251392fc05992cbc5250968044e9d4f58",
+        "ambito": "L’ETL versionato sul ramo avanzato conserva il checkpoint da 3.312 quesiti e 246 attività. La copertura successiva risiede nei registri e nei rapporti per lotto."
+      }
+    },
+    "coesistenzaRipetutaSulRegistroScientificoCorrente": {
+      "eseguitaInFase1": true,
+      "uscitaProcesso": 0,
+      "termineUTC": "2026-12-03T11:55:34.352866+00:00",
+      "ref": "4e9a37eb120b2bd4a4c8876f5dc52d6471cfd7aa",
+      "source": "https://github.com/AndreaMarro/ardesia/blob/4e9a37eb120b2bd4a4c8876f5dc52d6471cfd7aa/officina-di-fisica/tools/corpus_engineering/integration.py",
+      "comando": "python -m tools.corpus_engineering.integration --registry --output /percorso/coesistenza.json",
+      "ambiente": "Checkout isolato del ramo scientifico. Python 3.13.14, dipendenze fissate in tools/corpus_engineering/requirements.txt, asset npm del package-lock. Il runner crea SQLite temporanea.",
+      "sha256OutputIntegrale": "714a7266dd99f1228b9e4b1c5f478fddc1d48c2befec51f0f2a0d5dfb4eda594",
+      "bytesOutputIntegrale": 1712617,
+      "stdout": "{\"drafts\":4660,\"unchangedPublished\":991}",
+      "protocolSha256": "81591a7b240e3ae035125b8d019f66d69116fc99cf8b1c1a8382ac6683f02f59",
+      "runtimeSha256": "53bd0c149919095e24abc8f490702494b3054367230aa941ff509ce52772d46a",
+      "numeroFileRuntime": 421,
+      "sha256Registry": "fbed370bfed0e782c4b6e11f52bcdbaf3343a44022a8fcb7b6230648e84d7a74",
+      "composizione": {
+        "pacchetti": 330,
+        "quesitiSorgente": 4606,
+        "quesitiSupplementari": 5,
+        "revisioniAttivita": 49
+      },
+      "verifiche": {
+        "candidateCount": 4660,
+        "firstImportSaved": 4660,
+        "repeatedImportSaved": 0,
+        "repeatedImportUnchanged": 4660,
+        "beforePublishedCount": 991,
+        "afterPublishedCount": 991,
+        "beforePublishedSha256": "99c8d805004c82ba63a19f7ad8c0825666ca813d4f15471b8df4db5657b7c9ee",
+        "afterPublishedSha256": "99c8d805004c82ba63a19f7ad8c0825666ca813d4f15471b8df4db5657b7c9ee",
+        "newPublications": 0,
+        "humanApproval": "NOT_RUN",
+        "preservedHistoricalVersions": 991,
+        "preservedLiveHeads": 655,
+        "preservedExperimentEntryPoints": 181,
+        "learnerAttemptsBefore": 0,
+        "learnerAttemptsAfter": 0
+      },
+      "limite": "Il replay verifica importazione, ripetizione e conservazione dati sul runtime scientifico. Il risultato non trasferisce il suo codice o le bozze nel prodotto CRIC e non sostituisce il giudizio scientifico per ID.",
+      "archivio": {
+        "file": "coesistenza-scientifica-4e9a37eb.json.gz",
+        "formato": "gzip, livello 9, mtime 0, nome originale omesso",
+        "bytes": 265154,
+        "sha256": "b5432b5b549776b2121090bbc8319381ba1e8724ccedacfa502be5c557900a01",
+        "contenuto": "Output JSON integrale del comando di coesistenza. sha256OutputIntegrale e bytesOutputIntegrale si applicano ai byte decompressi."
+      },
+      "ripetizione": {
+        "procedura": "In un checkout del commit ref usare la directory officina-di-fisica, creare un ambiente Python dedicato, installare tools/corpus_engineering/requirements.txt ed eseguire npm ci. Eseguire il comando indicato con un file di destinazione nuovo, confrontarne SHA-256 e registryFileSha256 con questa ricevuta. Il runner crea, rilegge e rimuove un archivio SQLite temporaneo.",
+        "primaImportazione": 4660,
+        "secondaImportazione": 0,
+        "bozzeInvariateAlSecondoPassaggio": 4660,
+        "pubblicatiPrimaEDopo": 991
+      }
+    },
+    "raffrontoRegistri": {
+      "quesitiSorgenteRegistratiInPiuSulScientifico": 1294,
+      "attivitaInPiuNelRegistroScientifico": 56,
+      "sovrapposizione": "Tutti gli ID di revisione del registro di prodotto sono presenti anche nel registro scientifico. La portata degli artefatti rimane distinta."
+    }
+  },
+  "validitaDelleProve": {
+    "storiche": [
+      "Il mismatch HTTPS prima del deploy riguarda la versione allora servita.",
+      "Le coesistenze scientifiche a 298 e 301 attività e il replay SCIENCE_ONLY conservano registry, runtime e ambito originali."
+    ],
+    "riutilizzabiliAllaBaseline": [
+      "CI prodotto/corpus del push ac3084e0. Cinque percorsi HTTPS del dispatch successivo su quel dominio. Verifica di 13 PDF, ritorno C6 e ripristino sintetico nei rispettivi rapporti.",
+      "In questa fase sono stati riletti health, metadati/schede e 17 confini HTTP individuali su ac3084e0. Il risultato della lezione ha un verbale proprio.",
+      "Il protocollo locale di coesistenza del ramo scientifico è stato ripetuto a 302 attività registrate. La ricevuta include il digest del registro corrente e del risultato."
+    ],
+    "daRipetereSeCambia": [
+      "Dopo un cambiamento del consumer, provare di nuovo il difetto, la riapertura con account distinti e gli eventuali gate coinvolti sulla nuova SHA/tree.",
+      "Dopo variazione di dominio, distribuzione o accessi, rifare pin HTTPS, diritto/rifiuto e download con gli account appropriati. L’autorizzazione pubblica del 3 dicembre riguarda ac3084e0 in verifica.",
+      "Una nuova edizione o un nuovo registro richiedono le prove pertinenti sul proprio input e gli atti editoriali previsti. Il comportamento di una persona si misura su problemi svolti."
+    ]
+  }
+}

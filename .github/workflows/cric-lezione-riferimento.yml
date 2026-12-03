@@ -1,0 +1,138 @@
+name: CRIC · lezione C2 di riferimento
+
+on:
+  pull_request:
+    paths:
+      - 'officina-di-fisica/docs/evidence/launch-20261203/fase-1/**'
+      - 'officina-di-fisica/docs/evidence/launch-20261203/verifica-handoff.py'
+      - '.github/workflows/cric-lezione-riferimento.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cric-lezione-riferimento-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  incontro:
+    name: Primo incontro C2 su Ubuntu
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      DOSSIER: memoria/officina-di-fisica/docs/evidence/launch-20261203/fase-1
+    steps:
+      - name: Apri la memoria della PR
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: memoria
+          persist-credentials: false
+          sparse-checkout: officina-di-fisica/docs/evidence/launch-20261203/fase-1
+
+      - name: Verifica il tree documentale e le impronte delle prove
+        run: python3 "$DOSSIER/../verifica-handoff.py" --ref HEAD
+
+      - name: Leggi la SHA del prodotto dalla ricevuta
+        id: versione
+        run: |
+          python3 - <<'PY'
+          import json, os, re
+          from pathlib import Path
+
+          dossier = Path(os.environ['DOSSIER'])
+          integration = dossier / 'integrazione.json'
+          merge = json.loads(integration.read_text())['merge'] if integration.is_file() else None
+          if merge is not None:
+              sha = merge['sha']
+          else:
+              receipt = dossier / 'correzione' / 'ricevuta.json'
+              sha = json.loads(receipt.read_text())['product']['sha']
+          if not isinstance(sha, str) or not re.fullmatch(r'[0-9a-f]{40}', sha):
+              raise SystemExit('La ricevuta richiede una SHA Git completa.')
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as output:
+              print(f'sha={sha}', file=output)
+          PY
+
+      - name: Apri il prodotto alla SHA verificata
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: AndreaMarro/ardesia
+          ref: ${{ steps.versione.outputs.sha }}
+          path: prodotto
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /officina-di-fisica/
+            !/officina-di-fisica/distribuzione/
+            !/officina-di-fisica/docs/
+            !/officina-di-fisica/editorial/
+            !/officina-di-fisica/tests/
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '22'
+          package-manager-cache: false
+
+      - name: Prepara i due browser del prodotto
+        working-directory: prodotto/officina-di-fisica
+        run: |
+          npm ci --no-audit --no-fund
+          npx --no-install playwright install --with-deps chromium webkit
+
+      - name: Esegui l’incontro in un archivio locale nuovo
+        id: lezione
+        run: xvfb-run -a node "$DOSSIER/ripeti.mjs" prodotto/officina-di-fisica esito
+
+      - name: Riepiloga i tempi e gli esiti osservati
+        if: always()
+        env:
+          EXPECTED_SHA: ${{ steps.versione.outputs.sha }}
+          REPLAY_OUTCOME: ${{ steps.lezione.outcome }}
+        run: |
+          python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import html, json, os
+          from pathlib import Path
+
+          expected = os.environ['EXPECTED_SHA']
+          outcome = os.environ['REPLAY_OUTCOME']
+          print('## Primo incontro C2 · Ubuntu 24.04\n')
+          print(f"SHA richiesta `{expected or 'indisponibile'}`. Esecuzione `{outcome}`.\n")
+          receipt = Path('esito/ricevuta.json')
+          if not receipt.is_file():
+              print('Nessuna ricevuta disponibile. Controllare il primo passaggio interrotto nel job.')
+              raise SystemExit(1)
+          data = json.loads(receipt.read_text())
+          steps = data['steps']
+          completed = sum(x['result'] == 'osservato' for x in steps)
+          equal_sha = data['product']['sha'] == expected
+          print(f"Esito **{html.escape(data['verdict'])}**. Tappe osservate **{completed}/15**. "
+                f"Screenshot **{len(data['screenshots'])}**. Attese esplicite **{sum(x['waitMs'] for x in steps)/1000:.2f} s**.\n")
+          print(f"Checkout `{data['product']['sha']}`, tree `{data['product']['tree']}`.\n")
+          if data.get('failure'):
+              print(f"Interruzione del runner: {html.escape(data['failure'])}\n")
+          if sharing := data.get('sharing'):
+              print(f"Condivisione nativa della raccolta di solo galleggiamento: HTTP {sharing['status']}. "
+                    f"{html.escape(sharing['reason'])}\n")
+          if reopen := data.get('reopen'):
+              print(f"Nota salvata a {reopen['savedDensity']} kg/m³. "
+                    f"Banco riaperto a {reopen['defaultAfterReopening']} kg/m³.\n")
+          print('| Tappa | Azione | Esito | Gesti | Attese (ms) | Durata (ms) |')
+          print('|---:|---|---|---:|---:|---:|')
+          for step in steps:
+              print(f"| {step['n']} | {html.escape(step['action'])} | {html.escape(step['result'])} | "
+                    f"{len(step['gestures'])} | {step['waitMs']} | {step['durationMs']} |")
+          if not (equal_sha and outcome == 'success' and len(steps) == completed == 15
+                  and data['verdict'] == 'Completato nella fixture'):
+              raise SystemExit(1)
+          PY
+
+      - name: Conserva la ricevuta e le catture del browser
+        if: ${{ always() && hashFiles('esito/ricevuta.json') != '' }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: incontro-c2-ubuntu-${{ github.run_attempt }}
+          path: |
+            esito/ricevuta.json
+            esito/schermate/*.png
+          if-no-files-found: error
+          retention-days: 14

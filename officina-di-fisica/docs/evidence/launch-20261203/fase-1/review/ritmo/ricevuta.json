@@ -1,0 +1,233 @@
+{
+  "rilevataUTC": "2026-12-03T13:18:26.005Z",
+  "ambiente": "Chrome desktop locale, viewport tablet 810 × 1080 con touch, archivio temporaneo separato per SHA.",
+  "metodo": "Funzioni visit, noOverflow e guidedReading lette dal checkout. Le prove con ritardo trattengono la risposta genuina del POST e ritardano la risposta genuina di GET corso C6 di 160 ms. Le durate sono del laboratorio locale.",
+  "dati": [
+    {
+      "sha": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+      "chrome": "158.0.8127.107",
+      "playwright": "1.60.0",
+      "sha256FunzioniOriginali": "82bb98916e8bad3e9722d74c6d12b8bdabb067371cb4a6a6ee3189308db7f43e",
+      "sequenzeOrdinarieConcluse": 2,
+      "rispostaRitardata": {
+        "c1": {
+          "materiale": "C1-E018",
+          "contesto": "#corso/C1/parti",
+          "pannello": "preferenze-lettore-3-pace",
+          "ariaBusy": false,
+          "scelta": "continuous",
+          "blocchi": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        "c6Prima": {
+          "materiale": "C1-E018",
+          "contesto": "#corso/C6/parti",
+          "pannello": "preferenze-lettore-4-pace",
+          "ariaBusy": false,
+          "scelta": "steps",
+          "blocchi": [
+            0,
+            1,
+            2
+          ]
+        },
+        "c6Dopo": {
+          "materiale": "C1-E018",
+          "contesto": "#corso/C6/parti",
+          "pannello": "preferenze-lettore-4-pace",
+          "ariaBusy": false,
+          "scelta": "continuous",
+          "blocchi": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        "serverPrimaESubitoDopo": [
+          "continuous",
+          "continuous"
+        ],
+        "asserzione": {
+          "codice": "ERR_ASSERTION",
+          "attuale": [
+            0,
+            1,
+            2
+          ],
+          "atteso": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        "msDalCommit": {
+          "primaOsservazioneC6": 285,
+          "ultimaOsservazioneTreBlocchi": 392,
+          "ricevutaConsegnata": 394,
+          "osservatiSetteBlocchi": 404
+        }
+      },
+      "attesaSulPannelloC1": {
+        "ricevutaDopoCommitMs": 194,
+        "contestoPoiVerificato": "#corso/C6/parti",
+        "blocchiFinali": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "contenutoC1UgualeAC6": true,
+        "server": "continuous"
+      },
+      "secondoContestoAutorizzato": {
+        "sceltaConfermata": "steps",
+        "prima": [
+          0,
+          1,
+          2
+        ],
+        "dopoMostraTuttoConfermatoERicarica": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "server": "continuous"
+      }
+    },
+    {
+      "sha": "3d16757cc0760c046fe79fc894b7f3280222c3d2",
+      "chrome": "158.0.8127.107",
+      "playwright": "1.60.0",
+      "sha256FunzioniOriginali": "82bb98916e8bad3e9722d74c6d12b8bdabb067371cb4a6a6ee3189308db7f43e",
+      "sequenzeOrdinarieConcluse": 2,
+      "rispostaRitardata": {
+        "c1": {
+          "materiale": "C1-E018",
+          "contesto": "#corso/C1/parti",
+          "pannello": "preferenze-lettore-3-pace",
+          "ariaBusy": false,
+          "scelta": "continuous",
+          "blocchi": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        "c6Prima": {
+          "materiale": "C1-E018",
+          "contesto": "#corso/C6/parti",
+          "pannello": "preferenze-lettore-4-pace",
+          "ariaBusy": false,
+          "scelta": "steps",
+          "blocchi": [
+            0,
+            1,
+            2
+          ]
+        },
+        "c6Dopo": {
+          "materiale": "C1-E018",
+          "contesto": "#corso/C6/parti",
+          "pannello": "preferenze-lettore-4-pace",
+          "ariaBusy": false,
+          "scelta": "continuous",
+          "blocchi": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        "serverPrimaESubitoDopo": [
+          "continuous",
+          "continuous"
+        ],
+        "asserzione": {
+          "codice": "ERR_ASSERTION",
+          "attuale": [
+            0,
+            1,
+            2
+          ],
+          "atteso": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        "msDalCommit": {
+          "primaOsservazioneC6": 261,
+          "ultimaOsservazioneTreBlocchi": 367,
+          "ricevutaConsegnata": 369,
+          "osservatiSetteBlocchi": 375
+        }
+      },
+      "attesaSulPannelloC1": {
+        "ricevutaDopoCommitMs": 189,
+        "contestoPoiVerificato": "#corso/C6/parti",
+        "blocchiFinali": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "contenutoC1UgualeAC6": true,
+        "server": "continuous"
+      },
+      "secondoContestoAutorizzato": {
+        "sceltaConfermata": "steps",
+        "prima": [
+          0,
+          1,
+          2
+        ],
+        "dopoMostraTuttoConfermatoERicarica": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "server": "continuous"
+      }
+    }
+  ]
+}

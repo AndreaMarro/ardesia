@@ -1,0 +1,1436 @@
+{
+  "startedUtc": "2026-12-03T11:57:17.390Z",
+  "product": {
+    "sha": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+    "tree": "2702d925c69fd6d660f48d46afa4b62b0b246245",
+    "health": {
+      "edition": "1.1.0",
+      "product": "officina-di-fisica"
+    },
+    "composedAssets": {
+      "/multidiscipline/js/app.js": "47211a12eade43fd90bb67e6903397231e44f263fc9f8e17fab6b457997fa0c0",
+      "/multidiscipline/js/account.js": "df788ff4bf9c9d1f3cae260085815b510c8b3e6f7d2f4a17564fb8cc91eaf4d1",
+      "/js/lettura.js": "7881bfe242167f90d567c6e39d0bbacfefc0ba159026bce206db27ef4b3a79f8",
+      "/js/banchi/banco.js": "8200aa5adf026372699790c21f60e0cf3f5fffcb705ef5ee36f609ac3c1e3ed9",
+      "/js/banchi/voci/modelli/C2.js": "a2bfb8da7c5f2ab29cd5afdd724e62192c7bd3cc5feea46e5b05f3b025561ea2"
+    }
+  },
+  "mode": "verifica",
+  "persistence": "SQLite locale inizialmente vuoto",
+  "steps": [
+    {
+      "n": 1,
+      "utc": "2026-12-03T11:57:26.741Z",
+      "actor": "studente · desktop",
+      "action": "Apertura del campione dal link della guida; massa del liquido e unità",
+      "gestures": [
+        {
+          "type": "apertura",
+          "label": "Campione pubblico della guida",
+          "ms": 873
+        }
+      ],
+      "waitMs": 7346,
+      "result": "osservato",
+      "durationMs": 9568,
+      "route": "#materiale/C2-E001/C2"
+    },
+    {
+      "n": 2,
+      "utc": "2026-12-03T11:57:36.308Z",
+      "actor": "studente · desktop",
+      "action": "Passaggio dal campione alla lezione pubblica e poi al cancello di L004",
+      "gestures": [
+        {
+          "type": "clic",
+          "label": "Distribuire massa e forza",
+          "ms": 77
+        },
+        {
+          "type": "clic",
+          "label": "Guardare il volume spostato",
+          "ms": 26
+        }
+      ],
+      "waitMs": 1032,
+      "result": "osservato",
+      "durationMs": 1217,
+      "route": "#materiale/C2-L004/C2"
+    },
+    {
+      "n": 3,
+      "utc": "2026-12-03T11:57:37.524Z",
+      "actor": "studente · desktop",
+      "action": "Creazione dello studente e richiesta di accesso nella sola modalità verifica",
+      "gestures": [
+        {
+          "type": "apertura",
+          "label": "Ingresso personale dal quaderno",
+          "ms": 27
+        },
+        {
+          "type": "immissione",
+          "label": "Email sintetica",
+          "ms": 35
+        },
+        {
+          "type": "immissione",
+          "label": "Password effimera",
+          "ms": 71
+        },
+        {
+          "type": "clic",
+          "label": "Crea account",
+          "ms": 193
+        },
+        {
+          "type": "apertura",
+          "label": "Accesso al percorso C2",
+          "ms": 4
+        },
+        {
+          "type": "scelta",
+          "label": "Materiali e incontri di verifica",
+          "ms": 19
+        },
+        {
+          "type": "clic",
+          "label": "Accetto il riepilogo di verifica",
+          "ms": 47
+        },
+        {
+          "type": "clic",
+          "label": "Crea ordine di verifica",
+          "ms": 48
+        }
+      ],
+      "waitMs": 1507,
+      "result": "osservato",
+      "durationMs": 2925,
+      "route": "#studio"
+    },
+    {
+      "n": 4,
+      "utc": "2026-12-03T11:57:40.449Z",
+      "actor": "tutor · desktop",
+      "action": "Il tutor accede al registro autore locale e conferma il movimento sintetico",
+      "gestures": [
+        {
+          "type": "apertura",
+          "label": "Ingresso personale dal quaderno",
+          "ms": 336
+        },
+        {
+          "type": "immissione",
+          "label": "Email sintetica",
+          "ms": 24
+        },
+        {
+          "type": "immissione",
+          "label": "Password effimera",
+          "ms": 120
+        },
+        {
+          "type": "clic",
+          "label": "Accedi",
+          "ms": 46
+        },
+        {
+          "type": "apertura",
+          "label": "Registro dei bonifici locale",
+          "ms": 4
+        },
+        {
+          "type": "immissione",
+          "label": "Importo di verifica di 1 euro",
+          "ms": 16
+        },
+        {
+          "type": "clic",
+          "label": "Ho verificato il movimento di prova",
+          "ms": 57
+        },
+        {
+          "type": "clic",
+          "label": "Conferma accredito di verifica",
+          "ms": 51
+        }
+      ],
+      "waitMs": 1678,
+      "result": "osservato",
+      "durationMs": 2431,
+      "route": "#amministrazione"
+    },
+    {
+      "n": 5,
+      "utc": "2026-12-03T11:57:42.880Z",
+      "actor": "studente · desktop",
+      "action": "Rilettura del diritto e del materiale nel quaderno accreditato",
+      "gestures": [
+        {
+          "type": "clic",
+          "label": "Aggiorna il quaderno",
+          "ms": 46
+        }
+      ],
+      "waitMs": 812,
+      "result": "osservato",
+      "durationMs": 1384,
+      "route": "#studio"
+    },
+    {
+      "n": 6,
+      "utc": "2026-12-03T11:57:44.264Z",
+      "actor": "studente · desktop",
+      "action": "Dal corso alla prima lezione; il lettore segna L001 e L004 e apre il primo esempio",
+      "gestures": [
+        {
+          "type": "clic",
+          "label": "Fluidi dal quaderno",
+          "ms": 38
+        },
+        {
+          "type": "clic",
+          "label": "Lezioni",
+          "ms": 126
+        },
+        {
+          "type": "clic",
+          "label": "L001 dal sommario",
+          "ms": 143
+        },
+        {
+          "type": "clic",
+          "label": "Segna come letta",
+          "ms": 54
+        },
+        {
+          "type": "clic",
+          "label": "L004 dall’indice del modulo",
+          "ms": 42
+        },
+        {
+          "type": "clic",
+          "label": "Segna come letta",
+          "ms": 45
+        },
+        {
+          "type": "clic",
+          "label": "Segui un esempio",
+          "ms": 52
+        },
+        {
+          "type": "clic",
+          "label": "Segna come letta",
+          "ms": 82
+        }
+      ],
+      "waitMs": 1372,
+      "result": "osservato",
+      "durationMs": 2818,
+      "route": "#materiale/C2-E007/C2"
+    },
+    {
+      "n": 7,
+      "utc": "2026-12-03T11:57:47.082Z",
+      "actor": "studente · desktop",
+      "action": "Lo studente rende visibile il proprio errore nel quaderno del banco",
+      "gestures": [
+        {
+          "type": "clic",
+          "label": "L004 dall’indice di E007",
+          "ms": 41
+        },
+        {
+          "type": "clic",
+          "label": "Condizioni di galleggiamento e immersione",
+          "ms": 41
+        },
+        {
+          "type": "clic",
+          "label": "Previsione Diminuisce",
+          "ms": 34
+        },
+        {
+          "type": "clic",
+          "label": "Confronta con il banco",
+          "ms": 5044
+        },
+        {
+          "type": "clic",
+          "label": "Seconda misura",
+          "ms": 2860
+        },
+        {
+          "type": "clic",
+          "label": "Verifica sul banco",
+          "ms": 2767
+        },
+        {
+          "type": "immissione",
+          "label": "Percentuale immersa erroneamente scambiata con l’emersa",
+          "ms": 10
+        },
+        {
+          "type": "clic",
+          "label": "Verifica della risposta 20%",
+          "ms": 47
+        },
+        {
+          "type": "immissione",
+          "label": "Osservazione personale",
+          "ms": 7
+        },
+        {
+          "type": "clic",
+          "label": "Salva nel quaderno",
+          "ms": 45
+        }
+      ],
+      "waitMs": 739,
+      "result": "osservato",
+      "durationMs": 11904,
+      "route": "#banco/SIM-C2-L004-03/materiale%2FC2-L004%2FC2"
+    },
+    {
+      "n": 8,
+      "utc": "2026-12-03T11:57:58.985Z",
+      "actor": "tutor · desktop",
+      "action": "Il tutor ritorna a figura e bilancio di forze e separa i due passaggi di E007",
+      "gestures": [
+        {
+          "type": "apertura",
+          "label": "Cerca nel catalogo",
+          "ms": 6
+        },
+        {
+          "type": "immissione",
+          "label": "ID assegnato C2-L004",
+          "ms": 6
+        },
+        {
+          "type": "invio",
+          "label": "Cerca C2-L004",
+          "ms": 9
+        },
+        {
+          "type": "clic",
+          "label": "Risultato C2-L004",
+          "ms": 33
+        },
+        {
+          "type": "clic",
+          "label": "Segui un esempio",
+          "ms": 37
+        },
+        {
+          "type": "clic",
+          "label": "Un passaggio alla volta",
+          "ms": 33
+        },
+        {
+          "type": "clic",
+          "label": "Passaggio successivo di E007",
+          "ms": 75
+        }
+      ],
+      "waitMs": 686,
+      "result": "osservato",
+      "durationMs": 1596,
+      "route": "#materiale/C2-E007/C2"
+    },
+    {
+      "n": 9,
+      "utc": "2026-12-03T11:58:00.582Z",
+      "actor": "tutor · desktop",
+      "action": "Il tutor cambia in diretta solo la densità del blocco da 800 a 900",
+      "gestures": [
+        {
+          "type": "clic",
+          "label": "L004 dall’indice di E007",
+          "ms": 24
+        },
+        {
+          "type": "clic",
+          "label": "Mostra tutta la lezione per raggiungere il banco nella seconda parte",
+          "ms": 47
+        },
+        {
+          "type": "clic",
+          "label": "Condizioni di galleggiamento e immersione",
+          "ms": 37
+        },
+        {
+          "type": "clic",
+          "label": "Previsione Aumenta",
+          "ms": 38
+        },
+        {
+          "type": "clic",
+          "label": "Confronta con il banco",
+          "ms": 5070
+        },
+        {
+          "type": "clic",
+          "label": "Seconda misura",
+          "ms": 2245
+        },
+        {
+          "type": "clic",
+          "label": "Tavola 2D",
+          "ms": 18
+        },
+        {
+          "type": "tasto",
+          "label": "Aumenta la densità di 50 kg/m³",
+          "ms": 13
+        },
+        {
+          "type": "tasto",
+          "label": "Aumenta la densità di 50 kg/m³",
+          "ms": 7
+        }
+      ],
+      "waitMs": 614,
+      "result": "osservato",
+      "durationMs": 8376,
+      "route": "#banco/SIM-C2-L004-03/materiale%2FC2-L004%2FC2"
+    },
+    {
+      "n": 10,
+      "utc": "2026-12-03T11:58:08.957Z",
+      "actor": "tutor · desktop",
+      "action": "Il tutor salva la sua consegna e verifica il limite della condivisione nativa",
+      "gestures": [
+        {
+          "type": "apertura",
+          "label": "Risorse",
+          "ms": 11
+        },
+        {
+          "type": "clic",
+          "label": "Le mie raccolte",
+          "ms": 65
+        },
+        {
+          "type": "immissione",
+          "label": "Titolo della consegna",
+          "ms": 7
+        },
+        {
+          "type": "immissione",
+          "label": "Richiamo alla figura e consegna per il problema di uscita",
+          "ms": 7
+        },
+        {
+          "type": "clic",
+          "label": "Crea raccolta",
+          "ms": 44
+        },
+        {
+          "type": "clic",
+          "label": "Prova la condivisione del foglio con istruzioni",
+          "ms": 24
+        },
+        {
+          "type": "ricarica",
+          "label": "Ricarica la consegna privata",
+          "ms": 139
+        }
+      ],
+      "waitMs": 549,
+      "result": "osservato",
+      "durationMs": 1146,
+      "route": "#raccolta/[locale]"
+    },
+    {
+      "n": 11,
+      "utc": "2026-12-03T11:58:10.103Z",
+      "actor": "studente · desktop",
+      "action": "Il tutor indica il link del lettore e detta la consegna; lo studente ne conserva una copia nel proprio quaderno",
+      "gestures": [
+        {
+          "type": "apertura",
+          "label": "Collegamento E007 indicato dal tutor",
+          "ms": 37
+        },
+        {
+          "type": "clic",
+          "label": "L004 dall’indice di E007",
+          "ms": 29
+        },
+        {
+          "type": "clic",
+          "label": "Condizioni di galleggiamento e immersione",
+          "ms": 38
+        },
+        {
+          "type": "clic",
+          "label": "Previsione Aumenta",
+          "ms": 62
+        },
+        {
+          "type": "clic",
+          "label": "Confronta con il banco",
+          "ms": 2639
+        },
+        {
+          "type": "clic",
+          "label": "Verifica e osservazione personale",
+          "ms": 2362
+        },
+        {
+          "type": "immissione",
+          "label": "Osservazione personale",
+          "ms": 19
+        },
+        {
+          "type": "clic",
+          "label": "Salva nel quaderno",
+          "ms": 57
+        },
+        {
+          "type": "apertura",
+          "label": "Cerca nel catalogo",
+          "ms": 6
+        },
+        {
+          "type": "immissione",
+          "label": "ID assegnato C2-E007",
+          "ms": 12
+        },
+        {
+          "type": "invio",
+          "label": "Cerca C2-E007",
+          "ms": 18
+        },
+        {
+          "type": "clic",
+          "label": "Risultato C2-E007",
+          "ms": 15
+        }
+      ],
+      "waitMs": 3251,
+      "result": "osservato",
+      "durationMs": 8857,
+      "route": "#materiale/C2-E007/C2"
+    },
+    {
+      "n": 12,
+      "utc": "2026-12-03T11:58:18.961Z",
+      "actor": "studente · desktop",
+      "action": "Lo studente esegue il problema di uscita e registra una correzione motivata",
+      "gestures": [
+        {
+          "type": "clic",
+          "label": "L004 dall’indice di E007",
+          "ms": 48
+        },
+        {
+          "type": "clic",
+          "label": "Condizioni di galleggiamento e immersione",
+          "ms": 37
+        },
+        {
+          "type": "clic",
+          "label": "Previsione Aumenta",
+          "ms": 33
+        },
+        {
+          "type": "clic",
+          "label": "Confronta con il banco",
+          "ms": 3780
+        },
+        {
+          "type": "clic",
+          "label": "Seconda misura",
+          "ms": 2835
+        },
+        {
+          "type": "tasto",
+          "label": "Aumenta la densità di 50 kg/m³",
+          "ms": 2890
+        },
+        {
+          "type": "tasto",
+          "label": "Aumenta la densità di 50 kg/m³",
+          "ms": 2182
+        },
+        {
+          "type": "clic",
+          "label": "Verifica sul banco",
+          "ms": 2068
+        },
+        {
+          "type": "immissione",
+          "label": "Nuova risposta alla verifica a 800 kg/m³",
+          "ms": 12
+        },
+        {
+          "type": "clic",
+          "label": "Verifica della risposta 80%",
+          "ms": 36
+        },
+        {
+          "type": "immissione",
+          "label": "Osservazione personale",
+          "ms": 6
+        },
+        {
+          "type": "clic",
+          "label": "Salva nel quaderno",
+          "ms": 45
+        }
+      ],
+      "waitMs": 3704,
+      "result": "osservato",
+      "durationMs": 17975,
+      "route": "#banco/SIM-C2-L004-03/materiale%2FC2-L004%2FC2"
+    },
+    {
+      "n": 13,
+      "utc": "2026-12-03T11:58:36.935Z",
+      "actor": "studente · desktop",
+      "action": "Riapertura delle osservazioni dopo ricarica completa del quaderno",
+      "gestures": [
+        {
+          "type": "clic",
+          "label": "Il mio studio",
+          "ms": 45
+        },
+        {
+          "type": "ricarica",
+          "label": "Ricarica completa del quaderno",
+          "ms": 101
+        },
+        {
+          "type": "clic",
+          "label": "Rileggi le tue osservazioni",
+          "ms": 43
+        },
+        {
+          "type": "clic",
+          "label": "Riapertura dalla lettura segnata v1",
+          "ms": 18
+        }
+      ],
+      "waitMs": 816,
+      "result": "osservato",
+      "durationMs": 1303,
+      "route": "#materiale/C2-E007"
+    },
+    {
+      "n": 14,
+      "utc": "2026-12-03T11:58:38.238Z",
+      "actor": "studente · secondo contesto",
+      "action": "Nuovo WebKit mobile vuoto, autenticazione indipendente e confronto delle ricevute",
+      "gestures": [
+        {
+          "type": "apertura",
+          "label": "Ingresso personale dal quaderno",
+          "ms": 1591
+        },
+        {
+          "type": "immissione",
+          "label": "Email sintetica",
+          "ms": 461
+        },
+        {
+          "type": "immissione",
+          "label": "Password effimera",
+          "ms": 40
+        },
+        {
+          "type": "clic",
+          "label": "Accedi",
+          "ms": 221
+        },
+        {
+          "type": "clic",
+          "label": "Rileggi le tue osservazioni",
+          "ms": 75
+        },
+        {
+          "type": "clic",
+          "label": "Riapri E007 v1 da Letture segnate",
+          "ms": 60
+        },
+        {
+          "type": "clic",
+          "label": "Apri l’indice del modulo",
+          "ms": 162
+        },
+        {
+          "type": "clic",
+          "label": "L004 dall’indice di E007",
+          "ms": 121
+        },
+        {
+          "type": "clic",
+          "label": "Condizioni di galleggiamento e immersione",
+          "ms": 48
+        },
+        {
+          "type": "clic",
+          "label": "Previsione Aumenta",
+          "ms": 582
+        },
+        {
+          "type": "clic",
+          "label": "Confronta con il banco",
+          "ms": 354
+        }
+      ],
+      "waitMs": 3779,
+      "result": "osservato",
+      "durationMs": 9074,
+      "route": "#banco/SIM-C2-L004-03/materiale%2FC2-L004%2FC2"
+    },
+    {
+      "n": 15,
+      "utc": "2026-12-03T11:58:47.312Z",
+      "actor": "controllo · account senza C2",
+      "action": "Controllo di isolamento della consegna, del diritto C2 e delle note",
+      "gestures": [
+        {
+          "type": "apertura",
+          "label": "Ingresso personale dal quaderno",
+          "ms": 1221
+        },
+        {
+          "type": "immissione",
+          "label": "Email sintetica",
+          "ms": 41
+        },
+        {
+          "type": "immissione",
+          "label": "Password effimera",
+          "ms": 196
+        },
+        {
+          "type": "clic",
+          "label": "Crea account",
+          "ms": 112
+        },
+        {
+          "type": "apertura",
+          "label": "Stesso collegamento E007 in un account estraneo",
+          "ms": 11
+        }
+      ],
+      "waitMs": 1854,
+      "result": "osservato",
+      "durationMs": 4963,
+      "route": "#materiale/C2-E007/C2"
+    }
+  ],
+  "readings": {
+    "e007": {
+      "heading": "La parte che emerge",
+      "prompt": "Un blocco uniforme di volume 450 cm³ e densità 800 kg/m³ galleggia liberamente in acqua di densità 1000 kg/m³. Quanto volume resta emerso?",
+      "links": [
+        [
+          "La quarta potenza Laboratorio\n→",
+          "#lab/LAB-C2/C2"
+        ],
+        [
+          "Lezione successiva Contare ciò che attraversa una sezione\n→",
+          "#materiale/C2-L005/C2"
+        ]
+      ],
+      "answerFields": 0
+    },
+    "feedbackPercent": "Rivedi il calcolo. V immerso / V = ρ corpo / ρ acqua. 800 / 10 = 80 %.",
+    "tutorSteps": [
+      {
+        "label": "Passaggio 1 di 2",
+        "blocks": [
+          {
+            "label": "FIGURE",
+            "text": "Il volume spostato è la parte sommersa. Il peso del blocco dipende dalla massa di tutto il blocco.",
+            "math": null
+          },
+          {
+            "label": "P",
+            "text": "In equilibrio la forza di Archimede uguaglia il peso. Scrivi la massa del blocco come densità del blocco per il suo intero volume.",
+            "math": null
+          },
+          {
+            "label": "DIV",
+            "text": "𝜌\n𝑓\n𝑔\n𝑉\n𝑖\n=\n𝜌\n𝑏\n𝑔\n𝑉\n⇒\n𝑉\n𝑖\n=\n(\n800\n/\n1000\n)\n450\n=\n360\nc\nm\n3\nρ\nf\n\t​\n\ngV\ni\n\t​\n\n=ρ\nb\n\t​\n\ngV⇒V\ni\n\t​\n\n=(800/1000)450=360cm\n3",
+            "math": "\\rho_f g V_i=\\rho_b g V\\quad\\Rightarrow\\quad V_i=(800/1000)450=360\\,\\mathrm{cm^3}"
+          }
+        ]
+      },
+      {
+        "label": "Passaggio 2 di 2",
+        "blocks": [
+          {
+            "label": "DIV",
+            "text": "𝑉\ne\nm\ne\nr\ns\no\n=\n450\n−\n360\n=\n90\nc\nm\n3\nV\nemerso\n\t​\n\n=450−360=90cm\n3",
+            "math": "V_{\\rm emerso}=450-360=90\\,\\mathrm{cm^3}"
+          },
+          {
+            "label": "P",
+            "text": "Il rapporto Vᵢ/V è 0,80. Se il blocco avesse densità più vicina a quella dell’acqua, la parte emergente sarebbe ancora minore.",
+            "math": null
+          }
+        ]
+      }
+    ]
+  },
+  "access": {
+    "visitatore": {
+      "C2-E001": {
+        "http": 200,
+        "v": 1,
+        "kind": "example"
+      },
+      "C2-L001": {
+        "http": 200,
+        "v": 1,
+        "kind": "lesson"
+      },
+      "C2-L004": {
+        "http": 403
+      },
+      "C2-E007": {
+        "http": 403
+      },
+      "SIM-C2-L004-03": {
+        "http": 403
+      }
+    },
+    "account_prima_diritto": {
+      "C2-E001": {
+        "http": 200,
+        "v": 1,
+        "kind": "example"
+      },
+      "C2-L001": {
+        "http": 200,
+        "v": 1,
+        "kind": "lesson"
+      },
+      "C2-L004": {
+        "http": 403
+      },
+      "C2-E007": {
+        "http": 403
+      },
+      "SIM-C2-L004-03": {
+        "http": 403
+      }
+    },
+    "ordine_ancora_in_attesa": {
+      "C2-E001": {
+        "http": 200,
+        "v": 1,
+        "kind": "example"
+      },
+      "C2-L001": {
+        "http": 200,
+        "v": 1,
+        "kind": "lesson"
+      },
+      "C2-L004": {
+        "http": 403
+      },
+      "C2-E007": {
+        "http": 403
+      },
+      "SIM-C2-L004-03": {
+        "http": 403
+      }
+    },
+    "studente_con_C2": {
+      "C2-E001": {
+        "http": 200,
+        "v": 1,
+        "kind": "example"
+      },
+      "C2-L001": {
+        "http": 200,
+        "v": 1,
+        "kind": "lesson"
+      },
+      "C2-L004": {
+        "http": 200,
+        "v": 1,
+        "kind": "lesson"
+      },
+      "C2-E007": {
+        "http": 200,
+        "v": 1,
+        "kind": "example"
+      },
+      "SIM-C2-L004-03": {
+        "http": 200,
+        "v": 2,
+        "kind": "experiment"
+      }
+    },
+    "nuovo_contesto_anonimo": {
+      "C2-E001": {
+        "http": 200,
+        "v": 1,
+        "kind": "example"
+      },
+      "C2-L001": {
+        "http": 200,
+        "v": 1,
+        "kind": "lesson"
+      },
+      "C2-L004": {
+        "http": 403
+      },
+      "C2-E007": {
+        "http": 403
+      },
+      "SIM-C2-L004-03": {
+        "http": 403
+      }
+    },
+    "altro_account": {
+      "C2-E001": {
+        "http": 200,
+        "v": 1,
+        "kind": "example"
+      },
+      "C2-L001": {
+        "http": 200,
+        "v": 1,
+        "kind": "lesson"
+      },
+      "C2-L004": {
+        "http": 403
+      },
+      "C2-E007": {
+        "http": 403
+      },
+      "SIM-C2-L004-03": {
+        "http": 403
+      }
+    }
+  },
+  "snapshots": {
+    "ordine_in_attesa": {
+      "reads": [],
+      "notes": [],
+      "labCount": 0,
+      "runs": 0,
+      "skills": [],
+      "orders": [
+        {
+          "course": "C2",
+          "offer": "combinata",
+          "mode": "verifica",
+          "cents": 100,
+          "state": "in attesa"
+        }
+      ]
+    },
+    "diritto_confermato": {
+      "reads": [],
+      "notes": [],
+      "labCount": 0,
+      "runs": 0,
+      "skills": [],
+      "orders": [
+        {
+          "course": "C2",
+          "offer": "combinata",
+          "mode": "verifica",
+          "cents": 100,
+          "state": "confermato"
+        }
+      ]
+    },
+    "sole_letture": {
+      "reads": [
+        [
+          "C2-E007",
+          1
+        ],
+        [
+          "C2-L001",
+          1
+        ],
+        [
+          "C2-L004",
+          1
+        ]
+      ],
+      "notes": [],
+      "labCount": 0,
+      "runs": 0,
+      "skills": [],
+      "orders": [
+        {
+          "course": "C2",
+          "offer": "combinata",
+          "mode": "verifica",
+          "cents": 100,
+          "state": "confermato"
+        }
+      ]
+    },
+    "dopo_ricarica": {
+      "reads": [
+        [
+          "C2-E007",
+          1
+        ],
+        [
+          "C2-L001",
+          1
+        ],
+        [
+          "C2-L004",
+          1
+        ]
+      ],
+      "notes": [
+        {
+          "lab": "SIM-C2-L004-03",
+          "note": "C2-E007, correzione. A 800 kg/m³ il rapporto 0,80 riguarda il volume immerso. Su 450 cm³ sono immersi 360 cm³ ed emersi 90 cm³. A 900 kg/m³ il peso cresce a parità di volume. La spinta lo equilibra spostando più acqua: 405 cm³ immersi, 45 cm³ emersi.",
+          "prediction": "Aumenta",
+          "parameters": {
+            "x": 900
+          },
+          "fields": [
+            "lab",
+            "note",
+            "parameters",
+            "prediction",
+            "stamp"
+          ]
+        },
+        {
+          "lab": "SIM-C2-L004-03",
+          "note": "Consegna ricevuta dal tutor. Hai ottenuto 360 cm³: indica sulla figura la parte che sposta acqua. Al bilancio peso–spinta corrisponde il volume immerso. Per rispondere alla domanda sottrailo al totale. Riapri «La parte che emerge» (C2-E007) e la simulazione «Condizioni di galleggiamento e immersione» della lezione C2-L004. Con V = 450 cm³ e acqua a 1000 kg/m³, distingui volume immerso ed emerso per 800 e 900 kg/m³. Scrivi quale cresce e perché. Salva la tua osservazione nel quaderno.",
+          "prediction": "Aumenta",
+          "parameters": {
+            "x": 250
+          },
+          "fields": [
+            "lab",
+            "note",
+            "parameters",
+            "prediction",
+            "stamp"
+          ]
+        },
+        {
+          "lab": "SIM-C2-L004-03",
+          "note": "Prima risposta a C2-E007. Il blocco è di 450 cm³. Calcolo 0,80 × 450 = 360 cm³ e consegno 360 cm³ come volume emerso.",
+          "prediction": "Diminuisce",
+          "parameters": {
+            "x": 800
+          },
+          "fields": [
+            "lab",
+            "note",
+            "parameters",
+            "prediction",
+            "stamp"
+          ]
+        }
+      ],
+      "labCount": 3,
+      "runs": 0,
+      "skills": [],
+      "orders": [
+        {
+          "course": "C2",
+          "offer": "combinata",
+          "mode": "verifica",
+          "cents": 100,
+          "state": "confermato"
+        }
+      ]
+    },
+    "secondo_contesto": {
+      "reads": [
+        [
+          "C2-E007",
+          1
+        ],
+        [
+          "C2-L001",
+          1
+        ],
+        [
+          "C2-L004",
+          1
+        ]
+      ],
+      "notes": [
+        {
+          "lab": "SIM-C2-L004-03",
+          "note": "C2-E007, correzione. A 800 kg/m³ il rapporto 0,80 riguarda il volume immerso. Su 450 cm³ sono immersi 360 cm³ ed emersi 90 cm³. A 900 kg/m³ il peso cresce a parità di volume. La spinta lo equilibra spostando più acqua: 405 cm³ immersi, 45 cm³ emersi.",
+          "prediction": "Aumenta",
+          "parameters": {
+            "x": 900
+          },
+          "fields": [
+            "lab",
+            "note",
+            "parameters",
+            "prediction",
+            "stamp"
+          ]
+        },
+        {
+          "lab": "SIM-C2-L004-03",
+          "note": "Consegna ricevuta dal tutor. Hai ottenuto 360 cm³: indica sulla figura la parte che sposta acqua. Al bilancio peso–spinta corrisponde il volume immerso. Per rispondere alla domanda sottrailo al totale. Riapri «La parte che emerge» (C2-E007) e la simulazione «Condizioni di galleggiamento e immersione» della lezione C2-L004. Con V = 450 cm³ e acqua a 1000 kg/m³, distingui volume immerso ed emerso per 800 e 900 kg/m³. Scrivi quale cresce e perché. Salva la tua osservazione nel quaderno.",
+          "prediction": "Aumenta",
+          "parameters": {
+            "x": 250
+          },
+          "fields": [
+            "lab",
+            "note",
+            "parameters",
+            "prediction",
+            "stamp"
+          ]
+        },
+        {
+          "lab": "SIM-C2-L004-03",
+          "note": "Prima risposta a C2-E007. Il blocco è di 450 cm³. Calcolo 0,80 × 450 = 360 cm³ e consegno 360 cm³ come volume emerso.",
+          "prediction": "Diminuisce",
+          "parameters": {
+            "x": 800
+          },
+          "fields": [
+            "lab",
+            "note",
+            "parameters",
+            "prediction",
+            "stamp"
+          ]
+        }
+      ],
+      "labCount": 3,
+      "runs": 0,
+      "skills": [],
+      "orders": [
+        {
+          "course": "C2",
+          "offer": "combinata",
+          "mode": "verifica",
+          "cents": 100,
+          "state": "confermato"
+        }
+      ]
+    },
+    "account_estraneo": {
+      "reads": [],
+      "notes": [],
+      "labCount": 0,
+      "runs": 0,
+      "skills": [],
+      "orders": []
+    },
+    "tutor": {
+      "reads": [],
+      "notes": [],
+      "labCount": 0,
+      "runs": 0,
+      "skills": [],
+      "orders": []
+    },
+    "finale": {
+      "reads": [
+        [
+          "C2-E007",
+          1
+        ],
+        [
+          "C2-L001",
+          1
+        ],
+        [
+          "C2-L004",
+          1
+        ]
+      ],
+      "notes": [
+        {
+          "lab": "SIM-C2-L004-03",
+          "note": "C2-E007, correzione. A 800 kg/m³ il rapporto 0,80 riguarda il volume immerso. Su 450 cm³ sono immersi 360 cm³ ed emersi 90 cm³. A 900 kg/m³ il peso cresce a parità di volume. La spinta lo equilibra spostando più acqua: 405 cm³ immersi, 45 cm³ emersi.",
+          "prediction": "Aumenta",
+          "parameters": {
+            "x": 900
+          },
+          "fields": [
+            "lab",
+            "note",
+            "parameters",
+            "prediction",
+            "stamp"
+          ]
+        },
+        {
+          "lab": "SIM-C2-L004-03",
+          "note": "Consegna ricevuta dal tutor. Hai ottenuto 360 cm³: indica sulla figura la parte che sposta acqua. Al bilancio peso–spinta corrisponde il volume immerso. Per rispondere alla domanda sottrailo al totale. Riapri «La parte che emerge» (C2-E007) e la simulazione «Condizioni di galleggiamento e immersione» della lezione C2-L004. Con V = 450 cm³ e acqua a 1000 kg/m³, distingui volume immerso ed emerso per 800 e 900 kg/m³. Scrivi quale cresce e perché. Salva la tua osservazione nel quaderno.",
+          "prediction": "Aumenta",
+          "parameters": {
+            "x": 250
+          },
+          "fields": [
+            "lab",
+            "note",
+            "parameters",
+            "prediction",
+            "stamp"
+          ]
+        },
+        {
+          "lab": "SIM-C2-L004-03",
+          "note": "Prima risposta a C2-E007. Il blocco è di 450 cm³. Calcolo 0,80 × 450 = 360 cm³ e consegno 360 cm³ come volume emerso.",
+          "prediction": "Diminuisce",
+          "parameters": {
+            "x": 800
+          },
+          "fields": [
+            "lab",
+            "note",
+            "parameters",
+            "prediction",
+            "stamp"
+          ]
+        }
+      ],
+      "labCount": 3,
+      "runs": 0,
+      "skills": [],
+      "orders": [
+        {
+          "course": "C2",
+          "offer": "combinata",
+          "mode": "verifica",
+          "cents": 100,
+          "state": "confermato"
+        }
+      ]
+    }
+  },
+  "pageErrors": [],
+  "physics": [
+    {
+      "actor": "studente · desktop",
+      "densityKgM3": 800,
+      "display": "Densità del blocco\n800 kg/m³\nFrazione immersa in equilibrio\n80 %\nVariazione dal riferimento\n55 %",
+      "totalCm3": 450,
+      "calculatedImmersedCm3": 360,
+      "calculatedEmergedCm3": 90
+    },
+    {
+      "actor": "tutor · desktop",
+      "densityKgM3": 800,
+      "display": "Densità del blocco\n800 kg/m³\nFrazione immersa in equilibrio\n80 %\nVariazione dal riferimento\n55 %",
+      "totalCm3": 450,
+      "calculatedImmersedCm3": 360,
+      "calculatedEmergedCm3": 90
+    },
+    {
+      "actor": "tutor · desktop",
+      "densityKgM3": 900,
+      "display": "Densità del blocco\n900 kg/m³\nFrazione immersa in equilibrio\n90 %\nVariazione dal riferimento\n65 %",
+      "totalCm3": 450,
+      "calculatedImmersedCm3": 405,
+      "calculatedEmergedCm3": 45
+    },
+    {
+      "actor": "studente · desktop",
+      "densityKgM3": 800,
+      "display": "Densità del blocco\n800 kg/m³\nFrazione immersa in equilibrio\n80 %\nVariazione dal riferimento\n55 %",
+      "totalCm3": 450,
+      "calculatedImmersedCm3": 360,
+      "calculatedEmergedCm3": 90
+    },
+    {
+      "actor": "studente · desktop",
+      "densityKgM3": 900,
+      "display": "Densità del blocco\n900 kg/m³\nFrazione immersa in equilibrio\n90 %\nVariazione dal riferimento\n65 %",
+      "totalCm3": 450,
+      "calculatedImmersedCm3": 405,
+      "calculatedEmergedCm3": 45
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "schermate/01-campione-gratuito.png",
+      "step": 1,
+      "actor": "studente · desktop",
+      "sha256": "cf5165e12080f2bed357dbe78d8566b2a3b9c6cc358a3d2f237b74a5f1df5e3a",
+      "width": 817,
+      "height": 788
+    },
+    {
+      "file": "schermate/02-l004-senza-diritto.png",
+      "step": 2,
+      "actor": "studente · desktop",
+      "sha256": "26f5cb2016615f49544a99fd0db75c024f8b9e0a004ffa85e0b5506e366bf339",
+      "width": 1366,
+      "height": 900
+    },
+    {
+      "file": "schermate/03-accesso-confermato.png",
+      "step": 5,
+      "actor": "studente · desktop",
+      "sha256": "61c78aa05fd5460447ab5971bd5dc1cb5632dc70fc43656988c3d386b846a99d",
+      "width": 1290,
+      "height": 698
+    },
+    {
+      "file": "schermate/04-lezione-e-forze.png",
+      "step": 6,
+      "actor": "studente · desktop",
+      "sha256": "be65faa595847ec329363bd12d6e3540f15ea43f11271478825ac560e26b1779",
+      "width": 817,
+      "height": 1818
+    },
+    {
+      "file": "schermate/05-esempio-e-percorso.png",
+      "step": 6,
+      "actor": "studente · desktop",
+      "sha256": "73b5b91a0c4e528379295f714e3c485383bcab9fa6a8c6d084d60bdf4a0a957f",
+      "width": 817,
+      "height": 1185
+    },
+    {
+      "file": "schermate/06-risposta-e-nota-studente.png",
+      "step": 7,
+      "actor": "studente · desktop",
+      "sha256": "5506a5806df65c125d261ef6fdab6a69c7b1329bbbe82164fc90687d0849e5e3",
+      "width": 1290,
+      "height": 540
+    },
+    {
+      "file": "schermate/07-peso-e-spinta.png",
+      "step": 8,
+      "actor": "tutor · desktop",
+      "sha256": "77c4e25d496df15cd7c0538c7ca84223b37f4d90041a9a1405459fcb979d077a",
+      "width": 817,
+      "height": 311
+    },
+    {
+      "file": "schermate/08-calcolo-immerso.png",
+      "step": 8,
+      "actor": "tutor · desktop",
+      "sha256": "4f63cc5cbd0f8654ab056f484f1bae988e61e6431512bf26a08670b43a2a6d29",
+      "width": 817,
+      "height": 1063
+    },
+    {
+      "file": "schermate/09-calcolo-emerso.png",
+      "step": 8,
+      "actor": "tutor · desktop",
+      "sha256": "211ec3a39e8377c3c839342231febe26c59448f6ae77892c5a8ddac159bfeadd",
+      "width": 817,
+      "height": 681
+    },
+    {
+      "file": "schermate/10-banco-tutor-800.png",
+      "step": 9,
+      "actor": "tutor · desktop",
+      "sha256": "763e13d28c107b346123f4baa37f95e1cef5acb5e159eee33bf4165e5aa86b26",
+      "width": 897,
+      "height": 638
+    },
+    {
+      "file": "schermate/11-banco-tutor-900.png",
+      "step": 9,
+      "actor": "tutor · desktop",
+      "sha256": "8d63f0b87d8be7539a31c61ab56b5e7a426219de189056816cbaa774fd5fcf01",
+      "width": 897,
+      "height": 638
+    },
+    {
+      "file": "schermate/12a-limite-raccolta.png",
+      "step": 10,
+      "actor": "tutor · desktop",
+      "sha256": "67a2f05d7c7c2dc4d5fda720bc0bf0a97e9f1aa6489f3cac5dcd489bcd619477",
+      "width": 1290,
+      "height": 1268
+    },
+    {
+      "file": "schermate/12b-consegna-nel-quaderno.png",
+      "step": 11,
+      "actor": "studente · desktop",
+      "sha256": "cd80d4a906f3d985eeaf8cf77c94b30d87468a3a9af7c2e19df15c922bf56cb3",
+      "width": 1290,
+      "height": 217
+    },
+    {
+      "file": "schermate/13-correzione-registrata.png",
+      "step": 12,
+      "actor": "studente · desktop",
+      "sha256": "eadde5199a49db02279eb6ac7ddc0fe961cc1bfb0f08cb0fb15cd43c21dd77fe",
+      "width": 1290,
+      "height": 540
+    },
+    {
+      "file": "schermate/14-quaderno-dopo-ricarica.png",
+      "step": 13,
+      "actor": "studente · desktop",
+      "sha256": "86d788e8891c6f7667e3a2f55601870d3f5d81137e00f61b24e5b321d6a552d9",
+      "width": 750,
+      "height": 567
+    },
+    {
+      "file": "schermate/15-lavoro-su-secondo-contesto.png",
+      "step": 14,
+      "actor": "studente · secondo contesto",
+      "sha256": "ec861da61d06f9515e6ebd471fc9ef85d897b934a683163c6931896121676a6b",
+      "width": 362,
+      "height": 861
+    },
+    {
+      "file": "schermate/16-lettore-su-secondo-contesto.png",
+      "step": 14,
+      "actor": "studente · secondo contesto",
+      "sha256": "ce07e332916f686a374eec5a1584f971aae9fabf8252d29344358c9b9b18926a",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "file": "schermate/17-link-in-account-estraneo.png",
+      "step": 15,
+      "actor": "controllo · account senza C2",
+      "sha256": "393021f21e615d3532e3dbbd4f7aeef3c6e77872d5d8f3ffbd66957436da7169",
+      "width": 1366,
+      "height": 900
+    }
+  ],
+  "readerPath": "base originale: indice E007 → L004 → banco",
+  "engines": {
+    "desktop": {
+      "name": "Chromium",
+      "version": "148.0.7778.96",
+      "viewport": "1366 × 900"
+    },
+    "secondo": {
+      "name": "WebKit",
+      "version": "26.4",
+      "viewport": "390 × 844",
+      "emulation": "viewport touch, nuovo archivio browser"
+    }
+  },
+  "sharing": {
+    "status": 400,
+    "reason": "Aggiungi almeno un caso prima di condividere la raccolta.",
+    "floatingBenchSpec": 404
+  },
+  "reopen": {
+    "savedDensity": 900,
+    "defaultAfterReopening": 250,
+    "display": "Densità del blocco\n250 kg/m³\nFrazione immersa in equilibrio\n25 %\nVariazione dal riferimento\n0 %",
+    "observationsAfter": 3
+  },
+  "verdict": "Completato nella fixture",
+  "finishedUtc": "2026-12-03T11:58:52.622Z"
+}
