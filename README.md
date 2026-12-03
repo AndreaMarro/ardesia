@@ -1,5 +1,9 @@
 # ARDESIA — Monorepo
 
+## CRIC e microcorsi
+
+Per riprendere il lavoro su CRIC, partire dal mandato e dalle consegne raccolti nello START HERE. Il codice di prodotto è sul ramo `officina-di-fisica`. [START HERE per gli agenti](https://github.com/AndreaMarro/ardesia/blob/docs/cric-launch-radar-20261202/officina-di-fisica/docs/START-HERE-20261202.md) · [Coordinamento #367](https://github.com/AndreaMarro/ardesia/issues/367)
+
 ## Consegna REA · 20 ottobre 2026
 
 [**Apri l'indice della consegna**](docs/deliveries/2026-10-20-rea/README.md):
