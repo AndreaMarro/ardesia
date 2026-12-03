@@ -72,3 +72,12 @@
   .resource-toolbar, .resource-study-context, .resource-collection-editor, .resource-footer-links, .resource-search { display: none !important; }
   .resource-collection-cases li { break-inside: avoid; }
 }
+
+.lettura-breve-risposta { margin: 1rem 0; padding: .8rem 0 .8rem 1rem; border-inline-start: .22rem solid currentColor; }
+.lettura-breve-risposta h2 { margin: 0 0 .4rem; font-size: 1.25rem; }
+.lettura-breve-risposta .copy > :last-child { margin-bottom: 0; }
+.lettura-breve-dettaglio { border-block: 1px solid currentColor; margin-block: 1rem; }
+.lettura-breve-dettaglio > summary { font-weight: 650; }
+.lettura-breve-invito { margin-block: .35rem; }
+.lettura-breve-scelte { display: flex; flex-wrap: wrap; column-gap: 1rem; margin: -.25rem .3rem .6rem; }
+.lettura-breve-scelte a { display: inline-flex; align-items: center; min-height: 2rem; }
