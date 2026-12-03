@@ -1,0 +1,1239 @@
+{
+  "head": "6aebfec3f607015420bbe0d4a70a41d4a44aa9ae",
+  "status": "COMPLETO",
+  "checks": [
+    {
+      "width": 320,
+      "indexInitiallyOpen": false,
+      "indexKeyboardToggle": true,
+      "focusAfterReturn": "active pager",
+      "tabsToReturn": 3,
+      "focusOutline": {
+        "style": "solid",
+        "width": "3px",
+        "color": "rgb(89, 54, 174)"
+      }
+    },
+    {
+      "width": 390,
+      "indexInitiallyOpen": false,
+      "indexKeyboardToggle": true,
+      "focusAfterReturn": "active pager",
+      "tabsToReturn": 3,
+      "focusOutline": {
+        "style": "solid",
+        "width": "3px",
+        "color": "rgb(89, 54, 174)"
+      }
+    },
+    {
+      "width": 1280,
+      "indexInitiallyOpen": true,
+      "indexKeyboardToggle": true,
+      "focusAfterReturn": "active pager",
+      "tabsToReturn": 3,
+      "focusOutline": {
+        "style": "solid",
+        "width": "3px",
+        "color": "rgb(89, 54, 174)"
+      }
+    },
+    {
+      "width": 320,
+      "closedOfferNoForm": true,
+      "tabFromClosedOffer": {
+        "tag": "A",
+        "text": "Percorsi"
+      }
+    },
+    {
+      "width": 390,
+      "closedOfferNoForm": true,
+      "tabFromClosedOffer": {
+        "tag": "A",
+        "text": "Percorsi"
+      }
+    },
+    {
+      "width": 1280,
+      "closedOfferNoForm": true,
+      "tabFromClosedOffer": {
+        "tag": "A",
+        "text": "Percorsi"
+      }
+    }
+  ],
+  "audits": [
+    {
+      "label": "C2 guest sample",
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                "span:nth-child(1) > .mord > .mathnormal.mord"
+              ],
+              "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+            },
+            {
+              "target": [
+                ".mrel.mtight"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                ".mbin"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                ".line-link[href$=\"#materiale/C2-E001/C2\"] > span[aria-hidden=\"true\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                "a[href$=\"#materiale/C2-E002/C2\"] > span[aria-hidden=\"true\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                "a[href$=\"#lab/LAB-C2/C2\"] > span[aria-hidden=\"true\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                ".line-link[href$=\"#materiale/C2-L002/C2\"] > span[aria-hidden=\"true\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            }
+          ]
+        }
+      ],
+      "violations": [
+        {
+          "id": "scrollable-region-focusable",
+          "nodes": [
+            {
+              "target": [
+                ".math:nth-child(5)"
+              ],
+              "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+            }
+          ]
+        }
+      ],
+      "reducedMotion": true,
+      "overflow": 0,
+      "viewport": 320,
+      "controls": [
+        {
+          "accessibleName": "Indice del modulo",
+          "foreground": "rgb(68, 37, 141)",
+          "opaqueBackground": "rgb(248, 245, 234)",
+          "ratio": 10.15
+        }
+      ],
+      "contrastIncomplete": [
+        {
+          "target": "span:nth-child(1) > .mord > .mathnormal.mord",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(239, 235, 244)",
+          "ratio": 13.99,
+          "kind": "formulas"
+        },
+        {
+          "target": ".mrel.mtight",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(239, 235, 244)",
+          "ratio": 13.99,
+          "kind": "formulas"
+        },
+        {
+          "target": ".mbin",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(239, 235, 244)",
+          "ratio": 13.99,
+          "kind": "formulas"
+        },
+        {
+          "target": ".line-link[href$=\"#materiale/C2-E001/C2\"] > span[aria-hidden=\"true\"]",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(248, 245, 234)",
+          "ratio": 15.07,
+          "kind": "decorative"
+        },
+        {
+          "target": "a[href$=\"#materiale/C2-E002/C2\"] > span[aria-hidden=\"true\"]",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(248, 245, 234)",
+          "ratio": 15.07,
+          "kind": "decorative"
+        },
+        {
+          "target": "a[href$=\"#lab/LAB-C2/C2\"] > span[aria-hidden=\"true\"]",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(248, 245, 234)",
+          "ratio": 15.07,
+          "kind": "decorative"
+        },
+        {
+          "target": ".line-link[href$=\"#materiale/C2-L002/C2\"] > span[aria-hidden=\"true\"]",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(248, 245, 234)",
+          "ratio": 15.07,
+          "kind": "decorative"
+        }
+      ],
+      "scrollChecks": [
+        {
+          "target": ".math:nth-child(5)",
+          "client": 294,
+          "scroll": 464,
+          "tabindex": null,
+          "overflowX": "auto",
+          "mathMarkup": true,
+          "reachedWithTab": true,
+          "arrowRightScrollDelta": 170,
+          "reachedRightEdge": true
+        }
+      ]
+    },
+    {
+      "label": "Worked feedback",
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                ".math:nth-child(1) > .katex-display > .katex > .katex-html[aria-hidden=\"true\"] > .base:nth-child(1) > .mord > .msupsub > .vlist-t2.vlist-t > .vlist-r:nth-child(1) > .vlist > span:nth-child(1) > .sizing.reset-size6.size3 > .mtight.mord"
+              ],
+              "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+            },
+            {
+              "target": [
+                ".math:nth-child(1) > .katex-display > .katex > .katex-html[aria-hidden=\"true\"] > .base:nth-child(2) > .mord > .msupsub > .vlist-t2.vlist-t > .vlist-r:nth-child(1) > .vlist > span:nth-child(1) > .sizing.reset-size6.size3 > .mtight.mord"
+              ],
+              "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+            },
+            {
+              "target": [
+                ".base:nth-child(3) > .mbin"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            }
+          ]
+        }
+      ],
+      "violations": [
+        {
+          "id": "scrollable-region-focusable",
+          "nodes": [
+            {
+              "target": [
+                ".math:nth-child(1)"
+              ],
+              "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+            }
+          ]
+        }
+      ],
+      "reducedMotion": true,
+      "overflow": 0,
+      "viewport": 320,
+      "controls": [
+        {
+          "accessibleName": "Rileggi la spiegazione",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(248, 245, 234)",
+          "ratio": 15.07
+        }
+      ],
+      "contrastIncomplete": [
+        {
+          "target": ".math:nth-child(1) > .katex-display > .katex > .katex-html[aria-hidden=\"true\"] > .base:nth-child(1) > .mord > .msupsub > .vlist-t2.vlist-t > .vlist-r:nth-child(1) > .vlist > span:nth-child(1) > .sizing.reset-size6.size3 > .mtight.mord",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(239, 235, 244)",
+          "ratio": 13.99,
+          "kind": "formulas"
+        },
+        {
+          "target": ".math:nth-child(1) > .katex-display > .katex > .katex-html[aria-hidden=\"true\"] > .base:nth-child(2) > .mord > .msupsub > .vlist-t2.vlist-t > .vlist-r:nth-child(1) > .vlist > span:nth-child(1) > .sizing.reset-size6.size3 > .mtight.mord",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(239, 235, 244)",
+          "ratio": 13.99,
+          "kind": "formulas"
+        },
+        {
+          "target": ".base:nth-child(3) > .mbin",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(239, 235, 244)",
+          "ratio": 13.99,
+          "kind": "formulas"
+        }
+      ],
+      "scrollChecks": [
+        {
+          "target": ".math:nth-child(1)",
+          "client": 294,
+          "scroll": 349,
+          "tabindex": null,
+          "overflowX": "auto",
+          "mathMarkup": true,
+          "reachedWithTab": true,
+          "arrowRightScrollDelta": 55,
+          "reachedRightEdge": true
+        }
+      ]
+    },
+    {
+      "label": "Recovered C6 reader",
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                ".base:nth-child(2) > .mord:nth-child(2) > .mfrac > .vlist-t2.vlist-t > .vlist-r:nth-child(1) > .vlist > span:nth-child(1) > .sizing.reset-size6.size3 > .mtight.mord > .mtight.mord"
+              ],
+              "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+            },
+            {
+              "target": [
+                ".math:nth-child(5) > .katex-display > .katex > .katex-html[aria-hidden=\"true\"] > .base:nth-child(1) > .mbin"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                ".base:nth-child(3) > .mord:nth-child(2) > .mfrac > .vlist-t2.vlist-t > .vlist-r:nth-child(1) > .vlist > span:nth-child(1) > .sizing.reset-size6.size3 > .mtight.mord > .mtight.mord"
+              ],
+              "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+            },
+            {
+              "target": [
+                ".base:nth-child(3) > .mord:nth-child(5) > .msupsub > .vlist-t2.vlist-t > .vlist-r:nth-child(1) > .vlist > span:nth-child(1) > .sizing.reset-size6.size3 > .mtight.mord"
+              ],
+              "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+            },
+            {
+              "target": [
+                ".base:nth-child(3) > .mbin"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                ".base:nth-child(4) > .mord > .msupsub > .vlist-t2.vlist-t > .vlist-r:nth-child(1) > .vlist > span:nth-child(1) > .sizing.reset-size6.size3 > .mtight.mord"
+              ],
+              "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+            },
+            {
+              "target": [
+                ".base:nth-child(5) > .mbin"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                ".line-link[href$=\"#materiale/C2-E011/C6\"] > span[aria-hidden=\"true\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                "a[href$=\"#materiale/C2-E012/C6\"] > span[aria-hidden=\"true\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                "a[href$=\"#lab/LAB-C2/C6\"] > span[aria-hidden=\"true\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                ".line-link[href$=\"#materiale/C2-L007/C6\"] > span[aria-hidden=\"true\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            }
+          ]
+        }
+      ],
+      "violations": [],
+      "reducedMotion": true,
+      "overflow": 0,
+      "viewport": 320,
+      "controls": [
+        {
+          "accessibleName": "Torna al quesito",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(248, 245, 234)",
+          "ratio": 15.07
+        }
+      ],
+      "contrastIncomplete": [
+        {
+          "target": ".base:nth-child(2) > .mord:nth-child(2) > .mfrac > .vlist-t2.vlist-t > .vlist-r:nth-child(1) > .vlist > span:nth-child(1) > .sizing.reset-size6.size3 > .mtight.mord > .mtight.mord",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(239, 235, 244)",
+          "ratio": 13.99,
+          "kind": "formulas"
+        },
+        {
+          "target": ".math:nth-child(5) > .katex-display > .katex > .katex-html[aria-hidden=\"true\"] > .base:nth-child(1) > .mbin",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(239, 235, 244)",
+          "ratio": 13.99,
+          "kind": "formulas"
+        },
+        {
+          "target": ".base:nth-child(3) > .mord:nth-child(2) > .mfrac > .vlist-t2.vlist-t > .vlist-r:nth-child(1) > .vlist > span:nth-child(1) > .sizing.reset-size6.size3 > .mtight.mord > .mtight.mord",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(239, 235, 244)",
+          "ratio": 13.99,
+          "kind": "formulas"
+        },
+        {
+          "target": ".base:nth-child(3) > .mord:nth-child(5) > .msupsub > .vlist-t2.vlist-t > .vlist-r:nth-child(1) > .vlist > span:nth-child(1) > .sizing.reset-size6.size3 > .mtight.mord",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(239, 235, 244)",
+          "ratio": 13.99,
+          "kind": "formulas"
+        },
+        {
+          "target": ".base:nth-child(3) > .mbin",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(239, 235, 244)",
+          "ratio": 13.99,
+          "kind": "formulas"
+        },
+        {
+          "target": ".base:nth-child(4) > .mord > .msupsub > .vlist-t2.vlist-t > .vlist-r:nth-child(1) > .vlist > span:nth-child(1) > .sizing.reset-size6.size3 > .mtight.mord",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(239, 235, 244)",
+          "ratio": 13.99,
+          "kind": "formulas"
+        },
+        {
+          "target": ".base:nth-child(5) > .mbin",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(239, 235, 244)",
+          "ratio": 13.99,
+          "kind": "formulas"
+        },
+        {
+          "target": ".line-link[href$=\"#materiale/C2-E011/C6\"] > span[aria-hidden=\"true\"]",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(248, 245, 234)",
+          "ratio": 15.07,
+          "kind": "decorative"
+        },
+        {
+          "target": "a[href$=\"#materiale/C2-E012/C6\"] > span[aria-hidden=\"true\"]",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(248, 245, 234)",
+          "ratio": 15.07,
+          "kind": "decorative"
+        },
+        {
+          "target": "a[href$=\"#lab/LAB-C2/C6\"] > span[aria-hidden=\"true\"]",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(248, 245, 234)",
+          "ratio": 15.07,
+          "kind": "decorative"
+        },
+        {
+          "target": ".line-link[href$=\"#materiale/C2-L007/C6\"] > span[aria-hidden=\"true\"]",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(248, 245, 234)",
+          "ratio": 15.07,
+          "kind": "decorative"
+        }
+      ],
+      "scrollChecks": []
+    },
+    {
+      "label": "C2 guest sample",
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                "span:nth-child(1) > .mord > .mathnormal.mord"
+              ],
+              "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+            },
+            {
+              "target": [
+                ".mrel.mtight"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                ".mbin"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                ".line-link[href$=\"#materiale/C2-E001/C2\"] > span[aria-hidden=\"true\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                "a[href$=\"#materiale/C2-E002/C2\"] > span[aria-hidden=\"true\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                "a[href$=\"#lab/LAB-C2/C2\"] > span[aria-hidden=\"true\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                ".line-link[href$=\"#materiale/C2-L002/C2\"] > span[aria-hidden=\"true\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            }
+          ]
+        }
+      ],
+      "violations": [
+        {
+          "id": "scrollable-region-focusable",
+          "nodes": [
+            {
+              "target": [
+                ".math:nth-child(5)"
+              ],
+              "summary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+            }
+          ]
+        }
+      ],
+      "reducedMotion": true,
+      "overflow": 0,
+      "viewport": 390,
+      "controls": [
+        {
+          "accessibleName": "Indice del modulo",
+          "foreground": "rgb(68, 37, 141)",
+          "opaqueBackground": "rgb(248, 245, 234)",
+          "ratio": 10.15
+        }
+      ],
+      "contrastIncomplete": [
+        {
+          "target": "span:nth-child(1) > .mord > .mathnormal.mord",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(239, 235, 244)",
+          "ratio": 13.99,
+          "kind": "formulas"
+        },
+        {
+          "target": ".mrel.mtight",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(239, 235, 244)",
+          "ratio": 13.99,
+          "kind": "formulas"
+        },
+        {
+          "target": ".mbin",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(239, 235, 244)",
+          "ratio": 13.99,
+          "kind": "formulas"
+        },
+        {
+          "target": ".line-link[href$=\"#materiale/C2-E001/C2\"] > span[aria-hidden=\"true\"]",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(248, 245, 234)",
+          "ratio": 15.07,
+          "kind": "decorative"
+        },
+        {
+          "target": "a[href$=\"#materiale/C2-E002/C2\"] > span[aria-hidden=\"true\"]",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(248, 245, 234)",
+          "ratio": 15.07,
+          "kind": "decorative"
+        },
+        {
+          "target": "a[href$=\"#lab/LAB-C2/C2\"] > span[aria-hidden=\"true\"]",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(248, 245, 234)",
+          "ratio": 15.07,
+          "kind": "decorative"
+        },
+        {
+          "target": ".line-link[href$=\"#materiale/C2-L002/C2\"] > span[aria-hidden=\"true\"]",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(248, 245, 234)",
+          "ratio": 15.07,
+          "kind": "decorative"
+        }
+      ],
+      "scrollChecks": [
+        {
+          "target": ".math:nth-child(5)",
+          "client": 360,
+          "scroll": 464,
+          "tabindex": null,
+          "overflowX": "auto",
+          "mathMarkup": true,
+          "reachedWithTab": true,
+          "arrowRightScrollDelta": 104,
+          "reachedRightEdge": true
+        }
+      ]
+    },
+    {
+      "label": "Worked feedback",
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                ".math:nth-child(1) > .katex-display > .katex > .katex-html[aria-hidden=\"true\"] > .base:nth-child(1) > .mord > .msupsub > .vlist-t2.vlist-t > .vlist-r:nth-child(1) > .vlist > span:nth-child(1) > .sizing.reset-size6.size3 > .mtight.mord"
+              ],
+              "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+            },
+            {
+              "target": [
+                ".math:nth-child(1) > .katex-display > .katex > .katex-html[aria-hidden=\"true\"] > .base:nth-child(2) > .mord > .msupsub > .vlist-t2.vlist-t > .vlist-r:nth-child(1) > .vlist > span:nth-child(1) > .sizing.reset-size6.size3 > .mtight.mord"
+              ],
+              "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+            },
+            {
+              "target": [
+                ".base:nth-child(3) > .mbin"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            }
+          ]
+        }
+      ],
+      "violations": [],
+      "reducedMotion": true,
+      "overflow": 0,
+      "viewport": 390,
+      "controls": [
+        {
+          "accessibleName": "Rileggi la spiegazione",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(248, 245, 234)",
+          "ratio": 15.07
+        }
+      ],
+      "contrastIncomplete": [
+        {
+          "target": ".math:nth-child(1) > .katex-display > .katex > .katex-html[aria-hidden=\"true\"] > .base:nth-child(1) > .mord > .msupsub > .vlist-t2.vlist-t > .vlist-r:nth-child(1) > .vlist > span:nth-child(1) > .sizing.reset-size6.size3 > .mtight.mord",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(239, 235, 244)",
+          "ratio": 13.99,
+          "kind": "formulas"
+        },
+        {
+          "target": ".math:nth-child(1) > .katex-display > .katex > .katex-html[aria-hidden=\"true\"] > .base:nth-child(2) > .mord > .msupsub > .vlist-t2.vlist-t > .vlist-r:nth-child(1) > .vlist > span:nth-child(1) > .sizing.reset-size6.size3 > .mtight.mord",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(239, 235, 244)",
+          "ratio": 13.99,
+          "kind": "formulas"
+        },
+        {
+          "target": ".base:nth-child(3) > .mbin",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(239, 235, 244)",
+          "ratio": 13.99,
+          "kind": "formulas"
+        }
+      ],
+      "scrollChecks": []
+    },
+    {
+      "label": "Recovered C6 reader",
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                ".base:nth-child(2) > .mord:nth-child(2) > .mfrac > .vlist-t2.vlist-t > .vlist-r:nth-child(1) > .vlist > span:nth-child(1) > .sizing.reset-size6.size3 > .mtight.mord > .mtight.mord"
+              ],
+              "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+            },
+            {
+              "target": [
+                ".math:nth-child(5) > .katex-display > .katex > .katex-html[aria-hidden=\"true\"] > .base:nth-child(1) > .mbin"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                ".base:nth-child(3) > .mord:nth-child(2) > .mfrac > .vlist-t2.vlist-t > .vlist-r:nth-child(1) > .vlist > span:nth-child(1) > .sizing.reset-size6.size3 > .mtight.mord > .mtight.mord"
+              ],
+              "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+            },
+            {
+              "target": [
+                ".base:nth-child(3) > .mord:nth-child(5) > .msupsub > .vlist-t2.vlist-t > .vlist-r:nth-child(1) > .vlist > span:nth-child(1) > .sizing.reset-size6.size3 > .mtight.mord"
+              ],
+              "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+            },
+            {
+              "target": [
+                ".base:nth-child(3) > .mbin"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                ".base:nth-child(4) > .mord > .msupsub > .vlist-t2.vlist-t > .vlist-r:nth-child(1) > .vlist > span:nth-child(1) > .sizing.reset-size6.size3 > .mtight.mord"
+              ],
+              "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+            },
+            {
+              "target": [
+                ".base:nth-child(5) > .mbin"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                ".line-link[href$=\"#materiale/C2-E011/C6\"] > span[aria-hidden=\"true\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                "a[href$=\"#materiale/C2-E012/C6\"] > span[aria-hidden=\"true\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                "a[href$=\"#lab/LAB-C2/C6\"] > span[aria-hidden=\"true\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                ".line-link[href$=\"#materiale/C2-L007/C6\"] > span[aria-hidden=\"true\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            }
+          ]
+        }
+      ],
+      "violations": [],
+      "reducedMotion": true,
+      "overflow": 0,
+      "viewport": 390,
+      "controls": [
+        {
+          "accessibleName": "Torna al quesito",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(248, 245, 234)",
+          "ratio": 15.07
+        }
+      ],
+      "contrastIncomplete": [
+        {
+          "target": ".base:nth-child(2) > .mord:nth-child(2) > .mfrac > .vlist-t2.vlist-t > .vlist-r:nth-child(1) > .vlist > span:nth-child(1) > .sizing.reset-size6.size3 > .mtight.mord > .mtight.mord",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(239, 235, 244)",
+          "ratio": 13.99,
+          "kind": "formulas"
+        },
+        {
+          "target": ".math:nth-child(5) > .katex-display > .katex > .katex-html[aria-hidden=\"true\"] > .base:nth-child(1) > .mbin",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(239, 235, 244)",
+          "ratio": 13.99,
+          "kind": "formulas"
+        },
+        {
+          "target": ".base:nth-child(3) > .mord:nth-child(2) > .mfrac > .vlist-t2.vlist-t > .vlist-r:nth-child(1) > .vlist > span:nth-child(1) > .sizing.reset-size6.size3 > .mtight.mord > .mtight.mord",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(239, 235, 244)",
+          "ratio": 13.99,
+          "kind": "formulas"
+        },
+        {
+          "target": ".base:nth-child(3) > .mord:nth-child(5) > .msupsub > .vlist-t2.vlist-t > .vlist-r:nth-child(1) > .vlist > span:nth-child(1) > .sizing.reset-size6.size3 > .mtight.mord",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(239, 235, 244)",
+          "ratio": 13.99,
+          "kind": "formulas"
+        },
+        {
+          "target": ".base:nth-child(3) > .mbin",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(239, 235, 244)",
+          "ratio": 13.99,
+          "kind": "formulas"
+        },
+        {
+          "target": ".base:nth-child(4) > .mord > .msupsub > .vlist-t2.vlist-t > .vlist-r:nth-child(1) > .vlist > span:nth-child(1) > .sizing.reset-size6.size3 > .mtight.mord",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(239, 235, 244)",
+          "ratio": 13.99,
+          "kind": "formulas"
+        },
+        {
+          "target": ".base:nth-child(5) > .mbin",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(239, 235, 244)",
+          "ratio": 13.99,
+          "kind": "formulas"
+        },
+        {
+          "target": ".line-link[href$=\"#materiale/C2-E011/C6\"] > span[aria-hidden=\"true\"]",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(248, 245, 234)",
+          "ratio": 15.07,
+          "kind": "decorative"
+        },
+        {
+          "target": "a[href$=\"#materiale/C2-E012/C6\"] > span[aria-hidden=\"true\"]",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(248, 245, 234)",
+          "ratio": 15.07,
+          "kind": "decorative"
+        },
+        {
+          "target": "a[href$=\"#lab/LAB-C2/C6\"] > span[aria-hidden=\"true\"]",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(248, 245, 234)",
+          "ratio": 15.07,
+          "kind": "decorative"
+        },
+        {
+          "target": ".line-link[href$=\"#materiale/C2-L007/C6\"] > span[aria-hidden=\"true\"]",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(248, 245, 234)",
+          "ratio": 15.07,
+          "kind": "decorative"
+        }
+      ],
+      "scrollChecks": []
+    },
+    {
+      "label": "C2 guest sample",
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                "span:nth-child(1) > .mord > .mathnormal.mord"
+              ],
+              "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+            },
+            {
+              "target": [
+                ".mrel.mtight"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                ".mbin"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                ".line-link[href$=\"#materiale/C2-E001/C2\"] > span[aria-hidden=\"true\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                "a[href$=\"#materiale/C2-E002/C2\"] > span[aria-hidden=\"true\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                "a[href$=\"#lab/LAB-C2/C2\"] > span[aria-hidden=\"true\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                ".line-link[href$=\"#materiale/C2-L002/C2\"] > span[aria-hidden=\"true\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            }
+          ]
+        }
+      ],
+      "violations": [],
+      "reducedMotion": false,
+      "overflow": 0,
+      "viewport": 1280,
+      "controls": [
+        {
+          "accessibleName": "Indice del modulo",
+          "foreground": "rgb(68, 37, 141)",
+          "opaqueBackground": "rgb(248, 245, 234)",
+          "ratio": 10.15
+        }
+      ],
+      "contrastIncomplete": [
+        {
+          "target": "span:nth-child(1) > .mord > .mathnormal.mord",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(239, 235, 244)",
+          "ratio": 13.99,
+          "kind": "formulas"
+        },
+        {
+          "target": ".mrel.mtight",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(239, 235, 244)",
+          "ratio": 13.99,
+          "kind": "formulas"
+        },
+        {
+          "target": ".mbin",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(239, 235, 244)",
+          "ratio": 13.99,
+          "kind": "formulas"
+        },
+        {
+          "target": ".line-link[href$=\"#materiale/C2-E001/C2\"] > span[aria-hidden=\"true\"]",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(248, 245, 234)",
+          "ratio": 15.07,
+          "kind": "decorative"
+        },
+        {
+          "target": "a[href$=\"#materiale/C2-E002/C2\"] > span[aria-hidden=\"true\"]",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(248, 245, 234)",
+          "ratio": 15.07,
+          "kind": "decorative"
+        },
+        {
+          "target": "a[href$=\"#lab/LAB-C2/C2\"] > span[aria-hidden=\"true\"]",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(248, 245, 234)",
+          "ratio": 15.07,
+          "kind": "decorative"
+        },
+        {
+          "target": ".line-link[href$=\"#materiale/C2-L002/C2\"] > span[aria-hidden=\"true\"]",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(248, 245, 234)",
+          "ratio": 15.07,
+          "kind": "decorative"
+        }
+      ],
+      "scrollChecks": []
+    },
+    {
+      "label": "Worked feedback",
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                ".math:nth-child(1) > .katex-display > .katex > .katex-html[aria-hidden=\"true\"] > .base:nth-child(1) > .mord > .msupsub > .vlist-t2.vlist-t > .vlist-r:nth-child(1) > .vlist > span:nth-child(1) > .sizing.reset-size6.size3 > .mtight.mord"
+              ],
+              "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+            },
+            {
+              "target": [
+                ".math:nth-child(1) > .katex-display > .katex > .katex-html[aria-hidden=\"true\"] > .base:nth-child(2) > .mord > .msupsub > .vlist-t2.vlist-t > .vlist-r:nth-child(1) > .vlist > span:nth-child(1) > .sizing.reset-size6.size3 > .mtight.mord"
+              ],
+              "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+            },
+            {
+              "target": [
+                ".base:nth-child(3) > .mbin"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            }
+          ]
+        }
+      ],
+      "violations": [],
+      "reducedMotion": false,
+      "overflow": 0,
+      "viewport": 1280,
+      "controls": [
+        {
+          "accessibleName": "Rileggi la spiegazione",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(248, 245, 234)",
+          "ratio": 15.07
+        }
+      ],
+      "contrastIncomplete": [
+        {
+          "target": ".math:nth-child(1) > .katex-display > .katex > .katex-html[aria-hidden=\"true\"] > .base:nth-child(1) > .mord > .msupsub > .vlist-t2.vlist-t > .vlist-r:nth-child(1) > .vlist > span:nth-child(1) > .sizing.reset-size6.size3 > .mtight.mord",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(239, 235, 244)",
+          "ratio": 13.99,
+          "kind": "formulas"
+        },
+        {
+          "target": ".math:nth-child(1) > .katex-display > .katex > .katex-html[aria-hidden=\"true\"] > .base:nth-child(2) > .mord > .msupsub > .vlist-t2.vlist-t > .vlist-r:nth-child(1) > .vlist > span:nth-child(1) > .sizing.reset-size6.size3 > .mtight.mord",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(239, 235, 244)",
+          "ratio": 13.99,
+          "kind": "formulas"
+        },
+        {
+          "target": ".base:nth-child(3) > .mbin",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(239, 235, 244)",
+          "ratio": 13.99,
+          "kind": "formulas"
+        }
+      ],
+      "scrollChecks": []
+    },
+    {
+      "label": "Recovered C6 reader",
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [
+                ".base:nth-child(2) > .mord:nth-child(2) > .mfrac > .vlist-t2.vlist-t > .vlist-r:nth-child(1) > .vlist > span:nth-child(1) > .sizing.reset-size6.size3 > .mtight.mord > .mtight.mord"
+              ],
+              "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+            },
+            {
+              "target": [
+                ".math:nth-child(5) > .katex-display > .katex > .katex-html[aria-hidden=\"true\"] > .base:nth-child(1) > .mbin"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                ".base:nth-child(3) > .mord:nth-child(2) > .mfrac > .vlist-t2.vlist-t > .vlist-r:nth-child(1) > .vlist > span:nth-child(1) > .sizing.reset-size6.size3 > .mtight.mord > .mtight.mord"
+              ],
+              "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+            },
+            {
+              "target": [
+                ".base:nth-child(3) > .mord:nth-child(5) > .msupsub > .vlist-t2.vlist-t > .vlist-r:nth-child(1) > .vlist > span:nth-child(1) > .sizing.reset-size6.size3 > .mtight.mord"
+              ],
+              "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+            },
+            {
+              "target": [
+                ".base:nth-child(3) > .mbin"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                ".base:nth-child(4) > .mord > .msupsub > .vlist-t2.vlist-t > .vlist-r:nth-child(1) > .vlist > span:nth-child(1) > .sizing.reset-size6.size3 > .mtight.mord"
+              ],
+              "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+            },
+            {
+              "target": [
+                ".base:nth-child(5) > .mbin"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                ".line-link[href$=\"#materiale/C2-E011/C6\"] > span[aria-hidden=\"true\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                "a[href$=\"#materiale/C2-E012/C6\"] > span[aria-hidden=\"true\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                "a[href$=\"#lab/LAB-C2/C6\"] > span[aria-hidden=\"true\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "target": [
+                ".line-link[href$=\"#materiale/C2-L007/C6\"] > span[aria-hidden=\"true\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            }
+          ]
+        }
+      ],
+      "violations": [],
+      "reducedMotion": false,
+      "overflow": 0,
+      "viewport": 1280,
+      "controls": [
+        {
+          "accessibleName": "Torna al quesito",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(248, 245, 234)",
+          "ratio": 15.07
+        }
+      ],
+      "contrastIncomplete": [
+        {
+          "target": ".base:nth-child(2) > .mord:nth-child(2) > .mfrac > .vlist-t2.vlist-t > .vlist-r:nth-child(1) > .vlist > span:nth-child(1) > .sizing.reset-size6.size3 > .mtight.mord > .mtight.mord",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(239, 235, 244)",
+          "ratio": 13.99,
+          "kind": "formulas"
+        },
+        {
+          "target": ".math:nth-child(5) > .katex-display > .katex > .katex-html[aria-hidden=\"true\"] > .base:nth-child(1) > .mbin",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(239, 235, 244)",
+          "ratio": 13.99,
+          "kind": "formulas"
+        },
+        {
+          "target": ".base:nth-child(3) > .mord:nth-child(2) > .mfrac > .vlist-t2.vlist-t > .vlist-r:nth-child(1) > .vlist > span:nth-child(1) > .sizing.reset-size6.size3 > .mtight.mord > .mtight.mord",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(239, 235, 244)",
+          "ratio": 13.99,
+          "kind": "formulas"
+        },
+        {
+          "target": ".base:nth-child(3) > .mord:nth-child(5) > .msupsub > .vlist-t2.vlist-t > .vlist-r:nth-child(1) > .vlist > span:nth-child(1) > .sizing.reset-size6.size3 > .mtight.mord",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(239, 235, 244)",
+          "ratio": 13.99,
+          "kind": "formulas"
+        },
+        {
+          "target": ".base:nth-child(3) > .mbin",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(239, 235, 244)",
+          "ratio": 13.99,
+          "kind": "formulas"
+        },
+        {
+          "target": ".base:nth-child(4) > .mord > .msupsub > .vlist-t2.vlist-t > .vlist-r:nth-child(1) > .vlist > span:nth-child(1) > .sizing.reset-size6.size3 > .mtight.mord",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(239, 235, 244)",
+          "ratio": 13.99,
+          "kind": "formulas"
+        },
+        {
+          "target": ".base:nth-child(5) > .mbin",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(239, 235, 244)",
+          "ratio": 13.99,
+          "kind": "formulas"
+        },
+        {
+          "target": ".line-link[href$=\"#materiale/C2-E011/C6\"] > span[aria-hidden=\"true\"]",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(248, 245, 234)",
+          "ratio": 15.07,
+          "kind": "decorative"
+        },
+        {
+          "target": "a[href$=\"#materiale/C2-E012/C6\"] > span[aria-hidden=\"true\"]",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(248, 245, 234)",
+          "ratio": 15.07,
+          "kind": "decorative"
+        },
+        {
+          "target": "a[href$=\"#lab/LAB-C2/C6\"] > span[aria-hidden=\"true\"]",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(248, 245, 234)",
+          "ratio": 15.07,
+          "kind": "decorative"
+        },
+        {
+          "target": ".line-link[href$=\"#materiale/C2-L007/C6\"] > span[aria-hidden=\"true\"]",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(248, 245, 234)",
+          "ratio": 15.07,
+          "kind": "decorative"
+        }
+      ],
+      "scrollChecks": []
+    },
+    {
+      "label": "Closed C2 offer",
+      "incomplete": [],
+      "violations": [],
+      "reducedMotion": true,
+      "overflow": 0,
+      "viewport": 320,
+      "controls": [
+        {
+          "accessibleName": "Le iscrizioni a questa offerta sono chiuse.",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(228, 220, 250)",
+          "ratio": 12.47
+        }
+      ],
+      "contrastIncomplete": [],
+      "scrollChecks": []
+    },
+    {
+      "label": "Closed C2 offer",
+      "incomplete": [],
+      "violations": [],
+      "reducedMotion": true,
+      "overflow": 0,
+      "viewport": 390,
+      "controls": [
+        {
+          "accessibleName": "Le iscrizioni a questa offerta sono chiuse.",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(228, 220, 250)",
+          "ratio": 12.47
+        }
+      ],
+      "contrastIncomplete": [],
+      "scrollChecks": []
+    },
+    {
+      "label": "Closed C2 offer",
+      "incomplete": [],
+      "violations": [],
+      "reducedMotion": false,
+      "overflow": 0,
+      "viewport": 1280,
+      "controls": [
+        {
+          "accessibleName": "Le iscrizioni a questa offerta sono chiuse.",
+          "foreground": "rgb(34, 28, 48)",
+          "opaqueBackground": "rgb(228, 220, 250)",
+          "ratio": 12.47
+        }
+      ],
+      "contrastIncomplete": [],
+      "scrollChecks": []
+    }
+  ],
+  "browser": "148.0.7778.96"
+}

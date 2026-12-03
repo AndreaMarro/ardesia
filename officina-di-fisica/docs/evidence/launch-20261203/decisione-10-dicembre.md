@@ -15,6 +15,12 @@ Una coorte di **C2 Fluidi**, fino a **6 persone**, a **39 € complessivi**. Qua
 
 Finché questi dati attendono conferma, il servizio può mostrare il campione gratuito e il quaderno di verifica. La descrizione di vendita si limita agli incontri e ai materiali effettivamente controllati. Fra i cento quesiti pubblicati del seed C2, 35 hanno un solo blocco di svolgimento e 36 ne hanno due. [Campione gratuito](https://officina-di-fisica.vercel.app/#materiale/C2-E001/C2) · [Inventario](offerta-catalogo.json)
 
+### Testo per il 10 dicembre, da usare dopo la conferma
+
+> **Fluidi · quattro incontri verso l’appello dell’11 gennaio.** Come si sceglie la legge giusta quando cambiano la sezione del condotto, la pressione o la portata? Lo proveremo alla lavagna e nel banco di Fisica. Ci vediamo il 15, 17 e 22 dicembre e il 5 gennaio, dalle 18.00 alle 19.30. Il gruppo ha sei posti. I 39 € comprendono i quattro incontri con Andrea e i materiali digitali C2. Puoi provare subito l’esempio gratuito sulla densità. Per iscriverti, chiedi ad Andrea la disponibilità prima di creare l’ordine.
+
+Pubblicare questo testo dopo la conclusione delle sessioni d’esame del 10 dicembre, con l’indirizzo verificato della scheda e il contatto approvato. Nella stessa scheda mostrare le condizioni complete confermate. [Calendario del semestre aperto](https://www.mur.gov.it/it/news/lunedi-13072026/medicina-al-le-iscrizioni-al-semestre-aperto) · [Esempio gratuito C2](https://officina-di-fisica.vercel.app/#materiale/C2-E001/C2)
+
 ## Decisione editoriale separata su C2-Q071
 
 La coorte può usare la v1 numerica già esistente. Per l’edizione successiva proponiamo di conservare la risposta aperta, 5,0625 con tolleranza 0,006, e di aggiungere il confronto fra pressione e portata imposte, due figure e i nove passaggi. La candidata avanzata a scelta multipla rimane tracciata con la propria review. Un revisore confronta le due proposte, la base e la storia dell’ID nel banco autore. All’importazione, `baseVersion: 1` impedisce di sovrascrivere una bozza successiva. Dopo l’eventuale delibera, il banco assegna la revisione e un’azione editoriale distinta decide la pubblicazione. [Pacchetto con controllo della base](C2-Q071-per-revisione.astra.json) · [Risultato nel consumer studente](q071.json) · [Confronto dei campi](../gold-complete-20261202/comparison/field-comparison.json)
