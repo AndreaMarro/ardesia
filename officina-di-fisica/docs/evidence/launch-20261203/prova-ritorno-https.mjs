@@ -57,21 +57,27 @@ async function wrongResponse(target, record) {
 
 try {
   check(destination && expectedSha && cookieFile && evidenceFile,
-    'Uso: node https-recovery-c6.mjs URL SHA file-cookie report.json [ordinary|worked]');
+    'Uso: node prova-ritorno-https.mjs URL SHA file-cookie|ospite report.json [ordinary|worked]');
   check(variant === 'ordinary' || variant === 'worked','Variante non valida');
   const url = new URL(destination);
   check(url.protocol === 'https:' && url.hostname.endsWith('.vercel.app') &&
     url.pathname === '/' && !url.search && !url.hash && !url.username && !url.password,
-    'Usare una sola origine HTTPS Vercel di preview, senza credenziali nell’URL');
+    'Usare una sola origine HTTPS Vercel senza credenziali nell’URL');
   check(/^[a-f0-9]{40}$/.test(expectedSha),'SHA di release non valida');
   origin = url.origin;
   report.origin = origin;
   report.scriptSha256 = createHash('sha256').update(await readFile(fileURLToPath(import.meta.url))).digest('hex');
-  const loaded = JSON.parse(await readFile(cookieFile,'utf8'));
-  const cookies = Array.isArray(loaded) ? loaded : Array.isArray(loaded?.cookies) ? loaded.cookies : [loaded];
-  check(cookies.length > 0 && !loaded?.origins?.length && cookies.every(cookie =>
-    typeof cookie?.name === 'string' && /vercel/i.test(cookie.name) &&
-    typeof cookie.value === 'string' && cookie.value.length > 0),'Il file deve contenere solo cookie provider');
+  let cookies = [];
+  if (origin === 'https://officina-di-fisica.vercel.app') {
+    check(cookieFile === 'ospite','Sul dominio pubblico il browser parte come ospite');
+    report.fixture = 'Quaderno demo sintetico sul dominio pubblico in modalità verifica';
+  } else {
+    const loaded = JSON.parse(await readFile(cookieFile,'utf8'));
+    cookies = Array.isArray(loaded) ? loaded : Array.isArray(loaded?.cookies) ? loaded.cookies : [loaded];
+    check(cookies.length > 0 && !loaded?.origins?.length && cookies.every(cookie =>
+      typeof cookie?.name === 'string' && /vercel/i.test(cookie.name) &&
+      typeof cookie.value === 'string' && cookie.value.length > 0),'Il file deve contenere solo cookie provider');
+  }
   const { chromium } = await import(pathToFileURL(resolve(packageRoot,'node_modules/playwright/index.mjs')));
   const corpusBytes = await readFile(resolve(packageRoot,'content/C2.json'));
   report.matchingCorpusSha256 = createHash('sha256').update(corpusBytes).digest('hex');

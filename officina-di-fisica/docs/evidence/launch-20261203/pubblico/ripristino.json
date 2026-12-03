@@ -1,0 +1,137 @@
+{
+  "backup": {
+    "startedUTC": "2026-12-03T09:37:46.968953+00:00",
+    "snapshotUTC": "2026-12-03T09:37:49.830805+00:00",
+    "restoreCheckedUTC": "2026-12-03T09:37:50.044677+00:00",
+    "source": "production",
+    "productionDeployment": "dpl_ECuzyuYTFAtkE2iohMWQy7dTr6Wa",
+    "rollbackCommit": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+    "rollbackURL": "https://officina-di-fisica-der6hntmc-andreas-projects-6d4e9791.vercel.app",
+    "productionAndPreviewArchivesDistinct": true,
+    "backup": "SQLite online backup from synchronized production replica",
+    "isolatedRestore": "SQLite in memory",
+    "integrityCheck": "ok",
+    "foreignKeyViolations": 0,
+    "allTableCountsMatch": true,
+    "schemaLevel": 4,
+    "seedMatchesPackagedContentAndMigrations": true,
+    "standaloneCopyVerified": true
+  },
+  "syntheticNotebook": [
+    {
+      "startedUTC": "2026-12-03T09:46:01.265814+00:00",
+      "stage": "prima",
+      "production": {
+        "id": "dpl_ECuzyuYTFAtkE2iohMWQy7dTr6Wa",
+        "immutableURL": "https://officina-di-fisica-der6hntmc-andreas-projects-6d4e9791.vercel.app",
+        "commit": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+        "target": "production",
+        "readyState": "READY"
+      },
+      "url": "https://officina-di-fisica.vercel.app",
+      "mode": "verifica",
+      "syntheticNotebook": true,
+      "answers": [
+        {
+          "item": "C1-Q027",
+          "version": 2,
+          "savedAnswerPreserved": true
+        }
+      ],
+      "healthBeforeAndAfter": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+      "completedUTC": "2026-12-03T09:46:04.365913+00:00",
+      "status": "PASS"
+    },
+    {
+      "startedUTC": "2026-12-03T09:47:11.492049+00:00",
+      "stage": "candidata",
+      "production": {
+        "id": "dpl_8Y86YtU1WgHjP4ndXwm8jp2MVcJK",
+        "immutableURL": "https://officina-di-fisica-7isb13a2q-andreas-projects-6d4e9791.vercel.app",
+        "commit": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+        "target": "production",
+        "readyState": "READY"
+      },
+      "url": "https://officina-di-fisica-7isb13a2q-andreas-projects-6d4e9791.vercel.app",
+      "mode": "verifica",
+      "syntheticNotebook": true,
+      "sameUserAndSessionScope": true,
+      "answers": [
+        {
+          "item": "C1-Q027",
+          "version": 2,
+          "savedAnswerPreserved": true
+        },
+        {
+          "item": "C2-Q071",
+          "version": 1,
+          "savedAnswerPreserved": true
+        }
+      ],
+      "healthBeforeAndAfter": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+      "completedUTC": "2026-12-03T09:47:22.978913+00:00",
+      "status": "PASS"
+    },
+    {
+      "startedUTC": "2026-12-03T09:47:54.421377+00:00",
+      "stage": "ritorno",
+      "production": {
+        "id": "dpl_ECuzyuYTFAtkE2iohMWQy7dTr6Wa",
+        "immutableURL": "https://officina-di-fisica-der6hntmc-andreas-projects-6d4e9791.vercel.app",
+        "commit": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+        "target": "production",
+        "readyState": "READY"
+      },
+      "url": "https://officina-di-fisica.vercel.app",
+      "mode": "verifica",
+      "syntheticNotebook": true,
+      "sameUserAndSessionScope": true,
+      "answers": [
+        {
+          "item": "C1-Q027",
+          "version": 2,
+          "savedAnswerPreserved": true
+        },
+        {
+          "item": "C2-Q071",
+          "version": 1,
+          "savedAnswerPreserved": true
+        }
+      ],
+      "healthBeforeAndAfter": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+      "completedUTC": "2026-12-03T09:47:55.281406+00:00",
+      "status": "PASS"
+    },
+    {
+      "startedUTC": "2026-12-03T09:50:54.012443+00:00",
+      "stage": "dopo",
+      "production": {
+        "id": "dpl_8Y86YtU1WgHjP4ndXwm8jp2MVcJK",
+        "immutableURL": "https://officina-di-fisica-7isb13a2q-andreas-projects-6d4e9791.vercel.app",
+        "commit": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+        "target": "production",
+        "readyState": "READY"
+      },
+      "url": "https://officina-di-fisica.vercel.app",
+      "mode": "verifica",
+      "syntheticNotebook": true,
+      "sameUserAndSessionScope": true,
+      "answers": [
+        {
+          "item": "C1-Q027",
+          "version": 2,
+          "savedAnswerPreserved": true
+        },
+        {
+          "item": "C2-Q071",
+          "version": 1,
+          "savedAnswerPreserved": true
+        }
+      ],
+      "logoutVerified": true,
+      "healthBeforeAndAfter": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+      "completedUTC": "2026-12-03T09:51:05.752560+00:00",
+      "status": "PASS"
+    }
+  ]
+}
