@@ -1,4 +1,4 @@
-import { api, esc, link, date } from '/js/ui.js';
+import { api, esc, link, date, state } from '/js/ui.js';
 import { chiaveBozza } from '/js/recupero/bozza.js';
 
 const deliveries = '/v1/resource-cases/deliveries';
@@ -7,28 +7,33 @@ const deliveries = '/v1/resource-cases/deliveries';
 // draft namespace. The copy of the instruction that counts lives in the Core.
 function deliveryCommands(scope, collectionId, newId) {
   const key = chiaveBozza(scope, collectionId, 'comandi-consegna', 1, 'raccolta');
-  let pending = {};
-  try { pending = JSON.parse(sessionStorage.getItem(key)) || {}; } catch { /* Device storage may be disabled. */ }
+  let pending = {}, readable = true;
+  try { pending = JSON.parse(sessionStorage.getItem(key)) || {}; } catch { readable = false; }
   const persist = () => {
     try {
       if (Object.keys(pending).length) sessionStorage.setItem(key, JSON.stringify(pending));
       else sessionStorage.removeItem(key);
-    } catch { /* In-tab retries still use the same command. */ }
+      return readable;
+    } catch { return false; }
   };
   const local = new Map();
   return {
     outstanding: Object.keys(pending).length > 0,
     async begin(command) {
       const body = JSON.stringify(command);
-      if (!globalThis.crypto?.subtle) {
-        if (!local.has(body)) local.set(body, newId());
-        return {id: local.get(body), acknowledge: () => local.delete(body)};
+      let digest;
+      try {
+        const bytes = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(key + '/' + body));
+        digest = Array.from(new Uint8Array(bytes), x => x.toString(16).padStart(2, '0')).join('');
+      } catch {
+        const prior = local.has(body);
+        if (!prior) local.set(body, newId());
+        return {id: local.get(body), reconcile: !prior, acknowledge: () => local.delete(body)};
       }
-      const bytes = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(key + '/' + body));
-      const digest = Array.from(new Uint8Array(bytes), x => x.toString(16).padStart(2, '0')).join('');
+      const prior = Boolean(pending[digest]);
       pending[digest] ??= newId();
-      persist();
-      return {id: pending[digest], acknowledge: () => { delete pending[digest]; persist(); }};
+      const durable = persist();
+      return {id: pending[digest], reconcile: !prior && !durable, acknowledge: () => { delete pending[digest]; persist(); }};
     },
   };
 }
@@ -69,6 +74,10 @@ export function assignmentEditor(container, collection, sent, scope, newId) {
     finally { button.disabled = false; }
   };
   const commands = deliveryCommands(scope, collection().id, newId);
+  let newCopy;
+  form.oninput = () => {
+    if (newCopy) { newCopy = undefined; form.querySelector('button').textContent = 'Assegna raccolta'; }
+  };
   if (commands.outstanding) status.textContent = 'Una conferma è rimasta in sospeso. Reinserisci la stessa consegna per verificarne la ricevuta.';
   form.onsubmit = async event => {
     event.preventDefault();
@@ -79,10 +88,29 @@ export function assignmentEditor(container, collection, sent, scope, newId) {
     status.textContent = 'Consegna in corso…';
     try {
       const pending = await commands.begin(command);
+      const intent = JSON.stringify(command);
+      if (pending.reconcile && newCopy !== intent) {
+        // The device can't remember this key across reloads. Read this tutor's
+        // current receipts before interpreting the identical form as a new send.
+        let fresh;
+        try { fresh = await api(deliveries); }
+        catch (error) { pending.acknowledge(); throw error; }
+        if (!section.isConnected || state.draftSession !== scope) return;
+        const existing = fresh.sent.find(entry => entry.collectionId === current.id && !entry.revoked &&
+          entry.revision === command.revision && entry.recipient === command.recipient && entry.instruction === command.instruction);
+        if (existing) {
+          pending.acknowledge(); newCopy = intent;
+          if (!known.some(entry => entry.id === existing.id)) known.unshift(existing);
+          render();
+          status.textContent = 'Questa consegna è già registrata nel Core. La ricevuta è in elenco. Per inviare una nuova copia usa il pulsante.';
+          button.textContent = 'Assegna una nuova copia';
+          return;
+        }
+      }
       const result = await api('/v1/resource-cases/collections/' + encodeURIComponent(current.id) + '/deliver', {...command, requestId: pending.id}, headers);
       if (!section.isConnected) return;
       if (!known.some(entry => entry.id === result.id)) known.unshift(result);
-      render(); form.reset(); pending.acknowledge();
+      render(); form.reset(); pending.acknowledge(); newCopy = undefined;
       status.textContent = 'Consegna registrata nel Core. Il destinatario può aprirla nelle proprie raccolte.';
       button.textContent = 'Assegna raccolta';
     } catch (error) {

@@ -47,6 +47,55 @@ const server = spawn('python3', ['-uc', start], { cwd: app, env, stdio: ['ignore
 let browser;
 let activePage;
 
+async function retryOnLimitedDevice(browser, owner, student, collectionUrl, mode) {
+  const context = await browser.newContext({storageState: await owner.context.storageState()});
+  await context.addInitScript(mode => {
+    if (mode === 'digest') Object.defineProperty(crypto, 'subtle', {value: undefined});
+    else {
+      const native = Storage.prototype.setItem;
+      Storage.prototype.setItem = function(key, value) {
+        if (this === sessionStorage) throw new DOMException('Archivio non scrivibile', 'QuotaExceededError');
+        return native.call(this, key, value);
+      };
+    }
+  }, mode);
+  const page = await context.newPage(), ownInstruction = instruction + ' ' + mode;
+  await page.goto(collectionUrl);
+  const form = page.locator('[data-deliver]');
+  async function fill() {
+    await form.locator('[name=recipient]').fill(student.email);
+    await form.locator('[name=instruction]').fill(ownInstruction);
+  }
+  const endpoint = '**/api/v1/resource-cases/collections/*/deliver';
+  const requests = [];
+  page.on('request', req => { if (req.url().endsWith('/deliver')) requests.push(req.postDataJSON().requestId); });
+  let firstReceipt;
+  await page.route(endpoint, async route => {
+    const response = await route.fetch();
+    assert.equal(response.status(), 200);
+    firstReceipt = await response.json();
+    await route.abort('failed');
+  }, {times: 1});
+  await fill(); await form.getByRole('button').click();
+  await form.getByRole('button', {name:'Riprova consegna'}).waitFor();
+  await page.reload(); await fill(); await form.getByRole('button').click();
+  const explicitSend = form.getByRole('button', {name:'Assegna una nuova copia'});
+  await explicitSend.waitFor();
+  assert.equal(requests.length, 1);
+  const inbox = async () => {
+    const response = await student.context.request.get(new URL(receiptPath, collectionUrl).href);
+    return (await response.json()).received.filter(entry => entry.instruction === ownInstruction);
+  };
+  assert.deepEqual((await inbox()).map(entry => entry.id), [firstReceipt.id]);
+  await explicitSend.click();
+  await form.getByText(/Consegna registrata nel Core/).waitFor();
+  const fresh = await inbox();
+  assert.equal(new Set(fresh.map(entry => entry.id)).size, 2);
+  assert.equal(new Set(requests).size, 2);
+  await context.close();
+  return {device:mode, postBeforeExplicitNewIntent:1, activeBeforeExplicitNewIntent:1, distinctAfterExplicitNewIntent:2};
+}
+
 async function run(base, which, engine) {
   browser = await engine.launch(which === 'chromium' ? { args: ['--enable-unsafe-swiftshader'], executablePath: process.env.ASTRA_CHROME } : {});
   const session = { browser: which, version: browser.version(), actions: [], sources: [] };
@@ -230,6 +279,9 @@ async function run(base, which, engine) {
   const withdrawn=await student.context.request.get(base+receiptPath+'/'+firstReceipt.id);
   assert.equal(withdrawn.status(),404);
   session.access={foreign:foreign.status(),courseRevoked:revoked.status(),deliveryWithdrawn:withdrawn.status()};
+  session.limitedDevices = [];
+  for (const mode of ['storage', 'digest'])
+    session.limitedDevices.push(await retryOnLimitedDevice(browser, owner, student, t.url(), mode));
   assert.deepEqual(session.jsErrors||[],[]);
   session.ms=Math.round(performance.now()-tick);
   await browser.close(); browser=null; activePage=null;
