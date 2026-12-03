@@ -19,6 +19,29 @@ function announce(note) {
   }
 }
 
+// Only reauthorize the current task. A change to a different course must not
+// tear down an authorized question with an unsubmitted answer.
+async function needsNewPage(fresh) {
+  const lost = state.courses.filter(course => course.owned &&
+    !fresh.courses.some(current => current.id === course.id && current.owned));
+  if (!lost.length) return false;
+  const route = location.hash;
+  const [page, id, context] = route.slice(1).split('/');
+  if (page === 'prova' && id) {
+    try { await api('/run/' + encodeURIComponent(decodeURIComponent(id))); }
+    catch { return route === location.hash; }
+    return false;
+  }
+  if (['materiale', 'lab', 'banco'].includes(page) && id) {
+    if (lost.some(course => course.id === context)) return true;
+    try { await api('/item/' + encodeURIComponent(decodeURIComponent(id))); }
+    catch { return route === location.hash; }
+    return false;
+  }
+  // The notebook and catalog can combine several courses in the same view.
+  return true;
+}
+
 function enqueue(session, change) {
   session.pending.push(change);
   announce(saving);
@@ -35,13 +58,16 @@ function enqueue(session, change) {
     let fresh;
     try { fresh = await api('/state'); } catch { /* The POST receipt still identifies the accepted update. */ }
     if (account !== session || state.draftSession !== session.scope) return;
-    if (failure?.status === 401 || fresh && (fresh.draftSession !== session.scope ||
-        state.courses.some(course => course.owned && !fresh.courses.some(c => c.id === course.id && c.owned)))) {
+    const reauthenticate = failure?.status === 401 || fresh && fresh.draftSession !== session.scope;
+    const reopen = reauthenticate || (fresh && await needsNewPage(fresh));
+    if (account !== session || state.draftSession !== session.scope) return;
+    if (reopen) {
       account = undefined;
       main.replaceChildren();
       location.reload();
       return;
     }
+    if (fresh) state.courses = fresh.courses;
     const confirmed = fresh?.readingPreferences || receipt;
     if (confirmed) state.readingPreferences = confirmed;
     session.pending.shift();

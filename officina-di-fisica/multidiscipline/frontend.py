@@ -52,6 +52,8 @@ _READER_BRIEF = (
     ("    await api('/read', { id });",
      "    await api('/read', { id, version: r.version }, {'X-Officina-Session': readingSession || ''});\n"
      "    if (!reading.isConnected || state.draftSession !== readingSession) return;"),
+    ("    toast('Lettura salvata nel tuo quaderno.');",
+     "    toast('Lettura di ' + r.id + ' v' + r.version + ' salvata nel quaderno.');"),
     ("  if (r.kind === 'lesson') lessonBenches(reading, r);",
      "  if (presentExample(reading, r, data, view)) return;\n  if (r.kind === 'lesson') lessonBenches(reading, r);"),
     ("const authorPage = async (parts)",
@@ -262,6 +264,14 @@ SHARED_ASSETS = tuple(_SHARED)
 # Preserve relative imports and the signed model. Only the displayed difference uses points.
 _HOST_MODULES = {
     "js/app.js": _PHYSICS_HOST,
+    "js/recupero/campo.js": (
+        ("export function montaRecupero(", "import { revealDrawing } from '/multidiscipline/js/figure-lettura.js';\n\nexport function montaRecupero("),
+        ("get('#campo-titolo-pista').focus();", "revealDrawing(get('#campo-titolo-pista'), get('.campo-quadro'));"),
+        ("button.onclick = () => choose(button.dataset.vista);", """button.onclick = () => {
+      choose(button.dataset.vista);
+      if (button.dataset.vista === 'pista') revealDrawing(button, get('.campo-quadro'));
+    };"""),
+    ),
     "js/banchi/voci/esperimento.js": (
         ("          stabile(s.y - y0),\n          m.unit === '1' ? '' : m.unit,",
          "          stabile(s.y - y0),\n          m.unit === '%' ? 'punti percentuali' : (m.unit === '1' ? '' : m.unit),"),
@@ -319,7 +329,7 @@ def compose_asset(name: str) -> bytes:
 FILES = ("discipline.css", "risorse.css", "js/discipline-ingresso.js", "js/discipline.js", "js/discipline-grafici.js",
          "js/discipline-pratica.js", "js/discipline-esame.js", "js/risorse.js", "js/risorse-stato.js", "js/risorse-contesto.js",
          "js/lettura-breve.js", "js/risorse-usabilita.js", "js/commerce-promise.js", "js/lettore-indice.js", "js/recupero-rientro.js",
-         "js/formule-focus.js", "js/ritmo-lettura.js")
+         "js/formule-focus.js", "js/ritmo-lettura.js", "js/figure-lettura.js")
 PUBLIC_ASSETS = (*_CHANGES, *FILES, "js/risorse-banco.js")
 
 

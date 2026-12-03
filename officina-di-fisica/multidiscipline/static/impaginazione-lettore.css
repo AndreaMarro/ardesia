@@ -1,6 +1,9 @@
+.lettura-rivedi-figura { display: none; }
 @media screen and (max-width: 700px) {
   .mast nav { flex-wrap: wrap; }
   .question-shell .kickerline h2 { max-width: 100%; overflow-wrap: anywhere; }
+  .lettura-rivedi-figura:not([hidden]) { display: inline-block; }
+  .figure img[tabindex="-1"]:focus-visible { outline: 3px solid var(--violet); outline-offset: -3px; }
 }
 
 @media print {

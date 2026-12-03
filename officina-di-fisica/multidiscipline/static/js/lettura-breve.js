@@ -1,4 +1,5 @@
 import { blocks, date, esc, link, listLine } from '/js/ui.js';
+import { installFigureReturn } from './figure-lettura.js';
 
 // The chosen excerpts refer to blocks of the published edition already returned
 // to the reader by the Core. A later edition needs its own editorial selection.
@@ -55,6 +56,7 @@ export function presentExample(reading, item, catalog, view) {
       'materiale/' + item.id + '/' + catalog.course.id));
     return true;
   }
+  if (item.id === 'C2-E007' && item.version === 1) installFigureReturn(reading);
   if (!requested) {
     reading.insertAdjacentHTML('beforebegin', `<p class="lettura-breve-invito"><a href="${esc(shortRoute(item, catalog.course.id))}">Leggi in breve</a></p>`);
     return;
