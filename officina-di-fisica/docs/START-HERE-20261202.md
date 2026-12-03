@@ -4,7 +4,7 @@
 
 1. **Leggi per intero il mandato di Andrea.** Il testo originale consegnato il 3 dicembre comprende 30 sezioni e 37 risultati attesi. [Apri il mandato integrale](MANDATO-CRIC-20261203.md)
 2. **Apri l’handoff.** Trovi le decisioni vigenti, il primo incarico autonomo, la mappa dal mandato al codice e ai test, e i materiali da scaricare. [Handoff operativo](HANDOFF-ASTRA-CLAUDE.md) · [Prompt riutilizzabile](HANDOFF-ASTRA-CLAUDE.md#prompt-per-una-nuova-chat)
-3. **Controlla ciò che può essere cambiato.** Leggi NEXT e gli ultimi commenti della #367, confronta le ref remote con la versione pubblica e controlla le PR aperte prima di prendere un modulo. Il codice parte da `officina-di-fisica`. La memoria è su `docs/cric-launch-radar-20261202`. [NEXT](../../docs/ops/NEXT-SESSION-PROMPT.md) · [Issue #367](https://github.com/AndreaMarro/ardesia/issues/367) · [Health pubblico](https://officina-di-fisica.vercel.app/api/health)
+3. **Controlla ciò che può essere cambiato.** Leggi NEXT e gli ultimi commenti della #367, confronta le ref remote con la versione pubblica e controlla le PR aperte prima di prendere un modulo. Il codice parte da `officina-di-fisica`. La memoria è su `docs/cric-launch-radar-20261202`. [NEXT](../../docs/ops/NEXT-SESSION-PROMPT.md) · [Issue #367](https://github.com/AndreaMarro/ardesia/issues/367) · [Commento di consegna](https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7375795338) · [Health pubblico](https://officina-di-fisica.vercel.app/api/health)
 
 ## Risultato verificato
 

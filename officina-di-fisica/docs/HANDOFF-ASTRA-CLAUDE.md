@@ -8,6 +8,8 @@ Andrea chiede un prodotto pronto per il giorno del primo appello di Fisica, **10
 2. **Ricostruisci lo stato corrente.** Il codice riparte da `officina-di-fisica`. La memoria vive su `docs/cric-launch-radar-20261202`. Prima di scrivere confronta le ref remote, le PR aperte, gli ultimi commenti della #367 e la versione servita. I permalink del codice qui sotto identificano la release verificata. [Ramo di prodotto](https://github.com/AndreaMarro/ardesia/tree/officina-di-fisica/officina-di-fisica) · [PR aperte](https://github.com/AndreaMarro/ardesia/pulls?q=is%3Apr+is%3Aopen) · [Issue #367](https://github.com/AndreaMarro/ardesia/issues/367) · [Health pubblico](https://officina-di-fisica.vercel.app/api/health)
 3. **Prendi un incarico circoscritto.** Il coordinatore mantiene priorità, revisione e integrazione. Se Sol è disponibile gli assegna un solo intervento alla volta, indicando file e prova di accettazione. A fine incremento registra SHA, ambiente, esito, limite osservato e prossimo passo in NEXT, RUNLOG e #367. [Priorità correnti](../../docs/ops/NEXT-SESSION-PROMPT.md) · [Registro delle sessioni](../../docs/ops/ARDESIA-RUNLOG.md)
 
+La consegna del 3 dicembre è registrata nella #367. Le due PR di prodotto collegano ciascuna il comportamento integrato alla sua prova sul dominio pubblico. [Consegna nella #367](https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7375795338) · [Ritorno allo studio e ordine nella #372](https://github.com/AndreaMarro/ardesia/pull/372#issuecomment-7375762596) · [Dispense e formule nella #373](https://github.com/AndreaMarro/ardesia/pull/373#issuecomment-7375770365)
+
 ## Stato del prodotto e decisioni
 
 | Argomento | Stato verificato il 3 dicembre | Fonte |
