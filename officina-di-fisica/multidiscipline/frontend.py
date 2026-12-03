@@ -30,14 +30,33 @@ _COURSE_OFFER = (
     "(data.offers.length ? link(data.mode === 'verifica' ? 'Accesso e ordine di verifica' : 'Acquista il percorso', "
     "'acquisto/' + id, true) : '<span class=\"helper\">Iscrizioni chiuse</span>')",
 )
+# Both served readers use the same lesson ID, including examples reused by C6.
+# Keep the signed scientific client reproducible; validate both hooks on composition.
+_READER_LABS = (
+    ("""  const lab = data.items.find((l) => l.kind === 'lab' && l.course === r.course);
+  const simulations = r.kind === 'lesson' && r.experiments?.length
+    ? '<div class="actions">' + link('Simulazioni 3D della lezione (' + r.experiments.length + ')',
+      'laboratori/' + course + '/' + r.id) + '</div>' : '';""", """  // C6 can reuse a lesson from another course. The skill identifies it within the current catalog.
+  const lessonId = r.kind === 'lesson' ? r.id : r.skill;
+  const lessonItems = data.items.filter((item) => item.skill && item.skill === lessonId);
+  const labLinks = lessonItems.filter((item) => item.kind === 'lab')
+    .map((item) => listLine(item.title, 'lab/' + item.id + '/' + course, 'Laboratorio')).join('');
+  const experimentCount = lessonItems.filter((item) => item.kind === 'experiment').length;
+  const simulations = ['lesson', 'example'].includes(r.kind) && experimentCount
+    ? '<div class="actions">' + link('Simulazioni 3D della lezione (' + experimentCount + ')',
+      'laboratori/' + course + '/' + lessonId) + '</div>' : '';"""),
+    ("${lab ? listLine(lab.title, 'lab/' + lab.id + '/' + course, 'Laboratorio') : ''}", "${labLinks}"),
+)
 _PHYSICS_HOST = (
     _COURSE_OFFER,
+    *_READER_LABS,
     ("  const originRoute = main.querySelector",
      "  if (page === 'acquisto' || (page === 'studio' && !parts.length && state.mode === 'reale')) {\n"
      "    location.replace('/' + location.hash);\n    return;\n  }\n  const originRoute = main.querySelector"),
 )
 _APP = (
     _COURSE_OFFER,
+    *_READER_LABS,
     ("  const originRoute = main.querySelector",
      "  const returningToQuestion = await beginRecoveryNavigation();\n"
      "  if (here !== location.hash.slice(1)) return;\n  const originRoute = main.querySelector"),
