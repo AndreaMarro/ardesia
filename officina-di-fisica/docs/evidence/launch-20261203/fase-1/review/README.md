@@ -33,6 +33,14 @@ Aprire l’esempio C2-E007 e confrontare il rettangolo del blocco con lo svolgim
 
 La review didattica di F3 può scegliere tra esplicitare la natura qualitativa nella didascalia e proporre un disegno in scala specifico per E007. La prova attesa è una lettura univoca dell’80% nel problema e del 90% nella variante, preservando la funzione della figura generica in L004. Una variazione editoriale passa dalla revisione dell’edizione.
 
+## Rientro da C1 a C6 durante il salvataggio del ritmo di lettura
+
+Sul merge del prodotto il primo `collaudo` ha fallito in `tests/browser.mjs`, riga 68. Il test chiude i passaggi con «Mostra tutto» su C1-E018 in C1 e apre immediatamente lo stesso esempio da C6. Ha letto tre blocchi e ne attendeva sette. Il job rilanciato senza cambiare la SHA né l’asserzione ha superato la stessa sequenza. [Primo tentativo](https://github.com/AndreaMarro/ardesia/actions/runs/47109587668/job/144264437291) · [Ripetizione del job](https://github.com/AndreaMarro/ardesia/actions/runs/47109587668/job/144270463558)
+
+Il revisore ha ripetuto il percorso su `ac3084e0` e sul merge `3d16757c`. Trattenendo la risposta alla modifica della preferenza, il Core aveva già registrato `continuous`. Il pannello di destinazione si identificava come C6, esponeva il ritmo `steps` e mostrava i primi tre blocchi. Ricevuta la conferma, il medesimo pannello è passato a sette blocchi. Con la preferenza intenzionale `steps` il nuovo contesto autenticato ha mostrato i tre blocchi attesi. L’intervallo può rendere transitoria la prima lettura del pannello e far fallire il test. Il lavoro salvato è stato ritrovato. [Ricevuta e durate nelle condizioni riprodotte](ritmo/ricevuta.json) · [Runner della controprova](ritmo/ripeti.mjs)
+
+**Astra e revisore UX, fase 4.** Definire ciò che lo studente deve vedere durante un cambio di corso mentre la propria preferenza è in salvataggio. Provare cambio immediato, ricevuta trattenuta e poi consegnata, preferenza intenzionale nei due versi e nuovo login. Rileggere la preferenza nel Core e il contenuto del pannello corrente. Il test originale resta un riferimento per la prima lettura del DOM.
+
 ## Riproduzione
 
 Preparare quattro checkout puliti alle revisioni della tabella. Sul checkout finale installare le dipendenze del package con `npm ci` e il Chromium per la sua versione di Playwright. Il secondo parametro è il package finale del compositore. Il quarto e il quinto sono le due revisioni intermedie. Usare directory nuove per i risultati. Il primo runner avvia i server su loopback, verifica ancore, accessi e moduli serviti e rimuove gli archivi di prova. Il secondo comando richiama il test ordinario della head finale. Il suo `report.json` è conservato qui con il nome `rientro-c6.json`. [Runner della review](ripeti.mjs)
