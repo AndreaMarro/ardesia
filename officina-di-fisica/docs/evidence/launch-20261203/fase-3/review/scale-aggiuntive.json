@@ -1,0 +1,70 @@
+{
+  "prodotto": "62d2c03791b9bfa782383f2d3f9b5d421749b690",
+  "C1_stimolo_sintetico": {
+    "secondi": [
+      3,
+      8
+    ],
+    "velocita_m_s": [
+      2,
+      -1
+    ],
+    "spostamenti_parziali_m": [
+      6,
+      -8
+    ],
+    "spostamento_m": -2,
+    "cammino_m": 14,
+    "spostamento_se_si_inverte_asse_fisico_m": 2
+  },
+  "C5-E001_v1": {
+    "creste_x_svg": [
+      131.5,
+      321.5,
+      511.5
+    ],
+    "unita_svg_per_secondo": 380.0,
+    "ampiezza_misurata_dalla_polilinea_cm": 1.999622641509434,
+    "ampiezza_dichiarata_cm": 2,
+    "periodo_s": 0.5,
+    "frequenza_Hz": 2,
+    "pulsazione_rad_s": "4π"
+  },
+  "C5-Q002_v1": {
+    "creste_x_svg": [
+      132,
+      213,
+      294,
+      375,
+      456,
+      537
+    ],
+    "tempi_s": [
+      0.1,
+      0.25,
+      0.4,
+      0.55,
+      0.7,
+      0.85
+    ],
+    "intervalli": 5,
+    "ampiezza_intervallo_svg": 81,
+    "periodo_s": 0.15,
+    "frequenza_derivata_Hz": "20/3",
+    "incognita_valutata": "soltanto il periodo in secondi",
+    "testo_alternativo_in_consegna": "Massimi misurati da un sensore fisso. I tempi riportati sono in secondi.",
+    "risposte_al_correttore": {
+      "0,149": true,
+      "0.15": true,
+      "0,151": true,
+      "0.125": false,
+      "6.667": false
+    }
+  },
+  "sha256": {
+    "content/C5.json": "dac4490e6a900f5da191bf7a1f5b8463ddc57c8bbaa36cb7a4a375c70fa77422",
+    "static/figures/C5-orologio.svg": "88d0ae6a4be838086f101e1e53c8648e8d6ac258e7e2610ecc3ada42726e6e6b",
+    "static/figures/C5-sei-massimi.svg": "da399748274ad7caf667007a5d67510ab6479d0958b03ed4dd678d09ecf7bd82",
+    "server/domain/assessment.py": "a3c488245e0f64d26150fbb389220ac2c09dd500643bc0a45066637ff0b5a9df"
+  }
+}

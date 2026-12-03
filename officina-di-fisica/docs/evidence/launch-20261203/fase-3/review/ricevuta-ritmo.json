@@ -1,0 +1,122 @@
+{
+  "prodotto": "63fe9b69b9684defb8cb6aa7ffeaa810a8856233",
+  "inizioUTC": "2026-12-03T18:33:31.961Z",
+  "sistema": "darwin",
+  "richiesteDiPreferenze": [
+    "steps",
+    "continuous"
+  ],
+  "scrittureVerificate": [
+    {
+      "materiale": "C2-E007",
+      "endpoint": "/api/v1/me/reading-preferences",
+      "metodo": "POST",
+      "richiesta": {
+        "pace": "steps"
+      },
+      "statoHTTP": 200,
+      "ritorno": "steps",
+      "riletturaGET": "steps"
+    },
+    {
+      "materiale": "C2-E007",
+      "endpoint": "/api/v1/me/reading-preferences",
+      "metodo": "POST",
+      "richiesta": {
+        "pace": "continuous"
+      },
+      "statoHTTP": 200,
+      "ritorno": "continuous",
+      "riletturaGET": "continuous"
+    }
+  ],
+  "aperture": [
+    {
+      "caso": "E007 all’apertura",
+      "blocchi": 5,
+      "blocchiVisibili": 5,
+      "barreMontate": 1,
+      "pulsanteMontato": 1,
+      "pannelloPersonale": true,
+      "controlloIniziaVisibile": 1,
+      "controlloMostraTuttoVisibile": 0
+    },
+    {
+      "caso": "E007 dopo steps",
+      "blocchi": 5,
+      "blocchiVisibili": 3,
+      "barreMontate": 1,
+      "pulsanteMontato": 1,
+      "pannelloPersonale": true,
+      "controlloIniziaVisibile": 0,
+      "controlloMostraTuttoVisibile": 1
+    },
+    {
+      "caso": "E003 con steps già salvata",
+      "blocchi": 4,
+      "blocchiVisibili": 2,
+      "barreMontate": 1,
+      "pulsanteMontato": 1,
+      "pannelloPersonale": true,
+      "controlloIniziaVisibile": 0,
+      "controlloMostraTuttoVisibile": 1
+    },
+    {
+      "caso": "E007 dopo continuous",
+      "blocchi": 5,
+      "blocchiVisibili": 5,
+      "barreMontate": 1,
+      "pulsanteMontato": 1,
+      "pannelloPersonale": true,
+      "controlloIniziaVisibile": 1,
+      "controlloMostraTuttoVisibile": 0
+    },
+    {
+      "caso": "E003 con il solo modulo trattenuto",
+      "preferenzaServer": "continuous",
+      "blocchi": 4,
+      "blocchiVisibili": 4,
+      "barreMontate": 0,
+      "pulsanteMontato": 0,
+      "pannelloPersonale": false,
+      "controlloIniziaVisibile": 0,
+      "controlloMostraTuttoVisibile": 0
+    },
+    {
+      "caso": "E003 dopo rilascio del modulo",
+      "preferenzaServer": "continuous",
+      "blocchi": 4,
+      "blocchiVisibili": 4,
+      "barreMontate": 1,
+      "pulsanteMontato": 1,
+      "pannelloPersonale": true,
+      "controlloIniziaVisibile": 1,
+      "controlloMostraTuttoVisibile": 0
+    }
+  ],
+  "webkit": "26.4",
+  "diritto": {
+    "C2-E007": {
+      "statoHTTP": 200,
+      "revisione": 1,
+      "numeroBlocchi": 5
+    },
+    "C3-E003": {
+      "statoHTTP": 200,
+      "revisione": 1,
+      "numeroBlocchi": 4
+    }
+  },
+  "profiloIniziale": "continuous",
+  "moduloRitardato": {
+    "url": "/js/preferenze-lettura.js",
+    "richieste": 1,
+    "statoHTTP": 200,
+    "sha256": "8eadb3a536dbac5cefe90ad0f20ac5171d5419c3bf353d5d3264e3795e837fed"
+  },
+  "evidenzeDiApprendimento": {
+    "lettureSegnate": 0,
+    "competenze": 0
+  },
+  "fineUTC": "2026-12-03T18:33:37.233Z"
+}

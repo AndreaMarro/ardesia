@@ -1,0 +1,1452 @@
+{
+  "esecuzioneInizioUtc": "2026-12-03T17:41:29.829Z",
+  "prodotto": "62d2c03791b9bfa782383f2d3f9b5d421749b690",
+  "applicazione": "multidiscipline.web.Handler su loopback, Core su un nuovo archivio ASTRA_DATA eliminato dopo la prova",
+  "orologio": {
+    "t0": 1796319689,
+    "t0Utc": "2026-12-03T17:41:29.000Z",
+    "oggetto": "Solo SQLiteStudy.now viene letto da un file sostituibile. Navigazione, persistenza, algoritmo, login, diritti e browser usano il prodotto. Gli scarti sono secondi di calendario sintetico."
+  },
+  "azioni": "POST /api/runs seleziona ID e corso. Risposte, aiuti, lettore, recupero, ricarica e consegna passano dalla UI. Le letture di API confrontano la ricevuta dello stesso utente.",
+  "profili": {
+    "sola-apertura": {
+      "ruolo": "lettore",
+      "diritti": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6"
+      ]
+    },
+    "errore": {
+      "ruolo": "lettore",
+      "diritti": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6"
+      ]
+    },
+    "assistito": {
+      "ruolo": "lettore",
+      "diritti": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6"
+      ]
+    },
+    "autonomo": {
+      "ruolo": "lettore",
+      "diritti": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6"
+      ]
+    },
+    "differito": {
+      "ruolo": "lettore",
+      "diritti": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6"
+      ]
+    },
+    "richiamo-assistito": {
+      "ruolo": "lettore",
+      "diritti": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6"
+      ]
+    },
+    "svolgimento-richiesto": {
+      "ruolo": "lettore",
+      "diritti": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6"
+      ]
+    },
+    "diritto-individuale": {
+      "ruolo": "studente",
+      "diritti": [],
+      "dirittiDopoFixture": [
+        "C2"
+      ]
+    },
+    "ritorno-C1": {
+      "ruolo": "lettore",
+      "diritti": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6"
+      ]
+    },
+    "ritorno-C3": {
+      "ruolo": "lettore",
+      "diritti": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6"
+      ]
+    },
+    "ritorno-C4": {
+      "ruolo": "lettore",
+      "diritti": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6"
+      ]
+    },
+    "ritorno-C5": {
+      "ruolo": "lettore",
+      "diritti": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6"
+      ]
+    },
+    "ritorno-C6": {
+      "ruolo": "lettore",
+      "diritti": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6"
+      ]
+    },
+    "esame-C6": {
+      "ruolo": "lettore",
+      "diritti": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6"
+      ]
+    },
+    "esame-C6-2": {
+      "ruolo": "lettore",
+      "diritti": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6"
+      ]
+    },
+    "esame-C6-3": {
+      "ruolo": "lettore",
+      "diritti": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6"
+      ]
+    }
+  },
+  "risposte": [
+    {
+      "profilo": "errore",
+      "corso": "C2",
+      "id": "C2-Q034",
+      "revisione": 1,
+      "inizioRealeUtc": "2026-12-03T17:41:37.304Z",
+      "millisecondiEsecuzione": 972,
+      "scartoSecondi": 0,
+      "dataStudioUtc": "2026-12-03T17:41:29.000Z",
+      "risposta": "Nell’acqua",
+      "esito": false,
+      "assistita": false,
+      "indizi": 0,
+      "esitoUi": "Rivediamo il ragionamento",
+      "campiRisposta": [
+        "value"
+      ],
+      "proceduraDelCopione": "Confronto qualitativo a peso costante. Errore interpretato nel copione: scambio la densità maggiore per maggiore volume spostato.",
+      "motivazioneDelCopione": "Penso che l’acqua più densa richieda più immersione."
+    },
+    {
+      "profilo": "assistito",
+      "corso": "C2",
+      "id": "C2-Q034",
+      "revisione": 1,
+      "inizioRealeUtc": "2026-12-03T17:41:39.341Z",
+      "millisecondiEsecuzione": 942,
+      "scartoSecondi": 0,
+      "dataStudioUtc": "2026-12-03T17:41:29.000Z",
+      "risposta": "Nell’acqua",
+      "esito": false,
+      "assistita": false,
+      "indizi": 0,
+      "esitoUi": "Rivediamo il ragionamento",
+      "campiRisposta": [
+        "value"
+      ],
+      "proceduraDelCopione": "Confronto qualitativo a peso costante. Errore interpretato nel copione: scambio la densità maggiore per maggiore volume spostato.",
+      "motivazioneDelCopione": "Penso che l’acqua più densa richieda più immersione."
+    },
+    {
+      "profilo": "assistito",
+      "corso": "C2",
+      "id": "C2-Q036",
+      "revisione": 1,
+      "inizioRealeUtc": "2026-12-03T17:41:40.288Z",
+      "millisecondiEsecuzione": 523,
+      "scartoSecondi": 600,
+      "dataStudioUtc": "2026-12-03T17:51:29.000Z",
+      "risposta": "13",
+      "esito": true,
+      "assistita": true,
+      "indizi": 1,
+      "esitoUi": "Risposta corretta",
+      "campiRisposta": [
+        "value"
+      ],
+      "proceduraDelCopione": "La massa totale sostenibile è 1000 × 0,018 = 18 kg. Tolgo i 5 kg del pontone.",
+      "motivazioneDelCopione": "Il vincolo è il massimo volume spostabile; 18 kg comprende anche il pontone."
+    },
+    {
+      "profilo": "autonomo",
+      "corso": "C2",
+      "id": "C2-Q034",
+      "revisione": 1,
+      "inizioRealeUtc": "2026-12-03T17:41:41.065Z",
+      "millisecondiEsecuzione": 787,
+      "scartoSecondi": 0,
+      "dataStudioUtc": "2026-12-03T17:41:29.000Z",
+      "risposta": "Nell’acqua",
+      "esito": false,
+      "assistita": false,
+      "indizi": 0,
+      "esitoUi": "Rivediamo il ragionamento",
+      "campiRisposta": [
+        "value"
+      ],
+      "proceduraDelCopione": "Confronto qualitativo a peso costante. Errore interpretato nel copione: scambio la densità maggiore per maggiore volume spostato.",
+      "motivazioneDelCopione": "Penso che l’acqua più densa richieda più immersione."
+    },
+    {
+      "profilo": "autonomo",
+      "corso": "C2",
+      "id": "C2-Q036",
+      "revisione": 1,
+      "inizioRealeUtc": "2026-12-03T17:41:41.855Z",
+      "millisecondiEsecuzione": 384,
+      "scartoSecondi": 600,
+      "dataStudioUtc": "2026-12-03T17:51:29.000Z",
+      "risposta": "13",
+      "esito": true,
+      "assistita": false,
+      "indizi": 0,
+      "esitoUi": "Risposta corretta",
+      "campiRisposta": [
+        "value"
+      ],
+      "proceduraDelCopione": "La massa totale sostenibile è 1000 × 0,018 = 18 kg. Tolgo i 5 kg del pontone.",
+      "motivazioneDelCopione": "Il vincolo è il massimo volume spostabile; 18 kg comprende anche il pontone."
+    },
+    {
+      "profilo": "differito",
+      "corso": "C2",
+      "id": "C2-Q034",
+      "revisione": 1,
+      "inizioRealeUtc": "2026-12-03T17:41:42.612Z",
+      "millisecondiEsecuzione": 848,
+      "scartoSecondi": 0,
+      "dataStudioUtc": "2026-12-03T17:41:29.000Z",
+      "risposta": "Nell’acqua",
+      "esito": false,
+      "assistita": false,
+      "indizi": 0,
+      "esitoUi": "Rivediamo il ragionamento",
+      "campiRisposta": [
+        "value"
+      ],
+      "proceduraDelCopione": "Confronto qualitativo a peso costante. Errore interpretato nel copione: scambio la densità maggiore per maggiore volume spostato.",
+      "motivazioneDelCopione": "Penso che l’acqua più densa richieda più immersione."
+    },
+    {
+      "profilo": "differito",
+      "corso": "C2",
+      "id": "C2-Q036",
+      "revisione": 1,
+      "inizioRealeUtc": "2026-12-03T17:41:43.463Z",
+      "millisecondiEsecuzione": 425,
+      "scartoSecondi": 600,
+      "dataStudioUtc": "2026-12-03T17:51:29.000Z",
+      "risposta": "13",
+      "esito": true,
+      "assistita": false,
+      "indizi": 0,
+      "esitoUi": "Risposta corretta",
+      "campiRisposta": [
+        "value"
+      ],
+      "proceduraDelCopione": "La massa totale sostenibile è 1000 × 0,018 = 18 kg. Tolgo i 5 kg del pontone.",
+      "motivazioneDelCopione": "Il vincolo è il massimo volume spostabile; 18 kg comprende anche il pontone."
+    },
+    {
+      "profilo": "differito",
+      "corso": "C2",
+      "id": "C2-Q033",
+      "revisione": 1,
+      "inizioRealeUtc": "2026-12-03T17:41:43.891Z",
+      "millisecondiEsecuzione": 430,
+      "scartoSecondi": 259799,
+      "dataStudioUtc": "2026-12-06T17:51:28.000Z",
+      "risposta": "0,8",
+      "esito": true,
+      "assistita": false,
+      "indizi": 0,
+      "esitoUi": "Risposta corretta",
+      "campiRisposta": [
+        "value"
+      ],
+      "proceduraDelCopione": "Spinta su tutto il volume 2 N verso l’alto, peso 1,2 N verso il basso. Per equilibrio aggiungo 0,8 N verso il basso.",
+      "motivazioneDelCopione": "L’immersione completa fissa il volume spostato; il peso da solo non bilancia la spinta."
+    },
+    {
+      "profilo": "differito",
+      "corso": "C2",
+      "id": "C2-Q038",
+      "revisione": 1,
+      "inizioRealeUtc": "2026-12-03T17:41:44.479Z",
+      "millisecondiEsecuzione": 433,
+      "scartoSecondi": 259800,
+      "dataStudioUtc": "2026-12-06T17:51:29.000Z",
+      "risposta": "92",
+      "esito": true,
+      "assistita": false,
+      "indizi": 0,
+      "esitoUi": "Risposta corretta",
+      "campiRisposta": [
+        "value"
+      ],
+      "proceduraDelCopione": "Sommo i contributi 60 × 1,0 e 40 × 0,8, in grammi. Ottengo 92 g.",
+      "motivazioneDelCopione": "Entrambi i liquidi esercitano una spinta; non posso usare la densità di uno solo."
+    },
+    {
+      "profilo": "richiamo-assistito",
+      "corso": "C2",
+      "id": "C2-Q034",
+      "revisione": 1,
+      "inizioRealeUtc": "2026-12-03T17:41:45.477Z",
+      "millisecondiEsecuzione": 901,
+      "scartoSecondi": 0,
+      "dataStudioUtc": "2026-12-03T17:41:29.000Z",
+      "risposta": "Nell’acqua",
+      "esito": false,
+      "assistita": false,
+      "indizi": 0,
+      "esitoUi": "Rivediamo il ragionamento",
+      "campiRisposta": [
+        "value"
+      ],
+      "proceduraDelCopione": "Confronto qualitativo a peso costante. Errore interpretato nel copione: scambio la densità maggiore per maggiore volume spostato.",
+      "motivazioneDelCopione": "Penso che l’acqua più densa richieda più immersione."
+    },
+    {
+      "profilo": "richiamo-assistito",
+      "corso": "C2",
+      "id": "C2-Q036",
+      "revisione": 1,
+      "inizioRealeUtc": "2026-12-03T17:41:46.382Z",
+      "millisecondiEsecuzione": 397,
+      "scartoSecondi": 600,
+      "dataStudioUtc": "2026-12-03T17:51:29.000Z",
+      "risposta": "13",
+      "esito": true,
+      "assistita": false,
+      "indizi": 0,
+      "esitoUi": "Risposta corretta",
+      "campiRisposta": [
+        "value"
+      ],
+      "proceduraDelCopione": "La massa totale sostenibile è 1000 × 0,018 = 18 kg. Tolgo i 5 kg del pontone.",
+      "motivazioneDelCopione": "Il vincolo è il massimo volume spostabile; 18 kg comprende anche il pontone."
+    },
+    {
+      "profilo": "richiamo-assistito",
+      "corso": "C2",
+      "id": "C2-Q033",
+      "revisione": 1,
+      "inizioRealeUtc": "2026-12-03T17:41:46.782Z",
+      "millisecondiEsecuzione": 451,
+      "scartoSecondi": 259800,
+      "dataStudioUtc": "2026-12-06T17:51:29.000Z",
+      "risposta": "0,8",
+      "esito": true,
+      "assistita": true,
+      "indizi": 1,
+      "esitoUi": "Risposta corretta",
+      "campiRisposta": [
+        "value"
+      ],
+      "proceduraDelCopione": "Spinta su tutto il volume 2 N verso l’alto, peso 1,2 N verso il basso. Per equilibrio aggiungo 0,8 N verso il basso.",
+      "motivazioneDelCopione": "L’immersione completa fissa il volume spostato; il peso da solo non bilancia la spinta."
+    },
+    {
+      "profilo": "diritto-individuale",
+      "corso": "C2",
+      "id": "C2-Q034",
+      "revisione": 1,
+      "inizioRealeUtc": "2026-12-03T17:41:49.635Z",
+      "millisecondiEsecuzione": 931,
+      "scartoSecondi": 0,
+      "dataStudioUtc": "2026-12-03T17:41:29.000Z",
+      "risposta": "Nell’acqua",
+      "esito": false,
+      "assistita": false,
+      "indizi": 0,
+      "esitoUi": "Rivediamo il ragionamento",
+      "campiRisposta": [
+        "value"
+      ],
+      "proceduraDelCopione": "Confronto qualitativo a peso costante. Errore interpretato nel copione: scambio la densità maggiore per maggiore volume spostato.",
+      "motivazioneDelCopione": "Penso che l’acqua più densa richieda più immersione."
+    },
+    {
+      "profilo": "ritorno-C1",
+      "corso": "C1",
+      "id": "C1-Q003",
+      "revisione": 1,
+      "inizioRealeUtc": "2026-12-03T17:41:53.755Z",
+      "millisecondiEsecuzione": 821,
+      "scartoSecondi": 0,
+      "dataStudioUtc": "2026-12-03T17:41:29.000Z",
+      "risposta": "987654321",
+      "esito": false,
+      "assistita": false,
+      "indizi": 0,
+      "esitoUi": "Rivediamo il ragionamento",
+      "campiRisposta": [
+        "value"
+      ],
+      "proceduraDelCopione": "Errore strumentale intenzionale per rendere disponibile il recupero.",
+      "motivazioneDelCopione": "Verifica di navigazione; nessuna inferenza didattica per questa risposta."
+    },
+    {
+      "profilo": "ritorno-C3",
+      "corso": "C3",
+      "id": "C3-Q003",
+      "revisione": 1,
+      "inizioRealeUtc": "2026-12-03T17:41:57.706Z",
+      "millisecondiEsecuzione": 888,
+      "scartoSecondi": 0,
+      "dataStudioUtc": "2026-12-03T17:41:29.000Z",
+      "risposta": "987654321",
+      "esito": false,
+      "assistita": false,
+      "indizi": 0,
+      "esitoUi": "Rivediamo il ragionamento",
+      "campiRisposta": [
+        "value"
+      ],
+      "proceduraDelCopione": "Errore strumentale intenzionale per rendere disponibile il recupero.",
+      "motivazioneDelCopione": "Verifica di navigazione; nessuna inferenza didattica per questa risposta."
+    },
+    {
+      "profilo": "ritorno-C4",
+      "corso": "C4",
+      "id": "C4-Q003",
+      "revisione": 2,
+      "inizioRealeUtc": "2026-12-03T17:42:02.764Z",
+      "millisecondiEsecuzione": 1371,
+      "scartoSecondi": 0,
+      "dataStudioUtc": "2026-12-03T17:41:29.000Z",
+      "risposta": "987654321",
+      "esito": false,
+      "assistita": false,
+      "indizi": 0,
+      "esitoUi": "Rivediamo il ragionamento",
+      "campiRisposta": [
+        "value"
+      ],
+      "proceduraDelCopione": "Errore strumentale intenzionale per rendere disponibile il recupero.",
+      "motivazioneDelCopione": "Verifica di navigazione; nessuna inferenza didattica per questa risposta."
+    },
+    {
+      "profilo": "ritorno-C5",
+      "corso": "C5",
+      "id": "C5-Q003",
+      "revisione": 2,
+      "inizioRealeUtc": "2026-12-03T17:42:10.590Z",
+      "millisecondiEsecuzione": 2417,
+      "scartoSecondi": 0,
+      "dataStudioUtc": "2026-12-03T17:41:29.000Z",
+      "risposta": "987654321",
+      "esito": false,
+      "assistita": false,
+      "indizi": 0,
+      "esitoUi": "Rivediamo il ragionamento",
+      "campiRisposta": [
+        "value"
+      ],
+      "proceduraDelCopione": "Errore strumentale intenzionale per rendere disponibile il recupero.",
+      "motivazioneDelCopione": "Verifica di navigazione; nessuna inferenza didattica per questa risposta."
+    },
+    {
+      "profilo": "ritorno-C6",
+      "corso": "C6",
+      "id": "C2-Q034",
+      "revisione": 1,
+      "inizioRealeUtc": "2026-12-03T17:42:19.006Z",
+      "millisecondiEsecuzione": 1738,
+      "scartoSecondi": 0,
+      "dataStudioUtc": "2026-12-03T17:41:29.000Z",
+      "risposta": "Nell’acqua",
+      "esito": false,
+      "assistita": false,
+      "indizi": 0,
+      "esitoUi": "Rivediamo il ragionamento",
+      "campiRisposta": [
+        "value"
+      ],
+      "proceduraDelCopione": "Confronto qualitativo a peso costante. Errore interpretato nel copione: scambio la densità maggiore per maggiore volume spostato.",
+      "motivazioneDelCopione": "Penso che l’acqua più densa richieda più immersione."
+    }
+  ],
+  "osservazioni": [
+    {
+      "profilo": "sola-apertura",
+      "caso": "apertura e lettore, ricevuta ancora assente",
+      "corso": "C2",
+      "minuti": 5,
+      "scartoSecondi": 0,
+      "oraServizio": 1796319689,
+      "totaleErrori": 0,
+      "scheda": null,
+      "letture": [],
+      "competenze": {},
+      "attivitaRegistrate": 0
+    },
+    {
+      "profilo": "sola-apertura",
+      "caso": "lettura marcata esplicitamente",
+      "corso": "C2",
+      "minuti": 5,
+      "scartoSecondi": 0,
+      "oraServizio": 1796319689,
+      "totaleErrori": 0,
+      "scheda": null,
+      "letture": [
+        {
+          "id": "C2-E007",
+          "v": 1
+        }
+      ],
+      "competenze": {},
+      "attivitaRegistrate": 0
+    },
+    {
+      "profilo": "errore",
+      "caso": "appena errato, cinque minuti",
+      "corso": "C2",
+      "minuti": 5,
+      "scartoSecondi": 0,
+      "oraServizio": 1796319689,
+      "totaleErrori": 1,
+      "scheda": {
+        "id": "C2-Q034",
+        "revisione": 1,
+        "risposta": "Nell’acqua",
+        "indiziErrore": 0,
+        "oraErrore": 1796319689,
+        "osservato": {
+          "assistedAfter": 0,
+          "delayedAt": null,
+          "due": 1796406089,
+          "reviewedAt": null,
+          "transferAt": null
+        },
+        "passo": "explanation",
+        "motivo": "Per la sessione breve, ricostruisci il passaggio indicato e scegli quando provare il nuovo caso.",
+        "risorsa": "C2-L004",
+        "fonte": "practice"
+      },
+      "letture": [],
+      "competenze": {
+        "C2-L004": {
+          "aided": 0,
+          "due": 1796406089,
+          "families": 1,
+          "good": 0,
+          "last": 1796319689,
+          "state": "prima evidenza",
+          "wrong": 1
+        }
+      },
+      "attivitaRegistrate": 1
+    },
+    {
+      "profilo": "errore",
+      "caso": "stesso errore, quindici minuti",
+      "corso": "C2",
+      "minuti": 15,
+      "scartoSecondi": 0,
+      "oraServizio": 1796319689,
+      "totaleErrori": 1,
+      "scheda": {
+        "id": "C2-Q034",
+        "revisione": 1,
+        "risposta": "Nell’acqua",
+        "indiziErrore": 0,
+        "oraErrore": 1796319689,
+        "osservato": {
+          "assistedAfter": 0,
+          "delayedAt": null,
+          "due": 1796406089,
+          "reviewedAt": null,
+          "transferAt": null
+        },
+        "passo": "retry",
+        "motivo": "Hai scelto 15 minuti. Applica lo stesso principio a un problema diverso. Il livello è lo stesso del primo quesito (2 su 3).",
+        "risorsa": "C2-L004",
+        "fonte": "practice"
+      },
+      "letture": [],
+      "competenze": {
+        "C2-L004": {
+          "aided": 0,
+          "due": 1796406089,
+          "families": 1,
+          "good": 0,
+          "last": 1796319689,
+          "state": "prima evidenza",
+          "wrong": 1
+        }
+      },
+      "attivitaRegistrate": 1
+    },
+    {
+      "profilo": "errore",
+      "caso": "24 h meno un secondo",
+      "corso": "C2",
+      "minuti": 5,
+      "scartoSecondi": 86399,
+      "oraServizio": 1796406088,
+      "totaleErrori": 1,
+      "scheda": {
+        "id": "C2-Q034",
+        "revisione": 1,
+        "risposta": "Nell’acqua",
+        "indiziErrore": 0,
+        "oraErrore": 1796319689,
+        "osservato": {
+          "assistedAfter": 0,
+          "delayedAt": null,
+          "due": 1796406089,
+          "reviewedAt": null,
+          "transferAt": null
+        },
+        "passo": "explanation",
+        "motivo": "Per la sessione breve, ricostruisci il passaggio indicato e scegli quando provare il nuovo caso.",
+        "risorsa": "C2-L004",
+        "fonte": "practice"
+      },
+      "letture": [],
+      "competenze": {
+        "C2-L004": {
+          "aided": 0,
+          "due": 1796406089,
+          "families": 1,
+          "good": 0,
+          "last": 1796319689,
+          "state": "prima evidenza",
+          "wrong": 1
+        }
+      },
+      "attivitaRegistrate": 1
+    },
+    {
+      "profilo": "errore",
+      "caso": "24 h esatte",
+      "corso": "C2",
+      "minuti": 5,
+      "scartoSecondi": 86400,
+      "oraServizio": 1796406089,
+      "totaleErrori": 1,
+      "scheda": {
+        "id": "C2-Q034",
+        "revisione": 1,
+        "risposta": "Nell’acqua",
+        "indiziErrore": 0,
+        "oraErrore": 1796319689,
+        "osservato": {
+          "assistedAfter": 0,
+          "delayedAt": null,
+          "due": 1796406089,
+          "reviewedAt": null,
+          "transferAt": null
+        },
+        "passo": "retry",
+        "motivo": "È passato almeno un giorno dall’errore. Prova un altro quesito per richiamare il procedimento. Il livello è lo stesso del primo quesito (2 su 3).",
+        "risorsa": "C2-L004",
+        "fonte": "practice"
+      },
+      "letture": [],
+      "competenze": {
+        "C2-L004": {
+          "aided": 0,
+          "due": 1796406089,
+          "families": 1,
+          "good": 0,
+          "last": 1796319689,
+          "state": "prima evidenza",
+          "wrong": 1
+        }
+      },
+      "attivitaRegistrate": 1
+    },
+    {
+      "profilo": "errore",
+      "caso": "24 h più un secondo",
+      "corso": "C2",
+      "minuti": 5,
+      "scartoSecondi": 86401,
+      "oraServizio": 1796406090,
+      "totaleErrori": 1,
+      "scheda": {
+        "id": "C2-Q034",
+        "revisione": 1,
+        "risposta": "Nell’acqua",
+        "indiziErrore": 0,
+        "oraErrore": 1796319689,
+        "osservato": {
+          "assistedAfter": 0,
+          "delayedAt": null,
+          "due": 1796406089,
+          "reviewedAt": null,
+          "transferAt": null
+        },
+        "passo": "retry",
+        "motivo": "È passato almeno un giorno dall’errore. Prova un altro quesito per richiamare il procedimento. Il livello è lo stesso del primo quesito (2 su 3).",
+        "risorsa": "C2-L004",
+        "fonte": "practice"
+      },
+      "letture": [],
+      "competenze": {
+        "C2-L004": {
+          "aided": 0,
+          "due": 1796406089,
+          "families": 1,
+          "good": 0,
+          "last": 1796319689,
+          "state": "prima evidenza",
+          "wrong": 1
+        }
+      },
+      "attivitaRegistrate": 1
+    },
+    {
+      "profilo": "assistito",
+      "caso": "Q036 corretta dopo un indizio, cinque minuti",
+      "corso": "C2",
+      "minuti": 5,
+      "scartoSecondi": 600,
+      "oraServizio": 1796320289,
+      "totaleErrori": 1,
+      "scheda": {
+        "id": "C2-Q034",
+        "revisione": 1,
+        "risposta": "Nell’acqua",
+        "indiziErrore": 0,
+        "oraErrore": 1796319689,
+        "osservato": {
+          "assistedAfter": 1,
+          "delayedAt": null,
+          "due": 1796406089,
+          "reviewedAt": null,
+          "transferAt": null
+        },
+        "passo": "explanation",
+        "motivo": "Hai già usato un supporto. Rileggi la spiegazione, poi coprila e ricostruisci a voce il primo passaggio.",
+        "risorsa": "C2-L004",
+        "fonte": "practice"
+      },
+      "letture": [],
+      "competenze": {
+        "C2-L004": {
+          "aided": 1,
+          "due": 1796406089,
+          "families": 1,
+          "good": 0,
+          "last": 1796319689,
+          "state": "prima evidenza",
+          "wrong": 1
+        }
+      },
+      "attivitaRegistrate": 2
+    },
+    {
+      "profilo": "assistito",
+      "caso": "stesso tentativo, quindici minuti",
+      "corso": "C2",
+      "minuti": 15,
+      "scartoSecondi": 600,
+      "oraServizio": 1796320289,
+      "totaleErrori": 1,
+      "scheda": {
+        "id": "C2-Q034",
+        "revisione": 1,
+        "risposta": "Nell’acqua",
+        "indiziErrore": 0,
+        "oraErrore": 1796319689,
+        "osservato": {
+          "assistedAfter": 1,
+          "delayedAt": null,
+          "due": 1796406089,
+          "reviewedAt": null,
+          "transferAt": null
+        },
+        "passo": "retry",
+        "motivo": "Hai già usato un supporto. Nel nuovo problema prova il primo passaggio da solo. Puoi sempre riaprire gli aiuti. Il livello è lo stesso del primo quesito (2 su 3).",
+        "risorsa": "C2-L004",
+        "fonte": "practice"
+      },
+      "letture": [],
+      "competenze": {
+        "C2-L004": {
+          "aided": 1,
+          "due": 1796406089,
+          "families": 1,
+          "good": 0,
+          "last": 1796319689,
+          "state": "prima evidenza",
+          "wrong": 1
+        }
+      },
+      "attivitaRegistrate": 2
+    },
+    {
+      "profilo": "autonomo",
+      "caso": "Q036 corretta autonoma, nuovo problema",
+      "corso": "C2",
+      "minuti": 5,
+      "scartoSecondi": 600,
+      "oraServizio": 1796320289,
+      "totaleErrori": 1,
+      "scheda": {
+        "id": "C2-Q034",
+        "revisione": 1,
+        "risposta": "Nell’acqua",
+        "indiziErrore": 0,
+        "oraErrore": 1796319689,
+        "osservato": {
+          "assistedAfter": 0,
+          "delayedAt": null,
+          "due": 1796579489,
+          "reviewedAt": null,
+          "transferAt": 1796320289
+        },
+        "passo": "review",
+        "motivo": "Hai già risposto da solo su una famiglia diversa. Il diario conserva la data per un nuovo richiamo.",
+        "risorsa": "C2-L004",
+        "fonte": "practice"
+      },
+      "letture": [],
+      "competenze": {
+        "C2-L004": {
+          "aided": 0,
+          "due": 1796406689,
+          "families": 2,
+          "good": 1,
+          "last": 1796320289,
+          "state": "prima evidenza",
+          "wrong": 1
+        }
+      },
+      "attivitaRegistrate": 2
+    },
+    {
+      "profilo": "autonomo",
+      "caso": "72 h dal trasferimento meno un secondo",
+      "corso": "C2",
+      "minuti": 5,
+      "scartoSecondi": 259799,
+      "oraServizio": 1796579488,
+      "totaleErrori": 1,
+      "scheda": {
+        "id": "C2-Q034",
+        "revisione": 1,
+        "risposta": "Nell’acqua",
+        "indiziErrore": 0,
+        "oraErrore": 1796319689,
+        "osservato": {
+          "assistedAfter": 0,
+          "delayedAt": null,
+          "due": 1796579489,
+          "reviewedAt": null,
+          "transferAt": 1796320289
+        },
+        "passo": "review",
+        "motivo": "Hai già risposto da solo su una famiglia diversa. Il diario conserva la data per un nuovo richiamo.",
+        "risorsa": "C2-L004",
+        "fonte": "practice"
+      },
+      "letture": [],
+      "competenze": {
+        "C2-L004": {
+          "aided": 0,
+          "due": 1796406689,
+          "families": 2,
+          "good": 1,
+          "last": 1796320289,
+          "state": "prima evidenza",
+          "wrong": 1
+        }
+      },
+      "attivitaRegistrate": 2
+    },
+    {
+      "profilo": "autonomo",
+      "caso": "72 h dal trasferimento esatte, nessuna nuova risposta",
+      "corso": "C2",
+      "minuti": 5,
+      "scartoSecondi": 259800,
+      "oraServizio": 1796579489,
+      "totaleErrori": 1,
+      "scheda": {
+        "id": "C2-Q034",
+        "revisione": 1,
+        "risposta": "Nell’acqua",
+        "indiziErrore": 0,
+        "oraErrore": 1796319689,
+        "osservato": {
+          "assistedAfter": 0,
+          "delayedAt": null,
+          "due": 1796579489,
+          "reviewedAt": null,
+          "transferAt": 1796320289
+        },
+        "passo": "retry",
+        "motivo": "È arrivato il giorno del richiamo. Prova a ricostruire il procedimento senza aprire gli aiuti. Il livello è lo stesso del primo quesito (2 su 3).",
+        "risorsa": "C2-L004",
+        "fonte": "practice"
+      },
+      "letture": [],
+      "competenze": {
+        "C2-L004": {
+          "aided": 0,
+          "due": 1796406689,
+          "families": 2,
+          "good": 1,
+          "last": 1796320289,
+          "state": "prima evidenza",
+          "wrong": 1
+        }
+      },
+      "attivitaRegistrate": 2
+    },
+    {
+      "profilo": "differito",
+      "caso": "terza famiglia autonoma un secondo prima della soglia",
+      "corso": "C2",
+      "minuti": 5,
+      "scartoSecondi": 259799,
+      "oraServizio": 1796579488,
+      "totaleErrori": 1,
+      "scheda": {
+        "id": "C2-Q034",
+        "revisione": 1,
+        "risposta": "Nell’acqua",
+        "indiziErrore": 0,
+        "oraErrore": 1796319689,
+        "osservato": {
+          "assistedAfter": 0,
+          "delayedAt": null,
+          "due": 1796579489,
+          "reviewedAt": null,
+          "transferAt": 1796320289
+        },
+        "passo": "review",
+        "motivo": "Hai già risposto da solo su una famiglia diversa. Il diario conserva la data per un nuovo richiamo.",
+        "risorsa": "C2-L004",
+        "fonte": "practice"
+      },
+      "letture": [],
+      "competenze": {
+        "C2-L004": {
+          "aided": 0,
+          "due": 1796665888,
+          "families": 3,
+          "good": 2,
+          "last": 1796579488,
+          "state": "prima evidenza",
+          "wrong": 1
+        }
+      },
+      "attivitaRegistrate": 3
+    },
+    {
+      "profilo": "differito",
+      "caso": "ulteriore famiglia autonoma esattamente dopo 72 h",
+      "corso": "C2",
+      "minuti": 5,
+      "scartoSecondi": 259800,
+      "oraServizio": 1796579489,
+      "totaleErrori": 1,
+      "scheda": {
+        "id": "C2-Q034",
+        "revisione": 1,
+        "risposta": "Nell’acqua",
+        "indiziErrore": 0,
+        "oraErrore": 1796319689,
+        "osservato": {
+          "assistedAfter": 0,
+          "delayedAt": 1796579489,
+          "due": 1796579489,
+          "reviewedAt": 1796579489,
+          "transferAt": 1796320289
+        },
+        "passo": "representation",
+        "motivo": "Hai risolto anche un'altra famiglia a distanza di giorni. Confronta il risultato con una rappresentazione.",
+        "risorsa": "C2-L004",
+        "fonte": "practice"
+      },
+      "letture": [],
+      "competenze": {
+        "C2-L004": {
+          "aided": 0,
+          "due": 1797184289,
+          "families": 4,
+          "good": 3,
+          "last": 1796579489,
+          "state": "risultati stabili",
+          "wrong": 1
+        }
+      },
+      "attivitaRegistrate": 4
+    },
+    {
+      "profilo": "richiamo-assistito",
+      "caso": "controllo del falso positivo, risposta assistita esattamente dopo 72 h",
+      "corso": "C2",
+      "minuti": 5,
+      "scartoSecondi": 259800,
+      "oraServizio": 1796579489,
+      "totaleErrori": 1,
+      "scheda": {
+        "id": "C2-Q034",
+        "revisione": 1,
+        "risposta": "Nell’acqua",
+        "indiziErrore": 0,
+        "oraErrore": 1796319689,
+        "osservato": {
+          "assistedAfter": 1,
+          "delayedAt": null,
+          "due": 1796579489,
+          "reviewedAt": 1796579489,
+          "transferAt": 1796320289
+        },
+        "passo": "representation",
+        "motivo": "Hai ripreso la competenza a distanza. Usa il modello per spiegare che cosa cambierebbe modificando un dato.",
+        "risorsa": "C2-L004",
+        "fonte": "practice"
+      },
+      "letture": [],
+      "competenze": {
+        "C2-L004": {
+          "aided": 1,
+          "due": 1796406689,
+          "families": 2,
+          "good": 1,
+          "last": 1796320289,
+          "state": "prima evidenza",
+          "wrong": 1
+        }
+      },
+      "attivitaRegistrate": 3
+    }
+  ],
+  "confini": {
+    "lettore": {
+      "id": "C2-E007",
+      "revisione": 1,
+      "blocchiContinui": 5,
+      "indiciBlocchiPerPassaggio": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "blocchiDopoMostraTutto": 5,
+      "primaDellaRicevuta": {
+        "letture": 0,
+        "tentativi": 0,
+        "competenze": 0
+      },
+      "dopoMarcaturaEsplicita": {
+        "letture": 1,
+        "tentativi": 0,
+        "competenze": 0
+      }
+    },
+    "procedura": {
+      "istruzioneUi": "A voce o su carta, indica quale grandezza controlli e perché.",
+      "campiPerUnaSpiegazioneScritta": 0
+    },
+    "etichette": {
+      "richiamoAutonomo": "Risposta iniziale autonoma.\nSvolgimento disponibile per questa edizione.\nRisposta autonoma su una famiglia diversa il 03/12/26, 18:51.\nRipasso con risposta corretta il 06/12/26, 18:51.\nUn’ulteriore famiglia risolta autonomamente a distanza il 06/12/26, 18:51.",
+      "richiamoAssistito": "Risposta iniziale autonoma.\nSvolgimento disponibile per questa edizione.\nRisposte successive con supporto: 1.\nRisposta autonoma su una famiglia diversa il 03/12/26, 18:51.\nRipasso con risposta corretta il 06/12/26, 18:51."
+    },
+    "isolamento": {
+      "diarioAltraIdentita": 0,
+      "runAltraIdentita": 404
+    },
+    "svolgimentoRichiesto": {
+      "id": "C2-Q036",
+      "revisione": 1,
+      "chiavePrima": false,
+      "esitoUi": "Svolgimento consultato",
+      "chiaveDopo": 13,
+      "blocchiSvolgimentoDopo": 3,
+      "risposta": null,
+      "correttezza": null,
+      "assistito": true,
+      "competenzaRegistrata": false
+    },
+    "diritti": {
+      "ospite": 401,
+      "accountRegistratoSenzaDiritto": 403,
+      "unicoDirittoSeed": [
+        "C2"
+      ],
+      "metodo": "Concessione solo in fixture temporanea mediante SQLiteOrders.grant, mode verifica. Nessun ordine o pagamento.",
+      "individualeC2": 200,
+      "individualeRichiedeC6": 403
+    },
+    "cambioDiarioConRicarica": [
+      {
+        "corso": "C2",
+        "id": "C2-Q034",
+        "v": 1,
+        "stessaOrigine": true,
+        "risposta": "Nell’acqua"
+      },
+      {
+        "corso": "C6",
+        "id": "C2-Q034",
+        "v": 1,
+        "stessaOrigine": true,
+        "risposta": "Nell’acqua"
+      }
+    ],
+    "treSimulazioni": [
+      {
+        "fascicolo": 1,
+        "quesiti": 31,
+        "sceltaMultipla": 21,
+        "completamento": 10,
+        "schermateQuesitoVisitate": 31,
+        "chiaviSoluzioniEsitiInAnteprima": false,
+        "aiutiOFeedbackVisibili": 0,
+        "azioneInCorso": {
+          "hint": 400,
+          "reveal": 400
+        },
+        "risorseIndividuali": {
+          "status": 200,
+          "campiProtetti": []
+        },
+        "risposteInviateDallaSolaNavigazione": 0,
+        "competenzePerNavigazione": 0
+      },
+      {
+        "fascicolo": 2,
+        "quesiti": 31,
+        "sceltaMultipla": 21,
+        "completamento": 10,
+        "schermateQuesitoVisitate": 31,
+        "chiaviSoluzioniEsitiInAnteprima": false,
+        "aiutiOFeedbackVisibili": 0,
+        "azioneInCorso": {
+          "hint": 400,
+          "reveal": 400
+        },
+        "risorseIndividuali": {
+          "status": 200,
+          "campiProtetti": []
+        },
+        "risposteInviateDallaSolaNavigazione": 0,
+        "competenzePerNavigazione": 0
+      },
+      {
+        "fascicolo": 3,
+        "quesiti": 31,
+        "sceltaMultipla": 21,
+        "completamento": 10,
+        "schermateQuesitoVisitate": 31,
+        "chiaviSoluzioniEsitiInAnteprima": false,
+        "aiutiOFeedbackVisibili": 0,
+        "azioneInCorso": {
+          "hint": 400,
+          "reveal": 400
+        },
+        "risorseIndividuali": {
+          "status": 200,
+          "campiProtetti": []
+        },
+        "risposteInviateDallaSolaNavigazione": 0,
+        "competenzePerNavigazione": 0
+      }
+    ],
+    "esame": {
+      "corso": "C6",
+      "numeroProva": 1,
+      "quesiti": 31,
+      "tempoSecondi": 3000,
+      "formatoControllato": "text",
+      "quesitoControllato": "C6-Q034",
+      "versione": 1,
+      "indiceBaseZero": 21,
+      "prima": {
+        "sigillato": true,
+        "esito": null,
+        "chiaviSoluzioniEsiti": false,
+        "pulsantiAiuto": 0,
+        "azioniProtocollo": {
+          "hint": 400,
+          "reveal": 400
+        }
+      },
+      "dopoRegistrazioneERicarica": {
+        "rispostaSalvata": true,
+        "chiaviSoluzioniEsiti": false,
+        "totaleErroriDiario": 0,
+        "competenze": 0
+      },
+      "dopoConsegnaERicarica": {
+        "errate": 1,
+        "corrette": 0,
+        "omesse": 30,
+        "chiaviSoluzioniDisponibiliInRunPersonale": 31,
+        "feedback": "Rivediamo il ragionamento"
+      },
+      "diario": {
+        "totaleErrori": 1,
+        "fonte": "esame consegnato",
+        "quesito": null,
+        "diagnosi": "Ricostruisci il principio della lezione e applicalo a un nuovo caso.",
+        "chiaveInScheda": false,
+        "soluzioneInScheda": false,
+        "testoOriginarioInPagina": false
+      },
+      "ambito": "Simulazione 1, non una certificazione o una prova della prestazione umana."
+    }
+  },
+  "ritorni": [
+    {
+      "profilo": "diritto-individuale",
+      "contenitore": "C2",
+      "quesito": "C2-Q034",
+      "revisione": 1,
+      "spiegazione": "#materiale/C2-L004/C2",
+      "azione": "Rileggi la spiegazione → ricarica → Torna al quesito → diario del corso → ricarica",
+      "stessoQuesitoDopoRientro": true,
+      "richiestaRunDopoRientro": [
+        200
+      ],
+      "stessaRisposta": "Nell’acqua",
+      "ricevuteInvariate": true,
+      "diarioDopoRicarica": {
+        "corso": "C2",
+        "id": "C2-Q034",
+        "revisione": 1
+      }
+    },
+    {
+      "profilo": "ritorno-C1",
+      "contenitore": "C1",
+      "quesito": "C1-Q003",
+      "revisione": 1,
+      "spiegazione": "#materiale/C1-L001/C1",
+      "azione": "Rileggi la spiegazione → ricarica → Torna al quesito → diario del corso → ricarica",
+      "stessoQuesitoDopoRientro": true,
+      "richiestaRunDopoRientro": [
+        200
+      ],
+      "stessaRisposta": "987654321",
+      "ricevuteInvariate": true,
+      "diarioDopoRicarica": {
+        "corso": "C1",
+        "id": "C1-Q003",
+        "revisione": 1
+      }
+    },
+    {
+      "profilo": "ritorno-C3",
+      "contenitore": "C3",
+      "quesito": "C3-Q003",
+      "revisione": 1,
+      "spiegazione": "#materiale/C3-L01/C3",
+      "azione": "Rileggi la spiegazione → ricarica → Torna al quesito → diario del corso → ricarica",
+      "stessoQuesitoDopoRientro": true,
+      "richiestaRunDopoRientro": [
+        200
+      ],
+      "stessaRisposta": "987654321",
+      "ricevuteInvariate": true,
+      "diarioDopoRicarica": {
+        "corso": "C3",
+        "id": "C3-Q003",
+        "revisione": 1
+      }
+    },
+    {
+      "profilo": "ritorno-C4",
+      "contenitore": "C4",
+      "quesito": "C4-Q003",
+      "revisione": 2,
+      "spiegazione": "#materiale/C4-L01/C4",
+      "azione": "Rileggi la spiegazione → ricarica → Torna al quesito → diario del corso → ricarica",
+      "stessoQuesitoDopoRientro": true,
+      "richiestaRunDopoRientro": [
+        200
+      ],
+      "stessaRisposta": "987654321",
+      "ricevuteInvariate": true,
+      "diarioDopoRicarica": {
+        "corso": "C4",
+        "id": "C4-Q003",
+        "revisione": 2
+      }
+    },
+    {
+      "profilo": "ritorno-C5",
+      "contenitore": "C5",
+      "quesito": "C5-Q003",
+      "revisione": 2,
+      "spiegazione": "#materiale/C5-L01/C5",
+      "azione": "Rileggi la spiegazione → ricarica → Torna al quesito → diario del corso → ricarica",
+      "stessoQuesitoDopoRientro": true,
+      "richiestaRunDopoRientro": [
+        200
+      ],
+      "stessaRisposta": "987654321",
+      "ricevuteInvariate": true,
+      "diarioDopoRicarica": {
+        "corso": "C5",
+        "id": "C5-Q003",
+        "revisione": 2
+      }
+    },
+    {
+      "profilo": "ritorno-C6",
+      "contenitore": "C6",
+      "quesito": "C2-Q034",
+      "revisione": 1,
+      "spiegazione": "#materiale/C2-L004/C6",
+      "azione": "Rileggi la spiegazione → ricarica → Torna al quesito → diario del corso → ricarica",
+      "stessoQuesitoDopoRientro": true,
+      "richiestaRunDopoRientro": [
+        200
+      ],
+      "stessaRisposta": "Nell’acqua",
+      "ricevuteInvariate": true,
+      "diarioDopoRicarica": {
+        "corso": "C6",
+        "id": "C2-Q034",
+        "revisione": 1
+      }
+    }
+  ],
+  "schermate": {
+    "schermate/01-errore.png": {
+      "sha256": "dc3ff4883b5ce7e109c9df9dcd9e19cc9128a366ecef492bd54f6c78c4d17f8e",
+      "superficie": "Diario Fisica C2 dopo 24 ore sintetiche, risposta iniziale e cronologia",
+      "viewport": {
+        "width": 1100,
+        "height": 840
+      },
+      "inquadratura": "diario"
+    },
+    "schermate/02-differita.png": {
+      "sha256": "c5312031d431705f016929eb6546898f22609fb791c334b2c1b78067abfad075",
+      "superficie": "Scheda del richiamo autonomo a 72 ore sintetiche, sezione Tentativi e aiuti",
+      "viewport": {
+        "width": 1100,
+        "height": 840
+      },
+      "inquadratura": "diario"
+    },
+    "schermate/03-ritorno-c6.png": {
+      "sha256": "939db2142231efff4eafabcf3dba2d1cc0cc4c576e99cff4636c6c0b37b7b4eb",
+      "superficie": "Risposta di un quesito C2 nel diario aggregato C6 dopo ricarica",
+      "viewport": {
+        "width": 1100,
+        "height": 840
+      },
+      "inquadratura": "diario"
+    },
+    "schermate/04-esame-sigillato.png": {
+      "sha256": "b19a90d6734640d0b13ac2ff1db9a65c1128aa4d6ba947ec9f92aad37c16f8b4",
+      "superficie": "C6, risposta sintetica già registrata e pagina ricaricata, prima della consegna. Riquadro del timer e degli stati dei quesiti.",
+      "viewport": {
+        "width": 1100,
+        "height": 840
+      },
+      "inquadratura": "testata-esame"
+    },
+    "schermate/05-esame-in-diario.png": {
+      "sha256": "e1bbd2f5819bc82e74a89f089e3c858c06d739e77b88640fc652b64fbc3033ff",
+      "superficie": "Diario personale dopo la consegna, senza contenuto né chiavi della domanda d’esame",
+      "viewport": {
+        "width": 1100,
+        "height": 840
+      },
+      "inquadratura": "diario"
+    }
+  },
+  "browser": {
+    "motore": "Chromium",
+    "versione": "148.0.7778.96"
+  },
+  "identitaDistinte": 16,
+  "esecuzioneFineUtc": "2026-12-03T17:42:57.021Z",
+  "secondiEffettivi": 87.19,
+  "esito": "Verifiche eseguite e asserzioni soddisfatte"
+}

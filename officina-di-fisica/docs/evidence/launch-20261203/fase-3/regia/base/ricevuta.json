@@ -1,0 +1,570 @@
+{
+  "utc": "2026-12-03T18:16:37.048Z",
+  "product": "62d2c03791b9bfa782383f2d3f9b5d421749b690",
+  "verifica": "base",
+  "banco": [
+    {
+      "id": "SIM-C2-L004-03",
+      "revision": 2,
+      "referenceDensity": 250,
+      "referenceFraction": 25,
+      "density": 800,
+      "percentage": 80,
+      "difference": 55,
+      "differenceUnit": "%",
+      "readings": "Densità del blocco\n800 kg/m³\nFrazione immersa in equilibrio\n80 %\nVariazione dal riferimento\n55 %",
+      "elapsedMs": 1953
+    },
+    {
+      "id": "SIM-C2-L004-03",
+      "revision": 2,
+      "referenceDensity": 250,
+      "referenceFraction": 25,
+      "density": 900,
+      "percentage": 90,
+      "difference": 65,
+      "differenceUnit": "%",
+      "readings": "Densità del blocco\n900 kg/m³\nFrazione immersa in equilibrio\n90 %\nVariazione dal riferimento\n65 %",
+      "elapsedMs": 3616
+    }
+  ],
+  "prove": [
+    {
+      "id": "C1-Q027",
+      "revision": 2,
+      "run": "rD4o8GjJIG7jV8sIFgmc",
+      "submitted": "2",
+      "reasonInProtocol": "Area con segno (+3 × 4) + (−2 × 5) = +2 m. La distanza è 12 + 10 = 22 m.",
+      "stored": {
+        "correct": true,
+        "aided": false,
+        "hints": 0
+      },
+      "beforeFeedback": 0,
+      "routeAfterReload": "#prova/rD4o8GjJIG7jV8sIFgmc",
+      "elapsedMs": 2337
+    },
+    {
+      "id": "C1-Q029",
+      "revision": 1,
+      "run": "m-lLbzA-Ex1KoHwaSko-",
+      "submitted": "2",
+      "reasonInProtocol": "Accelerazione media [1 − (−3)] / 2 = 2 m/s². Il grafico fra gli estremi non è assegnato.",
+      "stored": {
+        "correct": true,
+        "aided": false,
+        "hints": 0
+      },
+      "beforeFeedback": 0,
+      "routeAfterReload": "#prova/m-lLbzA-Ex1KoHwaSko-",
+      "elapsedMs": 1475
+    },
+    {
+      "id": "C3-Q019",
+      "revision": 1,
+      "run": "4iYKneHXxNyeC4Jjk7GN",
+      "submitted": "Quella del volume V",
+      "reasonInProtocol": "A moli e volume costanti p/T = nR/V. Raddoppiare V dimezza la pendenza del grafico p–T, con T in kelvin e pressione assoluta.",
+      "stored": {
+        "correct": true,
+        "aided": false,
+        "hints": 0
+      },
+      "beforeFeedback": 0,
+      "routeAfterReload": "#prova/4iYKneHXxNyeC4Jjk7GN",
+      "elapsedMs": 1731
+    },
+    {
+      "id": "C4-Q091",
+      "revision": 2,
+      "run": "IKadfFSDFMirQ1v59uz2",
+      "submitted": "3",
+      "reasonInProtocol": "Bₙ = 0,30 cos 60° = 0,15 T. Il flusso è +3,0 mWb. Invertendo la sola normale vale −3,0 mWb.",
+      "stored": {
+        "correct": true,
+        "aided": false,
+        "hints": 0
+      },
+      "beforeFeedback": 0,
+      "routeAfterReload": "#prova/IKadfFSDFMirQ1v59uz2",
+      "elapsedMs": 1690
+    },
+    {
+      "id": "C4-Q096",
+      "revision": 1,
+      "run": "31TXORGkd1g6S9TqGBv7",
+      "submitted": "0.10",
+      "reasonInProtocol": "Con la normale solidale alla spira il mezzo giro cambia il flusso da +5 a −5 mWb. |ΔΦ|/Δt vale 0,10 V.",
+      "stored": {
+        "correct": true,
+        "aided": false,
+        "hints": 0
+      },
+      "beforeFeedback": 0,
+      "routeAfterReload": "#prova/31TXORGkd1g6S9TqGBv7",
+      "elapsedMs": 1367
+    },
+    {
+      "id": "C5-Q039",
+      "revision": 2,
+      "run": "K6E0fOO-IMFwDA7gmez7",
+      "submitted": "10",
+      "reasonInProtocol": "Area normale al fascio 4 cos 60° = 2 m². Il sensore raccoglie 10 W. A incidenza normale ne raccoglie 20.",
+      "stored": {
+        "correct": true,
+        "aided": false,
+        "hints": 0
+      },
+      "beforeFeedback": 0,
+      "routeAfterReload": "#prova/K6E0fOO-IMFwDA7gmez7",
+      "elapsedMs": 1607
+    },
+    {
+      "id": "C5-Q037",
+      "revision": 1,
+      "run": "fUdWSlaOfUBiEwiLN8mm",
+      "submitted": "0.8",
+      "reasonInProtocol": "Energia per impulso 4 W × 0,002 s = 0,008 J. In 0,010 s la potenza media è 0,8 W.",
+      "stored": {
+        "correct": true,
+        "aided": false,
+        "hints": 0
+      },
+      "beforeFeedback": 0,
+      "routeAfterReload": "#prova/fUdWSlaOfUBiEwiLN8mm",
+      "elapsedMs": 1320
+    },
+    {
+      "id": "C6-AQ01",
+      "revision": 1,
+      "run": "HI96ylteEVAZczEJAogN",
+      "submitted": "4",
+      "reasonInProtocol": "Dalla potenza alla portata massica 8 /(4000 × 0,50) = 0,004 kg/s. In acqua sono 4 mL/s.",
+      "stored": {
+        "correct": true,
+        "aided": false,
+        "hints": 0
+      },
+      "beforeFeedback": 0,
+      "routeAfterReload": "#prova/HI96ylteEVAZczEJAogN",
+      "elapsedMs": 1224
+    }
+  ],
+  "lettore": [
+    {
+      "id": "C2-E007",
+      "revision": 1,
+      "initial": 5,
+      "steps": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "afterAll": 5,
+      "runs": 0,
+      "skills": 0,
+      "reads": 0
+    },
+    {
+      "id": "C3-E003",
+      "revision": 1,
+      "initial": 4,
+      "steps": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "afterAll": 4,
+      "runs": 0,
+      "skills": 0,
+      "reads": 0
+    }
+  ],
+  "figure": [
+    {
+      "id": "C1-Q027",
+      "asset": "/figures/C1-aree.svg",
+      "alt": "Per i primi 4 s la velocità è +3 m/s. Dal quarto al nono secondo è −2 m/s.",
+      "title": "Due tratti di velocità con segni opposti",
+      "viewBox": "0 0 580 226",
+      "rendered": [
+        296,
+        115.328125
+      ],
+      "viewport": 320,
+      "documentWidth": 320,
+      "sha256": "1b947997bf88af2b574c2a775f16ee5a9c160a045eecf29d6ddf30b12182c717",
+      "rectangles": [
+        [
+          82,
+          44,
+          160,
+          72
+        ],
+        [
+          242,
+          116,
+          200,
+          48
+        ]
+      ],
+      "labels": [
+        "t (s)",
+        "v (m/s)",
+        "+3",
+        "−2",
+        "0",
+        "4",
+        "9"
+      ]
+    },
+    {
+      "id": "C3-Q019",
+      "asset": "/figures/C3-prova-pT.svg",
+      "alt": "Due pendenze nello stesso sistema di assi. I volumi delle due prove sono da associare.",
+      "title": "Due prove a volume bloccato",
+      "description": "Su assi T e p assoluti, due rette partono dall’origine con diverse pendenze. Le rette sono anonime.",
+      "viewBox": "0 0 640 250",
+      "rendered": [
+        296,
+        115.625
+      ],
+      "viewport": 320,
+      "documentWidth": 320,
+      "sha256": "5e4fa69d52942d9c6e8b224fde3a22c1f1a25c3bbe21f7bce99a256a72eb6e7c",
+      "lines": [
+        [
+          103,
+          191,
+          416.4,
+          70.1
+        ],
+        [
+          103,
+          191,
+          416.4,
+          130.6
+        ]
+      ],
+      "slopes": [
+        0.3857689853222719,
+        0.19272495213784305
+      ]
+    },
+    {
+      "id": "C4-Q091",
+      "asset": "/figures/C4-Q091-flusso-v2.svg",
+      "alt": "La spira è vista di taglio. Il campo B forma 60° con la normale verso l’alto. Il tratteggio riporta la punta di B sulla normale. La componente Bₙ è positiva e lunga metà di B.",
+      "title": "La componente del campo perpendicolare alla spira",
+      "description": "La spira vista di taglio è orizzontale. Dal suo centro la normale punta verso l’alto, mentre B forma con essa 60 gradi. La proiezione della punta di B sulla normale indica Bₙ, metà del campo.",
+      "viewBox": "0 0 368 214",
+      "rendered": [
+        296,
+        172.125
+      ],
+      "viewport": 320,
+      "documentWidth": 320,
+      "sha256": "2c94107ff4bf4b0168641192dcb1cfef38d8105285311490894ac2791f24f25c",
+      "vector": [
+        123,
+        71
+      ],
+      "vectorLength": 142.0211251891774,
+      "verticalProjection": 0.49992562659551787
+    },
+    {
+      "id": "C5-Q039",
+      "asset": "/figures/C5-sensore-inclinato.svg",
+      "alt": "Il raggio forma 60° con la normale. La proiezione del sensore perpendicolare al fascio è lunga metà del tratto inclinato.",
+      "title": "Sezione di un sensore inclinato nel fascio",
+      "description": "I raggi arrivano da sinistra. La normale forma 60 gradi con la propagazione. Il segmento inclinato che rappresenta il sensore proietta su un piano verticale un segmento alto la metà.",
+      "viewBox": "0 0 420 206",
+      "rendered": [
+        296,
+        145.171875
+      ],
+      "viewport": 320,
+      "documentWidth": 320,
+      "sha256": "44dee0f4591f98daf63639c99c8af1e7266bfe7a3ef5b9ad1bef0fc601f24f28",
+      "vector": [
+        138.55999999999997,
+        -80
+      ],
+      "vectorLength": 159.99647996127914,
+      "verticalProjection": 0.5000110003630134,
+      "drawnProjection": 80
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "banco-800.png",
+      "sha256": "9be6cbb9e16bb2cd5ae4a169339dad918f52164f27eec9a10bbe48f7fed7f850",
+      "width": 747,
+      "height": 61
+    },
+    {
+      "file": "banco-900.png",
+      "sha256": "26fb879240faae078eca7f01c0b8d651459fc019085152462dc2c82bfb9e09e8",
+      "width": 747,
+      "height": 61
+    },
+    {
+      "file": "C1-Q027-figura-320.png",
+      "sha256": "1fca1831d9f11a525d5f2ab0dcd9aec21617a1abc52d1b0919f774a295512031",
+      "width": 296,
+      "height": 117
+    },
+    {
+      "file": "C3-Q019-figura-320.png",
+      "sha256": "57ddc2d4306011d1e7d9908a2b7af0fad1b0fead03ac95faeedf057c7b406916",
+      "width": 296,
+      "height": 116
+    },
+    {
+      "file": "C4-Q091-figura-320.png",
+      "sha256": "8003be60e455d3da9f63968d3ada412dd99ecd824d409140b4849f6062de4cc3",
+      "width": 296,
+      "height": 173
+    },
+    {
+      "file": "C5-Q039-figura-320.png",
+      "sha256": "eebecf6ccdf1b8f941031933baf8db6e712f37aaea05d7b9ca0052467ea6d793",
+      "width": 296,
+      "height": 147
+    }
+  ],
+  "chromium": "148.0.7778.96",
+  "webkit": "26.4",
+  "altriStrumenti": [
+    {
+      "id": "SIM-C2-L004-03",
+      "x": 250,
+      "measure": {
+        "label": "Frazione immersa in equilibrio",
+        "unit": "%"
+      },
+      "rows": [
+        [
+          "Densità del blocco",
+          250,
+          "kg/m³"
+        ],
+        [
+          "Frazione immersa in equilibrio",
+          25,
+          "%"
+        ],
+        [
+          "Variazione dal riferimento",
+          0,
+          "%"
+        ]
+      ]
+    },
+    {
+      "id": "SIM-C2-L004-03",
+      "x": 800,
+      "measure": {
+        "label": "Frazione immersa in equilibrio",
+        "unit": "%"
+      },
+      "rows": [
+        [
+          "Densità del blocco",
+          800,
+          "kg/m³"
+        ],
+        [
+          "Frazione immersa in equilibrio",
+          80,
+          "%"
+        ],
+        [
+          "Variazione dal riferimento",
+          55,
+          "%"
+        ]
+      ]
+    },
+    {
+      "id": "SIM-C2-L005-01",
+      "x": 2,
+      "measure": {
+        "label": "Portata volumetrica",
+        "unit": "mL/s"
+      },
+      "rows": [
+        [
+          "Velocità media",
+          2,
+          "cm/s"
+        ],
+        [
+          "Portata volumetrica",
+          8,
+          "mL/s"
+        ],
+        [
+          "Variazione dal riferimento",
+          0,
+          "mL/s"
+        ],
+        [
+          "Distanza alla velocità media",
+          0,
+          "cm"
+        ]
+      ]
+    },
+    {
+      "id": "SIM-C2-L005-01",
+      "x": 6,
+      "measure": {
+        "label": "Portata volumetrica",
+        "unit": "mL/s"
+      },
+      "rows": [
+        [
+          "Velocità media",
+          6,
+          "cm/s"
+        ],
+        [
+          "Portata volumetrica",
+          24,
+          "mL/s"
+        ],
+        [
+          "Variazione dal riferimento",
+          16,
+          "mL/s"
+        ],
+        [
+          "Distanza alla velocità media",
+          0,
+          "cm"
+        ]
+      ]
+    },
+    {
+      "id": "SIM-C1-L001-02",
+      "x": 2,
+      "measure": {
+        "label": "Volume",
+        "unit": "cm³"
+      },
+      "rows": [
+        [
+          "Lato del cubo",
+          2,
+          "cm"
+        ],
+        [
+          "Volume",
+          8,
+          "cm³"
+        ],
+        [
+          "Area di una faccia",
+          4,
+          "cm²"
+        ]
+      ]
+    },
+    {
+      "id": "SIM-C1-L001-02",
+      "x": 3,
+      "measure": {
+        "label": "Volume",
+        "unit": "cm³"
+      },
+      "rows": [
+        [
+          "Lato del cubo",
+          3,
+          "cm"
+        ],
+        [
+          "Volume",
+          27,
+          "cm³"
+        ],
+        [
+          "Area di una faccia",
+          9,
+          "cm²"
+        ]
+      ]
+    }
+  ],
+  "variantiDiScala": {
+    "stimoloC1": "scala-invertita.svg, figura del protocollo in un file locale",
+    "segments": [
+      {
+        "duration": 3,
+        "velocity": 2
+      },
+      {
+        "duration": 8,
+        "velocity": -1
+      }
+    ],
+    "displacement": -2,
+    "distance": 14,
+    "interpretation": "Con le etichette prescelte il risultato vale −2 m, anche se la parte positiva è disegnata in basso. Solo invertire la convenzione fisica cambia il segno.",
+    "ordinary": [
+      {
+        "id": "C1-Q023",
+        "revision": 2,
+        "correct": true,
+        "hints": 0,
+        "aided": false
+      },
+      {
+        "id": "C5-Q002",
+        "revision": 1,
+        "correct": true,
+        "hints": 0,
+        "aided": false,
+        "representation": {
+          "source": "/figures/C5-sei-massimi.svg",
+          "alt": "Massimi misurati da un sensore fisso. I tempi riportati sono in secondi.",
+          "maxima": [
+            132,
+            213,
+            294,
+            375,
+            456,
+            537
+          ],
+          "times": [
+            0.1,
+            0.25,
+            0.4,
+            0.55,
+            0.7,
+            0.85
+          ]
+        }
+      }
+    ],
+    "exampleC5": {
+      "id": "C5-E001",
+      "revision": 1
+    },
+    "periodSeconds": 0.15,
+    "frequencyHz": 6.666666666666667,
+    "frequencyEvidence": "Ricavata dalla procedura del protocollo. Il campo valutato di Q002 chiede il solo periodo."
+  }
+}

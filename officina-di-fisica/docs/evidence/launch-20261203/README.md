@@ -4,7 +4,9 @@ Il [verbale di fase 1](fase-1/README.md) collega il collaudo del primo incontro 
 
 Il mandato integrale, l’handoff con i 37 risultati e i materiali del rilascio sono raggiungibili dai seguenti ingressi. [Mandato](../../MANDATO-CRIC-20261203.md) · [Handoff e materiali](../../HANDOFF-ASTRA-CLAUDE.md#materiali-disponibili-su-github) · [Release di verifica](https://github.com/AndreaMarro/ardesia/releases/tag/cric-verifica-20261203-ac3084e0)
 
-La [ricerca e le decisioni della fase 2](fase-2/README.md) aggiungono confronto C1–C6, esperimenti e review. [Matrice e incarico F3](../../HANDOFF-ASTRA-CLAUDE.md#prompt-per-una-nuova-chat)
+La [ricerca e le decisioni della fase 2](fase-2/README.md) aggiungono confronto C1–C6, esperimenti e review. [Matrice e prossimo incarico](../../HANDOFF-ASTRA-CLAUDE.md#prompt-per-una-nuova-chat)
+
+La [prova didattica F3](fase-3/README.md) riunisce rubrica, esempi in revisione, diario, coppie per corso e controprova scientifica. [Incarico F4](../../HANDOFF-ASTRA-CLAUDE.md#prompt-per-una-nuova-chat)
 
 ## Canone, preview e dominio pubblico
 

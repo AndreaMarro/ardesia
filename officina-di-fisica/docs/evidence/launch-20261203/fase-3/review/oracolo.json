@@ -1,0 +1,237 @@
+{
+  "sha_riscontro_byte_per_byte": "62d2c03791b9bfa782383f2d3f9b5d421749b690",
+  "edizioni": {
+    "C1-Q027": 2,
+    "C1-Q029": 1,
+    "C2-E007": 1,
+    "C2-Q034": 1,
+    "C2-Q036": 1,
+    "C2-Q039": 1,
+    "C2-Q071": 1,
+    "C3-E003": 1,
+    "C4-Q091": 2,
+    "C4-Q096": 1,
+    "C5-Q039": 2,
+    "C5-Q037": 1,
+    "C6-AQ01": 1
+  },
+  "archimede": {
+    "g_m_s2": 9.81,
+    "volume_m3": 0.00045,
+    "casi": [
+      {
+        "rho_kg_m3": 0,
+        "massa_kg": 0.0,
+        "immerso_cm3": 0,
+        "emerso_cm3": 450,
+        "peso_N": 0.0,
+        "spinta_N": 0.0,
+        "frazione_immersa": "0"
+      },
+      {
+        "rho_kg_m3": 800,
+        "massa_kg": 0.36,
+        "immerso_cm3": 360,
+        "emerso_cm3": 90,
+        "peso_N": 3.5316,
+        "spinta_N": 3.5316,
+        "frazione_immersa": "4/5"
+      },
+      {
+        "rho_kg_m3": 900,
+        "massa_kg": 0.405,
+        "immerso_cm3": 405,
+        "emerso_cm3": 45,
+        "peso_N": 3.97305,
+        "spinta_N": 3.97305,
+        "frazione_immersa": "9/10"
+      },
+      {
+        "rho_kg_m3": 1000,
+        "massa_kg": 0.45,
+        "immerso_cm3": 450,
+        "emerso_cm3": 0,
+        "peso_N": 4.4145,
+        "spinta_N": 4.4145,
+        "frazione_immersa": "1"
+      },
+      {
+        "rho_kg_m3": 1050,
+        "stato": "affonda senza sostegno",
+        "peso_N": 4.635225,
+        "spinta_massima_N": 4.4145
+      }
+    ],
+    "incremento_punti_percentuali": 10,
+    "incremento_relativo_percento": 12.5,
+    "spinta_meno_peso_N_se_360_emersi_a_800": -2.6487
+  },
+  "poiseuille": {
+    "rapporto_pressioni_a_Q_costante": "81/16",
+    "rapporto_portate_a_delta_p_costante": "16/81",
+    "estremi_inclusi": [
+      5.0565,
+      5.0685
+    ],
+    "risposte_nel_correttore_reale": {
+      "5,0565": true,
+      "5.0685": true,
+      "5,0564999": false,
+      "5.0685001": false,
+      "5,06": true,
+      "5.07": false,
+      "5.0625": true,
+      "81/16": false,
+      "0.19753": false,
+      "5.0625 Pa": false,
+      "NaN": false
+    }
+  },
+  "gas": {
+    "n_mol": 0.02,
+    "R_J_mol_K_nella_edizione": 8.314,
+    "isoterma": [
+      {
+        "T_K": 300,
+        "p_assoluta_kPa": 100,
+        "pV_J": 49.884,
+        "V_m3": 0.00049884,
+        "V_L": 0.49884
+      },
+      {
+        "T_K": 300,
+        "p_assoluta_kPa": 200,
+        "pV_J": 49.884,
+        "V_m3": 0.00024942,
+        "V_L": 0.24942
+      }
+    ],
+    "isobara": [
+      {
+        "T_K": 250,
+        "p_assoluta_kPa": 100,
+        "pV_J": 41.57,
+        "V_m3": 0.0004157,
+        "V_L": 0.4157
+      },
+      {
+        "T_K": 300,
+        "p_assoluta_kPa": 100,
+        "pV_J": 49.884,
+        "V_m3": 0.00049884,
+        "V_L": 0.49884
+      },
+      {
+        "T_K": 330,
+        "p_assoluta_kPa": 100,
+        "pV_J": 54.8724,
+        "V_m3": 0.000548724,
+        "V_L": 0.548724
+      },
+      {
+        "T_K": 360,
+        "p_assoluta_kPa": 100,
+        "pV_J": 59.8608,
+        "V_m3": 0.000598608,
+        "V_L": 0.598608
+      },
+      {
+        "T_K": 450,
+        "p_assoluta_kPa": 100,
+        "pV_J": 74.826,
+        "V_m3": 0.00074826,
+        "V_L": 0.74826
+      }
+    ]
+  },
+  "altre_prove": {
+    "chiavi_con_unita": {
+      "C1-Q027": [
+        2.0,
+        "m"
+      ],
+      "C1-Q029": [
+        2.0,
+        "m/s²"
+      ],
+      "C2-Q036": [
+        13.0,
+        "kg"
+      ],
+      "C2-Q039": [
+        50.0,
+        "cm³"
+      ],
+      "C4-Q091": [
+        3.0,
+        "mWb"
+      ],
+      "C4-Q096": [
+        0.1,
+        "V"
+      ],
+      "C5-Q039": [
+        10.0,
+        "W"
+      ],
+      "C5-Q037": [
+        0.8,
+        "W"
+      ],
+      "C6-AQ01": [
+        4.0,
+        "mL/s"
+      ]
+    },
+    "C2-Q034": "Nell’olio",
+    "C1_stessa_risposta_numerica_accettata_per_entrambi": true,
+    "C4_flussi_iniziale_finale_Wb": [
+      0.005,
+      -0.005
+    ],
+    "C5_energia_per_impulso_J": 0.008,
+    "C6_portata_massica_kg_s": 0.004
+  },
+  "geometrie_canone": {
+    "C2_altezza_immersa_su_totale": "30/47",
+    "C2_y_blocco_pelo_fondo": [
+      72,
+      106,
+      166
+    ],
+    "C1_larghezze": [
+      160,
+      200
+    ],
+    "C1_altezze_con_segno": [
+      72,
+      -48
+    ],
+    "C4_angolo_con_normale_gradi": 60.00492,
+    "C4_componente_su_campo": 0.499926,
+    "C5_proiezione_su_sensore": 0.500011
+  },
+  "copertura": {
+    "ordinari_sei_corsi": 513,
+    "ordinari_propri_C6": 13,
+    "quesiti_sigillati_per_esame": [
+      31,
+      31,
+      31
+    ]
+  },
+  "fonti_sha256": {
+    "content/C1.json": "0a79b1212adbef650733d655d1de2d5ffd7af5eb2be2bde50710a0a1721ab0cf",
+    "content/C2.json": "7f2d3cf84a46d5d0086fd9cd6318b923ee073febc110a52fbc8f682edd995b23",
+    "content/C3.json": "44cb7679671a99a5da654133d4f1c12a542acf1a4688987121bcd5a776a262e0",
+    "content/C4.json": "19d52336dd1024113f45f33a03e4d71e262ee6357477948124c7fecec855c67c",
+    "content/C5.json": "dac4490e6a900f5da191bf7a1f5b8463ddc57c8bbaa36cb7a4a375c70fa77422",
+    "content/C6.json": "3f39318c261ec6ed7e68e06f2776dbfb6bce847ccd71cef6354cc5554699ac0c",
+    "content/lotto-001.json": "71c563d3ea98f92602f04d1956df968bf125b85fad72521bd6742d8070e53e2a",
+    "server/domain/assessment.py": "a3c488245e0f64d26150fbb389220ac2c09dd500643bc0a45066637ff0b5a9df",
+    "static/figures/C2-spinta.svg": "2ecac15c1e05af22a89873203a18b57b63ba18235f8c9fd10acc52628b6a132f",
+    "static/figures/C1-aree.svg": "1b947997bf88af2b574c2a775f16ee5a9c160a045eecf29d6ddf30b12182c717",
+    "static/figures/C4-Q091-flusso-v2.svg": "2c94107ff4bf4b0168641192dcb1cfef38d8105285311490894ac2791f24f25c",
+    "static/figures/C5-sensore-inclinato.svg": "44dee0f4591f98daf63639c99c8af1e7266bfe7a3ef5b9ad1bef0fc601f24f28"
+  }
+}

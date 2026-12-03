@@ -1,0 +1,186 @@
+{
+  "shaProdotto": "143a9863ea42c4c23855b42654d57d4c81d3339f",
+  "shaMemoria": "36ae6fd1b27d533b42c474f2142e7764205c088c",
+  "primoTentativoStampa": {
+    "job": "https://github.com/AndreaMarro/ardesia/actions/runs/47167517420/job/144471569691",
+    "esito": "Processo del browser Chromium Playwright avviato dal renderer PDF terminato con SIGABRT; le prove precedenti su diario e banco erano riuscite."
+  },
+  "stampaCorretta": {
+    "job": "https://github.com/AndreaMarro/ardesia/actions/runs/47168460995/job/144474969242",
+    "conclusione": "success",
+    "motori": {
+      "Chromium": "148.0.7778.96",
+      "WebKit": "26.4",
+      "stampa": "google-chrome"
+    },
+    "pagine": [
+      [
+        "C2-E007",
+        1,
+        1
+      ],
+      [
+        "C2-E007",
+        2,
+        2
+      ],
+      [
+        "C3-E003",
+        1,
+        1
+      ],
+      [
+        "C3-E003",
+        2,
+        2
+      ],
+      [
+        "C2-Q071",
+        1,
+        1
+      ],
+      [
+        "C2-Q071",
+        2,
+        4
+      ]
+    ],
+    "profili": 16,
+    "quesiti": 8,
+    "figure": 4,
+    "sha256ArchivioAzioni": "6220e808dd3028103bbf2696d02de831dd7900b2b22b11b81334dec31eca17a8",
+    "impronteAllegatiEditorialiRicontrollate": 14
+  },
+  "installazioneWebKitC2": {
+    "jobInterrotto": "https://github.com/AndreaMarro/ardesia/actions/runs/47164949853/job/144462363838",
+    "secondiPrimaDellaRichiestaDiAnnullamento": 1821,
+    "ultimoPacchettoOsservato": "libzimg2 dal mirror azure.archive.ubuntu.com",
+    "faseAlMomentoDellaCancellazione": "download delle dipendenze; la simulazione non era stata avviata",
+    "ripetizione": "https://github.com/AndreaMarro/ardesia/actions/runs/47164949853/job/144483588827",
+    "secondiInstallazioneRipetuta": 42,
+    "conclusione": "success"
+  },
+  "controlloDelRitmo": {
+    "jobIniziale": "https://github.com/AndreaMarro/ardesia/actions/runs/47173799203/job/144494034568",
+    "headDocumentale": "0d4680f70949dc698ba6eedcb28a084b96f764d5",
+    "prodotto": "63fe9b69b9684defb8cb6aa7ffeaa810a8856233",
+    "osservazione": "WebKit, C3-E003. Il contenuto era già visibile. Il conteggio istantaneo del pulsante di lettura per passaggi ha dato 0, atteso 1. Il log non misura il tempo di installazione del comando, né conferma il salvataggio del materiale precedente. La stampa di quel job non è partita.",
+    "oraInizioRipetizione": "2026-12-03T18:31:23.239Z",
+    "oraFineRipetizione": "2026-12-03T18:31:58.869Z",
+    "percorsoNelPacchetto": "edizioni/ricevuta-editoriale-con-conferma.json",
+    "siaContinuoSiaAPassaggi": [
+      {
+        "browser": "Chromium",
+        "id": "C2-E007",
+        "tuttoAllApertura": 5,
+        "gruppiDaTastiera": [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "mostraTutto": 5,
+        "attesaComandoMs": 9,
+        "confermeCore": [
+          {
+            "pace": "steps",
+            "http": 200
+          },
+          {
+            "pace": "continuous",
+            "http": 200
+          }
+        ]
+      },
+      {
+        "browser": "Chromium",
+        "id": "C3-E003",
+        "tuttoAllApertura": 4,
+        "gruppiDaTastiera": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "mostraTutto": 4,
+        "attesaComandoMs": 5,
+        "confermeCore": [
+          {
+            "pace": "steps",
+            "http": 200
+          },
+          {
+            "pace": "continuous",
+            "http": 200
+          }
+        ]
+      },
+      {
+        "browser": "WebKit",
+        "id": "C2-E007",
+        "tuttoAllApertura": 5,
+        "gruppiDaTastiera": [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "mostraTutto": 5,
+        "attesaComandoMs": 4,
+        "confermeCore": [
+          {
+            "pace": "steps",
+            "http": 200
+          },
+          {
+            "pace": "continuous",
+            "http": 200
+          }
+        ]
+      },
+      {
+        "browser": "WebKit",
+        "id": "C3-E003",
+        "tuttoAllApertura": 4,
+        "gruppiDaTastiera": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "mostraTutto": 4,
+        "attesaComandoMs": 4,
+        "confermeCore": [
+          {
+            "pace": "steps",
+            "http": 200
+          },
+          {
+            "pace": "continuous",
+            "http": 200
+          }
+        ]
+      }
+    ],
+    "a4DellaRipetizione": 6,
+    "controprovaIndipendente": "../review/ricevuta-ritmo.json"
+  }
+}
