@@ -1,6 +1,6 @@
-## Handoff del 3 dicembre 2026 · prima lettura
+## Handoff del 3 dicembre 2026
 
-[Risultati del 3 dicembre](evidence/launch-20261203/README.md), [decisioni per il 10 dicembre](evidence/launch-20261203/decisione-10-dicembre.md) e [coordinamento #367](https://github.com/AndreaMarro/ardesia/issues/367). Il ritorno alla run, la coerenza dell’ordine e il primo riuso sulla lavagna hanno prove nel consumer. Distinguere il codice della #372, la preview protetta e la demo pubblica Fisica ancora alla SHA `5d1dc8d`.
+Il ramo di prodotto `officina-di-fisica` è a [`ac3084e0`](https://github.com/AndreaMarro/ardesia/commit/ac3084e015fea78e346527952bf7ecad6b064c0a). La [#372](https://github.com/AndreaMarro/ardesia/pull/372) ha integrato il ritorno allo studio e la conferma dell’offerta. La [#373](https://github.com/AndreaMarro/ardesia/pull/373) ha integrato la consegna dei fascicoli, la stampa Linux e la navigazione da tastiera delle formule. I workflow prodotto e corpus hanno superato la verifica sul push canonico. I cinque profili HTTPS pubblici si sono fermati al controllo versione. Il dominio serve ancora la demo Fisica `5d1dc8dc` in modalità verifica. I prossimi interventi dipendono dalla destinazione approvata, dalle condizioni della coorte e dall’eventuale delibera editoriale. [Ricevute del canone](evidence/launch-20261203/canone/README.md) · [Decisioni per il 10 dicembre](evidence/launch-20261203/decisione-10-dicembre.md) · [NEXT](../../docs/ops/NEXT-SESSION-PROMPT.md) · [Issue #367](https://github.com/AndreaMarro/ardesia/issues/367)
 
 ## Aggiornamento corrente — lettore integrato e prove complete, 2 dicembre 2026
 

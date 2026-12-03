@@ -1,0 +1,104 @@
+{
+  "run": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038244",
+  "event": "push",
+  "head": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+  "conclusion": "failure",
+  "artifactCount": 5,
+  "profiles": [
+    {
+      "artifact": "https-ubuntu-24.04-firefox",
+      "id": 15677877001,
+      "digest": "sha256:8a93228478637927ea08a318f4f78d4fe42ca8b703daf4db0dc217717bf15c36",
+      "profile": "linux-firefox-1440-banco",
+      "url": "https://officina-di-fisica.vercel.app",
+      "status": "FAIL",
+      "stage": "release",
+      "expectedCommit": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+      "testCommit": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+      "observedCommits": {
+        "first": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+        "beforePath": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+        "afterPath": null
+      },
+      "startedAt": "2026-12-03T02:07:13.966Z",
+      "recordedAt": "2026-12-03T02:11:15.729Z",
+      "mode": "release"
+    },
+    {
+      "artifact": "https-windows-2025-firefox",
+      "id": 15677811495,
+      "digest": "sha256:bf9943efd811895723d9624a9314c30d1a02fdaaed8a03328d17725a68f25dc8",
+      "profile": "win32-firefox-1440-banco",
+      "url": "https://officina-di-fisica.vercel.app",
+      "status": "FAIL",
+      "stage": "release",
+      "expectedCommit": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+      "testCommit": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+      "observedCommits": {
+        "first": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+        "beforePath": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+        "afterPath": null
+      },
+      "startedAt": "2026-12-03T02:07:02.480Z",
+      "recordedAt": "2026-12-03T02:11:04.771Z",
+      "mode": "release"
+    },
+    {
+      "artifact": "https-ubuntu-24.04-chromium",
+      "id": 15677528920,
+      "digest": "sha256:f57cc116230e47f5b9f85e5e900c9391b10b7daf641ef42d10db54632be9ed05",
+      "profile": "linux-chromium-1440-banco",
+      "url": "https://officina-di-fisica.vercel.app",
+      "status": "FAIL",
+      "stage": "release",
+      "expectedCommit": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+      "testCommit": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+      "observedCommits": {
+        "first": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+        "beforePath": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+        "afterPath": null
+      },
+      "startedAt": "2026-12-03T02:07:39.759Z",
+      "recordedAt": "2026-12-03T02:11:43.027Z",
+      "mode": "release"
+    },
+    {
+      "artifact": "https-macos-15-webkit",
+      "id": 15677047689,
+      "digest": "sha256:42d883c0a0647ecbe4dcffa5b1fc184b7da0a0531b45096ff4f27cfc528d3741",
+      "profile": "darwin-webkit-1440-banco",
+      "url": "https://officina-di-fisica.vercel.app",
+      "status": "FAIL",
+      "stage": "release",
+      "expectedCommit": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+      "testCommit": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+      "observedCommits": {
+        "first": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+        "beforePath": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+        "afterPath": null
+      },
+      "startedAt": "2026-12-03T02:07:13.540Z",
+      "recordedAt": "2026-12-03T02:11:16.037Z",
+      "mode": "release"
+    },
+    {
+      "artifact": "https-windows-2025-edge",
+      "id": 15676832995,
+      "digest": "sha256:20dbe0aaf33120242941dd01b775aa1293d650609edf90491e5837865fabdcd0",
+      "profile": "win32-edge-1440-banco",
+      "url": "https://officina-di-fisica.vercel.app",
+      "status": "FAIL",
+      "stage": "release",
+      "expectedCommit": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+      "testCommit": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+      "observedCommits": {
+        "first": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+        "beforePath": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+        "afterPath": null
+      },
+      "startedAt": "2026-12-03T02:08:34.343Z",
+      "recordedAt": "2026-12-03T02:12:36.916Z",
+      "mode": "release"
+    }
+  ]
+}

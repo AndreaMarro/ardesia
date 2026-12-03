@@ -1,0 +1,440 @@
+{
+  "canonical": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+  "run": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038143",
+  "artifactId": 15678412616,
+  "artifactDigest": "sha256:be14f2638076e3c16b5d1d7b3a754ca1c6ecd892f50852fb4abe064bae71416b",
+  "results": {
+    "bancoMobile": {
+      "status": "PASS",
+      "head": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+      "browser": "158.0.8127.36",
+      "startedAt": "2026-12-03T02:10:15.223Z",
+      "completedAt": "2026-12-03T02:10:19.174Z",
+      "testSourceSha256": "8495ecd85aef95e97ed79c7bf27bee703dc38cc65dae40ea21444e4decc2832e",
+      "source": "arch/browser/resource-usability/resource-usability-report.json",
+      "sourceSha256": "7d3be8591c490d77be1fa60ec16096a4af61dd4805e2093831b0cb81712e4bdb",
+      "count": 26,
+      "checks": [
+        "LAB3D-04 at 320px: radius and scene within a single mobile working area",
+        "LAB3D-04 at 320px: readable diagram text with local keyboard scrolling",
+        "LAB3D-04 at 320px: one complete accessible instant caption",
+        "LAB3D-04 at 320px: free use has no guided progress or page overflow",
+        "LAB3D-04 at 390px: radius and scene within a single mobile working area",
+        "LAB3D-04 at 390px: readable diagram text with local keyboard scrolling",
+        "LAB3D-04 at 390px: one complete accessible instant caption",
+        "LAB3D-04 at 390px: free use has no guided progress or page overflow",
+        "LAB3D-01 at 390px: radius and scene within a single mobile working area",
+        "LAB3D-01 at 390px: readable diagram text with local keyboard scrolling",
+        "LAB3D-01 at 390px: free use has no guided progress or page overflow",
+        "diagram remains keyboard scrollable after a parameter redraw",
+        "mobile to desktop keeps nodes, values, view and active input",
+        "desktop placement completes after leaving the live parameter",
+        "desktop to mobile keeps nodes, values, view and active input",
+        "mobile placement completes after leaving the live parameter",
+        "concentration resize to desktop preserves the live controls",
+        "concentration desktop placement completes on leaving controls",
+        "concentration resize to mobile preserves the live controls",
+        "concentration mobile placement completes on leaving controls",
+        "concentration Escape restores controls and opener focus",
+        "resizing an unconfirmed instant preserves the draft without committing the scene",
+        "free explanation navigation keeps progress semantics separate",
+        "native guided bench retains prediction and five-phase navigation",
+        "no browser JavaScript errors",
+        "runtime files stable throughout the measured browser run"
+      ],
+      "measurements": [
+        {
+          "id": "LAB3D-04",
+          "width": 320,
+          "stage": {
+            "x": 13,
+            "y": 643.546875,
+            "width": 294,
+            "height": 286.953125,
+            "top": 643.546875,
+            "bottom": 930.5
+          },
+          "parameter": {
+            "x": 25,
+            "y": 1330,
+            "width": 270,
+            "height": 26,
+            "top": 1330,
+            "bottom": 1356
+          },
+          "parameterGap": 399.5,
+          "time": {
+            "x": 13,
+            "y": 334.921875,
+            "width": 294,
+            "height": 308.625,
+            "top": 334.921875,
+            "bottom": 643.546875
+          },
+          "views": {
+            "x": 13,
+            "y": 245.796875,
+            "width": 294,
+            "height": 89.125,
+            "top": 245.796875,
+            "bottom": 334.921875
+          },
+          "timeAndViewsInInstrument": true,
+          "captionRects": [
+            {
+              "text": "Istante (",
+              "top": 442.71875,
+              "bottom": 457.71875
+            },
+            {
+              "text": "s",
+              "top": 442.71875,
+              "bottom": 457.71875
+            },
+            {
+              "text": ")",
+              "top": 442.71875,
+              "bottom": 457.71875
+            }
+          ],
+          "captionLines": 1,
+          "captionText": "Istante (s)",
+          "instantCount": 1,
+          "texts": [
+            {
+              "text": "R = 1,5 mm",
+              "font": 14,
+              "effective": 14
+            },
+            {
+              "text": "L = 20 cm",
+              "font": 14,
+              "effective": 14
+            },
+            {
+              "text": "Profilo v(r)/v(0)",
+              "font": 14,
+              "effective": 14
+            },
+            {
+              "text": "Sonda · r/R = 0,5 · v = 0,04219 m/s",
+              "font": 14,
+              "effective": 14
+            },
+            {
+              "text": "v(R) = 0 m/s",
+              "font": 14,
+              "effective": 14
+            }
+          ],
+          "minimumEffectiveFont": 14,
+          "counter": "Uso libero · Esplora",
+          "horizontalOverflow": 0,
+          "scroller": {
+            "tabIndex": 0,
+            "role": "region",
+            "name": "Tavola del modello",
+            "scrollWidth": 446,
+            "clientWidth": 294
+          }
+        },
+        {
+          "id": "LAB3D-04",
+          "width": 390,
+          "stage": {
+            "x": 15.03125,
+            "y": 1006.703125,
+            "width": 359.9375,
+            "height": 286.953125,
+            "top": 1006.703125,
+            "bottom": 1293.65625
+          },
+          "parameter": {
+            "x": 27.03125,
+            "y": 1668.6875,
+            "width": 335.9375,
+            "height": 26,
+            "top": 1668.6875,
+            "bottom": 1694.6875
+          },
+          "parameterGap": 375.03125,
+          "time": {
+            "x": 15.03125,
+            "y": 732.265625,
+            "width": 359.9375,
+            "height": 274.4375,
+            "top": 732.265625,
+            "bottom": 1006.703125
+          },
+          "views": {
+            "x": 15.03125,
+            "y": 686.734375,
+            "width": 359.9375,
+            "height": 45.53125,
+            "top": 686.734375,
+            "bottom": 732.265625
+          },
+          "timeAndViewsInInstrument": true,
+          "captionRects": [
+            {
+              "text": "Istante (",
+              "top": 828.0625,
+              "bottom": 843.0625
+            },
+            {
+              "text": "s",
+              "top": 828.0625,
+              "bottom": 843.0625
+            },
+            {
+              "text": ")",
+              "top": 828.0625,
+              "bottom": 843.0625
+            }
+          ],
+          "captionLines": 1,
+          "captionText": "Istante (s)",
+          "instantCount": 1,
+          "texts": [
+            {
+              "text": "R = 1,5 mm",
+              "font": 14,
+              "effective": 14
+            },
+            {
+              "text": "L = 20 cm",
+              "font": 14,
+              "effective": 14
+            },
+            {
+              "text": "Profilo v(r)/v(0)",
+              "font": 14,
+              "effective": 14
+            },
+            {
+              "text": "Sonda · r/R = 0,5 · v = 0,04219 m/s",
+              "font": 14,
+              "effective": 14
+            },
+            {
+              "text": "v(R) = 0 m/s",
+              "font": 14,
+              "effective": 14
+            }
+          ],
+          "minimumEffectiveFont": 14,
+          "counter": "Uso libero · Esplora",
+          "horizontalOverflow": 0,
+          "scroller": {
+            "tabIndex": 0,
+            "role": "region",
+            "name": "Tavola del modello",
+            "scrollWidth": 446,
+            "clientWidth": 360
+          }
+        },
+        {
+          "id": "LAB3D-01",
+          "width": 390,
+          "stage": {
+            "x": 15.03125,
+            "y": 689.375,
+            "width": 359.9375,
+            "height": 286.953125,
+            "top": 689.375,
+            "bottom": 976.328125
+          },
+          "parameter": {
+            "x": 27.03125,
+            "y": 1153.0625,
+            "width": 335.9375,
+            "height": 26,
+            "top": 1153.0625,
+            "bottom": 1179.0625
+          },
+          "parameterGap": 176.734375,
+          "time": null,
+          "views": {
+            "x": 15.03125,
+            "y": 643.84375,
+            "width": 359.9375,
+            "height": 45.53125,
+            "top": 643.84375,
+            "bottom": 689.375
+          },
+          "timeAndViewsInInstrument": true,
+          "captionRects": [],
+          "captionLines": 0,
+          "captionText": "Istante (s)",
+          "instantCount": 1,
+          "texts": [
+            {
+              "text": "Peso ↓",
+              "font": 14,
+              "effective": 14
+            },
+            {
+              "text": "Normale ⟂ al piano",
+              "font": 14,
+              "effective": 14
+            },
+            {
+              "text": "Lunghezze riferite",
+              "font": 14,
+              "effective": 14
+            },
+            {
+              "text": "al peso",
+              "font": 14,
+              "effective": 14
+            },
+            {
+              "text": "(scala comune)",
+              "font": 14,
+              "effective": 14
+            }
+          ],
+          "minimumEffectiveFont": 14,
+          "counter": "Uso libero · Esplora",
+          "horizontalOverflow": 0,
+          "scroller": {
+            "tabIndex": 0,
+            "role": "region",
+            "name": "Tavola del modello",
+            "scrollWidth": 446,
+            "clientWidth": 360
+          }
+        }
+      ]
+    },
+    "casoTutor": {
+      "status": "PASS",
+      "browser": "158.0.8127.36",
+      "source": "arch/browser/resources/report.json",
+      "sourceSha256": "b04af2506953344f3b535c4300d1d7c5db8782b0fab14046f275578fcb9995be",
+      "count": 9,
+      "checks": [
+        "Free tool, keyboard parameters, 2D view and presentation controls without prediction gating",
+        "Self-contained model case reopens with identical parameters, time and view in a second browser context",
+        "Public resource case is usable before login, with account access required for personal saves",
+        "Saved case persists across navigation/reload; a different account cannot read its private record",
+        "Collection → lesson → example → native practice → wrong answer → recovery → exact live case; reload and browser history preserve the reference without granting access",
+        "Teacher collection persists, shares only intended content, and student opens the same case and its real lesson",
+        "Revocation denies the old shared collection and reactivation creates a different token",
+        "Logout in another tab removes private collection and saved-case content from existing tabs",
+        "320/390px layouts and WCAG automated audits; ledger unchanged by tool/collection/reading navigation, with only explicit native practice recorded"
+      ],
+      "automaticAudits": 7
+    },
+    "contestoNativo": {
+      "status": "PASS",
+      "head": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+      "browser": "158.0.8127.36",
+      "startedAt": "2026-12-03T02:10:11.651Z",
+      "source": "arch/browser/resource-native-context/report.json",
+      "sourceSha256": "12f7df7058cf19e938f1dcc8ba28f66d4a47a2befd3fa6b953a903545ba1810f",
+      "count": 4,
+      "checks": [
+        "C1-Q027 starts through the UI; answer -2 opens the 7 s formative recovery, indexes /0 and preserves case reference plus local recovery on reload",
+        "C2-Q071 numeric draft → native LAB3D-04 → Torna all’attività preserves value, full origin/query and authorized run without submitting",
+        "Guest is denied the run (401) and another account is denied it (404); the same guest can reopen only the public model case",
+        "Deliberate mast Risorse → search → new material → new practice clears the prior reference without reloading the app"
+      ]
+    },
+    "promessaEAccessi": {
+      "status": "PASS",
+      "head": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+      "browser": "158.0.8127.36",
+      "startedAt": "2026-12-03T02:10:19.248Z",
+      "completedAt": "2026-12-03T02:10:44.544Z",
+      "testSourceSha256": "4f490615dd558c92541baab04c70699851159a8bb15e37b161999c9a5c92343a",
+      "source": "arch/browser/commerce-promise/commerce-promise-report.json",
+      "sourceSha256": "55044d33c4e723271c7d797bad86e7e84488f2d9f7185e1d63b1fc5843f1ca5d",
+      "count": 23,
+      "checks": [
+        "C6 digital inclusions come from the course authority and disappear for meetings",
+        "meetings checkout promises the purchased meetings without digital access",
+        "combined checkout promises digital materials and the described meetings",
+        "pending receipt exposes its recorded inclusions and terms as literal text",
+        "offer changes preserve the original receipt instead of replacing its contract",
+        "each account sees only its own order",
+        "manual confirmation grants only the combined digital access",
+        "confirmed receipt remains exact, escaped and usable at 390px",
+        "switching accounts in the same browser removes the previous purchase details",
+        "a historical checkout bookmark opens the same reviewed verification form",
+        "an already-open historical browser cannot turn a verification consent into a real order",
+        "switching from verification to bank transfer requires fresh consent",
+        "closed course keeps its free sample and has no purchase invitation",
+        "historical course links respect closed and open offers on the composed host",
+        "updated terms require another review even at the same price",
+        "one listed course delivers exactly the accepted offer after confirmed credit",
+        "a changed offer opens the pending receipt and requires explicit cancellation before replacement",
+        "a confirmed prior receipt is reachable without an instruction to cancel",
+        "changing the selected offer clears consent and requires a new review",
+        "an ordinary cross-tab login discards the consent shown to the previous account",
+        "a missed session signal blocks the mounted form under a different or renewed login",
+        "no browser JavaScript errors or injected handler",
+        "runtime stays unchanged during the consumer proof"
+      ]
+    },
+    "indiceLettore": {
+      "status": "PASS",
+      "head": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+      "browser": "158.0.8127.36",
+      "startedAt": "2026-12-03T02:10:44.762Z",
+      "source": "arch/browser/reader-index/report.json",
+      "sourceSha256": "29b3989f7286582ee942defb1618ad2b0dd1fcf34d093bd233cd1da539ca660c",
+      "count": 10,
+      "checks": [
+        "Desktop to mobile closes the untouched index without changing links or case",
+        "The existing layout boundary is 640/641 CSS px",
+        "Enter and Space preserve deliberate disclosure across viewport changes",
+        "A focused index link remains visible until focus leaves the index",
+        "A pending close respects the latest viewport and summary activation",
+        "Retained reading steps and focus survive two bench returns; automatic resize still works",
+        "A deliberate disclosure survives the native bench fragment round trip",
+        "Leaving the reader retires its responsive behavior and preserves the course route",
+        "Reader concentration and print retain all editorial blocks",
+        "Navigation, resizing and disclosure write no learning result or edition"
+      ]
+    },
+    "ritornoC6": {
+      "status": "PASS",
+      "head": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+      "browser": "158.0.8127.36",
+      "startedAt": "2026-12-03T02:10:50.601Z",
+      "source": "arch/browser/recovery-return/report.json",
+      "sourceSha256": "c6029b7c427b80ae71446afb3656db9c7404fd129ffd9186f5542c1c2417d559",
+      "count": 10,
+      "checks": [
+        "C6 lesson, examples and lab retain C6; explicit return reauthorizes the exact run/index and pinned answer/edition despite a newer fixture head, with unchanged learning and publication ledgers.",
+        "Nested bench, retained reading passage/index/focus, Back/Forward, bench and reader reloads keep one return and the public case/collection.",
+        "Course breadcrumb and deliberate new C6 practice end the private link; an independent explanation has no origin.",
+        "Guest 401, different owner 404, revoked course 403; same-account session rotation and cross-tab account replacement remove the link.",
+        "Cross-tab reauthentication of the same student clears recovery even on a reloaded bench and drops unsubmitted numeric input without recording it.",
+        "A second, nonzero index returns to the same registered item. Deliberate retest creates a distinct C6 activity and retires the recovery.",
+        "The native worked solution restores step 2 on explicit return, Back and reload, even after a deliberate global pace change in the lesson.",
+        "After a silent same-account session change, browser Back still reauthorizes the run but drops the prior visual checkpoint.",
+        "The hosted native shell at /index.html still uses its own navigation and reader gestures with the shared additive reader modules.",
+        "The sealed exam hides recovery and solutions while viewing/saving, then existing server expiry finalizes the submitted answer. A sealed checkpoint also finalizes through deliberate delivery."
+      ]
+    },
+    "formuleTastiera": {
+      "status": "PASS",
+      "browser": "26.4",
+      "source": "arch/browser/math-keyboard/webkit.json",
+      "sourceSha256": "d1f296d40ec22b7d5726602bad4af5fd1c45bb411697a15e2d08f4c8123b7da6",
+      "count": 8,
+      "checks": [
+        "C2 anteprima",
+        "C2 anteprima ridimensionata",
+        "C2 anteprima allargata",
+        "C2 anteprima ristretta",
+        "Semantica preesistente conservata",
+        "C2-Q056 soluzione nel C6",
+        "C2-Q056 lettura per passaggi",
+        "Shell storica ospitata"
+      ]
+    }
+  }
+}

@@ -1,0 +1,426 @@
+{
+  "observedUTC": "2026-12-03T02:49:29.343069+00:00",
+  "stage": "push",
+  "pr": 373,
+  "url": "https://github.com/AndreaMarro/ardesia/pull/373",
+  "state": "closed",
+  "merged": true,
+  "mergedAt": "2026-12-03T02:06:28Z",
+  "head": {
+    "sha": "03b068161b30c2c9960bcaacdbc87f9e43bc7637",
+    "tree": "2702d925c69fd6d660f48d46afa4b62b0b246245",
+    "parents": [
+      "dc60de5c45fb61a525a0780b9c87dbd83163f2f6"
+    ]
+  },
+  "baseAtRead": {
+    "sha": "b8ec983453eb553846fbc5d5fe46679c554faf8e",
+    "tree": "8780e3540e7571e1d0b87fc2446312fab47dba9f",
+    "parents": [
+      "3c31fe930efe7ab6cc62a15d8894df9735bdc234",
+      "f4e43d92f2568f452ea17f3b9a4c81f31f5f7dbc"
+    ]
+  },
+  "requested": {
+    "sha": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+    "tree": "2702d925c69fd6d660f48d46afa4b62b0b246245",
+    "parents": [
+      "6218d12380ab2e7c8df943f9b8f2f7b957780e7d",
+      "03b068161b30c2c9960bcaacdbc87f9e43bc7637"
+    ]
+  },
+  "mergeReportedAtRead": {
+    "sha": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+    "tree": "2702d925c69fd6d660f48d46afa4b62b0b246245",
+    "parents": [
+      "6218d12380ab2e7c8df943f9b8f2f7b957780e7d",
+      "03b068161b30c2c9960bcaacdbc87f9e43bc7637"
+    ]
+  },
+  "runs": [
+    {
+      "id": 47017038244,
+      "name": "Officina HTTPS multipiattaforma",
+      "workflow": ".github/workflows/officina-https.yml",
+      "event": "push",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038244",
+      "runAttempt": 1,
+      "head": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+      "status": "completed",
+      "conclusion": "failure",
+      "started": "2026-12-03T02:06:32Z",
+      "updated": "2026-12-03T02:12:40Z",
+      "jobs": [
+        {
+          "id": 143948974434,
+          "name": "percorso (windows-2025, edge, msedge)",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-12-03T02:06:34Z",
+          "completed_at": "2026-12-03T02:12:39Z",
+          "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038244/job/143948974434"
+        },
+        {
+          "id": 143948974725,
+          "name": "percorso (windows-2025, firefox, firefox)",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-12-03T02:06:34Z",
+          "completed_at": "2026-12-03T02:11:07Z",
+          "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038244/job/143948974725"
+        },
+        {
+          "id": 143948974735,
+          "name": "percorso (macos-15, webkit, webkit)",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-12-03T02:06:34Z",
+          "completed_at": "2026-12-03T02:11:20Z",
+          "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038244/job/143948974735"
+        },
+        {
+          "id": 143948974832,
+          "name": "percorso (ubuntu-24.04, chromium, chromium, --webgl)",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-12-03T02:06:34Z",
+          "completed_at": "2026-12-03T02:11:45Z",
+          "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038244/job/143948974832"
+        },
+        {
+          "id": 143948974985,
+          "name": "percorso (ubuntu-24.04, firefox, firefox)",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-12-03T02:06:35Z",
+          "completed_at": "2026-12-03T02:11:19Z",
+          "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038244/job/143948974985"
+        }
+      ]
+    },
+    {
+      "id": 47017038143,
+      "name": "Officina di Fisica",
+      "workflow": ".github/workflows/officina-di-fisica.yml",
+      "event": "push",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038143",
+      "runAttempt": 1,
+      "head": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+      "status": "completed",
+      "conclusion": "success",
+      "started": "2026-12-03T02:06:32Z",
+      "updated": "2026-12-03T02:17:39Z",
+      "jobs": [
+        {
+          "id": 143948974182,
+          "name": "collaudo",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-03T02:06:34Z",
+          "completed_at": "2026-12-03T02:17:38Z",
+          "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038143/job/143948974182"
+        },
+        {
+          "id": 143948974603,
+          "name": "Simulazioni C5 · webkit",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-03T02:06:34Z",
+          "completed_at": "2026-12-03T02:10:24Z",
+          "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038143/job/143948974603"
+        },
+        {
+          "id": 143948974645,
+          "name": "Simulazioni C3 · webkit",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-03T02:06:35Z",
+          "completed_at": "2026-12-03T02:11:03Z",
+          "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038143/job/143948974645"
+        },
+        {
+          "id": 143948974671,
+          "name": "Simulazioni C4 · chromium",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-03T02:06:34Z",
+          "completed_at": "2026-12-03T02:10:40Z",
+          "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038143/job/143948974671"
+        },
+        {
+          "id": 143948974675,
+          "name": "Simulazioni C1 · webkit",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-03T02:06:34Z",
+          "completed_at": "2026-12-03T02:11:00Z",
+          "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038143/job/143948974675"
+        },
+        {
+          "id": 143948974685,
+          "name": "Simulazioni C6 · chromium",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-03T02:06:35Z",
+          "completed_at": "2026-12-03T02:08:31Z",
+          "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038143/job/143948974685"
+        },
+        {
+          "id": 143948974707,
+          "name": "Simulazioni C5 · chromium",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-03T02:06:34Z",
+          "completed_at": "2026-12-03T02:11:06Z",
+          "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038143/job/143948974707"
+        },
+        {
+          "id": 143948974717,
+          "name": "Simulazioni C3 · chromium",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-03T02:06:35Z",
+          "completed_at": "2026-12-03T02:12:55Z",
+          "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038143/job/143948974717"
+        },
+        {
+          "id": 143948974734,
+          "name": "Simulazioni C4 · webkit",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-03T02:06:35Z",
+          "completed_at": "2026-12-03T02:09:48Z",
+          "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038143/job/143948974734"
+        },
+        {
+          "id": 143948974746,
+          "name": "Simulazioni C2 · chromium",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-03T02:06:35Z",
+          "completed_at": "2026-12-03T02:13:35Z",
+          "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038143/job/143948974746"
+        },
+        {
+          "id": 143948974768,
+          "name": "Simulazioni C6 · webkit",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-03T02:06:34Z",
+          "completed_at": "2026-12-03T02:08:10Z",
+          "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038143/job/143948974768"
+        },
+        {
+          "id": 143948974871,
+          "name": "Simulazioni C2 · webkit",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-03T02:06:34Z",
+          "completed_at": "2026-12-03T02:10:40Z",
+          "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038143/job/143948974871"
+        },
+        {
+          "id": 143948975030,
+          "name": "Simulazioni C1 · chromium",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-03T02:06:34Z",
+          "completed_at": "2026-12-03T02:13:23Z",
+          "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038143/job/143948975030"
+        }
+      ],
+      "checkout": {
+        "job": 143948974182,
+        "commits": [
+          "ac3084e015fea78e346527952bf7ecad6b064c0a"
+        ]
+      }
+    },
+    {
+      "id": 47017038208,
+      "name": "Cric corpus engineering",
+      "workflow": ".github/workflows/cric-corpus.yml",
+      "event": "push",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038208",
+      "runAttempt": 1,
+      "head": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+      "status": "completed",
+      "conclusion": "success",
+      "started": "2026-12-03T02:06:32Z",
+      "updated": "2026-12-03T02:49:16Z",
+      "jobs": [
+        {
+          "id": 143948973586,
+          "name": "evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-03T02:06:34Z",
+          "completed_at": "2026-12-03T02:49:16Z",
+          "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038208/job/143948973586"
+        }
+      ],
+      "checkout": {
+        "job": 143948973586,
+        "commits": [
+          "ac3084e015fea78e346527952bf7ecad6b064c0a"
+        ]
+      },
+      "scientificEvidence": {
+        "sourceJob": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038208/job/143948973586",
+        "pythonTests": 924,
+        "pythonSeconds": 532.648,
+        "reviewRegistry": {
+          "batches": 206,
+          "browserCases": 9936,
+          "humanApproval": "NOT_RUN",
+          "newlyPublished": 0,
+          "revisedDrafts": 3312
+        },
+        "renderedBatches": {
+          "batches": 219,
+          "workers": 4,
+          "reused": 0,
+          "rendered": 219,
+          "failed": 0,
+          "registrySha256": "e83e2ca0ef40f4d02f881d992c3b349d2f771ab00d7b0bdec7c81fad99d7e308"
+        }
+      }
+    }
+  ],
+  "canonicalRefAtRead": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+  "checkRuns": [
+    {
+      "name": "Simulazioni C1 · chromium",
+      "id": 143948975030,
+      "status": "completed",
+      "conclusion": "success",
+      "details_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038143/job/143948975030"
+    },
+    {
+      "name": "percorso (ubuntu-24.04, firefox, firefox)",
+      "id": 143948974985,
+      "status": "completed",
+      "conclusion": "failure",
+      "details_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038244/job/143948974985"
+    },
+    {
+      "name": "Simulazioni C2 · webkit",
+      "id": 143948974871,
+      "status": "completed",
+      "conclusion": "success",
+      "details_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038143/job/143948974871"
+    },
+    {
+      "name": "percorso (ubuntu-24.04, chromium, chromium, --webgl)",
+      "id": 143948974832,
+      "status": "completed",
+      "conclusion": "failure",
+      "details_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038244/job/143948974832"
+    },
+    {
+      "name": "Simulazioni C6 · webkit",
+      "id": 143948974768,
+      "status": "completed",
+      "conclusion": "success",
+      "details_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038143/job/143948974768"
+    },
+    {
+      "name": "Simulazioni C2 · chromium",
+      "id": 143948974746,
+      "status": "completed",
+      "conclusion": "success",
+      "details_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038143/job/143948974746"
+    },
+    {
+      "name": "percorso (macos-15, webkit, webkit)",
+      "id": 143948974735,
+      "status": "completed",
+      "conclusion": "failure",
+      "details_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038244/job/143948974735"
+    },
+    {
+      "name": "Simulazioni C4 · webkit",
+      "id": 143948974734,
+      "status": "completed",
+      "conclusion": "success",
+      "details_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038143/job/143948974734"
+    },
+    {
+      "name": "percorso (windows-2025, firefox, firefox)",
+      "id": 143948974725,
+      "status": "completed",
+      "conclusion": "failure",
+      "details_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038244/job/143948974725"
+    },
+    {
+      "name": "Simulazioni C3 · chromium",
+      "id": 143948974717,
+      "status": "completed",
+      "conclusion": "success",
+      "details_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038143/job/143948974717"
+    },
+    {
+      "name": "Simulazioni C5 · chromium",
+      "id": 143948974707,
+      "status": "completed",
+      "conclusion": "success",
+      "details_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038143/job/143948974707"
+    },
+    {
+      "name": "Simulazioni C6 · chromium",
+      "id": 143948974685,
+      "status": "completed",
+      "conclusion": "success",
+      "details_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038143/job/143948974685"
+    },
+    {
+      "name": "Simulazioni C1 · webkit",
+      "id": 143948974675,
+      "status": "completed",
+      "conclusion": "success",
+      "details_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038143/job/143948974675"
+    },
+    {
+      "name": "Simulazioni C4 · chromium",
+      "id": 143948974671,
+      "status": "completed",
+      "conclusion": "success",
+      "details_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038143/job/143948974671"
+    },
+    {
+      "name": "Simulazioni C3 · webkit",
+      "id": 143948974645,
+      "status": "completed",
+      "conclusion": "success",
+      "details_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038143/job/143948974645"
+    },
+    {
+      "name": "Simulazioni C5 · webkit",
+      "id": 143948974603,
+      "status": "completed",
+      "conclusion": "success",
+      "details_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038143/job/143948974603"
+    },
+    {
+      "name": "percorso (windows-2025, edge, msedge)",
+      "id": 143948974434,
+      "status": "completed",
+      "conclusion": "failure",
+      "details_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038244/job/143948974434"
+    },
+    {
+      "name": "collaudo",
+      "id": 143948974182,
+      "status": "completed",
+      "conclusion": "success",
+      "details_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038143/job/143948974182"
+    },
+    {
+      "name": "evidence",
+      "id": 143948973586,
+      "status": "completed",
+      "conclusion": "success",
+      "details_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47017038208/job/143948973586"
+    }
+  ]
+}

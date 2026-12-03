@@ -1,6 +1,10 @@
-# Ripresa del 3 dicembre 2026 · lancio CRIC e microcorsi
+# CRIC e microcorsi · stato del 3 dicembre 2026
 
-Le [PR #372](https://github.com/AndreaMarro/ardesia/pull/372) e [#373](https://github.com/AndreaMarro/ardesia/pull/373) sono integrate nel canone `ac3084e015fea78e346527952bf7ecad6b064c0a`. La [preview protetta](https://officina-di-fisica-2jmurm2cx-andreas-projects-6d4e9791.vercel.app) ha superato i percorsi dello studente sui tre motori, il controllo dei tredici fascicoli e il ritorno alla versione precedente. La demo pubblica di Fisica resta a `5d1dc8d`. I workflow GitHub del push finale hanno le proprie ricevute. [Dossier del 3 dicembre](evidence/launch-20261203/README.md) · [Decisioni per Andrea](evidence/launch-20261203/decisione-10-dicembre.md).
+Il ramo di prodotto `officina-di-fisica` è a [`ac3084e0`](https://github.com/AndreaMarro/ardesia/commit/ac3084e015fea78e346527952bf7ecad6b064c0a). La [#372](https://github.com/AndreaMarro/ardesia/pull/372) ha integrato il ritorno allo studio e la conferma dell’offerta. La [#373](https://github.com/AndreaMarro/ardesia/pull/373) ha integrato la consegna dei fascicoli, la stampa Linux e la navigazione da tastiera delle formule. I workflow prodotto e corpus hanno superato la verifica sul push canonico. I cinque profili HTTPS pubblici si sono fermati al controllo versione. Il dominio serve ancora la demo Fisica `5d1dc8dc` in modalità verifica. Per la prova completa della versione integrata, compreso il pacchetto avviato su macOS, leggere il [verbale del canone](evidence/launch-20261203/canone/README.md). Il [dossier](evidence/launch-20261203/README.md) conserva anche le prove precedenti distinte per commit.
+
+Per il 10 dicembre è pronta per la conferma una coorte C2 Fluidi da sei posti, quattro incontri e 39 € a persona. La scheda precisa calendario, inclusioni, contatto, annullamenti e gestione dei posti. [Decisioni per Andrea](evidence/launch-20261203/decisione-10-dicembre.md) · [Guida tutor](evidence/launch-20261203/guida-tutor-c2.md) · [Prossimi passi](../../docs/ops/NEXT-SESSION-PROMPT.md) · [Coordinamento #367](https://github.com/AndreaMarro/ardesia/issues/367)
+
+## Mandato e ricognizioni del 2 dicembre
 
 # START HERE — CRIC: continua dal canone di prodotto
 

@@ -1,6 +1,25 @@
-# Lancio del 10 dicembre · prove e decisioni del 3 dicembre
+# Lancio del 10 dicembre · stato verificato il 3 dicembre
 
-## Stato e provenienza
+## Canone, preview e dominio pubblico
+
+Il ramo di prodotto `officina-di-fisica` è a [`ac3084e0`](https://github.com/AndreaMarro/ardesia/commit/ac3084e015fea78e346527952bf7ecad6b064c0a). La [#372](https://github.com/AndreaMarro/ardesia/pull/372) ha integrato il ritorno allo studio e la conferma dell’offerta. La [#373](https://github.com/AndreaMarro/ardesia/pull/373) ha integrato la consegna dei fascicoli, la stampa Linux e la navigazione da tastiera delle formule. I workflow prodotto e corpus hanno superato la verifica sul push canonico. I cinque profili HTTPS pubblici si sono fermati al controllo versione. Il dominio serve ancora la demo Fisica `5d1dc8dc` in modalità verifica. Nella [preview protetta](https://officina-di-fisica-2jmurm2cx-andreas-projects-6d4e9791.vercel.app) la versione integrata ha superato i percorsi studente, la verifica dei tredici fascicoli e il ritorno alla versione precedente. [Prove sulla SHA di merge](canone/README.md) · [ZIP e verifica del comando di avvio](zip-canonico.json)
+
+| PR | Merge ordinario | Prima del merge | Dopo il merge | Ricevute |
+|---|---|---|---|---|
+| [#372](https://github.com/AndreaMarro/ardesia/pull/372) | [`6218d123`](https://github.com/AndreaMarro/ardesia/commit/6218d12380ab2e7c8df943f9b8f2f7b957780e7d) | 29 contesti Actions verdi | 14 successi e 5 fallimenti HTTPS | [PR](ci/pr-372-terminale.json) · [Merge](ci/merge-372.json) · [Push](ci/push-372-terminale.json) · [HTTPS](ci/https-push-372.json) |
+| [#373](https://github.com/AndreaMarro/ardesia/pull/373) | [`ac3084e0`](https://github.com/AndreaMarro/ardesia/commit/ac3084e015fea78e346527952bf7ecad6b064c0a) | 29 contesti Actions verdi | 14 successi e 5 fallimenti HTTPS | [PR](ci/pr-373-terminale.json) · [Merge](ci/merge-373.json) · [Push](ci/push-373-terminale.json) · [HTTPS](ci/https-push-373.json) |
+
+Prodotto e corpus della #373 hanno eseguito il merge virtuale `092df0f3`. Dopo il merge della #372, GitHub ha calcolato `533ef5f2`. Entrambi hanno lo stesso tree `2702d925c69fd6d660f48d46afa4b62b0b246245` del canone finale, poi rieseguito sul push reale. [Checkout registrati](ci/pr-373-terminale.json) · [SHA e genitori del merge](ci/merge-373.json)
+
+Il confronto Git tra il pubblico e il canone conta 551 commit. Nel registro del canone figurano 3312 quesiti revisionati e 246 attività esaminate. Il ramo scientifico `4e9a37eb` ne registra rispettivamente 4606 e 302. Il push finale ha eseguito 924 test scientifici e renderizzato 219 lotti di anteprime private. Le prove di coesistenza mantengono 991 record pubblicati, con zero nuove pubblicazioni e approvazione umana non eseguita. La rilettura raccoglie anche le PR effettivamente aperte. [Log del corpus](https://github.com/AndreaMarro/ardesia/actions/runs/47017038208/job/143948973586) · [Ref, impronte dei registri e lavoro concorrente](riferimenti-finali.json)
+
+I primi quattro rilievi del dossier originario riguardavano distanza tra scena e parametro sul telefono, leggibilità della tavola, etichetta dell’istante e orientamento nell’uso libero. Le modifiche della [#368](https://github.com/AndreaMarro/ardesia/pull/368) sono rieseguite sul canone in 26 controlli del banco. Il quinto riguardava il ritorno dal caso attraverso lezione e pratica. Oltre al contratto della [#366](https://github.com/AndreaMarro/ardesia/pull/366), il canone ha esercitato 4 scenari del contesto nativo e 10 del rientro dalla spiegazione. Restano distinti i limiti relativi a persone, dispositivi fisici e tecnologie assistive. [Cinque rilievi originari](../resource-learning-5a590742/README.md) · [Percorsi estratti dall’artefatto CI del merge](ci/percorsi-prodotto-373.json) · [Verifiche manuali mirate](tastiera/prima/README.md)
+
+CodeRabbit risulta SKIPPED nelle PR. Il primo tentativo WebKit C1 della #372 ha esaurito i 55 minuti durante l’installazione di sistema. Sul medesimo commit il nuovo job ha installato il browser ed eseguito il percorso didattico. La #373 aveva invece segnalato una regressione effettiva nella lettura guidata di C1-E018. Il nuovo commit ha superato la stessa asserzione. [Due tentativi WebKit](ci/pr-372-webkit-tentativi.json) · [Regressione C1 e confronto prima/dopo](candidata-finale-pr373/README.md)
+
+Per il 10 dicembre è pronta per la conferma una coorte C2 Fluidi da sei posti, quattro incontri e 39 € a persona. La scheda precisa calendario, inclusioni, contatto, annullamenti e gestione dei posti. La versione numerica corrente di C2-Q071 è utilizzabile nel corso. La variante numerica ampliata e quella a scelta multipla attendono una scelta editoriale. [Decisioni per Andrea](decisione-10-dicembre.md) · [Guida dei quattro incontri](guida-tutor-c2.md)
+
+## Prove precedenti sulla prima candidata
 
 La [PR #372](https://github.com/AndreaMarro/ardesia/pull/372) parte dal canone `officina-di-fisica@b8ec983` successivo a #370/#371. La candidata delle prove qui raccolte è `0f8c53f3310efbb95975b8bc97eaa945c3430ab6`. La demo pubblica di Fisica dichiara `5d1dc8dc7b601aef959d10d564c75462be74708d`, confermato dal deployment associato al dominio. I vecchi riferimenti a “prossimo intervento” rappresentano la situazione del 2 dicembre. Il ramo documentale conserva prove e proposte. La banca scientifica a `4e9a37e` conserva la propria storia di DRAFT. [Mandato e coordinamento](https://github.com/AndreaMarro/ardesia/issues/367) · [Confronto dei servizi](servizio.json)
 
