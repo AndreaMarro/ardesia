@@ -2,13 +2,14 @@
 
 These are user documents, not learning evidence or a publication authority. Every
 open rechecks the current publication and access rules; a share token never grants
-access to a protected resource. The first supported instrument is Poiseuille.
+access to a protected resource.
 """
 import hashlib
 import json
 import math
 import re
 import secrets
+from functools import lru_cache
 from pathlib import Path
 
 from server import store
@@ -23,6 +24,8 @@ from server.domain.identity import encode, need_user, safe_key
 SCHEMA_NAME = "cric.resource-case/1"
 ROOT = Path(__file__).resolve().parents[1]
 RESOURCE_ID = "LAB3D-04"
+BUOYANCY_ID = "SIM-C2-L004-03"
+WATER = {"id": "water", "density": 1000, "unit": "kg/m³"}
 VIEWS = ("orbit", "top", "side", "diagram")
 PARAMETERS = (
     {"key": "mode", "label": "Regolazione della pompa", "options": [["pressure", "Pressione fissata"], ["flow", "Portata fissata"]], "value": "pressure"},
@@ -45,6 +48,14 @@ SCHEMA = (
         created INTEGER NOT NULL, updated INTEGER NOT NULL, UNIQUE(user,request_id))""",
     "CREATE INDEX IF NOT EXISTS resource_cases_owner ON resource_case_documents(user,created)",
     "CREATE INDEX IF NOT EXISTS resource_collections_owner ON resource_collections(user,updated)",
+    """CREATE TABLE IF NOT EXISTS resource_collection_deliveries(
+        id TEXT PRIMARY KEY, owner TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+        recipient TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE, recipient_address TEXT NOT NULL,
+        collection_id TEXT NOT NULL REFERENCES resource_collections(id) ON DELETE CASCADE,
+        request_id TEXT NOT NULL, revision INTEGER NOT NULL, instruction TEXT NOT NULL,
+        case_ids TEXT NOT NULL, created INTEGER NOT NULL, revoked INTEGER,
+        UNIQUE(owner,request_id))""",
+    "CREATE INDEX IF NOT EXISTS resource_deliveries_recipient ON resource_collection_deliveries(recipient,created)",
 )
 
 
@@ -73,30 +84,49 @@ def _digest(value):
     return hashlib.sha256(encode(value).encode()).hexdigest()
 
 
-def _model():
+def _model(resource_id=RESOURCE_ID):
     # Changing model mathematics or its shared numeric helpers invalidates a saved
     # case explicitly. No historical case silently acquires a different model.
     paths = ("static/js/banchi/modelli/tubo.js", "static/js/banchi/misure.js")
+    model_id = "tubo"
+    if resource_id == BUOYANCY_ID:
+        model_id = "galleggiamento"
+        paths = ("static/js/banchi/voci/modelli/C2.js", "static/js/banchi/voci/esperimento.js",
+                 "static/js/banchi/misure.js", "multidiscipline/static/js/galleggiamento.js")
     signature = hashlib.sha256()
     for name in paths:
         signature.update(name.encode() + b"\0" + (ROOT / name).read_bytes() + b"\0")
-    return {"id": "tubo", "sha256": signature.hexdigest()}
+    return {"id": model_id, "sha256": signature.hexdigest()}
 
 
-def specification(db, user, resource_id):
-    require(resource_id == RESOURCE_ID, "Questo strumento non supporta ancora i casi salvati.", 404)
-    rows = store.published(db)
+def specification(db, user, resource_id, rows=None):
+    require(resource_id in (RESOURCE_ID, BUOYANCY_ID), "Questo strumento non supporta ancora i casi salvati.", 404)
+    if rows is None:
+        rows = store.published(db)
     resource = next((r for r in rows if r["id"] == resource_id), None)
-    require(resource and resource["kind"] == "bench" and resource.get("model") == "tubo",
+    buoyancy = resource_id == BUOYANCY_ID
+    require(resource and (resource["kind"] == "experiment" and resource.get("apparatus") == "galleggia"
+                          if buoyancy else resource["kind"] == "bench" and resource.get("model") == "tubo"),
             "Risorsa ritirata o non disponibile.", 404)
     require(store.can_read(db, user, rows, resource), "Accedi al percorso per aprire questo caso.", 403)
     ref = {"id": resource_id, "version": resource["version"], "sha256": _digest(resource)}
-    model = _model()
-    return {"schema": SCHEMA_NAME,
+    model = _model(resource_id)
+    parameters = PARAMETERS
+    if buoyancy:
+        control = resource["control"]
+        require(control["unit"] == "kg/m³" and control["min"] == 200 and control["max"] == 1000
+                and control["step"] == 50, "Il modello deve essere verificato per questa edizione.", 409)
+        parameters = (dict(control, key="x", value=800),
+                      {"key": "volume", "label": "Volume totale del blocco", "unit": "cm³",
+                       "min": 50, "max": 1000, "step": 50, "value": 450})
+    spec = {"schema": SCHEMA_NAME,
             "resource": dict(ref, title=resource["title"], course=resource["course"], skill=resource["skill"]),
-            "model": model, "parameters": list(PARAMETERS), "views": list(VIEWS),
+            "model": model, "parameters": list(parameters), "views": list(VIEWS),
             "initialCase": {"schema": SCHEMA_NAME, "resource": ref, "model": model,
-                            "parameters": {p["key"]: p["value"] for p in PARAMETERS}, "time": 0, "view": "orbit"}}
+                            "parameters": {p["key"]: p["value"] for p in parameters}, "time": 0, "view": "orbit"}}
+    if buoyancy:
+        spec["medium"] = dict(WATER)
+    return spec
 
 
 def _duration(p):
@@ -117,6 +147,7 @@ def validate(db, user, value, current_spec=None):
     require(value["schema"] == SCHEMA_NAME, "Versione del caso non supportata.", 409)
     _fields(value["resource"], ("id", "version", "sha256"))
     _fields(value["model"], ("id", "sha256"))
+    require(isinstance(value["resource"]["id"], str), "Identità della risorsa non valida.")
     require(type(value["resource"]["version"]) is int, "Edizione della risorsa non valida.")
     spec = current_spec or specification(db, user, value["resource"]["id"])
     expected = spec["initialCase"]
@@ -125,27 +156,31 @@ def validate(db, user, value, current_spec=None):
     require(value["model"] == expected["model"],
             "La versione del modello è cambiata. Questo caso richiede una verifica prima della riapertura.", 409)
     parameters = value["parameters"]
-    _fields(parameters, tuple(p["key"] for p in PARAMETERS))
-    for p in PARAMETERS:
+    _fields(parameters, tuple(p["key"] for p in spec["parameters"]))
+    for p in spec["parameters"]:
         v = parameters[p["key"]]
         if "options" in p:
             require(isinstance(v, str) and v in {option[0] for option in p["options"]}, "Regolazione della pompa non valida.")
         else:
             require(_finite(v) and p["min"] <= v <= p["max"], "Parametro fuori intervallo: " + p["key"] + ".")
+            if spec["resource"]["id"] == BUOYANCY_ID:
+                require(v % p["step"] == 0, "Valore non rappresentabile dal controllo: " + p["key"] + ".")
             increment = (v - p["min"]) / p["step"]
             require(abs(increment - round(increment)) <= 1e-7,
                     "Il caso richiede un valore rappresentabile dal controllo: " + p["key"] + ".")
-    require(_finite(value["time"]) and 0 <= value["time"] <= _duration(parameters) + 1e-10,
-            "Istante fuori dall’intervallo del modello.")
-    require(isinstance(value["view"], str) and value["view"] in VIEWS, "Vista non supportata.")
+    valid_time = (_finite(value["time"]) and
+                  (value["time"] == 0 if spec["resource"]["id"] == BUOYANCY_ID
+                   else 0 <= value["time"] <= _duration(parameters) + 1e-10))
+    require(valid_time, "Istante fuori dall’intervallo del modello.")
+    require(isinstance(value["view"], str) and value["view"] in spec["views"], "Vista non supportata.")
     # Reconstruct the public contract rather than retaining untrusted extra state.
     return {"case": {"schema": SCHEMA_NAME, "resource": dict(expected["resource"]), "model": dict(expected["model"]),
                      "parameters": dict(parameters), "time": value["time"], "view": value["view"]},
             "resource": spec["resource"]}
 
 
-def installed(db):
-    return bool(db.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='resource_case_documents'").fetchone())
+def installed(db, table="resource_case_documents"):
+    return bool(db.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name=?", (table,)).fetchone())
 
 
 def prepare(db):
@@ -166,13 +201,16 @@ def _owned_case(db, user, case_id):
     return row
 
 
-def _snapshot(db, user):
-    # A list or collection checks the resource once in this database transaction,
-    # not once per saved case. Never cache authorization across requests or users.
-    try:
-        return specification(db, user, RESOURCE_ID), None
-    except Problem as exc:
-        return None, exc
+def _snapshot(db, user, rows=None):
+    # Resolve each resource once per account and database transaction.
+    @lru_cache(maxsize=2)
+    def lookup(resource_id):
+        nonlocal rows
+        if rows is None:
+            rows = store.published(db)
+        return specification(db, user, resource_id, rows)
+
+    return lookup
 
 
 def _case_document(db, user, row, shared=False, snapshot=None):
@@ -180,10 +218,9 @@ def _case_document(db, user, row, shared=False, snapshot=None):
     if not shared:
         result["note"] = row["note"]
     try:
-        spec, problem = snapshot or _snapshot(db, user)
-        if problem:
-            raise problem
-        result.update(validate(db, user, json.loads(row["payload"]), spec), available=True)
+        payload = json.loads(row["payload"])
+        spec = snapshot(payload["resource"]["id"]) if snapshot else None
+        result.update(validate(db, user, payload, spec), available=True)
     except Problem as exc:
         result.update(available=False, case=None, reason=str(exc))
     return result
@@ -285,6 +322,99 @@ def share_collection(db, user, collection_id, data):
     return _collection_document(db, user, _owned_collection(db, user, collection_id))
 
 
+def _receipt(row, sender=False):
+    receipt = {"id": row["id"], "revision": row["revision"], "instruction": row["instruction"],
+               "created": row["created"], "revoked": row["revoked"] is not None}
+    if sender:
+        receipt.update(collectionId=row["collection_id"], recipient=row["recipient_address"])
+    return receipt
+
+
+def _delivery_cases(db, user, owner, case_ids, snapshot):
+    entries = []
+    for case_id in case_ids:
+        row = _owned_case(db, {"id": owner}, case_id)
+        payload = json.loads(row["payload"])
+        checked = validate(db, user, payload, snapshot(payload["resource"]["id"]))
+        # Only the published resource label and the verified case cross accounts.
+        entries.append({"id": row["id"], "available": True, **checked})
+    return entries
+
+
+def deliver(db, user, collection_id, data):
+    _fields(data, ("requestId", "revision", "recipient", "instruction"))
+    key = _key(data["requestId"])
+    revision = data["revision"]
+    require(type(revision) is int and revision >= 1, "Revisione non valida.")
+    address = _text(data["recipient"], "Indirizzo del destinatario", 254).lower()
+    instruction = _text(data["instruction"], "Istruzione", 2000)
+    collection = _owned_collection(db, user, collection_id)
+    prepare(db)
+    old = db.execute("SELECT * FROM resource_collection_deliveries WHERE owner=? AND request_id=?",
+                     (user["id"], key)).fetchone()
+    if old:
+        require((old["collection_id"], old["revision"], old["recipient_address"], old["instruction"])
+                == (collection_id, revision, address, instruction),
+                "La richiesta è già associata a una consegna diversa.", 409)
+        return _receipt(old, sender=True)
+    require(collection["revision"] == revision, "La raccolta è cambiata. Riaprila prima di consegnarla.", 409)
+    ids = json.loads(collection["case_ids"])
+    require(ids, "Aggiungi almeno un caso prima di consegnare la raccolta.")
+    recipient = db.execute("SELECT id,role FROM users WHERE email=?", (address,)).fetchone()
+    require(recipient, "Il destinatario non può aprire questa raccolta.", 403)
+    catalog = store.published(db)
+    _delivery_cases(db, user, user["id"], ids, _snapshot(db, user, catalog))
+    try:
+        _delivery_cases(db, recipient, user["id"], ids, _snapshot(db, recipient, catalog))
+    except Problem as exc:
+        if exc.status == 403:
+            raise Problem("Il destinatario non può aprire questa raccolta.", 403) from exc
+        raise
+    delivery_id = "rdel-" + secrets.token_hex(16)
+    db.execute("""INSERT INTO resource_collection_deliveries
+        (id,owner,recipient,recipient_address,collection_id,request_id,revision,instruction,case_ids,created)
+        VALUES(?,?,?,?,?,?,?,?,?,?)""",
+        (delivery_id, user["id"], recipient["id"], address, collection_id, key, revision,
+         instruction, collection["case_ids"], store.NOW()))
+    row = db.execute("SELECT * FROM resource_collection_deliveries WHERE id=?", (delivery_id,)).fetchone()
+    return _receipt(row, sender=True)
+
+
+def deliveries(db, user):
+    if not installed(db, "resource_collection_deliveries"):
+        return {"received": [], "sent": []}
+    sent = db.execute("SELECT * FROM resource_collection_deliveries WHERE owner=? ORDER BY created DESC,rowid DESC", (user["id"],))
+    inbox = db.execute("""SELECT * FROM resource_collection_deliveries WHERE recipient=? AND revoked IS NULL
+                          ORDER BY created DESC,rowid DESC""", (user["id"],))
+    snapshot = _snapshot(db, user)
+    received = []
+    for row in inbox:
+        try:
+            _delivery_cases(db, user, row["owner"], json.loads(row["case_ids"]), snapshot)
+        except Problem:
+            continue
+        received.append(_receipt(row))
+    return {"received": received, "sent": [_receipt(r, sender=True) for r in sent]}
+
+
+def open_delivery(db, user, delivery_id):
+    row = db.execute("""SELECT * FROM resource_collection_deliveries
+                        WHERE id=? AND recipient=? AND revoked IS NULL""", (delivery_id, user["id"])).fetchone() if installed(db, "resource_collection_deliveries") else None
+    require(row, "Consegna non disponibile.", 404)
+    entries = _delivery_cases(db, user, row["owner"], json.loads(row["case_ids"]), _snapshot(db, user))
+    return dict(_receipt(row), cases=entries)
+
+
+def revoke_delivery(db, user, delivery_id, data):
+    _fields(data, ())
+    row = db.execute("SELECT * FROM resource_collection_deliveries WHERE id=? AND owner=?",
+                     (delivery_id, user["id"])).fetchone() if installed(db, "resource_collection_deliveries") else None
+    require(row, "Consegna non disponibile.", 404)
+    if row["revoked"] is None:
+        db.execute("UPDATE resource_collection_deliveries SET revoked=? WHERE id=?", (store.NOW(), delivery_id))
+    return dict(_receipt(row, sender=True), revoked=True)
+
+
 def route(db, user, parts, data, post):
     if not post and len(parts) == 2 and parts[0] == "spec":
         return specification(db, user, parts[1])
@@ -318,4 +448,12 @@ def route(db, user, parts, data, post):
                 else _collection_document(db, user, _owned_collection(db, user, parts[1])))
     if post and len(parts) == 3 and parts[0] == "collections" and parts[2] == "share":
         return share_collection(db, user, parts[1], data)
+    if post and len(parts) == 3 and parts[0] == "collections" and parts[2] == "deliver":
+        return deliver(db, user, parts[1], data)
+    if not post and parts == ["deliveries"]:
+        return deliveries(db, user)
+    if not post and len(parts) == 2 and parts[0] == "deliveries":
+        return open_delivery(db, user, parts[1])
+    if post and len(parts) == 3 and parts[0] == "deliveries" and parts[2] == "revoke":
+        return revoke_delivery(db, user, parts[1], data)
     raise Problem("Fonzione non disponibile.", 404)

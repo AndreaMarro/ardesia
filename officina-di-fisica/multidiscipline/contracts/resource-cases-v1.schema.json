@@ -12,7 +12,10 @@
           "type": "object",
           "properties": {
             "id": {
-              "const": "LAB3D-04"
+              "enum": [
+                "LAB3D-04",
+                "SIM-C2-L004-03"
+              ]
             },
             "version": {
               "type": "integer",
@@ -34,7 +37,10 @@
           "type": "object",
           "properties": {
             "id": {
-              "const": "tubo"
+              "enum": [
+                "tubo",
+                "galleggiamento"
+              ]
             },
             "sha256": {
               "type": "string",
@@ -48,61 +54,7 @@
           "additionalProperties": false
         },
         "parameters": {
-          "type": "object",
-          "properties": {
-            "mode": {
-              "enum": [
-                "pressure",
-                "flow"
-              ]
-            },
-            "r": {
-              "type": "number",
-              "minimum": 0.5,
-              "maximum": 4,
-              "description": "Il runtime v1 richiede incrementi di 0.1 a partire dal minimo; tolleranza di roundoff 1e-7 nell’indice dell’incremento. È un limite dei controlli, non della legge fisica."
-            },
-            "probe": {
-              "type": "number",
-              "minimum": 0,
-              "maximum": 1,
-              "description": "Il runtime v1 richiede incrementi di 0.05 a partire dal minimo; tolleranza di roundoff 1e-7 nell’indice dell’incremento. È un limite dei controlli, non della legge fisica."
-            },
-            "mu": {
-              "type": "number",
-              "minimum": 1,
-              "maximum": 12,
-              "description": "Il runtime v1 richiede incrementi di 0.5 a partire dal minimo; tolleranza di roundoff 1e-7 nell’indice dell’incremento. È un limite dei controlli, non della legge fisica."
-            },
-            "length": {
-              "type": "number",
-              "minimum": 5,
-              "maximum": 50,
-              "description": "Il runtime v1 richiede incrementi di 1 a partire dal minimo; tolleranza di roundoff 1e-7 nell’indice dell’incremento. È un limite dei controlli, non della legge fisica."
-            },
-            "dp": {
-              "type": "number",
-              "minimum": 5,
-              "maximum": 500,
-              "description": "Il runtime v1 richiede incrementi di 5 a partire dal minimo; tolleranza di roundoff 1e-7 nell’indice dell’incremento. È un limite dei controlli, non della legge fisica."
-            },
-            "flow": {
-              "type": "number",
-              "minimum": 0.1,
-              "maximum": 12,
-              "description": "Il runtime v1 richiede incrementi di 0.1 a partire dal minimo; tolleranza di roundoff 1e-7 nell’indice dell’incremento. È un limite dei controlli, non della legge fisica."
-            }
-          },
-          "required": [
-            "mode",
-            "r",
-            "probe",
-            "mu",
-            "length",
-            "dp",
-            "flow"
-          ],
-          "additionalProperties": false
+          "type": "object"
         },
         "time": {
           "type": "number",
@@ -125,13 +77,62 @@
         "time",
         "view"
       ],
-      "additionalProperties": false
+      "additionalProperties": false,
+      "if": {
+        "type": "object",
+        "properties": {
+          "resource": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "const": "SIM-C2-L004-03"
+              }
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "model": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "const": "galleggiamento"
+              }
+            }
+          },
+          "parameters": {
+            "$ref": "#/$defs/buoyancyParameters"
+          },
+          "time": {
+            "const": 0
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "model": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "const": "tubo"
+              }
+            }
+          },
+          "parameters": {
+            "$ref": "#/$defs/poiseuilleParameters"
+          }
+        }
+      }
     },
     "resource": {
       "type": "object",
       "properties": {
         "id": {
-          "const": "LAB3D-04"
+          "enum": [
+            "LAB3D-04",
+            "SIM-C2-L004-03"
+          ]
         },
         "version": {
           "type": "integer",
@@ -467,7 +468,10 @@
           "type": "object",
           "properties": {
             "id": {
-              "const": "tubo"
+              "enum": [
+                "tubo",
+                "galleggiamento"
+              ]
             },
             "sha256": {
               "type": "string",
@@ -484,9 +488,7 @@
           "type": "array",
           "items": {
             "type": "object"
-          },
-          "minItems": 7,
-          "maxItems": 7
+          }
         },
         "views": {
           "type": "array",
@@ -501,6 +503,26 @@
         },
         "initialCase": {
           "$ref": "#/$defs/case"
+        },
+        "medium": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "const": "water"
+            },
+            "density": {
+              "const": 1000
+            },
+            "unit": {
+              "const": "kg/m³"
+            }
+          },
+          "required": [
+            "id",
+            "density",
+            "unit"
+          ],
+          "additionalProperties": false
         }
       },
       "required": [
@@ -511,7 +533,360 @@
         "views",
         "initialCase"
       ],
+      "additionalProperties": false,
+      "if": {
+        "type": "object",
+        "properties": {
+          "resource": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "const": "SIM-C2-L004-03"
+              }
+            }
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "medium"
+        ],
+        "properties": {
+          "model": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "const": "galleggiamento"
+              }
+            }
+          },
+          "parameters": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "initialCase": {
+            "type": "object",
+            "properties": {
+              "resource": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "const": "SIM-C2-L004-03"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "medium": false,
+          "model": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "const": "tubo"
+              }
+            }
+          },
+          "parameters": {
+            "type": "array",
+            "minItems": 7,
+            "maxItems": 7
+          },
+          "initialCase": {
+            "type": "object",
+            "properties": {
+              "resource": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "const": "LAB3D-04"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "poiseuilleParameters": {
+      "type": "object",
+      "properties": {
+        "mode": {
+          "enum": [
+            "pressure",
+            "flow"
+          ]
+        },
+        "r": {
+          "type": "number",
+          "minimum": 0.5,
+          "maximum": 4,
+          "description": "Il runtime v1 richiede incrementi di 0.1 a partire dal minimo; tolleranza di roundoff 1e-7 nell’indice dell’incremento. È un limite dei controlli, non della legge fisica."
+        },
+        "probe": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1,
+          "description": "Il runtime v1 richiede incrementi di 0.05 a partire dal minimo; tolleranza di roundoff 1e-7 nell’indice dell’incremento. È un limite dei controlli, non della legge fisica."
+        },
+        "mu": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 12,
+          "description": "Il runtime v1 richiede incrementi di 0.5 a partire dal minimo; tolleranza di roundoff 1e-7 nell’indice dell’incremento. È un limite dei controlli, non della legge fisica."
+        },
+        "length": {
+          "type": "number",
+          "minimum": 5,
+          "maximum": 50,
+          "description": "Il runtime v1 richiede incrementi di 1 a partire dal minimo; tolleranza di roundoff 1e-7 nell’indice dell’incremento. È un limite dei controlli, non della legge fisica."
+        },
+        "dp": {
+          "type": "number",
+          "minimum": 5,
+          "maximum": 500,
+          "description": "Il runtime v1 richiede incrementi di 5 a partire dal minimo; tolleranza di roundoff 1e-7 nell’indice dell’incremento. È un limite dei controlli, non della legge fisica."
+        },
+        "flow": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 12,
+          "description": "Il runtime v1 richiede incrementi di 0.1 a partire dal minimo; tolleranza di roundoff 1e-7 nell’indice dell’incremento. È un limite dei controlli, non della legge fisica."
+        }
+      },
+      "required": [
+        "mode",
+        "r",
+        "probe",
+        "mu",
+        "length",
+        "dp",
+        "flow"
+      ],
       "additionalProperties": false
+    },
+    "buoyancyParameters": {
+      "type": "object",
+      "properties": {
+        "x": {
+          "type": "integer",
+          "minimum": 200,
+          "maximum": 1000,
+          "multipleOf": 50
+        },
+        "volume": {
+          "type": "integer",
+          "minimum": 50,
+          "maximum": 1000,
+          "multipleOf": 50
+        }
+      },
+      "required": [
+        "x",
+        "volume"
+      ],
+      "additionalProperties": false
+    },
+    "deliveryRequest": {
+      "type": "object",
+      "properties": {
+        "requestId": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,95}$"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "recipient": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 254
+        },
+        "instruction": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2000
+        }
+      },
+      "required": [
+        "requestId",
+        "revision",
+        "recipient",
+        "instruction"
+      ],
+      "additionalProperties": false
+    },
+    "deliverySummary": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^rdel-[a-f0-9]{32}$"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "instruction": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2000
+        },
+        "created": {
+          "type": "integer"
+        },
+        "revoked": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "id",
+        "revision",
+        "instruction",
+        "created",
+        "revoked"
+      ],
+      "additionalProperties": false
+    },
+    "deliveryReceipt": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^rdel-[a-f0-9]{32}$"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "instruction": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2000
+        },
+        "created": {
+          "type": "integer"
+        },
+        "revoked": {
+          "type": "boolean"
+        },
+        "collectionId": {
+          "type": "string",
+          "pattern": "^rcol-[a-f0-9]{32}$"
+        },
+        "recipient": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 254
+        }
+      },
+      "required": [
+        "id",
+        "revision",
+        "instruction",
+        "created",
+        "revoked",
+        "collectionId",
+        "recipient"
+      ],
+      "additionalProperties": false
+    },
+    "deliveredCase": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^rcase-[a-f0-9]{32}$"
+        },
+        "available": {
+          "const": true
+        },
+        "case": {
+          "$ref": "#/$defs/case"
+        },
+        "resource": {
+          "$ref": "#/$defs/resource"
+        }
+      },
+      "required": [
+        "id",
+        "available",
+        "case",
+        "resource"
+      ],
+      "additionalProperties": false
+    },
+    "delivery": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^rdel-[a-f0-9]{32}$"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "instruction": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2000
+        },
+        "created": {
+          "type": "integer"
+        },
+        "revoked": {
+          "const": false
+        },
+        "cases": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 24,
+          "items": {
+            "$ref": "#/$defs/deliveredCase"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "revision",
+        "instruction",
+        "created",
+        "revoked",
+        "cases"
+      ],
+      "additionalProperties": false
+    },
+    "deliveries": {
+      "type": "object",
+      "properties": {
+        "received": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/deliverySummary"
+          }
+        },
+        "sent": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/deliveryReceipt"
+          }
+        }
+      },
+      "required": [
+        "received",
+        "sent"
+      ],
+      "additionalProperties": false
+    },
+    "revokeDelivery": {
+      "type": "object",
+      "maxProperties": 0
     }
   }
 }

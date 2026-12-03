@@ -1,5 +1,6 @@
 """Resource reuse: exact reopen, account boundaries, revocation and legacy data."""
 import copy
+import hashlib
 import json
 import sqlite3
 import subprocess
@@ -55,6 +56,150 @@ class ResourceCases(unittest.TestCase):
         with store.connect() as db:
             return {table: [tuple(r) for r in db.execute("SELECT * FROM " + table + " ORDER BY 1,2")]
                     for table in ("heads", "versions", "reads", "attempts", "lab_events", "sessions")}
+
+    def buoyancy_collection(self):
+        case = self.call(["spec", cases.BUOYANCY_ID], user=self.alice)["initialCase"]
+        case["view"] = "diagram"
+        saved = []
+        for density in (900, 800):
+            case["parameters"]["x"] = density
+            saved.append(self.call(["cases"], {"requestId": "density-" + str(density),
+                        "case": case, "title": "Titolo privato " + str(density),
+                        "note": "Osservazione personale del tutor"}, self.alice))
+        return self.collection(saved, title="Preparazione privata", note="Nota privata della raccolta")
+
+    def assignment(self, **overrides):
+        return {"requestId": "lesson-450", "revision": 1, "recipient": "resource-bob@example.test",
+                "instruction": "Confronta il volume che emerge nei due casi.", **overrides}
+
+    def test_buoyancy_spec_fingerprint_controls_and_native_volume_readings(self):
+        spec = self.call(["spec", cases.BUOYANCY_ID], user=self.alice, readonly=True)
+        self.assertEqual(spec["medium"], {"id": "water", "density": 1000, "unit": "kg/m³"})
+        self.assertEqual(spec["initialCase"]["parameters"], {"x": 800, "volume": 450})
+        self.assertEqual([parameter["unit"] for parameter in spec["parameters"]], ["kg/m³", "cm³"])
+        h = hashlib.sha256()
+        for name in ("static/js/banchi/voci/modelli/C2.js", "static/js/banchi/voci/esperimento.js",
+                     "static/js/banchi/misure.js", "multidiscipline/static/js/galleggiamento.js"):
+            h.update(name.encode() + b"\0" + (cases.ROOT / name).read_bytes() + b"\0")
+        self.assertEqual(spec["model"], {"id": "galleggiamento", "sha256": h.hexdigest()})
+        source = """
+          import { readFile } from 'node:fs/promises';
+          import { pathToFileURL } from 'node:url';
+          import { resolve } from 'node:path';
+          import assert from 'node:assert/strict';
+          import { experiments } from './static/js/banchi/voci/modelli/C2.js';
+          const native = experiments['SIM-C2-L004-03'];
+          const file = await readFile('multidiscipline/static/js/galleggiamento.js','utf8');
+          const module = file.replace("'/js/banchi/misure.js'", JSON.stringify(pathToFileURL(resolve('static/js/banchi/misure.js')).href));
+          const { withBlockVolume } = await import('data:text/javascript;base64,'+Buffer.from(module).toString('base64'));
+          const full = withBlockVolume({params:[],readings:()=>[]});
+          for (const [density,immersed,emerged] of [[200,90,360],[800,360,90],[900,405,45],[1000,450,0]]) {
+            const rows=full.readings({x:density,volume:450},{x:density,y:native.measure(density)},0);
+            assert.deepEqual(rows.slice(-3), [['Volume immerso',immersed,'cm³'],['Volume emerso',emerged,'cm³'],['Densità dell’acqua',1000,'kg/m³']]);
+            assert.equal(immersed+emerged,450);
+          }
+          for (let volume=50;volume<=1000;volume+=50) {
+            let previous=0;
+            for(let x=200;x<=1000;x+=50) {
+              const rows=full.readings({x,volume},{x,y:native.measure(x)},0);
+              const immersed=rows[0][1], emerged=rows[1][1];
+              assert.ok(Number.isFinite(immersed) && immersed>=previous && emerged>=0);
+              assert.equal(immersed+emerged,volume);
+              previous=immersed;
+            }
+          }
+        """
+        subprocess.run(["node", "--input-type=module", "-e", source], cwd=cases.ROOT, check=True, capture_output=True)
+        for view in spec["views"]:
+            value = dict(spec["initialCase"], view=view)
+            self.assertEqual(self.call(["validate"], {"case": value}, self.alice)["case"], value)
+        for key, bad in [("x", True), ("x", 1050), ("x", 899), ("x", 900+1e-10),
+                         ("volume", 0), ("volume", 51), ("volume", float("nan")), ("volume", float("inf"))]:
+            value = copy.deepcopy(spec["initialCase"])
+            value["parameters"][key] = bad
+            with self.subTest(key=key, bad=bad), self.assertRaises(Problem):
+                self.call(["validate"], {"case": value}, self.alice)
+        for addition in ({"time": .00000000001}, {"time": False}, {"view": "unavailable"},
+                         {"parameters": {"x": 900, "volume": 450, "water": 1050}}):
+            with self.subTest(addition=addition), self.assertRaises(Problem):
+                self.call(["validate"], {"case": dict(spec["initialCase"], **addition)}, self.alice)
+
+    def test_named_delivery_duplicate_retry_snapshot_and_privacy(self):
+        before = self.legacy()
+        collection = self.buoyancy_collection()
+        self.assertFalse(collection["shared"])
+        self.assertEqual(self.call(["deliveries"], user=self.bob, readonly=True), {"received": [], "sent": []})
+        send = ["collections", collection["id"], "deliver"]
+        cmd = self.assignment()
+        with ThreadPoolExecutor(5) as pool:
+            results = list(pool.map(lambda _: self.call(send, cmd, self.alice), range(5)))
+        self.assertEqual(len({encode(r) for r in results}), 1)
+        receipt = results[0]
+        self.assertRegex(receipt["id"], "^rdel-[a-f0-9]{32}$")
+        with self.assertRaises(Problem) as failure:
+            self.call(send, self.assignment(instruction="Comando diverso"), self.alice)
+        self.assertEqual(failure.exception.status, 409)
+        self.call(["collections", collection["id"]], {"revision": 1, "caseIds": [], "title": "Altra preparazione"}, self.alice)
+        store.initialize()
+        self.assertEqual(self.call(send, cmd, self.alice), receipt)
+        self.assertEqual(self.call(["deliveries"], user=self.alice)["sent"], [receipt])
+        inbox = self.call(["deliveries"], user=self.bob)["received"]
+        self.assertEqual([i["id"] for i in inbox], [receipt["id"]])
+        view = self.call(["deliveries", receipt["id"]], user=self.bob, readonly=True)
+        self.assertEqual(view["instruction"], cmd["instruction"])
+        self.assertEqual([(i["case"]["parameters"], i["case"]["view"]) for i in view["cases"]],
+                         [({"volume": 450, "x": 900}, "diagram"), ({"volume": 450, "x": 800}, "diagram")])
+        self.assertTrue(all(set(i) == {"id", "available", "case", "resource"} for i in view["cases"]))
+        for private in (collection["title"], collection["note"], "Titolo privato", "Osservazione personale", cmd["recipient"]):
+            self.assertNotIn(private, encode([inbox, view]))
+        for user, code in ((None, 401), (self.alice, 404)):
+            with self.assertRaises(Problem) as denied:
+                self.call(["deliveries", receipt["id"]], user=user)
+            self.assertEqual(denied.exception.status, code)
+        with self.assertRaises(Problem):
+            self.call(["deliveries", receipt["id"], "revoke"], {}, self.bob)
+        first = self.call(["deliveries", receipt["id"], "revoke"], {}, self.alice)
+        self.assertTrue(first["revoked"])
+        self.assertEqual(self.call(["deliveries", receipt["id"], "revoke"], {}, self.alice), first)
+        self.assertEqual(self.call(send, cmd, self.alice), first)
+        with self.assertRaises(Problem) as revoked:
+            self.call(["deliveries", receipt["id"]], user=self.bob)
+        self.assertEqual(revoked.exception.status, 404)
+        self.assertFalse(self.call(["deliveries"], user=self.bob)["received"])
+        self.assertEqual(before, self.legacy())
+
+    def test_named_delivery_rechecks_each_course_and_publication(self):
+        with store.connect() as db:
+            db.execute("UPDATE settings SET value=? WHERE key='commerce'", (encode(dict(store.config(db), mode="reale")),))
+            db.execute("INSERT INTO access VALUES(?, 'C2', 'reale')", (self.alice["id"],))
+        collection = self.buoyancy_collection()
+        send = ["collections", collection["id"], "deliver"]
+        for address in ("resource-bob@example.test", "nobody@example.test"):
+            with self.assertRaises(Problem) as denied:
+                self.call(send, self.assignment(recipient=address), self.alice)
+            self.assertEqual((denied.exception.status, str(denied.exception)), (403, "Il destinatario non può aprire questa raccolta."))
+        with store.connect() as db:
+            db.execute("INSERT INTO access VALUES(?, 'C6', 'reale')", (self.bob["id"],))
+        receipt = self.call(send, self.assignment(), self.alice)
+        self.assertTrue(self.call(["deliveries", receipt["id"]], user=self.bob)["cases"])
+        with store.connect() as db:
+            db.execute("DELETE FROM access WHERE user=?", (self.bob["id"],))
+        with self.assertRaises(Problem) as denied:
+            self.call(["deliveries", receipt["id"]], user=self.bob)
+        self.assertEqual(denied.exception.status, 403)
+        self.assertFalse(self.call(["deliveries"], user=self.bob)["received"])
+        with store.connect() as db:
+            db.execute("INSERT INTO access VALUES(?, 'C2', 'reale')", (self.bob["id"],))
+            record = store.record(db, cases.BUOYANCY_ID)
+            next_version = record["version"] + 1
+            update = dict(record, version=next_version)
+            db.execute("INSERT INTO versions VALUES(?,?,?,?,?)", (record["id"], next_version, encode(update), "test", 15))
+            db.execute("UPDATE heads SET live=? WHERE id=?", (next_version, record["id"]))
+        with self.assertRaises(Problem) as changed:
+            self.call(["deliveries", receipt["id"]], user=self.bob)
+        self.assertEqual(changed.exception.status, 409)
+        self.assertEqual(self.call(send, self.assignment(), self.alice), receipt)
+        self.assertEqual(self.call(["deliveries"], user=self.bob)["received"], [])
 
     def test_public_spec_readonly_validation_and_no_evidence_from_exploration(self):
         initial = self.legacy()
@@ -261,6 +406,15 @@ class ResourceCases(unittest.TestCase):
             "collection": self.call(["shared", shared["shareToken"]]),
             "notebook": self.call(["me"], user=self.alice),
         }
+        buoyancy = self.call(["spec", cases.BUOYANCY_ID], user=self.alice)
+        floating = self.call(["cases"], {"requestId": "floating", "title": "Solo per il tutor", "case": buoyancy["initialCase"]}, self.alice)
+        mixed = self.collection([saved, floating], requestId="mixed")
+        delivery = self.call(["collections", mixed["id"], "deliver"], self.assignment(), self.alice)
+        opened = self.call(["deliveries", delivery["id"]], user=self.bob)
+        self.assertEqual([x["resource"]["id"] for x in opened["cases"]], [cases.RESOURCE_ID, cases.BUOYANCY_ID])
+        examples.update(deliverySummary=self.call(["deliveries"], user=self.bob)["received"][0],
+                        deliveryRequest=self.assignment(), deliveryReceipt=delivery, delivery=opened,
+                        deliveries=self.call(["deliveries"], user=self.bob), deliveredCase=opened["cases"][1])
         source = """
           import Ajv from 'ajv/dist/2020.js';
           import {readFileSync} from 'node:fs';
@@ -270,8 +424,15 @@ class ResourceCases(unittest.TestCase):
             const valid=ajv.getSchema('cases#/$defs/'+name);
             if(!valid(value)) throw Error(name+': '+JSON.stringify(valid.errors));
           }
+          const buoyancy=JSON.parse(process.argv[2]);
+          const spec=ajv.getSchema('cases#/$defs/specification'), sample=ajv.getSchema('cases#/$defs/case');
+          if(!spec(buoyancy) || !sample(buoyancy.initialCase)) throw Error('Wire del galleggiamento non valido.');
+          if(spec({...buoyancy, medium:{...buoyancy.medium,density:850}})) throw Error('Mezzo incoerente.');
+          if(sample({...buoyancy.initialCase, model:{...buoyancy.model,id:'tubo'}})) throw Error('Modello incoerente.');
+          const delivered=JSON.parse(process.argv[1]).delivery, check=ajv.getSchema('cases#/$defs/delivery');
+          if(check({...delivered,cases:[{...delivered.cases[0],title:'titolo del tutor'}]})) throw Error('Titolo privato nel wire.');
         """
-        subprocess.run(["node", "--input-type=module", "-e", source, json.dumps(examples)],
+        subprocess.run(["node", "--input-type=module", "-e", source, json.dumps(examples), json.dumps(buoyancy)],
                        cwd=cases.ROOT, check=True, capture_output=True, text=True)
 
     def test_http_uses_existing_origin_session_and_bounded_transport(self):
@@ -294,7 +455,11 @@ class ResourceCases(unittest.TestCase):
             self.assertIn("case", json.loads(schema)["$defs"])
             status, openapi = fetch("/api/v1/openapi.json")
             self.assertEqual(status, 200)
-            self.assertIn("/v1/resource-cases/shared/{token}", json.loads(openapi)["paths"])
+            paths = json.loads(openapi)["paths"]
+            self.assertIn("/v1/resource-cases/shared/{token}", paths)
+            for path, verb in (("collections/{collection}/deliver", "post"), ("deliveries", "get"),
+                               ("deliveries/{delivery}", "get"), ("deliveries/{delivery}/revoke", "post")):
+                self.assertEqual(paths["/v1/resource-cases/" + path][verb]["security"], [{"session": []}])
             self.assertEqual(fetch("/api/v1/resource-cases/me")[0], 401)
             body = json.dumps({"case": self.case}).encode()
             headers = {"Content-Type": "application/json", "X-Astra-Request": "1"}
