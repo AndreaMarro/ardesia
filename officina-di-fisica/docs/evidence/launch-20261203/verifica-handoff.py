@@ -288,6 +288,16 @@ def verify_didactics(directory):
                   and integrated["identitaDiario"] == book["identitaDistinte"] == 16
                   and integrated["schermateSigillate"] == sum(x["schermateQuesitoVisitate"] for x in book["confini"]["treSimulazioni"]) == 93
                   and len(volume["carta"]) == 6, "Percorso rieseguito sul prodotto integrato incompleto")
+            gate = evidence("regia/controlli-pr.json").get("controlloDelRitmo")
+            if gate:
+                replay = json.loads(archive.read(gate["percorsoNelPacchetto"]))
+                groups = {"C2-E007": [[1, 2, 3], [4, 5]], "C3-E003": [[1, 2], [3, 4]]}
+                readings = [row for row in replay["lettore"] if row["id"] in groups]
+                check(replay["prodotto"] == integrated["product"] and len(readings) == 4 and len(replay["carta"]) == 6
+                      and {(row["id"], row["browser"]) for row in readings} == {(i, b) for i in groups for b in ("WebKit", "Chromium")}
+                      and all(row["progressione"]["gruppiDaTastiera"] == groups[row["id"]] and
+                              row["progressione"]["confermeCore"] == [{"pace": "steps", "http": 200}, {"pace": "continuous", "http": 200}]
+                              for row in readings), "Conferme del ritmo del lettore personale su due browser")
             for shot in bench["screenshots"]:
                 if shot["file"] in ("banco-800.png", "banco-900.png"):
                     check(hashes["banco/" + shot["file"]] == shot["sha256"], "Cattura sul nuovo canone non corrispondente")

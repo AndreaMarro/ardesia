@@ -63,21 +63,43 @@ print(stamp)`,[id,String(v),target]).trim();
   assert.equal(wordsOutside.length,0,'Parole esterne ai margini fisici');
   return {id,revisione:v,provenienza:'server.printing.generate, snapshot privato di corso e record letto in sola lettura dal database; nessuna richiesta di pubblicazione',file:path.basename(target),improntaRenderer:result,pagine:body.length,formato:info.match(/^Page size:\s+(.*)$/m)[1],pdfTaggato:info.match(/^Tagged:\s+(.*)$/m)?.[1],paroleEstratte:lines.length,paroleFuoriPagina:wordsOutside.length,testiEstrattiAttesi:expected,pagineConLaConsegna:body.flatMap((p,i)=>p.includes(id)?[i+1]:[])};
 }
-async function pacing(view, title){
+async function pacing(view, title, personal = false){
   const copy=view.locator('.lettura-contenuto .copy').first();
   const start=view.getByRole('button',{name:'Un passaggio alla volta',exact:true});
+  const entered=performance.now();
+  await start.waitFor({state:'visible'});
+  const attesaComandoMs=Math.round(performance.now()-entered);
   assert.equal(await start.count(),1,title);
+  const confermeCore=[];
+  async function choose(button, pace){
+    if (!personal) {
+      await button.press('Enter');
+      return;
+    }
+    const [response]=await Promise.all([
+      view.page().waitForResponse(response=>{
+        const request=response.request();
+        return new URL(response.url()).pathname==='/api/v1/me/reading-preferences'
+          && request.method()==='POST' && request.postDataJSON()?.pace===pace;
+      }),
+      button.press('Enter'),
+    ]);
+    assert.equal(response.status(),200,title);
+    assert.equal((await response.json()).pace,pace,title);
+    await view.getByText('Preferenza salvata nel quaderno.',{exact:true}).waitFor({state:'attached'});
+    confermeCore.push({pace,http:response.status()});
+  }
   const total=await copy.locator(':scope > *').count();
   const visible=()=>copy.locator(':scope > *').evaluateAll(nodes=>nodes.flatMap((node,i)=>!node.hidden?[i]:[]));
   assert.equal((await visible()).length,total);
-  await start.press('Enter');
+  await choose(start,'steps');
   const next=view.getByRole('button',{name:'Avanti',exact:true});
   const groups=[];
   while(true){groups.push(await visible());if(await next.isDisabled())break;assert.ok(groups.length<=total);await next.press('Enter');}
-  await view.getByRole('button',{name:'Mostra tutto',exact:true}).press('Enter');
+  await choose(view.getByRole('button',{name:'Mostra tutto',exact:true}),'continuous');
   assert.deepEqual(groups.flat(),Array.from({length:total},(_,i)=>i));
   assert.equal((await visible()).length,total);
-  return {tuttoAllApertura:total,gruppiDaTastiera:groups.map(g=>g.map(i=>i+1)),mostraTutto:total};
+  return {tuttoAllApertura:total,gruppiDaTastiera:groups.map(g=>g.map(i=>i+1)),mostraTutto:total,attesaComandoMs,confermeCore};
 }
 async function metrics(view,page){
   await view.locator('img').evaluateAll(async imgs=>{for(const img of imgs){img.loading='eager';await img.decode();}});
@@ -125,7 +147,7 @@ async function sessionStudent(engine,authorCtx,name){
       await p.locator('#response [name=value]').fill('5.0625');await p.getByRole('button',{name:'Verifica risposta',exact:true}).click();const feedback=p.locator('.feedback');await feedback.waitFor();const item=(await record(ctx,'run/'+run)).items[0];assert.equal(item.correct,true);assert.equal(item.aided,false);assert.equal(item.hints,0);assert.ok(item.solution);const screenshot=name==='Chromium'?await shot(p,feedback,'C2-Q071-v1-esito-320.png'):null;
       const facts=await metrics(feedback,p);report.lettore.push({browser:name,id,revisione:item.version,chiavePrima:'assente',soluzionePrima:'assente',input:'5.0625',corretto:item.correct,aiuti:item.hints,assistito:item.aided,chiaveDopo:item.key,blocchiSoluzione:item.solution.length,misure:facts,schermata:screenshot});
     }else{
-      const view=p.locator('.lettura-contenuto').first();await view.waitFor();const parent=view.locator('..');const facts=await metrics(parent,p);const progression=await pacing(parent,id);const file=name==='Chromium'?await shot(p,(await view.locator('figure').count())?view.locator('figure').first():view,id+'-v1-320.png'):null;
+      const view=p.locator('.lettura-contenuto').first();await view.waitFor();const parent=view.locator('..');const facts=await metrics(parent,p);const progression=await pacing(parent,id,true);const file=name==='Chromium'?await shot(p,(await view.locator('figure').count())?view.locator('figure').first():view,id+'-v1-320.png'):null;
       report.lettore.push({browser:name,id,revisione:reported.version,misure:facts,progressione:progression,schermata:file});
     }
   }
