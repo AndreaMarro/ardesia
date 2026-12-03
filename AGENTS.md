@@ -1,5 +1,6 @@
 # ARDESIA monorepo — AGENTS (root)
 > STATO CORRENTE — per primo, e GENERATO, mai letto da un documento scritto a mano: `python3 bin/state/project_state.py` produce `docs/ops/CURRENT.md` (umano) e `artifacts/state/project.json` (macchina, gitignorato). Ogni altro file descrive l'istante in cui è stato scritto, non l'istante in cui lo leggi.
+> Per CRIC e microcorsi, dopo lo stato generato apri lo [START HERE del ramo documentale](https://github.com/AndreaMarro/ardesia/blob/docs/cric-launch-radar-20261202/officina-di-fisica/docs/START-HERE-20261202.md) e gli ultimi commenti della [#367](https://github.com/AndreaMarro/ardesia/issues/367). Per il codice parti da `officina-di-fisica`.
 > ORIENTAMENTO: leggi `docs/vault/ARDESIA-MAP.md` — com'è fatto il progetto (macchine, repo, branch, loop, modelli, invarianti).
 > COME ENTRA IL LAVORO: leggi `docs/ops/ARDESIA-LOOP-TWO-HINGE-2026-07-30.md` — il loop a due cardini (chi scrive, chi confuta, chi autorizza), la forma dei trigger CI e perché, e cosa i gate garantiscono davvero.
 > CONVERGENZA DI PRODOTTO: `docs/CANON-INDEX.md` distingue il canone attuale dagli snapshot storici. La consegna `docs/deliveries/2026-10-24-convergence/README.md` collega audit, contratti, prove e prossimo incremento; è uno snapshot datato, non sostituisce lo stato generato. Prima di editare controlla PR e ownership correnti.
