@@ -1,0 +1,12 @@
+## Revisione indipendente del correttivo #377, 3 dicembre 2026
+
+Il correttivo verificato differisce dalla base `3d16757cc0760c046fe79fc894b7f3280222c3d2` per sei righe aggiunte in tre file. Due righe di AGENTS indicano dove trovare le prove e quattro righe di commento sono accanto ai test. `git diff --check 3d16757c` è terminato con codice 0.
+
+| Controllo eseguito | Esito |
+|---|---|
+| Confronto binario dei moduli con i blob della base | Interamente identici. SHA-256 `517c22c37adc67398d68660b569497d2a4de162e5f0ca53231602538ab63f2e6` per `server/domain/error_diary.py` e `2ebeb586479615b96c49b6423ae5d6fc3f9de619ced8aa6061255e0c0ed38635` per `multidiscipline/resource_cases.py`. |
+| AST dei due test prima e dopo | `ast.parse(type_comments=True)` e `ast.dump(include_attributes=False)` hanno prodotto stringhe identiche su Python 3.14.6. I due test del diario conservano AST SHA-256 `c86721f2a7e19011a08aba342ec07df6d0452096cd3fc9810076d088666a0b84`. I dodici test dei casi conservano `7e99e9cb41cf5df9611efe49f8a6b63b63519e14779ffa8dac2b810db788aa87`. |
+| Riproduzione dell’impronta scientifica | Il protocollo del prodotto ricalcolato sulla copia corretta comprende 421 file e restituisce `1a3502eb7459884e9278fd10c11211d5dfae3fa89c4fe489e4c3d116c72a8bba`, identico alla base. Ricostruendo in memoria i byte della revisione `e87cfd48` si ottiene `9d569656b18f1976bd9475cb1a0322db5109b4db489b05eababae9afa123201f`. Fra gli input misurati cambia il solo `server/domain/error_diary.py`. Il log GitHub del primo tentativo riporta `Unknown current runtime`, 924 test, 15 fallimenti e 27 errori. [Job 144326474511](https://github.com/AndreaMarro/ardesia/actions/runs/47127114543/job/144326474511) |
+| Navigazione | Verificati tutti e cinque i percorsi relativi in AGENTS sul tree di prodotto, inclusi i quattro aggiunti. Verificati via risposta HTML di GitHub i quattro documenti distinti sul ramo memoria alla revisione `37862c5d76233ec6ac9e0b03b88bb3c6d9978d73`. Il frammento di HANDOFF risolve all’ID reso `user-content-dal-mandato-a-ciò-che-è-disponibile`. I test dei casi rimandano a RECOVERY e quelli del diario a RESEARCH. |
+
+Il correttivo ristabilisce l’identità binaria richiesta dai verificatori senza un aggiornamento dell’impronta ammessa. Questa verifica locale copre il differenziale, i riferimenti e il profilo. L’esito complessivo del nuovo run rimane in carico alla CI della PR. [Pull request #377](https://github.com/AndreaMarro/ardesia/pull/377)

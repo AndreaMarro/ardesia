@@ -1,0 +1,254 @@
+{
+  "utc": "2026-12-03T13:54:50.712446+00:00",
+  "product": "3d16757cc0760c046fe79fc894b7f3280222c3d2",
+  "criterio": "server.store.published su SQLite locale appena inizializzato. Solo quesiti con kind=question e senza exam. C6 è contato per proprietà, senza duplicare gli inclusi.",
+  "edizioniPubblicate": 991,
+  "quesitiOrdinari": 513,
+  "improntaCoppieConQuesito": "f9b88292809c31fc832de8acbcf91c539ccbb0bd76e8f213ab7330d5423b7ce5",
+  "corsi": {
+    "C1": {
+      "quesitiPropri": 100,
+      "obiettiviPropri": 10,
+      "coppieSkillFamiglia": 100,
+      "famiglieConUnSoloQuesito": 100,
+      "famigliePerObiettivo": {
+        "C1-L001": 10,
+        "C1-L002": 10,
+        "C1-L003": 10,
+        "C1-L004": 10,
+        "C1-L005": 10,
+        "C1-L006": 10,
+        "C1-L007": 10,
+        "C1-L008": 10,
+        "C1-L009": 10,
+        "C1-L010": 10
+      }
+    },
+    "C2": {
+      "quesitiPropri": 100,
+      "obiettiviPropri": 10,
+      "coppieSkillFamiglia": 100,
+      "famiglieConUnSoloQuesito": 100,
+      "famigliePerObiettivo": {
+        "C2-L001": 10,
+        "C2-L002": 10,
+        "C2-L003": 10,
+        "C2-L004": 10,
+        "C2-L005": 10,
+        "C2-L006": 10,
+        "C2-L007": 10,
+        "C2-L008": 10,
+        "C2-L009": 10,
+        "C2-L010": 10
+      }
+    },
+    "C3": {
+      "quesitiPropri": 100,
+      "obiettiviPropri": 10,
+      "coppieSkillFamiglia": 100,
+      "famiglieConUnSoloQuesito": 100,
+      "famigliePerObiettivo": {
+        "C3-L01": 10,
+        "C3-L02": 10,
+        "C3-L03": 10,
+        "C3-L04": 10,
+        "C3-L05": 10,
+        "C3-L06": 10,
+        "C3-L07": 10,
+        "C3-L08": 10,
+        "C3-L09": 10,
+        "C3-L10": 10
+      }
+    },
+    "C4": {
+      "quesitiPropri": 100,
+      "obiettiviPropri": 10,
+      "coppieSkillFamiglia": 100,
+      "famiglieConUnSoloQuesito": 100,
+      "famigliePerObiettivo": {
+        "C4-L01": 10,
+        "C4-L02": 10,
+        "C4-L03": 10,
+        "C4-L04": 10,
+        "C4-L05": 10,
+        "C4-L06": 10,
+        "C4-L07": 10,
+        "C4-L08": 10,
+        "C4-L09": 10,
+        "C4-L10": 10
+      }
+    },
+    "C5": {
+      "quesitiPropri": 100,
+      "obiettiviPropri": 10,
+      "coppieSkillFamiglia": 100,
+      "famiglieConUnSoloQuesito": 100,
+      "famigliePerObiettivo": {
+        "C5-L01": 10,
+        "C5-L02": 10,
+        "C5-L03": 10,
+        "C5-L04": 10,
+        "C5-L05": 10,
+        "C5-L06": 10,
+        "C5-L07": 10,
+        "C5-L08": 10,
+        "C5-L09": 10,
+        "C5-L10": 10
+      }
+    },
+    "C6": {
+      "quesitiPropri": 13,
+      "obiettiviPropri": 6,
+      "coppieSkillFamiglia": 13,
+      "famiglieConUnSoloQuesito": 13,
+      "famigliePerObiettivo": {
+        "C6-L01": 3,
+        "C6-L02": 2,
+        "C6-L03": 2,
+        "C6-L04": 2,
+        "C6-L05": 2,
+        "C6-L06": 2
+      }
+    }
+  },
+  "diario": "Input in giorni sintetici a partire da zero. Chiamate dirette alla policy Fisica, nessuna prestazione studentesca.",
+  "scenari": {
+    "soloErrore": {
+      "risposteSintetiche": [
+        "C2-Q034"
+      ],
+      "esitoDelDiario": {
+        "assistedAfter": 0,
+        "transferAt": null,
+        "reviewedAt": null,
+        "delayedAt": null,
+        "due": 86400
+      },
+      "proposta5min": "explanation",
+      "proposta15min": "retry"
+    },
+    "rispostaGiustaAssistita": {
+      "risposteSintetiche": [
+        "C2-Q034",
+        "C2-Q036"
+      ],
+      "esitoDelDiario": {
+        "assistedAfter": 1,
+        "transferAt": null,
+        "reviewedAt": 86400,
+        "delayedAt": null,
+        "due": 86400
+      },
+      "proposta5min": "representation",
+      "proposta15min": "representation"
+    },
+    "rispostaGiustaAutonoma": {
+      "risposteSintetiche": [
+        "C2-Q034",
+        "C2-Q036"
+      ],
+      "esitoDelDiario": {
+        "assistedAfter": 0,
+        "transferAt": 86400,
+        "reviewedAt": null,
+        "delayedAt": null,
+        "due": 345600
+      },
+      "proposta5min": "review",
+      "proposta15min": "review"
+    },
+    "altraFamigliaUnSecondoPrima": {
+      "risposteSintetiche": [
+        "C2-Q034",
+        "C2-Q036",
+        "C2-Q039"
+      ],
+      "esitoDelDiario": {
+        "assistedAfter": 0,
+        "transferAt": 86400,
+        "reviewedAt": null,
+        "delayedAt": null,
+        "due": 345600
+      },
+      "proposta5min": "review",
+      "proposta15min": "review"
+    },
+    "altraFamigliaAllaSoglia": {
+      "risposteSintetiche": [
+        "C2-Q034",
+        "C2-Q036",
+        "C2-Q039"
+      ],
+      "esitoDelDiario": {
+        "assistedAfter": 0,
+        "transferAt": 86400,
+        "reviewedAt": 345600,
+        "delayedAt": 345600,
+        "due": 345600
+      },
+      "proposta5min": "representation",
+      "proposta15min": "representation"
+    },
+    "assistenzaAllaScadenza": {
+      "risposteSintetiche": [
+        "C2-Q034",
+        "C2-Q036",
+        "C2-Q039"
+      ],
+      "esitoDelDiario": {
+        "assistedAfter": 1,
+        "transferAt": 86400,
+        "reviewedAt": 345600,
+        "delayedAt": null,
+        "due": 345600
+      },
+      "proposta5min": "representation",
+      "proposta15min": "representation"
+    }
+  },
+  "scelta": {
+    "C2-Q034": {
+      "primoRetest": "C2-Q031",
+      "idSeTuttiVisti": "C2-Q031",
+      "frescoSeTuttiVisti": false
+    },
+    "C3-Q014": {
+      "primoRetest": "C3-Q012",
+      "idSeTuttiVisti": "C3-Q012",
+      "frescoSeTuttiVisti": false
+    },
+    "C6-Q003": {
+      "primoRetest": "C6-Q004",
+      "idSeTuttiVisti": "C6-Q004",
+      "frescoSeTuttiVisti": false
+    }
+  },
+  "figura": {
+    "path": "/figures/C2-spinta.svg",
+    "altezzaTotale": 94,
+    "altezzaImmersa": 60,
+    "frazioneDisegnata": "30/47",
+    "riusiInBlocchi": [
+      "C2-E007",
+      "C2-L004"
+    ]
+  },
+  "calcoliIndipendenti": [
+    {
+      "densitaBlocco": 800,
+      "frazioneImmersa": "4/5",
+      "cm3Immersi": 360.0,
+      "cm3Emersi": 90.0,
+      "puntiPercentualiDa25": 55.0,
+      "variazionePercentualeRelativaDa25": 220.0
+    },
+    {
+      "densitaBlocco": 900,
+      "frazioneImmersa": "9/10",
+      "cm3Immersi": 405.0,
+      "cm3Emersi": 45.0,
+      "puntiPercentualiDa25": 65.0,
+      "variazionePercentualeRelativaDa25": 260.0
+    }
+  ]
+}

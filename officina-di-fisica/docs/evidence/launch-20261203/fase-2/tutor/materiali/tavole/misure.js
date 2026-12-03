@@ -1,0 +1,1 @@
+const misureC2 = [{"density": 800, "percent": 80, "fraction": 0.8, "total_cm3": 450, "immersed_cm3": 360, "emerged_cm3": 90}, {"density": 900, "percent": 90, "fraction": 0.9, "total_cm3": 450, "immersed_cm3": 405, "emerged_cm3": 45}];

@@ -1,0 +1,56 @@
+{
+  "commit": "b35a8b5da0616f00a7764397bda0e6b95aca3c95",
+  "nodo2Volt": "13486/4555",
+  "correnteR2Ampere": "2452/911",
+  "fonti": [
+    {
+      "metodo": "millman",
+      "url": "https://raw.githubusercontent.com/AndreaMarro/kirchhoff/b35a8b5da0616f00a7764397bda0e6b95aca3c95/web/public/lessons/due-generatori-millman.json",
+      "sha256": "69a78883ed44bdcc0b50260ab31de0a7ff105e4bcbedbd821c2c73bbda43ebb3",
+      "passaggi": 4,
+      "unita": "A",
+      "correnteEsatta": "2452/911",
+      "verso": "2 → 0",
+      "valutazioneDelDonatore": {
+        "electrical_claim": "VERIFIED",
+        "backend": "CLOSED",
+        "lesson": "exact-answer-crosscheck",
+        "product_verified": false
+      },
+      "sourceShaInterna": "6dfb66753bd96a85c31a94a0c2c1c6a9731a930c"
+    },
+    {
+      "metodo": "nodal",
+      "url": "https://raw.githubusercontent.com/AndreaMarro/kirchhoff/b35a8b5da0616f00a7764397bda0e6b95aca3c95/web/public/lessons/due-generatori-nodal.json",
+      "sha256": "2955b09a990e11e3bc2f51b296b15c33c500fa1500d888f1496e0e53b3b27d65",
+      "passaggi": 5,
+      "unita": "A",
+      "correnteEsatta": "2452/911",
+      "verso": "2 → 0",
+      "valutazioneDelDonatore": {
+        "electrical_claim": "VERIFIED",
+        "backend": "CLOSED",
+        "lesson": "exact-answer-crosscheck",
+        "product_verified": false
+      },
+      "sourceShaInterna": "6dfb66753bd96a85c31a94a0c2c1c6a9731a930c"
+    },
+    {
+      "metodo": "superposition",
+      "url": "https://raw.githubusercontent.com/AndreaMarro/kirchhoff/b35a8b5da0616f00a7764397bda0e6b95aca3c95/web/public/lessons/due-generatori-superposition.json",
+      "sha256": "d0359b36a2607623593ee17679acc401db5c8ab66119bf9053d699493d54dd5c",
+      "passaggi": 5,
+      "unita": "A",
+      "correnteEsatta": "2452/911",
+      "verso": "2 → 0",
+      "valutazioneDelDonatore": {
+        "electrical_claim": "VERIFIED",
+        "backend": "CLOSED",
+        "lesson": "exact-answer-crosscheck",
+        "product_verified": false
+      },
+      "sourceShaInterna": "6dfb66753bd96a85c31a94a0c2c1c6a9731a930c"
+    }
+  ],
+  "perimetro": "Ricalcolo razionale della netlist e confronto dei tre artefatti versionati. Nessun porting, test del backend o prova di apprendimento."
+}

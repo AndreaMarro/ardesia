@@ -4,6 +4,7 @@ on:
   pull_request:
     paths:
       - 'officina-di-fisica/docs/evidence/launch-20261203/fase-1/**'
+      - 'officina-di-fisica/docs/evidence/launch-20261203/fase-2/**'
       - 'officina-di-fisica/docs/evidence/launch-20261203/verifica-handoff.py'
       - '.github/workflows/cric-lezione-riferimento.yml'
 
@@ -27,7 +28,9 @@ jobs:
         with:
           path: memoria
           persist-credentials: false
-          sparse-checkout: officina-di-fisica/docs/evidence/launch-20261203/fase-1
+          sparse-checkout: |
+            officina-di-fisica/docs/evidence/launch-20261203/fase-1
+            officina-di-fisica/docs/evidence/launch-20261203/fase-2/review
 
       - name: Verifica il tree documentale e le impronte delle prove
         run: python3 "$DOSSIER/../verifica-handoff.py" --ref HEAD
@@ -42,7 +45,10 @@ jobs:
           dossier = Path(os.environ['DOSSIER'])
           integration = dossier / 'integrazione.json'
           merge = json.loads(integration.read_text())['merge'] if integration.is_file() else None
-          if merge is not None:
+          research = dossier.parent / 'fase-2' / 'review' / 'canone-integrato.json'
+          if research.is_file():
+              sha = json.loads(research.read_text())['canoneProdotto']
+          elif merge is not None:
               sha = merge['sha']
           else:
               receipt = dossier / 'correzione' / 'ricevuta.json'

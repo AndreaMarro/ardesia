@@ -3,14 +3,18 @@
 ## Ordine di lettura per una nuova chat
 
 1. **Leggi per intero il mandato di Andrea.** Il testo originale consegnato il 3 dicembre comprende 30 sezioni e 37 risultati attesi. [Apri il mandato integrale](MANDATO-CRIC-20261203.md)
-2. **Apri l’handoff.** Trovi le decisioni vigenti, l’incarico corrente di ricerca e decisioni, la mappa dal mandato al codice e ai test, e i materiali da scaricare. [Handoff operativo](HANDOFF-ASTRA-CLAUDE.md) · [Prompt riutilizzabile](HANDOFF-ASTRA-CLAUDE.md#prompt-per-una-nuova-chat)
+2. **Apri l’handoff.** Trovi le decisioni vigenti, l’incarico corrente di qualità didattica e adattività, la mappa dal mandato al codice e ai test, e i materiali da scaricare. [Handoff operativo](HANDOFF-ASTRA-CLAUDE.md) · [Prompt riutilizzabile](HANDOFF-ASTRA-CLAUDE.md#prompt-per-una-nuova-chat)
 3. **Controlla ciò che può essere cambiato.** Leggi NEXT e gli ultimi commenti della #367, confronta le ref remote con la versione pubblica e controlla le PR aperte prima di prendere un modulo. Il codice parte da `officina-di-fisica`. La memoria è su `docs/cric-launch-radar-20261202`. [NEXT](../../docs/ops/NEXT-SESSION-PROMPT.md) · [Issue #367](https://github.com/AndreaMarro/ardesia/issues/367) · [Commento sul rilascio precedente](https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7375795338) · [Health pubblico](https://officina-di-fisica.vercel.app/api/health)
 
-## Fase 1 e prossima consegna
+## Dalla fase 2 alla fase 3
+
+Parti dalla [matrice dei 37 risultati](HANDOFF-ASTRA-CLAUDE.md#dal-mandato-a-ciò-che-è-disponibile), dal [radar delle scelte F2](RESEARCH-RADAR-20261202.md), dalle [prove e controprove](evidence/launch-20261203/fase-2/README.md) e dal [piano C1–C6 con carico](LAUNCH-20261202.md). Il prossimo incarico riguarda soltanto la [fase 3, qualità didattica e adattività](HANDOFF-ASTRA-CLAUDE.md#prompt-per-una-nuova-chat). Il codice parte dalla ref remota attuale di `officina-di-fisica`, i documenti da `docs/cric-launch-radar-20261202`.
+
+### Lezione di riferimento della fase 1
 
 Alla consegna, il canone di prodotto è `3d16757c`. Il merge ordinario della #375 ha lo stesso tree della head `81d1d455` provata su macOS e Ubuntu. Il dominio espone `ac3084e0` in modalità verifica. I 13 job del prodotto hanno superato il push integrato. Il collaudo generale è riuscito al secondo tentativo sulla stessa SHA. Il corpus ha verificato 9.936 casi browser e 219 anteprime, con zero nuove pubblicazioni. [Commit del canone](https://github.com/AndreaMarro/ardesia/commit/3d16757cc0760c046fe79fc894b7f3280222c3d2) · [CI prodotto sul push](https://github.com/AndreaMarro/ardesia/actions/runs/47109587668) · [CI corpus sul push](https://github.com/AndreaMarro/ardesia/actions/runs/47109587608) · [Ricevuta e stato del dominio](evidence/launch-20261203/fase-1/integrazione.json)
 
-La prova sintetica copre il primo incontro C2, dal campione gratuito al quaderno riaperto in un secondo browser. Il verbale conserva le schermate, le misure e i limiti riscontrati. L’handoff assegna individualmente i 37 risultati e riporta la prontezza dei sei corsi. Dopo questa fase si prosegue con ricerca e decisioni. [Prova della lezione](evidence/launch-20261203/fase-1/README.md) · [Matrice dei 37 risultati](HANDOFF-ASTRA-CLAUDE.md#dal-mandato-a-ciò-che-è-disponibile) · [Prontezza C1–C6](HANDOFF-ASTRA-CLAUDE.md#prontezza-dei-sei-corsi) · [Piano e decisioni aperte](LAUNCH-20261202.md#piano-a-ritroso-dal-10-dicembre) · [Prompt autonomo F2](HANDOFF-ASTRA-CLAUDE.md#prompt-per-una-nuova-chat) · [Consegna nella #367](https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7376832698)
+La prova sintetica copre il primo incontro C2, dal campione gratuito al quaderno riaperto in un secondo browser. Il verbale conserva le schermate, le misure e i limiti riscontrati. L’handoff assegna individualmente i 37 risultati e riporta la prontezza dei sei corsi. La ricerca F2 ha ripreso questi difetti e li ha assegnati a F3, F4 e F5. [Prova della lezione](evidence/launch-20261203/fase-1/README.md) · [Matrice dei 37 risultati](HANDOFF-ASTRA-CLAUDE.md#dal-mandato-a-ciò-che-è-disponibile) · [Prontezza C1–C6](HANDOFF-ASTRA-CLAUDE.md#prontezza-dei-sei-corsi) · [Piano e decisioni aperte](LAUNCH-20261202.md#piano-a-ritroso-dal-10-dicembre) · [Prompt autonomo F3](HANDOFF-ASTRA-CLAUDE.md#prompt-per-una-nuova-chat) · [Consegna nella #367](https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7376832698)
 
 ## Risultato verificato
 
@@ -150,4 +154,4 @@ Il [testo storico a `7f816f0`](https://github.com/AndreaMarro/ardesia/blob/7f816
 
 ## Prompt per una nuova chat
 
-Il [prompt di inizializzazione nell’handoff](HANDOFF-ASTRA-CLAUDE.md#prompt-per-una-nuova-chat) punta a questo ingresso. Il [prompt precedente](https://github.com/AndreaMarro/ardesia/blob/a971a8558065f641e96314e62d9bce0621f81f4d/officina-di-fisica/docs/START-HERE-20261202.md#prompt-per-una-nuova-chat) conserva le istruzioni relative al 2 dicembre.
+La consegna attiva per la [fase 3 è nell’handoff](HANDOFF-ASTRA-CLAUDE.md#prompt-per-una-nuova-chat).
