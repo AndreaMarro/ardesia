@@ -10,13 +10,13 @@ shutil.copytree(root / "static", root / "public", dirs_exist_ok=True,
 
 # Preserve the signed Physics entry at /index.html and mount the Cric shell separately.
 sys.path.insert(0, str(root))
-from multidiscipline.frontend import PUBLIC_ASSETS, SHARED_ASSETS, compose_asset, public_asset
+from multidiscipline.frontend import PUBLIC_ASSETS, PHYSICS_HOST_ASSETS, physics_host_asset, public_asset
 
 for name in PUBLIC_ASSETS:
     target = root / "public" / "multidiscipline" / name
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_bytes(public_asset(name))
 
-# Keep one browser URL for each shared reader module and its preference queue.
-for name in SHARED_ASSETS:
-    (root / "public" / name).write_bytes(compose_asset(name))
+# The historical shell keeps its reader and uses the same checkout as the composed host.
+for name in PHYSICS_HOST_ASSETS:
+    (root / "public" / name).write_bytes(physics_host_asset(name))

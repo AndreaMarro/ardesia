@@ -25,10 +25,19 @@ _INDEX = (
      '<a href="#studio">Il mio studio</a><a href="#discipline">Percorsi</a><a href="#risorse">Risorse</a>'),
     ("<span>Officina di Fisica <i>/", "<span>Cric <i>/"),
 )
+_COURSE_OFFER = (
+    "link(state.mode === 'verifica' ? 'Accesso e ordine di verifica' : 'Acquista il percorso', 'acquisto/' + id, true)",
+    "(data.offers.length ? link(data.mode === 'verifica' ? 'Accesso e ordine di verifica' : 'Acquista il percorso', "
+    "'acquisto/' + id, true) : '<span class=\"helper\">Iscrizioni chiuse</span>')",
+)
+_PHYSICS_HOST = (
+    _COURSE_OFFER,
+    ("  const originRoute = main.querySelector",
+     "  if (page === 'acquisto' || (page === 'studio' && !parts.length && state.mode === 'reale')) {\n"
+     "    location.replace('/' + location.hash);\n    return;\n  }\n  const originRoute = main.querySelector"),
+)
 _APP = (
-    ("link(state.mode === 'verifica' ? 'Accesso e ordine di verifica' : 'Acquista il percorso', 'acquisto/' + id, true)",
-     "(data.offers.length ? link(data.mode === 'verifica' ? 'Accesso e ordine di verifica' : 'Acquista il percorso', "
-     "'acquisto/' + id, true) : '<span class=\"helper\">Iscrizioni chiuse</span>')"),
+    _COURSE_OFFER,
     ("  const originRoute = main.querySelector",
      "  const returningToQuestion = await beginRecoveryNavigation();\n"
      "  if (here !== location.hash.slice(1)) return;\n  const originRoute = main.querySelector"),
@@ -156,6 +165,7 @@ _SHARED = {
     ),
 }
 SHARED_ASSETS = tuple(_SHARED)
+PHYSICS_HOST_ASSETS = (*SHARED_ASSETS, "js/app.js")
 
 
 def _resolve_import(match):
@@ -165,15 +175,27 @@ def _resolve_import(match):
     return prefix + quote + directory + name + quote
 
 
-@lru_cache(maxsize=len(_CHANGES) + len(_SHARED))
-def compose_asset(name: str) -> bytes:
-    """Read the current legacy sources, apply each named hook exactly once, and leave the sources intact."""
-    changes = _SHARED[name] if name in _SHARED else _CHANGES[name]
+def _apply_hooks(name, changes):
     source = (_STATIC / name).read_text(encoding="utf-8")
     for anchor, replacement in changes:
         if source.count(anchor) != 1:
             raise ValueError(f"Frontend hook in {name} needs review: {anchor[:70]!r}")
         source = source.replace(anchor, replacement, 1)
+    return source
+
+
+@lru_cache(maxsize=len(PHYSICS_HOST_ASSETS))
+def physics_host_asset(name):
+    """Keep the original reader and practice client, with commerce handled by the composed host."""
+    if name == "js/app.js":
+        return _apply_hooks(name, _PHYSICS_HOST).encode("utf-8")
+    return compose_asset(name)
+
+
+@lru_cache(maxsize=len(_CHANGES) + len(_SHARED))
+def compose_asset(name: str) -> bytes:
+    """Read the current legacy sources, apply each named hook exactly once, and leave the sources intact."""
+    source = _apply_hooks(name, _SHARED[name] if name in _SHARED else _CHANGES[name])
     if name.endswith(".js"):
         source = _SHARED_IMPORT.sub(_resolve_import, source)
     if name == "js/app.js":

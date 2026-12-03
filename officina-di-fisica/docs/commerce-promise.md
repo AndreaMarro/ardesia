@@ -59,4 +59,6 @@ Dal 3 dicembre il checkout composto usa la modalità restituita con le offerte. 
 
 Lo studio riapre una ricevuta identica. Se esiste già un ordine a condizioni diverse, il checkout conduce alla ricevuta. Chi ha un ordine pendente può annullarlo esplicitamente e accettare la nuova offerta. Un ordine confermato conserva le condizioni originarie. Per i corsi chiusi la pagina conserva l’anteprima disponibile.
 
+Nel prodotto composto anche il segnalibro storico `/index.html#acquisto/C2` apre il checkout corrente. L’ingresso nativo continua a servire lettura e pratica. Le pagine dei corsi rispettano le offerte chiuse e il quaderno in modalità reale apre la ricevuta corrente. Un vecchio modulo già aperto nel browser riceve un invito a ricaricare prima di creare l’ordine. Le richieste HTTP delle integrazioni preesistenti conservano la compatibilità con il formato originario. Il pacchetto Fisica autonomo mantiene i suoi sorgenti firmati.
+
 La seconda parte del collaudo imposta il bonifico soltanto nel database temporaneo con dati sintetici. Verifica esposizione, ricezione dell’importo, accessi, cambio di offerta, ordine pendente e due schede con cambi di account e rinnovi silenziosi della sessione. [Collaudo del checkout](../tests/browser-commerce-promise.mjs) · [Scheda di lancio](COMMERCIAL-READINESS-20261202.md).

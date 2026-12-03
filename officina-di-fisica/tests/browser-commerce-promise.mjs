@@ -199,9 +199,21 @@ try {
   const launch = await browser.newContext({viewport:{width:390,height:844}});
   const student = await pageFor(launch);
   await api(launch, '/api/register', {email:'coorte@example.invalid', password:'Collaudo-cric-2026!'});
-  await go(student, 'acquisto/C2', '#order');
+  await check('a historical checkout bookmark opens the same reviewed verification form', async () => {
+    await student.goto(url + '/index.html#acquisto/C2');
+    await student.waitForURL(url + '/#acquisto/C2');
+    await student.locator('#order').getByRole('button', {name:'Crea ordine di verifica'}).waitFor();
+  });
   await student.locator('[name=offer]').selectOption('combinata');
   await student.locator('[name=accepted]').check();
+  const cachedSession = await browser.newContext();
+  await api(cachedSession, '/api/register', {email:'storico@example.invalid', password:'Collaudo-cric-2026!'});
+  const cachedPage = await pageFor(cachedSession);
+  const historicalApp = await fs.readFile(path.join(root, 'static/js/app.js'));
+  await cachedPage.route(url + '/js/app.js', route => route.fulfill({body:historicalApp, contentType:'text/javascript'}));
+  await cachedPage.goto(url + '/index.html#acquisto/C2');
+  await cachedPage.locator('#order [name=offer]').selectOption('combinata');
+  await cachedPage.locator('#order [name=accepted]').check();
   const oneCourse = {
     mode:'reale', holder:'Collaudo locale', iban:'IT78X0000000000000000000000',
     terms:'Condizioni della coorte di prova.', reference:'Prova {ordine}',
@@ -210,6 +222,19 @@ try {
       '15, 17 e 22 dicembre 2026 e 5 gennaio 2027, ore 18.00–19.30 (Roma). Massimo 6 persone.'},
   };
   await api(owner, '/api/author/commerce', oneCourse);
+  await check('an already-open historical browser cannot turn a verification consent into a real order', async () => {
+    const response = cachedPage.waitForResponse(r => r.url() === url + '/api/orders' && r.request().method() === 'POST');
+    await cachedPage.getByRole('button', {name:'Crea ordine di verifica'}).click();
+    assert.equal((await response).status(), 409);
+    await cachedPage.getByText(/checkout è stato aggiornato/i).first().waitFor();
+    assert.deepEqual((await api(cachedSession, '/api/studio')).orders, []);
+    await cachedPage.unroute(url + '/js/app.js');
+    await cachedPage.reload();
+    await cachedPage.waitForURL(url + '/#acquisto/C2');
+    const form = cachedPage.locator('#order');
+    await form.getByRole('button', {name:'Crea ordine di bonifico'}).waitFor();
+    assert.equal(await form.locator('[name=accepted]').isChecked(), false);
+  });
   const submitOrder = async () => {
     const response = student.waitForResponse(r => r.url() === url + '/api/orders' && r.request().method() === 'POST');
     await student.locator('#order button.solid').click();
@@ -226,6 +251,17 @@ try {
     assert.equal(await student.locator('a[href="#acquisto/C3"]').count(), 0);
     await student.getByRole('link', {name:'Leggi un’anteprima'}).click();
     await student.locator('.reader').waitFor();
+  });
+  await check('historical course links respect closed and open offers on the composed host', async () => {
+    await cachedPage.goto(url + '/index.html#corso/C3');
+    await cachedPage.getByText('Iscrizioni chiuse',{exact:true}).waitFor();
+    assert.equal(await cachedPage.locator('a[href="#acquisto/C3"]').count(), 0);
+    await cachedPage.getByRole('link',{name:'Leggi un’anteprima'}).waitFor();
+    await cachedPage.goto(url + '/index.html#corso/C2');
+    await cachedPage.getByRole('link',{name:'Acquista il percorso'}).click();
+    await cachedPage.waitForURL(url + '/#acquisto/C2');
+    await cachedPage.locator('#order [name=accepted]').waitFor();
+    assert.equal(await cachedPage.locator('#order [name=accepted]').isChecked(), false);
   });
   await check('updated terms require another review even at the same price', async () => {
     await go(student, 'acquisto/C2', '#order');
@@ -262,6 +298,9 @@ try {
     const card = await receipt(student, order);
     assert.equal(await card.locator('[data-order-description]').textContent(), order.snapshot.description);
     assert.equal(await card.locator('[data-order-terms]').textContent(), order.snapshot.terms);
+    await student.goto(url + '/index.html#studio');
+    await student.waitForURL(url + '/#studio');
+    assert.equal(await student.locator('.order [data-order-terms]').textContent(), order.snapshot.terms);
   });
   const pending = await browser.newContext();
   const pendingPage = await pageFor(pending);

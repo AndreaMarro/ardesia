@@ -16,11 +16,11 @@ from server.web import draft_scope
 
 from . import editions, resource_cases, study
 from .rational import compare
-from .frontend import SHARED_ASSETS, compose_asset, public_asset
+from .frontend import PHYSICS_HOST_ASSETS, physics_host_asset, public_asset
 
 ROOT = Path(__file__).resolve().parent
 CONTRACTS = ROOT / "contracts"
-SHARED_ROUTES = {"/" + name: name for name in SHARED_ASSETS}
+PHYSICS_HOST_ROUTES = {"/" + name: name for name in PHYSICS_HOST_ASSETS}
 
 
 class DisciplineOrders(SQLiteOrders):
@@ -48,12 +48,12 @@ class Handler(PhysicsHandler):
                 self.started = time.monotonic()
                 self.close_connection = True
                 return self.response({"error": "Richiesta troppo grande o vuota."}, 413)
-        if not write and (path == "/" or path.startswith("/multidiscipline/") or path in SHARED_ROUTES):
+        if not write and (path == "/" or path.startswith("/multidiscipline/") or path in PHYSICS_HOST_ROUTES):
             self.started = time.monotonic()
             try:
-                if path in SHARED_ROUTES:
-                    name = SHARED_ROUTES[path]
-                    data = compose_asset(name)
+                if path in PHYSICS_HOST_ROUTES:
+                    name = PHYSICS_HOST_ROUTES[path]
+                    data = physics_host_asset(name)
                 else:
                     name = "index.html" if path == "/" else path.removeprefix("/multidiscipline/")
                     data = public_asset(name)
@@ -107,6 +107,10 @@ class Handler(PhysicsHandler):
             result["mode"] = configuration.get("mode", "verifica")
             return result
         if post and parts == ["api", "orders"]:
+            # A browser tab opened before deployment may still submit the older form.
+            # Fetch metadata/referrer identify that UI path, not the user's identity.
+            if not reviewed_order and (self.headers.get("Sec-Fetch-Mode") or self.headers.get("Referer")):
+                raise store.Problem("Il checkout è stato aggiornato. Ricarica la pagina e rileggi l’offerta.", 409)
             previous = None
             if reviewed_order:
                 reviewed = data["reviewedOffer"]
