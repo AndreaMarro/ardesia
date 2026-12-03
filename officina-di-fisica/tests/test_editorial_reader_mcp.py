@@ -1,7 +1,7 @@
 import json
 import unittest
 from server.adapters.editorial_mcp import MCP
-from server.adapters.editorial_reader import EditorialReader, EXTENSION, MIME, URI, collections_url
+from tools.editorial_reader import ReaderMCP, EditorialReader, EXTENSION, MIME, URI, collections_url
 from server.editorial.service import EditorialWorkspace
 
 
@@ -13,7 +13,8 @@ class EditorialReaderTests(unittest.TestCase):
         self.reader = EditorialReader('http://127.0.0.1:8080', True)
 
     def session(self, reader=None, widget=False, workspace=None):
-        server = MCP(workspace or self.workspace, reader)
+        workspace = workspace or self.workspace
+        server = ReaderMCP(workspace, reader) if reader else MCP(workspace)
         capabilities = {'extensions': {EXTENSION: {'mimeTypes': [MIME]}}} if widget else {}
         def request(method, **params):
             return server.handle({'jsonrpc': '2.0', 'id': 1, 'method': method, 'params': params})

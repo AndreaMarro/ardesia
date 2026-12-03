@@ -7,7 +7,7 @@ from pathlib import Path
 
 from server.adapters.contracts import schema, validate
 from server.adapters.editorial_mcp import MCP, check_proposal
-from server.adapters.editorial_reader import EditorialReader
+from tools.editorial_reader import EditorialReader, ReaderMCP
 from server.adapters.editorial_sandbox import confine_stdio
 from server.adapters.providers import ChatCompletions, Ollama
 from server.domain.errors import Problem
@@ -36,7 +36,7 @@ def main():
     workspace = EditorialWorkspace(records, set(args.course), json.loads(args.concepts.read_text()), args.allow)
     if args.operation == "mcp":
         reader = EditorialReader(args.reader_origin, bool(args.library)) if args.reader_origin else None
-        adapter = MCP(workspace, reader)
+        adapter = ReaderMCP(workspace, reader) if reader else MCP(workspace)
         confine_stdio()
         adapter.serve(sys.stdin.buffer, sys.stdout)
         return
