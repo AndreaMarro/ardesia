@@ -1,0 +1,27 @@
+name: CRIC · catalogo del 3 dicembre
+
+on:
+  pull_request:
+    paths:
+      - 'docs/ops/archivio-20261203/**'
+      - '.github/workflows/cric-archivio-20261203.yml'
+  push:
+    branches: [docs/cric-launch-radar-20261202]
+    paths:
+      - 'docs/ops/archivio-20261203/**'
+      - '.github/workflows/cric-archivio-20261203.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  catalogo:
+    name: PR, rami, storia e file recuperati
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          sparse-checkout: docs/ops/archivio-20261203
+      - run: python3 docs/ops/archivio-20261203/verifica.py --ref HEAD

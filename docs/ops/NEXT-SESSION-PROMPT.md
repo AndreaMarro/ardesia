@@ -1,5 +1,7 @@
 ## CRIC · ingresso nella fase 5
 
+Il [catalogo del 3 dicembre](archivio-20261203/README.md) censisce tutte le PR, le issue aperte, le ref locali e remote e i materiali recuperati prima della fase 5.
+
 F4 ha integrato [4f17d7b8](https://github.com/AndreaMarro/ardesia/commit/4f17d7b8b173e6649a93566d7e59a41a2d77c040) sul ramo di prodotto. Tra C1-E018 e C6 la conferma conserva lettura continua o secondo passaggio e il focus sul comando. La ricarica ritrova la vista selezionata. E007 ed E003 v1 offrono una lettura breve con dettaglio a richiesta. Sul primo grafico C1-Q027 a 320 CSS px le sette etichette passano da 8,65 a 14,76 px. Andrea ha scelto il solo nome CRIC anche sulla scheda tutor. [Scheda tutor A4](../../officina-di-fisica/docs/evidence/launch-20261203/fase-4/scheda-tutor/Scheda-tutor-CRIC.pdf) · [Dossier e risultati F4](../../officina-di-fisica/docs/evidence/launch-20261203/fase-4/README.md) · [Ricevuta sul merge](../../officina-di-fisica/docs/evidence/launch-20261203/fase-4/regia/canone-integrato.json) · [PR prodotto #381](https://github.com/AndreaMarro/ardesia/pull/381) · [Consegna F4 nella #367](https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7390791338)
 
 1. **P0, tutor e Core.** Confrontare collegamento più nota con la consegna del caso 450/900. Salvare unità, origine, edizione, istruzione e ricevuta. Il secondo contesto con diritto deve ritrovare 405/45 anche dopo la ricarica.
