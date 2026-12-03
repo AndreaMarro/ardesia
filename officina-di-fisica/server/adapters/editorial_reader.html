@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="it">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="cric-collections" content="CRIC_COLLECTIONS_URL">
+<title>Lettore CRIC</title>
+<style>
+  :root { color-scheme: light dark; font: 1rem/1.45 system-ui, sans-serif; }
+  body { margin: 0; padding: 1rem; }
+  h2 { font-size: 1.15rem; margin: .25rem 0 .75rem; }
+  p { margin: .25rem 0; overflow-wrap: anywhere; }
+  button { font: inherit; margin: .5rem 0; min-height: 2.75rem; }
+  :focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
+</style>
+<main>
+  <p id="edition"></p><h2 id="title">Lettore CRIC</h2>
+  <button type="button" disabled>Apri le raccolte ricevute in CRIC</button>
+  <p id="status" role="status">Collegamento al lettore in preparazione.</p>
+</main>
+<script>
+  const url = document.querySelector('meta[name=cric-collections]').content;
+  const button = document.querySelector('button');
+  const status = document.querySelector('#status');
+  let canOpen = false;
+  let loaded = false;
+  let waiting = false;
+  let hostOrigin = '*';
+
+  function send(message) {
+    parent.postMessage({ jsonrpc: '2.0', ...message }, hostOrigin);
+  }
+  function update() {
+    button.disabled = !canOpen || !loaded || waiting;
+  }
+  window.addEventListener('message', event => {
+    if (event.source !== parent || (hostOrigin !== '*' && event.origin !== hostOrigin)) return;
+    const message = event.data;
+    if (!message || message.jsonrpc !== '2.0') return;
+    if (message.id === 'initialize' && message.result) {
+      hostOrigin = event.origin === 'null' ? '*' : event.origin;
+      canOpen = Boolean(message.result.hostCapabilities?.openLinks);
+      status.textContent = canOpen ? 'Le raccolte si aprono con la tua sessione CRIC.' : 'Apri nel browser ' + url;
+      update();
+      send({ method: 'ui/notifications/initialized', params: {} });
+    } else if (message.method === 'ui/notifications/tool-result') {
+      const lesson = message.params?.structuredContent;
+      loaded = !message.params?.isError && typeof lesson?.title === 'string' && typeof lesson?.id === 'string'
+        && Number.isInteger(lesson.version) && lesson.reader?.collectionsUrl === url;
+      document.querySelector('#title').textContent = loaded ? lesson.title : 'Lezione non disponibile';
+      document.querySelector('#edition').textContent = loaded ? `${lesson.reader.source} · ${lesson.id} · v${lesson.version}` : '';
+      update();
+    } else if (message.id === 'open' && waiting) {
+      waiting = false;
+      if (message.error || message.result?.isError) status.textContent = 'Apertura non riuscita. Apri nel browser ' + url;
+      update();
+    } else if (message.method === 'ui/resource-teardown' && message.id !== undefined) {
+      loaded = false;
+      update();
+      send({ id: message.id, result: {} });
+    }
+  });
+  button.addEventListener('click', () => {
+    if (button.disabled) return;
+    waiting = true;
+    update();
+    send({ id: 'open', method: 'ui/open-link', params: { url } });
+  });
+  send({ id: 'initialize', method: 'ui/initialize', params: { protocolVersion: '2026-01-26',
+    appInfo: { name: 'lettore-cric', version: '1.0.0' }, appCapabilities: { availableDisplayModes: ['inline'] } } });
+</script>
+</html>

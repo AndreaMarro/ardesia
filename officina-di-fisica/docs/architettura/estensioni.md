@@ -20,6 +20,15 @@ python3 -m tools.assistente_editoriale mcp --course C6 --allow search --allow re
 
 Per lavorare su materiale aggiunto dall’autore, scarica **Lezioni pubblicate del corso** da **Importa ed esporta → Rivedi una proposta di aiuto didattico**. Passa il file con `--library lezioni-GEO.json --course GEO`. La ricerca collega termini, alias disciplinari e prerequisiti. Un vocabolario locale si può fornire con `--concepts`. La ricerca «rimbalzo del suono» risale alla lezione sull’eco. [Client indipendente di prova](../../tests/platform.test.js) · [Protocollo MCP](https://modelcontextprotocol.io/specification/2025-11-25)
 
+Un tutor può collegare la lettura di un’esportazione al Core della propria installazione. Avvia il comando seguente con la biblioteca C2 e l’origine HTTPS del lettore. Per una copia locale è ammesso anche HTTP su loopback.
+
+```sh
+python3 -m tools.assistente_editoriale mcp --library lezioni-C2.json --course C2 \
+  --allow search --allow read --reader-origin https://cric.example
+```
+
+Dopo `search` e `read` l’host presenta un collegamento alle raccolte ricevute. Un host compatibile con MCP Apps può mostrare titolo, edizione e pulsante nella scheda della lezione. Il collegamento testuale raggiunge lo stesso ingresso. Il destinatario apre CRIC con il proprio account e seleziona la consegna e il caso. Il Core verifica il diritto al momento dell’apertura. La biblioteca esportata fotografa le lezioni pubblicate alla data dell’esportazione. Titoli privati, note, ricevute e credenziali rimangono nel Core. Se l’host è indisponibile, il destinatario può entrare direttamente nelle raccolte del lettore. [Contratto dei casi](../resource-cases.md) · [MCP Apps](https://github.com/modelcontextprotocol/ext-apps/blob/main/specification/2026-01-26/apps.mdx)
+
 Un operatore con un modello Ollama già installato può produrre una proposta con il comando seguente, sostituendo il nome del modello. Per un servizio compatibile Chat Completions si sceglie `--provider chat-completions`, l’URL completo HTTPS dell’endpoint e il modello supportato. La credenziale opzionale si passa solo nell’ambiente privato con `ASTRA_EDITOR_PROVIDER_TOKEN`. Il file JSON risultante può essere incollato nel pannello di revisione. Il modello riceve una richiesta solo all’esecuzione di `suggest`. [Protocollo Ollama](https://docs.ollama.com/api/chat) · [Adattatori](../../server/adapters/providers.py)
 
 ```sh
