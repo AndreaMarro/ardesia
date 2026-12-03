@@ -1,0 +1,205 @@
+{
+  "schema": "cric.fase1.integrazione.v1",
+  "rilevataUTC": "2026-12-03T12:13:42+00:00",
+  "ambito": "Correzione tecnica del lettore nel prodotto. Le ricevute Mac sono su base/ricevuta.json e correzione/ricevuta.json. I controlli Ubuntu del dossier riportano la ref effettivamente aperta. Il rilascio del dominio ha una sua autorizzazione.",
+  "pr": {
+    "number": 375,
+    "url": "https://github.com/AndreaMarro/ardesia/pull/375",
+    "baseRef": "officina-di-fisica",
+    "headRef": "fix/cric-fase1-laboratorio-pertinente",
+    "state": "open",
+    "merged": false,
+    "mergedAtUTC": null
+  },
+  "ingressoProdotto": {
+    "sha": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+    "tree": "2702d925c69fd6d660f48d46afa4b62b0b246245",
+    "parents": [
+      "6218d12380ab2e7c8df943f9b8f2f7b957780e7d",
+      "03b068161b30c2c9960bcaacdbc87f9e43bc7637"
+    ],
+    "url": "https://github.com/AndreaMarro/ardesia/commit/ac3084e015fea78e346527952bf7ecad6b064c0a"
+  },
+  "head": {
+    "sha": "81d1d4557ba7fb9c30341843858a8d6eea17ed4a",
+    "tree": "f33be14ff88d8a6cfad8c8225db771542907b80e",
+    "parents": [
+      "b4cb4293a0529e8d12a1ccfd0a45f3ce69d07649"
+    ],
+    "url": "https://github.com/AndreaMarro/ardesia/commit/81d1d4557ba7fb9c30341843858a8d6eea17ed4a"
+  },
+  "mergeDiProvaGitHub": {
+    "sha": "2ff66c1824825fe9fcf74373b17a09a25d4b6110",
+    "tree": "f33be14ff88d8a6cfad8c8225db771542907b80e",
+    "parents": [
+      "ac3084e015fea78e346527952bf7ecad6b064c0a",
+      "81d1d4557ba7fb9c30341843858a8d6eea17ed4a"
+    ],
+    "url": "https://github.com/AndreaMarro/ardesia/commit/2ff66c1824825fe9fcf74373b17a09a25d4b6110"
+  },
+  "merge": null,
+  "workflowDellaPR": [
+    {
+      "id": 47101379429,
+      "name": "Cric corpus engineering",
+      "event": "pull_request",
+      "head_sha": "81d1d4557ba7fb9c30341843858a8d6eea17ed4a",
+      "status": "in_progress",
+      "conclusion": null,
+      "run_attempt": 1,
+      "created_at": "2026-12-03T12:00:35Z",
+      "updated_at": "2026-12-03T12:00:38Z",
+      "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47101379429"
+    },
+    {
+      "id": 47101379702,
+      "name": "Officina V2 - Controlli didattici",
+      "event": "pull_request",
+      "head_sha": "81d1d4557ba7fb9c30341843858a8d6eea17ed4a",
+      "status": "completed",
+      "conclusion": "success",
+      "run_attempt": 1,
+      "created_at": "2026-12-03T12:00:35Z",
+      "updated_at": "2026-12-03T12:01:00Z",
+      "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47101379702"
+    },
+    {
+      "id": 47101379497,
+      "name": "Officina di Fisica",
+      "event": "pull_request",
+      "head_sha": "81d1d4557ba7fb9c30341843858a8d6eea17ed4a",
+      "status": "completed",
+      "conclusion": "success",
+      "run_attempt": 1,
+      "created_at": "2026-12-03T12:00:35Z",
+      "updated_at": "2026-12-03T12:12:07Z",
+      "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47101379497"
+    },
+    {
+      "id": 47101379469,
+      "name": "ci",
+      "event": "pull_request",
+      "head_sha": "81d1d4557ba7fb9c30341843858a8d6eea17ed4a",
+      "status": "completed",
+      "conclusion": "success",
+      "run_attempt": 1,
+      "created_at": "2026-12-03T12:00:35Z",
+      "updated_at": "2026-12-03T12:05:45Z",
+      "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47101379469"
+    },
+    {
+      "id": 47101379447,
+      "name": "marketing-static",
+      "event": "pull_request",
+      "head_sha": "81d1d4557ba7fb9c30341843858a8d6eea17ed4a",
+      "status": "completed",
+      "conclusion": "success",
+      "run_attempt": 1,
+      "created_at": "2026-12-03T12:00:35Z",
+      "updated_at": "2026-12-03T12:04:21Z",
+      "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47101379447"
+    },
+    {
+      "id": 47101933766,
+      "name": "pr-contract",
+      "event": "pull_request",
+      "head_sha": "81d1d4557ba7fb9c30341843858a8d6eea17ed4a",
+      "status": "completed",
+      "conclusion": "success",
+      "run_attempt": 1,
+      "created_at": "2026-12-03T12:03:58Z",
+      "updated_at": "2026-12-03T12:04:16Z",
+      "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47101933766"
+    },
+    {
+      "id": 47101379502,
+      "name": "pr-contract",
+      "event": "pull_request",
+      "head_sha": "81d1d4557ba7fb9c30341843858a8d6eea17ed4a",
+      "status": "completed",
+      "conclusion": "success",
+      "run_attempt": 1,
+      "created_at": "2026-12-03T12:00:35Z",
+      "updated_at": "2026-12-03T12:00:56Z",
+      "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47101379502"
+    }
+  ],
+  "gateDelPushIntegrato": [],
+  "checkInformativi": "Il check esterno CodeRabbit può essere SKIPPED. Il gate tecnico usa test del repository e review eseguita sul codice, distinta da approvazione umana.",
+  "prAperteAlRilevamento": [
+    {
+      "baseRefName": "officina-di-fisica",
+      "headRefOid": "81d1d4557ba7fb9c30341843858a8d6eea17ed4a",
+      "isDraft": false,
+      "number": 375,
+      "title": "CRIC · Collega lo studio ai laboratori della stessa lezione",
+      "url": "https://github.com/AndreaMarro/ardesia/pull/375"
+    },
+    {
+      "baseRefName": "officina-di-fisica",
+      "headRefOid": "abb25af1a5c48a7ebd9b3ad9e0b22fcb3332f5ad",
+      "isDraft": true,
+      "number": 340,
+      "title": "Officina di Fisica · tre direzioni di prodotto da provare",
+      "url": "https://github.com/AndreaMarro/ardesia/pull/340"
+    }
+  ],
+  "controlloDelDominio": [
+    {
+      "url": "https://officina-di-fisica.vercel.app/api/health",
+      "rilevataUTC": "2026-12-03T12:13:40+00:00",
+      "http": 200,
+      "dateHeader": "Thu, 03 Dec 2026 12:13:42 GMT",
+      "sha256Risposta": "2f4c24ffa427dbb6fcc7b5bb7403d138a39caa64b342fe5da81f22e99a21c9a4",
+      "valori": {
+        "commit": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+        "edition": "1.1.0",
+        "product": "officina-di-fisica"
+      }
+    },
+    {
+      "url": "https://officina-di-fisica.vercel.app/api/course/C2",
+      "rilevataUTC": "2026-12-03T12:13:40+00:00",
+      "http": 200,
+      "dateHeader": "Thu, 03 Dec 2026 12:13:41 GMT",
+      "sha256Risposta": "33e29f705812dd6c786f97752eac4cda32d012d019d3d41bd65ea1c873d4aa7e",
+      "valori": {
+        "mode": "verifica",
+        "offerte": 3
+      }
+    }
+  ],
+  "tentativiPrecedenti": [
+    {
+      "revisione": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+      "prova": "Il nuovo controllo del lettore riprodotto sulla base ha visto il link Poiseuille sotto E001. Dieci controlli esistenti riusciti, nuova asserzione fallita."
+    },
+    {
+      "revisione": "19f9647",
+      "prova": "Il test indipendente del caso editoriale con un esempio C6 e la competenza di una lezione C2 ha rilevato un filtro aggiuntivo sul corso. Corretto nella revisione b4cb4293. Il primo pr-contract richiedeva inoltre il login GitHub di owner.",
+      "fonte": "review/README.md"
+    },
+    {
+      "revisione": "b4cb4293a0529e8d12a1ccfd0a45f3ce69d07649",
+      "prova": "Il test di rientro C6 si aspettava Poiseuille su Bernoulli. La suite del corpus ha rifiutato il runtime scientifico alterato. La head finale controlla la destinazione Bernoulli in C6 e applica il collegamento nel compositore dei due lettori.",
+      "collaudo": "https://github.com/AndreaMarro/ardesia/actions/runs/47099110184/job/144227999599",
+      "corpus": "https://github.com/AndreaMarro/ardesia/actions/runs/47099110192/job/144228002910"
+    }
+  ],
+  "review": {
+    "rapporto": "review/README.md",
+    "controlliLettore": 40,
+    "controproveHook": 8,
+    "rientriC6": 10,
+    "ricevuta": "review/verifica.json",
+    "rientro": "review/rientro-c6.json",
+    "esito": "Il run isolato è riuscito dopo un timeout a 12 s nel primo tentativo concorrente."
+  },
+  "percorsoStudente": {
+    "base": "base/ricevuta.json",
+    "head": "correzione/ricevuta.json",
+    "esitoAtteso": "Tre letture v1 e tre osservazioni personali dopo il secondo login, ordine di verifica e diritti del Core, zero run e competenze attribuite alla semplice lettura.",
+    "consegnaNativa": "BLOCCATA per il galleggiamento. La raccolta priva di casi restituisce 400 e la specifica del caso salvabile 404. La consegna via link e testo durante l’incontro è stata eseguita."
+  },
+  "coordinamento": "https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7376832698"
+}

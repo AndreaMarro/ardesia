@@ -2,7 +2,7 @@
 
 Questa traccia di erogazione usa i materiali C2 già presenti nel catalogo. Il docente può svolgere ogni attività alla lavagna, con carta e penna o sul banco CRIC. Ogni incontro lascia allo studente un problema da riaprire nel quaderno. La coorte, le date e la vendita sono proposte in attesa di conferma. [Scheda e condizioni correnti](decisione-10-dicembre.md) · [Uso della guida nell’handoff](../../HANDOFF-ASTRA-CLAUDE.md#primo-incarico-e-condizioni-per-procedere)
 
-[Guida stampabile per il tutor, una pagina per incontro](guida-tutor-c2-stampa.pdf)
+La versione stampabile conserva le quattro schede usate come traccia di partenza. Le osservazioni emerse dal collaudo sono nel primo incontro qui sotto. [Guida stampabile, una pagina per incontro](guida-tutor-c2-stampa.pdf)
 
 ## 1 · Dalla misura al galleggiamento
 
@@ -15,6 +15,8 @@ Questa traccia di erogazione usa i materiali C2 già presenti nel catalogo. Il d
 | 30–55 | Passare da C2-L001 a C2-L004. Disegnare il peso del blocco e la spinta. Segnare in due colori il volume totale e il volume immerso. |
 | 55–80 | In C2-E007 il blocco da 450 cm³ ha densità 800 kg/m³. L’equilibrio in acqua richiede una frazione immersa 0,80. Risultano 360 cm³ immersi e 90 cm³ emersi. Far rifare l’ultimo passaggio a chi ha consegnato 360. |
 | 80–90 | Problema di uscita a voce o su carta. Con la stessa geometria e densità del blocco di 900 kg/m³ rimangono emersi 45 cm³. Chiedere di spiegare il verso della variazione. |
+
+**Per condurre il primo incontro.** In E007 usa la figura per indicare il verso delle forze e il livello dell’acqua. Il disegno è schematico. Ricava la frazione immersa dall’equilibrio, poi chiedi allo studente quale volume completa i 450 cm³. Sul banco «Galleggiamento e frazione immersa» leggi l’80% a 800 kg/m³ e il 90% a 900 kg/m³. Nella misura secondaria «Variazione dal riferimento», 55 e 65 esprimono punti percentuali rispetto al 25% iniziale. Per la ripresa consegna il collegamento a E007, chiedi di salvare in un’osservazione personale i dati scelti e il perché dei 405 cm³ immersi e 45 emersi. Al rientro la nota conserva i dati, mentre il cursore del banco riparte da 250 kg/m³. [Come è stato provato nell’app, con schermate e tempi](fase-1/README.md)
 
 [Esempio gratuito sul dominio pubblico](https://officina-di-fisica.vercel.app/#materiale/C2-E001/C2)
 

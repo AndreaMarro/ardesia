@@ -1,5 +1,7 @@
 # Lancio del 10 dicembre · stato verificato il 3 dicembre
 
+Il [verbale di fase 1](fase-1/README.md) collega il collaudo del primo incontro C2, le schermate, i difetti e la correzione del lettore alla [baseline di ingresso](fase-1/baseline.json), al [catalogo verificato](fase-1/catalogo.json) e alla [consegna nella #367](https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7376832698).
+
 Il mandato integrale, l’handoff con i 37 risultati e i materiali del rilascio sono raggiungibili dai seguenti ingressi. [Mandato](../../MANDATO-CRIC-20261203.md) · [Handoff e materiali](../../HANDOFF-ASTRA-CLAUDE.md#materiali-disponibili-su-github) · [Release di verifica](https://github.com/AndreaMarro/ardesia/releases/tag/cric-verifica-20261203-ac3084e0)
 
 ## Canone, preview e dominio pubblico

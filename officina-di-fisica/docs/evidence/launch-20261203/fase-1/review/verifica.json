@@ -1,0 +1,679 @@
+{
+  "startedUtc": "2026-12-03T12:07:49.458Z",
+  "viewport": {
+    "width": 1280,
+    "height": 1000
+  },
+  "deviceScaleFactor": 1,
+  "python": "Python 3.12.13",
+  "method": "Two isolated local servers. Extra cross-course example exists only as a database test fixture and is validated by the real editor. Each browser context uses its own ordinary guest or demo session.",
+  "builds": [
+    {
+      "label": "prima",
+      "checkout": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+      "sourceBefore": "c60ab19545fe57a15063af5d0c273c65155520a47ff89b1b749f116e2c7bb6c2",
+      "composerBefore": "00d0ccebb60c6ec1ac89892d7ebcffd186b371b6c1948b9772ee17c99f3b5f9b",
+      "moduleResponseHashes": {
+        "/js/app.js": "756b70dcb95c2a16663d04821f3465393aa9696757d7ae8daff732530b0583fa",
+        "/multidiscipline/js/app.js": "47211a12eade43fd90bb67e6903397231e44f263fc9f8e17fab6b457997fa0c0"
+      },
+      "guest": {
+        "C2-E001": 200,
+        "C2-E007": 403,
+        "SIM-C2-L001-01": 200,
+        "SIM-C2-L004-03": 403,
+        "freeExampleSuggestsOwnLesson": false
+      },
+      "readerChecks": [
+        {
+          "entry": "/",
+          "id": "C2-E007",
+          "course": "C2",
+          "title": "La parte che emerge",
+          "poiseuille": 1,
+          "simulations": 0,
+          "simulationDestination": null
+        },
+        {
+          "entry": "/",
+          "id": "C2-E007",
+          "course": "C6",
+          "title": "La parte che emerge",
+          "poiseuille": 1,
+          "simulations": 0,
+          "simulationDestination": null
+        },
+        {
+          "entry": "/",
+          "id": "TEST-C6-E007-REVIEW",
+          "course": "C6",
+          "title": "Controprova sintetica di riuso",
+          "poiseuille": 0,
+          "simulations": 0,
+          "simulationDestination": null
+        },
+        {
+          "entry": "/",
+          "id": "C2-E015",
+          "course": "C6",
+          "title": "Mezzo raggio, nuova portata",
+          "poiseuille": 1,
+          "simulations": 0,
+          "simulationDestination": null
+        },
+        {
+          "entry": "/",
+          "id": "C2-L006",
+          "course": "C6",
+          "title": "Seguire l’energia lungo una corrente",
+          "poiseuille": 1,
+          "simulations": 1,
+          "simulationDestination": "#laboratori/C6/C2-L006"
+        },
+        {
+          "entry": "/index.html",
+          "id": "C2-E007",
+          "course": "C2",
+          "title": "La parte che emerge",
+          "poiseuille": 1,
+          "simulations": 0,
+          "simulationDestination": null
+        },
+        {
+          "entry": "/index.html",
+          "id": "C2-E007",
+          "course": "C6",
+          "title": "La parte che emerge",
+          "poiseuille": 1,
+          "simulations": 0,
+          "simulationDestination": null
+        },
+        {
+          "entry": "/index.html",
+          "id": "TEST-C6-E007-REVIEW",
+          "course": "C6",
+          "title": "Controprova sintetica di riuso",
+          "poiseuille": 0,
+          "simulations": 0,
+          "simulationDestination": null
+        },
+        {
+          "entry": "/index.html",
+          "id": "C2-E015",
+          "course": "C6",
+          "title": "Mezzo raggio, nuova portata",
+          "poiseuille": 1,
+          "simulations": 0,
+          "simulationDestination": null
+        },
+        {
+          "entry": "/index.html",
+          "id": "C2-L006",
+          "course": "C6",
+          "title": "Seguire l’energia lungo una corrente",
+          "poiseuille": 1,
+          "simulations": 1,
+          "simulationDestination": "#laboratori/C6/C2-L006"
+        }
+      ],
+      "pageErrors": [],
+      "stateBefore": {
+        "reads": 0,
+        "attempts": 0,
+        "runs": 0,
+        "lab_events": 0,
+        "heads": 992,
+        "versions": 992
+      },
+      "lessonCatalogue": {
+        "lessons": 56,
+        "experiments": 181,
+        "sameCountsInItemCourseAndSimulationIndex": true
+      },
+      "crossCourse": {
+        "id": "TEST-C6-E007-REVIEW",
+        "course": "C6",
+        "skill": "C2-L004",
+        "editorValidated": true,
+        "experimentsBySkill": [
+          "SIM-C2-L004-01",
+          "SIM-C2-L004-02",
+          "SIM-C2-L004-03"
+        ],
+        "countWithRecordCourseFilter": 0
+      },
+      "screenshot": {
+        "file": "prima-E007.png",
+        "sha256": "414019361a44bbb0e7807558feba4e1a71a5f55692e8980e5c86f2daa4499f71",
+        "width": 1280,
+        "height": 1396,
+        "capture": "full page at fixed viewport",
+        "urlPath": "/#materiale/C2-E007/C2"
+      },
+      "stateAfter": {
+        "reads": 0,
+        "attempts": 0,
+        "runs": 0,
+        "lab_events": 0,
+        "heads": 992,
+        "versions": 992
+      },
+      "sourceAfter": "c60ab19545fe57a15063af5d0c273c65155520a47ff89b1b749f116e2c7bb6c2",
+      "composerAfter": "00d0ccebb60c6ec1ac89892d7ebcffd186b371b6c1948b9772ee17c99f3b5f9b",
+      "trackedCleanBeforeAndAfter": true,
+      "durationMs": 20503
+    },
+    {
+      "label": "intermedia",
+      "checkout": "19f9647f7c661eca84be2b191bcae198b7abe5a6",
+      "sourceBefore": "12ae107cbd6190b3c37c9d3d3f45efeebac5bd515b7b75c191c95bfc96a063f9",
+      "composerBefore": "00d0ccebb60c6ec1ac89892d7ebcffd186b371b6c1948b9772ee17c99f3b5f9b",
+      "moduleResponseHashes": {
+        "/js/app.js": "4abf68843ef01a33c60b866219b01b447c6a3cecff2048e87ea82b4eb50d3c75",
+        "/multidiscipline/js/app.js": "f73d8a03c85e11019181251af59f47257a9211ea85b2bfa76af04fdd0d9bc478"
+      },
+      "guest": {
+        "C2-E001": 200,
+        "C2-E007": 403,
+        "SIM-C2-L001-01": 200,
+        "SIM-C2-L004-03": 403,
+        "freeExampleSuggestsOwnLesson": true
+      },
+      "readerChecks": [
+        {
+          "entry": "/",
+          "id": "C2-E007",
+          "course": "C2",
+          "title": "La parte che emerge",
+          "poiseuille": 0,
+          "simulations": 1,
+          "simulationDestination": "#laboratori/C2/C2-L004"
+        },
+        {
+          "entry": "/",
+          "id": "C2-E007",
+          "course": "C6",
+          "title": "La parte che emerge",
+          "poiseuille": 0,
+          "simulations": 1,
+          "simulationDestination": "#laboratori/C6/C2-L004"
+        },
+        {
+          "entry": "/",
+          "id": "TEST-C6-E007-REVIEW",
+          "course": "C6",
+          "title": "Controprova sintetica di riuso",
+          "poiseuille": 0,
+          "simulations": 0,
+          "simulationDestination": null
+        },
+        {
+          "entry": "/",
+          "id": "C2-E015",
+          "course": "C6",
+          "title": "Mezzo raggio, nuova portata",
+          "poiseuille": 1,
+          "simulations": 1,
+          "simulationDestination": "#laboratori/C6/C2-L008"
+        },
+        {
+          "entry": "/",
+          "id": "C2-L006",
+          "course": "C6",
+          "title": "Seguire l’energia lungo una corrente",
+          "poiseuille": 0,
+          "simulations": 1,
+          "simulationDestination": "#laboratori/C6/C2-L006"
+        },
+        {
+          "entry": "/index.html",
+          "id": "C2-E007",
+          "course": "C2",
+          "title": "La parte che emerge",
+          "poiseuille": 0,
+          "simulations": 1,
+          "simulationDestination": "#laboratori/C2/C2-L004"
+        },
+        {
+          "entry": "/index.html",
+          "id": "C2-E007",
+          "course": "C6",
+          "title": "La parte che emerge",
+          "poiseuille": 0,
+          "simulations": 1,
+          "simulationDestination": "#laboratori/C6/C2-L004"
+        },
+        {
+          "entry": "/index.html",
+          "id": "TEST-C6-E007-REVIEW",
+          "course": "C6",
+          "title": "Controprova sintetica di riuso",
+          "poiseuille": 0,
+          "simulations": 0,
+          "simulationDestination": null
+        },
+        {
+          "entry": "/index.html",
+          "id": "C2-E015",
+          "course": "C6",
+          "title": "Mezzo raggio, nuova portata",
+          "poiseuille": 1,
+          "simulations": 1,
+          "simulationDestination": "#laboratori/C6/C2-L008"
+        },
+        {
+          "entry": "/index.html",
+          "id": "C2-L006",
+          "course": "C6",
+          "title": "Seguire l’energia lungo una corrente",
+          "poiseuille": 0,
+          "simulations": 1,
+          "simulationDestination": "#laboratori/C6/C2-L006"
+        }
+      ],
+      "pageErrors": [],
+      "stateBefore": {
+        "reads": 0,
+        "attempts": 0,
+        "runs": 0,
+        "lab_events": 0,
+        "heads": 992,
+        "versions": 992
+      },
+      "lessonCatalogue": {
+        "lessons": 56,
+        "experiments": 181,
+        "sameCountsInItemCourseAndSimulationIndex": true
+      },
+      "crossCourse": {
+        "id": "TEST-C6-E007-REVIEW",
+        "course": "C6",
+        "skill": "C2-L004",
+        "editorValidated": true,
+        "experimentsBySkill": [
+          "SIM-C2-L004-01",
+          "SIM-C2-L004-02",
+          "SIM-C2-L004-03"
+        ],
+        "countWithRecordCourseFilter": 0
+      },
+      "stateAfter": {
+        "reads": 0,
+        "attempts": 0,
+        "runs": 0,
+        "lab_events": 0,
+        "heads": 992,
+        "versions": 992
+      },
+      "sourceAfter": "12ae107cbd6190b3c37c9d3d3f45efeebac5bd515b7b75c191c95bfc96a063f9",
+      "composerAfter": "00d0ccebb60c6ec1ac89892d7ebcffd186b371b6c1948b9772ee17c99f3b5f9b",
+      "trackedCleanBeforeAndAfter": true,
+      "durationMs": 12178
+    },
+    {
+      "label": "riuso",
+      "checkout": "b4cb4293a0529e8d12a1ccfd0a45f3ce69d07649",
+      "sourceBefore": "b2616c2a9fc43a1e5b9272477bc2589ce6d411ea33180113fca4402443607cde",
+      "composerBefore": "00d0ccebb60c6ec1ac89892d7ebcffd186b371b6c1948b9772ee17c99f3b5f9b",
+      "moduleResponseHashes": {
+        "/js/app.js": "edf8f326a52696fe96e609ea7725a67fceb8c27becab8b0559a6bb8933b8b180",
+        "/multidiscipline/js/app.js": "07dc5a0a7f729001d8e5ade199f5177c0a3e3f86eb7e97964651345ebc054201"
+      },
+      "guest": {
+        "C2-E001": 200,
+        "C2-E007": 403,
+        "SIM-C2-L001-01": 200,
+        "SIM-C2-L004-03": 403,
+        "freeExampleSuggestsOwnLesson": true
+      },
+      "readerChecks": [
+        {
+          "entry": "/",
+          "id": "C2-E007",
+          "course": "C2",
+          "title": "La parte che emerge",
+          "poiseuille": 0,
+          "simulations": 1,
+          "simulationDestination": "#laboratori/C2/C2-L004"
+        },
+        {
+          "entry": "/",
+          "id": "C2-E007",
+          "course": "C6",
+          "title": "La parte che emerge",
+          "poiseuille": 0,
+          "simulations": 1,
+          "simulationDestination": "#laboratori/C6/C2-L004"
+        },
+        {
+          "entry": "/",
+          "id": "TEST-C6-E007-REVIEW",
+          "course": "C6",
+          "title": "Controprova sintetica di riuso",
+          "poiseuille": 0,
+          "simulations": 1,
+          "simulationDestination": "#laboratori/C6/C2-L004",
+          "openedSimulation": "SIM-C2-L004-03",
+          "elapsedToBenchMs": 768
+        },
+        {
+          "entry": "/",
+          "id": "C2-E015",
+          "course": "C6",
+          "title": "Mezzo raggio, nuova portata",
+          "poiseuille": 1,
+          "simulations": 1,
+          "simulationDestination": "#laboratori/C6/C2-L008"
+        },
+        {
+          "entry": "/",
+          "id": "C2-L006",
+          "course": "C6",
+          "title": "Seguire l’energia lungo una corrente",
+          "poiseuille": 0,
+          "simulations": 1,
+          "simulationDestination": "#laboratori/C6/C2-L006"
+        },
+        {
+          "entry": "/index.html",
+          "id": "C2-E007",
+          "course": "C2",
+          "title": "La parte che emerge",
+          "poiseuille": 0,
+          "simulations": 1,
+          "simulationDestination": "#laboratori/C2/C2-L004"
+        },
+        {
+          "entry": "/index.html",
+          "id": "C2-E007",
+          "course": "C6",
+          "title": "La parte che emerge",
+          "poiseuille": 0,
+          "simulations": 1,
+          "simulationDestination": "#laboratori/C6/C2-L004"
+        },
+        {
+          "entry": "/index.html",
+          "id": "TEST-C6-E007-REVIEW",
+          "course": "C6",
+          "title": "Controprova sintetica di riuso",
+          "poiseuille": 0,
+          "simulations": 1,
+          "simulationDestination": "#laboratori/C6/C2-L004",
+          "openedSimulation": "SIM-C2-L004-03",
+          "elapsedToBenchMs": 490
+        },
+        {
+          "entry": "/index.html",
+          "id": "C2-E015",
+          "course": "C6",
+          "title": "Mezzo raggio, nuova portata",
+          "poiseuille": 1,
+          "simulations": 1,
+          "simulationDestination": "#laboratori/C6/C2-L008"
+        },
+        {
+          "entry": "/index.html",
+          "id": "C2-L006",
+          "course": "C6",
+          "title": "Seguire l’energia lungo una corrente",
+          "poiseuille": 0,
+          "simulations": 1,
+          "simulationDestination": "#laboratori/C6/C2-L006"
+        }
+      ],
+      "pageErrors": [],
+      "stateBefore": {
+        "reads": 0,
+        "attempts": 0,
+        "runs": 0,
+        "lab_events": 0,
+        "heads": 992,
+        "versions": 992
+      },
+      "lessonCatalogue": {
+        "lessons": 56,
+        "experiments": 181,
+        "sameCountsInItemCourseAndSimulationIndex": true
+      },
+      "crossCourse": {
+        "id": "TEST-C6-E007-REVIEW",
+        "course": "C6",
+        "skill": "C2-L004",
+        "editorValidated": true,
+        "experimentsBySkill": [
+          "SIM-C2-L004-01",
+          "SIM-C2-L004-02",
+          "SIM-C2-L004-03"
+        ],
+        "countWithRecordCourseFilter": 0
+      },
+      "stateAfter": {
+        "reads": 0,
+        "attempts": 0,
+        "runs": 0,
+        "lab_events": 0,
+        "heads": 992,
+        "versions": 992
+      },
+      "sourceAfter": "b2616c2a9fc43a1e5b9272477bc2589ce6d411ea33180113fca4402443607cde",
+      "composerAfter": "00d0ccebb60c6ec1ac89892d7ebcffd186b371b6c1948b9772ee17c99f3b5f9b",
+      "trackedCleanBeforeAndAfter": true,
+      "durationMs": 15751
+    },
+    {
+      "label": "dopo",
+      "checkout": "81d1d4557ba7fb9c30341843858a8d6eea17ed4a",
+      "sourceBefore": "c60ab19545fe57a15063af5d0c273c65155520a47ff89b1b749f116e2c7bb6c2",
+      "composerBefore": "37caf2786d395b61366c88d8a8bf3d158bd52fbe1b8374df75f623e28346eeb8",
+      "moduleResponseHashes": {
+        "/js/app.js": "edf8f326a52696fe96e609ea7725a67fceb8c27becab8b0559a6bb8933b8b180",
+        "/multidiscipline/js/app.js": "07dc5a0a7f729001d8e5ade199f5177c0a3e3f86eb7e97964651345ebc054201"
+      },
+      "guest": {
+        "C2-E001": 200,
+        "C2-E007": 403,
+        "SIM-C2-L001-01": 200,
+        "SIM-C2-L004-03": 403,
+        "freeExampleSuggestsOwnLesson": true
+      },
+      "readerChecks": [
+        {
+          "entry": "/",
+          "id": "C2-E007",
+          "course": "C2",
+          "title": "La parte che emerge",
+          "poiseuille": 0,
+          "simulations": 1,
+          "simulationDestination": "#laboratori/C2/C2-L004"
+        },
+        {
+          "entry": "/",
+          "id": "C2-E007",
+          "course": "C6",
+          "title": "La parte che emerge",
+          "poiseuille": 0,
+          "simulations": 1,
+          "simulationDestination": "#laboratori/C6/C2-L004"
+        },
+        {
+          "entry": "/",
+          "id": "TEST-C6-E007-REVIEW",
+          "course": "C6",
+          "title": "Controprova sintetica di riuso",
+          "poiseuille": 0,
+          "simulations": 1,
+          "simulationDestination": "#laboratori/C6/C2-L004",
+          "openedSimulation": "SIM-C2-L004-03",
+          "elapsedToBenchMs": 554
+        },
+        {
+          "entry": "/",
+          "id": "C2-E015",
+          "course": "C6",
+          "title": "Mezzo raggio, nuova portata",
+          "poiseuille": 1,
+          "simulations": 1,
+          "simulationDestination": "#laboratori/C6/C2-L008"
+        },
+        {
+          "entry": "/",
+          "id": "C2-L006",
+          "course": "C6",
+          "title": "Seguire l’energia lungo una corrente",
+          "poiseuille": 0,
+          "simulations": 1,
+          "simulationDestination": "#laboratori/C6/C2-L006"
+        },
+        {
+          "entry": "/index.html",
+          "id": "C2-E007",
+          "course": "C2",
+          "title": "La parte che emerge",
+          "poiseuille": 0,
+          "simulations": 1,
+          "simulationDestination": "#laboratori/C2/C2-L004"
+        },
+        {
+          "entry": "/index.html",
+          "id": "C2-E007",
+          "course": "C6",
+          "title": "La parte che emerge",
+          "poiseuille": 0,
+          "simulations": 1,
+          "simulationDestination": "#laboratori/C6/C2-L004"
+        },
+        {
+          "entry": "/index.html",
+          "id": "TEST-C6-E007-REVIEW",
+          "course": "C6",
+          "title": "Controprova sintetica di riuso",
+          "poiseuille": 0,
+          "simulations": 1,
+          "simulationDestination": "#laboratori/C6/C2-L004",
+          "openedSimulation": "SIM-C2-L004-03",
+          "elapsedToBenchMs": 584
+        },
+        {
+          "entry": "/index.html",
+          "id": "C2-E015",
+          "course": "C6",
+          "title": "Mezzo raggio, nuova portata",
+          "poiseuille": 1,
+          "simulations": 1,
+          "simulationDestination": "#laboratori/C6/C2-L008"
+        },
+        {
+          "entry": "/index.html",
+          "id": "C2-L006",
+          "course": "C6",
+          "title": "Seguire l’energia lungo una corrente",
+          "poiseuille": 0,
+          "simulations": 1,
+          "simulationDestination": "#laboratori/C6/C2-L006"
+        }
+      ],
+      "pageErrors": [],
+      "stateBefore": {
+        "reads": 0,
+        "attempts": 0,
+        "runs": 0,
+        "lab_events": 0,
+        "heads": 992,
+        "versions": 992
+      },
+      "lessonCatalogue": {
+        "lessons": 56,
+        "experiments": 181,
+        "sameCountsInItemCourseAndSimulationIndex": true
+      },
+      "crossCourse": {
+        "id": "TEST-C6-E007-REVIEW",
+        "course": "C6",
+        "skill": "C2-L004",
+        "editorValidated": true,
+        "experimentsBySkill": [
+          "SIM-C2-L004-01",
+          "SIM-C2-L004-02",
+          "SIM-C2-L004-03"
+        ],
+        "countWithRecordCourseFilter": 0
+      },
+      "screenshot": {
+        "file": "dopo-E007.png",
+        "sha256": "170bf6682cbde7d25a54116eb40ee9aa6698969c5e20f819dac9d668b87768c8",
+        "width": 1280,
+        "height": 1408,
+        "capture": "full page at fixed viewport",
+        "urlPath": "/#materiale/C2-E007/C2"
+      },
+      "stateAfter": {
+        "reads": 0,
+        "attempts": 0,
+        "runs": 0,
+        "lab_events": 0,
+        "heads": 992,
+        "versions": 992
+      },
+      "sourceAfter": "c60ab19545fe57a15063af5d0c273c65155520a47ff89b1b749f116e2c7bb6c2",
+      "composerAfter": "37caf2786d395b61366c88d8a8bf3d158bd52fbe1b8374df75f623e28346eeb8",
+      "trackedCleanBeforeAndAfter": true,
+      "hookChecks": [
+        {
+          "ancora": 1,
+          "tipo": "assente",
+          "ingresso": "/",
+          "rifiutata": true
+        },
+        {
+          "ancora": 1,
+          "tipo": "assente",
+          "ingresso": "/index.html",
+          "rifiutata": true
+        },
+        {
+          "ancora": 1,
+          "tipo": "duplicata",
+          "ingresso": "/",
+          "rifiutata": true
+        },
+        {
+          "ancora": 1,
+          "tipo": "duplicata",
+          "ingresso": "/index.html",
+          "rifiutata": true
+        },
+        {
+          "ancora": 2,
+          "tipo": "assente",
+          "ingresso": "/",
+          "rifiutata": true
+        },
+        {
+          "ancora": 2,
+          "tipo": "assente",
+          "ingresso": "/index.html",
+          "rifiutata": true
+        },
+        {
+          "ancora": 2,
+          "tipo": "duplicata",
+          "ingresso": "/",
+          "rifiutata": true
+        },
+        {
+          "ancora": 2,
+          "tipo": "duplicata",
+          "ingresso": "/index.html",
+          "rifiutata": true
+        }
+      ],
+      "durationMs": 13850
+    }
+  ],
+  "browser": "148.0.7778.96",
+  "signedSourceMatchesBase": true,
+  "servedModulesMatchReviewedBehavior": true,
+  "status": "PASS",
+  "finishedUtc": "2026-12-03T12:08:52.641Z"
+}
