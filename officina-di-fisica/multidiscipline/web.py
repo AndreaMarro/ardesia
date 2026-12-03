@@ -9,6 +9,7 @@ from pathlib import Path
 from urllib.parse import unquote, urlparse
 
 from server import commerce, store
+from server.adapters import hosted
 from server.adapters.orders import SQLiteOrders
 from server.application import orders
 from server.web import Handler as PhysicsHandler
@@ -94,6 +95,20 @@ class Handler(PhysicsHandler):
                     raise ValueError("Un percorso OpenAPI è già registrato dal runtime composto.")
                 result["paths"].update(paths)
             return result
+        if not post and len(parts) == 3 and parts[0] == "download" and hosted.enabled():
+            from server.printing import fingerprint
+
+            # Use the native route for entitlement, availability and response
+            # headers. For an exact packaged edition, prefer the release bytes
+            # to a worker-generated copy of the same edition.
+            raw, mime, headers = super().route(db, user, parts, data, post, token)
+            course, book = parts[1:]
+            bundle = store.ROOT / "materials" / f"{course}-{book}.pdf"
+            marker = bundle.with_suffix(".stamp")
+            if (bundle.is_file() and marker.is_file()
+                    and marker.read_text().strip() == fingerprint(store.published(db), course, book)):
+                raw = bundle.read_bytes()
+            return raw, mime, headers
         if not post and len(parts) == 3 and parts[:2] == ["api", "course"]:
             configuration = store.config(db)
             if parts[2].startswith("D~"):
