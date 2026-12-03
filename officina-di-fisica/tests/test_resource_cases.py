@@ -20,6 +20,8 @@ from multidiscipline.web import Handler
 from http.server import ThreadingHTTPServer
 
 
+# Casi supportati, condizioni per la consegna al destinatario e prove di riapertura.
+# https://github.com/AndreaMarro/ardesia/blob/docs/cric-launch-radar-20261202/officina-di-fisica/docs/RECOVERY-MAP-20261202.md
 class ResourceCases(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
