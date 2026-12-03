@@ -293,13 +293,18 @@ async function material(id, course) {
         `<a class="${o.id === r.skill ? 'current' : ''}" ${o.id === r.skill ? 'aria-current="location"' : ''} href="#materiale/${esc(o.id)}/${esc(course)}">${esc(o.title)}</a>`,
     )
     .join('');
-  const lab = data.items.find((l) => l.kind === 'lab' && l.course === r.course);
-  const simulations = r.kind === 'lesson' && r.experiments?.length
-    ? '<div class="actions">' + link('Simulazioni 3D della lezione (' + r.experiments.length + ')',
-      'laboratori/' + course + '/' + r.id) + '</div>' : '';
+  // C6 also lists the component courses. Use the record's lesson for relevance and keep the reader's course for navigation.
+  const lessonId = r.kind === 'lesson' ? r.id : r.skill;
+  const lessonItems = data.items.filter((item) => lessonId && item.skill === lessonId && item.course === r.course);
+  const labLinks = lessonItems.filter((item) => item.kind === 'lab')
+    .map((item) => listLine(item.title, 'lab/' + item.id + '/' + course, 'Laboratorio')).join('');
+  const experimentCount = lessonItems.filter((item) => item.kind === 'experiment').length;
+  const simulations = ['lesson', 'example'].includes(r.kind) && experimentCount
+    ? '<div class="actions">' + link('Simulazioni 3D della lezione (' + experimentCount + ')',
+      'laboratori/' + course + '/' + lessonId) + '</div>' : '';
   main.innerHTML =
     crumb([['Percorsi', 'percorsi'], [titleOf(course), courseUrl(course, course === 'C6' && r.kind === 'lesson' ? 'lezioni' : 'parti')], [kinds[r.kind] || 'Materiale']]) +
-    `<div class="layout"><aside class="index"><details ${matchMedia('(min-width:641px)').matches ? 'open' : ''}><summary>Indice del modulo</summary><h3>${esc(titleOf(r.course))}</h3>${indexLinks}</details></aside><article class="reader"><div class="meta">${esc(kinds[r.kind])} · ${esc(r.id)}</div><h1>${esc(r.title)}</h1>${simulations}${r.prompt ? `<p class="exercise-prompt">${esc(r.prompt)}</p>${blocks(r.promptBlocks)}` : ''}<div class="lettura-contenuto">${blocks(r.blocks)}</div><div class="actions">${state.user ? button(r.readVersion === r.version ? 'Lettura registrata' : r.readVersion ? 'Segna la nuova versione come letta' : 'Segna come letta', 'read') : ''}${r.kind === 'lesson' && examples.length ? link('Segui un esempio', 'materiale/' + examples[0].id + '/' + course, true) : ''}${data.owned && q ? button('Prova un problema', 'exercise', true) : ''}</div>${r.kind === 'lesson' && examples.length ? '<h3>Esempi svolti</h3>' + examples.map((e) => listLine(e.title, 'materiale/' + e.id + '/' + course)).join('') : ''}${lab ? listLine(lab.title, 'lab/' + lab.id + '/' + course, 'Laboratorio') : ''}${lessons[idx + 1] ? listLine('Lezione successiva', 'materiale/' + lessons[idx + 1].id + '/' + course, lessons[idx + 1].title) : ''}</article></div>`;
+    `<div class="layout"><aside class="index"><details ${matchMedia('(min-width:641px)').matches ? 'open' : ''}><summary>Indice del modulo</summary><h3>${esc(titleOf(r.course))}</h3>${indexLinks}</details></aside><article class="reader"><div class="meta">${esc(kinds[r.kind])} · ${esc(r.id)}</div><h1>${esc(r.title)}</h1>${simulations}${r.prompt ? `<p class="exercise-prompt">${esc(r.prompt)}</p>${blocks(r.promptBlocks)}` : ''}<div class="lettura-contenuto">${blocks(r.blocks)}</div><div class="actions">${state.user ? button(r.readVersion === r.version ? 'Lettura registrata' : r.readVersion ? 'Segna la nuova versione come letta' : 'Segna come letta', 'read') : ''}${r.kind === 'lesson' && examples.length ? link('Segui un esempio', 'materiale/' + examples[0].id + '/' + course, true) : ''}${data.owned && q ? button('Prova un problema', 'exercise', true) : ''}</div>${r.kind === 'lesson' && examples.length ? '<h3>Esempi svolti</h3>' + examples.map((e) => listLine(e.title, 'materiale/' + e.id + '/' + course)).join('') : ''}${labLinks}${lessons[idx + 1] ? listLine('Lezione successiva', 'materiale/' + lessons[idx + 1].id + '/' + course, lessons[idx + 1].title) : ''}</article></div>`;
   const reading = main.querySelector('.lettura-contenuto');
   if (r.kind === 'lesson') lessonBenches(reading, r);
   if (r.kind === 'lesson' && r.scaffold) {
