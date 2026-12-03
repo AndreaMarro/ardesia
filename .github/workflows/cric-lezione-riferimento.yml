@@ -5,6 +5,7 @@ on:
     paths:
       - 'officina-di-fisica/docs/evidence/launch-20261203/fase-1/**'
       - 'officina-di-fisica/docs/evidence/launch-20261203/fase-2/**'
+      - 'officina-di-fisica/docs/evidence/launch-20261203/fase-3/**'
       - 'officina-di-fisica/docs/evidence/launch-20261203/verifica-handoff.py'
       - '.github/workflows/cric-lezione-riferimento.yml'
 
@@ -19,7 +20,7 @@ jobs:
   incontro:
     name: Primo incontro C2 su Ubuntu
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    timeout-minutes: 30
     env:
       DOSSIER: memoria/officina-di-fisica/docs/evidence/launch-20261203/fase-1
     steps:
@@ -31,6 +32,7 @@ jobs:
           sparse-checkout: |
             officina-di-fisica/docs/evidence/launch-20261203/fase-1
             officina-di-fisica/docs/evidence/launch-20261203/fase-2/review
+            officina-di-fisica/docs/evidence/launch-20261203/fase-3
 
       - name: Verifica il tree documentale e le impronte delle prove
         run: python3 "$DOSSIER/../verifica-handoff.py" --ref HEAD
@@ -46,7 +48,13 @@ jobs:
           integration = dossier / 'integrazione.json'
           merge = json.loads(integration.read_text())['merge'] if integration.is_file() else None
           research = dossier.parent / 'fase-2' / 'review' / 'canone-integrato.json'
-          if research.is_file():
+          didactics = dossier.parent / 'fase-3' / 'regia' / 'canone-integrato.json'
+          candidate = dossier.parent / 'fase-3' / 'regia' / 'candidata' / 'ricevuta.json'
+          if didactics.is_file():
+              sha = json.loads(didactics.read_text())['product']
+          elif candidate.is_file():
+              sha = json.loads(candidate.read_text())['product']
+          elif research.is_file():
               sha = json.loads(research.read_text())['canoneProdotto']
           elif merge is not None:
               sha = merge['sha']
@@ -65,6 +73,7 @@ jobs:
           repository: AndreaMarro/ardesia
           ref: ${{ steps.versione.outputs.sha }}
           path: prodotto
+          fetch-depth: 4
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
@@ -88,6 +97,47 @@ jobs:
       - name: Esegui l’incontro in un archivio locale nuovo
         id: lezione
         run: xvfb-run -a node "$DOSSIER/ripeti.mjs" prodotto/officina-di-fisica esito
+
+      - name: Ripeti banco, lettore, diario e gate autore della fase 3
+        if: hashFiles('memoria/officina-di-fisica/docs/evidence/launch-20261203/fase-3/regia/candidata/ricevuta.json') != ''
+        env:
+          PHASE: memoria/officina-di-fisica/docs/evidence/launch-20261203/fase-3
+          APP: prodotto/officina-di-fisica
+          EXPECTED_SHA: ${{ steps.versione.outputs.sha }}
+        run: |
+          if ! command -v pdftotext >/dev/null; then sudo apt-get -y install poppler-utils; fi
+          mkdir -p esito-f3
+          python3 "$PHASE/regia/copertura.py" "$APP" esito-f3/copertura.json
+          python3 "$PHASE/review/oracolo.py" "$APP" > esito-f3/oracolo.json
+          python3 "$PHASE/review/verifica-banco.py" "$APP" > esito-f3/verifica-banco.json
+          python3 "$PHASE/review/controprova-proposte.py" "$APP" "$PHASE/scienza/esempi-proposti.astra.json" "$PHASE/../C2-Q071-per-revisione.astra.json" > esito-f3/gate-autore.json
+          xvfb-run -a node "$PHASE/regia/banco-e-coppie.mjs" "$APP" esito-f3/banco
+          xvfb-run -a node "$PHASE/diario/prova-diario.mjs" "$APP" esito-f3/diario
+          xvfb-run -a node "$PHASE/scienza/prova-editoriale.mjs" "$APP" "$PHASE/scienza/esempi-proposti.astra.json" "$PHASE/../C2-Q071-per-revisione.astra.json" esito-f3/edizioni
+          python3 - <<'PYTHON' >> "$GITHUB_STEP_SUMMARY"
+          import json, os
+          from pathlib import Path
+          def receipt(name):
+              return json.loads((Path('esito-f3') / name).read_text())
+          head = os.environ['EXPECTED_SHA']
+          banco = receipt('banco/ricevuta.json')
+          diario = receipt('diario/ricevuta-diario.json')
+          edizioni = receipt('edizioni/ricevuta-editoriale.json')
+          assert head == banco['product'] == diario['prodotto'] == edizioni['prodotto']
+          assert head == receipt('verifica-banco.json')['sha_prodotto'] == receipt('copertura.json')['product']
+          print(f"## Qualità didattica e adattività su `{head}`")
+          print(f"{len(banco['prove'])} quesiti ordinari, {len(banco['figure'])} figure misurate, {diario['identitaDistinte']} identità.")
+          print(f"{len(diario['ritorni'])} rientri, {len(diario['confini']['treSimulazioni'])} fascicoli, {len(edizioni['carta'])} estratti A4.")
+          PYTHON
+
+      - name: Conserva ricevute, figure e stampa della ripetizione F3
+        if: ${{ always() && hashFiles('esito-f3/**/*.json') != '' }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: didattica-f3-ubuntu-${{ github.run_attempt }}
+          path: esito-f3
+          if-no-files-found: error
+          retention-days: 14
 
       - name: Riepiloga i tempi e gli esiti osservati
         if: always()

@@ -1,0 +1,161 @@
+{
+  "schema": "astra/1",
+  "records": [
+    {
+      "id": "C2-E007",
+      "kind": "example",
+      "course": "C2",
+      "section": "Fluidi in quiete",
+      "order": 7,
+      "title": "La parte che emerge",
+      "skill": "C2-L004",
+      "prerequisites": [
+        "C2-L004"
+      ],
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Risposta breve. Con 800 kg/m³ sono immersi 360 cm³ ed emergono 90 cm³. Con 900 kg/m³ sono immersi 405 cm³ ed emergono 45 cm³."
+        },
+        {
+          "type": "text",
+          "text": "Via delle forze. Isola il prisma libero. Il suo intero peso punta verso il basso. La spinta verso l’alto è il peso dell’acqua spostata dalla sola parte immersa. Il prisma è fermo senza altri sostegni, perciò le due forze hanno lo stesso modulo."
+        },
+        {
+          "type": "formula",
+          "text": "F_A=P,\\quad \\rho_a g V_i=\\rho_p g V"
+        },
+        {
+          "type": "text",
+          "text": "ρₐ è la densità dell’acqua, ρₚ quella del prisma. Elimina g dai due membri e dividi per ρₐ. Il rapporto fra densità è adimensionale e moltiplica un volume."
+        },
+        {
+          "type": "formula",
+          "text": "V_i=V\\,\\frac{\\rho_p}{\\rho_a}"
+        },
+        {
+          "type": "text",
+          "text": "Nella prima prova 0,80 × 450 = 360 cm³ sotto la superficie. Nella seconda 0,90 × 450 = 405 cm³ sotto la superficie. Per ottenere la parte emersa sottrai ciascun risultato dai 450 cm³ totali."
+        },
+        {
+          "type": "text",
+          "text": "Via della misura. Leggi nella figura quante delle dieci altezze uguali restano fuori. La sezione orizzontale del prisma è costante, quindi a uguali frazioni di altezza corrispondono uguali frazioni di volume. Ogni decimo vale 45 cm³."
+        },
+        {
+          "type": "figure",
+          "src": "/asset/b7a55744e19826f6d53fb29b4ba3951962b8b0a05b13d41d42a03e9295f33842",
+          "text": "Due prismi uguali, etichettati con le densità in kg/m³. La linea tratteggiata indica il livello dell’acqua. La scala verticale è lineare, dieci intervalli uguali per ogni altezza. A 800 restano fuori due intervalli su dieci; a 900 ne resta uno."
+        },
+        {
+          "type": "text",
+          "text": "Due decimi emersi valgono 90 cm³; un decimo emerso vale 45 cm³. Per il volume immerso usa il complemento a 450. L’affermazione «360 emersi» lascia solo 90 cm³ immersi. Quell’acqua spostata ha massa 0,090 kg, troppo piccola per equilibrare il primo prisma di massa 0,360 kg."
+        },
+        {
+          "type": "text",
+          "text": "Tabella di controllo. Le colonne sono densità del prisma ρₚ in kg/m³, volume immerso Vᵢ e volume emerso Vₑ in cm³."
+        },
+        {
+          "type": "formula",
+          "text": "\\begin{array}{c|rr}\\rho_p&V_i&V_e\\\\\\hline800&360&90\\\\900&405&45\\end{array}"
+        },
+        {
+          "type": "text",
+          "text": "Ogni riga totalizza 450 cm³. La frazione immersa passa dall’80% al 90%, un aumento di 10 punti percentuali. Rispetto all’80% iniziale l’aumento relativo è 10/80 = 12,5%. Se ρₚ = ρₐ il prisma interamente immerso è in equilibrio neutro. Se ρₚ supera ρₐ il suo peso supera la spinta massima e il prisma affonda."
+        },
+        {
+          "type": "text",
+          "text": "Controllo in SI. Con g = 9,81 m/s², 450 cm³ = 0,000450 m³. Le masse dei due prismi sono 0,360 kg e 0,405 kg. Peso e spinta sono circa 3,53 N ciascuno nel primo caso e 3,97 N ciascuno nel secondo. Per riprendere il bilancio delle forze torna alla lezione C2-L004."
+        }
+      ],
+      "difficulty": 1,
+      "prompt": "Un prisma uniforme di 450 cm³ galleggia in equilibrio, con la base orizzontale, in acqua di densità 1.000 kg/m³. La sua densità è 800 kg/m³. Quanto volume è immerso e quanto emerge? Ripeti con un prisma delle stesse dimensioni di densità 900 kg/m³. Trascura aria e tensione superficiale.",
+      "family": "la-parte-che-emerge",
+      "baseVersion": 1
+    },
+    {
+      "id": "C3-E003",
+      "kind": "example",
+      "course": "C3",
+      "section": "Contare le moli con il gas perfetto",
+      "order": 3,
+      "title": "Volume di un campione gassoso",
+      "skill": "C3-L02",
+      "prerequisites": [
+        "C3-L01"
+      ],
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Risposta breve. A 300 K il raddoppio della pressione dimezza il volume, da circa 0,499 a 0,249 L. Nel confronto a pressione costante il riscaldamento aumenta il volume fino a circa 0,599 L."
+        },
+        {
+          "type": "text",
+          "text": "Via dell’equazione di stato. Considera stati di equilibrio di un gas ideale in un recipiente che può cambiare volume. La legge collega pressione assoluta, volume, quantità di sostanza e temperatura assoluta. Isola il volume."
+        },
+        {
+          "type": "formula",
+          "text": "pV=nRT,\\qquad V=\\frac{nRT}{p}"
+        },
+        {
+          "type": "text",
+          "text": "A temperatura fissa nRT = 0,0200 × 8,314 × 300 = 49,884 J. Le unità soddisfano 1 J = 1 Pa·m³ = 1 kPa·L. Dividere per la pressione in kPa dà direttamente litri."
+        },
+        {
+          "type": "formula",
+          "text": "V_A=49{,}884/100=0{,}49884\\ \\mathrm{L}"
+        },
+        {
+          "type": "formula",
+          "text": "V_B=49{,}884/200=0{,}24942\\ \\mathrm{L}"
+        },
+        {
+          "type": "text",
+          "text": "Via del confronto. Disegna A partendo dallo zero. A temperatura e moli costanti il prodotto pV si conserva. Per raddoppiare la pressione serve un volume lungo metà della barra A. Il controllo è numerico: 100 × 0,49884 e 200 × 0,24942 valgono entrambi 49,884 kPa L."
+        },
+        {
+          "type": "figure",
+          "src": "/asset/0b7cc58916c19c72560e6832380079388dcef5ee8ca484fa6461d851bbd65c34",
+          "text": "Volume su una scala lineare da zero. A è lo stato iniziale a 100 kPa e 300 K. B, a 200 kPa e 300 K, ha metà della lunghezza di A. C riparte dalle condizioni di A e, a 100 kPa e 360 K, misura 1,20 volte A. Le barre rappresentano volumi."
+        },
+        {
+          "type": "text",
+          "text": "Variante indipendente. Riparti da A, mantieni p = 100 kPa assoluti e n = 0,0200 mol. Se T sale da 300 a 360 K, il rapporto 360/300 vale 6/5. A pressione costante V/T si conserva. La temperatura in kelvin cresce del 20% e così fa il volume."
+        },
+        {
+          "type": "formula",
+          "text": "V_C=\\tfrac65 V_A=0{,}598608\\ \\mathrm{L}"
+        },
+        {
+          "type": "text",
+          "text": "Tabella dei tre stati. L’ordine delle colonne è pressione assoluta p in kPa, temperatura T in K e volume V in L. Le righe A, B, C seguono l’ordine della figura. I decimali mostrano i conti prima dell’arrotondamento."
+        },
+        {
+          "type": "formula",
+          "text": "\\begin{array}{rr|l}p&T&V\\\\\\hline100&300&0{,}49884\\\\200&300&0{,}24942\\\\100&360&0{,}598608\\end{array}"
+        },
+        {
+          "type": "text",
+          "text": "Se hai raddoppiato il volume nello stato B, prova a moltiplicarlo per la nuova pressione e confronta con il prodotto iniziale. Per la variante C, controlla il rapporto delle temperature assolute. Mantenendo n e p, tornando a 300 K ritroveresti il volume di A. Per le variabili di stato torna alla lezione C3-L02."
+        }
+      ],
+      "prompt": "Un campione di gas ideale contiene 0,0200 mol. A 300 K confronta i volumi quando la pressione assoluta passa da 100 a 200 kPa. Poi torna allo stato iniziale. Che cosa succede se, a 100 kPa assoluti e con le stesse moli, la temperatura passa da 300 a 360 K? Usa R = 8,314 J/(mol K).",
+      "difficulty": 1,
+      "family": "volume-di-un-campione-gassoso",
+      "baseVersion": 1
+    }
+  ],
+  "assets": [
+    {
+      "id": "b7a55744e19826f6d53fb29b4ba3951962b8b0a05b13d41d42a03e9295f33842",
+      "name": "E007-prismi-in-scala.svg",
+      "mime": "image/svg+xml",
+      "data": "PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMTAgMTg0IiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0IGRlc2MiPgo8dGl0bGUgaWQ9InRpdCI+RHVlIHByaXNtaSBnYWxsZWdnaWFudGkgYWxsYSBzdGVzc2Egc2NhbGE8L3RpdGxlPjxkZXNjIGlkPSJkZXNjIj5MYSBkZW5zaXTDoCDDqCBpbmRpY2F0YSBpbiBjaGlsb2dyYW1taSBwZXIgbWV0cm8gY3Viby4gU290dG8gaWwgbGl2ZWxsbyBjb211bmUgZGVsbOKAmWFjcXVhIGNhZG9ubyA4MCBvIDkwIHVuaXTDoCBncmFmaWNoZSBzdSAxMDAgZGkgYWx0ZXp6YS48L2Rlc2M+CjxyZWN0IHdpZHRoPSIyMTAiIGhlaWdodD0iMTg0IiBmaWxsPSIjZmZmIi8+PGcgZmlsbD0iIzE4MmEzOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjx0ZXh0IHg9IjU1IiB5PSIyMyI+ODAwPC90ZXh0Pjx0ZXh0IHg9IjE1NSIgeT0iMjMiPjkwMDwvdGV4dD48L2c+CjxyZWN0IHg9IjUiIHk9Ijc2IiB3aWR0aD0iMjAwIiBoZWlnaHQ9Ijk5IiBmaWxsPSIjZTJmMWY1Ii8+PGcgZmlsbD0iI2ZmZjJiZCIgc3Ryb2tlPSIjMjIzODQ1IiBzdHJva2Utd2lkdGg9IjIiPjxyZWN0IGlkPSJwcmlzbWE4MDAiIHg9IjMyIiB5PSI1NiIgd2lkdGg9IjQ2IiBoZWlnaHQ9IjEwMCIvPjxyZWN0IGlkPSJwcmlzbWE5MDAiIHg9IjEzMiIgeT0iNjYiIHdpZHRoPSI0NiIgaGVpZ2h0PSIxMDAiLz48L2c+CjxnIGZpbGw9IiM1Mjk3YWYiPjxyZWN0IHg9IjMzIiB5PSI3NiIgd2lkdGg9IjQ0IiBoZWlnaHQ9Ijc5Ii8+PHJlY3QgeD0iMTMzIiB5PSI3NiIgd2lkdGg9IjQ0IiBoZWlnaHQ9Ijg5Ii8+PC9nPjxwYXRoIGlkPSJzdXBlcmZpY2llIiBkPSJNNSA3NkgyMDUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzEyM2E1MCIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtZGFzaGFycmF5PSI1IDIiLz4KPGcgc3Ryb2tlPSIjMjIzODQ1IiBzdHJva2Utd2lkdGg9IjEuNSI+PHBhdGggZD0iTTMyIDY2aDdtLTcgMTBoN20tNyAxMGg3bS03IDEwaDdtLTcgMTBoN20tNyAxMGg3bS03IDEwaDdtLTcgMTBoN20tNyAxMGg3Ii8+PHBhdGggZD0iTTEzMiA3Nmg3bS03IDEwaDdtLTcgMTBoN20tNyAxMGg3bS03IDEwaDdtLTcgMTBoN20tNyAxMGg3bS03IDEwaDdtLTcgMTBoNyIvPjwvZz48L3N2Zz4="
+    },
+    {
+      "id": "0b7cc58916c19c72560e6832380079388dcef5ee8ca484fa6461d851bbd65c34",
+      "name": "E003-volumi-in-scala.svg",
+      "mime": "image/svg+xml",
+      "data": "PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMTAgMTU4IiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0IGRlc2MiPjx0aXRsZSBpZD0idGl0Ij5Db25mcm9udG8gZGVpIHZvbHVtaSBkaSBnYXM8L3RpdGxlPjxkZXNjIGlkPSJkZXNjIj5UcmUgYmFycmUgZGkgbHVuZ2hlenphIHByb3Bvcnppb25hbGUgYWwgdm9sdW1lIG1pc3VyYXRvIGRhbGxvIHplcm8gY29tdW5lLiBBIHZhbGUgMCw0OTg4NCBsaXRyaSwgQiBsYSBtZXTDoCwgQyBpbCAxMjAlIGRpIEEuPC9kZXNjPgo8cmVjdCB3aWR0aD0iMjEwIiBoZWlnaHQ9IjE1OCIgZmlsbD0iI2ZmZiIvPjxnIGZpbGw9IiMxODJhMzgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj48dGV4dCB4PSIxNCIgeT0iMzkiPkE8L3RleHQ+PHRleHQgeD0iMTQiIHk9Ijc5Ij5CPC90ZXh0Pjx0ZXh0IHg9IjE0IiB5PSIxMTkiPkM8L3RleHQ+PHRleHQgeD0iMzQiIHk9IjE1MCI+MDwvdGV4dD48L2c+CjxnIHN0cm9rZT0iIzE4Mzk0OSIgc3Ryb2tlLXdpZHRoPSIxIj48cmVjdCBpZD0ic3RhdG9BIiB4PSIzNCIgeT0iMjAiIHdpZHRoPSIxMzAiIGhlaWdodD0iMjEiIGZpbGw9IiM2YzljYWQiLz48cmVjdCBpZD0ic3RhdG9CIiB4PSIzNCIgeT0iNjAiIHdpZHRoPSI2NSIgaGVpZ2h0PSIyMSIgZmlsbD0iI2JhZDJkYiIvPjxyZWN0IGlkPSJzdGF0b0MiIHg9IjM0IiB5PSIxMDAiIHdpZHRoPSIxNTYiIGhlaWdodD0iMjEiIGZpbGw9IiM2YzljYWQiLz48L2c+PHBhdGggZD0iTTM0IDEwVjEzMCIgc3Ryb2tlPSIjMTgzOTQ5IiBzdHJva2Utd2lkdGg9IjIiLz48L3N2Zz4="
+    }
+  ]
+}

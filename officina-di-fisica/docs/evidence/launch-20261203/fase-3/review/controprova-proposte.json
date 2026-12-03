@@ -1,0 +1,155 @@
+{
+  "sha256_lotti": {
+    "esempi-proposti.astra.json": "907558cbbc811005f29be654d22c57d064724e2869ded113ef1c23a412c9ebc9",
+    "C2-Q071-per-revisione.astra.json": "abaf6d845d0cdc9f04c692afca34c21c6c84177e9ebff2a6ac71080f49d35a51"
+  },
+  "geometrie": {
+    "C2-E007": [
+      {
+        "densita": 800,
+        "y_superiore": 56,
+        "y_pelo": 76,
+        "y_inferiore": 156,
+        "rapporto": "4/5",
+        "tacche": [
+          66,
+          76,
+          86,
+          96,
+          106,
+          116,
+          126,
+          136,
+          146
+        ]
+      },
+      {
+        "densita": 900,
+        "y_superiore": 66,
+        "y_pelo": 76,
+        "y_inferiore": 166,
+        "rapporto": "9/10",
+        "tacche": [
+          76,
+          86,
+          96,
+          106,
+          116,
+          126,
+          136,
+          146,
+          156
+        ]
+      }
+    ],
+    "C3-E003": {
+      "x_zero": 34,
+      "larghezze": [
+        130,
+        65,
+        156
+      ],
+      "rapporti": [
+        "1",
+        "1/2",
+        "6/5"
+      ]
+    },
+    "C2-Q071": {
+      "raggi_disegnati": [
+        66,
+        44
+      ],
+      "punti_curva": 201,
+      "max_scarto_y_adimensionale": 3.947564453099517e-08,
+      "punti_marcati": [
+        [
+          0.6666666666666666,
+          5.0625
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ]
+    }
+  },
+  "gate": {
+    "identita_confrontate": {
+      "C2-E007": {
+        "base": 1,
+        "tipo": "example",
+        "competenza": "C2-L004",
+        "famiglia": "la-parte-che-emerge"
+      },
+      "C3-E003": {
+        "base": 1,
+        "tipo": "example",
+        "competenza": "C3-L02",
+        "famiglia": "volume-di-un-campione-gassoso"
+      },
+      "C2-Q071": {
+        "base": 1,
+        "tipo": "question",
+        "competenza": "C2-L008",
+        "famiglia": "la-pompa-mantiene-la-portata"
+      }
+    },
+    "campi_stabili": [
+      "id",
+      "kind",
+      "course",
+      "skill",
+      "prerequisites",
+      "family",
+      "section",
+      "order",
+      "title",
+      "difficulty"
+    ],
+    "misto_base_obsoleta": {
+      "errors": [
+        "Versione di partenza errata per C3-E003."
+      ],
+      "count": 1,
+      "saved": false
+    },
+    "ripetizione": {
+      "errors": [
+        "Versione di partenza errata per C2-E007.",
+        "Versione di partenza errata per C3-E003."
+      ],
+      "count": 0,
+      "saved": false
+    },
+    "prima_live_draft": {
+      "C2-E007": [
+        1,
+        null
+      ],
+      "C3-E003": [
+        1,
+        null
+      ],
+      "C2-Q071": [
+        1,
+        null
+      ]
+    },
+    "dopo_live_draft": {
+      "C2-E007": [
+        1,
+        2
+      ],
+      "C3-E003": [
+        1,
+        2
+      ],
+      "C2-Q071": [
+        1,
+        2
+      ]
+    },
+    "impronta_catalogo_live_prima_e_dopo": "c3459ec0649a9feedb5b0d734ed63a02280e05948cb06239b298e764b7330256"
+  }
+}

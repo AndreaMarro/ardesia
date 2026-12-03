@@ -176,6 +176,81 @@ def verify_research(directory):
         artifact(directory, "review/" + name + ".md")
 
 
+def verify_didactics(directory):
+    def evidence(name):
+        return json.loads(artifact(directory, name))
+
+    baseline = evidence("regia/ingressi.json")
+    product = baseline["remote"]["officina-di-fisica"]
+    science = evidence("scienza/prove/ricevuta-editoriale.json")
+    oracle = evidence("review/oracolo.json")
+    comparison = evidence("review/controprova-proposte.json")
+    diary = evidence("diario/ricevuta-diario.json")
+    inventory = evidence("regia/copertura.json")
+    check(product == science["prodotto"] == diary["prodotto"] == inventory["product"]
+          == oracle["sha_riscontro_byte_per_byte"], "I controlli di partenza F3 devono riferirsi allo stesso prodotto")
+    ids = {"C2-E007", "C3-E003", "C2-Q071"}
+    rubric = artifact(directory, "scienza/valutazione.md").decode()
+    for item in ids:
+        chapter = re.search(r"^### " + item + r" · .*?$(.*?)(?=^#{2,3} |\Z)", rubric, re.S | re.M)
+        check(chapter and re.findall(r"^\| (\d+) · ", chapter[1], re.M) == list("123456789"),
+              f"Rubrica F3 incompleta per {item}")
+    check(science["ruoli"]["lettoreAccedeAEditor"] == 403 and not science["erroriBrowser"]
+          and not science["richiesteEsterne"], "Diritti, esecuzione o isolamento delle prove editoriali F3")
+    initial, final = science["prima"], science["dopoTutteLeProve"]
+    check(final["numeroLive"] == initial["numeroLive"] == 991 and initial["improntaCatalogoLive"] == final["improntaCatalogoLive"]
+          and all(final["head"][item] == {"live": 1, "draft": 2} for item in ids), "Le bozze devono preservare il catalogo live")
+    check({(x["id"], x["browser"], x["revisione"]) for x in science["lettore"]}
+          == {(item, engine, 1) for item in ids for engine in ("Chromium", "WebKit")}, "Letture F3 v1 incomplete")
+    check({(x["id"], x["browser"], x["revisioneAnteprima"]) for x in science["editor"]}
+          == {(item, engine, 2) for item in ids for engine in ("Chromium", "WebKit")}, "Anteprime F3 v2 incomplete")
+    for x in science["editor"]:
+        check(x["misure"]["viewport"] == x["misure"]["larghezzaPagina"] == 320, "Larghezza dell’anteprima F3")
+        if x["id"] in {"C2-E007", "C3-E003"}:
+            check(x["misure"]["tabelleMathML"] and all(step["inViewport"] for step in x["libertaTutor"]["ordine"]),
+                  "Tabella o scelta dei percorsi mancante")
+    check({(x["id"], x["revisione"]) for x in science["carta"]} == {(i,v) for i in ids for v in (1,2)}
+          and all(x["paroleFuoriPagina"] == 0 and x["pagine"] > 0 for x in science["carta"]), "Estratti A4 F3 incompleti")
+    for name, digest in science["sha256File"].items():
+        raw = artifact(directory + "/scienza/prove", name)
+        check(hashlib.sha256(raw).hexdigest() == digest and raw.startswith(b"%PDF" if name.endswith(".pdf") else b"\x89PNG"),
+              f"Artefatto editoriale diverso dalla ricevuta: {name}")
+    for filename, digest in comparison["sha256_lotti"].items():
+        package = (artifact(dossier, filename) if filename == "C2-Q071-per-revisione.astra.json"
+                   else artifact(directory + "/scienza", filename))
+        check(hashlib.sha256(package).hexdigest() == digest, f"Il lotto {filename} differisce dalla controprova")
+    arch = oracle["archimede"]
+    check([(x["immerso_cm3"], x["emerso_cm3"]) for x in arch["casi"] if x["rho_kg_m3"] in (800,900)]
+          == [(360,90), (405,45)] and arch["incremento_punti_percentuali"] == 10, "Bilancio del galleggiamento")
+    check([x["V_L"] for x in oracle["gas"]["isoterma"]] == [0.49884,0.24942]
+          and any(x["T_K"] == 360 and x["V_L"] == 0.598608 for x in oracle["gas"]["isobara"]), "Dati dei gas")
+    check(oracle["poiseuille"]["rapporto_pressioni_a_Q_costante"] == "81/16", "Rapporto Q071")
+    check(inventory["courses"]["C6"]["ownOrdinaryQuestions"] == 13 and
+          sum(v["ownOrdinaryQuestions"] for v in inventory["courses"].values()) == 513, "Copertura per corso F3")
+    check(diary["identitaDistinte"] == len(diary["profili"]) == 16 and len(diary["ritorni"]) == 6 and
+          {r["contenitore"] for r in diary["ritorni"]} == {f"C{i}" for i in range(1,7)}, "Rientri e profili indipendenti")
+    exams = diary["confini"]["treSimulazioni"]
+    check([e["fascicolo"] for e in exams] == [1,2,3] and all(e["schermateQuesitoVisitate"] == 31
+          and not e["chiaviSoluzioniEsitiInAnteprima"] and e["azioneInCorso"] == {"hint":400, "reveal":400}
+          for e in exams) and diary["confini"]["esame"]["dopoConsegnaERicarica"]["chiaviSoluzioniDisponibiliInRunPersonale"] == 31,
+          "Accesso a chiavi/soluzioni prima e dopo la consegna")
+    for name, shot in diary["schermate"].items():
+        check(hashlib.sha256(artifact(directory + "/diario", name)).hexdigest() == shot["sha256"],
+              f"Cattura diario diversa: {name}")
+    units = evidence("review/verifica-banco.json")
+    check(units["esperimenti"] == 181 and units["letture_ai_riferimenti"] == 362 and len(units["differenze_con_nuova_unita"]) == 8,
+          "Controprova della composizione del banco")
+    for run_folder, unit in (("base", "%"), ("candidata", "punti percentuali")):
+        run = evidence("regia/" + run_folder + "/ricevuta.json")
+        check(len(run["figure"]) == 4 and len(run["prove"]) == 8 and
+              len(run["lettore"]) == 2 and [(r["percentage"], r["difference"], r["differenceUnit"]) for r in run["banco"]]
+              == [(80,55,unit), (90,65,unit)], f"Banco, prove o figure {run_folder}")
+        verify_screenshots(directory + "/regia/" + run_folder, run["screenshots"])
+        check(run["product"] == (product if run_folder == "base" else units["sha_prodotto"]),
+              "La prova del banco e la verifica indipendente si riferiscono a versioni diverse")
+    artifact(directory + "/review", "revisione.md")
+
+
 handoff = docs + "/HANDOFF-ASTRA-CLAUDE.md"
 start = docs + "/START-HERE-20261202.md"
 radar = docs + "/RESEARCH-RADAR-20261202.md"
@@ -186,13 +261,15 @@ coverage = section(current, "Dal mandato a ciò che è disponibile")
 phase = dossier + "/fase-1"
 research = dossier + "/fase-2"
 has_research = research + "/README.md" in files
+didactics = dossier + "/fase-3"
+has_didactics = didactics + "/README.md" in files
 baseline = phase + "/baseline.json"
 phase_home = phase + "/README.md"
 phase_pages = {}
 phase_result = ""
 if any(path.startswith(phase + "/") for path in files):
     check(baseline in files and phase_home in files, "Baseline o verbale della fase 1 mancante")
-    header = ["N. e requisito", "Natura", ("Stato reale in F2" if has_research else "Stato reale in F1"), "Fonte", "Prova e perimetro", "Lacuna da chiudere",
+    header = ["N. e requisito", "Natura", f"Stato reale in F{3 if has_didactics else 2 if has_research else 1}", "Fonte", "Prova e perimetro", "Lacuna da chiudere",
               "Dipendenze", "Responsabile", "Fase"]
     matrix = list(table_rows(coverage))
     check(header in matrix, "Intestazioni dei nove campi della matrice mancanti")
@@ -214,7 +291,7 @@ if any(path.startswith(phase + "/") for path in files):
             courses.append(course.group(1))
     check(courses == [f"C{i}" for i in range(1, 7)] and set(courses) == set(json.loads(artifact(phase, "catalogo.json"))["courses"]),
           "Le schede di prontezza C1–C6 e i corsi della ricevuta devono coincidere")
-    next_phase = 3 if has_research else 2
+    next_phase = 4 if has_didactics else 3 if has_research else 2
     check(f"fase {next_phase}" in section(current, "Prompt per una nuova chat").casefold(),
           f"Prompt autonomo di fase {next_phase} mancante")
     launch = docs + "/LAUNCH-20261202.md"
@@ -260,6 +337,10 @@ if has_research:
     opportunity_ids = re.findall(r"^\| OP-(\d+) ·", section(page(radar), "Registro delle opportunità"), re.M)
     check(opportunity_ids == [f"{n:02d}" for n in range(1, 15)], "Registro OP-01–14 incompleto o duplicato")
     phase_result += " Fase 2: 12 confronti lettore, 7 controprove, 36 risposte locali, 3 direzioni visive e inventario verificati."
+if has_didactics:
+    verify_didactics(didactics)
+    entry_pages.update({p: page(p) for p in files if p.startswith(didactics + "/") and p.endswith(".md")})
+    phase_result += " Fase 3: 27 confronti editoriali, 6 A4, 16 profili, 3 esami sigillati e 362 letture del banco verificati."
 checked = set()
 links_to_phase = set()
 for path, text in entry_pages.items():
