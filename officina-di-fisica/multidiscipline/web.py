@@ -9,6 +9,7 @@ from pathlib import Path
 from urllib.parse import unquote, urlparse
 
 from server import commerce, store
+from server.adapters import hosted
 from server.adapters.orders import SQLiteOrders
 from server.application import orders
 from server.web import Handler as PhysicsHandler
@@ -16,10 +17,11 @@ from server.web import draft_scope
 
 from . import editions, resource_cases, study
 from .rational import compare
-from .frontend import public_asset
+from .frontend import PHYSICS_HOST_ASSETS, physics_host_asset, public_asset
 
 ROOT = Path(__file__).resolve().parent
 CONTRACTS = ROOT / "contracts"
+PHYSICS_HOST_ROUTES = {"/" + name: name for name in PHYSICS_HOST_ASSETS}
 
 
 class DisciplineOrders(SQLiteOrders):
@@ -47,11 +49,15 @@ class Handler(PhysicsHandler):
                 self.started = time.monotonic()
                 self.close_connection = True
                 return self.response({"error": "Richiesta troppo grande o vuota."}, 413)
-        if not write and (path == "/" or path.startswith("/multidiscipline/")):
+        if not write and (path == "/" or path.startswith("/multidiscipline/") or path in PHYSICS_HOST_ROUTES):
             self.started = time.monotonic()
-            name = "index.html" if path == "/" else path.removeprefix("/multidiscipline/")
             try:
-                data = public_asset(name)
+                if path in PHYSICS_HOST_ROUTES:
+                    name = PHYSICS_HOST_ROUTES[path]
+                    data = physics_host_asset(name)
+                else:
+                    name = "index.html" if path == "/" else path.removeprefix("/multidiscipline/")
+                    data = public_asset(name)
             except KeyError:
                 return self.response({"error": "Risorsa non trovata."}, 404)
             return self.response(data, mime=mimetypes.guess_type(name)[0] or "application/octet-stream")
@@ -63,13 +69,15 @@ class Handler(PhysicsHandler):
         return super().authorized_request(path, data, write, token, mutable)
 
     def route(self, db, user, parts, data, post, token):
+        reviewed_order = post and parts == ["api", "orders"] and "reviewedOffer" in data
         personal_write = post and (
             (parts[:3] == ["api", "v1", "disciplines"] and parts[-1] in ("events", "context"))
-            or (parts[:3] == ["api", "v1", "resource-cases"] and parts[3:] != ["validate"]))
+            or (parts[:3] == ["api", "v1", "resource-cases"] and parts[3:] != ["validate"])
+            or parts == ["api", "orders"])
         scope = self.headers.get("X-Officina-Session") if personal_write else None
-        if scope is not None:
+        if reviewed_order or scope is not None:
             store.need_user(user)
-            store.require(hmac.compare_digest(scope.encode(), draft_scope(token).encode()),
+            store.require(scope and hmac.compare_digest(scope.encode(), draft_scope(token).encode()),
                           "L’accesso è cambiato. Riapri la pagina prima di salvare.", 409)
         if parts[:3] == ["api", "v1", "resource-cases"]:
             return resource_cases.route(db, user, parts[3:], data, post)
@@ -87,14 +95,63 @@ class Handler(PhysicsHandler):
                     raise ValueError("Un percorso OpenAPI è già registrato dal runtime composto.")
                 result["paths"].update(paths)
             return result
-        if not post and len(parts) == 3 and parts[:2] == ["api", "course"] and parts[2].startswith("D~"):
-            course = next((c for c in editions.sale_courses(db) if c["id"] == parts[2]), None)
-            store.require(course, "Percorso non trovato.", 404)
-            return {"course": course, "items": [], "preview": [], "activities": [],
-                    "owned": store.entitled(db, user, [course], parts[2]), "offers": commerce.offers(db, parts[2]),
-                    "terms": store.config(db).get("terms", "")}
-        if post and parts == ["api", "orders"] and isinstance(data.get("course"), str) and data["course"].startswith("D~"):
-            return orders.create(DisciplineOrders(db), user, editions.sale_courses(db), data)
+        if not post and len(parts) == 3 and parts[0] == "download" and hosted.enabled():
+            from server.printing import fingerprint
+
+            # Use the native route for entitlement, availability and response
+            # headers. For an exact packaged edition, prefer the release bytes
+            # to a worker-generated copy of the same edition.
+            raw, mime, headers = super().route(db, user, parts, data, post, token)
+            course, book = parts[1:]
+            bundle = store.ROOT / "materials" / f"{course}-{book}.pdf"
+            marker = bundle.with_suffix(".stamp")
+            if (bundle.is_file() and marker.is_file()
+                    and marker.read_text().strip() == fingerprint(store.published(db), course, book)):
+                raw = bundle.read_bytes()
+            return raw, mime, headers
+        if not post and len(parts) == 3 and parts[:2] == ["api", "course"]:
+            configuration = store.config(db)
+            if parts[2].startswith("D~"):
+                course = next((c for c in editions.sale_courses(db) if c["id"] == parts[2]), None)
+                store.require(course, "Percorso non trovato.", 404)
+                result = {"course": course, "items": [], "preview": [], "activities": [],
+                          "owned": store.entitled(db, user, [course], parts[2]), "offers": commerce.offers(db, parts[2]),
+                          "terms": configuration.get("terms", "")}
+            else:
+                result = super().route(db, user, parts, data, post, token)
+            result["mode"] = configuration.get("mode", "verifica")
+            return result
+        if post and parts == ["api", "orders"]:
+            # A browser tab opened before deployment may still submit the older form.
+            # Fetch metadata/referrer identify that UI path, not the user's identity.
+            if not reviewed_order and (self.headers.get("Sec-Fetch-Mode") or self.headers.get("Referer")):
+                raise store.Problem("Il checkout è stato aggiornato. Ricarica la pagina e rileggi l’offerta.", 409)
+            previous = None
+            if reviewed_order:
+                reviewed = data["reviewedOffer"]
+                course, offer = data.get("course"), data.get("offer", "digitale")
+                store.require(isinstance(reviewed, dict) and reviewed.get("mode") in ("reale", "verifica")
+                              and isinstance(course, str) and isinstance(offer, str), "Riepilogo non valido.")
+                previous = SQLiteOrders(db).existing(user["id"], course, offer, reviewed["mode"])
+            if isinstance(data.get("course"), str) and data["course"].startswith("D~"):
+                order = orders.create(DisciplineOrders(db), user, editions.sale_courses(db), data)
+            else:
+                order = super().route(db, user, parts, data, post, token)
+            # Compare the receipt inside the original transaction. A mismatch rolls back
+            # both the new order and its audit event. Older clients omit reviewedOffer.
+            if reviewed_order:
+                snapshot = order["snapshot"]
+                actual = {"mode": order["mode"], "cents": order["cents"], "title": snapshot["courseTitle"],
+                          "label": snapshot["label"], "description": snapshot.get("description", ""),
+                          "terms": snapshot.get("terms", "") if order["mode"] == "reale" else ""}
+                if reviewed != actual and previous and previous["id"] == order["id"]:
+                    message = ("Hai già un ordine in attesa con condizioni diverse. Puoi consultarlo "
+                               "nel tuo studio e annullarlo prima di accettare la nuova offerta."
+                               if order["state"] == "in attesa" else
+                               "Hai già un ordine confermato con condizioni diverse. Trovi la ricevuta nel tuo studio.")
+                    raise store.Problem(message, 409)
+                store.require(reviewed == actual, "Il riepilogo è cambiato. Ricarica la pagina per rivedere l’offerta.", 409)
+            return order
         return super().route(db, user, parts, data, post, token)
 
     def author(self, db, user, parts, data, post):

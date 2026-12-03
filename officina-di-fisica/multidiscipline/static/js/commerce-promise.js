@@ -11,6 +11,18 @@ export function orderSnapshot(snapshot) {
   return details ? `<div class="order-snapshot">${details}</div>` : '';
 }
 
+export function reviewedOffer(data, key, verification) {
+  const offer = data.offers.find(item => item.key === key);
+  return {
+    mode: verification ? 'verifica' : 'reale',
+    cents: offer.cents,
+    title: data.course.title,
+    label: offer.label,
+    description: offer.description,
+    terms: verification ? '' : data.terms,
+  };
+}
+
 export function digitalOfferContents(course, courses, contents) {
   const included = Array.isArray(course.includes) ? course.includes : [];
   const titles = new Map(courses.map(item => [item.id, item.title]));
@@ -21,6 +33,8 @@ export function digitalOfferContents(course, courses, contents) {
 }
 
 export function updateOfferPromise(container, offer, verification) {
+  const consent = container.querySelector('#order [name=accepted]');
+  if (consent) consent.checked = false;
   const digital = offer === 'digitale' || offer === 'combinata';
   container.querySelector('[data-digital-inclusions]').hidden = !digital;
   const after = verification ? 'Dopo la conferma dell’ordine di verifica' : 'Dopo la conferma dell’accredito';
