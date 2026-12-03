@@ -1,15 +1,26 @@
+## CRIC · ingresso nella fase 5
+
+F4 ha integrato [4f17d7b8](https://github.com/AndreaMarro/ardesia/commit/4f17d7b8b173e6649a93566d7e59a41a2d77c040) sul ramo di prodotto. Tra C1-E018 e C6 la conferma conserva lettura continua o secondo passaggio e il focus sul comando. La ricarica ritrova la vista selezionata. E007 ed E003 v1 offrono una lettura breve con dettaglio a richiesta. Sul primo grafico C1-Q027 a 320 CSS px le sette etichette passano da 8,65 a 14,76 px. Andrea ha scelto il solo nome CRIC anche sulla scheda tutor. [Scheda tutor A4](../../officina-di-fisica/docs/evidence/launch-20261203/fase-4/scheda-tutor/Scheda-tutor-CRIC.pdf) · [Dossier e risultati F4](../../officina-di-fisica/docs/evidence/launch-20261203/fase-4/README.md) · [Ricevuta sul merge](../../officina-di-fisica/docs/evidence/launch-20261203/fase-4/regia/canone-integrato.json) · [PR prodotto #381](https://github.com/AndreaMarro/ardesia/pull/381) · [Consegna F4 nella #367](https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7390791338)
+
+1. **P0, tutor e Core.** Confrontare collegamento più nota con la consegna del caso 450/900. Salvare unità, origine, edizione, istruzione e ricevuta. Il secondo contesto con diritto deve ritrovare 405/45 anche dopo la ricarica.
+2. **P0, revisore distinto.** Rifiutare riapertura estranea, revoca ed edizione incompatibile. Dopo conferma persa e reinvio contare una sola consegna. L’apertura produce zero tentativi e zero padronanza.
+3. **P1, tutor e designer.** Provare il cambio imprevisto di spiegazione, la restituzione su carta e il ritorno al banco. Annotare ricopiature e perdita di stato e il denominatore per ogni osservazione con persone.
+4. **Regia.** Riconciliare ref, CI e dominio, registrare limiti, delibere editoriali e stato commerciale. Preparare F6 al termine della sola fase 5.
+
+[Incarico autonomo F5](../../officina-di-fisica/docs/evidence/launch-20261203/fase-4/PROMPT-F5.md) · [Dossier e risultati F4](../../officina-di-fisica/docs/evidence/launch-20261203/fase-4/README.md) · [Ingresso F1](../../officina-di-fisica/docs/evidence/launch-20261203/fase-1/README.md) · [Verbale F3](../../officina-di-fisica/docs/evidence/launch-20261203/fase-3/README.md) · [START HERE](../../officina-di-fisica/docs/START-HERE-20261202.md) · [Consegna F4 nella #367](https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7390791338)
+
+## Consegne precedenti
+
 ## CRIC · ingresso nella fase 4
 
 Il prodotto integrato in F3 è [`63fe9b69`](https://github.com/AndreaMarro/ardesia/commit/63fe9b69b9684defb8cb6aa7ffeaa810a8856233). Il replay dalla nuova ref riporta dati del banco, accessi e versioni su due browser. [Ricevuta del prodotto](../../officina-di-fisica/docs/evidence/launch-20261203/fase-3/regia/canone-integrato.json)
 
-Partire da [START HERE](../../officina-di-fisica/docs/START-HERE-20261202.md) e dal [prompt autonomo](../../officina-di-fisica/docs/HANDOFF-ASTRA-CLAUDE.md#prompt-per-una-nuova-chat). E007, Q071 ed E003 sono v1 disponibili con diritto. Le proposte corrette e la matrice sono nel [dossier F3](../../officina-di-fisica/docs/evidence/launch-20261203/fase-3/README.md). [Consuntivo F1](../../officina-di-fisica/docs/evidence/launch-20261203/fase-1/README.md) · [Ricerca e verbale F2](../../officina-di-fisica/docs/evidence/launch-20261203/fase-2/README.md) · [Consegna F3 nella #367](https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7386707723)
+Partire da [START HERE](../../officina-di-fisica/docs/START-HERE-20261202.md) e dal [prompt F4 storico](https://github.com/AndreaMarro/ardesia/blob/3f5a97cc8e2c613fabbc2de4230b7054ce6de811/officina-di-fisica/docs/HANDOFF-ASTRA-CLAUDE.md#prompt-per-una-nuova-chat). E007, Q071 ed E003 sono v1 disponibili con diritto. Le proposte corrette e la matrice sono nel [dossier F3](../../officina-di-fisica/docs/evidence/launch-20261203/fase-3/README.md). [Consuntivo F1](../../officina-di-fisica/docs/evidence/launch-20261203/fase-1/README.md) · [Ricerca e verbale F2](../../officina-di-fisica/docs/evidence/launch-20261203/fase-2/README.md) · [Consegna F3 nella #367](https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7386707723)
 
 1. **P0, frontend e revisore.** Riprodurre il salvataggio pendente su C1-E018 tra C1 e C6. Servono due contesti separati e la ricevuta temporizzata. Per accettare, ritmo e focus devono restare coerenti al primo disegno, dopo conferma, dopo rifiuto e dopo reload.
 2. **P1, designer e tutor.** Confrontare lettura continua e dettaglio richiesto su E007 ed E003, primo grafico C1-Q027 a 320 px, tastiera, A4 e assenza di WebGL. Salvare schermate, azioni, versione e limiti. Identificare quando un partecipante perde il compito.
 3. **P1, designer e Astra.** Confrontare Campo, Passo e Margine sul gesto nel lettore e nel quaderno. Documentare la scelta e presentare ad Andrea le sole decisioni sul nome che richiedono il titolare.
 4. **Dipendenze successive.** F5 prende il caso parametrico e il secondo contesto, F6 l’offerta e il carico umano. A ogni nuova edizione il responsabile editoriale decide dal flusso autore.
-
-## Consegne precedenti
 
 ## CRIC · ingresso nella fase 3
 

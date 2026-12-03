@@ -1,0 +1,43 @@
+{
+  "id": "C1-E005",
+  "kind": "example",
+  "course": "C1",
+  "section": "Moto e forze",
+  "order": 5,
+  "title": "Una sosta e un ritorno",
+  "skill": "C1-L003",
+  "prerequisites": [
+    "C1-L003"
+  ],
+  "version": 1,
+  "blocks": [
+    {
+      "type": "figure",
+      "src": "/figures/C1-posizione.svg",
+      "text": "Le coordinate mostrano due tratti di movimento separati da una sosta."
+    },
+    {
+      "type": "text",
+      "text": "Le tre variazioni di posizione sono +6 m, 0 m e −4 m. Per sommare i metri effettivamente camminati prendi i moduli."
+    },
+    {
+      "type": "formula",
+      "text": "d=|6|+|0|+|-4|=10\\,\\mathrm m"
+    },
+    {
+      "type": "text",
+      "text": "Per la velocità media collega invece direttamente gli estremi."
+    },
+    {
+      "type": "formula",
+      "text": "\\Delta x=2-0=2\\,\\mathrm m,\\qquad \\bar v=\\frac{2}{6}\\,\\mathrm{m/s}=0{,}33\\,\\mathrm{m/s}"
+    },
+    {
+      "type": "text",
+      "text": "La piccola velocità media positiva riflette il ritorno parziale. La rapidità media, che usa la distanza percorsa, sarebbe 10/6 m/s."
+    }
+  ],
+  "difficulty": 1,
+  "prompt": "Nel grafico posizione–tempo il punto passa per (0 s, 0 m), (2 s, 6 m), (4 s, 6 m), (6 s, 2 m). Trova distanza percorsa e velocità media.",
+  "family": "una-sosta-e-un-ritorno"
+}
