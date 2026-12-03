@@ -1,4 +1,4 @@
-import { blocks, date, esc, listLine } from '/js/ui.js';
+import { blocks, date, esc, link, listLine } from '/js/ui.js';
 
 // The chosen excerpts refer to blocks of the published edition already returned
 // to the reader by the Core. A later edition needs its own editorial selection.
@@ -20,11 +20,11 @@ export function savedReading(read, current, completeCourse) {
     read.id + ' · ' + edition + ' · ' + date(read.stamp));
   if (!selection(current) || read.v !== current.version) return entry;
   const label = current.title + ' · v' + read.v;
-  const link = (course, text, accessible) => `<a href="${esc(shortRoute(current, course))}" aria-label="${esc(accessible + ' · ' + label)}">${esc(text)}</a>`;
-  const links = [link(current.course, 'In breve', 'Leggi in breve')];
+  const briefLink = (course, text, accessible) => `<a href="${esc(shortRoute(current, course))}" aria-label="${esc(accessible + ' · ' + label)}">${esc(text)}</a>`;
+  const links = [briefLink(current.course, 'In breve', 'Leggi in breve')];
   const includedCourses = completeCourse?.includes ?? [];
   if (includedCourses.includes(current.course)) {
-    links.push(link(completeCourse.id, 'In breve da C6', 'Leggi in breve da C6'));
+    links.push(briefLink(completeCourse.id, 'In breve da C6', 'Leggi in breve da C6'));
   }
   return entry + '<div class="lettura-breve-scelte">' + links.join(' ') + '</div>';
 }
@@ -34,14 +34,28 @@ export function presentExample(reading, item, catalog, view) {
   const article = reading.closest('.reader');
   article.querySelector('.meta').append(' · v' + item.version);
   const selected = selection(item);
-  if (!selected) return;
-  const brief = view === 'breve-v' + selected.version;
+  const requested = /^breve-v([1-9]\d*)$/.exec(view || '')?.[1];
+  if (!selected && !requested) return;
   const inCourse = catalog.owned && catalog.items.some(entry => entry.id === item.id);
   if (!inCourse) {
-    if (brief) throw Object.assign(new Error('Apri il materiale da un percorso accessibile.'), { status: 403 });
+    if (requested) throw Object.assign(new Error('Apri il materiale da un percorso accessibile.'), { status: 403 });
     return;
   }
-  if (!brief) {
+  if (requested && (requested !== String(item.version) || !selected)) {
+    const title = article.querySelector('h1');
+    const meta = article.querySelector('.meta');
+    const notice = document.createElement('p');
+    notice.className = 'notice';
+    notice.setAttribute('role', 'status');
+    notice.textContent = requested !== String(item.version)
+      ? `Il collegamento richiede l’edizione v${requested}. L’edizione disponibile è la v${item.version}.`
+      : `Per l’edizione v${item.version} è disponibile la lettura integrale.`;
+    article.replaceChildren(meta, title, notice);
+    article.insertAdjacentHTML('beforeend', link('Apri il testo integrale v' + item.version,
+      'materiale/' + item.id + '/' + catalog.course.id));
+    return true;
+  }
+  if (!requested) {
     reading.insertAdjacentHTML('beforebegin', `<p class="lettura-breve-invito"><a href="${esc(shortRoute(item, catalog.course.id))}">Leggi in breve</a></p>`);
     return;
   }

@@ -53,7 +53,7 @@ _READER_BRIEF = (
      "    await api('/read', { id, version: r.version }, {'X-Officina-Session': readingSession || ''});\n"
      "    if (!reading.isConnected || state.draftSession !== readingSession) return;"),
     ("  if (r.kind === 'lesson') lessonBenches(reading, r);",
-     "  presentExample(reading, r, data, view);\n  if (r.kind === 'lesson') lessonBenches(reading, r);"),
+     "  if (presentExample(reading, r, data, view)) return;\n  if (r.kind === 'lesson') lessonBenches(reading, r);"),
     ("const authorPage = async (parts)",
      "import { presentExample } from '/multidiscipline/js/lettura-breve.js';\nconst authorPage = async (parts)"),
 )
