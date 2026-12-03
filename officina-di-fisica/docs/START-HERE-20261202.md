@@ -1,6 +1,6 @@
 # Ripresa del 3 dicembre 2026 · lancio CRIC e microcorsi
 
-Il ritorno spiegazione → stessa run/C6 e il checkout verificato sono implementati nella [PR #372](https://github.com/AndreaMarro/ardesia/pull/372). La preview protetta ha superato i percorsi studente e tutor. Nel collaudo dei fascicoli è emerso un difetto C6 presente anche nella demo pubblica. Il [dossier del 3 dicembre](evidence/launch-20261203/README.md) raccoglie le ricevute per SHA, ambiente e percorso. Per prezzo, date, scelta editoriale e dominio leggere la [scheda per Andrea](evidence/launch-20261203/decisione-10-dicembre.md). Lo storico del 2 dicembre segue qui sotto. Il codice si integra su `officina-di-fisica`.
+Il ritorno spiegazione → stessa run/C6 e il checkout verificato sono integrati nel canone `6218d123` con la [PR #372](https://github.com/AndreaMarro/ardesia/pull/372). La preview protetta ha superato i percorsi studente e tutor. Nel collaudo dei fascicoli è emerso un difetto C6 presente anche nella demo pubblica. Il [dossier del 3 dicembre](evidence/launch-20261203/README.md) raccoglie le ricevute per SHA, ambiente e percorso. Per prezzo, date, scelta editoriale e dominio leggere la [scheda per Andrea](evidence/launch-20261203/decisione-10-dicembre.md). Lo storico del 2 dicembre segue qui sotto. Il codice si integra su `officina-di-fisica`.
 
 # START HERE — CRIC: continua dal canone di prodotto
 

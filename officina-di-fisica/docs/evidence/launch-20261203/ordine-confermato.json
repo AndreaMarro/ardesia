@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "head": "03b0681",
+  "checks": {
+    "cancelPending": {
+      "status": 200,
+      "state": "annullato"
+    },
+    "confirmedCancellation": {
+      "student": 409,
+      "author": 409,
+      "unrelatedStudent": 404
+    },
+    "unrecognisedActions": {
+      "recesso": {
+        "student": 403,
+        "author": 400
+      },
+      "withdraw": {
+        "student": 403,
+        "author": 400
+      },
+      "revoke": {
+        "student": 403,
+        "author": 400
+      },
+      "refund": {
+        "student": 403,
+        "author": 400
+      }
+    },
+    "blockedRequestsLeaveOrderAccessAuditUnchanged": true,
+    "fixtureEntitlementRemoval": {
+      "protectedMaterialHTTP": 403,
+      "confirmedReceiptUnchanged": true,
+      "productRevocationOperation": false
+    }
+  },
+  "mode": "verifica, disposable fixture",
+  "commit": "03b068161b30c2c9960bcaacdbc87f9e43bc7637",
+  "runnerSha256": "6dffc483e788d11172895501e06eee2ea6419d98b7feb0f13aeddf033f473e1a"
+}

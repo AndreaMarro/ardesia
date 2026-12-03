@@ -1,0 +1,54 @@
+{
+  "firstAttempt": {
+    "id": 143896186947,
+    "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47001810297/job/143896186947",
+    "name": "Simulazioni C1 \u00b7 webkit",
+    "status": "completed",
+    "conclusion": "cancelled",
+    "run_attempt": 1,
+    "head_sha": "0f8c53f3310efbb95975b8bc97eaa945c3430ab6",
+    "started_at": "2026-12-03T00:15:53Z",
+    "completed_at": "2026-12-03T01:11:08Z",
+    "steps": [
+      {
+        "name": "Run npx playwright install --with-deps webkit",
+        "conclusion": "cancelled",
+        "started_at": "2026-12-03T00:16:12Z",
+        "completed_at": "2026-12-03T01:11:06Z"
+      },
+      {
+        "name": "Lezione, esperimento, confronto e trasferimento sui quattro formati",
+        "conclusion": "skipped",
+        "started_at": "2026-12-03T01:11:06Z",
+        "completed_at": "2026-12-03T01:11:06Z"
+      }
+    ]
+  },
+  "secondAttempt": {
+    "id": 143923480005,
+    "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47001810297/job/143923480005",
+    "name": "Simulazioni C1 \u00b7 webkit",
+    "status": "completed",
+    "conclusion": "success",
+    "run_attempt": 2,
+    "head_sha": "0f8c53f3310efbb95975b8bc97eaa945c3430ab6",
+    "started_at": "2026-12-03T01:11:59Z",
+    "completed_at": "2026-12-03T01:17:09Z",
+    "steps": [
+      {
+        "name": "Run npx playwright install --with-deps webkit",
+        "conclusion": "success",
+        "started_at": "2026-12-03T01:12:34Z",
+        "completed_at": "2026-12-03T01:13:50Z"
+      },
+      {
+        "name": "Lezione, esperimento, confronto e trasferimento sui quattro formati",
+        "conclusion": "success",
+        "started_at": "2026-12-03T01:13:50Z",
+        "completed_at": "2026-12-03T01:17:04Z"
+      }
+    ]
+  },
+  "workflow": "https://github.com/AndreaMarro/ardesia/actions/runs/47001810297",
+  "logFinding": "Install entered the Ubuntu package index update. The job was cancelled at its 55-minute limit before the lesson scenario. Rerunning failed jobs re-executed the C1 WebKit job on the same head and it passed."
+}
