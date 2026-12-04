@@ -7,8 +7,8 @@
 Il docente può aprire uno strumento durante una spiegazione, salvarne un caso e
 condividere una raccolta di riferimenti con gli studenti. La raccolta non impone
 una sequenza didattica e non introduce classi, presenze o un nuovo registro di
-valutazione. Il primo strumento con stato riproducibile è **LAB3D-04, Poiseuille
-nel capillare**. Gli altri strumenti restano disponibili nelle modalità esistenti.
+valutazione. Il contratto copre **LAB3D-04, Poiseuille nel capillare**, e
+**SIM-C2-L004-03, Condizioni di galleggiamento e immersione**.
 
 Aprire, modificare, salvare o condividere un caso non produce tentativi né
 competenze. La pratica dello studente continua a usare i percorsi e i registri
@@ -61,13 +61,12 @@ Il server espone lo schema `cric.resource-case/1` con questi campi:
 | Campo | Significato |
 | --- | --- |
 | `resource.id`, `resource.version`, `resource.sha256` | Risorsa pubblicata esatta, nella sua edizione corrente. |
-| `model.id`, `model.sha256` | Modello `tubo` e impronta dei suoi sorgenti numerici. |
-| `parameters` | Tutti i sette parametri fisici, nelle unità dichiarate dalla specifica. |
-| `time` | Istante in secondi, compreso nell'intervallo del modello. |
+| `model.id`, `model.sha256` | Modello `tubo` o `galleggiamento` e impronta dei suoi sorgenti. |
+| `parameters` | I sette parametri del tubo oppure densità e volume del corpo, nelle unità dichiarate dalla specifica. |
+| `time` | Istante in secondi per il tubo. L’equilibrio statico del galleggiamento usa zero. |
 | `view` | `orbit`, `top`, `side` oppure `diagram`. |
 
-La specifica iniziale arriva da
-`GET /api/v1/resource-cases/spec/LAB3D-04`; il client usa `initialCase` come base.
+La specifica iniziale arriva da `GET /api/v1/resource-cases/spec/{resource}`. Il client usa `initialCase` come base.
 Il caso non contiene nome del docente, note personali, sessione, tentativi o
 risposte dello studente. La vista identifica un'inquadratura standard; un'orbita
 personalizzata della telecamera non è parte di questo primo contratto.
@@ -115,7 +114,7 @@ della sessione che ha aperto il modulo: una scheda rimasta sull'account preceden
 riceve `409` e non attribuisce il salvataggio al nuovo account. Il campo resta
 facoltativo per i client di contratto precedenti.
 
-`resource_case_documents` e `resource_collections` sono tabelle aggiuntive nello
+`resource_case_documents`, `resource_collections` e `resource_collection_deliveries` sono tabelle nello
 stesso database. Sono create nella prima transazione di salvataggio autorizzata,
 senza cambiare `PRAGMA user_version` né le tabelle editoriali, delle sessioni o
 dei tentativi. Le letture non eseguono DDL e funzionano su snapshot in sola
@@ -229,3 +228,29 @@ Il contratto è disponibile a
 contratto composto `/api/v1/openapi.json`. I test browser del consumer e la
 verifica scientifica della candidata composta restano prove distinte: questa
 suite non certifica l'intero corpus né sostituisce l'approvazione umana.
+
+## Caso di galleggiamento e consegna nominativa
+
+La specifica del banco SIM-C2-L004-03 identifica l’asset pubblicato, il modello `galleggiamento` e l’acqua con densità 1000 kg/m³. Lo strumento libero apre un corpo di 450 cm³ con densità 800 kg/m³. Il banco guidato propone il riferimento iniziale della propria edizione. Il controllo `x` ammette 200–1000 kg/m³ a intervalli di 50. Il controllo `volume` ammette 50–1000 cm³ a intervalli di 50. Le viste standard sono Orbita, Alto, Lato e Tavola 2D. La tavola funziona anche senza WebGL.
+
+Il motore scientifico calcola la percentuale immersa. Il banco ricava i due volumi da questa stessa misura. Su 450 cm³ e 900 kg/m³ risultano 405 cm³ immersi e 45 emersi. A 800 kg/m³ risultano 360 e 90. A 1000 kg/m³ tutto il corpo è immerso. Il modello descrive l’equilibrio e salva `time: 0`. La specifica espone il mezzo in `medium` e le unità in `parameters`. [Legge pubblicata](../static/js/banchi/voci/modelli/C2.js) · [Letture dei volumi](../multidiscipline/static/js/galleggiamento.js)
+
+L’impronta dell’edizione è la SHA-256 della rappresentazione JSON canonica del record pubblicato. L’impronta del modello è la SHA-256 della concatenazione ordinata di nome UTF-8, byte NUL, contenuto del file, byte NUL per ciascuna delle seguenti sorgenti.
+
+1. `static/js/banchi/voci/modelli/C2.js`
+2. `static/js/banchi/voci/esperimento.js`
+3. `static/js/banchi/misure.js`
+4. `multidiscipline/static/js/galleggiamento.js`
+
+Il tutor salva i casi nel proprio quaderno e li ordina nella raccolta. Per consegnare una revisione indica l’indirizzo dell’account destinatario e un’istruzione. Il destinatario vede l’istruzione e il titolo editoriale della risorsa. I titoli assegnati dal tutor e le sue note restano nei documenti personali. La consegna può essere effettuata con la raccolta privata. [Contratto JSON](../multidiscipline/contracts/resource-cases-v1.schema.json) · [Percorsi HTTP](../multidiscipline/contracts/resource-case-paths.json)
+
+| Operazione sotto `/api/v1/resource-cases` | Esito |
+| --- | --- |
+| `POST /collections/{collection}/deliver` | Richiede `requestId`, `revision`, `recipient` e `instruction`. Restituisce la ricevuta con ID stabile, revisione, destinatario, istruzione, creazione e revoca. |
+| `GET /deliveries` | Restituisce le ricevute inviate dal proprio account e le consegne ricevute attualmente accessibili. |
+| `GET /deliveries/{delivery}` | Il destinatario autenticato riapre nell’ordine assegnato i casi originali. Ogni caso contiene il riferimento editoriale e i parametri verificati. |
+| `POST /deliveries/{delivery}/revoke` | Il mittente invia un oggetto vuoto. La ricevuta resta consultabile dal mittente con `revoked: true`. |
+
+Il Core verifica i diritti di entrambi gli account alla consegna e quelli del destinatario a ogni riapertura. Conserva nella stessa transazione l’istruzione e una copia ordinata dei soli ID dei casi della revisione assegnata. Se in seguito il tutor modifica la raccolta, il destinatario può ancora riaprire quella revisione. Il retry dello stesso comando restituisce la stessa ricevuta anche dopo una risposta persa. Una richiesta che riutilizza la chiave per un’altra istruzione riceve HTTP 409.
+
+Una sessione mancante riceve HTTP 401. Un account estraneo o una consegna revocata riceve 404. Il diritto al corso revocato dà 403. Un cambiamento di edizione o impronta del modello dà 409 prima di esporre lo stato del banco. I test confrontano le tabelle di letture, tentativi e attività prima e dopo la consegna. Per provare le due versioni del caso e le raccolte miste si usa `python3 -m unittest -v tests.test_resource_cases`. [Test di contratto e concorrenza](../tests/test_resource_cases.py)

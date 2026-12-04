@@ -7,6 +7,7 @@ from pathlib import Path
 
 from server.adapters.contracts import schema, validate
 from server.adapters.editorial_mcp import MCP, check_proposal
+from tools.editorial_reader import EditorialReader, ReaderMCP
 from server.adapters.editorial_sandbox import confine_stdio
 from server.adapters.providers import ChatCompletions, Ollama
 from server.domain.errors import Problem
@@ -21,6 +22,7 @@ def main():
     parser.add_argument("--allow", action="append", choices=("search", "read", "propose"), required=True)
     parser.add_argument("--concepts", type=Path, default=ROOT / "examples/authoring/concepts.json")
     parser.add_argument("--library", type=Path, help="Snapshot delle lezioni pubblicate esportato dall’autore")
+    parser.add_argument("--reader-origin", help="Origine del lettore CRIC per aprire le proprie raccolte da MCP")
     parser.add_argument("--provider", choices=("ollama", "chat-completions"))
     parser.add_argument("--endpoint")
     parser.add_argument("--model")
@@ -33,8 +35,10 @@ def main():
         records = library["records"]
     workspace = EditorialWorkspace(records, set(args.course), json.loads(args.concepts.read_text()), args.allow)
     if args.operation == "mcp":
+        reader = EditorialReader(args.reader_origin, bool(args.library)) if args.reader_origin else None
+        adapter = ReaderMCP(workspace, reader) if reader else MCP(workspace)
         confine_stdio()
-        MCP(workspace).serve(sys.stdin.buffer, sys.stdout)
+        adapter.serve(sys.stdin.buffer, sys.stdout)
         return
     if not all((args.provider, args.endpoint, args.model, args.object)):
         parser.error("suggest richiede provider, endpoint, model e object.")

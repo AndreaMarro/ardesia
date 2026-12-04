@@ -388,5 +388,179 @@
         }
       }
     }
+  },
+  "/v1/resource-cases/collections/{collection}/deliver": {
+    "post": {
+      "summary": "Consegna una revisione a un account con diritto",
+      "parameters": [
+        {
+          "in": "path",
+          "name": "collection",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        },
+        {
+          "in": "header",
+          "name": "X-Astra-Request",
+          "required": true,
+          "schema": {
+            "const": "1"
+          }
+        }
+      ],
+      "responses": {
+        "200": {
+          "description": "Risultato",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "/api/v1/schemas/resource-cases-v1.schema.json#/$defs/deliveryReceipt"
+              }
+            }
+          }
+        },
+        "default": {
+          "$ref": "#/components/responses/Problem"
+        }
+      },
+      "security": [
+        {
+          "session": []
+        }
+      ],
+      "requestBody": {
+        "required": true,
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "/api/v1/schemas/resource-cases-v1.schema.json#/$defs/deliveryRequest"
+            }
+          }
+        }
+      }
+    }
+  },
+  "/v1/resource-cases/deliveries": {
+    "get": {
+      "summary": "Ricevute personali inviate e consegne ricevute accessibili",
+      "responses": {
+        "200": {
+          "description": "Risultato",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "/api/v1/schemas/resource-cases-v1.schema.json#/$defs/deliveries"
+              }
+            }
+          }
+        },
+        "default": {
+          "$ref": "#/components/responses/Problem"
+        }
+      },
+      "security": [
+        {
+          "session": []
+        }
+      ]
+    }
+  },
+  "/v1/resource-cases/deliveries/{delivery}": {
+    "get": {
+      "summary": "Riapri i casi consegnati al tuo account",
+      "parameters": [
+        {
+          "in": "path",
+          "name": "delivery",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        },
+        {
+          "in": "header",
+          "name": "X-Astra-Request",
+          "required": true,
+          "schema": {
+            "const": "1"
+          }
+        }
+      ],
+      "responses": {
+        "200": {
+          "description": "Risultato",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "/api/v1/schemas/resource-cases-v1.schema.json#/$defs/delivery"
+              }
+            }
+          }
+        },
+        "default": {
+          "$ref": "#/components/responses/Problem"
+        }
+      },
+      "security": [
+        {
+          "session": []
+        }
+      ]
+    }
+  },
+  "/v1/resource-cases/deliveries/{delivery}/revoke": {
+    "post": {
+      "summary": "Revoca una consegna nominativa",
+      "parameters": [
+        {
+          "in": "path",
+          "name": "delivery",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
+        },
+        {
+          "in": "header",
+          "name": "X-Astra-Request",
+          "required": true,
+          "schema": {
+            "const": "1"
+          }
+        }
+      ],
+      "responses": {
+        "200": {
+          "description": "Risultato",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "/api/v1/schemas/resource-cases-v1.schema.json#/$defs/deliveryReceipt"
+              }
+            }
+          }
+        },
+        "default": {
+          "$ref": "#/components/responses/Problem"
+        }
+      },
+      "security": [
+        {
+          "session": []
+        }
+      ],
+      "requestBody": {
+        "required": true,
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "/api/v1/schemas/resource-cases-v1.schema.json#/$defs/revokeDelivery"
+            }
+          }
+        }
+      }
+    }
   }
 }
