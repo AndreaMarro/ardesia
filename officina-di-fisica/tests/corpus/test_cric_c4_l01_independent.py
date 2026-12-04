@@ -10,11 +10,12 @@ from hypothesis import given,settings,strategies as st
 from tools.corpus_engineering import cric_c4_l01_verifier as m
 from tools.corpus_engineering.pipeline import digest,sha,git_bytes
 from tools.corpus_engineering.batches import assert_record_identity
+from section_review_fixture import historical_candidate_bytes
 APP=Path(__file__).resolve().parents[2];CANDIDATE=Path(os.environ.get('CRIC_REVIEW_CANDIDATE_APP',str(APP)));MODEL_REF='719bbd0fbc114937438b80a74d787297c5249336';MODEL_PATH='officina-di-fisica/editorial/reviews/cric-c4-001-020-partial-models.py';BOUNDED=settings(max_examples=40,derandomize=True,deadline=None);COUNTS={}
 class CricChargeIndependent(unittest.TestCase):
  @classmethod
  def setUpClass(cls):
-  cls.p=json.loads((CANDIDATE/'editorial/batches/cric-c4-l01.json').read_bytes());cls.b=json.loads((CANDIDATE/'editorial/batches/cric-c4-l01-bindings.json').read_bytes());COUNTS.clear()
+  cls.p=json.loads(historical_candidate_bytes(APP,CANDIDATE,'cric-c4-l01','.json'));cls.b=json.loads(historical_candidate_bytes(APP,CANDIDATE,'cric-c4-l01','-bindings.json'));COUNTS.clear()
  @classmethod
  def tearDownClass(cls):print('INDEPENDENT_CONFIGURATIONS '+json.dumps(COUNTS,sort_keys=True),flush=True)
  def rebound(self,p,b,key,home=None):
@@ -26,7 +27,7 @@ class CricChargeIndependent(unittest.TestCase):
    assert_record_identity(report['records'],m.EXPECTED_IDS,self.p,self.b);self.assertEqual(len(report['records']),10);self.assertTrue(all(r['ok'] for r in report['records']));self.assertEqual(report['verifierSha256'],sha(Path(m.__file__).read_bytes()));self.assertEqual(report['contractSha256'],sha(Path(m.__file__).with_name('review_contract.py').read_bytes()));self.assertEqual(report['humanApproval'],'NOT_RUN');self.assertEqual(report['publication'],'DRAFT')
   self.assertEqual({mode:sum(r['verificationMode']==mode for r in fresh['records']) for mode in ('EXACT_ORACLE','AI_CONCEPTUAL')},{'EXACT_ORACLE':5,'AI_CONCEPTUAL':5})
  def test_git_candidate_binding_and_catalog_identity(self):
-  for suffix in ('.json','-bindings.json'):self.assertEqual((CANDIDATE/f'editorial/batches/cric-c4-l01{suffix}').read_bytes(),git_bytes(APP.parent,m.CANDIDATE_REF,f'officina-di-fisica/editorial/batches/cric-c4-l01{suffix}'))
+  for suffix in ('.json','-bindings.json'):self.assertEqual(historical_candidate_bytes(APP,CANDIDATE,'cric-c4-l01',suffix),git_bytes(APP.parent,m.CANDIDATE_REF,f'officina-di-fisica/editorial/batches/cric-c4-l01{suffix}'))
   raw=git_bytes(APP.parent,m.SOURCE_REF,m.SOURCE_PATH);self.assertEqual(sha(raw),m.LESSON_REFERENCE['sourceSha256']);rows={r['id']:r for r in json.loads(raw)};self.assertEqual(rows['C4-L01']['title'],m.LESSON_REFERENCE['title']);self.assertEqual(rows['C4-L01']['prerequisites'],[])
   for row,link in zip(self.p['records'],self.b):
    original=rows[row['id']];self.assertEqual(digest(original),link['sourceSha256']);self.assertEqual((row['baseVersion'],row['version']),(original['version'],original['version']+1))

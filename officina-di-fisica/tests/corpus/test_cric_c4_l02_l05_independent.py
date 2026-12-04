@@ -10,12 +10,13 @@ from hypothesis import given,settings,strategies as st
 import importlib
 from tools.corpus_engineering.pipeline import digest,sha,git_bytes
 from tools.corpus_engineering.batches import assert_record_identity
+from section_review_fixture import historical_candidate_bytes
 APP=Path(__file__).resolve().parents[2];CANDIDATE=Path(os.environ.get('CRIC_REVIEW_CANDIDATE_APP',str(APP)));BOUNDED=settings(max_examples=40,derandomize=True,deadline=None);COUNTS={}
 MODULES=[importlib.import_module('tools.corpus_engineering.cric_c4_l%02d_verifier'%n)for n in (2,3,4,5)]
 class FourCricElectricCohortsIndependent(unittest.TestCase):
  @classmethod
  def setUpClass(cls):
-  cls.inputs={m.BATCH:(json.loads((CANDIDATE/f'editorial/batches/{m.BATCH}.json').read_bytes()),json.loads((CANDIDATE/f'editorial/batches/{m.BATCH}-bindings.json').read_bytes()))for m in MODULES};COUNTS.clear()
+  cls.inputs={m.BATCH:(json.loads(historical_candidate_bytes(APP,CANDIDATE,m.BATCH,'.json')),json.loads(historical_candidate_bytes(APP,CANDIDATE,m.BATCH,'-bindings.json')))for m in MODULES};COUNTS.clear()
  @classmethod
  def tearDownClass(cls):print('INDEPENDENT_CONFIGURATIONS '+json.dumps(COUNTS,sort_keys=True),flush=True)
  def rebound(self,m,p,b,key,home=None):
@@ -31,7 +32,7 @@ class FourCricElectricCohortsIndependent(unittest.TestCase):
  def test_all_forty_git_source_candidate_and_catalog_contexts(self):
   for m in MODULES:
    p,b=self.inputs[m.BATCH]
-   for suffix in('.json','-bindings.json'):self.assertEqual((CANDIDATE/f'editorial/batches/{m.BATCH}{suffix}').read_bytes(),git_bytes(APP.parent,m.CANDIDATE_REF,f'officina-di-fisica/editorial/batches/{m.BATCH}{suffix}'))
+   for suffix in('.json','-bindings.json'):self.assertEqual(historical_candidate_bytes(APP,CANDIDATE,m.BATCH,suffix),git_bytes(APP.parent,m.CANDIDATE_REF,f'officina-di-fisica/editorial/batches/{m.BATCH}{suffix}'))
    raw=git_bytes(APP.parent,m.SOURCE_REF,m.SOURCE_PATH);self.assertEqual(sha(raw),m.LESSON_REFERENCE['sourceSha256']);source={r['id']:r for r in json.loads(raw)};lesson=source[m.LESSON_REFERENCE['primarySkill']];self.assertEqual(lesson['title'],m.LESSON_REFERENCE['title']);self.assertEqual(lesson['prerequisites'],m.LESSON_REFERENCE['actualLessonPrerequisites'])
    for row,link in zip(p['records'],b):
     original=source[row['id']];self.assertEqual(digest(original),link['sourceSha256']);self.assertEqual((row['baseVersion'],row['version']),(original['version'],original['version']+1))

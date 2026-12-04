@@ -4,7 +4,7 @@ from pathlib import Path
 from tools.corpus_engineering import experiment_visibility_request as v
 
 APP=Path(__file__).resolve().parents[2]
-KIND='IMMUTABLE_BASELINE_SAME_BROWSER_SAME_INPUT_V1'
+KIND=v.REFERENCE_KIND
 
 class BrowserBaselineReference(unittest.TestCase):
  def reference(self):
@@ -40,11 +40,11 @@ class BrowserBaselineReference(unittest.TestCase):
   import assert from 'node:assert/strict';
   import {assertStrictBaselineParity as check,REFERENCE_KIND} from './tools/corpus_engineering/baseline_browser_reference.mjs';
   const controls=[{name:'x',value:'55'}];
-  const good={sourceReplayedX:55,actualDOMControls:controls,model:{x:55,y:5.735764363510461},
-   baselineReference:{kind:REFERENCE_KIND,distinctModuleIdentity:true,distinctSolveIdentity:true,observedX:55,actualDOMControls:controls,model:{x:55,y:5.735764363510461}}};
+  const good={sourceReplayedX:55,sourceReplayedClockTime:null,pilot:null,actualDOMControls:controls,model:{x:55,y:5.735764363510461},
+   baselineReference:{kind:REFERENCE_KIND,isolation:'DISTINCT_CONTEXT_AND_ORIGIN',realmId:'aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa',pilot:null,clockTime:null,observedX:55,actualDOMControls:controls,model:{x:55,y:5.735764363510461}}};
   check(good);const b=new ArrayBuffer(8),d=new DataView(b);d.setFloat64(0,good.model.y);d.setBigUint64(0,d.getBigUint64(0)+1n);const up=d.getFloat64(0);
   for(const y of [up,good.model.y+1,NaN,Infinity])assert.throws(()=>check({...good,model:{x:55,y}}));
-  for(const change of [{observedX:50},{distinctModuleIdentity:false},{distinctSolveIdentity:false},{actualDOMControls:[{name:'x',value:'50'}]},{model:{x:55,y:NaN}}])assert.throws(()=>check({...good,baselineReference:{...good.baselineReference,...change}}));
+  for(const change of [{observedX:50},{isolation:'SHARED_CONTEXT'},{realmId:'missing'},{kind:'IMMUTABLE_BASELINE_SAME_BROWSER_SAME_INPUT_V1'},{pilot:'induzione'},{clockTime:1},{actualDOMControls:[{name:'x',value:'50'}]},{model:{x:55,y:NaN}}])assert.throws(()=>check({...good,baselineReference:{...good.baselineReference,...change}}));
   assert.throws(()=>check({...good,model:{...good.model,extra:Infinity},baselineReference:{...good.baselineReference,model:{...good.model,extra:Infinity}}}));
   """
   r=subprocess.run(['node','--input-type=module','-e',code],cwd=APP,capture_output=True,text=True);self.assertEqual(r.returncode,0,r.stderr)

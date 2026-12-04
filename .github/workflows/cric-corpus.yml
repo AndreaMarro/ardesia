@@ -5,7 +5,7 @@ on:
       - 'officina-di-fisica/**'
       - '.github/workflows/cric-corpus.yml'
   push:
-    branches: [officina-di-fisica]
+    branches: [officina-di-fisica, 'review/cric-corpus-reconciliation-20261204']
   workflow_dispatch:
 permissions:
   contents: read
@@ -28,7 +28,9 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
-          sparse-checkout: officina-di-fisica
+          sparse-checkout: |
+            officina-di-fisica
+            .github
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
         with:
           node-version: '22'

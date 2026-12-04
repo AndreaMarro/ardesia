@@ -8,6 +8,7 @@ import sympy as sp
 from hypothesis import given,settings,strategies as st
 from tools.corpus_engineering.pipeline import digest,sha,git_bytes
 from tools.corpus_engineering.batches import assert_record_identity
+from section_review_fixture import historical_candidate_bytes
 from tools.corpus_engineering import cric_c5_wave_physics as physics
 from tools.corpus_engineering.cric_c5_independent_adversaries import audit,rebound
 APP=Path(__file__).resolve().parents[2]
@@ -18,7 +19,7 @@ COUNTS={}
 class IndependentC5Review(unittest.TestCase):
  @classmethod
  def setUpClass(cls):
-  cls.inputs={m.BATCH:(json.loads((CANDIDATE/f'editorial/batches/{m.BATCH}.json').read_bytes()),json.loads((CANDIDATE/f'editorial/batches/{m.BATCH}-bindings.json').read_bytes()))for m in MODULES};COUNTS.clear()
+  cls.inputs={m.BATCH:(json.loads(historical_candidate_bytes(APP,CANDIDATE,m.BATCH,'.json')),json.loads(historical_candidate_bytes(APP,CANDIDATE,m.BATCH,'-bindings.json')))for m in MODULES};COUNTS.clear()
  @classmethod
  def tearDownClass(cls):print('ACTUAL_C5_PROPERTY_CONFIGURATIONS '+json.dumps(COUNTS,sort_keys=True),flush=True)
  def test_fifty_fresh_saved_identity_modes_and_current_dependencies(self):
@@ -33,7 +34,7 @@ class IndependentC5Review(unittest.TestCase):
  def test_all_original_hashes_context_base_versions_and_actual_lessons(self):
   for m in MODULES:
    p,b=self.inputs[m.BATCH];raw=git_bytes(APP.parent,m.SOURCE_REF,m.SOURCE_PATH);self.assertEqual(sha(raw),m.LESSON_REFERENCE['sourceSha256']);originals={q['id']:q for q in json.loads(raw)};lesson=originals[m.LESSON_REFERENCE['primarySkill']];self.assertEqual(lesson['title'],m.LESSON_REFERENCE['title']);self.assertEqual(lesson['prerequisites'],m.LESSON_REFERENCE['actualLessonPrerequisites'])
-   for suffix in('.json','-bindings.json'):self.assertEqual((CANDIDATE/f'editorial/batches/{m.BATCH}{suffix}').read_bytes(),git_bytes(APP.parent,m.CANDIDATE_REF,'officina-di-fisica/editorial/batches/'+m.BATCH+suffix))
+   for suffix in('.json','-bindings.json'):self.assertEqual(historical_candidate_bytes(APP,CANDIDATE,m.BATCH,suffix),git_bytes(APP.parent,m.CANDIDATE_REF,'officina-di-fisica/editorial/batches/'+m.BATCH+suffix))
    for row,link in zip(p['records'],b):
     old=originals[row['id']];self.assertEqual(link['sourceSha256'],digest(old));self.assertEqual((row['baseVersion'],row['version']),(old['version'],old['version']+1))
     for field in('id','kind','course','order','skill','family','difficulty','prerequisites','exam'):self.assertEqual(row.get(field),old.get(field))
