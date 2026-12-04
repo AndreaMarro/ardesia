@@ -1,0 +1,161 @@
+{
+  "utc": "2026-12-03T23:08:36.326692+00:00",
+  "sha": "2e5770c4108c1a9a1bb9e614b84e4d3bd9fbc3a9",
+  "pullRequest": {
+    "baseRefName": "docs/cric-launch-radar-20261202",
+    "headRefOid": "2e5770c4108c1a9a1bb9e614b84e4d3bd9fbc3a9",
+    "isDraft": false,
+    "mergeCommit": null,
+    "mergeStateStatus": "CLEAN",
+    "number": 383,
+    "state": "OPEN",
+    "url": "https://github.com/AndreaMarro/ardesia/pull/383"
+  },
+  "jobs": [
+    {
+      "completedAt": "2026-12-03T23:05:53Z",
+      "description": "",
+      "link": "https://github.com/AndreaMarro/ardesia/actions/runs/47223386404/job/144671208080",
+      "name": "study-api (HTTP + shared Core)",
+      "startedAt": "2026-12-03T23:01:36Z",
+      "state": "SUCCESS",
+      "workflow": "ci"
+    },
+    {
+      "completedAt": "2026-12-03T23:03:44Z",
+      "description": "",
+      "link": "https://github.com/AndreaMarro/ardesia/actions/runs/47223386404/job/144671207911",
+      "name": "engine (pytest)",
+      "startedAt": "2026-12-03T23:01:36Z",
+      "state": "SUCCESS",
+      "workflow": "ci"
+    },
+    {
+      "completedAt": "2026-12-03T23:01:36Z",
+      "description": "",
+      "link": "https://app.coderabbit.ai/change-stack/AndreaMarro/ardesia/pull/383",
+      "name": "CodeRabbit",
+      "startedAt": "2026-12-03T23:01:36Z",
+      "state": "SKIPPED",
+      "workflow": ""
+    },
+    {
+      "completedAt": "2026-12-03T23:01:40Z",
+      "description": "",
+      "link": "https://github.com/AndreaMarro/ardesia/actions/runs/47223386643/job/144671206452",
+      "name": "PR, rami, storia e file recuperati",
+      "startedAt": "2026-12-03T23:01:35Z",
+      "state": "SUCCESS",
+      "workflow": "CRIC · catalogo del 3 dicembre"
+    },
+    {
+      "completedAt": "2026-12-03T23:07:51Z",
+      "description": "",
+      "link": "https://github.com/AndreaMarro/ardesia/actions/runs/47223386404/job/144671207727",
+      "name": "web (typecheck + test + build)",
+      "startedAt": "2026-12-03T23:01:35Z",
+      "state": "SUCCESS",
+      "workflow": "ci"
+    },
+    {
+      "completedAt": "2026-12-03T23:04:48Z",
+      "description": "",
+      "link": "https://github.com/AndreaMarro/ardesia/actions/runs/47223386417/job/144671208199",
+      "name": "marketing",
+      "startedAt": "2026-12-03T23:01:35Z",
+      "state": "SUCCESS",
+      "workflow": "marketing-static"
+    },
+    {
+      "completedAt": "2026-12-03T23:01:54Z",
+      "description": "",
+      "link": "https://github.com/AndreaMarro/ardesia/actions/runs/47223386359/job/144671206780",
+      "name": "PR contract (owner + acceptance + evidence)",
+      "startedAt": "2026-12-03T23:01:35Z",
+      "state": "SUCCESS",
+      "workflow": "pr-contract"
+    },
+    {
+      "completedAt": "2026-12-03T23:02:18Z",
+      "description": "",
+      "link": "https://github.com/AndreaMarro/ardesia/actions/runs/47223386404/job/144671207303",
+      "name": "study-mcp (official SDK stdio + HTTP)",
+      "startedAt": "2026-12-03T23:01:35Z",
+      "state": "SUCCESS",
+      "workflow": "ci"
+    },
+    {
+      "completedAt": "2026-12-03T23:05:12Z",
+      "description": "",
+      "link": "https://github.com/AndreaMarro/ardesia/actions/runs/47223386404/job/144671207858",
+      "name": "studio (typecheck + test + build)",
+      "startedAt": "2026-12-03T23:01:35Z",
+      "state": "SUCCESS",
+      "workflow": "ci"
+    },
+    {
+      "completedAt": "2026-12-03T23:02:49Z",
+      "description": "",
+      "link": "https://github.com/AndreaMarro/ardesia/actions/runs/47223386404/job/144671207961",
+      "name": "e2e golden path (advisory)",
+      "startedAt": "2026-12-03T23:01:35Z",
+      "state": "SUCCESS",
+      "workflow": "ci"
+    },
+    {
+      "completedAt": "2026-12-03T23:03:23Z",
+      "description": "",
+      "link": "https://github.com/AndreaMarro/ardesia/actions/runs/47223386404/job/144671208134",
+      "name": "hygiene (NUL + secrets + boundary + whitespace)",
+      "startedAt": "2026-12-03T23:01:35Z",
+      "state": "SUCCESS",
+      "workflow": "ci"
+    }
+  ],
+  "workflows": [
+    {
+      "attempt": 1,
+      "conclusion": "success",
+      "createdAt": "2026-12-03T23:01:33Z",
+      "databaseId": 47223386643,
+      "headSha": "2e5770c4108c1a9a1bb9e614b84e4d3bd9fbc3a9",
+      "name": "CRIC · catalogo del 3 dicembre",
+      "status": "completed",
+      "updatedAt": "2026-12-03T23:01:41Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47223386643"
+    },
+    {
+      "attempt": 1,
+      "conclusion": "success",
+      "createdAt": "2026-12-03T23:01:33Z",
+      "databaseId": 47223386359,
+      "headSha": "2e5770c4108c1a9a1bb9e614b84e4d3bd9fbc3a9",
+      "name": "pr-contract",
+      "status": "completed",
+      "updatedAt": "2026-12-03T23:01:54Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47223386359"
+    },
+    {
+      "attempt": 1,
+      "conclusion": "success",
+      "createdAt": "2026-12-03T23:01:33Z",
+      "databaseId": 47223386417,
+      "headSha": "2e5770c4108c1a9a1bb9e614b84e4d3bd9fbc3a9",
+      "name": "marketing-static",
+      "status": "completed",
+      "updatedAt": "2026-12-03T23:04:48Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47223386417"
+    },
+    {
+      "attempt": 1,
+      "conclusion": "success",
+      "createdAt": "2026-12-03T23:01:33Z",
+      "databaseId": 47223386404,
+      "headSha": "2e5770c4108c1a9a1bb9e614b84e4d3bd9fbc3a9",
+      "name": "ci",
+      "status": "completed",
+      "updatedAt": "2026-12-03T23:07:51Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47223386404"
+    }
+  ]
+}

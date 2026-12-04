@@ -1,0 +1,197 @@
+{
+  "sha": "77ce411db3b95afd45cb2a3ebe51588cbdded07c",
+  "modificheLocaliProdotto": [],
+  "utc": "2026-12-04T00:23:25Z",
+  "motore": "multidiscipline.web.Handler con server.store e SQLite separato",
+  "eventi": [
+    {
+      "evento": "spec.pubblicata",
+      "msDallAvvio": 306,
+      "risorsa": {
+        "course": "C2",
+        "id": "SIM-C2-L004-03",
+        "sha256": "eb0cc758c997c0dc4c99caf8b0ff48e4958e3c8ef5bb112de45de93da0cc454a",
+        "skill": "C2-L004",
+        "title": "Condizioni di galleggiamento e immersione",
+        "version": 2
+      },
+      "modello": {
+        "id": "galleggiamento",
+        "sha256": "c0d2783e9d4fb3bfc5441ddeab6fa7c864f797ea55f13eb1ffaa192deaa8a5b2"
+      },
+      "mezzo": {
+        "density": 1000,
+        "id": "water",
+        "unit": "kg/m³"
+      }
+    },
+    {
+      "evento": "invarianti del caso",
+      "msDallAvvio": 440,
+      "esiti": [
+        {
+          "caso": "densità fuori passo",
+          "HTTP": 400
+        },
+        {
+          "caso": "volume nullo",
+          "HTTP": 400
+        },
+        {
+          "caso": "numero non finito",
+          "HTTP": 400
+        },
+        {
+          "caso": "tempo in equilibrio statico",
+          "HTTP": 400
+        },
+        {
+          "caso": "vista estranea",
+          "HTTP": 400
+        },
+        {
+          "caso": "altro modello",
+          "HTTP": 409
+        }
+      ]
+    },
+    {
+      "evento": "compatibilità storica e raccolta mista",
+      "msDallAvvio": 907,
+      "risorsaTubo": {
+        "course": "C2",
+        "id": "LAB3D-04",
+        "sha256": "8ae50513b622237e934f2c232f5957f9733544c945d979166b68374ef845f60b",
+        "skill": "C2-L007",
+        "title": "Poiseuille nel capillare",
+        "version": 1
+      },
+      "modelloTubo": {
+        "id": "tubo",
+        "sha256": "370b6a08725c6ecdb738c1dbe7870445412a642dec8178148d80ae21ba096347"
+      },
+      "parametriTubo": {
+        "dp": 80,
+        "flow": 1.7,
+        "length": 20,
+        "mode": "flow",
+        "mu": 4,
+        "probe": 0.5,
+        "r": 2.3
+      },
+      "tempoTubo": 0.17,
+      "vistaTubo": "side",
+      "autorizzato": [
+        "LAB3D-04",
+        "SIM-C2-L004-03"
+      ],
+      "anonimoDisponibili": [
+        true,
+        false
+      ],
+      "modelloTuboIncompatibile": 409,
+      "linkRevocato": 404
+    },
+    {
+      "evento": "identità e revisione della consegna",
+      "msDallAvvio": 1014,
+      "sessioneSostituita": 409,
+      "revisioneStantia": 409,
+      "ricevutePrimaDelComando": 0
+    },
+    {
+      "evento": "conferma HTTP autentica trattenuta e connessione chiusa",
+      "msDallAvvio": 1519,
+      "httpCore": 200,
+      "esitoClient": "RemoteDisconnected",
+      "ricevuta": "rdel-10cb955ab40f5618125c3774bc3b3240",
+      "improntaRisposta": "ad9141e30248b0bff7fb79a2a3d32ec483e791643e01a395f7bee471a1e25420",
+      "righeCorePrimaDelReinvio": 1
+    },
+    {
+      "evento": "quattro reinvii concorrenti",
+      "msDallAvvio": 1537,
+      "ricevuteDistinte": 1,
+      "stessaConferma": true
+    },
+    {
+      "evento": "secondo account con diritto C6",
+      "msDallAvvio": 1576,
+      "caso": {
+        "model": {
+          "id": "galleggiamento",
+          "sha256": "c0d2783e9d4fb3bfc5441ddeab6fa7c864f797ea55f13eb1ffaa192deaa8a5b2"
+        },
+        "parameters": {
+          "volume": 450,
+          "x": 900
+        },
+        "resource": {
+          "id": "SIM-C2-L004-03",
+          "sha256": "eb0cc758c997c0dc4c99caf8b0ff48e4958e3c8ef5bb112de45de93da0cc454a",
+          "version": 2
+        },
+        "schema": "cric.resource-case/1",
+        "time": 0,
+        "view": "diagram"
+      },
+      "precedente": {
+        "model": {
+          "id": "galleggiamento",
+          "sha256": "c0d2783e9d4fb3bfc5441ddeab6fa7c864f797ea55f13eb1ffaa192deaa8a5b2"
+        },
+        "parameters": {
+          "volume": 450,
+          "x": 800
+        },
+        "resource": {
+          "id": "SIM-C2-L004-03",
+          "sha256": "eb0cc758c997c0dc4c99caf8b0ff48e4958e3c8ef5bb112de45de93da0cc454a",
+          "version": 2
+        },
+        "schema": "cric.resource-case/1",
+        "time": 0,
+        "view": "diagram"
+      },
+      "istruzione": "Confronta i volumi emersi a 900 e 800 kg/m³.",
+      "campiCasi": [
+        "available",
+        "case",
+        "id",
+        "resource"
+      ],
+      "estraneo": 404,
+      "anonimo": 401
+    },
+    {
+      "evento": "nuova login e riapertura archivio",
+      "msDallAvvio": 1764,
+      "stessoDocumento": true
+    },
+    {
+      "evento": "revoca corso e sostituzione edizione nel solo archivio sintetico",
+      "msDallAvvio": 1877,
+      "revocaCorso": 403,
+      "cambioEdizione": 409,
+      "ricevutaOriginale": "rdel-10cb955ab40f5618125c3774bc3b3240"
+    },
+    {
+      "evento": "revoca nominativa e unicità durevole",
+      "msDallAvvio": 1934,
+      "destinatario": 404,
+      "righeConsegna": 1,
+      "prima": {
+        "reads": 0,
+        "attempts": 0,
+        "lab_events": 0,
+        "exposed": 0
+      },
+      "dopo": {
+        "reads": 0,
+        "attempts": 0,
+        "lab_events": 0,
+        "exposed": 0
+      }
+    }
+  ]
+}

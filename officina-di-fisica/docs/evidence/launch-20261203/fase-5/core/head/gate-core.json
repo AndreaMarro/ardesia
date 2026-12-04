@@ -1,0 +1,54 @@
+{
+  "commit": "9e3715dcfe9e55b28a376f22b530fc336c56905f",
+  "tree": "91645bd7f6ec2edde1ed0f725b9e816d166d02cf",
+  "modificheLocaliProdotto": [],
+  "http": {
+    "gruppi": 10,
+    "dueBanchi": [
+      "LAB3D-04",
+      "SIM-C2-L004-03"
+    ],
+    "evidenze": "ricevuta-core.json"
+  },
+  "python": {
+    "test": 39,
+    "stato": "OK",
+    "evidenze": "python.log"
+  },
+  "percorsoPoiseuille": {
+    "controlli": 9,
+    "auditAccessibilita": 7,
+    "esito": "PASS",
+    "evidenze": "browser-poiseuille/report.json"
+  },
+  "usabilitaBanco": {
+    "controlli": 26,
+    "esito": "PASS",
+    "evidenze": "browser-usabilita/resource-usability-report.json"
+  },
+  "fonti": {
+    "contratto": "officina-di-fisica/multidiscipline/resource_cases.py",
+    "regressioni": "officina-di-fisica/tests/test_resource_cases.py",
+    "leggeTubo": "officina-di-fisica/static/js/banchi/modelli/tubo.js",
+    "leggeGalleggiamento": "officina-di-fisica/static/js/banchi/voci/modelli/C2.js",
+    "misureVolumi": "officina-di-fisica/multidiscipline/static/js/galleggiamento.js"
+  },
+  "sha256": {
+    "browser-poiseuille/01-resources.png": "504ae16f4c317da0e7d43da8016c159ce3b5cbcc87bc13bae383edcc7b8efa4a",
+    "browser-poiseuille/02-reproducible-case.png": "748c306e7976d5ef8ef3d2d20689a36167639310acbefbc782805a99d0db81f2",
+    "browser-poiseuille/03-collection.png": "12039c172e4818cd16b1f76bc87cae80f1e5d117ed6624ddd0b331d6ea1113dc",
+    "browser-poiseuille/04-case-320.png": "0eaf1edeb19c62322da6e391a9b73c440f99bb49c6cbb00d164b20b0e4cd30b1",
+    "browser-poiseuille/05-collection-320.png": "0c5a12fb56505ee40b99c47be8bd55506dfcf4ef203efe594f8d7c90f9df9337",
+    "browser-poiseuille/06-lesson-reference.png": "12d993b8a871be6f322bb7fa38d2e46527c547401ac17a6f4e5a953605e583cc",
+    "browser-poiseuille/07-recovery-reference-390.png": "b071bcc835bcae07313cc20a51fe575b82b8052b0131f589f6b66939d061fca6",
+    "browser-poiseuille/report.json": "c385e2f0274b6a58052e95c7c269cfcf70ba7b68b95f91744838a91a14d23570",
+    "browser-usabilita/resource-usability-LAB3D-01-390.png": "24633b2cc63f1fb9c435385bac42cb154d415c6c54ae1c677a75b0d6197fab93",
+    "browser-usabilita/resource-usability-LAB3D-04-320.png": "d24580b68a4ce05b85671079a2fbd89ab7a2e980eb1db32eb4e359217b9be4e2",
+    "browser-usabilita/resource-usability-LAB3D-04-390.png": "cc8d0f308b9346b950bcbf9c87e81650782add59a3c405fe0c6a93cf3b80659b",
+    "browser-usabilita/resource-usability-concentration-390.png": "0c470c6ca7ec9e62179ca7ae6fa7f72ff87bb85d68b726260cc2a4313cda7ed5",
+    "browser-usabilita/resource-usability-desktop.png": "a25ff8ca4468eaddfee8df09fd6fbde72b6aa98be7d203bccd38a4663a6ce915",
+    "browser-usabilita/resource-usability-report.json": "fd888ecb2ba55b3e3f66bc288cd8174b8416c63e0423db05bbcbe5d4727ad8c3",
+    "python.log": "399abbe93d3174129c690d997e02475b597bb678ed5586dcdeee9c2773e2e245",
+    "ricevuta-core.json": "36a52d53297bb92a6627845150acd0150efc4f569222c4fb40eb8e3f10ac92b2"
+  }
+}

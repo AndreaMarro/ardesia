@@ -1,0 +1,41 @@
+{
+  "sha": "4f17d7b8b173e6649a93566d7e59a41a2d77c040",
+  "utc": 1796339087,
+  "core": {
+    "spec_galleggiamento": {
+      "status": 404,
+      "message": "Questo strumento non supporta ancora i casi salvati."
+    },
+    "consegne_personali": {
+      "status": 404,
+      "message": "Fonzione non disponibile."
+    },
+    "assegna": {
+      "status": 404,
+      "message": "Fonzione non disponibile."
+    },
+    "spec_poiseuille": {
+      "schema": "cric.resource-case/1",
+      "resource": {
+        "id": "LAB3D-04",
+        "version": 1,
+        "sha256": "8ae50513b622237e934f2c232f5957f9733544c945d979166b68374ef845f60b"
+      },
+      "model": {
+        "id": "tubo",
+        "sha256": "370b6a08725c6ecdb738c1dbe7870445412a642dec8178148d80ae21ba096347"
+      },
+      "parameters": {
+        "mode": "pressure",
+        "r": 1.5,
+        "probe": 0.5,
+        "mu": 4,
+        "length": 20,
+        "dp": 80,
+        "flow": 1
+      },
+      "time": 0,
+      "view": "orbit"
+    }
+  }
+}

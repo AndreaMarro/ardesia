@@ -1,3 +1,16 @@
+## CRIC · ingresso nella fase 6
+
+La fase 5 ha integrato [77ce411d](https://github.com/AndreaMarro/ardesia/commit/77ce411db3b95afd45cb2a3ebe51588cbdded07c) sul ramo di prodotto. Dopo l’esempio imprevisto il tutor riapre il banco in due azioni dalla ricerca e in una dal risultato fra i casi salvati. Il destinatario con diritto ritrova 405/45 cm³ a 900 kg/m³ e 360/90 cm³ a 800, insieme alla rappresentazione e all’istruzione. Quattro reinvii dello stesso comando restituiscono una sola ricevuta. Le verifiche coprono Chromium, WebKit e due lettori PDF. Partecipanti alla seduta F5: zero. Il dominio osservato serve ancora `ac3084e0` in verifica. [Dossier e risultati F5](../../officina-di-fisica/docs/evidence/launch-20261203/fase-5/README.md) · [Prompt autonomo F6](../../officina-di-fisica/docs/evidence/launch-20261203/fase-5/PROMPT-F6.md) · [Catalogo e lavori aperti](https://github.com/AndreaMarro/ardesia/tree/24ff5a8e0435c31c508dee1cbb26893e3e43ce14/docs/ops/archivio-20261203) · [Consegna F5 nella #367](https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7395246464)
+
+Il dossier di ingresso collega [F1](../../officina-di-fisica/docs/evidence/launch-20261203/fase-1/README.md), [F3](../../officina-di-fisica/docs/evidence/launch-20261203/fase-3/README.md) e [F4](../../officina-di-fisica/docs/evidence/launch-20261203/fase-4/README.md).
+
+1. Rileggere mandato, matrice e prontezza, LAUNCH, commenti #367 e i due rami. Accettazione: ref, PR aperte e SHA pubblica datate. [Catalogo e lavori aperti](https://github.com/AndreaMarro/ardesia/tree/24ff5a8e0435c31c508dee1cbb26893e3e43ce14/docs/ops/archivio-20261203)
+2. Riprodurre il campione e la richiesta in archivio sintetico. Verificare sei posti, concorrenza per l’ultimo, settimo richiedente, rinuncia, cambi data e ricevute. Accettazione: nessun doppio accredito e condizioni originarie verificabili.
+3. Provare orari, assistenza e promemoria con identità sintetiche. Confrontare quattro prezzi e sei corsi. Accettazione: denominatori, oneri ricorrenti e disponibilità documentati.
+4. Far ripetere a un revisore distinto le prove su head e merge, rileggere il dominio, aggiornare i registri e preparare F7. [Prompt autonomo F6](../../officina-di-fisica/docs/evidence/launch-20261203/fase-5/PROMPT-F6.md)
+
+## Consegne precedenti
+
 ## CRIC · ingresso nella fase 5
 
 Il [catalogo del 3 dicembre](archivio-20261203/README.md) censisce tutte le PR, le issue aperte, le ref locali e remote e i materiali recuperati prima della fase 5.
@@ -10,8 +23,6 @@ F4 ha integrato [4f17d7b8](https://github.com/AndreaMarro/ardesia/commit/4f17d7b
 4. **Regia.** Riconciliare ref, CI e dominio, registrare limiti, delibere editoriali e stato commerciale. Preparare F6 al termine della sola fase 5.
 
 [Incarico autonomo F5](../../officina-di-fisica/docs/evidence/launch-20261203/fase-4/PROMPT-F5.md) · [Dossier e risultati F4](../../officina-di-fisica/docs/evidence/launch-20261203/fase-4/README.md) · [Ingresso F1](../../officina-di-fisica/docs/evidence/launch-20261203/fase-1/README.md) · [Verbale F3](../../officina-di-fisica/docs/evidence/launch-20261203/fase-3/README.md) · [START HERE](../../officina-di-fisica/docs/START-HERE-20261202.md) · [Consegna F4 nella #367](https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7390791338)
-
-## Consegne precedenti
 
 ## CRIC · ingresso nella fase 4
 

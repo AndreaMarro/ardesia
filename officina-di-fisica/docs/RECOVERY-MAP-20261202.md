@@ -2,6 +2,8 @@
 
 ## Inventario verificato per la fase 2
 
+In F5 il contratto `cric.resource-case/1` conserva la variante del banco di galleggiamento nello stesso quaderno del Core. La CLI editoriale compone il ponte MCP facoltativo e dispone solo della biblioteca esportata e dell’indirizzo generale del lettore. Il catalogo del 3 dicembre distingue 370 PR e 361 rami, segnaposto locali e lavori in sospeso. [Banco e rientro](evidence/launch-20261203/fase-5/README.md) · [Due host MCP](evidence/launch-20261203/fase-5/interop/README.md) · [Catalogo conservato](../../docs/ops/archivio-20261203/README.md)
+
 Il 3 dicembre Astra ha interrogato 43 repository accessibili all’account, 35 del proprietario e otto in collaborazione o organizzazione. Otto radici hanno restituito `Git Repository is empty`. Per 21 repository pertinenti sono stati letti 42 percorsi di implementazione, test, dati o decisioni: corrispondono a 41 blob distinti perché due progetti condividono la stessa policy. Ogni impronta Git è verificata sui byte. Per 14 altri repository la ricognizione ha riguardato radice e documenti orientativi disponibili. I permalink relativi a materiali riservati richiedono l’accesso del proprietario. Il registro segue gli artefatti pertinenti e conserva titoli e impronte dei dossier locali, senza ripubblicare quei dossier o le conversazioni. [Registro di provenienza](evidence/launch-20261203/fase-2/patrimonio/inventario.json) · [Decisioni e priorità](RESEARCH-RADAR-20261202.md) · [Matrice del mandato](HANDOFF-ASTRA-CLAUDE.md#dal-mandato-a-ciò-che-è-disponibile)
 
 | Progetto e prova recuperata | Che cosa trasferire, costo e limite | Decisione e prova prima dell’impiego |

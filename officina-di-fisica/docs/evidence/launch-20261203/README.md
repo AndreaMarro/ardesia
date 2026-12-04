@@ -8,7 +8,9 @@ La [ricerca e le decisioni della fase 2](fase-2/README.md) aggiungono confronto 
 
 La [prova didattica F3](fase-3/README.md) riunisce rubrica, esempi in revisione, diario, coppie per corso e controprova scientifica. [Incarico F4 storico](https://github.com/AndreaMarro/ardesia/blob/3f5a97cc8e2c613fabbc2de4230b7054ce6de811/officina-di-fisica/docs/HANDOFF-ASTRA-CLAUDE.md#prompt-per-una-nuova-chat)
 
-La [fase 4, UX e identità](fase-4/README.md) riunisce controprova indipendente, due percorsi, figure e carta verificate sul canone integrato. La prossima fase misura la riconsegna del caso nella lezione. [Prompt autonomo F5](fase-4/PROMPT-F5.md) · [Consegna F4 nella #367](https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7390791338)
+La [fase 4, UX e identità](fase-4/README.md) riunisce controprova indipendente, due percorsi, figure e carta verificate sul canone integrato. Quel passaggio ha affidato a F5 la riconsegna del caso nella lezione. [Prompt autonomo F5](fase-4/PROMPT-F5.md) · [Consegna F4 nella #367](https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7390791338)
+
+La [fase 5, il lavoro del tutor](fase-5/README.md) conserva la diagnosi, due versioni del prodotto provate, due lettori di PDF, le controprove dei reinvii e il [prompt autonomo F6](fase-5/PROMPT-F6.md). [Consegna F5 nella #367](https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7395246464)
 
 ## Canone, preview e dominio pubblico
 

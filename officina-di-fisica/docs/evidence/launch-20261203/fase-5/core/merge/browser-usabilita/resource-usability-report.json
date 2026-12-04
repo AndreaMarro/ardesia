@@ -1,0 +1,459 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "label": "LAB3D-04 at 320px: radius and scene within a single mobile working area",
+      "status": "PASS"
+    },
+    {
+      "label": "LAB3D-04 at 320px: readable diagram text with local keyboard scrolling",
+      "status": "PASS"
+    },
+    {
+      "label": "LAB3D-04 at 320px: one complete accessible instant caption",
+      "status": "PASS"
+    },
+    {
+      "label": "LAB3D-04 at 320px: free use has no guided progress or page overflow",
+      "status": "PASS"
+    },
+    {
+      "label": "LAB3D-04 at 390px: radius and scene within a single mobile working area",
+      "status": "PASS"
+    },
+    {
+      "label": "LAB3D-04 at 390px: readable diagram text with local keyboard scrolling",
+      "status": "PASS"
+    },
+    {
+      "label": "LAB3D-04 at 390px: one complete accessible instant caption",
+      "status": "PASS"
+    },
+    {
+      "label": "LAB3D-04 at 390px: free use has no guided progress or page overflow",
+      "status": "PASS"
+    },
+    {
+      "label": "LAB3D-01 at 390px: radius and scene within a single mobile working area",
+      "status": "PASS"
+    },
+    {
+      "label": "LAB3D-01 at 390px: readable diagram text with local keyboard scrolling",
+      "status": "PASS"
+    },
+    {
+      "label": "LAB3D-01 at 390px: free use has no guided progress or page overflow",
+      "status": "PASS"
+    },
+    {
+      "label": "diagram remains keyboard scrollable after a parameter redraw",
+      "status": "PASS"
+    },
+    {
+      "label": "mobile to desktop keeps nodes, values, view and active input",
+      "status": "PASS"
+    },
+    {
+      "label": "desktop placement completes after leaving the live parameter",
+      "status": "PASS"
+    },
+    {
+      "label": "desktop to mobile keeps nodes, values, view and active input",
+      "status": "PASS"
+    },
+    {
+      "label": "mobile placement completes after leaving the live parameter",
+      "status": "PASS"
+    },
+    {
+      "label": "concentration resize to desktop preserves the live controls",
+      "status": "PASS"
+    },
+    {
+      "label": "concentration desktop placement completes on leaving controls",
+      "status": "PASS"
+    },
+    {
+      "label": "concentration resize to mobile preserves the live controls",
+      "status": "PASS"
+    },
+    {
+      "label": "concentration mobile placement completes on leaving controls",
+      "status": "PASS"
+    },
+    {
+      "label": "concentration Escape restores controls and opener focus",
+      "status": "PASS"
+    },
+    {
+      "label": "resizing an unconfirmed instant preserves the draft without committing the scene",
+      "status": "PASS"
+    },
+    {
+      "label": "free explanation navigation keeps progress semantics separate",
+      "status": "PASS"
+    },
+    {
+      "label": "native guided bench retains prediction and five-phase navigation",
+      "status": "PASS"
+    },
+    {
+      "label": "no browser JavaScript errors",
+      "status": "PASS"
+    },
+    {
+      "label": "runtime files stable throughout the measured browser run",
+      "status": "PASS"
+    }
+  ],
+  "measurements": [
+    {
+      "id": "LAB3D-04",
+      "width": 320,
+      "stage": {
+        "x": 13,
+        "y": 621.359375,
+        "width": 294,
+        "height": 286.953125,
+        "top": 621.359375,
+        "bottom": 908.3125
+      },
+      "parameter": {
+        "x": 25,
+        "y": 1307.8125,
+        "width": 270,
+        "height": 26,
+        "top": 1307.8125,
+        "bottom": 1333.8125
+      },
+      "parameterGap": 399.5,
+      "time": {
+        "x": 13,
+        "y": 334.921875,
+        "width": 294,
+        "height": 286.4375,
+        "top": 334.921875,
+        "bottom": 621.359375
+      },
+      "views": {
+        "x": 13,
+        "y": 245.796875,
+        "width": 294,
+        "height": 89.125,
+        "top": 245.796875,
+        "bottom": 334.921875
+      },
+      "timeAndViewsInInstrument": true,
+      "captionRects": [
+        {
+          "text": "Istante (",
+          "top": 442.71875,
+          "bottom": 457.71875
+        },
+        {
+          "text": "s",
+          "top": 442.71875,
+          "bottom": 457.71875
+        },
+        {
+          "text": ")",
+          "top": 442.71875,
+          "bottom": 457.71875
+        }
+      ],
+      "captionLines": 1,
+      "captionText": "Istante (s)",
+      "instantCount": 1,
+      "texts": [
+        {
+          "text": "R = 1,5 mm",
+          "font": 14,
+          "effective": 14
+        },
+        {
+          "text": "L = 20 cm",
+          "font": 14,
+          "effective": 14
+        },
+        {
+          "text": "Profilo v(r)/v(0)",
+          "font": 14,
+          "effective": 14
+        },
+        {
+          "text": "Sonda · r/R = 0,5 · v = 0,04219 m/s",
+          "font": 14,
+          "effective": 14
+        },
+        {
+          "text": "v(R) = 0 m/s",
+          "font": 14,
+          "effective": 14
+        }
+      ],
+      "minimumEffectiveFont": 14,
+      "counter": "Uso libero · Esplora",
+      "horizontalOverflow": 0,
+      "scroller": {
+        "tabIndex": 0,
+        "role": "region",
+        "name": "Tavola del modello",
+        "scrollWidth": 446,
+        "clientWidth": 294
+      }
+    },
+    {
+      "id": "LAB3D-04",
+      "width": 390,
+      "stage": {
+        "x": 15.03125,
+        "y": 956.3125,
+        "width": 359.9375,
+        "height": 286.953125,
+        "top": 956.3125,
+        "bottom": 1243.265625
+      },
+      "parameter": {
+        "x": 27.03125,
+        "y": 1618.296875,
+        "width": 335.9375,
+        "height": 26,
+        "top": 1618.296875,
+        "bottom": 1644.296875
+      },
+      "parameterGap": 375.03125,
+      "time": {
+        "x": 15.03125,
+        "y": 732.265625,
+        "width": 359.9375,
+        "height": 224.046875,
+        "top": 732.265625,
+        "bottom": 956.3125
+      },
+      "views": {
+        "x": 15.03125,
+        "y": 686.734375,
+        "width": 359.9375,
+        "height": 45.53125,
+        "top": 686.734375,
+        "bottom": 732.265625
+      },
+      "timeAndViewsInInstrument": true,
+      "captionRects": [
+        {
+          "text": "Istante (",
+          "top": 828.0625,
+          "bottom": 843.0625
+        },
+        {
+          "text": "s",
+          "top": 828.0625,
+          "bottom": 843.0625
+        },
+        {
+          "text": ")",
+          "top": 828.0625,
+          "bottom": 843.0625
+        }
+      ],
+      "captionLines": 1,
+      "captionText": "Istante (s)",
+      "instantCount": 1,
+      "texts": [
+        {
+          "text": "R = 1,5 mm",
+          "font": 14,
+          "effective": 14
+        },
+        {
+          "text": "L = 20 cm",
+          "font": 14,
+          "effective": 14
+        },
+        {
+          "text": "Profilo v(r)/v(0)",
+          "font": 14,
+          "effective": 14
+        },
+        {
+          "text": "Sonda · r/R = 0,5 · v = 0,04219 m/s",
+          "font": 14,
+          "effective": 14
+        },
+        {
+          "text": "v(R) = 0 m/s",
+          "font": 14,
+          "effective": 14
+        }
+      ],
+      "minimumEffectiveFont": 14,
+      "counter": "Uso libero · Esplora",
+      "horizontalOverflow": 0,
+      "scroller": {
+        "tabIndex": 0,
+        "role": "region",
+        "name": "Tavola del modello",
+        "scrollWidth": 446,
+        "clientWidth": 360
+      }
+    },
+    {
+      "id": "LAB3D-01",
+      "width": 390,
+      "stage": {
+        "x": 15.03125,
+        "y": 689.375,
+        "width": 359.9375,
+        "height": 286.953125,
+        "top": 689.375,
+        "bottom": 976.328125
+      },
+      "parameter": {
+        "x": 27.03125,
+        "y": 1153.0625,
+        "width": 335.9375,
+        "height": 26,
+        "top": 1153.0625,
+        "bottom": 1179.0625
+      },
+      "parameterGap": 176.734375,
+      "time": null,
+      "views": {
+        "x": 15.03125,
+        "y": 643.84375,
+        "width": 359.9375,
+        "height": 45.53125,
+        "top": 643.84375,
+        "bottom": 689.375
+      },
+      "timeAndViewsInInstrument": true,
+      "captionRects": [],
+      "captionLines": 0,
+      "captionText": "Istante (s)",
+      "instantCount": 1,
+      "texts": [
+        {
+          "text": "Peso ↓",
+          "font": 14,
+          "effective": 14
+        },
+        {
+          "text": "Normale ⟂ al piano",
+          "font": 14,
+          "effective": 14
+        },
+        {
+          "text": "Lunghezze riferite",
+          "font": 14,
+          "effective": 14
+        },
+        {
+          "text": "al peso",
+          "font": 14,
+          "effective": 14
+        },
+        {
+          "text": "(scala comune)",
+          "font": 14,
+          "effective": 14
+        }
+      ],
+      "minimumEffectiveFont": 14,
+      "counter": "Uso libero · Esplora",
+      "horizontalOverflow": 0,
+      "scroller": {
+        "tabIndex": 0,
+        "role": "region",
+        "name": "Tavola del modello",
+        "scrollWidth": 446,
+        "clientWidth": 360
+      }
+    }
+  ],
+  "errors": [],
+  "startedAt": "2026-12-04T00:23:25.492Z",
+  "testSourceSha256": "8495ecd85aef95e97ed79c7bf27bee703dc38cc65dae40ea21444e4decc2832e",
+  "head": "77ce411db3b95afd45cb2a3ebe51588cbdded07c",
+  "fingerprintsBefore": {
+    "multidiscipline/frontend.py": "e16356b0beeec1df71a8f8621839632fe893edb014b94b320e56b857d65f795e",
+    "multidiscipline/resource_frontend.py": "2cb318b22f2f56e2b95d74282164fe683e553dd9eab3cde4fd531a76c051fbfc",
+    "multidiscipline/static/js/risorse-contesto.js": "1199ff3cf5957c1f72306d51bd9528ebacbdff9f70ac7051af8a873208659daf",
+    "multidiscipline/static/js/risorse-stato.js": "d8bb7d97c501cc7566d118f059b3f234a6783b1e27468a4bf3f20c5758fcb849",
+    "multidiscipline/static/js/risorse-usabilita.js": "09f666f1f7c8e99e5243d375a59463a28e2ae1551498650570a37362071dd751",
+    "multidiscipline/static/js/risorse.js": "af7eeb020935c84c592d895d3cf6de8f214adf2e4082f888672c12609c14d58f",
+    "multidiscipline/static/risorse.css": "77c799fc64a0ec6721bd22d6b3f4e4b8c981a35af9591a7e1f1c4646f2c93f2e",
+    "static/banchi.css": "e7f77ff24d451bd5f77d2512d2ef2de089173e805a96e453dd7bf7dc2c5deed7",
+    "static/js/banchi/aula.js": "44c74446d0d60b20e9dad05b32321f1000f026acdec386ca5aa2f74c20421967",
+    "static/js/banchi/banco.js": "8200aa5adf026372699790c21f60e0cf3f5fffcb705ef5ee36f609ac3c1e3ed9",
+    "static/js/banchi/tavola.js": "9082781b0fbf88f421742cf8f10f3f098f51e9aac131118a5691e1b6e11cc4a8"
+  },
+  "browser": "148.0.7778.96",
+  "placements": [
+    {
+      "label": "desktop placement completes after leaving the live parameter",
+      "mobile": false,
+      "viewsBeforeStage": false,
+      "timeBeforeStage": false,
+      "settingsInInstrument": false
+    },
+    {
+      "label": "mobile placement completes after leaving the live parameter",
+      "mobile": true,
+      "viewsBeforeStage": true,
+      "timeBeforeStage": true,
+      "settingsInInstrument": true
+    },
+    {
+      "label": "concentration desktop placement completes on leaving controls",
+      "mobile": false,
+      "viewsBeforeStage": false,
+      "timeBeforeStage": false,
+      "settingsInInstrument": false
+    },
+    {
+      "label": "concentration mobile placement completes on leaving controls",
+      "mobile": true,
+      "viewsBeforeStage": true,
+      "timeBeforeStage": true,
+      "settingsInInstrument": true
+    }
+  ],
+  "pendingInstant": [
+    {
+      "width": 1280,
+      "same": true,
+      "focused": true,
+      "value": "0.15",
+      "changes": 0,
+      "scrub": "0.1",
+      "beforeScrub": "0.1",
+      "time": "0,1 / 3,306 s",
+      "beforeTime": "0,1 / 3,306 s"
+    },
+    {
+      "width": 390,
+      "same": true,
+      "focused": true,
+      "value": "0.15",
+      "changes": 0,
+      "scrub": "0.1",
+      "beforeScrub": "0.1",
+      "time": "0,1 / 3,306 s",
+      "beforeTime": "0,1 / 3,306 s"
+    }
+  ],
+  "fingerprintsAfter": {
+    "multidiscipline/frontend.py": "e16356b0beeec1df71a8f8621839632fe893edb014b94b320e56b857d65f795e",
+    "multidiscipline/resource_frontend.py": "2cb318b22f2f56e2b95d74282164fe683e553dd9eab3cde4fd531a76c051fbfc",
+    "multidiscipline/static/js/risorse-contesto.js": "1199ff3cf5957c1f72306d51bd9528ebacbdff9f70ac7051af8a873208659daf",
+    "multidiscipline/static/js/risorse-stato.js": "d8bb7d97c501cc7566d118f059b3f234a6783b1e27468a4bf3f20c5758fcb849",
+    "multidiscipline/static/js/risorse-usabilita.js": "09f666f1f7c8e99e5243d375a59463a28e2ae1551498650570a37362071dd751",
+    "multidiscipline/static/js/risorse.js": "af7eeb020935c84c592d895d3cf6de8f214adf2e4082f888672c12609c14d58f",
+    "multidiscipline/static/risorse.css": "77c799fc64a0ec6721bd22d6b3f4e4b8c981a35af9591a7e1f1c4646f2c93f2e",
+    "static/banchi.css": "e7f77ff24d451bd5f77d2512d2ef2de089173e805a96e453dd7bf7dc2c5deed7",
+    "static/js/banchi/aula.js": "44c74446d0d60b20e9dad05b32321f1000f026acdec386ca5aa2f74c20421967",
+    "static/js/banchi/banco.js": "8200aa5adf026372699790c21f60e0cf3f5fffcb705ef5ee36f609ac3c1e3ed9",
+    "static/js/banchi/tavola.js": "9082781b0fbf88f421742cf8f10f3f098f51e9aac131118a5691e1b6e11cc4a8"
+  },
+  "completedAt": "2026-12-04T00:23:36.855Z"
+}

@@ -1,0 +1,115 @@
+name: CRIC · consegna del caso del tutor
+
+on:
+  pull_request:
+    paths:
+      - 'officina-di-fisica/docs/evidence/launch-20261203/fase-5/**'
+      - '.github/workflows/cric-f5-consegna.yml'
+  push:
+    branches: [docs/cric-launch-radar-20261202]
+    paths:
+      - 'officina-di-fisica/docs/evidence/launch-20261203/fase-5/**'
+      - '.github/workflows/cric-f5-consegna.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cric-f5-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  riconsegna:
+    name: Core, lezione, conferma persa e due host MCP
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      DOSSIER: memoria/officina-di-fisica/docs/evidence/launch-20261203
+      PRODOTTO: prodotto/officina-di-fisica
+    steps:
+      - name: Apri la memoria
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          path: memoria
+          sparse-checkout: |
+            officina-di-fisica/docs/evidence/launch-20261203/fase-5
+          persist-credentials: false
+      - name: Verifica il tree documentale e individua il prodotto
+        id: ref
+        run: |
+          python3 "$DOSSIER/verifica-handoff.py" --ref HEAD
+          python3 "$DOSSIER/fase-5/regia/verifica-fase5.py" --ref HEAD
+          python3 - <<'PYTHON' >> "$GITHUB_OUTPUT"
+          import json, os, re
+          from pathlib import Path
+          sha = json.loads((Path(os.environ['DOSSIER'])/'fase-5/regia/canone-integrato.json').read_text())['product']
+          assert re.fullmatch('[a-f0-9]{40}',sha)
+          print('sha=' + sha)
+          PYTHON
+      - name: Apri il merge effettivo del prodotto
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          path: prodotto
+          ref: ${{ steps.ref.outputs.sha }}
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /officina-di-fisica/
+            !/officina-di-fisica/docs/
+            !/officina-di-fisica/editorial/
+            !/officina-di-fisica/distribuzione/
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: '22'
+          package-manager-cache: false
+      - name: Prepara i due browser e il ponte MCP
+        run: |
+          npm ci --no-audit --no-fund --prefix "$PRODOTTO"
+          (cd "$PRODOTTO" && npx --no-install playwright install --with-deps chromium webkit)
+          npm ci --no-audit --no-fund --prefix "$DOSSIER/fase-5/interop/host"
+          if ! command -v pdftotext >/dev/null; then sudo apt-get -y install poppler-utils; fi
+      - name: Prova ripetizione, archivio e compatibilità della ricevuta
+        run: python3 "$DOSSIER/fase-5/core/prova-consegna.py" "$PRODOTTO" esito/core/ricevuta-core.json
+      - name: Attraversa la lezione su Chromium e WebKit
+        run: xvfb-run -a node "$PRODOTTO/tests/browser-buoyancy-lesson.mjs" esito/lezione
+      - name: Riprova il reload fra errore e reinvio
+        run: xvfb-run -a node "$DOSSIER/fase-5/review/dopo-ricarica.mjs" "$PRODOTTO" esito/review merge
+      - name: Apri la biblioteca e la stessa consegna con e senza widget
+        env:
+          SHA: ${{ steps.ref.outputs.sha }}
+        run: xvfb-run -a node "$DOSSIER/fase-5/interop/prova.mjs" "$PRODOTTO" "$SHA" merge esito/interop
+      - name: Conserva ricevute, carte e viste di Ubuntu
+        if: ${{ always() && hashFiles('esito/**') != '' }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: consegna-c2-${{ github.sha }}-${{ github.run_attempt }}
+          path: esito
+          retention-days: 30
+          if-no-files-found: error
+
+  gate-prodotto:
+    name: CI del prodotto sul merge effettivo
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      actions: read
+    env:
+      DOSSIER: officina-di-fisica/docs/evidence/launch-20261203
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          sparse-checkout: |
+            officina-di-fisica/docs/evidence/launch-20261203/fase-5/regia
+          persist-credentials: false
+      - name: Rileggi tutti i job del push di prodotto
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 "$DOSSIER/fase-5/regia/verifica-job-ci.py" "$DOSSIER/fase-5/regia/ci-push.json" esito/ci-integrata.json
+      - if: ${{ always() && hashFiles('esito/ci-integrata.json') != '' }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: gate-integrati-f5-${{ github.run_attempt }}
+          path: esito/ci-integrata.json
+          retention-days: 30
+          if-no-files-found: error

@@ -1,0 +1,3 @@
+# Cattura anticipata di E007 v1
+
+Sulla head `147ac4992f0f5735dcb37d395793bf329439870e`, la stampa Playwright immediatamente successiva al titolo della pagina ha aperto il PDF quando mancava ancora il font numerico delle formule. PDFKit ha ritrovato le tre quantità della consegna e ha perso 360 e 90, sia nell’originale aperto sia nella copia annotata. Sono conservate la lettura PDFKit e la copia annotata di questa cattura anticipata. La prova principale aspetta il rendering dell’ultima formula e la disponibilità del carattere KaTeX_Main prima della stampa. [Ricevuta della cattura anticipata](E007-v1-pdfkit.json) · [Copia anticipata](E007-v1-annotato.pdf) · [Foglio completo verificato](../head/E007-v1-originale.pdf)

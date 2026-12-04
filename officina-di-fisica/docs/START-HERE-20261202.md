@@ -1,16 +1,20 @@
 # CRIC e microcorsi · stato del 3 dicembre 2026
 
+## Ingresso nella fase 6 · offerta e posti
+
+La fase 5 ha integrato [77ce411d](https://github.com/AndreaMarro/ardesia/commit/77ce411db3b95afd45cb2a3ebe51588cbdded07c) sul ramo di prodotto. Dopo l’esempio imprevisto il tutor riapre il banco in due azioni dalla ricerca e in una dal risultato fra i casi salvati. Il destinatario con diritto ritrova 405/45 cm³ a 900 kg/m³ e 360/90 cm³ a 800, insieme alla rappresentazione e all’istruzione. Quattro reinvii dello stesso comando restituiscono una sola ricevuta. Le verifiche coprono Chromium, WebKit e due lettori PDF. Partecipanti alla seduta F5: zero. Il dominio osservato serve ancora `ac3084e0` in verifica. [Dossier e risultati F5](evidence/launch-20261203/fase-5/README.md) · [Prompt autonomo F6](evidence/launch-20261203/fase-5/PROMPT-F6.md) · [Catalogo e lavori aperti](https://github.com/AndreaMarro/ardesia/tree/24ff5a8e0435c31c508dee1cbb26893e3e43ce14/docs/ops/archivio-20261203) · [Consegna F5 nella #367](https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7395246464)
+
 ## Ordine di lettura per una nuova chat
 
 1. **Leggi per intero il mandato di Andrea.** Il testo originale consegnato il 3 dicembre comprende 30 sezioni e 37 risultati attesi. [Apri il mandato integrale](MANDATO-CRIC-20261203.md)
-2. **Apri l’handoff.** Trovi le decisioni vigenti, l’incarico corrente sul lavoro del tutor, la mappa dal mandato al codice e ai test, e i materiali da scaricare. [Handoff operativo](HANDOFF-ASTRA-CLAUDE.md) · [Prompt riutilizzabile](HANDOFF-ASTRA-CLAUDE.md#prompt-per-una-nuova-chat)
+2. **Apri l’handoff.** Trovi le decisioni vigenti, l’incarico corrente su offerta, posti e assistenza, la mappa dal mandato al codice e ai test, e i materiali da scaricare. [Handoff operativo](HANDOFF-ASTRA-CLAUDE.md) · [Prompt riutilizzabile](HANDOFF-ASTRA-CLAUDE.md#prompt-per-una-nuova-chat)
 3. **Controlla ciò che può essere cambiato.** Leggi NEXT e gli ultimi commenti della #367, confronta le ref remote con la versione pubblica e controlla le PR aperte prima di prendere un modulo. Il codice parte da `officina-di-fisica`. La memoria è su `docs/cric-launch-radar-20261202`. [NEXT](../../docs/ops/NEXT-SESSION-PROMPT.md) · [Issue #367](https://github.com/AndreaMarro/ardesia/issues/367) · [Commento sul rilascio precedente](https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7375795338) · [Health pubblico](https://officina-di-fisica.vercel.app/api/health)
 
-## Dalla fase 4 al lavoro del tutor
+## Incarico consegnato da F4 al tutor
 
 F4 ha integrato [4f17d7b8](https://github.com/AndreaMarro/ardesia/commit/4f17d7b8b173e6649a93566d7e59a41a2d77c040) sul ramo di prodotto. Tra C1-E018 e C6 la conferma conserva lettura continua o secondo passaggio e il focus sul comando. La ricarica ritrova la vista selezionata. E007 ed E003 v1 offrono una lettura breve con dettaglio a richiesta. Sul primo grafico C1-Q027 a 320 CSS px le sette etichette passano da 8,65 a 14,76 px. Andrea ha scelto il solo nome CRIC anche sulla scheda tutor. [Scheda tutor A4](evidence/launch-20261203/fase-4/scheda-tutor/Scheda-tutor-CRIC.pdf) · [Dossier e risultati F4](evidence/launch-20261203/fase-4/README.md) · [Ricevuta sul merge](evidence/launch-20261203/fase-4/regia/canone-integrato.json) · [PR prodotto #381](https://github.com/AndreaMarro/ardesia/pull/381) · [Consegna F4 nella #367](https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7390791338)
 
-Nel quaderno il tutor sceglie quale spiegazione aprire. Per F5 occorre trasferire il caso da 450 cm³ e 900 kg/m³ e riaprirlo sul banco con diritto. [Incarico autonomo F5](evidence/launch-20261203/fase-4/PROMPT-F5.md) · [Controprova indipendente](evidence/launch-20261203/fase-4/review/README.md) · [Figure, carta e nome](evidence/launch-20261203/fase-4/disegno/README.md)
+Nel quaderno il tutor sceglie quale spiegazione aprire. Il mandato F5 chiedeva di trasferire il caso da 450 cm³ e 900 kg/m³ e riaprirlo sul banco con diritto. [Incarico autonomo F5](evidence/launch-20261203/fase-4/PROMPT-F5.md) · [Controprova indipendente](evidence/launch-20261203/fase-4/review/README.md) · [Figure, carta e nome](evidence/launch-20261203/fase-4/disegno/README.md)
 
 ## Dalla fase 3 alla fase 4
 
