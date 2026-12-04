@@ -1,5 +1,8 @@
 # Officina di Fisica
 
+> **Revisione didattica · 4 dicembre 2026.** Il [percorso esemplare R1](docs/evidence/revisione-didattica-20261204/README.md) è una preview funzionante da valutare, con due strutture e confronto con il lettore corrente. Avvio: `python3 tools/revision_preview.py --open`. Accettazione di Andrea pendente; espansione, F6 e incassi sospesi. La proposta non sostituisce le edizioni o il dominio pubblico.
+
+
 > **Ripresa agenti / lancio 10 dicembre 2026:** [START HERE](docs/START-HERE-20261202.md) · [direttiva, scadenza e criteri](docs/LAUNCH-20261202.md). Questi documenti integrano il dossier precedente, non certificano la pubblicazione.
 
 Apri [Officina di Fisica sul web](https://officina-di-fisica.vercel.app) dal browser. **Apri un quaderno di prova** dà accesso ai sei percorsi. Nella navigazione principale, **Simulazioni 3D** raccoglie i banchi ed è consultabile per argomento. Ogni lezione presenta i collegamenti ai propri esperimenti. [Distribuzione e gestione degli archivi](docs/verifica-prodotto/pubblicazione-vercel.md)

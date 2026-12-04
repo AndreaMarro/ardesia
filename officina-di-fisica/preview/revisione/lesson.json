@@ -1,0 +1,267 @@
+{
+  "id": "CRIC-REVISION-GALLEGGIAMENTO-20261204",
+  "status": "draft-preview",
+  "language": "it",
+  "title": "Quanto blocco resta fuori dall’acqua?",
+  "subtitle": "Una spiegazione completa, dal fenomeno al calcolo.",
+  "sourceResource": {
+    "id": "C2-E007",
+    "version": 1,
+    "sha": "77ce411db3b95afd45cb2a3ebe51588cbdded07c"
+  },
+  "essentialReading": "continuous",
+  "sections": [
+    {
+      "id": "problema",
+      "title": "Il problema, senza sottintesi",
+      "introHtml": "<p>Un blocco omogeneo occupa <strong>450 cm³</strong> e ha densità <strong>800 kg/m³</strong>. Lo appoggiamo sull’acqua, la cui densità è <strong>1000 kg/m³</strong>, e aspettiamo che si fermi. Il blocco galleggia liberamente: nessuno lo sostiene, lo spinge o lo lega, e non tocca il fondo.</p>\n<p><strong>Quanto volume del blocco rimane fuori dall’acqua?</strong></p>\n<p>Prima di cercare una formula, individua ciò che ti viene chiesto. Non dobbiamo trovare il volume totale: quello è già 450 cm³. Non dobbiamo trovare subito la parte sotto l’acqua: quella sarà un passaggio intermedio. Dobbiamo trovare la <strong>parte emersa</strong>, cioè quella sopra la superficie.</p>\n<p>Disegniamo un blocco rettangolare con la superficie dell’acqua orizzontale. La linea dell’acqua separa due parti dello stesso oggetto: <strong>volume immerso</strong> sotto la linea e <strong>volume emerso</strong> sopra. Sommandole dobbiamo sempre ritrovare il volume totale:</p>\n<div class=\"formula\" data-math=\"\\begin{gathered}V_{\\mathrm{immerso}}+V_{\\mathrm{emerso}}\\\\=V_{\\mathrm{totale}}\\\\=450\\,\\mathrm{cm^3}\\end{gathered}\"></div>\n<p>Nel disegno useremo un prisma di sezione costante: in questa forma, frazione di altezza immersa e frazione di volume immerso coincidono. Non è così per una forma qualsiasi: per esempio, la punta stretta di un cono contiene meno volume della sua base larga. Il calcolo che faremo riguarda i volumi, indipendentemente dalla forma.</p>",
+      "bodyHtml": "",
+      "html": "<p>Un blocco omogeneo occupa <strong>450 cm³</strong> e ha densità <strong>800 kg/m³</strong>. Lo appoggiamo sull’acqua, la cui densità è <strong>1000 kg/m³</strong>, e aspettiamo che si fermi. Il blocco galleggia liberamente: nessuno lo sostiene, lo spinge o lo lega, e non tocca il fondo.</p>\n<p><strong>Quanto volume del blocco rimane fuori dall’acqua?</strong></p>\n<p>Prima di cercare una formula, individua ciò che ti viene chiesto. Non dobbiamo trovare il volume totale: quello è già 450 cm³. Non dobbiamo trovare subito la parte sotto l’acqua: quella sarà un passaggio intermedio. Dobbiamo trovare la <strong>parte emersa</strong>, cioè quella sopra la superficie.</p>\n<p>Disegniamo un blocco rettangolare con la superficie dell’acqua orizzontale. La linea dell’acqua separa due parti dello stesso oggetto: <strong>volume immerso</strong> sotto la linea e <strong>volume emerso</strong> sopra. Sommandole dobbiamo sempre ritrovare il volume totale:</p>\n<div class=\"formula\" data-math=\"\\begin{gathered}V_{\\mathrm{immerso}}+V_{\\mathrm{emerso}}\\\\=V_{\\mathrm{totale}}\\\\=450\\,\\mathrm{cm^3}\\end{gathered}\"></div>\n<p>Nel disegno useremo un prisma di sezione costante: in questa forma, frazione di altezza immersa e frazione di volume immerso coincidono. Non è così per una forma qualsiasi: per esempio, la punta stretta di un cono contiene meno volume della sua base larga. Il calcolo che faremo riguarda i volumi, indipendentemente dalla forma.</p>"
+    },
+    {
+      "id": "densita",
+      "title": "Che cosa ci racconta la densità",
+      "html": "<p>La densità confronta quanta massa è contenuta in uno stesso volume. Due oggetti possono occupare lo stesso volume e avere masse diverse: quello con più massa nello stesso spazio è più denso. Il simbolo della densità è la lettera greca <strong>ρ</strong>, che si legge «rho».</p>\n<p>Dire che il blocco ha densità 800 kg/m³ significa che un metro cubo di quel materiale avrebbe massa 800 kg. Un metro cubo d’acqua, invece, avrebbe massa 1000 kg. Non stiamo dicendo che il nostro piccolo blocco abbia massa 800 kg: il valore si riferisce a <strong>un metro cubo</strong>, mentre qui il volume è molto più piccolo.</p>\n<p>Per confrontarli non serve costruire davvero un metro cubo. Qualunque volume uguale scegliamo, il materiale del blocco contiene gli <strong>otto decimi</strong> della massa contenuta nello stesso volume d’acqua:</p>\n<div class=\"formula\" data-math=\"\\begin{aligned}\\frac{\\rho_{\\mathrm{blocco}}}{\\rho_{\\mathrm{acqua}}}&amp;=\\frac{800}{1000}\\\\&amp;=\\frac{8}{10}=0{,}80\\end{aligned}\"></div>\n<p>Questa osservazione ci prepara al risultato, ma non basta ancora a spiegare <em>perché</em> il rapporto determini la parte immersa. Per capirlo dobbiamo vedere che cosa sostiene il blocco.</p>"
+    },
+    {
+      "id": "equilibrio",
+      "title": "Perché il blocco non continua a scendere",
+      "introHtml": "<p>La Terra tira il blocco verso il basso. Questa forza è il suo <strong>peso</strong>, che indichiamo con <strong>P</strong>. Il peso riguarda tutto il blocco: anche la parte che rimarrà sopra l’acqua continua ad avere massa.</p>\n<p>L’acqua esercita sul blocco una forza risultante verso l’alto: è la <strong>spinta di Archimede</strong>, indicata con <strong>S</strong>. L’acqua non deve sostenere soltanto la parte bagnata; la spinta deve sostenere il peso dell’intero oggetto.</p>\n<p>Immagina di poter togliere il blocco lasciando per un istante una cavità nell’acqua. La cavità sotto la superficie avrebbe esattamente il volume della parte immersa. Il principio di Archimede dice che la spinta sul blocco è uguale al <strong>peso dell’acqua che riempirebbe quella cavità</strong>. Per questo si parla di «liquido spostato»: è l’acqua esclusa dalla parte immersa, non l’intera acqua del recipiente.</p>\n<p>Se immergiamo una porzione maggiore del blocco, escludiamo più acqua. Più acqua esclusa significa più massa d’acqua e quindi più spinta. Il peso del blocco, invece, rimane lo stesso.</p>\n<p>Quando il blocco galleggia liberamente e rimane fermo, la sua velocità non cambia: l’accelerazione è nulla. Non basta dire che è fermo in un singolo istante. Per la seconda legge di Newton la somma delle forze verticali deve essere zero. Peso e spinta sono rivolti in versi opposti e devono avere lo stesso modulo:</p>\n<div class=\"formula\" data-math=\"S=P\"></div>\n<p>Se la spinta fosse minore del peso, la risultante sarebbe verso il basso e il blocco accelererebbe verso il basso. Se fosse maggiore, accelererebbe verso l’alto. All’equilibrio nessuna delle due prevale. Nel disegno, quindi, le due frecce devono avere uguale lunghezza.</p>",
+      "bodyHtml": "<p>Ora interpreta i tre disegni: <strong>metà immerso</strong>, <strong>quattro quinti immerso</strong>, <strong>tutto immerso</strong>. Con metà blocco immerso l’acqua esclusa pesa meno dell’intero blocco: la spinta è insufficiente. Con tutto il blocco immerso, l’acqua esclusa pesa più del blocco: la spinta è eccessiva. A quattro quinti i pesi coincidono.</p>\n<p>Sono tre confronti statici: nelle posizioni non di equilibrio il blocco dovrebbe essere trattenuto da una forza esterna. Qui confrontiamo soltanto peso e spinta per capire da che parte inizierebbe ad accelerare se lo lasciassimo da fermo. Solo la posizione a quattro quinti è equilibrio libero per questo blocco. Non stiamo descrivendo le oscillazioni che può compiere prima di fermarsi.</p>\n<details>\n<summary>Da dove viene la spinta verso l’alto?</summary>\n<p>La pressione dell’acqua aumenta con la profondità. La pressione atmosferica uniforme agisce anche sulla parte emersa: se la prendiamo come riferimento e trascuriamo la variazione della pressione nell’aria, il suo contributo comune su tutta la superficie chiusa si compensa. Nel prisma verticale che galleggia, la pressione relativa dell’acqua sul fondo produce la spinta verso l’alto; le componenti orizzontali delle pressioni sulle facce laterali si compensano.</p>\n<p>Consideriamo ora, solo per capire meglio la legge, <strong>un prisma completamente immerso</strong>. Le due facce orizzontali hanno la stessa area A, quella superiore si trova alla profondità h₁ e quella inferiore a h₂, maggiore di h₁. Le pressioni relative sono:</p>\n<div class=\"formula\" data-math=\"p_1=\\rho_a g h_1\"></div>\n<div class=\"formula\" data-math=\"p_2=\\rho_a g h_2\"></div>\n<p>La forza di pressione è la pressione moltiplicata per l’area: la faccia superiore riceve una forza verso il basso, quella inferiore una verso l’alto. Sottraendo i due moduli, otteniamo la forza risultante verticale:</p>\n<div class=\"formula\" data-math=\"S=(p_2-p_1)A\"></div>\n<div class=\"formula\" data-math=\"S=\\rho_a g(h_2-h_1)A\"></div>\n<p>La differenza h₂ − h₁ è l’altezza del prisma. Moltiplicandola per A si ottiene il volume immerso Vᵢ. Dunque:</p>\n<div class=\"formula\" data-math=\"S=\\rho_a g V_i\"></div>\n<p>Se lo stesso prisma scende più in basso senza cambiare volume, entrambe le profondità aumentano della stessa quantità: la loro differenza non cambia. Le pressioni locali aumentano, ma <strong>la spinta resta uguale</strong> nel liquido omogeneo di densità costante. La spinta è il risultato delle pressioni, non una seconda forza da sommare a esse. Per una forma qualsiasi si usa il principio di Archimede sul volume escluso, non il prodotto area per altezza di questo prisma.</p>\n</details>\n<details>\n<summary>Come si tiene fermo un galleggiante tutto sott’acqua?</summary>\n<p>Un altro galleggiante ha massa <strong>0,12 kg</strong> e volume <strong>200 cm³</strong>. È tenuto completamente immerso in acqua senza contatti con pareti o fondo. Usiamo g = 10 m/s². Qui non sta galleggiando liberamente: qualcuno esercita una forza aggiuntiva F verso il basso.</p>\n<p>Prima convertiamo il volume: 200 cm³ = 200 × 10⁻⁶ m³ = 0,0002 m³. Tutto il corpo è immerso, quindi questo è anche il volume d’acqua spostato.</p>\n<div class=\"formula\" data-math=\"S=1000\\cdot10\\cdot0{,}0002=2\\,\\mathrm N\"></div>\n<p>Il peso del corpo, invece, è:</p>\n<div class=\"formula\" data-math=\"P=0{,}12\\cdot10=1{,}2\\,\\mathrm N\"></div>\n<p>Scegliamo positivo il verso verso l’alto: S è positiva, mentre P e F sono moduli di forze dirette verso il basso. Se il corpo rimane fermo:</p>\n<div class=\"formula\" data-math=\"S-P-F=0\"></div>\n<div class=\"formula\" data-math=\"F=S-P=2-1{,}2=0{,}8\\,\\mathrm N\"></div>\n<p>Occorre una forza di <strong>0,8 N verso il basso</strong>: è positiva come modulo, non negativa. Senza questa forza la spinta supererebbe il peso e il corpo, lasciato da fermo, inizierebbe ad accelerare verso l’alto. Non bisogna sommare 2 N e 1,2 N, perché le due forze hanno versi opposti.</p>\n</details>",
+      "html": "<p>La Terra tira il blocco verso il basso. Questa forza è il suo <strong>peso</strong>, che indichiamo con <strong>P</strong>. Il peso riguarda tutto il blocco: anche la parte che rimarrà sopra l’acqua continua ad avere massa.</p>\n<p>L’acqua esercita sul blocco una forza risultante verso l’alto: è la <strong>spinta di Archimede</strong>, indicata con <strong>S</strong>. L’acqua non deve sostenere soltanto la parte bagnata; la spinta deve sostenere il peso dell’intero oggetto.</p>\n<p>Immagina di poter togliere il blocco lasciando per un istante una cavità nell’acqua. La cavità sotto la superficie avrebbe esattamente il volume della parte immersa. Il principio di Archimede dice che la spinta sul blocco è uguale al <strong>peso dell’acqua che riempirebbe quella cavità</strong>. Per questo si parla di «liquido spostato»: è l’acqua esclusa dalla parte immersa, non l’intera acqua del recipiente.</p>\n<p>Se immergiamo una porzione maggiore del blocco, escludiamo più acqua. Più acqua esclusa significa più massa d’acqua e quindi più spinta. Il peso del blocco, invece, rimane lo stesso.</p>\n<p>Quando il blocco galleggia liberamente e rimane fermo, la sua velocità non cambia: l’accelerazione è nulla. Non basta dire che è fermo in un singolo istante. Per la seconda legge di Newton la somma delle forze verticali deve essere zero. Peso e spinta sono rivolti in versi opposti e devono avere lo stesso modulo:</p>\n<div class=\"formula\" data-math=\"S=P\"></div>\n<p>Se la spinta fosse minore del peso, la risultante sarebbe verso il basso e il blocco accelererebbe verso il basso. Se fosse maggiore, accelererebbe verso l’alto. All’equilibrio nessuna delle due prevale. Nel disegno, quindi, le due frecce devono avere uguale lunghezza.</p>\n<h3>Confronta tre posizioni del blocco</h3>\n<p>Ora interpreta i tre disegni: <strong>metà immerso</strong>, <strong>quattro quinti immerso</strong>, <strong>tutto immerso</strong>. Con metà blocco immerso l’acqua esclusa pesa meno dell’intero blocco: la spinta è insufficiente. Con tutto il blocco immerso, l’acqua esclusa pesa più del blocco: la spinta è eccessiva. A quattro quinti i pesi coincidono.</p>\n<p>Sono tre confronti statici: nelle posizioni non di equilibrio il blocco dovrebbe essere trattenuto da una forza esterna. Qui confrontiamo soltanto peso e spinta per capire da che parte inizierebbe ad accelerare se lo lasciassimo da fermo. Solo la posizione a quattro quinti è equilibrio libero per questo blocco. Non stiamo descrivendo le oscillazioni che può compiere prima di fermarsi.</p>\n<details>\n<summary>Da dove viene la spinta verso l’alto?</summary>\n<p>La pressione dell’acqua aumenta con la profondità. La pressione atmosferica uniforme agisce anche sulla parte emersa: se la prendiamo come riferimento e trascuriamo la variazione della pressione nell’aria, il suo contributo comune su tutta la superficie chiusa si compensa. Nel prisma verticale che galleggia, la pressione relativa dell’acqua sul fondo produce la spinta verso l’alto; le componenti orizzontali delle pressioni sulle facce laterali si compensano.</p>\n<p>Consideriamo ora, solo per capire meglio la legge, <strong>un prisma completamente immerso</strong>. Le due facce orizzontali hanno la stessa area A, quella superiore si trova alla profondità h₁ e quella inferiore a h₂, maggiore di h₁. Le pressioni relative sono:</p>\n<div class=\"formula\" data-math=\"p_1=\\rho_a g h_1\"></div>\n<div class=\"formula\" data-math=\"p_2=\\rho_a g h_2\"></div>\n<p>La forza di pressione è la pressione moltiplicata per l’area: la faccia superiore riceve una forza verso il basso, quella inferiore una verso l’alto. Sottraendo i due moduli, otteniamo la forza risultante verticale:</p>\n<div class=\"formula\" data-math=\"S=(p_2-p_1)A\"></div>\n<div class=\"formula\" data-math=\"S=\\rho_a g(h_2-h_1)A\"></div>\n<p>La differenza h₂ − h₁ è l’altezza del prisma. Moltiplicandola per A si ottiene il volume immerso Vᵢ. Dunque:</p>\n<div class=\"formula\" data-math=\"S=\\rho_a g V_i\"></div>\n<p>Se lo stesso prisma scende più in basso senza cambiare volume, entrambe le profondità aumentano della stessa quantità: la loro differenza non cambia. Le pressioni locali aumentano, ma <strong>la spinta resta uguale</strong> nel liquido omogeneo di densità costante. La spinta è il risultato delle pressioni, non una seconda forza da sommare a esse. Per una forma qualsiasi si usa il principio di Archimede sul volume escluso, non il prodotto area per altezza di questo prisma.</p>\n</details>\n<details>\n<summary>Come si tiene fermo un galleggiante tutto sott’acqua?</summary>\n<p>Un altro galleggiante ha massa <strong>0,12 kg</strong> e volume <strong>200 cm³</strong>. È tenuto completamente immerso in acqua senza contatti con pareti o fondo. Usiamo g = 10 m/s². Qui non sta galleggiando liberamente: qualcuno esercita una forza aggiuntiva F verso il basso.</p>\n<p>Prima convertiamo il volume: 200 cm³ = 200 × 10⁻⁶ m³ = 0,0002 m³. Tutto il corpo è immerso, quindi questo è anche il volume d’acqua spostato.</p>\n<div class=\"formula\" data-math=\"S=1000\\cdot10\\cdot0{,}0002=2\\,\\mathrm N\"></div>\n<p>Il peso del corpo, invece, è:</p>\n<div class=\"formula\" data-math=\"P=0{,}12\\cdot10=1{,}2\\,\\mathrm N\"></div>\n<p>Scegliamo positivo il verso verso l’alto: S è positiva, mentre P e F sono moduli di forze dirette verso il basso. Se il corpo rimane fermo:</p>\n<div class=\"formula\" data-math=\"S-P-F=0\"></div>\n<div class=\"formula\" data-math=\"F=S-P=2-1{,}2=0{,}8\\,\\mathrm N\"></div>\n<p>Occorre una forza di <strong>0,8 N verso il basso</strong>: è positiva come modulo, non negativa. Senza questa forza la spinta supererebbe il peso e il corpo, lasciato da fermo, inizierebbe ad accelerare verso l’alto. Non bisogna sommare 2 N e 1,2 N, perché le due forze hanno versi opposti.</p>\n</details>"
+    },
+    {
+      "id": "calcolo",
+      "title": "Dal disegno al calcolo, un passaggio alla volta",
+      "introHtml": "<p>Ci servono tre volumi distinti. <strong>V</strong> indica tutto il blocco, <strong>Vᵢ</strong> la parte immersa e <strong>Vₑ</strong> la parte emersa. I pedici «i» ed «e» sono etichette: non sono numeri per cui moltiplicare. Scriviamo <strong>ρᵦ</strong> per la densità del blocco e <strong>ρₐ</strong> per la densità dell’acqua.</p>\n<p>La densità è massa divisa per volume, perciò la massa si ottiene moltiplicando densità e volume:</p>\n<div class=\"formula\" data-math=\"\\begin{aligned}\\rho&amp;=\\frac{m}{V}\\\\m&amp;=\\rho V\\end{aligned}\"></div>\n<p>Il peso è la massa moltiplicata per <strong>g</strong>, l’accelerazione di gravità. Per il blocco dobbiamo usare il suo volume <strong>totale</strong>, quindi:</p>\n<div class=\"formula\" data-math=\"\\begin{aligned}P&amp;=m_{\\mathrm{blocco}}g\\\\&amp;=\\rho_b Vg\\end{aligned}\"></div>\n<p>La spinta, invece, è il peso dell’acqua spostata. Per quell’acqua dobbiamo usare il volume <strong>immerso</strong>:</p>\n<div class=\"formula\" data-math=\"\\begin{aligned}S&amp;=m_{\\mathrm{acqua\\ spostata}}g\\\\&amp;=\\rho_a V_i g\\end{aligned}\"></div>\n<p>Ora traduciamo l’equilibrio <strong>S = P</strong> sostituendo le due espressioni:</p>\n<div class=\"formula\" data-math=\"\\rho_a V_i g=\\rho_b Vg\"></div>\n<p>La stessa <strong>g</strong> moltiplica entrambi i membri. Possiamo dividere entrambi per g, che è diversa da zero:</p>\n<div class=\"formula\" data-math=\"\\rho_a V_i=\\rho_b V\"></div>\n<p>La gravità non è sparita dal fenomeno: semplicemente aumenta allo stesso modo peso e spinta, quindi non cambia la loro uguaglianza. Non occorre inserire 9,81 nel calcolo della frazione immersa.</p>\n<p>Per lasciare <strong>Vᵢ</strong> da solo, dividiamo entrambi i membri per la densità dell’acqua:</p>\n<div class=\"formula\" data-math=\"V_i=\\frac{\\rho_b}{\\rho_a}V\"></div>\n<p>Sostituiamo finalmente i dati, mantenendo visibili le unità:</p>\n<div class=\"formula\" data-math=\"\\begin{aligned}V_i&amp;=\\frac{800\\,\\mathrm{kg/m^3}}{1000\\,\\mathrm{kg/m^3}}\\\\&amp;\\quad\\times450\\,\\mathrm{cm^3}\\end{aligned}\"></div>\n<p>Le unità delle due densità sono identiche e si semplificano nel rapporto. Rimane il numero 0,80, che moltiplica un volume. <strong>In questo passaggio possiamo lasciare il volume in cm³</strong>, perché non stiamo usando una singola densità per calcolare una massa: stiamo usando un rapporto tra densità espresse nella stessa unità.</p>\n<p>Per calcolare senza calcolatrice, dividiamo 450 in dieci parti uguali: 450 ÷ 10 = 45. Otto decimi sono otto di queste parti: 8 × 45 = 8 × (40 + 5) = 320 + 40 = 360.</p>\n<div class=\"formula\" data-math=\"\\begin{aligned}V_i&amp;=0{,}80\\times450\\,\\mathrm{cm^3}\\\\&amp;=360\\,\\mathrm{cm^3}\\end{aligned}\"></div>\n<p>Abbiamo trovato la parte <strong>immersa</strong>. La domanda chiede quella <strong>emersa</strong>: dobbiamo ancora togliere la parte immersa dal volume totale.</p>\n<div class=\"formula\" data-math=\"\\begin{aligned}V_e&amp;=V-V_i\\\\&amp;=(450-360)\\,\\mathrm{cm^3}\\\\&amp;=\\boxed{90\\,\\mathrm{cm^3}}\\end{aligned}\"></div>",
+      "bodyHtml": "<p>Nel disegno il blocco è diviso in dieci fasce uguali. Otto fasce sono sotto l’acqua e due sopra. Ogni fascia contiene 450 ÷ 10 = 45 cm³: le due fasce emerse contengono 2 × 45 = <strong>90 cm³</strong>. Il disegno, le percentuali e il calcolo stanno descrivendo lo stesso risultato.</p>\n<h3>Un controllo rapido, senza calcolatrice</h3>\n<p>Il blocco ha l’80% della densità dell’acqua, quindi rimane immerso per l’80% del suo volume. Fuori resta il 100% − 80% = <strong>20%</strong>. Il 20% è un quinto, e un quinto di 450 è 90. Il risultato è positivo, inferiore al volume totale e più piccolo della parte immersa: i tre controlli sono coerenti con il disegno.</p>\n<details>\n<summary>Voglio verificare anche masse, unità e forze</summary>\n<p>Un centimetro è un centesimo di metro. Un centimetro <strong>cubo</strong> è quindi (1/100)³ di metro cubo, cioè 1/1 000 000 m³. Perciò 450 cm³ = 0,000450 m³, mentre 360 cm³ = 0,000360 m³.</p>\n<p>La massa del blocco è 800 kg/m³ × 0,000450 m³ = 0,360 kg. La massa dell’acqua spostata è 1000 kg/m³ × 0,000360 m³ = 0,360 kg. Le due masse coincidono. Moltiplicandole entrambe per g = 9,81 m/s² troviamo lo stesso valore delle forze: <strong>P = S = 3,5316 N</strong>, circa <strong>3,53 N</strong>.</p>\n<p>Questo controllo chiarisce un errore possibile: nel prodotto m = ρV non puoi moltiplicare direttamente 800 kg/m³ per 450 cm³ e leggere il risultato come kg. Devi prima rendere compatibili le unità. Nella formula con il rapporto fra densità, invece, le due unità kg/m³ si erano già semplificate.</p>\n</details>",
+      "html": "<p>Ci servono tre volumi distinti. <strong>V</strong> indica tutto il blocco, <strong>Vᵢ</strong> la parte immersa e <strong>Vₑ</strong> la parte emersa. I pedici «i» ed «e» sono etichette: non sono numeri per cui moltiplicare. Scriviamo <strong>ρᵦ</strong> per la densità del blocco e <strong>ρₐ</strong> per la densità dell’acqua.</p>\n<p>La densità è massa divisa per volume, perciò la massa si ottiene moltiplicando densità e volume:</p>\n<div class=\"formula\" data-math=\"\\begin{aligned}\\rho&amp;=\\frac{m}{V}\\\\m&amp;=\\rho V\\end{aligned}\"></div>\n<p>Il peso è la massa moltiplicata per <strong>g</strong>, l’accelerazione di gravità. Per il blocco dobbiamo usare il suo volume <strong>totale</strong>, quindi:</p>\n<div class=\"formula\" data-math=\"\\begin{aligned}P&amp;=m_{\\mathrm{blocco}}g\\\\&amp;=\\rho_b Vg\\end{aligned}\"></div>\n<p>La spinta, invece, è il peso dell’acqua spostata. Per quell’acqua dobbiamo usare il volume <strong>immerso</strong>:</p>\n<div class=\"formula\" data-math=\"\\begin{aligned}S&amp;=m_{\\mathrm{acqua\\ spostata}}g\\\\&amp;=\\rho_a V_i g\\end{aligned}\"></div>\n<p>Ora traduciamo l’equilibrio <strong>S = P</strong> sostituendo le due espressioni:</p>\n<div class=\"formula\" data-math=\"\\rho_a V_i g=\\rho_b Vg\"></div>\n<p>La stessa <strong>g</strong> moltiplica entrambi i membri. Possiamo dividere entrambi per g, che è diversa da zero:</p>\n<div class=\"formula\" data-math=\"\\rho_a V_i=\\rho_b V\"></div>\n<p>La gravità non è sparita dal fenomeno: semplicemente aumenta allo stesso modo peso e spinta, quindi non cambia la loro uguaglianza. Non occorre inserire 9,81 nel calcolo della frazione immersa.</p>\n<p>Per lasciare <strong>Vᵢ</strong> da solo, dividiamo entrambi i membri per la densità dell’acqua:</p>\n<div class=\"formula\" data-math=\"V_i=\\frac{\\rho_b}{\\rho_a}V\"></div>\n<p>Sostituiamo finalmente i dati, mantenendo visibili le unità:</p>\n<div class=\"formula\" data-math=\"\\begin{aligned}V_i&amp;=\\frac{800\\,\\mathrm{kg/m^3}}{1000\\,\\mathrm{kg/m^3}}\\\\&amp;\\quad\\times450\\,\\mathrm{cm^3}\\end{aligned}\"></div>\n<p>Le unità delle due densità sono identiche e si semplificano nel rapporto. Rimane il numero 0,80, che moltiplica un volume. <strong>In questo passaggio possiamo lasciare il volume in cm³</strong>, perché non stiamo usando una singola densità per calcolare una massa: stiamo usando un rapporto tra densità espresse nella stessa unità.</p>\n<p>Per calcolare senza calcolatrice, dividiamo 450 in dieci parti uguali: 450 ÷ 10 = 45. Otto decimi sono otto di queste parti: 8 × 45 = 8 × (40 + 5) = 320 + 40 = 360.</p>\n<div class=\"formula\" data-math=\"\\begin{aligned}V_i&amp;=0{,}80\\times450\\,\\mathrm{cm^3}\\\\&amp;=360\\,\\mathrm{cm^3}\\end{aligned}\"></div>\n<p>Abbiamo trovato la parte <strong>immersa</strong>. La domanda chiede quella <strong>emersa</strong>: dobbiamo ancora togliere la parte immersa dal volume totale.</p>\n<div class=\"formula\" data-math=\"\\begin{aligned}V_e&amp;=V-V_i\\\\&amp;=(450-360)\\,\\mathrm{cm^3}\\\\&amp;=\\boxed{90\\,\\mathrm{cm^3}}\\end{aligned}\"></div>\n<h3>Dal risultato al disegno</h3>\n<p>Nel disegno il blocco è diviso in dieci fasce uguali. Otto fasce sono sotto l’acqua e due sopra. Ogni fascia contiene 450 ÷ 10 = 45 cm³: le due fasce emerse contengono 2 × 45 = <strong>90 cm³</strong>. Il disegno, le percentuali e il calcolo stanno descrivendo lo stesso risultato.</p>\n<h3>Un controllo rapido, senza calcolatrice</h3>\n<p>Il blocco ha l’80% della densità dell’acqua, quindi rimane immerso per l’80% del suo volume. Fuori resta il 100% − 80% = <strong>20%</strong>. Il 20% è un quinto, e un quinto di 450 è 90. Il risultato è positivo, inferiore al volume totale e più piccolo della parte immersa: i tre controlli sono coerenti con il disegno.</p>\n<details>\n<summary>Voglio verificare anche masse, unità e forze</summary>\n<p>Un centimetro è un centesimo di metro. Un centimetro <strong>cubo</strong> è quindi (1/100)³ di metro cubo, cioè 1/1 000 000 m³. Perciò 450 cm³ = 0,000450 m³, mentre 360 cm³ = 0,000360 m³.</p>\n<p>La massa del blocco è 800 kg/m³ × 0,000450 m³ = 0,360 kg. La massa dell’acqua spostata è 1000 kg/m³ × 0,000360 m³ = 0,360 kg. Le due masse coincidono. Moltiplicandole entrambe per g = 9,81 m/s² troviamo lo stesso valore delle forze: <strong>P = S = 3,5316 N</strong>, circa <strong>3,53 N</strong>.</p>\n<p>Questo controllo chiarisce un errore possibile: nel prodotto m = ρV non puoi moltiplicare direttamente 800 kg/m³ per 450 cm³ e leggere il risultato come kg. Devi prima rendere compatibili le unità. Nella formula con il rapporto fra densità, invece, le due unità kg/m³ si erano già semplificate.</p>\n</details>"
+    },
+    {
+      "id": "variazione",
+      "title": "Cambia una cosa sola: la densità del blocco",
+      "introHtml": "<p>Manteniamo il volume a <strong>450 cm³</strong> e l’acqua a <strong>1000 kg/m³</strong>. Consideriamo adesso un blocco della stessa forma e delle stesse dimensioni, ma di un materiale più denso: <strong>900 kg/m³</strong>.</p>",
+      "bodyHtml": "<h3>Il calcolo del caso a 900 kg/m³</h3>\n<p>Nei passaggi qui sotto fissiamo la densità del blocco a <strong>900 kg/m³</strong>. Scegli <strong>Confronta con 900</strong> per ritrovare questo caso anche nel disegno. Puoi continuare a esplorare altri valori con il cursore: le misure accanto al controllo seguono la tua scelta, mentre il calcolo seguente riguarda il caso a 900 kg/m³.</p>\n<p>Passando da 800 a 900 kg/m³, a volume uguale il blocco contiene più massa. Ha quindi un peso maggiore rispetto al caso iniziale. Per equilibrarlo serve una spinta maggiore: deve essere esclusa più acqua, perciò una parte maggiore del blocco deve trovarsi sotto la superficie.</p>\n<div class=\"formula\" data-math=\"\\begin{aligned}\\frac{V_i}{V}&amp;=\\frac{900}{1000}\\\\&amp;=0{,}90\\end{aligned}\"></div>\n<div class=\"formula\" data-math=\"\\begin{aligned}V_i&amp;=0{,}90\\times450\\,\\mathrm{cm^3}\\\\&amp;=405\\,\\mathrm{cm^3}\\\\[0.5em]V_e&amp;=(450-405)\\,\\mathrm{cm^3}\\\\&amp;=45\\,\\mathrm{cm^3}\\end{aligned}\"></div>\n<p>Nel caso a 900 kg/m³ sono immerse nove fasce su dieci; ne emerge una sola. <strong>Il volume emerso si è dimezzato: da 90 a 45 cm³.</strong> Il volume totale non è cambiato. Nel confronto abbiamo cambiato soltanto la densità, non abbiamo schiacciato il blocco.</p>\n<p>Mentre cambi la densità, osserva insieme la posizione del blocco, la frazione immersa e i due volumi. Ogni posizione mostra il nuovo equilibrio. Puoi così seguire la catena: <strong>più massa nello stesso volume → più peso → più acqua da spostare → meno blocco fuori dall’acqua</strong>.</p>\n<details>\n<summary>Stesso blocco, liquido meno denso: emerge di più o di meno?</summary>\n<p>Prima di leggere il conto, prova a rispondere a parole. Riprendiamo il blocco iniziale da <strong>450 cm³ e 800 kg/m³</strong>. Lo mettiamo prima nell’acqua da 1000 kg/m³, poi in un olio che supponiamo abbia densità <strong>900 kg/m³</strong>. In entrambi i casi galleggia liberamente; entrambe le densità dei liquidi superano quella del blocco. Questa è una prova scritta: il cursore sopra continua a riguardare solo il blocco nell’acqua.</p>\n<p>Il blocco non cambia: massa e peso sono identici nelle due prove. Per sostenerlo dobbiamo spostare la stessa massa di liquido. Un liquido meno denso contiene meno massa per ogni centimetro cubo, perciò deve essere spostato un volume maggiore.</p>\n<p>Indichiamo con ρₗ la densità del liquido in cui galleggia. Dall’equilibrio S = P, cancellando g:</p>\n<div class=\"formula\" data-math=\"\\rho_l V_i=m\"></div>\n<div class=\"formula\" data-math=\"V_i=\\frac{m}{\\rho_l}\"></div>\n<p>Equivalentemente Vᵢ = (ρᵦ/ρₗ)V. Nell’acqua avevamo trovato 360 cm³ immersi. Nell’olio il rapporto vale 800/900 = 8/9: un nono di 450 è 50, otto noni sono 400.</p>\n<div class=\"formula\" data-math=\"V_i=\\frac{8}{9}\\cdot450=400\\,\\mathrm{cm^3}\"></div>\n<div class=\"formula\" data-math=\"V_e=450-400=50\\,\\mathrm{cm^3}\"></div>\n<p>Il volume immerso aumenta da 360 a 400 cm³, il volume emerso diminuisce da 90 a 50 cm³. <strong>Il blocco è più immerso nell’olio.</strong> Le spinte sono uguali nei due equilibri perché il peso è uguale; non lo sono i volumi spostati, perché cambia la densità del liquido. Non confondere questo caso con il blocco da 900 kg/m³ in acqua: qui è il liquido ad avere densità 900 kg/m³.</p>\n</details>\n<details>\n<summary>E se la densità diventasse uguale o superiore a quella dell’acqua?</summary>\n<p>Se le densità sono uguali, il volume immerso richiesto è pari all’intero volume: non resta una parte emersa. Trascurando aria e altre forze, quando il corpo è completamente immerso peso e spinta coincidono a qualunque profondità in acqua omogenea. Non esiste una sola quota di equilibrio da indicare nel disegno.</p>\n<p>Se la densità del blocco supera quella dell’acqua, la formula richiederebbe un volume immerso maggiore del blocco stesso. Questo risultato segnala che <strong>il galleggiamento libero in superficie è impossibile con queste ipotesi</strong>. Anche completamente immerso, il blocco riceve una spinta inferiore al peso e tende a scendere. La formula non autorizza a disegnare il 120% di un oggetto sott’acqua.</p>\n</details>",
+      "html": "<p>Manteniamo il volume a <strong>450 cm³</strong> e l’acqua a <strong>1000 kg/m³</strong>. Consideriamo adesso un blocco della stessa forma e delle stesse dimensioni, ma di un materiale più denso: <strong>900 kg/m³</strong>.</p>\n<h3>Il calcolo del caso a 900 kg/m³</h3>\n<p>Nei passaggi qui sotto fissiamo la densità del blocco a <strong>900 kg/m³</strong>. Scegli <strong>Confronta con 900</strong> per ritrovare questo caso anche nel disegno. Puoi continuare a esplorare altri valori con il cursore: le misure accanto al controllo seguono la tua scelta, mentre il calcolo seguente riguarda il caso a 900 kg/m³.</p>\n<p>Passando da 800 a 900 kg/m³, a volume uguale il blocco contiene più massa. Ha quindi un peso maggiore rispetto al caso iniziale. Per equilibrarlo serve una spinta maggiore: deve essere esclusa più acqua, perciò una parte maggiore del blocco deve trovarsi sotto la superficie.</p>\n<div class=\"formula\" data-math=\"\\begin{aligned}\\frac{V_i}{V}&amp;=\\frac{900}{1000}\\\\&amp;=0{,}90\\end{aligned}\"></div>\n<div class=\"formula\" data-math=\"\\begin{aligned}V_i&amp;=0{,}90\\times450\\,\\mathrm{cm^3}\\\\&amp;=405\\,\\mathrm{cm^3}\\\\[0.5em]V_e&amp;=(450-405)\\,\\mathrm{cm^3}\\\\&amp;=45\\,\\mathrm{cm^3}\\end{aligned}\"></div>\n<p>Nel caso a 900 kg/m³ sono immerse nove fasce su dieci; ne emerge una sola. <strong>Il volume emerso si è dimezzato: da 90 a 45 cm³.</strong> Il volume totale non è cambiato. Nel confronto abbiamo cambiato soltanto la densità, non abbiamo schiacciato il blocco.</p>\n<p>Mentre cambi la densità, osserva insieme la posizione del blocco, la frazione immersa e i due volumi. Ogni posizione mostra il nuovo equilibrio. Puoi così seguire la catena: <strong>più massa nello stesso volume → più peso → più acqua da spostare → meno blocco fuori dall’acqua</strong>.</p>\n<details>\n<summary>Stesso blocco, liquido meno denso: emerge di più o di meno?</summary>\n<p>Prima di leggere il conto, prova a rispondere a parole. Riprendiamo il blocco iniziale da <strong>450 cm³ e 800 kg/m³</strong>. Lo mettiamo prima nell’acqua da 1000 kg/m³, poi in un olio che supponiamo abbia densità <strong>900 kg/m³</strong>. In entrambi i casi galleggia liberamente; entrambe le densità dei liquidi superano quella del blocco. Questa è una prova scritta: il cursore sopra continua a riguardare solo il blocco nell’acqua.</p>\n<p>Il blocco non cambia: massa e peso sono identici nelle due prove. Per sostenerlo dobbiamo spostare la stessa massa di liquido. Un liquido meno denso contiene meno massa per ogni centimetro cubo, perciò deve essere spostato un volume maggiore.</p>\n<p>Indichiamo con ρₗ la densità del liquido in cui galleggia. Dall’equilibrio S = P, cancellando g:</p>\n<div class=\"formula\" data-math=\"\\rho_l V_i=m\"></div>\n<div class=\"formula\" data-math=\"V_i=\\frac{m}{\\rho_l}\"></div>\n<p>Equivalentemente Vᵢ = (ρᵦ/ρₗ)V. Nell’acqua avevamo trovato 360 cm³ immersi. Nell’olio il rapporto vale 800/900 = 8/9: un nono di 450 è 50, otto noni sono 400.</p>\n<div class=\"formula\" data-math=\"V_i=\\frac{8}{9}\\cdot450=400\\,\\mathrm{cm^3}\"></div>\n<div class=\"formula\" data-math=\"V_e=450-400=50\\,\\mathrm{cm^3}\"></div>\n<p>Il volume immerso aumenta da 360 a 400 cm³, il volume emerso diminuisce da 90 a 50 cm³. <strong>Il blocco è più immerso nell’olio.</strong> Le spinte sono uguali nei due equilibri perché il peso è uguale; non lo sono i volumi spostati, perché cambia la densità del liquido. Non confondere questo caso con il blocco da 900 kg/m³ in acqua: qui è il liquido ad avere densità 900 kg/m³.</p>\n</details>\n<details>\n<summary>E se la densità diventasse uguale o superiore a quella dell’acqua?</summary>\n<p>Se le densità sono uguali, il volume immerso richiesto è pari all’intero volume: non resta una parte emersa. Trascurando aria e altre forze, quando il corpo è completamente immerso peso e spinta coincidono a qualunque profondità in acqua omogenea. Non esiste una sola quota di equilibrio da indicare nel disegno.</p>\n<p>Se la densità del blocco supera quella dell’acqua, la formula richiederebbe un volume immerso maggiore del blocco stesso. Questo risultato segnala che <strong>il galleggiamento libero in superficie è impossibile con queste ipotesi</strong>. Anche completamente immerso, il blocco riceve una spinta inferiore al peso e tende a scendere. La formula non autorizza a disegnare il 120% di un oggetto sott’acqua.</p>\n</details>"
+    },
+    {
+      "id": "errori",
+      "title": "Riconosci tre errori che sembrano plausibili",
+      "html": "<p><strong>«La risposta è 360 cm³».</strong> Quel numero è corretto per la parte immersa, ma la domanda chiede la parte emersa. Prima di correggere il calcolo, sottolinea l’ultima parola della domanda e completa Vₑ = V − Vᵢ. Un numero sbagliato da solo non dimostra quale ragionamento tu abbia seguito; questo è un controllo utile da fare.</p>\n<p><strong>«Dato che è più leggero dell’acqua, ne emerge l’80%».</strong> Il rapporto 800/1000 fornisce la frazione <em>immersa</em>. Puoi ritrovare il significato senza ricordare una regola: il blocco ha l’80% della massa che avrebbe l’acqua dello stesso volume, quindi per sostenerlo basta spostare l’80% di quel volume d’acqua. La parte emersa è il complemento al totale, cioè il 20%.</p>\n<p><strong>«S = ρᵦgVᵢ».</strong> La densità nella spinta è quella dell’acqua, perché stiamo calcolando il peso del <em>liquido spostato</em>. La densità del blocco serve invece per il peso del blocco. Scrivere accanto a ogni simbolo «di che cosa?» aiuta a separare le due masse.</p>"
+    },
+    {
+      "id": "prova",
+      "title": "Ora usa il ragionamento senza seguire l’esempio",
+      "html": "<p>Un altro blocco omogeneo ha volume <strong>500 cm³</strong> e densità <strong>900 kg/m³</strong>. Galleggia liberamente nella stessa acqua, di densità <strong>1000 kg/m³</strong>.</p>\n<p><strong>Quanto volume rimane emerso?</strong> Inserisci il numero in cm³ e, se vuoi, spiega in una frase perché la parte emersa è più piccola di quella immersa.</p>"
+    },
+    {
+      "id": "quaderno",
+      "title": "Che cosa ritroverai quando torni",
+      "html": "<p>Fermati un momento sul passaggio che ti è stato più utile. Puoi annotare la distinzione tra volume immerso ed emerso, il confronto tra i due materiali o il dubbio che rimane. Non serve copiare tutta la spiegazione: una frase scritta con parole tue può aiutarti a ritrovare il ragionamento.</p>\n<p>Una frase possibile è: <strong>«La spinta sostiene tutto il peso del blocco, ma dipende soltanto dal volume d’acqua spostato. Il rapporto fra densità dà la parte immersa; per trovare quella emersa devo sottrarre dal totale».</strong></p>\n<p>Quando riprendi, prova a spiegare prima a parole perché un blocco più denso rimane più immerso. Poi ricostruisci il calcolo senza guardarlo. Se un passaggio manca, torna proprio a quel punto della spiegazione: avere letto una soluzione e saperla ricostruire sono due esperienze diverse.</p>"
+    }
+  ],
+  "prediction": {
+    "id": "initial-prediction",
+    "prompt": "Secondo te, quale parte del blocco resterà immersa?",
+    "options": [
+      {
+        "value": "less",
+        "label": "Meno della metà"
+      },
+      {
+        "value": "half",
+        "label": "Circa metà"
+      },
+      {
+        "value": "more",
+        "label": "Più della metà"
+      },
+      {
+        "value": "unknown",
+        "label": "Non saprei ancora"
+      }
+    ],
+    "graded": false
+  },
+  "comparisonPrediction": {
+    "id": "density-prediction",
+    "prompt": "A parità di volume, un blocco più denso emergerà di più o di meno?",
+    "options": [
+      {
+        "value": "more",
+        "label": "Di più"
+      },
+      {
+        "value": "less",
+        "label": "Di meno"
+      },
+      {
+        "value": "same",
+        "label": "La stessa parte"
+      }
+    ],
+    "graded": false
+  },
+  "primaryExperiment": {
+    "waterDensityKgM3": 1000,
+    "initialBlockDensityKgM3": 800,
+    "initialTotalVolumeCm3": 450,
+    "comparisonBlockDensityKgM3": 900,
+    "recommendedDensityRange": [
+      600,
+      950
+    ],
+    "densityStep": 50,
+    "equilibriumOnly": true,
+    "holdVolumeFixed": true,
+    "holdWaterDensityFixed": true,
+    "diagram": "constant-cross-section-prism",
+    "display": [
+      "immersedFraction",
+      "immersedVolumeCm3",
+      "emergedVolumeCm3"
+    ]
+  },
+  "cases": [
+    {
+      "id": "initial",
+      "density": 800,
+      "volume": 450,
+      "immersedFraction": 0.8,
+      "immersedVolume": 360,
+      "emergedVolume": 90,
+      "massKg": 0.36,
+      "weightN": 3.5316
+    },
+    {
+      "id": "comparison",
+      "density": 900,
+      "volume": 450,
+      "immersedFraction": 0.9,
+      "immersedVolume": 405,
+      "emergedVolume": 45,
+      "massKg": 0.405,
+      "weightN": 3.97305
+    },
+    {
+      "id": "transfer",
+      "density": 900,
+      "volume": 500,
+      "immersedFraction": 0.9,
+      "immersedVolume": 450,
+      "emergedVolume": 50,
+      "massKg": 0.45,
+      "weightN": 4.4145
+    },
+    {
+      "id": "double-volume",
+      "density": 900,
+      "volume": 1000,
+      "immersedFraction": 0.9,
+      "immersedVolume": 900,
+      "emergedVolume": 100,
+      "massKg": 0.9,
+      "weightN": 8.829
+    }
+  ],
+  "transfer": {
+    "id": "transfer-500-900",
+    "prompt": "Un blocco omogeneo di 500 cm³ e densità 900 kg/m³ galleggia liberamente in acqua di densità 1000 kg/m³. Quanto volume rimane emerso?",
+    "unit": "cm³",
+    "expected": 50,
+    "inputKind": "number",
+    "tolerance": 0.01,
+    "reasonPrompt": "Se vuoi, spiega in una frase perché la parte emersa è più piccola di quella immersa.",
+    "hints": [
+      "Dal rapporto tra le densità ricava quale frazione del volume si trova sott’acqua. Poi ricorda quale parte chiede la domanda.",
+      "900/1000 = 0,90: è immerso il 90%, quindi emerge il 10%. Quanto vale un decimo di 500 cm³?"
+    ],
+    "feedback": {
+      "correctAutonomous": "50 cm³ è corretto. Hai trovato il 10% di 500 cm³: il rapporto tra densità determina la frazione immersa, e la parte emersa è ciò che manca al volume totale.",
+      "correctAssisted": "50 cm³ è corretto. Hai completato il problema con un aiuto. Rileggi il motivo del 10%, poi prova la variazione sul volume per vedere se riesci a usare la stessa idea.",
+      "immersedInstead": {
+        "value": 450,
+        "message": "450 cm³ è il volume immerso in questo caso. La domanda chiede quello emerso: quale operazione collega la parte immersa al volume totale di 500 cm³?"
+      },
+      "fractionInstead": {
+        "value": 0.1,
+        "message": "0,10 è la frazione emersa, quindi sei vicino al volume richiesto. Per trasformarla in cm³ devi applicarla al volume totale di 500 cm³."
+      },
+      "percentageInstead": {
+        "value": 10,
+        "message": "Il 10% è la percentuale emersa, ma qui inserisci un volume in cm³. Calcola il 10% di 500 cm³ e riprova."
+      },
+      "previousCase": {
+        "value": 45,
+        "message": "45 cm³ era la parte emersa del blocco da 450 cm³. Qui il rapporto fra densità è uguale, ma il volume totale è 500 cm³: applica il 10% al nuovo volume."
+      },
+      "generic": "Riguarda quale densità appartiene al blocco e quale all’acqua. Il loro rapporto dà la frazione immersa; la domanda chiede la parte che rimane fuori. Puoi provare ancora o aprire un suggerimento.",
+      "empty": "Inserisci il volume emerso, espresso in cm³. Puoi usare la virgola o il punto per i decimali.",
+      "invalid": "Scrivi un numero finito, senza unità nel campo: l’unità cm³ è già indicata."
+    },
+    "solution": {
+      "immersed": "(900/1000) × 500 = 450 cm³",
+      "emerged": "500 − 450 = 50 cm³",
+      "meaning": "La percentuale è la stessa del confronto a 900 kg/m³, ma i volumi crescono perché il blocco è più grande."
+    },
+    "automaticMastery": false
+  },
+  "volumeTransfer": {
+    "prompt": "Se il volume passa da 500 a 1000 cm³ e le densità restano uguali, che cosa succede?",
+    "options": [
+      {
+        "value": "fraction-doubles",
+        "label": "Raddoppiano sia percentuale sia volume emerso"
+      },
+      {
+        "value": "volume-doubles",
+        "label": "La percentuale resta 10%; il volume emerso diventa 100 cm³"
+      },
+      {
+        "value": "nothing",
+        "label": "Restano uguali sia percentuale sia volume emerso"
+      }
+    ],
+    "expected": "volume-doubles",
+    "feedback": "La percentuale dipende dal rapporto fra le densità: resta 10%. Il volume emerso è il 10% del volume totale: raddoppia da 50 a 100 cm³.",
+    "feedbackByChoice": {
+      "fraction-doubles": "Raddoppia il volume totale, non il rapporto fra le densità. La percentuale emersa resta 10%; il 10% di 1000 cm³ è 100 cm³.",
+      "volume-doubles": "Esatto: la percentuale dipende dal rapporto fra le densità, quindi resta 10%. Il volume emerso raddoppia da 50 a 100 cm³.",
+      "nothing": "La percentuale resta 10%, ma una percentuale descrive una parte del totale. Se il totale raddoppia, raddoppia anche il 10%: da 50 a 100 cm³."
+    }
+  },
+  "notebook": {
+    "title": "Che cosa voglio ricordare",
+    "placeholder": "Scrivi la frase che ti ha aiutato, un errore che vuoi riconoscere o un dubbio che rimane.",
+    "suggestedNote": "La spinta sostiene tutto il peso del blocco, ma dipende soltanto dal volume d’acqua spostato. Il rapporto fra densità dà la parte immersa; per trovare quella emersa sottraggo dal totale.",
+    "persist": [
+      "readingAnchor",
+      "initialPrediction",
+      "densityPrediction",
+      "experimentParameters",
+      "attempts",
+      "hintsOpened",
+      "solutionOpened",
+      "volumeAnswer",
+      "personalNote"
+    ],
+    "serverAuthority": "Core",
+    "previewNotice": "Nella preview la traccia è conservata nel Core di questa copia di CRIC, separata dalla produzione. Si salva quando premi «Conserva nel quaderno» e non modifica voti, ricevute di lettura o competenze."
+  },
+  "boundaries": {
+    "neutralBuoyancy": "A densità uguali, il corpo completamente immerso è in equilibrio a ogni profondità nel fluido omogeneo: non assegnare una quota unica.",
+    "sinking": "Una frazione immersa richiesta maggiore di 1 segnala che il galleggiamento libero in superficie è impossibile.",
+    "shape": "Il rapporto tra altezze coincide con quello tra volumi solo per il prisma a sezione costante.",
+    "forces": "Frecce uguali solo all’equilibrio; le posizioni imposte non sono una simulazione del moto.",
+    "evidence": "Una risposta, una lettura o una previsione non dimostra da sola la padronanza."
+  },
+  "rendering": {
+    "format": "safe-authored-html/1",
+    "math": "katex-display-data-math",
+    "initialPredictionPlacement": "after-problema-before-densita",
+    "comparisonPredictionPlacement": "after-variazione-introHtml-before-bodyHtml",
+    "transferControls": "render-from-transfer-metadata-not-hidden-solution-html",
+    "forcePlacement": "after-equilibrio-introHtml-before-bodyHtml",
+    "resultPlacement": "after-calcolo-introHtml-before-bodyHtml"
+  }
+}
