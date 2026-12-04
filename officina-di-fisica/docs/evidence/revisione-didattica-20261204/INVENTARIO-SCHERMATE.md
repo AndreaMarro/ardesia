@@ -56,4 +56,3 @@ Il client effettivo di CRIC è composto da `multidiscipline/frontend.py`. Non ba
 Usare almeno desktop e schermo stretto per: primo ingresso, esempio iniziale, passaggio algebrico più lungo, errore, interazione, problema nuovo e ripresa. Per le altre superfici acquisire lo stato rappresentativo e gli ostacoli riscontrati; dichiarare i casi non accessibili. Lo stesso compito va ripetuto nelle due alternative nuove e nel riferimento corrente.
 
 Non occorre ripetere decine di test di infrastruttura per produrre una misura di “qualità UX”. Le prove proporzionate servono a proteggere il comportamento; il giudizio finale dell’esperienza resta aperto alla prova diretta di Andrea.
-
