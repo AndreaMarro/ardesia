@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "baseline": "77ce411db3b95afd45cb2a3ebe51588cbdded07c",
+  "adapter_sha256": "45893efd62feb02d2c0a4d138b186836e49ef8ab519dd7fed430c21f160376b7",
+  "proofs": [
+    "native model: 450/800, 450/900, 500/900 and parameter bounds",
+    "guest cannot open protected experiment",
+    "trace encode/decode is lossless on frozen input; original answer, attempts, assistance, solution, density prediction and variant preserved",
+    "save/read actual Core case, note, parameters and resume step; identical save one receipt",
+    "new module/page state restores from Core without browser storage",
+    "review tag excludes an unrelated older case with the same title prefix",
+    "server commit then lost response: retry reconciles without duplicate",
+    "account switch denies stale consumer; other account cannot read case or protected resource",
+    "signed-out notebook denied",
+    "revoked access rejects specification",
+    "revoked case cannot reopen"
+  ],
+  "counts_after_roundtrip": {
+    "resource_case_documents": 3,
+    "reads": 0,
+    "attempts": 0,
+    "lab_events": 0
+  },
+  "limits": [
+    "HTTP+Node module test, not browser usability evidence",
+    "isolated synthetic SQLite; no production request",
+    "Core schema and solver unchanged",
+    "no publication or pedagogical acceptance"
+  ]
+}

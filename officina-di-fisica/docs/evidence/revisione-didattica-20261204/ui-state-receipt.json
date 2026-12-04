@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "app_sha256": "67e1918ca1e76cc0705fb678ace26822c188a462a677d4be531e598455c1568b",
+  "proofs": [
+    "account change removes private DOM, notes and state before any reopen",
+    "resumeLatest selects the newest Core document",
+    "pending save snapshots data; later edits remain dirty and intact after receipt",
+    "account change during save clears private fields without a secondary null-node exception",
+    "a retry after explanatory feedback is recorded as assisted even without opening a hint",
+    "failed state request preserves the unsaved draft; a successful signed-out state clears it"
+  ],
+  "limits": [
+    "Functions from actual source run in a minimal DOM-state harness",
+    "No browser, screenshot or usability claim",
+    "No student data or production access"
+  ]
+}
