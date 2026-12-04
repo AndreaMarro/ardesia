@@ -1,0 +1,111 @@
+{
+  "sha": "9e3715dcfe9e55b28a376f22b530fc336c56905f",
+  "tree": "91645bd7f6ec2edde1ed0f725b9e816d166d02cf",
+  "utc": "2026-12-03T23:41:23.237634+00:00",
+  "gates": [
+    {
+      "gate": "js",
+      "command": "npm test",
+      "exit": 0,
+      "ms": 2578,
+      "conteggi": {
+        "tests": 310,
+        "pass": 310,
+        "fail": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "gate": "contratti",
+      "command": "npm run test:contracts",
+      "exit": 0,
+      "ms": 2670,
+      "conteggi": {
+        "tests": 2,
+        "pass": 2,
+        "fail": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "gate": "composizione",
+      "command": "python3 -m unittest discover -s tests -p test*composition*.py",
+      "exit": 0,
+      "ms": 2431,
+      "tests": "10"
+    },
+    {
+      "gate": "pacchetto-statico",
+      "command": "python3 tools/pubblica_statici.py",
+      "exit": 0,
+      "ms": 231
+    },
+    {
+      "gate": "lettore-due-ingressi",
+      "command": "node tests/browser-ritmo.mjs",
+      "exit": 0,
+      "ms": 35281,
+      "profili": [
+        "chromium · due ingressi, lettura continua e secondo passaggio verificati",
+        "webkit · due ingressi, lettura continua e secondo passaggio verificati"
+      ]
+    },
+    {
+      "gate": "rientro-quesito",
+      "command": "node tests/browser-recovery-return.mjs",
+      "exit": 0,
+      "ms": 47249
+    }
+  ],
+  "sha256AssetStatici": {
+    "js/ui.js": "1b81ad263fbe0a5565aa85731f2eeb4746914bc849be4a212b8e55007fe866a9",
+    "style.css": "10a78e912e1499b8612831bc0e24a39db83fe0327d1ca2ef4f06ba72d9f5f268",
+    "js/lettura.js": "7e7b638fa44219b0193fa97874b603ad2fa01ec90c130b8f1a50e82637f91fe0",
+    "js/preferenze-lettura.js": "66860118bc9691438be0372211810454049e505cdef25e1a2eb81c511641ee5c",
+    "js/app.js": "da4dedbdca72364eba01335129c4a24bbb0b15d49a6d28cb827fa71219f83113",
+    "js/recupero/campo.js": "25e2a0f5253e738aae4826e9998ce381ce009b49e8d41b2da6b339211de4e11b",
+    "js/banchi/voci/esperimento.js": "4cb90743f52426b1b0e343e18c272a00442a806ec72c8e9d77cb1a8fb3ab9597",
+    "multidiscipline/index.html": "6c9fa0600ac7f1c5be7e0ddce3cb28be4d577c5710630fbb7af48d82fd4b4bdd",
+    "multidiscipline/js/app.js": "149f3fac9a1a770ec4aa4fd4d5b2bf4004f9293e85f8009345f2b66a0bf65b6b",
+    "multidiscipline/js/account.js": "f68160df6434c7e0bb2a651f4e8f0f83874f08c5a417f3bc025350dcfe21e3c1",
+    "multidiscipline/js/practice.js": "17289ec6a101174f52becb15a9fb048af4c026fe5dd42b04b794878700fcd4be",
+    "multidiscipline/discipline.css": "ed05024f6ecb1ae64fbc5bd456bab20c2ef0c54ecfeb646409aaf0f5786088ca",
+    "multidiscipline/risorse.css": "77c799fc64a0ec6721bd22d6b3f4e4b8c981a35af9591a7e1f1c4646f2c93f2e",
+    "multidiscipline/js/discipline-ingresso.js": "e87f65c6bf41d7278d498c9dc33f040a3b25b510871c79fcccfd12348dade6e9",
+    "multidiscipline/js/discipline.js": "2c5e514a451cbe7ec881a10c5534b206267a5311698d1e5540746adab0f4d3ae",
+    "multidiscipline/js/discipline-grafici.js": "31a283512d3a603294ef33d3d6c76c0bbe29845409aec2c1865b90ae2d28ee57",
+    "multidiscipline/js/discipline-pratica.js": "acae7c13db6882221730951124192724e956e65240862aa0dd0fba8a8cf530f9",
+    "multidiscipline/js/discipline-esame.js": "ecd8f06e129d0df2877ca9f44c0fa484e4dff8c87ca8f7594d11cbdf7e8b3b3f",
+    "multidiscipline/js/risorse.js": "af7eeb020935c84c592d895d3cf6de8f214adf2e4082f888672c12609c14d58f",
+    "multidiscipline/js/risorse-stato.js": "d8bb7d97c501cc7566d118f059b3f234a6783b1e27468a4bf3f20c5758fcb849",
+    "multidiscipline/js/risorse-contesto.js": "1199ff3cf5957c1f72306d51bd9528ebacbdff9f70ac7051af8a873208659daf",
+    "multidiscipline/js/lettura-breve.js": "7cf3d6548fe3c9c62dd483d8a653be492f821846921e7a6a5dec4d488dd3d36e",
+    "multidiscipline/js/risorse-usabilita.js": "09f666f1f7c8e99e5243d375a59463a28e2ae1551498650570a37362071dd751",
+    "multidiscipline/js/commerce-promise.js": "dcbbd98ac9c64361037cd12a80389caf90a7c13ea8e4533cdeb0c285999eb3b1",
+    "multidiscipline/js/lettore-indice.js": "b7a04998ca01f0917fa975cb339bede09c963f7b5355598acf3923f26d33ae61",
+    "multidiscipline/js/recupero-rientro.js": "161d72a6ff91d51ea95cb5e3b78ad48f8f0a1a329744fcba3a0b20a96f37984d",
+    "multidiscipline/js/formule-focus.js": "56e4a1dad84c18ba7da0eedfcb0e24973a5e6f08a1c906a22e09185779fd9caa",
+    "multidiscipline/js/ritmo-lettura.js": "d23e84222374b7bf6387af3b40cbfde6e84bef621c522c5677f1c08b68c23a92",
+    "multidiscipline/js/figure-lettura.js": "c2dc7cfabbad644354b8ba98962a2fa006a6a37430f8a817985656eae2ce5a2e",
+    "multidiscipline/js/galleggiamento.js": "11ee99c0b88d8a0668db44479bf0225ae4acffdf08b487abcc01e93e8cdea944",
+    "multidiscipline/js/consegna-raccolta.js": "9a6692579ec526b0ead394bac71df33a28504726dfc6a61c4821fb8c6283064a",
+    "multidiscipline/js/carta-galleggiamento.js": "167da6ee1baeb9a23e8575139c4927c4b469933066f0bbfd11716f4fbe745ce0",
+    "multidiscipline/js/risorse-banco.js": "1a49184309bd52a2a030f0581638393819ce85b66cf97ba63604be5fa69ec537"
+  },
+  "profiloScientifico": {
+    "sha256": "1a3502eb7459884e9278fd10c11211d5dfae3fa89c4fe489e4c3d116c72a8bba",
+    "files": 421
+  },
+  "rientriVerificati": [
+    "C6 lesson, examples and lab retain C6; explicit return reauthorizes the exact run/index and pinned answer/edition despite a newer fixture head, with unchanged learning and publication ledgers.",
+    "Nested bench, retained reading passage/index/focus, Back/Forward, bench and reader reloads keep one return and the public case/collection.",
+    "Course breadcrumb and deliberate new C6 practice end the private link; an independent explanation has no origin.",
+    "Guest 401, different owner 404, revoked course 403; same-account session rotation and cross-tab account replacement remove the link.",
+    "Cross-tab reauthentication of the same student clears recovery even on a reloaded bench and drops unsubmitted numeric input without recording it.",
+    "A second, nonzero index returns to the same registered item. Deliberate retest creates a distinct C6 activity and retires the recovery.",
+    "The native worked solution restores step 2 on explicit return, Back and reload, even after a deliberate global pace change in the lesson.",
+    "After a silent same-account session change, browser Back still reauthorizes the run but drops the prior visual checkpoint.",
+    "The hosted native shell at /index.html still uses its own navigation and reader gestures with the shared additive reader modules.",
+    "The sealed exam hides recovery and solutions while viewing/saving, then existing server expiry finalizes the submitted answer. A sealed checkpoint also finalizes through deliberate delivery."
+  ]
+}

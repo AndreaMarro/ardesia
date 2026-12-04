@@ -1,0 +1,70 @@
+{
+  "commit": "77ce411db3b95afd45cb2a3ebe51588cbdded07c",
+  "tree": "91645bd7f6ec2edde1ed0f725b9e816d166d02cf",
+  "modificheLocaliProdotto": [],
+  "http": {
+    "gruppi": 10,
+    "dueBanchi": [
+      "LAB3D-04",
+      "SIM-C2-L004-03"
+    ],
+    "evidenze": "ricevuta-core.json"
+  },
+  "python": {
+    "test": 39,
+    "stato": "OK",
+    "evidenze": "python.log",
+    "interprete": "CPython 3.12.13",
+    "primoAvvio": {
+      "interprete": "CPython 3.14.6",
+      "test": 39,
+      "errori": 1,
+      "testConErrore": "tests.test_discipline_exports.Export.test_qti_bank_links_keys_and_feedback_match_canonical_records",
+      "diagnosi": "Il modulo pyexpat del runtime locale richiede XML_SetAllocTrackerActivationThreshold, assente nella libexpat caricata dal sistema.",
+      "evidenze": "python-3.14-expat.log",
+      "sha256": "945bd3633194d6371c033b01b02b1d72ed86f8466f7adf9b0f3fcf54ba5bfcda"
+    }
+  },
+  "percorsoPoiseuille": {
+    "controlli": 9,
+    "auditAccessibilita": 7,
+    "esito": "PASS",
+    "evidenze": "browser-poiseuille/report.json"
+  },
+  "usabilitaBanco": {
+    "controlli": 26,
+    "esito": "PASS",
+    "evidenze": "browser-usabilita/resource-usability-report.json"
+  },
+  "fonti": {
+    "contratto": "officina-di-fisica/multidiscipline/resource_cases.py",
+    "regressioni": "officina-di-fisica/tests/test_resource_cases.py",
+    "leggeTubo": "officina-di-fisica/static/js/banchi/modelli/tubo.js",
+    "leggeGalleggiamento": "officina-di-fisica/static/js/banchi/voci/modelli/C2.js",
+    "misureVolumi": "officina-di-fisica/multidiscipline/static/js/galleggiamento.js"
+  },
+  "sha256": {
+    "browser-poiseuille/01-resources.png": "504ae16f4c317da0e7d43da8016c159ce3b5cbcc87bc13bae383edcc7b8efa4a",
+    "browser-poiseuille/02-reproducible-case.png": "ea62786eff26c28d64424d73e0454196d675f5da684c4664b36ca671398ea3e5",
+    "browser-poiseuille/03-collection.png": "0039ee28f166c68ba9b9f789511a0ab4302fa15e487204aa42736caf9de82c87",
+    "browser-poiseuille/04-case-320.png": "0eaf1edeb19c62322da6e391a9b73c440f99bb49c6cbb00d164b20b0e4cd30b1",
+    "browser-poiseuille/05-collection-320.png": "a8ff6a7dbbec8dd27a181ff1fc6ddf58d1bde706526a6983ade6dee1eb93f1dc",
+    "browser-poiseuille/06-lesson-reference.png": "12d993b8a871be6f322bb7fa38d2e46527c547401ac17a6f4e5a953605e583cc",
+    "browser-poiseuille/07-recovery-reference-390.png": "b071bcc835bcae07313cc20a51fe575b82b8052b0131f589f6b66939d061fca6",
+    "browser-poiseuille/report.json": "8ba9d66e8276ee366853b0404d6ed62f7a822b267869c9fd00c87eacbaa016ac",
+    "browser-usabilita/resource-usability-LAB3D-01-390.png": "6485349cdaea8ef3c7a173b1dc11aafafcd06f2925a3bd8c4ed46d7c95183686",
+    "browser-usabilita/resource-usability-LAB3D-04-320.png": "7ac5c10ea35fd5022e4115d3ff9c88d1a96f91d368ead36c90933ed7d2b25d42",
+    "browser-usabilita/resource-usability-LAB3D-04-390.png": "f965e651cf2a68ace98f171438d04f5b2f4297a15a0eed30780ee0d15d653b48",
+    "browser-usabilita/resource-usability-concentration-390.png": "0c470c6ca7ec9e62179ca7ae6fa7f72ff87bb85d68b726260cc2a4313cda7ed5",
+    "browser-usabilita/resource-usability-desktop.png": "a25ff8ca4468eaddfee8df09fd6fbde72b6aa98be7d203bccd38a4663a6ce915",
+    "browser-usabilita/resource-usability-report.json": "07f16994a4e5f6cbc8345b44b62aaf7ce7d0c334c1f5686d0eac758719ada567",
+    "python.log": "470e017becb8525c3bf21e4e07d08cb032109ea11b1e8892e067a779edacf4da",
+    "ricevuta-core.json": "a475aeb38d5091391af53bd25a2fc4611eac6bdc0be86a8245fe0711cf4dca98"
+  },
+  "genitori": [
+    "4f17d7b8b173e6649a93566d7e59a41a2d77c040",
+    "9e3715dcfe9e55b28a376f22b530fc336c56905f"
+  ],
+  "stessoTreeDellaHead": "9e3715dcfe9e55b28a376f22b530fc336c56905f",
+  "verificatoUTC": "2026-12-04T00:25:28.055815+00:00"
+}

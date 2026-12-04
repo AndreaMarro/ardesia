@@ -1,0 +1,185 @@
+{
+  "sha": "9e3715dcfe9e55b28a376f22b530fc336c56905f",
+  "tree": "91645bd7f6ec2edde1ed0f725b9e816d166d02cf",
+  "fase": "head",
+  "utc": "2026-12-03T23:41:23.928Z",
+  "sdk": "@modelcontextprotocol/sdk",
+  "sdkHost": "@modelcontextprotocol/ext-apps@2.0.4",
+  "motori": [
+    {
+      "motore": "chromium",
+      "versione": "148.0.7778.96",
+      "modo": "widget",
+      "gestiDallaSchedaAlBanco": 3,
+      "ms": 845,
+      "ricopiature": 0,
+      "alBanco": {
+        "density": 900,
+        "total": 450,
+        "immersed": 405,
+        "emerged": 45,
+        "view": "diagram"
+      },
+      "reloadDopoArrestoHost": {
+        "density": 900,
+        "total": 450,
+        "immersed": 405,
+        "emerged": 45,
+        "view": "diagram"
+      },
+      "validazioniSenzaScrittura": 2,
+      "registriCoreInvariati": true
+    },
+    {
+      "motore": "chromium",
+      "versione": "148.0.7778.96",
+      "modo": "testo",
+      "gestiDallaSchedaAlBanco": 3,
+      "ms": 805,
+      "ricopiature": 0,
+      "alBanco": {
+        "density": 900,
+        "total": 450,
+        "immersed": 405,
+        "emerged": 45,
+        "view": "diagram"
+      },
+      "reloadDopoArrestoHost": {
+        "density": 900,
+        "total": 450,
+        "immersed": 405,
+        "emerged": 45,
+        "view": "diagram"
+      },
+      "validazioniSenzaScrittura": 2,
+      "registriCoreInvariati": true
+    },
+    {
+      "motore": "webkit",
+      "versione": "26.4",
+      "modo": "widget",
+      "gestiDallaSchedaAlBanco": 3,
+      "ms": 1485,
+      "ricopiature": 0,
+      "alBanco": {
+        "density": 900,
+        "total": 450,
+        "immersed": 405,
+        "emerged": 45,
+        "view": "diagram"
+      },
+      "reloadDopoArrestoHost": {
+        "density": 900,
+        "total": 450,
+        "immersed": 405,
+        "emerged": 45,
+        "view": "diagram"
+      },
+      "validazioniSenzaScrittura": 2,
+      "registriCoreInvariati": true
+    },
+    {
+      "motore": "webkit",
+      "versione": "26.4",
+      "modo": "testo",
+      "gestiDallaSchedaAlBanco": 3,
+      "ms": 3177,
+      "ricopiature": 0,
+      "alBanco": {
+        "density": 900,
+        "total": 450,
+        "immersed": 405,
+        "emerged": 45,
+        "view": "diagram"
+      },
+      "reloadDopoArrestoHost": {
+        "density": 900,
+        "total": 450,
+        "immersed": 405,
+        "emerged": 45,
+        "view": "diagram"
+      },
+      "validazioniSenzaScrittura": 2,
+      "registriCoreInvariati": true
+    }
+  ],
+  "providerChiamati": 0,
+  "esportazione": {
+    "lezioni": 10,
+    "sha256": "9dd71abf4c124866d7ccc51b44bf0c90b993bc9eb229a83f7b12de94b91dc359"
+  },
+  "secondoConsumer": {
+    "tipo": "Client HTTP con seconda login del destinatario",
+    "consegna": "rdel-ef8a6b14fc456172105303d5eced4482",
+    "ricevutaCreata": 1796341285,
+    "riferimentoCoincidente": true,
+    "istruzione": "Confronta i due volumi emersi con lo stesso blocco in acqua.",
+    "casi": [
+      {
+        "model": {
+          "id": "galleggiamento",
+          "sha256": "c0d2783e9d4fb3bfc5441ddeab6fa7c864f797ea55f13eb1ffaa192deaa8a5b2"
+        },
+        "parameters": {
+          "volume": 450,
+          "x": 900
+        },
+        "resource": {
+          "id": "SIM-C2-L004-03",
+          "sha256": "eb0cc758c997c0dc4c99caf8b0ff48e4958e3c8ef5bb112de45de93da0cc454a",
+          "version": 2
+        },
+        "schema": "cric.resource-case/1",
+        "time": 0,
+        "view": "diagram"
+      },
+      {
+        "model": {
+          "id": "galleggiamento",
+          "sha256": "c0d2783e9d4fb3bfc5441ddeab6fa7c864f797ea55f13eb1ffaa192deaa8a5b2"
+        },
+        "parameters": {
+          "volume": 450,
+          "x": 800
+        },
+        "resource": {
+          "id": "SIM-C2-L004-03",
+          "sha256": "eb0cc758c997c0dc4c99caf8b0ff48e4958e3c8ef5bb112de45de93da0cc454a",
+          "version": 2
+        },
+        "schema": "cric.resource-case/1",
+        "time": 0,
+        "view": "diagram"
+      }
+    ]
+  },
+  "ricerca": {
+    "query": "Archimede",
+    "posizione": 1,
+    "id": "C2-L004",
+    "versione": 1,
+    "titolo": "Guardare il volume spostato",
+    "strumenti": [
+      "search",
+      "read"
+    ],
+    "passaggi": 3,
+    "html": "46cffa23860b9c200469183563636e06cabe9d8ad49c8df2f6d29cc7e3a69a24",
+    "linkTestuale": true,
+    "datiPersonaliNelProtocollo": 0
+  },
+  "registriCore": {
+    "reads": 0,
+    "attempts": 0,
+    "lab_events": 0,
+    "resource_case_documents": 2,
+    "resource_collections": 1,
+    "resource_collection_deliveries": 1
+  },
+  "coreSpento": {
+    "hostStdioSeparato": true,
+    "lezioneEsportataDisponibile": "C2-L004",
+    "raccoltaPersonaleRaggiungibile": false
+  },
+  "esito": "PASS"
+}

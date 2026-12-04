@@ -432,13 +432,15 @@ didactics = dossier + "/fase-3"
 has_didactics = didactics + "/README.md" in files
 ux = dossier + "/fase-4"
 has_ux = ux + "/README.md" in files
+tutor = dossier + "/fase-5"
+has_tutor = tutor + "/README.md" in files
 baseline = phase + "/baseline.json"
 phase_home = phase + "/README.md"
 phase_pages = {}
 phase_result = ""
 if any(path.startswith(phase + "/") for path in files):
     check(baseline in files and phase_home in files, "Baseline o verbale della fase 1 mancante")
-    header = ["N. e requisito", "Natura", f"Stato reale in F{4 if has_ux else 3 if has_didactics else 2 if has_research else 1}", "Fonte", "Prova e perimetro", "Lacuna da chiudere",
+    header = ["N. e requisito", "Natura", f"Stato reale in F{5 if has_tutor else 4 if has_ux else 3 if has_didactics else 2 if has_research else 1}", "Fonte", "Prova e perimetro", "Lacuna da chiudere",
               "Dipendenze", "Responsabile", "Fase"]
     matrix = list(table_rows(coverage))
     check(header in matrix, "Intestazioni dei nove campi della matrice mancanti")
@@ -460,7 +462,7 @@ if any(path.startswith(phase + "/") for path in files):
             courses.append(course.group(1))
     check(courses == [f"C{i}" for i in range(1, 7)] and set(courses) == set(json.loads(artifact(phase, "catalogo.json"))["courses"]),
           "Le schede di prontezza C1–C6 e i corsi della ricevuta devono coincidere")
-    next_phase = 5 if has_ux else 4 if has_didactics else 3 if has_research else 2
+    next_phase = 6 if has_tutor else 5 if has_ux else 4 if has_didactics else 3 if has_research else 2
     check(f"fase {next_phase}" in section(current, "Prompt per una nuova chat").casefold(),
           f"Prompt autonomo di fase {next_phase} mancante")
     launch = docs + "/LAUNCH-20261202.md"
@@ -514,7 +516,11 @@ if has_ux:
     verify_ux(ux)
     entry_pages.update({p: page(p) for p in files if p.startswith(ux + "/") and p.endswith(".md")})
     phase_result += " Fase 4: salvataggi HTTP autentici, scelte di lettura, confini degli esami, framebuffer e A4 su head e merge verificati."
+if has_tutor:
+    entry_pages.update({p: page(p) for p in files if p.startswith(tutor + "/") and p.endswith(".md")})
+    phase_result += " Fase 5 collegata al verbale del tutor e al prompt F6."
 checked = set()
+links_to_tutor = set()
 links_to_ux = set()
 links_to_phase = set()
 links_to_didactics = set()
@@ -525,6 +531,8 @@ for path, text in entry_pages.items():
             continue
         target = posixpath.normpath(posixpath.join(posixpath.dirname(path), unquote(url.path))) if url.path else path
         check(target in files, f"Destinazione mancante da {path}: {href}")
+        if target == tutor + "/README.md":
+            links_to_tutor.add(path)
         if target == ux + "/README.md":
             links_to_ux.add(path)
         if target == didactics + "/README.md":
@@ -550,5 +558,8 @@ if has_ux:
     required = {handoff, start, next_page, launch, runlog, dossier + "/README.md"}
     check(required <= links_to_ux,
           f"Collegamento alla prova F4 mancante da {', '.join(sorted(required - links_to_ux))}")
+if has_tutor:
+    required = {handoff, start, next_page, launch, runlog, dossier + "/README.md"}
+    check(required <= links_to_tutor, f"Collegamento alla prova F5 mancante da {', '.join(sorted(required - links_to_tutor))}")
 print(f"Mandato integro, {len(chapters)} sezioni, {len(mapped)}/{len(outcomes)} risultati raccordati, "
       f"{len(checked)} collegamenti locali con destinazione verificata.{phase_result}")

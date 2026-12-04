@@ -1,0 +1,50 @@
+{
+  "shaRespinta": "147ac4992f0f5735dcb37d395793bf329439870e",
+  "run": "https://github.com/AndreaMarro/ardesia/actions/runs/47227301974",
+  "job": "https://github.com/AndreaMarro/ardesia/actions/runs/47227301974/job/144685017122",
+  "workflow": "Cric corpus engineering",
+  "esito": "failure",
+  "sha256Log": "30674280eee58fbb83b8eb64e246e49a431a3440819d3359a4b22a9d8cdff0c4",
+  "comando": "python -m unittest discover -s tests/corpus -v",
+  "estratti": [
+    "AssertionError: 'a2c59b8b7a61adf50929acdc9feba8b6008cbeb9bd26731e4dd60ded634ad56a' != '1a3502eb7459884e9278fd10c11211d5dfae3fa89c4fe489e4c3d116c72a8bba'",
+    "AssertionError: 'a2c59b8b7a61adf50929acdc9feba8b6008cbeb9bd26731e4dd60ded634ad56a' != '1a3502eb7459884e9278fd10c11211d5dfae3fa89c4fe489e4c3d116c72a8bba'",
+    "AssertionError: 'a2c59b8b7a61adf50929acdc9feba8b6008cbeb9bd26731e4dd60ded634ad56a' != '1a3502eb7459884e9278fd10c11211d5dfae3fa89c4fe489e4c3d116c72a8bba'",
+    "Ran 924 tests in 583.454s"
+  ],
+  "profiloDelTentativo": {
+    "base": "4f17d7b8b173e6649a93566d7e59a41a2d77c040",
+    "sha": "147ac4992f0f5735dcb37d395793bf329439870e",
+    "tree": "0317acf2d50ba3415c1070ed6aa033cf2ce71f3a",
+    "prima": {
+      "file": 421,
+      "sha256": "1a3502eb7459884e9278fd10c11211d5dfae3fa89c4fe489e4c3d116c72a8bba"
+    },
+    "dopo": {
+      "file": 423,
+      "sha256": "a2c59b8b7a61adf50929acdc9feba8b6008cbeb9bd26731e4dd60ded634ad56a"
+    },
+    "cambiNellImpronta": [
+      {
+        "file": "server/adapters/editorial_mcp.py",
+        "stato": "M",
+        "prima": "3b604ec2b2207ee49c8781daba8db033da310d8c8b2bb07d0012ff7c49723aa6",
+        "dopo": "e682e0b5af66c10adef8a8566d8f919a48712c353ede920e67a2a40f785a66dc"
+      },
+      {
+        "file": "server/adapters/editorial_reader.html",
+        "stato": "A",
+        "prima": null,
+        "dopo": "763dbdfedbd2c7dd319c17ca2b40f51c4db481d49e636064691e53d769e2378c"
+      },
+      {
+        "file": "server/adapters/editorial_reader.py",
+        "stato": "A",
+        "prima": null,
+        "dopo": "780eaaf5e7bb691c87ee9745e9d93fc531338b83d47dd6a9a9b8755b7ae22f03"
+      }
+    ],
+    "cambiContenutiEdizioni": []
+  },
+  "rimedio": "Il CLI editoriale compone il raccordo opzionale. Il runtime scientifico approvato e i suoi oracoli sono identici a F4. I due host MCP e la biblioteca sono verificati dal vero ingresso stdio."
+}
