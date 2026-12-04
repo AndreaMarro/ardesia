@@ -1,6 +1,8 @@
 # R1 · una spiegazione completa da provare
 
-**4 dicembre 2026. Preview funzionante; accettazione di Andrea pendente.**
+**4 dicembre 2026. Accettazione di Andrea pendente.**
+
+**R1.1 — recupero selettivo e continuità del ragionamento:** [incremento corrente e istruzioni di verifica](r1-1/README.md). Il manoscritto e il consumer correnti contengono questo incremento; le schermate, le ricevute e le osservazioni R1 qui sotto descrivono esclusivamente la [candidata storica `4679f883`](https://github.com/AndreaMarro/ardesia/tree/4679f883f55fded6e8dfa83a217f1f8c0444d7aa/officina-di-fisica/preview/revisione), non sono una nuova prova browser di R1.1.
 
 Andrea ha giudicato CRIC disordinato, poco fruibile e insufficiente nella spiegazione degli esempi. La proposta affronta un percorso completo prima di estendere il lavoro. Non pubblica una nuova edizione nel catalogo e non sostituisce il dominio pubblico. Espansione, F6 commerciale e incassi restano sospesi.
 

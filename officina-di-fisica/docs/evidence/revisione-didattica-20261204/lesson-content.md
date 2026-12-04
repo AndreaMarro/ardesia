@@ -2,7 +2,7 @@
 
 **Percorso originale di revisione didattica · bozza da valutare nella preview**
 
-Questo manoscritto riscrive da zero il ragionamento del caso C2-E007. Non modifica l’edizione pubblicata, i diritti di accesso o le ricevute. La qualità del percorso resta da giudicare attraverso il prodotto utilizzabile.
+R1.1 conserva il percorso R1 di C2-E007 e recupera selettivamente tre ragionamenti dal corpus scientifico avanzato (C2-Q032, C2-Q033 e C2-Q034). Non modifica l’edizione pubblicata, i diritti di accesso o le ricevute. La qualità del percorso resta da giudicare attraverso il prodotto utilizzabile.
 
 ## Il problema, senza sottintesi
 
@@ -49,7 +49,7 @@ Immagina di poter togliere il blocco lasciando per un istante una cavità nell�
 
 Se immergiamo una porzione maggiore del blocco, escludiamo più acqua. Più acqua esclusa significa più massa d’acqua e quindi più spinta. Il peso del blocco, invece, rimane lo stesso.
 
-Quando il blocco è fermo e galleggia liberamente, le due forze devono avere lo stesso valore e versi opposti:
+Quando il blocco galleggia liberamente e rimane fermo, la sua velocità non cambia: l’accelerazione è nulla. Non basta dire che è fermo in un singolo istante. Per la seconda legge di Newton la somma delle forze verticali deve essere zero. Peso e spinta sono rivolti in versi opposti e devono avere lo stesso modulo:
 
 \[
 S=P.
@@ -59,14 +59,73 @@ Se la spinta fosse minore del peso, la risultante sarebbe verso il basso e il bl
 
 ### Confronta tre posizioni del blocco
 
-Confrontiamo il blocco in tre posizioni: **metà immerso**, **quattro quinti immerso**, **tutto immerso**. Per ogni posizione chiediti quanta acqua viene esclusa. Con metà blocco immerso l’acqua esclusa pesa meno dell’intero blocco: la spinta è insufficiente. Con tutto il blocco immerso, l’acqua esclusa pesa più del blocco: la spinta è eccessiva. A quattro quinti i pesi coincidono.
+Ora interpreta i tre disegni: **metà immerso**, **quattro quinti immerso**, **tutto immerso**. Con metà blocco immerso l’acqua esclusa pesa meno dell’intero blocco: la spinta è insufficiente. Con tutto il blocco immerso, l’acqua esclusa pesa più del blocco: la spinta è eccessiva. A quattro quinti i pesi coincidono.
 
 Sono tre confronti statici: nelle posizioni non di equilibrio il blocco dovrebbe essere trattenuto da una forza esterna. Qui confrontiamo soltanto peso e spinta per capire da che parte inizierebbe ad accelerare se lo lasciassimo da fermo. Solo la posizione a quattro quinti è equilibrio libero per questo blocco. Non stiamo descrivendo le oscillazioni che può compiere prima di fermarsi.
 
 <details>
 <summary>Da dove viene la spinta verso l’alto?</summary>
 
-La pressione dell’acqua aumenta con la profondità. Sul fondo del blocco l’acqua preme verso l’alto più intensamente di quanto la pressione sulla parte superiore contribuisca verso il basso. Le spinte laterali si compensano per simmetria nel nostro disegno. La somma delle forze di pressione produce la spinta di Archimede. Non è una nuova forza che si aggiunge alla pressione: è il risultato complessivo di quelle pressioni. Qui trascuriamo la piccola spinta dell’aria e gli effetti della tensione superficiale.
+La pressione dell’acqua aumenta con la profondità. La pressione atmosferica uniforme agisce anche sulla parte emersa: se la prendiamo come riferimento e trascuriamo la variazione della pressione nell’aria, il suo contributo comune su tutta la superficie chiusa si compensa. Nel prisma verticale che galleggia, la pressione relativa dell’acqua sul fondo produce la spinta verso l’alto; le componenti orizzontali delle pressioni sulle facce laterali si compensano.
+
+Consideriamo ora, solo per capire meglio la legge, **un prisma completamente immerso**. Le due facce orizzontali hanno la stessa area A, quella superiore si trova alla profondità h₁ e quella inferiore a h₂, maggiore di h₁. Le pressioni relative sono:
+
+\[
+p_1=\rho_a g h_1.
+\]
+
+\[
+p_2=\rho_a g h_2.
+\]
+
+La forza di pressione è la pressione moltiplicata per l’area: la faccia superiore riceve una forza verso il basso, quella inferiore una verso l’alto. Sottraendo i due moduli, otteniamo la forza risultante verticale:
+
+\[
+S=(p_2-p_1)A.
+\]
+
+\[
+S=\rho_a g(h_2-h_1)A.
+\]
+
+La differenza h₂ − h₁ è l’altezza del prisma. Moltiplicandola per A si ottiene il volume immerso Vᵢ. Dunque:
+
+\[
+S=\rho_a g V_i.
+\]
+
+Se lo stesso prisma scende più in basso senza cambiare volume, entrambe le profondità aumentano della stessa quantità: la loro differenza non cambia. Le pressioni locali aumentano, ma **la spinta resta uguale** nel liquido omogeneo di densità costante. La spinta è il risultato delle pressioni, non una seconda forza da sommare a esse. Per una forma qualsiasi si usa il principio di Archimede sul volume escluso, non il prodotto area per altezza di questo prisma.
+
+</details>
+
+<details>
+<summary>Come si tiene fermo un galleggiante tutto sott’acqua?</summary>
+
+Un altro galleggiante ha massa **0,12 kg** e volume **200 cm³**. È tenuto completamente immerso in acqua senza contatti con pareti o fondo. Usiamo g = 10 m/s². Qui non sta galleggiando liberamente: qualcuno esercita una forza aggiuntiva F verso il basso.
+
+Prima convertiamo il volume: 200 cm³ = 200 × 10⁻⁶ m³ = 0,0002 m³. Tutto il corpo è immerso, quindi questo è anche il volume d’acqua spostato.
+
+\[
+S=1000\cdot10\cdot0{,}0002=2\,\mathrm N.
+\]
+
+Il peso del corpo, invece, è:
+
+\[
+P=0{,}12\cdot10=1{,}2\,\mathrm N.
+\]
+
+Scegliamo positivo il verso verso l’alto: S è positiva, mentre P e F sono moduli di forze dirette verso il basso. Se il corpo rimane fermo:
+
+\[
+S-P-F=0.
+\]
+
+\[
+F=S-P=2-1{,}2=0{,}8\,\mathrm N.
+\]
+
+Occorre una forza di **0,8 N verso il basso**: è positiva come modulo, non negativa. Senza questa forza la spinta supererebbe il peso e il corpo, lasciato da fermo, inizierebbe ad accelerare verso l’alto. Non bisogna sommare 2 N e 1,2 N, perché le due forze hanno versi opposti.
 
 </details>
 
@@ -123,6 +182,8 @@ V_i=\frac{800\,\mathrm{kg/m^3}}{1000\,\mathrm{kg/m^3}}
 
 Le unità delle due densità sono identiche e si semplificano nel rapporto. Rimane il numero 0,80, che moltiplica un volume. **In questo passaggio possiamo lasciare il volume in cm³**, perché non stiamo usando una singola densità per calcolare una massa: stiamo usando un rapporto tra densità espresse nella stessa unità.
 
+Per calcolare senza calcolatrice, dividiamo 450 in dieci parti uguali: 450 ÷ 10 = 45. Otto decimi sono otto di queste parti: 8 × 45 = 8 × (40 + 5) = 320 + 40 = 360.
+
 \[
 V_i=0{,}80\times450\,\mathrm{cm^3}
 =360\,\mathrm{cm^3}.
@@ -134,6 +195,8 @@ Abbiamo trovato la parte **immersa**. La domanda chiede quella **emersa**: dobbi
 V_e=V-V_i=450\,\mathrm{cm^3}-360\,\mathrm{cm^3}
 =\boxed{90\,\mathrm{cm^3}}.
 \]
+
+### Dal risultato al disegno
 
 Nel disegno il blocco è diviso in dieci fasce uguali. Otto fasce sono sotto l’acqua e due sopra. Ogni fascia contiene 450 ÷ 10 = 45 cm³: le due fasce emerse contengono 2 × 45 = **90 cm³**. Il disegno, le percentuali e il calcolo stanno descrivendo lo stesso risultato.
 
@@ -177,6 +240,37 @@ V_e=450-405=45\,\mathrm{cm^3}.
 Nel caso a 900 kg/m³ sono immerse nove fasce su dieci; ne emerge una sola. **Il volume emerso si è dimezzato: da 90 a 45 cm³.** Il volume totale non è cambiato. Nel confronto abbiamo cambiato soltanto la densità, non abbiamo schiacciato il blocco.
 
 Mentre cambi la densità, osserva insieme la posizione del blocco, la frazione immersa e i due volumi. Ogni posizione mostra il nuovo equilibrio. Puoi così seguire la catena: **più massa nello stesso volume → più peso → più acqua da spostare → meno blocco fuori dall’acqua**.
+
+<details>
+<summary>Stesso blocco, liquido meno denso: emerge di più o di meno?</summary>
+
+Prima di leggere il conto, prova a rispondere a parole. Riprendiamo il blocco iniziale da **450 cm³ e 800 kg/m³**. Lo mettiamo prima nell’acqua da 1000 kg/m³, poi in un olio che supponiamo abbia densità **900 kg/m³**. In entrambi i casi galleggia liberamente; entrambe le densità dei liquidi superano quella del blocco. Questa è una prova scritta: il cursore sopra continua a riguardare solo il blocco nell’acqua.
+
+Il blocco non cambia: massa e peso sono identici nelle due prove. Per sostenerlo dobbiamo spostare la stessa massa di liquido. Un liquido meno denso contiene meno massa per ogni centimetro cubo, perciò deve essere spostato un volume maggiore.
+
+Indichiamo con ρₗ la densità del liquido in cui galleggia. Dall’equilibrio S = P, cancellando g:
+
+\[
+\rho_l V_i=m.
+\]
+
+\[
+V_i=\frac{m}{\rho_l}.
+\]
+
+Equivalentemente Vᵢ = (ρᵦ/ρₗ)V. Nell’acqua avevamo trovato 360 cm³ immersi. Nell’olio il rapporto vale 800/900 = 8/9: un nono di 450 è 50, otto noni sono 400.
+
+\[
+V_i=\frac{8}{9}\cdot450=400\,\mathrm{cm^3}.
+\]
+
+\[
+V_e=450-400=50\,\mathrm{cm^3}.
+\]
+
+Il volume immerso aumenta da 360 a 400 cm³, il volume emerso diminuisce da 90 a 50 cm³. **Il blocco è più immerso nell’olio.** Le spinte sono uguali nei due equilibri perché il peso è uguale; non lo sono i volumi spostati, perché cambia la densità del liquido. Non confondere questo caso con il blocco da 900 kg/m³ in acqua: qui è il liquido ad avere densità 900 kg/m³.
+
+</details>
 
 <details>
 <summary>E se la densità diventasse uguale o superiore a quella dell’acqua?</summary>

@@ -92,6 +92,28 @@ const proofs=[];
   assert.equal(await h.ctx.checkSession(),false);assert.equal(h.node('#personal-note'),null);
   proofs.push('failed state request preserves the unsaved draft; a successful signed-out state clears it');
 }
+
+{
+  const h=harness(['renderSections','renderVolumeFeedback']);
+  h.ctx.lesson=JSON.parse(await readFile(root+'/preview/revisione/lesson.json','utf8'));
+  h.ctx.escape=s=>s;h.ctx.predictionMarkup=()=>'<prediction/>';h.ctx.forceMarkup=()=>'<forces/>';
+  h.ctx.figureMarkup=kind=>'<figure data-kind="'+kind+'"/>';
+  h.ctx.experimentMarkup=()=>'<experiment/>';h.ctx.exerciseMarkup=()=>'<exercise/>';h.ctx.notebookMarkup=()=>'<notebook/>';
+  h.ctx.bindInteractions=()=>{};h.ctx.paintAll=()=>{};h.ctx.updateTrace=()=>{};h.ctx.updateReadingPosition=()=>{};
+  h.ctx.renderSections();
+  const html=h.node('#sections').innerHTML;
+  const before=(a,b)=>{assert.ok(html.includes(a),a);assert.ok(html.includes(b),b);assert.ok(html.indexOf(a)<html.indexOf(b),a+' precedes '+b);};
+  before('liquido spostato','<forces/>');before('l’accelerazione è nulla','<forces/>');before('<forces/>','Ora interpreta i tre disegni');
+  before('320 + 40 = 360','<figure data-kind="result"/>');before('<figure data-kind="result"/>','Nel disegno il blocco');
+  before('<experiment/>','Stesso blocco, liquido meno denso');
+  proofs.push('R1.1: actual renderSections places forces after the concepts, result diagram after the derivation, oil after the main experiment');
+  for(const option of h.ctx.lesson.volumeTransfer.options){
+    h.state.volumeAnswer=option.value;h.ctx.renderVolumeFeedback();
+    assert.equal(h.node('#volume-feedback').textContent,h.ctx.lesson.volumeTransfer.feedbackByChoice[option.value]);
+  }
+  proofs.push('R1.1: actual renderVolumeFeedback returns a distinct explanation for each of the three choices');
+}
+
 const receipt={status:'PASS',app_path:'preview/revisione/app.js',app_sha256:createHash('sha256').update(source).digest('hex'),proofs,limits:['Functions from actual source run in a minimal DOM-state harness','No browser, screenshot or usability claim','No student data or production access']};
-await writeFile(root+'/docs/evidence/revisione-didattica-20261204/ui-state-receipt.json',JSON.stringify(receipt,null,2)+'\n');
+await writeFile(root+'/docs/evidence/revisione-didattica-20261204/r1-1/ui-state-receipt.json',JSON.stringify(receipt,null,2)+'\n');
 console.log(JSON.stringify(receipt,null,2));

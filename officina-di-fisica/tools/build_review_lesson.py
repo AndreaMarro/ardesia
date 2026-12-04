@@ -118,6 +118,15 @@ def compile_lesson(source: Path, destination: Path) -> dict:
             markdown = markdown.split("### Una previsione prima del calcolo", 1)[0].strip()
             section["introHtml"] = render(markdown)
             section["bodyHtml"] = ""
+        elif section["id"] in {"equilibrio", "calcolo"}:
+            markers = {"equilibrio": "### Confronta tre posizioni del blocco",
+                       "calcolo": "### Dal risultato al disegno"}
+            marker = markers[section["id"]]
+            if markdown.count(marker) != 1:
+                raise ValueError(f"Expected exactly one teaching transition in {section['id']}")
+            intro, remainder = markdown.split(marker, 1)
+            section["introHtml"] = render(intro.strip())
+            section["bodyHtml"] = render(remainder.strip())
         elif section["id"] == "variazione":
             intro, remainder = markdown.split("\n\n", 1)
             # The comparison prediction is rendered by the app before the explanation.
@@ -134,6 +143,8 @@ def compile_lesson(source: Path, destination: Path) -> dict:
         "initialPredictionPlacement": "after-problema-before-densita",
         "comparisonPredictionPlacement": "after-variazione-introHtml-before-bodyHtml",
         "transferControls": "render-from-transfer-metadata-not-hidden-solution-html",
+        "forcePlacement": "after-equilibrio-introHtml-before-bodyHtml",
+        "resultPlacement": "after-calcolo-introHtml-before-bodyHtml",
     }
     destination.parent.mkdir(parents=True, exist_ok=True)
     destination.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

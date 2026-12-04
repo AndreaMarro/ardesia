@@ -51,10 +51,9 @@ function renderSections(){
     if(s.id==='problema') html=`<div class="prose">${html}</div>${predictionMarkup(lesson.prediction,'initial')}`;
     else if(s.id==='densita') html=`<div class="prose">${html}</div>${figureMarkup('density','A parità di volume, il blocco contiene otto decimi della massa dell’acqua. Il rapporto 800/1000 non è la massa del piccolo blocco.')}`;
     else if(s.id==='equilibrio') {
-      const paragraphs=html.split('</p>');
-      html=`<div class="prose">${paragraphs.splice(0,2).join('</p>')}</p></div>${forceMarkup()}<div class="prose">${paragraphs.join('</p>')}</div>`;
+      html=`<div class="prose">${s.introHtml}</div>${forceMarkup()}<div class="prose">${s.bodyHtml}</div>`;
     }
-    else if(s.id==='calcolo') html=`${figureMarkup('result','Dieci fasce uguali: otto sotto l’acqua e due sopra. Per il prisma a sezione costante, le proporzioni delle altezze coincidono con quelle dei volumi.')}<div class="prose">${html}</div>`;
+    else if(s.id==='calcolo') html=`<div class="prose">${s.introHtml}</div>${figureMarkup('result','Dieci fasce uguali: otto sotto l’acqua e due sopra. Per il prisma a sezione costante, le proporzioni delle altezze coincidono con quelle dei volumi.')}<div class="prose">${s.bodyHtml}</div>`;
     else if(s.id==='variazione') html=`<div class="prose">${s.introHtml || ''}</div>${predictionMarkup(lesson.comparisonPrediction,'comparison')}${experimentMarkup()}<div class="prose">${s.bodyHtml || html}</div>`;
     else if(s.id==='prova') html=`<div class="prose">${html}</div>${exerciseMarkup()}`;
     else if(s.id==='quaderno') html=`<div class="prose">${html}</div>${notebookMarkup()}`;
@@ -218,7 +217,7 @@ function renderVolumeFeedback(){
   document.querySelectorAll('[data-volume-answer]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.volumeAnswer===value)));
   if(!value){$('#volume-feedback').textContent='';return;}
   const correct=value===lesson.volumeTransfer.expected;
-  $('#volume-feedback').textContent=(correct?'La scelta è coerente. ':'Questa scelta confonde percentuale e quantità. ')+lesson.volumeTransfer.feedback;
+  $('#volume-feedback').textContent=lesson.volumeTransfer.feedbackByChoice?.[value] || lesson.volumeTransfer.feedback;
   $('#volume-feedback').classList.toggle('error',!correct);
 }
 function confirmReplace(){

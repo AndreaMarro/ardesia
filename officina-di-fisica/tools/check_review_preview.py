@@ -13,7 +13,9 @@ import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
 LAUNCHER = ROOT / "tools/revision_preview.py"
-RECEIPT = ROOT / "docs/evidence/revisione-didattica-20261204/preview-launcher-receipt.json"
+RECEIPT = ROOT / "docs/evidence/revisione-didattica-20261204/r1-1/preview-launcher-receipt.json"
+PINS = ROOT / "docs/evidence/revisione-didattica-20261204/r1-1/asset-pins.json"
+R1 = "4679f883f55fded6e8dfa83a217f1f8c0444d7aa"
 BASELINE = "77ce411db3b95afd45cb2a3ebe51588cbdded07c"
 PRIOR_PREVIEW = "006160f923cd3867b452c975dbef90104362b18f"
 sys.path.insert(0, str(ROOT))
@@ -47,15 +49,28 @@ def canonical_bundle():
 def preview_manifest():
     files = {name: hashlib.sha256((PREVIEW_ROOT / name).read_bytes()).hexdigest() for name in sorted(PREVIEW_FILES)}
     assert {file.name for file in PREVIEW_ROOT.iterdir()} == set(PREVIEW_FILES)
+    pins = json.loads(PINS.read_text(encoding="utf-8"))
+    assert pins["previousCommit"] == R1 and pins["priorPackagingCommit"] == PRIOR_PREVIEW
+    changed = pins["changedGitBlobs"]
+    assert set(changed) == {"app.js", "lesson.json", "index.html"}
     for name in files:
         prior = subprocess.check_output(["git", "show", f"{PRIOR_PREVIEW}:officina-di-fisica/static/revisione/{name}"], cwd=ROOT.parent)
-        assert hashlib.sha256(prior).hexdigest() == files[name], name
+        r1 = subprocess.check_output(["git", "show", f"{R1}:officina-di-fisica/preview/revisione/{name}"], cwd=ROOT.parent)
+        assert prior == r1, (name, "historical packaging proof")
+        if name in changed:
+            actual = subprocess.check_output(["git", "hash-object", str(PREVIEW_ROOT / name)], cwd=ROOT.parent, text=True).strip()
+            assert actual == changed[name], (name, "R1.1 asset pin")
+            assert hashlib.sha256(r1).hexdigest() != files[name], name
+        else:
+            assert hashlib.sha256(r1).hexdigest() == files[name], name
     launcher_hash = hashlib.sha256(LAUNCHER.read_bytes()).hexdigest()
     payload = {"launcher_sha256": launcher_hash, "assets": files}
     return {"scope": "local preview wrapper and eight assets; Core identified separately",
             **payload,
             "sha256": hashlib.sha256(json.dumps(payload, sort_keys=True, separators=(",", ":")).encode()).hexdigest(),
-            "asset_bytes_unchanged_from_commit": PRIOR_PREVIEW}
+            "historical_packaging_equivalence": [PRIOR_PREVIEW, R1],
+            "unchanged_assets_relative_to_r1": sorted(set(files) - set(changed)),
+            "changed_assets_git_blobs": changed}
 
 
 def check_http_server(directory, env):
@@ -130,7 +145,7 @@ with tempfile.TemporaryDirectory(prefix="cric-launcher-check-") as temporary:
         assert json.loads(db.execute("SELECT value FROM settings WHERE key='commerce'").fetchone()[0])["mode"] == "reale"
     receipt = {"status": "PASS", "launcher_sha256": hashlib.sha256(LAUNCHER.read_bytes()).hexdigest(),
                "preview_manifest": preview_manifest(), "canonical_bundle": canonical_bundle(), "http_route": http,
-               "proofs": ["inherited hosting and data values ignored", "fresh isolated SQLite in verification mode", "same marked directory can reopen", "unknown nonempty directory refused before database creation", "marked directory outside verification mode refused without reactivating it", "eight byte-identical assets served only by local preview allowlist", "URL traversal, unknown assets and POST rejected", "original root, API and origin check still delegated to Core", "original CSP and no-store retained", "canonical source bundle unchanged; preview fingerprint separately identified"],
+               "proofs": ["inherited hosting and data values ignored", "fresh isolated SQLite in verification mode", "same marked directory can reopen", "unknown nonempty directory refused before database creation", "marked directory outside verification mode refused without reactivating it", "eight exact R1.1 assets served only by local preview allowlist; R1 history and three new blob pins checked", "URL traversal, unknown assets and POST rejected", "original root, API and origin check still delegated to Core", "original CSP and no-store retained", "canonical source bundle unchanged; preview fingerprint separately identified"],
                "limits": ["HTTP and launcher isolation checks, no browser or deployment test", "synthetic temporary directories only", "canonical fingerprint reconstructed from locally read source plus recorded hashes for absent audit packages; no corpus rerun"]}
     RECEIPT.write_text(json.dumps(receipt, ensure_ascii=False, indent=2) + "\n")
     print(json.dumps(receipt, ensure_ascii=False, indent=2))
