@@ -28,6 +28,7 @@ root = Path(git("rev-parse", "--show-toplevel").decode().strip())
 dossier = here.relative_to(root).as_posix()
 docs = posixpath.dirname(posixpath.dirname(dossier))
 files = set(git("ls-tree", "-r", "--full-tree", "--name-only", "-z", args.ref).decode().split("\0"))
+directories = set(git("ls-tree", "-r", "-d", "--full-tree", "--name-only", "-z", args.ref).decode().split("\0"))
 
 
 @lru_cache(maxsize=None)
@@ -434,6 +435,9 @@ ux = dossier + "/fase-4"
 has_ux = ux + "/README.md" in files
 tutor = dossier + "/fase-5"
 has_tutor = tutor + "/README.md" in files
+revision_mandate = docs + "/REVISIONE-DIDATTICA-20261204.md"
+revision = docs + "/evidence/revisione-didattica-20261204"
+has_revision = revision_mandate in files
 baseline = phase + "/baseline.json"
 phase_home = phase + "/README.md"
 phase_pages = {}
@@ -463,8 +467,45 @@ if any(path.startswith(phase + "/") for path in files):
     check(courses == [f"C{i}" for i in range(1, 7)] and set(courses) == set(json.loads(artifact(phase, "catalogo.json"))["courses"]),
           "Le schede di prontezza C1–C6 e i corsi della ricevuta devono coincidere")
     next_phase = 6 if has_tutor else 5 if has_ux else 4 if has_didactics else 3 if has_research else 2
-    check(f"fase {next_phase}" in section(current, "Prompt per una nuova chat").casefold(),
-          f"Prompt autonomo di fase {next_phase} mancante")
+    next_prompt = section(current, "Prompt per una nuova chat")
+    if has_revision:
+        # La direttiva del titolare del 4 dicembre sospende F6. Non richiedere
+        # il prompt superato, ma controllare mandato, prove e consegna corrente.
+        required_revision = {revision + "/" + name for name in
+                             ("README.md", "AUDIT-REALE.md", "INVENTARIO-SCHERMATE.md", "audit-manifest.json")}
+        check(required_revision <= files, "Dossier della revisione didattica incompleto")
+        directive = page(revision_mandate)
+        proposal = page(revision + "/README.md")
+        check("È sospesa l’espansione funzionale" in directive and "F6 commerciale" in directive
+              and "R1 non accettata" in current and "Andrea pendente" in current,
+              "La revisione deve dichiarare espansione/F6 sospese e accettazione di Andrea pendente")
+        check("revisione dell’esperienza didattica" in next_prompt
+              and "non avviare i vecchi prompt F6" in next_prompt
+              and tutor + "/PROMPT-F6.md" in files,
+              "Manca il prompt della revisione o la conservazione del prompt F6 storico")
+        check(all(value in proposal for value in (
+                  "Racconto continuo", "Spiegazione affiancata", "lettore attuale del canone",
+                  "revision/cric-esperienza-didattica-20261204",
+                  "python3 officina-di-fisica/tools/revision_preview.py --open",
+                  "non è un URL pubblico", "Valutazione di Andrea")),
+              "La consegna R1 deve collegare alternative, riferimento, riproduzione e valutazione personale")
+        audit = json.loads(contents(revision + "/audit-manifest.json"))
+        check(audit["acceptance"] == "pending_Andrea" and audit["synthetic_state_only"] is True,
+              "L’audit non deve attribuire accettazione umana o dati reali alla prova sintetica")
+        images = audit["images"]
+        paths = {shot["path"] for shot in images}
+        check(len(images) == len(paths) == 51 and paths == {
+                  posixpath.relpath(path, revision) for path in files
+                  if path.startswith(revision + "/schermi/") and path.endswith(".jpg")},
+              "Le 51 catture dell’audit e il manifest devono coincidere senza duplicati")
+        for shot in images:
+            data = artifact(revision, shot["path"])
+            check(data.startswith(b"\xff\xd8") and hashlib.sha256(data).hexdigest() == shot["sha256"]
+                  and shot["origin"] in {"public", "local_canonical"},
+                  f"Cattura di audit alterata o provenienza assente: {shot['path']}")
+    else:
+        check(f"fase {next_phase}" in next_prompt.casefold(),
+              f"Prompt autonomo di fase {next_phase} mancante")
     launch = docs + "/LAUNCH-20261202.md"
     runlog = "docs/ops/ARDESIA-RUNLOG.md"
     phase_pages[launch] = section(page(launch), "Piano a ritroso dal 10 dicembre")
@@ -518,8 +559,14 @@ if has_ux:
     phase_result += " Fase 4: salvataggi HTTP autentici, scelte di lettura, confini degli esami, framebuffer e A4 su head e merge verificati."
 if has_tutor:
     entry_pages.update({p: page(p) for p in files if p.startswith(tutor + "/") and p.endswith(".md")})
-    phase_result += " Fase 5 collegata al verbale del tutor e al prompt F6."
+    phase_result += " Fase 5 collegata al verbale del tutor e al prompt F6 storico." if has_revision else " Fase 5 collegata al verbale del tutor e al prompt F6."
+if has_revision:
+    entry_pages[revision_mandate] = page(revision_mandate)
+    entry_pages.update({p: page(p) for p in files if p.startswith(revision + "/") and p.endswith(".md")})
+    phase_result += " R1: mandato, riproduzione e 51 catture verificati; F6 sospesa e accettazione di Andrea pendente. Nessun verdetto di qualità didattica."
 checked = set()
+links_to_revision = set()
+links_to_revision_dossier = set()
 links_to_tutor = set()
 links_to_ux = set()
 links_to_phase = set()
@@ -530,7 +577,11 @@ for path, text in entry_pages.items():
         if url.scheme or url.netloc:
             continue
         target = posixpath.normpath(posixpath.join(posixpath.dirname(path), unquote(url.path))) if url.path else path
-        check(target in files, f"Destinazione mancante da {path}: {href}")
+        check(target in files or target in directories, f"Destinazione mancante da {path}: {href}")
+        if target == revision_mandate:
+            links_to_revision.add(path)
+        if target == revision + "/README.md":
+            links_to_revision_dossier.add(path)
         if target == tutor + "/README.md":
             links_to_tutor.add(path)
         if target == ux + "/README.md":
@@ -540,6 +591,7 @@ for path, text in entry_pages.items():
         if target == phase_home:
             links_to_phase.add(path)
         if url.fragment:
+            check(target in files, f"Un collegamento a cartella non può identificare una sezione: {href}")
             # I titoli usati da questi ingressi sono testo semplice. GitHub conserva lettere accentate e trattini.
             anchors = {re.sub(r"[^\w -]", "", title.lower()).replace(" ", "-")
                        for title in re.findall(r"^#{1,6} (.+)$", page(target), re.M)}
@@ -561,5 +613,9 @@ if has_ux:
 if has_tutor:
     required = {handoff, start, next_page, launch, runlog, dossier + "/README.md"}
     check(required <= links_to_tutor, f"Collegamento alla prova F5 mancante da {', '.join(sorted(required - links_to_tutor))}")
+if has_revision:
+    required = {handoff, start, next_page, launch}
+    check(required <= links_to_revision and required <= links_to_revision_dossier,
+          "Ogni ingresso corrente deve collegare sia il mandato vigente sia il dossier R1")
 print(f"Mandato integro, {len(chapters)} sezioni, {len(mapped)}/{len(outcomes)} risultati raccordati, "
       f"{len(checked)} collegamenti locali con destinazione verificata.{phase_result}")
