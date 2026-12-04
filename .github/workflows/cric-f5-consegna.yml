@@ -32,7 +32,8 @@ jobs:
         with:
           path: memoria
           sparse-checkout: |
-            officina-di-fisica/docs/evidence/launch-20261203/fase-5
+            officina-di-fisica/docs/evidence/launch-20261203
+            docs/ops
           persist-credentials: false
       - name: Verifica il tree documentale e individua il prodotto
         id: ref
@@ -94,6 +95,7 @@ jobs:
     permissions:
       contents: read
       actions: read
+      checks: read
     env:
       DOSSIER: officina-di-fisica/docs/evidence/launch-20261203
     steps:
