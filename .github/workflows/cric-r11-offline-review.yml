@@ -1,0 +1,50 @@
+name: CRIC R1.1 offline review assets
+on:
+  push:
+    branches: ['review/cric-r11-offline-20261204']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  assets:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: '8bee65dd82c0e6921ccaf4a10f791f04967d4e25'
+          persist-credentials: false
+          sparse-checkout: |
+            officina-di-fisica/preview/revisione
+            officina-di-fisica/tools
+            officina-di-fisica/docs/evidence/revisione-didattica-20261204
+      - name: Verify exact candidate assets and compile the lesson
+        run: |
+          test "$(git rev-parse HEAD)" = "8bee65dd82c0e6921ccaf4a10f791f04967d4e25"
+          cd officina-di-fisica
+          python3 tools/build_review_lesson.py --output "$RUNNER_TEMP/lesson.json"
+          python3 - <<'PY'
+          import hashlib,json,os,shutil
+          from pathlib import Path
+          source=Path('preview/revisione')
+          out=Path(os.environ['RUNNER_TEMP'])/'r11-offline-assets'
+          pins={"app.js":"7d2ba2526c3a084c18980e61f470a96f771a869b2bbabff9e50f6039d1011f86","core-adapter.js":"45893efd62feb02d2c0a4d138b186836e49ef8ab519dd7fed430c21f160376b7","index.html":"1642897b2e24243515a3b14ac3770bdf4b7f2423b0142989a87953b5957f5a41","lesson.json":"01b0ad547929761d0dd7ccfe5f7e622c357db790a0e6ed1cd6cfcf427973e9cd","review-width.css":"f00bc7e82b1e5bb9f701cb10df70c7a6bb67ab6fd2a3290c312d0849a69e1193","review-width.js":"992214d36d0e6a23323a6895cc806a8a1d527fe78aeae90db4caf30770bcfb3f","review.html":"6bdc364d59a87ca7f9792afd488ab7ccbaea75c69b6414a37a0ddeaf75ddeb68","styles.css":"6b00f42824172812fd22e96306dd52fe3b142bc750648069308c57b762d443c5"}
+          assert {p.name for p in source.iterdir()}==set(pins)
+          for name,expected in pins.items():
+              p=source/name
+              assert p.is_file() and not p.is_symlink()
+              assert hashlib.sha256(p.read_bytes()).hexdigest()==expected,name
+          assert json.loads((source/'lesson.json').read_text())==json.loads((Path(os.environ['RUNNER_TEMP'])/'lesson.json').read_text())
+          shutil.copytree(source,out/'preview/revisione')
+          launcher=Path('tools/revision_preview.py')
+          assert hashlib.sha256(launcher.read_bytes()).hexdigest()=='49ed1533e120e6cd1a4216f23bed316452bf0b57498dacd4b4f0b45ebc571405'
+          (out/'tools').mkdir()
+          shutil.copy2(launcher,out/'tools/revision_preview.py')
+          (out/'receipt.json').write_text(json.dumps({'candidate':'8bee65dd82c0e6921ccaf4a10f791f04967d4e25','assets':pins,'launcher_sha256':'49ed1533e120e6cd1a4216f23bed316452bf0b57498dacd4b4f0b45ebc571405','compiled_lesson_equal':True,'scope':'asset identity only; no deployment or editorial approval'},indent=2)+'\n')
+          PY
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: cric-r11-exact-assets
+          path: ${{ runner.temp }}/r11-offline-assets/
+          if-no-files-found: error
+          retention-days: 14
