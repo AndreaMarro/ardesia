@@ -13,7 +13,7 @@ const root=process.env.TEST_ROOT, base=process.env.TEST_BASE;
 const url=p=>pathToFileURL(root+'/'+p).href;
 const vol=(await readFile(root+'/multidiscipline/static/js/galleggiamento.js','utf8')).replace("'/js/banchi/misure.js'",JSON.stringify(url('static/js/banchi/misure.js')));
 const volurl='data:text/javascript;base64,'+Buffer.from(vol).toString('base64');
-const source=(await readFile(root+'/static/revisione/core-adapter.js','utf8'))
+const source=(await readFile(root+'/preview/revisione/core-adapter.js','utf8'))
  .replace("'/js/banchi/voci/modelli/C2.js'",JSON.stringify(url('static/js/banchi/voci/modelli/C2.js')))
  .replace("'/multidiscipline/js/galleggiamento.js'",JSON.stringify(volurl));
 const moduleurl='data:text/javascript;base64,'+Buffer.from(source).toString('base64');
@@ -81,13 +81,13 @@ with tempfile.TemporaryDirectory(prefix='cric-review-adapter-') as tmp:
     os.environ['ASTRA_HOSTED']='0'
     os.environ['ASTRA_HTTPS']='0'
     from server import store
-    from multidiscipline.web import Handler
+    from tools.revision_preview import preview_handler
     store.initialize()
     with store.connect() as db:
         for uid,pwd in [('alice','A-strong-test-password'),('bob','B-strong-test-password')]:
             db.execute("INSERT INTO users VALUES(?,?,?,'studente',1)",(uid,uid+'@example.test',store.password_hash(pwd)))
         db.execute("INSERT INTO access VALUES('alice','C2','verifica')")
-    server=ThreadingHTTPServer(('127.0.0.1',0),Handler)
+    server=ThreadingHTTPServer(('127.0.0.1',0),preview_handler())
     thread=threading.Thread(target=server.serve_forever,daemon=True);thread.start()
     env={**os.environ,'TEST_ROOT':str(ROOT),'TEST_BASE':'http://127.0.0.1:'+str(server.server_port)}
     try:
@@ -99,7 +99,7 @@ with tempfile.TemporaryDirectory(prefix='cric-review-adapter-') as tmp:
             db.execute("DELETE FROM access WHERE user='alice'")
         r=subprocess.run(['node','--input-type=module','-e',JS],env={**env,'TEST_PHASE':'revoked','TEST_CASE':first['case']},capture_output=True,text=True,check=True)
         revoked=json.loads(r.stdout)
-        receipt={'status':'PASS','baseline':'77ce411db3b95afd45cb2a3ebe51588cbdded07c','adapter_sha256':hashlib.sha256((ROOT/'static/revisione/core-adapter.js').read_bytes()).hexdigest(),'proofs':first['proofs']+revoked['proofs'],'counts_after_roundtrip':counts,'limits':['HTTP+Node module test, not browser usability evidence','isolated synthetic SQLite; no production request','Core schema and solver unchanged','no publication or pedagogical acceptance']}
+        receipt={'status':'PASS','baseline':'77ce411db3b95afd45cb2a3ebe51588cbdded07c','adapter_path':'preview/revisione/core-adapter.js','adapter_sha256':hashlib.sha256((ROOT/'preview/revisione/core-adapter.js').read_bytes()).hexdigest(),'launcher_sha256':hashlib.sha256((ROOT/'tools/revision_preview.py').read_bytes()).hexdigest(),'proofs':first['proofs']+revoked['proofs'],'counts_after_roundtrip':counts,'limits':['HTTP+Node module test, not browser usability evidence','isolated synthetic SQLite; no production request','Core schema and solver unchanged; APIs delegated through local preview launcher','no publication or pedagogical acceptance']}
         RECEIPT.write_text(json.dumps(receipt,indent=2,ensure_ascii=False)+'\n')
         print(json.dumps(receipt,indent=2,ensure_ascii=False))
     except subprocess.CalledProcessError as e:

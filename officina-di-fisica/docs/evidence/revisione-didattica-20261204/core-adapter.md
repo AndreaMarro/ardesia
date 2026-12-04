@@ -1,10 +1,10 @@
 # Collegamento della preview didattica al Core CRIC
 
-Baseline letta: `77ce411db3b95afd45cb2a3ebe51588cbdded07c`, branch `officina-di-fisica` (4 dicembre 2026). Il componente aggiunto è soltanto `officina-di-fisica/static/revisione/core-adapter.js`; server, pubblicazione, modelli, diritti, ricevute, schema SQLite e client precedente non sono modificati da questo componente.
+Baseline letta: `77ce411db3b95afd45cb2a3ebe51588cbdded07c`, branch `officina-di-fisica` (4 dicembre 2026). L'adapter è `officina-di-fisica/preview/revisione/core-adapter.js`; server canonico, pubblicazione, modelli, diritti, ricevute, schema SQLite e client precedente non sono modificati da questo componente. Gli otto file della proposta sono separati dal bundle `static/` e vengono esposti soltanto dal launcher locale descritto sotto.
 
 ## Avvio e confini
 
-La nuova pagina sta sotto `/revisione/index.html`, sul medesimo server dell'app originale. Le chiamate `/api` usano cookie e identità del Core. Non è consentito puntare l'adapter alla produzione o trasportare credenziali nell'URL. La preview è una proposta editoriale; i suoi nuovi testi non sostituiscono le edizioni pubblicate.
+La nuova pagina sta sotto `/revisione/index.html`, sulla medesima origine dell'app originale quando si usa il launcher della preview. Le chiamate `/api` usano cookie e identità del Core. Il normale avvio `app.py serve` non monta questi file. Non è consentito puntare l'adapter alla produzione o trasportare credenziali nell'URL. La preview è una proposta editoriale; i suoi nuovi testi non sostituiscono le edizioni pubblicate.
 
 Dalla cartella `officina-di-fisica/`, il comando riproducibile è:
 
@@ -15,6 +15,14 @@ python3 tools/revision_preview.py --open
 Il launcher avvia il Core originale sulla porta 4173 e apre `/revisione/index.html`. Crea soltanto un archivio sintetico dedicato in `var/revisione-didattica-20261204`, ignorando eventuali impostazioni di hosting e database ereditate dalla shell. Non crea credenziali: nella pagina si usa l'ingresso nativo «Apri il quaderno di prova». Per cambiare porta usare `--port`; per un nuovo archivio usare `--data-dir` indicando una cartella vuota. Una cartella non vuota senza la marca della preview viene rifiutata. Una cartella già marcata può essere riaperta; se non è più in modalità verifica il launcher non avvia il servizio. `--check` verifica questi confini senza avviare il server. L'ascolto predefinito è locale (`127.0.0.1`); `--host 0.0.0.0` serve soltanto a un ambiente preview configurato.
 
 La prima preview cloud è stata avviata attraverso il broker dell'ambiente; il comando sopra permette di riprodurre lo stesso consumer da un clone, senza dipendere dai percorsi temporanei della sessione.
+
+### Separazione dal bundle canonico
+
+La prima candidata `006160f923cd3867b452c975dbef90104362b18f` collocava gli otto file sotto `static/revisione`. Il controllo corpus calcola l'impronta di tutti i file statici e ha correttamente rifiutato il riuso delle prove storiche: il bundle era diventato `ae1fbef9fea1361aa1a65cae7298d0bc508f50d7c212be7def5c042c367ee71c`, diverso dal bundle verificato `1a3502eb7459884e9278fd10c11211d5dfae3fa89c4fe489e4c3d116c72a8bba`.
+
+La correzione sposta gli otto file, senza cambiarne un byte, in `preview/revisione`. Una sottoclasse di `multidiscipline.web.Handler`, definita soltanto in `tools/revision_preview.py`, serve una lista esplicita di quei nomi per richieste GET; rifiuta nomi diversi, attraversamenti del percorso, alias di filesystem esterni e scritture. Le altre richieste continuano a usare il Core originale. La risposta HTTP e la CSP rimangono quelle native; non viene aggiunto un permesso per iframe.
+
+Nessuna esclusione è stata aggiunta a `runtime_fingerprint.py`, nessuna aspettativa scientifica è stata modificata e nessuna prova congelata è stata rinominata come prova del nuovo lettore. L'impronta `1a3502eb…` identifica **il bundle canonico**, non l'intera preview composta. `preview-launcher-receipt.json` identifica separatamente gli otto asset e il launcher. Nel controllo locale le tre dipendenze di audit Node non erano installate: il confronto verifica i byte presenti e ricostruisce esplicitamente l'impronta usando gli hash già registrati per quelle tre dipendenze. Non dichiara di aver eseguito il corpus o tali dipendenze. La CI sulla nuova candidata deve ancora essere osservata.
 
 
 ## Contratto del componente
@@ -54,7 +62,7 @@ Il campo opzionale `trace` contiene `{answer, attempts:[{value,assisted,correct}
 
 ## Prove proporzionate
 
-`tools/check_review_adapter.py` avvia il Core originale in un database temporaneo e importa l'adapter reale in Node, cambiando soltanto i percorsi degli import per il test. Verifica numeri nativi, encode/decode della traccia su input congelato senza mutazioni, salvataggio/ripresa, pagina nuova, risposta interrotta dopo commit, cambio account, altro account, uscita e revoca. La ricevuta è `core-adapter-receipt.json`. Questo test riguarda integrità e compatibilità; non prova qualità didattica, usabilità o accettazione umana.
+`tools/check_review_adapter.py` avvia il Core originale attraverso il wrapper locale in un database temporaneo e importa l'adapter reale in Node, cambiando soltanto i percorsi degli import per il test. Verifica numeri nativi, encode/decode della traccia su input congelato senza mutazioni, salvataggio/ripresa, pagina nuova, risposta interrotta dopo commit, cambio account, altro account, uscita e revoca. La ricevuta è `core-adapter-receipt.json`. Questo test riguarda integrità e compatibilità; non prova qualità didattica, usabilità o accettazione umana.
 
 ## Inventario di superfici per l'audit visivo
 
@@ -71,4 +79,4 @@ node tools/check_review_ui_state.mjs
 python3 tools/check_review_preview.py
 ```
 
-I comandi aggiornano soltanto le ricevute nel dossier e usano archivi temporanei per le prove. Il primo verifica il consumer contro il Core; il secondo verifica funzioni di stato della pagina senza browser; il terzo verifica l'isolamento del launcher. Non sostituiscono la prova del percorso nel browser né la valutazione di Andrea.
+I comandi aggiornano soltanto le ricevute nel dossier e usano archivi temporanei per le prove. Il primo verifica il consumer contro il Core; il secondo verifica funzioni di stato della pagina senza browser; il terzo verifica l'isolamento del launcher, le otto risposte HTTP, i percorsi rifiutati, le intestazioni native e la separazione delle impronte. Non sostituiscono la prova del percorso nel browser né la valutazione di Andrea. `tools/build_review_lesson.py` scrive la lezione compilata in `preview/revisione/lesson.json`; la ricompilazione dopo il trasferimento è risultata identica byte per byte.

@@ -6,7 +6,7 @@ import {fileURLToPath} from 'node:url';
 import {dirname,resolve} from 'node:path';
 import assert from 'node:assert/strict';
 const root=resolve(dirname(fileURLToPath(import.meta.url)),'..');
-const source=await readFile(root+'/static/revisione/app.js','utf8');
+const source=await readFile(root+'/preview/revisione/app.js','utf8');
 function fn(name){
   const start=source.search(new RegExp('^(?:async )?function '+name+'\\b','m'));
   if(start<0)throw Error('Missing function '+name);
@@ -70,7 +70,7 @@ const proofs=[];
 }
 {
   const h=harness(['markDirty','answerFeedback','submitAnswer']);
-  h.ctx.lesson=JSON.parse(await readFile(root+'/static/revisione/lesson.json','utf8'));
+  h.ctx.lesson=JSON.parse(await readFile(root+'/preview/revisione/lesson.json','utf8'));
   h.ctx.updateTrace=()=>{};h.state.attempts=[];h.state.hintsOpened=0;h.state.solutionOpened=false;
   h.node('#answer').value='450';h.ctx.submitAnswer({preventDefault(){}});
   h.node('#answer').value='50';h.ctx.submitAnswer({preventDefault(){}});
@@ -92,6 +92,6 @@ const proofs=[];
   assert.equal(await h.ctx.checkSession(),false);assert.equal(h.node('#personal-note'),null);
   proofs.push('failed state request preserves the unsaved draft; a successful signed-out state clears it');
 }
-const receipt={status:'PASS',app_sha256:createHash('sha256').update(source).digest('hex'),proofs,limits:['Functions from actual source run in a minimal DOM-state harness','No browser, screenshot or usability claim','No student data or production access']};
+const receipt={status:'PASS',app_path:'preview/revisione/app.js',app_sha256:createHash('sha256').update(source).digest('hex'),proofs,limits:['Functions from actual source run in a minimal DOM-state harness','No browser, screenshot or usability claim','No student data or production access']};
 await writeFile(root+'/docs/evidence/revisione-didattica-20261204/ui-state-receipt.json',JSON.stringify(receipt,null,2)+'\n');
 console.log(JSON.stringify(receipt,null,2));

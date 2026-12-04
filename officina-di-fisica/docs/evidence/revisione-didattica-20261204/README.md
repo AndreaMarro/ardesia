@@ -40,11 +40,11 @@ La nuova pagina conserva previsione, parametri, tentativi, aiuti, soluzione cons
 
 Il salvataggio non assegna voti, non segna materiali come letti e non attribuisce una competenza. Il codice non crea un secondo registro in localStorage. La ricezione del salvataggio viene mostrata soltanto dopo la risposta del Core; una bozza modificata durante la richiesta rimane da salvare. I documenti precedenti non vengono sovrascritti.
 
-Il Core, il solutore, i contenuti canonici, lo schema, le ricevute e le route originali sono invariati rispetto a `77ce411db3b95afd45cb2a3ebe51588cbdded07c`. I nuovi testi sono file di proposta nella preview: prima della generalizzazione devono attraversare il normale percorso editoriale e di pubblicazione, con i diritti appropriati.
+Il Core, il solutore, i contenuti canonici, lo schema, le ricevute e le route originali sono invariati rispetto a `77ce411db3b95afd45cb2a3ebe51588cbdded07c`. La proposta risiede in `preview/revisione`, fuori dal pacchetto statico canonico, ed è servita alla stessa origine soltanto dal launcher di prova. I nuovi testi sono file di proposta nella preview: prima della generalizzazione devono attraversare il normale percorso editoriale e di pubblicazione, con i diritti appropriati.
 
 ## Prove e iterazioni
 
-La [ricevuta browser](browser-review-receipt.json) identifica file, impronte, immagini, prove osservate e limiti. Le immagini 52–67 sono in [schermi-preview](schermi-preview/). La 58 mostra il riferimento originale; la 55, la 62 e la 64 conservano difetti incontrati e corretti, non rappresentano l'esito finale.
+La [ricevuta browser](browser-review-receipt.json) identifica file, impronte, immagini, prove osservate e limiti. Le immagini 52–70 sono in [schermi-preview](schermi-preview/). La 58 mostra il riferimento originale; la 55, la 62 e la 64 conservano difetti incontrati e corretti, non rappresentano l'esito finale. Le 68–70 verificano salvataggio, ripresa e apertura del caso nel client originale attraverso il launcher separato.
 
 Il [rapporto Product Design](../../../design-qa.md) confronta la fonte visiva e la proposta. La [review indipendente del codice](findings-review.md) registra tredici rilievi e le correzioni. Fra le correzioni osservate: disegno laterale rimasto sul paragrafo precedente, geometria sommersa, frecce delle forze, rivelazione prematura del problema finale, classificazione degli aiuti, ripresa dell'ultima traccia, protezione delle bozze e cambio account.
 
@@ -69,3 +69,9 @@ python3 tools/build_review_lesson.py
 La proposta è utilizzabile e confrontabile. Non è accettata da Andrea e non è stata provata con studenti reali. Il controllo dello schermo stretto usa colonne CSS, non un dispositivo fisico; non sono stati provati Safari, un lettore di schermo reale, ordini o consegne a destinatari. Le aree autore e amministrative non sono certificate da questa preview.
 
 La prossima decisione consiste nel provare il percorso, indicare dove il ragionamento o l'interfaccia continuano a creare attrito e scegliere quale struttura merita un'altra iterazione. La generalizzazione e il rilascio del nuovo lettore richiedono quella decisione e il successivo inserimento editoriale dei contenuti. La CI non può sostituirla.
+
+## Separazione della preview dal runtime canonico
+
+La prima candidata `006160f923cd3867b452c975dbef90104362b18f` aggiungeva gli otto file della preview a `static/revisione`. Il controllo esteso ha rifiutato correttamente l’impronta modificata dell’installazione: i file canonici erano identici, ma il bundle includeva anche la nuova proposta. Il [job evidence](https://github.com/AndreaMarro/ardesia/actions/runs/47380927568/job/145208512201) conserva il primo esito negativo.
+
+I file sono stati spostati, senza modificarne i byte, in `preview/revisione`. Il launcher locale serve esplicitamente questa sola superficie; il server canonico non la include. La correzione conserva il calcolo originale dell’impronta e i pin delle prove storiche. Le prove della proposta rimangono identificate separatamente dai propri hash, dal contratto dell’adapter e dalla ricevuta browser.

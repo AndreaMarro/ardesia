@@ -1,6 +1,6 @@
 # Review tecnica indipendente della prima preview didattica
 
-4 dicembre 2026. Ambito: lettura dei file `static/revisione/app.js`, `index.html`, `styles.css`, `lesson.json`, adapter e contratti Core. Nessun browser e nessun Playwright usati da questo revisore. Le osservazioni visuali e la verifica di usabilità spettano alla cattura effettiva di root. Le correzioni UI sono di root; questo revisore modifica soltanto l'adapter e i propri test.
+4 dicembre 2026. Ambito: lettura dei file della proposta, inizialmente `static/revisione/app.js`, `index.html`, `styles.css`, `lesson.json`, adapter e contratti Core. Dopo il difetto di packaging R14, gli otto file sono stati trasferiti byte per byte in `preview/revisione`. Nessun browser e nessun Playwright usati da questo revisore. Le osservazioni visuali e la verifica di usabilità spettano alla cattura effettiva di root. Le correzioni UI sono di root; questo revisore interviene sull'adapter, sul wrapper locale, sul packaging autorizzato e sui propri test.
 
 ## Findings comunicati prima della prima consegna
 
@@ -19,6 +19,7 @@
 | R11 | P2 | La creazione demo nell’adapter cambia il cookie, mentre un iframe originale già caricato come ospite può mantenere il vecchio stato UI. | Dopo un reale cambio di sessione notificare il canale nativo o ricaricare il frame originale. | Root ha osservato nel browser che la CSP vieta i frame. Il frame è stato eliminato e il confronto apre il lettore nativo in un’altra scheda; segnale di cambio accesso mantenuto. La CSP non è stata indebolita. |
 | R12 | P1 | Il secondo tentativo dopo un feedback esplicativo veniva marcato senza aiuti se non erano stati aperti i pulsanti degli indizi. | Il feedback a 450/0,1/10/45 fornisce già una pista. Conservare il tentativo successivo come assistito e usare una descrizione chiara. | Root ha corretto il criterio e le etichette; test 450 → 50 senza indizi espliciti PASS. |
 | R13 | P1 | `checkSession()` interpretava anche un JSON di errore HTTP 500 come stato dell'account; l'assenza di `draftSession` provocava la cancellazione della bozza. | Una risposta guasta non dimostra cambio account. Verificare HTTP e forma dello stato, conservando input e DOM in caso di errore. | Riprodotto RED; dopo controllo HTTP e validazione della risposta, lo stesso test è GREEN. Verificati anche JSON malformato e logout reale. |
+| R14 | P1 | La candidata `006160f9` aggiungeva gli otto asset sperimentali a `static/`, incluso nell'impronta completa del bundle canonico. | Il controllo corpus rifiutava il riuso delle prove legate all'impronta precedente. Separare fisicamente la preview dal bundle senza ignorare file nel fingerprint o cambiare i pin delle prove. | Causa isolata rispetto alla baseline; asset trasferiti byte per byte fuori da `static/`, wrapper locale a lista esplicita. Contratti e confronto delle impronte PASS; nuova CI ancora da osservare. |
 
 ## Adapter: correzioni di competenza del revisore
 
@@ -41,13 +42,31 @@ Le verifiche statiche e di contratto non misurano comprensione, carico cognitivo
 
 ## Avvio riproducibile e protezione degli archivi
 
-`python3 tools/revision_preview.py --open`, dalla cartella del prodotto, apre la nuova UI usando il Core originale e una cartella dedicata con marca di preview. Non usa le impostazioni di hosting ereditate, non contiene credenziali e non tocca archivi esistenti non marcati. `python3 tools/check_review_preview.py` verifica cinque condizioni di isolamento, registrate in `preview-launcher-receipt.json`, incluse cartella sconosciuta rifiutata e modalità reale rifiutata senza riattivazione automatica. Il server cloud della sessione rimane quello già avviato da root; questi controlli usano cartelle temporanee.
+`python3 tools/revision_preview.py --open`, dalla cartella del prodotto, apre la nuova UI usando il Core originale e una cartella dedicata con marca di preview. Non usa le impostazioni di hosting ereditate, non contiene credenziali e non tocca archivi esistenti non marcati. `python3 tools/check_review_preview.py` verifica le condizioni di isolamento, incluse cartella sconosciuta rifiutata e modalità reale rifiutata senza riattivazione automatica. Dopo R14 verifica anche le otto risposte HTTP, undici URL rifiutati, POST rifiutato, delega della home e delle API, controllo dell'origine, CSP nativa e distinzione delle impronte. Le osservazioni sono registrate in `preview-launcher-receipt.json`. Il revisore non ha riavviato il server cloud; questi controlli usano cartelle temporanee e porte assegnate automaticamente.
 
 
-### Impronte della verifica finale di questo revisore
+### Impronte della prima verifica di questo revisore
 
 - Adapter: `45893efd62feb02d2c0a4d138b186836e49ef8ab519dd7fed430c21f160376b7`.
 - Funzioni UI: `3641554739a3ce09390be8a6656e6237cc2b79cf139f53da9c589ddefd55c663`, sei prove mirate PASS.
 - Launcher: `5095cff540c0bc9b86f62319a017525e50c56dac938c443842a4d9164d3f74a0`, cinque condizioni di isolamento PASS.
 
 Queste impronte descrivono i file effettivamente verificati dal revisore; eventuali modifiche successive richiedono la rilettura della ricevuta aggiornata. Non sono SHA di merge o attestazioni della qualità complessiva.
+
+## Diagnosi della CI e separazione della preview
+
+La [baseline `77ce411d`](https://github.com/AndreaMarro/ardesia/actions/runs/47235833885) ha superato il job corpus `evidence`. Sulla [candidata `006160f9`](https://github.com/AndreaMarro/ardesia/actions/runs/47380927568), lo stesso job è terminato con 15 failure e 27 errori su 924 test: i traceback rifiutavano il runtime sconosciuto o le prove UI legate a un'altra impronta. Gli altri due run monitorati, [collaudo](https://github.com/AndreaMarro/ardesia/actions/runs/47380927581) e [marketing](https://github.com/AndreaMarro/ardesia/actions/runs/47380927456), sono terminati con successo. Nessun rerun è stato richiesto dal revisore.
+
+Il confronto dei dizionari di hash ha isolato esattamente otto aggiunte in `static/revisione`. Tolte quelle aggiunte, ogni file del bundle coincide con il manifesto revisionato `floating-fraction-085-browser.json`. Con gli hash delle dipendenze di audit registrate, le due impronte ricostruite sono esattamente quelle del log: `ae1fbef9fea1361aa1a65cae7298d0bc508f50d7c212be7def5c042c367ee71c` per la candidata iniziale e `1a3502eb7459884e9278fd10c11211d5dfae3fa89c4fe489e4c3d116c72a8bba` per il bundle canonico. Il problema è un'incompatibilità del nuovo packaging con l'identità delle prove, non un guasto infrastrutturale e non una regressione fisica o di Core dimostrata da quei traceback.
+
+La correzione autorizzata monta soltanto gli otto file in `preview/revisione`, tramite una sottoclasse locale di `multidiscipline.web.Handler`. I file restano identici alla candidata iniziale; nomi non previsti, attraversamenti del percorso, symlink esterni e scritture sono rifiutati. Le altre route e le intestazioni di sicurezza restano native. `runtime_fingerprint.py`, server canonico, modelli e aspettative del corpus non sono stati modificati.
+
+### Verifica locale dopo la separazione
+
+- Adapter: `45893efd62feb02d2c0a4d138b186836e49ef8ab519dd7fed430c21f160376b7`; undici prove contro il Core attraverso il wrapper locale PASS.
+- Funzioni UI: `67e1918ca1e76cc0705fb678ace26822c188a462a677d4be531e598455c1568b`; sei prove di stato PASS, senza browser.
+- Launcher: `49ed1533e120e6cd1a4216f23bed316452bf0b57498dacd4b4f0b45ebc571405`; isolamento e route HTTP PASS.
+- Manifesto composto da launcher e otto asset: `9210c1aea4a1db2892ce3522177b2b4f6305037d03167edd96a2381e0052ba38`. Il Core è identificato separatamente.
+- Ricompilazione della lezione nel nuovo percorso: identica byte per byte.
+
+Le tre dipendenze di audit Node non sono installate nell'ambiente locale di questo revisore. La ricevuta distingue l'hash effettivo dei file presenti dalla ricostruzione dell'impronta canonica con i tre hash registrati; quest'ultima è un confronto, non un'esecuzione del corpus. La nuova CI e la prova browser del launcher aggiornato devono essere registrate sulla nuova candidata. La qualità didattica resta aperta alla valutazione di Andrea.

@@ -126,3 +126,9 @@ Il messaggio transitorio di ripresa in 57 copre per pochi secondi una parte dell
 **final result: passed**
 
 Non restano P0/P1/P2 individuati nelle immagini e nei confronti sopra elencati. Il passaggio riguarda esclusivamente la QA tecnica e visiva della preview esaminata. Non certifica l’accessibilità completa, la fruibilità dell’intero prodotto o l’accettazione didattica: quest’ultima resta aperta ad Andrea sul percorso effettivamente utilizzabile.
+
+### Nota sulla separazione applicativa
+
+Dopo la prima pubblicazione in bozza, il controllo dell’impronta canonica ha rilevato l’inclusione della preview nel bundle statico. I suoi otto file sono stati spostati in `preview/revisione`, serviti soltanto dal launcher locale, conservando i byte e gli URL visti dal browser. Le immagini 52–67 restano le osservazioni della prima esecuzione sui medesimi file; la ricevuta browser distingue la verifica di consegna dopo la separazione. Questo intervento sul confezionamento non cambia la spiegazione, la struttura A/B o il significato della QA visiva.
+
+Il root ha ripetuto accesso demo, previsione, variazione 800→900, risposta errata 450→indizio→50, confronto finale, salvataggio e ripresa nel nuovo avvio. Le catture [68](docs/evidence/revisione-didattica-20261204/schermi-preview/68-preview-separata-salvataggio.jpg) e [69](docs/evidence/revisione-didattica-20261204/schermi-preview/69-preview-separata-ripresa.jpg) documentano la proposta. La [70](docs/evidence/revisione-didattica-20261204/schermi-preview/70-preview-caso-core-nativo.jpg) mostra la stessa nota e i due tentativi nel caso originale del Core. Nessun errore della console applicativa osservato nel nuovo avvio. Queste prove confermano la consegna locale e non cambiano l’accettazione didattica, tuttora pendente.

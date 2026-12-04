@@ -9,7 +9,7 @@ La prima parte di questa revisione è stata svolta sul codice e sul contenuto. I
 - Esempio C2-E007 e lezione C2-L004 in [C2.json al commit 77ce411d](https://github.com/AndreaMarro/ardesia/blob/77ce411db3b95afd45cb2a3ebe51588cbdded07c/officina-di-fisica/content/C2.json).
 - Figura preesistente [C2-spinta.svg allo stesso commit](https://github.com/AndreaMarro/ardesia/blob/77ce411db3b95afd45cb2a3ebe51588cbdded07c/officina-di-fisica/static/figures/C2-spinta.svg).
 - Nuovo [manoscritto](lesson-content.md), [sorgente strutturato](lesson-content.json) e [controllo numerico indipendente](lesson-scientific-check.json).
-- Consumer [app.js](../../../static/revisione/app.js), [adattatore Core](../../../static/revisione/core-adapter.js), [contenuto compilato](../../../static/revisione/lesson.json) e [builder](../../../tools/build_review_lesson.py).
+- Consumer [app.js](../../../preview/revisione/app.js), [adattatore Core](../../../preview/revisione/core-adapter.js), [contenuto compilato](../../../preview/revisione/lesson.json) e [builder](../../../tools/build_review_lesson.py).
 
 Le nuove spiegazioni restano una proposta editoriale separata dalle edizioni pubblicate. I file precedenti non sono stati sovrascritti.
 

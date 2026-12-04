@@ -11,12 +11,60 @@ import json
 import os
 from pathlib import Path
 import sys
+import time
 import webbrowser
 from http.server import ThreadingHTTPServer
+from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 MARKER = "cric-didactic-review-preview.json"
 KIND = "cric.didactic-review-preview/1"
+PREVIEW_ROOT = ROOT / "preview" / "revisione"
+PREVIEW_FILES = {
+    "app.js": "text/javascript; charset=utf-8",
+    "core-adapter.js": "text/javascript; charset=utf-8",
+    "index.html": "text/html; charset=utf-8",
+    "lesson.json": "application/json; charset=utf-8",
+    "review-width.css": "text/css; charset=utf-8",
+    "review-width.js": "text/javascript; charset=utf-8",
+    "review.html": "text/html; charset=utf-8",
+    "styles.css": "text/css; charset=utf-8",
+}
+
+
+def preview_handler():
+    """Mount only the eight proposal assets beside the unchanged Core routes.
+
+    Import the Core only after the caller has selected its isolated data. This
+    handler belongs to the local review launcher, never to the product bundle.
+    """
+    from multidiscipline.web import Handler
+
+    class PreviewHandler(Handler):
+        def dispatch_officina(self, write):
+            path = unquote(urlsplit(self.path).path)
+            if path == "/revisione" or path.startswith("/revisione/"):
+                self.started = time.monotonic()
+                self.cookie_header = None
+                name = path.removeprefix("/revisione/")
+                if name not in PREVIEW_FILES:
+                    return self.response({"error": "Risorsa non trovata."}, 404)
+                if write:
+                    return self.response({"error": "Metodo non consentito."}, 405,
+                                         headers={"Allow": "GET"})
+                try:
+                    file = PREVIEW_ROOT / name
+                    # The exact allowlist rejects URL traversal; this separate
+                    # check prevents a filesystem alias from escaping it.
+                    if file.is_symlink() or file.resolve(strict=True).parent != PREVIEW_ROOT:
+                        raise OSError("Preview asset outside its directory")
+                    body = file.read_bytes()
+                except OSError:
+                    return self.response({"error": "Risorsa non trovata."}, 404)
+                return self.response(body, mime=PREVIEW_FILES[name])
+            return super().dispatch_officina(write)
+
+    return PreviewHandler
 
 
 def preview_directory(path: Path) -> Path:
@@ -63,7 +111,6 @@ def main() -> None:
     os.environ["ASTRA_HTTPS"] = "0"
     sys.path.insert(0, str(ROOT))
     from server import store
-    from multidiscipline.web import Handler
 
     store.initialize()
     with store.connect() as db:
@@ -74,7 +121,7 @@ def main() -> None:
         print(json.dumps({"preview": KIND, "backend": "local-sqlite", "mode": mode,
                           "data": str(data), "production": False}, ensure_ascii=False))
         return
-    server = ThreadingHTTPServer((args.host, args.port), Handler)
+    server = ThreadingHTTPServer((args.host, args.port), preview_handler())
     host = "127.0.0.1" if args.host in ("0.0.0.0", "::") else args.host
     url = f"http://{host}:{server.server_port}/revisione/index.html"
     print("CRIC · preview didattica: " + url, flush=True)

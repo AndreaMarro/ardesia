@@ -1,7 +1,9 @@
 {
   "status": "PASS",
   "baseline": "77ce411db3b95afd45cb2a3ebe51588cbdded07c",
+  "adapter_path": "preview/revisione/core-adapter.js",
   "adapter_sha256": "45893efd62feb02d2c0a4d138b186836e49ef8ab519dd7fed430c21f160376b7",
+  "launcher_sha256": "49ed1533e120e6cd1a4216f23bed316452bf0b57498dacd4b4f0b45ebc571405",
   "proofs": [
     "native model: 450/800, 450/900, 500/900 and parameter bounds",
     "guest cannot open protected experiment",
@@ -24,7 +26,7 @@
   "limits": [
     "HTTP+Node module test, not browser usability evidence",
     "isolated synthetic SQLite; no production request",
-    "Core schema and solver unchanged",
+    "Core schema and solver unchanged; APIs delegated through local preview launcher",
     "no publication or pedagogical acceptance"
   ]
 }
