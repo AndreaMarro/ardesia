@@ -2,6 +2,12 @@
 
 **Ingresso per qualsiasi agente, modello o chat.** Questa memoria collega intenzioni, decisioni, codice, prove, problemi e storia. Non sostituisce il Core, i registri del corpus o il RUNLOG. È una fotografia documentata al **5 dicembre 2026**: prima di agire riconcilia le fonti correnti.
 
+## Da quale ramo leggerla
+
+La fonte canonica di questa memoria è **`main`**. I rami `officina-di-fisica` e `docs/cric-launch-radar-20261202` hanno storie diverse: l’ingresso può rimandare qui senza che la CLI sia presente nel loro checkout. Per usare i comandi sotto, apri un checkout separato della linea `main` che contiene questa consegna. Mantieni il checkout del prodotto sul ramo necessario all’incarico e non copiare il grafo in registri concorrenti.
+
+Un agente con accesso soltanto a GitHub può leggere direttamente questo ingresso, l’[indice testuale](INDEX.md), i [record aggregati](graph.json) e le fonti dei nodi. Un agente senza shell deve dichiarare che i comandi non sono stati eseguiti. La consultazione del grafo non richiede un account Graphiti, Figma, Neon o un plugin specifico.
+
 ## Comincia da qui
 
 1. Leggi [AGENTS.md](../../AGENTS.md) e genera lo stato tecnico con `python3 bin/state/project_state.py`. Se un servizio non è accessibile, conserva `UNAVAILABLE`: non trasformarlo in un esito negativo o positivo.
@@ -26,7 +32,7 @@ Il viewer è un file HTML autonomo: scaricalo e aprilo nel browser. GitHub mostr
 
 ## Recupero rapido per un agente
 
-Esegui dalla root del clone:
+Esegui dalla root del checkout della linea `main` che contiene i file della memoria:
 
 ```bash
 python3 bin/cric_memory.py context "R1.1" --limit 8
