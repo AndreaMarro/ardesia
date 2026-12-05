@@ -1,0 +1,845 @@
+{
+  "nodes": [
+    {
+      "id": "DECISION-UX-PRIORITY",
+      "type": "decision",
+      "title": "Priorità vigente: esperienza didattica, F6 sospesa",
+      "summary": "Il giudizio negativo del titolare sospende espansione e F6 commerciale. Preservare il patrimonio e costruire un percorso esemplare completo, confrontabile e sottoposto a Andrea.",
+      "work_status": "active",
+      "evidence_status": "observed",
+      "acceptance_status": "accepted",
+      "sources": [
+        {
+          "path": "docs/cric-memory/sources/USER-DIRECTIVES-20261205.md#revisione-didattica",
+          "observed_at": "2026-12-05",
+          "method": "read"
+        },
+        {
+          "url": "https://github.com/AndreaMarro/ardesia/blob/38356502d48d439e59bbe2de6562c687adae9f00/officina-di-fisica/docs/REVISIONE-DIDATTICA-20261204.md",
+          "observed_at": "2026-12-05",
+          "method": "read",
+          "revision": "38356502d48d439e59bbe2de6562c687adae9f00"
+        }
+      ],
+      "observed_at": "2026-12-05",
+      "recorded_at": "2026-12-05",
+      "scope": {
+        "authority": "Andrea, directive quoted",
+        "acceptance_object": "priorità del mandato, non qualità del prodotto"
+      },
+      "tags": [
+        "priorità",
+        "UX",
+        "F6"
+      ]
+    },
+    {
+      "id": "DECISION-MEMORY-GIT",
+      "type": "decision",
+      "title": "Memoria Git, JSON, CLI e viewer offline",
+      "summary": "Scelta implementativa dell’agente per eseguire il mandato: una memoria portabile con provenienza. Graphiti e Neon restano proiezioni opzionali, nessun servizio o database è stato attivato.",
+      "work_status": "implemented",
+      "evidence_status": "observed",
+      "acceptance_status": "not_requested",
+      "sources": [
+        {
+          "path": "docs/cric-memory/decisions/ADR-001-memory.md",
+          "observed_at": "2026-12-05",
+          "method": "read"
+        },
+        {
+          "path": "docs/cric-memory/sources/USER-DIRECTIVES-20261205.md#memoria-e-grafo",
+          "observed_at": "2026-12-05",
+          "method": "read"
+        }
+      ],
+      "observed_at": "2026-12-05",
+      "recorded_at": "2026-12-05",
+      "scope": {
+        "authority": "implementation decision under user mandate, not human product acceptance"
+      },
+      "tags": [
+        "memoria",
+        "Graphiti",
+        "Neon"
+      ]
+    },
+    {
+      "id": "WORK-R11-COHERENCE",
+      "type": "work",
+      "title": "R1.1: sincronizzare figura e testo di B",
+      "summary": "Riprodurre corpo immerso con S2N/P1.2N e pannello S=P; correggere o sospendere esplicitamente B. Evitare risultati mostrati prima della derivazione.",
+      "work_status": "proposed",
+      "evidence_status": "observed",
+      "acceptance_status": "pending",
+      "sources": [
+        {
+          "path": "docs/cric-memory/STATUS.md",
+          "observed_at": "2026-12-05",
+          "method": "read"
+        },
+        {
+          "path": "docs/cric-memory/evidence/r11-audit-20261205/VALUTAZIONE_DIDATTICA_R1_1.md",
+          "observed_at": "2026-12-05",
+          "method": "read"
+        }
+      ],
+      "observed_at": "2026-12-05",
+      "recorded_at": "2026-12-05",
+      "scope": {
+        "revision": "8bee65dd82c0e6921ccaf4a10f791f04967d4e25",
+        "status": "rilievi da correggere, non implementati da questa consegna memoria"
+      },
+      "tags": [
+        "R1.1",
+        "P0",
+        "aperto"
+      ]
+    },
+    {
+      "id": "WORK-R11-FEEDBACK",
+      "type": "work",
+      "title": "R1.1: controllo numerico e ragionamento",
+      "summary": "Il feedback deve dichiarare soltanto la correttezza del risultato e invitare a spiegare nell’appunto. Correggere il pulsante Controlla il ragionamento senza nuovo correttore opaco.",
+      "work_status": "proposed",
+      "evidence_status": "observed",
+      "acceptance_status": "pending",
+      "sources": [
+        {
+          "path": "docs/cric-memory/STATUS.md",
+          "observed_at": "2026-12-05",
+          "method": "read"
+        },
+        {
+          "path": "docs/cric-memory/evidence/r11-audit-20261205/VALUTAZIONE_DIDATTICA_R1_1.md",
+          "observed_at": "2026-12-05",
+          "method": "read"
+        }
+      ],
+      "observed_at": "2026-12-05",
+      "recorded_at": "2026-12-05",
+      "scope": {
+        "revision": "8bee65dd82c0e6921ccaf4a10f791f04967d4e25",
+        "status": "rilievi da correggere, non implementati da questa consegna memoria"
+      },
+      "tags": [
+        "R1.1",
+        "P0",
+        "aperto"
+      ]
+    },
+    {
+      "id": "WORK-R11-RESUME",
+      "type": "work",
+      "title": "R1.1: ripresa visiva e stato delle forze",
+      "summary": "Ripetere 50 salvato → 450 non salvato → ripresa50: dato e stile devono concordare. Decidere persistenza di forceFraction o delimitare la promessa di ripresa.",
+      "work_status": "proposed",
+      "evidence_status": "observed",
+      "acceptance_status": "pending",
+      "sources": [
+        {
+          "path": "docs/cric-memory/STATUS.md",
+          "observed_at": "2026-12-05",
+          "method": "read"
+        },
+        {
+          "path": "docs/cric-memory/evidence/r11-audit-20261205/VALUTAZIONE_DIDATTICA_R1_1.md",
+          "observed_at": "2026-12-05",
+          "method": "read"
+        }
+      ],
+      "observed_at": "2026-12-05",
+      "recorded_at": "2026-12-05",
+      "scope": {
+        "revision": "8bee65dd82c0e6921ccaf4a10f791f04967d4e25",
+        "status": "rilievi da correggere, non implementati da questa consegna memoria"
+      },
+      "tags": [
+        "R1.1",
+        "P0",
+        "aperto"
+      ]
+    },
+    {
+      "id": "WORK-R11-EXPLANATION",
+      "type": "work",
+      "title": "R1.1: lessico, approfondimenti e previsione",
+      "summary": "Definire omogeneo/modulo/sezione costante nel punto d’uso, riordinare gli approfondimenti, riprendere la previsione vicino al risultato e usare il cambio di liquido già presente.",
+      "work_status": "proposed",
+      "evidence_status": "observed",
+      "acceptance_status": "pending",
+      "sources": [
+        {
+          "path": "docs/cric-memory/STATUS.md",
+          "observed_at": "2026-12-05",
+          "method": "read"
+        },
+        {
+          "path": "docs/cric-memory/evidence/r11-audit-20261205/VALUTAZIONE_DIDATTICA_R1_1.md",
+          "observed_at": "2026-12-05",
+          "method": "read"
+        }
+      ],
+      "observed_at": "2026-12-05",
+      "recorded_at": "2026-12-05",
+      "scope": {
+        "revision": "8bee65dd82c0e6921ccaf4a10f791f04967d4e25",
+        "status": "rilievi da correggere, non implementati da questa consegna memoria"
+      },
+      "tags": [
+        "R1.1",
+        "P1",
+        "aperto"
+      ]
+    },
+    {
+      "id": "WORK-HUMAN-ACCEPTANCE",
+      "type": "work",
+      "title": "R1.1: decisione diretta di Andrea sulla preview",
+      "summary": "Sottoporre la stessa lezione corretta in preview e registrare la decisione del titolare sulla revisione esatta. La memoria non fornisce questa accettazione. Una proposta di osservazione con principianti resta distinta.",
+      "work_status": "blocked",
+      "evidence_status": "observed",
+      "acceptance_status": "pending",
+      "sources": [
+        {
+          "path": "docs/cric-memory/STATUS.md",
+          "observed_at": "2026-12-05",
+          "method": "read"
+        },
+        {
+          "path": "docs/cric-memory/sources/USER-DIRECTIVES-20261205.md#quattro-domande",
+          "observed_at": "2026-12-05",
+          "method": "read"
+        }
+      ],
+      "observed_at": "2026-12-05",
+      "recorded_at": "2026-12-05",
+      "scope": {
+        "repository": "AndreaMarro/ardesia",
+        "subject": "Decisione diretta di Andrea sulla qualità didattica e sull’esperienza della candidata identificata."
+      },
+      "tags": [
+        "R1.1",
+        "P0",
+        "accettazione",
+        "Andrea",
+        "aperto"
+      ]
+    },
+    {
+      "id": "WORK-CORPUS-RECONCILE",
+      "type": "work",
+      "title": "Riconciliare il patrimonio avanzato senza importarlo ciecamente",
+      "summary": "Partire dal run terminale bd36dc01: classificare guardie runtime/prove, fixture mancanti e difetti reali. Preservare 4.606/302, 83 aperte, DRAFT e gate. Non riprendere espansione del prodotto.",
+      "work_status": "blocked",
+      "evidence_status": "observed",
+      "acceptance_status": "pending",
+      "sources": [
+        {
+          "path": "docs/cric-memory/STATUS.md",
+          "observed_at": "2026-12-05",
+          "method": "read"
+        },
+        {
+          "url": "https://github.com/AndreaMarro/ardesia/blob/bd36dc0128874b0bd3a332f7565e4c87b70d831d/officina-di-fisica/docs/evidence/corpus-reconciliation-20261204/README.md",
+          "observed_at": "2026-12-05",
+          "method": "read",
+          "revision": "bd36dc0128874b0bd3a332f7565e4c87b70d831d"
+        },
+        {
+          "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47434119259",
+          "observed_at": "2026-12-05",
+          "method": "read"
+        }
+      ],
+      "observed_at": "2026-12-05",
+      "recorded_at": "2026-12-05",
+      "scope": {
+        "repository": "AndreaMarro/ardesia",
+        "subject": "Riconciliare il patrimonio avanzato senza importarlo ciecamente"
+      },
+      "tags": [
+        "corpus",
+        "Sol",
+        "riconciliazione",
+        "aperto"
+      ]
+    },
+    {
+      "id": "WORK-F6-PAUSED",
+      "type": "work",
+      "title": "F6 commerciale e incassi sospesi",
+      "summary": "Il vecchio prompt F6 non costituisce più l’incarico corrente. La proposta storica prevedeva sei posti a 39 euro per quattro incontri ed è in attesa della decisione del titolare; nessuna autorizzazione automatica alla vendita.",
+      "work_status": "blocked",
+      "evidence_status": "observed",
+      "acceptance_status": "pending",
+      "sources": [
+        {
+          "path": "docs/cric-memory/STATUS.md",
+          "observed_at": "2026-12-05",
+          "method": "read"
+        },
+        {
+          "url": "https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/evidence/launch-20261203/decisione-10-dicembre.md",
+          "observed_at": "2026-12-05",
+          "method": "read",
+          "revision": "37862c5d76233ec6ac9e0b03b88bb3c6d9978d73"
+        }
+      ],
+      "observed_at": "2026-12-05",
+      "recorded_at": "2026-12-05",
+      "scope": {
+        "repository": "AndreaMarro/ardesia",
+        "subject": "F6 commerciale e incassi sospesi"
+      },
+      "tags": [
+        "F6",
+        "commerciale",
+        "pagamenti",
+        "sospeso"
+      ]
+    },
+    {
+      "id": "WORK-MEMORY-MAINTENANCE",
+      "type": "work",
+      "title": "Ogni agente mantiene memoria e collegamenti",
+      "summary": "Aggiornare i nodi esistenti o aggiungere quelli necessari, fonti e relazioni significative nello stesso incremento. Appende RUNLOG, aggiorna NEXT, valida e rigenera. Niente nodi fittizi, duplicati o nuova autorità.",
+      "work_status": "active",
+      "evidence_status": "observed",
+      "acceptance_status": "not_applicable",
+      "sources": [
+        {
+          "path": "docs/cric-memory/AGENT-PROTOCOL.md",
+          "observed_at": "2026-12-05",
+          "method": "read"
+        },
+        {
+          "path": "docs/cric-memory/sources/USER-DIRECTIVES-20261205.md#memoria-e-grafo",
+          "observed_at": "2026-12-05",
+          "method": "read"
+        }
+      ],
+      "observed_at": "2026-12-05",
+      "recorded_at": "2026-12-05",
+      "scope": {
+        "repository": "AndreaMarro/ardesia",
+        "subject": "Ogni agente mantiene memoria e collegamenti"
+      },
+      "tags": [
+        "memoria",
+        "agenti",
+        "protocollo",
+        "futuro"
+      ]
+    },
+    {
+      "id": "CODE-R11-APP",
+      "type": "artifact",
+      "title": "R1.1 composizione e feedback",
+      "summary": "File della preview alla revisione esaminata. Verificare la head prima di cambiare.",
+      "work_status": "implemented",
+      "evidence_status": "observed",
+      "acceptance_status": "not_applicable",
+      "sources": [
+        {
+          "url": "https://github.com/AndreaMarro/ardesia/blob/8bee65dd82c0e6921ccaf4a10f791f04967d4e25/officina-di-fisica/preview/revisione/app.js",
+          "observed_at": "2026-12-05",
+          "method": "read",
+          "revision": "8bee65dd82c0e6921ccaf4a10f791f04967d4e25"
+        }
+      ],
+      "observed_at": "2026-12-05",
+      "recorded_at": "2026-12-05",
+      "scope": {
+        "repository": "AndreaMarro/ardesia",
+        "subject": "R1.1 composizione e feedback"
+      },
+      "tags": [
+        "codice",
+        "R1.1"
+      ]
+    },
+    {
+      "id": "CODE-R11-LESSON",
+      "type": "artifact",
+      "title": "R1.1 testo e matematica",
+      "summary": "File della preview alla revisione esaminata. Verificare la head prima di cambiare.",
+      "work_status": "implemented",
+      "evidence_status": "observed",
+      "acceptance_status": "not_applicable",
+      "sources": [
+        {
+          "url": "https://github.com/AndreaMarro/ardesia/blob/8bee65dd82c0e6921ccaf4a10f791f04967d4e25/officina-di-fisica/preview/revisione/lesson.json",
+          "observed_at": "2026-12-05",
+          "method": "read",
+          "revision": "8bee65dd82c0e6921ccaf4a10f791f04967d4e25"
+        }
+      ],
+      "observed_at": "2026-12-05",
+      "recorded_at": "2026-12-05",
+      "scope": {
+        "repository": "AndreaMarro/ardesia",
+        "subject": "R1.1 testo e matematica"
+      },
+      "tags": [
+        "codice",
+        "R1.1"
+      ]
+    },
+    {
+      "id": "CODE-R11-ADAPTER",
+      "type": "artifact",
+      "title": "Adapter del quaderno nativo",
+      "summary": "File della preview alla revisione esaminata. Verificare la head prima di cambiare.",
+      "work_status": "implemented",
+      "evidence_status": "observed",
+      "acceptance_status": "not_applicable",
+      "sources": [
+        {
+          "url": "https://github.com/AndreaMarro/ardesia/blob/8bee65dd82c0e6921ccaf4a10f791f04967d4e25/officina-di-fisica/preview/revisione/core-adapter.js",
+          "observed_at": "2026-12-05",
+          "method": "read",
+          "revision": "8bee65dd82c0e6921ccaf4a10f791f04967d4e25"
+        }
+      ],
+      "observed_at": "2026-12-05",
+      "recorded_at": "2026-12-05",
+      "scope": {
+        "repository": "AndreaMarro/ardesia",
+        "subject": "Adapter del quaderno nativo"
+      },
+      "tags": [
+        "codice",
+        "R1.1"
+      ]
+    },
+    {
+      "id": "CODE-R11-STYLES",
+      "type": "artifact",
+      "title": "R1.1 stile e layout",
+      "summary": "File della preview alla revisione esaminata. Verificare la head prima di cambiare.",
+      "work_status": "implemented",
+      "evidence_status": "observed",
+      "acceptance_status": "not_applicable",
+      "sources": [
+        {
+          "url": "https://github.com/AndreaMarro/ardesia/blob/8bee65dd82c0e6921ccaf4a10f791f04967d4e25/officina-di-fisica/preview/revisione/styles.css",
+          "observed_at": "2026-12-05",
+          "method": "read",
+          "revision": "8bee65dd82c0e6921ccaf4a10f791f04967d4e25"
+        }
+      ],
+      "observed_at": "2026-12-05",
+      "recorded_at": "2026-12-05",
+      "scope": {
+        "repository": "AndreaMarro/ardesia",
+        "subject": "R1.1 stile e layout"
+      },
+      "tags": [
+        "codice",
+        "R1.1"
+      ]
+    },
+    {
+      "id": "WORK-LEARNING-OBSERVATION",
+      "type": "work",
+      "title": "Proposta: osservare comprensione e trasferimento con principianti",
+      "summary": "Proposta di verifica didattica separata: capire dove il principiante si blocca e se sa motivare il cambio di liquido prima della soluzione. Non è un esperimento svolto né un nuovo gate automaticamente imposto ad Andrea. Concordare partecipanti e condizioni prima di eseguirla.",
+      "work_status": "proposed",
+      "evidence_status": "observed",
+      "acceptance_status": "not_requested",
+      "sources": [
+        {
+          "path": "docs/cric-memory/evidence/r11-audit-20261205/VALUTAZIONE_DIDATTICA_R1_1.md",
+          "label": "Prova didattica proposta, non eseguita"
+        }
+      ],
+      "observed_at": "2026-12-05",
+      "recorded_at": "2026-12-05",
+      "scope": {
+        "repository": "AndreaMarro/ardesia",
+        "subject": "Proposta di osservazione con principianti; separata dall’accettazione del titolare e non istituita come nuovo gate obbligatorio."
+      },
+      "tags": [
+        "R1.1",
+        "studenti",
+        "proposta",
+        "apprendimento"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "EDGE-217ddae4ebcd70fe",
+      "from": "DECISION-UX-PRIORITY",
+      "to": "AREA-WORK",
+      "type": "part_of"
+    },
+    {
+      "id": "EDGE-0f4d5c65844adcbf",
+      "from": "DECISION-UX-PRIORITY",
+      "to": "DOC-PLAN7",
+      "type": "supersedes",
+      "reason": "Supera le priorità incompatibili e la prosecuzione automatica; conserva il piano come storia."
+    },
+    {
+      "id": "EDGE-15741638dd66140e",
+      "from": "DECISION-UX-PRIORITY",
+      "to": "PHASE-F1",
+      "type": "related_to",
+      "reason": "Riapre accettazione complessiva, senza annullare le prove tecniche storiche."
+    },
+    {
+      "id": "EDGE-2820449cb2c930c7",
+      "from": "DECISION-UX-PRIORITY",
+      "to": "PHASE-F2",
+      "type": "related_to",
+      "reason": "Riapre accettazione complessiva, senza annullare le prove tecniche storiche."
+    },
+    {
+      "id": "EDGE-49c682569301de55",
+      "from": "DECISION-UX-PRIORITY",
+      "to": "PHASE-F3",
+      "type": "related_to",
+      "reason": "Riapre accettazione complessiva, senza annullare le prove tecniche storiche."
+    },
+    {
+      "id": "EDGE-18f68a5ea7be5388",
+      "from": "DECISION-UX-PRIORITY",
+      "to": "PHASE-F4",
+      "type": "related_to",
+      "reason": "Riapre accettazione complessiva, senza annullare le prove tecniche storiche."
+    },
+    {
+      "id": "EDGE-9f2937c8f322ab23",
+      "from": "DECISION-UX-PRIORITY",
+      "to": "PHASE-F5",
+      "type": "related_to",
+      "reason": "Riapre accettazione complessiva, senza annullare le prove tecniche storiche."
+    },
+    {
+      "id": "EDGE-566573945421dbfc",
+      "from": "DECISION-MEMORY-GIT",
+      "to": "AREA-MEMORY",
+      "type": "part_of"
+    },
+    {
+      "id": "EDGE-c2a917f4dc309420",
+      "from": "DECISION-MEMORY-GIT",
+      "to": "CRIC-PR-043",
+      "type": "implements"
+    },
+    {
+      "id": "EDGE-7ae5ed58be04416b",
+      "from": "DECISION-MEMORY-GIT",
+      "to": "CRIC-PR-054",
+      "type": "related_to"
+    },
+    {
+      "id": "EDGE-084c4b3f7de415bf",
+      "from": "WORK-R11-COHERENCE",
+      "to": "AREA-WORK",
+      "type": "part_of"
+    },
+    {
+      "id": "EDGE-9f701e23db484962",
+      "from": "WORK-R11-COHERENCE",
+      "to": "CRIC-PR-006",
+      "type": "motivated_by"
+    },
+    {
+      "id": "EDGE-959218057031ff68",
+      "from": "WORK-R11-COHERENCE",
+      "to": "EVIDENCE-R11-AUDIT",
+      "type": "supported_by"
+    },
+    {
+      "id": "EDGE-e28d3027ad9e0a8b",
+      "from": "WORK-R11-COHERENCE",
+      "to": "DECISION-UX-PRIORITY",
+      "type": "implements"
+    },
+    {
+      "id": "EDGE-99d75d016fb4aadf",
+      "from": "WORK-R11-FEEDBACK",
+      "to": "AREA-WORK",
+      "type": "part_of"
+    },
+    {
+      "id": "EDGE-5fb53e66532e5221",
+      "from": "WORK-R11-FEEDBACK",
+      "to": "CRIC-PR-007",
+      "type": "motivated_by"
+    },
+    {
+      "id": "EDGE-205c712a91c2be04",
+      "from": "WORK-R11-FEEDBACK",
+      "to": "EVIDENCE-R11-AUDIT",
+      "type": "supported_by"
+    },
+    {
+      "id": "EDGE-1042216c70bdc6f0",
+      "from": "WORK-R11-FEEDBACK",
+      "to": "DECISION-UX-PRIORITY",
+      "type": "implements"
+    },
+    {
+      "id": "EDGE-c93e7e3425621427",
+      "from": "WORK-R11-RESUME",
+      "to": "AREA-WORK",
+      "type": "part_of"
+    },
+    {
+      "id": "EDGE-e3a55c49f76cef98",
+      "from": "WORK-R11-RESUME",
+      "to": "CRIC-PR-011",
+      "type": "motivated_by"
+    },
+    {
+      "id": "EDGE-9fc2e06842a6d42c",
+      "from": "WORK-R11-RESUME",
+      "to": "EVIDENCE-R11-AUDIT",
+      "type": "supported_by"
+    },
+    {
+      "id": "EDGE-edd9c8cbcb48bc00",
+      "from": "WORK-R11-RESUME",
+      "to": "DECISION-UX-PRIORITY",
+      "type": "implements"
+    },
+    {
+      "id": "EDGE-697ab699c331e376",
+      "from": "WORK-R11-EXPLANATION",
+      "to": "AREA-WORK",
+      "type": "part_of"
+    },
+    {
+      "id": "EDGE-5a008423ccb685d8",
+      "from": "WORK-R11-EXPLANATION",
+      "to": "CRIC-PR-005",
+      "type": "motivated_by"
+    },
+    {
+      "id": "EDGE-ed8f176d33e7dc59",
+      "from": "WORK-R11-EXPLANATION",
+      "to": "EVIDENCE-R11-AUDIT",
+      "type": "supported_by"
+    },
+    {
+      "id": "EDGE-5d235b3bff47b27c",
+      "from": "WORK-R11-EXPLANATION",
+      "to": "DECISION-UX-PRIORITY",
+      "type": "implements"
+    },
+    {
+      "id": "EDGE-bc3f8fb2e4d4b1bc",
+      "from": "WORK-HUMAN-ACCEPTANCE",
+      "to": "AREA-WORK",
+      "type": "part_of"
+    },
+    {
+      "id": "EDGE-89ea95eb621e7cd5",
+      "from": "WORK-HUMAN-ACCEPTANCE",
+      "to": "CRIC-PR-038",
+      "type": "motivated_by"
+    },
+    {
+      "id": "EDGE-755c078cdc48e24c",
+      "from": "WORK-HUMAN-ACCEPTANCE",
+      "to": "WORK-R11-COHERENCE",
+      "type": "depends_on"
+    },
+    {
+      "id": "EDGE-ba70b9c260c9a837",
+      "from": "WORK-HUMAN-ACCEPTANCE",
+      "to": "WORK-R11-FEEDBACK",
+      "type": "depends_on"
+    },
+    {
+      "id": "EDGE-53457ee6834296dd",
+      "from": "WORK-HUMAN-ACCEPTANCE",
+      "to": "WORK-R11-RESUME",
+      "type": "depends_on"
+    },
+    {
+      "id": "EDGE-a0b02aff543c620d",
+      "from": "WORK-HUMAN-ACCEPTANCE",
+      "to": "WORK-R11-EXPLANATION",
+      "type": "depends_on"
+    },
+    {
+      "id": "EDGE-dbc883661dd6d972",
+      "from": "WORK-CORPUS-RECONCILE",
+      "to": "AREA-WORK",
+      "type": "part_of"
+    },
+    {
+      "id": "EDGE-05bbb4219197e483",
+      "from": "WORK-CORPUS-RECONCILE",
+      "to": "EVIDENCE-CORPUS-FAILURE",
+      "type": "blocked_by"
+    },
+    {
+      "id": "EDGE-bedbe82fb00069bd",
+      "from": "WORK-CORPUS-RECONCILE",
+      "to": "CLAIM-CORPUS-ADVANCED",
+      "type": "supported_by"
+    },
+    {
+      "id": "EDGE-e7b96b00721ae42a",
+      "from": "WORK-CORPUS-RECONCILE",
+      "to": "CRIC-PR-028",
+      "type": "motivated_by"
+    },
+    {
+      "id": "EDGE-54d82e19ef86f143",
+      "from": "WORK-F6-PAUSED",
+      "to": "AREA-WORK",
+      "type": "part_of"
+    },
+    {
+      "id": "EDGE-a4b9dd4a55df647f",
+      "from": "WORK-F6-PAUSED",
+      "to": "DECISION-UX-PRIORITY",
+      "type": "blocked_by"
+    },
+    {
+      "id": "EDGE-877c165d470e1273",
+      "from": "WORK-F6-PAUSED",
+      "to": "WORK-HUMAN-ACCEPTANCE",
+      "type": "depends_on"
+    },
+    {
+      "id": "EDGE-915573dcccc4e826",
+      "from": "WORK-MEMORY-MAINTENANCE",
+      "to": "AREA-MEMORY",
+      "type": "part_of"
+    },
+    {
+      "id": "EDGE-79f08cfdebfb248e",
+      "from": "WORK-MEMORY-MAINTENANCE",
+      "to": "CRIC-PR-044",
+      "type": "implements"
+    },
+    {
+      "id": "EDGE-e77ba5e9051673a8",
+      "from": "WORK-MEMORY-MAINTENANCE",
+      "to": "DOC-RUNLOG",
+      "type": "located_at"
+    },
+    {
+      "id": "EDGE-19248b1d9ac024b8",
+      "from": "WORK-MEMORY-MAINTENANCE",
+      "to": "DOC-NEXT",
+      "type": "located_at"
+    },
+    {
+      "id": "EDGE-f14bbd0a20793b98",
+      "from": "DECISION-MEMORY-GIT",
+      "to": "CODE-MEMORY",
+      "type": "located_at"
+    },
+    {
+      "id": "EDGE-5e320bcbdc0a6e76",
+      "from": "DECISION-MEMORY-GIT",
+      "to": "CODE-LINKS",
+      "type": "located_at"
+    },
+    {
+      "id": "EDGE-f932d21782e8a3df",
+      "from": "DECISION-MEMORY-GIT",
+      "to": "DOC-SCHEMA",
+      "type": "located_at"
+    },
+    {
+      "id": "EDGE-e421e16db5a07fdf",
+      "from": "DECISION-MEMORY-GIT",
+      "to": "DOC-PROTOCOL",
+      "type": "located_at"
+    },
+    {
+      "id": "EDGE-4213a9948d274b01",
+      "from": "CODE-R11-APP",
+      "to": "AREA-SOURCES",
+      "type": "part_of"
+    },
+    {
+      "id": "EDGE-0aebc0fa740f444e",
+      "from": "WORK-R11-COHERENCE",
+      "to": "CODE-R11-APP",
+      "type": "located_at"
+    },
+    {
+      "id": "EDGE-7c5a940b1eecba38",
+      "from": "WORK-R11-FEEDBACK",
+      "to": "CODE-R11-APP",
+      "type": "located_at"
+    },
+    {
+      "id": "EDGE-9daafd368dde88f9",
+      "from": "WORK-R11-RESUME",
+      "to": "CODE-R11-APP",
+      "type": "located_at"
+    },
+    {
+      "id": "EDGE-0009c1dd7ee12270",
+      "from": "CODE-R11-LESSON",
+      "to": "AREA-SOURCES",
+      "type": "part_of"
+    },
+    {
+      "id": "EDGE-b8c18e126f1831fb",
+      "from": "WORK-R11-EXPLANATION",
+      "to": "CODE-R11-LESSON",
+      "type": "located_at"
+    },
+    {
+      "id": "EDGE-56f47c6d0139f2b7",
+      "from": "CODE-R11-ADAPTER",
+      "to": "AREA-SOURCES",
+      "type": "part_of"
+    },
+    {
+      "id": "EDGE-909e0e484f1b8937",
+      "from": "WORK-R11-RESUME",
+      "to": "CODE-R11-ADAPTER",
+      "type": "located_at"
+    },
+    {
+      "id": "EDGE-6b55fc881d2a9f44",
+      "from": "CODE-R11-STYLES",
+      "to": "AREA-SOURCES",
+      "type": "part_of"
+    },
+    {
+      "id": "EDGE-b72c4eec951effb4",
+      "from": "WORK-R11-COHERENCE",
+      "to": "CODE-R11-STYLES",
+      "type": "located_at"
+    },
+    {
+      "id": "EDGE-259f8aed78024f8b",
+      "from": "WORK-R11-RESUME",
+      "to": "CODE-R11-STYLES",
+      "type": "located_at"
+    },
+    {
+      "id": "EDGE-OBSERVATION-1",
+      "from": "WORK-LEARNING-OBSERVATION",
+      "to": "AREA-WORK",
+      "type": "part_of"
+    },
+    {
+      "id": "EDGE-OBSERVATION-2",
+      "from": "WORK-LEARNING-OBSERVATION",
+      "to": "CRIC-PR-057",
+      "type": "motivated_by"
+    },
+    {
+      "id": "EDGE-OBSERVATION-3",
+      "from": "WORK-LEARNING-OBSERVATION",
+      "to": "WORK-HUMAN-ACCEPTANCE",
+      "type": "related_to"
+    }
+  ]
+}
