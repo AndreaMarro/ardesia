@@ -2433,3 +2433,19 @@ Nel browser il nuovo avvio ha usato un archivio sintetico vuoto; quello preceden
 La prima head documentale corretta `a328a791` ha inoltre registrato un timeout in C6 WebKit: sul formato mobile il test non ha ritrovato «Cerca un argomento» dopo il banco della lente. I tree applicativi e il test sono identici alla base `a7225d86` e al suo genitore `c4cb8e5c`, sul quale il [job corrispondente](https://github.com/AndreaMarro/ardesia/actions/runs/47242436969/job/144736335702) era passato. Questa identità non dimostra da sola la causa del timeout e non converte il fallimento in successo. I check della nuova head devono essere letti direttamente su GitHub prima dell’integrazione documentale.
 
 Il dossier, il mandato e NEXT puntano alla candidata `4679f883`; la memoria rimane nella [PR #387](https://github.com/AndreaMarro/ardesia/pull/387). La decisione didattica di Andrea è ancora pendente. Restano le cinque priorità di NEXT: candidata identificata, percorso utilizzabile, valutazione diretta, correzione dello stesso percorso, generalizzazione soltanto dopo accettazione. Nessun merge del prodotto, rilascio, nuova edizione o incasso.
+
+
+## 5 dicembre 2026 — collegamento alla memoria CRIC e rettifica dello stato
+
+Aggiunti ingressi da AGENTS, START HERE, handoff e NEXT alla [memoria comune in main](https://github.com/AndreaMarro/ardesia/blob/main/docs/cric-memory/README.md). Lo storico precedente rimane integralmente conservato, come documenta la [ricevuta di preservazione](../../officina-di-fisica/docs/evidence/memoria-grafo-20261205/ingressi.json). La memoria collega 57 principi, 37 risultati attesi, le prime cinque fasi, il corpus avanzato e l’audit R1.1 con 22 catture. Il lavoro riguarda documentazione e strumenti di continuità: nessuna modifica a runtime, Core, corpus, diritti o pubblicazioni didattiche.
+
+L’orientamento è stato aggiornato: R1.1 è `8bee65dd`, ancora DRAFT e in attesa dell’accettazione di Andrea. Il [run 47434119259](https://github.com/AndreaMarro/ardesia/actions/runs/47434119259) della riconciliazione `bd36dc01` è terminato con esito FAILURE: 1.806 test, 17 failure e 28 errori. F6, espansione funzionale e incassi restano sospesi. Le prove tecniche precedenti non approvano la qualità complessiva del prodotto. La regola per le sessioni future richiede un aggiornamento utile della memoria nel medesimo incremento, con fonti, relazioni, RUNLOG e NEXT.
+
+Prossime azioni:
+
+1. Correggere i rilievi R1.1, partendo dall’audit e riproducendo i casi sulla revisione esatta; consegnare una preview utilizzabile.
+2. Sottoporre il candidato ad Andrea e registrare la sua decisione effettiva, distinta dai test automatici e da un eventuale studio con principianti.
+3. Riconciliare il patrimonio avanzato partendo dal fallimento terminale e dai digest delle prove, prima di promuovere materiali o stati.
+4. Aggiornare e validare la memoria e i collegamenti a ogni sessione sostanziale, insieme alle fonti cambiate.
+
+Prima di operare, rileggere stato live e ownership. La memoria comune è proposta nella [PR #388](https://github.com/AndreaMarro/ardesia/pull/388). Le verifiche e la disposizione di entrambe le PR documentali vanno lette sulle rispettive SHA: questa voce non anticipa l’esito di merge o CI.
