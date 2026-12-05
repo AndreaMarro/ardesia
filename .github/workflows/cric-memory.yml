@@ -1,0 +1,25 @@
+name: CRIC memory
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  integrity:
+    name: CRIC memory (schema + links + generated views)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5
+        with:
+          persist-credentials: false
+      - name: Validate memory and deterministic projections
+        run: python3 bin/cric_memory.py check --generated
+      - name: Check local links and anchors
+        run: python3 bin/cric_memory_links.py
+      - name: Test failure cases and retrieval
+        run: python3 -m unittest discover -s tests -p 'test_cric_memory*.py'

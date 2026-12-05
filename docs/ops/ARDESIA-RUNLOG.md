@@ -1117,3 +1117,25 @@ Prossimi task prioritizzati (leggere prima il record terminale per evitare di ri
 3. Verificare hardware e prestazioni: concordare device/rete/budget, poi tablet/penna/secondo dispositivo. Dipendenza: dispositivi e operatore. Accettazione: rapporti ripetibili su hardware reale; viewport e SwiftShader non equivalgono alla prova.
 4. Osservare cinque studenti rappresentativi con compiti UX senza suggerimenti e transfer separato. Dipendenze: materiali/versioni approvati, consenso e contesto controllato. Accettazione: almeno4/5 compiti UX e blocchi ricorrenti risolti; account e punteggi sintetici non sostituiscono partecipanti.
 5. Decidere profilo ordinario e conservazione dopo i gate umani: privacy/consensi, account e costi del rilascio distinto. Worker spento; recupero intent entro24 ore e revisione della conservazione degli originali sintetici entro2026-10-30T23:59Z secondo runbook. Nessuna eliminazione di contenuti confermati o pubblicazione produzione implicita.
+
+
+## 5 dicembre 2026 — memoria CRIC e grafo delle prove
+
+Mandato: conservare e collegare principi, idee, lavoro storico attribuito dall’utente a Sol, prime cinque fasi di Astra e revisione R1.1, rendendo obbligatoria una memoria utile per ogni agente. [Ingresso](../cric-memory/README.md), [storia](../cric-memory/HISTORY.md), [stato](../cric-memory/STATUS.md) e [prove](../cric-memory/VALIDATION.md) sono disponibili nella [PR #388](https://github.com/AndreaMarro/ardesia/pull/388). Nessuna modifica al prodotto didattico.
+
+Implementati cinque file di record tipizzati, con 187 nodi, 698 relazioni e 467 riferimenti a fonti. I 57 principi e i 37 risultati attesi hanno provenienza e ID stabili. Sono disponibili CLI offline, indice con backlink e viewer autonomo. Mandato, handoff e piano originario restano collegati. Il rapporto R1.1 è recuperato byte per byte; 22 JPEG sono estratti senza modifica dal rapporto visivo.
+
+Il registro canonico contiene 3.312 quesiti e 246 attività; la linea avanzata ne registra 4.606 e 302. La nuova CI di riconciliazione su `bd36dc01` è terminata con esito FAILURE. Il controllo health del dominio pubblico riconferma `ac3084e0`, senza ripetere l’intero collaudo HTTPS. F1–F5 restano integrazioni tecniche con limiti dichiarati; la qualità complessiva è riaperta. R1.1 attende correzioni e decisione di Andrea.
+
+Verifiche locali: schema, generazione, parità, 33 test dedicati, sei esempi CLI e browser Chrome su desktop e colonna di 320 CSS px. Le review indipendenti hanno corretto link della matrice, ID, campi vuoti, duplicati e attribuzioni. Sono stati separati la decisione di Andrea e la proposta di osservazione con studenti. CodeRabbit CLI non è autenticato: il login agentico restituisce `environment_unsupported`; nessuna review locale dichiarata. FigJam richiede la selezione del team. Graphiti e Neon sono valutati come proiezioni facoltative e non sono attivati.
+
+La prima CI della #388, sulla head `fc9af931`, ha rilevato un filtro delle PR incompatibile con il gate generale del repository. Il filtro è stato rimosso; il gate semantico dei workflow passa localmente sul candidato corretto. Il fallimento e la correzione sono descritti in VALIDATION. La [PR #389](https://github.com/AndreaMarro/ardesia/pull/389) collega gli ingressi del ramo documentale e conserva i cinque originali. Esito del merge e CI successiva devono essere letti sulle SHA effettive delle due PR; questa voce non li anticipa.
+
+Prossime azioni:
+
+1. Correggere R1.1 partendo da `WORK-R11-COHERENCE`, `WORK-R11-FEEDBACK`, `WORK-R11-RESUME` e `WORK-R11-EXPLANATION`, con riproduzione e prova dei percorsi modificati sulla revisione esatta.
+2. Ripresentare la preview ad Andrea e registrare la sua decisione effettiva; generalizzare soltanto dopo l’accettazione pertinente.
+3. Riconciliare il patrimonio avanzato partendo dal run `47434119259`, distinguendo guardie delle prove, problemi del driver e difetti del prodotto. Preservare i materiali DRAFT e non indebolire i gate.
+4. Applicare `WORK-MEMORY-MAINTENANCE` a ogni incremento: aggiornare nodi esistenti, fonti, relazioni, RUNLOG e NEXT, poi validare i generati e i link.
+
+F6, espansione funzionale e incassi restano sospesi.

@@ -1,0 +1,40 @@
+# Situazione osservata e prossimi incarichi
+
+**Fotografia del 5 dicembre 2026, non stato live permanente.** [Ingresso](README.md) · [Storia](HISTORY.md) · [Fonti e conteggi](evidence/github-reconciliation-20261205.json)
+
+## Riferimenti da non confondere
+
+| Linea | Revisione osservata | Stato |
+| --- | --- | --- |
+| Prodotto canonico | `officina-di-fisica@77ce411db3b95afd45cb2a3ebe51588cbdded07c` | F5 integrata con #384; base tecnica da preservare. |
+| Memoria CRIC precedente | `docs/cric-launch-radar-20261202@38356502d48d439e59bbe2de6562c687adae9f00` | #387 integrata: precedenza alla revisione didattica, F6 sospesa. |
+| Preview R1.1 | `8bee65dd82c0e6921ccaf4a10f791f04967d4e25`, [#386](https://github.com/AndreaMarro/ardesia/pull/386) | Aperta DRAFT; CI tecnica riuscita. Difetti didattici osservati, accettazione di Andrea pendente. |
+| Corpus avanzato | `review/cric-converged-runtime@4e9a37eb120b2bd4a4c8876f5dc52d6471cfd7aa` | 4.606 quesiti e 302 attività registrate; 83 attività aperte. Non tutto è integrato o rivalidato sulla stessa versione. |
+| Riconciliazione corpus | `bd36dc0128874b0bd3a332f7565e4c87b70d831d` | [Run 47434119259](https://github.com/AndreaMarro/ardesia/actions/runs/47434119259) terminato FAILURE: 1.806 test, 17 failure, 28 errori. |
+| Dominio pubblico | `ac3084e015fea78e346527952bf7ecad6b064c0a` | Riconfermato dal solo `/api/health` il 5 dicembre; questo controllo non ripete le cinque prove HTTPS storiche. |
+
+Il registro canonico contiene **3.312 quesiti e 246 attività**. I **1.294 quesiti e 56 attività** in più della linea avanzata sono patrimonio da riconciliare, non materiale da riscrivere né credito già acquisito nel prodotto. Gli esiti `EXACT_ORACLE` e `AI_CONCEPTUAL` e le epoche di runtime delle prove restano distinti. I 17 failure e 28 errori non sono automaticamente 45 difetti fisici diversi.
+
+Le cinque fasi F1–F5 sono quelle del [piano precedente](sources/PIANO-7-FASI-20261203.md). La nuova direttiva riapre la qualità dell'esperienza complessiva; non annulla le prove tecniche nei loro perimetri. **Incassi sospesi, nessuna ripresa automatica della F6 commerciale, nessuna espansione funzionale prima del percorso esemplare accettato.**
+
+## Prima priorità: correggere e ripresentare la stessa lezione
+
+L'[audit R1.1](evidence/r11-audit-20261205/VALUTAZIONE_DIDATTICA_R1_1.md) sostiene che il testo centrale e A «Racconto continuo» sono una buona base, ma non autorizza la generalizzazione. Nessuno studente umano è stato osservato. La preferenza per A è una raccomandazione dell'assistente.
+
+| Priorità e ID | Primo passo concreto | Dipendenza e criterio di accettazione |
+| --- | --- | --- |
+| P0 `WORK-R11-COHERENCE` — figura e testo di B | Riprodurre il corpo completamente immerso e l'anticipo 80/20 nella derivazione. | La figura contemporanea deve descrivere il caso trattato; in alternativa B va esplicitamente sospesa, senza dichiararla corretta. Prova sulla nuova SHA. |
+| P0 `WORK-R11-FEEDBACK` — promessa del controllo | Cambiare il controllo numerico in «Controlla il risultato» e chiedere la motivazione nell'appunto esistente. | Nessun messaggio deve attribuire un ragionamento non osservato; nessun nuovo correttore opaco. |
+| P0 `WORK-R11-RESUME` — ripresa coerente | Ripetere 50 salvato → 450 non salvato → riapertura di 50. | Testo e colore concordi; decidere o delimitare il salvataggio di `forceFraction`, senza promettere ripresa totale inesistente. |
+| P1 `WORK-R11-EXPLANATION` — rifinitura del percorso | Definire lessico nel punto d'uso, riordinare approfondimenti, richiamare la previsione vicino al risultato. | Stessa lezione completa e preview funzionante; prova di trasferimento sul cambio di liquido già presente. |
+| P0 `WORK-HUMAN-ACCEPTANCE` — decisione di Andrea | Sottoporre ad Andrea il candidato identificato e i quattro quesiti di accettazione. | Correzioni precedenti concluse. Osservazione con principianti distinta dall'accettazione del titolare e dai test automatici; registrare ciò che è stato realmente fatto. |
+
+## Patrimonio tecnico in parallelo, senza allargare il prodotto
+
+`WORK-CORPUS-RECONCILE` parte dal log terminale della CI, dai digest del runtime e dai gruppi di fixture recuperati. Deve classificare incompatibilità delle prove, problemi del driver e difetti del prodotto prima di correggere. Non indebolire i gate, importare indiscriminatamente il ramo avanzato o promuovere DRAFT. Questa attività preserva il patrimonio; non scavalca la priorità didattica.
+
+La nuova memoria aggiunge il compito permanente `WORK-MEMORY-MAINTENANCE`: ogni cambiamento sostanziale aggiorna fonti, relazioni, RUNLOG e prossimo incarico. Per i requisiti del mandato non ancora coperti, consultare la matrice originale; non presentarli come conclusi perché sono rappresentati nel grafo.
+
+## Prossimo prompt operativo
+
+«Leggi `AGENTS.md`, genera lo stato corrente, poi `docs/cric-memory/README.md` e `STATUS.md`. Recupera il contesto di R1.1 con la CLI e leggi l'audit e le fonti della revisione esatta. Verifica le head e l'ownership. Correggi i quattro gruppi di rilievi della stessa lezione, preservando Core, diritti, ricevute, corpus e pubblicazioni. Confronta il candidato funzionante con l'originale, verifica i percorsi modificati e salvataggio/ripresa, consegna una preview a Andrea. Non generalizzare né riavviare F6 o incassi senza l'accettazione pertinente. Chiudi con aggiornamento incrementale della memoria, prove, limiti e PR verificabile secondo il protocollo.»

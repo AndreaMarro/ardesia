@@ -1,0 +1,958 @@
+{
+  "schemaVersion": "1.0",
+  "repository": "AndreaMarro/ardesia",
+  "observedOn": "2026-12-05",
+  "timezone": "Europe/Rome",
+  "method": {
+    "mode": "READ_ONLY_GITHUB_CONNECTOR",
+    "liveChecks": [
+      "branch/product/ref",
+      "branch/docs/ref",
+      "branch/advanced/ref",
+      "branch/reconciliation/ref",
+      "open_pr_list",
+      "pr_metadata",
+      "r11_runs",
+      "offline_run",
+      "reconciliation_run_and_log"
+    ],
+    "notPerformed": [
+      "No source tests rerun",
+      "No ZIP downloaded or executed in this subtask",
+      "No human learning/usability study",
+      "No repo/issue/PR modifications",
+      "Live health read was executed by /root, not repeated by this subagent; no full public user flow rerun."
+    ],
+    "attribution": "L’utente attribuisce la linea storica a Sol6.2massimo. GitHub identifica account/commit e dossier; non si deduce l’identità del modello dal nome dell’autore."
+  },
+  "current": {
+    "product": {
+      "branch": "officina-di-fisica",
+      "sha": "77ce411db3b95afd45cb2a3ebe51588cbdded07c",
+      "source": "S01"
+    },
+    "memory": {
+      "branch": "docs/cric-launch-radar-20261202",
+      "sha": "38356502d48d439e59bbe2de6562c687adae9f00",
+      "source": "S02"
+    },
+    "advanced": {
+      "branch": "review/cric-converged-runtime",
+      "sha": "4e9a37eb120b2bd4a4c8876f5dc52d6471cfd7aa",
+      "source": "S09"
+    },
+    "preview": {
+      "branch": "revision/cric-esperienza-didattica-20261204",
+      "sha": "8bee65dd82c0e6921ccaf4a10f791f04967d4e25",
+      "pr": 386,
+      "state": "OPEN_DRAFT",
+      "acceptance": "PENDING_OWNER_DIRECT_EVALUATION",
+      "sources": [
+        "S03",
+        "S23"
+      ]
+    },
+    "reconciliation": {
+      "branch": "review/cric-corpus-reconciliation-20261204",
+      "sha": "bd36dc0128874b0bd3a332f7565e4c87b70d831d",
+      "ci": "FAILURE",
+      "run": 47434119259,
+      "sources": [
+        "S28",
+        "S29",
+        "S30"
+      ]
+    },
+    "openPRs": [
+      {
+        "number": 340,
+        "state": "OPEN_DRAFT",
+        "sha": "abb25af1a5c48a7ebd9b3ad9e0b22fcb3332f5ad"
+      },
+      {
+        "number": 386,
+        "state": "OPEN_DRAFT",
+        "sha": "8bee65dd82c0e6921ccaf4a10f791f04967d4e25"
+      }
+    ],
+    "lastDocumentedPublic": {
+      "sha": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+      "mode": "VERIFICATION",
+      "liveRechecked": false,
+      "sources": [
+        "S19",
+        "S17"
+      ]
+    },
+    "commercial": "EXPANSION_AND_F6_PAUSED_PAYMENTS_SUSPENDED",
+    "publicHealthObserved": {
+      "sha": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+      "edition": "1.1.0",
+      "product": "officina-di-fisica",
+      "observedOn": "2026-12-05",
+      "url": "https://officina-di-fisica.vercel.app/api/health",
+      "method": "GET via curl executed by parent agent /root; exact JSON response reported to this agent",
+      "scope": "Health endpoint only. Does not repeat five HTTPS paths, catalog verification mode, or didactic acceptance."
+    }
+  },
+  "corpus": {
+    "canonical": {
+      "sha": "77ce411db3b95afd45cb2a3ebe51588cbdded07c",
+      "registrySha256": "e83e2ca0ef40f4d02f881d992c3b349d2f771ab00d7b0bdec7c81fad99d7e308",
+      "questionBatches": 206,
+      "questions": 3312,
+      "activityBatches": 43,
+      "activities": 246,
+      "source": "S08"
+    },
+    "advanced": {
+      "sha": "4e9a37eb120b2bd4a4c8876f5dc52d6471cfd7aa",
+      "registrySha256": "fbed370bfed0e782c4b6e11f52bcdbaf3343a44022a8fcb7b6230648e84d7a74",
+      "questionBatches": 303,
+      "questions": 4606,
+      "activityBatches": 60,
+      "activities": 302,
+      "remainingActivities": 83,
+      "remainingByCourse": {
+        "C2": 22,
+        "C3": 27,
+        "C4": 21,
+        "C5": 13
+      },
+      "source": [
+        "S09",
+        "S10"
+      ],
+      "humanApproval": "NOT_RUN",
+      "publicationAction": "NONE",
+      "fullSnapshotGate": "PENDING_REMAINING_ACTIVITIES_UNIFIED_RUNTIME_AND_CANONICAL_CI"
+    },
+    "difference": {
+      "questionsNotInCanonicalRegistry": 1294,
+      "activitiesNotInCanonicalRegistry": 56,
+      "explanation": "Differenza fra insiemi registrati, non nuovo credito né lavoro da importare ciecamente; attività protette possono richiedere rinnovo di prove sul runtime corrente."
+    },
+    "questionReplay": {
+      "recordedSourceIds": 4606,
+      "completedBatches": 303,
+      "EXACT_ORACLE": 2993,
+      "AI_CONCEPTUAL": 1613,
+      "scope": "SCIENCE_ONLY",
+      "registrySha256": "a5228a2319967fa84e1c8cb379eb5c5d0f8bf2d13373abcd73e89cee770f5b68",
+      "runtimeSha256": "cb9fc66d96ecced2addff3df4dfbeb0b5834e73a13719a78ea964bc28a5ada49",
+      "source": "S11"
+    }
+  },
+  "phases": [
+    {
+      "id": "history.f1",
+      "phase": "F1",
+      "title": "Baseline e primo incontro sintetico C2",
+      "productPR": 375,
+      "memoryPR": 376,
+      "sources": [
+        "S13",
+        "S06"
+      ],
+      "delivered": [
+        "Matrice dei 37 risultati, prontezza dei sei corsi e piano a ritroso.",
+        "Lezione sintetica da densità a galleggiamento: tre letture e tre osservazioni riaperte dopo reload e login indipendente.",
+        "E007 conduce alle simulazioni della propria lezione; Poiseuille rimane nel contesto pertinente.",
+        "Il ritorno C6 preserva domanda, risposta, edizione e passo."
+      ],
+      "limits": [
+        "Nessun partecipante umano; durate del copione diverse dai tempi di apprendimento.",
+        "In F1 la raccolta non assegnava nativamente il caso; nota a 900 kg/m³ e cursore riaperto a 250.",
+        "Figura E007 schematica circa 64% immerso contro 80% del caso; revisione editoriale rinviata.",
+        "Race C1–C6 con tre/sette blocchi riprodotta e affidata a F4."
+      ],
+      "date": "2026-12-03",
+      "product": {
+        "branch": "officina-di-fisica",
+        "sha": "3d16757cc0760c046fe79fc894b7f3280222c3d2",
+        "mergedAt": "2026-12-03T12:50:28Z",
+        "pr": "https://github.com/AndreaMarro/ardesia/pull/375"
+      },
+      "memory": {
+        "branch": "docs/cric-launch-radar-20261202",
+        "sha": "249dfe7ee0a10320ff1c10ddb0c98e4a554902de",
+        "mergedAt": "2026-12-03T15:02:05Z",
+        "pr": "https://github.com/AndreaMarro/ardesia/pull/376"
+      },
+      "state": {
+        "technical": "INTEGRATED_BOUNDED_EVIDENCE",
+        "editorial": "EXISTING_PUBLICATIONS_PRESERVED_PROPOSALS_SEPARATE",
+        "productAcceptance": "REOPENED_BY_2026_12_04_DIRECTIVE",
+        "deployment": "NOT_DEPLOYED_BY_THIS_PHASE"
+      }
+    },
+    {
+      "id": "history.f2",
+      "phase": "F2",
+      "title": "Ricerca applicata e decisioni",
+      "productPR": 377,
+      "memoryPR": 378,
+      "sources": [
+        "S14",
+        "S06"
+      ],
+      "delivered": [
+        "Confronti del lettore e degli aiuti; direzioni Campo, Passo e Margine; alternative offline; ricerca su tutor, mercato e patrimonio.",
+        "12 percorsi e sette controprove; 36 risposte del modello locale; 21 repository approfonditi; 42 path e 41 blob distinti.",
+        "Decisioni collegate a diario, casi e test; runtime scientifico preservato dopo la correzione del primo tentativo."
+      ],
+      "limits": [
+        "Identità sintetiche e ricerca documentale, non domanda commerciale CRIC validata.",
+        "Prezzi, capacità e vendita richiedevano una decisione distinta di Andrea.",
+        "Un commento in un file protetto alterò l’impronta di 421 file; il negativo è preservato e i rinvii sono spostati in AGENTS e test."
+      ],
+      "date": "2026-12-03",
+      "product": {
+        "branch": "officina-di-fisica",
+        "sha": "62d2c03791b9bfa782383f2d3f9b5d421749b690",
+        "mergedAt": "2026-12-03T15:31:22Z",
+        "pr": "https://github.com/AndreaMarro/ardesia/pull/377"
+      },
+      "memory": {
+        "branch": "docs/cric-launch-radar-20261202",
+        "sha": "8c835bf74f63b33cf4143a64c5c2aacbfbd87dc9",
+        "mergedAt": "2026-12-03T16:46:11Z",
+        "pr": "https://github.com/AndreaMarro/ardesia/pull/378"
+      },
+      "state": {
+        "technical": "INTEGRATED_BOUNDED_EVIDENCE",
+        "editorial": "EXISTING_PUBLICATIONS_PRESERVED_PROPOSALS_SEPARATE",
+        "productAcceptance": "REOPENED_BY_2026_12_04_DIRECTIVE",
+        "deployment": "NOT_DEPLOYED_BY_THIS_PHASE"
+      }
+    },
+    {
+      "id": "history.f3",
+      "phase": "F3",
+      "title": "Qualità degli esempi e verifica dell’adattività",
+      "productPR": 379,
+      "memoryPR": 380,
+      "sources": [
+        "S15",
+        "S06"
+      ],
+      "delivered": [
+        "Corretto il significato di 80%−25%=55 punti percentuali e 90%−25%=65 punti.",
+        "Rubrica di nove criteri per tre risorse; 27 confronti, spiegazioni e figure quantitative in proposta.",
+        "Diario Fisica con 16 profili sintetici, tre fascicoli C6 sigillati e soglie 24/72 ore a tempo controllato."
+      ],
+      "limits": [
+        "Le v2 proposte restano DRAFT nell’archivio di prova; le v1 pubblicate rimangono nel lettore.",
+        "Comprensione, motivazione e ritenzione di studenti reali non misurate.",
+        "I controlli non sono una revisione editoriale integrale di tutti i materiali."
+      ],
+      "date": "2026-12-03",
+      "product": {
+        "branch": "officina-di-fisica",
+        "sha": "63fe9b69b9684defb8cb6aa7ffeaa810a8856233",
+        "mergedAt": "2026-12-03T18:23:01Z",
+        "pr": "https://github.com/AndreaMarro/ardesia/pull/379"
+      },
+      "memory": {
+        "branch": "docs/cric-launch-radar-20261202",
+        "sha": "3f5a97cc8e2c613fabbc2de4230b7054ce6de811",
+        "mergedAt": "2026-12-03T19:42:11Z",
+        "pr": "https://github.com/AndreaMarro/ardesia/pull/380"
+      },
+      "state": {
+        "technical": "INTEGRATED_BOUNDED_EVIDENCE",
+        "editorial": "EXISTING_PUBLICATIONS_PRESERVED_PROPOSALS_SEPARATE",
+        "productAcceptance": "REOPENED_BY_2026_12_04_DIRECTIVE",
+        "deployment": "NOT_DEPLOYED_BY_THIS_PHASE"
+      }
+    },
+    {
+      "id": "history.f4",
+      "phase": "F4",
+      "title": "Continuità del lettore, dettaglio e identità",
+      "productPR": 381,
+      "memoryPR": 382,
+      "sources": [
+        "S16",
+        "S06"
+      ],
+      "delivered": [
+        "Risolto il rientro C1-E018/C6 durante conferma HTTP tardiva; preservato il passo deliberato per item ed edizione.",
+        "Lettura breve v1 di E007/E003 dal quaderno, dettaglio disponibile e diritti preservati.",
+        "Figure, tipografia mobile e A4 controllate; Andrea sceglie il nome CRIC."
+      ],
+      "limits": [
+        "Il giudizio negativo del 4 dicembre riapre l’accettazione dell’esperienza complessiva.",
+        "Nessuna approvazione delle v2 o deploy pubblico F4.",
+        "Supporti assistivi personali e dispositivi fisici richiedono riscontri dedicati."
+      ],
+      "date": "2026-12-03",
+      "product": {
+        "branch": "officina-di-fisica",
+        "sha": "4f17d7b8b173e6649a93566d7e59a41a2d77c040",
+        "mergedAt": "2026-12-03T21:23:23Z",
+        "pr": "https://github.com/AndreaMarro/ardesia/pull/381"
+      },
+      "memory": {
+        "branch": "docs/cric-launch-radar-20261202",
+        "sha": "c5ebeafbdce5d4f8611350080337236b5b0c7b82",
+        "mergedAt": "2026-12-03T22:21:14Z",
+        "pr": "https://github.com/AndreaMarro/ardesia/pull/382"
+      },
+      "state": {
+        "technical": "INTEGRATED_BOUNDED_EVIDENCE",
+        "editorial": "EXISTING_PUBLICATIONS_PRESERVED_PROPOSALS_SEPARATE",
+        "productAcceptance": "REOPENED_BY_2026_12_04_DIRECTIVE",
+        "deployment": "NOT_DEPLOYED_BY_THIS_PHASE"
+      }
+    },
+    {
+      "id": "history.f5",
+      "phase": "F5",
+      "title": "Caso del tutor, consegna nominativa e interoperabilità",
+      "productPR": 384,
+      "memoryPR": 385,
+      "sources": [
+        "S17",
+        "S06"
+      ],
+      "delivered": [
+        "Caso di galleggiamento con modello, unità, parametri, vista, revisione e destinatario; 450 cm³ a 900 kg/m³ riprende 405/45.",
+        "Reload dopo ACK perso e reinvio concorrente conservano una ricevuta per comando.",
+        "MCP con widget e testo, HTTP, PDF originale e annotato, isolamento, revoca ed edizione cambiata verificati nel perimetro documentato."
+      ],
+      "limits": [
+        "Partecipanti 0 e sedute 0; un solo Mac fisico; nessuna lavagna, penna o host MCP commerciale provato.",
+        "Tavola più larga del riquadro a 320 CSS px senza WebGL; scorrimento necessario.",
+        "F5 non è il rilascio pubblico. Il prompt F6 predisposto allora è sospeso dal successivo mandato UX."
+      ],
+      "date": "2026-12-04",
+      "product": {
+        "branch": "officina-di-fisica",
+        "sha": "77ce411db3b95afd45cb2a3ebe51588cbdded07c",
+        "mergedAt": "2026-12-04T00:23:20Z",
+        "pr": "https://github.com/AndreaMarro/ardesia/pull/384"
+      },
+      "memory": {
+        "branch": "docs/cric-launch-radar-20261202",
+        "sha": "a7225d867f1c26065bfa3f7512c0465d7eee9b90",
+        "mergedAt": "2026-12-04T02:02:52Z",
+        "pr": "https://github.com/AndreaMarro/ardesia/pull/385"
+      },
+      "state": {
+        "technical": "INTEGRATED_BOUNDED_EVIDENCE",
+        "editorial": "EXISTING_PUBLICATIONS_PRESERVED_PROPOSALS_SEPARATE",
+        "productAcceptance": "REOPENED_BY_2026_12_04_DIRECTIVE",
+        "deployment": "NOT_DEPLOYED_BY_THIS_PHASE"
+      }
+    }
+  ],
+  "milestones": [
+    {
+      "id": "history.corpus-checkpoint",
+      "date": "2026-11-26",
+      "title": "Checkpoint compilato: 3.312 quesiti e 246 attività",
+      "branch": "officina-di-fisica",
+      "sha": "7c29ccc18ad3b42ceecfca509ef57f786bd2c496",
+      "technical": "MERGED_AS_DRAFT_CHECKPOINT",
+      "editorial": "DRAFT_NO_HUMAN_APPROVAL_NO_PUBLICATION",
+      "deployment": "NO_PUBLIC_DEPLOY_INFERRED",
+      "delivered": [
+        "206 lotti e 3.312 ID quesito; 43 lotti e 246 ID attività, ancora presenti nel canone 77ce411d.",
+        "La PR dichiara preservati 991 contenuti pubblicati e 93 quesiti d’esame; otto bozze ulteriori escluse dal completamento."
+      ],
+      "limits": [
+        "Il mandato di 4.606 quesiti e 385 attività resta incompleto.",
+        "Le prove preparatorie sulla SHA 46042d7e non sostituiscono i check sulla head effettiva della PR."
+      ],
+      "sources": [
+        "S07",
+        "S08"
+      ]
+    },
+    {
+      "id": "history.corpus-advanced",
+      "date": "2026-11-27",
+      "title": "Linea scientifica avanzata: 4.606 quesiti e 302 attività",
+      "branch": "review/cric-converged-runtime",
+      "sha": "4e9a37eb120b2bd4a4c8876f5dc52d6471cfd7aa",
+      "technical": "REGISTERED_REVIEWED_PENDING_FULL_INTEGRATION",
+      "editorial": "ROOT_ACCEPTED_DRAFT_PENDING_FULL_INTEGRATION_HUMAN_APPROVAL_NOT_RUN",
+      "deployment": "NOT_IN_CANONICAL_PRODUCT",
+      "delivered": [
+        "303 lotti e 4.606 ID quesito unici; 60 lotti e 302 ID attività; 83 attività aperte.",
+        "Replay dei quesiti con scope SCIENCE_ONLY: 2.993 EXACT_ORACLE e 1.613 AI_CONCEPTUAL; pubblicazione NONE."
+      ],
+      "limits": [
+        "Il replay lega runtime cb9fc66d e registry a5228a23; il registro finale fbed370b contiene lavoro successivo. Non è una nuova CI completa.",
+        "Le attività hanno prove legate a epoche diverse, da riconciliare sul runtime finale.",
+        "Il vecchio run 744ff81f fallisce con 1.805 test, 37 failure e 40 errori; non è il run della head 4e9a37eb."
+      ],
+      "sources": [
+        "S09",
+        "S10",
+        "S11",
+        "S12"
+      ]
+    },
+    {
+      "id": "history.public-verification-release",
+      "date": "2026-12-03",
+      "title": "Rilascio pubblico in modalità verifica",
+      "branch": "officina-di-fisica",
+      "sha": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+      "technical": "DEPLOYED_AT_HISTORICAL_RECEIPT",
+      "editorial": "CANONICAL_PUBLISHED_EDITIONS_PRESERVED",
+      "deployment": "PUBLIC_VERIFICATION_AT_2026_12_03_10_49_EUROPE_ROME",
+      "delivered": [
+        "Il verbale documenta cinque profili HTTPS riusciti dopo il deploy; 13 fascicoli confrontati; C6 con otto pagine e 12 titoli.",
+        "Pacchetto e archivi di prova in release; rollback documentato; backup privato."
+      ],
+      "limits": [
+        "Il controllo del 5 dicembre eseguito da /root conferma soltanto SHA, edizione e prodotto dell’health; non ripete gli altri percorsi.",
+        "Incassi sospesi; sei posti a 39 € restano una proposta, non un’offerta deliberata."
+      ],
+      "sources": [
+        "S19",
+        "S06"
+      ]
+    },
+    {
+      "id": "history.agent-entry",
+      "date": "2026-12-03",
+      "title": "Ingresso agenti in README e AGENTS di main",
+      "branch": "main",
+      "sha": "456b7c7fff75c830ad4412fd15247abe8625dfc4",
+      "technical": "MERGED_DOCUMENTATION_ENTRY",
+      "editorial": "ORIGINAL_MANDATE_PRESERVED",
+      "deployment": "NO_PRODUCT_DEPLOY",
+      "delivered": [
+        "PR #374 collega START HERE da main; l’handoff traccia i 37 risultati del mandato."
+      ],
+      "limits": [
+        "90 collegamenti e 66 destinazioni sono le prove del 3 dicembre, non il controllo aggiornato di questa indagine."
+      ],
+      "sources": [
+        "S20",
+        "S06"
+      ]
+    },
+    {
+      "id": "history.f1",
+      "date": "2026-12-03",
+      "title": "Baseline e primo incontro sintetico C2",
+      "phase": "F1",
+      "branch": "officina-di-fisica",
+      "sha": "3d16757cc0760c046fe79fc894b7f3280222c3d2",
+      "memoryBranch": "docs/cric-launch-radar-20261202",
+      "memorySha": "249dfe7ee0a10320ff1c10ddb0c98e4a554902de",
+      "technical": "INTEGRATED_BOUNDED_EVIDENCE",
+      "editorial": "EXISTING_PUBLICATIONS_PRESERVED_PROPOSALS_SEPARATE",
+      "deployment": "NOT_DEPLOYED_BY_THIS_PHASE",
+      "productAcceptance": "REOPENED_BY_2026_12_04_DIRECTIVE",
+      "delivered": [
+        "Matrice dei 37 risultati, prontezza dei sei corsi e piano a ritroso.",
+        "Lezione sintetica da densità a galleggiamento: tre letture e tre osservazioni riaperte dopo reload e login indipendente.",
+        "E007 conduce alle simulazioni della propria lezione; Poiseuille rimane nel contesto pertinente.",
+        "Il ritorno C6 preserva domanda, risposta, edizione e passo."
+      ],
+      "limits": [
+        "Nessun partecipante umano; durate del copione diverse dai tempi di apprendimento.",
+        "In F1 la raccolta non assegnava nativamente il caso; nota a 900 kg/m³ e cursore riaperto a 250.",
+        "Figura E007 schematica circa 64% immerso contro 80% del caso; revisione editoriale rinviata.",
+        "Race C1–C6 con tre/sette blocchi riprodotta e affidata a F4."
+      ],
+      "sources": [
+        "S13",
+        "S06"
+      ],
+      "productPR": "https://github.com/AndreaMarro/ardesia/pull/375",
+      "memoryPR": "https://github.com/AndreaMarro/ardesia/pull/376"
+    },
+    {
+      "id": "history.f2",
+      "date": "2026-12-03",
+      "title": "Ricerca applicata e decisioni",
+      "phase": "F2",
+      "branch": "officina-di-fisica",
+      "sha": "62d2c03791b9bfa782383f2d3f9b5d421749b690",
+      "memoryBranch": "docs/cric-launch-radar-20261202",
+      "memorySha": "8c835bf74f63b33cf4143a64c5c2aacbfbd87dc9",
+      "technical": "INTEGRATED_BOUNDED_EVIDENCE",
+      "editorial": "EXISTING_PUBLICATIONS_PRESERVED_PROPOSALS_SEPARATE",
+      "deployment": "NOT_DEPLOYED_BY_THIS_PHASE",
+      "productAcceptance": "REOPENED_BY_2026_12_04_DIRECTIVE",
+      "delivered": [
+        "Confronti del lettore e degli aiuti; direzioni Campo, Passo e Margine; alternative offline; ricerca su tutor, mercato e patrimonio.",
+        "12 percorsi e sette controprove; 36 risposte del modello locale; 21 repository approfonditi; 42 path e 41 blob distinti.",
+        "Decisioni collegate a diario, casi e test; runtime scientifico preservato dopo la correzione del primo tentativo."
+      ],
+      "limits": [
+        "Identità sintetiche e ricerca documentale, non domanda commerciale CRIC validata.",
+        "Prezzi, capacità e vendita richiedevano una decisione distinta di Andrea.",
+        "Un commento in un file protetto alterò l’impronta di 421 file; il negativo è preservato e i rinvii sono spostati in AGENTS e test."
+      ],
+      "sources": [
+        "S14",
+        "S06"
+      ],
+      "productPR": "https://github.com/AndreaMarro/ardesia/pull/377",
+      "memoryPR": "https://github.com/AndreaMarro/ardesia/pull/378"
+    },
+    {
+      "id": "history.f3",
+      "date": "2026-12-03",
+      "title": "Qualità degli esempi e verifica dell’adattività",
+      "phase": "F3",
+      "branch": "officina-di-fisica",
+      "sha": "63fe9b69b9684defb8cb6aa7ffeaa810a8856233",
+      "memoryBranch": "docs/cric-launch-radar-20261202",
+      "memorySha": "3f5a97cc8e2c613fabbc2de4230b7054ce6de811",
+      "technical": "INTEGRATED_BOUNDED_EVIDENCE",
+      "editorial": "EXISTING_PUBLICATIONS_PRESERVED_PROPOSALS_SEPARATE",
+      "deployment": "NOT_DEPLOYED_BY_THIS_PHASE",
+      "productAcceptance": "REOPENED_BY_2026_12_04_DIRECTIVE",
+      "delivered": [
+        "Corretto il significato di 80%−25%=55 punti percentuali e 90%−25%=65 punti.",
+        "Rubrica di nove criteri per tre risorse; 27 confronti, spiegazioni e figure quantitative in proposta.",
+        "Diario Fisica con 16 profili sintetici, tre fascicoli C6 sigillati e soglie 24/72 ore a tempo controllato."
+      ],
+      "limits": [
+        "Le v2 proposte restano DRAFT nell’archivio di prova; le v1 pubblicate rimangono nel lettore.",
+        "Comprensione, motivazione e ritenzione di studenti reali non misurate.",
+        "I controlli non sono una revisione editoriale integrale di tutti i materiali."
+      ],
+      "sources": [
+        "S15",
+        "S06"
+      ],
+      "productPR": "https://github.com/AndreaMarro/ardesia/pull/379",
+      "memoryPR": "https://github.com/AndreaMarro/ardesia/pull/380"
+    },
+    {
+      "id": "history.f4",
+      "date": "2026-12-03",
+      "title": "Continuità del lettore, dettaglio e identità",
+      "phase": "F4",
+      "branch": "officina-di-fisica",
+      "sha": "4f17d7b8b173e6649a93566d7e59a41a2d77c040",
+      "memoryBranch": "docs/cric-launch-radar-20261202",
+      "memorySha": "c5ebeafbdce5d4f8611350080337236b5b0c7b82",
+      "technical": "INTEGRATED_BOUNDED_EVIDENCE",
+      "editorial": "EXISTING_PUBLICATIONS_PRESERVED_PROPOSALS_SEPARATE",
+      "deployment": "NOT_DEPLOYED_BY_THIS_PHASE",
+      "productAcceptance": "REOPENED_BY_2026_12_04_DIRECTIVE",
+      "delivered": [
+        "Risolto il rientro C1-E018/C6 durante conferma HTTP tardiva; preservato il passo deliberato per item ed edizione.",
+        "Lettura breve v1 di E007/E003 dal quaderno, dettaglio disponibile e diritti preservati.",
+        "Figure, tipografia mobile e A4 controllate; Andrea sceglie il nome CRIC."
+      ],
+      "limits": [
+        "Il giudizio negativo del 4 dicembre riapre l’accettazione dell’esperienza complessiva.",
+        "Nessuna approvazione delle v2 o deploy pubblico F4.",
+        "Supporti assistivi personali e dispositivi fisici richiedono riscontri dedicati."
+      ],
+      "sources": [
+        "S16",
+        "S06"
+      ],
+      "productPR": "https://github.com/AndreaMarro/ardesia/pull/381",
+      "memoryPR": "https://github.com/AndreaMarro/ardesia/pull/382"
+    },
+    {
+      "id": "history.f5",
+      "date": "2026-12-04",
+      "title": "Caso del tutor, consegna nominativa e interoperabilità",
+      "phase": "F5",
+      "branch": "officina-di-fisica",
+      "sha": "77ce411db3b95afd45cb2a3ebe51588cbdded07c",
+      "memoryBranch": "docs/cric-launch-radar-20261202",
+      "memorySha": "a7225d867f1c26065bfa3f7512c0465d7eee9b90",
+      "technical": "INTEGRATED_BOUNDED_EVIDENCE",
+      "editorial": "EXISTING_PUBLICATIONS_PRESERVED_PROPOSALS_SEPARATE",
+      "deployment": "NOT_DEPLOYED_BY_THIS_PHASE",
+      "productAcceptance": "REOPENED_BY_2026_12_04_DIRECTIVE",
+      "delivered": [
+        "Caso di galleggiamento con modello, unità, parametri, vista, revisione e destinatario; 450 cm³ a 900 kg/m³ riprende 405/45.",
+        "Reload dopo ACK perso e reinvio concorrente conservano una ricevuta per comando.",
+        "MCP con widget e testo, HTTP, PDF originale e annotato, isolamento, revoca ed edizione cambiata verificati nel perimetro documentato."
+      ],
+      "limits": [
+        "Partecipanti 0 e sedute 0; un solo Mac fisico; nessuna lavagna, penna o host MCP commerciale provato.",
+        "Tavola più larga del riquadro a 320 CSS px senza WebGL; scorrimento necessario.",
+        "F5 non è il rilascio pubblico. Il prompt F6 predisposto allora è sospeso dal successivo mandato UX."
+      ],
+      "sources": [
+        "S17",
+        "S06"
+      ],
+      "productPR": "https://github.com/AndreaMarro/ardesia/pull/384",
+      "memoryPR": "https://github.com/AndreaMarro/ardesia/pull/385"
+    },
+    {
+      "id": "history.archive",
+      "date": "2026-12-03",
+      "title": "Archivio storico di PR, rami e checkout",
+      "branch": "docs/cric-launch-radar-20261202",
+      "sha": "24ff5a8e0435c31c508dee1cbb26893e3e43ce14",
+      "technical": "ARCHIVED_SNAPSHOT",
+      "editorial": "NO_NEW_EDITORIAL_ACCEPTANCE",
+      "deployment": "NO_DEPLOY",
+      "delivered": [
+        "Inventario di 370 PR, 361 rami, 370 PR head e 58 commit del 3 dicembre, con recupero locale."
+      ],
+      "limits": [
+        "Sono conteggi dello snapshot del 3 dicembre, non un inventario corrente."
+      ],
+      "sources": [
+        "S18",
+        "S17"
+      ]
+    },
+    {
+      "id": "history.ux-directive",
+      "date": "2026-12-04",
+      "title": "Valutazione negativa e nuovo mandato didattico",
+      "branch": "docs/cric-launch-radar-20261202",
+      "sha": "38356502d48d439e59bbe2de6562c687adae9f00",
+      "technical": "MANDATE_MERGED_PR387",
+      "editorial": "EXPERIENCE_ACCEPTANCE_REOPENED",
+      "deployment": "NO_DEPLOY",
+      "delivered": [
+        "Precedenza esplicita della revisione sui prompt storici incompatibili.",
+        "Espansione e F6 commerciale sospese; percorso esemplare, alternative utilizzabili, strumenti contestuali e prova diretta di Andrea."
+      ],
+      "limits": [
+        "Core, diritti, ricevute ed edizioni valide restano preservati; non dimostrano qualità complessiva.",
+        "La matrice 37 è un consuntivo F5; i risultati 2, 3, 6, 7 e 8 sono riaperti."
+      ],
+      "sources": [
+        "S04",
+        "S05",
+        "S06",
+        "S21"
+      ]
+    },
+    {
+      "id": "history.r1",
+      "date": "2026-12-04",
+      "title": "Due alternative funzionanti sul galleggiamento",
+      "branch": "revision/cric-esperienza-didattica-20261204",
+      "sha": "4679f883f55fded6e8dfa83a217f1f8c0444d7aa",
+      "technical": "PREVIEW_BOUNDED_VERIFICATION",
+      "editorial": "DRAFT_BLOCKED_HUMAN_DECISION",
+      "deployment": "LOCAL_PREVIEW_NOT_PUBLIC_RELEASE",
+      "delivered": [
+        "Racconto continuo, spiegazione affiancata e confronto con E007 originale.",
+        "Stato salvato in documenti Core cric.resource-case/1; preview esterna al runtime statico."
+      ],
+      "limits": [
+        "La prima candidata 006160f9 aggiungeva otto asset al bundle e fu corretta dopo il FAIL.",
+        "Non provata con studenti; larghezze CSS diverse da telefoni reali; accettazione di Andrea pendente."
+      ],
+      "sources": [
+        "S22",
+        "S03"
+      ]
+    },
+    {
+      "id": "history.r11",
+      "date": "2026-12-04",
+      "title": "R1.1: recupero selettivo dei ragionamenti e consegna offline",
+      "branch": "revision/cric-esperienza-didattica-20261204",
+      "sha": "8bee65dd82c0e6921ccaf4a10f791f04967d4e25",
+      "technical": "PREVIEW_CI_PRODUCT_AND_CORPUS_SUCCESS",
+      "editorial": "DRAFT_BLOCKED_HUMAN_DECISION",
+      "deployment": "OFFLINE_PACKAGE_DELIVERED_REPORTED_NOT_MERGED_OR_DEPLOYED",
+      "delivered": [
+        "Q032/Q033/Q034 riusati come ragionamento, senza importare record o crediti.",
+        "Forze dopo acqua spostata ed equilibrio; figura dopo derivazione; calcolo mentale e feedback specifici.",
+        "Run prodotto e corpus R1.1 SUCCESS. Workflow offline SUCCESS; ZIP attestato di 33.007.876 byte."
+      ],
+      "limits": [
+        "PR #386 ancora DRAFT; valutazione personale pendente nelle fonti; partecipanti 0.",
+        "Il dossier conserva attività indicate da eseguire al momento della scrittura; i run successivi vanno letti separatamente.",
+        "ZIP non riscaricato o avviato in questo sottocompito."
+      ],
+      "sources": [
+        "S23",
+        "S24",
+        "S25",
+        "S26",
+        "S27",
+        "S03"
+      ]
+    },
+    {
+      "id": "history.reconciliation",
+      "date": "2026-12-04",
+      "title": "Riconciliazione scientifica isolata, non conclusa",
+      "branch": "review/cric-corpus-reconciliation-20261204",
+      "sha": "bd36dc0128874b0bd3a332f7565e4c87b70d831d",
+      "technical": "CURRENT_DIAGNOSTIC_CI_FAILURE",
+      "editorial": "NO_NEW_CREDIT_OR_PUBLICATION",
+      "deployment": "NO_PR_MERGE_OR_DEPLOY",
+      "delivered": [
+        "85d95d85 corregge checkout .github, fixture di 150 quesiti e contratti V2.",
+        "bd36dc01 ricostruisce 33 gruppi da 179 reader e 10 schede con test di equivalenza."
+      ],
+      "limits": [
+        "Run 47434119259 terminato FAILURE: 1.806 test, 17 failure e 28 errori; aggiornato il 4 dicembre alle 22:22:31 UTC.",
+        "Prove di epoca, runtime e osservazioni da riconciliare; replay completo di browser, coesistenza e release pendente.",
+        "Nessun file corpus-browser o coesistenza da caricare nel run fallito.",
+        "17 failure e 28 errori non equivalgono automaticamente a 45 difetti fisici distinti."
+      ],
+      "sources": [
+        "S28",
+        "S29",
+        "S30",
+        "S26"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "S01",
+      "title": "Canone applicativo letto via API",
+      "url": "https://github.com/AndreaMarro/ardesia/commit/77ce411db3b95afd45cb2a3ebe51588cbdded07c",
+      "evidenceClass": "live_metadata",
+      "observedOn": "2026-12-05"
+    },
+    {
+      "id": "S02",
+      "title": "Head della memoria documentale",
+      "url": "https://github.com/AndreaMarro/ardesia/commit/38356502d48d439e59bbe2de6562c687adae9f00",
+      "evidenceClass": "live_metadata",
+      "observedOn": "2026-12-05"
+    },
+    {
+      "id": "S03",
+      "title": "PR #386 aperta DRAFT: R1.1",
+      "url": "https://github.com/AndreaMarro/ardesia/pull/386",
+      "evidenceClass": "live_metadata_and_pr_body",
+      "observedOn": "2026-12-05"
+    },
+    {
+      "id": "S04",
+      "title": "Mandato di revisione didattica vigente",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/38356502d48d439e59bbe2de6562c687adae9f00/officina-di-fisica/docs/REVISIONE-DIDATTICA-20261204.md",
+      "evidenceClass": "immutable_document",
+      "observedOn": "2026-12-05"
+    },
+    {
+      "id": "S05",
+      "title": "START HERE nella memoria corrente",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/38356502d48d439e59bbe2de6562c687adae9f00/officina-di-fisica/docs/START-HERE-20261202.md",
+      "evidenceClass": "immutable_document",
+      "observedOn": "2026-12-05"
+    },
+    {
+      "id": "S06",
+      "title": "Handoff e matrice dei 37 risultati",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/38356502d48d439e59bbe2de6562c687adae9f00/officina-di-fisica/docs/HANDOFF-ASTRA-CLAUDE.md",
+      "evidenceClass": "immutable_document",
+      "observedOn": "2026-12-05"
+    },
+    {
+      "id": "S07",
+      "title": "PR #364: checkpoint 3.312/246",
+      "url": "https://github.com/AndreaMarro/ardesia/pull/364",
+      "evidenceClass": "live_metadata_and_pr_body",
+      "observedOn": "2026-12-05"
+    },
+    {
+      "id": "S08",
+      "title": "Registro canonico: 3.312/246",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/77ce411db3b95afd45cb2a3ebe51588cbdded07c/officina-di-fisica/editorial/batches/registry.json",
+      "evidenceClass": "direct_source_recount",
+      "observedOn": "2026-12-05"
+    },
+    {
+      "id": "S09",
+      "title": "Registro avanzato: 4.606/302",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/4e9a37eb120b2bd4a4c8876f5dc52d6471cfd7aa/officina-di-fisica/editorial/batches/registry.json",
+      "evidenceClass": "direct_source_recount",
+      "observedOn": "2026-12-05"
+    },
+    {
+      "id": "S10",
+      "title": "Stato per ID: 83 attività aperte",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/4e9a37eb120b2bd4a4c8876f5dc52d6471cfd7aa/officina-di-fisica/editorial/reviews/full-corpus-work-status-20261126.json",
+      "evidenceClass": "immutable_receipt_and_recount",
+      "observedOn": "2026-12-05"
+    },
+    {
+      "id": "S11",
+      "title": "Replay dei 4.606 quesiti, SCIENCE_ONLY",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/4e9a37eb120b2bd4a4c8876f5dc52d6471cfd7aa/officina-di-fisica/editorial/reviews/full-question-science-replay-20261127/receipt.json",
+      "evidenceClass": "immutable_receipt",
+      "observedOn": "2026-12-05"
+    },
+    {
+      "id": "S12",
+      "title": "CI storica su 744ff81f: FAILURE",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/45980368706",
+      "evidenceClass": "live_ci_metadata",
+      "observedOn": "2026-12-05"
+    },
+    {
+      "id": "S13",
+      "title": "Dossier F1: primo incontro C2",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/38356502d48d439e59bbe2de6562c687adae9f00/officina-di-fisica/docs/evidence/launch-20261203/fase-1/README.md",
+      "evidenceClass": "immutable_evidence_index",
+      "observedOn": "2026-12-05"
+    },
+    {
+      "id": "S14",
+      "title": "Dossier F2: ricerca e decisioni",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/38356502d48d439e59bbe2de6562c687adae9f00/officina-di-fisica/docs/evidence/launch-20261203/fase-2/README.md",
+      "evidenceClass": "immutable_evidence_index",
+      "observedOn": "2026-12-05"
+    },
+    {
+      "id": "S15",
+      "title": "Dossier F3: spiegazioni, figure e diario",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/38356502d48d439e59bbe2de6562c687adae9f00/officina-di-fisica/docs/evidence/launch-20261203/fase-3/README.md",
+      "evidenceClass": "immutable_evidence_index",
+      "observedOn": "2026-12-05"
+    },
+    {
+      "id": "S16",
+      "title": "Dossier F4: lettore e identità",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/38356502d48d439e59bbe2de6562c687adae9f00/officina-di-fisica/docs/evidence/launch-20261203/fase-4/README.md",
+      "evidenceClass": "immutable_evidence_index",
+      "observedOn": "2026-12-05"
+    },
+    {
+      "id": "S17",
+      "title": "Dossier F5: tutor, consegne e interoperabilità",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/38356502d48d439e59bbe2de6562c687adae9f00/officina-di-fisica/docs/evidence/launch-20261203/fase-5/README.md",
+      "evidenceClass": "immutable_evidence_index",
+      "observedOn": "2026-12-05"
+    },
+    {
+      "id": "S18",
+      "title": "PR #383: archivio del 3 dicembre",
+      "url": "https://github.com/AndreaMarro/ardesia/pull/383",
+      "evidenceClass": "live_metadata_and_pr_body",
+      "observedOn": "2026-12-05"
+    },
+    {
+      "id": "S19",
+      "title": "Verbale del rilascio pubblico",
+      "url": "https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7374579365",
+      "evidenceClass": "historical_deploy_attestation",
+      "observedOn": "2026-12-05"
+    },
+    {
+      "id": "S20",
+      "title": "PR #374: ingressi README e AGENTS",
+      "url": "https://github.com/AndreaMarro/ardesia/pull/374",
+      "evidenceClass": "live_metadata_and_pr_body",
+      "observedOn": "2026-12-05"
+    },
+    {
+      "id": "S21",
+      "title": "PR #387: precedenza della revisione",
+      "url": "https://github.com/AndreaMarro/ardesia/pull/387",
+      "evidenceClass": "live_metadata_and_pr_body",
+      "observedOn": "2026-12-05"
+    },
+    {
+      "id": "S22",
+      "title": "Dossier R1 sulla candidata 4679f883",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/4679f883f55fded6e8dfa83a217f1f8c0444d7aa/officina-di-fisica/docs/evidence/revisione-didattica-20261204/README.md",
+      "evidenceClass": "immutable_evidence_index",
+      "observedOn": "2026-12-05"
+    },
+    {
+      "id": "S23",
+      "title": "Dossier R1.1 sulla candidata 8bee65dd",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/8bee65dd82c0e6921ccaf4a10f791f04967d4e25/officina-di-fisica/docs/evidence/revisione-didattica-20261204/r1-1/README.md",
+      "evidenceClass": "immutable_evidence_index",
+      "observedOn": "2026-12-05"
+    },
+    {
+      "id": "S24",
+      "title": "CI prodotto R1.1: SUCCESS",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47404693572",
+      "evidenceClass": "live_ci_metadata",
+      "observedOn": "2026-12-05"
+    },
+    {
+      "id": "S25",
+      "title": "CI corpus R1.1: SUCCESS",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47404693645",
+      "evidenceClass": "live_ci_metadata",
+      "observedOn": "2026-12-05"
+    },
+    {
+      "id": "S26",
+      "title": "Handoff offline e riconciliazione",
+      "url": "https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7425475986",
+      "evidenceClass": "historical_session_attestation",
+      "observedOn": "2026-12-05"
+    },
+    {
+      "id": "S27",
+      "title": "Workflow offline: SUCCESS",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47432566003",
+      "evidenceClass": "live_ci_metadata",
+      "observedOn": "2026-12-05"
+    },
+    {
+      "id": "S28",
+      "title": "Dossier della riconciliazione scientifica",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/bd36dc0128874b0bd3a332f7565e4c87b70d831d/officina-di-fisica/docs/evidence/corpus-reconciliation-20261204/README.md",
+      "evidenceClass": "immutable_evidence_index",
+      "observedOn": "2026-12-05"
+    },
+    {
+      "id": "S29",
+      "title": "Run 47434119259: FAILURE",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47434119259",
+      "evidenceClass": "live_ci_metadata",
+      "observedOn": "2026-12-05"
+    },
+    {
+      "id": "S30",
+      "title": "Log: 1.806 test, 17 failure e 28 errori",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47434119259/job/145394802137",
+      "evidenceClass": "live_job_log",
+      "observedOn": "2026-12-05"
+    }
+  ],
+  "documentationDrift": [
+    {
+      "id": "drift.issue367",
+      "where": "https://github.com/AndreaMarro/ardesia/issues/367",
+      "finding": "Il corpo iniziale indica canone 63fe9b69 e prossimo incarico F4; commenti successivi documentano F5 e R1.1.",
+      "fix": "Conservare il corpo storico, aggiungere stato corrente con data e fonte."
+    },
+    {
+      "id": "drift.r1-vs-r11",
+      "where": "https://github.com/AndreaMarro/ardesia/blob/38356502d48d439e59bbe2de6562c687adae9f00/officina-di-fisica/docs/START-HERE-20261202.md",
+      "finding": "Gli ingressi della memoria descrivono R1 a 4679f883; PR #386 corrente R1.1 a 8bee65dd.",
+      "fix": "Indice corrente alla R1.1; ricevute R1 preservate e non riattribuite."
+    },
+    {
+      "id": "drift.recon-running",
+      "where": "https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7425475986",
+      "finding": "Il commento delle 22:03 UTC dice in esecuzione; il run termina alle 22:22 UTC con FAILURE.",
+      "fix": "Aggiungere evento terminale con head e log, mantenere il commento storico."
+    },
+    {
+      "id": "drift.single-open-pr",
+      "where": "https://github.com/AndreaMarro/ardesia/blob/38356502d48d439e59bbe2de6562c687adae9f00/officina-di-fisica/docs/HANDOFF-ASTRA-CLAUDE.md",
+      "finding": "Il paragrafo d’ingresso indica #340 unica PR aperta; ora sono aperte #340 e #386.",
+      "fix": "Esplicitare osservazione storica e verificare lo stato corrente da API."
+    }
+  ],
+  "interpretationRules": [
+    "I cinque punti del mandato UX non sono le F1–F5 del precedente piano in sette fasi.",
+    "Merge, CI, approvazione editoriale, deploy, accettazione personale ed efficacia didattica sono assi distinti.",
+    "Snapshot, bozze, screenshot, viewport CSS e review di agenti non sono esperimenti con studenti.",
+    "La direttiva successiva prevale sui prompt F6 incompatibili; la storia rimane conservata.",
+    "L’aggiornamento della memoria deve aggiungere sostituzioni esplicite, senza cancellare negativi e versioni precedenti."
+  ]
+}

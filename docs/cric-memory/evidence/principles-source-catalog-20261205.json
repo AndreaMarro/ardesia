@@ -1,0 +1,2102 @@
+{
+  "schema_version": "1.0",
+  "document_kind": "catalogo_delle_intenzioni_con_provenienza",
+  "as_of": "2026-12-05",
+  "language": "it",
+  "scope_note": "Catalogo di principi, idee e proposte. Non è un certificato di completamento, non aggiorna conteggi del corpus, non esegue test prodotto e non modifica il repository remoto. Le direttive nuove prevalgono sugli ordini precedenti incompatibili senza cancellare la storia.",
+  "status_definition": {
+    "mandato": "istruzione diretta o politica di progetto già documentata; verificare origin_class",
+    "idea": "possibilità da valutare, non impegno di implementazione",
+    "proposta": "interpretazione o raccomandazione dell’agente, non approvazione di Andrea"
+  },
+  "sources": {
+    "mandato": {
+      "title": "Mandato integrale di Andrea, 30 sezioni e 37 risultati attesi",
+      "origin": "allegato primario dell’utente",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/MANDATO-CRIC-20261203.md",
+      "snapshot": "2026-12-03",
+      "note": "Letto l’allegato locale; URL immutabile indicato dall’utente. Il presente catalogo misura il file locale e non dichiara una nuova verifica byte-per-byte del file remoto.",
+      "sha256_local": "d8daab38fb0ad297c011b0d0e7113a6807a5ca499f067abb5c3a70048b41ae02",
+      "original_working_copy": "upload/Testo incollato(9).txt"
+    },
+    "handoff": {
+      "title": "Handoff storico CRIC",
+      "origin": "documentazione degli agenti",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/HANDOFF-ASTRA-CLAUDE.md",
+      "snapshot": "2026-12-03",
+      "note": "Fotografia storica, non stato operativo corrente.",
+      "sha256_local": "17c01528a212feebc8b98d10cfc0ce242de6a12b8abe2073934390ca7f07d5a6",
+      "original_working_copy": "research/HANDOFF-current.md"
+    },
+    "start": {
+      "title": "START HERE storico",
+      "origin": "documentazione degli agenti",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/START-HERE-20261202.md",
+      "snapshot": "2026-12-03",
+      "sha256_local": "11339c89c467fd166e2a4d8e1ad1acf77adf7637a0bc50ee4c25fc79eeba86b7",
+      "original_working_copy": "research/START-HERE.md"
+    },
+    "acceptance": {
+      "title": "Product target and acceptance",
+      "origin": "formalizzazione operativa degli agenti",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/8425a780d859fc1f6aa8d8818f8b4b120c2186ca/officina-di-fisica/docs/PRODUCT-TARGET-AND-ACCEPTANCE.md",
+      "note": "Il riferimento è citato nella #367; qui letto lo snapshot locale. I criteri tecnici sono formalizzazione, non tutti citazioni dirette di Andrea.",
+      "sha256_local": "f3724fd08558b286cabb1a3635a7b5696057d380fe3040bcec6b14e090515d8a",
+      "original_working_copy": "research/acceptance.md"
+    },
+    "adaptive": {
+      "title": "Adaptive policy",
+      "origin": "documentazione di implementazione",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/ac3084e015fea78e346527952bf7ecad6b064c0a/officina-di-fisica/docs/adaptive-policy.md",
+      "note": "Descrive il proprio perimetro storico, non dimostra efficacia empirica.",
+      "sha256_local": "0650ef1e65494912f2af8c8c8ff13db71d6bda20d5b9babe1d370eff341802c8",
+      "original_working_copy": "research/adaptive-policy.md"
+    },
+    "radar": {
+      "title": "Radar di ricerca e decisioni da sperimentare",
+      "origin": "ricerca e proposte degli agenti",
+      "snapshot": "2026-12-02",
+      "repository_path": "officina-di-fisica/docs/RESEARCH-RADAR-20261202.md",
+      "sha256_local": "3f41ba24cde715161d429b170ebd2c6c7cb18e5ded9d94b5171afc651d17910e",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/RESEARCH-RADAR-20261202.md",
+      "original_working_copy": "research/radar.md"
+    },
+    "benchmark": {
+      "title": "Confronto Lessonspace, Maven, UWorld",
+      "origin": "ricerca documentale degli agenti",
+      "snapshot": "2026-12-02",
+      "note": "Fonti pubbliche lette; nessun test di interazione sulle piattaforme. Criteri proposti, non risultati commerciali o pedagogici.",
+      "sha256_local": "352385deff061988924346d9a5a2de998f399888c405310908456f9b72e75dd2",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/evidence/launch-followthrough-20261202/platform-benchmark/README.md",
+      "original_working_copy": "research/benchmark.md"
+    },
+    "decisione": {
+      "title": "Decisione e proposta per il 10 dicembre",
+      "origin": "stato e proposta commerciale documentati",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/evidence/launch-20261203/decisione-10-dicembre.md",
+      "snapshot": "2026-12-03",
+      "sha256_local": "1019ad1df13e10fa48936015f677f7e9170f9c47398fd4086887b56fb074bb83",
+      "original_working_copy": "research/decisione.md"
+    },
+    "next": {
+      "title": "Registro storico NEXT-SESSION-PROMPT",
+      "origin": "consegne degli agenti",
+      "repository_path": "docs/ops/NEXT-SESSION-PROMPT.md",
+      "note": "Molti checkpoint storici, non un unico conteggio attuale.",
+      "sha256_local": "ab438b409ca0819bbdb7c31e85f97a5bce01b1beee4f462e4090413261a3aefe",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/docs/ops/NEXT-SESSION-PROMPT.md",
+      "original_working_copy": "research/NEXT.md"
+    },
+    "issue367": {
+      "title": "Issue 367, corpo acquisito",
+      "origin": "coordinamento degli agenti",
+      "url": "https://github.com/AndreaMarro/ardesia/issues/367",
+      "note": "Il file locale è JSON. I numeri nel body richiedono data/SHA/perimetro, non vanno assunti correnti.",
+      "sha256_local": "a5f71df95df0fb4fb2d0792ee4e9cb7dbc3b3a104fa5e9c261a217a51a7fd5c9",
+      "original_working_copy": "research/ISSUE367.md"
+    },
+    "ux": {
+      "title": "Mandato operativo di revisione didattica",
+      "origin": "documentazione della decisione diretta dell’utente",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/38356502d48d439e59bbe2de6562c687adae9f00/officina-di-fisica/docs/REVISIONE-DIDATTICA-20261204.md",
+      "snapshot": "2026-12-04",
+      "acquisition": "letto il file recuperato dal sottoagente memoria_storico sullo SHA remoto indicato",
+      "sha256_local": "135d73e613c14d345da80c2402fb673b7fd0c8a3d6a0d7c68e9d225e78316380",
+      "original_working_copy": "research/memoria-storico-sources/mandato-UX.md"
+    },
+    "chat-revisione": {
+      "title": "Messaggio diretto: revisione radicale dell’esperienza didattica",
+      "origin": "istruzione diretta dell’utente nella conversazione",
+      "local_anchor": "memoria-principi.md#fonte-chat-revisione",
+      "date": "non presente nel testo del messaggio; registrata dal mandato operativo come vigente dal 4 dicembre",
+      "note": "Priorità vigente, non una descrizione di lavoro completato.",
+      "repository_path": "docs/cric-memory/sources/USER-DIRECTIVES-20261205.md#revisione-didattica"
+    },
+    "chat-quattro-domande": {
+      "title": "Messaggio diretto: quattro domande di accettazione R1.1",
+      "origin": "istruzione diretta dell’utente nella conversazione",
+      "local_anchor": "memoria-principi.md#fonte-chat-quattro-domande",
+      "date": null,
+      "note": "L’esordio sulla collaudabilità offline è una dichiarazione dell’utente; non viene promosso a nuova verifica tecnica.",
+      "repository_path": "docs/cric-memory/sources/USER-DIRECTIVES-20261205.md#quattro-domande"
+    },
+    "chat-memoria": {
+      "title": "Messaggio diretto: memoria collegata per ogni agente",
+      "origin": "istruzione diretta dell’utente nella conversazione",
+      "local_anchor": "memoria-principi.md#fonte-chat-memoria",
+      "date": "2026-12-05",
+      "repository_path": "docs/cric-memory/sources/USER-DIRECTIVES-20261205.md#memoria-e-grafo"
+    },
+    "audit-r11-precedente": {
+      "title": "Audit R1.1 del turno precedente",
+      "origin": "osservazioni riportate dall’assistente nel contesto precedente",
+      "local_anchor": "memoria-principi.md#audit-r11-del-turno-precedente",
+      "library_markdown_id": "libfile_fde3_f-f5680b9768cc8191aa82f2addac83ef6_94b79c6370c88191a05d633d277e5949",
+      "library_html_id": "libfile_fde3_f-2911a33d09d88191b74f7b66cd45d5f6_94b79c6370c88191a05d633d277e5949",
+      "note": "Rapporto precedente recuperato e riletto in questa sottotask; non sono nuovi test o nuove catture di questa attività.",
+      "sha256_local": "e851286822b368472a8edd262149e4c77669d6f1bd403490732293edf0067e08",
+      "repository_path": "docs/cric-memory/evidence/r11-audit-20261205/VALUTAZIONE_DIDATTICA_R1_1.md",
+      "original_working_copy": "recovered-audit/VALUTAZIONE_DIDATTICA_R1_1.md"
+    }
+  },
+  "principles": [
+    {
+      "id": "CRIC-PR-001",
+      "title": "Qualità didattica prima della quantità",
+      "statement": "La correttezza scientifica, i conteggi del corpus, le CI e le fasi dichiarate concluse non dimostrano l’eccellenza didattica o la qualità complessiva. Quando quantità e qualità confliggono, restringere il perimetro dichiarato e consegnare un’esperienza eccellente.",
+      "scope": "didattica",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "istruzione primaria di Andrea",
+      "sources": [
+        {
+          "source_id": "mandato",
+          "section": "§§7,23,30",
+          "local_lines": [
+            186,
+            260
+          ]
+        },
+        {
+          "source_id": "chat-revisione"
+        }
+      ],
+      "operational_acceptance": "Valutare separatamente scienza, spiegazione, UX, accessibilità, integrazione e prova d’uso.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-005",
+        "CRIC-PR-027",
+        "CRIC-PR-038"
+      ]
+    },
+    {
+      "id": "CRIC-PR-002",
+      "title": "Semplicità contestuale",
+      "statement": "Lo studente non deve imparare l’architettura interna per studiare. Ridurre contenitori, navigazioni, pulsanti e vocabolario superfluo; fare emergere lo strumento nel punto del ragionamento in cui è utile.",
+      "scope": "esperienza",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "istruzione primaria di Andrea",
+      "sources": [
+        {
+          "source_id": "mandato",
+          "section": "§§5,9",
+          "local_lines": [
+            115,
+            146
+          ]
+        },
+        {
+          "source_id": "chat-revisione"
+        }
+      ],
+      "operational_acceptance": "Un principiante individua obiettivo, azione iniziale e prossimo passo nelle schermate reali, senza spiegazione dell’architettura.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-003",
+        "CRIC-PR-004",
+        "CRIC-PR-036"
+      ]
+    },
+    {
+      "id": "CRIC-PR-003",
+      "title": "Percorso osservato da un principiante",
+      "statement": "Esaminare tutte le schermate effettive e i passaggi tra esse come un utente che non conosce CRIC; verificare orientamento, continuità, prestazioni e ripresa, distinguendo le versioni e gli ambienti.",
+      "scope": "esperienza",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "istruzione primaria di Andrea",
+      "sources": [
+        {
+          "source_id": "mandato",
+          "section": "§9",
+          "local_lines": [
+            309,
+            339
+          ]
+        },
+        {
+          "source_id": "chat-revisione"
+        },
+        {
+          "source_id": "ux",
+          "section": "Incarico corrente"
+        }
+      ],
+      "operational_acceptance": "Inventario distingue route lette nel codice, schermate realmente aperte, ruolo, viewport, versione, ostacolo osservato e lavoro ancora da verificare.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-002",
+        "CRIC-PR-027"
+      ]
+    },
+    {
+      "id": "CRIC-PR-004",
+      "title": "Profondità disponibile, mai imposta",
+      "statement": "Studio rapido e comprensione approfondita sono comportamenti alternabili nello stesso contesto. La profondità deve essere accessibile senza obbligare a attraversare ogni dettaglio e senza spezzare il percorso.",
+      "scope": "didattica",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "istruzione primaria di Andrea",
+      "sources": [
+        {
+          "source_id": "mandato",
+          "section": "§6",
+          "local_lines": [
+            148,
+            184
+          ]
+        }
+      ],
+      "operational_acceptance": "Lo studente può passare dalla risposta rapida al perché, alle derivazioni e agli esempi, poi tornare al compito conservando il contesto.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-002",
+        "CRIC-PR-005"
+      ]
+    },
+    {
+      "id": "CRIC-PR-005",
+      "title": "Spiegazioni complete e motivate",
+      "statement": "Spiegare intuizione, dati, significato delle grandezze, ipotesi e scelta del modello; mostrare ogni passaggio matematico utile, conversioni e unità; interpretare il risultato e i limiti. Evitare salti logici e prolissità automatica. Includere strategie risolutive rapide e tecniche di calcolo compatibili con le condizioni della prova, anche senza calcolatrice.",
+      "scope": "didattica",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "istruzione primaria di Andrea",
+      "sources": [
+        {
+          "source_id": "mandato",
+          "section": "§7",
+          "local_lines": [
+            186,
+            223
+          ]
+        },
+        {
+          "source_id": "chat-revisione"
+        },
+        {
+          "source_id": "chat-quattro-domande"
+        }
+      ],
+      "operational_acceptance": "Un lettore senza tutor sa ricostruire perché si sceglie l’equazione, come si passa da una riga alla successiva e che cosa significa il numero ottenuto.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-001",
+        "CRIC-PR-006",
+        "CRIC-PR-007",
+        "CRIC-PR-008"
+      ]
+    },
+    {
+      "id": "CRIC-PR-006",
+      "title": "Figure e interazioni dentro il ragionamento",
+      "statement": "Disegni progressivi, formule, grafici e simulazioni devono rappresentare lo stesso fenomeno e contribuire alla spiegazione. Una rappresentazione visiva non è decorazione; un’interazione deve chiarire una relazione e non anticipare inutilmente la soluzione.",
+      "scope": "didattica",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "istruzione primaria di Andrea",
+      "sources": [
+        {
+          "source_id": "mandato",
+          "section": "§7, integrazione tra testo e rappresentazioni",
+          "local_lines": [
+            225,
+            239
+          ]
+        },
+        {
+          "source_id": "chat-revisione"
+        },
+        {
+          "source_id": "ux",
+          "section": "Figure che insegnano; Interazione utile"
+        }
+      ],
+      "operational_acceptance": "Predizione, modifica, osservazione e spiegazione sono collegati; testo e figura descrivono lo stesso stato e le stesse ipotesi.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-005",
+        "CRIC-PR-020",
+        "CRIC-PR-057"
+      ]
+    },
+    {
+      "id": "CRIC-PR-007",
+      "title": "Feedback specifico agli errori",
+      "statement": "Interpretare gli errori tipici e le alternative plausibili; spiegare perché una risposta è sbagliata e quale passaggio correggere, invece di ripetere l’esito. Non diagnosticare con certezza una difficoltà da una sola risposta.",
+      "scope": "didattica",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "istruzione primaria di Andrea",
+      "sources": [
+        {
+          "source_id": "mandato",
+          "section": "§§7–8",
+          "local_lines": [
+            204,
+            282
+          ]
+        },
+        {
+          "source_id": "acceptance",
+          "section": "Microcorso e qualità dei contenuti",
+          "local_lines": [
+            55,
+            65
+          ]
+        },
+        {
+          "source_id": "benchmark",
+          "section": "UWorld → rubrica editoriale",
+          "local_lines": [
+            15,
+            15
+          ]
+        }
+      ],
+      "operational_acceptance": "Ogni feedback aggiunge una ragione pertinente alla risposta data; informazioni insufficienti rimangono tali.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-005",
+        "CRIC-PR-008",
+        "CRIC-PR-010"
+      ]
+    },
+    {
+      "id": "CRIC-PR-008",
+      "title": "Tentativo autonomo distinto dall’aiuto",
+      "statement": "Distinguere lettura, esplorazione, risposta aiutata, esercizio autonomo e trasferimento. Cambiare soltanto i numeri o ripetere una soluzione vista non dimostra generalizzazione.",
+      "scope": "didattica",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "politica documentata, coerente con il mandato didattico",
+      "sources": [
+        {
+          "source_id": "handoff",
+          "section": "Mandato del proprietario",
+          "local_lines": [
+            129,
+            129
+          ]
+        },
+        {
+          "source_id": "acceptance",
+          "section": "Continuità del microcorso",
+          "local_lines": [
+            55,
+            55
+          ]
+        },
+        {
+          "source_id": "ux",
+          "section": "Errori e trasferimento"
+        }
+      ],
+      "operational_acceptance": "Registrare gli aiuti realmente usati e proporre un problema nuovo; il feedback non deve attribuire un ragionamento che il sistema non ha raccolto.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-007",
+        "CRIC-PR-010",
+        "CRIC-PR-057"
+      ]
+    },
+    {
+      "id": "CRIC-PR-009",
+      "title": "Accessibilità per esigenze diverse",
+      "statement": "Progettare per ritmi e capacità attentive differenti, comprese esigenze associate a DSA e ADHD. Rendere comprensibili matematica, orientamento, lettura, focus, movimento e interazioni; non inferire diagnosi dallo storico.",
+      "scope": "accessibilita",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "istruzione primaria di Andrea",
+      "sources": [
+        {
+          "source_id": "mandato",
+          "section": "§8",
+          "local_lines": [
+            305,
+            307
+          ]
+        },
+        {
+          "source_id": "mandato",
+          "section": "§15",
+          "local_lines": [
+            898,
+            933
+          ]
+        },
+        {
+          "source_id": "acceptance",
+          "section": "Accessibilità",
+          "local_lines": [
+            87,
+            91
+          ]
+        }
+      ],
+      "operational_acceptance": "Test automatici e verifiche manuali mantengono perimetro e limiti espliciti; un viewport stretto o un esito axe non certificano WCAG o efficacia per DSA/ADHD.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-003",
+        "CRIC-PR-027"
+      ]
+    },
+    {
+      "id": "CRIC-PR-010",
+      "title": "Adattatività basata su evidenze",
+      "statement": "Il diario degli errori deve guidare il recupero con ragioni comprensibili. Distinguere, quando le evidenze bastano, lacune teoriche, interpretazione, calcolo, metodo, applicazione meccanica ed errori occasionali. Le raccomandazioni usano dati realmente registrati, prerequisiti e contenuti ammissibili; dichiarano incertezza e confini. AI più potente non equivale a migliore apprendimento.",
+      "scope": "didattica",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "istruzione primaria di Andrea",
+      "sources": [
+        {
+          "source_id": "mandato",
+          "section": "§8",
+          "local_lines": [
+            262,
+            305
+          ]
+        },
+        {
+          "source_id": "adaptive",
+          "section": "Policy, programma, limiti",
+          "local_lines": [
+            7,
+            84
+          ]
+        },
+        {
+          "source_id": "acceptance",
+          "section": "Adattività",
+          "local_lines": [
+            77,
+            83
+          ]
+        }
+      ],
+      "operational_acceptance": "Scenari sintetici riproducibili provano la logica della policy; l’efficacia sugli studenti richiede evidenza distinta e non viene dedotta dai test.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-007",
+        "CRIC-PR-008",
+        "CRIC-PR-024"
+      ]
+    },
+    {
+      "id": "CRIC-PR-011",
+      "title": "Quaderno come continuità didattica",
+      "statement": "Conservare il filo tra previsione, errore, consegna, correzione, appunto e incontro successivo. Lo studente deve ritrovare i materiali realmente salvati; precisare quali parametri del laboratorio sono persistiti.",
+      "scope": "continuita",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "istruzione primaria di Andrea",
+      "sources": [
+        {
+          "source_id": "mandato",
+          "section": "§§5,8,11",
+          "local_lines": [
+            124,
+            132
+          ]
+        },
+        {
+          "source_id": "handoff",
+          "section": "Primo incontro C2 e continuità",
+          "local_lines": [
+            28,
+            30
+          ]
+        },
+        {
+          "source_id": "ux",
+          "section": "Continuità"
+        }
+      ],
+      "operational_acceptance": "Uscita e ritorno mostrano lo stato realmente registrato. Il reset di un controllo non salvato va dichiarato e distinto dalla perdita di dati Core.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-018",
+        "CRIC-PR-022",
+        "CRIC-PR-057"
+      ]
+    },
+    {
+      "id": "CRIC-PR-012",
+      "title": "Microcorsi al centro",
+      "statement": "CRIC sostiene acquisto, fruizione e valore didattico dei microcorsi: prepara gli incontri, amplia le spiegazioni e rende possibile pratica, recupero e consolidamento dopo la lezione. Non basta affiancare una pagina commerciale o una cartella di file. Il catalogo storico C1–C6 va riconciliato per corso e risorsa, senza dedurre che sei contenitori equivalgano a sei offerte pronte.",
+      "scope": "microcorsi",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "istruzione primaria di Andrea",
+      "sources": [
+        {
+          "source_id": "mandato",
+          "section": "§3",
+          "local_lines": [
+            54,
+            88
+          ]
+        },
+        {
+          "source_id": "mandato",
+          "section": "§11",
+          "local_lines": [
+            404,
+            430
+          ]
+        },
+        {
+          "source_id": "handoff",
+          "section": "Mandato del proprietario",
+          "local_lines": [
+            127,
+            127
+          ]
+        }
+      ],
+      "operational_acceptance": "Ogni percorso collega competenze, spiegazione, esempio, strumento, pratica e recupero; centralità strategica non autorizza incassi durante la sospensione.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-013",
+        "CRIC-PR-014",
+        "CRIC-PR-015",
+        "CRIC-PR-018"
+      ]
+    },
+    {
+      "id": "CRIC-PR-013",
+      "title": "Valore gratuito sostanziale",
+      "statement": "Consentire di provare gratuitamente una parte significativa del metodo. Non impoverire artificialmente il gratuito per spingere all’acquisto; rendere evidente il valore aggiuntivo di gruppo, incontri e docente.",
+      "scope": "microcorsi",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "istruzione primaria di Andrea",
+      "sources": [
+        {
+          "source_id": "mandato",
+          "section": "§3",
+          "local_lines": [
+            64,
+            88
+          ]
+        }
+      ],
+      "operational_acceptance": "Anteprima e materiale gratuito mantengono una propria utilità didattica; ciò che è riservato è chiaro e coerente con i diritti reali.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-012",
+        "CRIC-PR-014",
+        "CRIC-PR-022"
+      ]
+    },
+    {
+      "id": "CRIC-PR-014",
+      "title": "Promessa verificabile",
+      "statement": "Promettere solo ciò che è disponibile, comprensibile e mantenibile. Non garantire esiti d’esame, adattatività non dimostrata, capacità incomplete o risultati commerciali dedotti dalla popolarità.",
+      "scope": "microcorsi",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "istruzione primaria di Andrea",
+      "sources": [
+        {
+          "source_id": "mandato",
+          "section": "§4",
+          "local_lines": [
+            90,
+            113
+          ]
+        },
+        {
+          "source_id": "mandato",
+          "section": "§13",
+          "local_lines": [
+            761,
+            773
+          ]
+        },
+        {
+          "source_id": "benchmark",
+          "section": "Maven",
+          "local_lines": [
+            14,
+            14
+          ]
+        }
+      ],
+      "operational_acceptance": "Programma, campione, inclusioni, accesso, prezzo e servizi coincidono con l’offerta approvata; data e fonte di ogni affermazione sono esplicite.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-012",
+        "CRIC-PR-015",
+        "CRIC-PR-048"
+      ]
+    },
+    {
+      "id": "CRIC-PR-015",
+      "title": "Incassi sospesi e decisione commerciale esplicita",
+      "statement": "La modalità verifica e le prove di ordini/accessi non autorizzano incassi. La proposta di sei posti a 39 euro per quattro incontri era in attesa di Andrea; non viene promossa a offerta approvata.",
+      "scope": "governance",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "decisione operativa documentata, non dedotta dalla CI",
+      "sources": [
+        {
+          "source_id": "decisione",
+          "section": "Decisione e proposta",
+          "local_lines": [
+            3,
+            18
+          ]
+        },
+        {
+          "source_id": "ux",
+          "section": "Patrimonio da preservare; Priorità e lavoro sospeso"
+        }
+      ],
+      "operational_acceptance": "L’eventuale riapertura richiede una decisione tracciata e condizioni confermate; nuova memoria e nuova preview non attivano pagamenti.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-014",
+        "CRIC-PR-038",
+        "CRIC-PR-039"
+      ]
+    },
+    {
+      "id": "CRIC-PR-016",
+      "title": "Libertà del tutor",
+      "statement": "Il docente attinge alle risorse secondo il proprio metodo e può cambiare argomento, usare materiali esterni o improvvisare. CRIC non deve costringerlo a condurre o amministrare l’intera lezione dentro l’applicazione.",
+      "scope": "tutor",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "istruzione primaria di Andrea",
+      "sources": [
+        {
+          "source_id": "mandato",
+          "section": "§12",
+          "local_lines": [
+            432,
+            446
+          ]
+        },
+        {
+          "source_id": "handoff",
+          "section": "Mandato del proprietario",
+          "local_lines": [
+            127,
+            127
+          ]
+        }
+      ],
+      "operational_acceptance": "Aprire risorse e variarne le condizioni non richiede iscrizione di una classe, quiz preliminare o sequenza obbligatoria.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-002",
+        "CRIC-PR-017",
+        "CRIC-PR-018"
+      ]
+    },
+    {
+      "id": "CRIC-PR-017",
+      "title": "Fluidità del lavoro docente",
+      "statement": "Cercare, richiamare, annotare, variare, salvare e condividere senza interruzioni sproporzionate. Verificare anche cambi d’argomento imprevisti e indisponibilità AI, non solo dimostrazioni preparate.",
+      "scope": "tutor",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "istruzione primaria di Andrea",
+      "sources": [
+        {
+          "source_id": "mandato",
+          "section": "§§12.1,12.8",
+          "local_lines": [
+            448,
+            474
+          ]
+        },
+        {
+          "source_id": "mandato",
+          "section": "§12.8",
+          "local_lines": [
+            677,
+            699
+          ]
+        }
+      ],
+      "operational_acceptance": "Scenari completi misurano operazioni, latenza e continuità; il docente prosegue la spiegazione quando un servizio esterno manca.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-016",
+        "CRIC-PR-018",
+        "CRIC-PR-024"
+      ]
+    },
+    {
+      "id": "CRIC-PR-018",
+      "title": "Stesse risorse, più contesti",
+      "statement": "Gli stessi contenuti, casi, strumenti e versioni devono poter essere usati durante la lezione e ritrovati dallo studente, aggiornati e ricombinati senza duplicare il patrimonio. Recuperare lavagna, taccuino, scene e meccanismi di salvataggio/riapertura/replay esistenti, qualificando il perimetro di ciascuno.",
+      "scope": "riuso",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "istruzione primaria di Andrea",
+      "sources": [
+        {
+          "source_id": "mandato",
+          "section": "§11",
+          "local_lines": [
+            424,
+            430
+          ]
+        },
+        {
+          "source_id": "mandato",
+          "section": "§§12.1,12.5",
+          "local_lines": [
+            448,
+            474
+          ]
+        },
+        {
+          "source_id": "handoff",
+          "section": "Core e consumer",
+          "local_lines": [
+            58,
+            61
+          ]
+        },
+        {
+          "source_id": "next",
+          "section": "Patrimonio lavagna e replay",
+          "local_lines": [
+            988,
+            1011
+          ]
+        }
+      ],
+      "operational_acceptance": "Il collegamento conserva identità e condizioni supportate, verifica i diritti del destinatario e protegge le note private; la fonte rimane riconoscibile.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-011",
+        "CRIC-PR-016",
+        "CRIC-PR-019",
+        "CRIC-PR-021"
+      ]
+    },
+    {
+      "id": "CRIC-PR-019",
+      "title": "Riutilizzabilità degli artefatti",
+      "statement": "Un artefatto didattico non deve restare confinato nella chat che lo ha generato. Conservare scopo, provenienza, parametri, modello, versione e verifiche sufficienti a recuperarlo e riutilizzarlo nei contesti autorizzati.",
+      "scope": "riuso",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "istruzione primaria di Andrea",
+      "sources": [
+        {
+          "source_id": "mandato",
+          "section": "§12.4",
+          "local_lines": [
+            535,
+            576
+          ]
+        },
+        {
+          "source_id": "mandato",
+          "section": "§12.5",
+          "local_lines": [
+            578,
+            617
+          ]
+        }
+      ],
+      "operational_acceptance": "Il salvataggio collega l’artefatto alla fonte e alla sua validità; l’eventuale nuovo formato universale resta una possibilità da valutare, non una decisione acquisita.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-018",
+        "CRIC-PR-020",
+        "CRIC-PR-051"
+      ]
+    },
+    {
+      "id": "CRIC-PR-020",
+      "title": "2D e 3D coerenti e riusabili",
+      "statement": "Usare grafica e strumenti tridimensionali quando migliorano la spiegazione e il lavoro docente. Scene, testo, grafici e letture numeriche devono rappresentare un solo stato scientifico; cambio vista e fallback non cambiano il problema.",
+      "scope": "scientifica",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "mandato di rappresentazioni verificabili con formalizzazione tecnica esistente",
+      "sources": [
+        {
+          "source_id": "mandato",
+          "section": "§7",
+          "local_lines": [
+            225,
+            239
+          ]
+        },
+        {
+          "source_id": "mandato",
+          "section": "§12.1",
+          "local_lines": [
+            450,
+            469
+          ]
+        },
+        {
+          "source_id": "acceptance",
+          "section": "Modelli e consumer scientifici",
+          "local_lines": [
+            69,
+            73
+          ]
+        }
+      ],
+      "operational_acceptance": "Verificare unità, domini, proporzioni, frecce, casi limite e fallback contro riferimenti indipendenti; spettacolarità visiva non sostituisce correttezza.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-006",
+        "CRIC-PR-019",
+        "CRIC-PR-027"
+      ]
+    },
+    {
+      "id": "CRIC-PR-021",
+      "title": "Un’unica autorità Core",
+      "statement": "Preservare il Core per identità, diritti, contenuti/versioni, pubblicazione, ricevute e stato di studio. Nuove viste e strumenti consumano i contratti esistenti senza duplicare backend, ledger o autorità.",
+      "scope": "architettura",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "istruzione diretta più politica architetturale documentata",
+      "sources": [
+        {
+          "source_id": "chat-revisione"
+        },
+        {
+          "source_id": "ux",
+          "section": "Patrimonio da preservare"
+        },
+        {
+          "source_id": "handoff",
+          "section": "Mandato del proprietario",
+          "local_lines": [
+            131,
+            131
+          ]
+        },
+        {
+          "source_id": "adaptive",
+          "section": "Compatibilità",
+          "local_lines": [
+            63,
+            67
+          ]
+        }
+      ],
+      "operational_acceptance": "La semplificazione cambia la fruizione e preserva le invarianti; dati locali o sintetici non ricevono garanzie di sincronizzazione Core.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-022",
+        "CRIC-PR-023",
+        "CRIC-PR-026"
+      ]
+    },
+    {
+      "id": "CRIC-PR-022",
+      "title": "Diritti, ricevute e storia protetti",
+      "statement": "Preservare accessi, isolamento tra utenti, revoca, edizioni, ordini, ricevute e tentativi storici. Ogni consumer ricontrolla l’autorizzazione; una nuova importazione o interfaccia non riscrive prove e diritti passati.",
+      "scope": "architettura",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "istruzione primaria di Andrea",
+      "sources": [
+        {
+          "source_id": "chat-revisione"
+        },
+        {
+          "source_id": "acceptance",
+          "section": "Compatibilità",
+          "local_lines": [
+            111,
+            115
+          ]
+        },
+        {
+          "source_id": "adaptive",
+          "section": "Edizioni e ricevute",
+          "local_lines": [
+            26,
+            26
+          ]
+        },
+        {
+          "source_id": "adaptive",
+          "section": "Compatibilità",
+          "local_lines": [
+            55,
+            63
+          ]
+        }
+      ],
+      "operational_acceptance": "Verificare casi autorizzati e negati, retry/idempotenza e coesistenza; nota privata e dati personali non entrano nei link pubblici.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-011",
+        "CRIC-PR-015",
+        "CRIC-PR-018",
+        "CRIC-PR-021"
+      ]
+    },
+    {
+      "id": "CRIC-PR-023",
+      "title": "Interoperabilità reale e aperta",
+      "statement": "MCP Core è strategico ma non è l’unica interfaccia né una dipendenza del funzionamento autonomo. API, SDK, link e standard appropriati condividono identificativi, schemi versionati e autorizzazioni.",
+      "scope": "architettura",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "istruzione primaria di Andrea",
+      "sources": [
+        {
+          "source_id": "mandato",
+          "section": "§19",
+          "local_lines": [
+            1243,
+            1287
+          ]
+        },
+        {
+          "source_id": "acceptance",
+          "section": "Interoperabilità",
+          "local_lines": [
+            103,
+            107
+          ]
+        }
+      ],
+      "operational_acceptance": "Dichiarare la compatibilità solo per consumer e operazioni realmente provati; uno schema valido o uno stub non certifica un’integrazione LMS/host.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-021",
+        "CRIC-PR-022",
+        "CRIC-PR-024",
+        "CRIC-PR-025"
+      ]
+    },
+    {
+      "id": "CRIC-PR-024",
+      "title": "Essenziale senza LLM",
+      "statement": "Studio, materiali e funzionalità essenziali continuano nei limiti previsti quando il provider AI non è disponibile. Usare l’AI senza farne l’unica via per consultare, esercitarsi o proseguire una lezione.",
+      "scope": "architettura",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "istruzione primaria di Andrea",
+      "sources": [
+        {
+          "source_id": "mandato",
+          "section": "§18",
+          "local_lines": [
+            1233,
+            1239
+          ]
+        },
+        {
+          "source_id": "handoff",
+          "section": "Mandato del proprietario",
+          "local_lines": [
+            131,
+            131
+          ]
+        },
+        {
+          "source_id": "ux",
+          "section": "Patrimonio da preservare"
+        }
+      ],
+      "operational_acceptance": "Provare il percorso essenziale con AI indisponibile e dichiarare limiti; offline del pacchetto e indisponibilità LLM sono perimetri distinti.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-010",
+        "CRIC-PR-017",
+        "CRIC-PR-023",
+        "CRIC-PR-025"
+      ]
+    },
+    {
+      "id": "CRIC-PR-025",
+      "title": "Indipendenza dai provider",
+      "statement": "Isolare generazione, verifica scientifica, orchestrazione e pubblicazione; preservare contenuti e logica del prodotto quando cambia modello. Confrontare qualità, costi, latenza, disponibilità e sostituibilità su compiti reali.",
+      "scope": "architettura",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "istruzione primaria di Andrea",
+      "sources": [
+        {
+          "source_id": "mandato",
+          "section": "§§16.5,18",
+          "local_lines": [
+            1064,
+            1093
+          ]
+        },
+        {
+          "source_id": "mandato",
+          "section": "§18",
+          "local_lines": [
+            1196,
+            1241
+          ]
+        }
+      ],
+      "operational_acceptance": "Contratti tipizzati e versionati permettono sostituzioni e fallback senza migrazioni arbitrarie o perdita delle prove.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-021",
+        "CRIC-PR-023",
+        "CRIC-PR-024",
+        "CRIC-PR-032"
+      ]
+    },
+    {
+      "id": "CRIC-PR-026",
+      "title": "Generato, verificato e pubblicato sono stati diversi",
+      "statement": "Un contenuto scritto o importato DRAFT non è pubblicato; una verifica scientifica o una CI non costituiscono approvazione editoriale o accettazione del prodotto. Separare persone, ruoli, versioni e decisioni.",
+      "scope": "editoriale",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "istruzione primaria di Andrea",
+      "sources": [
+        {
+          "source_id": "mandato",
+          "section": "§23",
+          "local_lines": [
+            1437,
+            1468
+          ]
+        },
+        {
+          "source_id": "acceptance",
+          "section": "Qualità dei contenuti",
+          "local_lines": [
+            65,
+            65
+          ]
+        },
+        {
+          "source_id": "next",
+          "section": "Checkpoint storici"
+        },
+        {
+          "source_id": "ux",
+          "section": "Decisione del titolare"
+        }
+      ],
+      "operational_acceptance": "Ogni stato rinvia al registro pertinente, alla SHA e al gate effettivo; nessuna firma umana o approvazione viene simulata.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-001",
+        "CRIC-PR-027",
+        "CRIC-PR-038"
+      ]
+    },
+    {
+      "id": "CRIC-PR-027",
+      "title": "Prove attribuite al loro perimetro",
+      "statement": "Conservare SHA/tree, runtime, dati, ambiente, comandi, esiti, fallimenti e limiti. Non sommare prove separate come un’unica suite né trasferire un PASS storico a un nuovo candidato.",
+      "scope": "verifica",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "mandato di evidenze con disciplina tecnica già documentata",
+      "sources": [
+        {
+          "source_id": "mandato",
+          "section": "§§23,26,28"
+        },
+        {
+          "source_id": "acceptance",
+          "section": "Consegna",
+          "local_lines": [
+            115,
+            115
+          ]
+        },
+        {
+          "source_id": "next",
+          "section": "Checkpoint e ritiri di accettazione"
+        }
+      ],
+      "operational_acceptance": "Ogni affermazione verificabile rimanda alla prova concreta; emulazione, screenshot, browser reale, hardware e utenti umani rimangono distinti.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-001",
+        "CRIC-PR-003",
+        "CRIC-PR-009",
+        "CRIC-PR-026",
+        "CRIC-PR-046"
+      ]
+    },
+    {
+      "id": "CRIC-PR-028",
+      "title": "Recuperare patrimonio e idee precedenti",
+      "statement": "Esaminare codice, prototipi, decisioni e idee di Ardesia, Ardesia Next, JEV, Timestral e altri progetti accessibili. Recuperare il valore concettuale anche quando l’implementazione è incompleta; non importare sistemi interi per inerzia.",
+      "scope": "patrimonio",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "istruzione primaria di Andrea",
+      "sources": [
+        {
+          "source_id": "mandato",
+          "section": "§17",
+          "local_lines": [
+            1095,
+            1194
+          ]
+        },
+        {
+          "source_id": "handoff",
+          "section": "Matrice dei risultati",
+          "local_lines": [
+            46,
+            49
+          ]
+        }
+      ],
+      "operational_acceptance": "Ogni elemento ha una fonte effettiva, maturità, licenza, alternative e decisione di riuso/rinvio; fonti non identificate restano non identificate.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-019",
+        "CRIC-PR-033",
+        "CRIC-PR-040",
+        "CRIC-PR-041"
+      ]
+    },
+    {
+      "id": "CRIC-PR-029",
+      "title": "Estendibilità senza espansione prematura",
+      "statement": "Separare capacità generali e specifiche della Fisica, così che future discipline non richiedano clonare l’applicazione. L’estendibilità non autorizza ad ampliare ora il catalogo o sottrarre risorse alla revisione didattica.",
+      "scope": "architettura",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "istruzione primaria di Andrea",
+      "sources": [
+        {
+          "source_id": "mandato",
+          "section": "§20",
+          "local_lines": [
+            1289,
+            1327
+          ]
+        },
+        {
+          "source_id": "ux",
+          "section": "Priorità e lavoro sospeso"
+        }
+      ],
+      "operational_acceptance": "Nuove materie e adapter restano in pausa; si preservano contratti generali già esistenti e si lavora sul percorso esemplare.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-023",
+        "CRIC-PR-039",
+        "CRIC-PR-050"
+      ]
+    },
+    {
+      "id": "CRIC-PR-030",
+      "title": "Privacy e confini degli strumenti",
+      "statement": "Separare vista del tutor e materiali dello studente quando utile; proteggere note, fonti riservate, dati personali e autorizzazioni. Eventuale acquisizione audio/video o codice generato richiede confini e modalità esplicite.",
+      "scope": "privacy",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "istruzione primaria di Andrea",
+      "sources": [
+        {
+          "source_id": "mandato",
+          "section": "§§12.2,12.5,12.6",
+          "local_lines": [
+            499,
+            501
+          ]
+        },
+        {
+          "source_id": "mandato",
+          "section": "§12.5",
+          "local_lines": [
+            613,
+            617
+          ]
+        },
+        {
+          "source_id": "mandato",
+          "section": "§12.6",
+          "local_lines": [
+            645,
+            645
+          ]
+        },
+        {
+          "source_id": "acceptance",
+          "section": "Fonti private",
+          "local_lines": [
+            61,
+            65
+          ]
+        }
+      ],
+      "operational_acceptance": "Nessun dato privato nel repository pubblico, link o demo; sorgenti private non accessibili non vengono ricostruite o date per studiate.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-018",
+        "CRIC-PR-022",
+        "CRIC-PR-051",
+        "CRIC-PR-053"
+      ]
+    },
+    {
+      "id": "CRIC-PR-031",
+      "title": "Identità chiara e riconoscibile",
+      "statement": "Creare continuità visiva tra piattaforma, docente e materiale didattico, senza dashboard generiche o vocabolario proprietario necessario allo studio. La metafora dell’officina e gli acronimi sono direzioni da confrontare, non significati da inventare come definitivi.",
+      "scope": "identita",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "istruzione primaria di Andrea",
+      "sources": [
+        {
+          "source_id": "mandato",
+          "section": "§10",
+          "local_lines": [
+            341,
+            402
+          ]
+        }
+      ],
+      "operational_acceptance": "Le alternative sono applicate a schermate e materiali reali; i nomi rendono comprensibile la funzione e non introducono ostacoli.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-002",
+        "CRIC-PR-036"
+      ]
+    },
+    {
+      "id": "CRIC-PR-032",
+      "title": "Ricerca che può cambiare le scelte",
+      "statement": "Usare letteratura, fonti ufficiali e ricerche indipendenti per problemi concreti, documentando date, metodologia, popolazione, risultati, limiti e trasferibilità. Separare evidenze, testimonianze, interpretazioni e proposte.",
+      "scope": "ricerca",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "istruzione primaria di Andrea",
+      "sources": [
+        {
+          "source_id": "mandato",
+          "section": "§§13–16",
+          "local_lines": [
+            765,
+            773
+          ]
+        },
+        {
+          "source_id": "mandato",
+          "section": "§15",
+          "local_lines": [
+            898,
+            933
+          ]
+        },
+        {
+          "source_id": "radar"
+        },
+        {
+          "source_id": "benchmark",
+          "section": "Limiti della ricognizione",
+          "local_lines": [
+            3,
+            3
+          ]
+        }
+      ],
+      "operational_acceptance": "Ogni risultato rilevante collega una decisione o un esperimento CRIC; nessuna letteratura viene usata per giustificare retroattivamente una scelta obbligata.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-001",
+        "CRIC-PR-010",
+        "CRIC-PR-025",
+        "CRIC-PR-033"
+      ]
+    },
+    {
+      "id": "CRIC-PR-033",
+      "title": "Registro delle opportunità senza moltiplicare il prodotto",
+      "statement": "Conservare idee, ricerche e tecnologie rinviate con problema, fonte, maturità, dipendenze, rischio, esperimento e condizione di ripresa. Esplorare ampiamente e implementare selettivamente.",
+      "scope": "ricerca",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "istruzione primaria di Andrea",
+      "sources": [
+        {
+          "source_id": "mandato",
+          "section": "§27",
+          "local_lines": [
+            1665,
+            1707
+          ]
+        },
+        {
+          "source_id": "mandato",
+          "section": "§1",
+          "local_lines": [
+            29,
+            29
+          ]
+        },
+        {
+          "source_id": "radar",
+          "section": "Registro delle opportunità"
+        }
+      ],
+      "operational_acceptance": "Un’idea può restare ricercata o differita senza trasformarsi automaticamente in una funzione o P0.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-028",
+        "CRIC-PR-029",
+        "CRIC-PR-039",
+        "CRIC-PR-051",
+        "CRIC-PR-052",
+        "CRIC-PR-053",
+        "CRIC-PR-054"
+      ]
+    },
+    {
+      "id": "CRIC-PR-034",
+      "title": "Strumenti scelti per il problema",
+      "statement": "Usare davvero Product Design, SciSpace e gli strumenti pertinenti quando migliorano la decisione o il risultato. Una disponibilità di plugin non giustifica una nuova applicazione, integrazione o infrastruttura.",
+      "scope": "metodo",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "istruzione primaria di Andrea",
+      "sources": [
+        {
+          "source_id": "mandato",
+          "section": "§22",
+          "local_lines": [
+            1360,
+            1421
+          ]
+        },
+        {
+          "source_id": "chat-revisione"
+        }
+      ],
+      "operational_acceptance": "Il contributo dello strumento è collegato a un risultato utilizzabile e ai suoi limiti, non alla sola menzione del nome.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-025",
+        "CRIC-PR-032",
+        "CRIC-PR-036",
+        "CRIC-PR-054"
+      ]
+    },
+    {
+      "id": "CRIC-PR-035",
+      "title": "Sostenibilità operativa e manutenzione",
+      "statement": "Far crescere il valore accumulato, riducendo duplicazioni, procedure manuali e dipendenza dalla presenza del titolare. Preferire responsabilità definite, schemi versionati, riuso e processi editoriali riproducibili.",
+      "scope": "architettura",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "istruzione primaria di Andrea",
+      "sources": [
+        {
+          "source_id": "mandato",
+          "section": "§21",
+          "local_lines": [
+            1329,
+            1358
+          ]
+        }
+      ],
+      "operational_acceptance": "Un nuovo agente comprende cosa modificare, perché e con quali invarianti; ogni complessità introdotta ha un beneficio proporzionato.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-021",
+        "CRIC-PR-028",
+        "CRIC-PR-040",
+        "CRIC-PR-042"
+      ]
+    },
+    {
+      "id": "CRIC-PR-036",
+      "title": "Alternative funzionanti confrontabili",
+      "statement": "Confrontare strutture anche profondamente diverse dall’interfaccia attuale usando Product Design e lo stesso compito didattico. Servono soluzioni utilizzabili e confronto con la base, non solo mockup o documenti.",
+      "scope": "revisione",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "istruzione primaria di Andrea",
+      "sources": [
+        {
+          "source_id": "mandato",
+          "section": "§5",
+          "local_lines": [
+            137,
+            145
+          ]
+        },
+        {
+          "source_id": "chat-revisione"
+        },
+        {
+          "source_id": "ux",
+          "section": "Incarico corrente"
+        }
+      ],
+      "operational_acceptance": "Le alternative permettono il percorso completo con contenuto e compito confrontabili; tempi o benefici non osservati non vengono inventati.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-002",
+        "CRIC-PR-031",
+        "CRIC-PR-034",
+        "CRIC-PR-037"
+      ]
+    },
+    {
+      "id": "CRIC-PR-037",
+      "title": "Un percorso esemplare prima della diffusione",
+      "statement": "Completare un percorso dall’intuizione alla soluzione, a un problema nuovo, al salvataggio e alla ripresa; consegnarlo in preview con versione, confronto e limiti prima di generalizzarlo. Il galleggiamento è il caso operativo scelto nella revisione documentata.",
+      "scope": "revisione",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "istruzione primaria di Andrea",
+      "sources": [
+        {
+          "source_id": "chat-revisione"
+        },
+        {
+          "source_id": "ux",
+          "section": "Incarico corrente; Criteri di accettazione"
+        }
+      ],
+      "operational_acceptance": "Il riferimento deve rispondere alle quattro domande di Andrea e funzionare realmente; generalizzare soltanto dopo accettazione della versione identificata.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-005",
+        "CRIC-PR-006",
+        "CRIC-PR-011",
+        "CRIC-PR-036",
+        "CRIC-PR-038",
+        "CRIC-PR-057"
+      ]
+    },
+    {
+      "id": "CRIC-PR-038",
+      "title": "Accettazione diretta del titolare",
+      "statement": "La revisione dell’esperienza rimane aperta fino alla valutazione diretta di Andrea sulla versione utilizzabile. Un’approvazione tecnica precedente conserva il proprio significato, ma non approva automaticamente la nuova UX.",
+      "scope": "governance",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "istruzione primaria di Andrea",
+      "sources": [
+        {
+          "source_id": "chat-revisione"
+        },
+        {
+          "source_id": "ux",
+          "section": "Incarico corrente; Accettazione editoriale e d’uso"
+        }
+      ],
+      "operational_acceptance": "Registrare osservazioni e decisione con versione. Una raccomandazione dell’assistente e una prova manuale del titolare non equivalgono, rispettivamente, a decisione del titolare o studio empirico su studenti.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-001",
+        "CRIC-PR-026",
+        "CRIC-PR-037",
+        "CRIC-PR-039",
+        "CRIC-PR-057"
+      ]
+    },
+    {
+      "id": "CRIC-PR-039",
+      "title": "Priorità corrente: revisione, espansione in pausa",
+      "statement": "Il giudizio negativo di Andrea su ordine, fruibilità e spiegazioni sospende l’espansione funzionale. P0 è audit, percorso esemplare, alternative, controllo scientifico, preview e revisione con Andrea; F6 commerciale, nuove materie, host e ampliamenti sono in pausa.",
+      "scope": "priorita",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "istruzione primaria di Andrea",
+      "sources": [
+        {
+          "source_id": "chat-revisione"
+        },
+        {
+          "source_id": "ux",
+          "section": "Priorità e lavoro sospeso"
+        }
+      ],
+      "operational_acceptance": "Ogni attività corrente contribuisce alla revisione o alla sua memoria; ricerche e idee non diventano automaticamente nuove funzioni.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-015",
+        "CRIC-PR-029",
+        "CRIC-PR-033",
+        "CRIC-PR-037",
+        "CRIC-PR-038",
+        "CRIC-PR-050"
+      ]
+    },
+    {
+      "id": "CRIC-PR-040",
+      "title": "Preservare il lavoro e chiarire ciò che cambia",
+      "statement": "Mantenere Core, contenuti, diritti, ricevute, interoperabilità, capacità verificate e storia. Semplificare l’accesso non significa cancellare strumenti o invalidare prove precedenti fuori dal perimetro cambiato.",
+      "scope": "patrimonio",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "istruzione primaria di Andrea",
+      "sources": [
+        {
+          "source_id": "chat-revisione"
+        },
+        {
+          "source_id": "ux",
+          "section": "Decisione del titolare; Patrimonio da preservare"
+        }
+      ],
+      "operational_acceptance": "Le vecchie prove restano storiche e leggibili; una nuova decisione di priorità indica cosa supera e cosa preserva.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-021",
+        "CRIC-PR-022",
+        "CRIC-PR-026",
+        "CRIC-PR-028",
+        "CRIC-PR-046"
+      ]
+    },
+    {
+      "id": "CRIC-PR-041",
+      "title": "GitHub come memoria comune",
+      "statement": "La conoscenza del progetto deve stare nei repository e nelle fonti collegate, recuperabile da qualunque agente autorizzato; analizzare e aggiornare i documenti autorevoli esistenti prima di creare nuovi riepiloghi equivalenti.",
+      "scope": "memoria",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "istruzione primaria di Andrea",
+      "sources": [
+        {
+          "source_id": "mandato",
+          "section": "§24",
+          "local_lines": [
+            1470,
+            1503
+          ]
+        },
+        {
+          "source_id": "chat-memoria"
+        }
+      ],
+      "operational_acceptance": "Un ingresso principale collega visione, stato, decisioni, implementazioni, prove, problemi e prossimo lavoro senza dipendere dalla chat d’origine.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-042",
+        "CRIC-PR-043",
+        "CRIC-PR-044",
+        "CRIC-PR-047"
+      ]
+    },
+    {
+      "id": "CRIC-PR-042",
+      "title": "Contesto vicino al codice",
+      "statement": "README locali, commenti, docstring e rimandi spiegano il perché, le invarianti e le fonti nei punti in cui servono. Evitare commenti ridondanti o speculazioni destinate a diventare obsolete.",
+      "scope": "memoria",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "istruzione primaria di Andrea",
+      "sources": [
+        {
+          "source_id": "mandato",
+          "section": "§25",
+          "local_lines": [
+            1505,
+            1531
+          ]
+        },
+        {
+          "source_id": "chat-memoria"
+        }
+      ],
+      "operational_acceptance": "Da un modulo significativo si raggiungono decisione e prove; dalla decisione si raggiunge il modulo.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-021",
+        "CRIC-PR-035",
+        "CRIC-PR-041",
+        "CRIC-PR-043"
+      ]
+    },
+    {
+      "id": "CRIC-PR-043",
+      "title": "Grafo di conoscenza con provenienza",
+      "statement": "Fornire una rete consultabile di idee, principi, decisioni, attività, file, implementazioni e prove, con identificativi stabili e rimandi espliciti. La relazione deve spiegare quale elemento attua, supporta, dipende da o supera un altro.",
+      "scope": "memoria",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "istruzione primaria di Andrea",
+      "sources": [
+        {
+          "source_id": "mandato",
+          "section": "§26",
+          "local_lines": [
+            1533,
+            1651
+          ]
+        },
+        {
+          "source_id": "chat-memoria"
+        }
+      ],
+      "operational_acceptance": "Per ogni elemento rilevante: fonte, stato, versione/data, limiti, dipendenze e collegamenti. Il grafo è disponibile insieme alla descrizione testuale, non al suo posto.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-041",
+        "CRIC-PR-042",
+        "CRIC-PR-044",
+        "CRIC-PR-045",
+        "CRIC-PR-046",
+        "CRIC-PR-054"
+      ]
+    },
+    {
+      "id": "CRIC-PR-044",
+      "title": "Aggiornamento incrementale per ogni agente",
+      "statement": "Ogni agente o nuova chat deve lasciare conoscenza collegata e utile al lavoro successivo: esiti, decisioni, parti incompiute, fonti, relazioni e prossimo passo. L’aggiornamento fa parte della consegna.",
+      "scope": "memoria",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "istruzione primaria di Andrea",
+      "sources": [
+        {
+          "source_id": "chat-memoria"
+        },
+        {
+          "source_id": "mandato",
+          "section": "§§26–28",
+          "local_lines": [
+            1653,
+            1770
+          ]
+        }
+      ],
+      "operational_acceptance": "Prima leggere l’ingresso e lo stato; durante e alla fine aggiornare i nodi pertinenti, collegare le prove e documentare il prossimo passo anche in caso di interruzione.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-041",
+        "CRIC-PR-043",
+        "CRIC-PR-045",
+        "CRIC-PR-047"
+      ]
+    },
+    {
+      "id": "CRIC-PR-045",
+      "title": "Delta significativo, senza nodi artificiali",
+      "statement": "Traduzione tecnica proposta della richiesta di efficienza: aggiornare o collegare conoscenza esistente quando sufficiente, creare nodi soltanto per fatti, idee o prove nuovi e utili; non inventare collegamenti per raggiungere una quota.",
+      "scope": "memoria",
+      "stato": "proposta",
+      "validita": "vigente",
+      "origin_class": "interpretazione tecnica dell’agente, coerente con il mandato contro duplicazioni",
+      "sources": [
+        {
+          "source_id": "chat-memoria"
+        },
+        {
+          "source_id": "mandato",
+          "section": "§§24–26",
+          "local_lines": [
+            1499,
+            1539
+          ]
+        }
+      ],
+      "operational_acceptance": "Se non emerge nuova conoscenza, registrare il controllo e il suo esito senza duplicare entità o attribuire certezza inesistente.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-043",
+        "CRIC-PR-044",
+        "CRIC-PR-046"
+      ]
+    },
+    {
+      "id": "CRIC-PR-046",
+      "title": "Separare stato corrente e storia",
+      "statement": "Conservare le fotografie precedenti senza farle passare per stato attuale. Distinguere affermazione dell’utente, proposta di un agente, implementazione, verifica e accettazione; rendere visibili conflitti, rettifiche e decisioni superate.",
+      "scope": "memoria",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "istruzione primaria di Andrea",
+      "sources": [
+        {
+          "source_id": "mandato",
+          "section": "§24",
+          "local_lines": [
+            1485,
+            1497
+          ]
+        },
+        {
+          "source_id": "mandato",
+          "section": "§26",
+          "local_lines": [
+            1636,
+            1651
+          ]
+        },
+        {
+          "source_id": "chat-memoria"
+        }
+      ],
+      "operational_acceptance": "Ogni conteggio o esito ha oggetto, data e versione; il nuovo stato non cancella la provenienza del vecchio.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-026",
+        "CRIC-PR-027",
+        "CRIC-PR-040",
+        "CRIC-PR-043"
+      ]
+    },
+    {
+      "id": "CRIC-PR-047",
+      "title": "Passaggio di consegne portabile e lavoro coordinato",
+      "statement": "Un breve ingresso riutilizzabile deve bastare a orientare Astra, Sol, Claude, Codex, Gemini o altri agenti. Prima di scrivere verificare branch, ownership, dipendenze e attività concorrenti; documentare continuamente per resistere a interruzioni e cambi di provider.",
+      "scope": "memoria",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "istruzione primaria di Andrea",
+      "sources": [
+        {
+          "source_id": "mandato",
+          "section": "§26",
+          "local_lines": [
+            1653,
+            1663
+          ]
+        },
+        {
+          "source_id": "mandato",
+          "section": "§28",
+          "local_lines": [
+            1709,
+            1770
+          ]
+        },
+        {
+          "source_id": "start"
+        },
+        {
+          "source_id": "handoff",
+          "section": "Ripresa e coordinamento",
+          "local_lines": [
+            7,
+            9
+          ]
+        }
+      ],
+      "operational_acceptance": "Nuovo agente trova autonomamente fonti autorevoli, responsabilità, stato, invarianti e test; nessun writer simultaneo incompatibile sugli stessi componenti.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-025",
+        "CRIC-PR-027",
+        "CRIC-PR-041",
+        "CRIC-PR-044"
+      ]
+    },
+    {
+      "id": "CRIC-PR-048",
+      "title": "Sostenibilità commerciale misurata",
+      "statement": "Valutare desiderabilità e sostenibilità dei microcorsi attraverso qualità, chiarezza, valore del docente, costo di preparazione, assistenza e riuso. Non dedurre vendite o conversione da notorietà, traffico o benchmark documentali.",
+      "scope": "microcorsi",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "istruzione primaria di Andrea",
+      "sources": [
+        {
+          "source_id": "mandato",
+          "section": "§13",
+          "local_lines": [
+            737,
+            773
+          ]
+        },
+        {
+          "source_id": "issue367"
+        },
+        {
+          "source_id": "benchmark",
+          "section": "Limiti Maven",
+          "local_lines": [
+            14,
+            14
+          ]
+        }
+      ],
+      "operational_acceptance": "Documentare ipotesi e costi effettivi separando investimento iniziale e ricorrente; la ricerca orienta la proposta ma non approva prezzi o calendari.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-012",
+        "CRIC-PR-014",
+        "CRIC-PR-015",
+        "CRIC-PR-032"
+      ]
+    },
+    {
+      "id": "CRIC-PR-049",
+      "title": "Scadenza storica subordinata alla qualità corrente",
+      "statement": "Il mandato originale chiedeva un lancio alla data ufficiale della prova di Fisica. La revisione del 4 dicembre precisa che il riferimento al 10 dicembre non rende accettabile un prodotto giudicato ancora poco fruibile.",
+      "scope": "priorita",
+      "stato": "mandato",
+      "validita": "ordine storico precisato dalla direttiva successiva",
+      "origin_class": "istruzione primaria di Andrea",
+      "sources": [
+        {
+          "source_id": "mandato",
+          "section": "§1",
+          "local_lines": [
+            9,
+            29
+          ]
+        },
+        {
+          "source_id": "ux",
+          "section": "Priorità e lavoro sospeso"
+        }
+      ],
+      "operational_acceptance": "Conservare il vincolo storico e la direttiva successiva; non dichiarare lancio o qualità acquisita per rispettare una data.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-015",
+        "CRIC-PR-038",
+        "CRIC-PR-039",
+        "CRIC-PR-046"
+      ]
+    },
+    {
+      "id": "CRIC-PR-050",
+      "title": "Analisi 1: non riaprire automaticamente l’espansione",
+      "statement": "I documenti precedenti conservano ipotesi di estensione ad Analisi 1 e riferimenti a fonti private. La pausa corrente delle nuove materie impedisce di avviarla automaticamente; il catalogo non dispone di una nuova prova del corpus privato.",
+      "scope": "priorita",
+      "stato": "proposta",
+      "validita": "applicazione prudente della pausa generale; fonte nominale diretta non reperita",
+      "origin_class": "applicazione della pausa generale a un filone storico, non citazione nominale diretta trovata",
+      "sources": [
+        {
+          "source_id": "acceptance",
+          "section": "Estensione e fonti",
+          "local_lines": [
+            57,
+            65
+          ]
+        },
+        {
+          "source_id": "handoff",
+          "section": "Collaudo isolato",
+          "local_lines": [
+            221,
+            221
+          ]
+        },
+        {
+          "source_id": "ux",
+          "section": "Priorità e lavoro sospeso"
+        }
+      ],
+      "operational_acceptance": "Preservare idee e interfacce generali, registrare fonti non disponibili e attendere una decisione di ripresa prima di espandere il catalogo.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-029",
+        "CRIC-PR-030",
+        "CRIC-PR-039",
+        "CRIC-PR-046"
+      ]
+    },
+    {
+      "id": "CRIC-PR-051",
+      "title": "Possibile infrastruttura comune degli artefatti",
+      "statement": "Valutare un modello di artefatto indipendente da provider e interfaccia, con identificativo, finalità, competenze, parametri, modello, stato, note, versione, provenienza, test e autorizzazioni. Il mandato la presenta espressamente come possibilità, non come decisione.",
+      "scope": "opportunita",
+      "stato": "idea",
+      "validita": "da valutare; non autorizza nuova implementazione",
+      "origin_class": "istruzione primaria di Andrea",
+      "sources": [
+        {
+          "source_id": "mandato",
+          "section": "§12.5",
+          "local_lines": [
+            578,
+            617
+          ]
+        }
+      ],
+      "operational_acceptance": "Un esperimento proporzionato deve dimostrare riuso e beneficio prima di costruire un sistema universale; rispettare la pausa dell’espansione.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-019",
+        "CRIC-PR-023",
+        "CRIC-PR-030",
+        "CRIC-PR-033"
+      ]
+    },
+    {
+      "id": "CRIC-PR-052",
+      "title": "Possibili strumenti nativi e ambienti ibridi",
+      "statement": "Confrontare web, desktop, strumenti esterni, finestre dedicate, stilo e soluzioni ibride per il lavoro del tutor. Non assumere che nativo o integrazione totale siano migliori.",
+      "scope": "opportunita",
+      "stato": "idea",
+      "validita": "ricerca futura compatibile con le priorità",
+      "origin_class": "istruzione primaria di Andrea",
+      "sources": [
+        {
+          "source_id": "mandato",
+          "section": "§§12.2,12.7",
+          "local_lines": [
+            476,
+            501
+          ]
+        },
+        {
+          "source_id": "mandato",
+          "section": "§12.7",
+          "local_lines": [
+            648,
+            675
+          ]
+        }
+      ],
+      "operational_acceptance": "Verificare scorrevolezza, scrittura, salvataggio, condivisione e sostenibilità sui dispositivi reali prima di adottare; non creare app solo perché uno strumento lo consente.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-016",
+        "CRIC-PR-017",
+        "CRIC-PR-033",
+        "CRIC-PR-034"
+      ]
+    },
+    {
+      "id": "CRIC-PR-053",
+      "title": "Possibile assistenza AI discreta al tutor",
+      "statement": "Studiare recupero di contenuti, riconoscimento di formule, calcoli e materiali contestuali lasciando al docente il controllo di quando e come usarli. L’assistente deve ridurre interruzioni e non costringere a una conversazione continua.",
+      "scope": "opportunita",
+      "stato": "idea",
+      "validita": "da valutare; espansione in pausa",
+      "origin_class": "istruzione primaria di Andrea",
+      "sources": [
+        {
+          "source_id": "mandato",
+          "section": "§12.6",
+          "local_lines": [
+            619,
+            645
+          ]
+        }
+      ],
+      "operational_acceptance": "Se ripreso, un esperimento misura utilità e latenza e tratta consenso/minimizzazione dei dati; l’idea non costituisce una capacità già disponibile.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-017",
+        "CRIC-PR-024",
+        "CRIC-PR-025",
+        "CRIC-PR-030",
+        "CRIC-PR-033"
+      ]
+    },
+    {
+      "id": "CRIC-PR-054",
+      "title": "Graphiti o alternative: domanda aperta",
+      "statement": "La domanda dell’utente su una memoria a grafo e su “grapiphy”/Graphiti chiede di valutare utilità e aggiornabilità. Non equivale all’adozione di un servizio, database o framework specifico.",
+      "scope": "opportunita",
+      "stato": "idea",
+      "validita": "valutazione tecnica aperta",
+      "origin_class": "domanda esplorativa diretta di Andrea",
+      "sources": [
+        {
+          "source_id": "chat-memoria"
+        }
+      ],
+      "operational_acceptance": "Confrontare con una memoria versionata consultabile senza servizi esterni; una scelta richiede evidenza di beneficio, portabilità, costi e gestione della verità.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-025",
+        "CRIC-PR-033",
+        "CRIC-PR-035",
+        "CRIC-PR-043",
+        "CRIC-PR-045"
+      ]
+    },
+    {
+      "id": "CRIC-PR-055",
+      "title": "Benchmark come criterio, non certificazione",
+      "statement": "I confronti con Lessonspace, Maven e UWorld forniscono ipotesi su ritrovare casi, chiarezza dell’offerta e feedback specifico. Sono ricognizioni documentali datate, non prove delle prestazioni di quelle piattaforme né superiorità di CRIC.",
+      "scope": "opportunita",
+      "stato": "proposta",
+      "validita": "proposte storiche da usare soltanto se pertinenti",
+      "origin_class": "proposte esplicite del reviewer nel benchmark",
+      "sources": [
+        {
+          "source_id": "benchmark",
+          "section": "Stato e matrice",
+          "local_lines": [
+            3,
+            15
+          ]
+        },
+        {
+          "source_id": "radar"
+        }
+      ],
+      "operational_acceptance": "Riutilizzare i criteri sul consumer esistente quando pertinenti alla revisione; nessun nuovo LMS o renderer segue automaticamente dalla ricerca.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-007",
+        "CRIC-PR-014",
+        "CRIC-PR-017",
+        "CRIC-PR-032",
+        "CRIC-PR-034"
+      ]
+    },
+    {
+      "id": "CRIC-PR-056",
+      "title": "A come base possibile: raccomandazione, non decisione",
+      "statement": "Nel precedente audit R1.1 l’assistente ha giudicato il Racconto continuo una base preferibile da correggere e approfondire. Questa raccomandazione non è una scelta approvata da Andrea né una validazione su studenti.",
+      "scope": "revisione",
+      "stato": "proposta",
+      "validita": "raccomandazione precedente da confrontare",
+      "origin_class": "raccomandazione dell’assistente, non istruzione dell’utente",
+      "sources": [
+        {
+          "source_id": "audit-r11-precedente"
+        }
+      ],
+      "operational_acceptance": "Prima di generalizzare occorre ripresentare il percorso corretto, identificare la versione e registrare la decisione di Andrea.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-036",
+        "CRIC-PR-037",
+        "CRIC-PR-038",
+        "CRIC-PR-057"
+      ]
+    },
+    {
+      "id": "CRIC-PR-057",
+      "title": "Le quattro domande di accettazione R1.1",
+      "statement": "Valutare comprensione senza tutor, motivazione di ogni passaggio matematico, utilità o distrazione delle interazioni e naturalezza/ordine/intuitività dell’esperienza. Rispondere guardando il prodotto effettivamente utilizzabile.",
+      "scope": "revisione",
+      "stato": "mandato",
+      "validita": "vigente",
+      "origin_class": "istruzione primaria di Andrea",
+      "sources": [
+        {
+          "source_id": "chat-quattro-domande"
+        },
+        {
+          "source_id": "chat-revisione"
+        }
+      ],
+      "operational_acceptance": "Ogni domanda riceve osservazioni concrete, limiti ed eventuali difetti da correggere; un esito tecnico offline non è una risposta sufficiente.",
+      "implementation_status": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+      "related_principles": [
+        "CRIC-PR-003",
+        "CRIC-PR-005",
+        "CRIC-PR-006",
+        "CRIC-PR-008",
+        "CRIC-PR-037",
+        "CRIC-PR-038"
+      ]
+    }
+  ]
+}

@@ -4,6 +4,10 @@
 
 Per riprendere il lavoro su CRIC, partire dal mandato e dalle consegne raccolti nello START HERE. Il codice di prodotto è sul ramo `officina-di-fisica`. [START HERE per gli agenti](https://github.com/AndreaMarro/ardesia/blob/docs/cric-launch-radar-20261202/officina-di-fisica/docs/START-HERE-20261202.md) · [Coordinamento #367](https://github.com/AndreaMarro/ardesia/issues/367)
 
+**Memoria aggiornata per persone e agenti:** [ingresso unico](docs/cric-memory/README.md) · [principi](docs/cric-memory/PRINCIPLES.md) · [storia](docs/cric-memory/HISTORY.md) · [stato e lavori aperti](docs/cric-memory/STATUS.md) · [grafo offline](docs/cric-memory/index.html) · [dati aperti](docs/cric-memory/graph.json). Il viewer va scaricato e aperto nel browser; GitHub ne mostra il sorgente. Ogni sessione aggiorna la memoria secondo il [contratto per gli agenti](docs/cric-memory/AGENT-PROTOCOL.md).
+
+> Le sezioni storiche seguenti conservano l’impostazione e le consegne del monorepo. Non usarle per dedurre che vecchi componenti, prezzi, guardrail o attività siano lo stato operativo corrente. Per priorità e autorizzazioni leggere AGENTS, il canone pertinente e la memoria datata.
+
 ## Consegna REA · 20 ottobre 2026
 
 [**Apri l'indice della consegna**](docs/deliveries/2026-10-20-rea/README.md):

@@ -1,0 +1,1448 @@
+{
+  "schema_version": 1,
+  "observed_on": "2026-12-05",
+  "scope": "Combined destination coverage for the 62 exact REMOTE_NOT_CHECKED URLs in links-final-local.json. Reuses timestamped observations, does not rerun or certify a later working tree. URL annotations are deduplicated; one URL is one destination. Local/Git counts remain those of the cited snapshot until root reruns the frozen tree.",
+  "inputs": [
+    {
+      "path": "links-final-local.json",
+      "sha256": "efa380a297c5a3b9dd2f36e99b558b2facd09a4f34019b240173e9a3f8479be9"
+    },
+    {
+      "path": "links-pass1.json",
+      "sha256": "d7a79613b736328f0fba278080c014d7359943ed548e7b6152ab31294ea0074d"
+    },
+    {
+      "path": "links-pass1-supplement.json",
+      "sha256": "e69db933a18e0215a1b3f524f32f0801d78205c62e1d9daec980fd9402e5695b"
+    }
+  ],
+  "summary": {
+    "selected_remote_urls": 62,
+    "distinct_urls": 62,
+    "availability_observed": 61,
+    "unavailable": 1,
+    "no_evidence": 0,
+    "proved_broken_remote_urls": 0,
+    "status_counts": {
+      "HTTP_VERIFIED": 11,
+      "CONNECTOR_FILE_FOUND": 22,
+      "CONNECTOR_METADATA_FOUND": 18,
+      "CONNECTOR_COMMENT_FOUND": 3,
+      "CONNECTOR_RELEASE_FOUND": 1,
+      "WEB_OPEN_FOUND": 5,
+      "ROOT_HTTP_OBSERVATION": 1,
+      "UNAVAILABLE": 1
+    },
+    "local_git_snapshot": {
+      "http_cache_hits": 0,
+      "http_requests": 0,
+      "known_errors": 0,
+      "references": 2321,
+      "statuses": {
+        "GIT_VERIFIED": 20,
+        "LOCAL_VERIFIED": 255,
+        "REMOTE_NOT_CHECKED": 62
+      },
+      "unique_destinations": 337,
+      "unverified": 62,
+      "verified": 275
+    }
+  },
+  "unavailable_interpretation": "The historic MUR URL remains unavailable in the web tool. No 404 or deletion proof was obtained. Preserve the historic URL and date its availability limit; do not silently replace the source.",
+  "results": [
+    {
+      "url": "https://arxiv.org/abs/2501.13956",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/decisions/ADR-001-memory.md:30"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "status": "HTTP_VERIFIED",
+      "http_status": 200,
+      "final_url": "https://arxiv.org/abs/2501.13956",
+      "content_type": "text/html; charset=utf-8",
+      "body_sha256": "9eaa4741b0635c12be8f0b6d764b4bb91c7fee8789426b6409e7444b1bfd970d",
+      "observed_at": "2026-12-05T03:10:52+00:00",
+      "cached": false,
+      "detail": "HTTP GET response observed; no claim about content correctness",
+      "method": "Root bounded HTTP GET audit, original observation retained",
+      "evidence_receipt": "links-pass1.json"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/45980368706",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/HISTORY.md:170",
+        "docs/cric-memory/HISTORY.md:69",
+        "docs/cric-memory/INDEX.md:2402",
+        "docs/cric-memory/INDEX.md:2833",
+        "docs/cric-memory/records/00-navigation.json:SOURCE-S12:sources[0]",
+        "docs/cric-memory/records/20-history.json:HIST-CORPUS-ADVANCED:sources[3]"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "status": "HTTP_VERIFIED",
+      "http_status": 200,
+      "final_url": "https://github.com/AndreaMarro/ardesia/actions/runs/45980368706",
+      "content_type": "text/html; charset=utf-8",
+      "body_sha256": "b2f95a858032c3988272c78fb6054f27eef9f733db75ab484763bf77fab251a2",
+      "observed_at": "2026-12-05T03:10:56+00:00",
+      "cached": false,
+      "detail": "HTTP GET response observed; no claim about content correctness",
+      "method": "Root bounded HTTP GET audit, original observation retained",
+      "evidence_receipt": "links-pass1.json"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47080065985",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/sources/PIANO-7-FASI-20261203.md:306"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "status": "HTTP_VERIFIED",
+      "http_status": 200,
+      "final_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47080065985",
+      "content_type": "text/html; charset=utf-8",
+      "body_sha256": "0eb02ed051818567412b05d437f3ef63955ac224b780c9bcbb692fb08dde5cbf",
+      "observed_at": "2026-12-05T03:11:00+00:00",
+      "cached": false,
+      "detail": "HTTP GET response observed; no claim about content correctness",
+      "method": "Root bounded HTTP GET audit, original observation retained",
+      "evidence_receipt": "links-pass1.json"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47404693572",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/HISTORY.md:139",
+        "docs/cric-memory/HISTORY.md:182",
+        "docs/cric-memory/INDEX.md:2350",
+        "docs/cric-memory/INDEX.md:2472",
+        "docs/cric-memory/INDEX.md:3014",
+        "docs/cric-memory/records/00-navigation.json:SOURCE-S24:sources[0]",
+        "docs/cric-memory/records/20-history.json:EVIDENCE-R11-CI:sources[0]",
+        "docs/cric-memory/records/20-history.json:HIST-R11:sources[1]"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "status": "HTTP_VERIFIED",
+      "http_status": 200,
+      "final_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47404693572",
+      "content_type": "text/html; charset=utf-8",
+      "body_sha256": "b88f86718e9fa361a3d0140bf0a48b065bed7b00b70b52bc7efd5e0e68df4ec6",
+      "observed_at": "2026-12-05T03:11:03+00:00",
+      "cached": false,
+      "detail": "HTTP GET response observed; no claim about content correctness",
+      "method": "Root bounded HTTP GET audit, original observation retained",
+      "evidence_receipt": "links-pass1.json"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47404693645",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/HISTORY.md:139",
+        "docs/cric-memory/HISTORY.md:183",
+        "docs/cric-memory/INDEX.md:2351",
+        "docs/cric-memory/INDEX.md:2473",
+        "docs/cric-memory/INDEX.md:3029",
+        "docs/cric-memory/records/00-navigation.json:SOURCE-S25:sources[0]",
+        "docs/cric-memory/records/20-history.json:EVIDENCE-R11-CI:sources[1]",
+        "docs/cric-memory/records/20-history.json:HIST-R11:sources[2]"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "status": "HTTP_VERIFIED",
+      "http_status": 200,
+      "final_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47404693645",
+      "content_type": "text/html; charset=utf-8",
+      "body_sha256": "eb7f790da61eee3bef23e396b73f20dd9bf7aee70564d520a020965aa03c3ba8",
+      "observed_at": "2026-12-05T03:11:08+00:00",
+      "cached": false,
+      "detail": "HTTP GET response observed; no claim about content correctness",
+      "method": "Root bounded HTTP GET audit, original observation retained",
+      "evidence_receipt": "links-pass1.json"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47432566003",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/HISTORY.md:11",
+        "docs/cric-memory/HISTORY.md:141",
+        "docs/cric-memory/HISTORY.md:185",
+        "docs/cric-memory/INDEX.md:2475",
+        "docs/cric-memory/INDEX.md:3060",
+        "docs/cric-memory/records/00-navigation.json:SOURCE-S27:sources[0]",
+        "docs/cric-memory/records/20-history.json:HIST-R11:sources[4]"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "status": "HTTP_VERIFIED",
+      "http_status": 200,
+      "final_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47432566003",
+      "content_type": "text/html; charset=utf-8",
+      "body_sha256": "cfc9de76dbcc052b50ea261689c7a3fbfa96632e9ba7f4d3e9a0cac79e9341ad",
+      "observed_at": "2026-12-05T03:11:11+00:00",
+      "cached": false,
+      "detail": "HTTP GET response observed; no claim about content correctness",
+      "method": "Root bounded HTTP GET audit, original observation retained",
+      "evidence_receipt": "links-pass1.json"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47434119259",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/HISTORY.md:187",
+        "docs/cric-memory/HISTORY.md:26",
+        "docs/cric-memory/HISTORY.md:3",
+        "docs/cric-memory/HISTORY.md:73",
+        "docs/cric-memory/INDEX.md:2296",
+        "docs/cric-memory/INDEX.md:2497",
+        "docs/cric-memory/INDEX.md:3090",
+        "docs/cric-memory/INDEX.md:3122",
+        "docs/cric-memory/STATUS.md:13",
+        "docs/cric-memory/records/00-navigation.json:SOURCE-S29:sources[0]",
+        "docs/cric-memory/records/20-history.json:EVIDENCE-CORPUS-FAILURE:sources[0]",
+        "docs/cric-memory/records/20-history.json:HIST-RECONCILIATION:sources[1]",
+        "docs/cric-memory/records/30-work.json:WORK-CORPUS-RECONCILE:sources[2]"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "status": "HTTP_VERIFIED",
+      "http_status": 200,
+      "final_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47434119259",
+      "content_type": "text/html; charset=utf-8",
+      "body_sha256": "fbc9be333edb9b7921d70753efad8841b61175fb9f6f151abcde2495cb464c9f",
+      "observed_at": "2026-12-05T03:11:14+00:00",
+      "cached": false,
+      "detail": "HTTP GET response observed; no claim about content correctness",
+      "method": "Root bounded HTTP GET audit, original observation retained",
+      "evidence_receipt": "links-pass1.json"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47434119259/job/145394802137",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/HISTORY.md:188",
+        "docs/cric-memory/HISTORY.md:73",
+        "docs/cric-memory/INDEX.md:2297",
+        "docs/cric-memory/INDEX.md:2498",
+        "docs/cric-memory/INDEX.md:3105",
+        "docs/cric-memory/records/00-navigation.json:SOURCE-S30:sources[0]",
+        "docs/cric-memory/records/20-history.json:EVIDENCE-CORPUS-FAILURE:sources[1]",
+        "docs/cric-memory/records/20-history.json:HIST-RECONCILIATION:sources[2]"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "status": "HTTP_VERIFIED",
+      "http_status": 200,
+      "final_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47434119259/job/145394802137",
+      "content_type": "text/html; charset=utf-8",
+      "body_sha256": "ed4dd995be519e8f5bab5bc54b7bd41dc18922a24d12738c769df5c4d2273def",
+      "observed_at": "2026-12-05T03:11:18+00:00",
+      "cached": false,
+      "detail": "HTTP GET response observed; no claim about content correctness",
+      "method": "Root bounded HTTP GET audit, original observation retained",
+      "evidence_receipt": "links-pass1.json"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/docs/ops/NEXT-SESSION-PROMPT.md",
+      "source_annotation_revisions": [
+        "37862c5d76233ec6ac9e0b03b88bb3c6d9978d73"
+      ],
+      "current_receipt_origins": [
+        "docs/cric-memory/INDEX.md:1016",
+        "docs/cric-memory/INDEX.md:1223",
+        "docs/cric-memory/INDEX.md:1249",
+        "docs/cric-memory/PRINCIPLES.md:241",
+        "docs/cric-memory/PRINCIPLES.md:345",
+        "docs/cric-memory/PRINCIPLES.md:358",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-018:sources[3]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-026:sources[2]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-027:sources[2]"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "status": "HTTP_VERIFIED",
+      "http_status": 200,
+      "final_url": "https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/docs/ops/NEXT-SESSION-PROMPT.md",
+      "content_type": "text/html; charset=utf-8",
+      "body_sha256": "ae9975189297fbe23c3c9398ec2ddc8fd24139682187b7352500033c83ecb92a",
+      "observed_at": "2026-12-05T03:11:21+00:00",
+      "cached": true,
+      "detail": "HTTP GET response observed; no claim about content correctness",
+      "method": "Root bounded HTTP GET audit, original observation retained",
+      "evidence_receipt": "links-pass1.json"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/HANDOFF-ASTRA-CLAUDE.md",
+      "source_annotation_revisions": [
+        "37862c5d76233ec6ac9e0b03b88bb3c6d9978d73"
+      ],
+      "current_receipt_origins": [
+        "docs/cric-memory/INDEX.md:1015",
+        "docs/cric-memory/INDEX.md:1089",
+        "docs/cric-memory/INDEX.md:1169",
+        "docs/cric-memory/INDEX.md:1277",
+        "docs/cric-memory/INDEX.md:1755",
+        "docs/cric-memory/INDEX.md:1819",
+        "docs/cric-memory/INDEX.md:782",
+        "docs/cric-memory/INDEX.md:851",
+        "docs/cric-memory/INDEX.md:876",
+        "docs/cric-memory/INDEX.md:968",
+        "docs/cric-memory/PRINCIPLES.md:111",
+        "docs/cric-memory/PRINCIPLES.md:150",
+        "docs/cric-memory/PRINCIPLES.md:163",
+        "docs/cric-memory/PRINCIPLES.md:215",
+        "docs/cric-memory/PRINCIPLES.md:241",
+        "docs/cric-memory/PRINCIPLES.md:280",
+        "docs/cric-memory/PRINCIPLES.md:319",
+        "docs/cric-memory/PRINCIPLES.md:371",
+        "docs/cric-memory/PRINCIPLES.md:618",
+        "docs/cric-memory/PRINCIPLES.md:657",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-008:sources[0]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-011:sources[1]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-012:sources[2]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-016:sources[1]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-018:sources[2]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-021:sources[2]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-024:sources[1]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-028:sources[1]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-047:sources[3]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-050:sources[1]",
+        "docs/cric-memory/sources/PIANO-7-FASI-20261203.md:303"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "status": "HTTP_VERIFIED",
+      "http_status": 200,
+      "final_url": "https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/HANDOFF-ASTRA-CLAUDE.md",
+      "content_type": "text/html; charset=utf-8",
+      "body_sha256": "89d9b2089a02918048fca066f61f050df12bb0e97e0bef7367dd881958982281",
+      "observed_at": "2026-12-05T03:11:27+00:00",
+      "cached": true,
+      "detail": "HTTP GET response observed; no claim about content correctness",
+      "method": "Root bounded HTTP GET audit, original observation retained",
+      "evidence_receipt": "links-pass1.json"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/LAUNCH-20261202.md",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/sources/PIANO-7-FASI-20261203.md:314"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "status": "HTTP_VERIFIED",
+      "http_status": 200,
+      "final_url": "https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/LAUNCH-20261202.md",
+      "content_type": "text/html; charset=utf-8",
+      "body_sha256": "bed7214ff2801c5d1e3f9ea2c9b8b6459395adffe418fc82dd0161372dddc864",
+      "observed_at": "2026-12-05T03:11:30+00:00",
+      "cached": false,
+      "detail": "HTTP GET response observed; no claim about content correctness",
+      "method": "Root bounded HTTP GET audit, original observation retained",
+      "evidence_receipt": "links-pass1.json"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/MANDATO-CRIC-20261203.md",
+      "source_annotation_revisions": [
+        "37862c5d76233ec6ac9e0b03b88bb3c6d9978d73"
+      ],
+      "current_receipt_origins": [
+        "docs/cric-memory/INDEX.md:1013",
+        "docs/cric-memory/INDEX.md:1014",
+        "docs/cric-memory/INDEX.md:1042",
+        "docs/cric-memory/INDEX.md:1043",
+        "docs/cric-memory/INDEX.md:1065",
+        "docs/cric-memory/INDEX.md:1066",
+        "docs/cric-memory/INDEX.md:1143",
+        "docs/cric-memory/INDEX.md:1168",
+        "docs/cric-memory/INDEX.md:1194",
+        "docs/cric-memory/INDEX.md:1195",
+        "docs/cric-memory/INDEX.md:1221",
+        "docs/cric-memory/INDEX.md:1247",
+        "docs/cric-memory/INDEX.md:1276",
+        "docs/cric-memory/INDEX.md:1300",
+        "docs/cric-memory/INDEX.md:1322",
+        "docs/cric-memory/INDEX.md:1323",
+        "docs/cric-memory/INDEX.md:1324",
+        "docs/cric-memory/INDEX.md:1347",
+        "docs/cric-memory/INDEX.md:1365",
+        "docs/cric-memory/INDEX.md:1366",
+        "docs/cric-memory/INDEX.md:1391",
+        "docs/cric-memory/INDEX.md:1392",
+        "docs/cric-memory/INDEX.md:1422",
+        "docs/cric-memory/INDEX.md:1445",
+        "docs/cric-memory/INDEX.md:1466",
+        "docs/cric-memory/INDEX.md:1601",
+        "docs/cric-memory/INDEX.md:1626",
+        "docs/cric-memory/INDEX.md:1649",
+        "docs/cric-memory/INDEX.md:1679",
+        "docs/cric-memory/INDEX.md:1704",
+        "docs/cric-memory/INDEX.md:1725",
+        "docs/cric-memory/INDEX.md:1726",
+        "docs/cric-memory/INDEX.md:1752",
+        "docs/cric-memory/INDEX.md:1753",
+        "docs/cric-memory/INDEX.md:1776",
+        "docs/cric-memory/INDEX.md:1798",
+        "docs/cric-memory/INDEX.md:1841",
+        "docs/cric-memory/INDEX.md:1863",
+        "docs/cric-memory/INDEX.md:1864",
+        "docs/cric-memory/INDEX.md:1884",
+        "docs/cric-memory/INDEX.md:2075",
+        "docs/cric-memory/INDEX.md:615",
+        "docs/cric-memory/INDEX.md:639",
+        "docs/cric-memory/INDEX.md:663",
+        "docs/cric-memory/INDEX.md:686",
+        "docs/cric-memory/INDEX.md:704",
+        "docs/cric-memory/INDEX.md:732",
+        "docs/cric-memory/INDEX.md:757",
+        "docs/cric-memory/INDEX.md:806",
+        "docs/cric-memory/INDEX.md:807",
+        "docs/cric-memory/INDEX.md:826",
+        "docs/cric-memory/INDEX.md:850",
+        "docs/cric-memory/INDEX.md:874",
+        "docs/cric-memory/INDEX.md:875",
+        "docs/cric-memory/INDEX.md:898",
+        "docs/cric-memory/INDEX.md:917",
+        "docs/cric-memory/INDEX.md:918",
+        "docs/cric-memory/INDEX.md:967",
+        "docs/cric-memory/INDEX.md:989",
+        "docs/cric-memory/INDEX.md:990",
+        "docs/cric-memory/PRINCIPLES.md:124",
+        "docs/cric-memory/PRINCIPLES.md:137",
+        "docs/cric-memory/PRINCIPLES.md:150",
+        "docs/cric-memory/PRINCIPLES.md:163",
+        "docs/cric-memory/PRINCIPLES.md:176",
+        "docs/cric-memory/PRINCIPLES.md:18",
+        "docs/cric-memory/PRINCIPLES.md:189",
+        "docs/cric-memory/PRINCIPLES.md:215",
+        "docs/cric-memory/PRINCIPLES.md:228",
+        "docs/cric-memory/PRINCIPLES.md:241",
+        "docs/cric-memory/PRINCIPLES.md:254",
+        "docs/cric-memory/PRINCIPLES.md:267",
+        "docs/cric-memory/PRINCIPLES.md:306",
+        "docs/cric-memory/PRINCIPLES.md:31",
+        "docs/cric-memory/PRINCIPLES.md:319",
+        "docs/cric-memory/PRINCIPLES.md:332",
+        "docs/cric-memory/PRINCIPLES.md:345",
+        "docs/cric-memory/PRINCIPLES.md:358",
+        "docs/cric-memory/PRINCIPLES.md:371",
+        "docs/cric-memory/PRINCIPLES.md:384",
+        "docs/cric-memory/PRINCIPLES.md:397",
+        "docs/cric-memory/PRINCIPLES.md:410",
+        "docs/cric-memory/PRINCIPLES.md:423",
+        "docs/cric-memory/PRINCIPLES.md:436",
+        "docs/cric-memory/PRINCIPLES.md:44",
+        "docs/cric-memory/PRINCIPLES.md:449",
+        "docs/cric-memory/PRINCIPLES.md:462",
+        "docs/cric-memory/PRINCIPLES.md:475",
+        "docs/cric-memory/PRINCIPLES.md:540",
+        "docs/cric-memory/PRINCIPLES.md:553",
+        "docs/cric-memory/PRINCIPLES.md:566",
+        "docs/cric-memory/PRINCIPLES.md:57",
+        "docs/cric-memory/PRINCIPLES.md:579",
+        "docs/cric-memory/PRINCIPLES.md:592",
+        "docs/cric-memory/PRINCIPLES.md:605",
+        "docs/cric-memory/PRINCIPLES.md:618",
+        "docs/cric-memory/PRINCIPLES.md:631",
+        "docs/cric-memory/PRINCIPLES.md:644",
+        "docs/cric-memory/PRINCIPLES.md:670",
+        "docs/cric-memory/PRINCIPLES.md:683",
+        "docs/cric-memory/PRINCIPLES.md:696",
+        "docs/cric-memory/PRINCIPLES.md:72",
+        "docs/cric-memory/PRINCIPLES.md:85",
+        "docs/cric-memory/PRINCIPLES.md:98",
+        "docs/cric-memory/README.md:19",
+        "docs/cric-memory/records/00-navigation.json:DOC-MANDATE:sources[0]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-001:sources[0]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-002:sources[0]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-003:sources[0]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-004:sources[0]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-005:sources[0]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-006:sources[0]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-007:sources[0]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-009:sources[0]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-009:sources[1]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-010:sources[0]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-011:sources[0]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-012:sources[0]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-012:sources[1]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-013:sources[0]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-014:sources[0]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-014:sources[1]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-016:sources[0]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-017:sources[0]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-017:sources[1]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-018:sources[0]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-018:sources[1]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-019:sources[0]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-019:sources[1]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-020:sources[0]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-020:sources[1]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-023:sources[0]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-024:sources[0]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-025:sources[0]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-025:sources[1]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-026:sources[0]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-027:sources[0]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-028:sources[0]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-029:sources[0]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-030:sources[0]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-030:sources[1]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-030:sources[2]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-031:sources[0]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-032:sources[0]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-032:sources[1]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-033:sources[0]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-033:sources[1]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-034:sources[0]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-035:sources[0]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-036:sources[0]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-041:sources[0]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-042:sources[0]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-043:sources[0]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-044:sources[1]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-045:sources[1]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-046:sources[0]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-046:sources[1]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-047:sources[0]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-047:sources[1]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-048:sources[0]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-049:sources[0]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-051:sources[0]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-052:sources[0]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-052:sources[1]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-053:sources[0]",
+        "docs/cric-memory/sources/PIANO-7-FASI-20261203.md:302",
+        "docs/cric-memory/sources/USER-DIRECTIVES-20261205.md:3"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "method": "github_fetch_file first line",
+      "status": "CONNECTOR_FILE_FOUND",
+      "blob_sha": "01b88a63b63061ad3c7a6d666d6dd68a2286064c",
+      "first_line": "# CRIC — Mandato strategico, didattico, commerciale, tecnologico e operativo definitivo",
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/PRODUCT-TARGET-AND-ACCEPTANCE.md",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/sources/PIANO-7-FASI-20261203.md:314"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "method": "github_fetch_file first line",
+      "status": "CONNECTOR_FILE_FOUND",
+      "blob_sha": "d8b8516b29d2fedac0e1330f43be5fa7c1462659",
+      "first_line": "# Cric — obiettivo di prodotto e criteri di accettazione",
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/RECOVERY-MAP-20261202.md",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/sources/PIANO-7-FASI-20261203.md:313"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "method": "github_fetch_file first line",
+      "status": "CONNECTOR_FILE_FOUND",
+      "blob_sha": "88ed9191664af617b659b9a3e3a9cc9ed554d9d3",
+      "first_line": "# CRIC — inventario interprogetto e riuso, 2 dicembre 2026",
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/RESEARCH-RADAR-20261202.md",
+      "source_annotation_revisions": [
+        "37862c5d76233ec6ac9e0b03b88bb3c6d9978d73"
+      ],
+      "current_receipt_origins": [
+        "docs/cric-memory/INDEX.md:1367",
+        "docs/cric-memory/INDEX.md:1393",
+        "docs/cric-memory/INDEX.md:1931",
+        "docs/cric-memory/PRINCIPLES.md:423",
+        "docs/cric-memory/PRINCIPLES.md:436",
+        "docs/cric-memory/PRINCIPLES.md:722",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-032:sources[2]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-033:sources[2]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-055:sources[1]",
+        "docs/cric-memory/sources/PIANO-7-FASI-20261203.md:313"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "method": "github_fetch_file first line",
+      "status": "CONNECTOR_FILE_FOUND",
+      "blob_sha": "dd955558ed9784160c54ac0d7e0ad05d7fcc6896",
+      "first_line": "# CRIC — radar di ricerca e decisioni da sperimentare, 2 dicembre 2026",
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/START-HERE-20261202.md",
+      "source_annotation_revisions": [
+        "37862c5d76233ec6ac9e0b03b88bb3c6d9978d73"
+      ],
+      "current_receipt_origins": [
+        "docs/cric-memory/INDEX.md:1754",
+        "docs/cric-memory/PRINCIPLES.md:618",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-047:sources[2]"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "method": "github_fetch_file first line",
+      "status": "CONNECTOR_FILE_FOUND",
+      "blob_sha": "b776fddc58e0c1e5f0ddce46e41a0241ff4e22c6",
+      "first_line": "# CRIC e microcorsi · stato del 3 dicembre 2026",
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/evidence/launch-20261203/decisione-10-dicembre.md",
+      "source_annotation_revisions": [
+        "37862c5d76233ec6ac9e0b03b88bb3c6d9978d73"
+      ],
+      "current_receipt_origins": [
+        "docs/cric-memory/INDEX.md:3140",
+        "docs/cric-memory/INDEX.md:942",
+        "docs/cric-memory/PRINCIPLES.md:202",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-015:sources[0]",
+        "docs/cric-memory/records/30-work.json:WORK-F6-PAUSED:sources[1]",
+        "docs/cric-memory/sources/PIANO-7-FASI-20261203.md:309"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "method": "github_fetch_file first line",
+      "status": "CONNECTOR_FILE_FOUND",
+      "blob_sha": "b62798436a3f5649254b5942263c16dfb1b710a6",
+      "first_line": "# Decisioni per il 10 dicembre 2026",
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/evidence/launch-20261203/guida-tutor-c2.md",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/sources/PIANO-7-FASI-20261203.md:310"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "method": "github_fetch_file first line",
+      "status": "CONNECTOR_FILE_FOUND",
+      "blob_sha": "6322d8f2c2fe32f91ce849fb415c264163a06a08",
+      "first_line": "# Fluidi · quattro incontri da 90 minuti",
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/evidence/launch-20261203/mcp-c2/README.md",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/sources/PIANO-7-FASI-20261203.md:312"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "method": "github_fetch_file first line",
+      "status": "CONNECTOR_FILE_FOUND",
+      "blob_sha": "ea3662b3b8a91745e4af8c847c54ebacacf631ca",
+      "first_line": "# Dalla biblioteca del tutor alla lezione sui capillari",
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/evidence/launch-20261203/pubblico/README.md",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/sources/PIANO-7-FASI-20261203.md:306"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "method": "github_fetch_file first line",
+      "status": "CONNECTOR_FILE_FOUND",
+      "blob_sha": "78a33db702543576f3a75baf49f8421a562fd30b",
+      "first_line": "# CRIC sul dominio pubblico · 3 dicembre 2026",
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/evidence/launch-20261203/studio-cric-case.md",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/sources/PIANO-7-FASI-20261203.md:311"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "method": "github_fetch_file first line",
+      "status": "CONNECTOR_FILE_FOUND",
+      "blob_sha": "1db7fd2978f783f806aae99444a9617c797d3127",
+      "first_line": "# Riuso tutor locale · un caso CRIC sulla lavagna Studio",
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/evidence/launch-followthrough-20261202/gold-audit/audit.md",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/sources/PIANO-7-FASI-20261203.md:307"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "method": "github_fetch_file first line",
+      "status": "CONNECTOR_FILE_FOUND",
+      "blob_sha": "13720c8f4b1e063bac0f02b382f10c4b28a46ed3",
+      "first_line": "# Campione Poiseuille — ricognizione editoriale circoscritta",
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/evidence/launch-followthrough-20261202/platform-benchmark/README.md",
+      "source_annotation_revisions": [
+        "37862c5d76233ec6ac9e0b03b88bb3c6d9978d73"
+      ],
+      "current_receipt_origins": [
+        "docs/cric-memory/INDEX.md:1368",
+        "docs/cric-memory/INDEX.md:1778",
+        "docs/cric-memory/INDEX.md:1930",
+        "docs/cric-memory/INDEX.md:759",
+        "docs/cric-memory/INDEX.md:919",
+        "docs/cric-memory/PRINCIPLES.md:189",
+        "docs/cric-memory/PRINCIPLES.md:423",
+        "docs/cric-memory/PRINCIPLES.md:631",
+        "docs/cric-memory/PRINCIPLES.md:722",
+        "docs/cric-memory/PRINCIPLES.md:98",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-007:sources[2]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-014:sources[2]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-032:sources[3]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-048:sources[2]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-055:sources[0]",
+        "docs/cric-memory/sources/PIANO-7-FASI-20261203.md:317"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "method": "github_fetch_file first line",
+      "status": "CONNECTOR_FILE_FOUND",
+      "blob_sha": "e59dca7a4fc303930ffb1d11e75be4ad8070865a",
+      "first_line": "# Tre confronti operativi: Lessonspace, Maven, UWorld",
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/evidence/reader-followthrough-20261202/italian-offer-benchmark-20261202.md",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/sources/PIANO-7-FASI-20261203.md:318"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "method": "github_fetch_file first line",
+      "status": "CONNECTOR_FILE_FOUND",
+      "blob_sha": "28226354a2e2b380269b9d2cc098fbee7829a06a",
+      "first_line": "# Offerte italiane per Fisica: campione, spiegazioni e supporto",
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/blob/4679f883f55fded6e8dfa83a217f1f8c0444d7aa/officina-di-fisica/docs/evidence/revisione-didattica-20261204/README.md",
+      "source_annotation_revisions": [
+        "4679f883f55fded6e8dfa83a217f1f8c0444d7aa"
+      ],
+      "current_receipt_origins": [
+        "docs/cric-memory/HISTORY.md:133",
+        "docs/cric-memory/HISTORY.md:180",
+        "docs/cric-memory/INDEX.md:2454",
+        "docs/cric-memory/INDEX.md:2984",
+        "docs/cric-memory/records/00-navigation.json:SOURCE-S22:sources[0]",
+        "docs/cric-memory/records/20-history.json:HIST-R1:sources[0]"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "method": "github_fetch_file first line",
+      "status": "CONNECTOR_FILE_FOUND",
+      "blob_sha": "4d1c21d5d68592eaff46864871a62422aa09c7c7",
+      "first_line": "# R1 · una spiegazione completa da provare",
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/blob/8425a780d859fc1f6aa8d8818f8b4b120c2186ca/officina-di-fisica/docs/PRODUCT-TARGET-AND-ACCEPTANCE.md",
+      "source_annotation_revisions": [
+        "8425a780d859fc1f6aa8d8818f8b4b120c2186ca"
+      ],
+      "current_receipt_origins": [
+        "docs/cric-memory/INDEX.md:1067",
+        "docs/cric-memory/INDEX.md:1116",
+        "docs/cric-memory/INDEX.md:1144",
+        "docs/cric-memory/INDEX.md:1222",
+        "docs/cric-memory/INDEX.md:1248",
+        "docs/cric-memory/INDEX.md:1325",
+        "docs/cric-memory/INDEX.md:1818",
+        "docs/cric-memory/INDEX.md:758",
+        "docs/cric-memory/INDEX.md:783",
+        "docs/cric-memory/INDEX.md:808",
+        "docs/cric-memory/INDEX.md:828",
+        "docs/cric-memory/PRINCIPLES.md:111",
+        "docs/cric-memory/PRINCIPLES.md:124",
+        "docs/cric-memory/PRINCIPLES.md:137",
+        "docs/cric-memory/PRINCIPLES.md:267",
+        "docs/cric-memory/PRINCIPLES.md:293",
+        "docs/cric-memory/PRINCIPLES.md:306",
+        "docs/cric-memory/PRINCIPLES.md:345",
+        "docs/cric-memory/PRINCIPLES.md:358",
+        "docs/cric-memory/PRINCIPLES.md:397",
+        "docs/cric-memory/PRINCIPLES.md:657",
+        "docs/cric-memory/PRINCIPLES.md:98",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-007:sources[1]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-008:sources[1]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-009:sources[2]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-010:sources[2]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-020:sources[2]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-022:sources[1]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-023:sources[1]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-026:sources[1]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-027:sources[1]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-030:sources[3]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-050:sources[0]"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "method": "github_fetch_file first line",
+      "status": "CONNECTOR_FILE_FOUND",
+      "blob_sha": "b3106c486364c7e9a74297c7f24d26456e3b3042",
+      "first_line": "# Cric — obiettivo di prodotto e criteri di accettazione",
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/blob/ac3084e015fea78e346527952bf7ecad6b064c0a/officina-di-fisica/content/C2.json",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/sources/PIANO-7-FASI-20261203.md:307"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "method": "github_fetch_file first line",
+      "status": "CONNECTOR_FILE_FOUND",
+      "blob_sha": "e9221db5dabf744a20d457fb9ee13249ec999565",
+      "first_line": "[",
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/blob/ac3084e015fea78e346527952bf7ecad6b064c0a/officina-di-fisica/docs/adaptive-policy.md",
+      "source_annotation_revisions": [
+        "ac3084e015fea78e346527952bf7ecad6b064c0a"
+      ],
+      "current_receipt_origins": [
+        "docs/cric-memory/INDEX.md:1090",
+        "docs/cric-memory/INDEX.md:1117",
+        "docs/cric-memory/INDEX.md:1118",
+        "docs/cric-memory/INDEX.md:827",
+        "docs/cric-memory/PRINCIPLES.md:137",
+        "docs/cric-memory/PRINCIPLES.md:280",
+        "docs/cric-memory/PRINCIPLES.md:293",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-010:sources[1]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-021:sources[3]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-022:sources[2]",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-022:sources[3]",
+        "docs/cric-memory/sources/PIANO-7-FASI-20261203.md:308"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "method": "github_fetch_file first line",
+      "status": "CONNECTOR_FILE_FOUND",
+      "blob_sha": "5232ac514ea6dc9593c4eea06a0efdeea683c207",
+      "first_line": "# Studio adattivo: policy, evidenze e continuità del quaderno",
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/blob/ac3084e015fea78e346527952bf7ecad6b064c0a/officina-di-fisica/multidiscipline/resource_cases.py",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/sources/PIANO-7-FASI-20261203.md:311"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "method": "github_fetch_file first line",
+      "status": "CONNECTOR_FILE_FOUND",
+      "blob_sha": "fcc73ce22d928e4269b50027bc1a94df226a7597",
+      "first_line": "\"\"\"Reopenable resource cases and small curated collections in the existing notebook.",
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/blob/ac3084e015fea78e346527952bf7ecad6b064c0a/officina-di-fisica/server/application/error_diary.py",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/sources/PIANO-7-FASI-20261203.md:308"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "method": "github_fetch_file first line",
+      "status": "CONNECTOR_FILE_FOUND",
+      "blob_sha": "fd7767c91f94957e41bb6016fb822686a9e82222",
+      "first_line": "\"\"\"Read the learner's retained answers and reopen existing learning activities.\"\"\"",
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/blob/ac3084e015fea78e346527952bf7ecad6b064c0a/officina-di-fisica/server/application/orders.py",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/sources/PIANO-7-FASI-20261203.md:315"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "method": "github_fetch_file first line",
+      "status": "CONNECTOR_FILE_FOUND",
+      "blob_sha": "4c7f4188d8ee6544422a4d0e5e5002b5e435b4f5",
+      "first_line": "\"\"\"Offering and order transitions. All writes share the repository transaction.\"\"\"",
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/blob/docs/cric-launch-radar-20261202/officina-di-fisica/docs/HANDOFF-ASTRA-CLAUDE.md#dal-mandato-a-ciò-che-è-disponibile",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/README.md:19"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "method": "github_fetch_file first line",
+      "status": "CONNECTOR_FILE_FOUND",
+      "blob_sha": "bfde9621f63b22dd13cb535b8ab0fcd76913e205",
+      "first_line": "# Handoff per gli agenti di CRIC e microcorsi",
+      "fragment_check": {
+        "status": "FOUND",
+        "method": "Full previously acquired file, Git blob SHA recomputed and matched current connector blob, Markdown heading parsed",
+        "blob_sha": "bfde9621f63b22dd13cb535b8ab0fcd76913e205"
+      },
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/blob/docs/cric-launch-radar-20261202/officina-di-fisica/docs/START-HERE-20261202.md",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/README.md:19",
+        "docs/cric-memory/sources/PIANO-7-FASI-20261203.md:278",
+        "docs/cric-memory/sources/PIANO-7-FASI-20261203.md:303"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "method": "github_fetch_file first line",
+      "status": "CONNECTOR_FILE_FOUND",
+      "blob_sha": "cfa8b31b8aa8d71f7eca524500d45e69fc006d7f",
+      "first_line": "# CRIC · da dove riprendere",
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/issues/367",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/INDEX.md:1777",
+        "docs/cric-memory/PRINCIPLES.md:631",
+        "docs/cric-memory/records/10-principles.json:CRIC-PR-048:sources[1]"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "status": "CONNECTOR_METADATA_FOUND",
+      "method": "Previously read GitHub issue API in this task",
+      "number": 367,
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7374579365",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/HISTORY.md:11",
+        "docs/cric-memory/HISTORY.md:123",
+        "docs/cric-memory/HISTORY.md:177",
+        "docs/cric-memory/HISTORY.md:26",
+        "docs/cric-memory/INDEX.md:2437",
+        "docs/cric-memory/INDEX.md:2939",
+        "docs/cric-memory/records/00-navigation.json:SOURCE-S19:sources[0]",
+        "docs/cric-memory/records/20-history.json:HIST-PUBLIC-VERIFICATION-RELEASE:sources[0]"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "status": "CONNECTOR_COMMENT_FOUND",
+      "method": "GitHub issue comments API exact ID in this task",
+      "id": 7374579365,
+      "created_at": "2026-12-03T09:59:41Z",
+      "updated_at": "2026-12-03T09:59:41Z",
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7375795338",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/sources/PIANO-7-FASI-20261203.md:304"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "status": "CONNECTOR_COMMENT_FOUND",
+      "method": "GitHub issue comments API exact ID in this task",
+      "id": 7375795338,
+      "created_at": "2026-12-03T10:48:29Z",
+      "updated_at": "2026-12-03T10:54:03Z",
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7425475986",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/HISTORY.md:11",
+        "docs/cric-memory/HISTORY.md:141",
+        "docs/cric-memory/HISTORY.md:184",
+        "docs/cric-memory/HISTORY.md:71",
+        "docs/cric-memory/INDEX.md:2474",
+        "docs/cric-memory/INDEX.md:2499",
+        "docs/cric-memory/INDEX.md:3044",
+        "docs/cric-memory/INDEX.md:493",
+        "docs/cric-memory/records/00-navigation.json:SOURCE-S26:sources[0]",
+        "docs/cric-memory/records/20-history.json:CLAIM-CORPUS-RUN-PENDING:sources[0]",
+        "docs/cric-memory/records/20-history.json:HIST-R11:sources[3]",
+        "docs/cric-memory/records/20-history.json:HIST-RECONCILIATION:sources[3]"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "status": "CONNECTOR_COMMENT_FOUND",
+      "method": "GitHub issue comments API exact ID in this task",
+      "id": 7425475986,
+      "created_at": "2026-12-04T22:03:42Z",
+      "updated_at": "2026-12-04T22:03:42Z",
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/pull/364",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/HISTORY.md:165",
+        "docs/cric-memory/HISTORY.md:34",
+        "docs/cric-memory/INDEX.md:2420",
+        "docs/cric-memory/INDEX.md:2758",
+        "docs/cric-memory/records/00-navigation.json:SOURCE-S07:sources[0]",
+        "docs/cric-memory/records/20-history.json:HIST-CORPUS-CHECKPOINT:sources[0]"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "status": "CONNECTOR_METADATA_FOUND",
+      "method": "Previously read GitHub pulls API collection in this task",
+      "number": 364,
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-11-26T16:29:40Z",
+      "head_sha": "abeb49570819e59249c866dec75e9345191899b1",
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/pull/372",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/sources/PIANO-7-FASI-20261203.md:305"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "status": "CONNECTOR_METADATA_FOUND",
+      "method": "Previously read GitHub pulls API collection in this task",
+      "number": 372,
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-12-03T01:22:19Z",
+      "head_sha": "0f8c53f3310efbb95975b8bc97eaa945c3430ab6",
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/pull/373",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/sources/PIANO-7-FASI-20261203.md:305"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "status": "CONNECTOR_METADATA_FOUND",
+      "method": "Previously read GitHub pulls API collection in this task",
+      "number": 373,
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-12-03T02:06:28Z",
+      "head_sha": "03b068161b30c2c9960bcaacdbc87f9e43bc7637",
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/pull/374",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/HISTORY.md:123",
+        "docs/cric-memory/HISTORY.md:178",
+        "docs/cric-memory/INDEX.md:2365",
+        "docs/cric-memory/INDEX.md:2954",
+        "docs/cric-memory/records/00-navigation.json:SOURCE-S20:sources[0]",
+        "docs/cric-memory/records/20-history.json:HIST-AGENT-ENTRY:sources[0]",
+        "docs/cric-memory/sources/PIANO-7-FASI-20261203.md:305"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "status": "CONNECTOR_METADATA_FOUND",
+      "method": "Previously read GitHub pulls API collection in this task",
+      "number": 374,
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-12-03T10:32:44Z",
+      "head_sha": "a0259236063318bc826f17af8187d1f4ac4c43d0",
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/pull/375",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/HISTORY.md:83",
+        "docs/cric-memory/INDEX.md:2538",
+        "docs/cric-memory/records/20-history.json:PHASE-F1:sources[0]"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "status": "CONNECTOR_METADATA_FOUND",
+      "method": "Previously read GitHub pulls API collection in this task",
+      "number": 375,
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-12-03T12:50:28Z",
+      "head_sha": "81d1d4557ba7fb9c30341843858a8d6eea17ed4a",
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/pull/376",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/HISTORY.md:83",
+        "docs/cric-memory/INDEX.md:2539",
+        "docs/cric-memory/records/20-history.json:PHASE-F1:sources[1]"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "status": "CONNECTOR_METADATA_FOUND",
+      "method": "Previously read GitHub pulls API collection in this task",
+      "number": 376,
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-12-03T15:02:05Z",
+      "head_sha": "cc8d74f0f1bee66d2c44b0d5490d4a51f23119f8",
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/pull/377",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/HISTORY.md:84",
+        "docs/cric-memory/INDEX.md:2559",
+        "docs/cric-memory/records/20-history.json:PHASE-F2:sources[0]"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "status": "CONNECTOR_METADATA_FOUND",
+      "method": "Previously read GitHub pulls API collection in this task",
+      "number": 377,
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-12-03T15:31:22Z",
+      "head_sha": "8f82bbb35ac751c93e1754268d7086a3f7b6b4da",
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/pull/378",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/HISTORY.md:84",
+        "docs/cric-memory/INDEX.md:2560",
+        "docs/cric-memory/records/20-history.json:PHASE-F2:sources[1]"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "status": "CONNECTOR_METADATA_FOUND",
+      "method": "Previously read GitHub pulls API collection in this task",
+      "number": 378,
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-12-03T16:46:11Z",
+      "head_sha": "e7ee5fc82821aeed57771729618dc136153f0fff",
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/pull/379",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/HISTORY.md:85",
+        "docs/cric-memory/INDEX.md:2580",
+        "docs/cric-memory/records/20-history.json:PHASE-F3:sources[0]"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "status": "CONNECTOR_METADATA_FOUND",
+      "method": "Previously read GitHub pulls API collection in this task",
+      "number": 379,
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-12-03T18:23:01Z",
+      "head_sha": "143a9863ea42c4c23855b42654d57d4c81d3339f",
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/pull/380",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/HISTORY.md:85",
+        "docs/cric-memory/INDEX.md:2581",
+        "docs/cric-memory/records/20-history.json:PHASE-F3:sources[1]"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "status": "CONNECTOR_METADATA_FOUND",
+      "method": "Previously read GitHub pulls API collection in this task",
+      "number": 380,
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-12-03T19:42:11Z",
+      "head_sha": "3c128d2505275b1064001ac2968ee2c8982b7466",
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/pull/381",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/HISTORY.md:86",
+        "docs/cric-memory/INDEX.md:2601",
+        "docs/cric-memory/records/20-history.json:PHASE-F4:sources[0]"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "status": "CONNECTOR_METADATA_FOUND",
+      "method": "Previously read GitHub pulls API collection in this task",
+      "number": 381,
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-12-03T21:23:23Z",
+      "head_sha": "578c175358c0808d739aa28dfc6fce9f76699d91",
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/pull/382",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/HISTORY.md:86",
+        "docs/cric-memory/INDEX.md:2602",
+        "docs/cric-memory/records/20-history.json:PHASE-F4:sources[1]"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "status": "CONNECTOR_METADATA_FOUND",
+      "method": "Previously read GitHub pulls API collection in this task",
+      "number": 382,
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-12-03T22:21:14Z",
+      "head_sha": "33191bbb63363ebdd4567b38b796c81d4b02a590",
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/pull/383",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/HISTORY.md:125",
+        "docs/cric-memory/HISTORY.md:176",
+        "docs/cric-memory/INDEX.md:2382",
+        "docs/cric-memory/INDEX.md:2924",
+        "docs/cric-memory/records/00-navigation.json:SOURCE-S18:sources[0]",
+        "docs/cric-memory/records/20-history.json:HIST-ARCHIVE:sources[0]"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "status": "CONNECTOR_METADATA_FOUND",
+      "method": "Previously read GitHub pulls API collection in this task",
+      "number": 383,
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-12-03T23:08:38Z",
+      "head_sha": "2e5770c4108c1a9a1bb9e614b84e4d3bd9fbc3a9",
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/pull/384",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/HISTORY.md:87",
+        "docs/cric-memory/INDEX.md:2622",
+        "docs/cric-memory/records/20-history.json:PHASE-F5:sources[0]"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "status": "CONNECTOR_METADATA_FOUND",
+      "method": "Previously read GitHub pulls API collection in this task",
+      "number": 384,
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-12-04T00:23:20Z",
+      "head_sha": "9e3715dcfe9e55b28a376f22b530fc336c56905f",
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/pull/385",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/HISTORY.md:87",
+        "docs/cric-memory/INDEX.md:2623",
+        "docs/cric-memory/records/20-history.json:PHASE-F5:sources[1]"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "status": "CONNECTOR_METADATA_FOUND",
+      "method": "Previously read GitHub pulls API collection in this task",
+      "number": 385,
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-12-04T02:02:52Z",
+      "head_sha": "c4cb8e5c6fd370cfefa50185b910bc629c48b1b9",
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/pull/386",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/HISTORY.md:161",
+        "docs/cric-memory/HISTORY.md:26",
+        "docs/cric-memory/HISTORY.md:3",
+        "docs/cric-memory/INDEX.md:2455",
+        "docs/cric-memory/INDEX.md:2476",
+        "docs/cric-memory/INDEX.md:2690",
+        "docs/cric-memory/INDEX.md:410",
+        "docs/cric-memory/STATUS.md:11",
+        "docs/cric-memory/evidence/r11-audit-20261205/VALUTAZIONE_DIDATTICA_R1_1.md:192",
+        "docs/cric-memory/records/00-navigation.json:SOURCE-S03:sources[0]",
+        "docs/cric-memory/records/20-history.json:BRANCH-PREVIEW:sources[0]",
+        "docs/cric-memory/records/20-history.json:HIST-R11:sources[5]",
+        "docs/cric-memory/records/20-history.json:HIST-R1:sources[1]"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "status": "CONNECTOR_METADATA_FOUND",
+      "method": "Previously read GitHub pulls API collection in this task",
+      "number": 386,
+      "state": "open",
+      "draft": true,
+      "merged_at": null,
+      "head_sha": "8bee65dd82c0e6921ccaf4a10f791f04967d4e25",
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/pull/387",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/HISTORY.md:127",
+        "docs/cric-memory/HISTORY.md:179",
+        "docs/cric-memory/INDEX.md:2520",
+        "docs/cric-memory/INDEX.md:2969",
+        "docs/cric-memory/records/00-navigation.json:SOURCE-S21:sources[0]",
+        "docs/cric-memory/records/20-history.json:HIST-UX-DIRECTIVE:sources[3]"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "status": "CONNECTOR_METADATA_FOUND",
+      "method": "Previously read GitHub pulls API collection in this task",
+      "number": 387,
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-12-04T17:24:39Z",
+      "head_sha": "978d5526591b05e39f55fc2a981dfc70136b2a6b",
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/releases/tag/cric-verifica-20261203-ac3084e0",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/sources/PIANO-7-FASI-20261203.md:306"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "status": "CONNECTOR_RELEASE_FOUND",
+      "method": "GitHub releases/tags API",
+      "tag": "cric-verifica-20261203-ac3084e0",
+      "draft": false,
+      "published_at": "2026-12-03T10:29:51Z",
+      "assets": 2,
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/getzep/graphiti",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/decisions/ADR-001-memory.md:28"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "status": "WEB_OPEN_FOUND",
+      "method": "Search service open URL, returned page or PDF content",
+      "source_ref": "turn793015931view0",
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/getzep/graphiti/blob/main/mcp_server/README.md",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/decisions/ADR-001-memory.md:28"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "status": "WEB_OPEN_FOUND",
+      "method": "Search service open URL, returned page or PDF content",
+      "source_ref": "turn793015931view1",
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://neon.com/docs/extensions/pgvector",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/decisions/ADR-001-memory.md:28"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "status": "WEB_OPEN_FOUND",
+      "method": "Search service open URL, returned page or PDF content",
+      "source_ref": "turn793015931view2",
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://neon.com/postgresql/tutorial/recursive-query",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/decisions/ADR-001-memory.md:28"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "status": "WEB_OPEN_FOUND",
+      "method": "Search service open URL, returned page or PDF content",
+      "source_ref": "turn793015931view3",
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://officina-di-fisica.vercel.app/api/health",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/HISTORY.md:11",
+        "docs/cric-memory/INDEX.md:2314",
+        "docs/cric-memory/records/20-history.json:EVIDENCE-PUBLIC-HEALTH:sources[0]"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "status": "ROOT_HTTP_OBSERVATION",
+      "method": "GET executed by /root on 2026-12-05, communicated to this agent",
+      "response": {
+        "commit": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+        "edition": "1.1.0",
+        "product": "officina-di-fisica"
+      },
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://sensors.myu-group.co.jp/sm_pdf/SM4521.pdf",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/decisions/ADR-001-memory.md:30"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "status": "WEB_OPEN_FOUND",
+      "method": "Search service open URL, returned page or PDF content",
+      "source_ref": "turn793015931view4",
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    },
+    {
+      "url": "https://www.mur.gov.it/it/news/lunedi-13072026/medicina-al-le-iscrizioni-al-semestre-aperto",
+      "source_annotation_revisions": [],
+      "current_receipt_origins": [
+        "docs/cric-memory/sources/PIANO-7-FASI-20261203.md:316"
+      ],
+      "scope": "Availability of this exact destination; not scientific correctness, product quality, deployment readiness or human acceptance.",
+      "status": "UNAVAILABLE",
+      "method": "Search service open exact URL",
+      "source_ref": "turn793015931view5",
+      "detail": "Tool reports URL not accessible; no HTTP 404 received, no proof of permanent deletion",
+      "evidence_receipt": "links-pass1-supplement.json",
+      "observation_date": "2026-12-05"
+    }
+  ]
+}

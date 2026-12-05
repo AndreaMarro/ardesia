@@ -1,3 +1,11 @@
+# Ingresso corrente CRIC — 5 dicembre 2026
+
+Per CRIC aprire la [memoria e il grafo](../cric-memory/README.md), lo [stato e il prossimo prompt operativo](../cric-memory/STATUS.md), i [principi](../cric-memory/PRINCIPLES.md) e l’ultima voce pertinente del [RUNLOG](ARDESIA-RUNLOG.md). Generare prima lo stato tecnico, come prescritto da AGENTS. La revisione didattica ha priorità: F1–F5 sono storia tecnica integrata; R1.1 ha rilievi da correggere e accettazione pendente. F6, espansione e incassi restano sospesi. Il corpus avanzato va conservato e riconciliato, non importato alla cieca. Ogni agente aggiorna fonti, relazioni e consegna secondo il [protocollo](../cric-memory/AGENT-PROTOCOL.md).
+
+I mandati di altre linee del monorepo rimangono nel loro ambito; la sezione seguente è il precedente snapshot del 28 ottobre, conservato integralmente. Verificare le fonti attuali prima di riprendere uno dei suoi incarichi.
+
+---
+
 # Prossimo incarico — accettazione di Fluidi e termodinamica
 
 Snapshot del28 ottobre2026, preparato prima del merge finale. Il mandato CHIUSURA1 riguarda l'intero corso. Leggere prima lo stato generato con `python3 bin/state/project_state.py`, poi la [PR336](https://github.com/AndreaMarro/ardesia/pull/336), il suo record terminale, l'ultima voce del [RUNLOG](ARDESIA-RUNLOG.md) e la [prova di integrazione](closure1-20261028/integration-evidence.json). Un PENDING datato non dimostra un blocco attuale: rileggere GitHub, main, CI e deployment.
