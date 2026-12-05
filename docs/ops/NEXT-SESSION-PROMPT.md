@@ -34,3 +34,12 @@ Questo aggiornamento **non è un nuovo task di implementazione** e non sostituis
 **Quattro prossime azioni subordinate ai gate correnti:** (1) chiudere PR #338 con check e stato GitHub effettivo; (2) mappare B03/B04/G01 ai componenti reali senza implementare più di una lezione W0; (3) verificare permessi, revoca, nuovo dispositivo e ripresa nella prova sintetica remota già in sviluppo; (4) fare review grafico-pedagogica su browser e hardware disponibile, registrando RED/GREEN e `not_checked`. Non sostituire con questi suggerimenti i mandati operativi delle PR #331–#337.
 
 Esito integrazione documentale338: main778e2ebbb6f5d8f6b836d799d8a3fdfc41e66a58 già verificata come origine dei riferimenti. Il task documentale338 è MERGED; la checklist storica di apertura resta uno snapshot. I riferimenti W0 non sostituiscono la chiusura336 e non assegnano nuove implementazioni. Il file HTML contiene36 immagini integrate, distinto dai36 PNG originali del27 ottobre.
+
+## CRIC: mandato operativo C1–C6, 5 dicembre 2026
+
+Riparti dalla [memoria canonica](../cric-memory/README.md) e dal nodo `DECISION-C1-C6-PARALLEL`. In parallelo: (1) collaudare un ciclo previsione → svolgimento → trasferimento compreso da principianti e separato dal punteggio; (2) mappare i sei microcorsi per incontro su patrimonio, PDF, simulazioni e richiamo, riusando gli ID senza duplicarli; (3) riprodurre le tre incongruenze R1.1 sul candidato esatto; (4) verificare nel lettore come C6 espone il catalogo composto senza aprire le prove sigillate. Usare il 10 dicembre come riferimento, non scadenza di rilascio. Nessun merge, rilascio o incasso autorizzato.
+
+
+### Aggiornamento CRIC: scadenza di prontezza, non rilascio
+
+Il mandato successivo rende il 10 dicembre una scadenza per la prontezza completa dei sei corsi. Ripartire dalla [mappa C1–C6](../cric-memory/evidence/c1-c6-20261205/README.md). (1) Provare il renderer vigente con C5/ordine di lettura e fissare il tema e il manifest link. (2) Preparare i 13 fascicoli con marker/byte e accessi coerenti con la stessa SHA. (3) Distinguere il PDF C6 di pratica dalla misura a prima esposizione. (4) Congelare inventario e candidato e chiudere percorso reale, accessibilità e revisione per C1–C6. Il corpus avanzato non diventa pronto per implicazione. Nessun merge, rilascio o incasso autorizzato.

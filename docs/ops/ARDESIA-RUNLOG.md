@@ -1139,3 +1139,16 @@ Prossime azioni:
 4. Applicare `WORK-MEMORY-MAINTENANCE` a ogni incremento: aggiornare nodi esistenti, fonti, relazioni, RUNLOG e NEXT, poi validare i generati e i link.
 
 F6, espansione funzionale e incassi restano sospesi.
+
+## 5 dicembre 2026 — avvio operativo sulle sei esperienze
+
+Perimetro esplicito C1–C6, registrato in `DECISION-C1-C6-PARALLEL`. Il ramo prodotto è stato verificato a `77ce411d`; #386 aperta DRAFT a `8bee65dd`; nessuna promozione da CI ad accettazione. Lo stato locale generato indica PR e required checks non disponibili tramite il proprio driver; la PR è stata verificata separatamente via GitHub.
+
+Preparati sei esempi di trasferimento: origine dello spostamento, continuità in un ramo, ciclo p–V, campo e forza, messa a fuoco, energia dalla pompa all’argano. Il lettore autonomo di prova separa previsione, soluzione, valore e motivazione; non è il lettore CRIC, non modifica Core né le prove sigillate. Il diario dimostrativo non salva sul server e non valuta testo libero. Chromium headless, file locale a 320 CSS px: attraversati C1–C6, previsione e trasferimento, controllo separato, contenuti preparati per la stampa ed esportazione JSON, zero richieste HTTP. Il primo pass ha rilevato un overflow a 320 px corretto prima del secondo. Schema, viste generate, controllo link locale e 33 test della memoria passati. Nessuna osservazione umana, prova del lettore CRIC o di un telefono fisico. Avvio degli aggiornamenti alle 08:30 e 22:30 locali. Disposizione: modifica documentale preparata fuori dal ramo condiviso; nessun merge o rilascio effettuato.
+
+Prossimi passi: collaudo del ciclo con inesperti; mappa comune per i sei corsi; confronto mobile/PDF; riproduzione dei rilievi R1.1 sul candidato esatto; verifica di erogazione e diritti C6 senza aprire le simulazioni sul percorso ordinario.
+
+
+## 5 dicembre 2026 — Quaderni, mappa C1–C6 e prontezza
+
+Il [pacchetto C1–C6](../cric-memory/evidence/c1-c6-20261205/README.md) versiona il prototipo R2, il PDF pilota C5, il dossier competitivo e la matrice con verificatore. Collega ogni corso ai contenuti e alle prove sintetiche del lettore a 77ce411d, senza duplicare il corpus. I risultati storici di R1.1 e i registri 3.312/4.606 non sono attestazioni della stessa edizione. Il confronto C6 per ID/versione dà 93 su 93; nessuna prova o soluzione d’esame copiata. L’esportazione C5 del renderer nativo non è riuscita nell’ambiente CLI di audit; nessuna attestazione di accessibilità o prontezza generale. Riferimenti: MILESTONE-C1-C6-DEC10, WORK-C1-C6-QUADERNI, EVIDENCE-C5-QUADERNO, EVIDENCE-C1-C6-NATIVE-RECOVERY, EVIDENCE-C6-PDF-EXAM-OVERLAP. La consegna è su ramo di revisione documentale, non prodotto integrato.

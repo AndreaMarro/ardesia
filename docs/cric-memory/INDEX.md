@@ -4,7 +4,7 @@ Generato da `python3 bin/cric_memory.py build`; modificare i record, non questo 
 
 Situazione dichiarata: **2026-12-05**. La validazione tecnica non attesta la verità delle affermazioni.
 
-Impronta degli input: `a6725ea286bb97a299f71c8fb592733f50472282911274c5b582ce654846ab95`.
+Impronta degli input: `c1783ff5206d5806a9c7cc5b3a8e228c54209218af17ed9d7811d45e276d0e2a`.
 
 | Nodo | Tipo | Lavoro | Prove | Accettazione |
 | --- | --- | --- | --- | --- |
@@ -85,6 +85,7 @@ Impronta degli input: `a6725ea286bb97a299f71c8fb592733f50472282911274c5b582ce654
 | [CRIC-PR-055 — Benchmark come criterio, non certificazione](#node-CRIC-PR-055) | decision | proposed | observed | pending |
 | [CRIC-PR-056 — A come base possibile: raccomandazione, non decisione](#node-CRIC-PR-056) | decision | proposed | observed | pending |
 | [CRIC-PR-057 — Le quattro domande di accettazione R1.1](#node-CRIC-PR-057) | principle | active | observed | not_applicable |
+| [DECISION-C1-C6-PARALLEL — Mandato operativo: progettare C1–C6 in parallelo](#node-DECISION-C1-C6-PARALLEL) | decision | active | observed | accepted |
 | [DECISION-MEMORY-GIT — Memoria Git, JSON, CLI e viewer offline](#node-DECISION-MEMORY-GIT) | decision | implemented | observed | not_requested |
 | [DECISION-UX-PRIORITY — Priorità vigente: esperienza didattica, F6 sospesa](#node-DECISION-UX-PRIORITY) | decision | active | observed | accepted |
 | [DOC-COVERAGE — Copertura e limiti](#node-DOC-COVERAGE) | artifact | active | observed | not_applicable |
@@ -100,6 +101,10 @@ Impronta degli input: `a6725ea286bb97a299f71c8fb592733f50472282911274c5b582ce654
 | [DOC-SCHEMA — Schema e comandi](#node-DOC-SCHEMA) | artifact | active | observed | not_applicable |
 | [DOC-STATUS — Stato e prossimi incarichi](#node-DOC-STATUS) | artifact | active | observed | not_applicable |
 | [DOC-USER-DIRECTIVES — Direttive originali recenti](#node-DOC-USER-DIRECTIVES) | artifact | active | observed | not_applicable |
+| [EVIDENCE-C1-C6-NATIVE-RECOVERY — Tentativi preservati nel lettore C1–C6](#node-EVIDENCE-C1-C6-NATIVE-RECOVERY) | evidence | completed | verified | pending |
+| [EVIDENCE-C1-C6-OFFLINE-FLOW — Collaudo del ciclo offline su sei schede](#node-EVIDENCE-C1-C6-OFFLINE-FLOW) | evidence | completed | verified | pending |
+| [EVIDENCE-C5-QUADERNO — Quaderno illustrato C5 di due pagine](#node-EVIDENCE-C5-QUADERNO) | evidence | completed | verified | pending |
+| [EVIDENCE-C6-PDF-EXAM-OVERLAP — C6: il PDF riusa tutti i 93 ID/versione delle simulazioni a tempo](#node-EVIDENCE-C6-PDF-EXAM-OVERLAP) | evidence | completed | verified | not_applicable |
 | [EVIDENCE-CORPUS-FAILURE — Riconciliazione: 1.806 test, 17 failure, 28 errori](#node-EVIDENCE-CORPUS-FAILURE) | evidence | completed | verified | not_applicable |
 | [EVIDENCE-PUBLIC-HEALTH — Pubblico: health conferma ac3084e0](#node-EVIDENCE-PUBLIC-HEALTH) | evidence | active | verified | not_applicable |
 | [EVIDENCE-R11-AUDIT — R1.1: audit didattico e 22 catture](#node-EVIDENCE-R11-AUDIT) | evidence | completed | observed | pending |
@@ -113,6 +118,7 @@ Impronta degli input: `a6725ea286bb97a299f71c8fb592733f50472282911274c5b582ce654
 | [HIST-R11 — R1.1: recupero selettivo dei ragionamenti e consegna offline](#node-HIST-R11) | milestone | historical | claimed | not_applicable |
 | [HIST-RECONCILIATION — Riconciliazione scientifica isolata, non conclusa](#node-HIST-RECONCILIATION) | milestone | historical | claimed | not_applicable |
 | [HIST-UX-DIRECTIVE — Valutazione negativa e nuovo mandato didattico](#node-HIST-UX-DIRECTIVE) | milestone | historical | claimed | not_applicable |
+| [MILESTONE-C1-C6-DEC10 — 10 dicembre: prontezza dei sei microcorsi](#node-MILESTONE-C1-C6-DEC10) | milestone | active | observed | not_applicable |
 | [PHASE-F1 — F1 — Baseline e primo incontro sintetico C2](#node-PHASE-F1) | milestone | integrated | claimed | pending |
 | [PHASE-F2 — F2 — Ricerca applicata e decisioni](#node-PHASE-F2) | milestone | integrated | claimed | pending |
 | [PHASE-F3 — F3 — Qualità degli esempi e verifica dell’adattività](#node-PHASE-F3) | milestone | integrated | claimed | pending |
@@ -149,6 +155,7 @@ Impronta degli input: `a6725ea286bb97a299f71c8fb592733f50472282911274c5b582ce654
 | [SOURCE-S28 — Dossier della riconciliazione scientifica](#node-SOURCE-S28) | artifact | historical | observed | not_applicable |
 | [SOURCE-S29 — Run 47434119259: FAILURE](#node-SOURCE-S29) | artifact | historical | observed | not_applicable |
 | [SOURCE-S30 — Log: 1.806 test, 17 failure e 28 errori](#node-SOURCE-S30) | artifact | historical | observed | not_applicable |
+| [WORK-C1-C6-QUADERNI — Quaderni CRIC, accesso e continuità fra risorse](#node-WORK-C1-C6-QUADERNI) | work | in_progress | observed | pending |
 | [WORK-CORPUS-RECONCILE — Riconciliare il patrimonio avanzato senza importarlo ciecamente](#node-WORK-CORPUS-RECONCILE) | work | blocked | observed | pending |
 | [WORK-F6-PAUSED — F6 commerciale e incassi sospesi](#node-WORK-F6-PAUSED) | work | blocked | observed | pending |
 | [WORK-HUMAN-ACCEPTANCE — R1.1: decisione diretta di Andrea sulla preview](#node-WORK-HUMAN-ACCEPTANCE) | work | blocked | observed | pending |
@@ -397,6 +404,7 @@ Collegamenti e rimandi inversi:
 - ← `part_of` [WORK-R11-COHERENCE](#node-WORK-R11-COHERENCE)
 - ← `part_of` [DOC-STATUS](#node-DOC-STATUS)
 - ← `part_of` [DECISION-UX-PRIORITY](#node-DECISION-UX-PRIORITY)
+- ← `part_of` [DECISION-C1-C6-PARALLEL](#node-DECISION-C1-C6-PARALLEL) — Coordina il lavoro didattico sostenendo il patrimonio esistente.
 - ← `part_of` [WORK-F6-PAUSED](#node-WORK-F6-PAUSED)
 - ← `part_of` [WORK-R11-EXPLANATION](#node-WORK-R11-EXPLANATION)
 - ← `part_of` [WORK-R11-FEEDBACK](#node-WORK-R11-FEEDBACK)
@@ -2099,6 +2107,24 @@ Collegamenti e rimandi inversi:
 - ← `implements` [EVIDENCE-R11-AUDIT](#node-EVIDENCE-R11-AUDIT)
 - ← `related_to` [CRIC-PR-008](#node-CRIC-PR-008) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 
+<a id="node-DECISION-C1-C6-PARALLEL"></a>
+
+## DECISION-C1-C6-PARALLEL — Mandato operativo: progettare C1–C6 in parallelo
+
+Sei esperienze complete, componenti comuni una volta. R1.1 rimane prova circoscritta di C2; non accetta un modello né riapre F6, incassi o pubblicazioni.
+
+Fonti:
+
+- [docs/cric-memory/sources/USER-DIRECTIVES-20261205.md#mandato-operativo-su-tutti-i-sei-microcorsi](../../docs/cric-memory/sources/USER-DIRECTIVES-20261205.md#mandato-operativo-su-tutti-i-sei-microcorsi)
+
+Collegamenti e rimandi inversi:
+
+- → `supersedes` [DECISION-UX-PRIORITY](#node-DECISION-UX-PRIORITY) — Sostituisce solo il limite a un percorso per la progettazione; conserva esperienza didattica al centro e i gate.
+- → `related_to` [WORK-HUMAN-ACCEPTANCE](#node-WORK-HUMAN-ACCEPTANCE) — Le verifiche umane rimangono distinte e non sono anticipate dal mandato.
+- → `part_of` [AREA-WORK](#node-AREA-WORK) — Coordina il lavoro didattico sostenendo il patrimonio esistente.
+- ← `related_to` [EVIDENCE-C1-C6-OFFLINE-FLOW](#node-EVIDENCE-C1-C6-OFFLINE-FLOW) — Primo risultato tecnico del lavoro parallelo, non prova del mandato intero.
+- ← `related_to` [MILESTONE-C1-C6-DEC10](#node-MILESTONE-C1-C6-DEC10) — Aggiorna la scadenza, non il perimetro dei sei corsi.
+
 <a id="node-DECISION-MEMORY-GIT"></a>
 
 ## DECISION-MEMORY-GIT — Memoria Git, JSON, CLI e viewer offline
@@ -2141,6 +2167,7 @@ Collegamenti e rimandi inversi:
 - → `related_to` [PHASE-F3](#node-PHASE-F3) — Riapre accettazione complessiva, senza annullare le prove tecniche storiche.
 - → `related_to` [PHASE-F5](#node-PHASE-F5) — Riapre accettazione complessiva, senza annullare le prove tecniche storiche.
 - ← `implements` [WORK-R11-FEEDBACK](#node-WORK-R11-FEEDBACK)
+- ← `supersedes` [DECISION-C1-C6-PARALLEL](#node-DECISION-C1-C6-PARALLEL) — Sostituisce solo il limite a un percorso per la progettazione; conserva esperienza didattica al centro e i gate.
 - ← `implements` [WORK-R11-EXPLANATION](#node-WORK-R11-EXPLANATION)
 - ← `blocked_by` [WORK-F6-PAUSED](#node-WORK-F6-PAUSED)
 - ← `implements` [WORK-R11-COHERENCE](#node-WORK-R11-COHERENCE)
@@ -2432,6 +2459,65 @@ Collegamenti e rimandi inversi:
 
 - → `part_of` [AREA-PRINCIPLES](#node-AREA-PRINCIPLES)
 
+<a id="node-EVIDENCE-C1-C6-NATIVE-RECOVERY"></a>
+
+## EVIDENCE-C1-C6-NATIVE-RECOVERY — Tentativi preservati nel lettore C1–C6
+
+Sei percorsi sintetici locali; C3 usa Indietro, negli altri cinque ritorno interno. C2 non discrimina due motivazioni diverse.
+
+Fonti:
+
+- [docs/cric-memory/evidence/c1-c6-20261205/README.md#mappa-per-corso](../../docs/cric-memory/evidence/c1-c6-20261205/README.md#mappa-per-corso)
+
+Collegamenti e rimandi inversi:
+
+- → `related_to` [EVIDENCE-C1-C6-OFFLINE-FLOW](#node-EVIDENCE-C1-C6-OFFLINE-FLOW) — Prove distinte; il prototipo non dimostra l’integrazione.
+- ← `related_to` [WORK-C1-C6-QUADERNI](#node-WORK-C1-C6-QUADERNI) — Raccordo con risorse e tentativo esistente.
+
+<a id="node-EVIDENCE-C1-C6-OFFLINE-FLOW"></a>
+
+## EVIDENCE-C1-C6-OFFLINE-FLOW — Collaudo del ciclo offline su sei schede
+
+Chromium headless a 320 CSS px: attraversati sei casi con previsione, trasferimento, controllo separato e diario; nessuna richiesta HTTP durante il test. Non è il lettore CRIC né una prova con studenti.
+
+Fonti:
+
+- [docs/ops/ARDESIA-RUNLOG.md#5-dicembre-2026--avvio-operativo-sulle-sei-esperienze](../../docs/ops/ARDESIA-RUNLOG.md#5-dicembre-2026--avvio-operativo-sulle-sei-esperienze)
+- [docs/cric-memory/evidence/c1-c6-20261205/README.md#artefatti](../../docs/cric-memory/evidence/c1-c6-20261205/README.md#artefatti)
+
+Collegamenti e rimandi inversi:
+
+- → `related_to` [DECISION-C1-C6-PARALLEL](#node-DECISION-C1-C6-PARALLEL) — Primo risultato tecnico del lavoro parallelo, non prova del mandato intero.
+- ← `related_to` [EVIDENCE-C1-C6-NATIVE-RECOVERY](#node-EVIDENCE-C1-C6-NATIVE-RECOVERY) — Prove distinte; il prototipo non dimostra l’integrazione.
+
+<a id="node-EVIDENCE-C5-QUADERNO"></a>
+
+## EVIDENCE-C5-QUADERNO — Quaderno illustrato C5 di due pagine
+
+Prototipo separato, con figure e rimandi: verificati file e layout, non l’ordine con lettore di schermo né l’integrazione.
+
+Fonti:
+
+- [docs/cric-memory/evidence/c1-c6-20261205/README.md#artefatti](../../docs/cric-memory/evidence/c1-c6-20261205/README.md#artefatti)
+
+Collegamenti e rimandi inversi:
+
+- ← `supported_by` [WORK-C1-C6-QUADERNI](#node-WORK-C1-C6-QUADERNI) — Design preliminare, non idoneità dei fascicoli nativi.
+
+<a id="node-EVIDENCE-C6-PDF-EXAM-OVERLAP"></a>
+
+## EVIDENCE-C6-PDF-EXAM-OVERLAP — C6: il PDF riusa tutti i 93 ID/versione delle simulazioni a tempo
+
+Confronto sui soli ID/versioni del seed; il PDF include le soluzioni per l’avente diritto. La modalità a tempo non garantisce prima esposizione a chi ha quel PDF.
+
+Fonti:
+
+- [docs/cric-memory/evidence/c1-c6-20261205/README.md#dipendenze-e-verifiche-da-non-saltare](../../docs/cric-memory/evidence/c1-c6-20261205/README.md#dipendenze-e-verifiche-da-non-saltare)
+
+Collegamenti e rimandi inversi:
+
+- ← `related_to` [WORK-C1-C6-QUADERNI](#node-WORK-C1-C6-QUADERNI) — Scelta fra pratica e misura di prima esposizione da non confondere.
+
 <a id="node-EVIDENCE-CORPUS-FAILURE"></a>
 
 ## EVIDENCE-CORPUS-FAILURE — Riconciliazione: 1.806 test, 17 failure, 28 errori
@@ -2673,6 +2759,21 @@ Collegamenti e rimandi inversi:
 - → `part_of` [AREA-HISTORY](#node-AREA-HISTORY)
 - → `supported_by` [SOURCE-S05](#node-SOURCE-S05)
 - → `supported_by` [SOURCE-S06](#node-SOURCE-S06)
+
+<a id="node-MILESTONE-C1-C6-DEC10"></a>
+
+## MILESTONE-C1-C6-DEC10 — 10 dicembre: prontezza dei sei microcorsi
+
+Direttiva successiva: il 10 dicembre è scadenza di prontezza per C1–C6, non autorizzazione di rilascio. Il 100% va provato su un candidato e un inventario dichiarati.
+
+Fonti:
+
+- [docs/cric-memory/sources/USER-DIRECTIVES-20261205.md#scadenza-e-quaderni-nella-direttiva-successiva](../../docs/cric-memory/sources/USER-DIRECTIVES-20261205.md#scadenza-e-quaderni-nella-direttiva-successiva)
+
+Collegamenti e rimandi inversi:
+
+- → `related_to` [DECISION-C1-C6-PARALLEL](#node-DECISION-C1-C6-PARALLEL) — Aggiorna la scadenza, non il perimetro dei sei corsi.
+- ← `part_of` [WORK-C1-C6-QUADERNI](#node-WORK-C1-C6-QUADERNI) — I quaderni sono parte della prontezza dei sei corsi.
 
 <a id="node-PHASE-F1"></a>
 
@@ -3302,6 +3403,25 @@ Collegamenti e rimandi inversi:
 - → `part_of` [AREA-SOURCES](#node-AREA-SOURCES)
 - ← `supported_by` [HIST-RECONCILIATION](#node-HIST-RECONCILIATION)
 
+<a id="node-WORK-C1-C6-QUADERNI"></a>
+
+## WORK-C1-C6-QUADERNI — Quaderni CRIC, accesso e continuità fra risorse
+
+Portare il pilota C5 nel renderer già esistente, conservare i 13 slot nativi per dispense/esercizi/simulazioni, controllare revisione, diritti, link e accessibilità sulla stessa SHA. Nessun nuovo LMS o renderer adottato.
+
+Fonti:
+
+- [docs/cric-memory/evidence/c1-c6-20261205/README.md](../../docs/cric-memory/evidence/c1-c6-20261205/README.md)
+
+Collegamenti e rimandi inversi:
+
+- → `supported_by` [EVIDENCE-C5-QUADERNO](#node-EVIDENCE-C5-QUADERNO) — Design preliminare, non idoneità dei fascicoli nativi.
+- → `depends_on` [WORK-HUMAN-ACCEPTANCE](#node-WORK-HUMAN-ACCEPTANCE) — Restano i gate scientifico/editoriale e di fruibilità.
+- → `related_to` [EVIDENCE-C1-C6-NATIVE-RECOVERY](#node-EVIDENCE-C1-C6-NATIVE-RECOVERY) — Raccordo con risorse e tentativo esistente.
+- → `related_to` [EVIDENCE-C6-PDF-EXAM-OVERLAP](#node-EVIDENCE-C6-PDF-EXAM-OVERLAP) — Scelta fra pratica e misura di prima esposizione da non confondere.
+- → `related_to` [WORK-CORPUS-RECONCILE](#node-WORK-CORPUS-RECONCILE) — Il manifest non sostituisce il registro del corpus.
+- → `part_of` [MILESTONE-C1-C6-DEC10](#node-MILESTONE-C1-C6-DEC10) — I quaderni sono parte della prontezza dei sei corsi.
+
 <a id="node-WORK-CORPUS-RECONCILE"></a>
 
 ## WORK-CORPUS-RECONCILE — Riconciliare il patrimonio avanzato senza importarlo ciecamente
@@ -3320,6 +3440,7 @@ Collegamenti e rimandi inversi:
 - → `supported_by` [CLAIM-CORPUS-ADVANCED](#node-CLAIM-CORPUS-ADVANCED)
 - → `part_of` [AREA-WORK](#node-AREA-WORK)
 - → `motivated_by` [CRIC-PR-028](#node-CRIC-PR-028)
+- ← `related_to` [WORK-C1-C6-QUADERNI](#node-WORK-C1-C6-QUADERNI) — Il manifest non sostituisce il registro del corpus.
 
 <a id="node-WORK-F6-PAUSED"></a>
 
@@ -3367,6 +3488,8 @@ Collegamenti e rimandi inversi:
 - → `depends_on` [WORK-R11-EXPLANATION](#node-WORK-R11-EXPLANATION)
 - → `depends_on` [WORK-R11-FEEDBACK](#node-WORK-R11-FEEDBACK)
 - → `part_of` [AREA-WORK](#node-AREA-WORK)
+- ← `depends_on` [WORK-C1-C6-QUADERNI](#node-WORK-C1-C6-QUADERNI) — Restano i gate scientifico/editoriale e di fruibilità.
+- ← `related_to` [DECISION-C1-C6-PARALLEL](#node-DECISION-C1-C6-PARALLEL) — Le verifiche umane rimangono distinte e non sono anticipate dal mandato.
 - ← `related_to` [WORK-MANDATE-03](#node-WORK-MANDATE-03) — Attività della revisione corrente pertinente al risultato riaperto; il suo completamento non approva automaticamente l’intero risultato.
 - ← `depends_on` [WORK-F6-PAUSED](#node-WORK-F6-PAUSED)
 - ← `related_to` [WORK-LEARNING-OBSERVATION](#node-WORK-LEARNING-OBSERVATION)

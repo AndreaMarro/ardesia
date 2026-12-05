@@ -15,9 +15,19 @@
 
 Il registro canonico contiene **3.312 quesiti e 246 attività**. I **1.294 quesiti e 56 attività** in più della linea avanzata sono patrimonio da riconciliare, non materiale da riscrivere né credito già acquisito nel prodotto. Gli esiti `EXACT_ORACLE` e `AI_CONCEPTUAL` e le epoche di runtime delle prove restano distinti. I 17 failure e 28 errori non sono automaticamente 45 difetti fisici diversi.
 
-Le cinque fasi F1–F5 sono quelle del [piano precedente](sources/PIANO-7-FASI-20261203.md). La nuova direttiva riapre la qualità dell'esperienza complessiva; non annulla le prove tecniche nei loro perimetri. **Incassi sospesi, nessuna ripresa automatica della F6 commerciale, nessuna espansione funzionale prima del percorso esemplare accettato.**
+Le cinque fasi F1–F5 sono quelle del [piano precedente](sources/PIANO-7-FASI-20261203.md). La nuova direttiva riapre la qualità dell'esperienza complessiva; non annulla le prove tecniche nei loro perimetri. **Incassi e F6 commerciale restano sospesi. La progettazione dei sei microcorsi è autorizzata; adozione dello standard nel prodotto, integrazione e pubblicazione restano separate.**
 
-## Prima priorità: correggere e ripresentare la stessa lezione
+## Perimetro operativo corrente: sei microcorsi
+
+La [direttiva successiva di Andrea](sources/USER-DIRECTIVES-20261205.md#mandato-operativo-su-tutti-i-sei-microcorsi) estende il lavoro didattico parallelo a C1–C6. Il vincolo precedente della sola lezione vale come test storico, non come limite di progettazione. R1.1 resta una prova di C2 non approvata. C6 Ripasso completo non è la F6 commerciale.
+
+Ricognizione a `77ce411d`: C1–C5 hanno 10 lezioni e 100 quesiti ciascuno nel file base. Gli esempi di copertura sono un file separato dal nucleo: rispettivamente 23/21/23/21/22 contando le due fonti a questa revisione, non solo il riepilogo storico. C6 ha 6 lezioni, 6 esempi e 105 quesiti nel file base (12 ordinari e 3×31 nelle sezioni simulazione); il lotto supplementare aggiunge C6-AE01 e C6-AQ01, riconciliando il conteggio statico con l’handoff. Inventario su file, non prova dell’erogazione o dei diritti a runtime.
+
+### Prontezza dei sei corsi e quaderni
+
+La [direttiva successiva](sources/USER-DIRECTIVES-20261205.md#scadenza-e-quaderni-nella-direttiva-successiva) rende il 10 dicembre una scadenza di prontezza, senza autorizzare merge, pubblicazione o incassi. La [mappa di lavoro](evidence/c1-c6-20261205/README.md) collega il prototipo offline R2, il quaderno pilota C5, i controlli nativi sintetici, i 13 fascicoli e i registri del corpus. Nessun candidato è certificato. C6: i 93 ID/versioni del PDF coincidono con quelli della simulazione a tempo; la prima esposizione non è garantita se il PDF con soluzioni è già accessibile.
+
+### R1.1: correggere e ripresentare la lezione di riferimento
 
 L'[audit R1.1](evidence/r11-audit-20261205/VALUTAZIONE_DIDATTICA_R1_1.md) sostiene che il testo centrale e A «Racconto continuo» sono una buona base, ma non autorizza la generalizzazione. Nessuno studente umano è stato osservato. La preferenza per A è una raccomandazione dell'assistente.
 

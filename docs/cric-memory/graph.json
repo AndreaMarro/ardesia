@@ -55,6 +55,13 @@
       "type": "documents"
     },
     {
+      "from": "WORK-C1-C6-QUADERNI",
+      "id": "EDGE-032bd8c3318ba273",
+      "reason": "Design preliminare, non idoneità dei fascicoli nativi.",
+      "to": "EVIDENCE-C5-QUADERNO",
+      "type": "supported_by"
+    },
+    {
       "from": "CRIC-PR-053",
       "id": "EDGE-045fa3664627e1a6",
       "reason": "Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.",
@@ -204,6 +211,13 @@
       "type": "implements"
     },
     {
+      "from": "WORK-C1-C6-QUADERNI",
+      "id": "EDGE-0d4581e84f14cfa0",
+      "reason": "Restano i gate scientifico/editoriale e di fruibilità.",
+      "to": "WORK-HUMAN-ACCEPTANCE",
+      "type": "depends_on"
+    },
+    {
       "from": "DOC-PRINCIPLES",
       "id": "EDGE-0d57c8e8aa281a39",
       "to": "CRIC-PR-032",
@@ -274,6 +288,13 @@
       "reason": "Supera le priorità incompatibili e la prosecuzione automatica; conserva il piano come storia.",
       "to": "DOC-PLAN7",
       "type": "supersedes"
+    },
+    {
+      "from": "EVIDENCE-C1-C6-OFFLINE-FLOW",
+      "id": "EDGE-0f6c4899af4cdc23",
+      "reason": "Primo risultato tecnico del lavoro parallelo, non prova del mandato intero.",
+      "to": "DECISION-C1-C6-PARALLEL",
+      "type": "related_to"
     },
     {
       "from": "CRIC-PR-029",
@@ -512,6 +533,13 @@
       "id": "EDGE-1b8f3091ee75e122",
       "to": "AREA-PRINCIPLES",
       "type": "part_of"
+    },
+    {
+      "from": "WORK-C1-C6-QUADERNI",
+      "id": "EDGE-1b94c19d7faea740",
+      "reason": "Raccordo con risorse e tentativo esistente.",
+      "to": "EVIDENCE-C1-C6-NATIVE-RECOVERY",
+      "type": "related_to"
     },
     {
       "from": "WORK-MANDATE-04",
@@ -936,11 +964,25 @@
       "type": "related_to"
     },
     {
+      "from": "DECISION-C1-C6-PARALLEL",
+      "id": "EDGE-3408e881ba669dd4",
+      "reason": "Sostituisce solo il limite a un percorso per la progettazione; conserva esperienza didattica al centro e i gate.",
+      "to": "DECISION-UX-PRIORITY",
+      "type": "supersedes"
+    },
+    {
       "from": "WORK-MANDATE-17",
       "id": "EDGE-341b755c18ac4fdc",
       "reason": "Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.",
       "to": "CRIC-PR-023",
       "type": "motivated_by"
+    },
+    {
+      "from": "DECISION-C1-C6-PARALLEL",
+      "id": "EDGE-34e42896ce163b5d",
+      "reason": "Le verifiche umane rimangono distinte e non sono anticipate dal mandato.",
+      "to": "WORK-HUMAN-ACCEPTANCE",
+      "type": "related_to"
     },
     {
       "from": "CRIC-PR-036",
@@ -1092,6 +1134,13 @@
       "type": "implements"
     },
     {
+      "from": "WORK-C1-C6-QUADERNI",
+      "id": "EDGE-3d8cc8a6dd46b27c",
+      "reason": "Scelta fra pratica e misura di prima esposizione da non confondere.",
+      "to": "EVIDENCE-C6-PDF-EXAM-OVERLAP",
+      "type": "related_to"
+    },
+    {
       "from": "PHASE-F4",
       "id": "EDGE-3dbf4dc352f46ac4",
       "to": "DOC-PLAN7",
@@ -1103,6 +1152,13 @@
       "reason": "Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.",
       "to": "CRIC-PR-045",
       "type": "related_to"
+    },
+    {
+      "from": "DECISION-C1-C6-PARALLEL",
+      "id": "EDGE-3e73de8dbb74ee66",
+      "reason": "Coordina il lavoro didattico sostenendo il patrimonio esistente.",
+      "to": "AREA-WORK",
+      "type": "part_of"
     },
     {
       "from": "CRIC-PR-038",
@@ -1741,6 +1797,13 @@
       "reason": "Il risultato atteso appartiene al mandato originale; la relazione indica tracciabilità del requisito, non completamento o approvazione.",
       "to": "DOC-MANDATE",
       "type": "implements"
+    },
+    {
+      "from": "MILESTONE-C1-C6-DEC10",
+      "id": "EDGE-6128c6af202e5bbc",
+      "reason": "Aggiorna la scadenza, non il perimetro dei sei corsi.",
+      "to": "DECISION-C1-C6-PARALLEL",
+      "type": "related_to"
     },
     {
       "from": "CRIC-PR-046",
@@ -3679,6 +3742,13 @@
       "type": "part_of"
     },
     {
+      "from": "EVIDENCE-C1-C6-NATIVE-RECOVERY",
+      "id": "EDGE-cf47720d53a0d09f",
+      "reason": "Prove distinte; il prototipo non dimostra l’integrazione.",
+      "to": "EVIDENCE-C1-C6-OFFLINE-FLOW",
+      "type": "related_to"
+    },
+    {
       "from": "WORK-MANDATE-05",
       "id": "EDGE-cf69fa094018377e",
       "reason": "Fase indicata nella riga o nel dossier di prova citato. Collegamento al perimetro storico, non trasferimento di PASS o nuova accettazione.",
@@ -3815,6 +3885,13 @@
       "type": "part_of"
     },
     {
+      "from": "WORK-C1-C6-QUADERNI",
+      "id": "EDGE-d7a8ce08f83b4d56",
+      "reason": "Il manifest non sostituisce il registro del corpus.",
+      "to": "WORK-CORPUS-RECONCILE",
+      "type": "related_to"
+    },
+    {
       "from": "CRIC-PR-041",
       "id": "EDGE-d7b8478ca777136f",
       "reason": "Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.",
@@ -3833,6 +3910,13 @@
       "reason": "Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.",
       "to": "CRIC-PR-014",
       "type": "related_to"
+    },
+    {
+      "from": "WORK-C1-C6-QUADERNI",
+      "id": "EDGE-d8807c81770f5c6c",
+      "reason": "I quaderni sono parte della prontezza dei sei corsi.",
+      "to": "MILESTONE-C1-C6-DEC10",
+      "type": "part_of"
     },
     {
       "from": "CRIC-PR-024",
@@ -4601,10 +4685,10 @@
   "entry_id": "PROJECT-CRIC",
   "manifest": {
     "counts": {
-      "edges": 698,
-      "nodes": 187,
+      "edges": 710,
+      "nodes": 194,
       "record_files": 5,
-      "sources": 467
+      "sources": 475
     },
     "generator": "bin/cric_memory.py",
     "inputs": [
@@ -4634,14 +4718,14 @@
       },
       {
         "path": "docs/cric-memory/records/30-work.json",
-        "sha256": "12bdddd818988da6064901ddc9cb55ec535c55c72fc343a146fc39d2d7640d8a"
+        "sha256": "9b874216c5f4bb8775d819c13171cab81c21cd816d5eb289875e01f6d846aff9"
       },
       {
         "path": "docs/cric-memory/viewer.template.html",
         "sha256": "537f28ebe91737c97df35edb3279dc06f556f841581fd2d0d1de7feee10db944"
       }
     ],
-    "source_hash": "a6725ea286bb97a299f71c8fb592733f50472282911274c5b582ce654846ab95"
+    "source_hash": "c1783ff5206d5806a9c7cc5b3a8e228c54209218af17ed9d7811d45e276d0e2a"
   },
   "nodes": [
     {
@@ -7570,6 +7654,32 @@
       "work_status": "active"
     },
     {
+      "acceptance_status": "accepted",
+      "evidence_status": "observed",
+      "id": "DECISION-C1-C6-PARALLEL",
+      "observed_at": "2026-12-05",
+      "recorded_at": "2026-12-05",
+      "scope": {
+        "acceptance_object": "perimetro autorizzato di progettazione e sperimentazione, non accettazione del prodotto"
+      },
+      "sources": [
+        {
+          "method": "read",
+          "observed_at": "2026-12-05",
+          "path": "docs/cric-memory/sources/USER-DIRECTIVES-20261205.md#mandato-operativo-su-tutti-i-sei-microcorsi"
+        }
+      ],
+      "summary": "Sei esperienze complete, componenti comuni una volta. R1.1 rimane prova circoscritta di C2; non accetta un modello né riapre F6, incassi o pubblicazioni.",
+      "tags": [
+        "C1-C6",
+        "didattica",
+        "mandato"
+      ],
+      "title": "Mandato operativo: progettare C1–C6 in parallelo",
+      "type": "decision",
+      "work_status": "active"
+    },
+    {
       "acceptance_status": "not_requested",
       "evidence_status": "observed",
       "id": "DECISION-MEMORY-GIT",
@@ -7933,6 +8043,121 @@
       "title": "Direttive originali recenti",
       "type": "artifact",
       "work_status": "active"
+    },
+    {
+      "acceptance_status": "pending",
+      "evidence_status": "verified",
+      "id": "EVIDENCE-C1-C6-NATIVE-RECOVERY",
+      "observed_at": "2026-12-05",
+      "recorded_at": "2026-12-05",
+      "scope": {
+        "environment": "Chromium locale con account sintetici",
+        "excluded": "apprendimento e rilascio",
+        "revision": "77ce411db3b95afd45cb2a3ebe51588cbdded07c"
+      },
+      "sources": [
+        {
+          "method": "riscontro documentato",
+          "observed_at": "2026-12-05",
+          "path": "docs/cric-memory/evidence/c1-c6-20261205/README.md#mappa-per-corso"
+        }
+      ],
+      "summary": "Sei percorsi sintetici locali; C3 usa Indietro, negli altri cinque ritorno interno. C2 non discrimina due motivazioni diverse.",
+      "tags": [
+        "C1-C6",
+        "PDF",
+        "prontezza"
+      ],
+      "title": "Tentativi preservati nel lettore C1–C6",
+      "type": "evidence",
+      "work_status": "completed"
+    },
+    {
+      "acceptance_status": "pending",
+      "evidence_status": "verified",
+      "id": "EVIDENCE-C1-C6-OFFLINE-FLOW",
+      "observed_at": "2026-12-05",
+      "recorded_at": "2026-12-05",
+      "scope": {
+        "environment": "Chromium headless, file locale, viewport 320 CSS px",
+        "excluded": "lettore CRIC, telefono fisico, valutazione umana"
+      },
+      "sources": [
+        {
+          "method": "local browser test",
+          "observed_at": "2026-12-05",
+          "path": "docs/ops/ARDESIA-RUNLOG.md#5-dicembre-2026--avvio-operativo-sulle-sei-esperienze"
+        },
+        {
+          "method": "collaudo locale del prototipo R2",
+          "observed_at": "2026-12-05",
+          "path": "docs/cric-memory/evidence/c1-c6-20261205/README.md#artefatti"
+        }
+      ],
+      "summary": "Chromium headless a 320 CSS px: attraversati sei casi con previsione, trasferimento, controllo separato e diario; nessuna richiesta HTTP durante il test. Non è il lettore CRIC né una prova con studenti.",
+      "tags": [
+        "C1-C6",
+        "prototipo",
+        "offline"
+      ],
+      "title": "Collaudo del ciclo offline su sei schede",
+      "type": "evidence",
+      "work_status": "completed"
+    },
+    {
+      "acceptance_status": "pending",
+      "evidence_status": "verified",
+      "id": "EVIDENCE-C5-QUADERNO",
+      "observed_at": "2026-12-05",
+      "recorded_at": "2026-12-05",
+      "scope": {
+        "environment": "PDF statico locale",
+        "excluded": "download nativo, accessibilità con lettore di schermo e accettazione editoriale"
+      },
+      "sources": [
+        {
+          "method": "riscontro documentato",
+          "observed_at": "2026-12-05",
+          "path": "docs/cric-memory/evidence/c1-c6-20261205/README.md#artefatti"
+        }
+      ],
+      "summary": "Prototipo separato, con figure e rimandi: verificati file e layout, non l’ordine con lettore di schermo né l’integrazione.",
+      "tags": [
+        "C1-C6",
+        "PDF",
+        "prontezza"
+      ],
+      "title": "Quaderno illustrato C5 di due pagine",
+      "type": "evidence",
+      "work_status": "completed"
+    },
+    {
+      "acceptance_status": "not_applicable",
+      "evidence_status": "verified",
+      "id": "EVIDENCE-C6-PDF-EXAM-OVERLAP",
+      "observed_at": "2026-12-05",
+      "recorded_at": "2026-12-05",
+      "scope": {
+        "excluded": "apertura dei fascicoli riservati, risposte, test con profili reali",
+        "method": "intersezione ID/versione dei due selettori",
+        "revision": "77ce411db3b95afd45cb2a3ebe51588cbdded07c"
+      },
+      "sources": [
+        {
+          "method": "riscontro documentato",
+          "observed_at": "2026-12-05",
+          "path": "docs/cric-memory/evidence/c1-c6-20261205/README.md#dipendenze-e-verifiche-da-non-saltare"
+        }
+      ],
+      "summary": "Confronto sui soli ID/versioni del seed; il PDF include le soluzioni per l’avente diritto. La modalità a tempo non garantisce prima esposizione a chi ha quel PDF.",
+      "tags": [
+        "C1-C6",
+        "PDF",
+        "prontezza"
+      ],
+      "title": "C6: il PDF riusa tutti i 93 ID/versione delle simulazioni a tempo",
+      "type": "evidence",
+      "work_status": "completed"
     },
     {
       "acceptance_status": "not_applicable",
@@ -8481,6 +8706,29 @@
       "type": "milestone",
       "valid_from": "2026-12-04",
       "work_status": "historical"
+    },
+    {
+      "acceptance_status": "not_applicable",
+      "evidence_status": "observed",
+      "id": "MILESTONE-C1-C6-DEC10",
+      "observed_at": "2026-12-05",
+      "recorded_at": "2026-12-05",
+      "sources": [
+        {
+          "method": "riscontro documentato",
+          "observed_at": "2026-12-05",
+          "path": "docs/cric-memory/sources/USER-DIRECTIVES-20261205.md#scadenza-e-quaderni-nella-direttiva-successiva"
+        }
+      ],
+      "summary": "Direttiva successiva: il 10 dicembre è scadenza di prontezza per C1–C6, non autorizzazione di rilascio. Il 100% va provato su un candidato e un inventario dichiarati.",
+      "tags": [
+        "C1-C6",
+        "PDF",
+        "prontezza"
+      ],
+      "title": "10 dicembre: prontezza dei sei microcorsi",
+      "type": "milestone",
+      "work_status": "active"
     },
     {
       "acceptance_status": "pending",
@@ -9507,6 +9755,29 @@
       "title": "Log: 1.806 test, 17 failure e 28 errori",
       "type": "artifact",
       "work_status": "historical"
+    },
+    {
+      "acceptance_status": "pending",
+      "evidence_status": "observed",
+      "id": "WORK-C1-C6-QUADERNI",
+      "observed_at": "2026-12-05",
+      "recorded_at": "2026-12-05",
+      "sources": [
+        {
+          "method": "riscontro documentato",
+          "observed_at": "2026-12-05",
+          "path": "docs/cric-memory/evidence/c1-c6-20261205/README.md"
+        }
+      ],
+      "summary": "Portare il pilota C5 nel renderer già esistente, conservare i 13 slot nativi per dispense/esercizi/simulazioni, controllare revisione, diritti, link e accessibilità sulla stessa SHA. Nessun nuovo LMS o renderer adottato.",
+      "tags": [
+        "C1-C6",
+        "PDF",
+        "prontezza"
+      ],
+      "title": "Quaderni CRIC, accesso e continuità fra risorse",
+      "type": "work",
+      "work_status": "in_progress"
     },
     {
       "acceptance_status": "pending",
