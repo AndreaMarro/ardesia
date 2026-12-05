@@ -62,4 +62,6 @@ Due riletture indipendenti hanno verificato principi, attribuzioni, stati e coma
 
 ## Integrazione e qualità didattica
 
+La prima head della PR #388, `fc9af9318b01641cdfa0e50d60394cb90ae2206e`, ha superato il job della memoria ma fallito `hygiene`: il gate generale `workflow_trigger_gate.py` ha rilevato il filtro `branches: [main]` sotto `pull_request` nel nuovo workflow. Il repository richiede copertura delle PR indipendente dal ramo di base. La correzione rimuove quel solo filtro e conserva il filtro dei push. Il gate generale è stato riprodotto localmente con esito positivo sul candidato corretto. La precedente review tecnica aveva eseguito la suite memoria, non questo gate generale; il suo perimetro non viene esteso retroattivamente. Il fallimento resta nel [run originale](https://github.com/AndreaMarro/ardesia/actions/runs/47473329405/job/145526854256); la CI successiva va letta sulla nuova SHA.
+
 Gli esiti GitHub della PR e della CI vanno letti sulla SHA effettiva, separatamente da queste prove locali. Questa memoria non autorizza il merge della PR #386, la pubblicazione di DRAFT, la generalizzazione del percorso, la riapertura di F6 o degli incassi. Non certifica la comprensione di studenti reali.

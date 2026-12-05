@@ -2866,5 +2866,17 @@
     "links-final187-local.json": "links-local-20261205.json",
     "links-final-supplement.json": "links-remote-pass1-20261205.json",
     "links187-sources/metadata.json": "links-remote-pass2-sources-20261205.json"
-  }
+  },
+  "subsequent_observations": [
+    {
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47473329405/job/145526854256",
+      "observed_on": "2026-12-05",
+      "status": "CONNECTOR_METADATA_FOUND",
+      "method": "GitHub API actions/runs/47473329405/jobs read by root; job log independently inspected by memoria_architettura.",
+      "head_sha": "fc9af9318b01641cdfa0e50d60394cb90ae2206e",
+      "conclusion": "failure",
+      "scope": "Existence and terminal state of the initial hygiene failure; not success of a later revision.",
+      "coverage_note": "Additional destination introduced by the truthful CI correction note. The original 86-entry snapshot and its metrics remain unchanged."
+    }
+  ]
 }

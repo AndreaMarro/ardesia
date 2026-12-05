@@ -138,6 +138,17 @@
     {
       "detail": "no local Git proof; HTTP requires --remote",
       "origins": [
+        "docs/cric-memory/VALIDATION.md:65"
+      ],
+      "reference_count": 1,
+      "revision": null,
+      "source_revisions": [],
+      "status": "REMOTE_NOT_CHECKED",
+      "target": "https://github.com/AndreaMarro/ardesia/actions/runs/47473329405/job/145526854256"
+    },
+    {
+      "detail": "no local Git proof; HTTP requires --remote",
+      "origins": [
         "docs/cric-memory/INDEX.md:1073",
         "docs/cric-memory/INDEX.md:1290",
         "docs/cric-memory/INDEX.md:1317",
@@ -8464,7 +8475,7 @@
       "target": "docs/ops/NEXT-SESSION-PROMPT.md"
     }
   ],
-  "observed_at": "2026-12-05T03:26:22+00:00",
+  "observed_at": "2026-12-05T03:30:25+00:00",
   "repository": "AndreaMarro/ardesia",
   "schema_version": 1,
   "scope": {
@@ -8478,7 +8489,7 @@
       "docs/cric-memory/README.md": "f61eb43182fdcfb11fd02199c458cde8eb8588ff453b5f7cd7ba4ac9ed2d2fc9",
       "docs/cric-memory/SCHEMA.md": "3aa27004a0a3ba96863055e7684a40ee85aad141442764cd4ef7434c802de6ae",
       "docs/cric-memory/STATUS.md": "8ef7e937807cc4495ddc7032968e089de5bbf4abe8e9786f3b625b87f94f27da",
-      "docs/cric-memory/VALIDATION.md": "3ec734cd5ea79988541587b2d4a5ee7aae78ce439c76a57565b6364f20ffdbca",
+      "docs/cric-memory/VALIDATION.md": "d5ca7c94744587db47aff42e9931a5d94f1520945ce6c71aac7f67adeaa93683",
       "docs/cric-memory/decisions/ADR-001-memory.md": "ca2034f657693bc9a2be4e9b85080bd10db757eed7658d78884887e608e041a9",
       "docs/cric-memory/evidence/r11-audit-20261205/README.md": "952a43c7c24d560d133f659c9bc299b11da64ac22fcc49e9b96b519941a71c25",
       "docs/cric-memory/evidence/r11-audit-20261205/VALUTAZIONE_DIDATTICA_R1_1.md": "e851286822b368472a8edd262149e4c77669d6f1bd403490732293edf0067e08",
@@ -8523,15 +8534,15 @@
     "http_cache_hits": 0,
     "http_requests": 0,
     "known_errors": 0,
-    "references": 3073,
+    "references": 3074,
     "statuses": {
       "GIT_UNAVAILABLE": 18,
       "GIT_VERIFIED": 87,
       "LOCAL_VERIFIED": 293,
-      "REMOTE_NOT_CHECKED": 68
+      "REMOTE_NOT_CHECKED": 69
     },
-    "unique_destinations": 466,
-    "unverified": 86,
+    "unique_destinations": 467,
+    "unverified": 87,
     "verified": 380
   }
 }
