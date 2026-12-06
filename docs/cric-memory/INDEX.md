@@ -2,9 +2,9 @@
 
 Generato da `python3 bin/cric_memory.py build`; modificare i record, non questo file.
 
-Situazione dichiarata: **2026-12-05**. La validazione tecnica non attesta la verità delle affermazioni.
+Situazione dichiarata: **2026-12-06**. La validazione tecnica non attesta la verità delle affermazioni.
 
-Impronta degli input: `a6725ea286bb97a299f71c8fb592733f50472282911274c5b582ce654846ab95`.
+Impronta degli input: `501ed09e77fe224f32a54fc7c49dfe9a9d899fab7a8bca3b72f016e1feab2468`.
 
 | Nodo | Tipo | Lavoro | Prove | Accettazione |
 | --- | --- | --- | --- | --- |
@@ -85,9 +85,17 @@ Impronta degli input: `a6725ea286bb97a299f71c8fb592733f50472282911274c5b582ce654
 | [CRIC-PR-055 — Benchmark come criterio, non certificazione](#node-CRIC-PR-055) | decision | proposed | observed | pending |
 | [CRIC-PR-056 — A come base possibile: raccomandazione, non decisione](#node-CRIC-PR-056) | decision | proposed | observed | pending |
 | [CRIC-PR-057 — Le quattro domande di accettazione R1.1](#node-CRIC-PR-057) | principle | active | observed | not_applicable |
+| [DECISION-AGENTS-GRADUAL-250 — Proposta: quattro aumenti condizionati e tetto complessivo di 250 euro](#node-DECISION-AGENTS-GRADUAL-250) | decision | proposed | observed | pending |
+| [DECISION-ARDESIA-UNIFIED-DIRECTION — Mandato: una visione, una memoria, progresso in tutte le direzioni](#node-DECISION-ARDESIA-UNIFIED-DIRECTION) | decision | active | observed | accepted |
+| [DECISION-ARDESIA-VISUAL-DIRECTION — Proposta estetica: quaderno scientifico contemporaneo](#node-DECISION-ARDESIA-VISUAL-DIRECTION) | decision | proposed | observed | pending |
+| [DECISION-C1-C6-PARALLEL — Mandato operativo: progettare C1–C6 in parallelo](#node-DECISION-C1-C6-PARALLEL) | decision | active | observed | accepted |
+| [DECISION-FABBRICA-RETIRED — FABBRICA: esperimento fallito da non riattivare come strategia](#node-DECISION-FABBRICA-RETIRED) | decision | active | observed | accepted |
 | [DECISION-MEMORY-GIT — Memoria Git, JSON, CLI e viewer offline](#node-DECISION-MEMORY-GIT) | decision | implemented | observed | not_requested |
 | [DECISION-UX-PRIORITY — Priorità vigente: esperienza didattica, F6 sospesa](#node-DECISION-UX-PRIORITY) | decision | active | observed | accepted |
+| [DOC-ARDESIA-RESEARCH-20261205 — Allegato strategico: ricerca Ardesia del 5 dicembre](#node-DOC-ARDESIA-RESEARCH-20261205) | artifact | historical | observed | not_applicable |
+| [DOC-ARDESIA-UNIFIED-PLAN — Piano unico Ardesia V4 e snapshot portabile nel grafo](#node-DOC-ARDESIA-UNIFIED-PLAN) | artifact | active | observed | not_applicable |
 | [DOC-COVERAGE — Copertura e limiti](#node-DOC-COVERAGE) | artifact | active | observed | not_applicable |
+| [DOC-CRIC-EXTERNAL-PILOTS — Allegato esecutivo: continuità CRIC e piloti esterni](#node-DOC-CRIC-EXTERNAL-PILOTS) | artifact | active | observed | not_applicable |
 | [DOC-HISTORY — Storia riconciliata](#node-DOC-HISTORY) | artifact | active | observed | not_applicable |
 | [DOC-MANDATE — Mandato integrale: 30 sezioni, 37 risultati attesi](#node-DOC-MANDATE) | artifact | historical | observed | not_applicable |
 | [DOC-MEMORY-PROTOCOL — Protocollo AgentMemory precedente](#node-DOC-MEMORY-PROTOCOL) | artifact | implemented | observed | not_applicable |
@@ -100,7 +108,13 @@ Impronta degli input: `a6725ea286bb97a299f71c8fb592733f50472282911274c5b582ce654
 | [DOC-SCHEMA — Schema e comandi](#node-DOC-SCHEMA) | artifact | active | observed | not_applicable |
 | [DOC-STATUS — Stato e prossimi incarichi](#node-DOC-STATUS) | artifact | active | observed | not_applicable |
 | [DOC-USER-DIRECTIVES — Direttive originali recenti](#node-DOC-USER-DIRECTIVES) | artifact | active | observed | not_applicable |
+| [EVIDENCE-C1-BLIND-PILOT-20261205 — Pilota C1 preparato: varianti e verifiche sintetiche, senza revisore esterno](#node-EVIDENCE-C1-BLIND-PILOT-20261205) | evidence | completed | claimed | pending |
+| [EVIDENCE-C1-C6-NATIVE-RECOVERY — Tentativi preservati nel lettore C1–C6](#node-EVIDENCE-C1-C6-NATIVE-RECOVERY) | evidence | completed | verified | pending |
+| [EVIDENCE-C1-C6-OFFLINE-FLOW — Collaudo del ciclo offline su sei schede](#node-EVIDENCE-C1-C6-OFFLINE-FLOW) | evidence | completed | verified | pending |
+| [EVIDENCE-C5-QUADERNO — Quaderno illustrato C5 di due pagine](#node-EVIDENCE-C5-QUADERNO) | evidence | completed | verified | pending |
+| [EVIDENCE-C6-PDF-EXAM-OVERLAP — C6: il PDF riusa tutti i 93 ID/versione delle simulazioni a tempo](#node-EVIDENCE-C6-PDF-EXAM-OVERLAP) | evidence | completed | verified | not_applicable |
 | [EVIDENCE-CORPUS-FAILURE — Riconciliazione: 1.806 test, 17 failure, 28 errori](#node-EVIDENCE-CORPUS-FAILURE) | evidence | completed | verified | not_applicable |
+| [EVIDENCE-LOCAL-AGENTS-NOT-STARTED — Avvio locale non verificato: Paperclip parziale e Desktop Commander senza dispositivi](#node-EVIDENCE-LOCAL-AGENTS-NOT-STARTED) | evidence | completed | claimed | not_applicable |
 | [EVIDENCE-PUBLIC-HEALTH — Pubblico: health conferma ac3084e0](#node-EVIDENCE-PUBLIC-HEALTH) | evidence | active | verified | not_applicable |
 | [EVIDENCE-R11-AUDIT — R1.1: audit didattico e 22 catture](#node-EVIDENCE-R11-AUDIT) | evidence | completed | observed | pending |
 | [EVIDENCE-R11-CI — R1.1: CI prodotto e corpus riuscite](#node-EVIDENCE-R11-CI) | evidence | completed | verified | not_applicable |
@@ -113,12 +127,14 @@ Impronta degli input: `a6725ea286bb97a299f71c8fb592733f50472282911274c5b582ce654
 | [HIST-R11 — R1.1: recupero selettivo dei ragionamenti e consegna offline](#node-HIST-R11) | milestone | historical | claimed | not_applicable |
 | [HIST-RECONCILIATION — Riconciliazione scientifica isolata, non conclusa](#node-HIST-RECONCILIATION) | milestone | historical | claimed | not_applicable |
 | [HIST-UX-DIRECTIVE — Valutazione negativa e nuovo mandato didattico](#node-HIST-UX-DIRECTIVE) | milestone | historical | claimed | not_applicable |
+| [MILESTONE-C1-C6-DEC10 — 10 dicembre: prontezza dei sei microcorsi](#node-MILESTONE-C1-C6-DEC10) | milestone | active | observed | not_applicable |
 | [PHASE-F1 — F1 — Baseline e primo incontro sintetico C2](#node-PHASE-F1) | milestone | integrated | claimed | pending |
 | [PHASE-F2 — F2 — Ricerca applicata e decisioni](#node-PHASE-F2) | milestone | integrated | claimed | pending |
 | [PHASE-F3 — F3 — Qualità degli esempi e verifica dell’adattività](#node-PHASE-F3) | milestone | integrated | claimed | pending |
 | [PHASE-F4 — F4 — Continuità del lettore, dettaglio e identità](#node-PHASE-F4) | milestone | integrated | claimed | pending |
 | [PHASE-F5 — F5 — Caso del tutor, consegna nominativa e interoperabilità](#node-PHASE-F5) | milestone | integrated | claimed | pending |
 | [PROJECT-CRIC — CRIC: progetto, principi e prove](#node-PROJECT-CRIC) | project | active | observed | not_applicable |
+| [SESSION-20261205-06-SUMMA — Serata 5–6 dicembre: visione unificata e stato reale dell’avvio](#node-SESSION-20261205-06-SUMMA) | session | completed | observed | not_applicable |
 | [SOURCE-S01 — Canone applicativo letto via API](#node-SOURCE-S01) | artifact | historical | observed | not_applicable |
 | [SOURCE-S02 — Head della memoria documentale](#node-SOURCE-S02) | artifact | historical | observed | not_applicable |
 | [SOURCE-S03 — PR #386 aperta DRAFT: R1.1](#node-SOURCE-S03) | artifact | historical | observed | not_applicable |
@@ -149,6 +165,7 @@ Impronta degli input: `a6725ea286bb97a299f71c8fb592733f50472282911274c5b582ce654
 | [SOURCE-S28 — Dossier della riconciliazione scientifica](#node-SOURCE-S28) | artifact | historical | observed | not_applicable |
 | [SOURCE-S29 — Run 47434119259: FAILURE](#node-SOURCE-S29) | artifact | historical | observed | not_applicable |
 | [SOURCE-S30 — Log: 1.806 test, 17 failure e 28 errori](#node-SOURCE-S30) | artifact | historical | observed | not_applicable |
+| [WORK-C1-C6-QUADERNI — Quaderni CRIC, accesso e continuità fra risorse](#node-WORK-C1-C6-QUADERNI) | work | in_progress | observed | pending |
 | [WORK-CORPUS-RECONCILE — Riconciliare il patrimonio avanzato senza importarlo ciecamente](#node-WORK-CORPUS-RECONCILE) | work | blocked | observed | pending |
 | [WORK-F6-PAUSED — F6 commerciale e incassi sospesi](#node-WORK-F6-PAUSED) | work | blocked | observed | pending |
 | [WORK-HUMAN-ACCEPTANCE — R1.1: decisione diretta di Andrea sulla preview](#node-WORK-HUMAN-ACCEPTANCE) | work | blocked | observed | pending |
@@ -191,6 +208,7 @@ Impronta degli input: `a6725ea286bb97a299f71c8fb592733f50472282911274c5b582ce654
 | [WORK-MANDATE-36 — 36 · Sistema efficace di passaggio di consegne tra agenti, provider e conversazioni](#node-WORK-MANDATE-36) | work | unknown | claimed | not_applicable |
 | [WORK-MANDATE-37 — 37 · Resoconto di quanto verificato, realizzato e ancora aperto](#node-WORK-MANDATE-37) | work | unknown | claimed | not_applicable |
 | [WORK-MEMORY-MAINTENANCE — Ogni agente mantiene memoria e collegamenti](#node-WORK-MEMORY-MAINTENANCE) | work | active | observed | not_applicable |
+| [WORK-PAPERCLIP-LOCAL-BOOTSTRAP — Rendere osservabile un primo worker locale e il suo costo](#node-WORK-PAPERCLIP-LOCAL-BOOTSTRAP) | work | blocked | observed | pending |
 | [WORK-R11-COHERENCE — R1.1: sincronizzare figura e testo di B](#node-WORK-R11-COHERENCE) | work | proposed | observed | pending |
 | [WORK-R11-EXPLANATION — R1.1: lessico, approfondimenti e previsione](#node-WORK-R11-EXPLANATION) | work | proposed | observed | pending |
 | [WORK-R11-FEEDBACK — R1.1: controllo numerico e ragionamento](#node-WORK-R11-FEEDBACK) | work | proposed | observed | pending |
@@ -228,6 +246,7 @@ Collegamenti e rimandi inversi:
 - ← `part_of` [DOC-HISTORY](#node-DOC-HISTORY)
 - ← `part_of` [BRANCH-DOCS](#node-BRANCH-DOCS)
 - ← `part_of` [PHASE-F3](#node-PHASE-F3)
+- ← `part_of` [SESSION-20261205-06-SUMMA](#node-SESSION-20261205-06-SUMMA) — Un solo episodio rimanda al RUNLOG esistente.
 - ← `part_of` [HIST-ARCHIVE](#node-HIST-ARCHIVE)
 - ← `part_of` [HIST-CORPUS-ADVANCED](#node-HIST-CORPUS-ADVANCED)
 - ← `part_of` [HIST-UX-DIRECTIVE](#node-HIST-UX-DIRECTIVE)
@@ -367,6 +386,7 @@ Collegamenti e rimandi inversi:
 - ← `part_of` [SOURCE-S18](#node-SOURCE-S18)
 - ← `part_of` [SOURCE-S19](#node-SOURCE-S19)
 - ← `part_of` [SOURCE-S24](#node-SOURCE-S24)
+- ← `part_of` [DOC-ARDESIA-UNIFIED-PLAN](#node-DOC-ARDESIA-UNIFIED-PLAN) — Fonte portabile per le decisioni e i limiti del 6 dicembre.
 - ← `part_of` [SOURCE-S30](#node-SOURCE-S30)
 - ← `part_of` [SOURCE-S06](#node-SOURCE-S06)
 - ← `part_of` [SOURCE-S28](#node-SOURCE-S28)
@@ -397,6 +417,7 @@ Collegamenti e rimandi inversi:
 - ← `part_of` [WORK-R11-COHERENCE](#node-WORK-R11-COHERENCE)
 - ← `part_of` [DOC-STATUS](#node-DOC-STATUS)
 - ← `part_of` [DECISION-UX-PRIORITY](#node-DECISION-UX-PRIORITY)
+- ← `part_of` [DECISION-C1-C6-PARALLEL](#node-DECISION-C1-C6-PARALLEL) — Coordina il lavoro didattico sostenendo il patrimonio esistente.
 - ← `part_of` [WORK-F6-PAUSED](#node-WORK-F6-PAUSED)
 - ← `part_of` [WORK-R11-EXPLANATION](#node-WORK-R11-EXPLANATION)
 - ← `part_of` [WORK-R11-FEEDBACK](#node-WORK-R11-FEEDBACK)
@@ -651,6 +672,7 @@ Fonti:
 
 - [Mandato integrale di Andrea, 30 sezioni e 37 risultati attesi — §§7,23,30](https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/MANDATO-CRIC-20261203.md)
 - [Messaggio diretto: revisione radicale dell’esperienza didattica](../../docs/cric-memory/sources/USER-DIRECTIVES-20261205.md#revisione-didattica)
+- [docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md](../../docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md)
 
 Collegamenti e rimandi inversi:
 
@@ -663,6 +685,7 @@ Collegamenti e rimandi inversi:
 - ← `motivated_by` [WORK-MANDATE-06](#node-WORK-MANDATE-06) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
 - ← `motivated_by` [WORK-MANDATE-01](#node-WORK-MANDATE-01) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
 - ← `related_to` [CRIC-PR-026](#node-CRIC-PR-026) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
+- ← `motivated_by` [DECISION-ARDESIA-UNIFIED-DIRECTION](#node-DECISION-ARDESIA-UNIFIED-DIRECTION) — Riusa il principio esistente senza duplicarne identità e storia.
 - ← `related_to` [CRIC-PR-038](#node-CRIC-PR-038) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `related_to` [CRIC-PR-032](#node-CRIC-PR-032) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `documents` [DOC-PRINCIPLES](#node-DOC-PRINCIPLES)
@@ -677,6 +700,7 @@ Fonti:
 
 - [Mandato integrale di Andrea, 30 sezioni e 37 risultati attesi — §§5,9](https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/MANDATO-CRIC-20261203.md)
 - [Messaggio diretto: revisione radicale dell’esperienza didattica](../../docs/cric-memory/sources/USER-DIRECTIVES-20261205.md#revisione-didattica)
+- [docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md](../../docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md)
 
 Collegamenti e rimandi inversi:
 
@@ -691,6 +715,7 @@ Collegamenti e rimandi inversi:
 - ← `documents` [DOC-PRINCIPLES](#node-DOC-PRINCIPLES)
 - ← `related_to` [CRIC-PR-031](#node-CRIC-PR-031) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `motivated_by` [WORK-MANDATE-02](#node-WORK-MANDATE-02) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
+- ← `motivated_by` [DECISION-ARDESIA-UNIFIED-DIRECTION](#node-DECISION-ARDESIA-UNIFIED-DIRECTION) — Riusa il principio esistente senza duplicarne identità e storia.
 - ← `related_to` [CRIC-PR-004](#node-CRIC-PR-004) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 
 <a id="node-CRIC-PR-003"></a>
@@ -898,6 +923,7 @@ Fonti:
 - [Mandato integrale di Andrea, 30 sezioni e 37 risultati attesi — §§5,8,11](https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/MANDATO-CRIC-20261203.md)
 - [Handoff storico CRIC — Primo incontro C2 e continuità](https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/HANDOFF-ASTRA-CLAUDE.md)
 - [Mandato operativo di revisione didattica — Continuità](https://github.com/AndreaMarro/ardesia/blob/38356502d48d439e59bbe2de6562c687adae9f00/officina-di-fisica/docs/REVISIONE-DIDATTICA-20261204.md)
+- [docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md](../../docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md)
 
 Collegamenti e rimandi inversi:
 
@@ -907,6 +933,7 @@ Collegamenti e rimandi inversi:
 - → `related_to` [CRIC-PR-018](#node-CRIC-PR-018) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `related_to` [CRIC-PR-022](#node-CRIC-PR-022) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `documents` [DOC-PRINCIPLES](#node-DOC-PRINCIPLES)
+- ← `motivated_by` [DECISION-ARDESIA-UNIFIED-DIRECTION](#node-DECISION-ARDESIA-UNIFIED-DIRECTION) — Riusa il principio esistente senza duplicarne identità e storia.
 - ← `related_to` [CRIC-PR-037](#node-CRIC-PR-037) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `related_to` [CRIC-PR-018](#node-CRIC-PR-018) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `motivated_by` [WORK-R11-RESUME](#node-WORK-R11-RESUME)
@@ -1071,6 +1098,7 @@ Fonti:
 - [Mandato integrale di Andrea, 30 sezioni e 37 risultati attesi — §§12.1,12.5](https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/MANDATO-CRIC-20261203.md)
 - [Handoff storico CRIC — Core e consumer](https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/HANDOFF-ASTRA-CLAUDE.md)
 - [Registro storico NEXT-SESSION-PROMPT — Patrimonio lavagna e replay](https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/docs/ops/NEXT-SESSION-PROMPT.md)
+- [docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md](../../docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md)
 
 Collegamenti e rimandi inversi:
 
@@ -1085,6 +1113,7 @@ Collegamenti e rimandi inversi:
 - ← `related_to` [CRIC-PR-017](#node-CRIC-PR-017) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `related_to` [CRIC-PR-019](#node-CRIC-PR-019) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `documents` [DOC-PRINCIPLES](#node-DOC-PRINCIPLES)
+- ← `motivated_by` [DECISION-ARDESIA-UNIFIED-DIRECTION](#node-DECISION-ARDESIA-UNIFIED-DIRECTION) — Riusa il principio esistente senza duplicarne identità e storia.
 - ← `related_to` [CRIC-PR-011](#node-CRIC-PR-011) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `related_to` [CRIC-PR-016](#node-CRIC-PR-016) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `motivated_by` [WORK-MANDATE-16](#node-WORK-MANDATE-16) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
@@ -1147,6 +1176,7 @@ Fonti:
 - [Mandato operativo di revisione didattica — Patrimonio da preservare](https://github.com/AndreaMarro/ardesia/blob/38356502d48d439e59bbe2de6562c687adae9f00/officina-di-fisica/docs/REVISIONE-DIDATTICA-20261204.md)
 - [Handoff storico CRIC — Mandato del proprietario](https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/HANDOFF-ASTRA-CLAUDE.md)
 - [Adaptive policy — Compatibilità](https://github.com/AndreaMarro/ardesia/blob/ac3084e015fea78e346527952bf7ecad6b064c0a/officina-di-fisica/docs/adaptive-policy.md)
+- [docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md](../../docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md)
 
 Collegamenti e rimandi inversi:
 
@@ -1160,6 +1190,7 @@ Collegamenti e rimandi inversi:
 - ← `motivated_by` [WORK-MANDATE-33](#node-WORK-MANDATE-33) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
 - ← `related_to` [CRIC-PR-018](#node-CRIC-PR-018) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `related_to` [CRIC-PR-025](#node-CRIC-PR-025) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
+- ← `motivated_by` [DECISION-ARDESIA-UNIFIED-DIRECTION](#node-DECISION-ARDESIA-UNIFIED-DIRECTION) — Riusa il principio esistente senza duplicarne identità e storia.
 - ← `related_to` [CRIC-PR-040](#node-CRIC-PR-040) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `documents` [DOC-PRINCIPLES](#node-DOC-PRINCIPLES)
 - ← `related_to` [CRIC-PR-022](#node-CRIC-PR-022) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
@@ -1203,6 +1234,7 @@ Fonti:
 
 - [Mandato integrale di Andrea, 30 sezioni e 37 risultati attesi — §19](https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/MANDATO-CRIC-20261203.md)
 - [Product target and acceptance — Interoperabilità](https://github.com/AndreaMarro/ardesia/blob/8425a780d859fc1f6aa8d8818f8b4b120c2186ca/officina-di-fisica/docs/PRODUCT-TARGET-AND-ACCEPTANCE.md)
+- [docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md](../../docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md)
 
 Collegamenti e rimandi inversi:
 
@@ -1216,6 +1248,7 @@ Collegamenti e rimandi inversi:
 - ← `motivated_by` [WORK-MANDATE-17](#node-WORK-MANDATE-17) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
 - ← `documents` [DOC-PRINCIPLES](#node-DOC-PRINCIPLES)
 - ← `motivated_by` [WORK-MANDATE-26](#node-WORK-MANDATE-26) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
+- ← `motivated_by` [DECISION-ARDESIA-UNIFIED-DIRECTION](#node-DECISION-ARDESIA-UNIFIED-DIRECTION) — Riusa il principio esistente senza duplicarne identità e storia.
 - ← `related_to` [CRIC-PR-051](#node-CRIC-PR-051) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `related_to` [CRIC-PR-025](#node-CRIC-PR-025) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `related_to` [CRIC-PR-021](#node-CRIC-PR-021) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
@@ -1231,6 +1264,7 @@ Fonti:
 - [Mandato integrale di Andrea, 30 sezioni e 37 risultati attesi — §18](https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/MANDATO-CRIC-20261203.md)
 - [Handoff storico CRIC — Mandato del proprietario](https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/HANDOFF-ASTRA-CLAUDE.md)
 - [Mandato operativo di revisione didattica — Patrimonio da preservare](https://github.com/AndreaMarro/ardesia/blob/38356502d48d439e59bbe2de6562c687adae9f00/officina-di-fisica/docs/REVISIONE-DIDATTICA-20261204.md)
+- [docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md](../../docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md)
 
 Collegamenti e rimandi inversi:
 
@@ -1243,6 +1277,7 @@ Collegamenti e rimandi inversi:
 - ← `documents` [DOC-PRINCIPLES](#node-DOC-PRINCIPLES)
 - ← `related_to` [CRIC-PR-010](#node-CRIC-PR-010) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `related_to` [CRIC-PR-025](#node-CRIC-PR-025) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
+- ← `motivated_by` [DECISION-ARDESIA-UNIFIED-DIRECTION](#node-DECISION-ARDESIA-UNIFIED-DIRECTION) — Riusa il principio esistente senza duplicarne identità e storia.
 - ← `related_to` [CRIC-PR-017](#node-CRIC-PR-017) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `related_to` [CRIC-PR-053](#node-CRIC-PR-053) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `related_to` [CRIC-PR-023](#node-CRIC-PR-023) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
@@ -1257,6 +1292,7 @@ Fonti:
 
 - [Mandato integrale di Andrea, 30 sezioni e 37 risultati attesi — §§16.5,18](https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/MANDATO-CRIC-20261203.md)
 - [Mandato integrale di Andrea, 30 sezioni e 37 risultati attesi — §18](https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/MANDATO-CRIC-20261203.md)
+- [docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md](../../docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md)
 
 Collegamenti e rimandi inversi:
 
@@ -1269,6 +1305,7 @@ Collegamenti e rimandi inversi:
 - ← `related_to` [CRIC-PR-034](#node-CRIC-PR-034) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `related_to` [CRIC-PR-047](#node-CRIC-PR-047) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `related_to` [CRIC-PR-024](#node-CRIC-PR-024) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
+- ← `motivated_by` [DECISION-ARDESIA-UNIFIED-DIRECTION](#node-DECISION-ARDESIA-UNIFIED-DIRECTION) — Riusa il principio esistente senza duplicarne identità e storia.
 - ← `related_to` [CRIC-PR-023](#node-CRIC-PR-023) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `related_to` [CRIC-PR-054](#node-CRIC-PR-054) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `related_to` [CRIC-PR-053](#node-CRIC-PR-053) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
@@ -1347,6 +1384,7 @@ Fonti:
 
 - [Mandato integrale di Andrea, 30 sezioni e 37 risultati attesi — §17](https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/MANDATO-CRIC-20261203.md)
 - [Handoff storico CRIC — Matrice dei risultati](https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/HANDOFF-ASTRA-CLAUDE.md)
+- [docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md](../../docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md)
 
 Collegamenti e rimandi inversi:
 
@@ -1361,6 +1399,8 @@ Collegamenti e rimandi inversi:
 - ← `motivated_by` [WORK-MANDATE-23](#node-WORK-MANDATE-23) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
 - ← `documents` [DOC-PRINCIPLES](#node-DOC-PRINCIPLES)
 - ← `motivated_by` [WORK-MANDATE-24](#node-WORK-MANDATE-24) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
+- ← `motivated_by` [DECISION-ARDESIA-UNIFIED-DIRECTION](#node-DECISION-ARDESIA-UNIFIED-DIRECTION) — Riusa il principio esistente senza duplicarne identità e storia.
+- ← `motivated_by` [DECISION-FABBRICA-RETIRED](#node-DECISION-FABBRICA-RETIRED) — Recupero selettivo del valore; non riattivazione indiscriminata.
 - ← `related_to` [CRIC-PR-033](#node-CRIC-PR-033) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `motivated_by` [WORK-MANDATE-34](#node-WORK-MANDATE-34) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
 - ← `motivated_by` [WORK-CORPUS-RECONCILE](#node-WORK-CORPUS-RECONCILE)
@@ -1422,6 +1462,7 @@ Creare continuità visiva tra piattaforma, docente e materiale didattico, senza 
 Fonti:
 
 - [Mandato integrale di Andrea, 30 sezioni e 37 risultati attesi — §10](https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/MANDATO-CRIC-20261203.md)
+- [docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md](../../docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md)
 
 Collegamenti e rimandi inversi:
 
@@ -1430,6 +1471,7 @@ Collegamenti e rimandi inversi:
 - → `related_to` [CRIC-PR-002](#node-CRIC-PR-002) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `documents` [DOC-PRINCIPLES](#node-DOC-PRINCIPLES)
 - ← `motivated_by` [WORK-MANDATE-10](#node-WORK-MANDATE-10) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
+- ← `motivated_by` [DECISION-ARDESIA-VISUAL-DIRECTION](#node-DECISION-ARDESIA-VISUAL-DIRECTION) — L’identità esistente viene resa in una proposta verificabile, non approvata implicitamente.
 - ← `motivated_by` [WORK-MANDATE-11](#node-WORK-MANDATE-11) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
 - ← `related_to` [CRIC-PR-036](#node-CRIC-PR-036) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 
@@ -1445,6 +1487,7 @@ Fonti:
 - [Mandato integrale di Andrea, 30 sezioni e 37 risultati attesi — §15](https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/MANDATO-CRIC-20261203.md)
 - [Radar di ricerca e decisioni da sperimentare](https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/RESEARCH-RADAR-20261202.md)
 - [Confronto Lessonspace, Maven, UWorld — Limiti della ricognizione](https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/evidence/launch-followthrough-20261202/platform-benchmark/README.md)
+- [docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md](../../docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md)
 
 Collegamenti e rimandi inversi:
 
@@ -1529,6 +1572,7 @@ Far crescere il valore accumulato, riducendo duplicazioni, procedure manuali e d
 Fonti:
 
 - [Mandato integrale di Andrea, 30 sezioni e 37 risultati attesi — §21](https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/MANDATO-CRIC-20261203.md)
+- [docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md](../../docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md)
 
 Collegamenti e rimandi inversi:
 
@@ -1538,6 +1582,8 @@ Collegamenti e rimandi inversi:
 - → `part_of` [AREA-PRINCIPLES](#node-AREA-PRINCIPLES)
 - → `related_to` [CRIC-PR-042](#node-CRIC-PR-042) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `related_to` [CRIC-PR-054](#node-CRIC-PR-054) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
+- ← `motivated_by` [DECISION-ARDESIA-UNIFIED-DIRECTION](#node-DECISION-ARDESIA-UNIFIED-DIRECTION) — Riusa il principio esistente senza duplicarne identità e storia.
+- ← `motivated_by` [DECISION-AGENTS-GRADUAL-250](#node-DECISION-AGENTS-GRADUAL-250) — Costo per risultato utile, manutenzione e limite del lavoro aperto.
 - ← `motivated_by` [WORK-MANDATE-27](#node-WORK-MANDATE-27) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
 - ← `related_to` [CRIC-PR-042](#node-CRIC-PR-042) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `documents` [DOC-PRINCIPLES](#node-DOC-PRINCIPLES)
@@ -1691,6 +1737,7 @@ Fonti:
 
 - [Mandato integrale di Andrea, 30 sezioni e 37 risultati attesi — §24](https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/MANDATO-CRIC-20261203.md)
 - [Messaggio diretto: memoria collegata per ogni agente](../../docs/cric-memory/sources/USER-DIRECTIVES-20261205.md#memoria-e-grafo)
+- [docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md](../../docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md)
 
 Collegamenti e rimandi inversi:
 
@@ -1703,6 +1750,7 @@ Collegamenti e rimandi inversi:
 - ← `motivated_by` [WORK-MANDATE-35](#node-WORK-MANDATE-35) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
 - ← `documents` [DOC-PRINCIPLES](#node-DOC-PRINCIPLES)
 - ← `related_to` [CRIC-PR-043](#node-CRIC-PR-043) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
+- ← `motivated_by` [DECISION-ARDESIA-UNIFIED-DIRECTION](#node-DECISION-ARDESIA-UNIFIED-DIRECTION) — Riusa il principio esistente senza duplicarne identità e storia.
 - ← `motivated_by` [WORK-MANDATE-31](#node-WORK-MANDATE-31) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
 - ← `related_to` [CRIC-PR-044](#node-CRIC-PR-044) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `motivated_by` [WORK-MANDATE-32](#node-WORK-MANDATE-32) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
@@ -1743,6 +1791,7 @@ Fonti:
 
 - [Mandato integrale di Andrea, 30 sezioni e 37 risultati attesi — §26](https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/MANDATO-CRIC-20261203.md)
 - [Messaggio diretto: memoria collegata per ogni agente](../../docs/cric-memory/sources/USER-DIRECTIVES-20261205.md#memoria-e-grafo)
+- [docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md](../../docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md)
 
 Collegamenti e rimandi inversi:
 
@@ -1759,6 +1808,7 @@ Collegamenti e rimandi inversi:
 - ← `motivated_by` [WORK-MANDATE-31](#node-WORK-MANDATE-31) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
 - ← `related_to` [CRIC-PR-046](#node-CRIC-PR-046) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `motivated_by` [WORK-MANDATE-34](#node-WORK-MANDATE-34) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
+- ← `motivated_by` [DECISION-ARDESIA-UNIFIED-DIRECTION](#node-DECISION-ARDESIA-UNIFIED-DIRECTION) — Riusa il principio esistente senza duplicarne identità e storia.
 - ← `related_to` [CRIC-PR-042](#node-CRIC-PR-042) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `motivated_by` [WORK-MANDATE-28](#node-WORK-MANDATE-28) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
 - ← `implements` [DECISION-MEMORY-GIT](#node-DECISION-MEMORY-GIT)
@@ -1775,6 +1825,7 @@ Fonti:
 
 - [Messaggio diretto: memoria collegata per ogni agente](../../docs/cric-memory/sources/USER-DIRECTIVES-20261205.md#memoria-e-grafo)
 - [Mandato integrale di Andrea, 30 sezioni e 37 risultati attesi — §§26–28](https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/MANDATO-CRIC-20261203.md)
+- [docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md](../../docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md)
 
 Collegamenti e rimandi inversi:
 
@@ -1788,6 +1839,7 @@ Collegamenti e rimandi inversi:
 - ← `implements` [WORK-MEMORY-MAINTENANCE](#node-WORK-MEMORY-MAINTENANCE)
 - ← `related_to` [CRIC-PR-041](#node-CRIC-PR-041) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `motivated_by` [WORK-MANDATE-36](#node-WORK-MANDATE-36) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
+- ← `motivated_by` [DECISION-ARDESIA-UNIFIED-DIRECTION](#node-DECISION-ARDESIA-UNIFIED-DIRECTION) — Riusa il principio esistente senza duplicarne identità e storia.
 - ← `related_to` [CRIC-PR-043](#node-CRIC-PR-043) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `related_to` [CRIC-PR-045](#node-CRIC-PR-045) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 
@@ -1879,6 +1931,7 @@ Fonti:
 - [Mandato integrale di Andrea, 30 sezioni e 37 risultati attesi — §13](https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/MANDATO-CRIC-20261203.md)
 - [Issue 367, corpo acquisito](https://github.com/AndreaMarro/ardesia/issues/367)
 - [Confronto Lessonspace, Maven, UWorld — Limiti Maven](https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/evidence/launch-followthrough-20261202/platform-benchmark/README.md)
+- [docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md](../../docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md)
 
 Collegamenti e rimandi inversi:
 
@@ -1891,6 +1944,8 @@ Collegamenti e rimandi inversi:
 - ← `documents` [DOC-PRINCIPLES](#node-DOC-PRINCIPLES)
 - ← `motivated_by` [WORK-MANDATE-05](#node-WORK-MANDATE-05) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
 - ← `motivated_by` [WORK-MANDATE-13](#node-WORK-MANDATE-13) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
+- ← `motivated_by` [DECISION-ARDESIA-UNIFIED-DIRECTION](#node-DECISION-ARDESIA-UNIFIED-DIRECTION) — Riusa il principio esistente senza duplicarne identità e storia.
+- ← `motivated_by` [DECISION-AGENTS-GRADUAL-250](#node-DECISION-AGENTS-GRADUAL-250) — Spesa e rientro dell’investimento sono ipotesi da misurare.
 - ← `motivated_by` [WORK-MANDATE-12](#node-WORK-MANDATE-12) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
 
 <a id="node-CRIC-PR-049"></a>
@@ -2099,6 +2154,105 @@ Collegamenti e rimandi inversi:
 - ← `implements` [EVIDENCE-R11-AUDIT](#node-EVIDENCE-R11-AUDIT)
 - ← `related_to` [CRIC-PR-008](#node-CRIC-PR-008) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 
+<a id="node-DECISION-AGENTS-GRADUAL-250"></a>
+
+## DECISION-AGENTS-GRADUAL-250 — Proposta: quattro aumenti condizionati e tetto complessivo di 250 euro
+
+Piano da approvare: 6 e 7 dicembre, finestre 09:00 e 18:00 Europe/Rome, cap cumulativi 25/60/110/160 euro; stabilizzazione 8–10 dicembre fino a 210 euro più 40 di riserva, massimo 250. I circa 50 euro OpenAI riferiti sono inclusi e vanno verificati prima di ridurre il fabbisogno di nuova cassa a 200. Aumenti subordinati a risultati accettabili, costo misurato e assenza di arretrato; nessun acquisto, ricarica o scheduler attivato. La successiva ipotesi dell’utente di 300 euro con Codex e Gemini Ultra non modifica la raccomandazione di base: prima aggiungere eventualmente 50 euro alla riserva. Ultra 5× e reset Codex sono alternative condizionate a un limite realmente misurato e al prezzo personale; nessun acquisto simultaneo raccomandato, nessuna revoca implicita della pausa Codex. L’esempio da 300 euro sostituisce le voci precedenti, non si somma a esse.
+
+Fonti:
+
+- [docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md](../../docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md)
+
+Collegamenti e rimandi inversi:
+
+- → `related_to` [DECISION-ARDESIA-UNIFIED-DIRECTION](#node-DECISION-ARDESIA-UNIFIED-DIRECTION) — Capacità al servizio del prodotto e della sostenibilità.
+- → `motivated_by` [CRIC-PR-035](#node-CRIC-PR-035) — Costo per risultato utile, manutenzione e limite del lavoro aperto.
+- → `motivated_by` [CRIC-PR-048](#node-CRIC-PR-048) — Spesa e rientro dell’investimento sono ipotesi da misurare.
+- → `depends_on` [WORK-PAPERCLIP-LOCAL-BOOTSTRAP](#node-WORK-PAPERCLIP-LOCAL-BOOTSTRAP) — La scalata non può precedere una prima esecuzione osservabile e misurata.
+
+<a id="node-DECISION-ARDESIA-UNIFIED-DIRECTION"></a>
+
+## DECISION-ARDESIA-UNIFIED-DIRECTION — Mandato: una visione, una memoria, progresso in tutte le direzioni
+
+Andrea chiede una summa unica, oggettiva e rintracciabile: CRIC pronto per C1–C6 il 10 dicembre, poi più microcorsi, convergenza con Ardesia Next–Kirchhoff–Numeria, elettronica/STEM originali e plugin/assistenti. Semplicità d’uso, qualità estetica e scientifica, riuso, manutenzione e sostenibilità commerciale sono criteri simultanei. La sequenza orienta il lavoro senza dichiarare già integrati i progetti.
+
+Fonti:
+
+- [docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md](../../docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md)
+
+Collegamenti e rimandi inversi:
+
+- → `supported_by` [DOC-ARDESIA-UNIFIED-PLAN](#node-DOC-ARDESIA-UNIFIED-PLAN) — Mandato e sintesi distinguono preferenze dell’utente e proposte dell’assistente.
+- → `related_to` [MILESTONE-C1-C6-DEC10](#node-MILESTONE-C1-C6-DEC10) — CRIC è il primo punto di arrivo della visione generale.
+- → `related_to` [DECISION-C1-C6-PARALLEL](#node-DECISION-C1-C6-PARALLEL) — Conserva il mandato parallelo sui sei corsi già registrato da Dots.
+- → `motivated_by` [CRIC-PR-001](#node-CRIC-PR-001) — Riusa il principio esistente senza duplicarne identità e storia.
+- → `motivated_by` [CRIC-PR-002](#node-CRIC-PR-002) — Riusa il principio esistente senza duplicarne identità e storia.
+- → `motivated_by` [CRIC-PR-011](#node-CRIC-PR-011) — Riusa il principio esistente senza duplicarne identità e storia.
+- → `motivated_by` [CRIC-PR-018](#node-CRIC-PR-018) — Riusa il principio esistente senza duplicarne identità e storia.
+- → `motivated_by` [CRIC-PR-021](#node-CRIC-PR-021) — Riusa il principio esistente senza duplicarne identità e storia.
+- → `motivated_by` [CRIC-PR-023](#node-CRIC-PR-023) — Riusa il principio esistente senza duplicarne identità e storia.
+- → `motivated_by` [CRIC-PR-024](#node-CRIC-PR-024) — Riusa il principio esistente senza duplicarne identità e storia.
+- → `motivated_by` [CRIC-PR-025](#node-CRIC-PR-025) — Riusa il principio esistente senza duplicarne identità e storia.
+- → `motivated_by` [CRIC-PR-028](#node-CRIC-PR-028) — Riusa il principio esistente senza duplicarne identità e storia.
+- → `motivated_by` [CRIC-PR-035](#node-CRIC-PR-035) — Riusa il principio esistente senza duplicarne identità e storia.
+- → `motivated_by` [CRIC-PR-041](#node-CRIC-PR-041) — Riusa il principio esistente senza duplicarne identità e storia.
+- → `motivated_by` [CRIC-PR-043](#node-CRIC-PR-043) — Riusa il principio esistente senza duplicarne identità e storia.
+- → `motivated_by` [CRIC-PR-044](#node-CRIC-PR-044) — Riusa il principio esistente senza duplicarne identità e storia.
+- → `motivated_by` [CRIC-PR-048](#node-CRIC-PR-048) — Riusa il principio esistente senza duplicarne identità e storia.
+- ← `part_of` [DECISION-FABBRICA-RETIRED](#node-DECISION-FABBRICA-RETIRED) — Ritiro strategico circoscritto, non cancellazione del patrimonio.
+- ← `related_to` [DECISION-AGENTS-GRADUAL-250](#node-DECISION-AGENTS-GRADUAL-250) — Capacità al servizio del prodotto e della sostenibilità.
+
+<a id="node-DECISION-ARDESIA-VISUAL-DIRECTION"></a>
+
+## DECISION-ARDESIA-VISUAL-DIRECTION — Proposta estetica: quaderno scientifico contemporaneo
+
+Un linguaggio comune fra spiegazione, interazione, quaderno, PDF e offerta commerciale; poche azioni visibili, gerarchia tipografica, figure rigorose e strumenti contestuali. Un responsabile del design mantiene componenti e criteri condivisi, non uno stile per agente. È una direzione proposta da verificare su schermate reali e con Andrea, non una scelta visiva già approvata.
+
+Fonti:
+
+- [docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md](../../docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md)
+
+Collegamenti e rimandi inversi:
+
+- → `motivated_by` [CRIC-PR-031](#node-CRIC-PR-031) — L’identità esistente viene resa in una proposta verificabile, non approvata implicitamente.
+- → `depends_on` [WORK-HUMAN-ACCEPTANCE](#node-WORK-HUMAN-ACCEPTANCE) — Criteri e accettazione sulla versione concreta rimangono distinti.
+- ← `documents` [DOC-ARDESIA-UNIFIED-PLAN](#node-DOC-ARDESIA-UNIFIED-PLAN) — La summa espone linguaggio visivo e criteri d’uso comuni.
+
+<a id="node-DECISION-C1-C6-PARALLEL"></a>
+
+## DECISION-C1-C6-PARALLEL — Mandato operativo: progettare C1–C6 in parallelo
+
+Sei esperienze complete, componenti comuni una volta. R1.1 rimane prova circoscritta di C2; non accetta un modello né riapre F6, incassi o pubblicazioni.
+
+Fonti:
+
+- [docs/cric-memory/sources/USER-DIRECTIVES-20261205.md#mandato-operativo-su-tutti-i-sei-microcorsi](../../docs/cric-memory/sources/USER-DIRECTIVES-20261205.md#mandato-operativo-su-tutti-i-sei-microcorsi)
+
+Collegamenti e rimandi inversi:
+
+- → `supersedes` [DECISION-UX-PRIORITY](#node-DECISION-UX-PRIORITY) — Sostituisce solo il limite a un percorso per la progettazione; conserva esperienza didattica al centro e i gate.
+- → `related_to` [WORK-HUMAN-ACCEPTANCE](#node-WORK-HUMAN-ACCEPTANCE) — Le verifiche umane rimangono distinte e non sono anticipate dal mandato.
+- → `part_of` [AREA-WORK](#node-AREA-WORK) — Coordina il lavoro didattico sostenendo il patrimonio esistente.
+- ← `related_to` [EVIDENCE-C1-C6-OFFLINE-FLOW](#node-EVIDENCE-C1-C6-OFFLINE-FLOW) — Primo risultato tecnico del lavoro parallelo, non prova del mandato intero.
+- ← `related_to` [MILESTONE-C1-C6-DEC10](#node-MILESTONE-C1-C6-DEC10) — Aggiorna la scadenza, non il perimetro dei sei corsi.
+- ← `related_to` [DECISION-ARDESIA-UNIFIED-DIRECTION](#node-DECISION-ARDESIA-UNIFIED-DIRECTION) — Conserva il mandato parallelo sui sei corsi già registrato da Dots.
+
+<a id="node-DECISION-FABBRICA-RETIRED"></a>
+
+## DECISION-FABBRICA-RETIRED — FABBRICA: esperimento fallito da non riattivare come strategia
+
+Il titolare considera FABBRICA un esperimento fallito. Recuperare solo patrimonio e apprendimenti utili, senza riesumare loop e registri per inerzia. Questa decisione strategica non attesta che un processo sul Mac sia stato ispezionato o spento.
+
+Fonti:
+
+- [docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md](../../docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md)
+
+Collegamenti e rimandi inversi:
+
+- → `part_of` [DECISION-ARDESIA-UNIFIED-DIRECTION](#node-DECISION-ARDESIA-UNIFIED-DIRECTION) — Ritiro strategico circoscritto, non cancellazione del patrimonio.
+- → `motivated_by` [CRIC-PR-028](#node-CRIC-PR-028) — Recupero selettivo del valore; non riattivazione indiscriminata.
+
 <a id="node-DECISION-MEMORY-GIT"></a>
 
 ## DECISION-MEMORY-GIT — Memoria Git, JSON, CLI e viewer offline
@@ -2141,10 +2295,47 @@ Collegamenti e rimandi inversi:
 - → `related_to` [PHASE-F3](#node-PHASE-F3) — Riapre accettazione complessiva, senza annullare le prove tecniche storiche.
 - → `related_to` [PHASE-F5](#node-PHASE-F5) — Riapre accettazione complessiva, senza annullare le prove tecniche storiche.
 - ← `implements` [WORK-R11-FEEDBACK](#node-WORK-R11-FEEDBACK)
+- ← `supersedes` [DECISION-C1-C6-PARALLEL](#node-DECISION-C1-C6-PARALLEL) — Sostituisce solo il limite a un percorso per la progettazione; conserva esperienza didattica al centro e i gate.
 - ← `implements` [WORK-R11-EXPLANATION](#node-WORK-R11-EXPLANATION)
 - ← `blocked_by` [WORK-F6-PAUSED](#node-WORK-F6-PAUSED)
 - ← `implements` [WORK-R11-COHERENCE](#node-WORK-R11-COHERENCE)
 - ← `implements` [WORK-R11-RESUME](#node-WORK-R11-RESUME)
+
+<a id="node-DOC-ARDESIA-RESEARCH-20261205"></a>
+
+## DOC-ARDESIA-RESEARCH-20261205 — Allegato strategico: ricerca Ardesia del 5 dicembre
+
+Dossier preesistente e file della ricerca conservati come fotografia datata. Prezzi, capacità e suggerimenti precedenti vanno riconciliati con la nuova analisi; le ipotesi non diventano autorizzazioni di acquisto.
+
+Fonti:
+
+- [docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md](../../docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md)
+- [Dossier strategico allegato](https://chatgpt.com/space/page_92c3f9b591248191a53aef8e18803759)
+
+Collegamenti e rimandi inversi:
+
+- → `part_of` [DOC-ARDESIA-UNIFIED-PLAN](#node-DOC-ARDESIA-UNIFIED-PLAN) — Dossier datato, non nuova autorità operativa.
+
+<a id="node-DOC-ARDESIA-UNIFIED-PLAN"></a>
+
+## DOC-ARDESIA-UNIFIED-PLAN — Piano unico Ardesia V4 e snapshot portabile nel grafo
+
+La Page del piano unico conserva lo stesso identificativo e coordina la visione. La summa in Git rende leggibili a un agente esterno filosofia, estetica proposta, stato, budget condizionato e seguito senza presupporre accesso alle Pages private. I due documenti precedenti hanno ruolo di allegati, non di backlog concorrenti.
+
+Fonti:
+
+- [docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md](../../docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md)
+- [Piano unico Ardesia, stessa Page V3→V4](https://chatgpt.com/space/page_6bc21ec3547c8191b5f109cf64959fed)
+
+Collegamenti e rimandi inversi:
+
+- → `part_of` [AREA-SOURCES](#node-AREA-SOURCES) — Fonte portabile per le decisioni e i limiti del 6 dicembre.
+- → `documents` [DECISION-ARDESIA-VISUAL-DIRECTION](#node-DECISION-ARDESIA-VISUAL-DIRECTION) — La summa espone linguaggio visivo e criteri d’uso comuni.
+- → `related_to` [WORK-C1-C6-QUADERNI](#node-WORK-C1-C6-QUADERNI) — Il piano ricongiunge gli artefatti Dots e le priorità già identificate.
+- ← `documents` [SESSION-20261205-06-SUMMA](#node-SESSION-20261205-06-SUMMA) — La sessione documenta la riconciliazione dei piani e la sua portata.
+- ← `part_of` [DOC-CRIC-EXTERNAL-PILOTS](#node-DOC-CRIC-EXTERNAL-PILOTS) — Allegato esecutivo, non piano autonomo.
+- ← `part_of` [DOC-ARDESIA-RESEARCH-20261205](#node-DOC-ARDESIA-RESEARCH-20261205) — Dossier datato, non nuova autorità operativa.
+- ← `supported_by` [DECISION-ARDESIA-UNIFIED-DIRECTION](#node-DECISION-ARDESIA-UNIFIED-DIRECTION) — Mandato e sintesi distinguono preferenze dell’utente e proposte dell’assistente.
 
 <a id="node-DOC-COVERAGE"></a>
 
@@ -2159,6 +2350,21 @@ Fonti:
 Collegamenti e rimandi inversi:
 
 - → `part_of` [AREA-MEMORY](#node-AREA-MEMORY)
+
+<a id="node-DOC-CRIC-EXTERNAL-PILOTS"></a>
+
+## DOC-CRIC-EXTERNAL-PILOTS — Allegato esecutivo: continuità CRIC e piloti esterni
+
+Documento preesistente conservato come allegato del piano unico. Le missioni EXT e i piloti sono proposte da ricondurre agli ID di lavoro correnti, non agenti già avviati né una seconda coda canonica.
+
+Fonti:
+
+- [docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md](../../docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md)
+- [Allegato esecutivo CRIC](https://chatgpt.com/space/page_1dc67378b45881919ab50b5b3e568270)
+
+Collegamenti e rimandi inversi:
+
+- → `part_of` [DOC-ARDESIA-UNIFIED-PLAN](#node-DOC-ARDESIA-UNIFIED-PLAN) — Allegato esecutivo, non piano autonomo.
 
 <a id="node-DOC-HISTORY"></a>
 
@@ -2432,6 +2638,81 @@ Collegamenti e rimandi inversi:
 
 - → `part_of` [AREA-PRINCIPLES](#node-AREA-PRINCIPLES)
 
+<a id="node-EVIDENCE-C1-BLIND-PILOT-20261205"></a>
+
+## EVIDENCE-C1-BLIND-PILOT-20261205 — Pilota C1 preparato: varianti e verifiche sintetiche, senza revisore esterno
+
+La consegna precedente della conversazione dichiara preparati 12 problemi variati, 12 traslazioni dell’origine e il rifiuto di 60 chiavi alterate nel pilota C1. Il secondo controllo resta nello stesso processo autoriale: non è una revisione indipendente, una prova di apprendimento o un’integrazione nel runtime CRIC. Gli artefatti sono stati consegnati nella conversazione precedente; questo incremento ne conserva la descrizione e i limiti, senza materializzarli nel repository.
+
+Fonti:
+
+- [docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md](../../docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md)
+
+Collegamenti e rimandi inversi:
+
+- → `part_of` [SESSION-20261205-06-SUMMA](#node-SESSION-20261205-06-SUMMA) — Conserva lavoro prodotto e limiti senza trasferirgli accettazioni.
+- → `related_to` [EVIDENCE-C1-C6-OFFLINE-FLOW](#node-EVIDENCE-C1-C6-OFFLINE-FLOW) — Sono due prototipi e due perimetri distinti, non un’unica prova integrata.
+
+<a id="node-EVIDENCE-C1-C6-NATIVE-RECOVERY"></a>
+
+## EVIDENCE-C1-C6-NATIVE-RECOVERY — Tentativi preservati nel lettore C1–C6
+
+Sei percorsi sintetici locali; C3 usa Indietro, negli altri cinque ritorno interno. C2 non discrimina due motivazioni diverse.
+
+Fonti:
+
+- [docs/cric-memory/evidence/c1-c6-20261205/README.md#mappa-per-corso](../../docs/cric-memory/evidence/c1-c6-20261205/README.md#mappa-per-corso)
+
+Collegamenti e rimandi inversi:
+
+- → `related_to` [EVIDENCE-C1-C6-OFFLINE-FLOW](#node-EVIDENCE-C1-C6-OFFLINE-FLOW) — Prove distinte; il prototipo non dimostra l’integrazione.
+- ← `related_to` [WORK-C1-C6-QUADERNI](#node-WORK-C1-C6-QUADERNI) — Raccordo con risorse e tentativo esistente.
+
+<a id="node-EVIDENCE-C1-C6-OFFLINE-FLOW"></a>
+
+## EVIDENCE-C1-C6-OFFLINE-FLOW — Collaudo del ciclo offline su sei schede
+
+Chromium headless a 320 CSS px: attraversati sei casi con previsione, trasferimento, controllo separato e diario; nessuna richiesta HTTP durante il test. Non è il lettore CRIC né una prova con studenti.
+
+Fonti:
+
+- [docs/ops/ARDESIA-RUNLOG.md#5-dicembre-2026--avvio-operativo-sulle-sei-esperienze](../../docs/ops/ARDESIA-RUNLOG.md#5-dicembre-2026--avvio-operativo-sulle-sei-esperienze)
+- [docs/cric-memory/evidence/c1-c6-20261205/README.md#artefatti](../../docs/cric-memory/evidence/c1-c6-20261205/README.md#artefatti)
+
+Collegamenti e rimandi inversi:
+
+- → `related_to` [DECISION-C1-C6-PARALLEL](#node-DECISION-C1-C6-PARALLEL) — Primo risultato tecnico del lavoro parallelo, non prova del mandato intero.
+- ← `related_to` [EVIDENCE-C1-BLIND-PILOT-20261205](#node-EVIDENCE-C1-BLIND-PILOT-20261205) — Sono due prototipi e due perimetri distinti, non un’unica prova integrata.
+- ← `related_to` [EVIDENCE-C1-C6-NATIVE-RECOVERY](#node-EVIDENCE-C1-C6-NATIVE-RECOVERY) — Prove distinte; il prototipo non dimostra l’integrazione.
+
+<a id="node-EVIDENCE-C5-QUADERNO"></a>
+
+## EVIDENCE-C5-QUADERNO — Quaderno illustrato C5 di due pagine
+
+Prototipo separato, con figure e rimandi: verificati file e layout, non l’ordine con lettore di schermo né l’integrazione.
+
+Fonti:
+
+- [docs/cric-memory/evidence/c1-c6-20261205/README.md#artefatti](../../docs/cric-memory/evidence/c1-c6-20261205/README.md#artefatti)
+
+Collegamenti e rimandi inversi:
+
+- ← `supported_by` [WORK-C1-C6-QUADERNI](#node-WORK-C1-C6-QUADERNI) — Design preliminare, non idoneità dei fascicoli nativi.
+
+<a id="node-EVIDENCE-C6-PDF-EXAM-OVERLAP"></a>
+
+## EVIDENCE-C6-PDF-EXAM-OVERLAP — C6: il PDF riusa tutti i 93 ID/versione delle simulazioni a tempo
+
+Confronto sui soli ID/versioni del seed; il PDF include le soluzioni per l’avente diritto. La modalità a tempo non garantisce prima esposizione a chi ha quel PDF.
+
+Fonti:
+
+- [docs/cric-memory/evidence/c1-c6-20261205/README.md#dipendenze-e-verifiche-da-non-saltare](../../docs/cric-memory/evidence/c1-c6-20261205/README.md#dipendenze-e-verifiche-da-non-saltare)
+
+Collegamenti e rimandi inversi:
+
+- ← `related_to` [WORK-C1-C6-QUADERNI](#node-WORK-C1-C6-QUADERNI) — Scelta fra pratica e misura di prima esposizione da non confondere.
+
 <a id="node-EVIDENCE-CORPUS-FAILURE"></a>
 
 ## EVIDENCE-CORPUS-FAILURE — Riconciliazione: 1.806 test, 17 failure, 28 errori
@@ -2449,6 +2730,21 @@ Collegamenti e rimandi inversi:
 - → `supersedes` [CLAIM-CORPUS-RUN-PENDING](#node-CLAIM-CORPUS-RUN-PENDING) — Esito terminale successivo, stessa revisione e stesso run.
 - → `documents` [BRANCH-RECONCILIATION](#node-BRANCH-RECONCILIATION)
 - ← `blocked_by` [WORK-CORPUS-RECONCILE](#node-WORK-CORPUS-RECONCILE)
+
+<a id="node-EVIDENCE-LOCAL-AGENTS-NOT-STARTED"></a>
+
+## EVIDENCE-LOCAL-AGENTS-NOT-STARTED — Avvio locale non verificato: Paperclip parziale e Desktop Commander senza dispositivi
+
+Nella parte finale della conversazione il MacBook ospita una configurazione Paperclip parziale riferita dall’utente. L’ultima lettura Desktop Commander riferita dal coordinatore il 6 dicembre, circa 02:07 Europe/Rome, non mostra dispositivi collegati. Mancano errore del Terminale e ispezione runtime: causa non accertata. Non sono attestati gerarchia configurata, worker esterni avviati o spesa eseguita. Il tentativo Work rifiutato non va riproposto come prerequisito.
+
+Fonti:
+
+- [docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md](../../docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md)
+
+Collegamenti e rimandi inversi:
+
+- → `part_of` [SESSION-20261205-06-SUMMA](#node-SESSION-20261205-06-SUMMA) — Conserva la parte finale operativa, inclusi tentativi non riusciti.
+- ← `blocked_by` [WORK-PAPERCLIP-LOCAL-BOOTSTRAP](#node-WORK-PAPERCLIP-LOCAL-BOOTSTRAP) — Accesso e runtime non verificati richiedono prima un riscontro concreto.
 
 <a id="node-EVIDENCE-PUBLIC-HEALTH"></a>
 
@@ -2674,6 +2970,23 @@ Collegamenti e rimandi inversi:
 - → `supported_by` [SOURCE-S05](#node-SOURCE-S05)
 - → `supported_by` [SOURCE-S06](#node-SOURCE-S06)
 
+<a id="node-MILESTONE-C1-C6-DEC10"></a>
+
+## MILESTONE-C1-C6-DEC10 — 10 dicembre: prontezza dei sei microcorsi
+
+Obiettivo ribadito nella serata 5–6 dicembre: tutti i sei microcorsi di Medicina completi, ordinati, belli e commercialmente pronti entro il 10 dicembre 2026. È un obiettivo di consegna, non prova del suo raggiungimento né autorizzazione automatica a pubblicare o incassare. Una SHA candidata e un inventario dichiarato delimitano la verifica.
+
+Fonti:
+
+- [docs/cric-memory/sources/USER-DIRECTIVES-20261205.md#scadenza-e-quaderni-nella-direttiva-successiva](../../docs/cric-memory/sources/USER-DIRECTIVES-20261205.md#scadenza-e-quaderni-nella-direttiva-successiva)
+- [docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md](../../docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md)
+
+Collegamenti e rimandi inversi:
+
+- → `related_to` [DECISION-C1-C6-PARALLEL](#node-DECISION-C1-C6-PARALLEL) — Aggiorna la scadenza, non il perimetro dei sei corsi.
+- ← `related_to` [DECISION-ARDESIA-UNIFIED-DIRECTION](#node-DECISION-ARDESIA-UNIFIED-DIRECTION) — CRIC è il primo punto di arrivo della visione generale.
+- ← `part_of` [WORK-C1-C6-QUADERNI](#node-WORK-C1-C6-QUADERNI) — I quaderni sono parte della prontezza dei sei corsi.
+
 <a id="node-PHASE-F1"></a>
 
 ## PHASE-F1 — F1 — Baseline e primo incontro sintetico C2
@@ -2829,12 +3142,13 @@ Collegamenti e rimandi inversi:
 
 ## PROJECT-CRIC — CRIC: progetto, principi e prove
 
-Memoria versionata del progetto didattico: sei microcorsi, continuità del quaderno, strumenti contestuali, Core e diritti preservati. La revisione didattica ha priorità; espansione e incassi restano sospesi.
+Memoria versionata dei sei microcorsi C1–C6, con obiettivo di prontezza al 10 dicembre 2026 e visione comune Ardesia–Kirchhoff–Numeria. Priorità alla qualità didattica, estetica, continuità e sostenibilità; preparazione commerciale distinta da accettazione, pubblicazione e incassi. La summa del 6 dicembre collega i piani e lo stato reale degli agenti.
 
 Fonti:
 
 - [docs/cric-memory/README.md](../../docs/cric-memory/README.md)
 - [docs/cric-memory/sources/USER-DIRECTIVES-20261205.md](../../docs/cric-memory/sources/USER-DIRECTIVES-20261205.md)
+- [docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md](../../docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md)
 
 Collegamenti e rimandi inversi:
 
@@ -2843,6 +3157,24 @@ Collegamenti e rimandi inversi:
 - ← `part_of` [AREA-SOURCES](#node-AREA-SOURCES)
 - ← `part_of` [AREA-WORK](#node-AREA-WORK)
 - ← `part_of` [AREA-MEMORY](#node-AREA-MEMORY)
+
+<a id="node-SESSION-20261205-06-SUMMA"></a>
+
+## SESSION-20261205-06-SUMMA — Serata 5–6 dicembre: visione unificata e stato reale dell’avvio
+
+Ricongiunge ricerca globale, critica estetico-didattica, sei microcorsi, piani Dots e piano strategico. Conserva l’evoluzione fino a Paperclip parzialmente impostato, accesso remoto non operativo e richiesta di scalata controllata. Il RUNLOG esistente resta il registro cronologico; nessuna attivazione di worker o spesa è dedotta dal piano. Conserva anche l’ultimo steering su un possibile tetto di 300 euro, valutato senza trasformare la preferenza in acquisto.
+
+Fonti:
+
+- [docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md](../../docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md)
+- [docs/ops/ARDESIA-RUNLOG.md#sessione-20261205-06-summa](../../docs/ops/ARDESIA-RUNLOG.md#sessione-20261205-06-summa)
+
+Collegamenti e rimandi inversi:
+
+- → `part_of` [AREA-HISTORY](#node-AREA-HISTORY) — Un solo episodio rimanda al RUNLOG esistente.
+- → `documents` [DOC-ARDESIA-UNIFIED-PLAN](#node-DOC-ARDESIA-UNIFIED-PLAN) — La sessione documenta la riconciliazione dei piani e la sua portata.
+- ← `part_of` [EVIDENCE-LOCAL-AGENTS-NOT-STARTED](#node-EVIDENCE-LOCAL-AGENTS-NOT-STARTED) — Conserva la parte finale operativa, inclusi tentativi non riusciti.
+- ← `part_of` [EVIDENCE-C1-BLIND-PILOT-20261205](#node-EVIDENCE-C1-BLIND-PILOT-20261205) — Conserva lavoro prodotto e limiti senza trasferirgli accettazioni.
 
 <a id="node-SOURCE-S01"></a>
 
@@ -3302,6 +3634,26 @@ Collegamenti e rimandi inversi:
 - → `part_of` [AREA-SOURCES](#node-AREA-SOURCES)
 - ← `supported_by` [HIST-RECONCILIATION](#node-HIST-RECONCILIATION)
 
+<a id="node-WORK-C1-C6-QUADERNI"></a>
+
+## WORK-C1-C6-QUADERNI — Quaderni CRIC, accesso e continuità fra risorse
+
+Portare il pilota C5 nel renderer già esistente, conservare i 13 slot nativi per dispense/esercizi/simulazioni, controllare revisione, diritti, link e accessibilità sulla stessa SHA. Nessun nuovo LMS o renderer adottato.
+
+Fonti:
+
+- [docs/cric-memory/evidence/c1-c6-20261205/README.md](../../docs/cric-memory/evidence/c1-c6-20261205/README.md)
+
+Collegamenti e rimandi inversi:
+
+- → `supported_by` [EVIDENCE-C5-QUADERNO](#node-EVIDENCE-C5-QUADERNO) — Design preliminare, non idoneità dei fascicoli nativi.
+- → `depends_on` [WORK-HUMAN-ACCEPTANCE](#node-WORK-HUMAN-ACCEPTANCE) — Restano i gate scientifico/editoriale e di fruibilità.
+- → `related_to` [EVIDENCE-C1-C6-NATIVE-RECOVERY](#node-EVIDENCE-C1-C6-NATIVE-RECOVERY) — Raccordo con risorse e tentativo esistente.
+- → `related_to` [EVIDENCE-C6-PDF-EXAM-OVERLAP](#node-EVIDENCE-C6-PDF-EXAM-OVERLAP) — Scelta fra pratica e misura di prima esposizione da non confondere.
+- → `related_to` [WORK-CORPUS-RECONCILE](#node-WORK-CORPUS-RECONCILE) — Il manifest non sostituisce il registro del corpus.
+- → `part_of` [MILESTONE-C1-C6-DEC10](#node-MILESTONE-C1-C6-DEC10) — I quaderni sono parte della prontezza dei sei corsi.
+- ← `related_to` [DOC-ARDESIA-UNIFIED-PLAN](#node-DOC-ARDESIA-UNIFIED-PLAN) — Il piano ricongiunge gli artefatti Dots e le priorità già identificate.
+
 <a id="node-WORK-CORPUS-RECONCILE"></a>
 
 ## WORK-CORPUS-RECONCILE — Riconciliare il patrimonio avanzato senza importarlo ciecamente
@@ -3320,17 +3672,19 @@ Collegamenti e rimandi inversi:
 - → `supported_by` [CLAIM-CORPUS-ADVANCED](#node-CLAIM-CORPUS-ADVANCED)
 - → `part_of` [AREA-WORK](#node-AREA-WORK)
 - → `motivated_by` [CRIC-PR-028](#node-CRIC-PR-028)
+- ← `related_to` [WORK-C1-C6-QUADERNI](#node-WORK-C1-C6-QUADERNI) — Il manifest non sostituisce il registro del corpus.
 
 <a id="node-WORK-F6-PAUSED"></a>
 
 ## WORK-F6-PAUSED — F6 commerciale e incassi sospesi
 
-Il vecchio prompt F6 non costituisce più l’incarico corrente. La proposta storica prevedeva sei posti a 39 euro per quattro incontri ed è in attesa della decisione del titolare; nessuna autorizzazione automatica alla vendita.
+Il vecchio prompt F6 non costituisce più l’incarico corrente. La proposta storica prevedeva sei posti a 39 euro per quattro incontri ed è in attesa della decisione del titolare; nessuna autorizzazione automatica alla vendita. La richiesta del 6 dicembre autorizza ricerca e preparazione commerciale nel piano unico; prezzi, offerta finale, pubblicazione e incassi restano decisioni separate sul candidato concreto. Recupero dell’investimento è un obiettivo, non un risultato previsto con certezza.
 
 Fonti:
 
 - [docs/cric-memory/STATUS.md](../../docs/cric-memory/STATUS.md)
 - [https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/evidence/launch-20261203/decisione-10-dicembre.md](https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/evidence/launch-20261203/decisione-10-dicembre.md)
+- [docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md](../../docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md)
 
 Collegamenti e rimandi inversi:
 
@@ -3367,9 +3721,12 @@ Collegamenti e rimandi inversi:
 - → `depends_on` [WORK-R11-EXPLANATION](#node-WORK-R11-EXPLANATION)
 - → `depends_on` [WORK-R11-FEEDBACK](#node-WORK-R11-FEEDBACK)
 - → `part_of` [AREA-WORK](#node-AREA-WORK)
+- ← `depends_on` [WORK-C1-C6-QUADERNI](#node-WORK-C1-C6-QUADERNI) — Restano i gate scientifico/editoriale e di fruibilità.
+- ← `related_to` [DECISION-C1-C6-PARALLEL](#node-DECISION-C1-C6-PARALLEL) — Le verifiche umane rimangono distinte e non sono anticipate dal mandato.
 - ← `related_to` [WORK-MANDATE-03](#node-WORK-MANDATE-03) — Attività della revisione corrente pertinente al risultato riaperto; il suo completamento non approva automaticamente l’intero risultato.
 - ← `depends_on` [WORK-F6-PAUSED](#node-WORK-F6-PAUSED)
 - ← `related_to` [WORK-LEARNING-OBSERVATION](#node-WORK-LEARNING-OBSERVATION)
+- ← `depends_on` [DECISION-ARDESIA-VISUAL-DIRECTION](#node-DECISION-ARDESIA-VISUAL-DIRECTION) — Criteri e accettazione sulla versione concreta rimangono distinti.
 - ← `related_to` [WORK-MANDATE-02](#node-WORK-MANDATE-02) — Attività della revisione corrente pertinente al risultato riaperto; il suo completamento non approva automaticamente l’intero risultato.
 - ← `related_to` [WORK-MANDATE-08](#node-WORK-MANDATE-08) — Attività della revisione corrente pertinente al risultato riaperto; il suo completamento non approva automaticamente l’intero risultato.
 
@@ -4211,9 +4568,26 @@ Collegamenti e rimandi inversi:
 - ← `related_to` [WORK-MANDATE-33](#node-WORK-MANDATE-33) — L’obbligo corrente di mantenere memoria, fonti e collegamenti prosegue questo requisito documentale; nessuna chiusura totale è inferita.
 - ← `related_to` [WORK-MANDATE-32](#node-WORK-MANDATE-32) — L’obbligo corrente di mantenere memoria, fonti e collegamenti prosegue questo requisito documentale; nessuna chiusura totale è inferita.
 - ← `related_to` [WORK-MANDATE-36](#node-WORK-MANDATE-36) — L’obbligo corrente di mantenere memoria, fonti e collegamenti prosegue questo requisito documentale; nessuna chiusura totale è inferita.
+- ← `related_to` [WORK-PAPERCLIP-LOCAL-BOOTSTRAP](#node-WORK-PAPERCLIP-LOCAL-BOOTSTRAP) — Ogni worker deve leggere contesto limitato e produrre una consegna tracciata.
 - ← `related_to` [WORK-MANDATE-31](#node-WORK-MANDATE-31) — L’obbligo corrente di mantenere memoria, fonti e collegamenti prosegue questo requisito documentale; nessuna chiusura totale è inferita.
 - ← `related_to` [WORK-MANDATE-37](#node-WORK-MANDATE-37) — L’obbligo corrente di mantenere memoria, fonti e collegamenti prosegue questo requisito documentale; nessuna chiusura totale è inferita.
 - ← `related_to` [WORK-MANDATE-34](#node-WORK-MANDATE-34) — L’obbligo corrente di mantenere memoria, fonti e collegamenti prosegue questo requisito documentale; nessuna chiusura totale è inferita.
+
+<a id="node-WORK-PAPERCLIP-LOCAL-BOOTSTRAP"></a>
+
+## WORK-PAPERCLIP-LOCAL-BOOTSTRAP — Rendere osservabile un primo worker locale e il suo costo
+
+Prima ottenere un accesso realmente funzionante o una diagnosi locale leggibile, verificare versione/adapter/API e condizioni del credito, quindi un solo compito delimitato con risultato e costo. Due ruoli distinti non richiedono due processi persistenti. Il MacBook può essere il punto di partenza; la migrazione al Mini è successiva. Non assumere raggiungibile da un runner cloud il localhost del Mac. Paperclip non è un prerequisito: un harness diretto verificato può chiudere il primo compito mentre la sua integrazione resta circoscritta.
+
+Fonti:
+
+- [docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md](../../docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md)
+
+Collegamenti e rimandi inversi:
+
+- → `blocked_by` [EVIDENCE-LOCAL-AGENTS-NOT-STARTED](#node-EVIDENCE-LOCAL-AGENTS-NOT-STARTED) — Accesso e runtime non verificati richiedono prima un riscontro concreto.
+- → `related_to` [WORK-MEMORY-MAINTENANCE](#node-WORK-MEMORY-MAINTENANCE) — Ogni worker deve leggere contesto limitato e produrre una consegna tracciata.
+- ← `depends_on` [DECISION-AGENTS-GRADUAL-250](#node-DECISION-AGENTS-GRADUAL-250) — La scalata non può precedere una prima esecuzione osservabile e misurata.
 
 <a id="node-WORK-R11-COHERENCE"></a>
 

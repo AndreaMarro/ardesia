@@ -1,4 +1,20 @@
-# Ingresso corrente CRIC — 5 dicembre 2026
+# Ingresso corrente CRIC — 6 dicembre 2026
+
+Leggi AGENTS e genera lo stato tecnico, poi [memoria e grafo](../cric-memory/README.md), [summa unica della serata 5–6 dicembre](../cric-memory/sources/ARDESIA-SUMMA-20261206.md), [stato e limiti](../cric-memory/STATUS.md) e [ultima sessione nel RUNLOG](ARDESIA-RUNLOG.md#sessione-20261205-06-summa). Il Piano unico Ardesia conserva la stessa Page; i due altri documenti sono allegati. Questa fonte in Git rende la sintesi accessibile anche senza una sessione ChatGPT. Non trasformare i tre piani in tre code o integrare proposte come se fossero acquisti autorizzati.
+
+**Direzione:** CRIC completo e convincente per tutti i sei microcorsi entro il 10 dicembre; poi espansione, Ardesia Next/Kirchhoff/Numeria, STEM originale e plugin/assistenti. Conserva Core, diritti, ricevute, fonti e revisioni esatte. FABBRICA è strategicamente ritirata. Nessuna migrazione di piattaforma o riattivazione di vecchi loop è implicita. La direzione estetica e la scalata a 250 euro sono proposte da verificare, non decisioni di acquisto o accettazioni del prodotto. L’ultima ipotesi di 300 euro, Codex e Gemini Ultra è uno scenario alternativo: raccomandazione di base invariata e 50 euro aggiuntivi inizialmente in riserva; verificare idoneità, prezzo marginale e limite reale prima di proporre un acquisto. Non acquistare entrambi per il solo interesse espresso.
+
+1. **Avvio reale e budget:** `WORK-PAPERCLIP-LOCAL-BOOTSTRAP`. Primo passo: ottenere un riscontro del collegamento/runtime e condizioni del credito senza esporre chiavi. Dipendenza: dispositivo o risultato locale accessibile. Accettazione: un compito delimitato produce artefatto verificabile, costo, limite e arresto osservati. Desktop Commander senza dispositivi non prova una specifica causa; il tentativo Work rifiutato non va riproposto come prerequisito.
+2. **Qualità del percorso:** `WORK-R11-COHERENCE`, `WORK-R11-FEEDBACK`, `WORK-R11-RESUME`, `WORK-R11-EXPLANATION`. Primo passo: riprodurre i rilievi sulla SHA effettiva, correggere e presentare un candidato funzionante. Accettazione: prove pertinenti più decisione reale di Andrea; #386 ancora Draft non è prodotto integrato.
+3. **Sei corsi e quaderni:** `DECISION-C1-C6-PARALLEL`, `WORK-C1-C6-QUADERNI`, `WORK-CORPUS-RECONCILE`. Primo passo: mappa unica di risorse, gap e responsabile per corso, stesso renderer per 13 PDF. Accettazione: contenuti scientifici/editoriali, percorso, diritti, riapertura e output sulla stessa edizione. Il C6 di pratica non è un esame a prima esposizione certificato.
+4. **Rientro dell’investimento:** riusa `WORK-MANDATE-13` e `CRIC-PR-048`. Primo passo: proposta comprensibile, campione reale e costo del tutor per gruppo; confronto con persone pertinenti. Accettazione: domanda osservata distinta da intenzione e conteggio di contatti; nessuna promessa di conversione o riapertura implicita degli incassi.
+5. **Scalata e continuità:** `DECISION-AGENTS-GRADUAL-250`, `WORK-MEMORY-MAINTENANCE`. Primo passo: misurare costo per risultato accettato, arretrato e capacità del dispositivo. Aumentare solo al passaggio dei gate; fermare il lavoro marginale se costa più del valore atteso. Chiudere con artefatto, limiti, fonti, RUNLOG e record aggiornati.
+
+Le vecchie indicazioni orarie, i nomi degli agenti e gli snapshot seguenti sono storia. Verificare che un’automazione esista e sia attiva prima di dichiararla operativa. I mandati delle altre linee restano nel proprio ambito; non modificare cursori, scheduler o servizi da un aggiornamento della memoria.
+
+---
+
+# Snapshot storico di ingresso — 5 dicembre 2026
 
 Per CRIC aprire la [memoria e il grafo](../cric-memory/README.md), lo [stato e il prossimo prompt operativo](../cric-memory/STATUS.md), i [principi](../cric-memory/PRINCIPLES.md) e l’ultima voce pertinente del [RUNLOG](ARDESIA-RUNLOG.md). Generare prima lo stato tecnico, come prescritto da AGENTS. La revisione didattica ha priorità: F1–F5 sono storia tecnica integrata; R1.1 ha rilievi da correggere e accettazione pendente. F6, espansione e incassi restano sospesi. Il corpus avanzato va conservato e riconciliato, non importato alla cieca. Ogni agente aggiorna fonti, relazioni e consegna secondo il [protocollo](../cric-memory/AGENT-PROTOCOL.md).
 
@@ -34,3 +50,12 @@ Questo aggiornamento **non è un nuovo task di implementazione** e non sostituis
 **Quattro prossime azioni subordinate ai gate correnti:** (1) chiudere PR #338 con check e stato GitHub effettivo; (2) mappare B03/B04/G01 ai componenti reali senza implementare più di una lezione W0; (3) verificare permessi, revoca, nuovo dispositivo e ripresa nella prova sintetica remota già in sviluppo; (4) fare review grafico-pedagogica su browser e hardware disponibile, registrando RED/GREEN e `not_checked`. Non sostituire con questi suggerimenti i mandati operativi delle PR #331–#337.
 
 Esito integrazione documentale338: main778e2ebbb6f5d8f6b836d799d8a3fdfc41e66a58 già verificata come origine dei riferimenti. Il task documentale338 è MERGED; la checklist storica di apertura resta uno snapshot. I riferimenti W0 non sostituiscono la chiusura336 e non assegnano nuove implementazioni. Il file HTML contiene36 immagini integrate, distinto dai36 PNG originali del27 ottobre.
+
+## CRIC: mandato operativo C1–C6, 5 dicembre 2026
+
+Riparti dalla [memoria canonica](../cric-memory/README.md) e dal nodo `DECISION-C1-C6-PARALLEL`. In parallelo: (1) collaudare un ciclo previsione → svolgimento → trasferimento compreso da principianti e separato dal punteggio; (2) mappare i sei microcorsi per incontro su patrimonio, PDF, simulazioni e richiamo, riusando gli ID senza duplicarli; (3) riprodurre le tre incongruenze R1.1 sul candidato esatto; (4) verificare nel lettore come C6 espone il catalogo composto senza aprire le prove sigillate. Usare il 10 dicembre come riferimento, non scadenza di rilascio. Nessun merge, rilascio o incasso autorizzato.
+
+
+### Aggiornamento CRIC: scadenza di prontezza, non rilascio
+
+Il mandato successivo rende il 10 dicembre una scadenza per la prontezza completa dei sei corsi. Ripartire dalla [mappa C1–C6](../cric-memory/evidence/c1-c6-20261205/README.md). (1) Provare il renderer vigente con C5/ordine di lettura e fissare il tema e il manifest link. (2) Preparare i 13 fascicoli con marker/byte e accessi coerenti con la stessa SHA. (3) Distinguere il PDF C6 di pratica dalla misura a prima esposizione. (4) Congelare inventario e candidato e chiudere percorso reale, accessibilità e revisione per C1–C6. Il corpus avanzato non diventa pronto per implicazione. Nessun merge, rilascio o incasso autorizzato.

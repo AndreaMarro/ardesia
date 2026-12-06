@@ -1,5 +1,21 @@
 # Situazione osservata e prossimi incarichi
 
+## Aggiornamento del 6 dicembre 2026
+
+[Summa della serata, tre piani e fonti](sources/ARDESIA-SUMMA-20261206.md) · [Piano unico Ardesia](https://chatgpt.com/space/page_6bc21ec3547c8191b5f109cf64959fed) · [RUNLOG](../ops/ARDESIA-RUNLOG.md#sessione-20261205-06-summa).
+
+Il mandato riguarda **tutti i sei microcorsi**, con obiettivo di qualità didattica, estetica e prontezza commerciale per il 10 dicembre. Le direzioni successive rimangono presenti nella visione comune senza imporre una migrazione o una nuova piattaforma prima della consegna. L’incremento Dots `c6db7f9` e questa memoria sono proposte documentali: non attestano integrazione nel prodotto. Prodotto osservato `officina-di-fisica@77ce411d`; #386 ancora Draft a `8bee65dd` e accettazione pendente. Il `main` letto prima di preparare questo incremento è `e613e3e6`; verificare di nuovo prima dell’integrazione.
+
+**Stato reale dell’avvio:** la configurazione Paperclip è parziale e non ispezionata nel runtime. L’ultima lettura Desktop Commander riferita nella conversazione non vede dispositivi collegati. Nessun errore del Terminale permette di diagnosticare la causa; nessun worker esterno, spesa o gerarchia funzionante è attestato. Il credito OpenAI di circa 50 euro è riferito, non verificato nelle condizioni. Non usare il prefisso della chiave come prova di saldo o compatibilità del beneficio con un harness.
+
+**Capacità proposta:** quattro finestre di aumento il 6–7 dicembre alle 09:00/18:00 Europe/Rome; tetti cumulativi 25/60/110/160 euro, stabilizzazione 8–10 fino a 210 e riserva 40, massimo totale 250. Credito dichiarato incluso, non aggiunto. Ogni incremento richiede esecuzione osservabile, costo e arresto misurati, consegne verificate e assenza di arretrato grave. Le soglie sono ipotesi operative dell’assistente. Se la finestra è passata o il gate manca, non comprimere le prove per recuperare l’orario. Nessuna pianificazione equivale ad attivazione.
+
+**Ultimo steering economico:** Andrea valuta anche 300 euro con Codex e Gemini Ultra, chiedendo di non farsi influenzare dalla preferenza. La proposta di base rimane 250 euro; i 50 aggiuntivi entrano inizialmente nella riserva. Reset Codex e Ultra 5× sono opzioni da misurare e confrontare, non acquisti autorizzati o una revoca del fermo Codex. La riallocazione esemplificativa a 300 euro è alternativa, non cumulativa.
+
+**Priorità immediate:** rendere verificabile un primo compito locale; correggere e valutare R1.1 nel suo ambito; raccordare C1–C6 e i 13 fascicoli nativi; riconciliare il patrimonio; preparare una proposta commerciale misurabile e verificarla con persone reali. Riutilizzare gli ID esistenti e la coda pertinente. Incassi e pubblicazione rimangono separati dalla preparazione del piano.
+
+## Fotografia precedente e prove conservate
+
 **Fotografia del 5 dicembre 2026, non stato live permanente.** [Ingresso](README.md) · [Storia](HISTORY.md) · [Fonti e conteggi](evidence/github-reconciliation-20261205.json)
 
 ## Riferimenti da non confondere
@@ -15,9 +31,19 @@
 
 Il registro canonico contiene **3.312 quesiti e 246 attività**. I **1.294 quesiti e 56 attività** in più della linea avanzata sono patrimonio da riconciliare, non materiale da riscrivere né credito già acquisito nel prodotto. Gli esiti `EXACT_ORACLE` e `AI_CONCEPTUAL` e le epoche di runtime delle prove restano distinti. I 17 failure e 28 errori non sono automaticamente 45 difetti fisici diversi.
 
-Le cinque fasi F1–F5 sono quelle del [piano precedente](sources/PIANO-7-FASI-20261203.md). La nuova direttiva riapre la qualità dell'esperienza complessiva; non annulla le prove tecniche nei loro perimetri. **Incassi sospesi, nessuna ripresa automatica della F6 commerciale, nessuna espansione funzionale prima del percorso esemplare accettato.**
+Le cinque fasi F1–F5 sono quelle del [piano precedente](sources/PIANO-7-FASI-20261203.md). La nuova direttiva riapre la qualità dell'esperienza complessiva; non annulla le prove tecniche nei loro perimetri. **Incassi e F6 commerciale restano sospesi. La progettazione dei sei microcorsi è autorizzata; adozione dello standard nel prodotto, integrazione e pubblicazione restano separate.**
 
-## Prima priorità: correggere e ripresentare la stessa lezione
+## Perimetro operativo corrente: sei microcorsi
+
+La [direttiva successiva di Andrea](sources/USER-DIRECTIVES-20261205.md#mandato-operativo-su-tutti-i-sei-microcorsi) estende il lavoro didattico parallelo a C1–C6. Il vincolo precedente della sola lezione vale come test storico, non come limite di progettazione. R1.1 resta una prova di C2 non approvata. C6 Ripasso completo non è la F6 commerciale.
+
+Ricognizione a `77ce411d`: C1–C5 hanno 10 lezioni e 100 quesiti ciascuno nel file base. Gli esempi di copertura sono un file separato dal nucleo: rispettivamente 23/21/23/21/22 contando le due fonti a questa revisione, non solo il riepilogo storico. C6 ha 6 lezioni, 6 esempi e 105 quesiti nel file base (12 ordinari e 3×31 nelle sezioni simulazione); il lotto supplementare aggiunge C6-AE01 e C6-AQ01, riconciliando il conteggio statico con l’handoff. Inventario su file, non prova dell’erogazione o dei diritti a runtime.
+
+### Prontezza dei sei corsi e quaderni
+
+La [direttiva successiva](sources/USER-DIRECTIVES-20261205.md#scadenza-e-quaderni-nella-direttiva-successiva) rende il 10 dicembre una scadenza di prontezza, senza autorizzare merge, pubblicazione o incassi. La [mappa di lavoro](evidence/c1-c6-20261205/README.md) collega il prototipo offline R2, il quaderno pilota C5, i controlli nativi sintetici, i 13 fascicoli e i registri del corpus. Nessun candidato è certificato. C6: i 93 ID/versioni del PDF coincidono con quelli della simulazione a tempo; la prima esposizione non è garantita se il PDF con soluzioni è già accessibile.
+
+### R1.1: correggere e ripresentare la lezione di riferimento
 
 L'[audit R1.1](evidence/r11-audit-20261205/VALUTAZIONE_DIDATTICA_R1_1.md) sostiene che il testo centrale e A «Racconto continuo» sono una buona base, ma non autorizza la generalizzazione. Nessuno studente umano è stato osservato. La preferenza per A è una raccomandazione dell'assistente.
 

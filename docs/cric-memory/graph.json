@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "edges": [
     {
       "from": "CODE-R11-LESSON",
@@ -53,6 +53,13 @@
       "id": "EDGE-0226f08c23f2a4c2",
       "to": "CRIC-PR-036",
       "type": "documents"
+    },
+    {
+      "from": "WORK-C1-C6-QUADERNI",
+      "id": "EDGE-032bd8c3318ba273",
+      "reason": "Design preliminare, non idoneità dei fascicoli nativi.",
+      "to": "EVIDENCE-C5-QUADERNO",
+      "type": "supported_by"
     },
     {
       "from": "CRIC-PR-053",
@@ -204,6 +211,13 @@
       "type": "implements"
     },
     {
+      "from": "WORK-C1-C6-QUADERNI",
+      "id": "EDGE-0d4581e84f14cfa0",
+      "reason": "Restano i gate scientifico/editoriale e di fruibilità.",
+      "to": "WORK-HUMAN-ACCEPTANCE",
+      "type": "depends_on"
+    },
+    {
       "from": "DOC-PRINCIPLES",
       "id": "EDGE-0d57c8e8aa281a39",
       "to": "CRIC-PR-032",
@@ -274,6 +288,13 @@
       "reason": "Supera le priorità incompatibili e la prosecuzione automatica; conserva il piano come storia.",
       "to": "DOC-PLAN7",
       "type": "supersedes"
+    },
+    {
+      "from": "EVIDENCE-C1-C6-OFFLINE-FLOW",
+      "id": "EDGE-0f6c4899af4cdc23",
+      "reason": "Primo risultato tecnico del lavoro parallelo, non prova del mandato intero.",
+      "to": "DECISION-C1-C6-PARALLEL",
+      "type": "related_to"
     },
     {
       "from": "CRIC-PR-029",
@@ -512,6 +533,13 @@
       "id": "EDGE-1b8f3091ee75e122",
       "to": "AREA-PRINCIPLES",
       "type": "part_of"
+    },
+    {
+      "from": "WORK-C1-C6-QUADERNI",
+      "id": "EDGE-1b94c19d7faea740",
+      "reason": "Raccordo con risorse e tentativo esistente.",
+      "to": "EVIDENCE-C1-C6-NATIVE-RECOVERY",
+      "type": "related_to"
     },
     {
       "from": "WORK-MANDATE-04",
@@ -936,11 +964,25 @@
       "type": "related_to"
     },
     {
+      "from": "DECISION-C1-C6-PARALLEL",
+      "id": "EDGE-3408e881ba669dd4",
+      "reason": "Sostituisce solo il limite a un percorso per la progettazione; conserva esperienza didattica al centro e i gate.",
+      "to": "DECISION-UX-PRIORITY",
+      "type": "supersedes"
+    },
+    {
       "from": "WORK-MANDATE-17",
       "id": "EDGE-341b755c18ac4fdc",
       "reason": "Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.",
       "to": "CRIC-PR-023",
       "type": "motivated_by"
+    },
+    {
+      "from": "DECISION-C1-C6-PARALLEL",
+      "id": "EDGE-34e42896ce163b5d",
+      "reason": "Le verifiche umane rimangono distinte e non sono anticipate dal mandato.",
+      "to": "WORK-HUMAN-ACCEPTANCE",
+      "type": "related_to"
     },
     {
       "from": "CRIC-PR-036",
@@ -1092,6 +1134,13 @@
       "type": "implements"
     },
     {
+      "from": "WORK-C1-C6-QUADERNI",
+      "id": "EDGE-3d8cc8a6dd46b27c",
+      "reason": "Scelta fra pratica e misura di prima esposizione da non confondere.",
+      "to": "EVIDENCE-C6-PDF-EXAM-OVERLAP",
+      "type": "related_to"
+    },
+    {
       "from": "PHASE-F4",
       "id": "EDGE-3dbf4dc352f46ac4",
       "to": "DOC-PLAN7",
@@ -1103,6 +1152,13 @@
       "reason": "Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.",
       "to": "CRIC-PR-045",
       "type": "related_to"
+    },
+    {
+      "from": "DECISION-C1-C6-PARALLEL",
+      "id": "EDGE-3e73de8dbb74ee66",
+      "reason": "Coordina il lavoro didattico sostenendo il patrimonio esistente.",
+      "to": "AREA-WORK",
+      "type": "part_of"
     },
     {
       "from": "CRIC-PR-038",
@@ -1741,6 +1797,13 @@
       "reason": "Il risultato atteso appartiene al mandato originale; la relazione indica tracciabilità del requisito, non completamento o approvazione.",
       "to": "DOC-MANDATE",
       "type": "implements"
+    },
+    {
+      "from": "MILESTONE-C1-C6-DEC10",
+      "id": "EDGE-6128c6af202e5bbc",
+      "reason": "Aggiorna la scadenza, non il perimetro dei sei corsi.",
+      "to": "DECISION-C1-C6-PARALLEL",
+      "type": "related_to"
     },
     {
       "from": "CRIC-PR-046",
@@ -2920,6 +2983,265 @@
       "type": "related_to"
     },
     {
+      "from": "SESSION-20261205-06-SUMMA",
+      "id": "EDGE-SUMMA26-001",
+      "reason": "Un solo episodio rimanda al RUNLOG esistente.",
+      "to": "AREA-HISTORY",
+      "type": "part_of"
+    },
+    {
+      "from": "SESSION-20261205-06-SUMMA",
+      "id": "EDGE-SUMMA26-002",
+      "reason": "La sessione documenta la riconciliazione dei piani e la sua portata.",
+      "to": "DOC-ARDESIA-UNIFIED-PLAN",
+      "type": "documents"
+    },
+    {
+      "from": "DOC-ARDESIA-UNIFIED-PLAN",
+      "id": "EDGE-SUMMA26-003",
+      "reason": "Fonte portabile per le decisioni e i limiti del 6 dicembre.",
+      "to": "AREA-SOURCES",
+      "type": "part_of"
+    },
+    {
+      "from": "DOC-CRIC-EXTERNAL-PILOTS",
+      "id": "EDGE-SUMMA26-004",
+      "reason": "Allegato esecutivo, non piano autonomo.",
+      "to": "DOC-ARDESIA-UNIFIED-PLAN",
+      "type": "part_of"
+    },
+    {
+      "from": "DOC-ARDESIA-RESEARCH-20261205",
+      "id": "EDGE-SUMMA26-005",
+      "reason": "Dossier datato, non nuova autorità operativa.",
+      "to": "DOC-ARDESIA-UNIFIED-PLAN",
+      "type": "part_of"
+    },
+    {
+      "from": "DECISION-ARDESIA-UNIFIED-DIRECTION",
+      "id": "EDGE-SUMMA26-006",
+      "reason": "Mandato e sintesi distinguono preferenze dell’utente e proposte dell’assistente.",
+      "to": "DOC-ARDESIA-UNIFIED-PLAN",
+      "type": "supported_by"
+    },
+    {
+      "from": "DECISION-ARDESIA-UNIFIED-DIRECTION",
+      "id": "EDGE-SUMMA26-007",
+      "reason": "CRIC è il primo punto di arrivo della visione generale.",
+      "to": "MILESTONE-C1-C6-DEC10",
+      "type": "related_to"
+    },
+    {
+      "from": "DECISION-ARDESIA-UNIFIED-DIRECTION",
+      "id": "EDGE-SUMMA26-008",
+      "reason": "Conserva il mandato parallelo sui sei corsi già registrato da Dots.",
+      "to": "DECISION-C1-C6-PARALLEL",
+      "type": "related_to"
+    },
+    {
+      "from": "DECISION-ARDESIA-UNIFIED-DIRECTION",
+      "id": "EDGE-SUMMA26-009",
+      "reason": "Riusa il principio esistente senza duplicarne identità e storia.",
+      "to": "CRIC-PR-001",
+      "type": "motivated_by"
+    },
+    {
+      "from": "DECISION-ARDESIA-UNIFIED-DIRECTION",
+      "id": "EDGE-SUMMA26-010",
+      "reason": "Riusa il principio esistente senza duplicarne identità e storia.",
+      "to": "CRIC-PR-002",
+      "type": "motivated_by"
+    },
+    {
+      "from": "DECISION-ARDESIA-UNIFIED-DIRECTION",
+      "id": "EDGE-SUMMA26-011",
+      "reason": "Riusa il principio esistente senza duplicarne identità e storia.",
+      "to": "CRIC-PR-011",
+      "type": "motivated_by"
+    },
+    {
+      "from": "DECISION-ARDESIA-UNIFIED-DIRECTION",
+      "id": "EDGE-SUMMA26-012",
+      "reason": "Riusa il principio esistente senza duplicarne identità e storia.",
+      "to": "CRIC-PR-018",
+      "type": "motivated_by"
+    },
+    {
+      "from": "DECISION-ARDESIA-UNIFIED-DIRECTION",
+      "id": "EDGE-SUMMA26-013",
+      "reason": "Riusa il principio esistente senza duplicarne identità e storia.",
+      "to": "CRIC-PR-021",
+      "type": "motivated_by"
+    },
+    {
+      "from": "DECISION-ARDESIA-UNIFIED-DIRECTION",
+      "id": "EDGE-SUMMA26-014",
+      "reason": "Riusa il principio esistente senza duplicarne identità e storia.",
+      "to": "CRIC-PR-023",
+      "type": "motivated_by"
+    },
+    {
+      "from": "DECISION-ARDESIA-UNIFIED-DIRECTION",
+      "id": "EDGE-SUMMA26-015",
+      "reason": "Riusa il principio esistente senza duplicarne identità e storia.",
+      "to": "CRIC-PR-024",
+      "type": "motivated_by"
+    },
+    {
+      "from": "DECISION-ARDESIA-UNIFIED-DIRECTION",
+      "id": "EDGE-SUMMA26-016",
+      "reason": "Riusa il principio esistente senza duplicarne identità e storia.",
+      "to": "CRIC-PR-025",
+      "type": "motivated_by"
+    },
+    {
+      "from": "DECISION-ARDESIA-UNIFIED-DIRECTION",
+      "id": "EDGE-SUMMA26-017",
+      "reason": "Riusa il principio esistente senza duplicarne identità e storia.",
+      "to": "CRIC-PR-028",
+      "type": "motivated_by"
+    },
+    {
+      "from": "DECISION-ARDESIA-UNIFIED-DIRECTION",
+      "id": "EDGE-SUMMA26-018",
+      "reason": "Riusa il principio esistente senza duplicarne identità e storia.",
+      "to": "CRIC-PR-035",
+      "type": "motivated_by"
+    },
+    {
+      "from": "DECISION-ARDESIA-UNIFIED-DIRECTION",
+      "id": "EDGE-SUMMA26-019",
+      "reason": "Riusa il principio esistente senza duplicarne identità e storia.",
+      "to": "CRIC-PR-041",
+      "type": "motivated_by"
+    },
+    {
+      "from": "DECISION-ARDESIA-UNIFIED-DIRECTION",
+      "id": "EDGE-SUMMA26-020",
+      "reason": "Riusa il principio esistente senza duplicarne identità e storia.",
+      "to": "CRIC-PR-043",
+      "type": "motivated_by"
+    },
+    {
+      "from": "DECISION-ARDESIA-UNIFIED-DIRECTION",
+      "id": "EDGE-SUMMA26-021",
+      "reason": "Riusa il principio esistente senza duplicarne identità e storia.",
+      "to": "CRIC-PR-044",
+      "type": "motivated_by"
+    },
+    {
+      "from": "DECISION-ARDESIA-UNIFIED-DIRECTION",
+      "id": "EDGE-SUMMA26-022",
+      "reason": "Riusa il principio esistente senza duplicarne identità e storia.",
+      "to": "CRIC-PR-048",
+      "type": "motivated_by"
+    },
+    {
+      "from": "DECISION-FABBRICA-RETIRED",
+      "id": "EDGE-SUMMA26-023",
+      "reason": "Ritiro strategico circoscritto, non cancellazione del patrimonio.",
+      "to": "DECISION-ARDESIA-UNIFIED-DIRECTION",
+      "type": "part_of"
+    },
+    {
+      "from": "DECISION-FABBRICA-RETIRED",
+      "id": "EDGE-SUMMA26-024",
+      "reason": "Recupero selettivo del valore; non riattivazione indiscriminata.",
+      "to": "CRIC-PR-028",
+      "type": "motivated_by"
+    },
+    {
+      "from": "DECISION-AGENTS-GRADUAL-250",
+      "id": "EDGE-SUMMA26-025",
+      "reason": "Capacità al servizio del prodotto e della sostenibilità.",
+      "to": "DECISION-ARDESIA-UNIFIED-DIRECTION",
+      "type": "related_to"
+    },
+    {
+      "from": "DECISION-AGENTS-GRADUAL-250",
+      "id": "EDGE-SUMMA26-026",
+      "reason": "Costo per risultato utile, manutenzione e limite del lavoro aperto.",
+      "to": "CRIC-PR-035",
+      "type": "motivated_by"
+    },
+    {
+      "from": "DECISION-AGENTS-GRADUAL-250",
+      "id": "EDGE-SUMMA26-027",
+      "reason": "Spesa e rientro dell’investimento sono ipotesi da misurare.",
+      "to": "CRIC-PR-048",
+      "type": "motivated_by"
+    },
+    {
+      "from": "DECISION-AGENTS-GRADUAL-250",
+      "id": "EDGE-SUMMA26-028",
+      "reason": "La scalata non può precedere una prima esecuzione osservabile e misurata.",
+      "to": "WORK-PAPERCLIP-LOCAL-BOOTSTRAP",
+      "type": "depends_on"
+    },
+    {
+      "from": "DECISION-ARDESIA-VISUAL-DIRECTION",
+      "id": "EDGE-SUMMA26-029",
+      "reason": "L’identità esistente viene resa in una proposta verificabile, non approvata implicitamente.",
+      "to": "CRIC-PR-031",
+      "type": "motivated_by"
+    },
+    {
+      "from": "DECISION-ARDESIA-VISUAL-DIRECTION",
+      "id": "EDGE-SUMMA26-030",
+      "reason": "Criteri e accettazione sulla versione concreta rimangono distinti.",
+      "to": "WORK-HUMAN-ACCEPTANCE",
+      "type": "depends_on"
+    },
+    {
+      "from": "DOC-ARDESIA-UNIFIED-PLAN",
+      "id": "EDGE-SUMMA26-031",
+      "reason": "La summa espone linguaggio visivo e criteri d’uso comuni.",
+      "to": "DECISION-ARDESIA-VISUAL-DIRECTION",
+      "type": "documents"
+    },
+    {
+      "from": "EVIDENCE-LOCAL-AGENTS-NOT-STARTED",
+      "id": "EDGE-SUMMA26-032",
+      "reason": "Conserva la parte finale operativa, inclusi tentativi non riusciti.",
+      "to": "SESSION-20261205-06-SUMMA",
+      "type": "part_of"
+    },
+    {
+      "from": "WORK-PAPERCLIP-LOCAL-BOOTSTRAP",
+      "id": "EDGE-SUMMA26-033",
+      "reason": "Accesso e runtime non verificati richiedono prima un riscontro concreto.",
+      "to": "EVIDENCE-LOCAL-AGENTS-NOT-STARTED",
+      "type": "blocked_by"
+    },
+    {
+      "from": "WORK-PAPERCLIP-LOCAL-BOOTSTRAP",
+      "id": "EDGE-SUMMA26-034",
+      "reason": "Ogni worker deve leggere contesto limitato e produrre una consegna tracciata.",
+      "to": "WORK-MEMORY-MAINTENANCE",
+      "type": "related_to"
+    },
+    {
+      "from": "EVIDENCE-C1-BLIND-PILOT-20261205",
+      "id": "EDGE-SUMMA26-035",
+      "reason": "Conserva lavoro prodotto e limiti senza trasferirgli accettazioni.",
+      "to": "SESSION-20261205-06-SUMMA",
+      "type": "part_of"
+    },
+    {
+      "from": "EVIDENCE-C1-BLIND-PILOT-20261205",
+      "id": "EDGE-SUMMA26-036",
+      "reason": "Sono due prototipi e due perimetri distinti, non un’unica prova integrata.",
+      "to": "EVIDENCE-C1-C6-OFFLINE-FLOW",
+      "type": "related_to"
+    },
+    {
+      "from": "DOC-ARDESIA-UNIFIED-PLAN",
+      "id": "EDGE-SUMMA26-037",
+      "reason": "Il piano ricongiunge gli artefatti Dots e le priorità già identificate.",
+      "to": "WORK-C1-C6-QUADERNI",
+      "type": "related_to"
+    },
+    {
       "from": "WORK-MANDATE-05",
       "id": "EDGE-a01014d0b852c8ed",
       "reason": "Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.",
@@ -3679,6 +4001,13 @@
       "type": "part_of"
     },
     {
+      "from": "EVIDENCE-C1-C6-NATIVE-RECOVERY",
+      "id": "EDGE-cf47720d53a0d09f",
+      "reason": "Prove distinte; il prototipo non dimostra l’integrazione.",
+      "to": "EVIDENCE-C1-C6-OFFLINE-FLOW",
+      "type": "related_to"
+    },
+    {
       "from": "WORK-MANDATE-05",
       "id": "EDGE-cf69fa094018377e",
       "reason": "Fase indicata nella riga o nel dossier di prova citato. Collegamento al perimetro storico, non trasferimento di PASS o nuova accettazione.",
@@ -3815,6 +4144,13 @@
       "type": "part_of"
     },
     {
+      "from": "WORK-C1-C6-QUADERNI",
+      "id": "EDGE-d7a8ce08f83b4d56",
+      "reason": "Il manifest non sostituisce il registro del corpus.",
+      "to": "WORK-CORPUS-RECONCILE",
+      "type": "related_to"
+    },
+    {
       "from": "CRIC-PR-041",
       "id": "EDGE-d7b8478ca777136f",
       "reason": "Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.",
@@ -3833,6 +4169,13 @@
       "reason": "Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.",
       "to": "CRIC-PR-014",
       "type": "related_to"
+    },
+    {
+      "from": "WORK-C1-C6-QUADERNI",
+      "id": "EDGE-d8807c81770f5c6c",
+      "reason": "I quaderni sono parte della prontezza dei sei corsi.",
+      "to": "MILESTONE-C1-C6-DEC10",
+      "type": "part_of"
     },
     {
       "from": "CRIC-PR-024",
@@ -4601,10 +4944,10 @@
   "entry_id": "PROJECT-CRIC",
   "manifest": {
     "counts": {
-      "edges": 698,
-      "nodes": 187,
-      "record_files": 5,
-      "sources": 467
+      "edges": 747,
+      "nodes": 205,
+      "record_files": 6,
+      "sources": 509
     },
     "generator": "bin/cric_memory.py",
     "inputs": [
@@ -4614,15 +4957,15 @@
       },
       {
         "path": "docs/cric-memory/meta.json",
-        "sha256": "d1fa99d04cc7a4503f3ab6a3c96e5d5de1a7feb85d4681dd968c00d439a9ff00"
+        "sha256": "5441083c667a948bf1dc3b252f7d1c88579de9703d39fb71b40398f98bb63961"
       },
       {
         "path": "docs/cric-memory/records/00-navigation.json",
-        "sha256": "72747b7023541c3bd24f93e585b40df05ba0610e51ceea4514f2e77b046e4572"
+        "sha256": "cf9d103e29e8b48837a1361b8c467cc9ac953859de6b675ee6f4133da0815713"
       },
       {
         "path": "docs/cric-memory/records/10-principles.json",
-        "sha256": "c34656482fdf7d5564d9e23c65c4ef8c78481caec5c9b359709592be797966d8"
+        "sha256": "72a77fccb0ae98ccb7e2c2c3c0845d042dce1f8fde263e560f83992e270a9abd"
       },
       {
         "path": "docs/cric-memory/records/15-mandate-37.json",
@@ -4634,14 +4977,18 @@
       },
       {
         "path": "docs/cric-memory/records/30-work.json",
-        "sha256": "12bdddd818988da6064901ddc9cb55ec535c55c72fc343a146fc39d2d7640d8a"
+        "sha256": "7b9d6e3284968a9644acb0f34032b166a0172c63682edb629db003f603652e13"
+      },
+      {
+        "path": "docs/cric-memory/records/40-session-unified-20261206.json",
+        "sha256": "0285b4ed8ba01e806364deccc3c9134446499f5597ffae61dae391cc00692bd1"
       },
       {
         "path": "docs/cric-memory/viewer.template.html",
         "sha256": "537f28ebe91737c97df35edb3279dc06f556f841581fd2d0d1de7feee10db944"
       }
     ],
-    "source_hash": "a6725ea286bb97a299f71c8fb592733f50472282911274c5b582ce654846ab95"
+    "source_hash": "501ed09e77fe224f32a54fc7c49dfe9a9d899fab7a8bca3b72f016e1feab2468"
   },
   "nodes": [
     {
@@ -5228,6 +5575,11 @@
           "method": "read",
           "observed_at": "2026-12-05",
           "path": "docs/cric-memory/sources/USER-DIRECTIVES-20261205.md#revisione-didattica"
+        },
+        {
+          "method": "sintesi tracciata della conversazione e delle fonti effettivamente lette; autorità e limiti distinti",
+          "observed_at": "2026-12-06",
+          "path": "docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md"
         }
       ],
       "summary": "La correttezza scientifica, i conteggi del corpus, le CI e le fasi dichiarate concluse non dimostrano l’eccellenza didattica o la qualità complessiva. Quando quantità e qualità confliggono, restringere il perimetro dichiarato e consegnare un’esperienza eccellente. Criterio operativo: Valutare separatamente scienza, spiegazione, UX, accessibilità, integrazione e prova d’uso.",
@@ -5266,6 +5618,11 @@
           "method": "read",
           "observed_at": "2026-12-05",
           "path": "docs/cric-memory/sources/USER-DIRECTIVES-20261205.md#revisione-didattica"
+        },
+        {
+          "method": "sintesi tracciata della conversazione e delle fonti effettivamente lette; autorità e limiti distinti",
+          "observed_at": "2026-12-06",
+          "path": "docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md"
         }
       ],
       "summary": "Lo studente non deve imparare l’architettura interna per studiare. Ridurre contenitori, navigazioni, pulsanti e vocabolario superfluo; fare emergere lo strumento nel punto del ragionamento in cui è utile. Criterio operativo: Un principiante individua obiettivo, azione iniziale e prossimo passo nelle schermate reali, senza spiegazione dell’architettura.",
@@ -5662,6 +6019,11 @@
           "observed_at": "2026-12-05",
           "revision": "38356502d48d439e59bbe2de6562c687adae9f00",
           "url": "https://github.com/AndreaMarro/ardesia/blob/38356502d48d439e59bbe2de6562c687adae9f00/officina-di-fisica/docs/REVISIONE-DIDATTICA-20261204.md"
+        },
+        {
+          "method": "sintesi tracciata della conversazione e delle fonti effettivamente lette; autorità e limiti distinti",
+          "observed_at": "2026-12-06",
+          "path": "docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md"
         }
       ],
       "summary": "Conservare il filo tra previsione, errore, consegna, correzione, appunto e incontro successivo. Lo studente deve ritrovare i materiali realmente salvati; precisare quali parametri del laboratorio sono persistiti. Criterio operativo: Uscita e ritorno mostrano lo stato realmente registrato. Il reset di un controllo non salvato va dichiarato e distinto dalla perdita di dati Core.",
@@ -5956,6 +6318,11 @@
           "observed_at": "2026-12-05",
           "revision": "37862c5d76233ec6ac9e0b03b88bb3c6d9978d73",
           "url": "https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/docs/ops/NEXT-SESSION-PROMPT.md"
+        },
+        {
+          "method": "sintesi tracciata della conversazione e delle fonti effettivamente lette; autorità e limiti distinti",
+          "observed_at": "2026-12-06",
+          "path": "docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md"
         }
       ],
       "summary": "Gli stessi contenuti, casi, strumenti e versioni devono poter essere usati durante la lezione e ritrovati dallo studente, aggiornati e ricombinati senza duplicare il patrimonio. Recuperare lavagna, taccuino, scene e meccanismi di salvataggio/riapertura/replay esistenti, qualificando il perimetro di ciascuno. Criterio operativo: Il collegamento conserva identità e condizioni supportate, verifica i diritti del destinatario e protegge le note private; la fonte rimane riconoscibile.",
@@ -6093,6 +6460,11 @@
           "observed_at": "2026-12-05",
           "revision": "ac3084e015fea78e346527952bf7ecad6b064c0a",
           "url": "https://github.com/AndreaMarro/ardesia/blob/ac3084e015fea78e346527952bf7ecad6b064c0a/officina-di-fisica/docs/adaptive-policy.md"
+        },
+        {
+          "method": "sintesi tracciata della conversazione e delle fonti effettivamente lette; autorità e limiti distinti",
+          "observed_at": "2026-12-06",
+          "path": "docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md"
         }
       ],
       "summary": "Preservare il Core per identità, diritti, contenuti/versioni, pubblicazione, ricevute e stato di studio. Nuove viste e strumenti consumano i contratti esistenti senza duplicare backend, ledger o autorità. Criterio operativo: La semplificazione cambia la fruizione e preserva le invarianti; dati locali o sintetici non ricevono garanzie di sincronizzazione Core.",
@@ -6184,6 +6556,11 @@
           "observed_at": "2026-12-05",
           "revision": "8425a780d859fc1f6aa8d8818f8b4b120c2186ca",
           "url": "https://github.com/AndreaMarro/ardesia/blob/8425a780d859fc1f6aa8d8818f8b4b120c2186ca/officina-di-fisica/docs/PRODUCT-TARGET-AND-ACCEPTANCE.md"
+        },
+        {
+          "method": "sintesi tracciata della conversazione e delle fonti effettivamente lette; autorità e limiti distinti",
+          "observed_at": "2026-12-06",
+          "path": "docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md"
         }
       ],
       "summary": "MCP Core è strategico ma non è l’unica interfaccia né una dipendenza del funzionamento autonomo. API, SDK, link e standard appropriati condividono identificativi, schemi versionati e autorizzazioni. Criterio operativo: Dichiarare la compatibilità solo per consumer e operazioni realmente provati; uno schema valido o uno stub non certifica un’integrazione LMS/host.",
@@ -6230,6 +6607,11 @@
           "observed_at": "2026-12-05",
           "revision": "38356502d48d439e59bbe2de6562c687adae9f00",
           "url": "https://github.com/AndreaMarro/ardesia/blob/38356502d48d439e59bbe2de6562c687adae9f00/officina-di-fisica/docs/REVISIONE-DIDATTICA-20261204.md"
+        },
+        {
+          "method": "sintesi tracciata della conversazione e delle fonti effettivamente lette; autorità e limiti distinti",
+          "observed_at": "2026-12-06",
+          "path": "docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md"
         }
       ],
       "summary": "Studio, materiali e funzionalità essenziali continuano nei limiti previsti quando il provider AI non è disponibile. Usare l’AI senza farne l’unica via per consultare, esercitarsi o proseguire una lezione. Criterio operativo: Provare il percorso essenziale con AI indisponibile e dichiarare limiti; offline del pacchetto e indisponibilità LLM sono perimetri distinti.",
@@ -6269,6 +6651,11 @@
           "observed_at": "2026-12-05",
           "revision": "37862c5d76233ec6ac9e0b03b88bb3c6d9978d73",
           "url": "https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/MANDATO-CRIC-20261203.md"
+        },
+        {
+          "method": "sintesi tracciata della conversazione e delle fonti effettivamente lette; autorità e limiti distinti",
+          "observed_at": "2026-12-06",
+          "path": "docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md"
         }
       ],
       "summary": "Isolare generazione, verifica scientifica, orchestrazione e pubblicazione; preservare contenuti e logica del prodotto quando cambia modello. Confrontare qualità, costi, latenza, disponibilità e sostituibilità su compiti reali. Criterio operativo: Contratti tipizzati e versionati permettono sostituzioni e fallback senza migrazioni arbitrarie o perdita delle prove.",
@@ -6407,6 +6794,11 @@
           "observed_at": "2026-12-05",
           "revision": "37862c5d76233ec6ac9e0b03b88bb3c6d9978d73",
           "url": "https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/HANDOFF-ASTRA-CLAUDE.md"
+        },
+        {
+          "method": "sintesi tracciata della conversazione e delle fonti effettivamente lette; autorità e limiti distinti",
+          "observed_at": "2026-12-06",
+          "path": "docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md"
         }
       ],
       "summary": "Esaminare codice, prototipi, decisioni e idee di Ardesia, Ardesia Next, JEV, Timestral e altri progetti accessibili. Recuperare il valore concettuale anche quando l’implementazione è incompleta; non importare sistemi interi per inerzia. Criterio operativo: Ogni elemento ha una fonte effettiva, maturità, licenza, alternative e decisione di riuso/rinvio; fonti non identificate restano non identificate.",
@@ -6531,6 +6923,11 @@
           "observed_at": "2026-12-05",
           "revision": "37862c5d76233ec6ac9e0b03b88bb3c6d9978d73",
           "url": "https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/MANDATO-CRIC-20261203.md"
+        },
+        {
+          "method": "sintesi tracciata della conversazione e delle fonti effettivamente lette; autorità e limiti distinti",
+          "observed_at": "2026-12-06",
+          "path": "docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md"
         }
       ],
       "summary": "Creare continuità visiva tra piattaforma, docente e materiale didattico, senza dashboard generiche o vocabolario proprietario necessario allo studio. La metafora dell’officina e gli acronimi sono direzioni da confrontare, non significati da inventare come definitivi. Criterio operativo: Le alternative sono applicate a schermate e materiali reali; i nomi rendono comprensibile la funzione e non introducono ostacoli.",
@@ -6584,6 +6981,11 @@
           "observed_at": "2026-12-05",
           "revision": "37862c5d76233ec6ac9e0b03b88bb3c6d9978d73",
           "url": "https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/evidence/launch-followthrough-20261202/platform-benchmark/README.md"
+        },
+        {
+          "method": "sintesi tracciata della conversazione e delle fonti effettivamente lette; autorità e limiti distinti",
+          "observed_at": "2026-12-06",
+          "path": "docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md"
         }
       ],
       "summary": "Usare letteratura, fonti ufficiali e ricerche indipendenti per problemi concreti, documentando date, metodologia, popolazione, risultati, limiti e trasferibilità. Separare evidenze, testimonianze, interpretazioni e proposte. Criterio operativo: Ogni risultato rilevante collega una decisione o un esperimento CRIC; nessuna letteratura viene usata per giustificare retroattivamente una scelta obbligata.",
@@ -6700,6 +7102,11 @@
           "observed_at": "2026-12-05",
           "revision": "37862c5d76233ec6ac9e0b03b88bb3c6d9978d73",
           "url": "https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/MANDATO-CRIC-20261203.md"
+        },
+        {
+          "method": "sintesi tracciata della conversazione e delle fonti effettivamente lette; autorità e limiti distinti",
+          "observed_at": "2026-12-06",
+          "path": "docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md"
         }
       ],
       "summary": "Far crescere il valore accumulato, riducendo duplicazioni, procedure manuali e dipendenza dalla presenza del titolare. Preferire responsabilità definite, schemi versionati, riuso e processi editoriali riproducibili. Criterio operativo: Un nuovo agente comprende cosa modificare, perché e con quali invarianti; ogni complessità introdotta ha un beneficio proporzionato.",
@@ -6935,6 +7342,11 @@
           "method": "read",
           "observed_at": "2026-12-05",
           "path": "docs/cric-memory/sources/USER-DIRECTIVES-20261205.md#memoria-e-grafo"
+        },
+        {
+          "method": "sintesi tracciata della conversazione e delle fonti effettivamente lette; autorità e limiti distinti",
+          "observed_at": "2026-12-06",
+          "path": "docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md"
         }
       ],
       "summary": "La conoscenza del progetto deve stare nei repository e nelle fonti collegate, recuperabile da qualunque agente autorizzato; analizzare e aggiornare i documenti autorevoli esistenti prima di creare nuovi riepiloghi equivalenti. Criterio operativo: Un ingresso principale collega visione, stato, decisioni, implementazioni, prove, problemi e prossimo lavoro senza dipendere dalla chat d’origine.",
@@ -7011,6 +7423,11 @@
           "method": "read",
           "observed_at": "2026-12-05",
           "path": "docs/cric-memory/sources/USER-DIRECTIVES-20261205.md#memoria-e-grafo"
+        },
+        {
+          "method": "sintesi tracciata della conversazione e delle fonti effettivamente lette; autorità e limiti distinti",
+          "observed_at": "2026-12-06",
+          "path": "docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md"
         }
       ],
       "summary": "Fornire una rete consultabile di idee, principi, decisioni, attività, file, implementazioni e prove, con identificativi stabili e rimandi espliciti. La relazione deve spiegare quale elemento attua, supporta, dipende da o supera un altro. Criterio operativo: Per ogni elemento rilevante: fonte, stato, versione/data, limiti, dipendenze e collegamenti. Il grafo è disponibile insieme alla descrizione testuale, non al suo posto.",
@@ -7049,6 +7466,11 @@
           "observed_at": "2026-12-05",
           "revision": "37862c5d76233ec6ac9e0b03b88bb3c6d9978d73",
           "url": "https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/MANDATO-CRIC-20261203.md"
+        },
+        {
+          "method": "sintesi tracciata della conversazione e delle fonti effettivamente lette; autorità e limiti distinti",
+          "observed_at": "2026-12-06",
+          "path": "docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md"
         }
       ],
       "summary": "Ogni agente o nuova chat deve lasciare conoscenza collegata e utile al lavoro successivo: esiti, decisioni, parti incompiute, fonti, relazioni e prossimo passo. L’aggiornamento fa parte della consegna. Criterio operativo: Prima leggere l’ingresso e lo stato; durante e alla fine aggiornare i nodi pertinenti, collegare le prove e documentare il prossimo passo anche in caso di interruzione.",
@@ -7230,6 +7652,11 @@
           "observed_at": "2026-12-05",
           "revision": "37862c5d76233ec6ac9e0b03b88bb3c6d9978d73",
           "url": "https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/evidence/launch-followthrough-20261202/platform-benchmark/README.md"
+        },
+        {
+          "method": "sintesi tracciata della conversazione e delle fonti effettivamente lette; autorità e limiti distinti",
+          "observed_at": "2026-12-06",
+          "path": "docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md"
         }
       ],
       "summary": "Valutare desiderabilità e sostenibilità dei microcorsi attraverso qualità, chiarezza, valore del docente, costo di preparazione, assistenza e riuso. Non dedurre vendite o conversione da notorietà, traffico o benchmark documentali. Criterio operativo: Documentare ipotesi e costi effettivi separando investimento iniziale e ricorrente; la ricerca orienta la proposta ma non approva prezzi o calendari.",
@@ -7570,6 +7997,149 @@
       "work_status": "active"
     },
     {
+      "acceptance_status": "pending",
+      "evidence_status": "observed",
+      "id": "DECISION-AGENTS-GRADUAL-250",
+      "observed_at": "2026-12-06",
+      "recorded_at": "2026-12-06",
+      "scope": {
+        "authority": "proposta dell’assistente richiesta dal titolare",
+        "not_authorized_by_this_record": [
+          "purchase",
+          "API recharge",
+          "subscription",
+          "worker launch",
+          "scheduler change"
+        ]
+      },
+      "sources": [
+        {
+          "method": "sintesi tracciata della conversazione e delle fonti effettivamente lette; autorità e limiti distinti",
+          "observed_at": "2026-12-06",
+          "path": "docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md"
+        }
+      ],
+      "summary": "Piano da approvare: 6 e 7 dicembre, finestre 09:00 e 18:00 Europe/Rome, cap cumulativi 25/60/110/160 euro; stabilizzazione 8–10 dicembre fino a 210 euro più 40 di riserva, massimo 250. I circa 50 euro OpenAI riferiti sono inclusi e vanno verificati prima di ridurre il fabbisogno di nuova cassa a 200. Aumenti subordinati a risultati accettabili, costo misurato e assenza di arretrato; nessun acquisto, ricarica o scheduler attivato. La successiva ipotesi dell’utente di 300 euro con Codex e Gemini Ultra non modifica la raccomandazione di base: prima aggiungere eventualmente 50 euro alla riserva. Ultra 5× e reset Codex sono alternative condizionate a un limite realmente misurato e al prezzo personale; nessun acquisto simultaneo raccomandato, nessuna revoca implicita della pausa Codex. L’esempio da 300 euro sostituisce le voci precedenti, non si somma a esse.",
+      "tags": [
+        "budget",
+        "250 euro",
+        "agenti",
+        "scalata",
+        "proposta",
+        "300 euro",
+        "Codex",
+        "Gemini Ultra",
+        "scenario alternativo"
+      ],
+      "title": "Proposta: quattro aumenti condizionati e tetto complessivo di 250 euro",
+      "type": "decision",
+      "work_status": "proposed"
+    },
+    {
+      "acceptance_status": "accepted",
+      "evidence_status": "observed",
+      "id": "DECISION-ARDESIA-UNIFIED-DIRECTION",
+      "observed_at": "2026-12-06",
+      "recorded_at": "2026-12-06",
+      "scope": {
+        "acceptance_object": "richiesta e priorità espresse dal titolare, non accettazione delle soluzioni proposte"
+      },
+      "sources": [
+        {
+          "method": "sintesi tracciata della conversazione e delle fonti effettivamente lette; autorità e limiti distinti",
+          "observed_at": "2026-12-06",
+          "path": "docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md"
+        }
+      ],
+      "summary": "Andrea chiede una summa unica, oggettiva e rintracciabile: CRIC pronto per C1–C6 il 10 dicembre, poi più microcorsi, convergenza con Ardesia Next–Kirchhoff–Numeria, elettronica/STEM originali e plugin/assistenti. Semplicità d’uso, qualità estetica e scientifica, riuso, manutenzione e sostenibilità commerciale sono criteri simultanei. La sequenza orienta il lavoro senza dichiarare già integrati i progetti.",
+      "tags": [
+        "mandato",
+        "visione",
+        "filosofia",
+        "C1-C6",
+        "roadmap"
+      ],
+      "title": "Mandato: una visione, una memoria, progresso in tutte le direzioni",
+      "type": "decision",
+      "work_status": "active"
+    },
+    {
+      "acceptance_status": "pending",
+      "evidence_status": "observed",
+      "id": "DECISION-ARDESIA-VISUAL-DIRECTION",
+      "observed_at": "2026-12-06",
+      "recorded_at": "2026-12-06",
+      "sources": [
+        {
+          "method": "sintesi tracciata della conversazione e delle fonti effettivamente lette; autorità e limiti distinti",
+          "observed_at": "2026-12-06",
+          "path": "docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md"
+        }
+      ],
+      "summary": "Un linguaggio comune fra spiegazione, interazione, quaderno, PDF e offerta commerciale; poche azioni visibili, gerarchia tipografica, figure rigorose e strumenti contestuali. Un responsabile del design mantiene componenti e criteri condivisi, non uno stile per agente. È una direzione proposta da verificare su schermate reali e con Andrea, non una scelta visiva già approvata.",
+      "tags": [
+        "estetica",
+        "design",
+        "quaderno",
+        "proposta"
+      ],
+      "title": "Proposta estetica: quaderno scientifico contemporaneo",
+      "type": "decision",
+      "work_status": "proposed"
+    },
+    {
+      "acceptance_status": "accepted",
+      "evidence_status": "observed",
+      "id": "DECISION-C1-C6-PARALLEL",
+      "observed_at": "2026-12-05",
+      "recorded_at": "2026-12-05",
+      "scope": {
+        "acceptance_object": "perimetro autorizzato di progettazione e sperimentazione, non accettazione del prodotto"
+      },
+      "sources": [
+        {
+          "method": "read",
+          "observed_at": "2026-12-05",
+          "path": "docs/cric-memory/sources/USER-DIRECTIVES-20261205.md#mandato-operativo-su-tutti-i-sei-microcorsi"
+        }
+      ],
+      "summary": "Sei esperienze complete, componenti comuni una volta. R1.1 rimane prova circoscritta di C2; non accetta un modello né riapre F6, incassi o pubblicazioni.",
+      "tags": [
+        "C1-C6",
+        "didattica",
+        "mandato"
+      ],
+      "title": "Mandato operativo: progettare C1–C6 in parallelo",
+      "type": "decision",
+      "work_status": "active"
+    },
+    {
+      "acceptance_status": "accepted",
+      "evidence_status": "observed",
+      "id": "DECISION-FABBRICA-RETIRED",
+      "observed_at": "2026-12-06",
+      "recorded_at": "2026-12-06",
+      "scope": {
+        "acceptance_object": "indirizzo strategico del titolare; nessuna mutazione di servizi locali"
+      },
+      "sources": [
+        {
+          "method": "sintesi tracciata della conversazione e delle fonti effettivamente lette; autorità e limiti distinti",
+          "observed_at": "2026-12-06",
+          "path": "docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md"
+        }
+      ],
+      "summary": "Il titolare considera FABBRICA un esperimento fallito. Recuperare solo patrimonio e apprendimenti utili, senza riesumare loop e registri per inerzia. Questa decisione strategica non attesta che un processo sul Mac sia stato ispezionato o spento.",
+      "tags": [
+        "FABBRICA",
+        "ritiro",
+        "riuso"
+      ],
+      "title": "FABBRICA: esperimento fallito da non riattivare come strategia",
+      "type": "decision",
+      "work_status": "active"
+    },
+    {
       "acceptance_status": "not_requested",
       "evidence_status": "observed",
       "id": "DECISION-MEMORY-GIT",
@@ -7636,6 +8206,65 @@
     {
       "acceptance_status": "not_applicable",
       "evidence_status": "observed",
+      "id": "DOC-ARDESIA-RESEARCH-20261205",
+      "observed_at": "2026-12-06",
+      "recorded_at": "2026-12-06",
+      "sources": [
+        {
+          "method": "sintesi tracciata della conversazione e delle fonti effettivamente lette; autorità e limiti distinti",
+          "observed_at": "2026-12-06",
+          "path": "docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md"
+        },
+        {
+          "label": "Dossier strategico allegato",
+          "method": "lettura del coordinatore",
+          "observed_at": "2026-12-06",
+          "url": "https://chatgpt.com/space/page_92c3f9b591248191a53aef8e18803759"
+        }
+      ],
+      "summary": "Dossier preesistente e file della ricerca conservati come fotografia datata. Prezzi, capacità e suggerimenti precedenti vanno riconciliati con la nuova analisi; le ipotesi non diventano autorizzazioni di acquisto.",
+      "tags": [
+        "allegato",
+        "ricerca",
+        "storia"
+      ],
+      "title": "Allegato strategico: ricerca Ardesia del 5 dicembre",
+      "type": "artifact",
+      "work_status": "historical"
+    },
+    {
+      "acceptance_status": "not_applicable",
+      "evidence_status": "observed",
+      "id": "DOC-ARDESIA-UNIFIED-PLAN",
+      "observed_at": "2026-12-06",
+      "recorded_at": "2026-12-06",
+      "sources": [
+        {
+          "method": "sintesi tracciata della conversazione e delle fonti effettivamente lette; autorità e limiti distinti",
+          "observed_at": "2026-12-06",
+          "path": "docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md"
+        },
+        {
+          "label": "Piano unico Ardesia, stessa Page V3→V4",
+          "method": "lettura e aggiornamento del coordinatore",
+          "observed_at": "2026-12-06",
+          "url": "https://chatgpt.com/space/page_6bc21ec3547c8191b5f109cf64959fed"
+        }
+      ],
+      "summary": "La Page del piano unico conserva lo stesso identificativo e coordina la visione. La summa in Git rende leggibili a un agente esterno filosofia, estetica proposta, stato, budget condizionato e seguito senza presupporre accesso alle Pages private. I due documenti precedenti hanno ruolo di allegati, non di backlog concorrenti.",
+      "tags": [
+        "piano unico",
+        "V4",
+        "memoria",
+        "portabilità"
+      ],
+      "title": "Piano unico Ardesia V4 e snapshot portabile nel grafo",
+      "type": "artifact",
+      "work_status": "active"
+    },
+    {
+      "acceptance_status": "not_applicable",
+      "evidence_status": "observed",
       "id": "DOC-COVERAGE",
       "observed_at": "2026-12-05",
       "recorded_at": "2026-12-05",
@@ -7653,6 +8282,35 @@
       "summary": "Documento leggibile con fonti, limiti e rimandi: Copertura e limiti.",
       "tags": [],
       "title": "Copertura e limiti",
+      "type": "artifact",
+      "work_status": "active"
+    },
+    {
+      "acceptance_status": "not_applicable",
+      "evidence_status": "observed",
+      "id": "DOC-CRIC-EXTERNAL-PILOTS",
+      "observed_at": "2026-12-06",
+      "recorded_at": "2026-12-06",
+      "sources": [
+        {
+          "method": "sintesi tracciata della conversazione e delle fonti effettivamente lette; autorità e limiti distinti",
+          "observed_at": "2026-12-06",
+          "path": "docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md"
+        },
+        {
+          "label": "Allegato esecutivo CRIC",
+          "method": "lettura del coordinatore",
+          "observed_at": "2026-12-06",
+          "url": "https://chatgpt.com/space/page_1dc67378b45881919ab50b5b3e568270"
+        }
+      ],
+      "summary": "Documento preesistente conservato come allegato del piano unico. Le missioni EXT e i piloti sono proposte da ricondurre agli ID di lavoro correnti, non agenti già avviati né una seconda coda canonica.",
+      "tags": [
+        "allegato",
+        "piloti",
+        "continuità"
+      ],
+      "title": "Allegato esecutivo: continuità CRIC e piloti esterni",
       "type": "artifact",
       "work_status": "active"
     },
@@ -7935,6 +8593,151 @@
       "work_status": "active"
     },
     {
+      "acceptance_status": "pending",
+      "evidence_status": "claimed",
+      "id": "EVIDENCE-C1-BLIND-PILOT-20261205",
+      "observed_at": "2026-12-06",
+      "recorded_at": "2026-12-06",
+      "scope": {
+        "independent_review": false,
+        "runtime_integration": false,
+        "source": "consegna precedente della conversazione",
+        "tests_rerun_by_graph_editor": false
+      },
+      "sources": [
+        {
+          "method": "sintesi tracciata della conversazione e delle fonti effettivamente lette; autorità e limiti distinti",
+          "observed_at": "2026-12-06",
+          "path": "docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md"
+        }
+      ],
+      "summary": "La consegna precedente della conversazione dichiara preparati 12 problemi variati, 12 traslazioni dell’origine e il rifiuto di 60 chiavi alterate nel pilota C1. Il secondo controllo resta nello stesso processo autoriale: non è una revisione indipendente, una prova di apprendimento o un’integrazione nel runtime CRIC. Gli artefatti sono stati consegnati nella conversazione precedente; questo incremento ne conserva la descrizione e i limiti, senza materializzarli nel repository.",
+      "tags": [
+        "C1",
+        "pilota",
+        "sintetico",
+        "non integrato"
+      ],
+      "title": "Pilota C1 preparato: varianti e verifiche sintetiche, senza revisore esterno",
+      "type": "evidence",
+      "work_status": "completed"
+    },
+    {
+      "acceptance_status": "pending",
+      "evidence_status": "verified",
+      "id": "EVIDENCE-C1-C6-NATIVE-RECOVERY",
+      "observed_at": "2026-12-05",
+      "recorded_at": "2026-12-05",
+      "scope": {
+        "environment": "Chromium locale con account sintetici",
+        "excluded": "apprendimento e rilascio",
+        "revision": "77ce411db3b95afd45cb2a3ebe51588cbdded07c"
+      },
+      "sources": [
+        {
+          "method": "riscontro documentato",
+          "observed_at": "2026-12-05",
+          "path": "docs/cric-memory/evidence/c1-c6-20261205/README.md#mappa-per-corso"
+        }
+      ],
+      "summary": "Sei percorsi sintetici locali; C3 usa Indietro, negli altri cinque ritorno interno. C2 non discrimina due motivazioni diverse.",
+      "tags": [
+        "C1-C6",
+        "PDF",
+        "prontezza"
+      ],
+      "title": "Tentativi preservati nel lettore C1–C6",
+      "type": "evidence",
+      "work_status": "completed"
+    },
+    {
+      "acceptance_status": "pending",
+      "evidence_status": "verified",
+      "id": "EVIDENCE-C1-C6-OFFLINE-FLOW",
+      "observed_at": "2026-12-05",
+      "recorded_at": "2026-12-05",
+      "scope": {
+        "environment": "Chromium headless, file locale, viewport 320 CSS px",
+        "excluded": "lettore CRIC, telefono fisico, valutazione umana"
+      },
+      "sources": [
+        {
+          "method": "local browser test",
+          "observed_at": "2026-12-05",
+          "path": "docs/ops/ARDESIA-RUNLOG.md#5-dicembre-2026--avvio-operativo-sulle-sei-esperienze"
+        },
+        {
+          "method": "collaudo locale del prototipo R2",
+          "observed_at": "2026-12-05",
+          "path": "docs/cric-memory/evidence/c1-c6-20261205/README.md#artefatti"
+        }
+      ],
+      "summary": "Chromium headless a 320 CSS px: attraversati sei casi con previsione, trasferimento, controllo separato e diario; nessuna richiesta HTTP durante il test. Non è il lettore CRIC né una prova con studenti.",
+      "tags": [
+        "C1-C6",
+        "prototipo",
+        "offline"
+      ],
+      "title": "Collaudo del ciclo offline su sei schede",
+      "type": "evidence",
+      "work_status": "completed"
+    },
+    {
+      "acceptance_status": "pending",
+      "evidence_status": "verified",
+      "id": "EVIDENCE-C5-QUADERNO",
+      "observed_at": "2026-12-05",
+      "recorded_at": "2026-12-05",
+      "scope": {
+        "environment": "PDF statico locale",
+        "excluded": "download nativo, accessibilità con lettore di schermo e accettazione editoriale"
+      },
+      "sources": [
+        {
+          "method": "riscontro documentato",
+          "observed_at": "2026-12-05",
+          "path": "docs/cric-memory/evidence/c1-c6-20261205/README.md#artefatti"
+        }
+      ],
+      "summary": "Prototipo separato, con figure e rimandi: verificati file e layout, non l’ordine con lettore di schermo né l’integrazione.",
+      "tags": [
+        "C1-C6",
+        "PDF",
+        "prontezza"
+      ],
+      "title": "Quaderno illustrato C5 di due pagine",
+      "type": "evidence",
+      "work_status": "completed"
+    },
+    {
+      "acceptance_status": "not_applicable",
+      "evidence_status": "verified",
+      "id": "EVIDENCE-C6-PDF-EXAM-OVERLAP",
+      "observed_at": "2026-12-05",
+      "recorded_at": "2026-12-05",
+      "scope": {
+        "excluded": "apertura dei fascicoli riservati, risposte, test con profili reali",
+        "method": "intersezione ID/versione dei due selettori",
+        "revision": "77ce411db3b95afd45cb2a3ebe51588cbdded07c"
+      },
+      "sources": [
+        {
+          "method": "riscontro documentato",
+          "observed_at": "2026-12-05",
+          "path": "docs/cric-memory/evidence/c1-c6-20261205/README.md#dipendenze-e-verifiche-da-non-saltare"
+        }
+      ],
+      "summary": "Confronto sui soli ID/versioni del seed; il PDF include le soluzioni per l’avente diritto. La modalità a tempo non garantisce prima esposizione a chi ha quel PDF.",
+      "tags": [
+        "C1-C6",
+        "PDF",
+        "prontezza"
+      ],
+      "title": "C6: il PDF riusa tutti i 93 ID/versione delle simulazioni a tempo",
+      "type": "evidence",
+      "work_status": "completed"
+    },
+    {
       "acceptance_status": "not_applicable",
       "evidence_status": "verified",
       "id": "EVIDENCE-CORPUS-FAILURE",
@@ -7969,6 +8772,40 @@
         "fallimento"
       ],
       "title": "Riconciliazione: 1.806 test, 17 failure, 28 errori",
+      "type": "evidence",
+      "work_status": "completed"
+    },
+    {
+      "acceptance_status": "not_applicable",
+      "evidence_status": "claimed",
+      "id": "EVIDENCE-LOCAL-AGENTS-NOT-STARTED",
+      "observed_at": "2026-12-06",
+      "recorded_at": "2026-12-06",
+      "scope": {
+        "excluded": [
+          "diagnosi certa",
+          "ispezione Mac",
+          "verifica adapter installati",
+          "consumo API"
+        ],
+        "not_repeated_by_graph_editor": true,
+        "source": "ricevuta e stato narrati nella conversazione dal coordinatore"
+      },
+      "sources": [
+        {
+          "method": "sintesi tracciata della conversazione e delle fonti effettivamente lette; autorità e limiti distinti",
+          "observed_at": "2026-12-06",
+          "path": "docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md"
+        }
+      ],
+      "summary": "Nella parte finale della conversazione il MacBook ospita una configurazione Paperclip parziale riferita dall’utente. L’ultima lettura Desktop Commander riferita dal coordinatore il 6 dicembre, circa 02:07 Europe/Rome, non mostra dispositivi collegati. Mancano errore del Terminale e ispezione runtime: causa non accertata. Non sono attestati gerarchia configurata, worker esterni avviati o spesa eseguita. Il tentativo Work rifiutato non va riproposto come prerequisito.",
+      "tags": [
+        "Paperclip",
+        "Desktop Commander",
+        "blocco",
+        "stato reale"
+      ],
+      "title": "Avvio locale non verificato: Paperclip parziale e Desktop Commander senza dispositivi",
       "type": "evidence",
       "work_status": "completed"
     },
@@ -8483,6 +9320,34 @@
       "work_status": "historical"
     },
     {
+      "acceptance_status": "not_applicable",
+      "evidence_status": "observed",
+      "id": "MILESTONE-C1-C6-DEC10",
+      "observed_at": "2026-12-06",
+      "recorded_at": "2026-12-05",
+      "sources": [
+        {
+          "method": "riscontro documentato",
+          "observed_at": "2026-12-05",
+          "path": "docs/cric-memory/sources/USER-DIRECTIVES-20261205.md#scadenza-e-quaderni-nella-direttiva-successiva"
+        },
+        {
+          "method": "sintesi tracciata della conversazione e delle fonti effettivamente lette; autorità e limiti distinti",
+          "observed_at": "2026-12-06",
+          "path": "docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md"
+        }
+      ],
+      "summary": "Obiettivo ribadito nella serata 5–6 dicembre: tutti i sei microcorsi di Medicina completi, ordinati, belli e commercialmente pronti entro il 10 dicembre 2026. È un obiettivo di consegna, non prova del suo raggiungimento né autorizzazione automatica a pubblicare o incassare. Una SHA candidata e un inventario dichiarato delimitano la verifica.",
+      "tags": [
+        "C1-C6",
+        "PDF",
+        "prontezza"
+      ],
+      "title": "10 dicembre: prontezza dei sei microcorsi",
+      "type": "milestone",
+      "work_status": "active"
+    },
+    {
       "acceptance_status": "pending",
       "evidence_status": "claimed",
       "id": "PHASE-F1",
@@ -8741,7 +9606,7 @@
       "acceptance_status": "not_applicable",
       "evidence_status": "observed",
       "id": "PROJECT-CRIC",
-      "observed_at": "2026-12-05",
+      "observed_at": "2026-12-06",
       "recorded_at": "2026-12-05",
       "scope": {
         "repository": "AndreaMarro/ardesia",
@@ -8757,9 +9622,14 @@
           "method": "read",
           "observed_at": "2026-12-05",
           "path": "docs/cric-memory/sources/USER-DIRECTIVES-20261205.md"
+        },
+        {
+          "method": "sintesi tracciata della conversazione e delle fonti effettivamente lette; autorità e limiti distinti",
+          "observed_at": "2026-12-06",
+          "path": "docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md"
         }
       ],
-      "summary": "Memoria versionata del progetto didattico: sei microcorsi, continuità del quaderno, strumenti contestuali, Core e diritti preservati. La revisione didattica ha priorità; espansione e incassi restano sospesi.",
+      "summary": "Memoria versionata dei sei microcorsi C1–C6, con obiettivo di prontezza al 10 dicembre 2026 e visione comune Ardesia–Kirchhoff–Numeria. Priorità alla qualità didattica, estetica, continuità e sostenibilità; preparazione commerciale distinta da accettazione, pubblicazione e incassi. La summa del 6 dicembre collega i piani e lo stato reale degli agenti.",
       "tags": [
         "ingresso",
         "start",
@@ -8770,6 +9640,36 @@
       "title": "CRIC: progetto, principi e prove",
       "type": "project",
       "work_status": "active"
+    },
+    {
+      "acceptance_status": "not_applicable",
+      "evidence_status": "observed",
+      "id": "SESSION-20261205-06-SUMMA",
+      "observed_at": "2026-12-06",
+      "recorded_at": "2026-12-06",
+      "sources": [
+        {
+          "method": "sintesi tracciata della conversazione e delle fonti effettivamente lette; autorità e limiti distinti",
+          "observed_at": "2026-12-06",
+          "path": "docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md"
+        },
+        {
+          "method": "sintesi tracciata della conversazione e delle fonti effettivamente lette; autorità e limiti distinti",
+          "observed_at": "2026-12-06",
+          "path": "docs/ops/ARDESIA-RUNLOG.md#sessione-20261205-06-summa"
+        }
+      ],
+      "summary": "Ricongiunge ricerca globale, critica estetico-didattica, sei microcorsi, piani Dots e piano strategico. Conserva l’evoluzione fino a Paperclip parzialmente impostato, accesso remoto non operativo e richiesta di scalata controllata. Il RUNLOG esistente resta il registro cronologico; nessuna attivazione di worker o spesa è dedotta dal piano. Conserva anche l’ultimo steering su un possibile tetto di 300 euro, valutato senza trasformare la preferenza in acquisto.",
+      "tags": [
+        "sessione",
+        "continuità",
+        "Ardesia",
+        "CRIC",
+        "Paperclip"
+      ],
+      "title": "Serata 5–6 dicembre: visione unificata e stato reale dell’avvio",
+      "type": "session",
+      "work_status": "completed"
     },
     {
       "acceptance_status": "not_applicable",
@@ -9511,6 +10411,29 @@
     {
       "acceptance_status": "pending",
       "evidence_status": "observed",
+      "id": "WORK-C1-C6-QUADERNI",
+      "observed_at": "2026-12-05",
+      "recorded_at": "2026-12-05",
+      "sources": [
+        {
+          "method": "riscontro documentato",
+          "observed_at": "2026-12-05",
+          "path": "docs/cric-memory/evidence/c1-c6-20261205/README.md"
+        }
+      ],
+      "summary": "Portare il pilota C5 nel renderer già esistente, conservare i 13 slot nativi per dispense/esercizi/simulazioni, controllare revisione, diritti, link e accessibilità sulla stessa SHA. Nessun nuovo LMS o renderer adottato.",
+      "tags": [
+        "C1-C6",
+        "PDF",
+        "prontezza"
+      ],
+      "title": "Quaderni CRIC, accesso e continuità fra risorse",
+      "type": "work",
+      "work_status": "in_progress"
+    },
+    {
+      "acceptance_status": "pending",
+      "evidence_status": "observed",
       "id": "WORK-CORPUS-RECONCILE",
       "observed_at": "2026-12-05",
       "recorded_at": "2026-12-05",
@@ -9568,9 +10491,14 @@
           "observed_at": "2026-12-05",
           "revision": "37862c5d76233ec6ac9e0b03b88bb3c6d9978d73",
           "url": "https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/evidence/launch-20261203/decisione-10-dicembre.md"
+        },
+        {
+          "method": "sintesi tracciata della conversazione e delle fonti effettivamente lette; autorità e limiti distinti",
+          "observed_at": "2026-12-06",
+          "path": "docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md"
         }
       ],
-      "summary": "Il vecchio prompt F6 non costituisce più l’incarico corrente. La proposta storica prevedeva sei posti a 39 euro per quattro incontri ed è in attesa della decisione del titolare; nessuna autorizzazione automatica alla vendita.",
+      "summary": "Il vecchio prompt F6 non costituisce più l’incarico corrente. La proposta storica prevedeva sei posti a 39 euro per quattro incontri ed è in attesa della decisione del titolare; nessuna autorizzazione automatica alla vendita. La richiesta del 6 dicembre autorizza ricerca e preparazione commerciale nel piano unico; prezzi, offerta finale, pubblicazione e incassi restano decisioni separate sul candidato concreto. Recupero dell’investimento è un obiettivo, non un risultato previsto con certezza.",
       "tags": [
         "F6",
         "commerciale",
@@ -12329,6 +13257,31 @@
       "title": "Ogni agente mantiene memoria e collegamenti",
       "type": "work",
       "work_status": "active"
+    },
+    {
+      "acceptance_status": "pending",
+      "evidence_status": "observed",
+      "id": "WORK-PAPERCLIP-LOCAL-BOOTSTRAP",
+      "observed_at": "2026-12-06",
+      "recorded_at": "2026-12-06",
+      "sources": [
+        {
+          "method": "sintesi tracciata della conversazione e delle fonti effettivamente lette; autorità e limiti distinti",
+          "observed_at": "2026-12-06",
+          "path": "docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md"
+        }
+      ],
+      "summary": "Prima ottenere un accesso realmente funzionante o una diagnosi locale leggibile, verificare versione/adapter/API e condizioni del credito, quindi un solo compito delimitato con risultato e costo. Due ruoli distinti non richiedono due processi persistenti. Il MacBook può essere il punto di partenza; la migrazione al Mini è successiva. Non assumere raggiungibile da un runner cloud il localhost del Mac. Paperclip non è un prerequisito: un harness diretto verificato può chiudere il primo compito mentre la sua integrazione resta circoscritta.",
+      "tags": [
+        "Paperclip",
+        "bootstrap",
+        "costo",
+        "MacBook",
+        "Mac mini"
+      ],
+      "title": "Rendere osservabile un primo worker locale e il suo costo",
+      "type": "work",
+      "work_status": "blocked"
     },
     {
       "acceptance_status": "pending",

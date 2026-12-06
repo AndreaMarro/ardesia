@@ -42,3 +42,14 @@ Nel messaggio sono stati selezionati SciSpace, Figma, CodeRabbit, Product Design
 ## Come leggere queste fonti
 
 La richiesta di completezza guida la ricostruzione e l'obbligo di manutenzione; non autorizza a inventare passaggi non recuperati o a certificare tutti i vecchi link senza controllarli. La richiesta di aggiornamenti da ogni agente si traduce in un delta utile e rintracciabile. Il grafo resta disponibile anche senza i plugin della conversazione.
+
+## Mandato operativo su tutti i sei microcorsi
+
+Sintesi della direttiva di Andrea ricevuta nella chat del progetto il 5 dicembre 2026, successiva alla revisione esemplare: progettare in parallelo l’intera esperienza di C1–C6, recuperando il patrimonio, con componenti comuni sviluppate una sola volta. R1.1 rimane un candidato C2 e non è uno standard accettato. Integrare lezione dal vivo, studio, esempi, simulazioni, PDF, recupero e preparazione all’esame. Prototipi e sperimentazione sono autorizzati; acquisti, approvazioni definitive, merge, pubblicazioni e incassi non lo sono.
+
+Il 10 dicembre è riferimento strategico, non data di pubblicazione. Comunicazioni alle 08:30 e alle 22:30 ora italiana, con avvisi immediati solo per impedimenti critici o opportunità particolarmente importanti. Preservare Core/MCP, interoperabilità, indipendenza dai provider e libertà del tutor.
+
+
+## Scadenza e quaderni nella direttiva successiva
+
+Andrea ha successivamente trasformato il 10 dicembre da riferimento a scadenza di prontezza dei sei corsi. Ha chiesto quaderni di marca riconoscibili, illustrati, completi, accessibili e scaricabili con accesso al corso, con rimandi a sito, video e risorse; ha richiesto ricerca di mercato e un’architettura comprensibile per futuri microcorsi, riusando la riorganizzazione recente e il corpus. L’approvazione commerciale e il rilascio rimangono separati. La sintesi progettuale e i relativi limiti sono nella [mappa C1–C6](../evidence/c1-c6-20261205/README.md).

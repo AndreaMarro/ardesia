@@ -1,0 +1,349 @@
+[
+  {
+    "id": "C1",
+    "title": "Sposti lo zero, non il corpo",
+    "source": "https://github.com/AndreaMarro/ardesia/blob/77ce411db3b95afd45cb2a3ebe51588cbdded07c/officina-di-fisica/content/C1.json",
+    "setup": "Un corpo passa da x=2 m a x=6 m in 2 s. Spostiamo l’origine di 8 m verso destra: il corpo fa lo stesso tragitto.",
+    "forecast": {
+      "prompt": "Cambia lo spostamento?",
+      "choices": [
+        {
+          "id": "b",
+          "label": "Sì, cambia con lo zero"
+        },
+        {
+          "id": "a",
+          "label": "No"
+        }
+      ],
+      "correct": "a",
+      "feedback": {
+        "b": "Lo zero cambia entrambe le letture della stessa quantità: il termine si cancella in finale meno iniziale. Ripassa C1-L003; poi prova C1-Q025 sul nuovo zero."
+      }
+    },
+    "worked": [
+      "Sottrai 8 m a entrambe le coordinate: −6 m e −2 m.",
+      "Spostamento = finale − iniziale = (−2)−(−6) = +4 m.",
+      "La velocità media è +4 m / 2 s = +2 m/s."
+    ],
+    "transfer": {
+      "setup": "Nell’asse originario, vai da x=7 m a x=3 m in 2 s. La nuova origine era a x=5 m.",
+      "prompt": "Qual è la velocità media con la nuova origine?",
+      "unit": "m/s",
+      "answer": -2,
+      "tolerance": 0.001,
+      "judgment": {
+        "prompt": "Perché il risultato ha quel segno?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "La posizione finale è minore di quella iniziale"
+          },
+          {
+            "id": "b",
+            "label": "La coordinata finale è negativa, e basta"
+          }
+        ],
+        "correct": "a",
+        "feedback": {
+          "b": "Il segno della coordinata finale non basta: confronta la posizione finale con quella iniziale."
+        }
+      },
+      "worked": [
+        "Le coordinate sono +2 m e −2 m. Lo spostamento è −2−2=−4 m; dividendo per 2 s ottieni −2 m/s."
+      ]
+    },
+    "figure": "Asse x verso destra: origine 0 → A (2 m) → B (6 m) → nuova origine (8 m).",
+    "objective": "Raccordo con il corso: C1-L003 (ripasso), C1-Q025 (nuovo tentativo). C1-Q027/Q029 come approfondimento.",
+    "version": 2
+  },
+  {
+    "id": "C2",
+    "title": "Due rami, le portate sono per forza uguali?",
+    "source": "https://github.com/AndreaMarro/ardesia/blob/77ce411db3b95afd45cb2a3ebe51588cbdded07c/officina-di-fisica/content/C2.json",
+    "setup": "Acqua in tubi rigidi, in regime stazionario, senza fuoriuscite né accumulo. Ingresso: 30 mm² e 0,24 m/s; ramo A: 10 mm² e 0,30 m/s; ramo B: 15 mm².",
+    "forecast": {
+      "prompt": "Le portate devono dividersi a metà?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "No, si conserva la somma"
+        },
+        {
+          "id": "b",
+          "label": "Sì, perché i rami sono due"
+        }
+      ],
+      "correct": "a",
+      "feedback": {
+        "b": "Il bilancio fissa la somma delle portate, non la loro uguaglianza. Una misura su un ramo permette di ricavare l’altro."
+      }
+    },
+    "worked": [
+      "Portata = area per velocità media. Il prodotto tra mm² e m/s dà mL/s: mm² e mL introducono entrambi un fattore 10⁻⁶ rispetto a m² e m³.",
+      "Entrano 30×0,24=7,2 mL/s. In A vanno 10×0,30=3 mL/s.",
+      "In B vanno 7,2−3=4,2 mL/s: velocità 4,2/15=0,28 m/s."
+    ],
+    "transfer": {
+      "setup": "Mantieni l’ingresso e le sezioni, ma misura 4,2 mL/s nel ramo A.",
+      "prompt": "Qual è ora la velocità media del ramo B?",
+      "unit": "m/s",
+      "answer": 0.2,
+      "tolerance": 0.001,
+      "judgment": {
+        "prompt": "Perché la velocità in B si riduce?",
+        "choices": [
+          {
+            "id": "b",
+            "label": "B mantiene la portata perché ha la stessa area"
+          },
+          {
+            "id": "a",
+            "label": "A prende più portata; ne resta meno per B"
+          }
+        ],
+        "correct": "a",
+        "feedback": {
+          "b": "A sezione invariata la velocità segue la portata. Con lo stesso ingresso, più portata in A ne lascia meno in B."
+        }
+      },
+      "worked": [
+        "Nel ramo B restano 7,2−4,2=3,0 mL/s; 3,0/15=0,20 m/s."
+      ]
+    },
+    "figure": "Ingresso → biforcazione ↗ A (misurato) / ↘ B (da ricavare).",
+    "objective": "Raccordo con il corso: C2-L005/E009/E010",
+    "version": 2
+  },
+  {
+    "id": "C3",
+    "title": "Stesso arrivo, lavoro diverso",
+    "source": "https://github.com/AndreaMarro/ardesia/blob/77ce411db3b95afd45cb2a3ebe51588cbdded07c/officina-di-fisica/content/C3.json",
+    "setup": "Gas ideale monoatomico chiuso in trasformazioni quasi statiche. A: 2 L, 80 kPa; B: 5 L, 120 kPa. Percorso basso: prima espandi a 80 kPa, poi riscalda a volume fisso. Percorso alto: riscalda a 2 L fino a 120 kPa, poi espandi a 120 kPa da 2 a 5 L.",
+    "forecast": {
+      "prompt": "Quale grandezza è identica nelle due trasformazioni?",
+      "choices": [
+        {
+          "id": "b",
+          "label": "Il lavoro del gas"
+        },
+        {
+          "id": "a",
+          "label": "La variazione di energia interna"
+        }
+      ],
+      "correct": "a",
+      "feedback": {
+        "b": "Il lavoro dipende dall’area sotto il percorso nel piano p–V. L’energia interna dipende dai due stati di equilibrio."
+      }
+    },
+    "worked": [
+      "Nel tratto a volume fisso il lavoro è nullo. Con 1 kPa·L = 1 J, il lavoro a bassa pressione è 80×3=240 J; ad alta pressione 120×3=360 J.",
+      "Per gas ideale monoatomico U=3pV/2. Quindi ΔU=(3/2)(120×5−80×2)=660 J in entrambi i percorsi.",
+      "Con W compiuto dal gas, Q=ΔU+W: 900 J in basso, 1020 J in alto."
+    ],
+    "transfer": {
+      "setup": "Chiudi un ciclo: vai da A a B col percorso basso e torna da B ad A col percorso alto.",
+      "prompt": "Quanto vale il lavoro netto compiuto dal gas?",
+      "unit": "J",
+      "answer": -120,
+      "tolerance": 0.001,
+      "judgment": {
+        "prompt": "Perché il lavoro netto è negativo?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "La compressione avviene a pressione maggiore dell’espansione"
+          },
+          {
+            "id": "b",
+            "label": "A fine ciclo l’energia interna è minore"
+          }
+        ],
+        "correct": "a",
+        "feedback": {
+          "b": "Gli stati iniziale e finale del ciclo coincidono: ΔU è zero. Confronta invece le aree di compressione ed espansione."
+        }
+      },
+      "worked": [
+        "Vai a 240 J e torni a −360 J. La somma è −120 J; ΔU del ciclo è zero, quindi anche Q netto vale −120 J."
+      ]
+    },
+    "figure": "Sul piano p–V: A in basso a sinistra, B in alto a destra. Ogni percorso segue due lati del rettangolo.",
+    "objective": "Raccordo con il corso: C3-L06–L08, E012/E015",
+    "version": 2
+  },
+  {
+    "id": "C4",
+    "title": "La sonda cambia il campo?",
+    "source": "https://github.com/AndreaMarro/ardesia/blob/77ce411db3b95afd45cb2a3ebe51588cbdded07c/officina-di-fisica/content/C4.json",
+    "setup": "Carica sorgente fissa +4 nC. Il punto P sta 2 m a destra, nel vuoto. Metti in P una sonda ideale, prima +2 nC e poi −2 nC.",
+    "forecast": {
+      "prompt": "Che cosa inverte il verso quando cambi il segno della sonda?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Solo la forza"
+        },
+        {
+          "id": "b",
+          "label": "Il campo e la forza"
+        }
+      ],
+      "correct": "a",
+      "feedback": {
+        "b": "La sonda ideale non cambia il campo creato dalla sorgente. Cambia invece il segno del prodotto qE."
+      }
+    },
+    "worked": [
+      "Con asse positivo a destra, il campo prodotto dalla sorgente positiva esce dalla carica: Eₓ=+9 N/C.",
+      "La forza è Fₓ=qEₓ: +18 nN con la sonda positiva e −18 nN con la sonda negativa.",
+      "Il campo dipende dalla sorgente, non dal segno della carica di prova ideale."
+    ],
+    "transfer": {
+      "setup": "Ora la sorgente vale −8 nC e la sonda −3 nC si trova 6 m a destra.",
+      "prompt": "Quanto vale la componente della forza sulla sonda?",
+      "unit": "nN",
+      "answer": 6,
+      "tolerance": 0.001,
+      "judgment": {
+        "prompt": "Perché la forza punta a destra?",
+        "choices": [
+          {
+            "id": "b",
+            "label": "Il campo della sorgente negativa punta a destra"
+          },
+          {
+            "id": "a",
+            "label": "Il campo è verso sinistra, il segno negativo della sonda inverte il verso"
+          }
+        ],
+        "correct": "a",
+        "feedback": {
+          "b": "A destra di una sorgente negativa il campo punta verso la sorgente. La sonda negativa sente una forza di verso opposto al campo."
+        }
+      },
+      "worked": [
+        "Eₓ=−72/36=−2 N/C. Il prodotto di −3 nC e −2 N/C è +6 nN; le due cariche negative si respingono."
+      ]
+    },
+    "figure": "Sorgente O (+Q) ───── P (sonda). L’asse positivo punta da O a P.",
+    "objective": "Raccordo con il corso: C4-L02/Q011",
+    "version": 2
+  },
+  {
+    "id": "C5",
+    "title": "Metti a fuoco su un sensore",
+    "source": "https://github.com/AndreaMarro/ardesia/blob/77ce411db3b95afd45cb2a3ebe51588cbdded07c/officina-di-fisica/content/C5.json",
+    "setup": "Lente sottile convergente con f=10 cm. Un oggetto alto 2 cm è a 30 cm dalla lente. Prova a prevedere la posizione dello schermo prima di calcolare.",
+    "forecast": {
+      "prompt": "A quale distanza dalla lente metti lo schermo?",
+      "choices": [
+        {
+          "id": "b",
+          "label": "30 cm"
+        },
+        {
+          "id": "a",
+          "label": "15 cm"
+        }
+      ],
+      "correct": "a",
+      "feedback": {
+        "b": "Lo schermo deve stare dove s’incrociano i raggi. Usa 1/q=1/f−1/p, non q=p per qualunque posizione."
+      }
+    },
+    "worked": [
+      "Un raggio parallelo all’asse attraversa il fuoco dopo la lente. Il raggio per il centro prosegue diritto. Lo schermo va all’incrocio.",
+      "1/q=1/10−1/30=1/15 cm⁻¹, quindi q=15 cm.",
+      "L’ingrandimento vale −q/p=−1/2: l’immagine è capovolta e alta 1 cm."
+    ],
+    "transfer": {
+      "setup": "Avvicina l’oggetto alla lente: ora p=15 cm.",
+      "prompt": "Quanto deve distare lo schermo dalla lente?",
+      "unit": "cm",
+      "answer": 30,
+      "tolerance": 0.001,
+      "judgment": {
+        "prompt": "Che movimento deve fare lo schermo?",
+        "choices": [
+          {
+            "id": "a",
+            "label": "Allontanarsi dalla lente"
+          },
+          {
+            "id": "b",
+            "label": "Avvicinarsi alla lente"
+          }
+        ],
+        "correct": "a",
+        "feedback": {
+          "b": "Avvicinando l’oggetto al fuoco, i raggi emergono meno convergenti e si incrociano più lontano dalla lente."
+        }
+      },
+      "worked": [
+        "1/q=1/10−1/15=1/30 cm⁻¹, quindi q=30 cm; h′=−4 cm. Se p fosse 5 cm, q diventerebbe −10 cm: immagine virtuale, non proiettabile dietro la lente."
+      ]
+    },
+    "figure": "Oggetto verticale a sinistra | lente | schermo mobile a destra. L’asse ottico attraversa il centro della lente.",
+    "objective": "Raccordo con il corso: C5-L10/E019/E020",
+    "version": 2
+  },
+  {
+    "id": "C6",
+    "title": "Dalla pompa all’argano",
+    "source": "https://github.com/AndreaMarro/ardesia/blob/77ce411db3b95afd45cb2a3ebe51588cbdded07c/officina-di-fisica/content/C6.json",
+    "setup": "Pompa: 3 V, 0,20 A costanti per 20 s; metà dell’energia elettrica solleva acqua di 20 cm. Densità 1000 kg/m³ e g=10 m/s².",
+    "forecast": {
+      "prompt": "Quanta massa sollevi rispetto a una pompa ideale con lo stesso consumo?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "La metà"
+        },
+        {
+          "id": "b",
+          "label": "La stessa massa"
+        }
+      ],
+      "correct": "a",
+      "feedback": {
+        "b": "A dislivello fissato, l’energia necessaria è proporzionale alla massa. Se dimezzi l’energia utile, dimezzi la massa."
+      }
+    },
+    "worked": [
+      "Potenza elettrica 3×0,20=0,60 W. In 20 s entrano 12 J; solo 6 J diventano energia potenziale.",
+      "Sollevare di 0,20 m richiede 10×0,20=2 J/kg. Con 6 J sollevi 3 kg, ossia 3 L d’acqua."
+    ],
+    "transfer": {
+      "setup": "Un argano usa gli stessi dati elettrici e lo stesso rendimento per sollevare un carico solido di 40 cm.",
+      "prompt": "Qual è la massa sollevata?",
+      "unit": "kg",
+      "answer": 1.5,
+      "tolerance": 0.001,
+      "judgment": {
+        "prompt": "Perché stavolta non serve la densità?",
+        "choices": [
+          {
+            "id": "b",
+            "label": "Il rendimento include la densità"
+          },
+          {
+            "id": "a",
+            "label": "Si chiede la massa, non il volume"
+          }
+        ],
+        "correct": "a",
+        "feedback": {
+          "b": "Il rendimento collega le energie. La densità serve solo se devi passare da massa a volume."
+        }
+      },
+      "worked": [
+        "Restano 6 J utili. Ora servono 4 J per kg; la massa è 1,5 kg. Non si converte in litri."
+      ]
+    },
+    "figure": "Energia elettrica → pompa o argano → aumento di energia potenziale; una parte non arriva al carico.",
+    "objective": "Raccordo con il corso: C6-E002; C6-L03 (bilanci); C4-L05/L06 (corrente e potenza); C1-L007/L008 (energia).",
+    "version": 2
+  }
+]
