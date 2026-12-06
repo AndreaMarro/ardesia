@@ -48,3 +48,7 @@ La nuova memoria aggiunge il compito permanente `WORK-MEMORY-MAINTENANCE`: ogni 
 ## Prossimo prompt operativo
 
 «Leggi `AGENTS.md`, genera lo stato corrente, poi `docs/cric-memory/README.md` e `STATUS.md`. Recupera il contesto di R1.1 con la CLI e leggi l'audit e le fonti della revisione esatta. Verifica le head e l'ownership. Correggi i quattro gruppi di rilievi della stessa lezione, preservando Core, diritti, ricevute, corpus e pubblicazioni. Confronta il candidato funzionante con l'originale, verifica i percorsi modificati e salvataggio/ripresa, consegna una preview a Andrea. Non generalizzare né riavviare F6 o incassi senza l'accettazione pertinente. Chiudi con aggiornamento incrementale della memoria, prove, limiti e PR verificabile secondo il protocollo.»
+
+## Riconciliazione del 6 dicembre
+
+La [ricevuta GitHub e Space](evidence/convergenza-20261206.md) distingue piano V3, prove sintetiche C1/C2, revisioni di prodotto e health pubblico. Non è stato osservato un nuovo rilascio. Riprendere dal renderer nativo, dall’integrazione delle varianti e dalla riconciliazione corpus senza duplicare gli incarichi.

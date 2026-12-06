@@ -653,6 +653,58 @@
         "method": "intersezione ID/versione dei due selettori",
         "excluded": "apertura dei fascicoli riservati, risposte, test con profili reali"
       }
+    },
+    {
+      "id": "EVIDENCE-CRIC-REFS-20261206",
+      "type": "evidence",
+      "title": "Riconciliazione GitHub e servizio del 6 dicembre",
+      "summary": "Confermati main, F5, ramo storico e documentale, PR 386 non integrata e health ac3084e0. Lo Space V3 è il piano corrente, non una release.",
+      "work_status": "completed",
+      "evidence_status": "verified",
+      "acceptance_status": "not_applicable",
+      "sources": [
+        {
+          "path": "docs/cric-memory/evidence/convergenza-20261206.md#github-e-distribuzione",
+          "observed_at": "2026-12-06",
+          "method": "riscontro alla revisione indicata"
+        }
+      ],
+      "observed_at": "2026-12-06",
+      "recorded_at": "2026-12-06",
+      "scope": {
+        "method": "GitHub read-only e GET health",
+        "excluded": "deploy, download, accessi di studenti, rami locali"
+      },
+      "tags": [
+        "C1-C6",
+        "convergenza"
+      ]
+    },
+    {
+      "id": "EVIDENCE-C1-C2-SYNTHETIC-PILOTS",
+      "type": "evidence",
+      "title": "Famiglie C1/C2 e prova diagnostica sintetica",
+      "summary": "Lo Space riporta una seconda famiglia su origine e velocità e una prova diagnostica C2 distinta dalla generazione. Riutilizzare i due lavori senza dare per scontata l’integrazione.",
+      "work_status": "completed",
+      "evidence_status": "observed",
+      "acceptance_status": "pending",
+      "sources": [
+        {
+          "path": "docs/cric-memory/evidence/convergenza-20261206.md#novità-dal-lavoro-dello-space",
+          "observed_at": "2026-12-06",
+          "method": "riscontro alla revisione indicata"
+        }
+      ],
+      "observed_at": "2026-12-06",
+      "recorded_at": "2026-12-06",
+      "scope": {
+        "method": "lettura delle ricevute nello Space",
+        "excluded": "retest C1, lettore, studenti, provider"
+      },
+      "tags": [
+        "C1-C6",
+        "convergenza"
+      ]
     }
   ],
   "edges": [
@@ -1111,6 +1163,34 @@
       "to": "EVIDENCE-C6-PDF-EXAM-OVERLAP",
       "type": "related_to",
       "reason": "Scelta fra pratica e misura di prima esposizione da non confondere."
+    },
+    {
+      "id": "EDGE-56f836634bc73cdf",
+      "from": "EVIDENCE-CRIC-REFS-20261206",
+      "to": "WORK-MEMORY-MAINTENANCE",
+      "type": "related_to",
+      "reason": "Ricevuta datata del normale processo di riconciliazione."
+    },
+    {
+      "id": "EDGE-b90c2a1d8bd6e996",
+      "from": "EVIDENCE-CRIC-REFS-20261206",
+      "to": "MILESTONE-C1-C6-DEC10",
+      "type": "related_to",
+      "reason": "I rami non stabiliscono prontezza del candidato."
+    },
+    {
+      "id": "EDGE-5f50ec94d0ebf068",
+      "from": "EVIDENCE-C1-C2-SYNTHETIC-PILOTS",
+      "to": "EVIDENCE-C1-C6-NATIVE-RECOVERY",
+      "type": "related_to",
+      "reason": "Prototipi e recupero nativo restano prove distinte."
+    },
+    {
+      "id": "EDGE-c1331222146f5c02",
+      "from": "EVIDENCE-C1-C2-SYNTHETIC-PILOTS",
+      "to": "DECISION-C1-C6-PARALLEL",
+      "type": "related_to",
+      "reason": "Prime famiglie riusabili in due corsi, non standard unico."
     }
   ]
 }

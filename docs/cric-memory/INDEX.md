@@ -2,9 +2,9 @@
 
 Generato da `python3 bin/cric_memory.py build`; modificare i record, non questo file.
 
-Situazione dichiarata: **2026-12-05**. La validazione tecnica non attesta la verità delle affermazioni.
+Situazione dichiarata: **2026-12-06**. La validazione tecnica non attesta la verità delle affermazioni.
 
-Impronta degli input: `c1783ff5206d5806a9c7cc5b3a8e228c54209218af17ed9d7811d45e276d0e2a`.
+Impronta degli input: `6ba20bd1cecaed1551dd7ee52ee63fad49bec051145edc544dafdebec48446d7`.
 
 | Nodo | Tipo | Lavoro | Prove | Accettazione |
 | --- | --- | --- | --- | --- |
@@ -101,11 +101,13 @@ Impronta degli input: `c1783ff5206d5806a9c7cc5b3a8e228c54209218af17ed9d7811d45e2
 | [DOC-SCHEMA — Schema e comandi](#node-DOC-SCHEMA) | artifact | active | observed | not_applicable |
 | [DOC-STATUS — Stato e prossimi incarichi](#node-DOC-STATUS) | artifact | active | observed | not_applicable |
 | [DOC-USER-DIRECTIVES — Direttive originali recenti](#node-DOC-USER-DIRECTIVES) | artifact | active | observed | not_applicable |
+| [EVIDENCE-C1-C2-SYNTHETIC-PILOTS — Famiglie C1/C2 e prova diagnostica sintetica](#node-EVIDENCE-C1-C2-SYNTHETIC-PILOTS) | evidence | completed | observed | pending |
 | [EVIDENCE-C1-C6-NATIVE-RECOVERY — Tentativi preservati nel lettore C1–C6](#node-EVIDENCE-C1-C6-NATIVE-RECOVERY) | evidence | completed | verified | pending |
 | [EVIDENCE-C1-C6-OFFLINE-FLOW — Collaudo del ciclo offline su sei schede](#node-EVIDENCE-C1-C6-OFFLINE-FLOW) | evidence | completed | verified | pending |
 | [EVIDENCE-C5-QUADERNO — Quaderno illustrato C5 di due pagine](#node-EVIDENCE-C5-QUADERNO) | evidence | completed | verified | pending |
 | [EVIDENCE-C6-PDF-EXAM-OVERLAP — C6: il PDF riusa tutti i 93 ID/versione delle simulazioni a tempo](#node-EVIDENCE-C6-PDF-EXAM-OVERLAP) | evidence | completed | verified | not_applicable |
 | [EVIDENCE-CORPUS-FAILURE — Riconciliazione: 1.806 test, 17 failure, 28 errori](#node-EVIDENCE-CORPUS-FAILURE) | evidence | completed | verified | not_applicable |
+| [EVIDENCE-CRIC-REFS-20261206 — Riconciliazione GitHub e servizio del 6 dicembre](#node-EVIDENCE-CRIC-REFS-20261206) | evidence | completed | verified | not_applicable |
 | [EVIDENCE-PUBLIC-HEALTH — Pubblico: health conferma ac3084e0](#node-EVIDENCE-PUBLIC-HEALTH) | evidence | active | verified | not_applicable |
 | [EVIDENCE-R11-AUDIT — R1.1: audit didattico e 22 catture](#node-EVIDENCE-R11-AUDIT) | evidence | completed | observed | pending |
 | [EVIDENCE-R11-CI — R1.1: CI prodotto e corpus riuscite](#node-EVIDENCE-R11-CI) | evidence | completed | verified | not_applicable |
@@ -2124,6 +2126,7 @@ Collegamenti e rimandi inversi:
 - → `part_of` [AREA-WORK](#node-AREA-WORK) — Coordina il lavoro didattico sostenendo il patrimonio esistente.
 - ← `related_to` [EVIDENCE-C1-C6-OFFLINE-FLOW](#node-EVIDENCE-C1-C6-OFFLINE-FLOW) — Primo risultato tecnico del lavoro parallelo, non prova del mandato intero.
 - ← `related_to` [MILESTONE-C1-C6-DEC10](#node-MILESTONE-C1-C6-DEC10) — Aggiorna la scadenza, non il perimetro dei sei corsi.
+- ← `related_to` [EVIDENCE-C1-C2-SYNTHETIC-PILOTS](#node-EVIDENCE-C1-C2-SYNTHETIC-PILOTS) — Prime famiglie riusabili in due corsi, non standard unico.
 
 <a id="node-DECISION-MEMORY-GIT"></a>
 
@@ -2459,6 +2462,21 @@ Collegamenti e rimandi inversi:
 
 - → `part_of` [AREA-PRINCIPLES](#node-AREA-PRINCIPLES)
 
+<a id="node-EVIDENCE-C1-C2-SYNTHETIC-PILOTS"></a>
+
+## EVIDENCE-C1-C2-SYNTHETIC-PILOTS — Famiglie C1/C2 e prova diagnostica sintetica
+
+Lo Space riporta una seconda famiglia su origine e velocità e una prova diagnostica C2 distinta dalla generazione. Riutilizzare i due lavori senza dare per scontata l’integrazione.
+
+Fonti:
+
+- [docs/cric-memory/evidence/convergenza-20261206.md#novità-dal-lavoro-dello-space](../../docs/cric-memory/evidence/convergenza-20261206.md#novit%C3%A0-dal-lavoro-dello-space)
+
+Collegamenti e rimandi inversi:
+
+- → `related_to` [EVIDENCE-C1-C6-NATIVE-RECOVERY](#node-EVIDENCE-C1-C6-NATIVE-RECOVERY) — Prototipi e recupero nativo restano prove distinte.
+- → `related_to` [DECISION-C1-C6-PARALLEL](#node-DECISION-C1-C6-PARALLEL) — Prime famiglie riusabili in due corsi, non standard unico.
+
 <a id="node-EVIDENCE-C1-C6-NATIVE-RECOVERY"></a>
 
 ## EVIDENCE-C1-C6-NATIVE-RECOVERY — Tentativi preservati nel lettore C1–C6
@@ -2473,6 +2491,7 @@ Collegamenti e rimandi inversi:
 
 - → `related_to` [EVIDENCE-C1-C6-OFFLINE-FLOW](#node-EVIDENCE-C1-C6-OFFLINE-FLOW) — Prove distinte; il prototipo non dimostra l’integrazione.
 - ← `related_to` [WORK-C1-C6-QUADERNI](#node-WORK-C1-C6-QUADERNI) — Raccordo con risorse e tentativo esistente.
+- ← `related_to` [EVIDENCE-C1-C2-SYNTHETIC-PILOTS](#node-EVIDENCE-C1-C2-SYNTHETIC-PILOTS) — Prototipi e recupero nativo restano prove distinte.
 
 <a id="node-EVIDENCE-C1-C6-OFFLINE-FLOW"></a>
 
@@ -2535,6 +2554,21 @@ Collegamenti e rimandi inversi:
 - → `supersedes` [CLAIM-CORPUS-RUN-PENDING](#node-CLAIM-CORPUS-RUN-PENDING) — Esito terminale successivo, stessa revisione e stesso run.
 - → `documents` [BRANCH-RECONCILIATION](#node-BRANCH-RECONCILIATION)
 - ← `blocked_by` [WORK-CORPUS-RECONCILE](#node-WORK-CORPUS-RECONCILE)
+
+<a id="node-EVIDENCE-CRIC-REFS-20261206"></a>
+
+## EVIDENCE-CRIC-REFS-20261206 — Riconciliazione GitHub e servizio del 6 dicembre
+
+Confermati main, F5, ramo storico e documentale, PR 386 non integrata e health ac3084e0. Lo Space V3 è il piano corrente, non una release.
+
+Fonti:
+
+- [docs/cric-memory/evidence/convergenza-20261206.md#github-e-distribuzione](../../docs/cric-memory/evidence/convergenza-20261206.md#github-e-distribuzione)
+
+Collegamenti e rimandi inversi:
+
+- → `related_to` [WORK-MEMORY-MAINTENANCE](#node-WORK-MEMORY-MAINTENANCE) — Ricevuta datata del normale processo di riconciliazione.
+- → `related_to` [MILESTONE-C1-C6-DEC10](#node-MILESTONE-C1-C6-DEC10) — I rami non stabiliscono prontezza del candidato.
 
 <a id="node-EVIDENCE-PUBLIC-HEALTH"></a>
 
@@ -2773,6 +2807,7 @@ Fonti:
 Collegamenti e rimandi inversi:
 
 - → `related_to` [DECISION-C1-C6-PARALLEL](#node-DECISION-C1-C6-PARALLEL) — Aggiorna la scadenza, non il perimetro dei sei corsi.
+- ← `related_to` [EVIDENCE-CRIC-REFS-20261206](#node-EVIDENCE-CRIC-REFS-20261206) — I rami non stabiliscono prontezza del candidato.
 - ← `part_of` [WORK-C1-C6-QUADERNI](#node-WORK-C1-C6-QUADERNI) — I quaderni sono parte della prontezza dei sei corsi.
 
 <a id="node-PHASE-F1"></a>
@@ -4334,6 +4369,7 @@ Collegamenti e rimandi inversi:
 - ← `related_to` [WORK-MANDATE-33](#node-WORK-MANDATE-33) — L’obbligo corrente di mantenere memoria, fonti e collegamenti prosegue questo requisito documentale; nessuna chiusura totale è inferita.
 - ← `related_to` [WORK-MANDATE-32](#node-WORK-MANDATE-32) — L’obbligo corrente di mantenere memoria, fonti e collegamenti prosegue questo requisito documentale; nessuna chiusura totale è inferita.
 - ← `related_to` [WORK-MANDATE-36](#node-WORK-MANDATE-36) — L’obbligo corrente di mantenere memoria, fonti e collegamenti prosegue questo requisito documentale; nessuna chiusura totale è inferita.
+- ← `related_to` [EVIDENCE-CRIC-REFS-20261206](#node-EVIDENCE-CRIC-REFS-20261206) — Ricevuta datata del normale processo di riconciliazione.
 - ← `related_to` [WORK-MANDATE-31](#node-WORK-MANDATE-31) — L’obbligo corrente di mantenere memoria, fonti e collegamenti prosegue questo requisito documentale; nessuna chiusura totale è inferita.
 - ← `related_to` [WORK-MANDATE-37](#node-WORK-MANDATE-37) — L’obbligo corrente di mantenere memoria, fonti e collegamenti prosegue questo requisito documentale; nessuna chiusura totale è inferita.
 - ← `related_to` [WORK-MANDATE-34](#node-WORK-MANDATE-34) — L’obbligo corrente di mantenere memoria, fonti e collegamenti prosegue questo requisito documentale; nessuna chiusura totale è inferita.

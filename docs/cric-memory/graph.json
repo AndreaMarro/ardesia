@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "edges": [
     {
       "from": "CODE-R11-LESSON",
@@ -1572,6 +1572,13 @@
       "type": "part_of"
     },
     {
+      "from": "EVIDENCE-CRIC-REFS-20261206",
+      "id": "EDGE-56f836634bc73cdf",
+      "reason": "Ricevuta datata del normale processo di riconciliazione.",
+      "to": "WORK-MEMORY-MAINTENANCE",
+      "type": "related_to"
+    },
+    {
       "from": "WORK-MANDATE-14",
       "id": "EDGE-57776acc37aea0bb",
       "reason": "Fase indicata nella riga o nel dossier di prova citato. Collegamento al perimetro storico, non trasferimento di PASS o nuova accettazione.",
@@ -1750,6 +1757,13 @@
       "id": "EDGE-5f057a7c2798ec35",
       "to": "AREA-HISTORY",
       "type": "part_of"
+    },
+    {
+      "from": "EVIDENCE-C1-C2-SYNTHETIC-PILOTS",
+      "id": "EDGE-5f50ec94d0ebf068",
+      "reason": "Prototipi e recupero nativo restano prove distinte.",
+      "to": "EVIDENCE-C1-C6-NATIVE-RECOVERY",
+      "type": "related_to"
     },
     {
       "from": "CRIC-PR-005",
@@ -3382,6 +3396,13 @@
       "type": "located_at"
     },
     {
+      "from": "EVIDENCE-CRIC-REFS-20261206",
+      "id": "EDGE-b90c2a1d8bd6e996",
+      "reason": "I rami non stabiliscono prontezza del candidato.",
+      "to": "MILESTONE-C1-C6-DEC10",
+      "type": "related_to"
+    },
+    {
       "from": "WORK-MANDATE-09",
       "id": "EDGE-b9b3d27db09fe161",
       "reason": "Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.",
@@ -3505,6 +3526,13 @@
       "id": "EDGE-c02812ec814105bf",
       "to": "CRIC-PR-047",
       "type": "documents"
+    },
+    {
+      "from": "EVIDENCE-C1-C2-SYNTHETIC-PILOTS",
+      "id": "EDGE-c1331222146f5c02",
+      "reason": "Prime famiglie riusabili in due corsi, non standard unico.",
+      "to": "DECISION-C1-C6-PARALLEL",
+      "type": "related_to"
     },
     {
       "from": "WORK-MANDATE-26",
@@ -4685,10 +4713,10 @@
   "entry_id": "PROJECT-CRIC",
   "manifest": {
     "counts": {
-      "edges": 710,
-      "nodes": 194,
+      "edges": 714,
+      "nodes": 196,
       "record_files": 5,
-      "sources": 475
+      "sources": 477
     },
     "generator": "bin/cric_memory.py",
     "inputs": [
@@ -4698,7 +4726,7 @@
       },
       {
         "path": "docs/cric-memory/meta.json",
-        "sha256": "d1fa99d04cc7a4503f3ab6a3c96e5d5de1a7feb85d4681dd968c00d439a9ff00"
+        "sha256": "5441083c667a948bf1dc3b252f7d1c88579de9703d39fb71b40398f98bb63961"
       },
       {
         "path": "docs/cric-memory/records/00-navigation.json",
@@ -4718,14 +4746,14 @@
       },
       {
         "path": "docs/cric-memory/records/30-work.json",
-        "sha256": "9b874216c5f4bb8775d819c13171cab81c21cd816d5eb289875e01f6d846aff9"
+        "sha256": "e7e2e3f3c59a409eb656ab882cf3e3a254d0a9b6fe409721932c4056364e4c0e"
       },
       {
         "path": "docs/cric-memory/viewer.template.html",
         "sha256": "537f28ebe91737c97df35edb3279dc06f556f841581fd2d0d1de7feee10db944"
       }
     ],
-    "source_hash": "c1783ff5206d5806a9c7cc5b3a8e228c54209218af17ed9d7811d45e276d0e2a"
+    "source_hash": "6ba20bd1cecaed1551dd7ee52ee63fad49bec051145edc544dafdebec48446d7"
   },
   "nodes": [
     {
@@ -8046,6 +8074,32 @@
     },
     {
       "acceptance_status": "pending",
+      "evidence_status": "observed",
+      "id": "EVIDENCE-C1-C2-SYNTHETIC-PILOTS",
+      "observed_at": "2026-12-06",
+      "recorded_at": "2026-12-06",
+      "scope": {
+        "excluded": "retest C1, lettore, studenti, provider",
+        "method": "lettura delle ricevute nello Space"
+      },
+      "sources": [
+        {
+          "method": "riscontro alla revisione indicata",
+          "observed_at": "2026-12-06",
+          "path": "docs/cric-memory/evidence/convergenza-20261206.md#novità-dal-lavoro-dello-space"
+        }
+      ],
+      "summary": "Lo Space riporta una seconda famiglia su origine e velocità e una prova diagnostica C2 distinta dalla generazione. Riutilizzare i due lavori senza dare per scontata l’integrazione.",
+      "tags": [
+        "C1-C6",
+        "convergenza"
+      ],
+      "title": "Famiglie C1/C2 e prova diagnostica sintetica",
+      "type": "evidence",
+      "work_status": "completed"
+    },
+    {
+      "acceptance_status": "pending",
       "evidence_status": "verified",
       "id": "EVIDENCE-C1-C6-NATIVE-RECOVERY",
       "observed_at": "2026-12-05",
@@ -8194,6 +8248,32 @@
         "fallimento"
       ],
       "title": "Riconciliazione: 1.806 test, 17 failure, 28 errori",
+      "type": "evidence",
+      "work_status": "completed"
+    },
+    {
+      "acceptance_status": "not_applicable",
+      "evidence_status": "verified",
+      "id": "EVIDENCE-CRIC-REFS-20261206",
+      "observed_at": "2026-12-06",
+      "recorded_at": "2026-12-06",
+      "scope": {
+        "excluded": "deploy, download, accessi di studenti, rami locali",
+        "method": "GitHub read-only e GET health"
+      },
+      "sources": [
+        {
+          "method": "riscontro alla revisione indicata",
+          "observed_at": "2026-12-06",
+          "path": "docs/cric-memory/evidence/convergenza-20261206.md#github-e-distribuzione"
+        }
+      ],
+      "summary": "Confermati main, F5, ramo storico e documentale, PR 386 non integrata e health ac3084e0. Lo Space V3 è il piano corrente, non una release.",
+      "tags": [
+        "C1-C6",
+        "convergenza"
+      ],
+      "title": "Riconciliazione GitHub e servizio del 6 dicembre",
       "type": "evidence",
       "work_status": "completed"
     },

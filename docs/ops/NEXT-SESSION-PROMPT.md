@@ -43,3 +43,7 @@ Riparti dalla [memoria canonica](../cric-memory/README.md) e dal nodo `DECISION-
 ### Aggiornamento CRIC: scadenza di prontezza, non rilascio
 
 Il mandato successivo rende il 10 dicembre una scadenza per la prontezza completa dei sei corsi. Ripartire dalla [mappa C1–C6](../cric-memory/evidence/c1-c6-20261205/README.md). (1) Provare il renderer vigente con C5/ordine di lettura e fissare il tema e il manifest link. (2) Preparare i 13 fascicoli con marker/byte e accessi coerenti con la stessa SHA. (3) Distinguere il PDF C6 di pratica dalla misura a prima esposizione. (4) Congelare inventario e candidato e chiudere percorso reale, accessibilità e revisione per C1–C6. Il corpus avanzato non diventa pronto per implicazione. Nessun merge, rilascio o incasso autorizzato.
+
+### 6 dicembre: orientamento CRIC
+
+Rileggere la [riconciliazione datata](../cric-memory/evidence/convergenza-20261206.md) e il Piano unico V3 nello Space, poi verificare le ref e il lavoro concorrente. Riprendere quaderno C5, piloti C1/C2 e triage corpus. Lasciare un risultato verificabile con SHA, ambiente, prova e limite; non ricreare storico, candidati o piani esistenti.

@@ -1152,3 +1152,7 @@ Prossimi passi: collaudo del ciclo con inesperti; mappa comune per i sei corsi; 
 ## 5 dicembre 2026 — Quaderni, mappa C1–C6 e prontezza
 
 Il [pacchetto C1–C6](../cric-memory/evidence/c1-c6-20261205/README.md) versiona il prototipo R2, il PDF pilota C5, il dossier competitivo e la matrice con verificatore. Collega ogni corso ai contenuti e alle prove sintetiche del lettore a 77ce411d, senza duplicare il corpus. I risultati storici di R1.1 e i registri 3.312/4.606 non sono attestazioni della stessa edizione. Il confronto C6 per ID/versione dà 93 su 93; nessuna prova o soluzione d’esame copiata. L’esportazione C5 del renderer nativo non è riuscita nell’ambiente CLI di audit; nessuna attestazione di accessibilità o prontezza generale. Riferimenti: MILESTONE-C1-C6-DEC10, WORK-C1-C6-QUADERNI, EVIDENCE-C5-QUADERNO, EVIDENCE-C1-C6-NATIVE-RECOVERY, EVIDENCE-C6-PDF-EXAM-OVERLAP. La consegna è su ramo di revisione documentale, non prodotto integrato.
+
+## 6 dicembre 2026 — Riconciliazione CRIC e piano unico
+
+[Fotografia delle ref, health e novità dello Space](../cric-memory/evidence/convergenza-20261206.md); nodi EVIDENCE-CRIC-REFS-20261206 ed EVIDENCE-C1-C2-SYNTHETIC-PILOTS. Verifica di struttura e generati separata da prove applicative e valutazione umana. Ramo soltanto documentale; nessun merge o rilascio.
