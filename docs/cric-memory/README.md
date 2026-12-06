@@ -1,6 +1,8 @@
 # CRIC — memoria del progetto e grafo delle prove
 
-**Ingresso per qualsiasi agente, modello o chat.** Questa memoria collega intenzioni, decisioni, codice, prove, problemi e storia. Non sostituisce il Core, i registri del corpus o il RUNLOG. È una fotografia documentata al **5 dicembre 2026**: prima di agire riconcilia le fonti correnti.
+**Ingresso per qualsiasi agente, modello o chat.** Questa memoria collega intenzioni, decisioni, codice, prove, problemi e storia. Non sostituisce il Core, i registri del corpus o il RUNLOG. È una fotografia documentata al **6 dicembre 2026**: prima di agire riconcilia le fonti correnti.
+
+**Aggiornamento della serata 5–6 dicembre:** [summa unica e fonti](sources/ARDESIA-SUMMA-20261206.md) · [episodio nel RUNLOG](../ops/ARDESIA-RUNLOG.md#sessione-20261205-06-summa) · [Piano unico Ardesia](https://chatgpt.com/space/page_6bc21ec3547c8191b5f109cf64959fed). Nel grafo cerca `SESSION-20261205-06-SUMMA`, `DECISION-ARDESIA-UNIFIED-DIRECTION` e `DECISION-AGENTS-GRADUAL-250`. La Page può richiedere accesso al proprietario; la summa in Git resta leggibile autonomamente.
 
 ## Da quale ramo leggerla
 
@@ -11,7 +13,7 @@ Un agente con accesso soltanto a GitHub può leggere direttamente questo ingress
 ## Comincia da qui
 
 1. Leggi [AGENTS.md](../../AGENTS.md) e genera lo stato tecnico con `python3 bin/state/project_state.py`. Se un servizio non è accessibile, conserva `UNAVAILABLE`: non trasformarlo in un esito negativo o positivo.
-2. Leggi [situazione e priorità](STATUS.md), poi i [principi di Andrea](PRINCIPLES.md). Il mandato vigente dà priorità alla comprensibilità e all'esperienza didattica; espansione e F6 commerciale sono sospese.
+2. Leggi [situazione e priorità](STATUS.md), poi i [principi di Andrea](PRINCIPLES.md). Il mandato vigente dà priorità alla comprensibilità e all'esperienza didattica su tutti i sei microcorsi. La [summa del 6 dicembre](sources/ARDESIA-SUMMA-20261206.md) collega visione, tre piani, strumenti e stato reale dell’avvio; preparazione commerciale, pubblicazione e incassi restano atti distinti.
 3. Recupera soltanto il contesto del tuo incarico con i comandi sotto. Apri le fonti dei nodi pertinenti, verifica ramo, SHA, ambiente e proprietà dei file prima di modificarli.
 4. Alla chiusura applica il [protocollo di aggiornamento](AGENT-PROTOCOL.md). Il lavoro non finisce con una nota in chat: deve lasciare una modifica verificabile e collegata nel repository.
 

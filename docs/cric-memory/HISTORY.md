@@ -1,5 +1,7 @@
 # CRIC — storico riconciliato e stato verificato
 
+**Seguito del 6 dicembre:** la [summa della serata](sources/ARDESIA-SUMMA-20261206.md) e l’[episodio unico nel RUNLOG](../ops/ARDESIA-RUNLOG.md#sessione-20261205-06-summa) collegano i tre piani, la visione generale e lo stato reale degli agenti. Nel grafo: `SESSION-20261205-06-SUMMA`. Le sezioni seguenti conservano la storia precedente e i suoi perimetri.
+
 **Ricognizione in sola lettura del 5 dicembre 2026.** Il prodotto canonico è `77ce411d`; la memoria documentale è `38356502`; la proposta R1.1 è `8bee65dd`, nella PR #386 ancora aperta in bozza. Il lavoro scientifico avanzato è conservato a `4e9a37eb`; la sua riconciliazione separata è a `bd36dc01` e l’ultima CI è terminata con esito negativo. La valutazione diretta dell’esperienza didattica resta aperta nelle fonti consultate. [Canone][S01] · [Memoria][S02] · [PR #386][S03] · [Nuovo mandato][S04] · [CI di riconciliazione][S29]
 
 Questo documento distingue ciò che è integrato, ciò che è stato verificato entro un perimetro, ciò che è una proposta editoriale e ciò che è stato reso pubblico. È un ingresso storico utilizzabile per la nuova memoria a grafo. I dati strutturati corrispondenti sono in [ricevuta strutturata](evidence/github-reconciliation-20261205.json).

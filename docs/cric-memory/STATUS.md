@@ -1,5 +1,21 @@
 # Situazione osservata e prossimi incarichi
 
+## Aggiornamento del 6 dicembre 2026
+
+[Summa della serata, tre piani e fonti](sources/ARDESIA-SUMMA-20261206.md) · [Piano unico Ardesia](https://chatgpt.com/space/page_6bc21ec3547c8191b5f109cf64959fed) · [RUNLOG](../ops/ARDESIA-RUNLOG.md#sessione-20261205-06-summa).
+
+Il mandato riguarda **tutti i sei microcorsi**, con obiettivo di qualità didattica, estetica e prontezza commerciale per il 10 dicembre. Le direzioni successive rimangono presenti nella visione comune senza imporre una migrazione o una nuova piattaforma prima della consegna. L’incremento Dots `c6db7f9` e questa memoria sono proposte documentali: non attestano integrazione nel prodotto. Prodotto osservato `officina-di-fisica@77ce411d`; #386 ancora Draft a `8bee65dd` e accettazione pendente. Il `main` letto prima di preparare questo incremento è `e613e3e6`; verificare di nuovo prima dell’integrazione.
+
+**Stato reale dell’avvio:** la configurazione Paperclip è parziale e non ispezionata nel runtime. L’ultima lettura Desktop Commander riferita nella conversazione non vede dispositivi collegati. Nessun errore del Terminale permette di diagnosticare la causa; nessun worker esterno, spesa o gerarchia funzionante è attestato. Il credito OpenAI di circa 50 euro è riferito, non verificato nelle condizioni. Non usare il prefisso della chiave come prova di saldo o compatibilità del beneficio con un harness.
+
+**Capacità proposta:** quattro finestre di aumento il 6–7 dicembre alle 09:00/18:00 Europe/Rome; tetti cumulativi 25/60/110/160 euro, stabilizzazione 8–10 fino a 210 e riserva 40, massimo totale 250. Credito dichiarato incluso, non aggiunto. Ogni incremento richiede esecuzione osservabile, costo e arresto misurati, consegne verificate e assenza di arretrato grave. Le soglie sono ipotesi operative dell’assistente. Se la finestra è passata o il gate manca, non comprimere le prove per recuperare l’orario. Nessuna pianificazione equivale ad attivazione.
+
+**Ultimo steering economico:** Andrea valuta anche 300 euro con Codex e Gemini Ultra, chiedendo di non farsi influenzare dalla preferenza. La proposta di base rimane 250 euro; i 50 aggiuntivi entrano inizialmente nella riserva. Reset Codex e Ultra 5× sono opzioni da misurare e confrontare, non acquisti autorizzati o una revoca del fermo Codex. La riallocazione esemplificativa a 300 euro è alternativa, non cumulativa.
+
+**Priorità immediate:** rendere verificabile un primo compito locale; correggere e valutare R1.1 nel suo ambito; raccordare C1–C6 e i 13 fascicoli nativi; riconciliare il patrimonio; preparare una proposta commerciale misurabile e verificarla con persone reali. Riutilizzare gli ID esistenti e la coda pertinente. Incassi e pubblicazione rimangono separati dalla preparazione del piano.
+
+## Fotografia precedente e prove conservate
+
 **Fotografia del 5 dicembre 2026, non stato live permanente.** [Ingresso](README.md) · [Storia](HISTORY.md) · [Fonti e conteggi](evidence/github-reconciliation-20261205.json)
 
 ## Riferimenti da non confondere
