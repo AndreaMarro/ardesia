@@ -4,7 +4,7 @@ Generato da `python3 bin/cric_memory.py build`; modificare i record, non questo 
 
 Situazione dichiarata: **2026-12-06**. La validazione tecnica non attesta la verità delle affermazioni.
 
-Impronta degli input: `75af27da9297a3dd0866ab3b92b7d1058121527cbf3b1e600785e587e4189a5b`.
+Impronta degli input: `501ed09e77fe224f32a54fc7c49dfe9a9d899fab7a8bca3b72f016e1feab2468`.
 
 | Nodo | Tipo | Lavoro | Prove | Accettazione |
 | --- | --- | --- | --- | --- |
@@ -2642,7 +2642,7 @@ Collegamenti e rimandi inversi:
 
 ## EVIDENCE-C1-BLIND-PILOT-20261205 — Pilota C1 preparato: varianti e verifiche sintetiche, senza revisore esterno
 
-La consegna precedente della conversazione dichiara preparati 12 problemi variati, 12 traslazioni dell’origine e il rifiuto di 60 chiavi alterate nel pilota C1. Il secondo controllo resta nello stesso processo autoriale: non è una revisione indipendente, una prova di apprendimento o un’integrazione nel runtime CRIC. Gli artefatti originali sono collegati nella summa.
+La consegna precedente della conversazione dichiara preparati 12 problemi variati, 12 traslazioni dell’origine e il rifiuto di 60 chiavi alterate nel pilota C1. Il secondo controllo resta nello stesso processo autoriale: non è una revisione indipendente, una prova di apprendimento o un’integrazione nel runtime CRIC. Gli artefatti sono stati consegnati nella conversazione precedente; questo incremento ne conserva la descrizione e i limiti, senza materializzarli nel repository.
 
 Fonti:
 

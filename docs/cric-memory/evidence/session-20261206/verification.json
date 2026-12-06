@@ -10253,5 +10253,59 @@
     "Link non verificati non sono dichiarati rotti o validi.",
     "Rami e SHA storici non presenti nel clone shallow non sono stati implicitamente recuperati dal verificatore.",
     "Viewer/template invariati; non è stata ripetuta una prova browser."
-  ]
+  ],
+  "follow_up": {
+    "observed_at": "2026-12-06T01:25:03+00:00",
+    "parent_sha": "7642760cbd9759d01622d7d50617aade4c6aec40",
+    "change": "Solo chiarimento della disponibilità degli artefatti C1 nel record e collegamento/disposizione PR390 nel RUNLOG; proiezioni rigenerate.",
+    "source_hash": "501ed09e77fe224f32a54fc7c49dfe9a9d899fab7a8bca3b72f016e1feab2468",
+    "validate": "PASS, 205 nodi e 747 relazioni",
+    "build_and_generated_check": "PASS",
+    "unittest": "33 test PASS; ultimo run nella correzione della review",
+    "diff_check": "PASS",
+    "links_local_summary": {
+      "http_cache_hits": 0,
+      "http_requests": 0,
+      "known_errors": 0,
+      "references": 3385,
+      "statuses": {
+        "GIT_VERIFIED": 1,
+        "LOCAL_VERIFIED": 331,
+        "REMOTE_NOT_CHECKED": 243
+      },
+      "unique_destinations": 575,
+      "unverified": 243,
+      "verified": 332
+    },
+    "links_local_input_hashes": {
+      "docs/cric-memory/AGENT-PROTOCOL.md": "a19c56c750db5876e76cdd378baa8875264075822901aac04b84e6cf68bdc0fc",
+      "docs/cric-memory/COVERAGE.md": "8fe56ae6f6a48e4ddaab09794fe5273a19c43b4ee7bb391f4b0dab12d06c2bdc",
+      "docs/cric-memory/HISTORY.md": "a0eb5250dce69b6f301fa98f122a877f6919f1fdf8d37c5507fce00ce4db8495",
+      "docs/cric-memory/INDEX.md": "06ccbf491f6b52a112d6e0d31feb49fdf68cd1036935b88753e68749bf99367b",
+      "docs/cric-memory/PRINCIPLES.md": "3ee13d59dac9a788e662feff2057af6a7ee05d2fe7c3a367cf4be9c1e891bd0e",
+      "docs/cric-memory/README.md": "d664b94a99cd5ec9375e5832e61615936ffae3b2abd7a08a4ac166df5d83fd6d",
+      "docs/cric-memory/SCHEMA.md": "3aa27004a0a3ba96863055e7684a40ee85aad141442764cd4ef7434c802de6ae",
+      "docs/cric-memory/STATUS.md": "ab9b654368c97d380c8f57581fce631df6c618342823732f20ddd841169132f9",
+      "docs/cric-memory/VALIDATION.md": "d5ca7c94744587db47aff42e9931a5d94f1520945ce6c71aac7f67adeaa93683",
+      "docs/cric-memory/decisions/ADR-001-memory.md": "ca2034f657693bc9a2be4e9b85080bd10db757eed7658d78884887e608e041a9",
+      "docs/cric-memory/evidence/c1-c6-20261205/CRIC-dossier-10-dicembre.md": "b73fff84f5a9648ce32069d11831a23853308bed90490b641836c4c553eda317",
+      "docs/cric-memory/evidence/c1-c6-20261205/README.md": "757ba12c07fe86e967f3bbfdcb5250b0c8f5f48d622251036b95fc560ee4106d",
+      "docs/cric-memory/evidence/r11-audit-20261205/README.md": "952a43c7c24d560d133f659c9bc299b11da64ac22fcc49e9b96b519941a71c25",
+      "docs/cric-memory/evidence/r11-audit-20261205/VALUTAZIONE_DIDATTICA_R1_1.md": "e851286822b368472a8edd262149e4c77669d6f1bd403490732293edf0067e08",
+      "docs/cric-memory/records/00-navigation.json": "cf9d103e29e8b48837a1361b8c467cc9ac953859de6b675ee6f4133da0815713",
+      "docs/cric-memory/records/10-principles.json": "72a77fccb0ae98ccb7e2c2c3c0845d042dce1f8fde263e560f83992e270a9abd",
+      "docs/cric-memory/records/15-mandate-37.json": "912b3ee7a74546b696f52552cff2a2459245a533ed020a058120958b9c3f1a70",
+      "docs/cric-memory/records/20-history.json": "f6d2f0bd74f79d91f76044df29f4a9289fcde103b5eb7bbce6c692855677bd3b",
+      "docs/cric-memory/records/30-work.json": "7b9d6e3284968a9644acb0f34032b166a0172c63682edb629db003f603652e13",
+      "docs/cric-memory/records/40-session-unified-20261206.json": "0285b4ed8ba01e806364deccc3c9134446499f5597ffae61dae391cc00692bd1",
+      "docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md": "ca3c3c666124ab4b0061d7c4ab33e1193c7cfd46d744a817843cfc2987ac0f9d",
+      "docs/cric-memory/sources/PIANO-7-FASI-20261203.md": "0573f88777869f19fdaa09f54169f2bf98557718420fb54b70bb6b33e0b17ff2",
+      "docs/cric-memory/sources/USER-DIRECTIVES-20261205.md": "963b57e89d653a83004ccc584cfa1ad5b1208467ef51accaac3929e7cf5af71e"
+    },
+    "links_stable_inputs": true,
+    "remote_destination_set_unchanged": true,
+    "remote_destination_count": 575,
+    "remote_rerun": false,
+    "remote_scope": "Le osservazioni HTTP precedenti sono conservate nel blocco links e non riattribuite a una nuova esecuzione. Il nuovo controllo locale verifica input aggiornati e stesso insieme di destinazioni. Il nuovo URL PR390 nel RUNLOG è stato verificato col connector GitHub."
+  }
 }
