@@ -1,6 +1,38 @@
 # Situazione osservata e prossimi incarichi
 
-## Aggiornamento del 6 dicembre 2026
+## Ripresa del 7 dicembre 2026 — candidata protetta pubblicata
+
+**Stato operativo più recente:** ramo e checkout pulito su `76072e798031e168569f8437b6faaf5e963382e5`; secondo deployment Vercel `dpl_CFQVA3KgDSKk8pDuxAyZvwvHL5ym` **READY**, alias [Daiana](https://cric-daiana-andreamarro.vercel.app/daiana/) protetto da Vercel. Il coordinatore ha verificato accesso privato, SHA frontend/backend, sei corsi e persistenza del quaderno sintetico dopo reload. Il collaudo sintetico hosted è **PASS in 15 gruppi** sulla SHA iniziale/finale esatta: C1–C6, 13 PDF nativi e due Dots, sei esempi corpus, C2, hub/note/export, quiz e R1.2/Core. Zero errori di pagina/richieste fallite; zero partecipanti umani. [Identità, fonti e limiti](evidence/daiana-review-20261207/publication-continuation.json).
+
+Il primo deployment `621b25a8` è fallito per `LAMBDA_SIZE_EXCEEDED` (895,61 MB > 500 MB). La correzione riguarda il solo packaging della funzione API e conserva materiali/runtime; quattro test PASS, originali testuali normalizzati di un LF conservati in ZIP. Il [checkpoint](evidence/daiana-review-20261207/checkpoint.json) mantiene il fallimento e la successione delle versioni. [Draft PR #391](https://github.com/AndreaMarro/ardesia/pull/391) aperta, nessun merge o intervento su produzione/database riferito. La pubblicazione non attribuisce accettazione umana.
+
+Il [recupero di continuità](evidence/daiana-review-20261207/continuity-recovery.json) conserva diff e 41 file non tracciati della memoria precedente. Le [sei Pages senza delta](evidence/dots-recovery-20261207/continuation-space-reread.json) e gli allegati già recuperati non sono stati scaricati di nuovo. Node 310/Python 122 e i report hub/R1.2/PDF sono file reali identificati con hash e perimetro storico. Nuove ricevute TypeScript/contratti, pacchetto e manoscritto sono separate dalla prova hosted, con un browser wrapper saltato esplicitamente. Il PDF C5 da 25 pagine non eredita la ricevuta HTTP del 24 pagine. Il [seguito mirato Space](evidence/dots-recovery-20261207/space-current-followup.json) aggiorna Piano/Sei corsi a sequenze15/9. Conserva un nuovo riscontro Dot: LAB3D-09 ancora a passi di1cm, correzione locale fuori build e nessuna nuova patch nel blocco; il nostro collaudo non copre il banco esteso.
+
+La memoria conserva le ricevute hosted sulla SHA esatta e passa attraverso il normale flusso PR/check da `main@4f1493c8`; il preflight trovava ramo/PR documentali assenti. Il prodotto resta in draft review, con snapshot CI 27/29 PASS e due suite lunghe in corso. Prossimo passo: integrare la memoria quando i gate lo consentono e raccogliere osservazioni originali di Andrea/Daiana. Nessun token di accesso nella memoria.
+
+## Checkpoint iniziale del 7 dicembre 2026 — conservato come storia della sessione
+
+[Mandato primario integrale](sources/MANDATO-DAIANA-20261207.md) · [Checkpoint della candidata](evidence/daiana-review-20261207/README.md) · [Recupero Dots](evidence/dots-recovery-20261207/README.md) · [RUNLOG](../ops/ARDESIA-RUNLOG.md#sessione-20261207-daiana).
+
+**Autorizzazione vigente:** preparazione, modifiche, integrazione, collaudo e pubblicazione Vercel della candidata per la revisione integrale di Daiana. Supera il precedente fermo di pubblicazione entro questo perimetro. Non autorizza nuove spese, incassi, lancio commerciale definitivo o messaggi a terzi; non attribuisce accettazione scientifico-editoriale o umana. C1–C6 resta il perimetro, senza riduzione implicita a una lezione o sei prototipi. La scadenza del 10 dicembre orienta il lavoro e non dimostra prontezza.
+
+**Stato del lavoro, non esito finale:** il coordinatore prepara `review/cric-daiana-20261207` da R1.1 `8bee65dd`, con base F5 `77ce411d`. Sono in lavorazione R1.2 (feedback numerico, reset colore errore, `forceFraction` persistita, pannello B contestuale, termini definiti e richiamo della previsione), ritorno composto dopo login per materiali/laboratori, ingresso della review, materiali e corpus 4.606. **Deployment non ancora eseguito.** Dopo il checkpoint iniziale il coordinatore ha comunicato PASS per Node 310/310, contratti 2/2 più TypeScript, Python 122/122 (zero skip), audit 13 PDF nativi e browser R1.2 a 1200/390/320 px; verbale con hash e revisione ancora da aggiungere. SHA e prove effettive vanno aggiunte prima della consegna. L'accettazione di Andrea e Daiana rimane pendente.
+
+**Memoria:** checkout separato da `main@4f1493c8a28daa1ef601902c853c84482073ad61`; i precedenti record e artefatti rimangono conservati. Dots branch osservato dal collega repository a `ca161046a552e001ab4589b96a9a5b7d896fabdb`, successivo al riferimento `c6db7f9` del mandato. Il mbox recuperato aggiunge quattro incrementi del 6 dicembre dalle 08:29 alle 18:08 locali: nuovi artefatti/prove copiati selettivamente, nessuna vecchia proiezione importata.
+
+**Prove nuove del recupero:** sei Pages integralmente lette, undici artefatti effettivi recuperati, 32 file di prova/prototipo conservati con hash e riproducibilità C1/C2 verificata localmente. Il PDF C5 del 7 dicembre ha 25 pagine e hash `601f172d…`; la matrice storica dei 364 HTTP riguarda il PDF diverso `13cf43c0…` da 24 pagine. La patch sorgente del nuovo indice e quella del banco C5 con 624 combinazioni non sono state trovate. Il confronto dei pin del corpus isola una ricevuta runtime obsoleta; non chiude l'intera CI fallita. Nessun prototipo viene dichiarato nativo dal solo recupero.
+
+**Capacità e limiti:** letture GitHub/Space/allegati e browser disponibili nella sessione, file modificabili e codice eseguibile; `personal_context` indisponibile, quindi nessuna lettura integrale delle conversazioni originali dichiarata. La CLI `gh` non autenticata rende PR/check `UNAVAILABLE` nel generatore, distinti dalle letture via connettore. Metadati ambienti Vercel con HTTP 403 riferito dal coordinatore; possibilità e risultato di deploy ancora da osservare. Non subordinare la candidata a Paperclip, nuovi abbonamenti o credito.
+
+| Priorità corrente | Primo passo e dipendenza | Prova di chiusura |
+| --- | --- | --- |
+| `WORK-DAIANA-REVIEW-CANDIDATE` con i quattro `WORK-R11-*` | Completare candidata e confronto con R1.1; consolidare la SHA effettiva. | Percorsi modificati, salvataggio/ripresa e comportamento visivo sulla stessa versione. |
+| `WORK-C1-C6-QUADERNI` e `WORK-CORPUS-RECONCILE` | Raccordare edizioni, sorgenti, diritti e patrimonio nel candidato reale. | Inventario con denominatori espliciti, byte distribuiti e prove pertinenti; DRAFT e prototipi visibili come tali. |
+| Pubblicazione della review autorizzata | Usare ambiente isolato e accesso adatto; mantenere i diritti nativi. | URL HTTPS, deployment e commit identificati, collaudo hosted e ripristino concreto. |
+| `WORK-HUMAN-ACCEPTANCE` | Rendere disponibile ingresso, compiti e raccolta osservazioni originali. | Revisione di Daiana e decisioni effettive di Andrea, distinte da test automatici e osservazione con studenti. |
+| `WORK-MEMORY-MAINTENANCE` | Aggiornare questo checkpoint con gli esiti finali del coordinatore. | Fonti, record e proiezioni coerenti; validazione, link e test memoria. |
+
+## Fotografia del 6 dicembre 2026 — conservata come storia
 
 [Summa della serata, tre piani e fonti](sources/ARDESIA-SUMMA-20261206.md) · [Piano unico Ardesia](https://chatgpt.com/space/page_6bc21ec3547c8191b5f109cf64959fed) · [RUNLOG](../ops/ARDESIA-RUNLOG.md#sessione-20261205-06-summa).
 

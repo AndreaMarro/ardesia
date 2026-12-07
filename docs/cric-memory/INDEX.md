@@ -2,9 +2,9 @@
 
 Generato da `python3 bin/cric_memory.py build`; modificare i record, non questo file.
 
-Situazione dichiarata: **2026-12-06**. La validazione tecnica non attesta la verità delle affermazioni.
+Situazione dichiarata: **2026-12-07**. La validazione tecnica non attesta la verità delle affermazioni.
 
-Impronta degli input: `501ed09e77fe224f32a54fc7c49dfe9a9d899fab7a8bca3b72f016e1feab2468`.
+Impronta degli input: `9a613dcb3ead8b976b24e328a7a0013e7d42289a5cdf25f2f6a11bfb88f09220`.
 
 | Nodo | Tipo | Lavoro | Prove | Accettazione |
 | --- | --- | --- | --- | --- |
@@ -14,6 +14,7 @@ Impronta degli input: `501ed09e77fe224f32a54fc7c49dfe9a9d899fab7a8bca3b72f016e1f
 | [AREA-SOURCES — Fonti e codice](#node-AREA-SOURCES) | artifact | active | observed | not_applicable |
 | [AREA-WORK — Lavori aperti e priorità](#node-AREA-WORK) | artifact | active | observed | not_applicable |
 | [BRANCH-ADVANCED — Corpus avanzato conservato](#node-BRANCH-ADVANCED) | branch | blocked | verified | not_applicable |
+| [BRANCH-DAIANA-REVIEW — review/cric-daiana-20261207: candidata applicativa pubblicata in preview](#node-BRANCH-DAIANA-REVIEW) | branch | in_progress | observed | pending |
 | [BRANCH-DOCS — Memoria prima della nuova mappa](#node-BRANCH-DOCS) | branch | integrated | verified | not_applicable |
 | [BRANCH-PREVIEW — R1.1: preview DRAFT](#node-BRANCH-PREVIEW) | branch | in_progress | verified | pending |
 | [BRANCH-PRODUCT — Prodotto canonico F5](#node-BRANCH-PRODUCT) | branch | integrated | verified | not_applicable |
@@ -89,6 +90,7 @@ Impronta degli input: `501ed09e77fe224f32a54fc7c49dfe9a9d899fab7a8bca3b72f016e1f
 | [DECISION-ARDESIA-UNIFIED-DIRECTION — Mandato: una visione, una memoria, progresso in tutte le direzioni](#node-DECISION-ARDESIA-UNIFIED-DIRECTION) | decision | active | observed | accepted |
 | [DECISION-ARDESIA-VISUAL-DIRECTION — Proposta estetica: quaderno scientifico contemporaneo](#node-DECISION-ARDESIA-VISUAL-DIRECTION) | decision | proposed | observed | pending |
 | [DECISION-C1-C6-PARALLEL — Mandato operativo: progettare C1–C6 in parallelo](#node-DECISION-C1-C6-PARALLEL) | decision | active | observed | accepted |
+| [DECISION-DAIANA-CANDIDATE-AUTH — Autorizzata la candidata di revisione, distinta dal lancio e dall’accettazione](#node-DECISION-DAIANA-CANDIDATE-AUTH) | decision | active | observed | accepted |
 | [DECISION-FABBRICA-RETIRED — FABBRICA: esperimento fallito da non riattivare come strategia](#node-DECISION-FABBRICA-RETIRED) | decision | active | observed | accepted |
 | [DECISION-MEMORY-GIT — Memoria Git, JSON, CLI e viewer offline](#node-DECISION-MEMORY-GIT) | decision | implemented | observed | not_requested |
 | [DECISION-UX-PRIORITY — Priorità vigente: esperienza didattica, F6 sospesa](#node-DECISION-UX-PRIORITY) | decision | active | observed | accepted |
@@ -98,6 +100,7 @@ Impronta degli input: `501ed09e77fe224f32a54fc7c49dfe9a9d899fab7a8bca3b72f016e1f
 | [DOC-CRIC-EXTERNAL-PILOTS — Allegato esecutivo: continuità CRIC e piloti esterni](#node-DOC-CRIC-EXTERNAL-PILOTS) | artifact | active | observed | not_applicable |
 | [DOC-HISTORY — Storia riconciliata](#node-DOC-HISTORY) | artifact | active | observed | not_applicable |
 | [DOC-MANDATE — Mandato integrale: 30 sezioni, 37 risultati attesi](#node-DOC-MANDATE) | artifact | historical | observed | not_applicable |
+| [DOC-MANDATE-DAIANA-20261207 — Mandato integrale corrente: convergenza, Vercel e revisione Daiana](#node-DOC-MANDATE-DAIANA-20261207) | artifact | active | observed | not_applicable |
 | [DOC-MEMORY-PROTOCOL — Protocollo AgentMemory precedente](#node-DOC-MEMORY-PROTOCOL) | artifact | implemented | observed | not_applicable |
 | [DOC-NEXT — Prossima sessione nel monorepo](#node-DOC-NEXT) | artifact | implemented | observed | not_applicable |
 | [DOC-PLAN7 — Piano originario in sette fasi](#node-DOC-PLAN7) | artifact | historical | observed | not_applicable |
@@ -109,11 +112,17 @@ Impronta degli input: `501ed09e77fe224f32a54fc7c49dfe9a9d899fab7a8bca3b72f016e1f
 | [DOC-STATUS — Stato e prossimi incarichi](#node-DOC-STATUS) | artifact | active | observed | not_applicable |
 | [DOC-USER-DIRECTIVES — Direttive originali recenti](#node-DOC-USER-DIRECTIVES) | artifact | active | observed | not_applicable |
 | [EVIDENCE-C1-BLIND-PILOT-20261205 — Pilota C1 preparato: varianti e verifiche sintetiche, senza revisore esterno](#node-EVIDENCE-C1-BLIND-PILOT-20261205) | evidence | completed | claimed | pending |
+| [EVIDENCE-C1-C2-REPRODUCTION-20261207 — Piloti C1/C2: riproducibilità locale verificata](#node-EVIDENCE-C1-C2-REPRODUCTION-20261207) | evidence | completed | verified | pending |
 | [EVIDENCE-C1-C6-NATIVE-RECOVERY — Tentativi preservati nel lettore C1–C6](#node-EVIDENCE-C1-C6-NATIVE-RECOVERY) | evidence | completed | verified | pending |
 | [EVIDENCE-C1-C6-OFFLINE-FLOW — Collaudo del ciclo offline su sei schede](#node-EVIDENCE-C1-C6-OFFLINE-FLOW) | evidence | completed | verified | pending |
+| [EVIDENCE-C5-ACCESS-20261206 — C5: ricevuta storica 364 HTTP su 13 fascicoli](#node-EVIDENCE-C5-ACCESS-20261206) | evidence | historical | observed | not_applicable |
+| [EVIDENCE-C5-PDF-20261207 — C5: candidato del 7 dicembre, 25 pagine e nuova identità](#node-EVIDENCE-C5-PDF-20261207) | evidence | completed | observed | pending |
 | [EVIDENCE-C5-QUADERNO — Quaderno illustrato C5 di due pagine](#node-EVIDENCE-C5-QUADERNO) | evidence | completed | verified | pending |
 | [EVIDENCE-C6-PDF-EXAM-OVERLAP — C6: il PDF riusa tutti i 93 ID/versione delle simulazioni a tempo](#node-EVIDENCE-C6-PDF-EXAM-OVERLAP) | evidence | completed | verified | not_applicable |
 | [EVIDENCE-CORPUS-FAILURE — Riconciliazione: 1.806 test, 17 failure, 28 errori](#node-EVIDENCE-CORPUS-FAILURE) | evidence | completed | verified | not_applicable |
+| [EVIDENCE-CORPUS-PAIRED-PINS-20261206 — Corpus: ricevuta congelata confrontata su F5 e bd36dc01](#node-EVIDENCE-CORPUS-PAIRED-PINS-20261206) | evidence | historical | observed | not_applicable |
+| [EVIDENCE-DAIANA-HOSTED-20261207 — Candidata Daiana: quindici gruppi hosted PASS sulla SHA distribuita](#node-EVIDENCE-DAIANA-HOSTED-20261207) | evidence | completed | observed | not_applicable |
+| [EVIDENCE-DOTS-RECOVERY-20261207 — Recuperate sei Pages e undici artefatti Dots](#node-EVIDENCE-DOTS-RECOVERY-20261207) | evidence | completed | observed | not_applicable |
 | [EVIDENCE-LOCAL-AGENTS-NOT-STARTED — Avvio locale non verificato: Paperclip parziale e Desktop Commander senza dispositivi](#node-EVIDENCE-LOCAL-AGENTS-NOT-STARTED) | evidence | completed | claimed | not_applicable |
 | [EVIDENCE-PUBLIC-HEALTH — Pubblico: health conferma ac3084e0](#node-EVIDENCE-PUBLIC-HEALTH) | evidence | active | verified | not_applicable |
 | [EVIDENCE-R11-AUDIT — R1.1: audit didattico e 22 catture](#node-EVIDENCE-R11-AUDIT) | evidence | completed | observed | pending |
@@ -135,6 +144,7 @@ Impronta degli input: `501ed09e77fe224f32a54fc7c49dfe9a9d899fab7a8bca3b72f016e1f
 | [PHASE-F5 — F5 — Caso del tutor, consegna nominativa e interoperabilità](#node-PHASE-F5) | milestone | integrated | claimed | pending |
 | [PROJECT-CRIC — CRIC: progetto, principi e prove](#node-PROJECT-CRIC) | project | active | observed | not_applicable |
 | [SESSION-20261205-06-SUMMA — Serata 5–6 dicembre: visione unificata e stato reale dell’avvio](#node-SESSION-20261205-06-SUMMA) | session | completed | observed | not_applicable |
+| [SESSION-20261207-DAIANA — 7 dicembre: continuità recuperata e candidata Daiana pubblicata in preview](#node-SESSION-20261207-DAIANA) | session | in_progress | observed | not_applicable |
 | [SOURCE-S01 — Canone applicativo letto via API](#node-SOURCE-S01) | artifact | historical | observed | not_applicable |
 | [SOURCE-S02 — Head della memoria documentale](#node-SOURCE-S02) | artifact | historical | observed | not_applicable |
 | [SOURCE-S03 — PR #386 aperta DRAFT: R1.1](#node-SOURCE-S03) | artifact | historical | observed | not_applicable |
@@ -166,9 +176,10 @@ Impronta degli input: `501ed09e77fe224f32a54fc7c49dfe9a9d899fab7a8bca3b72f016e1f
 | [SOURCE-S29 — Run 47434119259: FAILURE](#node-SOURCE-S29) | artifact | historical | observed | not_applicable |
 | [SOURCE-S30 — Log: 1.806 test, 17 failure e 28 errori](#node-SOURCE-S30) | artifact | historical | observed | not_applicable |
 | [WORK-C1-C6-QUADERNI — Quaderni CRIC, accesso e continuità fra risorse](#node-WORK-C1-C6-QUADERNI) | work | in_progress | observed | pending |
-| [WORK-CORPUS-RECONCILE — Riconciliare il patrimonio avanzato senza importarlo ciecamente](#node-WORK-CORPUS-RECONCILE) | work | blocked | observed | pending |
+| [WORK-CORPUS-RECONCILE — Riconciliare il patrimonio avanzato senza importarlo ciecamente](#node-WORK-CORPUS-RECONCILE) | work | in_progress | observed | pending |
+| [WORK-DAIANA-REVIEW-CANDIDATE — Consegnare la candidata unificata e revisionabile C1–C6](#node-WORK-DAIANA-REVIEW-CANDIDATE) | work | in_progress | observed | pending |
 | [WORK-F6-PAUSED — F6 commerciale e incassi sospesi](#node-WORK-F6-PAUSED) | work | blocked | observed | pending |
-| [WORK-HUMAN-ACCEPTANCE — R1.1: decisione diretta di Andrea sulla preview](#node-WORK-HUMAN-ACCEPTANCE) | work | blocked | observed | pending |
+| [WORK-HUMAN-ACCEPTANCE — Revisione di Daiana e decisioni esplicite di Andrea](#node-WORK-HUMAN-ACCEPTANCE) | work | blocked | observed | pending |
 | [WORK-LEARNING-OBSERVATION — Proposta: osservare comprensione e trasferimento con principianti](#node-WORK-LEARNING-OBSERVATION) | work | proposed | observed | not_requested |
 | [WORK-MANDATE-01 — 01 · Valutazione aggiornata, critica e documentata di CRIC](#node-WORK-MANDATE-01) | work | unknown | claimed | pending |
 | [WORK-MANDATE-02 — 02 · Proposta motivata di riorganizzazione dei contenitori](#node-WORK-MANDATE-02) | work | unknown | claimed | pending |
@@ -209,10 +220,10 @@ Impronta degli input: `501ed09e77fe224f32a54fc7c49dfe9a9d899fab7a8bca3b72f016e1f
 | [WORK-MANDATE-37 — 37 · Resoconto di quanto verificato, realizzato e ancora aperto](#node-WORK-MANDATE-37) | work | unknown | claimed | not_applicable |
 | [WORK-MEMORY-MAINTENANCE — Ogni agente mantiene memoria e collegamenti](#node-WORK-MEMORY-MAINTENANCE) | work | active | observed | not_applicable |
 | [WORK-PAPERCLIP-LOCAL-BOOTSTRAP — Rendere osservabile un primo worker locale e il suo costo](#node-WORK-PAPERCLIP-LOCAL-BOOTSTRAP) | work | blocked | observed | pending |
-| [WORK-R11-COHERENCE — R1.1: sincronizzare figura e testo di B](#node-WORK-R11-COHERENCE) | work | proposed | observed | pending |
-| [WORK-R11-EXPLANATION — R1.1: lessico, approfondimenti e previsione](#node-WORK-R11-EXPLANATION) | work | proposed | observed | pending |
-| [WORK-R11-FEEDBACK — R1.1: controllo numerico e ragionamento](#node-WORK-R11-FEEDBACK) | work | proposed | observed | pending |
-| [WORK-R11-RESUME — R1.1: ripresa visiva e stato delle forze](#node-WORK-R11-RESUME) | work | proposed | observed | pending |
+| [WORK-R11-COHERENCE — R1.1: sincronizzare figura e testo di B](#node-WORK-R11-COHERENCE) | work | in_progress | observed | pending |
+| [WORK-R11-EXPLANATION — R1.1: lessico, approfondimenti e previsione](#node-WORK-R11-EXPLANATION) | work | in_progress | observed | pending |
+| [WORK-R11-FEEDBACK — R1.1: controllo numerico e ragionamento](#node-WORK-R11-FEEDBACK) | work | in_progress | observed | pending |
+| [WORK-R11-RESUME — R1.1: ripresa visiva e stato delle forze](#node-WORK-R11-RESUME) | work | in_progress | observed | pending |
 
 <a id="node-AREA-HISTORY"></a>
 
@@ -366,13 +377,18 @@ Collegamenti e rimandi inversi:
 
 - → `part_of` [PROJECT-CRIC](#node-PROJECT-CRIC)
 - ← `part_of` [CODE-R11-LESSON](#node-CODE-R11-LESSON)
+- ← `part_of` [EVIDENCE-CORPUS-PAIRED-PINS-20261206](#node-EVIDENCE-CORPUS-PAIRED-PINS-20261206)
 - ← `part_of` [SOURCE-S12](#node-SOURCE-S12)
 - ← `part_of` [SOURCE-S23](#node-SOURCE-S23)
+- ← `part_of` [EVIDENCE-C1-C2-REPRODUCTION-20261207](#node-EVIDENCE-C1-C2-REPRODUCTION-20261207)
 - ← `part_of` [SOURCE-S22](#node-SOURCE-S22)
 - ← `part_of` [SOURCE-S25](#node-SOURCE-S25)
+- ← `part_of` [EVIDENCE-C5-ACCESS-20261206](#node-EVIDENCE-C5-ACCESS-20261206)
+- ← `part_of` [SESSION-20261207-DAIANA](#node-SESSION-20261207-DAIANA)
 - ← `part_of` [CODE-R11-APP](#node-CODE-R11-APP)
 - ← `part_of` [SOURCE-S17](#node-SOURCE-S17)
 - ← `part_of` [SOURCE-S26](#node-SOURCE-S26)
+- ← `part_of` [EVIDENCE-DOTS-RECOVERY-20261207](#node-EVIDENCE-DOTS-RECOVERY-20261207)
 - ← `part_of` [SOURCE-S07](#node-SOURCE-S07)
 - ← `part_of` [SOURCE-S04](#node-SOURCE-S04)
 - ← `part_of` [SOURCE-S27](#node-SOURCE-S27)
@@ -383,10 +399,12 @@ Collegamenti e rimandi inversi:
 - ← `part_of` [SOURCE-S21](#node-SOURCE-S21)
 - ← `part_of` [CODE-R11-STYLES](#node-CODE-R11-STYLES)
 - ← `part_of` [SOURCE-S03](#node-SOURCE-S03)
+- ← `part_of` [DOC-MANDATE-DAIANA-20261207](#node-DOC-MANDATE-DAIANA-20261207)
 - ← `part_of` [SOURCE-S18](#node-SOURCE-S18)
 - ← `part_of` [SOURCE-S19](#node-SOURCE-S19)
 - ← `part_of` [SOURCE-S24](#node-SOURCE-S24)
 - ← `part_of` [DOC-ARDESIA-UNIFIED-PLAN](#node-DOC-ARDESIA-UNIFIED-PLAN) — Fonte portabile per le decisioni e i limiti del 6 dicembre.
+- ← `part_of` [EVIDENCE-C5-PDF-20261207](#node-EVIDENCE-C5-PDF-20261207)
 - ← `part_of` [SOURCE-S30](#node-SOURCE-S30)
 - ← `part_of` [SOURCE-S06](#node-SOURCE-S06)
 - ← `part_of` [SOURCE-S28](#node-SOURCE-S28)
@@ -396,6 +414,7 @@ Collegamenti e rimandi inversi:
 - ← `part_of` [SOURCE-S14](#node-SOURCE-S14)
 - ← `part_of` [SOURCE-S20](#node-SOURCE-S20)
 - ← `part_of` [SOURCE-S29](#node-SOURCE-S29)
+- ← `part_of` [EVIDENCE-DAIANA-HOSTED-20261207](#node-EVIDENCE-DAIANA-HOSTED-20261207)
 - ← `part_of` [SOURCE-S09](#node-SOURCE-S09)
 - ← `part_of` [SOURCE-S13](#node-SOURCE-S13)
 - ← `part_of` [SOURCE-S11](#node-SOURCE-S11)
@@ -416,10 +435,13 @@ Collegamenti e rimandi inversi:
 - → `part_of` [PROJECT-CRIC](#node-PROJECT-CRIC)
 - ← `part_of` [WORK-R11-COHERENCE](#node-WORK-R11-COHERENCE)
 - ← `part_of` [DOC-STATUS](#node-DOC-STATUS)
+- ← `part_of` [WORK-DAIANA-REVIEW-CANDIDATE](#node-WORK-DAIANA-REVIEW-CANDIDATE)
 - ← `part_of` [DECISION-UX-PRIORITY](#node-DECISION-UX-PRIORITY)
 - ← `part_of` [DECISION-C1-C6-PARALLEL](#node-DECISION-C1-C6-PARALLEL) — Coordina il lavoro didattico sostenendo il patrimonio esistente.
 - ← `part_of` [WORK-F6-PAUSED](#node-WORK-F6-PAUSED)
+- ← `part_of` [DECISION-DAIANA-CANDIDATE-AUTH](#node-DECISION-DAIANA-CANDIDATE-AUTH)
 - ← `part_of` [WORK-R11-EXPLANATION](#node-WORK-R11-EXPLANATION)
+- ← `part_of` [BRANCH-DAIANA-REVIEW](#node-BRANCH-DAIANA-REVIEW)
 - ← `part_of` [WORK-R11-FEEDBACK](#node-WORK-R11-FEEDBACK)
 - ← `part_of` [WORK-LEARNING-OBSERVATION](#node-WORK-LEARNING-OBSERVATION)
 - ← `part_of` [WORK-HUMAN-ACCEPTANCE](#node-WORK-HUMAN-ACCEPTANCE)
@@ -441,6 +463,29 @@ Collegamenti e rimandi inversi:
 
 - → `part_of` [AREA-HISTORY](#node-AREA-HISTORY)
 - ← `supported_by` [CLAIM-CORPUS-ADVANCED](#node-CLAIM-CORPUS-ADVANCED)
+
+<a id="node-BRANCH-DAIANA-REVIEW"></a>
+
+## BRANCH-DAIANA-REVIEW — review/cric-daiana-20261207: candidata applicativa pubblicata in preview
+
+Ref remoto e checkout pulito a 76072e79, tree root 64d745af e app 9d355f3a. Secondo deployment Vercel READY, alias Daiana protetto, 15 gruppi hosted PASS con SHA iniziale/finale esatta. Primo fallimento LAMBDA\_SIZE\_EXCEEDED e problemi iniziali del trasporto preservati. Draft PR #391 verso officina-di-fisica senza merge; CI 27/29 PASS e due suite in corso allo snapshot, accettazione umana pendente.
+
+Fonti:
+
+- [docs/cric-memory/evidence/daiana-review-20261207/checkpoint.json](../../docs/cric-memory/evidence/daiana-review-20261207/checkpoint.json)
+- [docs/cric-memory/evidence/daiana-review-20261207/continuity-recovery.json](../../docs/cric-memory/evidence/daiana-review-20261207/continuity-recovery.json)
+- [docs/cric-memory/evidence/daiana-review-20261207/local-consolidation.json](../../docs/cric-memory/evidence/daiana-review-20261207/local-consolidation.json)
+- [docs/cric-memory/evidence/daiana-review-20261207/remote-branch-result.json](../../docs/cric-memory/evidence/daiana-review-20261207/remote-branch-result.json)
+- [docs/cric-memory/evidence/daiana-review-20261207/draft-pr-at-open.json](../../docs/cric-memory/evidence/daiana-review-20261207/draft-pr-at-open.json)
+- [docs/cric-memory/evidence/daiana-review-20261207/publication-continuation.json](../../docs/cric-memory/evidence/daiana-review-20261207/publication-continuation.json)
+- [docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json](../../docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json)
+
+Collegamenti e rimandi inversi:
+
+- → `related_to` [BRANCH-PREVIEW](#node-BRANCH-PREVIEW) — Base R1.1; non dichiara merge della PR386 o generalizzazione accettata.
+- → `supported_by` [EVIDENCE-DAIANA-HOSTED-20261207](#node-EVIDENCE-DAIANA-HOSTED-20261207)
+- → `part_of` [AREA-WORK](#node-AREA-WORK)
+- → `implements` [WORK-DAIANA-REVIEW-CANDIDATE](#node-WORK-DAIANA-REVIEW-CANDIDATE)
 
 <a id="node-BRANCH-DOCS"></a>
 
@@ -471,6 +516,7 @@ Fonti:
 Collegamenti e rimandi inversi:
 
 - → `part_of` [AREA-HISTORY](#node-AREA-HISTORY)
+- ← `related_to` [BRANCH-DAIANA-REVIEW](#node-BRANCH-DAIANA-REVIEW) — Base R1.1; non dichiara merge della PR386 o generalizzazione accettata.
 - ← `documents` [EVIDENCE-R11-AUDIT](#node-EVIDENCE-R11-AUDIT)
 - ← `documents` [EVIDENCE-R11-CI](#node-EVIDENCE-R11-CI)
 
@@ -713,6 +759,7 @@ Collegamenti e rimandi inversi:
 - ← `related_to` [CRIC-PR-016](#node-CRIC-PR-016) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `related_to` [CRIC-PR-036](#node-CRIC-PR-036) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `documents` [DOC-PRINCIPLES](#node-DOC-PRINCIPLES)
+- ← `motivated_by` [WORK-DAIANA-REVIEW-CANDIDATE](#node-WORK-DAIANA-REVIEW-CANDIDATE)
 - ← `related_to` [CRIC-PR-031](#node-CRIC-PR-031) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `motivated_by` [WORK-MANDATE-02](#node-WORK-MANDATE-02) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
 - ← `motivated_by` [DECISION-ARDESIA-UNIFIED-DIRECTION](#node-DECISION-ARDESIA-UNIFIED-DIRECTION) — Riusa il principio esistente senza duplicarne identità e storia.
@@ -788,6 +835,7 @@ Collegamenti e rimandi inversi:
 - ← `motivated_by` [WORK-R11-EXPLANATION](#node-WORK-R11-EXPLANATION)
 - ← `motivated_by` [WORK-MANDATE-06](#node-WORK-MANDATE-06) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
 - ← `related_to` [CRIC-PR-007](#node-CRIC-PR-007) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
+- ← `motivated_by` [WORK-DAIANA-REVIEW-CANDIDATE](#node-WORK-DAIANA-REVIEW-CANDIDATE)
 - ← `related_to` [CRIC-PR-006](#node-CRIC-PR-006) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `related_to` [CRIC-PR-001](#node-CRIC-PR-001) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 
@@ -839,6 +887,7 @@ Collegamenti e rimandi inversi:
 - ← `related_to` [CRIC-PR-055](#node-CRIC-PR-055) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `motivated_by` [WORK-R11-FEEDBACK](#node-WORK-R11-FEEDBACK)
 - ← `documents` [DOC-PRINCIPLES](#node-DOC-PRINCIPLES)
+- ← `motivated_by` [WORK-DAIANA-REVIEW-CANDIDATE](#node-WORK-DAIANA-REVIEW-CANDIDATE)
 - ← `related_to` [CRIC-PR-005](#node-CRIC-PR-005) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 
 <a id="node-CRIC-PR-008"></a>
@@ -910,6 +959,7 @@ Collegamenti e rimandi inversi:
 - ← `motivated_by` [WORK-MANDATE-09](#node-WORK-MANDATE-09) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
 - ← `related_to` [CRIC-PR-008](#node-CRIC-PR-008) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `related_to` [CRIC-PR-032](#node-CRIC-PR-032) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
+- ← `motivated_by` [WORK-DAIANA-REVIEW-CANDIDATE](#node-WORK-DAIANA-REVIEW-CANDIDATE)
 - ← `motivated_by` [WORK-MANDATE-22](#node-WORK-MANDATE-22) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
 
 <a id="node-CRIC-PR-011"></a>
@@ -936,6 +986,7 @@ Collegamenti e rimandi inversi:
 - ← `motivated_by` [DECISION-ARDESIA-UNIFIED-DIRECTION](#node-DECISION-ARDESIA-UNIFIED-DIRECTION) — Riusa il principio esistente senza duplicarne identità e storia.
 - ← `related_to` [CRIC-PR-037](#node-CRIC-PR-037) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `related_to` [CRIC-PR-018](#node-CRIC-PR-018) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
+- ← `motivated_by` [WORK-DAIANA-REVIEW-CANDIDATE](#node-WORK-DAIANA-REVIEW-CANDIDATE)
 - ← `motivated_by` [WORK-R11-RESUME](#node-WORK-R11-RESUME)
 
 <a id="node-CRIC-PR-012"></a>
@@ -2223,11 +2274,12 @@ Collegamenti e rimandi inversi:
 
 ## DECISION-C1-C6-PARALLEL — Mandato operativo: progettare C1–C6 in parallelo
 
-Sei esperienze complete, componenti comuni una volta. R1.1 rimane prova circoscritta di C2; non accetta un modello né riapre F6, incassi o pubblicazioni.
+Sei esperienze complete, componenti comuni una volta. R1.1 rimane prova circoscritta di C2; non accetta un modello né riapre F6, incassi o pubblicazioni. Il mandato del 7 dicembre autorizza integrazione e pubblicazione della candidata per Daiana nel perimetro di review, senza accettazione editoriale o lancio commerciale impliciti.
 
 Fonti:
 
 - [docs/cric-memory/sources/USER-DIRECTIVES-20261205.md#mandato-operativo-su-tutti-i-sei-microcorsi](../../docs/cric-memory/sources/USER-DIRECTIVES-20261205.md#mandato-operativo-su-tutti-i-sei-microcorsi)
+- [docs/cric-memory/sources/MANDATO-DAIANA-20261207.md](../../docs/cric-memory/sources/MANDATO-DAIANA-20261207.md)
 
 Collegamenti e rimandi inversi:
 
@@ -2237,6 +2289,23 @@ Collegamenti e rimandi inversi:
 - ← `related_to` [EVIDENCE-C1-C6-OFFLINE-FLOW](#node-EVIDENCE-C1-C6-OFFLINE-FLOW) — Primo risultato tecnico del lavoro parallelo, non prova del mandato intero.
 - ← `related_to` [MILESTONE-C1-C6-DEC10](#node-MILESTONE-C1-C6-DEC10) — Aggiorna la scadenza, non il perimetro dei sei corsi.
 - ← `related_to` [DECISION-ARDESIA-UNIFIED-DIRECTION](#node-DECISION-ARDESIA-UNIFIED-DIRECTION) — Conserva il mandato parallelo sui sei corsi già registrato da Dots.
+
+<a id="node-DECISION-DAIANA-CANDIDATE-AUTH"></a>
+
+## DECISION-DAIANA-CANDIDATE-AUTH — Autorizzata la candidata di revisione, distinta dal lancio e dall’accettazione
+
+Il mandato del 7 dicembre autorizza preparazione, modifiche, integrazione, collaudo e pubblicazione Vercel della candidata per Daiana. Supera il precedente fermo di pubblicazione soltanto per tale ambiente e scopo; restano sospesi incassi/spese e non è attestata accettazione scientifica, editoriale o umana.
+
+Fonti:
+
+- [docs/cric-memory/sources/MANDATO-DAIANA-20261207.md](../../docs/cric-memory/sources/MANDATO-DAIANA-20261207.md)
+
+Collegamenti e rimandi inversi:
+
+- → `part_of` [AREA-WORK](#node-AREA-WORK)
+- → `supported_by` [DOC-MANDATE-DAIANA-20261207](#node-DOC-MANDATE-DAIANA-20261207)
+- → `supersedes` [DECISION-UX-PRIORITY](#node-DECISION-UX-PRIORITY) — Solo il precedente fermo di integrazione/pubblicazione della candidata di review; priorità didattica, prove storiche, pausa incassi e accettazione umana restano valide.
+- ← `implements` [WORK-DAIANA-REVIEW-CANDIDATE](#node-WORK-DAIANA-REVIEW-CANDIDATE)
 
 <a id="node-DECISION-FABBRICA-RETIRED"></a>
 
@@ -2296,6 +2365,7 @@ Collegamenti e rimandi inversi:
 - → `related_to` [PHASE-F5](#node-PHASE-F5) — Riapre accettazione complessiva, senza annullare le prove tecniche storiche.
 - ← `implements` [WORK-R11-FEEDBACK](#node-WORK-R11-FEEDBACK)
 - ← `supersedes` [DECISION-C1-C6-PARALLEL](#node-DECISION-C1-C6-PARALLEL) — Sostituisce solo il limite a un percorso per la progettazione; conserva esperienza didattica al centro e i gate.
+- ← `supersedes` [DECISION-DAIANA-CANDIDATE-AUTH](#node-DECISION-DAIANA-CANDIDATE-AUTH) — Solo il precedente fermo di integrazione/pubblicazione della candidata di review; priorità didattica, prove storiche, pausa incassi e accettazione umana restano valide.
 - ← `implements` [WORK-R11-EXPLANATION](#node-WORK-R11-EXPLANATION)
 - ← `blocked_by` [WORK-F6-PAUSED](#node-WORK-F6-PAUSED)
 - ← `implements` [WORK-R11-COHERENCE](#node-WORK-R11-COHERENCE)
@@ -2336,6 +2406,7 @@ Collegamenti e rimandi inversi:
 - ← `part_of` [DOC-CRIC-EXTERNAL-PILOTS](#node-DOC-CRIC-EXTERNAL-PILOTS) — Allegato esecutivo, non piano autonomo.
 - ← `part_of` [DOC-ARDESIA-RESEARCH-20261205](#node-DOC-ARDESIA-RESEARCH-20261205) — Dossier datato, non nuova autorità operativa.
 - ← `supported_by` [DECISION-ARDESIA-UNIFIED-DIRECTION](#node-DECISION-ARDESIA-UNIFIED-DIRECTION) — Mandato e sintesi distinguono preferenze dell’utente e proposte dell’assistente.
+- ← `documents` [EVIDENCE-DOTS-RECOVERY-20261207](#node-EVIDENCE-DOTS-RECOVERY-20261207)
 
 <a id="node-DOC-COVERAGE"></a>
 
@@ -2365,6 +2436,7 @@ Fonti:
 Collegamenti e rimandi inversi:
 
 - → `part_of` [DOC-ARDESIA-UNIFIED-PLAN](#node-DOC-ARDESIA-UNIFIED-PLAN) — Allegato esecutivo, non piano autonomo.
+- ← `documents` [EVIDENCE-DOTS-RECOVERY-20261207](#node-EVIDENCE-DOTS-RECOVERY-20261207)
 
 <a id="node-DOC-HISTORY"></a>
 
@@ -2430,6 +2502,22 @@ Collegamenti e rimandi inversi:
 - ← `implements` [WORK-MANDATE-11](#node-WORK-MANDATE-11) — Il risultato atteso appartiene al mandato originale; la relazione indica tracciabilità del requisito, non completamento o approvazione.
 - ← `implements` [WORK-MANDATE-13](#node-WORK-MANDATE-13) — Il risultato atteso appartiene al mandato originale; la relazione indica tracciabilità del requisito, non completamento o approvazione.
 - ← `implements` [WORK-MANDATE-17](#node-WORK-MANDATE-17) — Il risultato atteso appartiene al mandato originale; la relazione indica tracciabilità del requisito, non completamento o approvazione.
+
+<a id="node-DOC-MANDATE-DAIANA-20261207"></a>
+
+## DOC-MANDATE-DAIANA-20261207 — Mandato integrale corrente: convergenza, Vercel e revisione Daiana
+
+Fonte primaria completa in 18 sezioni, copiata byte per byte dall’allegato corrente. Richiede candidata reale C1–C6, recupero del patrimonio, integrazione, prove, pubblicazione e revisione umana; non autorizza spese, incassi o messaggi a terzi.
+
+Fonti:
+
+- [docs/cric-memory/sources/MANDATO-DAIANA-20261207.md](../../docs/cric-memory/sources/MANDATO-DAIANA-20261207.md)
+- [docs/cric-memory/evidence/dots-recovery-20261207/mandate-provenance.json](../../docs/cric-memory/evidence/dots-recovery-20261207/mandate-provenance.json)
+
+Collegamenti e rimandi inversi:
+
+- → `part_of` [AREA-SOURCES](#node-AREA-SOURCES)
+- ← `supported_by` [DECISION-DAIANA-CANDIDATE-AUTH](#node-DECISION-DAIANA-CANDIDATE-AUTH)
 
 <a id="node-DOC-MEMORY-PROTOCOL"></a>
 
@@ -2652,6 +2740,25 @@ Collegamenti e rimandi inversi:
 
 - → `part_of` [SESSION-20261205-06-SUMMA](#node-SESSION-20261205-06-SUMMA) — Conserva lavoro prodotto e limiti senza trasferirgli accettazioni.
 - → `related_to` [EVIDENCE-C1-C6-OFFLINE-FLOW](#node-EVIDENCE-C1-C6-OFFLINE-FLOW) — Sono due prototipi e due perimetri distinti, non un’unica prova integrata.
+- ← `related_to` [EVIDENCE-C1-C2-REPRODUCTION-20261207](#node-EVIDENCE-C1-C2-REPRODUCTION-20261207) — Aggiunge esecuzione sui file recuperati; non trasforma il pilota in review indipendente.
+
+<a id="node-EVIDENCE-C1-C2-REPRODUCTION-20261207"></a>
+
+## EVIDENCE-C1-C2-REPRODUCTION-20261207 — Piloti C1/C2: riproducibilità locale verificata
+
+Rieseguiti i generatori/verificatori importati: C1 12 istanze/12 origini/60 chiavi alterate e diagnosi sintetiche; C2 famiglia di 12 casi/36 negativi. I cinque payload C1 coincidono con l’archivio. Non prova UI C2, review cieca indipendente, apprendimento o persistenza nel Core.
+
+Fonti:
+
+- [docs/cric-memory/evidence/dots-recovery-20261207/reproduction.json](../../docs/cric-memory/evidence/dots-recovery-20261207/reproduction.json)
+- [docs/cric-memory/evidence/c1-c6-20261205/c1-pilot/README.md](../../docs/cric-memory/evidence/c1-c6-20261205/c1-pilot/README.md)
+- [docs/cric-memory/evidence/c1-c6-20261205/c2-transfer/fixture-space.cjs](../../docs/cric-memory/evidence/c1-c6-20261205/c2-transfer/fixture-space.cjs)
+
+Collegamenti e rimandi inversi:
+
+- → `part_of` [AREA-SOURCES](#node-AREA-SOURCES)
+- → `related_to` [EVIDENCE-C1-BLIND-PILOT-20261205](#node-EVIDENCE-C1-BLIND-PILOT-20261205) — Aggiunge esecuzione sui file recuperati; non trasforma il pilota in review indipendente.
+- ← `supported_by` [WORK-C1-C6-QUADERNI](#node-WORK-C1-C6-QUADERNI)
 
 <a id="node-EVIDENCE-C1-C6-NATIVE-RECOVERY"></a>
 
@@ -2684,6 +2791,42 @@ Collegamenti e rimandi inversi:
 - → `related_to` [DECISION-C1-C6-PARALLEL](#node-DECISION-C1-C6-PARALLEL) — Primo risultato tecnico del lavoro parallelo, non prova del mandato intero.
 - ← `related_to` [EVIDENCE-C1-BLIND-PILOT-20261205](#node-EVIDENCE-C1-BLIND-PILOT-20261205) — Sono due prototipi e due perimetri distinti, non un’unica prova integrata.
 - ← `related_to` [EVIDENCE-C1-C6-NATIVE-RECOVERY](#node-EVIDENCE-C1-C6-NATIVE-RECOVERY) — Prove distinte; il prototipo non dimostra l’integrazione.
+
+<a id="node-EVIDENCE-C5-ACCESS-20261206"></a>
+
+## EVIDENCE-C5-ACCESS-20261206 — C5: ricevuta storica 364 HTTP su 13 fascicoli
+
+Letta la matrice del 6 dicembre su F5, account sintetici, SQLite isolato e loopback. Comprende 312 risposte di matrice e 52 dopo cambi di diritto; preserva gli altri 12 slot. Copre il PDF 24 pagine con hash 13cf43c0… e stamp f7c1b128…, non il nuovo C5. Non rieseguita dal curatore; nessuna prova CDN, multiistanza o revoca di file già salvati.
+
+Fonti:
+
+- [docs/cric-memory/evidence/c1-c6-20261205/c5-native/README.md](../../docs/cric-memory/evidence/c1-c6-20261205/c5-native/README.md)
+- [docs/cric-memory/evidence/c1-c6-20261205/c5-native/access-matrix-1800.json](../../docs/cric-memory/evidence/c1-c6-20261205/c5-native/access-matrix-1800.json)
+
+Collegamenti e rimandi inversi:
+
+- → `part_of` [AREA-SOURCES](#node-AREA-SOURCES)
+- ← `related_to` [EVIDENCE-C5-PDF-20261207](#node-EVIDENCE-C5-PDF-20261207) — Edizioni distinte; la ricevuta HTTP storica non verifica il PDF nuovo.
+- ← `supported_by` [WORK-C1-C6-QUADERNI](#node-WORK-C1-C6-QUADERNI)
+
+<a id="node-EVIDENCE-C5-PDF-20261207"></a>
+
+## EVIDENCE-C5-PDF-20261207 — C5: candidato del 7 dicembre, 25 pagine e nuova identità
+
+PDF 601f172d… da 25 pagine: testo/proprietà/indice/segnalibri/tre URI ispezionati, revisione visiva locale limitata alle pagine 1 e 13. Nella candidata 76072e79 è scaricato via percorso materiali di review con byte e hash identici. La ricevuta storica 364 HTTP riguarda il diverso 24 pagine 13cf43c0…; manca la patch sorgente del nuovo indice e questa distribuzione non è una sostituzione del PDF nativo.
+
+Fonti:
+
+- [docs/cric-memory/evidence/dots-recovery-20261207/README.md](../../docs/cric-memory/evidence/dots-recovery-20261207/README.md)
+- [docs/cric-memory/evidence/dots-recovery-20261207/source-manifest.json](../../docs/cric-memory/evidence/dots-recovery-20261207/source-manifest.json)
+- [docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json](../../docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json)
+
+Collegamenti e rimandi inversi:
+
+- → `supported_by` [EVIDENCE-DOTS-RECOVERY-20261207](#node-EVIDENCE-DOTS-RECOVERY-20261207)
+- → `related_to` [EVIDENCE-C5-ACCESS-20261206](#node-EVIDENCE-C5-ACCESS-20261206) — Edizioni distinte; la ricevuta HTTP storica non verifica il PDF nuovo.
+- → `part_of` [AREA-SOURCES](#node-AREA-SOURCES)
+- ← `supported_by` [WORK-C1-C6-QUADERNI](#node-WORK-C1-C6-QUADERNI)
 
 <a id="node-EVIDENCE-C5-QUADERNO"></a>
 
@@ -2730,6 +2873,71 @@ Collegamenti e rimandi inversi:
 - → `supersedes` [CLAIM-CORPUS-RUN-PENDING](#node-CLAIM-CORPUS-RUN-PENDING) — Esito terminale successivo, stessa revisione e stesso run.
 - → `documents` [BRANCH-RECONCILIATION](#node-BRANCH-RECONCILIATION)
 - ← `blocked_by` [WORK-CORPUS-RECONCILE](#node-WORK-CORPUS-RECONCILE)
+- ← `related_to` [EVIDENCE-CORPUS-PAIRED-PINS-20261206](#node-EVIDENCE-CORPUS-PAIRED-PINS-20261206) — Un gate obsoleto spiegato nel proprio perimetro; il run rosso completo resta storico.
+
+<a id="node-EVIDENCE-CORPUS-PAIRED-PINS-20261206"></a>
+
+## EVIDENCE-CORPUS-PAIRED-PINS-20261206 — Corpus: ricevuta congelata confrontata su F5 e bd36dc01
+
+La ricevuta Dots documenta lo stesso test: PASS su 77ce411d ed errore instrument/runtime stale su bd36dc01. Protocollo e strumento coincidono; 24 file runtime cambiano. Le dieci prove browser precedenti non sono ripetute. Diagnosi circoscritta a un gate storico, non spiegazione completa dei 17 failure/28 errori né nuova validazione corpus.
+
+Fonti:
+
+- [docs/cric-memory/evidence/c1-c6-20261205/runtime-pins-paired.json](../../docs/cric-memory/evidence/c1-c6-20261205/runtime-pins-paired.json)
+- [docs/cric-memory/evidence/dots-recovery-20261207/baseline-runtime-evidence-with-lockfile.log](../../docs/cric-memory/evidence/dots-recovery-20261207/baseline-runtime-evidence-with-lockfile.log)
+- [docs/cric-memory/evidence/dots-recovery-20261207/candidate-runtime-evidence.log](../../docs/cric-memory/evidence/dots-recovery-20261207/candidate-runtime-evidence.log)
+
+Collegamenti e rimandi inversi:
+
+- → `part_of` [AREA-SOURCES](#node-AREA-SOURCES)
+- → `related_to` [EVIDENCE-CORPUS-FAILURE](#node-EVIDENCE-CORPUS-FAILURE) — Un gate obsoleto spiegato nel proprio perimetro; il run rosso completo resta storico.
+- ← `supported_by` [WORK-CORPUS-RECONCILE](#node-WORK-CORPUS-RECONCILE)
+
+<a id="node-EVIDENCE-DAIANA-HOSTED-20261207"></a>
+
+## EVIDENCE-DAIANA-HOSTED-20261207 — Candidata Daiana: quindici gruppi hosted PASS sulla SHA distribuita
+
+Chromium sintetico 153.0.8010.0, 7 dicembre 11:34–11:37 UTC: SHA 76072e79 verificata prima/dopo, quindici gruppi PASS, zero errori di pagina/richieste fallite/origini esterne. Apertura sei corsi a 390 px, tredici PDF nativi e due Dots con byte/hash, sei esempi corpus DRAFT, feedback C2, note/export/ripresa hub, quiz nativo e R1.2/Core a 390/320 px. Due tentativi iniziali bloccati dal trasporto sono conservati. Zero utenti umani; nessuna accettazione scientifica o prova dell’apprendimento.
+
+Fonti:
+
+- [docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json](../../docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json)
+- [docs/cric-memory/evidence/daiana-review-20261207/hosted/README.md](../../docs/cric-memory/evidence/daiana-review-20261207/hosted/README.md)
+- [docs/cric-memory/evidence/daiana-review-20261207/hosted/live-browser.json](../../docs/cric-memory/evidence/daiana-review-20261207/hosted/live-browser.json)
+
+Collegamenti e rimandi inversi:
+
+- → `part_of` [AREA-SOURCES](#node-AREA-SOURCES)
+- ← `supported_by` [BRANCH-DAIANA-REVIEW](#node-BRANCH-DAIANA-REVIEW)
+- ← `supported_by` [WORK-R11-FEEDBACK](#node-WORK-R11-FEEDBACK)
+- ← `documents` [SESSION-20261207-DAIANA](#node-SESSION-20261207-DAIANA)
+- ← `supported_by` [WORK-C1-C6-QUADERNI](#node-WORK-C1-C6-QUADERNI)
+- ← `supported_by` [WORK-R11-EXPLANATION](#node-WORK-R11-EXPLANATION)
+- ← `supported_by` [WORK-R11-RESUME](#node-WORK-R11-RESUME)
+- ← `supported_by` [WORK-R11-COHERENCE](#node-WORK-R11-COHERENCE)
+- ← `supported_by` [WORK-DAIANA-REVIEW-CANDIDATE](#node-WORK-DAIANA-REVIEW-CANDIDATE)
+- ← `supported_by` [WORK-CORPUS-RECONCILE](#node-WORK-CORPUS-RECONCILE)
+
+<a id="node-EVIDENCE-DOTS-RECOVERY-20261207"></a>
+
+## EVIDENCE-DOTS-RECOVERY-20261207 — Recuperate sei Pages e undici artefatti Dots
+
+Letti integralmente i blocchi correnti delle sei Pages; materializzati undici file con versioni e SHA. Il mbox del 6 dicembre, successivo a ca161046, aggiunge prove C5/C2/corpus; qui si conservano soltanto i nuovi file e la provenienza. Nessuna vecchia proiezione o trascrizione privata viene presentata come nuova fonte corrente. Nella chat di continuazione le sei Pages correnti coincidono per revisione e contenuto metrico con gli snapshot; nessun nuovo download necessario. La lettura non estende la copertura alle chat private integrali. Dopo la pubblicazione, rilettura mirata e aggiornamento dei due blocchi correnti: Piano sequenza15 e Sei corsi sequenza9, readback esatto. Un intervento Dot concorrente riferisce LAB3D-09 ancora a passi di1cm e correzione locale fuori build senza nuova patch nel blocco; attribuzione conservata, nessuna estensione del PASS hosted.
+
+Fonti:
+
+- [docs/cric-memory/evidence/dots-recovery-20261207/README.md](../../docs/cric-memory/evidence/dots-recovery-20261207/README.md)
+- [docs/cric-memory/evidence/dots-recovery-20261207/source-manifest.json](../../docs/cric-memory/evidence/dots-recovery-20261207/source-manifest.json)
+- [docs/cric-memory/evidence/dots-recovery-20261207/continuation-space-reread.json](../../docs/cric-memory/evidence/dots-recovery-20261207/continuation-space-reread.json)
+- [docs/cric-memory/evidence/dots-recovery-20261207/space-current-followup.json](../../docs/cric-memory/evidence/dots-recovery-20261207/space-current-followup.json)
+
+Collegamenti e rimandi inversi:
+
+- → `part_of` [AREA-SOURCES](#node-AREA-SOURCES)
+- → `documents` [DOC-ARDESIA-UNIFIED-PLAN](#node-DOC-ARDESIA-UNIFIED-PLAN)
+- → `documents` [DOC-CRIC-EXTERNAL-PILOTS](#node-DOC-CRIC-EXTERNAL-PILOTS)
+- ← `documents` [SESSION-20261207-DAIANA](#node-SESSION-20261207-DAIANA)
+- ← `supported_by` [EVIDENCE-C5-PDF-20261207](#node-EVIDENCE-C5-PDF-20261207)
 
 <a id="node-EVIDENCE-LOCAL-AGENTS-NOT-STARTED"></a>
 
@@ -3142,13 +3350,14 @@ Collegamenti e rimandi inversi:
 
 ## PROJECT-CRIC — CRIC: progetto, principi e prove
 
-Memoria versionata dei sei microcorsi C1–C6, con obiettivo di prontezza al 10 dicembre 2026 e visione comune Ardesia–Kirchhoff–Numeria. Priorità alla qualità didattica, estetica, continuità e sostenibilità; preparazione commerciale distinta da accettazione, pubblicazione e incassi. La summa del 6 dicembre collega i piani e lo stato reale degli agenti.
+Memoria versionata dei sei microcorsi C1–C6, con obiettivo di prontezza al 10 dicembre 2026 e visione comune Ardesia–Kirchhoff–Numeria. Priorità alla qualità didattica, estetica, continuità e sostenibilità; preparazione commerciale distinta da accettazione, pubblicazione e incassi. La summa del 6 dicembre collega i piani e lo stato reale degli agenti. Il mandato integrale del 7 dicembre autorizza la candidata Vercel per Daiana: 76072e79 è pubblicata in preview protetta, con collaudo sintetico hosted PASS. Revisione umana e completezza scientifico-editoriale restano aperte; incassi e nuove spese non sono autorizzati.
 
 Fonti:
 
 - [docs/cric-memory/README.md](../../docs/cric-memory/README.md)
 - [docs/cric-memory/sources/USER-DIRECTIVES-20261205.md](../../docs/cric-memory/sources/USER-DIRECTIVES-20261205.md)
 - [docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md](../../docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md)
+- [docs/cric-memory/sources/MANDATO-DAIANA-20261207.md](../../docs/cric-memory/sources/MANDATO-DAIANA-20261207.md)
 
 Collegamenti e rimandi inversi:
 
@@ -3175,6 +3384,31 @@ Collegamenti e rimandi inversi:
 - → `documents` [DOC-ARDESIA-UNIFIED-PLAN](#node-DOC-ARDESIA-UNIFIED-PLAN) — La sessione documenta la riconciliazione dei piani e la sua portata.
 - ← `part_of` [EVIDENCE-LOCAL-AGENTS-NOT-STARTED](#node-EVIDENCE-LOCAL-AGENTS-NOT-STARTED) — Conserva la parte finale operativa, inclusi tentativi non riusciti.
 - ← `part_of` [EVIDENCE-C1-BLIND-PILOT-20261205](#node-EVIDENCE-C1-BLIND-PILOT-20261205) — Conserva lavoro prodotto e limiti senza trasferirgli accettazioni.
+
+<a id="node-SESSION-20261207-DAIANA"></a>
+
+## SESSION-20261207-DAIANA — 7 dicembre: continuità recuperata e candidata Daiana pubblicata in preview
+
+Lavoro precedente e ricevute reali recuperati, sei Pages senza delta. Prima pubblicazione 621b25a8 fallita per dimensione funzione; packaging corretto, originali testuali preservati. Candidata 76072e79 su Vercel READY con alias protetto e collaudo sintetico hosted PASS in 15 gruppi. Zero partecipanti umani; review prodotto e accettazione editoriale restano pendenti.
+
+Fonti:
+
+- [docs/ops/ARDESIA-RUNLOG.md#sessione-20261207-daiana](../../docs/ops/ARDESIA-RUNLOG.md#sessione-20261207-daiana)
+- [docs/cric-memory/evidence/daiana-review-20261207/checkpoint.json](../../docs/cric-memory/evidence/daiana-review-20261207/checkpoint.json)
+- [docs/cric-memory/evidence/daiana-review-20261207/continuity-recovery.json](../../docs/cric-memory/evidence/daiana-review-20261207/continuity-recovery.json)
+- [docs/cric-memory/evidence/daiana-review-20261207/local-consolidation.json](../../docs/cric-memory/evidence/daiana-review-20261207/local-consolidation.json)
+- [docs/cric-memory/evidence/daiana-review-20261207/remote-branch-result.json](../../docs/cric-memory/evidence/daiana-review-20261207/remote-branch-result.json)
+- [docs/cric-memory/evidence/daiana-review-20261207/publication-continuation.json](../../docs/cric-memory/evidence/daiana-review-20261207/publication-continuation.json)
+- [docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json](../../docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json)
+- [docs/cric-memory/evidence/dots-recovery-20261207/space-current-followup.json](../../docs/cric-memory/evidence/dots-recovery-20261207/space-current-followup.json)
+
+Collegamenti e rimandi inversi:
+
+- → `documents` [WORK-DAIANA-REVIEW-CANDIDATE](#node-WORK-DAIANA-REVIEW-CANDIDATE)
+- → `part_of` [AREA-SOURCES](#node-AREA-SOURCES)
+- → `documents` [EVIDENCE-DOTS-RECOVERY-20261207](#node-EVIDENCE-DOTS-RECOVERY-20261207)
+- → `documents` [EVIDENCE-DAIANA-HOSTED-20261207](#node-EVIDENCE-DAIANA-HOSTED-20261207)
+- ← `documents` [WORK-MEMORY-MAINTENANCE](#node-WORK-MEMORY-MAINTENANCE)
 
 <a id="node-SOURCE-S01"></a>
 
@@ -3638,11 +3872,14 @@ Collegamenti e rimandi inversi:
 
 ## WORK-C1-C6-QUADERNI — Quaderni CRIC, accesso e continuità fra risorse
 
-Portare il pilota C5 nel renderer già esistente, conservare i 13 slot nativi per dispense/esercizi/simulazioni, controllare revisione, diritti, link e accessibilità sulla stessa SHA. Nessun nuovo LMS o renderer adottato.
+Tredici PDF nativi C1–C6 scaricati nella candidata 76072e79 con byte e SHA-256 registrati; quaderno Core e ripresa R1.2 provati nel browser hosted. Distribuiti anche il C5 Dots da 25 pagine e il campione da due, preservando la separazione fra materiali di review e edizioni native. Restano patch sorgente dell’indice/banco C5, accessibilità assistiva e valutazione scientifico-editoriale completa; i piloti C1/C2 non diventano nativi per implicazione. Seguito Space: Dot riferisce il banco esteso LAB3D-09 ancora a passi di 1 cm, con correzione locale non inclusa nella build e nessuna nuova patch nel blocco; resta distinto dal LAB-C5 semplice e dal collaudo dei PDF.
 
 Fonti:
 
 - [docs/cric-memory/evidence/c1-c6-20261205/README.md](../../docs/cric-memory/evidence/c1-c6-20261205/README.md)
+- [docs/cric-memory/evidence/daiana-review-20261207/checkpoint.json](../../docs/cric-memory/evidence/daiana-review-20261207/checkpoint.json)
+- [docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json](../../docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json)
+- [docs/cric-memory/evidence/dots-recovery-20261207/space-current-followup.json](../../docs/cric-memory/evidence/dots-recovery-20261207/space-current-followup.json)
 
 Collegamenti e rimandi inversi:
 
@@ -3650,29 +3887,75 @@ Collegamenti e rimandi inversi:
 - → `depends_on` [WORK-HUMAN-ACCEPTANCE](#node-WORK-HUMAN-ACCEPTANCE) — Restano i gate scientifico/editoriale e di fruibilità.
 - → `related_to` [EVIDENCE-C1-C6-NATIVE-RECOVERY](#node-EVIDENCE-C1-C6-NATIVE-RECOVERY) — Raccordo con risorse e tentativo esistente.
 - → `related_to` [EVIDENCE-C6-PDF-EXAM-OVERLAP](#node-EVIDENCE-C6-PDF-EXAM-OVERLAP) — Scelta fra pratica e misura di prima esposizione da non confondere.
+- → `supported_by` [EVIDENCE-C1-C2-REPRODUCTION-20261207](#node-EVIDENCE-C1-C2-REPRODUCTION-20261207)
+- → `supported_by` [EVIDENCE-C5-PDF-20261207](#node-EVIDENCE-C5-PDF-20261207)
+- → `supported_by` [EVIDENCE-DAIANA-HOSTED-20261207](#node-EVIDENCE-DAIANA-HOSTED-20261207)
+- → `supported_by` [EVIDENCE-C5-ACCESS-20261206](#node-EVIDENCE-C5-ACCESS-20261206)
 - → `related_to` [WORK-CORPUS-RECONCILE](#node-WORK-CORPUS-RECONCILE) — Il manifest non sostituisce il registro del corpus.
 - → `part_of` [MILESTONE-C1-C6-DEC10](#node-MILESTONE-C1-C6-DEC10) — I quaderni sono parte della prontezza dei sei corsi.
 - ← `related_to` [DOC-ARDESIA-UNIFIED-PLAN](#node-DOC-ARDESIA-UNIFIED-PLAN) — Il piano ricongiunge gli artefatti Dots e le priorità già identificate.
+- ← `depends_on` [WORK-DAIANA-REVIEW-CANDIDATE](#node-WORK-DAIANA-REVIEW-CANDIDATE)
 
 <a id="node-WORK-CORPUS-RECONCILE"></a>
 
 ## WORK-CORPUS-RECONCILE — Riconciliare il patrimonio avanzato senza importarlo ciecamente
 
-Partire dal run terminale bd36dc01: classificare guardie runtime/prove, fixture mancanti e difetti reali. Preservare 4.606/302, 83 aperte, DRAFT e gate. Non riprendere espansione del prodotto.
+Patrimonio avanzato recuperato nella candidata 76072e79: manifest 4.606 quesiti, 302 schede di attività e cinque casi C6 supplementari; banca di review con 4.913 record DRAFT. Il collaudo hosted rende sei esempi, uno per corso: non è nuova revisione scientifica completa. Il run rosso storico e la diagnosi dei pin restano distinti; la CI corrente ha ancora due suite in corso allo snapshot. Approvazione editoriale e integrazione nel canone prodotto pendenti. La riconciliazione per ID trova tutte le 83 attività storiche non completamente revisionate nei sorgenti nativi: 385 totali = 302 schede registrate + 83 ulteriori. Le 83 interazioni individuali hosted non sono state collaudate.
 
 Fonti:
 
 - [docs/cric-memory/STATUS.md](../../docs/cric-memory/STATUS.md)
 - [https://github.com/AndreaMarro/ardesia/blob/bd36dc0128874b0bd3a332f7565e4c87b70d831d/officina-di-fisica/docs/evidence/corpus-reconciliation-20261204/README.md](https://github.com/AndreaMarro/ardesia/blob/bd36dc0128874b0bd3a332f7565e4c87b70d831d/officina-di-fisica/docs/evidence/corpus-reconciliation-20261204/README.md)
 - [https://github.com/AndreaMarro/ardesia/actions/runs/47434119259](https://github.com/AndreaMarro/ardesia/actions/runs/47434119259)
+- [docs/cric-memory/evidence/daiana-review-20261207/checkpoint.json](../../docs/cric-memory/evidence/daiana-review-20261207/checkpoint.json)
+- [docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json](../../docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json)
+- [docs/cric-memory/evidence/daiana-review-20261207/hosted/open-activity-reconciliation.json](../../docs/cric-memory/evidence/daiana-review-20261207/hosted/open-activity-reconciliation.json)
 
 Collegamenti e rimandi inversi:
 
 - → `blocked_by` [EVIDENCE-CORPUS-FAILURE](#node-EVIDENCE-CORPUS-FAILURE)
+- → `supported_by` [EVIDENCE-CORPUS-PAIRED-PINS-20261206](#node-EVIDENCE-CORPUS-PAIRED-PINS-20261206)
 - → `supported_by` [CLAIM-CORPUS-ADVANCED](#node-CLAIM-CORPUS-ADVANCED)
 - → `part_of` [AREA-WORK](#node-AREA-WORK)
+- → `supported_by` [EVIDENCE-DAIANA-HOSTED-20261207](#node-EVIDENCE-DAIANA-HOSTED-20261207)
 - → `motivated_by` [CRIC-PR-028](#node-CRIC-PR-028)
+- ← `depends_on` [WORK-DAIANA-REVIEW-CANDIDATE](#node-WORK-DAIANA-REVIEW-CANDIDATE)
 - ← `related_to` [WORK-C1-C6-QUADERNI](#node-WORK-C1-C6-QUADERNI) — Il manifest non sostituisce il registro del corpus.
+
+<a id="node-WORK-DAIANA-REVIEW-CANDIDATE"></a>
+
+## WORK-DAIANA-REVIEW-CANDIDATE — Consegnare la candidata unificata e revisionabile C1–C6
+
+Patrimonio pertinente, correzioni R1.2, ingresso unico e feedback integrati nella candidata di review 76072e79, pubblicata su preview Vercel protetta. Quindici gruppi hosted PASS: sei corsi, 13 PDF nativi e due Dots, sei esempi corpus DRAFT, C2, note/export/ripresa, quiz e R1.2/Core. Riusa i lavori R1.1, quaderni e corpus; restano completezza scientifico-editoriale e accettazione di Andrea/Daiana.
+
+Fonti:
+
+- [docs/cric-memory/sources/MANDATO-DAIANA-20261207.md](../../docs/cric-memory/sources/MANDATO-DAIANA-20261207.md)
+- [docs/cric-memory/evidence/daiana-review-20261207/checkpoint.json](../../docs/cric-memory/evidence/daiana-review-20261207/checkpoint.json)
+- [docs/cric-memory/evidence/daiana-review-20261207/continuity-recovery.json](../../docs/cric-memory/evidence/daiana-review-20261207/continuity-recovery.json)
+- [docs/cric-memory/evidence/daiana-review-20261207/local-consolidation.json](../../docs/cric-memory/evidence/daiana-review-20261207/local-consolidation.json)
+- [docs/cric-memory/evidence/daiana-review-20261207/publication-continuation.json](../../docs/cric-memory/evidence/daiana-review-20261207/publication-continuation.json)
+- [docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json](../../docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json)
+
+Collegamenti e rimandi inversi:
+
+- → `part_of` [AREA-WORK](#node-AREA-WORK)
+- → `depends_on` [WORK-CORPUS-RECONCILE](#node-WORK-CORPUS-RECONCILE)
+- → `implements` [DECISION-DAIANA-CANDIDATE-AUTH](#node-DECISION-DAIANA-CANDIDATE-AUTH)
+- → `motivated_by` [CRIC-PR-002](#node-CRIC-PR-002)
+- → `depends_on` [WORK-R11-FEEDBACK](#node-WORK-R11-FEEDBACK)
+- → `depends_on` [WORK-R11-EXPLANATION](#node-WORK-R11-EXPLANATION)
+- → `depends_on` [WORK-R11-RESUME](#node-WORK-R11-RESUME)
+- → `depends_on` [WORK-HUMAN-ACCEPTANCE](#node-WORK-HUMAN-ACCEPTANCE)
+- → `motivated_by` [CRIC-PR-010](#node-CRIC-PR-010)
+- → `motivated_by` [CRIC-PR-007](#node-CRIC-PR-007)
+- → `depends_on` [WORK-R11-COHERENCE](#node-WORK-R11-COHERENCE)
+- → `supported_by` [EVIDENCE-DAIANA-HOSTED-20261207](#node-EVIDENCE-DAIANA-HOSTED-20261207)
+- → `motivated_by` [CRIC-PR-005](#node-CRIC-PR-005)
+- → `motivated_by` [CRIC-PR-011](#node-CRIC-PR-011)
+- → `depends_on` [WORK-C1-C6-QUADERNI](#node-WORK-C1-C6-QUADERNI)
+- ← `documents` [SESSION-20261207-DAIANA](#node-SESSION-20261207-DAIANA)
+- ← `implements` [BRANCH-DAIANA-REVIEW](#node-BRANCH-DAIANA-REVIEW)
 
 <a id="node-WORK-F6-PAUSED"></a>
 
@@ -3704,14 +3987,15 @@ Collegamenti e rimandi inversi:
 
 <a id="node-WORK-HUMAN-ACCEPTANCE"></a>
 
-## WORK-HUMAN-ACCEPTANCE — R1.1: decisione diretta di Andrea sulla preview
+## WORK-HUMAN-ACCEPTANCE — Revisione di Daiana e decisioni esplicite di Andrea
 
-Sottoporre la stessa lezione corretta in preview e registrare la decisione del titolare sulla revisione esatta. La memoria non fornisce questa accettazione. Una proposta di osservazione con principianti resta distinta.
+Sottoporre la stessa lezione corretta in preview e registrare la decisione del titolare sulla revisione esatta. La memoria non fornisce questa accettazione. Una proposta di osservazione con principianti resta distinta. Il mandato del 7 dicembre estende la revisione all’intero C1–C6: raccogliere osservazioni originali di Daiana sulla candidata pubblicata e decisioni effettive di Andrea; nessuna accettazione presente al checkpoint.
 
 Fonti:
 
 - [docs/cric-memory/STATUS.md](../../docs/cric-memory/STATUS.md)
 - [docs/cric-memory/sources/USER-DIRECTIVES-20261205.md#quattro-domande](../../docs/cric-memory/sources/USER-DIRECTIVES-20261205.md#quattro-domande)
+- [docs/cric-memory/sources/MANDATO-DAIANA-20261207.md](../../docs/cric-memory/sources/MANDATO-DAIANA-20261207.md)
 
 Collegamenti e rimandi inversi:
 
@@ -3728,6 +4012,7 @@ Collegamenti e rimandi inversi:
 - ← `related_to` [WORK-LEARNING-OBSERVATION](#node-WORK-LEARNING-OBSERVATION)
 - ← `depends_on` [DECISION-ARDESIA-VISUAL-DIRECTION](#node-DECISION-ARDESIA-VISUAL-DIRECTION) — Criteri e accettazione sulla versione concreta rimangono distinti.
 - ← `related_to` [WORK-MANDATE-02](#node-WORK-MANDATE-02) — Attività della revisione corrente pertinente al risultato riaperto; il suo completamento non approva automaticamente l’intero risultato.
+- ← `depends_on` [WORK-DAIANA-REVIEW-CANDIDATE](#node-WORK-DAIANA-REVIEW-CANDIDATE)
 - ← `related_to` [WORK-MANDATE-08](#node-WORK-MANDATE-08) — Attività della revisione corrente pertinente al risultato riaperto; il suo completamento non approva automaticamente l’intero risultato.
 
 <a id="node-WORK-LEARNING-OBSERVATION"></a>
@@ -4564,6 +4849,7 @@ Collegamenti e rimandi inversi:
 - → `implements` [CRIC-PR-044](#node-CRIC-PR-044)
 - → `part_of` [AREA-MEMORY](#node-AREA-MEMORY)
 - → `located_at` [DOC-RUNLOG](#node-DOC-RUNLOG)
+- → `documents` [SESSION-20261207-DAIANA](#node-SESSION-20261207-DAIANA)
 - ← `related_to` [WORK-MANDATE-35](#node-WORK-MANDATE-35) — L’obbligo corrente di mantenere memoria, fonti e collegamenti prosegue questo requisito documentale; nessuna chiusura totale è inferita.
 - ← `related_to` [WORK-MANDATE-33](#node-WORK-MANDATE-33) — L’obbligo corrente di mantenere memoria, fonti e collegamenti prosegue questo requisito documentale; nessuna chiusura totale è inferita.
 - ← `related_to` [WORK-MANDATE-32](#node-WORK-MANDATE-32) — L’obbligo corrente di mantenere memoria, fonti e collegamenti prosegue questo requisito documentale; nessuna chiusura totale è inferita.
@@ -4593,12 +4879,14 @@ Collegamenti e rimandi inversi:
 
 ## WORK-R11-COHERENCE — R1.1: sincronizzare figura e testo di B
 
-Riprodurre corpo immerso con S2N/P1.2N e pannello S=P; correggere o sospendere esplicitamente B. Evitare risultati mostrati prima della derivazione.
+Riprodurre corpo immerso con S2N/P1.2N e pannello S=P; correggere o sospendere esplicitamente B. Evitare risultati mostrati prima della derivazione. Dal 7 dicembre la correzione è nella candidata R1.2 76072e79, pubblicata e collaudata nel browser hosted con Core, ripresa e stati visivi. I report storici recuperati restano identificati separatamente. Accettazione umana e integrazione nel ramo prodotto canonico pendenti.
 
 Fonti:
 
 - [docs/cric-memory/STATUS.md](../../docs/cric-memory/STATUS.md)
 - [docs/cric-memory/evidence/r11-audit-20261205/VALUTAZIONE\_DIDATTICA\_R1\_1.md](../../docs/cric-memory/evidence/r11-audit-20261205/VALUTAZIONE_DIDATTICA_R1_1.md)
+- [docs/cric-memory/evidence/daiana-review-20261207/checkpoint.json](../../docs/cric-memory/evidence/daiana-review-20261207/checkpoint.json)
+- [docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json](../../docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json)
 
 Collegamenti e rimandi inversi:
 
@@ -4607,19 +4895,23 @@ Collegamenti e rimandi inversi:
 - → `supported_by` [EVIDENCE-R11-AUDIT](#node-EVIDENCE-R11-AUDIT)
 - → `motivated_by` [CRIC-PR-006](#node-CRIC-PR-006)
 - → `located_at` [CODE-R11-STYLES](#node-CODE-R11-STYLES)
+- → `supported_by` [EVIDENCE-DAIANA-HOSTED-20261207](#node-EVIDENCE-DAIANA-HOSTED-20261207)
 - → `implements` [DECISION-UX-PRIORITY](#node-DECISION-UX-PRIORITY)
 - ← `depends_on` [WORK-HUMAN-ACCEPTANCE](#node-WORK-HUMAN-ACCEPTANCE)
+- ← `depends_on` [WORK-DAIANA-REVIEW-CANDIDATE](#node-WORK-DAIANA-REVIEW-CANDIDATE)
 
 <a id="node-WORK-R11-EXPLANATION"></a>
 
 ## WORK-R11-EXPLANATION — R1.1: lessico, approfondimenti e previsione
 
-Definire omogeneo/modulo/sezione costante nel punto d’uso, riordinare gli approfondimenti, riprendere la previsione vicino al risultato e usare il cambio di liquido già presente.
+Definire omogeneo/modulo/sezione costante nel punto d’uso, riordinare gli approfondimenti, riprendere la previsione vicino al risultato e usare il cambio di liquido già presente. Dal 7 dicembre la correzione è nella candidata R1.2 76072e79, pubblicata e collaudata nel browser hosted con Core, ripresa e stati visivi. I report storici recuperati restano identificati separatamente. Accettazione umana e integrazione nel ramo prodotto canonico pendenti.
 
 Fonti:
 
 - [docs/cric-memory/STATUS.md](../../docs/cric-memory/STATUS.md)
 - [docs/cric-memory/evidence/r11-audit-20261205/VALUTAZIONE\_DIDATTICA\_R1\_1.md](../../docs/cric-memory/evidence/r11-audit-20261205/VALUTAZIONE_DIDATTICA_R1_1.md)
+- [docs/cric-memory/evidence/daiana-review-20261207/checkpoint.json](../../docs/cric-memory/evidence/daiana-review-20261207/checkpoint.json)
+- [docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json](../../docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json)
 
 Collegamenti e rimandi inversi:
 
@@ -4627,8 +4919,10 @@ Collegamenti e rimandi inversi:
 - → `implements` [DECISION-UX-PRIORITY](#node-DECISION-UX-PRIORITY)
 - → `part_of` [AREA-WORK](#node-AREA-WORK)
 - → `located_at` [CODE-R11-LESSON](#node-CODE-R11-LESSON)
+- → `supported_by` [EVIDENCE-DAIANA-HOSTED-20261207](#node-EVIDENCE-DAIANA-HOSTED-20261207)
 - → `supported_by` [EVIDENCE-R11-AUDIT](#node-EVIDENCE-R11-AUDIT)
 - ← `related_to` [WORK-MANDATE-06](#node-WORK-MANDATE-06) — Attività della revisione corrente pertinente al risultato riaperto; il suo completamento non approva automaticamente l’intero risultato.
+- ← `depends_on` [WORK-DAIANA-REVIEW-CANDIDATE](#node-WORK-DAIANA-REVIEW-CANDIDATE)
 - ← `depends_on` [WORK-HUMAN-ACCEPTANCE](#node-WORK-HUMAN-ACCEPTANCE)
 - ← `related_to` [WORK-MANDATE-08](#node-WORK-MANDATE-08) — Attività della revisione corrente pertinente al risultato riaperto; il suo completamento non approva automaticamente l’intero risultato.
 - ← `related_to` [WORK-MANDATE-07](#node-WORK-MANDATE-07) — Attività della revisione corrente pertinente al risultato riaperto; il suo completamento non approva automaticamente l’intero risultato.
@@ -4637,20 +4931,24 @@ Collegamenti e rimandi inversi:
 
 ## WORK-R11-FEEDBACK — R1.1: controllo numerico e ragionamento
 
-Il feedback deve dichiarare soltanto la correttezza del risultato e invitare a spiegare nell’appunto. Correggere il pulsante Controlla il ragionamento senza nuovo correttore opaco.
+Il feedback deve dichiarare soltanto la correttezza del risultato e invitare a spiegare nell’appunto. Correggere il pulsante Controlla il ragionamento senza nuovo correttore opaco. Dal 7 dicembre la correzione è nella candidata R1.2 76072e79, pubblicata e collaudata nel browser hosted con Core, ripresa e stati visivi. I report storici recuperati restano identificati separatamente. Accettazione umana e integrazione nel ramo prodotto canonico pendenti.
 
 Fonti:
 
 - [docs/cric-memory/STATUS.md](../../docs/cric-memory/STATUS.md)
 - [docs/cric-memory/evidence/r11-audit-20261205/VALUTAZIONE\_DIDATTICA\_R1\_1.md](../../docs/cric-memory/evidence/r11-audit-20261205/VALUTAZIONE_DIDATTICA_R1_1.md)
+- [docs/cric-memory/evidence/daiana-review-20261207/checkpoint.json](../../docs/cric-memory/evidence/daiana-review-20261207/checkpoint.json)
+- [docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json](../../docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json)
 
 Collegamenti e rimandi inversi:
 
 - → `implements` [DECISION-UX-PRIORITY](#node-DECISION-UX-PRIORITY)
 - → `supported_by` [EVIDENCE-R11-AUDIT](#node-EVIDENCE-R11-AUDIT)
 - → `motivated_by` [CRIC-PR-007](#node-CRIC-PR-007)
+- → `supported_by` [EVIDENCE-DAIANA-HOSTED-20261207](#node-EVIDENCE-DAIANA-HOSTED-20261207)
 - → `located_at` [CODE-R11-APP](#node-CODE-R11-APP)
 - → `part_of` [AREA-WORK](#node-AREA-WORK)
+- ← `depends_on` [WORK-DAIANA-REVIEW-CANDIDATE](#node-WORK-DAIANA-REVIEW-CANDIDATE)
 - ← `depends_on` [WORK-HUMAN-ACCEPTANCE](#node-WORK-HUMAN-ACCEPTANCE)
 - ← `related_to` [WORK-MANDATE-07](#node-WORK-MANDATE-07) — Attività della revisione corrente pertinente al risultato riaperto; il suo completamento non approva automaticamente l’intero risultato.
 
@@ -4658,12 +4956,14 @@ Collegamenti e rimandi inversi:
 
 ## WORK-R11-RESUME — R1.1: ripresa visiva e stato delle forze
 
-Ripetere 50 salvato → 450 non salvato → ripresa50: dato e stile devono concordare. Decidere persistenza di forceFraction o delimitare la promessa di ripresa.
+Ripetere 50 salvato → 450 non salvato → ripresa50: dato e stile devono concordare. Decidere persistenza di forceFraction o delimitare la promessa di ripresa. Dal 7 dicembre la correzione è nella candidata R1.2 76072e79, pubblicata e collaudata nel browser hosted con Core, ripresa e stati visivi. I report storici recuperati restano identificati separatamente. Accettazione umana e integrazione nel ramo prodotto canonico pendenti.
 
 Fonti:
 
 - [docs/cric-memory/STATUS.md](../../docs/cric-memory/STATUS.md)
 - [docs/cric-memory/evidence/r11-audit-20261205/VALUTAZIONE\_DIDATTICA\_R1\_1.md](../../docs/cric-memory/evidence/r11-audit-20261205/VALUTAZIONE_DIDATTICA_R1_1.md)
+- [docs/cric-memory/evidence/daiana-review-20261207/checkpoint.json](../../docs/cric-memory/evidence/daiana-review-20261207/checkpoint.json)
+- [docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json](../../docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json)
 
 Collegamenti e rimandi inversi:
 
@@ -4671,8 +4971,10 @@ Collegamenti e rimandi inversi:
 - → `located_at` [CODE-R11-ADAPTER](#node-CODE-R11-ADAPTER)
 - → `located_at` [CODE-R11-APP](#node-CODE-R11-APP)
 - → `supported_by` [EVIDENCE-R11-AUDIT](#node-EVIDENCE-R11-AUDIT)
+- → `supported_by` [EVIDENCE-DAIANA-HOSTED-20261207](#node-EVIDENCE-DAIANA-HOSTED-20261207)
 - → `part_of` [AREA-WORK](#node-AREA-WORK)
 - → `motivated_by` [CRIC-PR-011](#node-CRIC-PR-011)
 - → `implements` [DECISION-UX-PRIORITY](#node-DECISION-UX-PRIORITY)
 - ← `depends_on` [WORK-HUMAN-ACCEPTANCE](#node-WORK-HUMAN-ACCEPTANCE)
 - ← `related_to` [WORK-MANDATE-03](#node-WORK-MANDATE-03) — Attività della revisione corrente pertinente al risultato riaperto; il suo completamento non approva automaticamente l’intero risultato.
+- ← `depends_on` [WORK-DAIANA-REVIEW-CANDIDATE](#node-WORK-DAIANA-REVIEW-CANDIDATE)

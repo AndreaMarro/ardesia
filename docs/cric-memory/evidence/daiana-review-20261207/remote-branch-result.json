@@ -1,0 +1,31 @@
+{
+  "schema": "cric-github-upload-result/1",
+  "repository": "AndreaMarro/ardesia",
+  "branch": "review/cric-daiana-20261207",
+  "remote_commit": "621b25a87bb7a2d887244852661a33913be3b9f0",
+  "remote_parent": "8bee65dd82c0e6921ccaf4a10f791f04967d4e25",
+  "remote_tree": "2b04b74dcbb671ae4e25e621ef6f2e88c453090a",
+  "local_commit": "8bc274641a80cd2dab9cd16fc93884d787d640ba",
+  "local_corpus_commit": "a3e9225f24741769e14b44801882ccdf3c563426",
+  "local_tree": "2b04b74dcbb671ae4e25e621ef6f2e88c453090a",
+  "tree_identical": true,
+  "changed_paths": 1100,
+  "reused_remote_paths": 1029,
+  "uploaded_blobs": 71,
+  "uploaded_blob_bytes": 30999864,
+  "tree_batches": 10,
+  "remote_verification": "GitHub GET ref and GET git/commit after branch creation",
+  "branch_url": "https://github.com/AndreaMarro/ardesia/tree/review/cric-daiana-20261207",
+  "commit_url": "https://github.com/AndreaMarro/ardesia/commit/621b25a87bb7a2d887244852661a33913be3b9f0",
+  "method": "GitHub authenticated connector; immutable blobs and trees, new commit, new branch",
+  "limitations": [
+    "API commit identity differs from local commit; tree equality verified",
+    "No merge, PR or comment created",
+    "No Vercel deployment performed by this task",
+    "Remote CI not inspected in this task",
+    "One full 1100-entry tree request timed out; expected tree was initially absent; rebuilt in 10 smaller immutable tree batches"
+  ],
+  "local_working_tree_mutations": false,
+  "local_head_mutations": false,
+  "verified_at_utc": "2026-12-07T11:14:27.041103+00:00"
+}

@@ -1,0 +1,111 @@
+{
+  "allowed_labels": [
+    "corretto_con_motivo",
+    "corretto_senza_motivo",
+    "motivo_non_osservabile",
+    "distanza_al_posto_dello_spostamento",
+    "media_non_pesata_delle_velocita",
+    "posizione_finale_al_posto_dello_spostamento",
+    "errore_aritmetico_osservato",
+    "unita_incoerente_osservata"
+  ],
+  "items": [
+    {
+      "id": "C1-DIAG-01",
+      "parametri": {
+        "t_primo_s": 6,
+        "t_ritorno_s": 2,
+        "x0_m": 10,
+        "x1_m": 28,
+        "x2_m": 22
+      },
+      "risposta_sintetica": "Spostamento 22−10=12 m; tempo 6+2=8 s; velocità media 12/8=1,5 m/s.",
+      "version": 1
+    },
+    {
+      "id": "C1-DIAG-02",
+      "parametri": {
+        "t_primo_s": 6,
+        "t_ritorno_s": 2,
+        "x0_m": 10,
+        "x1_m": 28,
+        "x2_m": 22
+      },
+      "risposta_sintetica": "La velocità media è 1,5 m/s.",
+      "version": 1
+    },
+    {
+      "id": "C1-DIAG-03",
+      "parametri": {
+        "t_primo_s": 6,
+        "t_ritorno_s": 2,
+        "x0_m": 10,
+        "x1_m": 28,
+        "x2_m": 22
+      },
+      "risposta_sintetica": "La strada totale è 18+6=24 m; la uso per la velocità media: 24/8=3 m/s.",
+      "version": 1
+    },
+    {
+      "id": "C1-DIAG-04",
+      "parametri": {
+        "t_primo_s": 6,
+        "t_ritorno_s": 2,
+        "x0_m": 10,
+        "x1_m": 28,
+        "x2_m": 22
+      },
+      "risposta_sintetica": "La velocità media è 3 m/s.",
+      "version": 1
+    },
+    {
+      "id": "C1-DIAG-05",
+      "parametri": {
+        "t_primo_s": 6,
+        "t_ritorno_s": 2,
+        "x0_m": 10,
+        "x1_m": 28,
+        "x2_m": 22
+      },
+      "risposta_sintetica": "Le velocità nei due tratti sono +3 e −3 m/s; faccio la loro media aritmetica: (3−3)/2=0 m/s.",
+      "version": 1
+    },
+    {
+      "id": "C1-DIAG-06",
+      "parametri": {
+        "t_primo_s": 6,
+        "t_ritorno_s": 2,
+        "x0_m": 10,
+        "x1_m": 28,
+        "x2_m": 22
+      },
+      "risposta_sintetica": "Divido la posizione finale per il tempo totale: 22/8=2,75 m/s.",
+      "version": 1
+    },
+    {
+      "id": "C1-DIAG-07",
+      "parametri": {
+        "t_primo_s": 6,
+        "t_ritorno_s": 2,
+        "x0_m": 10,
+        "x1_m": 28,
+        "x2_m": 22
+      },
+      "risposta_sintetica": "La velocità media è (22−10)/(6+2)=12/8=2 m/s.",
+      "version": 1
+    },
+    {
+      "id": "C1-DIAG-08",
+      "parametri": {
+        "t_primo_s": 6,
+        "t_ritorno_s": 2,
+        "x0_m": 10,
+        "x1_m": 28,
+        "x2_m": 22
+      },
+      "risposta_sintetica": "La velocità media è 12 m / 8 s = 1,5 km/h.",
+      "version": 1
+    }
+  ],
+  "schema": "cric-c1-diagnosis/1"
+}

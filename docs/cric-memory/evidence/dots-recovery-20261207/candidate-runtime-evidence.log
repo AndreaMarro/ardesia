@@ -1,0 +1,18 @@
+test_private_ui_report_is_bound_to_actual_protocol_runtime_and_images (tests.corpus.test_bench_mechanics_fluids_review.BenchMechanicsFluidsReview.test_private_ui_report_is_bound_to_actual_protocol_runtime_and_images) ... ERROR
+
+======================================================================
+ERROR: test_private_ui_report_is_bound_to_actual_protocol_runtime_and_images (tests.corpus.test_bench_mechanics_fluids_review.BenchMechanicsFluidsReview.test_private_ui_report_is_bound_to_actual_protocol_runtime_and_images)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/cric-corpus-candidate/officina-di-fisica/tests/corpus/test_bench_mechanics_fluids_review.py", line 86, in test_private_ui_report_is_bound_to_actual_protocol_runtime_and_images
+    report=m.browser_evidence();self.assertEqual(report['actualBrowserCases'],10)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/cric-corpus-candidate/officina-di-fisica/tools/corpus_engineering/bench_mechanics_fluids_activity_verifier.py", line 148, in browser_evidence
+    if r.get('instrumentSha256')!=sha(instrument.read_bytes()) or r.get('runtimeFingerprint')!=runtime_fingerprint(APP):raise ValueError('Bench UI evidence instrument/runtime stale')
+                                                                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Bench UI evidence instrument/runtime stale
+
+----------------------------------------------------------------------
+Ran 1 test in 0.036s
+
+FAILED (errors=1)

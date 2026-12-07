@@ -1,0 +1,142 @@
+{
+  "status": "PASS",
+  "scenario": "Vercel source-file deployment with generated review-source.json identifying actual local commit",
+  "sourceCommit": "8bc274641a80cd2dab9cd16fc93884d787d640ba",
+  "appTree": "6692659213be2bbe8762d800ff533fcd9663f0e3",
+  "command": "python3 tools/pubblica_statici.py",
+  "sourceFilesChanged": [],
+  "publicFileCount": 639,
+  "publicBytes": 33016396,
+  "reviewBuild": {
+    "codeCommit": "8bc274641a80cd2dab9cd16fc93884d787d640ba",
+    "builtAt": "2026-12-07T11:10:22.660125+00:00",
+    "version": "daiana-20261207"
+  },
+  "requiredPublicEntrypoints": [
+    "daiana/index.html",
+    "daiana/manifest.json",
+    "revisione/index.html",
+    "corpus-revisione/index.html",
+    "multidiscipline/index.html",
+    "index.html"
+  ],
+  "reviewEntryLinks": [
+    {
+      "url": "/#corso/C1",
+      "path": "index.html",
+      "present": true
+    },
+    {
+      "url": "/#corso/C2",
+      "path": "index.html",
+      "present": true
+    },
+    {
+      "url": "/#corso/C3",
+      "path": "index.html",
+      "present": true
+    },
+    {
+      "url": "/#corso/C4",
+      "path": "index.html",
+      "present": true
+    },
+    {
+      "url": "/#corso/C5",
+      "path": "index.html",
+      "present": true
+    },
+    {
+      "url": "/#corso/C6",
+      "path": "index.html",
+      "present": true
+    },
+    {
+      "url": "/#raccolte",
+      "path": "index.html",
+      "present": true
+    },
+    {
+      "url": "/#risorse",
+      "path": "index.html",
+      "present": true
+    },
+    {
+      "url": "/#studio",
+      "path": "index.html",
+      "present": true
+    },
+    {
+      "url": "/#studio/diario",
+      "path": "index.html",
+      "present": true
+    },
+    {
+      "url": "/corpus-revisione/",
+      "path": "corpus-revisione/index.html",
+      "present": true
+    },
+    {
+      "url": "/daiana/app.js",
+      "path": "daiana/app.js",
+      "present": true
+    },
+    {
+      "url": "/daiana/styles.css",
+      "path": "daiana/styles.css",
+      "present": true
+    },
+    {
+      "url": "/identita/segno.svg",
+      "path": "identita/segno.svg",
+      "present": true
+    },
+    {
+      "url": "/materiali-revisione/c1-spostamento-20261205.html",
+      "path": "materiali-revisione/c1-spostamento-20261205.html",
+      "present": true
+    },
+    {
+      "url": "/materiali-revisione/c2-riprova-20261206.html",
+      "path": "materiali-revisione/c2-riprova-20261206.html",
+      "present": true
+    },
+    {
+      "url": "/materiali-revisione/c5-ottica-pilota-20261205.pdf",
+      "path": "materiali-revisione/c5-ottica-pilota-20261205.pdf",
+      "present": true
+    },
+    {
+      "url": "/materiali-revisione/c5-quaderno-20261207.pdf",
+      "path": "materiali-revisione/c5-quaderno-20261207.pdf",
+      "present": true
+    },
+    {
+      "url": "/revisione/index.html",
+      "path": "revisione/index.html",
+      "present": true
+    },
+    {
+      "url": "/revisione/index.html?vista=affiancata",
+      "path": "revisione/index.html",
+      "present": true
+    },
+    {
+      "url": "/revisione/index.html?vista=racconto",
+      "path": "revisione/index.html",
+      "present": true
+    },
+    {
+      "url": "/revisione/review.html",
+      "path": "revisione/review.html",
+      "present": true
+    }
+  ],
+  "privateFiguresAbsentFromPublic": true,
+  "forbiddenPublicSources": [],
+  "sourcePackageUntouched": true,
+  "generatedReceiptInPackage": false,
+  "probeCorrection": "The first smoke probe assumed materiali-revisione/index.html existed. The authored page links individual files; the corrected probe checks the actual links. No product change was required.",
+  "stdout": "",
+  "stderr": ""
+}

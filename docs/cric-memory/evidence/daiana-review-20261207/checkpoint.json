@@ -1,0 +1,438 @@
+{
+  "schema": "cric-review-checkpoint/1",
+  "as_of": "2026-12-07",
+  "stage": "in_progress",
+  "objective": "Candidata reale C1–C6 su Vercel per revisione integrale di Daiana",
+  "authority_source": "docs/cric-memory/sources/MANDATO-DAIANA-20261207.md",
+  "memory": {
+    "branch": "docs/cric-daiana-memory-20261207",
+    "base_sha": "4f1493c8a28daa1ef601902c853c84482073ad61",
+    "commit": "The containing Git revision identifies this documentary snapshot; publication and merge are recorded by its PR",
+    "remote_push": "Prepared for authorized normal branch/PR/check flow at snapshot time",
+    "inherited_branch": "docs/cric-daiana-memory-20261207",
+    "active_checkout": "/workspace/scratch/85e1051e6e7d/ardesia-memory",
+    "checkout_mode": "detached worktree; inherited branch retained as provenance",
+    "continuity_receipt": "docs/cric-memory/evidence/daiana-review-20261207/continuity-recovery.json",
+    "continuation_validation": {
+      "status": "PASS_LOCAL_WITH_REMOTE_LIMITS",
+      "receipt": "docs/cric-memory/evidence/daiana-review-20261207/memory-validation-final.json",
+      "nodes": 216,
+      "edges": 797,
+      "tests": 33,
+      "links_destinations": 648,
+      "links_verified": 425,
+      "links_known_errors": 0,
+      "links_unverified": 223,
+      "http_requests": 0,
+      "general_network_sweep": "rejected by automatic approval review; not retried",
+      "scope": "including exact Space follow-up readback; latest local checks before follow-up publication"
+    },
+    "source_changes_preserved": {
+      "original_dirty_diff_and_41_untracked": true,
+      "c1_terminal_lf_normalization": "Four consultation copies only; original bytes preserved in ZIP with provenance",
+      "mandate_byte_identity": true
+    }
+  },
+  "candidate": {
+    "branch": "review/cric-daiana-20261207",
+    "base_r11_sha": "8bee65dd82c0e6921ccaf4a10f791f04967d4e25",
+    "f5_sha": "77ce411db3b95afd45cb2a3ebe51588cbdded07c",
+    "final_sha": "76072e798031e168569f8437b6faaf5e963382e5",
+    "state_source": "coordinator assignment in active conversation, 7 December 2026",
+    "completed_by_memory_curator": [
+      "Full mandate preserved byte-for-byte",
+      "32 new synthetic/source/evidence files recovered without old generated projections",
+      "C1/C2 generators rerun on imported copies",
+      "Review material copies and provenance prepared earlier in application checkout; current ownership excludes app"
+    ],
+    "new_application_tests": {
+      "observed_at": "2026-12-07",
+      "source": "historical coordinator report plus six actual prior local receipt files inspected in continuation; see continuity-recovery.json",
+      "status": "historical_local_receipts_observed; current hosted report recorded separately",
+      "source_revision": "Historical working candidate; current hosted SHA 76072e79 verified by separate report",
+      "checks": [
+        {
+          "suite": "Node",
+          "passed": 310,
+          "total": 310
+        },
+        {
+          "suite": "contracts",
+          "passed": 2,
+          "total": 2,
+          "typescript": "PASS"
+        },
+        {
+          "suite": "Python",
+          "passed": 122,
+          "total": 122,
+          "skipped": 0,
+          "browser_included": true
+        },
+        {
+          "suite": "13 native PDFs",
+          "status": "PASS_historical_receipt_observed",
+          "scope": "all pages, index, fonts, figures; new 25-page C5 separate"
+        },
+        {
+          "suite": "R1.2 browser",
+          "status": "PASS_historical_receipt_observed",
+          "widths": [
+            1200,
+            390,
+            320
+          ],
+          "scope": [
+            "two layouts",
+            "no horizontal overflow",
+            "immersed case hides unrelated figure",
+            "force and color save/restore",
+            "Core continuity",
+            "two later visual-state fixes, rerun PASS"
+          ]
+        }
+      ],
+      "environment_correction": "Local Chromium 153 adapter pinned after missing system wrapper and Playwright CDN 403.",
+      "limits": [
+        "Node310/Python122 and browser/hub/PDF receipts inspected and hashed; no rerun by continuation curator",
+        "Contracts2/2 and TypeScript now have a separate current receipt; package2/2 and manuscript2/3 with one explicit browser skip are recorded in current_checks",
+        "Historical receipts do not certify later changes; current local consolidated commit and remote/hosted versions remain distinct",
+        "No independent human/scientific acceptance"
+      ],
+      "receipts_inspected_in_continuation": [
+        "review_hub",
+        "r12_corrections",
+        "r12_browser",
+        "native_pdf_audit",
+        "node_tests",
+        "python_tests"
+      ]
+    },
+    "deployment": {
+      "id": "dpl_CFQVA3KgDSKk8pDuxAyZvwvHL5ym",
+      "status": "READY",
+      "target": null,
+      "alias": "https://cric-daiana-andreamarro.vercel.app/daiana/",
+      "source_sha": "76072e798031e168569f8437b6faaf5e963382e5",
+      "frontend_sha": "76072e798031e168569f8437b6faaf5e963382e5",
+      "backend_sha": "76072e798031e168569f8437b6faaf5e963382e5",
+      "built_at": "2026-12-07T11:27:24.349358+00:00",
+      "mode": "verifica",
+      "course_count": 6,
+      "method": "Coordinator observed Vercel READY, readonly health/state/manifest HTTP 200, exact frontend/backend SHA and real-browser hub; curator did not execute hosted preflight",
+      "access": "Vercel protected; anonymous alias redirects to Vercel login; temporary private access reported for 7 days, no access token recorded",
+      "synthetic_full_check": "PASS",
+      "human_acceptance": "pending",
+      "ready": true,
+      "served_sha": "76072e798031e168569f8437b6faaf5e963382e5",
+      "usable_url_verified": true,
+      "scope": "Protected private access and fifteen synthetic hosted groups observed on exact SHA; no human acceptance",
+      "access_expires_europe_rome": "2026-12-14T12:28:07+01:00"
+    },
+    "reported_implemented": [
+      "R1.2 numerical feedback and error-color reset",
+      "forceFraction persistence",
+      "Contextual panel B, term definitions, prediction recall"
+    ],
+    "head_sha": "76072e798031e168569f8437b6faaf5e963382e5",
+    "active_checkout": "/workspace/scratch/85e1051e6e7d/ardesia",
+    "working_changes": false,
+    "local_committed_sha": "76072e798031e168569f8437b6faaf5e963382e5",
+    "root_tree": "64d745afd54db93cae04f89e0e66334b0c0cf637",
+    "app_tree": "9d355f3ab081b43c69ccecc3055b05cacd2975f7",
+    "remote_sha": "76072e798031e168569f8437b6faaf5e963382e5",
+    "remote_publish_status": "published; ref and commit verified by coordinator and archival agent",
+    "local_consolidation_receipt": "docs/cric-memory/evidence/daiana-review-20261207/local-consolidation.json",
+    "reported_in_preparation_history": [
+      "Composed login return for material and lab routes",
+      "Review hub, tasks and feedback path",
+      "4606-question corpus reconciliation"
+    ],
+    "current_checks": {
+      "status": "local receipts observed and fifteen hosted groups PASS; prior scope preserved",
+      "source": "docs/cric-memory/evidence/daiana-review-20261207/local-consolidation.json",
+      "checks": [
+        {
+          "command": "npm run test:contracts",
+          "result": "PASS",
+          "tests": 2,
+          "failed": 0,
+          "typescript": "PASS",
+          "receipt": "contracts-typescript.log"
+        },
+        {
+          "command": "python3 -m unittest discover -s tests -p test_hosted_package.py -v",
+          "result": "PASS",
+          "tests": 2
+        },
+        {
+          "command": "python3 -m unittest discover -s tests -p test_review_r11.py -v",
+          "result": "PASS_WITH_BROWSER_SKIPPED",
+          "tests": 3,
+          "passed": 2,
+          "skipped": 1,
+          "reason": "Browser wrapper unavailable in that local run; preserved historical browser receipts and current hosted report are recorded separately."
+        },
+        {
+          "command": "git diff --check",
+          "result": "PASS"
+        }
+      ]
+    },
+    "source_package": {
+      "file_count": 941,
+      "bytes": 49693895,
+      "status": "local_manifest_observed",
+      "source_sha": "8bc274641a80cd2dab9cd16fc93884d787d640ba"
+    },
+    "local_build": {
+      "status": "PASS",
+      "public_file_count": 639,
+      "public_bytes": 33016396,
+      "static_links_resolved": 22,
+      "receipt": "docs/cric-memory/evidence/daiana-review-20261207/local-build-check.json",
+      "source_sha": "8bc274641a80cd2dab9cd16fc93884d787d640ba"
+    },
+    "remote_tree": "64d745afd54db93cae04f89e0e66334b0c0cf637",
+    "remote_local_tree_identical": true,
+    "remote_branch_receipt": "docs/cric-memory/evidence/daiana-review-20261207/remote-branch-result.json",
+    "deployment_attempts": [
+      {
+        "status": "FAILED",
+        "url": "https://officina-di-fisica-1t9a57c6z-andreas-projects-6d4e9791.vercel.app",
+        "id": "dpl_3KsuaeWkRyQGE9sdAF27RDHb1aLS",
+        "target": "preview (API target null)",
+        "source_sha": "621b25a87bb7a2d887244852661a33913be3b9f0",
+        "served_sha": null,
+        "source": "failure reported by coordinator after Vercel deployment inspection",
+        "observed_at": "2026-12-07T11:16:40+00:00",
+        "error_code": "LAMBDA_SIZE_EXCEEDED",
+        "function_size_mb": 895.61,
+        "limit_mb": 500,
+        "ready": false,
+        "usable_url_verified": false
+      },
+      {
+        "id": "dpl_CFQVA3KgDSKk8pDuxAyZvwvHL5ym",
+        "status": "READY",
+        "target": null,
+        "alias": "https://cric-daiana-andreamarro.vercel.app/daiana/",
+        "source_sha": "76072e798031e168569f8437b6faaf5e963382e5",
+        "frontend_sha": "76072e798031e168569f8437b6faaf5e963382e5",
+        "backend_sha": "76072e798031e168569f8437b6faaf5e963382e5",
+        "built_at": "2026-12-07T11:27:24.349358+00:00",
+        "mode": "verifica",
+        "course_count": 6,
+        "method": "Coordinator observed Vercel READY, readonly health/state/manifest HTTP 200, exact frontend/backend SHA and real-browser hub; curator did not execute hosted preflight",
+        "access": "Vercel protected; anonymous alias redirects to Vercel login; temporary private access reported for 7 days, no access token recorded",
+        "synthetic_full_check": "PASS",
+        "human_acceptance": "pending",
+        "ready": true,
+        "served_sha": "76072e798031e168569f8437b6faaf5e963382e5",
+        "usable_url_verified": true,
+        "scope": "Protected private access and fifteen synthetic hosted groups observed on exact SHA; no human acceptance",
+        "access_expires_europe_rome": "2026-12-14T12:28:07+01:00"
+      }
+    ],
+    "pull_request": {
+      "number": 391,
+      "url": "https://github.com/AndreaMarro/ardesia/pull/391",
+      "draft": true,
+      "head_sha_at_open": "621b25a87bb7a2d887244852661a33913be3b9f0",
+      "base": "officina-di-fisica",
+      "base_sha": "77ce411db3b95afd45cb2a3ebe51588cbdded07c",
+      "created_at": "2026-12-07T11:16:20Z",
+      "checks_at_open": "29 checks and 7 workflows in progress; current outcomes not yet observed by memory curator",
+      "receipt": "docs/cric-memory/evidence/daiana-review-20261207/draft-pr-at-open.json",
+      "merge_status": "not_merged",
+      "current_head": "76072e798031e168569f8437b6faaf5e963382e5",
+      "checks_current": {
+        "passed": 27,
+        "total": 29,
+        "in_progress": 2,
+        "failed": 0,
+        "source": "Coordinator GitHub check snapshot reported in active session; not final all-green"
+      }
+    },
+    "packaging_correction": {
+      "status": "published on 76072e79; second preview READY and synthetic hosted PASS",
+      "receipt_repo_path": "officina-di-fisica/docs/evidence/daiana-20261207/continuation/packaging-fix.json",
+      "receipt_sha256": "f00a944d98a801122a2fcda484868bff26a711c4a468766e51bf117a817f5689",
+      "source_inventory": {
+        "before_files": 11736,
+        "before_bytes": 973017775,
+        "editorial_archive_bytes": 859264819,
+        "retained_files": 546,
+        "retained_bytes": 21559779,
+        "excluded_bytes": 951457996,
+        "method": "Git tree inventory; brace globs matched against an empty-file tree, including partially checked-out archives",
+        "limit": "Source bytes only; dependency and bytecode size must be observed in the next Vercel build"
+      },
+      "tests": {
+        "command": "PYTHONDONTWRITEBYTECODE=1 python3 -m unittest tests.test_hosted_package -v",
+        "passed": 4,
+        "failed": 0,
+        "skipped": 0,
+        "log": "hosted-package-tests.txt",
+        "sha256": "0825f73687ec1ce3c2bdee0f777332e24143ee25982c0b0a912caee3811ba5df",
+        "agent_red_before_fix": 2
+      },
+      "observed_by_curator": "receipt and test log inspected; log SHA-256 matches; tests not rerun by curator",
+      "diagnosis_reported_by_coordinator": "includeFiles is additive; full Git app tree was included in function bundle",
+      "hygiene_followup": "two consultation copies normalized by one terminal LF; byte-exact originals preserved in ZIP with provenance and independently checked",
+      "limit": "Source size excludes dependencies and bytecode; Vercel READY observed by coordinator, final bundle size not measured by curator"
+    },
+    "version_history": [
+      {
+        "local_commit": "8bc274641a80cd2dab9cd16fc93884d787d640ba",
+        "remote_commit": "621b25a87bb7a2d887244852661a33913be3b9f0",
+        "root_tree": "2b04b74dcbb671ae4e25e621ef6f2e88c453090a",
+        "app_tree": "6692659213be2bbe8762d800ff533fcd9663f0e3",
+        "content_identical": true,
+        "deployment": "first attempt failed LAMBDA_SIZE_EXCEEDED"
+      }
+    ],
+    "current_publication_receipt": "docs/cric-memory/evidence/daiana-review-20261207/publication-continuation.json",
+    "hosted_evidence": {
+      "path": "docs/cric-memory/evidence/daiana-review-20261207/hosted/README.md",
+      "manifest": "docs/cric-memory/evidence/daiana-review-20261207/hosted/manifest.json",
+      "status": "PASS",
+      "human_participants": 0,
+      "groups": 15
+    },
+    "rollback": {
+      "preview_alias": "cric-daiana-andreamarro.vercel.app",
+      "restore_deployment": "dpl_CFQVA3KgDSKk8pDuxAyZvwvHL5ym",
+      "receipt_sha": "76072e798031e168569f8437b6faaf5e963382e5",
+      "restore_action": "Reassign only this preview alias to this deployment, then check health and manifest SHA",
+      "withdraw_access_action": "Revoke temporary review grant",
+      "executed": false,
+      "production_changes": false,
+      "database_migrations": false,
+      "source": "Coordinator project inspection and scoped restore instructions, 7 December 2026"
+    },
+    "delivery_status": "preview_published_and_synthetic_hosted_verified",
+    "hosted_verification": {
+      "status": "PASS",
+      "receipt": "docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json",
+      "sha256": "9873a0bb801a60e4f62c4ea199420904ed520a58eaa055d132e4343c6cecf11b",
+      "bytes": 8593,
+      "groups": 15,
+      "started_at": "2026-12-07T11:34:23.463Z",
+      "finished_at": "2026-12-07T11:37:01.346Z",
+      "expected_sha": "76072e798031e168569f8437b6faaf5e963382e5",
+      "observed_sha": "76072e798031e168569f8437b6faaf5e963382e5",
+      "final_sha": "76072e798031e168569f8437b6faaf5e963382e5",
+      "browser": "153.0.8010.0",
+      "human_participants": 0,
+      "page_errors": 0,
+      "requests_failed": 0,
+      "external_requests_blocked": 0,
+      "scope": "Isolated synthetic hosted Chromium session on exact candidate; courses opened and representative workflows tested, not scientific review of every item or human acceptance",
+      "test_sources": {
+        "tests/browser-pubblicazione.mjs": {
+          "sha256": "9af90e767638da581b5217ef4819cb9b49e052a94af593ede0b08bbcf3e8b179",
+          "bytes": 9289
+        },
+        "tests/browser-review-r11.mjs": {
+          "sha256": "a860c9dac9e024b09f57a24e16046f79e80b98183d9b31085ea74f09e1b31ddc",
+          "bytes": 8440
+        },
+        "docs/evidence/daiana-20261207/recovered/scripts/hub-browser.cjs": {
+          "sha256": "6e2611cfb5a78dd38b6cc321b9be942eb40e38cd2313fa9c6ad242e16b28b1d3",
+          "bytes": 7350
+        },
+        "tests/https-release-contract.mjs": {
+          "sha256": "5376d45f290cc793ae517b27e4d0b41e95a56d6592ff38cd0310c8b1c426eced",
+          "bytes": 2503
+        },
+        "preview/materiali/c2-riprova-20261206.js": {
+          "sha256": "249c103dd2f03aa996e60fcbe5badbaeec5d1e8d81030214555ab084f5d0bfba",
+          "bytes": 4102
+        },
+        "preview/materiali/c2-riprova-20261206.html": {
+          "sha256": "8c3fb3d5e7b5966c55642174fbd3f9bffe1fd095d649f62693e5dd900136fa7a",
+          "bytes": 3720
+        }
+      },
+      "environment": "Runtime proxy and existing CA in isolated NSS store; TLS verification preserved; private trust store excluded from repository"
+    },
+    "open_activity_reconciliation": {
+      "receipt": "docs/cric-memory/evidence/daiana-review-20261207/hosted/open-activity-reconciliation.json",
+      "uniqueHistoricalActivityIds": 385,
+      "registeredActivities": 302,
+      "historicalNotFullyReviewed": 83,
+      "notFullyReviewedFoundInNativeCandidate": 83,
+      "notFullyReviewedAlsoInSeparateDraftCatalog": 0,
+      "notFullyReviewedByCourse": {
+        "C2": 22,
+        "C3": 27,
+        "C4": 21,
+        "C5": 13
+      },
+      "scope": "All 83 historical not-fully-reviewed activity IDs are present in native source files, outside separate 302-record activity catalogue; their individual hosted interactions and scientific/editorial acceptance were not verified."
+    }
+  },
+  "access": {
+    "github_read": "available_via_connector",
+    "space_pages": "available_all_six_current_pages_read",
+    "attachments": "available_eleven_artifacts_materialized",
+    "filesystem_write": "available",
+    "local_execution": "available",
+    "browser": "available_to_coordinator",
+    "personal_context": "available_to_coordinator_for_retrieved_prior_assistant_excerpts; not_complete_original_transcripts",
+    "vercel_environment_metadata": "403_reported_by_coordinator",
+    "gh_cli_pr_checks": "unavailable_not_authenticated",
+    "personal_context_previous_checkpoint": "unavailable_in_previous_chat"
+  },
+  "acceptance": {
+    "andrea": "pending",
+    "daiana": "pending",
+    "scientific_editorial": "not_granted_by_publication",
+    "commercial_launch": "not_authorized",
+    "spending": "not_authorized",
+    "third_party_messages": "not_authorized"
+  },
+  "open_limits": [
+    "Original conversations not fully retrieved",
+    "C5 25-page PDF is different from the 24-page byte sequence covered by the 364-response historical receipt",
+    "Source patches for 7 December C5 index and 624-case bench change not found",
+    "Historical corpus stale-evidence diagnosis does not explain all CI failures",
+    "C2 remains a guided standalone prototype; resets after reload and cycles twelve cases, not native Core persistence",
+    "Six corpus examples rendered in hosted check; no whole-corpus scientific/editorial acceptance",
+    "Product CI snapshot has two long suites pending; product draft PR not merged",
+    "Andrea and Daiana acceptance pending; no learning evidence from real students",
+    "Later Dot report: extended C5 LAB3D-09 still uses 1 cm steps; local correction declared outside build, with no new patch link in target block; not covered by hosted PASS"
+  ],
+  "next_action": "Publish current memory through normal PR/required checks, retain product in review, provide protected entry to Andrea and collect original Daiana observations before editorial acceptance.",
+  "last_updated_at": "2026-12-07T11:57:47.889484+00:00",
+  "space_recheck": {
+    "status": "initial_no_delta; later concurrent Dot update and two guarded current-block edits documented separately",
+    "pages": 6,
+    "receipt": "docs/cric-memory/evidence/dots-recovery-20261207/continuation-space-reread.json",
+    "followup_receipt": "docs/cric-memory/evidence/dots-recovery-20261207/space-current-followup.json"
+  },
+  "continuity_recovery": "docs/cric-memory/evidence/daiana-review-20261207/continuity-recovery.json",
+  "space_updates": {
+    "scope": "two assigned existing blocks; unrelated content and concurrent Dot wording preserved",
+    "status": "applied_and_exactly_read_back",
+    "receipt": "docs/cric-memory/evidence/dots-recovery-20261207/space-current-followup.json",
+    "pages": [
+      {
+        "url": "https://chatgpt.com/space/page_6bc21ec3547c8191b5f109cf64959fed",
+        "sequence": 15,
+        "block_id": "cc5737b4-df84-4443-ab1b-5f5948bcdbfc",
+        "hash": "1448a98f882af15bb5620b13d6d5d3952ccc60d552708815145b10cd8a2d44f4",
+        "whole_page_block_count": 86
+      },
+      {
+        "url": "https://chatgpt.com/space/page_388bf08fe500819198e677d64fd1f76f",
+        "sequence": 9,
+        "block_id": "66a53ea5-9739-402c-9522-18972c884e40",
+        "hash": "628ee218ade71e66779899df33fa8d94835738e77692d0568672885c0a6e8fd0",
+        "whole_page_block_count": 60
+      }
+    ],
+    "token_in_page": false
+  }
+}

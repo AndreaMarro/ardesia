@@ -1,0 +1,57 @@
+{
+  "baselineSha": "77ce411db3b95afd45cb2a3ebe51588cbdded07c",
+  "baselineRuntime": "1a3502eb7459884e9278fd10c11211d5dfae3fa89c4fe489e4c3d116c72a8bba",
+  "baselineFrozenEvidenceTest": "PASS; 10 existing browser cases verified, not replayed",
+  "ciSha": "bd36dc0128874b0bd3a332f7565e4c87b70d831d",
+  "changedSubset": {
+    "static/js/banchi/banco.js": {
+      "baseline": "8200aa5adf026372699790c21f60e0cf3f5fffcb705ef5ee36f609ac3c1e3ed9",
+      "ci": "44192babc8992b23a57d3852c14161f26c41a46e3c4902fe37a11e5fbb2a69cf"
+    },
+    "static/js/banchi/tavola.js": {
+      "baseline": "9082781b0fbf88f421742cf8f10f3f098f51e9aac131118a5691e1b6e11cc4a8",
+      "ci": "f03e3c823fe90deaab1b79c8b44b4cff3e5993e91953142ab32ced9c2f0e818f"
+    },
+    "static/js/banchi/scene/piano.js": {
+      "baseline": "a0a2eb65280c953bd0084e6daafcfaf20e369832f59cf0df68350af7cbd8eab2",
+      "ci": "c98424e8911887f3a540c5c3a9d1e256d87d4fd7fa61e13375bbe33fb238f969"
+    },
+    "static/js/banchi/scene/volo.js": {
+      "baseline": "11f7d3a7935596f7064fa91067ff837e3ca2469d178040c22e6531e86d28cc37",
+      "ci": "bcacd889db673a9f8a306a7bd4fca61aca66388fe37cbfe545d27d46d0355b68"
+    }
+  },
+  "scope": "Same frozen-evidence test run at both pins. All seven documented runtime directories checked out at exact candidate SHA; no fresh browser or physics test.",
+  "candidateRuntime": "53bd0c149919095e24abc8f490702494b3054367230aa941ff509ce52772d46a",
+  "candidateTest": "ERROR: Bench UI evidence instrument/runtime stale (same test, locked dependencies)",
+  "instrumentMatches": true,
+  "protocolMatches": true,
+  "changedRuntimeEntries": [
+    "static/js/banchi/banco.js",
+    "static/js/banchi/modelli/onde.js",
+    "static/js/banchi/scena.js",
+    "static/js/banchi/scene/campo.js",
+    "static/js/banchi/scene/onde.js",
+    "static/js/banchi/scene/piano.js",
+    "static/js/banchi/scene/volo.js",
+    "static/js/banchi/tavola.js",
+    "static/js/banchi/voci/apparati/campi.js",
+    "static/js/banchi/voci/apparati/fluidi.js",
+    "static/js/banchi/voci/apparati/meccanica.js",
+    "static/js/banchi/voci/apparati/onde.js",
+    "static/js/banchi/voci/apparati/termica.js",
+    "static/js/banchi/voci/esperimento.js",
+    "static/js/banchi/voci/geometria.js",
+    "static/js/banchi/voci/legende.js",
+    "static/js/banchi/voci/modelli/C1.js",
+    "static/js/banchi/voci/modelli/C2.js",
+    "static/js/banchi/voci/modelli/C4.js",
+    "static/js/banchi/voci/modelli/C5.js",
+    "static/js/banchi/voci/tavola.js",
+    "static/js/ui.js",
+    "static/metodo.css",
+    "static/style.css"
+  ],
+  "missingRuntimeEntries": [],
+  "newRuntimeEntries": []
+}

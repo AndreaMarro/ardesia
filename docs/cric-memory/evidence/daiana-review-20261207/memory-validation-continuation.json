@@ -1,0 +1,33 @@
+{
+  "schema": "cric-memory-continuation-validation/1",
+  "observed_at": "2026-12-07T11:09:12+00:00",
+  "scope": "local memory recovery increment before final application commit/deployment binding",
+  "graph_source_hash": "2a68d8e6b831fe5fbfacf1121934864058da0a6877050a86c470c09a78d79dad",
+  "checks": {
+    "validate": {
+      "result": "PASS",
+      "nodes": 215,
+      "edges": 787
+    },
+    "build": "PASS",
+    "generated_parity": "PASS",
+    "unit_tests": {
+      "result": "PASS",
+      "run": 33
+    },
+    "diff_whitespace": "PASS",
+    "local_links": {
+      "destinations": 625,
+      "verified": 404,
+      "known_errors": 0,
+      "unverified": 221,
+      "http_requests": 0
+    },
+    "next_agent_context": "PASS; context Daiana finds current session, mandate and limits"
+  },
+  "limits": [
+    "221 link destinations were not verified by HTTP in this local check; six supplied Space Pages were read live separately.",
+    "No product suite rerun, hosted verification or human acceptance performed by the memory curator.",
+    "Further record changes for final commit/deployment require regeneration and corresponding final consistency checks."
+  ]
+}

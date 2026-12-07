@@ -1,0 +1,11 @@
+  } catch (e) {
+    // Exact, versioned C5 print pilot: do not infer access from the fragment.
+    const printReturn = !state.user && (
+      here === 'materiale/C5-L10/C5' || here === 'lab/LAB-C5/C5'
+    ) ? here : '';
+    main.innerHTML =
+      crumb([['Inizio', 'home'], ['Accesso']]) +
+      head(e.status === 403 ? 'Accesso al materiale' : 'Apri il tuo quaderno', e.message) +
+      (e.status === 403 || e.status === 401
+        ? `<div class="actions">${printReturn ? link('Accedi e torna al materiale', 'accedi/entra/' + printReturn, true) : link('Il mio studio', 'studio', true)}${link('Esplora i percorsi', 'percorsi')}${!state.user && state.mode === 'verifica' ? button('Apri un quaderno di prova', 'demo') : ''}</div>`
+        : button('Riprova', 'retry'));

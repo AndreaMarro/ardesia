@@ -1,0 +1,43 @@
+{
+  "schema": "cric-review-live-browser-observation/1",
+  "recordedAt": "2026-12-07T11:33:33.065613+00:00",
+  "origin": "https://cric-daiana-andreamarro.vercel.app",
+  "commit": "76072e798031e168569f8437b6faaf5e963382e5",
+  "browser": "Connected Chrome; actual hosted pages",
+  "observer": "Assistant using visible DOM and screenshot",
+  "humanParticipants": 0,
+  "steps": [
+    {
+      "action": "Open the protected review entry with the limited share link",
+      "observed": "Review hub displayed; service reachable; UI identifies commit 76072e7980; screenshot visually inspected."
+    },
+    {
+      "action": "Open C2 from the hub",
+      "observed": "New tab opened at /#corso/C2; Fluidi heading, course navigation and preview displayed."
+    },
+    {
+      "action": "Open Il mio studio",
+      "observed": "Quaderno di prova section and Apri un quaderno di prova button present; no credentials required for this workflow."
+    },
+    {
+      "action": "Open a trial notebook through the visible UI",
+      "observed": "Studio displays Quaderno di prova and six accessible course links C1–C6; no order created."
+    },
+    {
+      "action": "Reload Studio and wait for the heading",
+      "observed": "Trial notebook remains active; the same six accessible courses are displayed."
+    }
+  ],
+  "evidenceKind": "Direct assistant observations from browser tool DOM and visual screenshot, not a human review or scientific acceptance",
+  "secretsIncluded": false,
+  "limitations": [
+    "Does not by itself prove every course item or PDF; isolated hosted suite recorded separately.",
+    "No physical device or student learning observation."
+  ],
+  "screenshot": {
+    "path": "hub-live-desktop.jpg",
+    "sha256": "acb3f8627dc4ccaa1cdfa4a6f6ffa2242f5beba77ce63609f15be4a8768a4f6b",
+    "bytes": 53459,
+    "source": "Connected Chrome screenshot of the actual protected hosted hub; no access token visible"
+  }
+}

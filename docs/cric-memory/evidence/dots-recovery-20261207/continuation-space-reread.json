@@ -1,0 +1,79 @@
+{
+  "schema": "cric-space-reread/1",
+  "observed_date": "2026-12-07",
+  "method": "Read all six current Page snapshots through the authenticated Pages connector; compare current sequence, updated_at, block count and character count with the preserved source-manifest. Full semantic reread of the current Piano unico V4 and Sei microcorsi blocks; remaining Pages inspected for changed or relevant blocks.",
+  "result": "no_delta_in_six_supplied_pages",
+  "pages": [
+    {
+      "page_id": "page_6bc21ec3547c8191b5f109cf64959fed",
+      "url": "https://chatgpt.com/space/page_6bc21ec3547c8191b5f109cf64959fed",
+      "title": "Ardesia Piano unico strategico e operativo V4",
+      "current_sequence": 13,
+      "updated_at": "2026-12-07T10:00:13.641250Z",
+      "blocks": 86,
+      "characters": 45894,
+      "comparison": "same_as_previous_source_manifest"
+    },
+    {
+      "page_id": "page_fd335b009744819183a6b600bcdde880",
+      "url": "https://chatgpt.com/space/page_fd335b009744819183a6b600bcdde880",
+      "title": "Mappa operativa e memoria del progetto",
+      "current_sequence": 8,
+      "updated_at": "2026-12-06T01:39:04.913611Z",
+      "blocks": 92,
+      "characters": 47380,
+      "comparison": "same_as_previous_source_manifest"
+    },
+    {
+      "page_id": "page_388bf08fe500819198e677d64fd1f76f",
+      "url": "https://chatgpt.com/space/page_388bf08fe500819198e677d64fd1f76f",
+      "title": "Sei microcorsi di Fisica",
+      "current_sequence": 8,
+      "updated_at": "2026-12-07T07:32:52.117216Z",
+      "blocks": 60,
+      "characters": 24876,
+      "comparison": "same_as_previous_source_manifest"
+    },
+    {
+      "page_id": "page_d508e072e97c8191adc5e8ce4573dd8a",
+      "url": "https://chatgpt.com/space/page_d508e072e97c8191adc5e8ce4573dd8a",
+      "title": "Convergenza e incarichi",
+      "current_sequence": 3,
+      "updated_at": "2026-12-06T01:19:13.971092Z",
+      "blocks": 47,
+      "characters": 21094,
+      "comparison": "same_as_previous_source_manifest"
+    },
+    {
+      "page_id": "page_1dc67378b45881919ab50b5b3e568270",
+      "url": "https://chatgpt.com/space/page_1dc67378b45881919ab50b5b3e568270",
+      "title": "Allegato esecutivo CRIC · continuità e piloti esterni",
+      "current_sequence": 4,
+      "updated_at": "2026-12-06T01:18:55.678402Z",
+      "blocks": 24,
+      "characters": 14409,
+      "comparison": "same_as_previous_source_manifest"
+    },
+    {
+      "page_id": "page_92c3f9b591248191a53aef8e18803759",
+      "url": "https://chatgpt.com/space/page_92c3f9b591248191a53aef8e18803759",
+      "title": "Dossier strategico Ardesia · ricerca del 5 dicembre (allegato al Piano unico)",
+      "current_sequence": 3,
+      "updated_at": "2026-12-06T01:37:33.917151Z",
+      "blocks": 44,
+      "characters": 15143,
+      "comparison": "same_as_previous_source_manifest"
+    }
+  ],
+  "artifacts": {
+    "new_downloads": 0,
+    "latest_references_already_recovered": [
+      "libfile_fde3_f-77c0f30214a481919348e6d62c682662_94b79c6370c88191a05d633d277e5949",
+      "libfile_fde3_f-18b89516e0148191a8c7ed81f76a6e8f_94b79c6370c88191a05d633d277e5949"
+    ]
+  },
+  "limits": [
+    "This reread does not certify complete Dots private chat history or absence of differently named unpublished files.",
+    "Current Pages still predate the later local application candidate; their unresolved items are not a fresh test failure against that candidate."
+  ]
+}

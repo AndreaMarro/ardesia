@@ -68,8 +68,8 @@
       "id": "WORK-R11-COHERENCE",
       "type": "work",
       "title": "R1.1: sincronizzare figura e testo di B",
-      "summary": "Riprodurre corpo immerso con S2N/P1.2N e pannello S=P; correggere o sospendere esplicitamente B. Evitare risultati mostrati prima della derivazione.",
-      "work_status": "proposed",
+      "summary": "Riprodurre corpo immerso con S2N/P1.2N e pannello S=P; correggere o sospendere esplicitamente B. Evitare risultati mostrati prima della derivazione. Dal 7 dicembre la correzione è nella candidata R1.2 76072e79, pubblicata e collaudata nel browser hosted con Core, ripresa e stati visivi. I report storici recuperati restano identificati separatamente. Accettazione umana e integrazione nel ramo prodotto canonico pendenti.",
+      "work_status": "in_progress",
       "evidence_status": "observed",
       "acceptance_status": "pending",
       "sources": [
@@ -82,13 +82,32 @@
           "path": "docs/cric-memory/evidence/r11-audit-20261205/VALUTAZIONE_DIDATTICA_R1_1.md",
           "observed_at": "2026-12-05",
           "method": "read"
+        },
+        {
+          "path": "docs/cric-memory/evidence/daiana-review-20261207/checkpoint.json",
+          "observed_at": "2026-12-07",
+          "method": "checkpoint da comunicazione del coordinatore"
+        },
+        {
+          "path": "docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json",
+          "observed_at": "2026-12-07",
+          "method": "Report finale del collaudo sintetico eseguito dal collega responsabile e letto integralmente dal curatore; SHA attesa/osservata/finale, hash e perimetro verificati; nessuna nuova esecuzione del curatore"
         }
       ],
-      "observed_at": "2026-12-05",
+      "observed_at": "2026-12-07",
       "recorded_at": "2026-12-05",
       "scope": {
         "revision": "8bee65dd82c0e6921ccaf4a10f791f04967d4e25",
-        "status": "rilievi da correggere, non implementati da questa consegna memoria"
+        "status": "correzioni nella candidata pubblicata; report hosted PASS osservato, accettazione umana pendente",
+        "current_review": {
+          "date": "2026-12-07",
+          "branch": "review/cric-daiana-20261207",
+          "status": "in_progress",
+          "new_test_results": "hosted PASS, fifteen scoped groups; historical local receipts separately identified",
+          "sha": "76072e798031e168569f8437b6faaf5e963382e5",
+          "receipt": "docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json"
+        },
+        "historical_status": "rilievi da correggere, non implementati dalla consegna del 5 dicembre"
       },
       "tags": [
         "R1.1",
@@ -100,8 +119,8 @@
       "id": "WORK-R11-FEEDBACK",
       "type": "work",
       "title": "R1.1: controllo numerico e ragionamento",
-      "summary": "Il feedback deve dichiarare soltanto la correttezza del risultato e invitare a spiegare nell’appunto. Correggere il pulsante Controlla il ragionamento senza nuovo correttore opaco.",
-      "work_status": "proposed",
+      "summary": "Il feedback deve dichiarare soltanto la correttezza del risultato e invitare a spiegare nell’appunto. Correggere il pulsante Controlla il ragionamento senza nuovo correttore opaco. Dal 7 dicembre la correzione è nella candidata R1.2 76072e79, pubblicata e collaudata nel browser hosted con Core, ripresa e stati visivi. I report storici recuperati restano identificati separatamente. Accettazione umana e integrazione nel ramo prodotto canonico pendenti.",
+      "work_status": "in_progress",
       "evidence_status": "observed",
       "acceptance_status": "pending",
       "sources": [
@@ -114,13 +133,32 @@
           "path": "docs/cric-memory/evidence/r11-audit-20261205/VALUTAZIONE_DIDATTICA_R1_1.md",
           "observed_at": "2026-12-05",
           "method": "read"
+        },
+        {
+          "path": "docs/cric-memory/evidence/daiana-review-20261207/checkpoint.json",
+          "observed_at": "2026-12-07",
+          "method": "checkpoint da comunicazione del coordinatore"
+        },
+        {
+          "path": "docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json",
+          "observed_at": "2026-12-07",
+          "method": "Report finale del collaudo sintetico eseguito dal collega responsabile e letto integralmente dal curatore; SHA attesa/osservata/finale, hash e perimetro verificati; nessuna nuova esecuzione del curatore"
         }
       ],
-      "observed_at": "2026-12-05",
+      "observed_at": "2026-12-07",
       "recorded_at": "2026-12-05",
       "scope": {
         "revision": "8bee65dd82c0e6921ccaf4a10f791f04967d4e25",
-        "status": "rilievi da correggere, non implementati da questa consegna memoria"
+        "status": "correzioni nella candidata pubblicata; report hosted PASS osservato, accettazione umana pendente",
+        "current_review": {
+          "date": "2026-12-07",
+          "branch": "review/cric-daiana-20261207",
+          "status": "in_progress",
+          "new_test_results": "hosted PASS, fifteen scoped groups; historical local receipts separately identified",
+          "sha": "76072e798031e168569f8437b6faaf5e963382e5",
+          "receipt": "docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json"
+        },
+        "historical_status": "rilievi da correggere, non implementati dalla consegna del 5 dicembre"
       },
       "tags": [
         "R1.1",
@@ -132,8 +170,8 @@
       "id": "WORK-R11-RESUME",
       "type": "work",
       "title": "R1.1: ripresa visiva e stato delle forze",
-      "summary": "Ripetere 50 salvato → 450 non salvato → ripresa50: dato e stile devono concordare. Decidere persistenza di forceFraction o delimitare la promessa di ripresa.",
-      "work_status": "proposed",
+      "summary": "Ripetere 50 salvato → 450 non salvato → ripresa50: dato e stile devono concordare. Decidere persistenza di forceFraction o delimitare la promessa di ripresa. Dal 7 dicembre la correzione è nella candidata R1.2 76072e79, pubblicata e collaudata nel browser hosted con Core, ripresa e stati visivi. I report storici recuperati restano identificati separatamente. Accettazione umana e integrazione nel ramo prodotto canonico pendenti.",
+      "work_status": "in_progress",
       "evidence_status": "observed",
       "acceptance_status": "pending",
       "sources": [
@@ -146,13 +184,32 @@
           "path": "docs/cric-memory/evidence/r11-audit-20261205/VALUTAZIONE_DIDATTICA_R1_1.md",
           "observed_at": "2026-12-05",
           "method": "read"
+        },
+        {
+          "path": "docs/cric-memory/evidence/daiana-review-20261207/checkpoint.json",
+          "observed_at": "2026-12-07",
+          "method": "checkpoint da comunicazione del coordinatore"
+        },
+        {
+          "path": "docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json",
+          "observed_at": "2026-12-07",
+          "method": "Report finale del collaudo sintetico eseguito dal collega responsabile e letto integralmente dal curatore; SHA attesa/osservata/finale, hash e perimetro verificati; nessuna nuova esecuzione del curatore"
         }
       ],
-      "observed_at": "2026-12-05",
+      "observed_at": "2026-12-07",
       "recorded_at": "2026-12-05",
       "scope": {
         "revision": "8bee65dd82c0e6921ccaf4a10f791f04967d4e25",
-        "status": "rilievi da correggere, non implementati da questa consegna memoria"
+        "status": "correzioni nella candidata pubblicata; report hosted PASS osservato, accettazione umana pendente",
+        "current_review": {
+          "date": "2026-12-07",
+          "branch": "review/cric-daiana-20261207",
+          "status": "in_progress",
+          "new_test_results": "hosted PASS, fifteen scoped groups; historical local receipts separately identified",
+          "sha": "76072e798031e168569f8437b6faaf5e963382e5",
+          "receipt": "docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json"
+        },
+        "historical_status": "rilievi da correggere, non implementati dalla consegna del 5 dicembre"
       },
       "tags": [
         "R1.1",
@@ -164,8 +221,8 @@
       "id": "WORK-R11-EXPLANATION",
       "type": "work",
       "title": "R1.1: lessico, approfondimenti e previsione",
-      "summary": "Definire omogeneo/modulo/sezione costante nel punto d’uso, riordinare gli approfondimenti, riprendere la previsione vicino al risultato e usare il cambio di liquido già presente.",
-      "work_status": "proposed",
+      "summary": "Definire omogeneo/modulo/sezione costante nel punto d’uso, riordinare gli approfondimenti, riprendere la previsione vicino al risultato e usare il cambio di liquido già presente. Dal 7 dicembre la correzione è nella candidata R1.2 76072e79, pubblicata e collaudata nel browser hosted con Core, ripresa e stati visivi. I report storici recuperati restano identificati separatamente. Accettazione umana e integrazione nel ramo prodotto canonico pendenti.",
+      "work_status": "in_progress",
       "evidence_status": "observed",
       "acceptance_status": "pending",
       "sources": [
@@ -178,13 +235,32 @@
           "path": "docs/cric-memory/evidence/r11-audit-20261205/VALUTAZIONE_DIDATTICA_R1_1.md",
           "observed_at": "2026-12-05",
           "method": "read"
+        },
+        {
+          "path": "docs/cric-memory/evidence/daiana-review-20261207/checkpoint.json",
+          "observed_at": "2026-12-07",
+          "method": "checkpoint da comunicazione del coordinatore"
+        },
+        {
+          "path": "docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json",
+          "observed_at": "2026-12-07",
+          "method": "Report finale del collaudo sintetico eseguito dal collega responsabile e letto integralmente dal curatore; SHA attesa/osservata/finale, hash e perimetro verificati; nessuna nuova esecuzione del curatore"
         }
       ],
-      "observed_at": "2026-12-05",
+      "observed_at": "2026-12-07",
       "recorded_at": "2026-12-05",
       "scope": {
         "revision": "8bee65dd82c0e6921ccaf4a10f791f04967d4e25",
-        "status": "rilievi da correggere, non implementati da questa consegna memoria"
+        "status": "correzioni nella candidata pubblicata; report hosted PASS osservato, accettazione umana pendente",
+        "current_review": {
+          "date": "2026-12-07",
+          "branch": "review/cric-daiana-20261207",
+          "status": "in_progress",
+          "new_test_results": "hosted PASS, fifteen scoped groups; historical local receipts separately identified",
+          "sha": "76072e798031e168569f8437b6faaf5e963382e5",
+          "receipt": "docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json"
+        },
+        "historical_status": "rilievi da correggere, non implementati dalla consegna del 5 dicembre"
       },
       "tags": [
         "R1.1",
@@ -195,8 +271,8 @@
     {
       "id": "WORK-HUMAN-ACCEPTANCE",
       "type": "work",
-      "title": "R1.1: decisione diretta di Andrea sulla preview",
-      "summary": "Sottoporre la stessa lezione corretta in preview e registrare la decisione del titolare sulla revisione esatta. La memoria non fornisce questa accettazione. Una proposta di osservazione con principianti resta distinta.",
+      "title": "Revisione di Daiana e decisioni esplicite di Andrea",
+      "summary": "Sottoporre la stessa lezione corretta in preview e registrare la decisione del titolare sulla revisione esatta. La memoria non fornisce questa accettazione. Una proposta di osservazione con principianti resta distinta. Il mandato del 7 dicembre estende la revisione all’intero C1–C6: raccogliere osservazioni originali di Daiana sulla candidata pubblicata e decisioni effettive di Andrea; nessuna accettazione presente al checkpoint.",
       "work_status": "blocked",
       "evidence_status": "observed",
       "acceptance_status": "pending",
@@ -210,9 +286,14 @@
           "path": "docs/cric-memory/sources/USER-DIRECTIVES-20261205.md#quattro-domande",
           "observed_at": "2026-12-05",
           "method": "read"
+        },
+        {
+          "path": "docs/cric-memory/sources/MANDATO-DAIANA-20261207.md",
+          "observed_at": "2026-12-07",
+          "method": "lettura integrale e riscontro documentale"
         }
       ],
-      "observed_at": "2026-12-05",
+      "observed_at": "2026-12-07",
       "recorded_at": "2026-12-05",
       "scope": {
         "repository": "AndreaMarro/ardesia",
@@ -230,8 +311,8 @@
       "id": "WORK-CORPUS-RECONCILE",
       "type": "work",
       "title": "Riconciliare il patrimonio avanzato senza importarlo ciecamente",
-      "summary": "Partire dal run terminale bd36dc01: classificare guardie runtime/prove, fixture mancanti e difetti reali. Preservare 4.606/302, 83 aperte, DRAFT e gate. Non riprendere espansione del prodotto.",
-      "work_status": "blocked",
+      "summary": "Patrimonio avanzato recuperato nella candidata 76072e79: manifest 4.606 quesiti, 302 schede di attività e cinque casi C6 supplementari; banca di review con 4.913 record DRAFT. Il collaudo hosted rende sei esempi, uno per corso: non è nuova revisione scientifica completa. Il run rosso storico e la diagnosi dei pin restano distinti; la CI corrente ha ancora due suite in corso allo snapshot. Approvazione editoriale e integrazione nel canone prodotto pendenti. La riconciliazione per ID trova tutte le 83 attività storiche non completamente revisionate nei sorgenti nativi: 385 totali = 302 schede registrate + 83 ulteriori. Le 83 interazioni individuali hosted non sono state collaudate.",
+      "work_status": "in_progress",
       "evidence_status": "observed",
       "acceptance_status": "pending",
       "sources": [
@@ -250,13 +331,45 @@
           "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47434119259",
           "observed_at": "2026-12-05",
           "method": "read"
+        },
+        {
+          "path": "docs/cric-memory/evidence/daiana-review-20261207/checkpoint.json",
+          "observed_at": "2026-12-07",
+          "method": "checkpoint da comunicazione del coordinatore"
+        },
+        {
+          "path": "docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json",
+          "observed_at": "2026-12-07",
+          "method": "Report finale del collaudo sintetico eseguito dal collega responsabile e letto integralmente dal curatore; SHA attesa/osservata/finale, hash e perimetro verificati; nessuna nuova esecuzione del curatore"
+        },
+        {
+          "path": "docs/cric-memory/evidence/daiana-review-20261207/hosted/open-activity-reconciliation.json",
+          "observed_at": "2026-12-07",
+          "method": "Riconciliazione root per ID con fonte GitHub immutabile; curatore verifica 83 ID unici, conteggi per corso e hash dei quattro sorgenti nativi, non interazioni individuali hosted"
         }
       ],
-      "observed_at": "2026-12-05",
+      "observed_at": "2026-12-07",
       "recorded_at": "2026-12-05",
       "scope": {
         "repository": "AndreaMarro/ardesia",
-        "subject": "Riconciliare il patrimonio avanzato senza importarlo ciecamente"
+        "subject": "Riconciliare il patrimonio avanzato senza importarlo ciecamente",
+        "current_review": {
+          "date": "2026-12-07",
+          "branch": "review/cric-daiana-20261207",
+          "status": "candidate_published_under_review",
+          "new_test_results": "hosted six corpus samples PASS; no full scientific acceptance",
+          "sha": "76072e798031e168569f8437b6faaf5e963382e5",
+          "draft_records": 4913,
+          "questions": 4606,
+          "activities": 302,
+          "supplemental_c6_cases": 5,
+          "receipt": "docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json",
+          "historical_activity_ids": 385,
+          "registered_activity_records": 302,
+          "historical_open_activity_ids": 83,
+          "open_activity_ids_present_in_native_candidate": 83,
+          "all_83_individual_hosted_interactions_tested": false
+        }
       },
       "tags": [
         "corpus",
@@ -476,7 +589,7 @@
       "id": "DECISION-C1-C6-PARALLEL",
       "type": "decision",
       "title": "Mandato operativo: progettare C1–C6 in parallelo",
-      "summary": "Sei esperienze complete, componenti comuni una volta. R1.1 rimane prova circoscritta di C2; non accetta un modello né riapre F6, incassi o pubblicazioni.",
+      "summary": "Sei esperienze complete, componenti comuni una volta. R1.1 rimane prova circoscritta di C2; non accetta un modello né riapre F6, incassi o pubblicazioni. Il mandato del 7 dicembre autorizza integrazione e pubblicazione della candidata per Daiana nel perimetro di review, senza accettazione editoriale o lancio commerciale impliciti.",
       "work_status": "active",
       "evidence_status": "observed",
       "acceptance_status": "accepted",
@@ -485,9 +598,14 @@
           "path": "docs/cric-memory/sources/USER-DIRECTIVES-20261205.md#mandato-operativo-su-tutti-i-sei-microcorsi",
           "observed_at": "2026-12-05",
           "method": "read"
+        },
+        {
+          "path": "docs/cric-memory/sources/MANDATO-DAIANA-20261207.md",
+          "observed_at": "2026-12-07",
+          "method": "lettura integrale e riscontro documentale"
         }
       ],
-      "observed_at": "2026-12-05",
+      "observed_at": "2026-12-07",
       "recorded_at": "2026-12-05",
       "scope": {
         "acceptance_object": "perimetro autorizzato di progettazione e sperimentazione, non accettazione del prodotto"
@@ -562,7 +680,7 @@
       "id": "WORK-C1-C6-QUADERNI",
       "type": "work",
       "title": "Quaderni CRIC, accesso e continuità fra risorse",
-      "summary": "Portare il pilota C5 nel renderer già esistente, conservare i 13 slot nativi per dispense/esercizi/simulazioni, controllare revisione, diritti, link e accessibilità sulla stessa SHA. Nessun nuovo LMS o renderer adottato.",
+      "summary": "Tredici PDF nativi C1–C6 scaricati nella candidata 76072e79 con byte e SHA-256 registrati; quaderno Core e ripresa R1.2 provati nel browser hosted. Distribuiti anche il C5 Dots da 25 pagine e il campione da due, preservando la separazione fra materiali di review e edizioni native. Restano patch sorgente dell’indice/banco C5, accessibilità assistiva e valutazione scientifico-editoriale completa; i piloti C1/C2 non diventano nativi per implicazione. Seguito Space: Dot riferisce il banco esteso LAB3D-09 ancora a passi di 1 cm, con correzione locale non inclusa nella build e nessuna nuova patch nel blocco; resta distinto dal LAB-C5 semplice e dal collaudo dei PDF.",
       "work_status": "in_progress",
       "evidence_status": "observed",
       "acceptance_status": "pending",
@@ -571,15 +689,40 @@
           "path": "docs/cric-memory/evidence/c1-c6-20261205/README.md",
           "observed_at": "2026-12-05",
           "method": "riscontro documentato"
+        },
+        {
+          "path": "docs/cric-memory/evidence/daiana-review-20261207/checkpoint.json",
+          "observed_at": "2026-12-07",
+          "method": "checkpoint da comunicazione del coordinatore"
+        },
+        {
+          "path": "docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json",
+          "observed_at": "2026-12-07",
+          "method": "Report finale del collaudo sintetico eseguito dal collega responsabile e letto integralmente dal curatore; SHA attesa/osservata/finale, hash e perimetro verificati; nessuna nuova esecuzione del curatore"
+        },
+        {
+          "path": "docs/cric-memory/evidence/dots-recovery-20261207/space-current-followup.json",
+          "observed_at": "2026-12-07",
+          "method": "Fresh complete reads of the two assigned blocks before guarded edits; exact saved Markdown readback, block hashes and sequences retained; not a new whole-page reread"
         }
       ],
-      "observed_at": "2026-12-05",
+      "observed_at": "2026-12-07",
       "recorded_at": "2026-12-05",
       "tags": [
         "C1-C6",
         "PDF",
         "prontezza"
-      ]
+      ],
+      "scope": {
+        "current_review": {
+          "date": "2026-12-07",
+          "branch": "review/cric-daiana-20261207",
+          "status": "in_progress",
+          "new_test_results": "thirteen native and two Dots PDF downloads with bytes/hashes; R1.2 Core resume PASS",
+          "sha": "76072e798031e168569f8437b6faaf5e963382e5",
+          "receipt": "docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json"
+        }
+      }
     },
     {
       "id": "EVIDENCE-C5-QUADERNO",

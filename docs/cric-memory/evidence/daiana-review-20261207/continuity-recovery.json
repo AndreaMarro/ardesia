@@ -1,0 +1,118 @@
+{
+  "schema": "cric-review-continuity/1",
+  "observed_at": "2026-12-07T11:06:47+00:00",
+  "user_steering": "hai già fatto alcune cose nella scorsa chat",
+  "result": "resumed existing work without replaying prior implementation or test suites",
+  "memory_copy": {
+    "source_checkout": "/workspace/scratch/224aa555e908/ardesia-memory",
+    "active_checkout": "/workspace/scratch/85e1051e6e7d/ardesia-memory",
+    "base_sha": "4f1493c8a28daa1ef601902c853c84482073ad61",
+    "checkout_mode": "detached worktree",
+    "source_diff_bytes": 1115528,
+    "source_diff_sha256": "f508ed90ffe70440407662627a726f4d2ce5f0faade8d461de5023599b70cab3",
+    "untracked_files_copied": 41,
+    "source_diff_and_untracked_list_unchanged_after_copy": true,
+    "destination_diff_equal_before_new_edits": true,
+    "commit_created": false,
+    "remote_push_performed": false
+  },
+  "candidate_snapshot": {
+    "active_checkout": "/workspace/scratch/85e1051e6e7d/ardesia",
+    "inherited_branch": "review/cric-daiana-20261207",
+    "head_sha": "a3e9225f24741769e14b44801882ccdf3c563426",
+    "working_changes": true,
+    "final_sha": null,
+    "deployment": "pending coordinator; no deployment ID or URL supplied at this checkpoint"
+  },
+  "space_comparison": {
+    "receipt": "docs/cric-memory/evidence/dots-recovery-20261207/continuation-space-reread.json",
+    "result": "six supplied Pages unchanged from source-manifest; latest cited attachments already materialized",
+    "downloads_repeated": 0,
+    "space_mutations": 0
+  },
+  "prior_local_evidence": [
+    {
+      "id": "review_hub",
+      "original_workspace_path": "/workspace/scratch/224aa555e908/research/daiana-checks/report.json",
+      "sha256": "06770a59d4cccabe552d780beacf8c853251e1652857fab06a9f07e013efba61",
+      "bytes": 804,
+      "result_observed_in_file": "PASS; local synthetic hub, notes/export, reload, concurrency and widths 1440/768/390/320",
+      "reexecuted_in_continuation": false,
+      "candidate_version_at_execution": "prior working candidate; final commit and hosted binding absent from receipt",
+      "versioned_destination": "officina-di-fisica/docs/evidence/daiana-20261207/recovered/reports/hub-browser.json",
+      "destination_bytes_match_original": true
+    },
+    {
+      "id": "r12_corrections",
+      "original_workspace_path": "/workspace/scratch/224aa555e908/research/daiana-checks/r12-fixes-report.json",
+      "sha256": "e0b705041308ea61b64ecebb8593abafdc305b5c29f04ccd2d3d9784cab2803f",
+      "bytes": 588,
+      "result_observed_in_file": "PASS; three later R1.2 visual/state corrections",
+      "reexecuted_in_continuation": false,
+      "candidate_version_at_execution": "prior working candidate; final commit and hosted binding absent from receipt",
+      "versioned_destination": "officina-di-fisica/docs/evidence/daiana-20261207/recovered/reports/r12-fixes-browser.json",
+      "destination_bytes_match_original": true
+    },
+    {
+      "id": "r12_browser",
+      "original_workspace_path": "/workspace/scratch/224aa555e908/ardesia/officina-di-fisica/var/review-20261207/r12/r11-browser.json",
+      "sha256": "06576efb12915286a00bfcb52f91a64b377d9d0a4fc0a33ba3334333072d1c08",
+      "bytes": 885,
+      "result_observed_in_file": "PASS; two layouts, Core save/reload and 320/390 CSS px",
+      "reexecuted_in_continuation": false,
+      "candidate_version_at_execution": "prior working candidate; final commit and hosted binding absent from receipt",
+      "versioned_destination": "officina-di-fisica/docs/evidence/daiana-20261207/recovered/reports/r12-browser.json",
+      "destination_bytes_match_original": true
+    },
+    {
+      "id": "native_pdf_audit",
+      "original_workspace_path": "/workspace/scratch/224aa555e908/ardesia/officina-di-fisica/var/review-20261207/pdf-audit.md",
+      "sha256": "6ad438d9359fe178802e27249d5780546462290fb72f59ecc9033b46f848ad8d",
+      "bytes": 3339,
+      "result_observed_in_file": "PASS; 13 native PDFs; C5 native remains 24 pages, separate Dots PDF 25 pages",
+      "reexecuted_in_continuation": false,
+      "candidate_version_at_execution": "prior working candidate; final commit and hosted binding absent from receipt",
+      "versioned_destination": "officina-di-fisica/docs/evidence/daiana-20261207/recovered/reports/pdf-audit.md",
+      "destination_bytes_match_original": true
+    },
+    {
+      "id": "node_tests",
+      "original_workspace_path": "/workspace/scratch/224aa555e908/ardesia/officina-di-fisica/var/review-20261207/node-tests.log",
+      "sha256": "3a7401cee3829fac40159119caa2afeac7eead0f1456a83caba333d7a2b0208d",
+      "bytes": 24687,
+      "result_observed_in_file": "310 tests, 310 pass, 0 fail, 0 skipped",
+      "reexecuted_in_continuation": false,
+      "candidate_version_at_execution": "prior working candidate; final commit and hosted binding absent from receipt",
+      "versioned_destination": "officina-di-fisica/docs/evidence/daiana-20261207/recovered/logs/node-tests.log",
+      "destination_bytes_match_original": true
+    },
+    {
+      "id": "python_tests",
+      "original_workspace_path": "/workspace/scratch/224aa555e908/ardesia/officina-di-fisica/var/review-20261207/python-tests-with-chromium.log",
+      "sha256": "fb9d64bddc6977c3224892f8afc576748e19b85d8e788fe8b7209456a31045ad",
+      "bytes": 20662,
+      "result_observed_in_file": "Ran 122 tests; OK; Chromium fixture included",
+      "reexecuted_in_continuation": false,
+      "candidate_version_at_execution": "prior working candidate; final commit and hosted binding absent from receipt",
+      "versioned_destination": "officina-di-fisica/docs/evidence/daiana-20261207/recovered/logs/python-tests-with-chromium.log",
+      "destination_bytes_match_original": true
+    }
+  ],
+  "remaining_binding": [
+    "Record final application commit and content manifest",
+    "Bind recovered checks to their actual historical tree; do not extend them to later modifications",
+    "Record coordinator current test reruns for changed components and contract/TypeScript checks",
+    "Record actual deployment ID, URL, frontend/backend versions and hosted observations"
+  ],
+  "limits": [
+    "The continuation curator inspected receipts and did not rerun these application tests.",
+    "No independent human/scientific acceptance follows from synthetic checks.",
+    "Private Dots/chat transcripts remain only partially retrieved."
+  ],
+  "application_evidence_archive": {
+    "candidate_repo_path": "officina-di-fisica/docs/evidence/daiana-20261207/manifest.json",
+    "manifest_sha256_at_inspection": "398f43c27e49e98d2bd98089af29f555c218e685b9783a0df42a1e7858f78183",
+    "six_selected_receipts_match_original_bytes": true,
+    "final_commit_binding": "pending coordinator supplied final SHA"
+  }
+}
