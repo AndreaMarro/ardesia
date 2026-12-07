@@ -5252,7 +5252,7 @@
       "edges": 797,
       "nodes": 216,
       "record_files": 7,
-      "sources": 565
+      "sources": 568
     },
     "generator": "bin/cric_memory.py",
     "inputs": [
@@ -5282,7 +5282,7 @@
       },
       {
         "path": "docs/cric-memory/records/30-work.json",
-        "sha256": "385d61d4c14482805f8caf31a8b207d7ddfbef94fab8d6a50908c31d41627d24"
+        "sha256": "b9da6e4d22a83d19c8f17cc13901e06e4d5d30d88ddfc5f6a2e5a2a6cb4e6610"
       },
       {
         "path": "docs/cric-memory/records/40-session-unified-20261206.json",
@@ -5290,14 +5290,14 @@
       },
       {
         "path": "docs/cric-memory/records/50-session-daiana-20261207.json",
-        "sha256": "c0edb53fa5212c5683ae24a46a8f11bfecd368eed9a4056861e885755eebe086"
+        "sha256": "096ca8e466b1dbdb9af93664d0c2875c235a10058d7f6609ab079dd1e7ef3850"
       },
       {
         "path": "docs/cric-memory/viewer.template.html",
         "sha256": "537f28ebe91737c97df35edb3279dc06f556f841581fd2d0d1de7feee10db944"
       }
     ],
-    "source_hash": "48b17f307f2fd8dc1e109c83739c48b5443b533b0e22931241fe6382460a9a81"
+    "source_hash": "9a613dcb3ead8b976b24e328a7a0013e7d42289a5cdf25f2f6a11bfb88f09220"
   },
   "nodes": [
     {
@@ -9465,9 +9465,14 @@
           "method": "authenticated Page reads and comparison of current revisions with preserved source-manifest",
           "observed_at": "2026-12-07",
           "path": "docs/cric-memory/evidence/dots-recovery-20261207/continuation-space-reread.json"
+        },
+        {
+          "method": "Fresh complete reads of the two assigned blocks before guarded edits; exact saved Markdown readback, block hashes and sequences retained; not a new whole-page reread",
+          "observed_at": "2026-12-07",
+          "path": "docs/cric-memory/evidence/dots-recovery-20261207/space-current-followup.json"
         }
       ],
-      "summary": "Letti integralmente i blocchi correnti delle sei Pages; materializzati undici file con versioni e SHA. Il mbox del 6 dicembre, successivo a ca161046, aggiunge prove C5/C2/corpus; qui si conservano soltanto i nuovi file e la provenienza. Nessuna vecchia proiezione o trascrizione privata viene presentata come nuova fonte corrente. Nella chat di continuazione le sei Pages correnti coincidono per revisione e contenuto metrico con gli snapshot; nessun nuovo download necessario. La lettura non estende la copertura alle chat private integrali.",
+      "summary": "Letti integralmente i blocchi correnti delle sei Pages; materializzati undici file con versioni e SHA. Il mbox del 6 dicembre, successivo a ca161046, aggiunge prove C5/C2/corpus; qui si conservano soltanto i nuovi file e la provenienza. Nessuna vecchia proiezione o trascrizione privata viene presentata come nuova fonte corrente. Nella chat di continuazione le sei Pages correnti coincidono per revisione e contenuto metrico con gli snapshot; nessun nuovo download necessario. La lettura non estende la copertura alle chat private integrali. Dopo la pubblicazione, rilettura mirata e aggiornamento dei due blocchi correnti: Piano sequenza15 e Sei corsi sequenza9, readback esatto. Un intervento Dot concorrente riferisce LAB3D-09 ancora a passi di1cm e correzione locale fuori build senza nuova patch nel blocco; attribuzione conservata, nessuna estensione del PASS hosted.",
       "tags": [
         "Dots",
         "fonti",
@@ -10420,6 +10425,11 @@
           "method": "Report finale del collaudo sintetico eseguito dal collega responsabile e letto integralmente dal curatore; SHA attesa/osservata/finale, hash e perimetro verificati; nessuna nuova esecuzione del curatore",
           "observed_at": "2026-12-07",
           "path": "docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json"
+        },
+        {
+          "method": "Fresh complete reads of the two assigned blocks before guarded edits; exact saved Markdown readback, block hashes and sequences retained; not a new whole-page reread",
+          "observed_at": "2026-12-07",
+          "path": "docs/cric-memory/evidence/dots-recovery-20261207/space-current-followup.json"
         }
       ],
       "summary": "Lavoro precedente e ricevute reali recuperati, sei Pages senza delta. Prima pubblicazione 621b25a8 fallita per dimensione funzione; packaging corretto, originali testuali preservati. Candidata 76072e79 su Vercel READY con alias protetto e collaudo sintetico hosted PASS in 15 gruppi. Zero partecipanti umani; review prodotto e accettazione editoriale restano pendenti.",
@@ -11200,9 +11210,14 @@
           "method": "Report finale del collaudo sintetico eseguito dal collega responsabile e letto integralmente dal curatore; SHA attesa/osservata/finale, hash e perimetro verificati; nessuna nuova esecuzione del curatore",
           "observed_at": "2026-12-07",
           "path": "docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json"
+        },
+        {
+          "method": "Fresh complete reads of the two assigned blocks before guarded edits; exact saved Markdown readback, block hashes and sequences retained; not a new whole-page reread",
+          "observed_at": "2026-12-07",
+          "path": "docs/cric-memory/evidence/dots-recovery-20261207/space-current-followup.json"
         }
       ],
-      "summary": "Tredici PDF nativi C1–C6 scaricati nella candidata 76072e79 con byte e SHA-256 registrati; quaderno Core e ripresa R1.2 provati nel browser hosted. Distribuiti anche il C5 Dots da 25 pagine e il campione da due, preservando la separazione fra materiali di review e edizioni native. Restano patch sorgente dell’indice/banco C5, accessibilità assistiva e valutazione scientifico-editoriale completa; i piloti C1/C2 non diventano nativi per implicazione.",
+      "summary": "Tredici PDF nativi C1–C6 scaricati nella candidata 76072e79 con byte e SHA-256 registrati; quaderno Core e ripresa R1.2 provati nel browser hosted. Distribuiti anche il C5 Dots da 25 pagine e il campione da due, preservando la separazione fra materiali di review e edizioni native. Restano patch sorgente dell’indice/banco C5, accessibilità assistiva e valutazione scientifico-editoriale completa; i piloti C1/C2 non diventano nativi per implicazione. Seguito Space: Dot riferisce il banco esteso LAB3D-09 ancora a passi di 1 cm, con correzione locale non inclusa nella build e nessuna nuova patch nel blocco; resta distinto dal LAB-C5 semplice e dal collaudo dei PDF.",
       "tags": [
         "C1-C6",
         "PDF",

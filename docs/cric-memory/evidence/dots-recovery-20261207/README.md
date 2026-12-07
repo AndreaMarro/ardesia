@@ -2,6 +2,11 @@
 
 [Memoria canonica](../../README.md) · [Manifest delle fonti e dei byte](source-manifest.json) · [Mandato corrente integrale](../../sources/MANDATO-DAIANA-20261207.md) · [Checkpoint della candidata](../daiana-review-20261207/checkpoint.json)
 
+
+## Seguito corrente dopo la pubblicazione
+
+Il [verbale dei due blocchi aggiornati](space-current-followup.json) conserva contenuti completi, hash e readback: Piano unico sequenza15, Sei microcorsi sequenza9. La rilettura immediata ha trovato un intervento Dot concorrente, preservato integralmente: LAB3D-09 esteso ancora a passi di1cm e correzione locale dichiarata fuori build, senza nuovo link a patch nel blocco. È una fonte attribuita, non una patch recuperata né una parte del nostro PASS. Sono aggiunte soltanto le prove hosted reali, il dossier remoto e i limiti per corso; nessun token. La rilettura iniziale delle sei Pages senza delta rimane lo snapshot storico precedente, non una misura permanente dello Space.
+
 ## Che cosa è stato recuperato
 
 Le sei Pages richieste nel mandato sono state lette integralmente nei blocchi correnti. Sono state recuperate undici risorse effettive, conservate con ID, versione, dimensione e SHA-256 nel manifest. Le copie delle Pages sono fotografie temporanee del contenuto letto; questa consegna non crea un secondo Piano unico. Nessuna Page o fonte esterna è stata modificata. Le affermazioni storiche interne a una Page restano datate anche quando la Page ha un aggiornamento recente.

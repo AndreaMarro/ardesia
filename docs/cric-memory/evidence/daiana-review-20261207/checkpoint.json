@@ -19,12 +19,13 @@
       "nodes": 216,
       "edges": 797,
       "tests": 33,
-      "links_destinations": 647,
-      "links_verified": 424,
+      "links_destinations": 648,
+      "links_verified": 425,
       "links_known_errors": 0,
       "links_unverified": 223,
       "http_requests": 0,
-      "general_network_sweep": "rejected by automatic approval review; not retried"
+      "general_network_sweep": "rejected by automatic approval review; not retried",
+      "scope": "including exact Space follow-up readback; latest local checks before follow-up publication"
     },
     "source_changes_preserved": {
       "original_dirty_diff_and_41_untracked": true,
@@ -400,22 +401,37 @@
     "C2 remains a guided standalone prototype; resets after reload and cycles twelve cases, not native Core persistence",
     "Six corpus examples rendered in hosted check; no whole-corpus scientific/editorial acceptance",
     "Product CI snapshot has two long suites pending; product draft PR not merged",
-    "Andrea and Daiana acceptance pending; no learning evidence from real students"
+    "Andrea and Daiana acceptance pending; no learning evidence from real students",
+    "Later Dot report: extended C5 LAB3D-09 still uses 1 cm steps; local correction declared outside build, with no new patch link in target block; not covered by hosted PASS"
   ],
   "next_action": "Publish current memory through normal PR/required checks, retain product in review, provide protected entry to Andrea and collect original Daiana observations before editorial acceptance.",
-  "last_updated_at": "2026-12-07T11:39:44.029207+00:00",
+  "last_updated_at": "2026-12-07T11:57:47.889484+00:00",
   "space_recheck": {
-    "status": "no_delta",
+    "status": "initial_no_delta; later concurrent Dot update and two guarded current-block edits documented separately",
     "pages": 6,
-    "receipt": "docs/cric-memory/evidence/dots-recovery-20261207/continuation-space-reread.json"
+    "receipt": "docs/cric-memory/evidence/dots-recovery-20261207/continuation-space-reread.json",
+    "followup_receipt": "docs/cric-memory/evidence/dots-recovery-20261207/space-current-followup.json"
   },
   "continuity_recovery": "docs/cric-memory/evidence/daiana-review-20261207/continuity-recovery.json",
   "space_updates": {
-    "scope": "two assigned current blocks only; preserve unrelated content and attribution",
-    "status_at_documentary_snapshot": "Prepared; publish after this memory branch is available, then record actual write receipts in PR",
+    "scope": "two assigned existing blocks; unrelated content and concurrent Dot wording preserved",
+    "status": "applied_and_exactly_read_back",
+    "receipt": "docs/cric-memory/evidence/dots-recovery-20261207/space-current-followup.json",
     "pages": [
-      "https://chatgpt.com/space/page_6bc21ec3547c8191b5f109cf64959fed",
-      "https://chatgpt.com/space/page_388bf08fe500819198e677d64fd1f76f"
+      {
+        "url": "https://chatgpt.com/space/page_6bc21ec3547c8191b5f109cf64959fed",
+        "sequence": 15,
+        "block_id": "cc5737b4-df84-4443-ab1b-5f5948bcdbfc",
+        "hash": "1448a98f882af15bb5620b13d6d5d3952ccc60d552708815145b10cd8a2d44f4",
+        "whole_page_block_count": 86
+      },
+      {
+        "url": "https://chatgpt.com/space/page_388bf08fe500819198e677d64fd1f76f",
+        "sequence": 9,
+        "block_id": "66a53ea5-9739-402c-9522-18972c884e40",
+        "hash": "628ee218ade71e66779899df33fa8d94835738e77692d0568672885c0a6e8fd0",
+        "whole_page_block_count": 60
+      }
     ],
     "token_in_page": false
   }

@@ -12,58 +12,6 @@
     "all_remote_destinations_verified": false
   },
   "recorded_at": "2026-12-07T11:47:59.624520+00:00",
-  "graph_manifest": {
-    "counts": {
-      "edges": 797,
-      "nodes": 216,
-      "record_files": 7,
-      "sources": 565
-    },
-    "generator": "bin/cric_memory.py",
-    "inputs": [
-      {
-        "path": "bin/cric_memory.py",
-        "sha256": "716d6dd087c1e1574607dd9edc1c4554029cb6d043ec827966862be5864c58db"
-      },
-      {
-        "path": "docs/cric-memory/meta.json",
-        "sha256": "4a6fcf4b46cf1a41d9cfa27b5e7a2ac6f78a44721af87a1d9c94b52cfa9e982d"
-      },
-      {
-        "path": "docs/cric-memory/records/00-navigation.json",
-        "sha256": "5e0b1dc6f4f933fcfed1872242222fdc111272904d8bee54f34f8358b176234f"
-      },
-      {
-        "path": "docs/cric-memory/records/10-principles.json",
-        "sha256": "72a77fccb0ae98ccb7e2c2c3c0845d042dce1f8fde263e560f83992e270a9abd"
-      },
-      {
-        "path": "docs/cric-memory/records/15-mandate-37.json",
-        "sha256": "912b3ee7a74546b696f52552cff2a2459245a533ed020a058120958b9c3f1a70"
-      },
-      {
-        "path": "docs/cric-memory/records/20-history.json",
-        "sha256": "f6d2f0bd74f79d91f76044df29f4a9289fcde103b5eb7bbce6c692855677bd3b"
-      },
-      {
-        "path": "docs/cric-memory/records/30-work.json",
-        "sha256": "385d61d4c14482805f8caf31a8b207d7ddfbef94fab8d6a50908c31d41627d24"
-      },
-      {
-        "path": "docs/cric-memory/records/40-session-unified-20261206.json",
-        "sha256": "0285b4ed8ba01e806364deccc3c9134446499f5597ffae61dae391cc00692bd1"
-      },
-      {
-        "path": "docs/cric-memory/records/50-session-daiana-20261207.json",
-        "sha256": "c0edb53fa5212c5683ae24a46a8f11bfecd368eed9a4056861e885755eebe086"
-      },
-      {
-        "path": "docs/cric-memory/viewer.template.html",
-        "sha256": "537f28ebe91737c97df35edb3279dc06f556f841581fd2d0d1de7feee10db944"
-      }
-    ],
-    "source_hash": "48b17f307f2fd8dc1e109c83739c48b5443b533b0e22931241fe6382460a9a81"
-  },
   "commands": [
     {
       "command": "python3 bin/cric_memory.py validate",
@@ -115,15 +63,15 @@
     "http_cache_hits": 0,
     "http_requests": 0,
     "known_errors": 0,
-    "references": 3729,
+    "references": 3739,
     "statuses": {
       "GIT_VERIFIED": 34,
-      "LOCAL_VERIFIED": 390,
+      "LOCAL_VERIFIED": 391,
       "REMOTE_NOT_CHECKED": 223
     },
-    "unique_destinations": 647,
+    "unique_destinations": 648,
     "unverified": 223,
-    "verified": 424
+    "verified": 425
   },
   "links_scope": {
     "remote_enabled": false,
@@ -144,5 +92,36 @@
     "Product application suites not rerun by memory curator",
     "Local checks do not certify scientific truth, human acceptance or remote CI",
     "Documentary remote commit/PR/merge disposition must be read from GitHub"
-  ]
+  ],
+  "initial_publication_links": {
+    "http_cache_hits": 0,
+    "http_requests": 0,
+    "known_errors": 0,
+    "references": 3729,
+    "statuses": {
+      "GIT_VERIFIED": 34,
+      "LOCAL_VERIFIED": 390,
+      "REMOTE_NOT_CHECKED": 223
+    },
+    "unique_destinations": 647,
+    "unverified": 223,
+    "verified": 424
+  },
+  "space_followup": {
+    "recorded_at": "2026-12-07T11:59:13.003748+00:00",
+    "validate": "PASS",
+    "build": "PASS",
+    "generated_check": "PASS",
+    "unit_tests": 33,
+    "unit_test_result": "PASS",
+    "link_check": "local only; 648 destinations, 425 verified, 0 known errors, 223 unverified, 0 HTTP",
+    "space_readback": "Piano sequence15 and Sei corsi sequence9 exact; no layout or block count change",
+    "remote_ci_before_followup": "Initial documentary head e053: 9 success, 1 web in progress and 1 advisory CodeRabbit skipped; new head requires its own CI"
+  },
+  "graph_artifact": {
+    "path": "docs/cric-memory/graph.json",
+    "sha256": "25580f81828685343efc063d02ada7737fb96abd9976bec3619df6ed0cc3793e",
+    "nodes": 216,
+    "edges": 797
+  }
 }

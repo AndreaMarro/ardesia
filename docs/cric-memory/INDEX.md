@@ -4,7 +4,7 @@ Generato da `python3 bin/cric_memory.py build`; modificare i record, non questo 
 
 Situazione dichiarata: **2026-12-07**. La validazione tecnica non attesta la verità delle affermazioni.
 
-Impronta degli input: `48b17f307f2fd8dc1e109c83739c48b5443b533b0e22931241fe6382460a9a81`.
+Impronta degli input: `9a613dcb3ead8b976b24e328a7a0013e7d42289a5cdf25f2f6a11bfb88f09220`.
 
 | Nodo | Tipo | Lavoro | Prove | Accettazione |
 | --- | --- | --- | --- | --- |
@@ -2922,13 +2922,14 @@ Collegamenti e rimandi inversi:
 
 ## EVIDENCE-DOTS-RECOVERY-20261207 — Recuperate sei Pages e undici artefatti Dots
 
-Letti integralmente i blocchi correnti delle sei Pages; materializzati undici file con versioni e SHA. Il mbox del 6 dicembre, successivo a ca161046, aggiunge prove C5/C2/corpus; qui si conservano soltanto i nuovi file e la provenienza. Nessuna vecchia proiezione o trascrizione privata viene presentata come nuova fonte corrente. Nella chat di continuazione le sei Pages correnti coincidono per revisione e contenuto metrico con gli snapshot; nessun nuovo download necessario. La lettura non estende la copertura alle chat private integrali.
+Letti integralmente i blocchi correnti delle sei Pages; materializzati undici file con versioni e SHA. Il mbox del 6 dicembre, successivo a ca161046, aggiunge prove C5/C2/corpus; qui si conservano soltanto i nuovi file e la provenienza. Nessuna vecchia proiezione o trascrizione privata viene presentata come nuova fonte corrente. Nella chat di continuazione le sei Pages correnti coincidono per revisione e contenuto metrico con gli snapshot; nessun nuovo download necessario. La lettura non estende la copertura alle chat private integrali. Dopo la pubblicazione, rilettura mirata e aggiornamento dei due blocchi correnti: Piano sequenza15 e Sei corsi sequenza9, readback esatto. Un intervento Dot concorrente riferisce LAB3D-09 ancora a passi di1cm e correzione locale fuori build senza nuova patch nel blocco; attribuzione conservata, nessuna estensione del PASS hosted.
 
 Fonti:
 
 - [docs/cric-memory/evidence/dots-recovery-20261207/README.md](../../docs/cric-memory/evidence/dots-recovery-20261207/README.md)
 - [docs/cric-memory/evidence/dots-recovery-20261207/source-manifest.json](../../docs/cric-memory/evidence/dots-recovery-20261207/source-manifest.json)
 - [docs/cric-memory/evidence/dots-recovery-20261207/continuation-space-reread.json](../../docs/cric-memory/evidence/dots-recovery-20261207/continuation-space-reread.json)
+- [docs/cric-memory/evidence/dots-recovery-20261207/space-current-followup.json](../../docs/cric-memory/evidence/dots-recovery-20261207/space-current-followup.json)
 
 Collegamenti e rimandi inversi:
 
@@ -3399,6 +3400,7 @@ Fonti:
 - [docs/cric-memory/evidence/daiana-review-20261207/remote-branch-result.json](../../docs/cric-memory/evidence/daiana-review-20261207/remote-branch-result.json)
 - [docs/cric-memory/evidence/daiana-review-20261207/publication-continuation.json](../../docs/cric-memory/evidence/daiana-review-20261207/publication-continuation.json)
 - [docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json](../../docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json)
+- [docs/cric-memory/evidence/dots-recovery-20261207/space-current-followup.json](../../docs/cric-memory/evidence/dots-recovery-20261207/space-current-followup.json)
 
 Collegamenti e rimandi inversi:
 
@@ -3870,13 +3872,14 @@ Collegamenti e rimandi inversi:
 
 ## WORK-C1-C6-QUADERNI — Quaderni CRIC, accesso e continuità fra risorse
 
-Tredici PDF nativi C1–C6 scaricati nella candidata 76072e79 con byte e SHA-256 registrati; quaderno Core e ripresa R1.2 provati nel browser hosted. Distribuiti anche il C5 Dots da 25 pagine e il campione da due, preservando la separazione fra materiali di review e edizioni native. Restano patch sorgente dell’indice/banco C5, accessibilità assistiva e valutazione scientifico-editoriale completa; i piloti C1/C2 non diventano nativi per implicazione.
+Tredici PDF nativi C1–C6 scaricati nella candidata 76072e79 con byte e SHA-256 registrati; quaderno Core e ripresa R1.2 provati nel browser hosted. Distribuiti anche il C5 Dots da 25 pagine e il campione da due, preservando la separazione fra materiali di review e edizioni native. Restano patch sorgente dell’indice/banco C5, accessibilità assistiva e valutazione scientifico-editoriale completa; i piloti C1/C2 non diventano nativi per implicazione. Seguito Space: Dot riferisce il banco esteso LAB3D-09 ancora a passi di 1 cm, con correzione locale non inclusa nella build e nessuna nuova patch nel blocco; resta distinto dal LAB-C5 semplice e dal collaudo dei PDF.
 
 Fonti:
 
 - [docs/cric-memory/evidence/c1-c6-20261205/README.md](../../docs/cric-memory/evidence/c1-c6-20261205/README.md)
 - [docs/cric-memory/evidence/daiana-review-20261207/checkpoint.json](../../docs/cric-memory/evidence/daiana-review-20261207/checkpoint.json)
 - [docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json](../../docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json)
+- [docs/cric-memory/evidence/dots-recovery-20261207/space-current-followup.json](../../docs/cric-memory/evidence/dots-recovery-20261207/space-current-followup.json)
 
 Collegamenti e rimandi inversi:
 
