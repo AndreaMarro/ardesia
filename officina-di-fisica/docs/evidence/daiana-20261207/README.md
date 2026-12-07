@@ -67,8 +67,18 @@ Le istruzioni [root](../../../../AGENTS.md) e [CRIC](../../../AGENTS.md) richied
 
 ## Ripresa della chat del 7 dicembre
 
-La candidata conserva integralmente il lavoro precedente nel nuovo checkout isolato. Le ricevute in `recovered/` restano immutate; i nuovi controlli sono in [continuation/checks.json](continuation/checks.json). TypeScript e i due contratti sono stati rieseguiti con [log completo](continuation/contracts-typescript.log). I controlli mirati del pacchetto ospitato e della lezione sono passati; il nuovo controllo browser sarà riferito alla destinazione distribuita.
+La candidata conserva integralmente il lavoro precedente nel nuovo checkout isolato. Gli originali delle ricevute restano conservati; la sola copia testuale dell’audit PDF ha la normalizzazione documentata sotto; i nuovi controlli sono in [continuation/checks.json](continuation/checks.json). TypeScript e i due contratti sono stati rieseguiti con [log completo](continuation/contracts-typescript.log). I controlli mirati del pacchetto ospitato e della lezione sono passati; il nuovo controllo browser sarà riferito alla destinazione distribuita.
 
 Il formato C6 del prodotto è già 21 domande a scelta e 10 a completamento, 50 minuti nel profilo ordinario, penalità 0,1. L’attribuzione nell’ingresso è stata collegata al comunicato MUR del 13 luglio 2026. Non sono stati modificati i quesiti o l’edizione degli esami.
 
 Il mandato dell’utente autorizza la candidata di revisione su Vercel. Il deployment è un passo distinto, da registrare con SHA e ricevuta dopo l’esecuzione. La valutazione umana e l’approvazione scientifico-editoriale delle bozze restano aperte.
+
+## Primo tentativo Vercel e correzione del pacchetto
+
+La candidata remota `621b25a87bb7a2d887244852661a33913be3b9f0` è nella [draft PR #391](https://github.com/AndreaMarro/ardesia/pull/391), con lo stesso tree della composizione locale. Il [primo deployment](continuation/deployment-attempt-1.json) è fallito con `LAMBDA_SIZE_EXCEEDED`: 895,61 MB rispetto al limite di 500 MB. Non è un URL utilizzabile.
+
+La [correzione del pacchetto](continuation/packaging-fix.json) esclude gli archivi di lavoro dalla funzione Python e conserva runtime, font, contenuti, figure autorizzate e materiali. Le sorgenti statiche della revisione restano disponibili alla build. La misura sull'intero inventario Git passa da 973.017.775 a 21.559.779 byte di sorgenti; la dimensione finale con dipendenze sarà verificata nella nuova build. [Quattro test mirati passano](continuation/hosted-package-tests.txt); i due nuovi controlli fallivano prima della correzione.
+
+## Copie testuali e originali delle ricevute
+
+La CI della prima head ha segnalato una riga vuota terminale in due file di testo. È stato rimosso soltanto un byte LF dalla copia di consultazione dell’audit PDF e dal Markdown sorgente C1. Gli **originali completi e i loro hash restano conservati**, sia nel commit `621b25a8` sia nello [ZIP originale](continuation/original-text-artifacts.zip); la [provenienza prima/dopo](continuation/text-normalization-provenance.json) identifica i due membri e le trasformazioni. Nessun contenuto, esito di prova o criterio è stato cambiato. Gli hash delle copie correnti sono distinti da quelli originali, e il manifest li dichiara come copie normalizzate. `git diff --check` sull’intera differenza dalla base della PR passa.

@@ -2342,3 +2342,12 @@ Ricevute precedenti preservate con hash in [dossier Daiana](../../officina-di-fi
 Il nuovo mandato autorizza preparazione, modifiche e pubblicazione della candidata di revisione; restano esclusi incassi, nuove spese, contatti a terzi e accettazione editoriale implicita. Scelta: riutilizzare backend preview esistente senza migrazioni, perché content, migrations, adapter e dipendenze coincidono col deployment del 3 dicembre. La separazione degli archivi ha prova storica al 3 dicembre; la rilettura attuale delle env è 403.
 
 Prossime azioni, un’unica sequenza: (1) fissare la SHA e distribuire preview protetta; (2) verificare identity/health/state e percorsi C1–C6 sull’URL effettivo; (3) predisporre accesso Daiana e registrare deployment/ripristino; (4) riconciliare memoria e Piano unico; (5) ricevere valutazione umana prima dell’accettazione definitiva.
+
+
+## 7 dicembre 2026 — Primo deployment della candidata e pacchetto Python
+
+Draft PR [#391](https://github.com/AndreaMarro/ardesia/pull/391), head iniziale `621b25a87bb7a2d887244852661a33913be3b9f0`, tree identico alla composizione locale. Il primo deployment preview `dpl_3KsuaeWkRyQGE9sdAF27RDHb1aLS` è fallito: funzione 895,61 MB, limite 500 MB. L'archivio editoriale del tree Git pesa 859.264.819 byte. `includeFiles` non limita da solo il bundle Python; aggiunte esclusioni esplicite relative alla root del progetto, preservando `server/editorial`, contenuti, materiali, figure e font. Nessuna modifica al backend, ai diritti o alle edizioni.
+
+La misura dei soli sorgenti passa da 973.017.775 a 21.559.779 byte sull'inventario Git completo. Due nuovi controlli erano RED; quattro test del pacchetto ora PASS. La dimensione effettiva con dipendenze resta da osservare nella nuova build. [Ricevute e log](../../officina-di-fisica/docs/evidence/daiana-20261207/continuation/packaging-fix.json), compreso il primo fallimento, conservati.
+
+Primo passo: pubblicare questa correzione sullo stesso ramo e distribuire la SHA esatta. Poi (1) confermare READY e identità frontend/backend; (2) provare sei corsi, Core, quiz e download su HTTPS; (3) preparare alias protetto e istruzioni di revisione; (4) aggiornare memoria e Piano con prove e limiti. Nessuna accettazione umana attribuita.

@@ -76,13 +76,17 @@
     },
     {
       "path": "recovered/reports/pdf-audit.md",
-      "sha256": "6ad438d9359fe178802e27249d5780546462290fb72f59ecc9033b46f848ad8d",
-      "bytes": 3339,
+      "sha256": "10fb61b939f2f912fd51cf946f691bbdf8fa6facf3826c1967675868fc7fe1b3",
+      "bytes": 3338,
       "source_path": "/workspace/scratch/224aa555e908/ardesia/officina-di-fisica/var/review-20261207/pdf-audit.md",
       "source_mtime_utc": "2026-12-07T10:47:05.996067+00:00",
       "source_mtime_europe_rome": "2026-12-07T11:47:05.996067+01:00",
-      "scope": "Automatic audit of 13 native PDFs; previous execution",
-      "copied_byte_for_byte": true
+      "scope": "Consultation copy of the historical automatic audit; only one terminal LF removed. Original receipt bytes and outcome preserved in the archive.",
+      "copied_byte_for_byte": false,
+      "original_sha256": "6ad438d9359fe178802e27249d5780546462290fb72f59ecc9033b46f848ad8d",
+      "original_bytes": 3339,
+      "original_archive": "continuation/original-text-artifacts.zip",
+      "original_member": "docs/evidence/daiana-20261207/recovered/reports/pdf-audit.md"
     },
     {
       "path": "recovered/reports/r12-browser.json",
@@ -189,9 +193,16 @@
     },
     {
       "path": "README.md",
-      "sha256": "6d2a677b8f84a57cebb68bab6c40a66211bebc38645dda398ce4521a916d57e9",
-      "bytes": 7215,
+      "sha256": "8a82560714308276774829dc833e09f780eea8c07317f4e436e9ab00f61fd0ed",
+      "bytes": 9017,
       "scope": "Archival guide extended with the current continuation; recovered receipts remain unchanged",
+      "copied_byte_for_byte": false
+    },
+    {
+      "path": "continuation/original-text-artifacts.zip",
+      "sha256": "f39a97635c6b196a276a2e093e8ac44f39816064b23b82d74971d3c91875ea05",
+      "bytes": 7969,
+      "scope": "Deterministic archive preserving the exact original bytes of two text artifacts from 621b25a8",
       "copied_byte_for_byte": false
     }
   ]

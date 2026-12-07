@@ -72,4 +72,3 @@ Le coordinate dipendono da dove mettiamo l'origine. Le differenze di coordinate 
 ## Criteri della revisione
 
 La persona che rivede il campione deve controllare significato delle parole, versi, condizioni del modello, unità, passaggi aritmetici e coerenza delle correzioni. Non è stata svolta alcuna prova con studenti. Questo testo non è una certificazione dell'efficacia didattica.
-

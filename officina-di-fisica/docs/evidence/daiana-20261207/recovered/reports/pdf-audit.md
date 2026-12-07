@@ -37,4 +37,3 @@ Le pagine potenzialmente scarne vengono rasterizzate per misurare anche l’inch
 Per ripetere il controllo, installare Poppler ed eseguire il comando seguente dalla cartella del repository. Con `--report` si aggiornano le misure nel verbale. Le osservazioni visive si conservano se i PDF hanno la stessa impronta binaria. Per registrare una nuova ispezione, aggiungere `--note-visive` seguito dal percorso di un file di testo.
 
     python3 tools/verifica_pdf.py
-

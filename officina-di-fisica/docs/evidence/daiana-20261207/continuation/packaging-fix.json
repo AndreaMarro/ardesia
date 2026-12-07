@@ -1,0 +1,33 @@
+{
+  "schema": "cric-review-packaging-fix/1",
+  "observed_at_utc": "2026-12-07T11:22:42.186089+00:00",
+  "base_commit": "621b25a87bb7a2d887244852661a33913be3b9f0",
+  "failed_deployment": "dpl_3KsuaeWkRyQGE9sdAF27RDHb1aLS",
+  "error": "LAMBDA_SIZE_EXCEEDED",
+  "reported_function_size_mb": 895.61,
+  "function_limit_mb": 500,
+  "decision": "Exclude development and editorial archives from the Python function package; preserve native runtime and authorized resources. Static review sources remain available to the build.",
+  "source_inventory": {
+    "before_files": 11736,
+    "before_bytes": 973017775,
+    "editorial_archive_bytes": 859264819,
+    "retained_files": 546,
+    "retained_bytes": 21559779,
+    "excluded_bytes": 951457996,
+    "method": "Git tree inventory; brace globs matched against an empty-file tree, including partially checked-out archives",
+    "limit": "Source bytes only; dependency and bytecode size must be observed in the next Vercel build"
+  },
+  "configuration": "officina-di-fisica/vercel.json",
+  "tests": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 python3 -m unittest tests.test_hosted_package -v",
+    "passed": 4,
+    "failed": 0,
+    "skipped": 0,
+    "log": "hosted-package-tests.txt",
+    "sha256": "0825f73687ec1ce3c2bdee0f777332e24143ee25982c0b0a912caee3811ba5df",
+    "agent_red_before_fix": 2
+  },
+  "human_acceptance": "pending",
+  "scientific_editorial_approval": "not_granted",
+  "commercial_launch": false
+}
