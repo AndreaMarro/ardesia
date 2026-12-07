@@ -1,0 +1,39 @@
+{
+  "attempts": [
+    {
+      "number_status": "incorrect",
+      "reason": null,
+      "reason_status": "not_observed",
+      "unit": "m/s",
+      "value": "3"
+    }
+  ],
+  "draft_reason": "Sto distinguendo posizione finale e spostamento.",
+  "product_integrated": false,
+  "provenance": "synthetic_local_fixture",
+  "schema": "cric-c1-pilot-notebook/1",
+  "variant": {
+    "family": "CRIC-C1-QVAR-PILOT",
+    "id": "CRIC-C1-QVAR-PILOT:1:02:p",
+    "model": "Moto su una retta, primo tratto e ritorno senza altre inversioni. Velocità costante in ciascun tratto; inversione idealizzata istantanea. Il tempo totale include entrambi i tratti.",
+    "nota": "Il solo numero non permette di attribuire uno specifico ragionamento.",
+    "numerica": "Calcola spostamento, distanza percorsa, velocità media e rapidità media sull'intero intervallo. Scrivi separatamente calcoli, unità e motivazione.",
+    "parametri": {
+      "t_primo_s": 6,
+      "t_ritorno_s": 2,
+      "x0_m": 10,
+      "x1_m": 28,
+      "x2_m": 22
+    },
+    "qualitativa": "Prima del calcolo, prevedi il segno della velocità media e se la rapidità media sarà uguale al suo modulo o maggiore. Motiva con il percorso.",
+    "reference": {
+      "compagno": "EXT-02",
+      "page": "https://chatgpt.com/space/page_1dc67378b45881919ab50b5b3e568270",
+      "scheda": "SC-C1-01"
+    },
+    "stato": "DRAFT_SINTETICO_NON_INTEGRATO",
+    "traccia": "Su un asse orientato una persona parte da x=10 m, raggiunge x=28 m in 6 s e torna fino a x=22 m nei successivi 2 s.",
+    "trasferimento": "Se aggiungiamo +20 m a tutte e tre le coordinate senza cambiare moto e tempi, quali dei quattro risultati cambiano? Spiega perché.",
+    "version": 1
+  }
+}

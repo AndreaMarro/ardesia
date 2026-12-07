@@ -1,0 +1,26 @@
+{
+  "diagnosis_cases": 8,
+  "diagnosis_negative_submissions_rejected": 6,
+  "diagnosis_positive_submissions": 3,
+  "incorrect_keys_rejected": 60,
+  "limits": [
+    "La controprova usa lo stesso processo e autore: non è una review esterna.",
+    "Le etichette diagnostiche sono una chiave editoriale sintetica, non un classificatore validato.",
+    "Non integrato nel lettore CRIC, non approvato editorialmente, non pubblicato."
+  ],
+  "oracle": "Integrazione discreta secondo per secondo, Fraction esatto.",
+  "persistence": "JSON scritto su disco e riletto; uguaglianza verificata, ID e distinzione motivo non osservato conservati.",
+  "positive_keys": 12,
+  "result": "PASS",
+  "schema": "cric-c1-verification/1",
+  "scope": "Esecuzione locale Python stdlib su soli dati sintetici. Nessun provider e nessuno studente.",
+  "sha256": {
+    "input/diagnosi_cieca.json": "c8c2582d2af6d1c8384e9929717d826b725002333b9c135213f125997447b7ac",
+    "input/varianti_cieche.json": "968bc3b239ba482496e8b9227dde560fbd4d95d8c4b33da3a0bc345c98a6f3c9",
+    "revisione/chiave_diagnosi.json": "012332c39d5069e4ee1dafc221f29bb869f2ada955616fe2bba185cbf7418b41",
+    "revisione/chiave_varianti.json": "fde039b86c40324753c770a09a8cc8e46edd29f1bdf4821165d0e096e4454657",
+    "revisione/quaderno_sintetico.json": "9b6567f7adc6b844d69d87cafa55042fcb31f7f53ec1a3f017fa8c5c05c4e152"
+  },
+  "translated_origins_checked": 12,
+  "variants": 12
+}

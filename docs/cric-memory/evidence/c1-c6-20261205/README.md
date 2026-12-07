@@ -1,5 +1,7 @@
 # CRIC · Mappa di lavoro C1–C6 e quaderni
 
+**Aggiornamento del 7 dicembre:** [recupero Dots e provenienza](../dots-recovery-20261207/README.md), [nuove prove native C5](c5-native/README.md), [pratica C2](c2-transfer/README.md) e [pilota C1](c1-pilot/README.md). Il [mandato corrente](../../sources/MANDATO-DAIANA-20261207.md) autorizza la candidata di review per Daiana; le limitazioni di rilascio nello snapshot seguente restano storiche entro quel perimetro. Il nuovo PDF C5 da 25 pagine è distinto dalla ricevuta del 6 dicembre sul candidato da 24 pagine.
+
 **5 dicembre 2026. Evidenze e prototipi, non un rilascio didattico.** Si parte dalla [memoria canonica](../../README.md), dal [RUNLOG](../../../ops/ARDESIA-RUNLOG.md#5-dicembre-2026--quaderni-mappa-c1c6-e-prontezza) e dallo [START HERE del prodotto](https://github.com/AndreaMarro/ardesia/blob/docs/cric-launch-radar-20261202/officina-di-fisica/docs/START-HERE-20261202.md). Nel grafo cerca `DECISION-C1-C6-PARALLEL`, `EVIDENCE-C1-C6-OFFLINE-FLOW` e `WORK-C1-C6-QUADERNI`. Lo Space Ardesia resta l'ingresso di coordinamento; qui sono versionati gli artefatti, senza ricreare le sue pagine.
 
 ## Artefatti

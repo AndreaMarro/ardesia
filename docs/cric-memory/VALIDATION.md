@@ -2,6 +2,20 @@
 
 [Ingresso](README.md) · [Copertura](COVERAGE.md) · [Protocollo](AGENT-PROTOCOL.md)
 
+## Verifica finale della candidata documentale del 7 dicembre
+
+La candidata applicativa è `76072e79`, distinta dal commit di questa memoria. [Dossier hosted](evidence/daiana-review-20261207/hosted/README.md): 15 gruppi PASS, zero partecipanti umani; 18 schermate della suite e una del browser connesso, due problemi di ambiente preservati. La memoria ha **216 nodi e 797 relazioni** dopo l'aggiunta di una sola prova hosted collegata ai lavori esistenti. I **33 test memoria** sono PASS. Il controllo finale dei link registra **647 destinazioni, 424 verificate localmente, zero errori noti e 223 non verificate**, con zero richieste HTTP. NUL, secret scan, boundary, trigger dei workflow, doc claims e whitespace sono PASS. La [ricevuta finale](evidence/daiana-review-20261207/memory-validation-final.json) riporta i comandi e il perimetro del controllo link; i dati della sezione precedente alla pubblicazione, conservata sotto, restano storici.
+
+Il controllo HTTP esteso è stato respinto dalla revisione automatica perché comprendeva destinazioni ricavate dai documenti, inclusi host non necessari al mandato e possibili metadati/query privati. Non è stato ripetuto né aggirato. Il controllo finale è locale, senza richieste HTTP; i link remoti non provati restano tali. Separatamente sono disponibili le letture autenticate GitHub/Space e le prove dell'alias della candidata esplicitamente autorizzato. Il controllo dei link non attesta verità scientifica, approvazione umana o accesso anonimo alla preview protetta.
+
+## Ripresa locale del 7 dicembre 2026 — prima dei riferimenti finali
+
+Il curatore ha recuperato l'intero incremento memoria della chat precedente in worktree isolato e aggiornato i record esistenti senza aggiungere una sessione o una coda concorrente. Eseguiti `validate`, `build` e `check --generated`: **215 nodi e 787 relazioni**, tutti i controlli superati. Eseguiti i **33 test memoria**, tutti riusciti; `git diff --check` senza rilievi. Il comando `context Daiana --limit 4` restituisce mandato, sessione aggiornata, autorità e limiti.
+
+Il controllo dei link locale ha censito **625 destinazioni: 404 verificate, zero errori noti e 221 non verificate**, con zero richieste HTTP. Questi 221 casi non sono né link dichiarati validi da rete né link dichiarati rotti. Separatamente, le sei Pages fornite sono state lette tramite il connettore autenticato e confrontate con il manifest precedente, senza delta. Nessuna nuova destinazione remota è stata introdotta da questa ripresa.
+
+Ricevuta macchina: `evidence/daiana-review-20261207/memory-validation-continuation.json`. La verifica riguarda l'incremento locale **prima** dell'aggiunta della SHA finale e del deployment: ulteriori modifiche ai record richiedono rigenerazione e controlli di coerenza pertinenti. Nessuna suite del prodotto è stata rieseguita dal curatore; le sei ricevute applicative recuperate sono state lette, identificate con SHA-256 e confrontate byte per byte con le copie preparate nella candidata dal collega responsabile dell'archivio. Il loro perimetro storico resta esplicito.
+
 ## Verifiche locali del 5 dicembre 2026
 
 Il grafo è costruito da cinque file di record: **187 nodi, 698 relazioni e 467 riferimenti a fonti** nella revisione iniziale della consegna. I 57 principi e i 37 risultati attesi hanno ID stabili. Questi ultimi conservano le condizioni della matrice, senza trasformarne le righe miste in completamenti. Questi sono numeri della memoria, non nuovi contenuti didattici completati. Il manifesto nel [JSON](graph.json) registra hash e conteggi della versione effettiva.

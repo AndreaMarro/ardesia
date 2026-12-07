@@ -1,0 +1,53 @@
+{
+  "observedAt": "2026-12-07T11:28:58.056734+00:00",
+  "origin": "https://cric-daiana-andreamarro.vercel.app",
+  "requests": [
+    {
+      "path": "/daiana/",
+      "status": 200,
+      "finalHost": "cric-daiana-andreamarro.vercel.app",
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 27683
+    },
+    {
+      "path": "/api/health",
+      "status": 200,
+      "finalHost": "cric-daiana-andreamarro.vercel.app",
+      "contentType": "application/json; charset=utf-8",
+      "bytes": 102,
+      "data": {
+        "commit": "76072e798031e168569f8437b6faaf5e963382e5"
+      }
+    },
+    {
+      "path": "/api/state",
+      "status": 200,
+      "finalHost": "cric-daiana-andreamarro.vercel.app",
+      "contentType": "application/json; charset=utf-8",
+      "bytes": 7553,
+      "data": {
+        "mode": "verifica",
+        "signedIn": false,
+        "courses": 6
+      }
+    },
+    {
+      "path": "/daiana/manifest.json",
+      "status": 200,
+      "finalHost": "cric-daiana-andreamarro.vercel.app",
+      "contentType": "application/json; charset=utf-8",
+      "bytes": 4888,
+      "data": {
+        "codeCommit": "76072e798031e168569f8437b6faaf5e963382e5",
+        "backend": {
+          "commit": "76072e798031e168569f8437b6faaf5e963382e5"
+        },
+        "verification": {
+          "status": "local-checks-passed",
+          "label": "Controlli locali: 310 test JavaScript, 2 test di contratto e controllo TypeScript, 122 test Python, 13 PDF nativi e percorso R1.2 nel browser superati. Collaudo online e valutazione umana distinti."
+        },
+        "builtAt": "2026-12-07T11:27:24.349358+00:00"
+      }
+    }
+  ]
+}

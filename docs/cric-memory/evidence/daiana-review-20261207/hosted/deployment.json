@@ -1,0 +1,191 @@
+{
+  "schema": "cric-vercel-review-deployment/1",
+  "recordedAt": "2026-12-07T11:33:32.939Z",
+  "project": {
+    "name": "officina-di-fisica",
+    "id": "prj_Puka280TiNkA8Cgqfnt0sODFCm1a"
+  },
+  "deployment": {
+    "id": "dpl_CFQVA3KgDSKk8pDuxAyZvwvHL5ym",
+    "url": "https://officina-di-fisica-qscrsvrwg-andreas-projects-6d4e9791.vercel.app",
+    "state": "READY",
+    "target": null,
+    "regions": [
+      "dub1"
+    ],
+    "createdAt": 1796642822680,
+    "readyAt": 1796642848960
+  },
+  "code": {
+    "branch": "review/cric-daiana-20261207",
+    "commit": "76072e798031e168569f8437b6faaf5e963382e5",
+    "tree": "64d745afd54db93cae04f89e0e66334b0c0cf637"
+  },
+  "reviewOrigin": "https://cric-daiana-andreamarro.vercel.app",
+  "reviewPath": "/daiana/",
+  "access": {
+    "protected": true,
+    "anonymousObserved": "Redirected to Vercel sign-in; application content not delivered",
+    "scope": "shareable-link",
+    "expiresEpochSeconds": 1797247687,
+    "tokenStoredInRepository": false
+  },
+  "buildEvents": [
+    {
+      "date": 1796642854140,
+      "type": "stdout",
+      "text": "Build cache uploaded: 221.000ms"
+    },
+    {
+      "date": 1796642853919,
+      "type": "stdout",
+      "text": "Uploading build cache [8.47 MB]"
+    },
+    {
+      "date": 1796642853919,
+      "type": "stdout",
+      "text": "Created build cache: 5s"
+    },
+    {
+      "date": 1796642849076,
+      "type": "stdout",
+      "text": "Creating build cache..."
+    },
+    {
+      "date": 1796642849038,
+      "type": "stdout",
+      "text": "Deployment completed"
+    },
+    {
+      "date": 1796642845999,
+      "type": "stdout",
+      "text": "Deploying outputs..."
+    },
+    {
+      "date": 1796642845973,
+      "type": "stderr",
+      "text": "Build Completed in /vercel/output [2s]"
+    },
+    {
+      "date": 1796642845746,
+      "type": "stdout",
+      "text": "Compiling Python bytecode..."
+    },
+    {
+      "date": 1796642844712,
+      "type": "stdout",
+      "text": "Installing required dependencies from officina-di-fisica/requirements.txt..."
+    },
+    {
+      "date": 1796642844451,
+      "type": "stdout",
+      "text": "Creating virtual environment at \"/vercel/path0/officina-di-fisica/.vercel/python/.venv\"..."
+    },
+    {
+      "date": 1796642844450,
+      "type": "stdout",
+      "text": "Using uv 0.13.9 (x86_64-unknown-linux-gnu)"
+    },
+    {
+      "date": 1796642844426,
+      "type": "stdout",
+      "text": "Using Python 3.12 from officina-di-fisica/.python-version"
+    },
+    {
+      "date": 1796642844070,
+      "type": "stdout",
+      "text": "v26.13.1"
+    },
+    {
+      "date": 1796642844029,
+      "type": "stdout",
+      "text": "Running \"install\" command: `node --version`..."
+    },
+    {
+      "date": 1796642843281,
+      "type": "stderr",
+      "text": "Vercel CLI 68.6.0"
+    },
+    {
+      "date": 1796642843275,
+      "type": "stdout",
+      "text": "Running \"vercel build\""
+    },
+    {
+      "date": 1796642842695,
+      "type": "stdout",
+      "text": "  /.git/hooks/pre-commit.sample"
+    },
+    {
+      "date": 1796642842695,
+      "type": "stdout",
+      "text": "  /.git/hooks/pre-applypatch.sample"
+    },
+    {
+      "date": 1796642842695,
+      "type": "stdout",
+      "text": "  /.git/hooks/post-update.sample"
+    },
+    {
+      "date": 1796642842695,
+      "type": "stdout",
+      "text": "  /.git/hooks/fsmonitor-watchman.sample"
+    },
+    {
+      "date": 1796642842695,
+      "type": "stdout",
+      "text": "  /.git/hooks/commit-msg.sample"
+    },
+    {
+      "date": 1796642842695,
+      "type": "stdout",
+      "text": "  /.git/hooks/applypatch-msg.sample"
+    },
+    {
+      "date": 1796642842695,
+      "type": "stdout",
+      "text": "  /.git/HEAD"
+    },
+    {
+      "date": 1796642842695,
+      "type": "stdout",
+      "text": "  /.git/FETCH_HEAD"
+    },
+    {
+      "date": 1796642842695,
+      "type": "stdout",
+      "text": "  /.git/description"
+    },
+    {
+      "date": 1796642842695,
+      "type": "stdout",
+      "text": "  /.git/config"
+    },
+    {
+      "date": 1796642842694,
+      "type": "stdout",
+      "text": "Removed 2996 ignored files defined in .vercelignore"
+    },
+    {
+      "date": 1796642842416,
+      "type": "stdout",
+      "text": "Found .vercelignore"
+    },
+    {
+      "date": 1796642841973,
+      "type": "stdout",
+      "text": "Cloning completed: 18.294s"
+    },
+    {
+      "date": 1796642823680,
+      "type": "stdout",
+      "text": "Previous build caches not available."
+    }
+  ],
+  "acceptance": {
+    "human": "pending",
+    "scientificEditorial": "not_granted",
+    "commercialLaunch": false
+  },
+  "limit": "READY is a build/deployment result; functional verification is a separate receipt"
+}

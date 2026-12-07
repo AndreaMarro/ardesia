@@ -6,6 +6,12 @@
 
 Il centro del progetto sono i sei microcorsi C1–C6, con spiegazione, esercizio, feedback e continuità nel quaderno. La visione comprende anche tutor, lavagna, riuso, replay e interoperabilità: la memoria non riduce CRIC al solo catalogo dei quesiti o a questa mappa.
 
+## Raccordo del 7 dicembre: candidata reale per Daiana
+
+Il [mandato corrente integrale](sources/MANDATO-DAIANA-20261207.md) riconferma comprensione profonda, semplicità contestuale, profondità a richiesta, continuità, libertà del docente, qualità visiva, riuso e sostenibilità. La conseguenza operativa è una candidata C1–C6 realmente esplorabile, con spiegazioni e passaggi motivati (`CRIC-PR-005`), figure coerenti (`CRIC-PR-006`), feedback basato sulle informazioni raccolte (`CRIC-PR-007`/`010`), ripresa verificata (`CRIC-PR-011`) e stati espliciti per materiali e bozze. Un campione riuscito non dimostra la completezza dei corsi.
+
+Preparazione, integrazione e pubblicazione della review sono autorizzate; i precedenti fermi sono superati solo in questo perimetro. Le preferenze progettuali degli agenti restano proposte e la revisione di Daiana non viene dedotta dai test. Nessun acquisto, nuovo harness o avvio Paperclip è un prerequisito. Fonte e precedenza sono registrate in `DOC-MANDATE-DAIANA-20261207` e `DECISION-DAIANA-CANDIDATE-AUTH`.
+
 ## Raccordo del 6 dicembre: filosofia e direzione comune
 
 La [summa della serata](sources/ARDESIA-SUMMA-20261206.md) ricongiunge i principi esistenti, i tre piani e l’evoluzione concreta dell’avvio. Il mandato resta una piattaforma semplice da incontrare, profonda quando serve, rispettosa dell’autonomia del tutor, riusabile fra quaderno, lavagna, PDF, API e assistenti. Ogni oggetto deve conservare identità, revisione, parametri, provenienza e diritti; i motori scientifici essenziali non dipendono da un modello generativo. I Core attuali non vengono migrati prima della consegna CRIC.

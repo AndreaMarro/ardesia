@@ -1,0 +1,66 @@
+{
+  "schema": "cric-evidence-normalization/1",
+  "observed_at": "2026-12-07",
+  "reason": "Remove only redundant terminal LF from four imported C1 consultation copies for git diff --check; preserve original bytes and historical test scope.",
+  "archive": {
+    "path": "docs/cric-memory/evidence/dots-recovery-20261207/original-c1-text-artifacts.zip",
+    "format": "ZIP_STORED",
+    "sha256": "5c6ef1b1ffa2be5d684f41cb1d5e4e0681fd7d35064ac405b160c7328d6492d9",
+    "bytes": 22929,
+    "verified_original_bytes": true
+  },
+  "files": [
+    {
+      "path": "docs/cric-memory/evidence/c1-c6-20261205/c1-pilot/README.md",
+      "zip_member": "docs/cric-memory/evidence/c1-c6-20261205/c1-pilot/README.md",
+      "before": {
+        "bytes": 3551,
+        "sha256": "f7dbdbee33c88a190ef275d51e40b48adc3950f2de538b2d5eaf8c413f184c7e"
+      },
+      "after": {
+        "bytes": 3550,
+        "sha256": "8f0c0e23f540299e97a34247b43fa17f47f862a9be38628c23266ca3c6dcca61"
+      },
+      "removed_terminal_lf_bytes": 1
+    },
+    {
+      "path": "docs/cric-memory/evidence/c1-c6-20261205/c1-pilot/genera.py",
+      "zip_member": "docs/cric-memory/evidence/c1-c6-20261205/c1-pilot/genera.py",
+      "before": {
+        "bytes": 12683,
+        "sha256": "1d0563d557f2af5b887d00f89867ef7d03e262656db852617c1849d30724776a"
+      },
+      "after": {
+        "bytes": 12682,
+        "sha256": "92a31cf9a06cb70c66d82208d2c57d11d1f839f94aefab1555c7df3430d5c30a"
+      },
+      "removed_terminal_lf_bytes": 1
+    },
+    {
+      "path": "docs/cric-memory/evidence/c1-c6-20261205/c1-pilot/input/PROMPT_REVISORE.md",
+      "zip_member": "docs/cric-memory/evidence/c1-c6-20261205/c1-pilot/input/PROMPT_REVISORE.md",
+      "before": {
+        "bytes": 1589,
+        "sha256": "f98bd7c123b3b3e0a095b02c40c54e8349ee0ace9d00e29824665fe9d1eaef21"
+      },
+      "after": {
+        "bytes": 1588,
+        "sha256": "76530c2ffed69ef2e01359d47f9a8da6f1d49ab6db9ffa1989614d86223b0eba"
+      },
+      "removed_terminal_lf_bytes": 1
+    },
+    {
+      "path": "docs/cric-memory/evidence/c1-c6-20261205/c1-pilot/revisione/spiegazione_didattica.md",
+      "zip_member": "docs/cric-memory/evidence/c1-c6-20261205/c1-pilot/revisione/spiegazione_didattica.md",
+      "before": {
+        "bytes": 4228,
+        "sha256": "afd9e91c099bf50cfe91ea08de7a6730703ade860e57edb6cb00b21530468c5b"
+      },
+      "after": {
+        "bytes": 4227,
+        "sha256": "da357ebfa02c17c266e348d9597a2f5be6c429378ee90e01728f2e5773ce6b4d"
+      },
+      "removed_terminal_lf_bytes": 1
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schema": "cric-hosted-candidate-check/1",
+  "status": "FAIL",
+  "startedAt": "2026-12-07T11:32:49.515Z",
+  "expectedCommit": "76072e798031e168569f8437b6faaf5e963382e5",
+  "origin": "https://cric-daiana-andreamarro.vercel.app",
+  "stage": "protected-access",
+  "checks": [],
+  "requestsFailed": [],
+  "pageErrors": [],
+  "externalRequestsBlocked": [],
+  "humanParticipants": 0,
+  "scope": "Isolated synthetic Chromium session on one explicitly authorized candidate; no production requests or scientific/human acceptance",
+  "testSources": {
+    "tests/browser-pubblicazione.mjs": {
+      "sha256": "9af90e767638da581b5217ef4819cb9b49e052a94af593ede0b08bbcf3e8b179",
+      "bytes": 9289
+    },
+    "tests/browser-review-r11.mjs": {
+      "sha256": "a860c9dac9e024b09f57a24e16046f79e80b98183d9b31085ea74f09e1b31ddc",
+      "bytes": 8440
+    },
+    "docs/evidence/daiana-20261207/recovered/scripts/hub-browser.cjs": {
+      "sha256": "6e2611cfb5a78dd38b6cc321b9be942eb40e38cd2313fa9c6ad242e16b28b1d3",
+      "bytes": 7350
+    },
+    "tests/https-release-contract.mjs": {
+      "sha256": "5376d45f290cc793ae517b27e4d0b41e95a56d6592ff38cd0310c8b1c426eced",
+      "bytes": 2503
+    },
+    "preview/materiali/c2-riprova-20261206.js": {
+      "sha256": "249c103dd2f03aa996e60fcbe5badbaeec5d1e8d81030214555ab084f5d0bfba",
+      "bytes": 4102
+    },
+    "preview/materiali/c2-riprova-20261206.html": {
+      "sha256": "8c3fb3d5e7b5966c55642174fbd3f9bffe1fd095d649f62693e5dd900136fa7a",
+      "bytes": 3720
+    }
+  },
+  "driverSha256": "57a1f1e5f2d6b78c7caa0d696241fdf305862dda517191e6438f6ad155d93bbe",
+  "preparationSha256": "95ac4e3a5b013528d627fefb61f4642b253637c09530c07f6ff62375941f431b",
+  "mode": "release",
+  "testCommit": null,
+  "verification": "PINNED_RELEASE",
+  "recordedAt": "2026-12-07T11:32:56.064Z",
+  "transport": {
+    "runtimeProxyApplied": true,
+    "protocol": "http:",
+    "credentialsPresent": false,
+    "tlsVerification": "unchanged"
+  },
+  "browser": "153.0.8010.0",
+  "failure": "page.goto: net::ERR_CERT_AUTHORITY_INVALID at [private-link]\nCall log:\n\u001b[2m  - navigating to \"[private-link]\", waiting until \"domcontentloaded\"\u001b[22m\n"
+}

@@ -1,0 +1,177 @@
+{
+  "schema": "cric-publication-continuation/1",
+  "observed_at": "2026-12-07T11:32:45.222689+00:00",
+  "candidate": {
+    "branch": "review/cric-daiana-20261207",
+    "local_head": "76072e798031e168569f8437b6faaf5e963382e5",
+    "remote_head": "76072e798031e168569f8437b6faaf5e963382e5",
+    "root_tree": "64d745afd54db93cae04f89e0e66334b0c0cf637",
+    "app_tree": "9d355f3ab081b43c69ccecc3055b05cacd2975f7",
+    "checkout_clean": true,
+    "remote_parent": "621b25a87bb7a2d887244852661a33913be3b9f0",
+    "method": "Local Git HEAD/tree/status and authenticated GitHub GET ref/commit independently read by memory curator",
+    "remote_commit_url": "https://github.com/AndreaMarro/ardesia/commit/76072e798031e168569f8437b6faaf5e963382e5"
+  },
+  "deployment": {
+    "id": "dpl_CFQVA3KgDSKk8pDuxAyZvwvHL5ym",
+    "status": "READY",
+    "target": null,
+    "alias": "https://cric-daiana-andreamarro.vercel.app/daiana/",
+    "source_sha": "76072e798031e168569f8437b6faaf5e963382e5",
+    "frontend_sha": "76072e798031e168569f8437b6faaf5e963382e5",
+    "backend_sha": "76072e798031e168569f8437b6faaf5e963382e5",
+    "built_at": "2026-12-07T11:27:24.349358+00:00",
+    "mode": "verifica",
+    "course_count": 6,
+    "method": "Coordinator Vercel/HTTP/browser receipts and final synthetic report read by curator; no independent hosted execution by curator",
+    "access": "Vercel protected; anonymous alias redirects to Vercel login; temporary private access reported for 7 days, no access token recorded",
+    "synthetic_full_check": "PASS",
+    "human_acceptance": "pending",
+    "receipts_read": [
+      "hosted/deployment.json",
+      "hosted/http-preflight.json",
+      "hosted/live-browser.json"
+    ],
+    "access_expires_europe_rome": "2026-12-14T12:28:07+01:00",
+    "browser_screenshot": "hosted/hub-live-desktop.jpg",
+    "browser_screenshot_visually_inspected_by_curator": true
+  },
+  "packaging": {
+    "source_receipt": "officina-di-fisica/docs/evidence/daiana-20261207/continuation/packaging-fix.json",
+    "four_tests_pass": true,
+    "source_retained_bytes": 21559779,
+    "source_retained_files": 546,
+    "dependency_bytes_not_measured_by_curator": true
+  },
+  "original_product_receipts": {
+    "source_commit": "621b25a87bb7a2d887244852661a33913be3b9f0",
+    "normalization_provenance": "officina-di-fisica/docs/evidence/daiana-20261207/continuation/text-normalization-provenance.json",
+    "normalization_provenance_sha256": "5cf5eaeaa0c5ab4cdcac5cbbe797c0fd8513c3e02ca03a68867fa034a27e798a",
+    "archive": {
+      "path": "officina-di-fisica/docs/evidence/daiana-20261207/continuation/original-text-artifacts.zip",
+      "bytes": 7969,
+      "sha256": "f39a97635c6b196a276a2e093e8ac44f39816064b23b82d74971d3c91875ea05",
+      "sha1": "ba63a2250f14f8f20e733db34d129484cfbed8f6",
+      "format": "ZIP_STORED",
+      "memberTimestamp": "1980-01-01T00:00:00",
+      "memberMode": "100644",
+      "verifiedOriginalBytes": true,
+      "verifiedDeterministicBytes": true
+    },
+    "files": [
+      {
+        "path": "officina-di-fisica/docs/evidence/daiana-20261207/recovered/reports/pdf-audit.md",
+        "sourceCommit": "621b25a87bb7a2d887244852661a33913be3b9f0",
+        "zipMember": "docs/evidence/daiana-20261207/recovered/reports/pdf-audit.md",
+        "before": {
+          "bytes": 3339,
+          "sha256": "6ad438d9359fe178802e27249d5780546462290fb72f59ecc9033b46f848ad8d",
+          "sha1": "0f4a47c99af198258b9a50b7fb8e4ca00b26b3d1"
+        },
+        "after": {
+          "bytes": 3338,
+          "sha256": "10fb61b939f2f912fd51cf946f691bbdf8fa6facf3826c1967675868fc7fe1b3",
+          "sha1": "1d080798fa11c864f34ad0faea09d6b6374cb505"
+        },
+        "removedTerminalLfBytes": 1
+      },
+      {
+        "path": "officina-di-fisica/preview/materiali/c1-spostamento-originale-20261205.md",
+        "sourceCommit": "621b25a87bb7a2d887244852661a33913be3b9f0",
+        "zipMember": "preview/materiali/c1-spostamento-originale-20261205.md",
+        "before": {
+          "bytes": 4228,
+          "sha256": "afd9e91c099bf50cfe91ea08de7a6730703ade860e57edb6cb00b21530468c5b",
+          "sha1": "8f6a3f456255bdf8fff9de945317bdbfb2407b44"
+        },
+        "after": {
+          "bytes": 4227,
+          "sha256": "da357ebfa02c17c266e348d9597a2f5be6c429378ee90e01728f2e5773ce6b4d",
+          "sha1": "21e09e93163ce63ab23b1568acb70fb7a7b703b5"
+        },
+        "removedTerminalLfBytes": 1
+      }
+    ],
+    "verification": "Archive digest, each original member digest, normalized copy digest and exact one-LF difference independently checked by curator"
+  },
+  "limits": [
+    "No product merge, production promotion or database changes reported",
+    "Synthetic report covers fifteen explicit groups and six corpus examples, not full scientific/editorial review",
+    "No human acceptance, new spending, payment activation or third-party message authority",
+    "Product CI snapshot: 27 of 29 checks PASS; two long suites in progress, not declared green"
+  ],
+  "hosted_verification": {
+    "status": "PASS",
+    "receipt": "docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json",
+    "sha256": "9873a0bb801a60e4f62c4ea199420904ed520a58eaa055d132e4343c6cecf11b",
+    "bytes": 8593,
+    "groups": 15,
+    "started_at": "2026-12-07T11:34:23.463Z",
+    "finished_at": "2026-12-07T11:37:01.346Z",
+    "expected_sha": "76072e798031e168569f8437b6faaf5e963382e5",
+    "observed_sha": "76072e798031e168569f8437b6faaf5e963382e5",
+    "final_sha": "76072e798031e168569f8437b6faaf5e963382e5",
+    "browser": "153.0.8010.0",
+    "human_participants": 0,
+    "page_errors": 0,
+    "requests_failed": 0,
+    "external_requests_blocked": 0,
+    "scope": "Isolated synthetic hosted Chromium session on exact candidate; courses opened and representative workflows tested, not scientific review of every item or human acceptance",
+    "test_sources": {
+      "tests/browser-pubblicazione.mjs": {
+        "sha256": "9af90e767638da581b5217ef4819cb9b49e052a94af593ede0b08bbcf3e8b179",
+        "bytes": 9289
+      },
+      "tests/browser-review-r11.mjs": {
+        "sha256": "a860c9dac9e024b09f57a24e16046f79e80b98183d9b31085ea74f09e1b31ddc",
+        "bytes": 8440
+      },
+      "docs/evidence/daiana-20261207/recovered/scripts/hub-browser.cjs": {
+        "sha256": "6e2611cfb5a78dd38b6cc321b9be942eb40e38cd2313fa9c6ad242e16b28b1d3",
+        "bytes": 7350
+      },
+      "tests/https-release-contract.mjs": {
+        "sha256": "5376d45f290cc793ae517b27e4d0b41e95a56d6592ff38cd0310c8b1c426eced",
+        "bytes": 2503
+      },
+      "preview/materiali/c2-riprova-20261206.js": {
+        "sha256": "249c103dd2f03aa996e60fcbe5badbaeec5d1e8d81030214555ab084f5d0bfba",
+        "bytes": 4102
+      },
+      "preview/materiali/c2-riprova-20261206.html": {
+        "sha256": "8c3fb3d5e7b5966c55642174fbd3f9bffe1fd095d649f62693e5dd900136fa7a",
+        "bytes": 3720
+      }
+    },
+    "environment": "Runtime proxy and existing CA in isolated NSS store; TLS verification preserved; private trust store excluded from repository"
+  },
+  "corpus": {
+    "questions": 4606,
+    "activities": 302,
+    "supplemental_c6_cases": 5,
+    "draft": true,
+    "samples_rendered": 6,
+    "scientific_review": "six rendered examples only, not whole corpus",
+    "source_template_path": "officina-di-fisica/preview/daiana/manifest.json",
+    "source_revision": "76072e798031e168569f8437b6faaf5e963382e5",
+    "records_in_catalog": 4913
+  },
+  "updated_at": "2026-12-07T11:43:43.421200+00:00",
+  "hosted_observed_at": "2026-12-07T11:43:43.421200+00:00",
+  "observed_at_scope": "Initial Git/preview preflight observation; final hosted evidence was incorporated at hosted_observed_at, with report times in hosted_verification",
+  "open_activity_reconciliation": {
+    "receipt": "docs/cric-memory/evidence/daiana-review-20261207/hosted/open-activity-reconciliation.json",
+    "uniqueHistoricalActivityIds": 385,
+    "registeredActivities": 302,
+    "historicalNotFullyReviewed": 83,
+    "notFullyReviewedFoundInNativeCandidate": 83,
+    "notFullyReviewedAlsoInSeparateDraftCatalog": 0,
+    "notFullyReviewedByCourse": {
+      "C2": 22,
+      "C3": 27,
+      "C4": 21,
+      "C5": 13
+    },
+    "scope": "All 83 historical not-fully-reviewed activity IDs are present in native source files, outside separate 302-record activity catalogue; their individual hosted interactions and scientific/editorial acceptance were not verified."
+  }
+}

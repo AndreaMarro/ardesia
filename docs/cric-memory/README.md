@@ -1,6 +1,10 @@
 # CRIC — memoria del progetto e grafo delle prove
 
-**Ingresso per qualsiasi agente, modello o chat.** Questa memoria collega intenzioni, decisioni, codice, prove, problemi e storia. Non sostituisce il Core, i registri del corpus o il RUNLOG. È una fotografia documentata al **6 dicembre 2026**: prima di agire riconcilia le fonti correnti.
+**Ingresso per qualsiasi agente, modello o chat.** Questa memoria collega intenzioni, decisioni, codice, prove, problemi e storia. Non sostituisce il Core, i registri del corpus o il RUNLOG. È una fotografia documentata al **7 dicembre 2026**: prima di agire riconcilia le fonti correnti.
+
+**Mandato corrente:** [testo integrale per la candidata Daiana](sources/MANDATO-DAIANA-20261207.md) · [checkpoint e limiti](evidence/daiana-review-20261207/README.md) · [recupero Dots con identità delle fonti](evidence/dots-recovery-20261207/README.md) · [RUNLOG](../ops/ARDESIA-RUNLOG.md#sessione-20261207-daiana). Il titolare autorizza preparazione, integrazione, collaudo e pubblicazione Vercel della candidata di revisione. Questa precedenza riguarda la review, senza approvazione scientifico-editoriale implicita, nuove spese, incassi o messaggi a terzi. La candidata 76072e79 è pubblicata in preview protetta e il collaudo hosted sintetico è PASS; revisione umana, accettazione editoriale e mandato complessivo restano aperti.
+
+**Ripresa nella chat successiva:** [lavoro e ricevute recuperati](evidence/daiana-review-20261207/continuity-recovery.json) · [sei Pages senza delta](evidence/dots-recovery-20261207/continuation-space-reread.json) · [consolidamento locale](evidence/daiana-review-20261207/local-consolidation.json) · [RUNLOG di continuità](../ops/ARDESIA-RUNLOG.md#sessione-20261207-daiana-continuita). La candidata ripresa da `a3e9225f` è passata per il consolidamento locale `8bc27464` e la prima pubblicazione `621b25a8`; dopo la correzione del packaging è distribuita a `76072e79`, con [prove hosted](evidence/daiana-review-20261207/hosted/README.md). Non ripetere il recupero già completo né attribuire le prove precedenti a modifiche successive.
 
 **Aggiornamento della serata 5–6 dicembre:** [summa unica e fonti](sources/ARDESIA-SUMMA-20261206.md) · [episodio nel RUNLOG](../ops/ARDESIA-RUNLOG.md#sessione-20261205-06-summa) · [Piano unico Ardesia](https://chatgpt.com/space/page_6bc21ec3547c8191b5f109cf64959fed). Nel grafo cerca `SESSION-20261205-06-SUMMA`, `DECISION-ARDESIA-UNIFIED-DIRECTION` e `DECISION-AGENTS-GRADUAL-250`. La Page può richiedere accesso al proprietario; la summa in Git resta leggibile autonomamente.
 
@@ -13,7 +17,7 @@ Un agente con accesso soltanto a GitHub può leggere direttamente questo ingress
 ## Comincia da qui
 
 1. Leggi [AGENTS.md](../../AGENTS.md) e genera lo stato tecnico con `python3 bin/state/project_state.py`. Se un servizio non è accessibile, conserva `UNAVAILABLE`: non trasformarlo in un esito negativo o positivo.
-2. Leggi [situazione e priorità](STATUS.md), poi i [principi di Andrea](PRINCIPLES.md). Il mandato vigente dà priorità alla comprensibilità e all'esperienza didattica su tutti i sei microcorsi. La [summa del 6 dicembre](sources/ARDESIA-SUMMA-20261206.md) collega visione, tre piani, strumenti e stato reale dell’avvio; preparazione commerciale, pubblicazione e incassi restano atti distinti.
+2. Leggi [situazione e priorità](STATUS.md), poi i [principi di Andrea](PRINCIPLES.md) e il [mandato del 7 dicembre](sources/MANDATO-DAIANA-20261207.md). Il perimetro comprende tutti i sei microcorsi e una candidata reale per Daiana. La [summa del 6 dicembre](sources/ARDESIA-SUMMA-20261206.md) conserva visione, strumenti e storia dell’avvio; non rende Paperclip o nuovi acquisti un prerequisito. Pubblicazione della review, accettazione editoriale e incassi restano atti distinti.
 3. Recupera soltanto il contesto del tuo incarico con i comandi sotto. Apri le fonti dei nodi pertinenti, verifica ramo, SHA, ambiente e proprietà dei file prima di modificarli.
 4. Alla chiusura applica il [protocollo di aggiornamento](AGENT-PROTOCOL.md). Il lavoro non finisce con una nota in chat: deve lasciare una modifica verificabile e collegata nel repository.
 
@@ -21,7 +25,9 @@ Un agente con accesso soltanto a GitHub può leggere direttamente questo ingress
 
 | Cerchi | Apri |
 | --- | --- |
-| Che cosa vuole Andrea, con fonte e limiti | [Principi e idee](PRINCIPLES.md) e [mandati recenti](sources/USER-DIRECTIVES-20261205.md) |
+| Che cosa vuole Andrea, con fonte e limiti | [Mandato Daiana del 7 dicembre](sources/MANDATO-DAIANA-20261207.md), [principi e idee](PRINCIPLES.md) e [mandati precedenti](sources/USER-DIRECTIVES-20261205.md) |
+| Candidata di revisione e capacità effettive | [Checkpoint corrente](evidence/daiana-review-20261207/README.md) e [stato macchina](evidence/daiana-review-20261207/checkpoint.json) |
+| Ultimi artefatti Dots, edizioni PDF e prove recuperate | [Recupero del 7 dicembre](evidence/dots-recovery-20261207/README.md) e [manifest di provenienza](evidence/dots-recovery-20261207/source-manifest.json) |
 | Che cosa è integrato, provato, aperto o sospeso | [Stato osservato](STATUS.md) |
 | Come siamo arrivati qui, inclusi errori e correzioni | [Storia ragionata](HISTORY.md), [riconciliazione verificabile](evidence/github-reconciliation-20261205.json) e [RUNLOG esistente](../ops/ARDESIA-RUNLOG.md) |
 | Mandato originale e i suoi 37 risultati | [Mandato integrale a revisione fissa](https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/MANDATO-CRIC-20261203.md), [matrice dei 37 risultati dopo F5](https://github.com/AndreaMarro/ardesia/blob/docs/cric-launch-radar-20261202/officina-di-fisica/docs/HANDOFF-ASTRA-CLAUDE.md#dal-mandato-a-ciò-che-è-disponibile) e [START HERE storico e operativo](https://github.com/AndreaMarro/ardesia/blob/docs/cric-launch-radar-20261202/officina-di-fisica/docs/START-HERE-20261202.md) |

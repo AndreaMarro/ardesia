@@ -1,0 +1,88 @@
+{
+  "schema": "cric-review-local-consolidation/1",
+  "observed_at": "2026-12-07T11:13:54+00:00",
+  "local_commit": "8bc274641a80cd2dab9cd16fc93884d787d640ba",
+  "root_tree": "2b04b74dcbb671ae4e25e621ef6f2e88c453090a",
+  "app_tree": "6692659213be2bbe8762d800ff533fcd9663f0e3",
+  "working_tree_clean_at_inspection": true,
+  "remote_commit": "621b25a87bb7a2d887244852661a33913be3b9f0",
+  "remote_publish_status": "published; ref/commit verified; remote root tree identical to local",
+  "deployment_status": "first Git deployment 621b25a8 FAILED LAMBDA_SIZE_EXCEEDED 895.61 MB > 500 MB; packaging correction in progress",
+  "sources_inspected": {
+    "continuation_checks": {
+      "path": "/workspace/scratch/85e1051e6e7d/ardesia/officina-di-fisica/docs/evidence/daiana-20261207/continuation/checks.json",
+      "sha256": "678c9300cc7e4175a15e14df7b59d2a8958991edd7a125503eb5c6ffb1e6ae23",
+      "bytes": 2276
+    },
+    "contract_log": {
+      "path": "/workspace/scratch/85e1051e6e7d/ardesia/officina-di-fisica/docs/evidence/daiana-20261207/continuation/contracts-typescript.log",
+      "sha256": "df2444b7b0056e4be14f2da3e31ceca13f459955f54ceb056cab29370240576f",
+      "bytes": 596
+    },
+    "local_build": {
+      "path": "/workspace/scratch/85e1051e6e7d/deploy-stage/build-check.json",
+      "sha256": "deb1249973d531ce1972e3e764d634a854cf08a2bda7db795678c621556e8635",
+      "bytes": 3638,
+      "memory_copy": "docs/cric-memory/evidence/daiana-review-20261207/local-build-check.json"
+    },
+    "source_package": {
+      "path": "/workspace/scratch/85e1051e6e7d/deploy-stage/manifest-summary.json",
+      "sha256": "97a5732aeac5249da144d0b26a5878e1bb8cac1ad01dffcd5098b05c57ebf0dc",
+      "bytes": 6333,
+      "memory_copy": "docs/cric-memory/evidence/daiana-review-20261207/source-package-summary.json"
+    }
+  },
+  "current_checks": [
+    {
+      "command": "npm run test:contracts",
+      "result": "PASS",
+      "tests": 2,
+      "failed": 0,
+      "typescript": "PASS",
+      "receipt": "contracts-typescript.log"
+    },
+    {
+      "command": "python3 -m unittest discover -s tests -p test_hosted_package.py -v",
+      "result": "PASS",
+      "tests": 2
+    },
+    {
+      "command": "python3 -m unittest discover -s tests -p test_review_r11.py -v",
+      "result": "PASS_WITH_BROWSER_SKIPPED",
+      "tests": 3,
+      "passed": 2,
+      "skipped": 1,
+      "reason": "Browser evidence from previous chat is retained separately; new hosted browser pass is pending."
+    },
+    {
+      "command": "git diff --check",
+      "result": "PASS"
+    }
+  ],
+  "source_package": {
+    "files": 941,
+    "bytes": 49693895,
+    "sourceCommit": "8bc274641a80cd2dab9cd16fc93884d787d640ba",
+    "appTree": "6692659213be2bbe8762d800ff533fcd9663f0e3"
+  },
+  "build": {
+    "status": "PASS",
+    "command": "python3 tools/pubblica_statici.py",
+    "public_files": 639,
+    "public_bytes": 33016396,
+    "static_links_checked": 22,
+    "static_links_resolve": true,
+    "source_files_changed": [],
+    "private_figures_absent_from_public": true,
+    "forbidden_public_sources": [],
+    "receipt_code_commit": "8bc274641a80cd2dab9cd16fc93884d787d640ba"
+  },
+  "limits": [
+    "Checks were executed by the coordinator and inspected as actual files by the memory curator.",
+    "The new manuscript suite skipped one browser wrapper explicitly; historical browser PASS remains a separate prior receipt.",
+    "Source-package and static build checks are not a deployment or hosted test.",
+    "Local commit and future remote commit may differ; equal root/app trees must be verified before treating content as identical.",
+    "Human and scientific/editorial acceptance remain pending."
+  ],
+  "remote_branch_receipt": "docs/cric-memory/evidence/daiana-review-20261207/remote-branch-result.json"
+}
