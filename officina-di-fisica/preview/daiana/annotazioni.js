@@ -383,13 +383,18 @@ export function createAnnotator({container, iframe = null, targetWindow = null, 
   let draftTimer, routeTimer, frameCleanup = () => {}, destroyed = false, imageGeneration = 0;
   let operation = Promise.resolve(), saveOperation = Promise.resolve(), lastURI = '';
   let suppressInputs = false, deleteArmed = false;
-  const root = element('section', 'ann-panel');
+  // Restore the draft before accepting the first keystroke; a fieldset preserves
+  // the independent disabled conditions of image and undo controls.
+  const root = element('fieldset', 'ann-panel');
+  root.disabled = true;
+  root.setAttribute('aria-busy', 'true');
   root.dataset.annotationUi = 'true';
   root.setAttribute('aria-label', 'Annotazioni della revisione');
   const storageStatus = element('p', 'ann-storage');
   storageStatus.setAttribute('role', 'alert');
   storageStatus.hidden = true;
-  const status = element('p', 'ann-status', 'Apri una pagina e scegli che cosa segnalare.');
+  const loadingMessage = 'Recupero degli appunti in corso…';
+  const status = element('p', 'ann-status', loadingMessage);
   status.setAttribute('role', 'status');
   const geometryStatus = element('p', 'ann-help');
   geometryStatus.hidden = true;
@@ -840,8 +845,18 @@ export function createAnnotator({container, iframe = null, targetWindow = null, 
   const frameLoad = () => { attachTarget(); synchronizeRoute(); };
   iframe?.addEventListener('load', frameLoad);
   const ready = (async () => {
-    await openDatabase(storage); storageListener({storageError: storage.storageError}); attachTarget(); await restoreDraft();
-    routeTimer = setInterval(synchronizeRoute, 800);
+    try {
+      await openDatabase(storage); storageListener({storageError: storage.storageError}); attachTarget(); await restoreDraft();
+      if (destroyed) return;
+      if (status.textContent === loadingMessage) statusText('Apri una pagina e scegli che cosa segnalare.');
+      root.disabled = false;
+      root.setAttribute('aria-busy', 'false');
+      routeTimer = setInterval(synchronizeRoute, 800);
+    } catch (error) {
+      root.setAttribute('aria-busy', 'false');
+      statusText(error.message || 'Gli appunti non sono pronti. Riapri la revisione prima di scrivere.', true);
+      throw error;
+    }
   })();
   function destroy() {
     if (destroyed) return;

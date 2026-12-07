@@ -218,9 +218,29 @@ try{
 
   const screenshot=path.join(output,'synthetic-annotation-source.png');
   await pageA.screenshot({path:screenshot,animations:'disabled'});
+  // Hold the real database's first success notification, without replacing storage.
+  await pageA.evaluate(()=>{
+    const open=indexedDB.open.bind(indexedDB);
+    indexedDB.open=(name,...args)=>{
+      const request=open(name,...args);
+      if(String(name).startsWith('cric-daiana-annotations-v1--reviewer-')){
+        indexedDB.open=open;
+        request.addEventListener('success',event=>{
+          event.stopImmediatePropagation();
+          window.__releaseAnnotationStorage=()=>request.dispatchEvent(new Event('success'));
+        },{once:true});
+      }
+      return request;
+    };
+  });
   await pageA.locator('#annotate-button').click();
   const annotator=pageA.locator('#hub-annotator');
+  await pageA.waitForFunction(()=>typeof window.__releaseAnnotationStorage==='function');
+  assert.equal(await annotator.locator('[data-annotation-field="observed"]').isEnabled(),false,'The first input is gated while its saved draft is being restored');
+  assert.equal(await annotator.locator('.ann-panel').getAttribute('aria-busy'),'true');
+  await pageA.evaluate(()=>{window.__releaseAnnotationStorage();delete window.__releaseAnnotationStorage;});
   await annotator.locator('[data-annotation-field="observed"]').fill('PROVA AUTOMATICA — punto sulla schermata da ritrovare nel dossier.');
+  assert.equal(await annotator.locator('.ann-panel').getAttribute('aria-busy'),'false');
   await annotator.locator('[data-annotation-action="image-upload"]').setInputFiles(screenshot);
   await annotator.locator('.ann-image').waitFor({state:'visible'});
   await annotator.getByRole('button',{name:'Sull’immagine allegata',exact:true}).click();
@@ -239,7 +259,7 @@ try{
   },profileA.id);
   assert.ok(originalAnnotation);assert.equal(originalAnnotation.imageShapes.length,1);
   await closeResource(pageA);
-  await check('the hub accepts a real screenshot and a point annotation, with an annotation receipt in the backend');
+  await check('the annotator gates the first input until draft recovery, then stores a real screenshot and a point with an annotation receipt in the backend');
 
   await pageA.locator('[data-mode="complete"]').click();
   await pageA.waitForFunction(expected=>document.querySelector('#result-count')?.textContent.startsWith(expected),allItems.length.toLocaleString('it-IT'));
@@ -360,7 +380,7 @@ try{
   report.status='FAIL';report.error=error.stack;
   const failedPage=browser?.contexts().at(-1)?.pages().at(-1);
   if(failedPage&&!failedPage.isClosed()){
-    report.visibleErrors=await failedPage.locator('#fatal,#identity-error,#workspace-error,#resource-error,#export-state').allTextContents().catch(()=>[]);
+    report.visibleErrors=await failedPage.locator('#fatal,#identity-error,#workspace-error,#resource-error,#export-state,.ann-status[data-error="true"]').allTextContents().catch(()=>[]);
     await failedPage.screenshot({path:path.join(output,'failure.png'),animations:'disabled',mask:[failedPage.locator('#personal-code')]}).catch(()=>{});
   }
   throw error;
