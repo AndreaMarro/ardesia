@@ -1,0 +1,44 @@
+diff --git a/apps/web/src/__tests__/course-exit-app.test.tsx b/apps/web/src/__tests__/course-exit-app.test.tsx
+index f98c8b5e..2c1aad4e 100644
+--- a/apps/web/src/__tests__/course-exit-app.test.tsx
++++ b/apps/web/src/__tests__/course-exit-app.test.tsx
+@@ -4,6 +4,7 @@ import {beforeEach,afterEach,it,expect,vi} from 'vitest';
+ import {act,cleanup,fireEvent,render,screen,waitFor} from '@testing-library/react';
+ import App from '../App';
+ import {useCourseDraft} from '../courseExitGuard';
++import type {InsightData} from '../features/learning-insights/contracts';
+ import {endStudySession,studySessionEpoch} from '../../../studio/src/study/sessionBoundary';
+ import {installPublicBrowserStorage} from './public-storage-fixture';
+ vi.mock('../features/Classroom',()=>({Classroom:()=>{
+@@ -13,9 +14,20 @@ vi.mock('../features/Classroom',()=>({Classroom:()=>{
+ vi.mock('../features/Work',()=>({Work:()=> <h1>Work destination</h1>}));
+ const me={id:'exit-learner',role:'student',synthetic:true};
+ const editions=['first','second'].map(id=>({id,title:'Course '+id,teacherId:'teacher',courseId:'fluidi-termodinamica',packId:'sf-fluidi-termodinamica-v1',packVersion:1,packSha256:'a'.repeat(64),state:'running',sessions:[],timezone:'Europe/Rome'}));
++const emptyInsights: InsightData = {
++ schemaVersion: 1, editionId: editions[0].id, role: 'student',
++ attempts: [], suggestions: [], comparisons: [], recoveries: [], optionalEvents: [],
++ cohortSuppressed: false,
++ summary: {attempts: 0, checked: 0, matched: 0, assisted: 0, observedCategories: {}},
++ preferences: {enabled: false, consentId: null, noticeVersion: null, notice: null, essentialStudyAvailable: true},
++ limits: [],
++};
+ beforeEach(()=>{
+  history.replaceState(null,'','/?view=classroom&edition=first');installPublicBrowserStorage();vi.spyOn(window,'confirm').mockReturnValue(false);vi.stubGlobal('scrollTo',vi.fn());
+- vi.stubGlobal('fetch',vi.fn(async(path:string)=>new Response(JSON.stringify(path==='/study/me'?me:path==='/study/course'?{...editions[0],capacity:10,priceMinor:3900,scope:'DRAFT'}:path.startsWith('/study/editions?')?{items:editions,nextCursor:null}:path.startsWith('/study/workspace?')?{edition:editions.find(e=>path.includes(e.id))||editions[0],enrolled:true,resources:[],submissions:[],layouts:[],layoutSaved:false,layoutVersion:'layout'}:{}))));
++ vi.stubGlobal('fetch',vi.fn(async(path:string)=>{
++  if(path.startsWith('/study/learning-insights?'))return new Response(JSON.stringify(emptyInsights));
++  return new Response(JSON.stringify(path==='/study/me'?me:path==='/study/course'?{...editions[0],capacity:10,priceMinor:3900,scope:'DRAFT'}:path.startsWith('/study/editions?')?{items:editions,nextCursor:null}:path.startsWith('/study/workspace?')?{edition:editions.find(e=>path.includes(e.id))||editions[0],enrolled:true,resources:[],submissions:[],layouts:[],layoutSaved:false,layoutVersion:'layout'}:{}));
++ }));
+ });
+ afterEach(()=>{cleanup();vi.restoreAllMocks();vi.unstubAllGlobals();});
+ it('App cancellation preserves view, edition and raw response; accepting exits',async()=>{
+@@ -23,6 +35,9 @@ it('App cancellation preserves view, edition and raw response; accepting exits',
+  fireEvent.click(screen.getByRole('button',{name:/^Il mio lavoro/}));expect(screen.getByLabelText('Guarded response')).toHaveProperty('value','Non ancora confermato');expect(location.search).toContain('view=classroom');
+  fireEvent.change(screen.getByLabelText('Edizione corrente'),{target:{value:'second'}});expect(screen.getByLabelText('Edizione corrente')).toHaveProperty('value','first');expect(location.search).toContain('edition=first');
+  vi.mocked(window.confirm).mockReturnValue(true);fireEvent.click(screen.getByRole('button',{name:/^Il mio lavoro/}));await screen.findByRole('heading',{name:'Work destination'});expect(location.search).toContain('view=work');
++ // Work can appear before its sibling Insights has loaded and read its data.
++ await act(async()=>{await vi.dynamicImportSettled();});
++ await screen.findByText(/Nessuna ricevuta in questa vista/);
+ });
+ it('forced session rejection clears the surface without offering to retain access',async()=>{
+  render(<App/>);fireEvent.change(await screen.findByLabelText('Guarded response'),{target:{value:'Testo del primo account'}});vi.mocked(window.confirm).mockClear();

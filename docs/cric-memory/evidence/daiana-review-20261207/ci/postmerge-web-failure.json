@@ -1,0 +1,124 @@
+{
+  "schema": "cric.ci.postmerge-web-failure.v1",
+  "observed_at": "2026-12-07T12:11:42Z",
+  "repository": "AndreaMarro/ardesia",
+  "merge_sha": "8a2f1a478cbc63d1b065cc296386a11572749d54",
+  "memory_pr": 392,
+  "scope": "Read-only investigation of three existing CI job logs. Local public evidence only; no reruns, code edits or remote mutations.",
+  "failure": {
+    "run_id": 47816708115,
+    "job_id": 146620624939,
+    "run_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47816708115",
+    "job_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47816708115/job/146620624939",
+    "run_attempt": 1,
+    "event": "push",
+    "run_status": "completed",
+    "run_conclusion": "failure",
+    "job_completed_at": "2026-12-07T12:08:27Z",
+    "step": "Run npm run test:web",
+    "step_number": 7,
+    "exit_code": 1,
+    "typecheck": "success",
+    "tests_passed": 893,
+    "unhandled_errors": 1,
+    "message": "TypeError: Cannot read properties of undefined (reading 'map')",
+    "component": "ScopedInsights",
+    "location": "apps/web/src/features/learning-insights/LearningInsights.tsx:27:34",
+    "test_file": "apps/web/src/__tests__/course-exit-app.test.tsx",
+    "test_name": "App cancellation preserves view, edition and raw response; accepting exits",
+    "attribution_limit": "Vitest identifies the test that was running or the last documented test; this alone does not establish a root cause.",
+    "downstream": "Build and subsequent functional browser checks skipped after the failing unit-test step.",
+    "excerpt": "postmerge-web-failure-excerpt.log",
+    "preceding_fetch_url": "No fetch URL is printed in the immediate ScopedInsights error context.",
+    "run_updated_at": "2026-12-07T12:10:14Z"
+  },
+  "comparison": [
+    {
+      "kind": "base",
+      "head_sha": "4f1493c8a28daa1ef601902c853c84482073ad61",
+      "checkout_sha": "4f1493c8a28daa1ef601902c853c84482073ad61",
+      "run_id": 47593551338,
+      "job_id": 145905232348,
+      "event": "push",
+      "run_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47593551338",
+      "job_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47593551338/job/145905232348",
+      "conclusion": "success",
+      "node_version": "26.5.1",
+      "exact_type_error_present": false,
+      "scoped_insights_present": false,
+      "test_summary": [
+        "2026-12-06T01:33:05.8495632Z  ✓ src/__tests__/course-exit-app.test.tsx (5 tests) 1349ms",
+        "2026-12-06T01:33:05.8497253Z    ✓ App cancellation preserves view, edition and raw response; accepting exits  1036ms",
+        "2026-12-06T01:33:45.1043091Z  Test Files  128 passed (128)",
+        "2026-12-06T01:33:45.1049901Z       Tests  893 passed (893)"
+      ],
+      "search_scope": "Full decoded job log; case-sensitive exact error text and ScopedInsights searched; only selected excerpts retained.",
+      "run_updated_at": "2026-12-06T01:37:49Z"
+    },
+    {
+      "kind": "premerge",
+      "head_sha": "76dd32a35bd80690718305238bd9f6d83bffe7ad",
+      "checkout_sha": "443245b4449c961ed3f2a57435afb0547ed0c8bc",
+      "run_id": 47815670610,
+      "job_id": 146617098787,
+      "event": "pull_request",
+      "run_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47815670610",
+      "job_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47815670610/job/146617098787",
+      "conclusion": "success",
+      "node_version": "26.5.1",
+      "exact_type_error_present": false,
+      "scoped_insights_present": false,
+      "test_summary": [
+        "2026-12-07T12:01:41.1779142Z  ✓ src/__tests__/course-exit-app.test.tsx (5 tests) 1221ms",
+        "2026-12-07T12:01:41.1811728Z    ✓ App cancellation preserves view, edition and raw response; accepting exits  921ms",
+        "2026-12-07T12:02:12.8183265Z  Test Files  128 passed (128)",
+        "2026-12-07T12:02:12.8188164Z       Tests  893 passed (893)"
+      ],
+      "search_scope": "Full decoded job log; case-sensitive exact error text and ScopedInsights searched; only selected excerpts retained.",
+      "run_updated_at": "2026-12-07T12:06:26Z"
+    },
+    {
+      "kind": "postmerge",
+      "head_sha": "8a2f1a478cbc63d1b065cc296386a11572749d54",
+      "checkout_sha": "8a2f1a478cbc63d1b065cc296386a11572749d54",
+      "run_id": 47816708115,
+      "job_id": 146620624939,
+      "event": "push",
+      "run_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47816708115",
+      "job_url": "https://github.com/AndreaMarro/ardesia/actions/runs/47816708115/job/146620624939",
+      "conclusion": "failure",
+      "node_version": "26.5.1",
+      "exact_type_error_present": true,
+      "scoped_insights_present": true,
+      "test_summary": [
+        "2026-12-07T12:07:53.5074265Z stderr | src/__tests__/course-exit-app.test.tsx > App cancellation preserves view, edition and raw response; accepting exits",
+        "2026-12-07T12:07:53.7746794Z  ✓ src/__tests__/course-exit-app.test.tsx (5 tests) 1163ms",
+        "2026-12-07T12:07:53.7751089Z    ✓ App cancellation preserves view, edition and raw response; accepting exits  897ms",
+        "2026-12-07T12:08:23.1366404Z  Test Files  128 passed (128)",
+        "2026-12-07T12:08:23.1368631Z       Tests  893 passed (893)",
+        "2026-12-07T12:08:23.1370172Z      Errors  1 error"
+      ],
+      "search_scope": "Full decoded job log; case-sensitive exact error text and ScopedInsights searched; only selected excerpts retained.",
+      "run_updated_at": "2026-12-07T12:10:14Z"
+    }
+  ],
+  "tree_identity": {
+    "verified_via": "GitHub Git commit GET, plus git log -1 in existing job logs",
+    "premerge_checkout": "443245b4449c961ed3f2a57435afb0547ed0c8bc",
+    "premerge_tree": "8b3ac4c28e1389ecc0842e1467cc90139a1465d8",
+    "postmerge_checkout": "8a2f1a478cbc63d1b065cc296386a11572749d54",
+    "postmerge_tree": "8b3ac4c28e1389ecc0842e1467cc90139a1465d8",
+    "parents": [
+      "4f1493c8a28daa1ef601902c853c84482073ad61",
+      "76dd32a35bd80690718305238bd9f6d83bffe7ad"
+    ],
+    "same_tree": true
+  },
+  "finding": "The exact error does not appear in the two selected earlier successful job logs. The premerge and postmerge checkouts have identical tracked-content trees, yet the observed results differ. Root cause is not established by this comparison.",
+  "limits": [
+    "Only the immediately relevant base push, PR head check and postmerge push logs were inspected; this is not a historical search of all CI runs.",
+    "Premerge success is not transferred to the failing postmerge run.",
+    "No claim of a runtime fix, nondeterministic test diagnosis or postmerge recovery is made.",
+    "The separate application candidate 76072e79 and its CI are outside this report."
+  ]
+}

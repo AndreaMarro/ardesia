@@ -1,0 +1,19 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> ardesia-monorepo@0.1.0 test:web
+> npm run test --workspace @ardesia/web
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> @ardesia/web@0.1.0 test
+> vitest run
+
+
+ RUN  v4.1.12 /workspace/scratch/85e1051e6e7d/ci-diagnosis/apps/web
+
+Not implemented: navigation to another Document
+
+ Test Files  128 passed (128)
+      Tests  893 passed (893)
+   Start at  13:19:53
+   Duration  45.40s (transform 23.80s, setup 0ms, import 57.58s, tests 117.42s, environment 117.31s)

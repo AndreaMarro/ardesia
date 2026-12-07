@@ -1,0 +1,87 @@
+{
+  "schema": "cric.memory.diagnostic-followup-validation/1",
+  "observed_at": "2026-12-07T12:28:14.459889+00:00",
+  "base_commit": "8a2f1a478cbc63d1b065cc296386a11572749d54",
+  "scope": "Current documentary follow-up on isolated diagnosis worktree; local verification only, not remote fix CI or human acceptance.",
+  "graph": {
+    "validate": "PASS",
+    "build": "PASS",
+    "check_generated": "PASS",
+    "nodes": 216,
+    "edges": 797,
+    "source_changes": "Existing nodes updated: SESSION-20261207-DAIANA, WORK-DAIANA-REVIEW-CANDIDATE, BRANCH-DAIANA-REVIEW, WORK-MEMORY-MAINTENANCE, PROJECT-CRIC. No nodes or relations added."
+  },
+  "tests": {
+    "command": "python3 -m unittest discover -s tests -p 'test_cric_memory*.py'",
+    "passed": 33,
+    "failed": 0,
+    "skipped": 0,
+    "duration_seconds": 1.052,
+    "source": "Canonical tests materialized by root via git sparse-checkout add tests; no adapted loader executed."
+  },
+  "links": {
+    "destinations": 671,
+    "verified": 443,
+    "known_errors": 0,
+    "unverified": 228,
+    "http_requests": 0,
+    "scope": "Final local-only link scan after all documentation references; no rejected generic network sweep retried."
+  },
+  "evidence": {
+    "hosted_manifest_files_verified": 35,
+    "ci_manifest_files_verified": 15,
+    "diagnostic_artifact_hashes_verified": 8,
+    "diagnostic_source_hashes_verified": 6,
+    "original_log_zip_entries_verified": 5,
+    "immutable_fix_receipt_sha256": "4b218f868308c1c62495fbb945010532e25968e790aa7864cbd90584a39d7ddf"
+  },
+  "whitespace": {
+    "tracked_diff": "PASS",
+    "all_new_text_evidence": "PASS",
+    "normalization": "Five log consultation copies only; original bytes in deterministic ZIP with provenance. Gates unchanged."
+  },
+  "remote_fix_status": "PENDING_AT_THIS_SNAPSHOT; read the actual follow-up PR/checks and current main CI for later outcomes",
+  "limitations": [
+    "Candidate76072e79 CI success does not certify main8a2f or a future correction commit.",
+    "Local web correction ran on Node24.22.3; its remote Node26.5.1 gate remains separate.",
+    "No claim of human/scientific acceptance or whole-corpus scientific review."
+  ],
+  "followups": [
+    {
+      "name": "S19 runner pin in same PR393",
+      "observed_at": "2026-12-07T12:40:07.070366+00:00",
+      "base_commit": "16b45b67b2100b0fc5cf8b60b3b5a69c2d5de062",
+      "scope": "Two source copies and existing record/README/RUNLOG/NEXT follow-up; old snapshots preserved. Pin itself owned by separate agent, remote CI pending.",
+      "graph": {
+        "validate": "PASS",
+        "build": "PASS",
+        "check_generated": "PASS",
+        "nodes": 216,
+        "edges": 797,
+        "new_nodes": 0,
+        "new_edges": 0
+      },
+      "memory_tests": {
+        "passed": 33,
+        "failed": 0,
+        "skipped": 0,
+        "duration_seconds": 1.178,
+        "command": "python3 -m unittest discover -s tests -p 'test_cric_memory*.py'"
+      },
+      "links": {
+        "destinations": 676,
+        "verified": 447,
+        "known_errors": 0,
+        "unverified": 229,
+        "http_requests": 0
+      },
+      "ci_manifest_files_verified": 19,
+      "s19_file_copy_hashes_verified": 2,
+      "runner_delta": "Only ubuntu-latest to ubuntu-24.04; every other byte unchanged, before/after hashes match colleague receipt.",
+      "whitespace": "Two copied S19 source files pass as supplied; no further normalization or original-log archive required.",
+      "remote_verification": "PENDING_NEW_COMMIT_CI; existing PR393 and exact check runs are sources of later state.",
+      "terminal_head16b_snapshot_files_verified": 2,
+      "terminal_head16b_web": "SUCCESS on Node26.5.1; overall head16b still fails S19. No pass transferred to new pin."
+    }
+  ]
+}

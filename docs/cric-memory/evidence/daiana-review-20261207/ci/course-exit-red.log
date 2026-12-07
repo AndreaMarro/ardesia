@@ -1,0 +1,51 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> @ardesia/web@0.1.0 test
+> vitest run src/__tests__/course-exit-app.test.tsx -t App cancellation preserves view, edition and raw response; accepting exits --reporter=verbose
+
+
+ RUN  v4.1.12 /workspace/scratch/85e1051e6e7d/ci-diagnosis/apps/web
+
+ × src/__tests__/course-exit-app.test.tsx > App cancellation preserves view, edition and raw response; accepting exits 918ms
+   → Cannot read properties of undefined (reading 'map')
+ ↓ src/__tests__/course-exit-app.test.tsx > forced session rejection clears the surface without offering to retain access
+ ↓ src/__tests__/course-exit-app.test.tsx > a fresh login preserves an explicitly requested classroom view
+ ↓ src/__tests__/course-exit-app.test.tsx > the ordinary teacher shell links to the same-origin board through the existing draft and unload guards
+ ↓ src/__tests__/course-exit-app.test.tsx > the ordinary student shell does not expose the teacher board action
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/__tests__/course-exit-app.test.tsx > App cancellation preserves view, edition and raw response; accepting exits
+TypeError: Cannot read properties of undefined (reading 'map')
+ ❯ ScopedInsights src/features/learning-insights/LearningInsights.tsx:27:34
+     25|   const [cards,setCards]=useState({view:"",page:0});
+     26|   const [contesting,setContesting]=useState<string|null>(null);
+     27|   const models=[...new Set(data?.attempts.map(a=>a.activityId)??[])].s…
+       |                                  ^
+     28|   const viewState=useInsightView(models);
+     29|   const filtered=data?visibleExport(data,viewState.view):null;
+ ❯ Object.react_stack_bottom_frame ../../node_modules/react-dom/cjs/react-dom-client.development.js:25904:20
+ ❯ renderWithHooks ../../node_modules/react-dom/cjs/react-dom-client.development.js:7662:22
+ ❯ updateFunctionComponent ../../node_modules/react-dom/cjs/react-dom-client.development.js:10166:19
+ ❯ beginWork ../../node_modules/react-dom/cjs/react-dom-client.development.js:11778:18
+ ❯ runWithFiberInDEV ../../node_modules/react-dom/cjs/react-dom-client.development.js:874:13
+ ❯ performUnitOfWork ../../node_modules/react-dom/cjs/react-dom-client.development.js:17641:22
+ ❯ workLoopSync ../../node_modules/react-dom/cjs/react-dom-client.development.js:17469:41
+ ❯ renderRootSync ../../node_modules/react-dom/cjs/react-dom-client.development.js:17450:11
+ ❯ performWorkOnRoot ../../node_modules/react-dom/cjs/react-dom-client.development.js:16583:35
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 4 skipped (5)
+   Start at  13:17:18
+   Duration  3.32s (transform 563ms, setup 0ms, import 782ms, tests 920ms, environment 1.17s)
+
+npm error Lifecycle script `test` failed with error:
+npm error code 1
+npm error path /workspace/scratch/85e1051e6e7d/ci-diagnosis/apps/web
+npm error workspace @ardesia/web@0.1.0
+npm error location /workspace/scratch/85e1051e6e7d/ci-diagnosis/apps/web
+npm error command failed
+npm error command sh -c vitest run src/__tests__/course-exit-app.test.tsx -t 'App cancellation preserves view, edition and raw response; accepting exits' --reporter=verbose

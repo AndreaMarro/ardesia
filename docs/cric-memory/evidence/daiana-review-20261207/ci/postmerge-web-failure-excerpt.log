@@ -1,0 +1,76 @@
+# Extracted public job-log excerpts; omitted intervening successful tests.
+# Source: https://github.com/AndreaMarro/ardesia/actions/runs/47816708115/job/146620624939
+# Full job log retrieved and searched; this file is an excerpt.
+2026-12-07T12:07:52.8957409Z  ✓ src/features/product-shell/__tests__/shell.test.tsx (7 tests) 638ms
+2026-12-07T12:07:53.5074265Z stderr | src/__tests__/course-exit-app.test.tsx > App cancellation preserves view, edition and raw response; accepting exits
+2026-12-07T12:07:53.5075912Z An error occurred in the <ScopedInsights> component.
+2026-12-07T12:07:53.5076593Z
+2026-12-07T12:07:53.5077758Z Consider adding an error boundary to your tree to customize error handling behavior.
+2026-12-07T12:07:53.5078835Z Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+2026-12-07T12:07:53.5079461Z
+2026-12-07T12:07:53.5079877Z
+2026-12-07T12:07:53.7470971Z Not implemented: navigation to another Document
+# [intervening successful-test output omitted]
+2026-12-07T12:08:23.1245111Z ⎯⎯⎯⎯⎯⎯ Unhandled Errors ⎯⎯⎯⎯⎯⎯
+2026-12-07T12:08:23.1245865Z
+2026-12-07T12:08:23.1246695Z Vitest caught 1 unhandled error during the test run.
+2026-12-07T12:08:23.1248028Z This might cause false positive tests. Resolve unhandled errors to make sure your tests are not affected.
+2026-12-07T12:08:23.1261571Z
+2026-12-07T12:08:23.1262158Z ⎯⎯⎯⎯⎯ Uncaught Exception ⎯⎯⎯⎯⎯
+2026-12-07T12:08:23.1263134Z TypeError: Cannot read properties of undefined (reading 'map')
+2026-12-07T12:08:23.1264277Z  ❯ ScopedInsights src/features/learning-insights/LearningInsights.tsx:27:34
+2026-12-07T12:08:23.1361363Z      25|   const [cards,setCards]=useState({view:"",page:0});
+2026-12-07T12:08:23.1362019Z
+2026-12-07T12:08:23.1365246Z      26|   const [contesting,setContesting]=useState<string|null>(null);
+2026-12-07T12:08:23.1366404Z  Test Files  128 passed (128)
+2026-12-07T12:08:23.1367804Z      27|   const models=[...new Set(data?.attempts.map(a=>a.activityId)??[])].s…
+2026-12-07T12:08:23.1368631Z       Tests  893 passed (893)
+2026-12-07T12:08:23.1369466Z        |                                  ^
+2026-12-07T12:08:23.1370172Z      Errors  1 error
+2026-12-07T12:08:23.1371164Z      28|   const viewState=useInsightView(models);
+2026-12-07T12:08:23.1371848Z    Start at  12:07:23
+2026-12-07T12:08:23.1373210Z      29|   const filtered=data?visibleExport(data,viewState.view):null;
+2026-12-07T12:08:23.1374733Z    Duration  59.20s (transform 8.99s, setup 0ms, import 20.03s, tests 69.90s, environment 64.75s)
+2026-12-07T12:08:23.1376553Z  ❯ Object.react_stack_bottom_frame ../../node_modules/react-dom/cjs/react-dom-client.development.js:25904:20
+2026-12-07T12:08:23.1377238Z
+2026-12-07T12:08:23.1378269Z  ❯ renderWithHooks ../../node_modules/react-dom/cjs/react-dom-client.development.js:7662:22
+2026-12-07T12:08:23.1380038Z  ❯ updateFunctionComponent ../../node_modules/react-dom/cjs/react-dom-client.development.js:10166:19
+2026-12-07T12:08:23.1381936Z  ❯ beginWork ../../node_modules/react-dom/cjs/react-dom-client.development.js:11778:18
+2026-12-07T12:08:23.1383623Z  ❯ runWithFiberInDEV ../../node_modules/react-dom/cjs/react-dom-client.development.js:874:13
+2026-12-07T12:08:23.1385264Z  ❯ performUnitOfWork ../../node_modules/react-dom/cjs/react-dom-client.development.js:17641:22
+2026-12-07T12:08:23.1386865Z  ❯ workLoopSync ../../node_modules/react-dom/cjs/react-dom-client.development.js:17469:41
+2026-12-07T12:08:23.1388414Z  ❯ renderRootSync ../../node_modules/react-dom/cjs/react-dom-client.development.js:17450:11
+2026-12-07T12:08:23.1390108Z  ❯ performWorkOnRoot ../../node_modules/react-dom/cjs/react-dom-client.development.js:16583:35
+2026-12-07T12:08:23.1390899Z
+2026-12-07T12:08:23.1392203Z This error originated in "src/__tests__/course-exit-app.test.tsx" test file. It doesn't mean the error was thrown inside the file itself, but while it was running.
+2026-12-07T12:08:23.1394397Z The latest test that might've caused the error is "App cancellation preserves view, edition and raw response; accepting exits". It might mean one of the following:
+2026-12-07T12:08:23.1395490Z
+2026-12-07T12:08:23.1395939Z - The error was thrown, while Vitest was running this test.
+2026-12-07T12:08:23.1437201Z ##[error]TypeError: Cannot read properties of undefined (reading 'map')
+ ❯ ScopedInsights src/features/learning-insights/LearningInsights.tsx:27:34
+ ❯ Object.react_stack_bottom_frame ../../node_modules/react-dom/cjs/react-dom-client.development.js:25904:20
+ ❯ renderWithHooks ../../node_modules/react-dom/cjs/react-dom-client.development.js:7662:22
+ ❯ updateFunctionComponent ../../node_modules/react-dom/cjs/react-dom-client.development.js:10166:19
+ ❯ beginWork ../../node_modules/react-dom/cjs/react-dom-client.development.js:11778:18
+ ❯ runWithFiberInDEV ../../node_modules/react-dom/cjs/react-dom-client.development.js:874:13
+ ❯ performUnitOfWork ../../node_modules/react-dom/cjs/react-dom-client.development.js:17641:22
+ ❯ workLoopSync ../../node_modules/react-dom/cjs/react-dom-client.development.js:17469:41
+ ❯ renderRootSync ../../node_modules/react-dom/cjs/react-dom-client.development.js:17450:11
+ ❯ performWorkOnRoot ../../node_modules/react-dom/cjs/react-dom-client.development.js:16583:35
+
+This error originated in "src/__tests__/course-exit-app.test.tsx" test file. It doesn't mean the error was thrown inside the file itself, but while it was running.
+The latest test that might've caused the error is "App cancellation preserves view, edition and raw response; accepting exits". It might mean one of the following:
+- The error was thrown, while Vitest was running this test.
+- If the error occurred after the test had been completed, this was the last documented test before it was thrown.
+
+2026-12-07T12:08:23.1453658Z - If the error occurred after the test had been completed, this was the last documented test before it was thrown.
+2026-12-07T12:08:23.1454771Z ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+2026-12-07T12:08:23.1455156Z
+2026-12-07T12:08:23.2599355Z npm error Lifecycle script `test` failed with error:
+2026-12-07T12:08:23.2600118Z npm error code 1
+2026-12-07T12:08:23.2600569Z npm error path /home/runner/work/ardesia/ardesia/apps/web
+2026-12-07T12:08:23.2601157Z npm error workspace @ardesia/web@0.1.0
+2026-12-07T12:08:23.2601870Z npm error location /home/runner/work/ardesia/ardesia/apps/web
+2026-12-07T12:08:23.2602486Z npm error command failed
+2026-12-07T12:08:23.2603609Z npm error command sh -c vitest run
+2026-12-07T12:08:23.2720255Z ##[error]Process completed with exit code 1.

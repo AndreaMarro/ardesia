@@ -1,0 +1,169 @@
+{
+  "schema": "cric.memory.integration-receipt.v1",
+  "observed_at": "2026-12-07 12:07:07 UTC",
+  "repository": "AndreaMarro/ardesia",
+  "pr": 392,
+  "url": "https://github.com/AndreaMarro/ardesia/pull/392",
+  "state": "closed",
+  "merged": true,
+  "merged_at": "2026-12-07T12:06:48Z",
+  "base_before": "4f1493c8a28daa1ef601902c853c84482073ad61",
+  "source_head": "76dd32a35bd80690718305238bd9f6d83bffe7ad",
+  "merge_commit": "8a2f1a478cbc63d1b065cc296386a11572749d54",
+  "main_ref_after": "8a2f1a478cbc63d1b065cc296386a11572749d54",
+  "tree": "8b3ac4c28e1389ecc0842e1467cc90139a1465d8",
+  "parents": [
+    "4f1493c8a28daa1ef601902c853c84482073ad61",
+    "76dd32a35bd80690718305238bd9f6d83bffe7ad"
+  ],
+  "merge_method": "merge",
+  "expected_head_sha_guard": true,
+  "bypass": false,
+  "required_checks": [
+    "studio (typecheck + test + build)",
+    "engine (pytest)",
+    "hygiene (NUL + secrets + boundary + whitespace)",
+    "web (typecheck + test + build)",
+    "study-api (HTTP + shared Core)",
+    "study-mcp (official SDK stdio + HTTP)",
+    "PR contract (owner + acceptance + evidence)"
+  ],
+  "source_checks": [
+    {
+      "name": "PR contract (owner + acceptance + evidence)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47815867771/job/146617759362"
+    },
+    {
+      "name": "CodeRabbit",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/AndreaMarro/ardesia/runs/146617127693"
+    },
+    {
+      "name": "hygiene (NUL + secrets + boundary + whitespace)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47815670610/job/146617099396"
+    },
+    {
+      "name": "e2e golden path (advisory)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47815670610/job/146617099386"
+    },
+    {
+      "name": "study-mcp (official SDK stdio + HTTP)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47815670610/job/146617099336"
+    },
+    {
+      "name": "study-api (HTTP + shared Core)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47815670610/job/146617099319"
+    },
+    {
+      "name": "studio (typecheck + test + build)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47815670610/job/146617099242"
+    },
+    {
+      "name": "engine (pytest)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47815670610/job/146617099234"
+    },
+    {
+      "name": "web (typecheck + test + build)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47815670610/job/146617098787"
+    },
+    {
+      "name": "marketing",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47815670951/job/146617098553"
+    },
+    {
+      "name": "PR contract (owner + acceptance + evidence)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47815670575/job/146617097492"
+    },
+    {
+      "name": "CRIC memory (schema + links + generated views)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47815670560/job/146617097216"
+    }
+  ],
+  "independent_review": {
+    "agent": "continuity_audit",
+    "scope": "Follow-up: 16 documentary files, exact before/after Space text preservation; initial dossier 103 documentary files already reviewed",
+    "reviewed_tree": "8b3ac4c28e1389ecc0842e1467cc90139a1465d8",
+    "verdict": "No blocking findings; no real secret values; LAB3D-09 source-only limitation remains outside PASS; no new human/scientific acceptance",
+    "performed_tests": false
+  },
+  "postmerge_checks_snapshot": [
+    {
+      "name": "studio (typecheck + test + build)",
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47816708115/job/146620625300"
+    },
+    {
+      "name": "hygiene (NUL + secrets + boundary + whitespace)",
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47816708115/job/146620625091"
+    },
+    {
+      "name": "study-mcp (official SDK stdio + HTTP)",
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47816708115/job/146620625056"
+    },
+    {
+      "name": "study-api (HTTP + shared Core)",
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47816708115/job/146620625001"
+    },
+    {
+      "name": "engine (pytest)",
+      "status": "queued",
+      "conclusion": null,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47816708115/job/146620625000"
+    },
+    {
+      "name": "web (typecheck + test + build)",
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47816708115/job/146620624939"
+    },
+    {
+      "name": "e2e golden path (advisory)",
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47816708115/job/146620624713"
+    },
+    {
+      "name": "CRIC memory (schema + links + generated views)",
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47816708025/job/146620623832"
+    }
+  ],
+  "product": {
+    "sha": "76072e798031e168569f8437b6faaf5e963382e5",
+    "pr": 391,
+    "review_state": "draft",
+    "merged_by_this_task": false
+  },
+  "scope": "Memory integration only. Preview evidence and historical outcomes retain their own source timestamps and limits."
+}

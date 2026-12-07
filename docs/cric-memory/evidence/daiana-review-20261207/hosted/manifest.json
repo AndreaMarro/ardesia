@@ -306,6 +306,16 @@
       "observed_by": "root",
       "copied_and_checked_by": "space_continuity",
       "checks": "83 unique IDs, course counts and four candidate source hashes match"
+    },
+    {
+      "path": "docs/cric-memory/evidence/daiana-review-20261207/hosted/ci-status.json",
+      "source": "/workspace/scratch/85e1051e6e7d/hosted-checks/root-review/ci-status.json",
+      "bytes": 104966,
+      "sha256": "0515a898b15e3b76e64a75ed5eea1d9d2dee07787cb5fd7b46132af11a6e0a51",
+      "observed_by": "vercel_continuity and root",
+      "copied_and_checked_by": "space_continuity",
+      "role": "terminal candidate CI snapshot; not a new preview deployment check",
+      "checks": "8 successful workflow executions, 30 successful check executions, 29 distinct check names; immutable sanitized receipt copied byte-for-byte"
     }
   ],
   "secrets": "No tokens, cookies, passwords or signed access URLs included.",
@@ -314,5 +324,6 @@
   "root_screenshots": 1,
   "failed_environment_attempts": 2,
   "application_writes_in_failed_attempts": 0,
-  "copy_scope": "Only 28 files in immutable PUBLIC-MANIFEST plus that manifest, and four separately authorized root observations/screenshot"
+  "copy_scope": "28 files in immutable PUBLIC-MANIFEST plus that manifest; four separately authorized root observations/screenshot; activity-ID reconciliation; terminal candidate CI receipt. Total 35 files.",
+  "status_scope": "Fifteen hosted groups and terminal CI of candidate 76072e79 only; the memory-main postmerge failure is recorded separately in ../ci/."
 }

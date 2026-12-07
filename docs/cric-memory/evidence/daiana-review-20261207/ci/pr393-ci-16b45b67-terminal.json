@@ -1,0 +1,924 @@
+{
+  "schema": "ardesia-pr-ci-snapshot/1",
+  "observedAt": "2026-12-07T12:39:07Z",
+  "immutable": true,
+  "repository": "AndreaMarro/ardesia",
+  "pullRequest": 393,
+  "headCommit": "16b45b67b2100b0fc5cf8b60b3b5a69c2d5de062",
+  "testedMergeCommit": "51b80b6d14e36925522d1e8108693498a768b7da",
+  "followsSnapshot": "pr393-ci.json",
+  "status": "FAILURE",
+  "statusReason": "Il job web e il run ci sono SUCCESS. Resta il failure S19 per incompatibilità Playwright/Ubuntu26.04, registrato separatamente; CodeRabbit è skipped.",
+  "checkExecutionCounts": {
+    "skipped": 1,
+    "success": 10,
+    "failure": 1
+  },
+  "workflows": [
+    {
+      "id": 47821206504,
+      "name": "marketing-static",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47821206504"
+    },
+    {
+      "id": 47821206562,
+      "name": "CRIC memory",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47821206562"
+    },
+    {
+      "id": 47821206578,
+      "name": "pr-contract",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47821206578"
+    },
+    {
+      "id": 47821206492,
+      "name": "S19 circuit laboratory",
+      "status": "completed",
+      "conclusion": "failure",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47821206492"
+    },
+    {
+      "id": 47821206886,
+      "name": "ci",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47821206886"
+    }
+  ],
+  "checks": [
+    {
+      "id": 146635932220,
+      "name": "CodeRabbit",
+      "headCommit": "16b45b67b2100b0fc5cf8b60b3b5a69c2d5de062",
+      "status": "completed",
+      "conclusion": "skipped",
+      "startedAt": "2026-12-07T12:33:00Z",
+      "completedAt": "2026-12-07T12:32:59Z",
+      "url": "https://app.coderabbit.ai/change-stack/AndreaMarro/ardesia/pull/393"
+    },
+    {
+      "id": 146635885251,
+      "name": "web (typecheck + test + build)",
+      "headCommit": "16b45b67b2100b0fc5cf8b60b3b5a69c2d5de062",
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-07T12:32:56Z",
+      "completedAt": "2026-12-07T12:38:48Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47821206886/job/146635885251"
+    },
+    {
+      "id": 146635885229,
+      "name": "engine (pytest)",
+      "headCommit": "16b45b67b2100b0fc5cf8b60b3b5a69c2d5de062",
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-07T12:32:56Z",
+      "completedAt": "2026-12-07T12:35:08Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47821206886/job/146635885229"
+    },
+    {
+      "id": 146635885214,
+      "name": "study-mcp (official SDK stdio + HTTP)",
+      "headCommit": "16b45b67b2100b0fc5cf8b60b3b5a69c2d5de062",
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-07T12:32:57Z",
+      "completedAt": "2026-12-07T12:33:32Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47821206886/job/146635885214"
+    },
+    {
+      "id": 146635885115,
+      "name": "e2e golden path (advisory)",
+      "headCommit": "16b45b67b2100b0fc5cf8b60b3b5a69c2d5de062",
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-07T12:32:57Z",
+      "completedAt": "2026-12-07T12:34:39Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47821206886/job/146635885115"
+    },
+    {
+      "id": 146635885026,
+      "name": "study-api (HTTP + shared Core)",
+      "headCommit": "16b45b67b2100b0fc5cf8b60b3b5a69c2d5de062",
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-07T12:32:56Z",
+      "completedAt": "2026-12-07T12:36:22Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47821206886/job/146635885026"
+    },
+    {
+      "id": 146635885025,
+      "name": "hygiene (NUL + secrets + boundary + whitespace)",
+      "headCommit": "16b45b67b2100b0fc5cf8b60b3b5a69c2d5de062",
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-07T12:32:56Z",
+      "completedAt": "2026-12-07T12:34:05Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47821206886/job/146635885025"
+    },
+    {
+      "id": 146635884569,
+      "name": "studio (typecheck + test + build)",
+      "headCommit": "16b45b67b2100b0fc5cf8b60b3b5a69c2d5de062",
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-07T12:32:57Z",
+      "completedAt": "2026-12-07T12:36:48Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47821206886/job/146635884569"
+    },
+    {
+      "id": 146635883811,
+      "name": "PR contract (owner + acceptance + evidence)",
+      "headCommit": "16b45b67b2100b0fc5cf8b60b3b5a69c2d5de062",
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-07T12:32:56Z",
+      "completedAt": "2026-12-07T12:33:04Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47821206578/job/146635883811"
+    },
+    {
+      "id": 146635883551,
+      "name": "CRIC memory (schema + links + generated views)",
+      "headCommit": "16b45b67b2100b0fc5cf8b60b3b5a69c2d5de062",
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-07T12:32:57Z",
+      "completedAt": "2026-12-07T12:33:16Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47821206562/job/146635883551"
+    },
+    {
+      "id": 146635882850,
+      "name": "marketing",
+      "headCommit": "16b45b67b2100b0fc5cf8b60b3b5a69c2d5de062",
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-07T12:32:56Z",
+      "completedAt": "2026-12-07T12:37:39Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47821206504/job/146635882850"
+    },
+    {
+      "id": 146635882227,
+      "name": "s19",
+      "headCommit": "16b45b67b2100b0fc5cf8b60b3b5a69c2d5de062",
+      "status": "completed",
+      "conclusion": "failure",
+      "startedAt": "2026-12-07T12:32:56Z",
+      "completedAt": "2026-12-07T12:33:23Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47821206492/job/146635882227"
+    }
+  ],
+  "ciJobs": [
+    {
+      "id": 146635884569,
+      "name": "studio (typecheck + test + build)",
+      "runId": 47821206886,
+      "status": "completed",
+      "conclusion": "success",
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 3,
+          "name": "Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 4,
+          "name": "Run npm ci --no-audit --no-fund",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 5,
+          "name": "Run npm run typecheck",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 6,
+          "name": "vitest (deterministic profile)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 7,
+          "name": "Install Chromium for real cross-tab audio revocation",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 8,
+          "name": "Synthetic native audio — MediaRecorder, Web Locks and BroadcastChannel",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 9,
+          "name": "Run npm run build",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 17,
+          "name": "Post Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 18,
+          "name": "Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 19,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "id": 146635885025,
+      "name": "hygiene (NUL + secrets + boundary + whitespace)",
+      "runId": 47821206886,
+      "status": "completed",
+      "conclusion": "success",
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 3,
+          "name": "NUL scan (tracked text files)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 4,
+          "name": "secret scan (high-confidence patterns)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 5,
+          "name": "secret scan tests",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 6,
+          "name": "Removed plugin boundary (zero tolerance)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 7,
+          "name": "workflow trigger gate (copertura indipendente dalla base)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 8,
+          "name": "workflow trigger gate tests",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 9,
+          "name": "doc claims gate (un documento non afferma cio' che il repo smentisce)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 10,
+          "name": "doc claims gate tests",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 11,
+          "name": "Adopted source and artifact inventory contracts",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 12,
+          "name": "Immutable question inbox QA contracts",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 13,
+          "name": "Public candidate integrity and static upload contracts",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 14,
+          "name": "project state — funzioni pure",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 15,
+          "name": "project state — test",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 16,
+          "name": "project state — legge il repo reale (offline)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 17,
+          "name": "project state — genera lo stato di QUESTO SHA",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 18,
+          "name": "project state — pubblica l'artifact",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 19,
+          "name": "whitespace errors (git diff --check)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 38,
+          "name": "Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 39,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "id": 146635885026,
+      "name": "study-api (HTTP + shared Core)",
+      "runId": 47821206886,
+      "status": "completed",
+      "conclusion": "success",
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 2,
+          "name": "Initialize containers",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 3,
+          "name": "Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 4,
+          "name": "Run astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 5,
+          "name": "HTTP and domain contracts (live Supabase skip explicit)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 6,
+          "name": "Local teaching artifact routes and data isolation",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 10,
+          "name": "Post Run astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 11,
+          "name": "Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 12,
+          "name": "Stop containers",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 13,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "id": 146635885115,
+      "name": "e2e golden path (advisory)",
+      "runId": 47821206886,
+      "status": "completed",
+      "conclusion": "success",
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 3,
+          "name": "Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 4,
+          "name": "Run npm ci --no-audit --no-fund",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 5,
+          "name": "Run npx playwright install --with-deps chromium",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 6,
+          "name": "golden path (l'obiettivo, come exit code)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 7,
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 13,
+          "name": "Post Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 14,
+          "name": "Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 15,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "id": 146635885214,
+      "name": "study-mcp (official SDK stdio + HTTP)",
+      "runId": 47821206886,
+      "status": "completed",
+      "conclusion": "success",
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 3,
+          "name": "Run astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 4,
+          "name": "Install separate API and MCP environments",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 5,
+          "name": "Read-only boundaries and actual official stdio to disposable Core",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 9,
+          "name": "Post Run astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 10,
+          "name": "Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 11,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "id": 146635885229,
+      "name": "engine (pytest)",
+      "runId": 47821206886,
+      "status": "completed",
+      "conclusion": "success",
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 3,
+          "name": "Run astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 4,
+          "name": "pytest (live models require explicit opt-in)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 7,
+          "name": "Post Run astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 8,
+          "name": "Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 9,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "id": 146635885251,
+      "name": "web (typecheck + test + build)",
+      "runId": 47821206886,
+      "status": "completed",
+      "conclusion": "success",
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 3,
+          "name": "E2E runner safety self-test (sentinel containers)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 4,
+          "name": "Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 5,
+          "name": "Run npm ci --no-audit --no-fund",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 6,
+          "name": "Run npm run typecheck:web",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 7,
+          "name": "Run npm run test:web",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 8,
+          "name": "Run npm run build:web",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 9,
+          "name": "Public static build (all cases must match Core)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 10,
+          "name": "Install browser for the backend-free public preview",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 11,
+          "name": "Public preview in a real browser, with no API",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 12,
+          "name": "Run astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 13,
+          "name": "Install the disposable Study API environment",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 14,
+          "name": "Exact lesson, sources and student journey on the compiled merge tree",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 15,
+          "name": "Build the ordinary Studio paired with Aula for the unified G0",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 16,
+          "name": "Unified teacher and student G0, followed by PDF composition geometry",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 17,
+          "name": "Integrated journey evidence",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 18,
+          "name": "Teacher physics pathways in a real browser, on disposable SQLite",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 19,
+          "name": "Teacher-path evidence on failure",
+          "status": "completed",
+          "conclusion": "skipped"
+        },
+        {
+          "number": 20,
+          "name": "Independent study and science library on the current merge tree",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 21,
+          "name": "Integrated consumer browser evidence",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 40,
+          "name": "Post Run astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 41,
+          "name": "Post Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 42,
+          "name": "Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "number": 43,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    }
+  ],
+  "webVerification": {
+    "runId": 47821206886,
+    "jobId": 146635885251,
+    "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47821206886/job/146635885251",
+    "status": "completed",
+    "conclusion": "success",
+    "nodeVersion": "26.5.1",
+    "testFiles": {
+      "passed": 128,
+      "total": 128
+    },
+    "tests": {
+      "passed": 893,
+      "total": 893
+    },
+    "courseExitAppTestsPassed": 5,
+    "unhandledErrors": {
+      "markersFound": [],
+      "scope": "Sezione npm run test:web del log terminale, dal gruppo del comando test al gruppo del successivo build.",
+      "patterns": [
+        "Unhandled Errors",
+        "Unhandled Rejection",
+        "Unhandled error",
+        "Uncaught Exception",
+        "Vitest caught",
+        "TypeError: Cannot read properties of undefined"
+      ],
+      "interpretation": "Nessun marker di errore non gestito trovato nella sezione Vitest; lo step test è concluso con success."
+    },
+    "requiredBuildAndBrowserSteps": [
+      {
+        "number": 3,
+        "name": "E2E runner safety self-test (sentinel containers)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 6,
+        "name": "Run npm run typecheck:web",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 7,
+        "name": "Run npm run test:web",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 8,
+        "name": "Run npm run build:web",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 9,
+        "name": "Public static build (all cases must match Core)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 10,
+        "name": "Install browser for the backend-free public preview",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 11,
+        "name": "Public preview in a real browser, with no API",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 14,
+        "name": "Exact lesson, sources and student journey on the compiled merge tree",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 15,
+        "name": "Build the ordinary Studio paired with Aula for the unified G0",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 16,
+        "name": "Unified teacher and student G0, followed by PDF composition geometry",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 18,
+        "name": "Teacher physics pathways in a real browser, on disposable SQLite",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 20,
+        "name": "Independent study and science library on the current merge tree",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "conditionalArtifactSkip": {
+      "name": "Teacher-path evidence on failure",
+      "status": "completed",
+      "conclusion": "skipped",
+      "number": 19
+    },
+    "excerptFile": "pr393-web-16b45b67-log.txt",
+    "excerptNormalization": [
+      "Selezionate sole righe Node/test/build pertinenti",
+      "Rimossi controlli ANSI",
+      "Rimossi spazi terminali",
+      "Un solo LF finale"
+    ],
+    "rawLogIncluded": false
+  },
+  "remainingFailureReceipt": "s19-failure-16b45b67.json",
+  "separation": {
+    "otherCandidateCommit": "76072e798031e168569f8437b6faaf5e963382e5",
+    "sameCandidate": false,
+    "nextRunnerPinRemoteVerification": "PENDING_NEW_COMMIT_CI"
+  },
+  "policy": "Questa ricevuta termina l'osservazione della head16b45b67. Non sostituisce lo snapshot precedente e non attesta l'esito di commit successivi."
+}

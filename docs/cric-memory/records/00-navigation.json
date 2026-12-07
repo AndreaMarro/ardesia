@@ -4,7 +4,7 @@
       "id": "PROJECT-CRIC",
       "type": "project",
       "title": "CRIC: progetto, principi e prove",
-      "summary": "Memoria versionata dei sei microcorsi C1–C6, con obiettivo di prontezza al 10 dicembre 2026 e visione comune Ardesia–Kirchhoff–Numeria. Priorità alla qualità didattica, estetica, continuità e sostenibilità; preparazione commerciale distinta da accettazione, pubblicazione e incassi. La summa del 6 dicembre collega i piani e lo stato reale degli agenti. Il mandato integrale del 7 dicembre autorizza la candidata Vercel per Daiana: 76072e79 è pubblicata in preview protetta, con collaudo sintetico hosted PASS. Revisione umana e completezza scientifico-editoriale restano aperte; incassi e nuove spese non sono autorizzati.",
+      "summary": "Memoria versionata dei sei microcorsi C1–C6, con obiettivo di prontezza al 10 dicembre 2026 e visione comune Ardesia–Kirchhoff–Numeria. Priorità alla qualità didattica, estetica, continuità e sostenibilità; preparazione commerciale distinta da accettazione, pubblicazione e incassi. La summa del 6 dicembre collega i piani e lo stato reale degli agenti. Il mandato integrale del 7 dicembre autorizza la candidata Vercel per Daiana: 76072e79 è pubblicata in preview protetta, con collaudo sintetico hosted PASS. Revisione umana e completezza scientifico-editoriale restano aperte; incassi e nuove spese non sono autorizzati. CI candidata terminale riuscita; memoria integrata con PR392 su main 8a2f. Il failure web post-merge è conservato e riprodotto; la correzione della sola fixture di test passa le prove locali, mentre la sua CI remota resta da osservare.",
       "work_status": "active",
       "evidence_status": "observed",
       "acceptance_status": "not_applicable",
@@ -28,6 +28,16 @@
           "path": "docs/cric-memory/sources/MANDATO-DAIANA-20261207.md",
           "observed_at": "2026-12-07",
           "method": "lettura integrale e riscontro documentale"
+        },
+        {
+          "path": "docs/cric-memory/evidence/daiana-review-20261207/ci/README.md",
+          "observed_at": "2026-12-07",
+          "method": "Raccordo delle ricevute distinte: CI candidata, merge memoria e failure post-merge; nessun esito del fix anticipato."
+        },
+        {
+          "path": "docs/cric-memory/evidence/daiana-review-20261207/ci/course-exit-fix.json",
+          "observed_at": "2026-12-07",
+          "method": "Ricevuta e log RED/GREEN/typecheck/suite letti dal curatore; 9 file allowlist copiati byte per byte, 8 hash allegati e 6 hash sorgenti riconfermati. Suite eseguite dal collega su Node24, CI remota Node26 ancora distinta."
         }
       ],
       "observed_at": "2026-12-07",

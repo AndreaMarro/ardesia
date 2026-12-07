@@ -4,7 +4,7 @@ Generato da `python3 bin/cric_memory.py build`; modificare i record, non questo 
 
 Situazione dichiarata: **2026-12-07**. La validazione tecnica non attesta la verità delle affermazioni.
 
-Impronta degli input: `9a613dcb3ead8b976b24e328a7a0013e7d42289a5cdf25f2f6a11bfb88f09220`.
+Impronta degli input: `fa2bd91b53c59f8608f217d87433b98fd6ff0030ff2635fbeee636b65f92aa8a`.
 
 | Nodo | Tipo | Lavoro | Prove | Accettazione |
 | --- | --- | --- | --- | --- |
@@ -468,7 +468,7 @@ Collegamenti e rimandi inversi:
 
 ## BRANCH-DAIANA-REVIEW — review/cric-daiana-20261207: candidata applicativa pubblicata in preview
 
-Ref remoto e checkout pulito a 76072e79, tree root 64d745af e app 9d355f3a. Secondo deployment Vercel READY, alias Daiana protetto, 15 gruppi hosted PASS con SHA iniziale/finale esatta. Primo fallimento LAMBDA\_SIZE\_EXCEEDED e problemi iniziali del trasporto preservati. Draft PR #391 verso officina-di-fisica senza merge; CI 27/29 PASS e due suite in corso allo snapshot, accettazione umana pendente.
+Ref remoto e checkout a 76072e79, tree root 64d745af e app 9d355f3a. Preview READY, alias protetto, 15 gruppi hosted PASS. CI terminale del 7 dicembre alle 12:10:08 UTC: 29 nomi distinti, 30 esecuzioni e otto run SUCCESS, corpus incluso; PR contract eseguito due volte. Draft PR #391 senza merge, accettazione umana pendente. Il failure successivo di main 8a2f appartiene all’integrazione documentale e resta distinto.
 
 Fonti:
 
@@ -479,6 +479,7 @@ Fonti:
 - [docs/cric-memory/evidence/daiana-review-20261207/draft-pr-at-open.json](../../docs/cric-memory/evidence/daiana-review-20261207/draft-pr-at-open.json)
 - [docs/cric-memory/evidence/daiana-review-20261207/publication-continuation.json](../../docs/cric-memory/evidence/daiana-review-20261207/publication-continuation.json)
 - [docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json](../../docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json)
+- [docs/cric-memory/evidence/daiana-review-20261207/hosted/ci-status.json](../../docs/cric-memory/evidence/daiana-review-20261207/hosted/ci-status.json)
 
 Collegamenti e rimandi inversi:
 
@@ -3350,7 +3351,7 @@ Collegamenti e rimandi inversi:
 
 ## PROJECT-CRIC — CRIC: progetto, principi e prove
 
-Memoria versionata dei sei microcorsi C1–C6, con obiettivo di prontezza al 10 dicembre 2026 e visione comune Ardesia–Kirchhoff–Numeria. Priorità alla qualità didattica, estetica, continuità e sostenibilità; preparazione commerciale distinta da accettazione, pubblicazione e incassi. La summa del 6 dicembre collega i piani e lo stato reale degli agenti. Il mandato integrale del 7 dicembre autorizza la candidata Vercel per Daiana: 76072e79 è pubblicata in preview protetta, con collaudo sintetico hosted PASS. Revisione umana e completezza scientifico-editoriale restano aperte; incassi e nuove spese non sono autorizzati.
+Memoria versionata dei sei microcorsi C1–C6, con obiettivo di prontezza al 10 dicembre 2026 e visione comune Ardesia–Kirchhoff–Numeria. Priorità alla qualità didattica, estetica, continuità e sostenibilità; preparazione commerciale distinta da accettazione, pubblicazione e incassi. La summa del 6 dicembre collega i piani e lo stato reale degli agenti. Il mandato integrale del 7 dicembre autorizza la candidata Vercel per Daiana: 76072e79 è pubblicata in preview protetta, con collaudo sintetico hosted PASS. Revisione umana e completezza scientifico-editoriale restano aperte; incassi e nuove spese non sono autorizzati. CI candidata terminale riuscita; memoria integrata con PR392 su main 8a2f. Il failure web post-merge è conservato e riprodotto; la correzione della sola fixture di test passa le prove locali, mentre la sua CI remota resta da osservare.
 
 Fonti:
 
@@ -3358,6 +3359,8 @@ Fonti:
 - [docs/cric-memory/sources/USER-DIRECTIVES-20261205.md](../../docs/cric-memory/sources/USER-DIRECTIVES-20261205.md)
 - [docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md](../../docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md)
 - [docs/cric-memory/sources/MANDATO-DAIANA-20261207.md](../../docs/cric-memory/sources/MANDATO-DAIANA-20261207.md)
+- [docs/cric-memory/evidence/daiana-review-20261207/ci/README.md](../../docs/cric-memory/evidence/daiana-review-20261207/ci/README.md)
+- [docs/cric-memory/evidence/daiana-review-20261207/ci/course-exit-fix.json](../../docs/cric-memory/evidence/daiana-review-20261207/ci/course-exit-fix.json)
 
 Collegamenti e rimandi inversi:
 
@@ -3389,7 +3392,7 @@ Collegamenti e rimandi inversi:
 
 ## SESSION-20261207-DAIANA — 7 dicembre: continuità recuperata e candidata Daiana pubblicata in preview
 
-Lavoro precedente e ricevute reali recuperati, sei Pages senza delta. Prima pubblicazione 621b25a8 fallita per dimensione funzione; packaging corretto, originali testuali preservati. Candidata 76072e79 su Vercel READY con alias protetto e collaudo sintetico hosted PASS in 15 gruppi. Zero partecipanti umani; review prodotto e accettazione editoriale restano pendenti.
+Lavoro precedente recuperato; candidata 76072e79 in preview protetta, 15 gruppi hosted PASS e CI terminale con 29 nomi distinti/30 esecuzioni riuscite. Memoria integrata con PR392 su main 8a2f. Il failure web successivo è riprodotto e corretto nella sola fixture del test:5 mirati, typecheck e893 test web PASS locali; remoto del fix ancora da osservare. Review umana ed editoriale pendenti.
 
 Fonti:
 
@@ -3401,6 +3404,11 @@ Fonti:
 - [docs/cric-memory/evidence/daiana-review-20261207/publication-continuation.json](../../docs/cric-memory/evidence/daiana-review-20261207/publication-continuation.json)
 - [docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json](../../docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json)
 - [docs/cric-memory/evidence/dots-recovery-20261207/space-current-followup.json](../../docs/cric-memory/evidence/dots-recovery-20261207/space-current-followup.json)
+- [docs/cric-memory/evidence/daiana-review-20261207/hosted/ci-status.json](../../docs/cric-memory/evidence/daiana-review-20261207/hosted/ci-status.json)
+- [docs/cric-memory/evidence/daiana-review-20261207/ci/memory-merge-result.json](../../docs/cric-memory/evidence/daiana-review-20261207/ci/memory-merge-result.json)
+- [docs/cric-memory/evidence/daiana-review-20261207/ci/postmerge-web-failure.json](../../docs/cric-memory/evidence/daiana-review-20261207/ci/postmerge-web-failure.json)
+- [docs/cric-memory/evidence/daiana-review-20261207/ci/course-exit-fix.json](../../docs/cric-memory/evidence/daiana-review-20261207/ci/course-exit-fix.json)
+- [docs/cric-memory/evidence/daiana-review-20261207/ci/s19-failure-16b45b67.json](../../docs/cric-memory/evidence/daiana-review-20261207/ci/s19-failure-16b45b67.json)
 
 Collegamenti e rimandi inversi:
 
@@ -3926,7 +3934,7 @@ Collegamenti e rimandi inversi:
 
 ## WORK-DAIANA-REVIEW-CANDIDATE — Consegnare la candidata unificata e revisionabile C1–C6
 
-Patrimonio pertinente, correzioni R1.2, ingresso unico e feedback integrati nella candidata di review 76072e79, pubblicata su preview Vercel protetta. Quindici gruppi hosted PASS: sei corsi, 13 PDF nativi e due Dots, sei esempi corpus DRAFT, C2, note/export/ripresa, quiz e R1.2/Core. Riusa i lavori R1.1, quaderni e corpus; restano completezza scientifico-editoriale e accettazione di Andrea/Daiana.
+Patrimonio pertinente, correzioni R1.2, ingresso unico e feedback integrati nella candidata di review 76072e79, pubblicata su preview Vercel protetta. Quindici gruppi hosted PASS: sei corsi, 13 PDF nativi e due Dots, sei esempi corpus DRAFT, C2, note/export/ripresa, quiz e R1.2/Core. Riusa i lavori R1.1, quaderni e corpus; restano completezza scientifico-editoriale e accettazione di Andrea/Daiana. La CI terminale della stessa candidata è SUCCESS: 29 nomi distinti e 30 esecuzioni, con il corpus concluso; nessuna promozione scientifica o umana.
 
 Fonti:
 
@@ -3936,6 +3944,7 @@ Fonti:
 - [docs/cric-memory/evidence/daiana-review-20261207/local-consolidation.json](../../docs/cric-memory/evidence/daiana-review-20261207/local-consolidation.json)
 - [docs/cric-memory/evidence/daiana-review-20261207/publication-continuation.json](../../docs/cric-memory/evidence/daiana-review-20261207/publication-continuation.json)
 - [docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json](../../docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json)
+- [docs/cric-memory/evidence/daiana-review-20261207/hosted/ci-status.json](../../docs/cric-memory/evidence/daiana-review-20261207/hosted/ci-status.json)
 
 Collegamenti e rimandi inversi:
 
@@ -4836,12 +4845,16 @@ Collegamenti e rimandi inversi:
 
 ## WORK-MEMORY-MAINTENANCE — Ogni agente mantiene memoria e collegamenti
 
-Aggiornare i nodi esistenti o aggiungere quelli necessari, fonti e relazioni significative nello stesso incremento. Appende RUNLOG, aggiorna NEXT, valida e rigenera. Niente nodi fittizi, duplicati o nuova autorità.
+Aggiornare i nodi esistenti, fonti e relazioni significative nello stesso incremento, appendere RUNLOG, aggiornare NEXT, validare e rigenerare. Nessuna seconda autorità. PR392 integra il dossier su main 8a2f; il workflow memoria riesce, il web fallisce per una fixture errata. Riproduzione e correzione locale verificate nel seguito, con CI e integrazione remote da leggere nella PR effettiva. Nella stessa PR #393 il failure S19 della head 16b è circoscritto al runner Ubuntu 26.04 non supportato da Playwright 1.60; pin a Ubuntu 24.04 preparato e da verificare in CI.
 
 Fonti:
 
 - [docs/cric-memory/AGENT-PROTOCOL.md](../../docs/cric-memory/AGENT-PROTOCOL.md)
 - [docs/cric-memory/sources/USER-DIRECTIVES-20261205.md#memoria-e-grafo](../../docs/cric-memory/sources/USER-DIRECTIVES-20261205.md#memoria-e-grafo)
+- [docs/cric-memory/evidence/daiana-review-20261207/ci/memory-merge-result.json](../../docs/cric-memory/evidence/daiana-review-20261207/ci/memory-merge-result.json)
+- [docs/cric-memory/evidence/daiana-review-20261207/ci/postmerge-web-failure.json](../../docs/cric-memory/evidence/daiana-review-20261207/ci/postmerge-web-failure.json)
+- [docs/cric-memory/evidence/daiana-review-20261207/ci/course-exit-fix.json](../../docs/cric-memory/evidence/daiana-review-20261207/ci/course-exit-fix.json)
+- [docs/cric-memory/evidence/daiana-review-20261207/ci/s19-failure-16b45b67.json](../../docs/cric-memory/evidence/daiana-review-20261207/ci/s19-failure-16b45b67.json)
 
 Collegamenti e rimandi inversi:
 

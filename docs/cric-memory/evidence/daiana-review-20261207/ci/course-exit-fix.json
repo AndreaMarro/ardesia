@@ -1,0 +1,201 @@
+{
+  "schema": "ardesia-web-course-exit-diagnosis/1",
+  "recordedAt": "2026-12-07T12:22:04.446928+00:00",
+  "status": "LOCAL_FIX_VERIFIED_REMOTE_GATE_PENDING",
+  "baseCommit": "8a2f1a478cbc63d1b065cc296386a11572749d54",
+  "checkout": "/workspace/scratch/85e1051e6e7d/ci-diagnosis",
+  "reportedCiFailure": {
+    "runId": 47816708115,
+    "jobId": 146620624939,
+    "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47816708115/job/146620624939",
+    "testFilesPassed": 128,
+    "testsPassed": 893,
+    "unhandledErrors": 1,
+    "node": "26.5.1"
+  },
+  "rootCause": {
+    "classification": "Invalid test response plus incomplete observation of independent lazy child",
+    "invalidBoundary": "course-exit-app.test.tsx fetch fallback returns HTTP200 with {} for /study/learning-insights?editionId=first. InsightData and the backend dashboard require attempts and the remaining response fields.",
+    "observableMechanism": "App mounts Work and LearningInsights under independent lazy/Suspense boundaries. Waiting only for the mocked Work heading allows cleanup before Insights resolves, or lets Insights read {} first and throw at attempts.map. Awaiting actual import settlement and a data-dependent real Insights marker exposes the existing malformed-response failure.",
+    "evidence": "The original five tests passed locally. Adding only two waits, with original fetch response and all production code unchanged, made the same named test fail at the exact CI source line. Supplying the documented response then passes with both waits retained.",
+    "notClaimed": "No general claim of random flakiness, and no production regression from the documentary merge. Exact timing of the remote schedule is not reconstructed."
+  },
+  "fix": {
+    "files": [
+      "apps/web/src/__tests__/course-exit-app.test.tsx"
+    ],
+    "patch": "course-exit-fix.patch",
+    "changes": [
+      "Complete empty InsightData fixture with a checked TypeScript annotation",
+      "Explicit learning-insights endpoint response in the existing fetch mock",
+      "Await dynamic imports inside act and the rendered empty-insights state before test cleanup"
+    ],
+    "unchanged": [
+      "production components and API",
+      "application and memory original worktrees",
+      "dependency versions and lockfile",
+      "CI gates, timeouts and error reporting"
+    ],
+    "noCommitPushMergeByDiagnosticAgent": true
+  },
+  "environment": {
+    "node": "v24.22.3",
+    "npm": "11.19.1",
+    "packages": {
+      "react": "19.2.6",
+      "react-dom": "19.2.6",
+      "vitest": "4.1.12",
+      "vite": "8.1.6",
+      "typescript": "6.0.2",
+      "jsdom": "29.1.1",
+      "@testing-library/react": "16.3.2"
+    },
+    "dependencies": "npm ci --no-audit --no-fund from unchanged lockfile; authorized ordinary download in isolated checkout",
+    "nodeDifference": "Local Node24.22.3; remote CI Node26.5.1 must validate the published fix on its exact commit."
+  },
+  "checks": [
+    {
+      "phase": "baseline_original",
+      "command": "npm run test --workspace @ardesia/web -- src/__tests__/course-exit-app.test.tsx --reporter=verbose",
+      "exitCode": 0,
+      "passed": 5,
+      "failed": 0,
+      "log": "course-exit-baseline.log"
+    },
+    {
+      "phase": "red_wait_only",
+      "command": "npm run test --workspace @ardesia/web -- src/__tests__/course-exit-app.test.tsx -t 'App cancellation preserves view, edition and raw response; accepting exits' --reporter=verbose",
+      "exitCode": 1,
+      "passed": 0,
+      "failed": 1,
+      "skippedByNameFilter": 4,
+      "failure": "TypeError: Cannot read properties of undefined (reading 'map') at ScopedInsights, LearningInsights.tsx:27:34",
+      "testPatch": "course-exit-red.patch",
+      "log": "course-exit-red.log"
+    },
+    {
+      "phase": "green_targeted",
+      "command": "npm run test --workspace @ardesia/web -- src/__tests__/course-exit-app.test.tsx --reporter=verbose",
+      "exitCode": 0,
+      "passed": 5,
+      "failed": 0,
+      "log": "course-exit-green.log"
+    },
+    {
+      "phase": "typecheck",
+      "command": "npm run typecheck:web",
+      "exitCode": 0,
+      "log": "web-typecheck.log"
+    },
+    {
+      "phase": "full_web",
+      "command": "npm run test:web",
+      "exitCode": 0,
+      "testFilesPassed": 128,
+      "testsPassed": 893,
+      "failed": 0,
+      "unhandledErrors": 0,
+      "fullSuiteRunsAfterFix": 1,
+      "log": "web-full.log"
+    },
+    {
+      "phase": "diff_check",
+      "command": "git diff --check -- apps/web/src/__tests__/course-exit-app.test.tsx",
+      "exitCode": 0
+    }
+  ],
+  "sources": [
+    {
+      "path": "apps/web/src/__tests__/course-exit-app.test.tsx",
+      "bytes": 6930,
+      "sha256": "6252295d657d39294ab6823ae59376fd1cf80e1b24565c7c87b883760bbd3cba"
+    },
+    {
+      "path": "apps/web/src/App.tsx",
+      "bytes": 14063,
+      "sha256": "8d0bec975fcc551d48153302031521a6211b935d4c0810e8eddc1864ea5a6868"
+    },
+    {
+      "path": "apps/web/src/features/learning-insights/LearningInsights.tsx",
+      "bytes": 14151,
+      "sha256": "054359ea3bd243bdbe2a1a6e7f549d50edb7fabb88bd3b054c73c30018f29c18"
+    },
+    {
+      "path": "apps/web/src/features/learning-insights/contracts.ts",
+      "bytes": 1785,
+      "sha256": "47a7fca2dbf8aea6316c618f06edf560f98e6c136b509e850a88bd8aced886f4"
+    },
+    {
+      "path": "packages/engine/lessonos/study/learning_insights/__init__.py",
+      "bytes": 15625,
+      "sha256": "a05b2c372d1a2f12500e004f9d100439c93dbdfa8dcd5a681caad47991fdcb32"
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 106145,
+      "sha256": "f7e77c7355b84340203d662578ebbf2db7d4d9e6af4f95240c4719fb2d3a02b0"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "npm-ci.log",
+      "bytes": 177,
+      "sha256": "4e8b26b26f94cd5733264c336eb51acc96e3507fc397edefe9b9e9fa05245bad"
+    },
+    {
+      "path": "course-exit-baseline.log",
+      "bytes": 1181,
+      "sha256": "6bd0e70f3a9fb376705384f3317e31572859e8aba065e6b34e0ec2b89ffd8336"
+    },
+    {
+      "path": "course-exit-red.log",
+      "bytes": 3374,
+      "sha256": "5e7ab099ce58142752e9c373c42d06bdae6d6783b47810cbc184b27806511e74"
+    },
+    {
+      "path": "course-exit-green.log",
+      "bytes": 1181,
+      "sha256": "9fa3504a7d6b03b03a40c508eb6108c4c05fc9310686305ee6098c2d1a686af5"
+    },
+    {
+      "path": "web-typecheck.log",
+      "bytes": 437,
+      "sha256": "af0e86af57acdf83b9eb615b4228df84e430e5aa953310e96d296b3dda83ef5e"
+    },
+    {
+      "path": "web-full.log",
+      "bytes": 720,
+      "sha256": "a9c1a69667febcc627e8b4118345b523a1ed1142a4924b67690b6ff76c1526e3"
+    },
+    {
+      "path": "course-exit-red.patch",
+      "bytes": 1185,
+      "sha256": "fdc149b5b0b10eeaf655a47c4678b8662ed0c55220dc458ee304bab32bbd9727"
+    },
+    {
+      "path": "course-exit-fix.patch",
+      "bytes": 4305,
+      "sha256": "b24539a1109b4c038444990507118b080a6f14a26ed54db581d7df09fe411005"
+    }
+  ],
+  "publicationAllowlist": [
+    "npm-ci.log",
+    "course-exit-baseline.log",
+    "course-exit-red.log",
+    "course-exit-green.log",
+    "web-typecheck.log",
+    "web-full.log",
+    "course-exit-red.patch",
+    "course-exit-fix.patch",
+    "course-exit-fix.json"
+  ],
+  "nonFatalOutput": [
+    "Existing jsdom message: Not implemented: navigation to another Document; present in original baseline, targeted green and full green. Not suppressed.",
+    "npm warns about the runtime http-proxy environment option; no credential printed."
+  ],
+  "limits": [
+    "The deterministic red phase selects one test; four others are intentionally skipped by the name filter. All five run in baseline and targeted green.",
+    "The full web suite ran once after the fix; no claim that all monorepo suites or the remote gate ran locally.",
+    "No product deployment, public publication, human acceptance or scientific acceptance is performed by this test correction."
+  ]
+}

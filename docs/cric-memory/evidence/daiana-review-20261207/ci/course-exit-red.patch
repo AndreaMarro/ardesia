@@ -1,0 +1,11 @@
+--- a/apps/web/src/__tests__/course-exit-app.test.tsx
++++ b/apps/web/src/__tests__/course-exit-app.test.tsx
+@@ -23,6 +23,8 @@
+  fireEvent.click(screen.getByRole('button',{name:/^Il mio lavoro/}));expect(screen.getByLabelText('Guarded response')).toHaveProperty('value','Non ancora confermato');expect(location.search).toContain('view=classroom');
+  fireEvent.change(screen.getByLabelText('Edizione corrente'),{target:{value:'second'}});expect(screen.getByLabelText('Edizione corrente')).toHaveProperty('value','first');expect(location.search).toContain('edition=first');
+  vi.mocked(window.confirm).mockReturnValue(true);fireEvent.click(screen.getByRole('button',{name:/^Il mio lavoro/}));await screen.findByRole('heading',{name:'Work destination'});expect(location.search).toContain('view=work');
++ await act(async()=>{await vi.dynamicImportSettled();});
++ await screen.findByText(/Nessuna ricevuta in questa vista/);
+ });
+ it('forced session rejection clears the surface without offering to retain access',async()=>{
+  render(<App/>);fireEvent.change(await screen.findByLabelText('Guarded response'),{target:{value:'Testo del primo account'}});vi.mocked(window.confirm).mockClear();
