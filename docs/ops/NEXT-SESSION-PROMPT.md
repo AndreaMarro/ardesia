@@ -1,3 +1,28 @@
+# Ripresa corrente — preview CRIC v3 pubblicata, primo input protetto
+
+Leggere prima il [dossier v3](../../officina-di-fisica/docs/evidence/daiana-20261207/review-v3/README.md) e la [ricevuta remota](../../officina-di-fisica/docs/evidence/daiana-20261207/review-v3/publication.json). Il nuovo strumento è online: non ripetere questionario, inventario, implementazione o pubblicazione già completati.
+
+**Candidata applicativa:** `4780dc634348fdf997461c916198ad33961a4526`, tree `7331b1bf1ad242d2732ae73f3b48479fd926fdf2`, successore di `ece5ce73…`. **Deployment:** `dpl_7JTSKbZ3hN8ghvygJFSxq4L6asbS`, READY; `cric-revisione-v3-andreamarro.vercel.app` e `cric-daiana-andreamarro.vercel.app` puntano a questa preview. Il link con il grant privato è fuori da Git; il grant della nuova origine scade il 14 dicembre 2026 alle 20:11:25 UTC. Produzione e base canonica `officina-di-fisica` non sono state cambiate; PR #391 resta draft.
+
+La prova browser sul primo commit v3 ha confermato ingresso senza login Vercel, profilo tecnico distinto, feedback nativo dettagliato, stato guardato/non provato/da riprendere, salvataggio online, riapertura e inventario di 6.006 schede. La prova hosted dell'immagine è stata interrotta; poi executor e browser sono diventati indisponibili. La correzione è stata salvata via GitHub con lease sulla head attesa e validata in CI, non con test locali inventati.
+
+**RED corretto:** un primo testo poteva essere perso mentre l'annotatore ripristinava la bozza. Il fieldset resta disabilitato fino al recupero completo. La regressione sospende il vero IndexedDB e mantiene immagine, punto, ricevuta backend e confronto dei byte su un nuovo contesto. L'intero `collaudo` è PASS sulla patch: 345/345 JavaScript, 2/2 contratti e 149/149 Python. Snapshot terminale della SHA applicativa: 28 check SUCCESS e due FAILURE (corpus e ritorno mobile WebKit), descritte nella ricevuta. Non dichiarare verde l'intera pipeline.
+
+Se l'executor interrotto ritorna disponibile, confrontare prima `git status`, diff e writer con il commit remoto: il checkout può essere rimasto a ece5ce73 con diagnosi o modifiche non pubblicate. Non cancellare quelle modifiche e non ripubblicarle alla cieca.
+
+**Daiana:** Andrea fornirà i file «dopo». Nessuna opinione è stata inventata o importata. Il precedente host immutabile v2 resta disponibile per esportare l'archivio locale originale; una nuova origine non lo trasferisce automaticamente. I profili della nuova revisione usano il Core e il proprio codice personale.
+
+## Prossimi quattro passi
+
+1. **Chiudere verifiche residue, senza ripartire da zero.** Primo passo: leggere check/job della SHA applicativa e della eventuale chiusura documentale; distinguere timeout WebKit, evidenze editoriali non aggiornate e percorso di revisione già passato. Dipendenza per il solo upload hosted: browser nuovamente disponibile. Accettazione: screenshot annotato riletto online, fonte/versione documentata; nessun gate scientifico indebolito.
+2. **Acquisire il lavoro precedente quando arriva.** Primo passo: validare JSON/HTML di Daiana e origine/versione. Dipendenza: file fornito da Andrea. Accettazione: attribuzione, appunti e immagini conservati, senza rifare le attività già documentate.
+3. **Provare con persone e dispositivi reali.** Primo passo: guida v3 e una scheda concreta da telefono, tablet e computer con ruoli diversi. Accettazione: episodi precisi, non guardato/non provato espliciti, idee motivate; nessun esito umano dedotto dalle fixture.
+4. **Scegliere tre miglioramenti e riprovarli.** Primo passo: raggruppare gli episodi conservando le differenze, assegnare impatto e scenario di verifica. Dipendenza: riscontri reali. Accettazione: confronto dello stesso compito prima/dopo, mantenendo i punti forti e la versione d'origine.
+
+I checkpoint sottostanti sono storici. La loro dicitura REMOTE_PENDING è superata dalla ricevuta della preview; l'approvazione editoriale e il lancio restano distinti.
+
+---
+
 # Ripresa corrente — 7 dicembre 2026 · Revisione CRIC v3 per più persone
 
 **Prima fonte:** [dossier v3](../../officina-di-fisica/docs/evidence/daiana-20261207/review-v3/README.md), [prove](../../officina-di-fisica/docs/evidence/daiana-20261207/review-v3/local-checks.json), [finding e correzioni](../../officina-di-fisica/docs/evidence/daiana-20261207/review-v3/review-findings.md). Il mandato corrente riguarda una revisione rapida/completa, tutte le risorse della candidata, profili separati, feedback dettagliati, annotazioni, conservazione dei non visti/non provati e ripresa fra dispositivi. Non ricominciare il recupero o il questionario v2.

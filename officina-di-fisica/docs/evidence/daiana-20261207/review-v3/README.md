@@ -6,7 +6,11 @@ Andrea chiede un sistema più veloce che mostri la candidata corrente, identific
 
 Base applicativa: `f4135b271ce9f4e027cc011c20194220b2473dbd`, già pubblicata nella preview protetta della [PR #391](https://github.com/AndreaMarro/ardesia/pull/391). Il ramo canonico di prodotto resta `officina-di-fisica`, osservato a `77ce411db3b95afd45cb2a3ebe51588cbdded07c`. La nuova versione applicativa è `cric-review-20261207.3`.
 
-**Checkpoint locale: percorso v3 verificato; pubblicazione e ricevuta HTTPS da completare.** I file applicativi e le prove sono fissati da `sources-sha256.json` e dalle ricevute collegate. Un PASS locale non è una prova sul servizio distribuito. La chiusura remota verrà registrata nella PR e in questo dossier con SHA e deployment effettivi.
+**Preview v3 pubblicata e percorso di revisione verificato in CI sulla correzione `4780dc634348fdf997461c916198ad33961a4526`.** Il deployment protetto `dpl_7JTSKbZ3hN8ghvygJFSxq4L6asbS` serve questa SHA; manifest, backend e contenuto dei file corretti coincidono. Il nuovo ingresso è https://cric-revisione-v3-andreamarro.vercel.app/daiana/ e anche l'alias storico della revisione punta alla candidata aggiornata. Il parametro privato di accesso è consegnato separatamente e resta escluso da Git.
+
+**Esiti terminali sulla candidata applicativa:** 28 check SUCCESS e due FAILURE rimaste esplicite. L'intero job principale `collaudo` è PASS: 345/345 JavaScript, 2/2 contratti e 149/149 Python, con consumer, immagini, ripresa, regressioni, accessibilità, pacchetto e PDF. Restano aperti il controllo delle evidenze editoriali del corpus e un ritorno alla ricerca su WebKit mobile.
+
+La [ricevuta di pubblicazione e CI](publication.json) distingue prove locali iniziali, percorso browser HTTPS già osservato, correzione delle annotazioni, controlli automatici successivi e limiti residui. `sources-sha256.json` e `local-checks.json` restano lo snapshot iniziale di `ece5ce73…`, non vengono riscritti per attribuire loro la prova della patch. Il commit correttivo cambia soltanto annotatore, relativo CSS e consumer browser; i Git blob esatti sono nella nuova ricevuta. Nessun merge o rilascio pubblico è implicito.
 
 Andrea riferisce che Daiana ha già svolto la revisione precedente. Alla richiesta del suo JSON o dossier HTML ha risposto «dopo»: i suoi riscontri non sono stati inventati, importati o usati come esito dei collaudi. Il collegamento precedente funzionante era sull'host immutabile del deployment v2; gli archivi locali su quell'origine restano da esportare lì. Copiare il vecchio modulo su una nuova origine non trasferisce i dati del browser.
 
@@ -69,7 +73,7 @@ Il riepilogo macchina delle prove e la ricevuta della pubblicazione completano q
 
 ## Prossimo lavoro utile
 
-1. Fissare la candidata e completare la pubblicazione protetta nella stessa PR, verificando identità del frontend/backend e salvataggio sul servizio distribuito.
+1. Chiudere i controlli residui riportati nella ricevuta e ripetere la sola prova hosted degli allegati quando il browser torna disponibile. Il consumer completo e la correzione dell'avvio sono verificati in CI; non confondere questo risultato con una prova fisica su ogni dispositivo o con l'approvazione del corpus.
 2. Quando Andrea fornisce il backup precedente, incorporare i riscontri di Daiana con attribuzione, versione, segni e immagini verificabili; non richiederle di rifare attività già documentate.
 3. Raccogliere episodi da persone con ruoli e dispositivi reali diversi. Lasciare distinti non osservato, non provato, bloccato e giudizio espresso.
 4. Scegliere poche correzioni in base a impatto, evidenze e frequenza tra chi ha effettivamente incontrato quella parte. Far riprovare lo stesso scenario dopo la modifica, mantenendo la versione precedente come riferimento.
