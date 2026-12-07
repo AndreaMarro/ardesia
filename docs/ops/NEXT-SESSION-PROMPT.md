@@ -1,3 +1,39 @@
+# Ripresa corrente — 7 dicembre 2026 · Chiusura locale della revisione guidata
+
+**Leggere il [dossier review-v2](../../officina-di-fisica/docs/evidence/daiana-20261207/review-v2/README.md) e il suo [riepilogo macchina](../../officina-di-fisica/docs/evidence/daiana-20261207/review-v2/local-checks.json).** La revisione guidata è pronta nel working tree successivo alla base applicativa `76072e798031e168569f8437b6faaf5e963382e5`, nella stessa [draft PR #391](https://github.com/AndreaMarro/ardesia/pull/391). Non rifare recupero, questionario, guida o collaudi locali già riusciti.
+
+**Prove locali archiviate:** 323/323 Node (inclusi 6 annotazioni e 7 questionario), 7/7 Python, 5 gruppi del percorso completo, 8 del modulo annotazioni, 5 del bootstrap, 4+4 contratti indipendenti e PDF di 8 pagine verificato. Zero errori di pagina nei run finali; RED, arresti storici e limiti della fixture conservati. Gli hash dei 25 file sorgente sono in `sources-sha256.json`, con corrispondenza delle impronte dichiarate nelle review. Nessun partecipante umano, nuovo hosted o CI remota attribuito a questo checkpoint.
+
+**Stato: LOCAL_VERIFIED_REMOTE_PENDING.** La nuova SHA/tree e la distribuzione restano da registrare. La chiusura precedente su main `ab563…` resta storica; non è il runtime della candidata. Le annotazioni e il questionario sono locali, esportabili e senza invio automatico; le immagini e i backup corposi non fanno parte del pacchetto compatto delle prove.
+
+1. **Fissare e pubblicare il tree esatto.** Primo passo del coordinatore: confrontare allowlist e impronte con i file da pubblicare. Accettazione: stessa candidata e prove collegate nella PR #391; nessun writer sovrascritto o nuovo contenitore duplicato.
+2. **Osservare la CI della nuova SHA.** Usare i check della PR come fonte dinamica; intervenire su fallimenti concreti senza riavvii ciechi o ereditarietà dei PASS. Accettazione: esiti terminali reali, con eventuali limiti espliciti.
+3. **Verificare la nuova preview.** Dopo READY, controllare accesso, identità frontend/backend, percorso, export/import e download della guida PDF. Accettazione: ricevuta HTTPS della SHA distribuita e ripristino preservato; nessuna accettazione editoriale implicita.
+4. **Usare i riscontri di Daiana.** Collegare osservazioni e punti forti a poche priorità e prove del miglioramento. Distinguere esperta e studenti, fatti e ipotesi, usabilità e correttezza scientifica; nessun contatto o invio automatico.
+
+I checkpoint sottostanti sono storici. Le loro attività locali pendenti sono superate dalle ricevute sopra; quelle della nuova pubblicazione restano da osservare sulla PR e sul deployment effettivi.
+
+---
+
+# Ripresa corrente — 7 dicembre 2026 · Revisione guidata di Daiana
+
+**Prima fonte:** [dossier della revisione guidata](../../officina-di-fisica/docs/evidence/daiana-20261207/review-v2/README.md). Il nuovo mandato richiede questionario approfondito, selezioni/disegni e guida operativa. Protocollo e guida sono preparati; UI, annotazioni e dossier sono nel nuovo working tree della candidata. Non rifare il recupero dei materiali o la chiusura documentale precedente.
+
+La base applicativa osservata è `76072e798031e168569f8437b6faaf5e963382e5`, contenitore [draft PR #391](https://github.com/AndreaMarro/ardesia/pull/391). **La nuova SHA e la nuova distribuzione sono ancora da registrare in questo checkpoint.** Main `ab563…` è la chiusura precedente della memoria/CI, non il canone runtime della nuova candidata. I PASS della versione precedente non coprono i nuovi file. Lo stato locale offline lascia PR e check UNAVAILABLE e segnala origin/main non aggiornato: per pubblicare valgono i riscontri remoti del coordinatore.
+
+Il nucleo ha **13 passaggi essenziali, circa 70 minuti in tre blocchi**, più tre approfondimenti selettivi. Primo sguardo, sei corsi, continuità, R1.2 A/B, PDF/web, mobile e sintesi; tutor futuro dopo l’esperienza. Risposte facoltative, prova concreta, punti forti e tre priorità massime. Il PDF è già generato e verificato localmente: otto pagine, testo e link controllati, due render ispezionati; la sua disponibilità HTTPS resta da provare.
+
+## Prossimi quattro passi, con dipendenze e accettazione
+
+1. **Congelare la candidata e raccogliere le prove.** Primo passo: confrontare ownership e impronte nel dossier, integrare le allowlist dei collaudi e fissare SHA/tree. Il coordinatore è l’integratore; non sovrascrivere writer o ricevute. Accettazione: protocollo, pagina, annotazioni, export/import e guida provati sullo stesso contenuto, con fallimenti precedenti conservati.
+2. **Chiudere il percorso consumer.** Leggere le ricevute dei controlli proporzionati, completare soltanto ciò che manca e mantenere i limiti dell’ambiente. Accettazione: primo sguardo, percorso essenziale/facoltativo, A/B persistente, pausa/ripresa, annotazioni, HTML/JSON, import, concorrenza, storage non disponibile e mobile osservati; nessun trasferimento automatico dei vecchi PASS.
+3. **Pubblicare la revisione nello stesso flusso.** Proseguire nella PR #391 secondo il mandato già autorizzato; rilevare gate e deployment della SHA esatta. Accettazione: identità frontend/backend, accesso alla preview, percorso reale e download del PDF, con possibilità di ripristinare la preview precedente. Nessuna nuova accettazione editoriale implicita o mutazione Space da questa bozza.
+4. **Ricavare decisioni dai riscontri.** Dopo l’esperienza di Daiana, mantenere gli episodi con provenienza e distinguere fatto, interpretazione, bisogno e proposta. Accettazione: poche priorità motivate e prove del miglioramento, preservando punti forti e non osservati; revisione esperta, prove con studenti e correttezza scientifica restano ambiti distinti.
+
+Le sezioni sottostanti sono **snapshot storici**. In particolare, il primo deployment fallito e le sue istruzioni di ripresa non sono la situazione della candidata già consegnata prima di questo nuovo mandato. Non usare quelle istruzioni per rifare lavoro concluso.
+
+---
+
 # Ripresa corrente — 7 dicembre 2026 · Candidata Daiana
 
 Leggere prima [dossier e ricevute della candidata](../../officina-di-fisica/docs/evidence/daiana-20261207/README.md) e la memoria comune `docs/cric-memory` sul branch di memoria. Il lavoro precedente è stato recuperato, non va rifatto. Hub, corpus DRAFT e R1.2 sono preparati; il verbale hosted deve identificare commit e URL effettivi. Le istruzioni storiche sottostanti vanno riconciliate con il mandato del 7 dicembre, che autorizza questa preview per Daiana senza accettazione editoriale delle bozze né lancio commerciale.

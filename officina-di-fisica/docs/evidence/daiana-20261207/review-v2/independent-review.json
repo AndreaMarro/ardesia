@@ -1,0 +1,129 @@
+{
+  "schema": "cric-review-independent-review/1",
+  "observedAt": "2026-12-07T13:33:37.408420+00:00",
+  "reviewer": "vercel_continuity",
+  "baseCommit": "76072e798031e168569f8437b6faaf5e963382e5",
+  "status": "PASS_WITH_PUBLISH_TIME_VERIFICATION_PENDING",
+  "syntheticOnly": true,
+  "ownedFiles": [
+    "tools/review_assets.py",
+    "tools/revision_preview.py",
+    "tests/test_review_page_bootstrap.py"
+  ],
+  "reviewedSourceFiles": {
+    "tools/review_assets.py": {
+      "sha256": "0b898fe1ffc048b61b2b6284bf77e56f479e3ce64c0ef410136124c145c64562",
+      "bytes": 8723
+    },
+    "tools/revision_preview.py": {
+      "sha256": "39a5609e04d485fc2bf23f8eae1723b48a17ef49c39a5e84c49ffca5d9342fbc",
+      "bytes": 7542
+    },
+    "tests/test_review_page_bootstrap.py": {
+      "sha256": "c27ec9dd1eb940c5d84c28f20b5f5baa433cbe543b74f492e1d020b18a709cb4",
+      "bytes": 9748
+    },
+    "preview/daiana/quaderno.js": {
+      "sha256": "276306590fd9d0de51813eaf1125da1649f9dde60854775bef32f8e29ec60ff7",
+      "bytes": 8726
+    },
+    "preview/daiana/dossier.js": {
+      "sha256": "c340320ce6034169930f2b723c233cbd74d6fa1929f1cede7bb442b8765719ab",
+      "bytes": 15176
+    },
+    "preview/daiana/sessione.js": {
+      "sha256": "4541e882244bce4596dc6171552925c58b19c846b1864609f9ab7ec9175d672f",
+      "bytes": 15800
+    },
+    "preview/daiana/pagina.js": {
+      "sha256": "2ce8279163788f60c7068df91bd4cb7531ad5b036e80060057159cc9b60ccba1",
+      "bytes": 6007
+    }
+  },
+  "checks": {
+    "pythonFocusedSuite": {
+      "command": "python3 -m unittest tests.test_review_page_bootstrap tests.test_hosted_package -v",
+      "passed": 7
+    },
+    "liveBootstrap": {
+      "passedGroups": 5,
+      "pageErrors": 0,
+      "studyWrites": 0,
+      "receipt": "bootstrap-runtime-2026-12-07T13-29-58-105Z.json"
+    },
+    "legacyImport": {
+      "passedContracts": 4,
+      "receipt": "review-data-contracts.json"
+    },
+    "corruptRecordAndMixedStorage": {
+      "passedContracts": 4,
+      "receipt": "review-storage-import-contracts-2026-12-07T13-32-53-817Z.json"
+    },
+    "whitespaceDiff": "PASS"
+  },
+  "resolvedFindings": [
+    "A refreshed external answer no longer silently replaces the editor baseline; root adds explicit adopt on render.",
+    "Corrupt stored answers are guarded in the common write path, including imports.",
+    "Mixed successful and failed writes retain a visible unsaved state.",
+    "Legacy imports preserve structured note differences, drafts and first impressions as variants.",
+    "Encoded credential fragments are stripped while ordinary native routes remain.",
+    "Stop waits for annotation export/persistence confirmation and keeps the dock on storage failure."
+  ],
+  "historicalProbeLimits": {
+    "bootstrap-runtime-2026-12-07T13-28-45-664Z.json": "HTTP/CSP/provenance PASS; browser launch failed because system Chromium wrapper had no binary.",
+    "bootstrap-runtime-2026-12-07T13-29-18-395Z.json": "First four groups PASS; harness asserted removal before the newly asynchronous stop completed. Corrected to await the observable detached dock."
+  },
+  "publication": {
+    "preflight": "publication-preflight.json",
+    "stableAlias": "cric-daiana-andreamarro.vercel.app",
+    "oldReadyDeployment": "dpl_CFQVA3KgDSKk8pDuxAyZvwvHL5ym",
+    "nextStep": "Root publishes the exact reviewed candidate, then reassigns only the stable alias and verifies protected access, build/API commit identity and review routes.",
+    "remoteMutationsPerformed": false,
+    "shareGrantReadOrChanged": false
+  },
+  "limits": [
+    "No new hosted deployment was created or verified in this review.",
+    "GET connector responses do not expose the existing share grant; its persistence is not asserted from absent fields.",
+    "Local storage remains browser/origin scoped; retain the stable alias and use explicit backup/import for other browsers.",
+    "Cross-origin PDF pages are not DOM-annotated; their voluntarily uploaded screenshots are separate evidence.",
+    "Automatic tests and synthetic records do not establish human acceptance or scientific validation."
+  ],
+  "evidence": {
+    "publication-preflight.json": {
+      "sha256": "f3821349abaf5a11a881a12fbc0c92c34ba385b88f6c96786db5e75f248e1559",
+      "bytes": 2260
+    },
+    "review-data-contracts-red-132525.json": {
+      "sha256": "7a8c9ef797a145790efb637b3bb789b4c972d4199fbc564a73fee475995a215a",
+      "bytes": 1032
+    },
+    "review-data-contracts-green-132644.json": {
+      "sha256": "64b773f8cc188edbbe2599c0c2917357b51695e900c535e282dfd1018191a01e",
+      "bytes": 1029
+    },
+    "review-data-contracts.json": {
+      "sha256": "5e64fe5dfc1e1a899d2dc7c18dc3f9952ff584d12d0c7d2a67f215aafe592e20",
+      "bytes": 1029
+    },
+    "review-storage-import-contracts-2026-12-07T13-31-34-515Z.json": {
+      "sha256": "3837e7b6857e24477e2b35f6fc9f2a7a39158cc9d23b7947793c9d6947ec4b4f",
+      "bytes": 678
+    },
+    "review-storage-import-contracts-2026-12-07T13-32-53-817Z.json": {
+      "sha256": "e18ed24bbfa848200845cf2e90786ad748a8d604d76a48fc5cb81400dcafd277",
+      "bytes": 675
+    },
+    "bootstrap-runtime-2026-12-07T13-28-45-664Z.json": {
+      "sha256": "0c1f805965391c801a8d14a5789af6c3d4eeca5a67cd729388dd4318591b217c",
+      "bytes": 5001
+    },
+    "bootstrap-runtime-2026-12-07T13-29-18-395Z.json": {
+      "sha256": "06ce0fb5eceb5d538b54073199f0496ba19fab7f52ada8afef088ba319259eea",
+      "bytes": 882
+    },
+    "bootstrap-runtime-2026-12-07T13-29-58-105Z.json": {
+      "sha256": "eb5e2f2b7249a9781903237d4eab9c11336e66c35240a8b5f6da2af859318906",
+      "bytes": 817
+    }
+  }
+}

@@ -415,6 +415,13 @@
   }
   $('#export-json').addEventListener('click', () => downloadExport('json'));
   $('#export-markdown').addEventListener('click', () => downloadExport('md'));
+  // Il nuovo dossier include anche le bozze in memoria del quaderno precedente.
+  window.CRICLegacyReview = {exportData};
+  window.addEventListener('cric-review-before-export', () => {
+    clearTimeout(saveTimer);
+    clearTimeout(firstTimer);
+    persist();
+  });
 
   function safeLink(url) {
     if (typeof url !== 'string') return null;

@@ -34,15 +34,24 @@ PREVIEW_FILES = {
 
 
 def preview_handler():
-    """Mount only the eight proposal assets beside the unchanged Core routes.
+    """Mount approved review assets beside the unchanged Core routes.
 
     Import the Core only after the caller has selected its isolated data. This
     handler belongs to the local review launcher, never to the product bundle.
     """
     from multidiscipline.web import Handler
-    from tools.review_assets import MOUNTS, review_asset
+    from tools.review_assets import (
+        MOUNTS, augment_review_html, is_review_page, preview_material_manifest, review_asset,
+    )
 
     class PreviewHandler(Handler):
+        def response(self, body, status=200, mime="application/json; charset=utf-8", headers=None):
+            if (status == 200 and isinstance(body, bytes)
+                    and mime.split(";", 1)[0].strip().lower() == "text/html"
+                    and is_review_page(self.path)):
+                body = augment_review_html(body)
+            return super().response(body, status=status, mime=mime, headers=headers)
+
         def dispatch_officina(self, write):
             path = unquote(urlsplit(self.path).path)
             if any(path == '/' + mount or path.startswith('/' + mount + '/') for mount in MOUNTS):
@@ -53,7 +62,10 @@ def preview_handler():
                 file = review_asset(path)
                 if file is None:
                     return self.response({'error': 'Risorsa non trovata.'}, 404)
-                return self.response(file.read_bytes(), mime=mimetypes.guess_type(file.name)[0] or 'application/octet-stream')
+                body = file.read_bytes()
+                if path == '/materiali-revisione/manifest.json':
+                    body = preview_material_manifest(body)
+                return self.response(body, mime=mimetypes.guess_type(file.name)[0] or 'application/octet-stream')
             if path == "/revisione" or path.startswith("/revisione/"):
                 self.started = time.monotonic()
                 self.cookie_header = None

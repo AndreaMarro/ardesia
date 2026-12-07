@@ -1,0 +1,16 @@
+{
+  "schema": "cric-review-bootstrap-browser/1",
+  "startedAt": "2026-12-07T13:29:18.395Z",
+  "syntheticOnly": true,
+  "studyWrites": [],
+  "pageErrors": [],
+  "checks": [
+    "Eight actual reader/review routes carry exactly one bootstrap with the original CSP; hub/session/guide excluded",
+    "Live material manifest identifies both original source bytes and actual served HTML bytes",
+    "Cold native page loads only the inert bootstrap; no dock, annotation module, CSS, questionnaire, or review storage",
+    "Explicit query creates the same-page dock; annotation code loads only when opened; no iframe or CSP change"
+  ],
+  "status": "FAIL",
+  "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n1 !== 0\n\n    at file:///workspace/scratch/85e1051e6e7d/review-v2-checks/bootstrap-runtime.mjs:78:10",
+  "finishedAt": "2026-12-07T13:29:24.803Z"
+}

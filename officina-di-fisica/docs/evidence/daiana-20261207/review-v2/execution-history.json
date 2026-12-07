@@ -1,0 +1,198 @@
+{
+  "schema": "cric-review-v2-execution-history/1",
+  "assembledAt": "2026-12-07T13:42:49.874523+00:00",
+  "baseCommit": "76072e798031e168569f8437b6faaf5e963382e5",
+  "annotation_module": [
+    {
+      "run": "run-1",
+      "classification": "environment/transport",
+      "result": "Local URL from another exec unavailable; stopped before application interactions; same-process isolated server used afterwards.",
+      "receipt_sha256": "c8fc476802954aac0ca085faca9d7395d15e6afb4d8c47d5762a977798a1d281"
+    },
+    {
+      "run": "run-2",
+      "classification": "product",
+      "result": "Upload read FileList after input reset; fixed by capturing the File before reset. Two groups had passed.",
+      "receipt_sha256": "534bea0ba0238ba6706bdb2a839254ee2f48129770d5d872b6565b9a8350ef32"
+    },
+    {
+      "run": "run-3",
+      "classification": "test assumption and import behavior",
+      "result": "Six groups passed. The fixture did not isolate origin storage between browser contexts, so the restore target already contained newer A/B versions.",
+      "receipt_sha256": "fc04287f8f885dfa3fdfedf2d81794512d2359f95d88a02efff331f45b52dce1"
+    },
+    {
+      "run": "run-4",
+      "classification": "diagnostic reproduction",
+      "result": "Confirmed nonempty restore target; preserved comparison. Canonical shape comparisons and recognition of identical existing conflict variants make repeated imports idempotent.",
+      "receipt_sha256": "80456df6cec04529f228a319b3b54c1d9d27e43021cc760b5125708b8215e9b3"
+    },
+    {
+      "run": "run-5",
+      "classification": "environment/teardown",
+      "result": "Restore, real PNG and repeated import assertions passed on an explicitly empty second local origin; fixture context.close failed. Teardown now closes pages and then the browser.",
+      "receipt_sha256": "271335252d09940613409864713f9a970c388f8dbdc6b67247a71ddfefeef38d"
+    },
+    {
+      "run": "run-6",
+      "classification": "final",
+      "result": "Eight groups PASS, no page errors. Six focused Node tests also PASS.",
+      "receipt_sha256": "bcdf9a63d4755bd9262cf30f5e946451e2bfbb33b50ed6608bdb9ef87099a286"
+    }
+  ],
+  "questionnaire_integration": [
+    {
+      "run": "session-first",
+      "classification": "environment/transport",
+      "status": "FAIL",
+      "startedAt": "2026-12-07T13:24:54.807Z",
+      "finishedAt": null,
+      "completed_checks": 0,
+      "pageErrors": [],
+      "summary": "Connection refused before application interactions; isolated same-process server used afterwards.",
+      "receipt": {
+        "path": "session-first/report.json",
+        "included_in_pack": false,
+        "bytes": 511,
+        "sha256": "f947345e1576f1365463c29b453bff0e933b22c6430501f35850005970e47ada"
+      },
+      "first_error_line": "page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:8893/daiana/"
+    },
+    {
+      "run": "session-second",
+      "classification": "product/upload",
+      "status": "FAIL",
+      "startedAt": "2026-12-07T13:26:15.650Z",
+      "finishedAt": null,
+      "completed_checks": 1,
+      "pageErrors": [],
+      "summary": "Image upload did not appear; the FileList capture bug was corrected in the annotation module before later runs.",
+      "receipt": {
+        "path": "session-second/report.json",
+        "included_in_pack": false,
+        "bytes": 695,
+        "sha256": "837abb01d852aee58f062aead98d1da3d440f7c4b1715254e4b191389da9b5bb"
+      },
+      "first_error_line": "locator.waitFor: Timeout 15000ms exceeded."
+    },
+    {
+      "run": "session-third",
+      "classification": "product/state and export",
+      "status": "FAIL",
+      "startedAt": "2026-12-07T13:27:39.157Z",
+      "finishedAt": null,
+      "completed_checks": 2,
+      "pageErrors": [
+        "Cannot read properties of null (reading 'steps')"
+      ],
+      "summary": "Page reported null protocol.steps and skipped-status export assertion failed. Kept as FAIL; final receipt observes the corrected flow.",
+      "receipt": {
+        "path": "session-third/report.json",
+        "included_in_pack": false,
+        "bytes": 717,
+        "sha256": "ba3534c1050de116789a3907f02fc88dbc27676c0dcfa1e1e7a6728bbc841b67"
+      },
+      "first_error_line": "AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:"
+    },
+    {
+      "run": "session-fourth",
+      "classification": "environment/teardown",
+      "status": "FAIL",
+      "startedAt": "2026-12-07T13:28:32.208Z",
+      "finishedAt": null,
+      "completed_checks": 5,
+      "pageErrors": [],
+      "summary": "Five assertions completed, then fixture browserContext.close failed. Earlier restore wording does not prove a separate empty profile.",
+      "receipt": {
+        "path": "session-fourth/report.json",
+        "included_in_pack": false,
+        "bytes": 2892,
+        "sha256": "842de30cd6f5174be12e02128814895d7b5179ce900016372c4b4faa6a0e76cb"
+      },
+      "first_error_line": "browserContext.close: Target page, context or browser has been closed"
+    },
+    {
+      "run": "session-final",
+      "classification": "harness/navigation",
+      "status": "FAIL",
+      "startedAt": "2026-12-07T13:29:52.161Z",
+      "finishedAt": null,
+      "completed_checks": 3,
+      "pageErrors": [],
+      "summary": "Mobile navigation was collapsed; the hidden step link timed out. Final harness opens the actual navigation.",
+      "receipt": {
+        "path": "session-final/report.json",
+        "included_in_pack": false,
+        "bytes": 1643,
+        "sha256": "f682cce088435f5cae8c678edecab580db01bc0e9cc83a717057b85ce626a26c"
+      },
+      "first_error_line": "locator.click: Timeout 30000ms exceeded."
+    },
+    {
+      "run": "session-final-2",
+      "classification": "final",
+      "status": "PASS",
+      "startedAt": "2026-12-07T13:32:13.288Z",
+      "finishedAt": "2026-12-07T13:32:23.594Z",
+      "completed_checks": 5,
+      "pageErrors": [],
+      "summary": "Five groups PASS with no page errors; restore on a second origin verified empty.",
+      "receipt": {
+        "path": "session-final-2/report.json",
+        "included_in_pack": true,
+        "bytes": 833,
+        "sha256": "403ae47826088d4070b1b29925c934b921d12619cc6fae3ec9421d083d48bff6"
+      },
+      "first_error_line": null
+    }
+  ],
+  "independent_contracts": [
+    {
+      "receipt": "review-data-contracts-red-132525.json",
+      "status": "FAIL",
+      "checks": 4
+    },
+    {
+      "receipt": "review-data-contracts-green-132644.json",
+      "status": "PASS",
+      "checks": 4
+    },
+    {
+      "receipt": "review-data-contracts.json",
+      "status": "PASS",
+      "checks": 4
+    },
+    {
+      "receipt": "review-storage-import-contracts-2026-12-07T13-31-34-515Z.json",
+      "status": "FAIL",
+      "checks": 4
+    },
+    {
+      "receipt": "review-storage-import-contracts-2026-12-07T13-32-53-817Z.json",
+      "status": "PASS",
+      "checks": 4
+    },
+    {
+      "receipt": "bootstrap-runtime-2026-12-07T13-28-45-664Z.json",
+      "status": "FAIL",
+      "checks": 2
+    },
+    {
+      "receipt": "bootstrap-runtime-2026-12-07T13-29-18-395Z.json",
+      "status": "FAIL",
+      "checks": 4
+    },
+    {
+      "receipt": "bootstrap-runtime-2026-12-07T13-29-58-105Z.json",
+      "status": "PASS",
+      "checks": 5
+    }
+  ],
+  "qualifications": [
+    "Historical failures retain their classifications and source hashes; final PASS applies only to the named final run.",
+    "Earlier annotation reports and provisional questionnaire reports remain in local scratch; their histories are included without large images or backups.",
+    "Single-process Chromium fixture shares context storage: successful fresh restore uses a second local origin with an explicitly empty archive.",
+    "Two browser wrapper tests are configured for CI; no claim that remote wrappers or remote CI ran at this checkpoint.",
+    "No human participants, no scientific/editorial acceptance, no new hosted delivery verification."
+  ]
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "run": "run-1",
+    "classification": "environment/transport",
+    "result": "Local URL from another exec unavailable; stopped before application interactions; same-process isolated server used afterwards.",
+    "receipt_sha256": "c8fc476802954aac0ca085faca9d7395d15e6afb4d8c47d5762a977798a1d281"
+  },
+  {
+    "run": "run-2",
+    "classification": "product",
+    "result": "Upload read FileList after input reset; fixed by capturing the File before reset. Two groups had passed.",
+    "receipt_sha256": "534bea0ba0238ba6706bdb2a839254ee2f48129770d5d872b6565b9a8350ef32"
+  },
+  {
+    "run": "run-3",
+    "classification": "test assumption and import behavior",
+    "result": "Six groups passed. The fixture did not isolate origin storage between browser contexts, so the restore target already contained newer A/B versions.",
+    "receipt_sha256": "fc04287f8f885dfa3fdfedf2d81794512d2359f95d88a02efff331f45b52dce1"
+  },
+  {
+    "run": "run-4",
+    "classification": "diagnostic reproduction",
+    "result": "Confirmed nonempty restore target; preserved comparison. Canonical shape comparisons and recognition of identical existing conflict variants make repeated imports idempotent.",
+    "receipt_sha256": "80456df6cec04529f228a319b3b54c1d9d27e43021cc760b5125708b8215e9b3"
+  },
+  {
+    "run": "run-5",
+    "classification": "environment/teardown",
+    "result": "Restore, real PNG and repeated import assertions passed on an explicitly empty second local origin; fixture context.close failed. Teardown now closes pages and then the browser.",
+    "receipt_sha256": "271335252d09940613409864713f9a970c388f8dbdc6b67247a71ddfefeef38d"
+  },
+  {
+    "run": "run-6",
+    "classification": "final",
+    "result": "Eight groups PASS, no page errors. Six focused Node tests also PASS.",
+    "receipt_sha256": "bcdf9a63d4755bd9262cf30f5e946451e2bfbb33b50ed6608bdb9ef87099a286"
+  }
+]

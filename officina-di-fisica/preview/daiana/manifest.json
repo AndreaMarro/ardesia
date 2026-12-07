@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "title": "CRIC · Candidata per la revisione di Daiana",
   "status": "candidate",
-  "version": "daiana-20261207",
+  "version": "daiana-20261207.2",
   "codeCommit": null,
   "contentVersion": "Edizioni native C1–C6 + percorso R1.2 + patrimonio editoriale recuperato al 7 dicembre 2026",
   "publishedAt": null,
@@ -11,17 +11,18 @@
     "commit": null
   },
   "verification": {
-    "status": "local-checks-passed",
-    "label": "Controlli locali: 310 test JavaScript, 2 test di contratto e controllo TypeScript, 122 test Python, 13 PDF nativi e percorso R1.2 nel browser superati. Collaudo online e valutazione umana distinti."
+    "status": "local-review-workflow-verified",
+    "label": "Questionario, annotazioni e ripristino verificati con dati sintetici. Le ricevute descrivono versione e ambiente; la revisione di Daiana e l’approvazione scientifico-editoriale restano da svolgere."
   },
   "limitations": [
     "Candidata di revisione: nessuna approvazione scientifico-editoriale implicita delle bozze.",
     "Corsi e scaricabili richiedono l’accesso e i diritti previsti dal prodotto.",
-    "Gli appunti di questa pagina restano nel browser; l’esportazione non include i file indicati come allegati.",
+    "Risposte e annotazioni restano nel browser. Il dossier completo include le immagini caricate nel nuovo pannello; gli allegati del vecchio modulo e i video restano riferimenti da fornire separatamente.",
     "La banca di revisione espone bozze e soluzioni per l’esame editoriale. Non è una prova autonoma e non attribuisce risultati allo studente.",
     "Il quaderno C5 del 7 dicembre è di 25 pagine: la ricevuta storica dei 364 accessi riguarda il precedente PDF di 24 pagine.",
     "Il prototipo C2 resta separato dal diario nativo; dopo dodici casi ricomincia dal primo.",
-    "Nessuna prova con Daiana o con studenti è stata ancora eseguita; i controlli sintetici non attestano apprendimento o approvazione scientifica."
+    "Nessuna prova con Daiana o con studenti è stata ancora eseguita; i controlli sintetici non attestano apprendimento o approvazione scientifica.",
+    "I segni sulla pagina conservano coordinate e contesto, non uno screenshot automatico. Per fissare l’aspetto occorre caricare o incollare una schermata."
   ],
   "courses": {
     "C1": {
@@ -44,6 +45,11 @@
     }
   },
   "materials": [
+    {
+      "title": "Guida alla revisione e questionario",
+      "url": "/daiana/guida.html",
+      "status": "16 passaggi, 13 essenziali, tre approfondimenti facoltativi; annotazioni e dossier locale"
+    },
     {
       "title": "Percorso sul galleggiamento R1.2",
       "url": "/revisione/index.html",
