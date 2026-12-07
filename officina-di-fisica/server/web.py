@@ -203,6 +203,7 @@ class Handler(BaseHTTPRequestHandler):
             "INSERT INTO sessions VALUES(?,?,?)", (digest(token), uid, NOW() + age)
         )
         self.cookie(token, age)
+        self.authenticated_scope = draft_scope(token)
         return {"ok": True}
 
     def client_ip(self):
@@ -269,7 +270,8 @@ class Handler(BaseHTTPRequestHandler):
                     403,
                 )
                 size = int(self.headers.get("Content-Length", "0"))
-                require(0 < size <= 40_000_000, "Richiesta troppo grande o vuota.", 413)
+                limit = 3_000_000 if path.startswith('/api/v1/review/') else 40_000_000
+                require(0 < size <= limit, "Richiesta troppo grande o vuota.", 413)
                 data = json.loads(self.rfile.read(size))
                 require(isinstance(data, dict), "Dati JSON non validi.")
             raw = cookies.SimpleCookie(self.headers.get("Cookie", ""))
@@ -319,8 +321,62 @@ class Handler(BaseHTTPRequestHandler):
         require(len(pairs) == len(dict(pairs)), "Parametro ripetuto.")
         return dict(pairs)
 
+    def product_review(self, db, user, tail, data, post, token):
+        from .application.review import Review
+        from .adapters.review_repository import SQLiteReviewRepository
+
+        require(config(db).get('mode', 'verifica') == 'verifica',
+                'La raccolta dei riscontri è disponibile nella versione di verifica.', 403)
+        service = Review(SQLiteReviewRepository(db), user)
+        if not post and tail == ['me']:
+            return {'profile': service.me(), 'sessionScope': draft_scope(token) if user else None, 'enabled': True}
+        if post and tail == ['resume']:
+            limit = digest('product-review:' + self.client_ip())
+            auth_limit(db, limit)
+            try:
+                result = service.resume(data)
+            except Problem as failure:
+                if failure.status == 401:
+                    fail_login(db, limit)
+                raise
+            self.login(db, result['profile']['id'])
+            return dict(result, sessionScope=self.authenticated_scope)
+        expected = self.headers.get('X-Officina-Review')
+        if expected is not None and tail != ['join']:
+            need_user(user)
+            require(hmac.compare_digest(expected.encode(), user['id'].encode()),
+                    'La persona collegata è cambiata. Riapri la revisione prima di continuare.', 409)
+        if post:
+            if user:
+                scope = self.headers.get('X-Officina-Session', '')
+                require(hmac.compare_digest(scope.encode(), draft_scope(token).encode()),
+                        'La persona collegata è cambiata. Riapri la revisione prima di salvare.', 409)
+            elif tail != ['join']:
+                need_user(user)
+        if post and tail == ['join']:
+            result = service.join(data)
+            self.login(db, result['profile']['id'])
+            return dict(result, sessionScope=self.authenticated_scope)
+        if post and tail == ['rotate-code']:
+            result = service.rotate()
+            return dict(result, sessionScope=draft_scope(token))
+        if post and tail == ['logout']:
+            service.require_profile()
+            db.execute('DELETE FROM sessions WHERE token=?', (digest(token),))
+            self.cookie('', 0)
+            return {'ok': True}
+        if tail == ['records']:
+            return service.save(data) if post else service.records(self.query_params())
+        if post and tail == ['blobs']:
+            return service.upload(data)
+        if not post and len(tail) == 2 and tail[0] == 'blobs':
+            return service.blob(tail[1], self.query_params())
+        raise Problem('Operazione di revisione non disponibile.', 404)
+
     def route(self, db, u, p, d, post, token):
         path = "/".join(p)
+        if p[:3] == ['api', 'v1', 'review']:
+            return self.product_review(db, u, p[3:], d, post, token)
         if not post and path == "api/v1/openapi.json":
             return json.loads((CONTRACTS / "openapi.json").read_text())
         if not post and p[:3] == ["api", "v1", "schemas"] and len(p) == 4:

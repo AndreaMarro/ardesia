@@ -1,0 +1,173 @@
+{
+  "createdAt": "2026-12-07T19:59:10.224088+00:00",
+  "status": "COUNTERCHECKS_PASS_WITH_TEST_RUNTIME_ADAPTER",
+  "runtime": "@sparticuz/chromium 158.0.1 installed outside the repository",
+  "artifacts": {
+    "/tmp/cric-review-browser-runtime/chromium-test-cli": "a88691d4ce98704755836422e87b8528dde64112521c4e50faa5b7ef230e38fe",
+    "/tmp/cric-review-browser-runtime/pdf-cli.mjs": "e55c6ea65401107ab52513e78c26ac0edda7884b6a5b690904385b0f257929c5",
+    "/tmp/chromium": "78af8b346e62fd075f14f898754c867a217302095cac0efb5560f9307aff3121"
+  },
+  "sourceFiles": {
+    "preview/daiana/pagina.js": "02bb538443a1592cf0cbc75096a0da61f292c259f71e8e157e93e1c70b316638",
+    "preview/daiana/pagina.css": "7de85685f5b7ac18ab0ba125af4d59d689140023ae1e362bf225c0754213ca7b",
+    "preview/daiana/annotazioni.js": "6ad0de0f8922a24083699027a981adbed39dfe3e3d4c4d521cb05e4f18a33b86",
+    "preview/daiana/review-page.js": "23d24cc2249620705ede7c0edb1195219c86c3b834ddb4f9d58d4858886642a4",
+    "preview/daiana/review-annotations.js": "d426395c9e97f1a6dbecfb1de42cd30b8a11725fa152f1809720dfb662395178",
+    "tests/browser-review-page.mjs": "cbcd970d64ac86b3be49a6d148a534ce9ed7c8f427bc6ec8a932c575717a2579",
+    "tests/daiana-annotazioni.test.js": "89f78caeed9af8a55a65c31b612873303c56e4c60f947c5f3b1df45285becc09",
+    "preview/daiana/review-model.js": "c918c139af52f5b0f70ec0919360389a6287a04468f34c229ddc1cfbb3b1e2b8"
+  },
+  "dockReport": "/tmp/cric-v3-native-review-final/report.json",
+  "dockResult": {
+    "startedAt": "2026-12-07T19:55:56.390Z",
+    "scope": "Local deterministic review-client contract fixture; desktop and touch emulation, no physical-device or human acceptance",
+    "groups": [
+      {
+        "name": "No review opt-in or no identified person creates no attributed visit",
+        "status": "PASS"
+      },
+      {
+        "name": "Opening, explicit reading, explicit attempt and undo stay distinct; keyboard and native control work",
+        "status": "PASS"
+      },
+      {
+        "name": "Quick draft survives reload; detailed feedback and route-specific recovery do not complete tasks",
+        "status": "PASS"
+      },
+      {
+        "name": "Two tabs keep original person attribution; a changed account freezes old drafts, also after reload",
+        "status": "PASS"
+      },
+      {
+        "name": "Unconfirmed storage is visible and the recovery backup retains the unsaved draft and correct identity",
+        "status": "PASS"
+      },
+      {
+        "name": "Legacy, A and B annotation stores are separate; imports reject reassignment and remote image payload uses a verified reference",
+        "status": "PASS"
+      },
+      {
+        "name": "Touch emulation at 320, 390 and 768 CSS pixels keeps panel and inputs in view without opening a keyboard automatically",
+        "status": "PASS"
+      }
+    ],
+    "errors": [],
+    "status": "PASS",
+    "finishedAt": "2026-12-07T19:55:58.118Z"
+  },
+  "baselineFullSuiteLog": "/tmp/cric-v3-python.log",
+  "cliCounterexamples": [
+    {
+      "name": "original",
+      "outcome": "timeout",
+      "returncode": null,
+      "seconds": 12.006,
+      "pdfBytes": 0,
+      "command": [
+        "/tmp/chromium",
+        "--headless=new",
+        "--disable-gpu",
+        "--disable-background-networking",
+        "--disable-extensions",
+        "--allow-file-access-from-files",
+        "--no-pdf-header-footer",
+        "--run-all-compositor-stages-before-draw",
+        "--virtual-time-budget=3500",
+        "--user-data-dir=/tmp/cric-review-browser-runtime/pdf-diagnosis/original-profile",
+        "--print-to-pdf=/tmp/cric-review-browser-runtime/pdf-diagnosis/original.pdf",
+        "file:///tmp/cric-review-browser-runtime/pdf-diagnosis/sample.html"
+      ],
+      "log": "/tmp/cric-review-browser-runtime/pdf-diagnosis/original.stderr.log"
+    },
+    {
+      "name": "sandbox-runtime",
+      "outcome": "timeout",
+      "returncode": null,
+      "seconds": 12.007,
+      "pdfBytes": 0,
+      "command": [
+        "/tmp/chromium",
+        "--headless=new",
+        "--disable-gpu",
+        "--disable-background-networking",
+        "--disable-extensions",
+        "--allow-file-access-from-files",
+        "--no-pdf-header-footer",
+        "--run-all-compositor-stages-before-draw",
+        "--virtual-time-budget=3500",
+        "--no-sandbox",
+        "--disable-setuid-sandbox",
+        "--no-zygote",
+        "--enable-unsafe-swiftshader",
+        "--user-data-dir=/tmp/cric-review-browser-runtime/pdf-diagnosis/sandbox-runtime-profile",
+        "--print-to-pdf=/tmp/cric-review-browser-runtime/pdf-diagnosis/sandbox-runtime.pdf",
+        "file:///tmp/cric-review-browser-runtime/pdf-diagnosis/sample.html"
+      ],
+      "log": "/tmp/cric-review-browser-runtime/pdf-diagnosis/sandbox-runtime.stderr.log"
+    },
+    {
+      "name": "single-process",
+      "outcome": "timeout",
+      "returncode": null,
+      "seconds": 8.021,
+      "pdfBytes": 0,
+      "command": [
+        "/tmp/chromium",
+        "--headless",
+        "--no-sandbox",
+        "--no-zygote",
+        "--single-process",
+        "--disable-dev-shm-usage",
+        "--disable-gpu",
+        "--enable-unsafe-swiftshader",
+        "--no-pdf-header-footer",
+        "--virtual-time-budget=3500",
+        "--user-data-dir=/tmp/cric-review-browser-runtime/pdf-diagnosis/single-process-profile",
+        "--print-to-pdf=/tmp/cric-review-browser-runtime/pdf-diagnosis/single-process.pdf",
+        "file:///tmp/cric-review-browser-runtime/pdf-diagnosis/sample.html"
+      ],
+      "log": "/tmp/cric-review-browser-runtime/pdf-diagnosis/single-process.stderr.log"
+    },
+    {
+      "name": "minimal-cli",
+      "outcome": "timeout",
+      "returncode": null,
+      "seconds": 8.011,
+      "pdfBytes": 0,
+      "command": [
+        "/tmp/chromium",
+        "--headless",
+        "--no-sandbox",
+        "--no-zygote",
+        "--single-process",
+        "--disable-dev-shm-usage",
+        "--disable-gpu",
+        "--enable-unsafe-swiftshader",
+        "--no-pdf-header-footer",
+        "--user-data-dir=/tmp/cric-review-browser-runtime/pdf-diagnosis/minimal-cli-profile",
+        "--print-to-pdf=/tmp/cric-review-browser-runtime/pdf-diagnosis/minimal-cli.pdf",
+        "file:///tmp/cric-review-browser-runtime/pdf-diagnosis/sample.html"
+      ],
+      "log": "/tmp/cric-review-browser-runtime/pdf-diagnosis/minimal-cli.stderr.log"
+    }
+  ],
+  "pdfChecks": [
+    {
+      "test": "tests.test_hosted_pdf_delivery.HostedPdfDelivery.test_new_published_edition_uses_its_durable_pdf_instead_of_the_package",
+      "status": "PASS",
+      "log": "/tmp/cric-v3-pdf-hosted-countercheck.log"
+    },
+    {
+      "test": "tests.test_workflows.Workflows.test_pdf_tracks_changed_external_example_after_publication",
+      "status": "PASS",
+      "log": "/tmp/cric-v3-pdf-workflow-countercheck.log"
+    }
+  ],
+  "pdfRenderLog": "/tmp/cric-review-browser-runtime/pdf-diagnosis/wrapper.jsonl",
+  "limitations": [
+    "Direct print-to-pdf CLI remains timed out in this environment; these counterchecks use the same Chromium through Playwright PDF.",
+    "No product source, acceptance assertion, Core behavior or CSP was changed for the adapter.",
+    "The adapter is a temporary test dependency outside the repository and is not deployment code.",
+    "Touch results are emulation, not physical-device or human acceptance."
+  ]
+}

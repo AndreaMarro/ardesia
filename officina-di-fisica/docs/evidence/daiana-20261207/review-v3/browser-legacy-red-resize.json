@@ -1,0 +1,41 @@
+{
+  "startedAt": "2026-12-07T20:00:07.672Z",
+  "scope": "Local synthetic native-page annotation module, isolated Chromium; no human or scientific acceptance",
+  "origin": "http://127.0.0.1:34647",
+  "groups": [
+    {
+      "name": "Navigate preserves native range and top-layer dialog",
+      "status": "PASS"
+    },
+    {
+      "name": "Selection, rectangle, pen, point, undo, document coordinates and URL/candidate provenance",
+      "status": "PASS",
+      "marks": 3,
+      "scrollY": 350
+    },
+    {
+      "name": "Voluntary screenshot bytes, separate image marks, persistent save and real annotated PNG decode",
+      "status": "PASS",
+      "png": {
+        "type": "image/png",
+        "size": 29694,
+        "width": 500,
+        "height": 300
+      },
+      "archiveCounts": {
+        "annotations": 1,
+        "drafts": 0,
+        "images": 1,
+        "pageMarks": 3,
+        "imageMarks": 1
+      }
+    }
+  ],
+  "errors": [],
+  "status": "FAIL",
+  "failure": {
+    "message": "Expected values to be strictly equal:\n\n3 !== 0\n",
+    "stack": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n3 !== 0\n\n    at file:///workspace/scratch/85e1051e6e7d/ardesia/officina-di-fisica/tests/browser-daiana-annotations.mjs:131:10"
+  },
+  "finishedAt": "2026-12-07T20:00:09.379Z"
+}

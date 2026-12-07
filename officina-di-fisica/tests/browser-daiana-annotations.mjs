@@ -128,6 +128,9 @@ try {
 
   await page.setViewportSize({width: 1100, height: 760});
   assert.equal((await draft()).changedViewport, true);
+  // The viewport command acknowledges geometry before the browser necessarily
+  // dispatches resize. Require the observable hiding, rather than racing it.
+  await page.waitForFunction(() => document.querySelectorAll('[data-cric-annotation-overlay] rect,[data-cric-annotation-overlay] polyline,[data-cric-annotation-overlay] circle').length === 0, null, {timeout: 3000});
   assert.equal(await page.locator('[data-cric-annotation-overlay]').locator('rect,polyline,circle').count(), 0);
   await page.setViewportSize({width: 1280, height: 900});
   await page.reload(); await mount(page);

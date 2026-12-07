@@ -1,0 +1,17 @@
+{
+  "schema": "cric-daiana-session-browser/1",
+  "startedAt": "2026-12-07T19:44:02.194Z",
+  "origin": "http://127.0.0.1:33043",
+  "humanParticipants": 0,
+  "checks": [
+    "neutral first response persists across navigation and reload; old feedback preserved",
+    "native task opens with original access, page marks and annotated image survive reload",
+    "complete JSON and self-contained HTML include old notes, questionnaire, untried status and actual image bytes; text escaped",
+    "backup restores answers, legacy notes and identical image bytes on a second origin verified empty; no horizontal overflow at 390/320 CSS px",
+    "invalid import is rejected without erasing existing feedback"
+  ],
+  "pageErrors": [],
+  "status": "PASS",
+  "restoreOrigin": "http://localhost:33043",
+  "finishedAt": "2026-12-07T19:44:08.862Z"
+}

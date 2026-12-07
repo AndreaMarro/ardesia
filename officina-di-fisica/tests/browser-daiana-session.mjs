@@ -28,7 +28,7 @@ context.on('page',p=>p.on('pageerror',error=>report.pageErrors.push(error.messag
 const page=await context.newPage();page.setDefaultTimeout(15000);
 const check=async(name)=>{assert.deepEqual(report.pageErrors,[]);report.checks.push(name);console.log('PASS '+name);await writeFile(path.join(output,'report.json'),JSON.stringify(report,null,2)+'\n');};
 try{
-  await page.goto(origin+'/daiana/');
+  await page.goto(origin+'/daiana/quaderno-precedente.html');
   await page.locator('#first-impression').fill('PROVA AUTOMATICA — impressione precedente da conservare.');
   await page.locator('#save-first').click();
   await page.getByRole('link',{name:/Inizia la revisione guidata/}).click();

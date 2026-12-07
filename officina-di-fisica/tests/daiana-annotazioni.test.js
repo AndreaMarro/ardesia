@@ -100,3 +100,50 @@ test('real image bytes and image-plane marks survive backup; page marks remain s
   assert.deepEqual(archiveCounts(output.entries), {annotations: 1, drafts: 0, images: 1, pageMarks: 1, imageMarks: 1});
   await assert.rejects(api.importArchive(archive([record({id: 'bad-size', image: {...item.image, width: 2}})])), /dimensioni/);
 });
+
+test('reviewer scopes isolate identical IDs and never adopt legacy or another person implicitly', async () => {
+  const api = await fresh();
+  const scoped = (scope, observed) => ({...archive([record({storageScope: scope, observation: {observed}})]), storageScope: scope});
+  await api.importArchive(archive([record()]));
+  await api.importArchive(scoped('person-a', 'Nota A'), {storageScope: 'person-a'});
+  await api.importArchive(scoped('person-b', 'Nota B'), {storageScope: 'person-b'});
+  assert.equal((await api.exportArchive({storageScope: 'person-a'})).entries[0].observation.observed, 'Nota A');
+  assert.equal((await api.exportArchive({storageScope: 'person-b'})).entries[0].observation.observed, 'Nota B');
+  const legacy = await api.exportArchive();
+  assert.equal(legacy.storageScope, undefined);
+  assert.equal(legacy.entries[0].observation.observed, 'Il rimando non è chiaro.');
+  await assert.rejects(api.importArchive(legacy, {storageScope: 'person-a'}), /altro profilo|precedente/);
+  await assert.rejects(api.importArchive(scoped('person-a', 'Nota A'), {storageScope: 'person-b'}), /altro profilo/);
+  await assert.rejects(api.importArchive(scoped('person-a', 'Nota A')), /altro profilo/);
+  const mixed = scoped('person-a', 'Nota A'); mixed.entries.push(record({id: 'foreign', storageScope: 'person-b'}));
+  await assert.rejects(api.importArchive(mixed, {storageScope: 'person-a'}), /altro profilo/);
+  assert.equal((await api.exportArchive({storageScope: 'person-a'})).entries.length, 1);
+  assert.equal((await api.importArchive(await api.exportArchive({storageScope: 'person-a'}), {storageScope: 'person-a'})).unchanged, 1);
+});
+
+test('synchronized draft retirement is scoped and checks the exact unchanged recovery version', async () => {
+  const api = await fresh(), timestamp = '2026-12-07T14:00:00.000Z';
+  for (const storageScope of ['person-a', 'person-b']) {
+    await api.importArchive({...archive([record({id: 'draft-same-id', kind: 'draft', storageScope})]), storageScope}, {storageScope});
+  }
+  assert.equal(await api.retireDraftEntry('draft-same-id', {storageScope: 'person-a', expectedUpdatedAt: '2026-12-06T14:00:00.000Z'}), false);
+  assert.equal(await api.retireDraftEntry('draft-same-id', {storageScope: 'person-a'}), false);
+  assert.equal(await api.retireDraftEntry('draft-same-id', {storageScope: 'person-a', expectedUpdatedAt: timestamp}), true);
+  assert.equal((await api.exportArchive({storageScope: 'person-a'})).entries.length, 0);
+  assert.equal((await api.exportArchive({storageScope: 'person-b'})).entries.length, 1);
+  await api.importArchive({...archive([record({storageScope: 'person-a'})]), storageScope: 'person-a'}, {storageScope: 'person-a'});
+  assert.equal(await api.retireDraftEntry('observation-1', {storageScope: 'person-a', expectedUpdatedAt: timestamp}), false);
+  assert.equal((await api.exportArchive({storageScope: 'person-a'})).entries.length, 1);
+});
+
+test('full annotation preflight checks image bytes and ownership without writing an archive', async () => {
+  const api = await fresh();
+  const valid = {...archive([record({storageScope: 'person-a'})]), storageScope: 'person-a'};
+  const checked = await api.validateArchive(valid, {storageScope: 'person-a'});
+  assert.equal(checked.valid, true); assert.equal(checked.count, 1);
+  assert.equal((await api.exportArchive({storageScope: 'person-a'})).entries.length, 0);
+  await assert.rejects(api.validateArchive(valid, {storageScope: 'person-b'}), /altro profilo/);
+  const badImage = {...valid, entries: [record({storageScope: 'person-a', image: {width: 10, height: 10, dataUrl: 'data:image/png;base64,SGVsbG8='}})]};
+  await assert.rejects(api.validateArchive(badImage, {storageScope: 'person-a'}), /byte/);
+  assert.equal((await api.exportArchive({storageScope: 'person-a'})).entries.length, 0);
+});

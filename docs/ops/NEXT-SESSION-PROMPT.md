@@ -1,3 +1,24 @@
+# Ripresa corrente — 7 dicembre 2026 · Revisione CRIC v3 per più persone
+
+**Prima fonte:** [dossier v3](../../officina-di-fisica/docs/evidence/daiana-20261207/review-v3/README.md), [prove](../../officina-di-fisica/docs/evidence/daiana-20261207/review-v3/local-checks.json), [finding e correzioni](../../officina-di-fisica/docs/evidence/daiana-20261207/review-v3/review-findings.md). Il mandato corrente riguarda una revisione rapida/completa, tutte le risorse della candidata, profili separati, feedback dettagliati, annotazioni, conservazione dei non visti/non provati e ripresa fra dispositivi. Non ricominciare il recupero o il questionario v2.
+
+La v2 f4135b271ce9f4e027cc011c20194220b2473dbd era già pubblicata e utilizzabile nella PR #391 draft; la base canonica osservata è officina-di-fisica 77ce411…, non main ab563…. La v3 `cric-review-20261207.3` è implementata e verificata localmente sullo stesso ramo. **Checkpoint LOCAL_VERIFIED_REMOTE_PENDING:** confermare nuova SHA e ricevuta HTTPS nel dossier/PR prima di affermare che sia online. Le tabelle review sono additive nel Core, senza incremento della migrazione globale; non introdurre un secondo backend.
+
+La nuova UI e il catalogo sono provati:20 schede rapide;985 contenuti nativi unici;4.913 record DRAFT;109 card di mappa. Il totale espanso di 6.006 comprende livelli diversi e non è una percentuale del patrimonio. Native/bozze/idee e aree autore riservate restano distinte. `quaderno-precedente.html`, `sessione.html` e guida v2 restano disponibili.
+
+**Daiana ha già lavorato, secondo Andrea.** I suoi file verranno forniti «dopo»: non fermare l'aggiornamento, non inventare riscontri e non chiederle di rifare tutto. Il collegamento v2 effettivamente funzionante era sull'host immutabile del deployment; i dati locali di quell'origine richiedono il backup originale. I nuovi nomi/ruoli sono dichiarazioni, il codice personale riprende l'identità Core e rimane fuori da Git e dossier.
+
+## Quattro passi successivi
+
+1. **Fissare tree e pubblicare la preview.** Confrontare sorgenti e ricevute, usare la stessa PR #391 e lease sulla head attesa; per Vercel specificare rootDirectory=officina-di-fisica e build `python3 tools/pubblica_statici.py`. Accettazione: READY, SHA esatta e consumer online verificato; produzione e accettazione editoriale separate.
+2. **Osservare CI e accesso sulla nuova SHA.** Leggere i check e provare il nuovo ingresso, identità, salvataggio, codice e immagini. Non ereditare CI dalla v2. Conservare i limiti dell'ambiente di stampa e i RED della fixture; i nuovi test browser sono agganciati alla CI esistente.
+3. **Acquisire i riscontri di Daiana quando arrivano.** Primo passo: validare il file originale e riconciliare dati/versione/immagini con attribuzione esplicita. Nessuna auto-migrazione di un archivio locale di altra origine o persona.
+4. **Condurre prove reali e scegliere poche correzioni.** Usare guida v3, episodi concreti e dispositivi reali; tenere non osservati separati. Accettazione: tre priorità motivate e riprova del cambiamento nello stesso scenario, senza approvazione scientifica implicita.
+
+Le sezioni sottostanti restano checkpoint storici. La loro attesa di pubblicazione della v2 è superata dalle ricevute della PR #391; non descrive lo stato della v3 ancora da distribuire in questo checkpoint.
+
+---
+
 # Ripresa corrente — 7 dicembre 2026 · Chiusura locale della revisione guidata
 
 **Leggere il [dossier review-v2](../../officina-di-fisica/docs/evidence/daiana-20261207/review-v2/README.md) e il suo [riepilogo macchina](../../officina-di-fisica/docs/evidence/daiana-20261207/review-v2/local-checks.json).** La revisione guidata è pronta nel working tree successivo alla base applicativa `76072e798031e168569f8437b6faaf5e963382e5`, nella stessa [draft PR #391](https://github.com/AndreaMarro/ardesia/pull/391). Non rifare recupero, questionario, guida o collaudi locali già riusciti.

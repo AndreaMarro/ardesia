@@ -1,10 +1,18 @@
-/* Attivo soltanto nella scheda scelta per la revisione; nessun invio di feedback. */
+/* Inert outside an explicitly selected review tab. The previous v2 flow stays local. */
 const ACTIVE_KEY='cric:daiana:active-task:v2';
+const REVIEW_KEY='cric:review:active:v3';
 const url=new URL(location.href);
 const requested=url.searchParams.get('cric_review');
+const requestedItem=url.searchParams.get('cric_review_item');
+let reviewContext=null;
+try { reviewContext=JSON.parse(sessionStorage.getItem(REVIEW_KEY)||'null'); } catch { /* The URL still activates this tab. */ }
 let active=null;
 try { active=requested || sessionStorage.getItem(ACTIVE_KEY); } catch { active=requested; }
-if (active && /^[a-zA-Z0-9_-]{1,100}$/.test(active) && !document.getElementById('cric-review-dock')) start(active);
+if ((requestedItem || reviewContext?.resourceId) && !document.getElementById('cric-review-dock')) {
+  import('/daiana/review-page.js').then(module=>module.startReviewPage({initialResourceId:requestedItem||reviewContext.resourceId,storedContext:reviewContext,sessionKey:REVIEW_KEY})).catch(()=>{
+    const link=document.createElement('a');link.href='/daiana/revisione.html';link.textContent='Il pannello di revisione non è disponibile. Apri il quaderno per conservare i tuoi appunti.';link.id='cric-review-dock';document.body.append(link);
+  });
+} else if (active && /^[a-zA-Z0-9_-]{1,100}$/.test(active) && !document.getElementById('cric-review-dock')) start(active);
 
 async function start(taskId) {
   try {sessionStorage.setItem(ACTIVE_KEY,taskId);} catch { /* Il pulsante rimane usabile in questa pagina. */ }

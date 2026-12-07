@@ -9,12 +9,20 @@ const MAX_IMAGE_BYTES = 12 * 1024 * 1024;
 const MAX_IMAGE_PIXELS = 16000000;
 const MAX_ENTRIES = 2000;
 const SVG_NS = 'http://www.w3.org/2000/svg';
-const memory = new Map();
-const unsaved = new Set();
-const listeners = new Set();
-let database;
-let storageError = '';
-let channel;
+// Old v1/v2 callers keep their original archive. A new review profile owns a
+// separate database, recovery memory and tab channel; a name is never a filter
+// pasted over somebody else's saved observations.
+const stores = new Map();
+function scopeValue(value) {
+  if (value === undefined || value === null || value === '') return '';
+  if (typeof value !== 'string' || !/^[a-zA-Z0-9][a-zA-Z0-9_.:-]{0,159}$/.test(value)) throw new Error('Profilo delle annotazioni non valido.');
+  return value;
+}
+function storageFor(value) {
+  const scope = scopeValue(value);
+  if (!stores.has(scope)) stores.set(scope, {scope, name: DB_NAME + (scope ? '--reviewer-' + scope : ''), memory: new Map(), unsaved: new Set(), listeners: new Set(), database: null, storageError: '', channel: null});
+  return stores.get(scope);
+}
 const now = () => new Date().toISOString();
 const id = (prefix = 'ann') => prefix + '-' + (globalThis.crypto?.randomUUID?.() || Date.now() + '-' + Math.random().toString(16).slice(2));
 const text = (value, limit = 12000) => typeof value === 'string' ? value.slice(0, limit) : '';
@@ -52,30 +60,30 @@ export function sanitizeUri(value, base = 'https://invalid.local/') {
   } catch { return ''; }
 }
 
-function announce(change = {}) {
-  for (const listener of listeners) listener({storageError, ...change});
+function announce(storage, change = {}) {
+  for (const listener of storage.listeners) listener({storageError: storage.storageError, ...change});
 }
-function unavailable(error) {
-  storageError = 'Il browser non ha confermato il salvataggio locale. I dati restano in questa scheda: esporta il backup prima di chiuderla.';
-  announce({error: error?.name || 'StorageError'});
+function unavailable(storage, error) {
+  storage.storageError = 'Il browser non ha confermato il salvataggio locale. I dati restano in questa scheda: esporta il backup prima di chiuderla.';
+  announce(storage, {error: error?.name || 'StorageError'});
 }
-function broadcast() {
+function broadcast(storage) {
   try {
-    if (!channel && typeof window !== 'undefined' && typeof BroadcastChannel === 'function') {
-      channel = new BroadcastChannel(DB_NAME);
-      channel.onmessage = () => announce({external: true});
+    if (!storage.channel && typeof window !== 'undefined' && typeof BroadcastChannel === 'function') {
+      storage.channel = new BroadcastChannel(storage.name);
+      storage.channel.onmessage = () => announce(storage, {external: true});
     }
-    channel?.postMessage({changed: true});
+    storage.channel?.postMessage({changed: true});
   } catch { /* IndexedDB is still authoritative if tab notifications are unavailable. */ }
 }
-async function openDatabase() {
-  if (database) return database;
-  database = new Promise((resolve) => {
-    if (typeof indexedDB === 'undefined') { unavailable(); resolve(null); return; }
+async function openDatabase(storage) {
+  if (storage.database) return storage.database;
+  storage.database = new Promise((resolve) => {
+    if (typeof indexedDB === 'undefined') { unavailable(storage); resolve(null); return; }
     let settled = false;
-    const timer = setTimeout(() => { if (!settled) { settled = true; unavailable(); resolve(null); } }, 4000);
+    const timer = setTimeout(() => { if (!settled) { settled = true; unavailable(storage); resolve(null); } }, 4000);
     try {
-      const request = indexedDB.open(DB_NAME, 1);
+      const request = indexedDB.open(storage.name, 1);
       request.onupgradeneeded = () => {
         if (!request.result.objectStoreNames.contains('items')) request.result.createObjectStore('items', {keyPath: 'id'});
       };
@@ -84,16 +92,16 @@ async function openDatabase() {
         if (settled) { request.result.close(); return; }
         settled = true;
         const db = request.result;
-        db.onversionchange = () => { db.close(); database = null; unavailable(); };
+        db.onversionchange = () => { db.close(); storage.database = null; unavailable(storage); };
         resolve(db);
       };
-      request.onerror = () => { clearTimeout(timer); if (!settled) { settled = true; unavailable(request.error); resolve(null); } };
-    } catch (error) { clearTimeout(timer); settled = true; unavailable(error); resolve(null); }
+      request.onerror = () => { clearTimeout(timer); if (!settled) { settled = true; unavailable(storage, request.error); resolve(null); } };
+    } catch (error) { clearTimeout(timer); settled = true; unavailable(storage, error); resolve(null); }
   });
-  return database;
+  return storage.database;
 }
-async function readEntries() {
-  const db = await openDatabase();
+async function readEntries(storage) {
+  const db = await openDatabase(storage);
   if (db) {
     try {
       const rows = await new Promise((resolve, reject) => {
@@ -102,11 +110,11 @@ async function readEntries() {
         req.onsuccess = () => resolve(req.result);
         req.onerror = () => reject(req.error);
       });
-      for (const [key] of memory) if (!unsaved.has(key)) memory.delete(key);
-      for (const row of rows) if (!unsaved.has(row.id)) memory.set(row.id, row);
-    } catch (error) { unavailable(error); }
+      for (const [key] of storage.memory) if (!storage.unsaved.has(key)) storage.memory.delete(key);
+      for (const row of rows) if (!storage.unsaved.has(row.id)) storage.memory.set(row.id, row);
+    } catch (error) { unavailable(storage, error); }
   }
-  return [...memory.values()].map(copy);
+  return [...storage.memory.values()].map(copy);
 }
 function stable(value) {
   if (Array.isArray(value)) return '[' + value.map(stable).join(',') + ']';
@@ -133,8 +141,9 @@ function resolveImport(entry, entries) {
   if (match) return {entry: match, conflict: false, unchanged: true};
   return resolveWrite(entry, entries.find((old) => old.id === entry.id), {merge: true});
 }
-async function writeEntry(value, options = {}) {
-  const db = await openDatabase();
+async function writeEntry(storage, value, options = {}) {
+  if (scopeValue(value.storageScope) !== storage.scope) throw new Error('L’osservazione appartiene a un altro profilo. La copia originale è conservata.');
+  const db = await openDatabase(storage);
   let result;
   if (db) {
     try {
@@ -148,19 +157,19 @@ async function writeEntry(value, options = {}) {
         tx.onerror = () => reject(tx.error);
         tx.onabort = () => reject(tx.error || new Error('Transaction aborted'));
       });
-      memory.set(result.entry.id, copy(result.entry));
-      unsaved.delete(result.entry.id);
-      broadcast();
+      storage.memory.set(result.entry.id, copy(result.entry));
+      storage.unsaved.delete(result.entry.id);
+      broadcast(storage);
       return {...result, persisted: true};
-    } catch (error) { unavailable(error); }
+    } catch (error) { unavailable(storage, error); }
   }
-  result = options.merge ? resolveImport(value, [...memory.values()]) : resolveWrite(value, memory.get(value.id), options);
-  memory.set(result.entry.id, copy(result.entry));
-  unsaved.add(result.entry.id);
+  result = options.merge ? resolveImport(value, [...storage.memory.values()]) : resolveWrite(value, storage.memory.get(value.id), options);
+  storage.memory.set(result.entry.id, copy(result.entry));
+  storage.unsaved.add(result.entry.id);
   return {...result, persisted: false};
 }
-async function deleteEntry(key, expectedUpdatedAt) {
-  const db = await openDatabase();
+async function deleteEntry(storage, key, expectedUpdatedAt) {
+  const db = await openDatabase(storage);
   if (db) {
     try {
       const deleted = await new Promise((resolve, reject) => {
@@ -176,12 +185,12 @@ async function deleteEntry(key, expectedUpdatedAt) {
         tx.onabort = () => reject(tx.error);
       });
       if (!deleted) return false;
-    } catch (error) { unavailable(error); throw new Error('Eliminazione non confermata: la copia locale è conservata.'); }
+    } catch (error) { unavailable(storage, error); throw new Error('Eliminazione non confermata: la copia locale è conservata.'); }
   }
-  if (expectedUpdatedAt !== undefined && memory.has(key) && memory.get(key).updatedAt !== expectedUpdatedAt) return false;
-  memory.delete(key);
-  unsaved.delete(key);
-  broadcast();
+  if (expectedUpdatedAt !== undefined && storage.memory.has(key) && storage.memory.get(key).updatedAt !== expectedUpdatedAt) return false;
+  storage.memory.delete(key);
+  storage.unsaved.delete(key);
+  broadcast(storage);
   return true;
 }
 async function dataURL(blob) {
@@ -225,6 +234,8 @@ function importEntry(raw) {
     observation: Object.fromEntries(['observed', 'expected', 'impact', 'idea'].map((key) => [key, text(raw.observation?.[key])])),
     shapes: [], imageShapes: [], image: null
   };
+  const storageScope = scopeValue(raw.storageScope);
+  if (storageScope) result.storageScope = storageScope;
   for (const field of ['shapes', 'imageShapes']) {
     if (!Array.isArray(raw[field]) || raw[field].length > 1000) throw new Error('Troppi segni o raccolta non valida.');
     result[field] = raw[field].map(shapeValue);
@@ -253,10 +264,11 @@ function importEntry(raw) {
   return result;
 }
 
-/** Validates the whole backup before writing anything; imports merge and never erase other entries. */
-export async function importArchive(data) {
+async function validatedEntries(data, {storageScope} = {}) {
+  const scope = scopeValue(storageScope);
   if (!object(data) || data.schema !== ANNOTATION_SCHEMA || data.schemaVersion !== 1 || !Array.isArray(data.entries) || data.entries.length > MAX_ENTRIES) throw new Error('Backup delle annotazioni non riconosciuto.');
   const entries = data.entries.map(importEntry);
+  if (scopeValue(data.storageScope) !== scope || entries.some((entry) => scopeValue(entry.storageScope) !== scope)) throw new Error('Questo backup appartiene a un altro profilo o alla revisione precedente. Non è stato attribuito alla persona attuale.');
   const unique = new Set(entries.map((entry) => entry.id));
   if (unique.size !== entries.length) throw new Error('Il backup contiene identificativi duplicati.');
   for (const entry of entries) {
@@ -273,18 +285,30 @@ export async function importArchive(data) {
       entry.image.hash = hash;
     }
   }
+  return entries;
+}
+/** Full preflight, including decoded image bytes and hashes, without opening or writing a store. */
+export async function validateArchive(data, options = {}) {
+  const entries = await validatedEntries(data, options);
+  return {valid: true, count: entries.length, counts: archiveCounts(entries), storageScope: scopeValue(options.storageScope) || null};
+}
+/** Validates the whole backup before writing anything; imports merge and never erase other entries. */
+export async function importArchive(data, {storageScope} = {}) {
+  const entries = await validatedEntries(data, {storageScope});
+  const storage = storageFor(storageScope);
   let imported = 0, conflicts = 0, unchanged = 0, persisted = true;
   for (const entry of entries) {
-    const result = await writeEntry(entry, {merge: true});
+    const result = await writeEntry(storage, entry, {merge: true});
     if (result.unchanged) unchanged++; else imported++;
     if (result.conflict) conflicts++;
     persisted = persisted && result.persisted;
   }
-  announce({imported: true});
-  return {imported, conflicts, unchanged, persisted, storageError};
+  announce(storage, {imported: true});
+  return {imported, conflicts, unchanged, persisted, storageError: storage.storageError};
 }
-export async function exportArchive({includeImages = true} = {}) {
-  const entries = await readEntries();
+export async function exportArchive({includeImages = true, storageScope} = {}) {
+  const storage = storageFor(storageScope);
+  const entries = await readEntries(storage);
   const output = [];
   for (const entry of entries) {
     const item = publicEntry(entry);
@@ -294,7 +318,17 @@ export async function exportArchive({includeImages = true} = {}) {
     }
     output.push(item);
   }
-  return {...metadata, exportedAt: now(), entries: output, counts: archiveCounts(output), storage: {persisted: !storageError && !unsaved.size, warning: storageError || null}, imageEvidence: 'Only voluntarily supplied images are included; page vectors are not screenshots.'};
+  return {...metadata, ...(storage.scope ? {storageScope: storage.scope} : {}), exportedAt: now(), entries: output, counts: archiveCounts(output), storage: {persisted: !storage.storageError && !storage.unsaved.size, warning: storage.storageError || null}, imageEvidence: 'Only voluntarily supplied images are included; page vectors are not screenshots.'};
+}
+/** A synchronized retirement may remove only the exact, unchanged recovery draft. */
+export async function retireDraftEntry(key, {storageScope, expectedUpdatedAt} = {}) {
+  if (typeof expectedUpdatedAt !== 'string' || !expectedUpdatedAt) return false;
+  const storage = storageFor(storageScope);
+  const entry = (await readEntries(storage)).find((value) => value.id === key);
+  if (!entry || entry.kind !== 'draft' || entry.updatedAt !== expectedUpdatedAt) return false;
+  const removed = await deleteEntry(storage, key, expectedUpdatedAt);
+  if (removed) announce(storage, {imported: true});
+  return removed;
 }
 export function archiveCounts(entries) {
   return {annotations: entries.filter((entry) => entry.kind === 'annotation').length, drafts: entries.filter((entry) => entry.kind === 'draft').length, images: entries.filter((entry) => entry.image).length, pageMarks: entries.reduce((sum, entry) => sum + (entry.shapes?.length || 0), 0), imageMarks: entries.reduce((sum, entry) => sum + (entry.imageShapes?.length || 0), 0)};
@@ -337,8 +371,9 @@ async function imageBlob(file) {
  * No navigation, capture permission, network request or Core write is performed.
  * The host owns the dock; give it a z-index above 2147483000.
  */
-export function createAnnotator({container, iframe = null, targetWindow = null, task = null, candidate = null, onSave = () => {}, onChange = () => {}} = {}) {
+export function createAnnotator({container, iframe = null, targetWindow = null, task = null, candidate = null, storageScope, onSave = () => {}, onChange = () => {}} = {}) {
   if (!container?.ownerDocument) throw new Error('Serve un contenitore per le annotazioni.');
+  const storage = storageFor(storageScope);
   const doc = container.ownerDocument;
   const hostWindow = doc.defaultView;
   const writer = id('tab');
@@ -488,7 +523,7 @@ export function createAnnotator({container, iframe = null, targetWindow = null, 
     return {uri: sanitizeUri(win.location.href), title: text(win.document.title, 800), viewport: {width: win.innerWidth, height: win.innerHeight}, document: {width: Math.max(html.scrollWidth, body?.scrollWidth || 0, win.innerWidth), height: Math.max(html.scrollHeight, body?.scrollHeight || 0, win.innerHeight)}, scroll: {x: win.scrollX, y: win.scrollY}, selectedText: '', capturedAt: now(), devicePixelRatio: win.devicePixelRatio || 1};
   }
   function blankDraft() {
-    return {id: id('draft'), kind: 'draft', writer, task: copy(currentTask), candidate: candidateValue(candidate), createdAt: now(), updatedAt: now(), page: pageSnapshot(), observation: {observed: '', expected: '', impact: '', idea: ''}, shapes: [], imageShapes: [], image: null};
+    return {id: id('draft'), kind: 'draft', writer, ...(storage.scope ? {storageScope: storage.scope} : {}), task: copy(currentTask), candidate: candidateValue(candidate), createdAt: now(), updatedAt: now(), page: pageSnapshot(), observation: {observed: '', expected: '', impact: '', idea: ''}, shapes: [], imageShapes: [], image: null};
   }
   function meaningful(value = draft) {
     return !!value && (Object.values(value.observation).some((v) => v.trim()) || value.page.selectedText || value.shapes.length || value.imageShapes.length || value.image);
@@ -504,7 +539,7 @@ export function createAnnotator({container, iframe = null, targetWindow = null, 
     refreshImage(); render();
   }
   function notifyChange() {
-    try { onChange({draft: getDraft(), counts: archiveCounts(draft ? [draft] : []), storageError}); } catch (error) { console.error('Annotation onChange callback failed', error); }
+    try { onChange({draft: getDraft(), counts: archiveCounts(draft ? [draft] : []), storageError: storage.storageError}); } catch (error) { console.error('Annotation onChange callback failed', error); }
   }
   function changed() {
     if (!draft) return;
@@ -518,7 +553,7 @@ export function createAnnotator({container, iframe = null, targetWindow = null, 
     if (!meaningful() || draftClean) return null;
     const value = copy(draft);
     saveOperation = saveOperation.catch(() => {}).then(async () => {
-      const result = await writeEntry(value);
+      const result = await writeEntry(storage, value);
       if (!destroyed && draft?.id === value.id) {
         statusText(result.persisted ? 'Bozza conservata in questo browser.' : 'Bozza in memoria: esporta il backup da questa scheda.', !result.persisted);
       }
@@ -528,7 +563,7 @@ export function createAnnotator({container, iframe = null, targetWindow = null, 
   }
   async function restoreDraft() {
     const snapshot = pageSnapshot();
-    const entries = await readEntries();
+    const entries = await readEntries(storage);
     const candidates = entries.filter((entry) => entry.kind === 'draft' && entry.task.id === currentTask.id && entry.page.uri === snapshot.uri);
     const latestSaved = entries.filter((entry) => entry.kind === 'annotation' && entry.task.id === currentTask.id && entry.page.uri === snapshot.uri).sort((a, b) => b.updatedAt.localeCompare(a.updatedAt))[0];
     candidates.sort((a, b) => b.updatedAt.localeCompare(a.updatedAt));
@@ -689,7 +724,7 @@ export function createAnnotator({container, iframe = null, targetWindow = null, 
     } else preview.removeAttribute('src');
   }
   async function refreshSaved() {
-    const entries = (await readEntries()).filter((entry) => entry.kind === 'annotation').sort((a, b) => b.updatedAt.localeCompare(a.updatedAt));
+    const entries = (await readEntries(storage)).filter((entry) => entry.kind === 'annotation').sort((a, b) => b.updatedAt.localeCompare(a.updatedAt));
     savedSummary.textContent = 'Osservazioni conservate (' + entries.length + ')';
     savedList.replaceChildren();
     for (const entry of entries) {
@@ -703,7 +738,12 @@ export function createAnnotator({container, iframe = null, targetWindow = null, 
     return draft ? {...publicEntry(draft), counts: archiveCounts([draft]), changedViewport: !!draft.shapes.length && !pageMatches()} : null;
   }
   async function setTask(value) {
-    await ready; await flushDraft(); currentTask = taskValue(value); setMode('navigate'); await restoreDraft(); return getDraft();
+    await ready;
+    const nextTask = taskValue(value);
+    // The page router and the review dock can observe the same hash change.
+    // Serialize both transitions so neither restores a draft under the other task.
+    operation = operation.catch(() => {}).then(async () => { await flushDraft(); currentTask = nextTask; setMode('navigate'); await restoreDraft(); return getDraft(); });
+    return operation;
   }
   async function save() {
     await ready;
@@ -711,7 +751,7 @@ export function createAnnotator({container, iframe = null, targetWindow = null, 
     await flushDraft();
     const sourceId = draft.id, sourceVersion = draft.updatedAt;
     const value = {...copy(draft), id: editingId || id(), kind: 'annotation', updatedAt: now()};
-    const result = await writeEntry(value, {expectedUpdatedAt: editingVersion});
+    const result = await writeEntry(storage, value, {expectedUpdatedAt: editingVersion});
     if (draft.id === sourceId) {
       editingId = result.entry.id; editingVersion = result.entry.updatedAt;
       draftClean = draft.updatedAt === sourceVersion;
@@ -725,16 +765,16 @@ export function createAnnotator({container, iframe = null, targetWindow = null, 
     return {...publicEntry(result.entry), persisted: result.persisted, conflict: result.conflict};
   }
   async function retireDraft() {
-    const entries = new Map((await readEntries()).map((entry) => [entry.id, entry]));
+    const entries = new Map((await readEntries(storage)).map((entry) => [entry.id, entry]));
     let previous = draft._previousDraft;
-    await deleteEntry(draft.id);
+    await deleteEntry(storage, draft.id);
     // Retire only unchanged recovery copies. A concurrently edited tab keeps its own version.
     const visited = new Set();
     while (previous && !visited.has(previous.id)) {
       visited.add(previous.id);
       const entry = entries.get(previous.id);
       if (!entry || entry.kind !== 'draft' || entry.updatedAt !== previous.updatedAt) break;
-      if (!await deleteEntry(entry.id, previous.updatedAt)) break;
+      if (!await deleteEntry(storage, entry.id, previous.updatedAt)) break;
       previous = entry._previousDraft;
     }
   }
@@ -746,7 +786,7 @@ export function createAnnotator({container, iframe = null, targetWindow = null, 
   }
   async function load(key) {
     await ready; await flushDraft();
-    const entry = (await readEntries()).find((value) => value.id === key);
+    const entry = (await readEntries(storage)).find((value) => value.id === key);
     if (!entry) throw new Error('Osservazione non trovata.');
     currentTask = taskValue(entry.task); draft = {...copy(entry), id: id('draft'), kind: 'draft', writer};
     delete draft._previousDraft;
@@ -756,14 +796,14 @@ export function createAnnotator({container, iframe = null, targetWindow = null, 
     statusText(pageMatches() ? 'Osservazione riaperta. Puoi rivederla e conservarne la modifica.' : 'Appunto riaperto; i segni della pagina richiedono lo stesso indirizzo e la stessa dimensione della finestra. L’immagine allegata resta consultabile.');
     return getDraft();
   }
-  async function list() { await ready; return (await readEntries()).filter((entry) => entry.kind === 'annotation').map(publicEntry); }
+  async function list() { await ready; return (await readEntries(storage)).filter((entry) => entry.kind === 'annotation').map(publicEntry); }
   async function remove(key) {
-    await ready; await deleteEntry(key); if (editingId === key) { editingId = null; editingVersion = null; } await refreshSaved(); notifyChange();
+    await ready; await deleteEntry(storage, key); if (editingId === key) { editingId = null; editingVersion = null; } await refreshSaved(); notifyChange();
   }
   async function resolveEntry(key) {
     await ready;
     if (!key) return draft;
-    const entry = (await readEntries()).find((value) => value.id === key);
+    const entry = (await readEntries(storage)).find((value) => value.id === key);
     if (!entry) throw new Error('Osservazione non trovata.');
     return entry;
   }
@@ -785,9 +825,9 @@ export function createAnnotator({container, iframe = null, targetWindow = null, 
       if (!blob) throw new Error('PNG non disponibile; esporta SVG o backup.');
       return blob;
   }
-  async function exportData(options) { await ready; await flushDraft(); return exportArchive(options); }
+  async function exportData(options) { await ready; await flushDraft(); return exportArchive({...options, storageScope: storage.scope}); }
   async function importData(value) {
-    await ready; await flushDraft(); const result = await importArchive(value); await refreshSaved();
+    await ready; await flushDraft(); const result = await importArchive(value, {storageScope: storage.scope}); await refreshSaved();
     statusText('Backup unito: ' + result.imported + ' voci aggiunte, ' + result.conflicts + ' varianti conservate.'); return result;
   }
   const visibility = () => { if (doc.visibilityState === 'hidden') run(flushDraft); };
@@ -795,19 +835,19 @@ export function createAnnotator({container, iframe = null, targetWindow = null, 
     storageStatus.hidden = !event.storageError; storageStatus.textContent = event.storageError;
     if (event.external || event.imported) run(async () => { await refreshSaved(); statusText('Archivio aggiornato da un’altra scheda. La bozza aperta resta conservata separatamente.'); });
   };
-  listeners.add(storageListener); broadcast();
+  storage.listeners.add(storageListener); broadcast(storage);
   doc.addEventListener('visibilitychange', visibility);
   const frameLoad = () => { attachTarget(); synchronizeRoute(); };
   iframe?.addEventListener('load', frameLoad);
   const ready = (async () => {
-    await openDatabase(); storageListener({storageError}); attachTarget(); await restoreDraft();
+    await openDatabase(storage); storageListener({storageError: storage.storageError}); attachTarget(); await restoreDraft();
     routeTimer = setInterval(synchronizeRoute, 800);
   })();
   function destroy() {
     if (destroyed) return;
     run(flushDraft); destroyed = true; clearTimeout(draftTimer); clearInterval(routeTimer);
     frameCleanup(); overlay?.remove(); iframe?.removeEventListener('load', frameLoad);
-    doc.removeEventListener('visibilitychange', visibility); listeners.delete(storageListener);
+    doc.removeEventListener('visibilitychange', visibility); storage.listeners.delete(storageListener);
     imageGeneration++;
     root.remove();
   }
