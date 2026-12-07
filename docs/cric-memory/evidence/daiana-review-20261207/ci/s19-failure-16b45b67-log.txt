@@ -1,0 +1,22 @@
+2026-12-07T12:32:57.3219326Z ##[group]Operating System
+2026-12-07T12:32:57.3219882Z Ubuntu
+2026-12-07T12:32:57.3220337Z 26.04.1
+2026-12-07T12:32:57.3222238Z Image: ubuntu-26.04
+2026-12-07T12:32:57.3222722Z Version: 20261129.15.1
+2026-12-07T12:33:07.0471165Z node: v26.5.1
+2026-12-07T12:33:17.6097069Z 49 passed, 1 warning in 3.76s
+2026-12-07T12:33:17.6864046Z ##[group]Run npm --prefix plugins/s19-circuit-lab/web ci --ignore-scripts --workspaces=false
+2026-12-07T12:33:17.6865060Z python3 plugins/s19-circuit-lab/scripts/audit_dependencies.py --check
+2026-12-07T12:33:17.6865461Z npm --prefix plugins/s19-circuit-lab/web run build -- --mode test
+2026-12-07T12:33:17.6866038Z npx playwright install --with-deps chromium
+2026-12-07T12:33:19.1202021Z added 49 packages, and audited 50 packages in 1s
+2026-12-07T12:33:19.1225548Z 1 high severity vulnerability
+2026-12-07T12:33:19.1981106Z 27 runtime/typing package notices verified
+2026-12-07T12:33:19.2797899Z > tsc --noEmit && vite build --mode test
+2026-12-07T12:33:20.5908589Z ✓ 178 modules transformed.
+2026-12-07T12:33:20.6687968Z ✓ built in 147ms
+2026-12-07T12:33:21.2460128Z BEWARE: your OS is not officially supported by Playwright; installing dependencies for ubuntu26.04-x64 as a fallback.
+2026-12-07T12:33:21.2461126Z Cannot install dependencies for ubuntu26.04-x64 with Playwright 1.60.0!
+2026-12-07T12:33:21.2720136Z Failed to install browsers
+2026-12-07T12:33:21.2720795Z Error: ERROR: Playwright does not support chromium on ubuntu26.04-x64
+2026-12-07T12:33:21.2930480Z ##[error]Process completed with exit code 1.

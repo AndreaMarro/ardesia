@@ -4,7 +4,7 @@ Generato da `python3 bin/cric_memory.py build`; modificare i record, non questo 
 
 Situazione dichiarata: **2026-12-07**. La validazione tecnica non attesta la verità delle affermazioni.
 
-Impronta degli input: `a646f080cf8050419c356c2cdf310cb71559ea3752e2ecb947e220a395f955a7`.
+Impronta degli input: `fa2bd91b53c59f8608f217d87433b98fd6ff0030ff2635fbeee636b65f92aa8a`.
 
 | Nodo | Tipo | Lavoro | Prove | Accettazione |
 | --- | --- | --- | --- | --- |
@@ -3408,6 +3408,7 @@ Fonti:
 - [docs/cric-memory/evidence/daiana-review-20261207/ci/memory-merge-result.json](../../docs/cric-memory/evidence/daiana-review-20261207/ci/memory-merge-result.json)
 - [docs/cric-memory/evidence/daiana-review-20261207/ci/postmerge-web-failure.json](../../docs/cric-memory/evidence/daiana-review-20261207/ci/postmerge-web-failure.json)
 - [docs/cric-memory/evidence/daiana-review-20261207/ci/course-exit-fix.json](../../docs/cric-memory/evidence/daiana-review-20261207/ci/course-exit-fix.json)
+- [docs/cric-memory/evidence/daiana-review-20261207/ci/s19-failure-16b45b67.json](../../docs/cric-memory/evidence/daiana-review-20261207/ci/s19-failure-16b45b67.json)
 
 Collegamenti e rimandi inversi:
 
@@ -4844,7 +4845,7 @@ Collegamenti e rimandi inversi:
 
 ## WORK-MEMORY-MAINTENANCE — Ogni agente mantiene memoria e collegamenti
 
-Aggiornare i nodi esistenti, fonti e relazioni significative nello stesso incremento, appendere RUNLOG, aggiornare NEXT, validare e rigenerare. Nessuna seconda autorità. PR392 integra il dossier su main 8a2f; il workflow memoria riesce, il web fallisce per una fixture errata. Riproduzione e correzione locale verificate nel seguito, con CI e integrazione remote da leggere nella PR effettiva.
+Aggiornare i nodi esistenti, fonti e relazioni significative nello stesso incremento, appendere RUNLOG, aggiornare NEXT, validare e rigenerare. Nessuna seconda autorità. PR392 integra il dossier su main 8a2f; il workflow memoria riesce, il web fallisce per una fixture errata. Riproduzione e correzione locale verificate nel seguito, con CI e integrazione remote da leggere nella PR effettiva. Nella stessa PR #393 il failure S19 della head 16b è circoscritto al runner Ubuntu 26.04 non supportato da Playwright 1.60; pin a Ubuntu 24.04 preparato e da verificare in CI.
 
 Fonti:
 
@@ -4853,6 +4854,7 @@ Fonti:
 - [docs/cric-memory/evidence/daiana-review-20261207/ci/memory-merge-result.json](../../docs/cric-memory/evidence/daiana-review-20261207/ci/memory-merge-result.json)
 - [docs/cric-memory/evidence/daiana-review-20261207/ci/postmerge-web-failure.json](../../docs/cric-memory/evidence/daiana-review-20261207/ci/postmerge-web-failure.json)
 - [docs/cric-memory/evidence/daiana-review-20261207/ci/course-exit-fix.json](../../docs/cric-memory/evidence/daiana-review-20261207/ci/course-exit-fix.json)
+- [docs/cric-memory/evidence/daiana-review-20261207/ci/s19-failure-16b45b67.json](../../docs/cric-memory/evidence/daiana-review-20261207/ci/s19-failure-16b45b67.json)
 
 Collegamenti e rimandi inversi:
 

@@ -5252,7 +5252,7 @@
       "edges": 797,
       "nodes": 216,
       "record_files": 7,
-      "sources": 579
+      "sources": 581
     },
     "generator": "bin/cric_memory.py",
     "inputs": [
@@ -5282,7 +5282,7 @@
       },
       {
         "path": "docs/cric-memory/records/30-work.json",
-        "sha256": "a71ceb59ddfd964c2e690c816524fe396e3cee185ef09783d1310126eb2766c5"
+        "sha256": "ded97967cf9943486d8844dc7f9b67f60c88ef552fc67249e917ae521f7687ca"
       },
       {
         "path": "docs/cric-memory/records/40-session-unified-20261206.json",
@@ -5290,14 +5290,14 @@
       },
       {
         "path": "docs/cric-memory/records/50-session-daiana-20261207.json",
-        "sha256": "47c07af0cb8e7708960e63042065fac4094df00e40e417a5b20d5b41b308ec9d"
+        "sha256": "9d9f5bcb4d5f9e0983fc6640fe9d1dda21598cdb2117444ff73834f48052785c"
       },
       {
         "path": "docs/cric-memory/viewer.template.html",
         "sha256": "537f28ebe91737c97df35edb3279dc06f556f841581fd2d0d1de7feee10db944"
       }
     ],
-    "source_hash": "a646f080cf8050419c356c2cdf310cb71559ea3752e2ecb947e220a395f955a7"
+    "source_hash": "fa2bd91b53c59f8608f217d87433b98fd6ff0030ff2635fbeee636b65f92aa8a"
   },
   "nodes": [
     {
@@ -10410,6 +10410,16 @@
       "id": "SESSION-20261207-DAIANA",
       "observed_at": "2026-12-07",
       "recorded_at": "2026-12-07",
+      "scope": {
+        "s19_runner_followup": {
+          "cause": "Playwright1.60.0 Chromium installation unsupported on observed ubuntu26.04-x64 after 49 passing scientific/HTTP tests and successful test build.",
+          "failed_run": 47821206492,
+          "local_change": "Only runner pin ubuntu-latest to ubuntu-24.04; byte comparison and technical review passed.",
+          "pull_request": 393,
+          "remote_verification": "PENDING_NEW_COMMIT_CI; read current PR393 checks.",
+          "source_head": "16b45b67b2100b0fc5cf8b60b3b5a69c2d5de062"
+        }
+      },
       "sources": [
         {
           "method": "lettura integrale e riscontro documentale",
@@ -10470,6 +10480,11 @@
           "method": "Ricevuta e log RED/GREEN/typecheck/suite letti dal curatore; 9 file allowlist copiati byte per byte, 8 hash allegati e 6 hash sorgenti riconfermati. Suite eseguite dal collega su Node24, CI remota Node26 ancora distinta.",
           "observed_at": "2026-12-07",
           "path": "docs/cric-memory/evidence/daiana-review-20261207/ci/course-exit-fix.json"
+        },
+        {
+          "method": "Ricevuta selezionata e 22 righe diagnostiche del collega lette integralmente; hash delle due copie e unica sostituzione del runner riconfermati. Non è lettura del log completo né esecuzione della CI dopo il pin.",
+          "observed_at": "2026-12-07",
+          "path": "docs/cric-memory/evidence/daiana-review-20261207/ci/s19-failure-16b45b67.json"
         }
       ],
       "summary": "Lavoro precedente recuperato; candidata 76072e79 in preview protetta, 15 gruppi hosted PASS e CI terminale con 29 nomi distinti/30 esecuzioni riuscite. Memoria integrata con PR392 su main 8a2f. Il failure web successivo è riprodotto e corretto nella sola fixture del test:5 mirati, typecheck e893 test web PASS locali; remoto del fix ancora da osservare. Review umana ed editoriale pendenti.",
@@ -14165,6 +14180,14 @@
         "latest_integration": "PR392 merged at 8a2f1a478cbc63d1b065cc296386a11572749d54",
         "postmerge_followup": "Local fixture correction verified; exact remote fix PR/CI still to be observed.",
         "repository": "AndreaMarro/ardesia",
+        "s19_runner_followup": {
+          "cause": "Playwright1.60.0 Chromium installation unsupported on observed ubuntu26.04-x64 after 49 passing scientific/HTTP tests and successful test build.",
+          "failed_run": 47821206492,
+          "local_change": "Only runner pin ubuntu-latest to ubuntu-24.04; byte comparison and technical review passed.",
+          "pull_request": 393,
+          "remote_verification": "PENDING_NEW_COMMIT_CI; read current PR393 checks.",
+          "source_head": "16b45b67b2100b0fc5cf8b60b3b5a69c2d5de062"
+        },
         "subject": "Ogni agente mantiene memoria e collegamenti"
       },
       "sources": [
@@ -14192,9 +14215,14 @@
           "method": "Ricevuta e log RED/GREEN/typecheck/suite letti dal curatore; 9 file allowlist copiati byte per byte, 8 hash allegati e 6 hash sorgenti riconfermati. Suite eseguite dal collega su Node24, CI remota Node26 ancora distinta.",
           "observed_at": "2026-12-07",
           "path": "docs/cric-memory/evidence/daiana-review-20261207/ci/course-exit-fix.json"
+        },
+        {
+          "method": "Ricevuta selezionata e 22 righe diagnostiche del collega lette integralmente; hash delle due copie e unica sostituzione del runner riconfermati. Non è lettura del log completo né esecuzione della CI dopo il pin.",
+          "observed_at": "2026-12-07",
+          "path": "docs/cric-memory/evidence/daiana-review-20261207/ci/s19-failure-16b45b67.json"
         }
       ],
-      "summary": "Aggiornare i nodi esistenti, fonti e relazioni significative nello stesso incremento, appendere RUNLOG, aggiornare NEXT, validare e rigenerare. Nessuna seconda autorità. PR392 integra il dossier su main 8a2f; il workflow memoria riesce, il web fallisce per una fixture errata. Riproduzione e correzione locale verificate nel seguito, con CI e integrazione remote da leggere nella PR effettiva.",
+      "summary": "Aggiornare i nodi esistenti, fonti e relazioni significative nello stesso incremento, appendere RUNLOG, aggiornare NEXT, validare e rigenerare. Nessuna seconda autorità. PR392 integra il dossier su main 8a2f; il workflow memoria riesce, il web fallisce per una fixture errata. Riproduzione e correzione locale verificate nel seguito, con CI e integrazione remote da leggere nella PR effettiva. Nella stessa PR #393 il failure S19 della head 16b è circoscritto al runner Ubuntu 26.04 non supportato da Playwright 1.60; pin a Ubuntu 24.04 preparato e da verificare in CI.",
       "tags": [
         "memoria",
         "agenti",

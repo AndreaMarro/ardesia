@@ -1,0 +1,210 @@
+{
+  "schema": "ardesia-ci-failure/1",
+  "observedAt": "2026-12-07T12:36:02Z",
+  "repository": "AndreaMarro/ardesia",
+  "pullRequest": 393,
+  "sourceCommit": "16b45b67b2100b0fc5cf8b60b3b5a69c2d5de062",
+  "testedMergeCommit": "51b80b6d14e36925522d1e8108693498a768b7da",
+  "workflow": {
+    "name": "S19 circuit laboratory",
+    "runId": 47821206492,
+    "jobId": 146635882227,
+    "checkId": 146635882227,
+    "status": "completed",
+    "conclusion": "failure",
+    "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47821206492/job/146635882227",
+    "startedAt": "2026-12-07T12:32:56Z",
+    "completedAt": "2026-12-07T12:33:23Z"
+  },
+  "environment": {
+    "configuredRunner": "ubuntu-latest",
+    "observedRunnerImage": "ubuntu-26.04",
+    "observedOSVersion": "26.04.1",
+    "runnerImageVersion": "20261129.15.1",
+    "node": "26.5.1",
+    "playwright": "1.60.0"
+  },
+  "cause": {
+    "classification": "RUNNER_BROWSER_DEPENDENCY_INCOMPATIBILITY",
+    "failedStepNumber": 7,
+    "failedStepName": "Isolated frontend lock and build",
+    "failedCommand": "npx playwright install --with-deps chromium",
+    "message": "Playwright does not support chromium on ubuntu26.04-x64",
+    "exitCode": 1
+  },
+  "completedBeforeFailure": [
+    {
+      "stepNumber": 5,
+      "description": "Install pinned independent environment and upstream engine",
+      "status": "success"
+    },
+    {
+      "stepNumber": 6,
+      "description": "Scientific checks and HTTP contracts on the actual integrated Core",
+      "status": "success",
+      "testsPassed": 49,
+      "warnings": 1,
+      "evidence": "49 passed, 1 warning in 3.76s"
+    },
+    {
+      "stepNumber": 7,
+      "command": "npm --prefix plugins/s19-circuit-lab/web ci --ignore-scripts --workspaces=false",
+      "status": "success",
+      "evidence": "added 49 packages, and audited 50 packages in 1s"
+    },
+    {
+      "stepNumber": 7,
+      "command": "python3 plugins/s19-circuit-lab/scripts/audit_dependencies.py --check",
+      "status": "success",
+      "scope": "Verifica degli avvisi dei pacchetti runtime/typing; non è una certificazione dell'assenza di vulnerabilità.",
+      "evidence": "27 runtime/typing package notices verified"
+    },
+    {
+      "stepNumber": 7,
+      "command": "npm --prefix plugins/s19-circuit-lab/web run build -- --mode test",
+      "status": "success",
+      "evidence": [
+        "178 modules transformed",
+        "built in 147ms"
+      ]
+    }
+  ],
+  "skippedProductSteps": [
+    {
+      "name": "Real browser with real Core, synthetic identities only",
+      "status": "completed",
+      "conclusion": "skipped",
+      "number": 8
+    },
+    {
+      "name": "Build the actual Web consumer and production laboratory",
+      "status": "completed",
+      "conclusion": "skipped",
+      "number": 9
+    },
+    {
+      "name": "Course to teacher review on the actual factory",
+      "status": "completed",
+      "conclusion": "skipped",
+      "number": 10
+    }
+  ],
+  "steps": [
+    {
+      "number": 1,
+      "name": "Set up job",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "number": 2,
+      "name": "Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "number": 3,
+      "name": "Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "number": 4,
+      "name": "Run astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "number": 5,
+      "name": "Install pinned independent environment and upstream engine",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "number": 6,
+      "name": "Scientific checks and HTTP contracts on the actual integrated Core",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "number": 7,
+      "name": "Isolated frontend lock and build",
+      "status": "completed",
+      "conclusion": "failure"
+    },
+    {
+      "number": 8,
+      "name": "Real browser with real Core, synthetic identities only",
+      "status": "completed",
+      "conclusion": "skipped"
+    },
+    {
+      "number": 9,
+      "name": "Build the actual Web consumer and production laboratory",
+      "status": "completed",
+      "conclusion": "skipped"
+    },
+    {
+      "number": 10,
+      "name": "Course to teacher review on the actual factory",
+      "status": "completed",
+      "conclusion": "skipped"
+    },
+    {
+      "number": 11,
+      "name": "Product consumer evidence",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "number": 20,
+      "name": "Post Run astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86",
+      "status": "completed",
+      "conclusion": "skipped"
+    },
+    {
+      "number": 21,
+      "name": "Post Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+      "status": "completed",
+      "conclusion": "skipped"
+    },
+    {
+      "number": 22,
+      "name": "Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "number": 23,
+      "name": "Complete job",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "nonBlockingOutput": [
+    {
+      "source": "npm ci",
+      "message": "1 high severity vulnerability",
+      "scope": "Messaggio presente nel log; non è la causa dell'exit 1 osservato. Nessuna correzione delle dipendenze o valutazione aggiuntiva viene attestata da questo verbale."
+    }
+  ],
+  "minimalCorrection": {
+    "file": ".github/workflows/s19-circuit-lab.yml",
+    "from": "runs-on: ubuntu-latest",
+    "to": "runs-on: ubuntu-24.04",
+    "localReview": "L'unica modifica locale è la sostituzione del runner, verificata byte per byte; tutti gli altri byte restano invariati.",
+    "reviewedFileSha256": "1f6129caab7232c0adb183d3bb69efd5bf8fbdf06bb6bc4f8168d4cd2ea40193",
+    "remoteVerification": "PENDING_NEW_COMMIT_CI"
+  },
+  "excerpt": {
+    "file": "s19-failure-16b45b67-log.txt",
+    "scope": "Estratto diagnostico selezionato dal log GitHub, non log integrale.",
+    "normalization": [
+      "Rimossi codici colore ANSI",
+      "Rimossi spazi terminali dalle righe selezionate",
+      "Un solo LF finale"
+    ],
+    "rawLogIncluded": false
+  },
+  "separation": "Questa prova riguarda la PR393 sulla head16b45b67; è separata dalla candidata CRIC76072 e non prova l'esito del futuro pin su ubuntu24.04."
+}

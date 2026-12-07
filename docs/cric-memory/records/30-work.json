@@ -421,7 +421,7 @@
       "id": "WORK-MEMORY-MAINTENANCE",
       "type": "work",
       "title": "Ogni agente mantiene memoria e collegamenti",
-      "summary": "Aggiornare i nodi esistenti, fonti e relazioni significative nello stesso incremento, appendere RUNLOG, aggiornare NEXT, validare e rigenerare. Nessuna seconda autorità. PR392 integra il dossier su main 8a2f; il workflow memoria riesce, il web fallisce per una fixture errata. Riproduzione e correzione locale verificate nel seguito, con CI e integrazione remote da leggere nella PR effettiva.",
+      "summary": "Aggiornare i nodi esistenti, fonti e relazioni significative nello stesso incremento, appendere RUNLOG, aggiornare NEXT, validare e rigenerare. Nessuna seconda autorità. PR392 integra il dossier su main 8a2f; il workflow memoria riesce, il web fallisce per una fixture errata. Riproduzione e correzione locale verificate nel seguito, con CI e integrazione remote da leggere nella PR effettiva. Nella stessa PR #393 il failure S19 della head 16b è circoscritto al runner Ubuntu 26.04 non supportato da Playwright 1.60; pin a Ubuntu 24.04 preparato e da verificare in CI.",
       "work_status": "active",
       "evidence_status": "observed",
       "acceptance_status": "not_applicable",
@@ -450,6 +450,11 @@
           "path": "docs/cric-memory/evidence/daiana-review-20261207/ci/course-exit-fix.json",
           "observed_at": "2026-12-07",
           "method": "Ricevuta e log RED/GREEN/typecheck/suite letti dal curatore; 9 file allowlist copiati byte per byte, 8 hash allegati e 6 hash sorgenti riconfermati. Suite eseguite dal collega su Node24, CI remota Node26 ancora distinta."
+        },
+        {
+          "path": "docs/cric-memory/evidence/daiana-review-20261207/ci/s19-failure-16b45b67.json",
+          "observed_at": "2026-12-07",
+          "method": "Ricevuta selezionata e 22 righe diagnostiche del collega lette integralmente; hash delle due copie e unica sostituzione del runner riconfermati. Non è lettura del log completo né esecuzione della CI dopo il pin."
         }
       ],
       "observed_at": "2026-12-07",
@@ -458,7 +463,15 @@
         "repository": "AndreaMarro/ardesia",
         "subject": "Ogni agente mantiene memoria e collegamenti",
         "latest_integration": "PR392 merged at 8a2f1a478cbc63d1b065cc296386a11572749d54",
-        "postmerge_followup": "Local fixture correction verified; exact remote fix PR/CI still to be observed."
+        "postmerge_followup": "Local fixture correction verified; exact remote fix PR/CI still to be observed.",
+        "s19_runner_followup": {
+          "pull_request": 393,
+          "source_head": "16b45b67b2100b0fc5cf8b60b3b5a69c2d5de062",
+          "failed_run": 47821206492,
+          "cause": "Playwright1.60.0 Chromium installation unsupported on observed ubuntu26.04-x64 after 49 passing scientific/HTTP tests and successful test build.",
+          "local_change": "Only runner pin ubuntu-latest to ubuntu-24.04; byte comparison and technical review passed.",
+          "remote_verification": "PENDING_NEW_COMMIT_CI; read current PR393 checks."
+        }
       },
       "tags": [
         "memoria",

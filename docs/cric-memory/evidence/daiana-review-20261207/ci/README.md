@@ -41,3 +41,15 @@ Il seguito usa un solo worktree isolato: ownership apps/web al collega incaricat
 ## Verifica della memoria del seguito
 
 La [ricevuta documentale](memory-validation.json) registra validate/build/check dei generati, 33 test memoria, controlli locali dei link e verifica di tutti gli hash. Nessuna suite web è stata duplicata dal curatore; i log del collega conservano il proprio perimetro. I collegamenti remoti non verificati restano tali, senza nuovi sweep generali di rete.
+
+## Seguito della stessa PR #393: runner S19
+
+La [ricevuta S19](s19-failure-16b45b67.json) e il suo [estratto diagnostico di 22 righe](s19-failure-16b45b67-log.txt) conservano il failure del run `47821206492`, job `146635882227`, sulla head iniziale `16b45b67b2100b0fc5cf8b60b3b5a69c2d5de062` della [PR #393](https://github.com/AndreaMarro/ardesia/pull/393). Il checkout testato era il merge sintetico `51b80b6d…`. Questo è uno snapshot di quella head; gli altri risultati parziali non diventano la CI della correzione successiva.
+
+Il runner configurato `ubuntu-latest` ha fornito **Ubuntu 26.04.1** (`ubuntu-26.04`, immagine `20261129.15.1`). Erano già riusciti **49 test scientifici/HTTP**, installazione npm, verifica dei 27 avvisi dei pacchetti e build `--mode test`. Il comando successivo `npx playwright install --with-deps chromium` è terminato con uscita 1: **Playwright 1.60.0 non supporta Chromium su ubuntu26.04-x64**. I tre passaggi di browser reale, build del consumer/prodotto e percorso di revisione successivi sono stati saltati. La verifica degli avvisi dei pacchetti non certifica l’assenza di vulnerabilità; il verbale conserva anche l’output npm non fatale.
+
+La correzione circoscritta nella stessa PR cambia soltanto `runs-on: ubuntu-latest` in **`runs-on: ubuntu-24.04`** nel workflow S19. Confronto byte per byte e revisione tecnica indipendente confermano tutti gli altri byte invariati; nessuna versione, suite, timeout o condizione di errore è stata cambiata. Il pin è **da verificare sul nuovo commit remoto**: non eredita PASS dalla head 16b né dalle prove della candidata CRIC 76072. Per l’esito corrente leggere PR #393 e i check della SHA effettiva, senza aprire un nuovo piano o aggiornare tutti gli snapshot.
+
+I due file sono copie esatte della allowlist del collega. L’estratto dichiara già rimozione ANSI/spazi terminali e singolo LF finale; supera il gate whitespace senza ulteriori normalizzazioni o un nuovo archivio. Non rappresenta il log integrale.
+
+**Esito terminale successivo della sola head 16b:** la [ricevuta distinta](pr393-ci-16b45b67-terminal.json) e il [breve estratto web](pr393-web-16b45b67-log.txt) attestano il job web remoto **SUCCESS** su Node 26.5.1, con 128 file/893 test, cinque test course-exit e successivi build/browser riusciti. La PR su quella head resta in failure per S19; CodeRabbit è skipped. Questo risultato non attesta la CI del pin, che richiede il nuovo commit.
