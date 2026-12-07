@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import mimetypes
 import os
 from pathlib import Path
 import sys
@@ -39,10 +40,20 @@ def preview_handler():
     handler belongs to the local review launcher, never to the product bundle.
     """
     from multidiscipline.web import Handler
+    from tools.review_assets import MOUNTS, review_asset
 
     class PreviewHandler(Handler):
         def dispatch_officina(self, write):
             path = unquote(urlsplit(self.path).path)
+            if any(path == '/' + mount or path.startswith('/' + mount + '/') for mount in MOUNTS):
+                self.started = time.monotonic()
+                self.cookie_header = None
+                if write:
+                    return self.response({'error': 'Metodo non consentito.'}, 405, headers={'Allow': 'GET'})
+                file = review_asset(path)
+                if file is None:
+                    return self.response({'error': 'Risorsa non trovata.'}, 404)
+                return self.response(file.read_bytes(), mime=mimetypes.guess_type(file.name)[0] or 'application/octet-stream')
             if path == "/revisione" or path.startswith("/revisione/"):
                 self.started = time.monotonic()
                 self.cookie_header = None

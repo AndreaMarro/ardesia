@@ -17,8 +17,8 @@ EVIDENCE=ROOT/"docs/evidence/revisione-didattica-20261204"
 @unittest.skipUnless(PREVIEW.is_dir(), "No unpublished review preview in this installation")
 class ReviewR11(unittest.TestCase):
     def test_build_and_source_alignment(self):
-        source=json.loads((EVIDENCE/"lesson-content.json").read_text(encoding="utf-8"))
-        manuscript=(EVIDENCE/"lesson-content.md").read_text(encoding="utf-8")
+        source=json.loads((PREVIEW/"lesson-source.json").read_text(encoding="utf-8"))
+        manuscript=(PREVIEW/"lesson-source.md").read_text(encoding="utf-8")
         self.assertEqual([x["id"] for x in source["sections"]],
                          ["problema","densita","equilibrio","calcolo","variazione","errori","prova","quaderno"])
         self.assertTrue(all(x["markdown"] in manuscript for x in source["sections"]))

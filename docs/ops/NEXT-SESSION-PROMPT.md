@@ -1,3 +1,9 @@
+# Ripresa corrente — 7 dicembre 2026 · Candidata Daiana
+
+Leggere prima [dossier e ricevute della candidata](../../officina-di-fisica/docs/evidence/daiana-20261207/README.md) e la memoria comune `docs/cric-memory` sul branch di memoria. Il lavoro precedente è stato recuperato, non va rifatto. Hub, corpus DRAFT e R1.2 sono preparati; il verbale hosted deve identificare commit e URL effettivi. Le istruzioni storiche sottostanti vanno riconciliate con il mandato del 7 dicembre, che autorizza questa preview per Daiana senza accettazione editoriale delle bozze né lancio commerciale.
+
+---
+
 ## CRIC — ripresa aggiornata: lettore, versione HTTPS e campione completo
 
 Snapshot del 2 dicembre 2026. Leggere [START HERE](../../officina-di-fisica/docs/START-HERE-20261202.md)

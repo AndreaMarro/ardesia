@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CRIC · La portata non si divide a metà</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#14282d;background:#edf3f2;font:1rem/1.53 system-ui,sans-serif}
+main{width:min(100%,42rem);margin:auto;padding:1rem}.card{background:white;border:1px solid #aac2c0;padding:clamp(.85rem,4vw,2rem);border-radius:1rem;margin-block:1rem}.tag{color:#194f52;font-weight:700;letter-spacing:.07em;margin-block:0}h1,h2{line-height:1.16}h1{font-size:clamp(1.7rem,5vw,2.4rem);margin:.35em 0}fieldset{margin:1rem 0;border:1px solid #aac2c0;border-radius:.6rem;min-width:0}label{display:block;margin:.4rem 0}legend{font-weight:700}input:not([type=radio]),select{max-width:100%;padding:.55rem;border:1px solid #557576;border-radius:.4rem;font:inherit;color:inherit}button{background:#194f52;color:white;border:0;border-radius:.5rem;padding:.7rem 1rem;font:inherit;font-weight:650}button[disabled]{opacity:.65}a{color:#194f52}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #9a4108;outline-offset:3px}.result{border-left:.25rem solid #1b7371;padding-inline:.85rem;margin-block:1rem}.muted{color:#3e565c}[hidden]{display:none!important}.intro{margin-top:-.1rem}.note{font-size:.875rem}
+</style>
+<main><header><p class="tag">CRIC / C2 / FLUIDI</p><h1>La portata non si divide a metà</h1><p class="intro">Due controlli separati: il procedimento che scegli e il numero che ottieni.</p><p class="muted note">Prova locale, senza account o salvataggio. Il quesito iniziale è C2-Q044, edizione 1; la riprova è sperimentale.</p></header>
+<section class="card" aria-labelledby="origin-title">
+<p class="tag">01 · PUNTO DI PARTENZA</p><h2 id="origin-title">Il raccordo</h2><p id="original"></p>
+<form id="origin"><label for="number">Quanto esce nel secondo ramo (mL/s)?</label><input id="number" inputmode="decimal" autocomplete="off" required>
+<fieldset><legend>Come hai ragionato?</legend>
+<label><input required type="radio" name="how" value="balance"> Ho uniformato le unità, poi sottratto.</label>
+<label><input type="radio" name="how" value="units"> Ho sottratto i numeri come erano scritti.</label>
+<label><input type="radio" name="how" value="half"> Ho diviso la portata in due parti uguali.</label>
+<label><input type="radio" name="how" value="unknown"> Altro / non so.</label></fieldset>
+<button>Verifica i due passaggi</button></form>
+<div class="result" id="origin-result" role="status" hidden></div></section>
+<section class="card" id="transfer" aria-labelledby="transfer-title" hidden>
+<p class="tag">02 · RIPROVA SENZA AIUTI</p><h2 id="transfer-title" tabindex="-1">Un altro raccordo</h2>
+<p class="muted">Liquido incomprimibile, regime stazionario; non ci sono altre uscite.</p><p id="problem"></p>
+<form id="try"><label for="retry">Quanto esce nel ramo non misurato (mL/s)?</label><input id="retry" inputmode="decimal" autocomplete="off" required>
+<label for="method">Quale controllo giustifica il risultato?</label>
+<select id="method" required><option value="">Scegli un controllo</option><option value="same">I rami hanno sempre la stessa portata.</option><option value="sum">La somma delle uscite in 60 s è pari all'ingresso in 60 s.</option><option value="diff">I valori si sottraggono senza guardare l'unità.</option></select>
+<p><button>Controlla la riprova</button></p></form>
+<div class="result" id="try-result" role="status" hidden></div>
+<button type="button" id="next" hidden>Prova una variante diversa</button>
+<p id="progress" class="muted note"></p></section>
+</main>
+<script src="c2-riprova-20261206.js" defer></script></html>

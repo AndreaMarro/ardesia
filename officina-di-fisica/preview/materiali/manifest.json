@@ -1,0 +1,188 @@
+{
+  "schema": "cric-review-materials/1",
+  "prepared_on": "2026-12-07",
+  "purpose": "Materiali recuperati per revisione Daiana; separati dalle edizioni native",
+  "delivery_policy": {
+    "review_protection_required": true,
+    "native_downloads_changed": false,
+    "native_grants_changed": false,
+    "commercial_launch": false,
+    "human_acceptance": "pending"
+  },
+  "entries": [
+    {
+      "id": "DOTS-C5-BOOK-20261207",
+      "course": "C5",
+      "title": "Onde, ottica e radiazioni — quaderno del 7 dicembre",
+      "path": "c5-quaderno-20261207.pdf",
+      "kind": "pdf",
+      "stage": "review_candidate",
+      "status_label": "Candidata da revisionare",
+      "date": "2026-12-07",
+      "pages": 25,
+      "source": {
+        "kind": "library_artifact",
+        "library_file_id": "libfile_fde3_f-77c0f30214a481919348e6d62c682662_94b79c6370c88191a05d633d277e5949",
+        "version": 0,
+        "page": "https://chatgpt.com/space/page_6bc21ec3547c8191b5f109cf64959fed"
+      },
+      "changes": [],
+      "description": "Dispensa completa recuperata: 10 lezioni, 22 esempi e banco ottico; due unità MUR nell’indice e nei segnalibri.",
+      "checks": [
+        "25 pagine, testo estraibile, indice e segnalibri ispezionati",
+        "Tre URI confermati: syllabus, lezione C5-L10 e banco LAB-C5",
+        "Pagine 1 e 13 ispezionate visivamente"
+      ],
+      "limits": [
+        "Non sostituisce il download nativo o lo stamp del corso",
+        "Rimandi verso la produzione storica, non verso la candidata di revisione",
+        "Ricevuta dei 364 accessi riferita al PDF precedente di 24 pagine",
+        "Revisione scientifica completa, accessibilità assistiva e adozione editoriale pendenti"
+      ],
+      "bytes": 666162,
+      "sha256": "601f172db15334a41e02f3d97e10decd12646f139801e302498a1092255082ff"
+    },
+    {
+      "id": "DOTS-C5-PILOT-20261205",
+      "course": "C5",
+      "title": "Lenti sottili — campione editoriale a due pagine",
+      "path": "c5-ottica-pilota-20261205.pdf",
+      "kind": "pdf",
+      "stage": "historical_prototype",
+      "status_label": "Alternativa editoriale",
+      "date": "2026-12-05",
+      "pages": 2,
+      "source": {
+        "kind": "library_artifact",
+        "library_file_id": "libfile_fde3_f-f334aad6395c8191bd366f5e7ddb17d6_94b79c6370c88191a05d633d277e5949",
+        "version": 0
+      },
+      "changes": [],
+      "description": "Campione distinto dal fascicolo nativo, conservato per confrontare voce, figure e impaginazione.",
+      "checks": [
+        "Due pagine e due segnalibri confermati",
+        "Testo estratto identico alla copia nello ZIP cantiere; byte PDF diversi"
+      ],
+      "limits": [
+        "È un campione di ottica, non il quaderno completo C5",
+        "Nessuna adozione dello stile o conformità PDF/UA attestata"
+      ],
+      "bytes": 116795,
+      "sha256": "b21567591d666120c078c2834c75d9a70b0af7c2db28795becc901e1dcfa0a99"
+    },
+    {
+      "id": "DOTS-C2-RETRY-20261206",
+      "course": "C2",
+      "title": "La portata non si divide a metà",
+      "path": "c2-riprova-20261206.html",
+      "kind": "html_prototype",
+      "stage": "isolated_prototype",
+      "status_label": "Prototipo separato",
+      "date": "2026-12-06",
+      "source": {
+        "kind": "library_archive",
+        "library_file_id": "libfile_fde3_f-18b89516e0148191a8c7ed81f76a6e8f_94b79c6370c88191a05d633d277e5949",
+        "version": 2,
+        "member": "C2-recupero-portate.html",
+        "preserved_path": "c2-riprova-originale-20261206.html",
+        "sha256": "99ff57ee82f814d28dbcd84b7e634f54afe9eb2093695430c79fb8d1c5209273"
+      },
+      "changes": [
+        "Script separato in file locale per rispettare la CSP; testo, dati e logica identici all’originale"
+      ],
+      "dependencies": [
+        "c2-riprova-20261206.js"
+      ],
+      "description": "C2-Q044 e 12 varianti: numero e procedimento dichiarato ricevono riscontri separati.",
+      "checks": [
+        "Script originale ispezionato",
+        "Fixture originale rieseguita: 12 casi e 36 controprove PASS"
+      ],
+      "limits": [
+        "Nessun salvataggio o collegamento al diario nativo",
+        "L’etichetta originale “riprova senza aiuti” va valutata criticamente: il controllo è guidato",
+        "Dopo il dodicesimo caso il prototipo riparte dal primo senza avviso",
+        "Ricevuta browser Dots del 6 dicembre, non nuovo collaudo del prodotto"
+      ],
+      "bytes": 3720,
+      "sha256": "8c3fb3d5e7b5966c55642174fbd3f9bffe1fd095d649f62693e5dd900136fa7a"
+    },
+    {
+      "id": "DOTS-C1-EXPLANATION-20261205",
+      "course": "C1",
+      "title": "Tornare indietro non cancella la strada percorsa",
+      "path": "c1-spostamento-20261205.html",
+      "kind": "html_document",
+      "stage": "editorial_draft",
+      "status_label": "Bozza di spiegazione",
+      "date": "2026-12-05",
+      "source": {
+        "kind": "library_archive",
+        "library_file_id": "libfile_fde3_f-4c550a7eaae881919c09ad5f884f9c92_94b79c6370c88191a05d633d277e5949",
+        "version": 0,
+        "member": "Ardesia_avvio/C1_pilot/revisione/spiegazione_didattica.md",
+        "preserved_path": "c1-spostamento-originale-20261205.md",
+        "sha256": "afd9e91c099bf50cfe91ea08de7a6730703ade860e57edb6cb00b21530468c5b"
+      },
+      "changes": [
+        "Sola impaginazione HTML del Markdown originale; nessun nuovo esercizio o sistema di progresso"
+      ],
+      "dependencies": [
+        "materiale.css"
+      ],
+      "related_files": [
+        "c1-varianti-20261205.json"
+      ],
+      "description": "Spiegazione di spostamento, percorso, velocità e rapidità media, con cambio di origine ed errori distinti.",
+      "checks": [
+        "Testo e generatore letti",
+        "Generatore originale rieseguito: 12 istanze, 12 traslazioni, 60 chiavi errate respinte; SHA dei payload conservate"
+      ],
+      "limits": [
+        "Aggancio C1-Q025 → C1-L003 soltanto proposto",
+        "Riproducibilità del verificatore originario; nessuna revisione cieca o prova di apprendimento",
+        "Nessun salvataggio nel Core"
+      ],
+      "bytes": 5096,
+      "sha256": "fd03bb697413c970544e9efe118b9bbc55bcce15c9b47ebe5c5ef48d9198f8c7"
+    }
+  ],
+  "files": {
+    "materiale.css": {
+      "bytes": 780,
+      "sha256": "ea7a35270844a6cfb329eea36563e3d6b4ca4acf95ec3e60645722eb4f4a0581"
+    },
+    "c1-spostamento-originale-20261205.md": {
+      "bytes": 4228,
+      "sha256": "afd9e91c099bf50cfe91ea08de7a6730703ade860e57edb6cb00b21530468c5b"
+    },
+    "c5-quaderno-20261207.pdf": {
+      "bytes": 666162,
+      "sha256": "601f172db15334a41e02f3d97e10decd12646f139801e302498a1092255082ff"
+    },
+    "c2-riprova-20261206.js": {
+      "bytes": 4102,
+      "sha256": "249c103dd2f03aa996e60fcbe5badbaeec5d1e8d81030214555ab084f5d0bfba"
+    },
+    "c2-riprova-originale-20261206.html": {
+      "bytes": 7788,
+      "sha256": "99ff57ee82f814d28dbcd84b7e634f54afe9eb2093695430c79fb8d1c5209273"
+    },
+    "c2-riprova-20261206.html": {
+      "bytes": 3720,
+      "sha256": "8c3fb3d5e7b5966c55642174fbd3f9bffe1fd095d649f62693e5dd900136fa7a"
+    },
+    "c1-varianti-20261205.json": {
+      "bytes": 16746,
+      "sha256": "968bc3b239ba482496e8b9227dde560fbd4d95d8c4b33da3a0bc345c98a6f3c9"
+    },
+    "c1-spostamento-20261205.html": {
+      "bytes": 5096,
+      "sha256": "fd03bb697413c970544e9efe118b9bbc55bcce15c9b47ebe5c5ef48d9198f8c7"
+    },
+    "c5-ottica-pilota-20261205.pdf": {
+      "bytes": 116795,
+      "sha256": "b21567591d666120c078c2834c75d9a70b0af7c2db28795becc901e1dcfa0a99"
+    }
+  }
+}

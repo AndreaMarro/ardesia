@@ -20,3 +20,8 @@ for name in PUBLIC_ASSETS:
 # The historical shell keeps its reader and uses the same checkout as the composed host.
 for name in PHYSICS_HOST_ASSETS:
     (root / "public" / name).write_bytes(physics_host_asset(name))
+
+# The 7 December mandate authorizes a separate, protected review candidate.
+# Normal study routes and existing access checks remain the consumer of record.
+from tools.review_assets import publish_review_assets
+publish_review_assets(root / "public")

@@ -1,0 +1,198 @@
+{
+  "schema": "cric-daiana-recovered-evidence/1",
+  "recorded_at_utc": "2026-12-07T11:04:50.521273+00:00",
+  "recorded_at_europe_rome": "2026-12-07T12:04:50.588509+01:00",
+  "source_workspace": "/workspace/scratch/224aa555e908",
+  "destination_repo": "/workspace/scratch/85e1051e6e7d/ardesia",
+  "source_head": "a3e9225f24741769e14b44801882ccdf3c563426",
+  "evidence_kind": "recovered_prior_execution",
+  "new_test_execution": false,
+  "new_deployment_execution": false,
+  "hosted_verification_in_this_archive": false,
+  "acceptance": {
+    "human": "pending",
+    "scientific_editorial": "not_conferred_by_these_receipts"
+  },
+  "checks_observed_in_existing_receipts": {
+    "node": {
+      "passed": 310,
+      "failed": 0,
+      "skipped": 0
+    },
+    "python": {
+      "passed": 122,
+      "reported_final_status": "OK"
+    },
+    "native_pdf_count": 13,
+    "r12_browser": "PASS",
+    "hub_browser": "PASS",
+    "r12_fixes_browser": "PASS"
+  },
+  "contracts_typescript": {
+    "status": "reported_in_previous_checkpoint",
+    "separate_raw_log_found": false
+  },
+  "source_binding": "Source fingerprints were computed during recovery, after the historical executions. No exact-at-run source fingerprint is claimed. Final candidate verification is a separate record.",
+  "files": [
+    {
+      "path": "recovered/logs/node-tests.log",
+      "sha256": "3a7401cee3829fac40159119caa2afeac7eead0f1456a83caba333d7a2b0208d",
+      "bytes": 24687,
+      "source_path": "/workspace/scratch/224aa555e908/ardesia/officina-di-fisica/var/review-20261207/node-tests.log",
+      "source_mtime_utc": "2026-12-07T10:42:07.794839+00:00",
+      "source_mtime_europe_rome": "2026-12-07T11:42:07.794839+01:00",
+      "scope": "310 Node tests passed; previous execution",
+      "copied_byte_for_byte": true
+    },
+    {
+      "path": "recovered/logs/python-tests-with-chromium.log",
+      "sha256": "fb9d64bddc6977c3224892f8afc576748e19b85d8e788fe8b7209456a31045ad",
+      "bytes": 20662,
+      "source_path": "/workspace/scratch/224aa555e908/ardesia/officina-di-fisica/var/review-20261207/python-tests-with-chromium.log",
+      "source_mtime_utc": "2026-12-07T10:49:04.362957+00:00",
+      "source_mtime_europe_rome": "2026-12-07T11:49:04.362957+01:00",
+      "scope": "122 Python tests passed; previous execution after environment correction",
+      "copied_byte_for_byte": true
+    },
+    {
+      "path": "recovered/logs/python-tests-before-chromium.log",
+      "sha256": "d7f2c0b3c1578281a621b1fd11fb4b5e92f2f0aaa752afdfe066e01e5e95649c",
+      "bytes": 22851,
+      "source_path": "/workspace/scratch/224aa555e908/ardesia/officina-di-fisica/var/review-20261207/python-tests.log",
+      "source_mtime_utc": "2026-12-07T10:42:40.862132+00:00",
+      "source_mtime_europe_rome": "2026-12-07T11:42:40.862132+01:00",
+      "scope": "Earlier environment failure retained; superseded by with-chromium run for that environment issue",
+      "copied_byte_for_byte": true
+    },
+    {
+      "path": "recovered/logs/chromium-install.log",
+      "sha256": "1f87dd239592fa0519e33cf40be0b917345d4a178c0f7058604048ef7abdbea9",
+      "bytes": 4819,
+      "source_path": "/workspace/scratch/224aa555e908/ardesia/officina-di-fisica/var/review-20261207/chromium-install.log",
+      "source_mtime_utc": "2026-12-07T10:47:20.971926+00:00",
+      "source_mtime_europe_rome": "2026-12-07T11:47:20.971926+01:00",
+      "scope": "Historical browser-install failure; not a new product failure",
+      "copied_byte_for_byte": true
+    },
+    {
+      "path": "recovered/reports/pdf-audit.md",
+      "sha256": "6ad438d9359fe178802e27249d5780546462290fb72f59ecc9033b46f848ad8d",
+      "bytes": 3339,
+      "source_path": "/workspace/scratch/224aa555e908/ardesia/officina-di-fisica/var/review-20261207/pdf-audit.md",
+      "source_mtime_utc": "2026-12-07T10:47:05.996067+00:00",
+      "source_mtime_europe_rome": "2026-12-07T11:47:05.996067+01:00",
+      "scope": "Automatic audit of 13 native PDFs; previous execution",
+      "copied_byte_for_byte": true
+    },
+    {
+      "path": "recovered/reports/r12-browser.json",
+      "sha256": "06576efb12915286a00bfcb52f91a64b377d9d0a4fc0a33ba3334333072d1c08",
+      "bytes": 885,
+      "source_path": "/workspace/scratch/224aa555e908/ardesia/officina-di-fisica/var/review-20261207/r12/r11-browser.json",
+      "source_mtime_utc": "2026-12-07T10:50:00.194449+00:00",
+      "source_mtime_europe_rome": "2026-12-07T11:50:00.194449+01:00",
+      "scope": "Synthetic R1.2 browser receipt; no human participants",
+      "copied_byte_for_byte": true,
+      "receipt_date_utc": null,
+      "receipt_result": "PASS"
+    },
+    {
+      "path": "recovered/reports/hub-browser.json",
+      "sha256": "06770a59d4cccabe552d780beacf8c853251e1652857fab06a9f07e013efba61",
+      "bytes": 804,
+      "source_path": "/workspace/scratch/224aa555e908/research/daiana-checks/report.json",
+      "source_mtime_utc": "2026-12-07T10:52:36.121049+00:00",
+      "source_mtime_europe_rome": "2026-12-07T11:52:36.121049+01:00",
+      "scope": "Synthetic hub behavior receipt; previous execution",
+      "copied_byte_for_byte": true,
+      "receipt_date_utc": "2026-12-07T10:52:32.484Z",
+      "receipt_result": "PASS"
+    },
+    {
+      "path": "recovered/reports/r12-fixes-browser.json",
+      "sha256": "e0b705041308ea61b64ecebb8593abafdc305b5c29f04ccd2d3d9784cab2803f",
+      "bytes": 588,
+      "source_path": "/workspace/scratch/224aa555e908/research/daiana-checks/r12-fixes-report.json",
+      "source_mtime_utc": "2026-12-07T10:52:27.585038+00:00",
+      "source_mtime_europe_rome": "2026-12-07T11:52:27.585038+01:00",
+      "scope": "Synthetic companion and solution-state fixes receipt; previous execution",
+      "copied_byte_for_byte": true,
+      "receipt_date_utc": "2026-12-07T10:52:25.274Z",
+      "receipt_result": "PASS"
+    },
+    {
+      "path": "recovered/screens/hub-desktop.png",
+      "sha256": "2e700ab86ac4fb5b755a86faf1adba4e7b88755adda8812b1931591c702ea00e",
+      "bytes": 101604,
+      "source_path": "/workspace/scratch/224aa555e908/research/daiana-checks/desktop.png",
+      "source_mtime_utc": "2026-12-07T10:52:33.636981+00:00",
+      "source_mtime_europe_rome": "2026-12-07T11:52:33.636981+01:00",
+      "scope": "Historical local hub screenshot at 1440 CSS px",
+      "copied_byte_for_byte": true
+    },
+    {
+      "path": "recovered/screens/hub-mobile-390.png",
+      "sha256": "0d46f971e6f6f80ebde6028903ed31b7273fe0c32b54148e1c104922acbb7f2c",
+      "bytes": 42205,
+      "source_path": "/workspace/scratch/224aa555e908/research/daiana-checks/mobile-390.png",
+      "source_mtime_utc": "2026-12-07T10:52:34.660971+00:00",
+      "source_mtime_europe_rome": "2026-12-07T11:52:34.660971+01:00",
+      "scope": "Historical local hub screenshot at 390 CSS px; not a physical phone",
+      "copied_byte_for_byte": true
+    },
+    {
+      "path": "recovered/screens/r12-fixed-calculation.png",
+      "sha256": "eadac31c0dabbcbb69fb07d73ca422ecee69da2887d3304181539375c770bf07",
+      "bytes": 122427,
+      "source_path": "/workspace/scratch/224aa555e908/research/daiana-checks/r12-fixed-calculation.png",
+      "source_mtime_utc": "2026-12-07T10:52:26.589048+00:00",
+      "source_mtime_europe_rome": "2026-12-07T11:52:26.589048+01:00",
+      "scope": "Historical fixed-calculation companion screenshot",
+      "copied_byte_for_byte": true
+    },
+    {
+      "path": "recovered/scripts/hub-browser.cjs",
+      "sha256": "6e2611cfb5a78dd38b6cc321b9be942eb40e38cd2313fa9c6ad242e16b28b1d3",
+      "bytes": 7350,
+      "source_path": "/workspace/scratch/224aa555e908/research/daiana-checks/check.cjs",
+      "source_mtime_utc": "2026-12-07T10:52:24.537067+00:00",
+      "source_mtime_europe_rome": "2026-12-07T11:52:24.537067+01:00",
+      "scope": "Original script retained byte-for-byte; hardcoded former workspace paths",
+      "copied_byte_for_byte": true
+    },
+    {
+      "path": "recovered/scripts/r12-fixes-browser.cjs",
+      "sha256": "6cfe5f45dd00b845ac5d79a0a25b578721a34ba461549c7778248cc204ec7c47",
+      "bytes": 5970,
+      "source_path": "/workspace/scratch/224aa555e908/research/daiana-checks/check-r12-fixes.cjs",
+      "source_mtime_utc": "2026-12-07T10:52:24.545067+00:00",
+      "source_mtime_europe_rome": "2026-12-07T11:52:24.545067+01:00",
+      "scope": "Original script retained byte-for-byte; hardcoded former workspace paths",
+      "copied_byte_for_byte": true
+    },
+    {
+      "path": "recovered/scripts/chromium-fixture.py",
+      "sha256": "7b3bdb7bd21de0fc530a3a8000094519211b78291fe3b568e05540ac427f9aa8",
+      "bytes": 968,
+      "source_path": "/workspace/scratch/224aa555e908/ardesia/officina-di-fisica/var/review-20261207/chromium-fixture",
+      "source_mtime_utc": "2026-12-07T10:48:21.012582+00:00",
+      "source_mtime_europe_rome": "2026-12-07T11:48:21.012582+01:00",
+      "scope": "Original adapter retained byte-for-byte; location-relative imports require original layout",
+      "copied_byte_for_byte": true
+    },
+    {
+      "path": "recovered/source-working-tree.json",
+      "sha256": "ba1c7d20090c7887ee4dc91ca39bcec16ba15da27d137563adef441c71a84958",
+      "bytes": 9882,
+      "scope": "New archival snapshot; no tests executed",
+      "copied_byte_for_byte": false
+    },
+    {
+      "path": "README.md",
+      "sha256": "6d2a677b8f84a57cebb68bab6c40a66211bebc38645dda398ce4521a916d57e9",
+      "bytes": 7215,
+      "scope": "Archival guide extended with the current continuation; recovered receipts remain unchanged",
+      "copied_byte_for_byte": false
+    }
+  ]
+}

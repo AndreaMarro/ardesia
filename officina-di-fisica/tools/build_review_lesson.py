@@ -16,7 +16,7 @@ import re
 
 
 PACKAGE_ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_SOURCE = PACKAGE_ROOT / "docs/evidence/revisione-didattica-20261204/lesson-content.json"
+DEFAULT_SOURCE = PACKAGE_ROOT / "preview/revisione/lesson-source.json"
 DEFAULT_OUTPUT = PACKAGE_ROOT / "preview/revisione/lesson.json"
 
 

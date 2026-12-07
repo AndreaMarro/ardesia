@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-07T10:52:32.484Z",
+  "scope": "Local isolated review candidate, synthetic observations only; no human acceptance",
+  "checks": [
+    "Six native course links, current health GET and manifest load",
+    "First impression and note saved, file metadata only, reload restores both",
+    "Edit replaces a note; exported JSON preserves version and references without file contents",
+    "Remove and undo restore the local note",
+    "No document horizontal overflow at 1440, 768, 390 and 320 CSS px (not physical devices)",
+    "Concurrent-tab change prevents an older tab overwriting local storage on pagehide",
+    "Blocked local storage: explicit failure, note retained in memory and Markdown export works"
+  ],
+  "errors": [],
+  "origin": "http://127.0.0.1:46413",
+  "result": "PASS"
+}

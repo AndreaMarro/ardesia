@@ -13,7 +13,7 @@ const {chromium}=createRequire(path.join(root,'package.json'))('playwright');
 const data=await mkdtemp(path.join(os.tmpdir(),'cric-r11-browser-'));
 const server=spawn('python3',['tools/revision_preview.py','--port','0','--data-dir',data],
   {cwd:root,env:{...process.env,PYTHONDONTWRITEBYTECODE:'1'},stdio:['ignore','pipe','inherit']});
-const report={humanParticipants:0,scope:'R1.1 local synthetic browser, no production or editorial approval',observed:[]};
+const report={humanParticipants:0,scope:'R1.2 candidate local synthetic browser, no production or editorial approval',observed:[]};
 let browser;
 try{
   const reader=createInterface({input:server.stdout});
@@ -28,7 +28,7 @@ try{
   const page=await context.newPage();page.setDefaultTimeout(15000);
   await page.goto(url);
   await page.locator('#start-demo').click();await page.locator('#reading-layout').waitFor({state:'visible'});
-  assert.match(await page.locator('.preview-strip').innerText(),/R1\.1/);
+  assert.match(await page.locator('.preview-strip').innerText(),/R1\.2/);
   const checkOrder=async()=>{
     const order=await page.evaluate(()=>{
       const eq=document.querySelector('#equilibrio'),calc=document.querySelector('#calcolo');
@@ -59,6 +59,10 @@ try{
   };
   await reveal('Da dove viene la spinta');
   await reveal('Come si tiene fermo un galleggiante');
+  await page.locator('summary').filter({hasText:'Come si tiene fermo un galleggiante'}).evaluate(el=>el.scrollIntoView({block:'start'}));
+  await page.waitForFunction(()=>document.querySelector('#companion-canvas').closest('figure').hidden);
+  assert.equal(await page.locator('#companion-values').isVisible(),false);
+  report.observed.push('B: the distinct submerged-body example withholds the unrelated main-case diagram and values');
   await reveal('Stesso blocco, liquido meno denso');
   assert.match(await page.locator('#equilibrio details').nth(1).innerText(),/0,8 N verso il basso/);
   assert.match(await page.locator('#variazione details').first().innerText(),/400 cm³/);
@@ -82,14 +86,25 @@ try{
     await page.locator('[data-volume-answer="'+choice+'"]').click();
     assert.match(await page.locator('#volume-feedback').innerText(),expected);
   }
-  const note='R1.1 prova sintetica: stesso peso, volume immerso maggiore nel liquido meno denso.';
+  await page.locator('[data-force="1"]').click();
+  const note='R1.2 prova sintetica: stesso peso, volume immerso maggiore nel liquido meno denso.';
   await page.locator('#personal-note').fill(note);
   await page.locator('#save-note').click();
   await page.locator('#reopen-saved').waitFor({state:'visible'});
+  await page.locator('#answer').fill('450');
+  await page.locator('#answer-form button[type=submit]').click();
+  assert.equal(await page.locator('#answer-feedback').evaluate(el=>el.classList.contains('error')),true);
+  await page.locator('#reopen-saved').click();
+  await page.getByRole('button',{name:'Riapri la traccia salvata',exact:true}).click();
+  await page.waitForFunction(()=>document.querySelector('#answer').value==='50');
+  assert.equal(await page.locator('#answer-feedback').evaluate(el=>el.classList.contains('error')),false);
+  assert.equal(await page.locator('[data-force="1"]').getAttribute('aria-pressed'),'true');
+  report.observed.push('Correct saved answer reopened after an unsaved error: text, color and force position agree');
   await page.reload();
   await page.locator('.resume-latest').click();
   await page.waitForFunction(n=>document.querySelector('#personal-note')?.value===n,note);
   assert.equal(await page.locator('#answer').inputValue(),'50');
+  assert.equal(await page.locator('[data-force="1"]').getAttribute('aria-pressed'),'true');
   assert.match(await page.locator('#volume-feedback').innerText(),/Esatto/);
   assert.match(await page.locator('#answer-feedback').innerText(),/dopo feedback o aiuto/);
   report.observed.push('Both structures; wrong answer, hint, assisted correction, three specific feedback messages, real Core save and reload/resume');

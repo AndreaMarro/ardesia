@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CRIC · La portata non si divide a metà</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#14282d;background:#edf3f2;font:1rem/1.53 system-ui,sans-serif}
+main{width:min(100%,42rem);margin:auto;padding:1rem}.card{background:white;border:1px solid #aac2c0;padding:clamp(.85rem,4vw,2rem);border-radius:1rem;margin-block:1rem}.tag{color:#194f52;font-weight:700;letter-spacing:.07em;margin-block:0}h1,h2{line-height:1.16}h1{font-size:clamp(1.7rem,5vw,2.4rem);margin:.35em 0}fieldset{margin:1rem 0;border:1px solid #aac2c0;border-radius:.6rem;min-width:0}label{display:block;margin:.4rem 0}legend{font-weight:700}input:not([type=radio]),select{max-width:100%;padding:.55rem;border:1px solid #557576;border-radius:.4rem;font:inherit;color:inherit}button{background:#194f52;color:white;border:0;border-radius:.5rem;padding:.7rem 1rem;font:inherit;font-weight:650}button[disabled]{opacity:.65}a{color:#194f52}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #9a4108;outline-offset:3px}.result{border-left:.25rem solid #1b7371;padding-inline:.85rem;margin-block:1rem}.muted{color:#3e565c}[hidden]{display:none!important}.intro{margin-top:-.1rem}.note{font-size:.875rem}
+</style>
+<main><header><p class="tag">CRIC / C2 / FLUIDI</p><h1>La portata non si divide a metà</h1><p class="intro">Due controlli separati: il procedimento che scegli e il numero che ottieni.</p><p class="muted note">Prova locale, senza account o salvataggio. Il quesito iniziale è C2-Q044, edizione 1; la riprova è sperimentale.</p></header>
+<section class="card" aria-labelledby="origin-title">
+<p class="tag">01 · PUNTO DI PARTENZA</p><h2 id="origin-title">Il raccordo</h2><p id="original"></p>
+<form id="origin"><label for="number">Quanto esce nel secondo ramo (mL/s)?</label><input id="number" inputmode="decimal" autocomplete="off" required>
+<fieldset><legend>Come hai ragionato?</legend>
+<label><input required type="radio" name="how" value="balance"> Ho uniformato le unità, poi sottratto.</label>
+<label><input type="radio" name="how" value="units"> Ho sottratto i numeri come erano scritti.</label>
+<label><input type="radio" name="how" value="half"> Ho diviso la portata in due parti uguali.</label>
+<label><input type="radio" name="how" value="unknown"> Altro / non so.</label></fieldset>
+<button>Verifica i due passaggi</button></form>
+<div class="result" id="origin-result" role="status" hidden></div></section>
+<section class="card" id="transfer" aria-labelledby="transfer-title" hidden>
+<p class="tag">02 · RIPROVA SENZA AIUTI</p><h2 id="transfer-title" tabindex="-1">Un altro raccordo</h2>
+<p class="muted">Liquido incomprimibile, regime stazionario; non ci sono altre uscite.</p><p id="problem"></p>
+<form id="try"><label for="retry">Quanto esce nel ramo non misurato (mL/s)?</label><input id="retry" inputmode="decimal" autocomplete="off" required>
+<label for="method">Quale controllo giustifica il risultato?</label>
+<select id="method" required><option value="">Scegli un controllo</option><option value="same">I rami hanno sempre la stessa portata.</option><option value="sum">La somma delle uscite in 60 s è pari all'ingresso in 60 s.</option><option value="diff">I valori si sottraggono senza guardare l'unità.</option></select>
+<p><button>Controlla la riprova</button></p></form>
+<div class="result" id="try-result" role="status" hidden></div>
+<button type="button" id="next" hidden>Prova una variante diversa</button>
+<p id="progress" class="muted note"></p></section>
+</main>
+<script>
+'use strict';
+const data = {"original": {"prompt": "Da un raccordo escono due rami. In ingresso transitano 36 mL/s, nel primo ramo si misurano 840 mL/min. Quanto scorre in mL/s nel secondo ramo, in stato stazionario?", "answer": 22}, "variants": [{"id": "CRIC-C2-QVAR-PILOT:1:ramo:4:8:ramo", "minutes": "ramo", "inlet": 12, "known": 240, "answer": 8}, {"id": "CRIC-C2-QVAR-PILOT:1:ramo:4:8:ingresso", "minutes": "ingresso", "inlet": 720, "known": 4, "answer": 8}, {"id": "CRIC-C2-QVAR-PILOT:1:ramo:5:9:ramo", "minutes": "ramo", "inlet": 14, "known": 300, "answer": 9}, {"id": "CRIC-C2-QVAR-PILOT:1:ramo:5:9:ingresso", "minutes": "ingresso", "inlet": 840, "known": 5, "answer": 9}, {"id": "CRIC-C2-QVAR-PILOT:1:ramo:6:10:ramo", "minutes": "ramo", "inlet": 16, "known": 360, "answer": 10}, {"id": "CRIC-C2-QVAR-PILOT:1:ramo:6:10:ingresso", "minutes": "ingresso", "inlet": 960, "known": 6, "answer": 10}, {"id": "CRIC-C2-QVAR-PILOT:1:ramo:4:10:ramo", "minutes": "ramo", "inlet": 14, "known": 240, "answer": 10}, {"id": "CRIC-C2-QVAR-PILOT:1:ramo:4:10:ingresso", "minutes": "ingresso", "inlet": 840, "known": 4, "answer": 10}, {"id": "CRIC-C2-QVAR-PILOT:1:ramo:7:11:ramo", "minutes": "ramo", "inlet": 18, "known": 420, "answer": 11}, {"id": "CRIC-C2-QVAR-PILOT:1:ramo:7:11:ingresso", "minutes": "ingresso", "inlet": 1080, "known": 7, "answer": 11}, {"id": "CRIC-C2-QVAR-PILOT:1:ramo:6:8:ramo", "minutes": "ramo", "inlet": 14, "known": 360, "answer": 8}, {"id": "CRIC-C2-QVAR-PILOT:1:ramo:6:8:ingresso", "minutes": "ingresso", "inlet": 840, "known": 6, "answer": 8}]};
+const $=id=>document.getElementById(id);
+const read = raw => {
+ const s=raw.trim();
+ return /^[+-]?(?:\d+(?:[.,]\d+)?|[.,]\d+)$/.test(s)?Number(s.replace(',','.')):NaN;
+};
+const explain = {
+ balance:"Il procedimento dichiarato è appropriato. Se il valore non torna, controlla il conto.",
+ units:"Hai indicato una sottrazione fra numeri espressi su intervalli diversi. Porta entrambi a mL/s prima di sottrarre.",
+ half:"Hai indicato una ripartizione uguale. La continuità impone la somma delle uscite, non che i due rami abbiano la stessa portata.",
+ unknown:"Dal solo numero non posso dire quale passaggio hai usato. Confronta conversione e bilancio separatamente."
+};
+function say(id,t) { $(id).hidden=false; $(id).textContent=t; }
+$('original').textContent=data.original.prompt;
+let idx=0;
+function draw() {
+ const v=data.variants[idx], a=v.minutes==='ramo'?'min':'s', i=v.minutes==='ramo'?'s':'min';
+ $('problem').textContent='Entrano '+v.inlet+' mL/'+i+'; nel ramo misurato escono '+v.known+' mL/'+a+'.';
+ $('try').reset(); $('try-result').hidden=true; $('try-result').textContent='';
+ $('try').querySelector('button').disabled=false; $('next').hidden=true;
+ $('progress').textContent='Caso '+(idx+1)+' di '+data.variants.length;
+}
+$('origin').onsubmit=e=>{
+ e.preventDefault();
+ const n=read($('number').value);
+ if(!Number.isFinite(n)) {say('origin-result','Inserisci un numero in mL/s; puoi usare la virgola.');return;}
+ const how=new FormData(e.target).get('how');
+ const amount = Math.abs(n-data.original.answer)<=.05+Number.EPSILON*22 ? 'Valore corretto.' : 'Valore da rivedere.';
+ say('origin-result',amount+' '+explain[how]+' In 1 s nel ramo misurato passano 840 ÷ 60 = 14 mL; per il secondo restano 36 − 14 = 22 mL/s.');
+ if($('transfer').hidden) draw();
+ $('transfer').hidden=false;
+};
+$('try').onsubmit=e=>{
+ e.preventDefault();
+ const n=read($('retry').value); if(!Number.isFinite(n)){say('try-result','Inserisci un numero in mL/s.');return;}
+ const v=data.variants[idx], goodNumber=n===v.answer, goodReason=$('method').value==='sum';
+ const a=v.minutes==='ramo'?v.known/60:v.known, q=v.minutes==='ramo'?v.inlet:v.inlet/60;
+ say('try-result',(goodNumber?'Valore corretto.':'Valore da rivedere.')+' '+(goodReason?'Controllo coerente.':'Il controllo scelto non giustifica il valore.')+' Dopo la conversione: '+q+' − '+a+' = '+v.answer+' mL/s.');
+ $('next').hidden=false;
+ e.target.querySelector('button').disabled=true;
+};
+$('next').onclick=()=>{idx=(idx+1)%data.variants.length;draw();$('transfer-title').focus();};
+</script></html>

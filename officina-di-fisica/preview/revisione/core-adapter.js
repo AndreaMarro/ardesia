@@ -117,10 +117,10 @@ function cleanTrace(trace) {
   if (trace == null) return null;
   if (typeof trace !== 'object' || Array.isArray(trace)) throw new CoreError('Autoverifica non valida.', 400);
   const {answer = '', attempts = [], hintsOpened = 0, solutionOpened = false,
-    densityPrediction = '', volumeAnswer = '', variant = 'racconto'} = trace;
+    densityPrediction = '', volumeAnswer = '', variant = 'racconto', forceFraction = null} = trace;
   if (!Array.isArray(attempts) || attempts.length > 12 || !Number.isInteger(hintsOpened) ||
       hintsOpened < 0 || hintsOpened > 2 || typeof solutionOpened !== 'boolean' ||
-      !['racconto', 'affiancata'].includes(variant) ||
+      !['racconto', 'affiancata'].includes(variant) || ![null,.5,.8,1].includes(forceFraction) ||
       typeof volumeAnswer !== 'string' || !Object.hasOwn(finalChoices, volumeAnswer)) throw new CoreError('Autoverifica non valida o troppo lunga.', 400);
   return {answer: traceValue(answer, 'Risposta'), attempts: attempts.map(attempt => {
     if (!attempt || typeof attempt.assisted !== 'boolean' ||
@@ -128,7 +128,7 @@ function cleanTrace(trace) {
     return {value: traceValue(attempt.value, 'Risposta del tentativo'),
       assisted: attempt.assisted, correct: attempt.correct};
   }), hintsOpened, solutionOpened,
-    densityPrediction: traceValue(densityPrediction, 'Previsione della variazione', 120), volumeAnswer, variant};
+    densityPrediction: traceValue(densityPrediction, 'Previsione della variazione', 120), volumeAnswer, variant, forceFraction};
 }
 
 export function encodeNotebookNote({prediction = '', reflection = '', personalNote, trace = null} = {}) {
@@ -142,10 +142,12 @@ export function encodeNotebookNote({prediction = '', reflection = '', personalNo
     '\nPrevisione a 900 kg/m³: ' + checked.densityPrediction +
     '\nRisposta al confronto finale: ' + finalChoices[checked.volumeAnswer] +
     '\nPresentazione: ' + (checked.variant === 'racconto' ? 'racconto' : 'affiancata') +
+    (checked.forceFraction == null ? '' : '\nFrazione nel confronto delle forze: ' + checked.forceFraction) +
     '\nTentativi:' + checked.attempts.map((attempt, index) => '\n' + (index + 1) + '. «' + attempt.value + '»; ' +
       (attempt.correct === true ? 'corretta' : attempt.correct === false ? 'da rivedere' : 'non verificata') +
       '; ' + (attempt.assisted ? 'con aiuti' : 'senza aiuti')).join('') : '';
   const note = REVIEW_TAG + '\n' + NOTE_HEADER + '\n\n' +
+    'Edizione del percorso: R1.2-20261207\n\n' +
     'La mia previsione:\n' + prediction.trim() + traceText +
     '\n\nQuello che ho capito:\n' + reflection.trim();
   if (note.length > 2000) throw new CoreError('L’appunto supera la dimensione del quaderno. Riducilo prima di salvare; il testo è ancora nella pagina.', 400);
@@ -170,7 +172,9 @@ export function decodeNotebookNote(note = '') {
       trace = cleanTrace({answer: line('Risposta attuale: '), hintsOpened: Number(line('Aiuti aperti: ')),
         solutionOpened: line('Soluzione aperta: ') === 'sì', densityPrediction: line('Previsione a 900 kg/m³: '),
         volumeAnswer: Object.entries(finalChoices).find(([, label]) => label === line('Risposta al confronto finale: '))?.[0] || '',
-        variant: line('Presentazione: '), attempts: rawTrace.split('\n').flatMap(row => {
+        variant: line('Presentazione: '),
+        forceFraction: line('Frazione nel confronto delle forze: ') ? Number(line('Frazione nel confronto delle forze: ')) : null,
+        attempts: rawTrace.split('\n').flatMap(row => {
           const m = row.match(/^\d+\. «(.*)»; (corretta|da rivedere|non verificata); (con aiuti|senza aiuti)$/);
           return m ? [{value: m[1], correct: m[2] === 'corretta' ? true : m[2] === 'da rivedere' ? false : null,
             assisted: m[3] === 'con aiuti'}] : [];

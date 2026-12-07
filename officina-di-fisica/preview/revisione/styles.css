@@ -13,3 +13,8 @@ body[data-variant=affiancata] .hero{padding-block:3rem;grid-template-columns:1fr
 @media print{.preview-strip,.masthead nav,.footer,.help-actions,.short-actions,.save-row,.chapter-rail,.companion,#status{display:none!important}.hero,.lesson-section{max-width:100%;padding:1rem 0;break-inside:avoid}body{background:white;color:black}.hero{display:block}.hero-figure{display:none}.prose{font-size:11pt}.formula{overflow:visible}.inline-experiment{break-inside:avoid}body[data-variant=affiancata] #reading-layout{display:block}.lesson-section{break-inside:auto}details>summary{font-size:11pt}.preview-strip{display:none}}
 
 @media(min-width:721px){body[data-variant=affiancata] .inline-experiment figure{display:none}}
+
+/* R1.2: preserve the position of the argument when the side drawing is withheld. */
+[data-companion-ready],[data-companion-calculation]{display:block;height:1px}
+.companion figure[hidden],.companion .measure-pair[hidden]{display:none!important}
+.prediction-recall{border-left:3px solid var(--violet);padding:.8rem 1rem;background:#efedf5;line-height:1.65}

@@ -2331,3 +2331,14 @@ mercato/AI, fonti e recuperi Next/Studio già collegati: nessuna nuova capacità
 provider o prova pedagogica dichiarata in questa ripresa. START, HANDOFF e
 NEXT raccordano codice, test, fonti, PR e cinque task con dipendenze/accettazione.
 Il ritorno dal recupero alla run/C6 è distinto dal ritorno al caso pubblico.
+
+
+## 7 dicembre 2026 — Ripresa candidata di revisione per Daiana
+
+Recuperato il lavoro della chat precedente da `review/cric-daiana-20261207` a `a3e9225f` e dalle modifiche pendenti. Checkout isolato, nessuna sovrascrittura del precedente. Recuperati hub di revisione, materiali Dots, correzioni R1.2 e catalogo DRAFT di 4606 quesiti, 302 schede e 5 casi C6 supplementari. Nessuna edizione nativa o approvazione umana sostituita.
+
+Ricevute precedenti preservate con hash in [dossier Daiana](../../officina-di-fisica/docs/evidence/daiana-20261207/README.md): 310 Node, 122 Python, 13 PDF, browser R1.2 e hub. La ripresa esegue nuovamente TypeScript/2 contratti, 2 controlli pacchetto e 2 controlli manoscritto; un browser wrapper è esplicitamente saltato e non conta come nuova prova. La versione e i risultati hosted sono aggiunti solo dopo la distribuzione osservata.
+
+Il nuovo mandato autorizza preparazione, modifiche e pubblicazione della candidata di revisione; restano esclusi incassi, nuove spese, contatti a terzi e accettazione editoriale implicita. Scelta: riutilizzare backend preview esistente senza migrazioni, perché content, migrations, adapter e dipendenze coincidono col deployment del 3 dicembre. La separazione degli archivi ha prova storica al 3 dicembre; la rilettura attuale delle env è 403.
+
+Prossime azioni, un’unica sequenza: (1) fissare la SHA e distribuire preview protetta; (2) verificare identity/health/state e percorsi C1–C6 sull’URL effettivo; (3) predisporre accesso Daiana e registrare deployment/ripristino; (4) riconciliare memoria e Piano unico; (5) ricevere valutazione umana prima dell’accettazione definitiva.
