@@ -1,0 +1,3001 @@
+{
+  "schema": "cric-ci-status/1",
+  "repository": "AndreaMarro/ardesia",
+  "candidateCommit": "76072e798031e168569f8437b6faaf5e963382e5",
+  "observedAt": "2026-12-07T12:10:08Z",
+  "collectedAt": "2026-12-07T12:11:27Z",
+  "snapshotPolicy": "Snapshot immutabile. Eventuali osservazioni successive devono essere salvate in un file separato.",
+  "pullRequest": {
+    "number": 391,
+    "url": "https://github.com/AndreaMarro/ardesia/pull/391",
+    "state": "open",
+    "draft": true,
+    "headBranch": "review/cric-daiana-20261207",
+    "headCommit": "76072e798031e168569f8437b6faaf5e963382e5",
+    "baseBranch": "officina-di-fisica",
+    "baseCommit": "77ce411db3b95afd45cb2a3ebe51588cbdded07c",
+    "observedMergeCommit": "b587cb87ddcae0c0098482c833b1a5f3fe1597aa"
+  },
+  "summary": {
+    "status": "SUCCESS",
+    "workflowExecutions": 8,
+    "distinctWorkflowNames": 7,
+    "workflowConclusions": {
+      "success": 8
+    },
+    "checkExecutions": 30,
+    "distinctCheckNames": 29,
+    "checkConclusions": {
+      "success": 30
+    },
+    "jobExecutions": 30,
+    "jobConclusions": {
+      "success": 30
+    },
+    "stepExecutions": 327,
+    "stepConclusions": {
+      "success": 315,
+      "skipped": 12
+    },
+    "repeatedChecks": [
+      {
+        "name": "PR contract (owner + acceptance + evidence)",
+        "runIds": [
+          47810176715,
+          47814485890
+        ],
+        "note": "Due esecuzioni sulla stessa SHA; conteggiate separatamente dalle verifiche distinte."
+      }
+    ],
+    "conditionalSkippedSteps": "Gli step skipped riguardano il caricamento di prove solo in caso di failure e i rami condizionali di installazione/checkout per browser e sistema operativo. Tutti i job e tutti i check sono conclusi con success."
+  },
+  "scopes": {
+    "automaticChecks": "Il verbale attesta gli esiti automatici restituiti da GitHub per la candidata e gli step eseguiti. Non costituisce revisione scientifica indipendente o accettazione umana.",
+    "corpus": "La riproduzione automatica del checkpoint dei 4.606 ID e gli altri step del workflow corpus sono PASS. Questo non attesta revisione scientifica o didattica indipendente di ciascuno dei 4.606 ID, approvazione dei materiali DRAFT o accettazione di Andrea e Daiana.",
+    "httpsSmoke": "I cinque profili HTTPS sono smoke della release storica osservata sul dominio pubblico. Non verificano la pubblicazione preview della candidata 76072e798031e168569f8437b6faaf5e963382e5.",
+    "deployment": "Lo stato Vercel, la protezione e l'accesso della candidata sono verificati in ricevute separate; non sono dedotti da questa CI."
+  },
+  "sourceQueries": {
+    "checkRuns": "https://api.github.com/repos/AndreaMarro/ardesia/commits/76072e798031e168569f8437b6faaf5e963382e5/check-runs?per_page=100",
+    "workflowRuns": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs?head_sha=76072e798031e168569f8437b6faaf5e963382e5&event=pull_request&per_page=100",
+    "pullRequest": "https://api.github.com/repos/AndreaMarro/ardesia/pulls/391"
+  },
+  "workflows": [
+    {
+      "id": 47814485890,
+      "name": "pr-contract",
+      "runNumber": 558,
+      "workflowId": 396013825,
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47814485890",
+      "jobsApiUrl": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/47814485890/jobs",
+      "jobs": [
+        {
+          "id": 146613046916,
+          "name": "PR contract (owner + acceptance + evidence)",
+          "runId": 47814485890,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47814485890/job/146613046916",
+          "steps": [
+            {
+              "number": 1,
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 2,
+              "name": "Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 3,
+              "name": "Run python3 bin/ci/test_pr_contract_gate.py",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 4,
+              "name": "Validate current PR metadata pinned to this event head",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 8,
+              "name": "Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 9,
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 47810176690,
+      "name": "ci",
+      "runNumber": 968,
+      "workflowId": 307271034,
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176690",
+      "jobsApiUrl": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/47810176690/jobs",
+      "jobs": [
+        {
+          "id": 146598227979,
+          "name": "hygiene (NUL + secrets + boundary + whitespace)",
+          "runId": 47810176690,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176690/job/146598227979",
+          "steps": [
+            {
+              "number": 1,
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 2,
+              "name": "Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 3,
+              "name": "NUL scan (tracked text files)",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 4,
+              "name": "secret scan (high-confidence patterns)",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 5,
+              "name": "secret scan tests",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 6,
+              "name": "Removed plugin boundary (zero tolerance)",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 7,
+              "name": "workflow trigger gate (copertura indipendente dalla base)",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 8,
+              "name": "workflow trigger gate tests",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 9,
+              "name": "doc claims gate (un documento non afferma cio' che il repo smentisce)",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 10,
+              "name": "doc claims gate tests",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 11,
+              "name": "Adopted source and artifact inventory contracts",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 12,
+              "name": "Immutable question inbox QA contracts",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 13,
+              "name": "Public candidate integrity and static upload contracts",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 14,
+              "name": "project state — funzioni pure",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 15,
+              "name": "project state — test",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 16,
+              "name": "project state — legge il repo reale (offline)",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 17,
+              "name": "project state — genera lo stato di QUESTO SHA",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 18,
+              "name": "project state — pubblica l'artifact",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 19,
+              "name": "whitespace errors (git diff --check)",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 38,
+              "name": "Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 39,
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "id": 146598228291,
+          "name": "engine (pytest)",
+          "runId": 47810176690,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176690/job/146598228291",
+          "steps": [
+            {
+              "number": 1,
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 2,
+              "name": "Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 3,
+              "name": "Run astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 4,
+              "name": "pytest (live models require explicit opt-in)",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 7,
+              "name": "Post Run astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 8,
+              "name": "Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 9,
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "id": 146598228353,
+          "name": "web (typecheck + test + build)",
+          "runId": 47810176690,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176690/job/146598228353",
+          "steps": [
+            {
+              "number": 1,
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 2,
+              "name": "Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 3,
+              "name": "E2E runner safety self-test (sentinel containers)",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 4,
+              "name": "Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 5,
+              "name": "Run npm ci --no-audit --no-fund",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 6,
+              "name": "Run npm run typecheck:web",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 7,
+              "name": "Run npm run test:web",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 8,
+              "name": "Run npm run build:web",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 9,
+              "name": "Public static build (all cases must match Core)",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 10,
+              "name": "Install browser for the backend-free public preview",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 11,
+              "name": "Public preview in a real browser, with no API",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 12,
+              "name": "Run astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 13,
+              "name": "Install the disposable Study API environment",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 14,
+              "name": "Exact lesson, sources and student journey on the compiled merge tree",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 15,
+              "name": "Build the ordinary Studio paired with Aula for the unified G0",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 16,
+              "name": "Unified teacher and student G0, followed by PDF composition geometry",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 17,
+              "name": "Integrated journey evidence",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 18,
+              "name": "Teacher physics pathways in a real browser, on disposable SQLite",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 19,
+              "name": "Teacher-path evidence on failure",
+              "status": "completed",
+              "conclusion": "skipped"
+            },
+            {
+              "number": 20,
+              "name": "Independent study and science library on the current merge tree",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 21,
+              "name": "Integrated consumer browser evidence",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 40,
+              "name": "Post Run astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 41,
+              "name": "Post Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 42,
+              "name": "Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 43,
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "id": 146598228437,
+          "name": "study-api (HTTP + shared Core)",
+          "runId": 47810176690,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176690/job/146598228437",
+          "steps": [
+            {
+              "number": 1,
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 2,
+              "name": "Initialize containers",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 3,
+              "name": "Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 4,
+              "name": "Run astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 5,
+              "name": "HTTP and domain contracts (live Supabase skip explicit)",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 6,
+              "name": "Local teaching artifact routes and data isolation",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 10,
+              "name": "Post Run astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 11,
+              "name": "Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 12,
+              "name": "Stop containers",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 13,
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "id": 146598228454,
+          "name": "study-mcp (official SDK stdio + HTTP)",
+          "runId": 47810176690,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176690/job/146598228454",
+          "steps": [
+            {
+              "number": 1,
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 2,
+              "name": "Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 3,
+              "name": "Run astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 4,
+              "name": "Install separate API and MCP environments",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 5,
+              "name": "Read-only boundaries and actual official stdio to disposable Core",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 9,
+              "name": "Post Run astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 10,
+              "name": "Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 11,
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "id": 146598228510,
+          "name": "e2e golden path (advisory)",
+          "runId": 47810176690,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176690/job/146598228510",
+          "steps": [
+            {
+              "number": 1,
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 2,
+              "name": "Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 3,
+              "name": "Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 4,
+              "name": "Run npm ci --no-audit --no-fund",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 5,
+              "name": "Run npx playwright install --with-deps chromium",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 6,
+              "name": "golden path (l'obiettivo, come exit code)",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 7,
+              "name": "Run actions/upload-artifact@v4",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 13,
+              "name": "Post Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 14,
+              "name": "Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 15,
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "id": 146598228593,
+          "name": "studio (typecheck + test + build)",
+          "runId": 47810176690,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176690/job/146598228593",
+          "steps": [
+            {
+              "number": 1,
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 2,
+              "name": "Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 3,
+              "name": "Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 4,
+              "name": "Run npm ci --no-audit --no-fund",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 5,
+              "name": "Run npm run typecheck",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 6,
+              "name": "vitest (deterministic profile)",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 7,
+              "name": "Install Chromium for real cross-tab audio revocation",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 8,
+              "name": "Synthetic native audio — MediaRecorder, Web Locks and BroadcastChannel",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 9,
+              "name": "Run npm run build",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 17,
+              "name": "Post Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 18,
+              "name": "Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 19,
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 47810176746,
+      "name": "Officina di Fisica",
+      "runNumber": 145,
+      "workflowId": 425978743,
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176746",
+      "jobsApiUrl": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/47810176746/jobs",
+      "jobs": [
+        {
+          "id": 146598369368,
+          "name": "collaudo",
+          "runId": 47810176746,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176746/job/146598369368",
+          "steps": [
+            {
+              "number": 1,
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 2,
+              "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 3,
+              "name": "Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 4,
+              "name": "Strumenti del collaudo",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 5,
+              "name": "Integrità dell'edizione e del pacchetto",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 6,
+              "name": "Soluzioni, modelli e varietà delle prove",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 7,
+              "name": "Studio, ordini, pubblicazione e lotti",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 8,
+              "name": "Contratti, accessibilità, confronto visivo e interazione",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 9,
+              "name": "Distribuzione riproducibile e riapertura da ZIP",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 10,
+              "name": "Pubblica pacchetto e verbale del collaudo",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 11,
+              "name": "Fascicoli e indici",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 21,
+              "name": "Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 22,
+              "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 23,
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "id": 146598369653,
+          "name": "Simulazioni C2 · webkit",
+          "runId": 47810176746,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176746/job/146598369653",
+          "steps": [
+            {
+              "number": 1,
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 2,
+              "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 3,
+              "name": "Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 4,
+              "name": "Run npm ci --no-audit --no-fund",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 5,
+              "name": "Run npx playwright install --with-deps webkit",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 6,
+              "name": "Lezione, esperimento, confronto e trasferimento sui quattro formati",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 7,
+              "name": "Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 13,
+              "name": "Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 14,
+              "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 15,
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "id": 146598369682,
+          "name": "Simulazioni C3 · chromium",
+          "runId": 47810176746,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176746/job/146598369682",
+          "steps": [
+            {
+              "number": 1,
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 2,
+              "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 3,
+              "name": "Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 4,
+              "name": "Run npm ci --no-audit --no-fund",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 5,
+              "name": "Run npx playwright install --with-deps webkit",
+              "status": "completed",
+              "conclusion": "skipped"
+            },
+            {
+              "number": 6,
+              "name": "Lezione, esperimento, confronto e trasferimento sui quattro formati",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 7,
+              "name": "Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 13,
+              "name": "Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 14,
+              "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 15,
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "id": 146598369699,
+          "name": "Simulazioni C6 · chromium",
+          "runId": 47810176746,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176746/job/146598369699",
+          "steps": [
+            {
+              "number": 1,
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 2,
+              "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 3,
+              "name": "Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 4,
+              "name": "Run npm ci --no-audit --no-fund",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 5,
+              "name": "Run npx playwright install --with-deps webkit",
+              "status": "completed",
+              "conclusion": "skipped"
+            },
+            {
+              "number": 6,
+              "name": "Lezione, esperimento, confronto e trasferimento sui quattro formati",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 7,
+              "name": "Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 13,
+              "name": "Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 14,
+              "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 15,
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "id": 146598369767,
+          "name": "Simulazioni C1 · webkit",
+          "runId": 47810176746,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176746/job/146598369767",
+          "steps": [
+            {
+              "number": 1,
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 2,
+              "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 3,
+              "name": "Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 4,
+              "name": "Run npm ci --no-audit --no-fund",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 5,
+              "name": "Run npx playwright install --with-deps webkit",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 6,
+              "name": "Lezione, esperimento, confronto e trasferimento sui quattro formati",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 7,
+              "name": "Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 13,
+              "name": "Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 14,
+              "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 15,
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "id": 146598369834,
+          "name": "Simulazioni C5 · webkit",
+          "runId": 47810176746,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176746/job/146598369834",
+          "steps": [
+            {
+              "number": 1,
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 2,
+              "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 3,
+              "name": "Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 4,
+              "name": "Run npm ci --no-audit --no-fund",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 5,
+              "name": "Run npx playwright install --with-deps webkit",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 6,
+              "name": "Lezione, esperimento, confronto e trasferimento sui quattro formati",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 7,
+              "name": "Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 13,
+              "name": "Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 14,
+              "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 15,
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "id": 146598369881,
+          "name": "Simulazioni C5 · chromium",
+          "runId": 47810176746,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176746/job/146598369881",
+          "steps": [
+            {
+              "number": 1,
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 2,
+              "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 3,
+              "name": "Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 4,
+              "name": "Run npm ci --no-audit --no-fund",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 5,
+              "name": "Run npx playwright install --with-deps webkit",
+              "status": "completed",
+              "conclusion": "skipped"
+            },
+            {
+              "number": 6,
+              "name": "Lezione, esperimento, confronto e trasferimento sui quattro formati",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 7,
+              "name": "Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 13,
+              "name": "Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 14,
+              "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 15,
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "id": 146598369935,
+          "name": "Simulazioni C2 · chromium",
+          "runId": 47810176746,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176746/job/146598369935",
+          "steps": [
+            {
+              "number": 1,
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 2,
+              "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 3,
+              "name": "Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 4,
+              "name": "Run npm ci --no-audit --no-fund",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 5,
+              "name": "Run npx playwright install --with-deps webkit",
+              "status": "completed",
+              "conclusion": "skipped"
+            },
+            {
+              "number": 6,
+              "name": "Lezione, esperimento, confronto e trasferimento sui quattro formati",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 7,
+              "name": "Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 13,
+              "name": "Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 14,
+              "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 15,
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "id": 146598369942,
+          "name": "Simulazioni C1 · chromium",
+          "runId": 47810176746,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176746/job/146598369942",
+          "steps": [
+            {
+              "number": 1,
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 2,
+              "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 3,
+              "name": "Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 4,
+              "name": "Run npm ci --no-audit --no-fund",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 5,
+              "name": "Run npx playwright install --with-deps webkit",
+              "status": "completed",
+              "conclusion": "skipped"
+            },
+            {
+              "number": 6,
+              "name": "Lezione, esperimento, confronto e trasferimento sui quattro formati",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 7,
+              "name": "Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 13,
+              "name": "Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 14,
+              "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 15,
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "id": 146598369979,
+          "name": "Simulazioni C4 · chromium",
+          "runId": 47810176746,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176746/job/146598369979",
+          "steps": [
+            {
+              "number": 1,
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 2,
+              "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 3,
+              "name": "Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 4,
+              "name": "Run npm ci --no-audit --no-fund",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 5,
+              "name": "Run npx playwright install --with-deps webkit",
+              "status": "completed",
+              "conclusion": "skipped"
+            },
+            {
+              "number": 6,
+              "name": "Lezione, esperimento, confronto e trasferimento sui quattro formati",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 7,
+              "name": "Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 13,
+              "name": "Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 14,
+              "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 15,
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "id": 146598369984,
+          "name": "Simulazioni C3 · webkit",
+          "runId": 47810176746,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176746/job/146598369984",
+          "steps": [
+            {
+              "number": 1,
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 2,
+              "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 3,
+              "name": "Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 4,
+              "name": "Run npm ci --no-audit --no-fund",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 5,
+              "name": "Run npx playwright install --with-deps webkit",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 6,
+              "name": "Lezione, esperimento, confronto e trasferimento sui quattro formati",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 7,
+              "name": "Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 13,
+              "name": "Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 14,
+              "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 15,
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "id": 146598369992,
+          "name": "Simulazioni C4 · webkit",
+          "runId": 47810176746,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176746/job/146598369992",
+          "steps": [
+            {
+              "number": 1,
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 2,
+              "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 3,
+              "name": "Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 4,
+              "name": "Run npm ci --no-audit --no-fund",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 5,
+              "name": "Run npx playwright install --with-deps webkit",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 6,
+              "name": "Lezione, esperimento, confronto e trasferimento sui quattro formati",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 7,
+              "name": "Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 13,
+              "name": "Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 14,
+              "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 15,
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "id": 146598370074,
+          "name": "Simulazioni C6 · webkit",
+          "runId": 47810176746,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176746/job/146598370074",
+          "steps": [
+            {
+              "number": 1,
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 2,
+              "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 3,
+              "name": "Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 4,
+              "name": "Run npm ci --no-audit --no-fund",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 5,
+              "name": "Run npx playwright install --with-deps webkit",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 6,
+              "name": "Lezione, esperimento, confronto e trasferimento sui quattro formati",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 7,
+              "name": "Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 13,
+              "name": "Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 14,
+              "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 15,
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 47810176715,
+      "name": "pr-contract",
+      "runNumber": 556,
+      "workflowId": 396013825,
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176715",
+      "jobsApiUrl": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/47810176715/jobs",
+      "jobs": [
+        {
+          "id": 146598228116,
+          "name": "PR contract (owner + acceptance + evidence)",
+          "runId": 47810176715,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176715/job/146598228116",
+          "steps": [
+            {
+              "number": 1,
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 2,
+              "name": "Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 3,
+              "name": "Run python3 bin/ci/test_pr_contract_gate.py",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 4,
+              "name": "Validate current PR metadata pinned to this event head",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 8,
+              "name": "Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 9,
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 47810176729,
+      "name": "Officina V2 - Controlli didattici",
+      "runNumber": 103,
+      "workflowId": 426372909,
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176729",
+      "jobsApiUrl": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/47810176729/jobs",
+      "jobs": [
+        {
+          "id": 146598226901,
+          "name": "Struttura del metodo e integrità dei contenuti",
+          "runId": 47810176729,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176729/job/146598226901",
+          "steps": [
+            {
+              "number": 1,
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 2,
+              "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 3,
+              "name": "Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 4,
+              "name": "Run npm ci --no-audit --no-fund",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 5,
+              "name": "Struttura di cinque moduli e risoluzioni progressive",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 6,
+              "name": "Aggiornamenti delle soluzioni e validazione delle attività",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 7,
+              "name": "Integrità banca e audit editoriale MUR",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 13,
+              "name": "Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 14,
+              "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 15,
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 47810176694,
+      "name": "Officina HTTPS multipiattaforma",
+      "runNumber": 34,
+      "workflowId": 428351104,
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176694",
+      "jobsApiUrl": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/47810176694/jobs",
+      "jobs": [
+        {
+          "id": 146598226856,
+          "name": "percorso (ubuntu-24.04, firefox, firefox)",
+          "runId": 47810176694,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176694/job/146598226856",
+          "steps": [
+            {
+              "number": 1,
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 2,
+              "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 3,
+              "name": "Preleva il test HTTPS e il lockfile sul medesimo commit",
+              "status": "completed",
+              "conclusion": "skipped"
+            },
+            {
+              "number": 4,
+              "name": "Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 5,
+              "name": "Run npm ci --no-audit --no-fund",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 6,
+              "name": "Run npx playwright install --with-deps firefox",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 7,
+              "name": "Run node tests/browser-pubblicazione.mjs firefox ",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 8,
+              "name": "Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 15,
+              "name": "Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 16,
+              "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 17,
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "id": 146598227112,
+          "name": "percorso (ubuntu-24.04, chromium, chromium, --webgl)",
+          "runId": 47810176694,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176694/job/146598227112",
+          "steps": [
+            {
+              "number": 1,
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 2,
+              "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 3,
+              "name": "Preleva il test HTTPS e il lockfile sul medesimo commit",
+              "status": "completed",
+              "conclusion": "skipped"
+            },
+            {
+              "number": 4,
+              "name": "Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 5,
+              "name": "Run npm ci --no-audit --no-fund",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 6,
+              "name": "Run npx playwright install --with-deps chromium",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 7,
+              "name": "Run node tests/browser-pubblicazione.mjs chromium --webgl",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 8,
+              "name": "Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 15,
+              "name": "Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 16,
+              "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 17,
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "id": 146598227173,
+          "name": "percorso (macos-15, webkit, webkit)",
+          "runId": 47810176694,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176694/job/146598227173",
+          "steps": [
+            {
+              "number": 1,
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 2,
+              "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 3,
+              "name": "Preleva il test HTTPS e il lockfile sul medesimo commit",
+              "status": "completed",
+              "conclusion": "skipped"
+            },
+            {
+              "number": 4,
+              "name": "Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 5,
+              "name": "Run npm ci --no-audit --no-fund",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 6,
+              "name": "Run npx playwright install --with-deps webkit",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 7,
+              "name": "Run node tests/browser-pubblicazione.mjs webkit ",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 8,
+              "name": "Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 15,
+              "name": "Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 16,
+              "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 17,
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "id": 146598227299,
+          "name": "percorso (windows-2025, firefox, firefox)",
+          "runId": 47810176694,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176694/job/146598227299",
+          "steps": [
+            {
+              "number": 1,
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 2,
+              "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "skipped"
+            },
+            {
+              "number": 3,
+              "name": "Preleva il test HTTPS e il lockfile sul medesimo commit",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 4,
+              "name": "Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 5,
+              "name": "Run npm ci --no-audit --no-fund",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 6,
+              "name": "Run npx playwright install --with-deps firefox",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 7,
+              "name": "Run node tests/browser-pubblicazione.mjs firefox ",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 8,
+              "name": "Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 16,
+              "name": "Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 17,
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "id": 146598227303,
+          "name": "percorso (windows-2025, edge, msedge)",
+          "runId": 47810176694,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176694/job/146598227303",
+          "steps": [
+            {
+              "number": 1,
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 2,
+              "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "skipped"
+            },
+            {
+              "number": 3,
+              "name": "Preleva il test HTTPS e il lockfile sul medesimo commit",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 4,
+              "name": "Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 5,
+              "name": "Run npm ci --no-audit --no-fund",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 6,
+              "name": "Run npx playwright install --with-deps msedge",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 7,
+              "name": "Run node tests/browser-pubblicazione.mjs edge ",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 8,
+              "name": "Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 16,
+              "name": "Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 17,
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 47810176739,
+      "name": "marketing-static",
+      "runNumber": 382,
+      "workflowId": 394493392,
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176739",
+      "jobsApiUrl": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/47810176739/jobs",
+      "jobs": [
+        {
+          "id": 146598227721,
+          "name": "marketing",
+          "runId": 47810176739,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176739/job/146598227721",
+          "steps": [
+            {
+              "number": 1,
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 2,
+              "name": "Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 3,
+              "name": "Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 4,
+              "name": "Run python3 -m unittest discover -s apps/marketing-01/tests -v",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 5,
+              "name": "Run python3 apps/marketing-01/build.py --review-examples",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 6,
+              "name": "Run npm ci --no-audit --no-fund",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 7,
+              "name": "Run npx playwright install --with-deps chromium firefox webkit",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 8,
+              "name": "Static interest journey in a real browser",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 9,
+              "name": "Run actions/upload-artifact@v4",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 17,
+              "name": "Post Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 18,
+              "name": "Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 19,
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 47810176802,
+      "name": "Cric corpus engineering",
+      "runNumber": 105,
+      "workflowId": 429351701,
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176802",
+      "jobsApiUrl": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/47810176802/jobs",
+      "jobs": [
+        {
+          "id": 146598393231,
+          "name": "evidence",
+          "runId": 47810176802,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176802/job/146598393231",
+          "steps": [
+            {
+              "number": 1,
+              "name": "Set up job",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 2,
+              "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 3,
+              "name": "Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 4,
+              "name": "Sorgenti immutabili e strumenti solo editoriali",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 5,
+              "name": "Controprove scientifiche e importazione canonica senza pubblicazione",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 6,
+              "name": "Riproduzione del checkpoint di tutti i 4606 ID",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 7,
+              "name": "Ripresa delle anteprime vincolata alle prove terminali",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 8,
+              "name": "Anteprime private e controllo delle formule a tre larghezze",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 9,
+              "name": "Boundary del pacchetto distribuito",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 10,
+              "name": "Evidenze tecniche delle anteprime editoriali DRAFT",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 19,
+              "name": "Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 20,
+              "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "number": 21,
+              "name": "Complete job",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": 146613046916,
+      "name": "PR contract (owner + acceptance + evidence)",
+      "headCommit": "76072e798031e168569f8437b6faaf5e963382e5",
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-07T11:53:15Z",
+      "completedAt": "2026-12-07T11:53:38Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47814485890/job/146613046916"
+    },
+    {
+      "id": 146598393231,
+      "name": "evidence",
+      "headCommit": "76072e798031e168569f8437b6faaf5e963382e5",
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-07T11:27:10Z",
+      "completedAt": "2026-12-07T12:09:42Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176802/job/146598393231"
+    },
+    {
+      "id": 146598370074,
+      "name": "Simulazioni C6 · webkit",
+      "headCommit": "76072e798031e168569f8437b6faaf5e963382e5",
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-07T11:27:09Z",
+      "completedAt": "2026-12-07T11:30:03Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176746/job/146598370074"
+    },
+    {
+      "id": 146598369992,
+      "name": "Simulazioni C4 · webkit",
+      "headCommit": "76072e798031e168569f8437b6faaf5e963382e5",
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-07T11:27:08Z",
+      "completedAt": "2026-12-07T11:31:05Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176746/job/146598369992"
+    },
+    {
+      "id": 146598369984,
+      "name": "Simulazioni C3 · webkit",
+      "headCommit": "76072e798031e168569f8437b6faaf5e963382e5",
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-07T11:27:08Z",
+      "completedAt": "2026-12-07T11:31:18Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176746/job/146598369984"
+    },
+    {
+      "id": 146598369979,
+      "name": "Simulazioni C4 · chromium",
+      "headCommit": "76072e798031e168569f8437b6faaf5e963382e5",
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-07T11:27:08Z",
+      "completedAt": "2026-12-07T11:31:07Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176746/job/146598369979"
+    },
+    {
+      "id": 146598369942,
+      "name": "Simulazioni C1 · chromium",
+      "headCommit": "76072e798031e168569f8437b6faaf5e963382e5",
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-07T11:27:08Z",
+      "completedAt": "2026-12-07T11:32:49Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176746/job/146598369942"
+    },
+    {
+      "id": 146598369935,
+      "name": "Simulazioni C2 · chromium",
+      "headCommit": "76072e798031e168569f8437b6faaf5e963382e5",
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-07T11:27:09Z",
+      "completedAt": "2026-12-07T11:34:16Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176746/job/146598369935"
+    },
+    {
+      "id": 146598369881,
+      "name": "Simulazioni C5 · chromium",
+      "headCommit": "76072e798031e168569f8437b6faaf5e963382e5",
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-07T11:27:09Z",
+      "completedAt": "2026-12-07T11:31:53Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176746/job/146598369881"
+    },
+    {
+      "id": 146598369834,
+      "name": "Simulazioni C5 · webkit",
+      "headCommit": "76072e798031e168569f8437b6faaf5e963382e5",
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-07T11:27:09Z",
+      "completedAt": "2026-12-07T11:30:23Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176746/job/146598369834"
+    },
+    {
+      "id": 146598369767,
+      "name": "Simulazioni C1 · webkit",
+      "headCommit": "76072e798031e168569f8437b6faaf5e963382e5",
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-07T11:27:08Z",
+      "completedAt": "2026-12-07T11:32:20Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176746/job/146598369767"
+    },
+    {
+      "id": 146598369699,
+      "name": "Simulazioni C6 · chromium",
+      "headCommit": "76072e798031e168569f8437b6faaf5e963382e5",
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-07T11:27:09Z",
+      "completedAt": "2026-12-07T11:29:17Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176746/job/146598369699"
+    },
+    {
+      "id": 146598369682,
+      "name": "Simulazioni C3 · chromium",
+      "headCommit": "76072e798031e168569f8437b6faaf5e963382e5",
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-07T11:27:08Z",
+      "completedAt": "2026-12-07T11:34:20Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176746/job/146598369682"
+    },
+    {
+      "id": 146598369653,
+      "name": "Simulazioni C2 · webkit",
+      "headCommit": "76072e798031e168569f8437b6faaf5e963382e5",
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-07T11:27:09Z",
+      "completedAt": "2026-12-07T11:31:58Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176746/job/146598369653"
+    },
+    {
+      "id": 146598369368,
+      "name": "collaudo",
+      "headCommit": "76072e798031e168569f8437b6faaf5e963382e5",
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-07T11:27:08Z",
+      "completedAt": "2026-12-07T11:42:58Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176746/job/146598369368"
+    },
+    {
+      "id": 146598228593,
+      "name": "studio (typecheck + test + build)",
+      "headCommit": "76072e798031e168569f8437b6faaf5e963382e5",
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-07T11:26:53Z",
+      "completedAt": "2026-12-07T11:29:59Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176690/job/146598228593"
+    },
+    {
+      "id": 146598228510,
+      "name": "e2e golden path (advisory)",
+      "headCommit": "76072e798031e168569f8437b6faaf5e963382e5",
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-07T11:26:54Z",
+      "completedAt": "2026-12-07T11:28:36Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176690/job/146598228510"
+    },
+    {
+      "id": 146598228454,
+      "name": "study-mcp (official SDK stdio + HTTP)",
+      "headCommit": "76072e798031e168569f8437b6faaf5e963382e5",
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-07T11:26:53Z",
+      "completedAt": "2026-12-07T11:27:43Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176690/job/146598228454"
+    },
+    {
+      "id": 146598228437,
+      "name": "study-api (HTTP + shared Core)",
+      "headCommit": "76072e798031e168569f8437b6faaf5e963382e5",
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-07T11:26:53Z",
+      "completedAt": "2026-12-07T11:31:47Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176690/job/146598228437"
+    },
+    {
+      "id": 146598228353,
+      "name": "web (typecheck + test + build)",
+      "headCommit": "76072e798031e168569f8437b6faaf5e963382e5",
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-07T11:26:54Z",
+      "completedAt": "2026-12-07T11:32:28Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176690/job/146598228353"
+    },
+    {
+      "id": 146598228291,
+      "name": "engine (pytest)",
+      "headCommit": "76072e798031e168569f8437b6faaf5e963382e5",
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-07T11:26:53Z",
+      "completedAt": "2026-12-07T11:30:07Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176690/job/146598228291"
+    },
+    {
+      "id": 146598228116,
+      "name": "PR contract (owner + acceptance + evidence)",
+      "headCommit": "76072e798031e168569f8437b6faaf5e963382e5",
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-07T11:26:53Z",
+      "completedAt": "2026-12-07T11:27:10Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176715/job/146598228116"
+    },
+    {
+      "id": 146598227979,
+      "name": "hygiene (NUL + secrets + boundary + whitespace)",
+      "headCommit": "76072e798031e168569f8437b6faaf5e963382e5",
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-07T11:26:53Z",
+      "completedAt": "2026-12-07T11:28:51Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176690/job/146598227979"
+    },
+    {
+      "id": 146598227721,
+      "name": "marketing",
+      "headCommit": "76072e798031e168569f8437b6faaf5e963382e5",
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-07T11:26:53Z",
+      "completedAt": "2026-12-07T11:30:13Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176739/job/146598227721"
+    },
+    {
+      "id": 146598227303,
+      "name": "percorso (windows-2025, edge, msedge)",
+      "headCommit": "76072e798031e168569f8437b6faaf5e963382e5",
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-07T11:26:53Z",
+      "completedAt": "2026-12-07T11:29:01Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176694/job/146598227303"
+    },
+    {
+      "id": 146598227299,
+      "name": "percorso (windows-2025, firefox, firefox)",
+      "headCommit": "76072e798031e168569f8437b6faaf5e963382e5",
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-07T11:26:53Z",
+      "completedAt": "2026-12-07T11:27:43Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176694/job/146598227299"
+    },
+    {
+      "id": 146598227173,
+      "name": "percorso (macos-15, webkit, webkit)",
+      "headCommit": "76072e798031e168569f8437b6faaf5e963382e5",
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-07T11:26:54Z",
+      "completedAt": "2026-12-07T11:27:54Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176694/job/146598227173"
+    },
+    {
+      "id": 146598227112,
+      "name": "percorso (ubuntu-24.04, chromium, chromium, --webgl)",
+      "headCommit": "76072e798031e168569f8437b6faaf5e963382e5",
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-07T11:26:53Z",
+      "completedAt": "2026-12-07T11:28:01Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176694/job/146598227112"
+    },
+    {
+      "id": 146598226901,
+      "name": "Struttura del metodo e integrità dei contenuti",
+      "headCommit": "76072e798031e168569f8437b6faaf5e963382e5",
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-07T11:26:53Z",
+      "completedAt": "2026-12-07T11:27:39Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176729/job/146598226901"
+    },
+    {
+      "id": 146598226856,
+      "name": "percorso (ubuntu-24.04, firefox, firefox)",
+      "headCommit": "76072e798031e168569f8437b6faaf5e963382e5",
+      "status": "completed",
+      "conclusion": "success",
+      "startedAt": "2026-12-07T11:26:53Z",
+      "completedAt": "2026-12-07T11:28:07Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176694/job/146598226856"
+    }
+  ],
+  "corpus": {
+    "workflowRunId": 47810176802,
+    "checkId": 146598393231,
+    "jobId": 146598393231,
+    "status": "completed",
+    "conclusion": "success",
+    "startedAt": "2026-12-07T11:27:10Z",
+    "completedAt": "2026-12-07T12:09:42Z",
+    "lastInProgressObservation": {
+      "observedAt": "2026-12-07T12:03:00Z",
+      "stepNumber": 8,
+      "stepName": "Anteprime private e controllo delle formule a tre larghezze"
+    },
+    "terminalSteps": [
+      {
+        "number": 1,
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 2,
+        "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 3,
+        "name": "Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 4,
+        "name": "Sorgenti immutabili e strumenti solo editoriali",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 5,
+        "name": "Controprove scientifiche e importazione canonica senza pubblicazione",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 6,
+        "name": "Riproduzione del checkpoint di tutti i 4606 ID",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 7,
+        "name": "Ripresa delle anteprime vincolata alle prove terminali",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 8,
+        "name": "Anteprime private e controllo delle formule a tre larghezze",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 9,
+        "name": "Boundary del pacchetto distribuito",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 10,
+        "name": "Evidenze tecniche delle anteprime editoriali DRAFT",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 19,
+        "name": "Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 20,
+        "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "number": 21,
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "logAvailability": {
+      "liveAttempt": {
+        "observedAt": "2026-12-07T12:03:00Z",
+        "available": false,
+        "httpStatus": 404,
+        "errorCode": "BlobNotFound",
+        "interpretation": "Il log scaricabile del job attivo non era disponibile; il 404 non è stato interpretato come failure del workflow."
+      },
+      "terminalAttempt": {
+        "available": true,
+        "lineCount": 11853,
+        "interpretation": "Il log terminale è stato recuperato dopo la conclusione. I log grezzi non sono inclusi nel verbale sanitizzato."
+      }
+    }
+  },
+  "httpsSmoke": {
+    "workflowRunId": 47810176694,
+    "mode": "smoke",
+    "verification": "OBSERVED_RELEASE_SMOKE",
+    "baseUrl": "https://officina-di-fisica.vercel.app",
+    "expectedCommit": null,
+    "observedRelease": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+    "testMergeCommit": "b587cb87ddcae0c0098482c833b1a5f3fe1597aa",
+    "provesCandidatePreview": false,
+    "evidence": [
+      {
+        "jobId": 146598227303,
+        "profile": "win32-edge-1440-banco",
+        "url": "https://officina-di-fisica.vercel.app",
+        "status": "PASS",
+        "trigger": "pull_request",
+        "mode": "smoke",
+        "expectedCommit": null,
+        "testCommit": "b587cb87ddcae0c0098482c833b1a5f3fe1597aa",
+        "testSourcesSha256": {
+          "browser-pubblicazione.mjs": "9af90e767638da581b5217ef4819cb9b49e052a94af593ede0b08bbcf3e8b179",
+          "https-release-contract.mjs": "5376d45f290cc793ae517b27e4d0b41e95a56d6592ff38cd0310c8b1c426eced"
+        },
+        "observedCommits": {
+          "first": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+          "beforePath": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+          "afterPath": "ac3084e015fea78e346527952bf7ecad6b064c0a"
+        },
+        "verification": "OBSERVED_RELEASE_SMOKE",
+        "release": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+        "recordedAt": "2026-12-07T11:28:57.506Z",
+        "engine": "edge",
+        "version": "158.0.4370.61",
+        "viewport": {
+          "width": 1440,
+          "height": 960
+        },
+        "emulatedTouch": false,
+        "jobUrl": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176694/job/146598227303"
+      },
+      {
+        "jobId": 146598227299,
+        "profile": "win32-firefox-1440-banco",
+        "url": "https://officina-di-fisica.vercel.app",
+        "status": "PASS",
+        "trigger": "pull_request",
+        "mode": "smoke",
+        "expectedCommit": null,
+        "testCommit": "b587cb87ddcae0c0098482c833b1a5f3fe1597aa",
+        "testSourcesSha256": {
+          "browser-pubblicazione.mjs": "9af90e767638da581b5217ef4819cb9b49e052a94af593ede0b08bbcf3e8b179",
+          "https-release-contract.mjs": "5376d45f290cc793ae517b27e4d0b41e95a56d6592ff38cd0310c8b1c426eced"
+        },
+        "observedCommits": {
+          "first": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+          "beforePath": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+          "afterPath": "ac3084e015fea78e346527952bf7ecad6b064c0a"
+        },
+        "verification": "OBSERVED_RELEASE_SMOKE",
+        "release": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+        "recordedAt": "2026-12-07T11:27:40.342Z",
+        "engine": "firefox",
+        "version": "150.0.2",
+        "viewport": {
+          "width": 1440,
+          "height": 960
+        },
+        "emulatedTouch": false,
+        "jobUrl": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176694/job/146598227299"
+      },
+      {
+        "jobId": 146598227173,
+        "profile": "darwin-webkit-1440-banco",
+        "url": "https://officina-di-fisica.vercel.app",
+        "status": "PASS",
+        "trigger": "pull_request",
+        "mode": "smoke",
+        "expectedCommit": null,
+        "testCommit": "b587cb87ddcae0c0098482c833b1a5f3fe1597aa",
+        "testSourcesSha256": {
+          "browser-pubblicazione.mjs": "9af90e767638da581b5217ef4819cb9b49e052a94af593ede0b08bbcf3e8b179",
+          "https-release-contract.mjs": "5376d45f290cc793ae517b27e4d0b41e95a56d6592ff38cd0310c8b1c426eced"
+        },
+        "observedCommits": {
+          "first": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+          "beforePath": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+          "afterPath": "ac3084e015fea78e346527952bf7ecad6b064c0a"
+        },
+        "verification": "OBSERVED_RELEASE_SMOKE",
+        "release": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+        "recordedAt": "2026-12-07T11:27:50.067Z",
+        "engine": "webkit",
+        "version": "26.4",
+        "viewport": {
+          "width": 1440,
+          "height": 960
+        },
+        "emulatedTouch": false,
+        "jobUrl": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176694/job/146598227173"
+      },
+      {
+        "jobId": 146598227112,
+        "profile": "linux-chromium-1440-banco",
+        "url": "https://officina-di-fisica.vercel.app",
+        "status": "PASS",
+        "trigger": "pull_request",
+        "mode": "smoke",
+        "expectedCommit": null,
+        "testCommit": "b587cb87ddcae0c0098482c833b1a5f3fe1597aa",
+        "testSourcesSha256": {
+          "browser-pubblicazione.mjs": "9af90e767638da581b5217ef4819cb9b49e052a94af593ede0b08bbcf3e8b179",
+          "https-release-contract.mjs": "5376d45f290cc793ae517b27e4d0b41e95a56d6592ff38cd0310c8b1c426eced"
+        },
+        "observedCommits": {
+          "first": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+          "beforePath": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+          "afterPath": "ac3084e015fea78e346527952bf7ecad6b064c0a"
+        },
+        "verification": "OBSERVED_RELEASE_SMOKE",
+        "release": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+        "recordedAt": "2026-12-07T11:27:57.411Z",
+        "engine": "chromium",
+        "version": "148.0.7778.96",
+        "viewport": {
+          "width": 1440,
+          "height": 960
+        },
+        "emulatedTouch": false,
+        "jobUrl": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176694/job/146598227112"
+      },
+      {
+        "jobId": 146598226856,
+        "profile": "linux-firefox-1440-banco",
+        "url": "https://officina-di-fisica.vercel.app",
+        "status": "PASS",
+        "trigger": "pull_request",
+        "mode": "smoke",
+        "expectedCommit": null,
+        "testCommit": "b587cb87ddcae0c0098482c833b1a5f3fe1597aa",
+        "testSourcesSha256": {
+          "browser-pubblicazione.mjs": "9af90e767638da581b5217ef4819cb9b49e052a94af593ede0b08bbcf3e8b179",
+          "https-release-contract.mjs": "5376d45f290cc793ae517b27e4d0b41e95a56d6592ff38cd0310c8b1c426eced"
+        },
+        "observedCommits": {
+          "first": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+          "beforePath": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+          "afterPath": "ac3084e015fea78e346527952bf7ecad6b064c0a"
+        },
+        "verification": "OBSERVED_RELEASE_SMOKE",
+        "release": "ac3084e015fea78e346527952bf7ecad6b064c0a",
+        "recordedAt": "2026-12-07T11:28:04.628Z",
+        "engine": "firefox",
+        "version": "150.0.2",
+        "viewport": {
+          "width": 1440,
+          "height": 960
+        },
+        "emulatedTouch": false,
+        "jobUrl": "https://github.com/AndreaMarro/ardesia/actions/runs/47810176694/job/146598226856"
+      }
+    ]
+  },
+  "sanitization": {
+    "strategy": "Campi selezionati: SHA, ID, URL GitHub, esiti, tempi, nomi degli step e ricevute HTTPS senza dati di sessione.",
+    "rawLogsIncluded": false,
+    "environmentValuesIncluded": false,
+    "credentialsIncluded": false
+  }
+}

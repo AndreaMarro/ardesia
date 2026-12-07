@@ -421,7 +421,7 @@
       "id": "WORK-MEMORY-MAINTENANCE",
       "type": "work",
       "title": "Ogni agente mantiene memoria e collegamenti",
-      "summary": "Aggiornare i nodi esistenti o aggiungere quelli necessari, fonti e relazioni significative nello stesso incremento. Appende RUNLOG, aggiorna NEXT, valida e rigenera. Niente nodi fittizi, duplicati o nuova autorità.",
+      "summary": "Aggiornare i nodi esistenti, fonti e relazioni significative nello stesso incremento, appendere RUNLOG, aggiornare NEXT, validare e rigenerare. Nessuna seconda autorità. PR392 integra il dossier su main 8a2f; il workflow memoria riesce, il web fallisce per una fixture errata. Riproduzione e correzione locale verificate nel seguito, con CI e integrazione remote da leggere nella PR effettiva.",
       "work_status": "active",
       "evidence_status": "observed",
       "acceptance_status": "not_applicable",
@@ -435,13 +435,30 @@
           "path": "docs/cric-memory/sources/USER-DIRECTIVES-20261205.md#memoria-e-grafo",
           "observed_at": "2026-12-05",
           "method": "read"
+        },
+        {
+          "path": "docs/cric-memory/evidence/daiana-review-20261207/ci/memory-merge-result.json",
+          "observed_at": "2026-12-07",
+          "method": "Merge ordinario eseguito dal curatore con head SHA attesa, poi GET PR/ref main/commit e parità tree verificati; controlli pre-merge distinti dal successivo push."
+        },
+        {
+          "path": "docs/cric-memory/evidence/daiana-review-20261207/ci/postmerge-web-failure.json",
+          "observed_at": "2026-12-07",
+          "method": "GET run/job e confronto dei log completi di tre esecuzioni pertinenti, con estratto pubblico dello stack e identità dei checkout; nessun rerun o fix da parte del curatore."
+        },
+        {
+          "path": "docs/cric-memory/evidence/daiana-review-20261207/ci/course-exit-fix.json",
+          "observed_at": "2026-12-07",
+          "method": "Ricevuta e log RED/GREEN/typecheck/suite letti dal curatore; 9 file allowlist copiati byte per byte, 8 hash allegati e 6 hash sorgenti riconfermati. Suite eseguite dal collega su Node24, CI remota Node26 ancora distinta."
         }
       ],
-      "observed_at": "2026-12-05",
+      "observed_at": "2026-12-07",
       "recorded_at": "2026-12-05",
       "scope": {
         "repository": "AndreaMarro/ardesia",
-        "subject": "Ogni agente mantiene memoria e collegamenti"
+        "subject": "Ogni agente mantiene memoria e collegamenti",
+        "latest_integration": "PR392 merged at 8a2f1a478cbc63d1b065cc296386a11572749d54",
+        "postmerge_followup": "Local fixture correction verified; exact remote fix PR/CI still to be observed."
       },
       "tags": [
         "memoria",

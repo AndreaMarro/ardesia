@@ -74,7 +74,7 @@
       "id": "SESSION-20261207-DAIANA",
       "type": "session",
       "title": "7 dicembre: continuità recuperata e candidata Daiana pubblicata in preview",
-      "summary": "Lavoro precedente e ricevute reali recuperati, sei Pages senza delta. Prima pubblicazione 621b25a8 fallita per dimensione funzione; packaging corretto, originali testuali preservati. Candidata 76072e79 su Vercel READY con alias protetto e collaudo sintetico hosted PASS in 15 gruppi. Zero partecipanti umani; review prodotto e accettazione editoriale restano pendenti.",
+      "summary": "Lavoro precedente recuperato; candidata 76072e79 in preview protetta, 15 gruppi hosted PASS e CI terminale con 29 nomi distinti/30 esecuzioni riuscite. Memoria integrata con PR392 su main 8a2f. Il failure web successivo è riprodotto e corretto nella sola fixture del test:5 mirati, typecheck e893 test web PASS locali; remoto del fix ancora da osservare. Review umana ed editoriale pendenti.",
       "work_status": "in_progress",
       "evidence_status": "observed",
       "acceptance_status": "not_applicable",
@@ -107,7 +107,7 @@
         {
           "path": "docs/cric-memory/evidence/daiana-review-20261207/publication-continuation.json",
           "observed_at": "2026-12-07",
-          "method": "Git ref/commit and local tree inspected by curator; Vercel READY, preflight and browser path reported by coordinator; full hosted check pending"
+          "method": "Primo riscontro di pubblicazione: ref/tree letti dal curatore, READY/preflight/browser riferiti dal coordinatore; a quel riscontro il collaudo hosted completo era ancora pendente. La fonte separata successiva conserva il PASS."
         },
         {
           "path": "docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json",
@@ -118,6 +118,26 @@
           "path": "docs/cric-memory/evidence/dots-recovery-20261207/space-current-followup.json",
           "observed_at": "2026-12-07",
           "method": "Fresh complete reads of the two assigned blocks before guarded edits; exact saved Markdown readback, block hashes and sequences retained; not a new whole-page reread"
+        },
+        {
+          "path": "docs/cric-memory/evidence/daiana-review-20261207/hosted/ci-status.json",
+          "observed_at": "2026-12-07",
+          "method": "Ricevuta GitHub sanitizzata del collega, conteggi ricontati sui 30 check e sugli otto run; copia byte per byte verificata. CI distinta dalle prove hosted e dalla revisione umana."
+        },
+        {
+          "path": "docs/cric-memory/evidence/daiana-review-20261207/ci/memory-merge-result.json",
+          "observed_at": "2026-12-07",
+          "method": "Merge ordinario eseguito dal curatore con head SHA attesa, poi GET PR/ref main/commit e parità tree verificati; controlli pre-merge distinti dal successivo push."
+        },
+        {
+          "path": "docs/cric-memory/evidence/daiana-review-20261207/ci/postmerge-web-failure.json",
+          "observed_at": "2026-12-07",
+          "method": "GET run/job e confronto dei log completi di tre esecuzioni pertinenti, con estratto pubblico dello stack e identità dei checkout; nessun rerun o fix da parte del curatore."
+        },
+        {
+          "path": "docs/cric-memory/evidence/daiana-review-20261207/ci/course-exit-fix.json",
+          "observed_at": "2026-12-07",
+          "method": "Ricevuta e log RED/GREEN/typecheck/suite letti dal curatore; 9 file allowlist copiati byte per byte, 8 hash allegati e 6 hash sorgenti riconfermati. Suite eseguite dal collega su Node24, CI remota Node26 ancora distinta."
         }
       ],
       "observed_at": "2026-12-07",
@@ -132,7 +152,7 @@
       "id": "WORK-DAIANA-REVIEW-CANDIDATE",
       "type": "work",
       "title": "Consegnare la candidata unificata e revisionabile C1–C6",
-      "summary": "Patrimonio pertinente, correzioni R1.2, ingresso unico e feedback integrati nella candidata di review 76072e79, pubblicata su preview Vercel protetta. Quindici gruppi hosted PASS: sei corsi, 13 PDF nativi e due Dots, sei esempi corpus DRAFT, C2, note/export/ripresa, quiz e R1.2/Core. Riusa i lavori R1.1, quaderni e corpus; restano completezza scientifico-editoriale e accettazione di Andrea/Daiana.",
+      "summary": "Patrimonio pertinente, correzioni R1.2, ingresso unico e feedback integrati nella candidata di review 76072e79, pubblicata su preview Vercel protetta. Quindici gruppi hosted PASS: sei corsi, 13 PDF nativi e due Dots, sei esempi corpus DRAFT, C2, note/export/ripresa, quiz e R1.2/Core. Riusa i lavori R1.1, quaderni e corpus; restano completezza scientifico-editoriale e accettazione di Andrea/Daiana. La CI terminale della stessa candidata è SUCCESS: 29 nomi distinti e 30 esecuzioni, con il corpus concluso; nessuna promozione scientifica o umana.",
       "work_status": "in_progress",
       "evidence_status": "observed",
       "acceptance_status": "pending",
@@ -160,12 +180,17 @@
         {
           "path": "docs/cric-memory/evidence/daiana-review-20261207/publication-continuation.json",
           "observed_at": "2026-12-07",
-          "method": "Git ref/commit and local tree inspected by curator; Vercel READY, preflight and browser path reported by coordinator; full hosted check pending"
+          "method": "Primo riscontro di pubblicazione: ref/tree letti dal curatore, READY/preflight/browser riferiti dal coordinatore; a quel riscontro il collaudo hosted completo era ancora pendente. La fonte separata successiva conserva il PASS."
         },
         {
           "path": "docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json",
           "observed_at": "2026-12-07",
           "method": "Report finale del collaudo sintetico eseguito dal collega responsabile e letto integralmente dal curatore; SHA attesa/osservata/finale, hash e perimetro verificati; nessuna nuova esecuzione del curatore"
+        },
+        {
+          "path": "docs/cric-memory/evidence/daiana-review-20261207/hosted/ci-status.json",
+          "observed_at": "2026-12-07",
+          "method": "Ricevuta GitHub sanitizzata del collega, conteggi ricontati sui 30 check e sugli otto run; copia byte per byte verificata. CI distinta dalle prove hosted e dalla revisione umana."
         }
       ],
       "observed_at": "2026-12-07",
@@ -184,7 +209,7 @@
       "id": "BRANCH-DAIANA-REVIEW",
       "type": "branch",
       "title": "review/cric-daiana-20261207: candidata applicativa pubblicata in preview",
-      "summary": "Ref remoto e checkout pulito a 76072e79, tree root 64d745af e app 9d355f3a. Secondo deployment Vercel READY, alias Daiana protetto, 15 gruppi hosted PASS con SHA iniziale/finale esatta. Primo fallimento LAMBDA_SIZE_EXCEEDED e problemi iniziali del trasporto preservati. Draft PR #391 verso officina-di-fisica senza merge; CI 27/29 PASS e due suite in corso allo snapshot, accettazione umana pendente.",
+      "summary": "Ref remoto e checkout a 76072e79, tree root 64d745af e app 9d355f3a. Preview READY, alias protetto, 15 gruppi hosted PASS. CI terminale del 7 dicembre alle 12:10:08 UTC: 29 nomi distinti, 30 esecuzioni e otto run SUCCESS, corpus incluso; PR contract eseguito due volte. Draft PR #391 senza merge, accettazione umana pendente. Il failure successivo di main 8a2f appartiene all’integrazione documentale e resta distinto.",
       "work_status": "in_progress",
       "evidence_status": "observed",
       "acceptance_status": "pending",
@@ -217,12 +242,17 @@
         {
           "path": "docs/cric-memory/evidence/daiana-review-20261207/publication-continuation.json",
           "observed_at": "2026-12-07",
-          "method": "Git ref/commit and local tree inspected by curator; Vercel READY, preflight and browser path reported by coordinator; full hosted check pending"
+          "method": "Primo riscontro di pubblicazione: ref/tree letti dal curatore, READY/preflight/browser riferiti dal coordinatore; a quel riscontro il collaudo hosted completo era ancora pendente. La fonte separata successiva conserva il PASS."
         },
         {
           "path": "docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json",
           "observed_at": "2026-12-07",
           "method": "Report finale del collaudo sintetico eseguito dal collega responsabile e letto integralmente dal curatore; SHA attesa/osservata/finale, hash e perimetro verificati; nessuna nuova esecuzione del curatore"
+        },
+        {
+          "path": "docs/cric-memory/evidence/daiana-review-20261207/hosted/ci-status.json",
+          "observed_at": "2026-12-07",
+          "method": "Ricevuta GitHub sanitizzata del collega, conteggi ricontati sui 30 check e sugli otto run; copia byte per byte verificata. CI distinta dalle prove hosted e dalla revisione umana."
         }
       ],
       "observed_at": "2026-12-07",
@@ -246,7 +276,12 @@
         "alias": "https://cric-daiana-andreamarro.vercel.app/daiana/",
         "hosted_receipt": "docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json",
         "human_participants": 0,
-        "product_pr_state": "draft; not merged"
+        "product_pr_state": "draft; not merged",
+        "ci_receipt": "docs/cric-memory/evidence/daiana-review-20261207/hosted/ci-status.json",
+        "ci_status": "SUCCESS",
+        "ci_distinct_check_names": 29,
+        "ci_check_executions": 30,
+        "ci_workflow_executions": 8
       },
       "tags": [
         "branch",

@@ -20,6 +20,10 @@ Il [report sintetico finale](synthetic/runs/candidate-76072e79-proxy-trust/repor
 
 Il [dossier dell'harness](synthetic/README.md) conserva i dettagli, le fonti/hash degli script e i due arresti iniziali di ambiente: `ERR_EMPTY_RESPONSE` senza proxy applicato; poi `ERR_CERT_AUTHORITY_INVALID` per la CA assente nel profilo isolato. Entrambi precedono health/state e qualunque POST/demo: zero scritture applicative. La correzione usa proxy e CA già configurati dal runtime, mantenendo TLS verificato; nessun profilo personale viene modificato. La [allowlist originale](synthetic/PUBLIC-MANIFEST.json) identifica 28 file, comprese 18 schermate, tre report e i moduli dell'harness. Sono copiati soltanto quei file e il manifest; profili, cookie, storage state e directory di trust private sono esclusi. La preparazione `PREPARED_NOT_RUN` rimane uno snapshot storico, distinto dal risultato finale.
 
+## CI terminale della candidata
+
+La [ricevuta CI](ci-status.json), osservata alle 12:10:08 UTC, contiene 29 nomi distinti di check, 30 esecuzioni riuscite (PR contract due volte) e otto run SUCCESS, compreso il corpus. Sono esiti automatici, distinti dai 15 gruppi hosted e dall’accettazione umana. I cinque profili HTTPS sono smoke della release pubblica storica ac3084e0, non verifiche di questa preview. La memoria è stata integrata con PR392; il failure web emerso sul suo merge main8a2f è conservato nel [seguito separato](../ci/README.md), senza trasferire il verde della candidata a main.
+
 ## Inventario delle attività e limite della revisione
 
 La [riconciliazione per ID](open-activity-reconciliation.json) distingue **385 attività storiche uniche = 302 schede registrate + 83 attività non completamente revisionate**. Tutte le 83 sono presenti nei sorgenti nativi della candidata: C2 22, C3 27, C4 21, C5 13. Sono fuori dal catalogo separato delle 302 schede, non contenuti scomparsi. La ricevuta collega ID, titolo, edizione, file/hash e route; il curatore ha riconfermato unicità, conteggi e hash dei quattro file sorgente. Le 83 interazioni individuali hosted non sono state collaudate e la presenza non chiude la revisione scientifico-editoriale.

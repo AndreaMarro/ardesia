@@ -1,0 +1,19 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> @ardesia/web@0.1.0 test
+> vitest run src/__tests__/course-exit-app.test.tsx --reporter=verbose
+
+
+ RUN  v4.1.12 /workspace/scratch/85e1051e6e7d/ci-diagnosis/apps/web
+
+ ✓ src/__tests__/course-exit-app.test.tsx > App cancellation preserves view, edition and raw response; accepting exits 905ms
+ ✓ src/__tests__/course-exit-app.test.tsx > forced session rejection clears the surface without offering to retain access 62ms
+ ✓ src/__tests__/course-exit-app.test.tsx > a fresh login preserves an explicitly requested classroom view 133ms
+Not implemented: navigation to another Document
+ ✓ src/__tests__/course-exit-app.test.tsx > the ordinary teacher shell links to the same-origin board through the existing draft and unload guards 39ms
+ ✓ src/__tests__/course-exit-app.test.tsx > the ordinary student shell does not expose the teacher board action 30ms
+
+ Test Files  1 passed (1)
+      Tests  5 passed (5)
+   Start at  13:16:46
+   Duration  2.95s (transform 447ms, setup 0ms, import 607ms, tests 1.17s, environment 918ms)

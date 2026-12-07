@@ -8,9 +8,9 @@
     "branch": "docs/cric-daiana-memory-20261207",
     "base_sha": "4f1493c8a28daa1ef601902c853c84482073ad61",
     "commit": "The containing Git revision identifies this documentary snapshot; publication and merge are recorded by its PR",
-    "remote_push": "Prepared for authorized normal branch/PR/check flow at snapshot time",
+    "remote_push": "Original documentary branch published and merged by PR392; this subsequent local follow-up awaits the diagnostic fix PR and its own checks.",
     "inherited_branch": "docs/cric-daiana-memory-20261207",
-    "active_checkout": "/workspace/scratch/85e1051e6e7d/ardesia-memory",
+    "active_checkout": "/workspace/scratch/85e1051e6e7d/ci-diagnosis",
     "checkout_mode": "detached worktree; inherited branch retained as provenance",
     "continuity_receipt": "docs/cric-memory/evidence/daiana-review-20261207/continuity-recovery.json",
     "continuation_validation": {
@@ -25,12 +25,83 @@
       "links_unverified": 223,
       "http_requests": 0,
       "general_network_sweep": "rejected by automatic approval review; not retried",
-      "scope": "including exact Space follow-up readback; latest local checks before follow-up publication"
+      "scope": "Historical local validation of the PR392 Space-followup snapshot, before its publication. This does not certify the current diagnostic follow-up."
     },
     "source_changes_preserved": {
       "original_dirty_diff_and_41_untracked": true,
       "c1_terminal_lf_normalization": "Four consultation copies only; original bytes preserved in ZIP with provenance",
       "mandate_byte_identity": true
+    },
+    "integration": {
+      "pull_request": 392,
+      "url": "https://github.com/AndreaMarro/ardesia/pull/392",
+      "status": "MERGED",
+      "merged_at": "2026-12-07T12:06:48Z",
+      "merge_sha": "8a2f1a478cbc63d1b065cc296386a11572749d54",
+      "head_sha": "76dd32a35bd80690718305238bd9f6d83bffe7ad",
+      "tree": "8b3ac4c28e1389ecc0842e1467cc90139a1465d8",
+      "required_checks_before_merge": "7/7 PASS; 11 successful executions and one advisory CodeRabbit skipped",
+      "receipt": "docs/cric-memory/evidence/daiana-review-20261207/ci/memory-merge-result.json",
+      "postmerge_ci": {
+        "status": "FAILURE",
+        "run": 47816708115,
+        "failed_job": 146620624939,
+        "step": "npm run test:web",
+        "message": "TypeError: Cannot read properties of undefined (reading 'map')",
+        "location": "apps/web/src/features/learning-insights/LearningInsights.tsx:27:34",
+        "passed_tests": 893,
+        "unhandled_errors": 1,
+        "memory_workflow": "47816708025 SUCCESS",
+        "receipt": "docs/cric-memory/evidence/daiana-review-20261207/ci/postmerge-web-failure.json",
+        "fix_status": "LOCAL_FIX_VERIFIED_REMOTE_GATE_PENDING",
+        "local_fix": {
+          "status": "LOCAL_FIX_VERIFIED_REMOTE_GATE_PENDING",
+          "receipt": "docs/cric-memory/evidence/daiana-review-20261207/ci/course-exit-fix.json",
+          "receipt_sha256": "4b218f868308c1c62495fbb945010532e25968e790aa7864cbd90584a39d7ddf",
+          "recorded_at": "2026-12-07T12:22:04.446928+00:00",
+          "base_commit": "8a2f1a478cbc63d1b065cc296386a11572749d54",
+          "file": "apps/web/src/__tests__/course-exit-app.test.tsx",
+          "test_file_sha256": "6252295d657d39294ab6823ae59376fd1cf80e1b24565c7c87b883760bbd3cba",
+          "cause": "Mock returned HTTP200 with {} for learning-insights, violating InsightData; test observed lazy Work without waiting for sibling Insights data. Wait-only red reproduced exact ScopedInsights attempts.map failure.",
+          "baseline_passed": 5,
+          "red_failed": 1,
+          "red_skipped_by_name_filter": 4,
+          "green_targeted_passed": 5,
+          "typecheck": "PASS",
+          "full_web_test_files": 128,
+          "full_web_tests_passed": 893,
+          "unhandled_errors": 0,
+          "full_suite_runs_after_fix": 1,
+          "local_node": "24.22.3",
+          "remote_ci_node": "26.5.1",
+          "production_or_api_changed": false,
+          "gate_or_timeout_changed": false,
+          "independent_review": {
+            "reviewer": "vercel_continuity",
+            "reported_by": "root in active coordination message",
+            "result": "no_blocking_findings",
+            "scope": "Complete typed InsightData fixture; actual Work and data-dependent Insights waits; test-file diff only",
+            "tests_rerun_by_reviewer": false,
+            "human_acceptance": false
+          },
+          "remote_status_at_snapshot": "not_yet_published_or_run; read the actual follow-up PR/checks before claiming recovery",
+          "current_sources": {
+            "main_ci": "https://github.com/AndreaMarro/ardesia/actions/workflows/ci.yml?query=branch%3Amain",
+            "test_history": "https://github.com/AndreaMarro/ardesia/commits/main/apps/web/src/__tests__/course-exit-app.test.tsx"
+          },
+          "continuity_policy": "The follow-up PR and its exact commit checks are authoritative for subsequent remote results; do not generate another documentation commit just to restate a changing CI status."
+        }
+      }
+    },
+    "previous_checkout": "/workspace/scratch/85e1051e6e7d/ardesia-memory",
+    "followup_ownership": "space_continuity owns docs/**; continuity_audit owns apps/web; root integrates. No new Space edits.",
+    "followup_validation": {
+      "status": "PASS_LOCAL_REMOTE_FIX_CI_PENDING",
+      "receipt": "docs/cric-memory/evidence/daiana-review-20261207/ci/memory-validation.json",
+      "graph_nodes": 216,
+      "graph_edges": 797,
+      "tests_passed": 33,
+      "http_requests": 0
     }
   },
   "candidate": {
@@ -149,7 +220,7 @@
       "4606-question corpus reconciliation"
     ],
     "current_checks": {
-      "status": "local receipts observed and fifteen hosted groups PASS; prior scope preserved",
+      "status": "Historical local receipts preserved; fifteen hosted groups PASS; terminal candidate CI SUCCESS, separately scoped.",
       "source": "docs/cric-memory/evidence/daiana-review-20261207/local-consolidation.json",
       "checks": [
         {
@@ -247,12 +318,34 @@
       "merge_status": "not_merged",
       "current_head": "76072e798031e168569f8437b6faaf5e963382e5",
       "checks_current": {
-        "passed": 27,
-        "total": 29,
-        "in_progress": 2,
+        "status": "SUCCESS",
+        "observed_at": "2026-12-07T12:10:08Z",
+        "receipt": "docs/cric-memory/evidence/daiana-review-20261207/hosted/ci-status.json",
+        "sha256": "0515a898b15e3b76e64a75ed5eea1d9d2dee07787cb5fd7b46132af11a6e0a51",
+        "candidate_sha": "76072e798031e168569f8437b6faaf5e963382e5",
+        "distinct_check_names": 29,
+        "check_executions": 30,
+        "workflow_executions": 8,
+        "distinct_workflow_names": 7,
         "failed": 0,
-        "source": "Coordinator GitHub check snapshot reported in active session; not final all-green"
-      }
+        "pending": 0,
+        "duplicate_check": "PR contract executed twice",
+        "corpus_run": 47810176802,
+        "corpus_status": "SUCCESS",
+        "scope": "Automatic checks only; five HTTPS smoke profiles observe historical public release ac3084e0, not this protected candidate preview; hosted proof is separate. No human or scientific acceptance."
+      },
+      "checks_history": [
+        {
+          "scope": "Historical snapshot retained before terminal CI observation at 12:10:08 UTC",
+          "snapshot": {
+            "passed": 27,
+            "total": 29,
+            "in_progress": 2,
+            "failed": 0,
+            "source": "Coordinator GitHub check snapshot reported in active session; not final all-green"
+          }
+        }
+      ]
     },
     "packaging_correction": {
       "status": "published on 76072e79; second preview READY and synthetic hosted PASS",
@@ -400,12 +493,13 @@
     "Historical corpus stale-evidence diagnosis does not explain all CI failures",
     "C2 remains a guided standalone prototype; resets after reload and cycles twelve cases, not native Core persistence",
     "Six corpus examples rendered in hosted check; no whole-corpus scientific/editorial acceptance",
-    "Product CI snapshot has two long suites pending; product draft PR not merged",
+    "Product candidate CI is now successful; draft PR391 remains unmerged and human/scientific acceptance pending.",
     "Andrea and Daiana acceptance pending; no learning evidence from real students",
-    "Later Dot report: extended C5 LAB3D-09 still uses 1 cm steps; local correction declared outside build, with no new patch link in target block; not covered by hosted PASS"
+    "Later Dot report: extended C5 LAB3D-09 still uses 1 cm steps; local correction declared outside build, with no new patch link in target block; not covered by hosted PASS",
+    "Original memory-main postmerge web failure preserved; targeted local fixture correction is verified with red/green evidence, but its remote Node26 CI and integration remain to be observed."
   ],
-  "next_action": "Publish current memory through normal PR/required checks, retain product in review, provide protected entry to Andrea and collect original Daiana observations before editorial acceptance.",
-  "last_updated_at": "2026-12-07T11:57:47.889484+00:00",
+  "next_action": "Read the follow-up fix PR and exact commit checks; publish/integrate the verified test correction only if not already done, through ordinary gates. Preserve original red failure; keep candidate76072e79 draft and collect original human review.",
+  "last_updated_at": "2026-12-07T12:28:14.459889+00:00",
   "space_recheck": {
     "status": "initial_no_delta; later concurrent Dot update and two guarded current-block edits documented separately",
     "pages": 6,

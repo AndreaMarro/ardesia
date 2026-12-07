@@ -98,7 +98,7 @@
     "No product merge, production promotion or database changes reported",
     "Synthetic report covers fifteen explicit groups and six corpus examples, not full scientific/editorial review",
     "No human acceptance, new spending, payment activation or third-party message authority",
-    "Product CI snapshot: 27 of 29 checks PASS; two long suites in progress, not declared green"
+    "Historical CI snapshot 27/29 PASS and two pending is superseded by the separate terminal candidate receipt observed at 12:10:08 UTC; no human/scientific acceptance follows."
   ],
   "hosted_verification": {
     "status": "PASS",
@@ -156,7 +156,7 @@
     "source_revision": "76072e798031e168569f8437b6faaf5e963382e5",
     "records_in_catalog": 4913
   },
-  "updated_at": "2026-12-07T11:57:47.891196+00:00",
+  "updated_at": "2026-12-07T12:25:05.310322+00:00",
   "hosted_observed_at": "2026-12-07T11:43:43.421200+00:00",
   "observed_at_scope": "Initial Git/preview preflight observation; final hosted evidence was incorporated at hosted_observed_at, with report times in hosted_verification",
   "open_activity_reconciliation": {
@@ -174,5 +174,83 @@
     },
     "scope": "All 83 historical not-fully-reviewed activity IDs are present in native source files, outside separate 302-record activity catalogue; their individual hosted interactions and scientific/editorial acceptance were not verified."
   },
-  "space_followup_receipt": "docs/cric-memory/evidence/dots-recovery-20261207/space-current-followup.json"
+  "space_followup_receipt": "docs/cric-memory/evidence/dots-recovery-20261207/space-current-followup.json",
+  "candidate_ci": {
+    "status": "SUCCESS",
+    "observed_at": "2026-12-07T12:10:08Z",
+    "receipt": "docs/cric-memory/evidence/daiana-review-20261207/hosted/ci-status.json",
+    "sha256": "0515a898b15e3b76e64a75ed5eea1d9d2dee07787cb5fd7b46132af11a6e0a51",
+    "candidate_sha": "76072e798031e168569f8437b6faaf5e963382e5",
+    "distinct_check_names": 29,
+    "check_executions": 30,
+    "workflow_executions": 8,
+    "distinct_workflow_names": 7,
+    "failed": 0,
+    "pending": 0,
+    "duplicate_check": "PR contract executed twice",
+    "corpus_run": 47810176802,
+    "corpus_status": "SUCCESS",
+    "scope": "Automatic checks only; five HTTPS smoke profiles observe historical public release ac3084e0, not this protected candidate preview; hosted proof is separate. No human or scientific acceptance."
+  },
+  "memory_integration": {
+    "pull_request": 392,
+    "url": "https://github.com/AndreaMarro/ardesia/pull/392",
+    "status": "MERGED",
+    "merged_at": "2026-12-07T12:06:48Z",
+    "merge_sha": "8a2f1a478cbc63d1b065cc296386a11572749d54",
+    "head_sha": "76dd32a35bd80690718305238bd9f6d83bffe7ad",
+    "tree": "8b3ac4c28e1389ecc0842e1467cc90139a1465d8",
+    "required_checks_before_merge": "7/7 PASS; 11 successful executions and one advisory CodeRabbit skipped",
+    "receipt": "docs/cric-memory/evidence/daiana-review-20261207/ci/memory-merge-result.json",
+    "postmerge_ci": {
+      "status": "FAILURE",
+      "run": 47816708115,
+      "failed_job": 146620624939,
+      "step": "npm run test:web",
+      "message": "TypeError: Cannot read properties of undefined (reading 'map')",
+      "location": "apps/web/src/features/learning-insights/LearningInsights.tsx:27:34",
+      "passed_tests": 893,
+      "unhandled_errors": 1,
+      "memory_workflow": "47816708025 SUCCESS",
+      "receipt": "docs/cric-memory/evidence/daiana-review-20261207/ci/postmerge-web-failure.json",
+      "fix_status": "LOCAL_FIX_VERIFIED_REMOTE_GATE_PENDING",
+      "local_fix": {
+        "status": "LOCAL_FIX_VERIFIED_REMOTE_GATE_PENDING",
+        "receipt": "docs/cric-memory/evidence/daiana-review-20261207/ci/course-exit-fix.json",
+        "receipt_sha256": "4b218f868308c1c62495fbb945010532e25968e790aa7864cbd90584a39d7ddf",
+        "recorded_at": "2026-12-07T12:22:04.446928+00:00",
+        "base_commit": "8a2f1a478cbc63d1b065cc296386a11572749d54",
+        "file": "apps/web/src/__tests__/course-exit-app.test.tsx",
+        "test_file_sha256": "6252295d657d39294ab6823ae59376fd1cf80e1b24565c7c87b883760bbd3cba",
+        "cause": "Mock returned HTTP200 with {} for learning-insights, violating InsightData; test observed lazy Work without waiting for sibling Insights data. Wait-only red reproduced exact ScopedInsights attempts.map failure.",
+        "baseline_passed": 5,
+        "red_failed": 1,
+        "red_skipped_by_name_filter": 4,
+        "green_targeted_passed": 5,
+        "typecheck": "PASS",
+        "full_web_test_files": 128,
+        "full_web_tests_passed": 893,
+        "unhandled_errors": 0,
+        "full_suite_runs_after_fix": 1,
+        "local_node": "24.22.3",
+        "remote_ci_node": "26.5.1",
+        "production_or_api_changed": false,
+        "gate_or_timeout_changed": false,
+        "independent_review": {
+          "reviewer": "vercel_continuity",
+          "reported_by": "root in active coordination message",
+          "result": "no_blocking_findings",
+          "scope": "Complete typed InsightData fixture; actual Work and data-dependent Insights waits; test-file diff only",
+          "tests_rerun_by_reviewer": false,
+          "human_acceptance": false
+        },
+        "remote_status_at_snapshot": "not_yet_published_or_run; read the actual follow-up PR/checks before claiming recovery",
+        "current_sources": {
+          "main_ci": "https://github.com/AndreaMarro/ardesia/actions/workflows/ci.yml?query=branch%3Amain",
+          "test_history": "https://github.com/AndreaMarro/ardesia/commits/main/apps/web/src/__tests__/course-exit-app.test.tsx"
+        },
+        "continuity_policy": "The follow-up PR and its exact commit checks are authoritative for subsequent remote results; do not generate another documentation commit just to restate a changing CI status."
+      }
+    }
+  }
 }

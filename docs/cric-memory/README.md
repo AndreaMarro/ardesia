@@ -8,6 +8,8 @@
 
 **Aggiornamento della serata 5–6 dicembre:** [summa unica e fonti](sources/ARDESIA-SUMMA-20261206.md) · [episodio nel RUNLOG](../ops/ARDESIA-RUNLOG.md#sessione-20261205-06-summa) · [Piano unico Ardesia](https://chatgpt.com/space/page_6bc21ec3547c8191b5f109cf64959fed). Nel grafo cerca `SESSION-20261205-06-SUMMA`, `DECISION-ARDESIA-UNIFIED-DIRECTION` e `DECISION-AGENTS-GRADUAL-250`. La Page può richiedere accesso al proprietario; la summa in Git resta leggibile autonomamente.
 
+**Seguito CI e integrazione:** [CI candidata terminale](evidence/daiana-review-20261207/hosted/ci-status.json), 29 nomi distinti/30 esecuzioni e otto run SUCCESS; [PR392 integrata su main 8a2f e failure web post-merge](evidence/daiana-review-20261207/ci/README.md). Il workflow memoria è riuscito; il TypeError web è stato riprodotto e la fixture corretta supera le prove locali. La [ricevuta del fix](evidence/daiana-review-20261207/ci/course-exit-fix.json) distingue Node locale 24 e CI remota 26 ancora da osservare; accettazioni umane invariate.
+
 ## Da quale ramo leggerla
 
 La fonte canonica di questa memoria è **`main`**. I rami `officina-di-fisica` e `docs/cric-launch-radar-20261202` hanno storie diverse: l’ingresso può rimandare qui senza che la CLI sia presente nel loro checkout. Per usare i comandi sotto, apri un checkout separato della linea `main` che contiene questa consegna. Mantieni il checkout del prodotto sul ramo necessario all’incarico e non copiare il grafo in registri concorrenti.
