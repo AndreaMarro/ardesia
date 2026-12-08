@@ -131,6 +131,11 @@
           "path": "docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md",
           "observed_at": "2026-12-06",
           "method": "sintesi tracciata della conversazione e delle fonti effettivamente lette; autorità e limiti distinti"
+        },
+        {
+          "path": "docs/cric-memory/projects/2026-12-08-studente/README.md",
+          "label": "Sviluppo del consumer studente con riuso selettivo e priorità aggiornate",
+          "observed_at": "2026-12-08"
         }
       ],
       "observed_at": "2026-12-06",
@@ -176,8 +181,8 @@
       "id": "DECISION-AGENTS-GRADUAL-250",
       "type": "decision",
       "title": "Proposta: quattro aumenti condizionati e tetto complessivo di 250 euro",
-      "summary": "Piano da approvare: 6 e 7 dicembre, finestre 09:00 e 18:00 Europe/Rome, cap cumulativi 25/60/110/160 euro; stabilizzazione 8–10 dicembre fino a 210 euro più 40 di riserva, massimo 250. I circa 50 euro OpenAI riferiti sono inclusi e vanno verificati prima di ridurre il fabbisogno di nuova cassa a 200. Aumenti subordinati a risultati accettabili, costo misurato e assenza di arretrato; nessun acquisto, ricarica o scheduler attivato. La successiva ipotesi dell’utente di 300 euro con Codex e Gemini Ultra non modifica la raccomandazione di base: prima aggiungere eventualmente 50 euro alla riserva. Ultra 5× e reset Codex sono alternative condizionate a un limite realmente misurato e al prezzo personale; nessun acquisto simultaneo raccomandato, nessuna revoca implicita della pausa Codex. L’esempio da 300 euro sostituisce le voci precedenti, non si somma a esse.",
-      "work_status": "proposed",
+      "summary": "Piano da approvare: 6 e 7 dicembre, finestre 09:00 e 18:00 Europe/Rome, cap cumulativi 25/60/110/160 euro; stabilizzazione 8–10 dicembre fino a 210 euro più 40 di riserva, massimo 250. I circa 50 euro OpenAI riferiti sono inclusi e vanno verificati prima di ridurre il fabbisogno di nuova cassa a 200. Aumenti subordinati a risultati accettabili, costo misurato e assenza di arretrato; nessun acquisto, ricarica o scheduler attivato. La successiva ipotesi dell’utente di 300 euro con Codex e Gemini Ultra non modifica la raccomandazione di base: prima aggiungere eventualmente 50 euro alla riserva. Ultra 5× e reset Codex sono alternative condizionate a un limite realmente misurato e al prezzo personale; nessun acquisto simultaneo raccomandato, nessuna revoca implicita della pausa Codex. L’esempio da 300 euro sostituisce le voci precedenti, non si somma a esse. Stato dell’8 dicembre: proposta storica con finestre trascorse, mai assunta come spesa autorizzata. Il nuovo progetto propone un test delimitato sul credito verificato; le cifre250/300non sono il budget operativo corrente.",
+      "work_status": "historical",
       "evidence_status": "observed",
       "acceptance_status": "pending",
       "sources": [
@@ -185,6 +190,11 @@
           "path": "docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md",
           "observed_at": "2026-12-06",
           "method": "sintesi tracciata della conversazione e delle fonti effettivamente lette; autorità e limiti distinti"
+        },
+        {
+          "path": "docs/cric-memory/projects/2026-12-08-studente/10_paperclip_avvio.md",
+          "label": "Nuova proposta circoscritta, non autorizzazione di spesa",
+          "observed_at": "2026-12-08"
         }
       ],
       "observed_at": "2026-12-06",
@@ -215,7 +225,7 @@
       "id": "DECISION-ARDESIA-VISUAL-DIRECTION",
       "type": "decision",
       "title": "Proposta estetica: quaderno scientifico contemporaneo",
-      "summary": "Un linguaggio comune fra spiegazione, interazione, quaderno, PDF e offerta commerciale; poche azioni visibili, gerarchia tipografica, figure rigorose e strumenti contestuali. Un responsabile del design mantiene componenti e criteri condivisi, non uno stile per agente. È una direzione proposta da verificare su schermate reali e con Andrea, non una scelta visiva già approvata.",
+      "summary": "Un linguaggio comune fra spiegazione, interazione, quaderno, PDF e offerta commerciale; poche azioni visibili, gerarchia tipografica, figure rigorose e strumenti contestuali. Un responsabile del design mantiene componenti e criteri condivisi, non uno stile per agente. È una direzione proposta da verificare su schermate reali e con Andrea, non una scelta visiva già approvata. L’8 dicembre sono state prodotte tre alternative concrete: Quaderno essenziale, Banco del problema e Ripresa quotidiana. Direzione1raccomandata con adattamenti motivati, scelta di Andrea pendente; figure e controlli dei concept non pronti per produzione.",
       "work_status": "proposed",
       "evidence_status": "observed",
       "acceptance_status": "pending",
@@ -224,9 +234,14 @@
           "path": "docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md",
           "observed_at": "2026-12-06",
           "method": "sintesi tracciata della conversazione e delle fonti effettivamente lette; autorità e limiti distinti"
+        },
+        {
+          "path": "docs/cric-memory/projects/2026-12-08-studente/04_estetica_e_design.md",
+          "label": "Tre concept, linguaggio visivo e limiti",
+          "observed_at": "2026-12-08"
         }
       ],
-      "observed_at": "2026-12-06",
+      "observed_at": "2026-12-08",
       "recorded_at": "2026-12-06",
       "tags": [
         "estetica",
@@ -273,8 +288,8 @@
       "id": "WORK-PAPERCLIP-LOCAL-BOOTSTRAP",
       "type": "work",
       "title": "Rendere osservabile un primo worker locale e il suo costo",
-      "summary": "Prima ottenere un accesso realmente funzionante o una diagnosi locale leggibile, verificare versione/adapter/API e condizioni del credito, quindi un solo compito delimitato con risultato e costo. Due ruoli distinti non richiedono due processi persistenti. Il MacBook può essere il punto di partenza; la migrazione al Mini è successiva. Non assumere raggiungibile da un runner cloud il localhost del Mac. Paperclip non è un prerequisito: un harness diretto verificato può chiudere il primo compito mentre la sua integrazione resta circoscritta.",
-      "work_status": "blocked",
+      "summary": "Prima ottenere un accesso realmente funzionante o una diagnosi locale leggibile, verificare versione/adapter/API e condizioni del credito, quindi un solo compito delimitato con risultato e costo. Due ruoli distinti non richiedono due processi persistenti. Il MacBook può essere il punto di partenza; la migrazione al Mini è successiva. Non assumere raggiungibile da un runner cloud il localhost del Mac. Paperclip non è un prerequisito: un harness diretto verificato può chiudere il primo compito mentre la sua integrazione resta circoscritta. Aggiornamento 8 dicembre: i log forniti riportano server2026.1207.0 ready e Andrea conferma Safari. Il controllo Remote Desktop Commander non trova dispositivi collegati. Primo worker, credenziale, budget e costo non verificati; ticket ristretto sui tre stati del diario già esistente, senza nuovo inventario o reinstallazione. Schermate successive: quattro agenti esistenti, zero task in corso, spesa registrata0USD e budget dashboard Unlimited. Invito guidato ad aprire More per osservare impostazioni; nessuna attivazione eseguita, saldo provider non deducibile.",
+      "work_status": "in_progress",
       "evidence_status": "observed",
       "acceptance_status": "pending",
       "sources": [
@@ -282,9 +297,14 @@
           "path": "docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md",
           "observed_at": "2026-12-06",
           "method": "sintesi tracciata della conversazione e delle fonti effettivamente lette; autorità e limiti distinti"
+        },
+        {
+          "path": "docs/cric-memory/projects/2026-12-08-studente/10_paperclip_avvio.md",
+          "label": "Avvio dal server funzionante riferito e ticket ristretto",
+          "observed_at": "2026-12-08"
         }
       ],
-      "observed_at": "2026-12-06",
+      "observed_at": "2026-12-08",
       "recorded_at": "2026-12-06",
       "tags": [
         "Paperclip",

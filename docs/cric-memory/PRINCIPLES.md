@@ -1,5 +1,10 @@
 # Principi, idee e decisioni da rispettare
 
+## Precisazioni dell’8 dicembre 2026
+
+La [fonte della conversazione](projects/2026-12-08-studente/01_evoluzione_idee_e_mandato.md) precisa principi già esistenti: `CRIC-PR-010` (adattività con evidenze e ipotesi correggibili), `CRIC-PR-017` (una domanda iniziale e tre dopo gli esercizi, senza interrompere il parlato), `CRIC-PR-023` (integrazioni prioritarie, compatibilità provata), `CRIC-PR-030` (docente su aggregati, condivisione individuale volontaria). La semplicità e il riuso selettivo confermano `CRIC-PR-002/040`; nessuna scelta visiva dell’assistente diventa una preferenza già approvata di Andrea.
+
+
 [Ingresso](README.md) · [Stato](STATUS.md) · [Mandati recenti](sources/USER-DIRECTIVES-20261205.md) · [Indice e backlink](INDEX.md)
 
 **57 voci con identificatori stabili.** Il catalogo distingue 49 mandati/politiche, quattro idee e quattro proposte. La classificazione descrive la fonte: non dichiara che ogni principio sia già implementato. La sospensione dell’espansione riguarda le priorità operative, non cancella la visione. Le fonti più antiche restano datate; le nuove direttive prevalgono sugli ordini incompatibili.

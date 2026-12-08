@@ -8,6 +8,7 @@ Questo indice ordina l'autorità dei documenti; non certifica il deploy corrente
 
 | Argomento | Documento di riferimento | Ambito |
 | --- | --- | --- |
+| Progetto studente, 8 dicembre 2026 | [Dossier nella memoria CRIC](cric-memory/projects/2026-12-08-studente/README.md) | Proposta completa con ricerca, riuso, integrazioni, estetica e mercato; documenti collegati ai lavori esistenti. Non sostituisce i canoni, non certifica implementazione o accettazione |
 | Ricostruzione integrale storica della visione e requisiti | [Specifiche consolidate del 28 ottobre](product/ARDESIA_specifiche_integrali_ricostruite_2026-10-28.md) | Sintesi datata di PRD luglio, V4, chat/fonti disponibili e PR correnti al checkpoint. **Non sostituisce** questo indice, i canoni, il codice e i gate live; evitare di trattare proposte o PR aperte come funzioni rilasciate |
 | Atlante 36 modelli visuali e Lavagna W0 | [Indice modelli](design/visual-reference-library/README.md), [Atlante HTML con anteprime incorporate](design/visual-reference-library/ARDESIA_atlante_visivo_36_modelli_2026-10-28.html), [Criteri di accettazione](design/visual-reference-library/ACCEPTANCE.md) | Mockup del 27 ottobre con collegamenti a specifiche e prove richieste. **Non** attestano un runtime, approvazioni o installazioni plugin |
 | Identità e priorità di prodotto | [PRODUCT-CANON](PRODUCT-CANON.md), addendum 24 ottobre | Visione e decisioni; capacità non ancora integrate dichiarate come tali |

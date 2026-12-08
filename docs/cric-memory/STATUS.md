@@ -1,5 +1,22 @@
 # Situazione osservata e prossimi incarichi
 
+## Progetto studente — 8 dicembre 2026
+
+[Dossier completo per argomento](projects/2026-12-08-studente/README.md) · [Riscontri e limiti](projects/2026-12-08-studente/11_decisioni_domande_e_rischi.md) · [Fasi](projects/2026-12-08-studente/08_fasi_e_criteri_di_accettazione.md) · [RUNLOG](../ops/ARDESIA-RUNLOG.md#sessione-20261208-studente).
+
+**Nuovo mandato documentale:** progetto definitivo proposto, estetica, utilità, impatto commerciale e tutte le idee della conversazione in documenti diversi nella rete esistente. Conservare il patrimonio CRIC/Ardesia; integrazioni esterne e adattività restano priorità alte, regia successiva. Le direttive della candidata Daiana restano valide nel proprio perimetro. Il progetto non autorizza implicitamente spese, incassi o pubblicazione del nuovo consumer.
+
+**Risultato:** ricerca primaria tramite Consensus/SciSpace e fonti dirette, confronto competitivo compresi strumenti ufficiali gratuiti, PRD, scenari economici, tre concept generativi e FigJam reale. Cinque sorgenti del diario lette a77ce411d: funzioni di ripresa e prime regole già presenti. Riutilizzarle; non ordinare a Paperclip di ricostruirle. Qualità dell’intero corpus e risultati di studenti non verificati. Le immagini sono proposte da correggere scientificamente prima dell’uso.
+
+**Perimetro osservato:** base memoria mainab563bc7; candidata Daiana76072e79 ancora draft; Next26e41477 distinto. Nel browser cloud CRIC mostra errore dati e impedisce il percorso completo: non dimostra guasto universale. Il health Percorsi è di un altro servizio e non certifica CRIC. Paperclip risulta ready dai log forniti e Andrea usa Safari; nessun dispositivo Desktop Commander collegato nel controllo attuale, nessun worker/costo verificato. Il PDF inizialmente indisponibile è stato poi letto parzialmente nelle sezioni indicate nella fonte01.
+
+**Seguito Paperclip da schermate:** quattro agenti già presenti, nessun task in corso, spesa registrata0USD e budget dashboard Unlimited. Il saldo provider non è deducibile; guida da Cancel/More per verificare impostazioni, senza creare duplicati.
+
+**Prossimi incarichi:** primo ticket Paperclip sui tre stati del diario esistente; scelta visiva prima della UI; sei manifesti e notebook pilota con accesso da lettore; canale autorizzato per dieci eventi esterni; calendario/C6/supporto e demo commerciale. Usare gli ID già presenti e le prove di08/10. Nessuna vecchia proposta da250/300euro è il budget attivo: è proposta un’attivazione minima sul credito realmente verificato.
+
+Le sezioni seguenti conservano fotografie e prove precedenti. Il nuovo progetto non le trasforma in risultati del consumer proposto.
+
+
 ## Ripresa del 7 dicembre 2026 — candidata protetta pubblicata
 
 **Stato operativo più recente:** ramo e checkout pulito su `76072e798031e168569f8437b6faaf5e963382e5`; secondo deployment Vercel `dpl_CFQVA3KgDSKk8pDuxAyZvwvHL5ym` **READY**, alias [Daiana](https://cric-daiana-andreamarro.vercel.app/daiana/) protetto da Vercel. Il coordinatore ha verificato accesso privato, SHA frontend/backend, sei corsi e persistenza del quaderno sintetico dopo reload. Il collaudo sintetico hosted è **PASS in 15 gruppi** sulla SHA iniziale/finale esatta: C1–C6, 13 PDF nativi e due Dots, sei esempi corpus, C2, hub/note/export, quiz e R1.2/Core. Zero errori di pagina/richieste fallite; zero partecipanti umani. [Identità, fonti e limiti](evidence/daiana-review-20261207/publication-continuation.json).

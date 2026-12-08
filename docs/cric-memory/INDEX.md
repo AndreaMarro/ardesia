@@ -2,9 +2,9 @@
 
 Generato da `python3 bin/cric_memory.py build`; modificare i record, non questo file.
 
-Situazione dichiarata: **2026-12-07**. La validazione tecnica non attesta la verità delle affermazioni.
+Situazione dichiarata: **2026-12-08**. La validazione tecnica non attesta la verità delle affermazioni.
 
-Impronta degli input: `fa2bd91b53c59f8608f217d87433b98fd6ff0030ff2635fbeee636b65f92aa8a`.
+Impronta degli input: `05c7f1dd7ef1824172ac3f5eff98499baf4f4b432a49fed850a838d48dce468a`.
 
 | Nodo | Tipo | Lavoro | Prove | Accettazione |
 | --- | --- | --- | --- | --- |
@@ -13,6 +13,8 @@ Impronta degli input: `fa2bd91b53c59f8608f217d87433b98fd6ff0030ff2635fbeee636b65
 | [AREA-PRINCIPLES — Principi e idee di Andrea](#node-AREA-PRINCIPLES) | artifact | active | observed | not_applicable |
 | [AREA-SOURCES — Fonti e codice](#node-AREA-SOURCES) | artifact | active | observed | not_applicable |
 | [AREA-WORK — Lavori aperti e priorità](#node-AREA-WORK) | artifact | active | observed | not_applicable |
+| [ARTIFACT-STUDENT-FIGJAM-20261208 — FigJam: dall’errore all’autonomia](#node-ARTIFACT-STUDENT-FIGJAM-20261208) | artifact | completed | observed | not_applicable |
+| [ARTIFACT-STUDENT-VISUALS-20261208 — Tre concept visivi del consumer studente](#node-ARTIFACT-STUDENT-VISUALS-20261208) | artifact | completed | observed | pending |
 | [BRANCH-ADVANCED — Corpus avanzato conservato](#node-BRANCH-ADVANCED) | branch | blocked | verified | not_applicable |
 | [BRANCH-DAIANA-REVIEW — review/cric-daiana-20261207: candidata applicativa pubblicata in preview](#node-BRANCH-DAIANA-REVIEW) | branch | in_progress | observed | pending |
 | [BRANCH-DOCS — Memoria prima della nuova mappa](#node-BRANCH-DOCS) | branch | integrated | verified | not_applicable |
@@ -86,13 +88,14 @@ Impronta degli input: `fa2bd91b53c59f8608f217d87433b98fd6ff0030ff2635fbeee636b65
 | [CRIC-PR-055 — Benchmark come criterio, non certificazione](#node-CRIC-PR-055) | decision | proposed | observed | pending |
 | [CRIC-PR-056 — A come base possibile: raccomandazione, non decisione](#node-CRIC-PR-056) | decision | proposed | observed | pending |
 | [CRIC-PR-057 — Le quattro domande di accettazione R1.1](#node-CRIC-PR-057) | principle | active | observed | not_applicable |
-| [DECISION-AGENTS-GRADUAL-250 — Proposta: quattro aumenti condizionati e tetto complessivo di 250 euro](#node-DECISION-AGENTS-GRADUAL-250) | decision | proposed | observed | pending |
+| [DECISION-AGENTS-GRADUAL-250 — Proposta: quattro aumenti condizionati e tetto complessivo di 250 euro](#node-DECISION-AGENTS-GRADUAL-250) | decision | historical | observed | pending |
 | [DECISION-ARDESIA-UNIFIED-DIRECTION — Mandato: una visione, una memoria, progresso in tutte le direzioni](#node-DECISION-ARDESIA-UNIFIED-DIRECTION) | decision | active | observed | accepted |
 | [DECISION-ARDESIA-VISUAL-DIRECTION — Proposta estetica: quaderno scientifico contemporaneo](#node-DECISION-ARDESIA-VISUAL-DIRECTION) | decision | proposed | observed | pending |
 | [DECISION-C1-C6-PARALLEL — Mandato operativo: progettare C1–C6 in parallelo](#node-DECISION-C1-C6-PARALLEL) | decision | active | observed | accepted |
 | [DECISION-DAIANA-CANDIDATE-AUTH — Autorizzata la candidata di revisione, distinta dal lancio e dall’accettazione](#node-DECISION-DAIANA-CANDIDATE-AUTH) | decision | active | observed | accepted |
 | [DECISION-FABBRICA-RETIRED — FABBRICA: esperimento fallito da non riattivare come strategia](#node-DECISION-FABBRICA-RETIRED) | decision | active | observed | accepted |
 | [DECISION-MEMORY-GIT — Memoria Git, JSON, CLI e viewer offline](#node-DECISION-MEMORY-GIT) | decision | implemented | observed | not_requested |
+| [DECISION-PAPERCLIP-BOUNDED-20261208 — Proposta: avvio piccolo sul credito verificato](#node-DECISION-PAPERCLIP-BOUNDED-20261208) | decision | proposed | observed | pending |
 | [DECISION-UX-PRIORITY — Priorità vigente: esperienza didattica, F6 sospesa](#node-DECISION-UX-PRIORITY) | decision | active | observed | accepted |
 | [DOC-ARDESIA-RESEARCH-20261205 — Allegato strategico: ricerca Ardesia del 5 dicembre](#node-DOC-ARDESIA-RESEARCH-20261205) | artifact | historical | observed | not_applicable |
 | [DOC-ARDESIA-UNIFIED-PLAN — Piano unico Ardesia V4 e snapshot portabile nel grafo](#node-DOC-ARDESIA-UNIFIED-PLAN) | artifact | active | observed | not_applicable |
@@ -110,6 +113,20 @@ Impronta degli input: `fa2bd91b53c59f8608f217d87433b98fd6ff0030ff2635fbeee636b65
 | [DOC-RUNLOG — RUNLOG: registro delle sessioni esistente](#node-DOC-RUNLOG) | artifact | implemented | observed | not_applicable |
 | [DOC-SCHEMA — Schema e comandi](#node-DOC-SCHEMA) | artifact | active | observed | not_applicable |
 | [DOC-STATUS — Stato e prossimi incarichi](#node-DOC-STATUS) | artifact | active | observed | not_applicable |
+| [DOC-STUDENT-DECISIONS-20261208 — Decisioni, dubbi e riscontri](#node-DOC-STUDENT-DECISIONS-20261208) | artifact | completed | observed | not_applicable |
+| [DOC-STUDENT-DESIGN-20261208 — Estetica e design](#node-DOC-STUDENT-DESIGN-20261208) | artifact | completed | observed | not_applicable |
+| [DOC-STUDENT-EVIDENCE-20261208 — Evidenze didattiche e limiti](#node-DOC-STUDENT-EVIDENCE-20261208) | artifact | completed | observed | not_applicable |
+| [DOC-STUDENT-FUTURE-20261208 — Regia, Andrea OS e idee future](#node-DOC-STUDENT-FUTURE-20261208) | artifact | completed | observed | not_applicable |
+| [DOC-STUDENT-INTEGRATIONS-20261208 — Integrazioni e fattibilità](#node-DOC-STUDENT-INTEGRATIONS-20261208) | artifact | completed | observed | not_applicable |
+| [DOC-STUDENT-JOURNEY-20261208 — Percorso concreto e validazione](#node-DOC-STUDENT-JOURNEY-20261208) | artifact | completed | observed | not_applicable |
+| [DOC-STUDENT-MANDATE-20261208 — Evoluzione delle idee e mandato](#node-DOC-STUDENT-MANDATE-20261208) | artifact | completed | observed | not_applicable |
+| [DOC-STUDENT-MARKET-20261208 — Mercato e sostenibilità](#node-DOC-STUDENT-MARKET-20261208) | artifact | completed | observed | not_applicable |
+| [DOC-STUDENT-MODELS-20261208 — Modelli, Gemini e metodo di studio](#node-DOC-STUDENT-MODELS-20261208) | artifact | completed | observed | not_applicable |
+| [DOC-STUDENT-PAPERCLIP-20261208 — Paperclip: avvio dal server funzionante](#node-DOC-STUDENT-PAPERCLIP-20261208) | artifact | completed | observed | not_applicable |
+| [DOC-STUDENT-PHASES-20261208 — Fasi e criteri di accettazione](#node-DOC-STUDENT-PHASES-20261208) | artifact | completed | observed | not_applicable |
+| [DOC-STUDENT-PRD-20261208 — Specifiche del prodotto studente](#node-DOC-STUDENT-PRD-20261208) | artifact | completed | observed | not_applicable |
+| [DOC-STUDENT-PROJECT-20261208 — Indice del progetto studente](#node-DOC-STUDENT-PROJECT-20261208) | artifact | completed | observed | not_applicable |
+| [DOC-STUDENT-REUSE-20261208 — Riuso del diario e confini architetturali](#node-DOC-STUDENT-REUSE-20261208) | artifact | completed | observed | not_applicable |
 | [DOC-USER-DIRECTIVES — Direttive originali recenti](#node-DOC-USER-DIRECTIVES) | artifact | active | observed | not_applicable |
 | [EVIDENCE-C1-BLIND-PILOT-20261205 — Pilota C1 preparato: varianti e verifiche sintetiche, senza revisore esterno](#node-EVIDENCE-C1-BLIND-PILOT-20261205) | evidence | completed | claimed | pending |
 | [EVIDENCE-C1-C2-REPRODUCTION-20261207 — Piloti C1/C2: riproducibilità locale verificata](#node-EVIDENCE-C1-C2-REPRODUCTION-20261207) | evidence | completed | verified | pending |
@@ -127,6 +144,8 @@ Impronta degli input: `fa2bd91b53c59f8608f217d87433b98fd6ff0030ff2635fbeee636b65
 | [EVIDENCE-PUBLIC-HEALTH — Pubblico: health conferma ac3084e0](#node-EVIDENCE-PUBLIC-HEALTH) | evidence | active | verified | not_applicable |
 | [EVIDENCE-R11-AUDIT — R1.1: audit didattico e 22 catture](#node-EVIDENCE-R11-AUDIT) | evidence | completed | observed | pending |
 | [EVIDENCE-R11-CI — R1.1: CI prodotto e corpus riuscite](#node-EVIDENCE-R11-CI) | evidence | completed | verified | not_applicable |
+| [EVIDENCE-STUDENT-DESIGN-REVIEW-20261208 — Review indipendente del progetto documentale](#node-EVIDENCE-STUDENT-DESIGN-REVIEW-20261208) | evidence | completed | observed | not_applicable |
+| [EVIDENCE-STUDENT-RECON-20261208 — Perimetro delle letture e delle osservazioni dell’8 dicembre](#node-EVIDENCE-STUDENT-RECON-20261208) | evidence | completed | observed | not_applicable |
 | [HIST-AGENT-ENTRY — Ingresso agenti in README e AGENTS di main](#node-HIST-AGENT-ENTRY) | milestone | historical | claimed | not_applicable |
 | [HIST-ARCHIVE — Archivio storico di PR, rami e checkout](#node-HIST-ARCHIVE) | milestone | historical | claimed | not_applicable |
 | [HIST-CORPUS-ADVANCED — Linea scientifica avanzata: 4.606 quesiti e 302 attività](#node-HIST-CORPUS-ADVANCED) | milestone | historical | claimed | not_applicable |
@@ -145,6 +164,7 @@ Impronta degli input: `fa2bd91b53c59f8608f217d87433b98fd6ff0030ff2635fbeee636b65
 | [PROJECT-CRIC — CRIC: progetto, principi e prove](#node-PROJECT-CRIC) | project | active | observed | not_applicable |
 | [SESSION-20261205-06-SUMMA — Serata 5–6 dicembre: visione unificata e stato reale dell’avvio](#node-SESSION-20261205-06-SUMMA) | session | completed | observed | not_applicable |
 | [SESSION-20261207-DAIANA — 7 dicembre: continuità recuperata e candidata Daiana pubblicata in preview](#node-SESSION-20261207-DAIANA) | session | in_progress | observed | not_applicable |
+| [SESSION-20261208-STUDENTE — 8 dicembre: prodotto studente, ricerca e progetto nella rete](#node-SESSION-20261208-STUDENTE) | session | completed | observed | not_applicable |
 | [SOURCE-S01 — Canone applicativo letto via API](#node-SOURCE-S01) | artifact | historical | observed | not_applicable |
 | [SOURCE-S02 — Head della memoria documentale](#node-SOURCE-S02) | artifact | historical | observed | not_applicable |
 | [SOURCE-S03 — PR #386 aperta DRAFT: R1.1](#node-SOURCE-S03) | artifact | historical | observed | not_applicable |
@@ -219,7 +239,7 @@ Impronta degli input: `fa2bd91b53c59f8608f217d87433b98fd6ff0030ff2635fbeee636b65
 | [WORK-MANDATE-36 — 36 · Sistema efficace di passaggio di consegne tra agenti, provider e conversazioni](#node-WORK-MANDATE-36) | work | unknown | claimed | not_applicable |
 | [WORK-MANDATE-37 — 37 · Resoconto di quanto verificato, realizzato e ancora aperto](#node-WORK-MANDATE-37) | work | unknown | claimed | not_applicable |
 | [WORK-MEMORY-MAINTENANCE — Ogni agente mantiene memoria e collegamenti](#node-WORK-MEMORY-MAINTENANCE) | work | active | observed | not_applicable |
-| [WORK-PAPERCLIP-LOCAL-BOOTSTRAP — Rendere osservabile un primo worker locale e il suo costo](#node-WORK-PAPERCLIP-LOCAL-BOOTSTRAP) | work | blocked | observed | pending |
+| [WORK-PAPERCLIP-LOCAL-BOOTSTRAP — Rendere osservabile un primo worker locale e il suo costo](#node-WORK-PAPERCLIP-LOCAL-BOOTSTRAP) | work | in_progress | observed | pending |
 | [WORK-R11-COHERENCE — R1.1: sincronizzare figura e testo di B](#node-WORK-R11-COHERENCE) | work | in_progress | observed | pending |
 | [WORK-R11-EXPLANATION — R1.1: lessico, approfondimenti e previsione](#node-WORK-R11-EXPLANATION) | work | in_progress | observed | pending |
 | [WORK-R11-FEEDBACK — R1.1: controllo numerico e ragionamento](#node-WORK-R11-FEEDBACK) | work | in_progress | observed | pending |
@@ -447,6 +467,38 @@ Collegamenti e rimandi inversi:
 - ← `part_of` [WORK-HUMAN-ACCEPTANCE](#node-WORK-HUMAN-ACCEPTANCE)
 - ← `part_of` [WORK-R11-RESUME](#node-WORK-R11-RESUME)
 - ← `part_of` [WORK-CORPUS-RECONCILE](#node-WORK-CORPUS-RECONCILE)
+
+<a id="node-ARTIFACT-STUDENT-FIGJAM-20261208"></a>
+
+## ARTIFACT-STUDENT-FIGJAM-20261208 — FigJam: dall’errore all’autonomia
+
+Board effettivamente creata con ramificazione fra prerequisito, esempio, prova autonoma e ripresa. Mappa di progetto, non prototipo UI.
+
+Fonti:
+
+- [https://www.figma.com/board/6xHXmAcii57xeLuPZTcLqP](https://www.figma.com/board/6xHXmAcii57xeLuPZTcLqP)
+- [Ruolo e limiti del FigJam](../../docs/cric-memory/projects/2026-12-08-studente/04_estetica_e_design.md)
+
+Collegamenti e rimandi inversi:
+
+- → `documents` [DOC-STUDENT-PRD-20261208](#node-DOC-STUDENT-PRD-20261208) — Mappa i passaggi e le ramificazioni della specifica
+
+<a id="node-ARTIFACT-STUDENT-VISUALS-20261208"></a>
+
+## ARTIFACT-STUDENT-VISUALS-20261208 — Tre concept visivi del consumer studente
+
+Immagini di proposta, dati sintetici e limiti espliciti; logo, figure fisiche e controlli da correggere prima della produzione. Nessuna selezione di Andrea attribuita.
+
+Fonti:
+
+- [Anteprime con critica](../../docs/cric-memory/projects/2026-12-08-studente/visuals/README.md)
+- [Opzione1](../../docs/cric-memory/projects/2026-12-08-studente/visuals/01_quaderno_essenziale.png)
+- [Opzione2](../../docs/cric-memory/projects/2026-12-08-studente/visuals/02_banco_del_problema.png)
+- [Opzione3](../../docs/cric-memory/projects/2026-12-08-studente/visuals/03_ripresa_quotidiana.png)
+
+Collegamenti e rimandi inversi:
+
+- → `part_of` [DOC-STUDENT-DESIGN-20261208](#node-DOC-STUDENT-DESIGN-20261208) — Tre alternative visive materializzano la proposta estetica
 
 <a id="node-BRANCH-ADVANCED"></a>
 
@@ -909,6 +961,7 @@ Collegamenti e rimandi inversi:
 - → `related_to` [CRIC-PR-010](#node-CRIC-PR-010) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - → `part_of` [AREA-PRINCIPLES](#node-AREA-PRINCIPLES)
 - → `related_to` [CRIC-PR-057](#node-CRIC-PR-057) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
+- ← `documents` [DOC-STUDENT-EVIDENCE-20261208](#node-DOC-STUDENT-EVIDENCE-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
 - ← `related_to` [CRIC-PR-010](#node-CRIC-PR-010) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `related_to` [CRIC-PR-005](#node-CRIC-PR-005) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `documents` [DOC-PRINCIPLES](#node-DOC-PRINCIPLES)
@@ -940,13 +993,14 @@ Collegamenti e rimandi inversi:
 
 ## CRIC-PR-010 — Adattatività basata su evidenze
 
-Il diario degli errori deve guidare il recupero con ragioni comprensibili. Distinguere, quando le evidenze bastano, lacune teoriche, interpretazione, calcolo, metodo, applicazione meccanica ed errori occasionali. Le raccomandazioni usano dati realmente registrati, prerequisiti e contenuti ammissibili; dichiarano incertezza e confini. AI più potente non equivale a migliore apprendimento. Criterio operativo: Scenari sintetici riproducibili provano la logica della policy; l’efficacia sugli studenti richiede evidenza distinta e non viene dedotta dai test.
+Il diario degli errori deve guidare il recupero con ragioni comprensibili. Distinguere, quando le evidenze bastano, lacune teoriche, interpretazione, calcolo, metodo, applicazione meccanica ed errori occasionali. Le raccomandazioni usano dati realmente registrati, prerequisiti e contenuti ammissibili; dichiarano incertezza e confini. AI più potente non equivale a migliore apprendimento. Criterio operativo: Scenari sintetici riproducibili provano la logica della policy; l’efficacia sugli studenti richiede evidenza distinta e non viene dedotta dai test. Addendum 8 dicembre: adattività avanzata prioritaria, con esperimento su problemi nuovi e dati affidabili. La causa del singolo errore resta ipotetica e correggibile; gli aiuti e gli esiti differiti rimangono distinti.
 
 Fonti:
 
 - [Mandato integrale di Andrea, 30 sezioni e 37 risultati attesi — §8](https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/MANDATO-CRIC-20261203.md)
 - [Adaptive policy — Policy, programma, limiti](https://github.com/AndreaMarro/ardesia/blob/ac3084e015fea78e346527952bf7ecad6b064c0a/officina-di-fisica/docs/adaptive-policy.md)
 - [Product target and acceptance — Adattività](https://github.com/AndreaMarro/ardesia/blob/8425a780d859fc1f6aa8d8818f8b4b120c2186ca/officina-di-fisica/docs/PRODUCT-TARGET-AND-ACCEPTANCE.md)
+- [Direttive espresse nella conversazione dell’8 dicembre](../../docs/cric-memory/projects/2026-12-08-studente/01_evoluzione_idee_e_mandato.md)
 
 Collegamenti e rimandi inversi:
 
@@ -1115,12 +1169,13 @@ Collegamenti e rimandi inversi:
 
 ## CRIC-PR-017 — Fluidità del lavoro docente
 
-Cercare, richiamare, annotare, variare, salvare e condividere senza interruzioni sproporzionate. Verificare anche cambi d’argomento imprevisti e indisponibilità AI, non solo dimostrazioni preparate. Criterio operativo: Scenari completi misurano operazioni, latenza e continuità; il docente prosegue la spiegazione quando un servizio esterno manca.
+Cercare, richiamare, annotare, variare, salvare e condividere senza interruzioni sproporzionate. Verificare anche cambi d’argomento imprevisti e indisponibilità AI, non solo dimostrazioni preparate. Criterio operativo: Scenari completi misurano operazioni, latenza e continuità; il docente prosegue la spiegazione quando un servizio esterno manca. Addendum 8 dicembre: Andrea apre una domanda iniziale sulla lezione precedente e tre dopo gli esercizi. Nessuna interruzione automatica del parlato; una ripresa lunga attende il momento opportuno.
 
 Fonti:
 
 - [Mandato integrale di Andrea, 30 sezioni e 37 risultati attesi — §§12.1,12.8](https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/MANDATO-CRIC-20261203.md)
 - [Mandato integrale di Andrea, 30 sezioni e 37 risultati attesi — §12.8](https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/MANDATO-CRIC-20261203.md)
+- [Direttive espresse nella conversazione dell’8 dicembre](../../docs/cric-memory/projects/2026-12-08-studente/01_evoluzione_idee_e_mandato.md)
 
 Collegamenti e rimandi inversi:
 
@@ -1280,13 +1335,14 @@ Collegamenti e rimandi inversi:
 
 ## CRIC-PR-023 — Interoperabilità reale e aperta
 
-MCP Core è strategico ma non è l’unica interfaccia né una dipendenza del funzionamento autonomo. API, SDK, link e standard appropriati condividono identificativi, schemi versionati e autorizzazioni. Criterio operativo: Dichiarare la compatibilità solo per consumer e operazioni realmente provati; uno schema valido o uno stub non certifica un’integrazione LMS/host.
+MCP Core è strategico ma non è l’unica interfaccia né una dipendenza del funzionamento autonomo. API, SDK, link e standard appropriati condividono identificativi, schemi versionati e autorizzazioni. Criterio operativo: Dichiarare la compatibilità solo per consumer e operazioni realmente provati; uno schema valido o uno stub non certifica un’integrazione LMS/host. Addendum 8 dicembre: collegamenti a NotebookLM e piattaforme di esercizio esterne restano priorità esplicite. Distinguere link, segnalazione manuale, importazione autorizzata e sincronizzazione provata; MCP non attribuisce diritti o telemetria.
 
 Fonti:
 
 - [Mandato integrale di Andrea, 30 sezioni e 37 risultati attesi — §19](https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/MANDATO-CRIC-20261203.md)
 - [Product target and acceptance — Interoperabilità](https://github.com/AndreaMarro/ardesia/blob/8425a780d859fc1f6aa8d8818f8b4b120c2186ca/officina-di-fisica/docs/PRODUCT-TARGET-AND-ACCEPTANCE.md)
 - [docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md](../../docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md)
+- [Direttive espresse nella conversazione dell’8 dicembre](../../docs/cric-memory/projects/2026-12-08-studente/01_evoluzione_idee_e_mandato.md)
 
 Collegamenti e rimandi inversi:
 
@@ -1295,6 +1351,7 @@ Collegamenti e rimandi inversi:
 - → `related_to` [CRIC-PR-021](#node-CRIC-PR-021) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - → `part_of` [AREA-PRINCIPLES](#node-AREA-PRINCIPLES)
 - → `related_to` [CRIC-PR-024](#node-CRIC-PR-024) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
+- ← `documents` [DOC-STUDENT-INTEGRATIONS-20261208](#node-DOC-STUDENT-INTEGRATIONS-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
 - ← `related_to` [CRIC-PR-024](#node-CRIC-PR-024) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `related_to` [CRIC-PR-029](#node-CRIC-PR-029) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `motivated_by` [WORK-MANDATE-17](#node-WORK-MANDATE-17) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
@@ -1484,7 +1541,7 @@ Collegamenti e rimandi inversi:
 
 ## CRIC-PR-030 — Privacy e confini degli strumenti
 
-Separare vista del tutor e materiali dello studente quando utile; proteggere note, fonti riservate, dati personali e autorizzazioni. Eventuale acquisizione audio/video o codice generato richiede confini e modalità esplicite. Criterio operativo: Nessun dato privato nel repository pubblico, link o demo; sorgenti private non accessibili non vengono ricostruite o date per studiate.
+Separare vista del tutor e materiali dello studente quando utile; proteggere note, fonti riservate, dati personali e autorizzazioni. Eventuale acquisizione audio/video o codice generato richiede confini e modalità esplicite. Criterio operativo: Nessun dato privato nel repository pubblico, link o demo; sorgenti private non accessibili non vengono ricostruite o date per studiate. Addendum 8 dicembre: il ruolo docente vede aggregati e non consulta ordinariamente i percorsi individuali. Lo studente può scegliere di condividere un caso per chiedere aiuto; gruppi piccoli e accessi amministrativi richiedono confini espliciti.
 
 Fonti:
 
@@ -1492,6 +1549,7 @@ Fonti:
 - [Mandato integrale di Andrea, 30 sezioni e 37 risultati attesi — §12.5](https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/MANDATO-CRIC-20261203.md)
 - [Mandato integrale di Andrea, 30 sezioni e 37 risultati attesi — §12.6](https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/MANDATO-CRIC-20261203.md)
 - [Product target and acceptance — Fonti private](https://github.com/AndreaMarro/ardesia/blob/8425a780d859fc1f6aa8d8818f8b4b120c2186ca/officina-di-fisica/docs/PRODUCT-TARGET-AND-ACCEPTANCE.md)
+- [Direttive espresse nella conversazione dell’8 dicembre](../../docs/cric-memory/projects/2026-12-08-studente/01_evoluzione_idee_e_mandato.md)
 
 Collegamenti e rimandi inversi:
 
@@ -1500,6 +1558,7 @@ Collegamenti e rimandi inversi:
 - → `related_to` [CRIC-PR-022](#node-CRIC-PR-022) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - → `part_of` [AREA-PRINCIPLES](#node-AREA-PRINCIPLES)
 - → `related_to` [CRIC-PR-053](#node-CRIC-PR-053) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
+- ← `documents` [DOC-STUDENT-PRD-20261208](#node-DOC-STUDENT-PRD-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
 - ← `related_to` [CRIC-PR-053](#node-CRIC-PR-053) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `related_to` [CRIC-PR-050](#node-CRIC-PR-050) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `documents` [DOC-PRINCIPLES](#node-DOC-PRINCIPLES)
@@ -1521,6 +1580,7 @@ Collegamenti e rimandi inversi:
 - → `part_of` [AREA-PRINCIPLES](#node-AREA-PRINCIPLES)
 - → `related_to` [CRIC-PR-036](#node-CRIC-PR-036) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - → `related_to` [CRIC-PR-002](#node-CRIC-PR-002) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
+- ← `documents` [DOC-STUDENT-DESIGN-20261208](#node-DOC-STUDENT-DESIGN-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
 - ← `documents` [DOC-PRINCIPLES](#node-DOC-PRINCIPLES)
 - ← `motivated_by` [WORK-MANDATE-10](#node-WORK-MANDATE-10) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
 - ← `motivated_by` [DECISION-ARDESIA-VISUAL-DIRECTION](#node-DECISION-ARDESIA-VISUAL-DIRECTION) — L’identità esistente viene resa in una proposta verificabile, non approvata implicitamente.
@@ -1774,6 +1834,8 @@ Collegamenti e rimandi inversi:
 - → `related_to` [CRIC-PR-022](#node-CRIC-PR-022) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - → `related_to` [CRIC-PR-026](#node-CRIC-PR-026) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - → `related_to` [CRIC-PR-021](#node-CRIC-PR-021) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
+- ← `documents` [DOC-STUDENT-MANDATE-20261208](#node-DOC-STUDENT-MANDATE-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+- ← `documents` [DOC-STUDENT-REUSE-20261208](#node-DOC-STUDENT-REUSE-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
 - ← `related_to` [CRIC-PR-035](#node-CRIC-PR-035) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `related_to` [CRIC-PR-046](#node-CRIC-PR-046) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `related_to` [CRIC-PR-028](#node-CRIC-PR-028) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
@@ -1992,6 +2054,7 @@ Collegamenti e rimandi inversi:
 - → `related_to` [CRIC-PR-032](#node-CRIC-PR-032) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - → `related_to` [CRIC-PR-015](#node-CRIC-PR-015) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - → `related_to` [CRIC-PR-012](#node-CRIC-PR-012) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
+- ← `documents` [DOC-STUDENT-MARKET-20261208](#node-DOC-STUDENT-MARKET-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
 - ← `related_to` [CRIC-PR-014](#node-CRIC-PR-014) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `documents` [DOC-PRINCIPLES](#node-DOC-PRINCIPLES)
 - ← `motivated_by` [WORK-MANDATE-05](#node-WORK-MANDATE-05) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
@@ -2210,11 +2273,12 @@ Collegamenti e rimandi inversi:
 
 ## DECISION-AGENTS-GRADUAL-250 — Proposta: quattro aumenti condizionati e tetto complessivo di 250 euro
 
-Piano da approvare: 6 e 7 dicembre, finestre 09:00 e 18:00 Europe/Rome, cap cumulativi 25/60/110/160 euro; stabilizzazione 8–10 dicembre fino a 210 euro più 40 di riserva, massimo 250. I circa 50 euro OpenAI riferiti sono inclusi e vanno verificati prima di ridurre il fabbisogno di nuova cassa a 200. Aumenti subordinati a risultati accettabili, costo misurato e assenza di arretrato; nessun acquisto, ricarica o scheduler attivato. La successiva ipotesi dell’utente di 300 euro con Codex e Gemini Ultra non modifica la raccomandazione di base: prima aggiungere eventualmente 50 euro alla riserva. Ultra 5× e reset Codex sono alternative condizionate a un limite realmente misurato e al prezzo personale; nessun acquisto simultaneo raccomandato, nessuna revoca implicita della pausa Codex. L’esempio da 300 euro sostituisce le voci precedenti, non si somma a esse.
+Piano da approvare: 6 e 7 dicembre, finestre 09:00 e 18:00 Europe/Rome, cap cumulativi 25/60/110/160 euro; stabilizzazione 8–10 dicembre fino a 210 euro più 40 di riserva, massimo 250. I circa 50 euro OpenAI riferiti sono inclusi e vanno verificati prima di ridurre il fabbisogno di nuova cassa a 200. Aumenti subordinati a risultati accettabili, costo misurato e assenza di arretrato; nessun acquisto, ricarica o scheduler attivato. La successiva ipotesi dell’utente di 300 euro con Codex e Gemini Ultra non modifica la raccomandazione di base: prima aggiungere eventualmente 50 euro alla riserva. Ultra 5× e reset Codex sono alternative condizionate a un limite realmente misurato e al prezzo personale; nessun acquisto simultaneo raccomandato, nessuna revoca implicita della pausa Codex. L’esempio da 300 euro sostituisce le voci precedenti, non si somma a esse. Stato dell’8 dicembre: proposta storica con finestre trascorse, mai assunta come spesa autorizzata. Il nuovo progetto propone un test delimitato sul credito verificato; le cifre250/300non sono il budget operativo corrente.
 
 Fonti:
 
 - [docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md](../../docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md)
+- [Nuova proposta circoscritta, non autorizzazione di spesa](../../docs/cric-memory/projects/2026-12-08-studente/10_paperclip_avvio.md)
 
 Collegamenti e rimandi inversi:
 
@@ -2222,6 +2286,7 @@ Collegamenti e rimandi inversi:
 - → `motivated_by` [CRIC-PR-035](#node-CRIC-PR-035) — Costo per risultato utile, manutenzione e limite del lavoro aperto.
 - → `motivated_by` [CRIC-PR-048](#node-CRIC-PR-048) — Spesa e rientro dell’investimento sono ipotesi da misurare.
 - → `depends_on` [WORK-PAPERCLIP-LOCAL-BOOTSTRAP](#node-WORK-PAPERCLIP-LOCAL-BOOTSTRAP) — La scalata non può precedere una prima esecuzione osservabile e misurata.
+- ← `supersedes` [DECISION-PAPERCLIP-BOUNDED-20261208](#node-DECISION-PAPERCLIP-BOUNDED-20261208) — Sostituzione della proposta operativa per il nuovo test, conservando il vecchio scenario come storia
 
 <a id="node-DECISION-ARDESIA-UNIFIED-DIRECTION"></a>
 
@@ -2232,6 +2297,7 @@ Andrea chiede una summa unica, oggettiva e rintracciabile: CRIC pronto per C1–
 Fonti:
 
 - [docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md](../../docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md)
+- [Sviluppo del consumer studente con riuso selettivo e priorità aggiornate](../../docs/cric-memory/projects/2026-12-08-studente/README.md)
 
 Collegamenti e rimandi inversi:
 
@@ -2259,16 +2325,18 @@ Collegamenti e rimandi inversi:
 
 ## DECISION-ARDESIA-VISUAL-DIRECTION — Proposta estetica: quaderno scientifico contemporaneo
 
-Un linguaggio comune fra spiegazione, interazione, quaderno, PDF e offerta commerciale; poche azioni visibili, gerarchia tipografica, figure rigorose e strumenti contestuali. Un responsabile del design mantiene componenti e criteri condivisi, non uno stile per agente. È una direzione proposta da verificare su schermate reali e con Andrea, non una scelta visiva già approvata.
+Un linguaggio comune fra spiegazione, interazione, quaderno, PDF e offerta commerciale; poche azioni visibili, gerarchia tipografica, figure rigorose e strumenti contestuali. Un responsabile del design mantiene componenti e criteri condivisi, non uno stile per agente. È una direzione proposta da verificare su schermate reali e con Andrea, non una scelta visiva già approvata. L’8 dicembre sono state prodotte tre alternative concrete: Quaderno essenziale, Banco del problema e Ripresa quotidiana. Direzione1raccomandata con adattamenti motivati, scelta di Andrea pendente; figure e controlli dei concept non pronti per produzione.
 
 Fonti:
 
 - [docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md](../../docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md)
+- [Tre concept, linguaggio visivo e limiti](../../docs/cric-memory/projects/2026-12-08-studente/04_estetica_e_design.md)
 
 Collegamenti e rimandi inversi:
 
 - → `motivated_by` [CRIC-PR-031](#node-CRIC-PR-031) — L’identità esistente viene resa in una proposta verificabile, non approvata implicitamente.
 - → `depends_on` [WORK-HUMAN-ACCEPTANCE](#node-WORK-HUMAN-ACCEPTANCE) — Criteri e accettazione sulla versione concreta rimangono distinti.
+- ← `documents` [DOC-STUDENT-DESIGN-20261208](#node-DOC-STUDENT-DESIGN-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
 - ← `documents` [DOC-ARDESIA-UNIFIED-PLAN](#node-DOC-ARDESIA-UNIFIED-PLAN) — La summa espone linguaggio visivo e criteri d’uso comuni.
 
 <a id="node-DECISION-C1-C6-PARALLEL"></a>
@@ -2344,6 +2412,21 @@ Collegamenti e rimandi inversi:
 - → `located_at` [CODE-MEMORY](#node-CODE-MEMORY)
 - → `located_at` [DOC-SCHEMA](#node-DOC-SCHEMA)
 
+<a id="node-DECISION-PAPERCLIP-BOUNDED-20261208"></a>
+
+## DECISION-PAPERCLIP-BOUNDED-20261208 — Proposta: avvio piccolo sul credito verificato
+
+Un esecutore e un ticket ristretto; cap iniziale proposto2USD, eventuale scenario40USDpiù10di riserva solo se il saldo e l’idoneità lo consentono. Non è un preventivo, un limite assoluto agli addebiti o un acquisto autorizzato. Sostituisce come raccomandazione le finestre trascorse del6–7dicembre.
+
+Fonti:
+
+- [Budget condizionato e procedura](../../docs/cric-memory/projects/2026-12-08-studente/10_paperclip_avvio.md)
+
+Collegamenti e rimandi inversi:
+
+- → `supersedes` [DECISION-AGENTS-GRADUAL-250](#node-DECISION-AGENTS-GRADUAL-250) — Sostituzione della proposta operativa per il nuovo test, conservando il vecchio scenario come storia
+- → `supported_by` [DOC-STUDENT-PAPERCLIP-20261208](#node-DOC-STUDENT-PAPERCLIP-20261208) — La procedura documenta condizioni, tetti proposti e limiti
+
 <a id="node-DECISION-UX-PRIORITY"></a>
 
 ## DECISION-UX-PRIORITY — Priorità vigente: esperienza didattica, F6 sospesa
@@ -2364,6 +2447,7 @@ Collegamenti e rimandi inversi:
 - → `related_to` [PHASE-F2](#node-PHASE-F2) — Riapre accettazione complessiva, senza annullare le prove tecniche storiche.
 - → `related_to` [PHASE-F3](#node-PHASE-F3) — Riapre accettazione complessiva, senza annullare le prove tecniche storiche.
 - → `related_to` [PHASE-F5](#node-PHASE-F5) — Riapre accettazione complessiva, senza annullare le prove tecniche storiche.
+- ← `documents` [DOC-STUDENT-PROJECT-20261208](#node-DOC-STUDENT-PROJECT-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
 - ← `implements` [WORK-R11-FEEDBACK](#node-WORK-R11-FEEDBACK)
 - ← `supersedes` [DECISION-C1-C6-PARALLEL](#node-DECISION-C1-C6-PARALLEL) — Sostituisce solo il limite a un percorso per la progettazione; conserva esperienza didattica al centro e i gate.
 - ← `supersedes` [DECISION-DAIANA-CANDIDATE-AUTH](#node-DECISION-DAIANA-CANDIDATE-AUTH) — Solo il precedente fermo di integrazione/pubblicazione della candidata di review; priorità didattica, prove storiche, pausa incassi e accettazione umana restano valide.
@@ -2403,6 +2487,7 @@ Collegamenti e rimandi inversi:
 - → `part_of` [AREA-SOURCES](#node-AREA-SOURCES) — Fonte portabile per le decisioni e i limiti del 6 dicembre.
 - → `documents` [DECISION-ARDESIA-VISUAL-DIRECTION](#node-DECISION-ARDESIA-VISUAL-DIRECTION) — La summa espone linguaggio visivo e criteri d’uso comuni.
 - → `related_to` [WORK-C1-C6-QUADERNI](#node-WORK-C1-C6-QUADERNI) — Il piano ricongiunge gli artefatti Dots e le priorità già identificate.
+- ← `related_to` [DOC-STUDENT-PROJECT-20261208](#node-DOC-STUDENT-PROJECT-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
 - ← `documents` [SESSION-20261205-06-SUMMA](#node-SESSION-20261205-06-SUMMA) — La sessione documenta la riconciliazione dei piani e la sua portata.
 - ← `part_of` [DOC-CRIC-EXTERNAL-PILOTS](#node-DOC-CRIC-EXTERNAL-PILOTS) — Allegato esecutivo, non piano autonomo.
 - ← `part_of` [DOC-ARDESIA-RESEARCH-20261205](#node-DOC-ARDESIA-RESEARCH-20261205) — Dossier datato, non nuova autorità operativa.
@@ -2713,6 +2798,250 @@ Collegamenti e rimandi inversi:
 
 - → `part_of` [AREA-WORK](#node-AREA-WORK)
 
+<a id="node-DOC-STUDENT-DECISIONS-20261208"></a>
+
+## DOC-STUDENT-DECISIONS-20261208 — Decisioni, dubbi e riscontri
+
+Distingue ciò che sappiamo da ciò che richiede account, scelta o prova; perimetro dei riscontri CRIC, Percorsi, sito e Paperclip.
+
+Fonti:
+
+- [Decisioni, dubbi e riscontri](../../docs/cric-memory/projects/2026-12-08-studente/11_decisioni_domande_e_rischi.md)
+
+Collegamenti e rimandi inversi:
+
+- → `part_of` [SESSION-20261208-STUDENTE](#node-SESSION-20261208-STUDENTE) — Documento separato del mandato
+- → `documents` [WORK-MANDATE-30](#node-WORK-MANDATE-30) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+- → `documents` [WORK-MANDATE-37](#node-WORK-MANDATE-37) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+
+<a id="node-DOC-STUDENT-DESIGN-20261208"></a>
+
+## DOC-STUDENT-DESIGN-20261208 — Estetica e design
+
+Tre concept, gerarchia e linguaggio comune; proposta Quaderno essenziale con adattamenti motivati. Selezione e implementazione pendenti.
+
+Fonti:
+
+- [Estetica e design](../../docs/cric-memory/projects/2026-12-08-studente/04_estetica_e_design.md)
+
+Collegamenti e rimandi inversi:
+
+- → `part_of` [SESSION-20261208-STUDENTE](#node-SESSION-20261208-STUDENTE) — Documento separato del mandato
+- → `documents` [WORK-MANDATE-10](#node-WORK-MANDATE-10) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+- → `documents` [DECISION-ARDESIA-VISUAL-DIRECTION](#node-DECISION-ARDESIA-VISUAL-DIRECTION) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+- → `documents` [CRIC-PR-031](#node-CRIC-PR-031) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+- ← `part_of` [ARTIFACT-STUDENT-VISUALS-20261208](#node-ARTIFACT-STUDENT-VISUALS-20261208) — Tre alternative visive materializzano la proposta estetica
+
+<a id="node-DOC-STUDENT-EVIDENCE-20261208"></a>
+
+## DOC-STUDENT-EVIDENCE-20261208 — Evidenze didattiche e limiti
+
+Dieci riferimenti selezionati; esempi, aiuti progressivi, recupero, pratica distribuita e distinzione tra prestazione assistita e apprendimento.
+
+Fonti:
+
+- [Evidenze didattiche e limiti](../../docs/cric-memory/projects/2026-12-08-studente/02_evidenze_didattiche.md)
+
+Collegamenti e rimandi inversi:
+
+- → `part_of` [SESSION-20261208-STUDENTE](#node-SESSION-20261208-STUDENTE) — Documento separato del mandato
+- → `documents` [WORK-MANDATE-22](#node-WORK-MANDATE-22) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+- → `documents` [WORK-LEARNING-OBSERVATION](#node-WORK-LEARNING-OBSERVATION) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+- → `documents` [CRIC-PR-008](#node-CRIC-PR-008) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+
+<a id="node-DOC-STUDENT-FUTURE-20261208"></a>
+
+## DOC-STUDENT-FUTURE-20261208 — Regia, Andrea OS e idee future
+
+Sequenza controllata, suggerimenti privati e regia automatica distinta; assistente personale, opzione macOS e storyboard demo.
+
+Fonti:
+
+- [Regia, Andrea OS e idee future](../../docs/cric-memory/projects/2026-12-08-studente/09_regia_andrea_os_e_idee_future.md)
+
+Collegamenti e rimandi inversi:
+
+- → `part_of` [SESSION-20261208-STUDENTE](#node-SESSION-20261208-STUDENTE) — Documento separato del mandato
+- → `documents` [WORK-MANDATE-16](#node-WORK-MANDATE-16) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+- → `documents` [WORK-MANDATE-17](#node-WORK-MANDATE-17) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+- → `documents` [WORK-MANDATE-18](#node-WORK-MANDATE-18) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+- → `documents` [WORK-MANDATE-20](#node-WORK-MANDATE-20) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+
+<a id="node-DOC-STUDENT-INTEGRATIONS-20261208"></a>
+
+## DOC-STUDENT-INTEGRATIONS-20261208 — Integrazioni e fattibilità
+
+Notebook API/MCP preview, nessuna telemetria quiz dimostrata; piattaforme esterne e MUR con canali/diritti da provare; modelli locali e protocolli distinti.
+
+Fonti:
+
+- [Integrazioni e fattibilità](../../docs/cric-memory/projects/2026-12-08-studente/05_integrazioni_fattibilita.md)
+
+Collegamenti e rimandi inversi:
+
+- → `part_of` [SESSION-20261208-STUDENTE](#node-SESSION-20261208-STUDENTE) — Documento separato del mandato
+- → `documents` [WORK-MANDATE-20](#node-WORK-MANDATE-20) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+- → `documents` [WORK-MANDATE-21](#node-WORK-MANDATE-21) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+- → `documents` [WORK-MANDATE-26](#node-WORK-MANDATE-26) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+- → `documents` [CRIC-PR-023](#node-CRIC-PR-023) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+
+<a id="node-DOC-STUDENT-JOURNEY-20261208"></a>
+
+## DOC-STUDENT-JOURNEY-20261208 — Percorso concreto e validazione
+
+Caso Poiseuille e percorso fino al nuovo problema differito, politica leggibile, dati minimi e disegno delle prime osservazioni.
+
+Fonti:
+
+- [Percorso concreto e validazione](../../docs/cric-memory/projects/2026-12-08-studente/02b_percorso_studente_e_validazione.md)
+
+Collegamenti e rimandi inversi:
+
+- → `part_of` [SESSION-20261208-STUDENTE](#node-SESSION-20261208-STUDENTE) — Documento separato del mandato
+- → `documents` [WORK-MANDATE-09](#node-WORK-MANDATE-09) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+- → `documents` [WORK-LEARNING-OBSERVATION](#node-WORK-LEARNING-OBSERVATION) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+
+<a id="node-DOC-STUDENT-MANDATE-20261208"></a>
+
+## DOC-STUDENT-MANDATE-20261208 — Evoluzione delle idee e mandato
+
+Ricostruzione delle tappe da Andrea OS e regia a diario, Notebook, integrazioni, offerta e Paperclip; autorizzazioni distinte dalle proposte.
+
+Fonti:
+
+- [Evoluzione delle idee e mandato](../../docs/cric-memory/projects/2026-12-08-studente/01_evoluzione_idee_e_mandato.md)
+
+Collegamenti e rimandi inversi:
+
+- → `part_of` [SESSION-20261208-STUDENTE](#node-SESSION-20261208-STUDENTE) — Documento separato del mandato
+- → `documents` [WORK-MANDATE-28](#node-WORK-MANDATE-28) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+- → `documents` [CRIC-PR-040](#node-CRIC-PR-040) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+
+<a id="node-DOC-STUDENT-MARKET-20261208"></a>
+
+## DOC-STUDENT-MARKET-20261208 — Mercato e sostenibilità
+
+Confronto Alpha Test, Testbusters, RemNote, Anki, StudyFetch e alternative ufficiali gratuite; offerta, landing e scenari di costo del tempo.
+
+Fonti:
+
+- [Mercato e sostenibilità](../../docs/cric-memory/projects/2026-12-08-studente/07_mercato_commerciale.md)
+
+Collegamenti e rimandi inversi:
+
+- → `part_of` [SESSION-20261208-STUDENTE](#node-SESSION-20261208-STUDENTE) — Documento separato del mandato
+- → `documents` [WORK-MANDATE-05](#node-WORK-MANDATE-05) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+- → `documents` [WORK-MANDATE-12](#node-WORK-MANDATE-12) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+- → `documents` [WORK-MANDATE-13](#node-WORK-MANDATE-13) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+- → `documents` [CRIC-PR-048](#node-CRIC-PR-048) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+
+<a id="node-DOC-STUDENT-MODELS-20261208"></a>
+
+## DOC-STUDENT-MODELS-20261208 — Modelli, Gemini e metodo di studio
+
+Prezzo Gemini verificato senza acquisto; metodo ADC confrontato con principi generali, scelta modelli tramite compiti e costo per risultato utile.
+
+Fonti:
+
+- [Modelli, Gemini e metodo di studio](../../docs/cric-memory/projects/2026-12-08-studente/12_dubbi_modelli_metodo.md)
+
+Collegamenti e rimandi inversi:
+
+- → `part_of` [SESSION-20261208-STUDENTE](#node-SESSION-20261208-STUDENTE) — Documento separato del mandato
+- → `documents` [WORK-MANDATE-21](#node-WORK-MANDATE-21) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+- → `documents` [WORK-MANDATE-22](#node-WORK-MANDATE-22) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+
+<a id="node-DOC-STUDENT-PAPERCLIP-20261208"></a>
+
+## DOC-STUDENT-PAPERCLIP-20261208 — Paperclip: avvio dal server funzionante
+
+Server pronto secondo log utente, nessun dispositivo remoto collegato, credito/runtime da verificare. Primo ticket sui tre stati del diario, non una nuova app.
+
+Fonti:
+
+- [Paperclip: avvio dal server funzionante](../../docs/cric-memory/projects/2026-12-08-studente/10_paperclip_avvio.md)
+
+Collegamenti e rimandi inversi:
+
+- → `part_of` [SESSION-20261208-STUDENTE](#node-SESSION-20261208-STUDENTE) — Documento separato del mandato
+- → `documents` [WORK-PAPERCLIP-LOCAL-BOOTSTRAP](#node-WORK-PAPERCLIP-LOCAL-BOOTSTRAP) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+- → `documents` [WORK-MANDATE-09](#node-WORK-MANDATE-09) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+- ← `supported_by` [DECISION-PAPERCLIP-BOUNDED-20261208](#node-DECISION-PAPERCLIP-BOUNDED-20261208) — La procedura documenta condizioni, tetti proposti e limiti
+
+<a id="node-DOC-STUDENT-PHASES-20261208"></a>
+
+## DOC-STUDENT-PHASES-20261208 — Fasi e criteri di accettazione
+
+Incrementi collegati alla coda esistente: esperienza/contenuti e integrazioni in parallelo; esperimento concreto di adattività avanzata.
+
+Fonti:
+
+- [Fasi e criteri di accettazione](../../docs/cric-memory/projects/2026-12-08-studente/08_fasi_e_criteri_di_accettazione.md)
+
+Collegamenti e rimandi inversi:
+
+- → `part_of` [SESSION-20261208-STUDENTE](#node-SESSION-20261208-STUDENTE) — Documento separato del mandato
+- → `documents` [WORK-MANDATE-29](#node-WORK-MANDATE-29) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+- → `documents` [WORK-MANDATE-30](#node-WORK-MANDATE-30) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+- → `documents` [WORK-C1-C6-QUADERNI](#node-WORK-C1-C6-QUADERNI) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+
+<a id="node-DOC-STUDENT-PRD-20261208"></a>
+
+## DOC-STUDENT-PRD-20261208 — Specifiche del prodotto studente
+
+Tre ingressi, cinque viste, primo passo, chiarimento, recupero, autonomia, quattro finestre live e aggregati docente. Requisiti proposti e verificabili.
+
+Fonti:
+
+- [Specifiche del prodotto studente](../../docs/cric-memory/projects/2026-12-08-studente/03_prodotto_definitivo.md)
+
+Collegamenti e rimandi inversi:
+
+- → `part_of` [SESSION-20261208-STUDENTE](#node-SESSION-20261208-STUDENTE) — Documento separato del mandato
+- → `documents` [WORK-MANDATE-03](#node-WORK-MANDATE-03) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+- → `documents` [WORK-MANDATE-06](#node-WORK-MANDATE-06) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+- → `documents` [WORK-MANDATE-09](#node-WORK-MANDATE-09) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+- → `documents` [WORK-MANDATE-16](#node-WORK-MANDATE-16) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+- → `documents` [CRIC-PR-030](#node-CRIC-PR-030) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+- ← `documents` [ARTIFACT-STUDENT-FIGJAM-20261208](#node-ARTIFACT-STUDENT-FIGJAM-20261208) — Mappa i passaggi e le ramificazioni della specifica
+
+<a id="node-DOC-STUDENT-PROJECT-20261208"></a>
+
+## DOC-STUDENT-PROJECT-20261208 — Indice del progetto studente
+
+Proposta di riferimento: microcorsi, autonomia, quaderno e collegamenti. Indice dei documenti con stati e limiti.
+
+Fonti:
+
+- [Indice del progetto studente](../../docs/cric-memory/projects/2026-12-08-studente/README.md)
+
+Collegamenti e rimandi inversi:
+
+- → `part_of` [SESSION-20261208-STUDENTE](#node-SESSION-20261208-STUDENTE) — Documento separato del mandato
+- → `documents` [WORK-MEMORY-MAINTENANCE](#node-WORK-MEMORY-MAINTENANCE) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+- → `documents` [DECISION-UX-PRIORITY](#node-DECISION-UX-PRIORITY) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+- → `related_to` [DOC-ARDESIA-UNIFIED-PLAN](#node-DOC-ARDESIA-UNIFIED-PLAN) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+- ← `documents` [EVIDENCE-STUDENT-DESIGN-REVIEW-20261208](#node-EVIDENCE-STUDENT-DESIGN-REVIEW-20261208) — Review documentale distinta da accettazione umana e test applicativo
+
+<a id="node-DOC-STUDENT-REUSE-20261208"></a>
+
+## DOC-STUDENT-REUSE-20261208 — Riuso del diario e confini architetturali
+
+Cinque sorgenti letti a77ce411d: diary, aiuti, famiglie, ripresa e idempotenza esistono. Nessun collegamento CRIC-Core Next presunto.
+
+Fonti:
+
+- [Riuso del diario e confini architetturali](../../docs/cric-memory/projects/2026-12-08-studente/06_riuso_architettura.md)
+
+Collegamenti e rimandi inversi:
+
+- → `part_of` [SESSION-20261208-STUDENTE](#node-SESSION-20261208-STUDENTE) — Documento separato del mandato
+- → `documents` [WORK-MANDATE-23](#node-WORK-MANDATE-23) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+- → `documents` [WORK-MANDATE-24](#node-WORK-MANDATE-24) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+- → `documents` [WORK-CORPUS-RECONCILE](#node-WORK-CORPUS-RECONCILE) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+- → `documents` [CRIC-PR-040](#node-CRIC-PR-040) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+- → `supported_by` [EVIDENCE-STUDENT-RECON-20261208](#node-EVIDENCE-STUDENT-RECON-20261208) — La matrice di riuso deriva dai cinque sorgenti identificati, non da una nuova prova runtime
+
 <a id="node-DOC-USER-DIRECTIVES"></a>
 
 ## DOC-USER-DIRECTIVES — Direttive originali recenti
@@ -3005,6 +3334,36 @@ Fonti:
 Collegamenti e rimandi inversi:
 
 - → `documents` [BRANCH-PREVIEW](#node-BRANCH-PREVIEW)
+
+<a id="node-EVIDENCE-STUDENT-DESIGN-REVIEW-20261208"></a>
+
+## EVIDENCE-STUDENT-DESIGN-REVIEW-20261208 — Review indipendente del progetto documentale
+
+Secondo agente rilegge specifiche, mercato, priorità e limiti; correzioni di navigazione, ticket Paperclip, dati aggregati, concept e MUR tracciate. Non è approvazione umana né test del prodotto.
+
+Fonti:
+
+- [Verbale della review documentale](../../docs/cric-memory/projects/2026-12-08-studente/13_review_progetto.md)
+
+Collegamenti e rimandi inversi:
+
+- → `documents` [DOC-STUDENT-PROJECT-20261208](#node-DOC-STUDENT-PROJECT-20261208) — Review documentale distinta da accettazione umana e test applicativo
+
+<a id="node-EVIDENCE-STUDENT-RECON-20261208"></a>
+
+## EVIDENCE-STUDENT-RECON-20261208 — Perimetro delle letture e delle osservazioni dell’8 dicembre
+
+SHA e sorgenti del diario identificati; accesso pubblico CRIC bloccato nel browser cloud; health Percorsi distinto; Paperclip pronto soltanto secondo log/Safari dell’utente. Nessun nuovo collaudo umano o di integrazione.
+
+Fonti:
+
+- [Codice e revisioni](../../docs/cric-memory/projects/2026-12-08-studente/06_riuso_architettura.md)
+- [Riscontri e limiti](../../docs/cric-memory/projects/2026-12-08-studente/11_decisioni_domande_e_rischi.md)
+
+Collegamenti e rimandi inversi:
+
+- → `part_of` [SESSION-20261208-STUDENTE](#node-SESSION-20261208-STUDENTE) — Conserva il perimetro osservato della sessione
+- ← `supported_by` [DOC-STUDENT-REUSE-20261208](#node-DOC-STUDENT-REUSE-20261208) — La matrice di riuso deriva dai cinque sorgenti identificati, non da una nuova prova runtime
 
 <a id="node-HIST-AGENT-ENTRY"></a>
 
@@ -3364,6 +3723,7 @@ Fonti:
 
 Collegamenti e rimandi inversi:
 
+- ← `part_of` [SESSION-20261208-STUDENTE](#node-SESSION-20261208-STUDENTE) — Continuità del progetto nella memoria canonica
 - ← `part_of` [AREA-PRINCIPLES](#node-AREA-PRINCIPLES)
 - ← `part_of` [AREA-HISTORY](#node-AREA-HISTORY)
 - ← `part_of` [AREA-SOURCES](#node-AREA-SOURCES)
@@ -3417,6 +3777,36 @@ Collegamenti e rimandi inversi:
 - → `documents` [EVIDENCE-DOTS-RECOVERY-20261207](#node-EVIDENCE-DOTS-RECOVERY-20261207)
 - → `documents` [EVIDENCE-DAIANA-HOSTED-20261207](#node-EVIDENCE-DAIANA-HOSTED-20261207)
 - ← `documents` [WORK-MEMORY-MAINTENANCE](#node-WORK-MEMORY-MAINTENANCE)
+
+<a id="node-SESSION-20261208-STUDENTE"></a>
+
+## SESSION-20261208-STUDENTE — 8 dicembre: prodotto studente, ricerca e progetto nella rete
+
+Consolida le idee della conversazione in documenti distinti, ricerca primaria, confronto competitivo, specifiche, tre concept e FigJam. Diario esistente riusato; integrazioni e adattività restano alte priorità. Progetto proposto, non prodotto nuovo implementato o accettato. Il RUNLOG unico conserva risultati e limiti.
+
+Fonti:
+
+- [Mandato e sequenza delle idee](../../docs/cric-memory/projects/2026-12-08-studente/01_evoluzione_idee_e_mandato.md)
+- [docs/ops/ARDESIA-RUNLOG.md#sessione-20261208-studente](../../docs/ops/ARDESIA-RUNLOG.md#sessione-20261208-studente)
+
+Collegamenti e rimandi inversi:
+
+- → `part_of` [PROJECT-CRIC](#node-PROJECT-CRIC) — Continuità del progetto nella memoria canonica
+- ← `part_of` [DOC-STUDENT-PROJECT-20261208](#node-DOC-STUDENT-PROJECT-20261208) — Documento separato del mandato
+- ← `part_of` [DOC-STUDENT-MANDATE-20261208](#node-DOC-STUDENT-MANDATE-20261208) — Documento separato del mandato
+- ← `part_of` [DOC-STUDENT-EVIDENCE-20261208](#node-DOC-STUDENT-EVIDENCE-20261208) — Documento separato del mandato
+- ← `part_of` [DOC-STUDENT-JOURNEY-20261208](#node-DOC-STUDENT-JOURNEY-20261208) — Documento separato del mandato
+- ← `part_of` [DOC-STUDENT-PRD-20261208](#node-DOC-STUDENT-PRD-20261208) — Documento separato del mandato
+- ← `part_of` [DOC-STUDENT-DESIGN-20261208](#node-DOC-STUDENT-DESIGN-20261208) — Documento separato del mandato
+- ← `part_of` [DOC-STUDENT-INTEGRATIONS-20261208](#node-DOC-STUDENT-INTEGRATIONS-20261208) — Documento separato del mandato
+- ← `part_of` [DOC-STUDENT-REUSE-20261208](#node-DOC-STUDENT-REUSE-20261208) — Documento separato del mandato
+- ← `part_of` [DOC-STUDENT-MARKET-20261208](#node-DOC-STUDENT-MARKET-20261208) — Documento separato del mandato
+- ← `part_of` [DOC-STUDENT-PHASES-20261208](#node-DOC-STUDENT-PHASES-20261208) — Documento separato del mandato
+- ← `part_of` [DOC-STUDENT-FUTURE-20261208](#node-DOC-STUDENT-FUTURE-20261208) — Documento separato del mandato
+- ← `part_of` [DOC-STUDENT-PAPERCLIP-20261208](#node-DOC-STUDENT-PAPERCLIP-20261208) — Documento separato del mandato
+- ← `part_of` [DOC-STUDENT-DECISIONS-20261208](#node-DOC-STUDENT-DECISIONS-20261208) — Documento separato del mandato
+- ← `part_of` [DOC-STUDENT-MODELS-20261208](#node-DOC-STUDENT-MODELS-20261208) — Documento separato del mandato
+- ← `part_of` [EVIDENCE-STUDENT-RECON-20261208](#node-EVIDENCE-STUDENT-RECON-20261208) — Conserva il perimetro osservato della sessione
 
 <a id="node-SOURCE-S01"></a>
 
@@ -3901,6 +4291,7 @@ Collegamenti e rimandi inversi:
 - → `supported_by` [EVIDENCE-C5-ACCESS-20261206](#node-EVIDENCE-C5-ACCESS-20261206)
 - → `related_to` [WORK-CORPUS-RECONCILE](#node-WORK-CORPUS-RECONCILE) — Il manifest non sostituisce il registro del corpus.
 - → `part_of` [MILESTONE-C1-C6-DEC10](#node-MILESTONE-C1-C6-DEC10) — I quaderni sono parte della prontezza dei sei corsi.
+- ← `documents` [DOC-STUDENT-PHASES-20261208](#node-DOC-STUDENT-PHASES-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
 - ← `related_to` [DOC-ARDESIA-UNIFIED-PLAN](#node-DOC-ARDESIA-UNIFIED-PLAN) — Il piano ricongiunge gli artefatti Dots e le priorità già identificate.
 - ← `depends_on` [WORK-DAIANA-REVIEW-CANDIDATE](#node-WORK-DAIANA-REVIEW-CANDIDATE)
 
@@ -3927,6 +4318,7 @@ Collegamenti e rimandi inversi:
 - → `part_of` [AREA-WORK](#node-AREA-WORK)
 - → `supported_by` [EVIDENCE-DAIANA-HOSTED-20261207](#node-EVIDENCE-DAIANA-HOSTED-20261207)
 - → `motivated_by` [CRIC-PR-028](#node-CRIC-PR-028)
+- ← `documents` [DOC-STUDENT-REUSE-20261208](#node-DOC-STUDENT-REUSE-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
 - ← `depends_on` [WORK-DAIANA-REVIEW-CANDIDATE](#node-WORK-DAIANA-REVIEW-CANDIDATE)
 - ← `related_to` [WORK-C1-C6-QUADERNI](#node-WORK-C1-C6-QUADERNI) — Il manifest non sostituisce il registro del corpus.
 
@@ -4039,6 +4431,8 @@ Collegamenti e rimandi inversi:
 - → `part_of` [AREA-WORK](#node-AREA-WORK)
 - → `motivated_by` [CRIC-PR-057](#node-CRIC-PR-057)
 - → `related_to` [WORK-HUMAN-ACCEPTANCE](#node-WORK-HUMAN-ACCEPTANCE)
+- ← `documents` [DOC-STUDENT-EVIDENCE-20261208](#node-DOC-STUDENT-EVIDENCE-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+- ← `documents` [DOC-STUDENT-JOURNEY-20261208](#node-DOC-STUDENT-JOURNEY-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
 
 <a id="node-WORK-MANDATE-01"></a>
 
@@ -4106,6 +4500,7 @@ Collegamenti e rimandi inversi:
 - → `implements` [DOC-MANDATE](#node-DOC-MANDATE) — Il risultato atteso appartiene al mandato originale; la relazione indica tracciabilità del requisito, non completamento o approvazione.
 - → `related_to` [PHASE-F4](#node-PHASE-F4) — Fase indicata nella riga o nel dossier di prova citato. Collegamento al perimetro storico, non trasferimento di PASS o nuova accettazione.
 - → `related_to` [WORK-R11-RESUME](#node-WORK-R11-RESUME) — Attività della revisione corrente pertinente al risultato riaperto; il suo completamento non approva automaticamente l’intero risultato.
+- ← `documents` [DOC-STUDENT-PRD-20261208](#node-DOC-STUDENT-PRD-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
 
 <a id="node-WORK-MANDATE-04"></a>
 
@@ -4150,6 +4545,7 @@ Collegamenti e rimandi inversi:
 - → `motivated_by` [CRIC-PR-014](#node-CRIC-PR-014) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
 - → `implements` [DOC-MANDATE](#node-DOC-MANDATE) — Il risultato atteso appartiene al mandato originale; la relazione indica tracciabilità del requisito, non completamento o approvazione.
 - → `related_to` [PHASE-F2](#node-PHASE-F2) — Fase indicata nella riga o nel dossier di prova citato. Collegamento al perimetro storico, non trasferimento di PASS o nuova accettazione.
+- ← `documents` [DOC-STUDENT-MARKET-20261208](#node-DOC-STUDENT-MARKET-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
 
 <a id="node-WORK-MANDATE-06"></a>
 
@@ -4173,6 +4569,7 @@ Collegamenti e rimandi inversi:
 - → `related_to` [WORK-R11-EXPLANATION](#node-WORK-R11-EXPLANATION) — Attività della revisione corrente pertinente al risultato riaperto; il suo completamento non approva automaticamente l’intero risultato.
 - → `implements` [DOC-MANDATE](#node-DOC-MANDATE) — Il risultato atteso appartiene al mandato originale; la relazione indica tracciabilità del requisito, non completamento o approvazione.
 - → `related_to` [PHASE-F3](#node-PHASE-F3) — Fase indicata nella riga o nel dossier di prova citato. Collegamento al perimetro storico, non trasferimento di PASS o nuova accettazione.
+- ← `documents` [DOC-STUDENT-PRD-20261208](#node-DOC-STUDENT-PRD-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
 
 <a id="node-WORK-MANDATE-07"></a>
 
@@ -4241,6 +4638,9 @@ Collegamenti e rimandi inversi:
 - → `motivated_by` [CRIC-PR-010](#node-CRIC-PR-010) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
 - → `implements` [DOC-MANDATE](#node-DOC-MANDATE) — Il risultato atteso appartiene al mandato originale; la relazione indica tracciabilità del requisito, non completamento o approvazione.
 - → `motivated_by` [CRIC-PR-008](#node-CRIC-PR-008) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
+- ← `documents` [DOC-STUDENT-JOURNEY-20261208](#node-DOC-STUDENT-JOURNEY-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+- ← `documents` [DOC-STUDENT-PRD-20261208](#node-DOC-STUDENT-PRD-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+- ← `documents` [DOC-STUDENT-PAPERCLIP-20261208](#node-DOC-STUDENT-PAPERCLIP-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
 
 <a id="node-WORK-MANDATE-10"></a>
 
@@ -4260,6 +4660,7 @@ Collegamenti e rimandi inversi:
 - → `motivated_by` [CRIC-PR-031](#node-CRIC-PR-031) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
 - → `implements` [DOC-MANDATE](#node-DOC-MANDATE) — Il risultato atteso appartiene al mandato originale; la relazione indica tracciabilità del requisito, non completamento o approvazione.
 - → `related_to` [PHASE-F4](#node-PHASE-F4) — Fase indicata nella riga o nel dossier di prova citato. Collegamento al perimetro storico, non trasferimento di PASS o nuova accettazione.
+- ← `documents` [DOC-STUDENT-DESIGN-20261208](#node-DOC-STUDENT-DESIGN-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
 
 <a id="node-WORK-MANDATE-11"></a>
 
@@ -4299,6 +4700,7 @@ Collegamenti e rimandi inversi:
 - → `implements` [DOC-MANDATE](#node-DOC-MANDATE) — Il risultato atteso appartiene al mandato originale; la relazione indica tracciabilità del requisito, non completamento o approvazione.
 - → `motivated_by` [CRIC-PR-048](#node-CRIC-PR-048) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
 - → `related_to` [PHASE-F2](#node-PHASE-F2) — Fase indicata nella riga o nel dossier di prova citato. Collegamento al perimetro storico, non trasferimento di PASS o nuova accettazione.
+- ← `documents` [DOC-STUDENT-MARKET-20261208](#node-DOC-STUDENT-MARKET-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
 
 <a id="node-WORK-MANDATE-13"></a>
 
@@ -4321,6 +4723,7 @@ Collegamenti e rimandi inversi:
 - → `motivated_by` [CRIC-PR-014](#node-CRIC-PR-014) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
 - → `related_to` [WORK-F6-PAUSED](#node-WORK-F6-PAUSED) — La riga conserva un rinvio F6; il nodo corrente ne esplicita la sospensione. Non è un incarico a riprendere F6.
 - → `implements` [DOC-MANDATE](#node-DOC-MANDATE) — Il risultato atteso appartiene al mandato originale; la relazione indica tracciabilità del requisito, non completamento o approvazione.
+- ← `documents` [DOC-STUDENT-MARKET-20261208](#node-DOC-STUDENT-MARKET-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
 
 <a id="node-WORK-MANDATE-14"></a>
 
@@ -4385,6 +4788,8 @@ Collegamenti e rimandi inversi:
 - → `implements` [DOC-MANDATE](#node-DOC-MANDATE) — Il risultato atteso appartiene al mandato originale; la relazione indica tracciabilità del requisito, non completamento o approvazione.
 - → `motivated_by` [CRIC-PR-016](#node-CRIC-PR-016) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
 - → `motivated_by` [CRIC-PR-018](#node-CRIC-PR-018) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
+- ← `documents` [DOC-STUDENT-PRD-20261208](#node-DOC-STUDENT-PRD-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+- ← `documents` [DOC-STUDENT-FUTURE-20261208](#node-DOC-STUDENT-FUTURE-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
 
 <a id="node-WORK-MANDATE-17"></a>
 
@@ -4407,6 +4812,7 @@ Collegamenti e rimandi inversi:
 - → `motivated_by` [CRIC-PR-052](#node-CRIC-PR-052) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
 - → `related_to` [PHASE-F5](#node-PHASE-F5) — Fase indicata nella riga o nel dossier di prova citato. Collegamento al perimetro storico, non trasferimento di PASS o nuova accettazione.
 - → `implements` [DOC-MANDATE](#node-DOC-MANDATE) — Il risultato atteso appartiene al mandato originale; la relazione indica tracciabilità del requisito, non completamento o approvazione.
+- ← `documents` [DOC-STUDENT-FUTURE-20261208](#node-DOC-STUDENT-FUTURE-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
 
 <a id="node-WORK-MANDATE-18"></a>
 
@@ -4428,6 +4834,7 @@ Collegamenti e rimandi inversi:
 - → `motivated_by` [CRIC-PR-051](#node-CRIC-PR-051) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
 - → `related_to` [PHASE-F5](#node-PHASE-F5) — Fase indicata nella riga o nel dossier di prova citato. Collegamento al perimetro storico, non trasferimento di PASS o nuova accettazione.
 - → `implements` [DOC-MANDATE](#node-DOC-MANDATE) — Il risultato atteso appartiene al mandato originale; la relazione indica tracciabilità del requisito, non completamento o approvazione.
+- ← `documents` [DOC-STUDENT-FUTURE-20261208](#node-DOC-STUDENT-FUTURE-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
 
 <a id="node-WORK-MANDATE-19"></a>
 
@@ -4469,6 +4876,8 @@ Collegamenti e rimandi inversi:
 - → `motivated_by` [CRIC-PR-032](#node-CRIC-PR-032) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
 - → `implements` [DOC-MANDATE](#node-DOC-MANDATE) — Il risultato atteso appartiene al mandato originale; la relazione indica tracciabilità del requisito, non completamento o approvazione.
 - → `motivated_by` [CRIC-PR-025](#node-CRIC-PR-025) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
+- ← `documents` [DOC-STUDENT-INTEGRATIONS-20261208](#node-DOC-STUDENT-INTEGRATIONS-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+- ← `documents` [DOC-STUDENT-FUTURE-20261208](#node-DOC-STUDENT-FUTURE-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
 
 <a id="node-WORK-MANDATE-21"></a>
 
@@ -4490,6 +4899,8 @@ Collegamenti e rimandi inversi:
 - → `motivated_by` [CRIC-PR-025](#node-CRIC-PR-025) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
 - → `related_to` [PHASE-F2](#node-PHASE-F2) — Fase indicata nella riga o nel dossier di prova citato. Collegamento al perimetro storico, non trasferimento di PASS o nuova accettazione.
 - → `motivated_by` [CRIC-PR-034](#node-CRIC-PR-034) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
+- ← `documents` [DOC-STUDENT-INTEGRATIONS-20261208](#node-DOC-STUDENT-INTEGRATIONS-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+- ← `documents` [DOC-STUDENT-MODELS-20261208](#node-DOC-STUDENT-MODELS-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
 
 <a id="node-WORK-MANDATE-22"></a>
 
@@ -4510,6 +4921,8 @@ Collegamenti e rimandi inversi:
 - → `implements` [DOC-MANDATE](#node-DOC-MANDATE) — Il risultato atteso appartiene al mandato originale; la relazione indica tracciabilità del requisito, non completamento o approvazione.
 - → `related_to` [PHASE-F2](#node-PHASE-F2) — Fase indicata nella riga o nel dossier di prova citato. Collegamento al perimetro storico, non trasferimento di PASS o nuova accettazione.
 - → `motivated_by` [CRIC-PR-010](#node-CRIC-PR-010) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
+- ← `documents` [DOC-STUDENT-EVIDENCE-20261208](#node-DOC-STUDENT-EVIDENCE-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+- ← `documents` [DOC-STUDENT-MODELS-20261208](#node-DOC-STUDENT-MODELS-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
 
 <a id="node-WORK-MANDATE-23"></a>
 
@@ -4531,6 +4944,7 @@ Collegamenti e rimandi inversi:
 - → `motivated_by` [CRIC-PR-028](#node-CRIC-PR-028) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
 - → `related_to` [PHASE-F5](#node-PHASE-F5) — Fase indicata nella riga o nel dossier di prova citato. Collegamento al perimetro storico, non trasferimento di PASS o nuova accettazione.
 - → `implements` [DOC-MANDATE](#node-DOC-MANDATE) — Il risultato atteso appartiene al mandato originale; la relazione indica tracciabilità del requisito, non completamento o approvazione.
+- ← `documents` [DOC-STUDENT-REUSE-20261208](#node-DOC-STUDENT-REUSE-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
 
 <a id="node-WORK-MANDATE-24"></a>
 
@@ -4552,6 +4966,7 @@ Collegamenti e rimandi inversi:
 - → `motivated_by` [CRIC-PR-033](#node-CRIC-PR-033) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
 - → `related_to` [PHASE-F2](#node-PHASE-F2) — Fase indicata nella riga o nel dossier di prova citato. Collegamento al perimetro storico, non trasferimento di PASS o nuova accettazione.
 - → `related_to` [PHASE-F5](#node-PHASE-F5) — Fase indicata nella riga o nel dossier di prova citato. Collegamento al perimetro storico, non trasferimento di PASS o nuova accettazione.
+- ← `documents` [DOC-STUDENT-REUSE-20261208](#node-DOC-STUDENT-REUSE-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
 
 <a id="node-WORK-MANDATE-25"></a>
 
@@ -4592,6 +5007,7 @@ Collegamenti e rimandi inversi:
 - → `motivated_by` [CRIC-PR-021](#node-CRIC-PR-021) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
 - → `motivated_by` [CRIC-PR-023](#node-CRIC-PR-023) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
 - → `implements` [DOC-MANDATE](#node-DOC-MANDATE) — Il risultato atteso appartiene al mandato originale; la relazione indica tracciabilità del requisito, non completamento o approvazione.
+- ← `documents` [DOC-STUDENT-INTEGRATIONS-20261208](#node-DOC-STUDENT-INTEGRATIONS-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
 
 <a id="node-WORK-MANDATE-27"></a>
 
@@ -4634,6 +5050,7 @@ Collegamenti e rimandi inversi:
 - → `implements` [DOC-MANDATE](#node-DOC-MANDATE) — Il risultato atteso appartiene al mandato originale; la relazione indica tracciabilità del requisito, non completamento o approvazione.
 - → `motivated_by` [CRIC-PR-043](#node-CRIC-PR-043) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
 - → `related_to` [PHASE-F2](#node-PHASE-F2) — Fase indicata nella riga o nel dossier di prova citato. Collegamento al perimetro storico, non trasferimento di PASS o nuova accettazione.
+- ← `documents` [DOC-STUDENT-MANDATE-20261208](#node-DOC-STUDENT-MANDATE-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
 
 <a id="node-WORK-MANDATE-29"></a>
 
@@ -4657,6 +5074,7 @@ Collegamenti e rimandi inversi:
 - → `related_to` [WORK-F6-PAUSED](#node-WORK-F6-PAUSED) — La riga conserva un rinvio F6; il nodo corrente ne esplicita la sospensione. Non è un incarico a riprendere F6.
 - → `related_to` [PHASE-F1](#node-PHASE-F1) — Fase indicata nella riga o nel dossier di prova citato. Collegamento al perimetro storico, non trasferimento di PASS o nuova accettazione.
 - → `motivated_by` [CRIC-PR-049](#node-CRIC-PR-049) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
+- ← `documents` [DOC-STUDENT-PHASES-20261208](#node-DOC-STUDENT-PHASES-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
 
 <a id="node-WORK-MANDATE-30"></a>
 
@@ -4680,6 +5098,8 @@ Collegamenti e rimandi inversi:
 - → `motivated_by` [CRIC-PR-026](#node-CRIC-PR-026) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
 - → `implements` [DOC-MANDATE](#node-DOC-MANDATE) — Il risultato atteso appartiene al mandato originale; la relazione indica tracciabilità del requisito, non completamento o approvazione.
 - → `motivated_by` [CRIC-PR-038](#node-CRIC-PR-038) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
+- ← `documents` [DOC-STUDENT-PHASES-20261208](#node-DOC-STUDENT-PHASES-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+- ← `documents` [DOC-STUDENT-DECISIONS-20261208](#node-DOC-STUDENT-DECISIONS-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
 
 <a id="node-WORK-MANDATE-31"></a>
 
@@ -4840,6 +5260,7 @@ Collegamenti e rimandi inversi:
 - → `related_to` [WORK-MEMORY-MAINTENANCE](#node-WORK-MEMORY-MAINTENANCE) — L’obbligo corrente di mantenere memoria, fonti e collegamenti prosegue questo requisito documentale; nessuna chiusura totale è inferita.
 - → `implements` [DOC-MANDATE](#node-DOC-MANDATE) — Il risultato atteso appartiene al mandato originale; la relazione indica tracciabilità del requisito, non completamento o approvazione.
 - → `motivated_by` [CRIC-PR-046](#node-CRIC-PR-046) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
+- ← `documents` [DOC-STUDENT-DECISIONS-20261208](#node-DOC-STUDENT-DECISIONS-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
 
 <a id="node-WORK-MEMORY-MAINTENANCE"></a>
 
@@ -4863,6 +5284,7 @@ Collegamenti e rimandi inversi:
 - → `part_of` [AREA-MEMORY](#node-AREA-MEMORY)
 - → `located_at` [DOC-RUNLOG](#node-DOC-RUNLOG)
 - → `documents` [SESSION-20261207-DAIANA](#node-SESSION-20261207-DAIANA)
+- ← `documents` [DOC-STUDENT-PROJECT-20261208](#node-DOC-STUDENT-PROJECT-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
 - ← `related_to` [WORK-MANDATE-35](#node-WORK-MANDATE-35) — L’obbligo corrente di mantenere memoria, fonti e collegamenti prosegue questo requisito documentale; nessuna chiusura totale è inferita.
 - ← `related_to` [WORK-MANDATE-33](#node-WORK-MANDATE-33) — L’obbligo corrente di mantenere memoria, fonti e collegamenti prosegue questo requisito documentale; nessuna chiusura totale è inferita.
 - ← `related_to` [WORK-MANDATE-32](#node-WORK-MANDATE-32) — L’obbligo corrente di mantenere memoria, fonti e collegamenti prosegue questo requisito documentale; nessuna chiusura totale è inferita.
@@ -4876,16 +5298,18 @@ Collegamenti e rimandi inversi:
 
 ## WORK-PAPERCLIP-LOCAL-BOOTSTRAP — Rendere osservabile un primo worker locale e il suo costo
 
-Prima ottenere un accesso realmente funzionante o una diagnosi locale leggibile, verificare versione/adapter/API e condizioni del credito, quindi un solo compito delimitato con risultato e costo. Due ruoli distinti non richiedono due processi persistenti. Il MacBook può essere il punto di partenza; la migrazione al Mini è successiva. Non assumere raggiungibile da un runner cloud il localhost del Mac. Paperclip non è un prerequisito: un harness diretto verificato può chiudere il primo compito mentre la sua integrazione resta circoscritta.
+Prima ottenere un accesso realmente funzionante o una diagnosi locale leggibile, verificare versione/adapter/API e condizioni del credito, quindi un solo compito delimitato con risultato e costo. Due ruoli distinti non richiedono due processi persistenti. Il MacBook può essere il punto di partenza; la migrazione al Mini è successiva. Non assumere raggiungibile da un runner cloud il localhost del Mac. Paperclip non è un prerequisito: un harness diretto verificato può chiudere il primo compito mentre la sua integrazione resta circoscritta. Aggiornamento 8 dicembre: i log forniti riportano server2026.1207.0 ready e Andrea conferma Safari. Il controllo Remote Desktop Commander non trova dispositivi collegati. Primo worker, credenziale, budget e costo non verificati; ticket ristretto sui tre stati del diario già esistente, senza nuovo inventario o reinstallazione. Schermate successive: quattro agenti esistenti, zero task in corso, spesa registrata0USD e budget dashboard Unlimited. Invito guidato ad aprire More per osservare impostazioni; nessuna attivazione eseguita, saldo provider non deducibile.
 
 Fonti:
 
 - [docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md](../../docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md)
+- [Avvio dal server funzionante riferito e ticket ristretto](../../docs/cric-memory/projects/2026-12-08-studente/10_paperclip_avvio.md)
 
 Collegamenti e rimandi inversi:
 
 - → `blocked_by` [EVIDENCE-LOCAL-AGENTS-NOT-STARTED](#node-EVIDENCE-LOCAL-AGENTS-NOT-STARTED) — Accesso e runtime non verificati richiedono prima un riscontro concreto.
 - → `related_to` [WORK-MEMORY-MAINTENANCE](#node-WORK-MEMORY-MAINTENANCE) — Ogni worker deve leggere contesto limitato e produrre una consegna tracciata.
+- ← `documents` [DOC-STUDENT-PAPERCLIP-20261208](#node-DOC-STUDENT-PAPERCLIP-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
 - ← `depends_on` [DECISION-AGENTS-GRADUAL-250](#node-DECISION-AGENTS-GRADUAL-250) — La scalata non può precedere una prima esecuzione osservabile e misurata.
 
 <a id="node-WORK-R11-COHERENCE"></a>
