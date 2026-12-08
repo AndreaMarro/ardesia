@@ -1,5 +1,21 @@
 # Controllo incrociato e correzioni · revisione v3
 
+## Riprova dell'8 dicembre: annotazione duplicata al recupero
+
+La prova HTTPS sulla fonte `4780dc634348fdf997461c916198ad33961a4526` ha conservato una sola osservazione con immagine e punto. Dopo reload e apertura dell'annotatore comparivano due riscontri identici. Entrambi riaprivano l'allegato: il difetto riguardava l'identità della copia reimportata, non la perdita dell'immagine.
+
+Il pannello hub non ha una pagina bersaglio e registra `page.uri: ''`. `sanitizeUri('')` risolveva quel valore sulla base predefinita, producendo `https://invalid.local/`. `resolveImport` considerava la copia differente e la conservava come conflitto. La patch `a6ec349bbe8bf86b3e22fd4b601d6b62ad7b19ce` mantiene vuoto un URI assente, non testuale o composto soltanto da spazi. La sanitizzazione degli indirizzi reali e la conservazione dei conflitti autentici non cambiano. Non vengono cancellate copie storiche.
+
+La regressione unitaria ha fallito prima della patch (9 PASS, 1 FAIL) e passa dopo (10/10). Il nuovo consumer esegue due reload e due export sincronizzati, verificando conteggio uno, stesso ID, URI vuoto, medesima immagine e punto sia in archivio sia nel backend. La review statica di un agente diverso non ha trovato rilievi bloccanti; contesto condiviso e assenza di approvazione umana restano dichiarati.
+
+Il tentativo browser locale non ha raggiunto i controlli perché manca il binario Chromium; non è riportato come PASS. La CI fissata alla SHA corretta supera invece tutto il collaudo: 346 Node, 2 contratti, 149 Python. La successiva prova HTTPS carica realmente un file JPEG, aggiunge il punto, salva, riapre due volte ed esporta una sola osservazione. JSON e HTML contengono l'immagine effettiva; la normalizzazione JPEG→PNG conserva esattamente i pixel. [Ricevuta e limiti](retry-20261208.json) · [estratto CI](retry-ci-success.txt).
+
+L'estensione del browser collegato ha rifiutato il file chooser per il permesso sui file locali; l'incolla ha funzionato. Il caricamento da file è stato poi verificato nel browser cloud usando la cartella condivisa prevista. Nessun permesso è stato cambiato. Il primo profilo sintetico con due copie rimane storico, il nuovo profilo di collaudo mantiene una sola osservazione. Entrambe le sessioni di prova sono state chiuse dall'interfaccia.
+
+Corretto anche un solo spazio finale nell'estratto CI precedente, che rendeva rosso hygiene sulla chiusura documentale `bad9f36b…`; hygiene ora passa. I due check ancora rossi sono corpus evidence (15 failure/27 errori su 924 test) e C6 WebKit tablet bloccato su «Accesso al materiale» durante la ricerca della lente. C1 WebKit passa. Nessuna causa non dimostrata viene etichettata come intermittente innocuo.
+
+## Controlli precedenti, conservati come storia
+
 I controlli sono stati ripartiti tra inventario/percorso, annotazioni e persistenza. Gli agenti hanno condiviso ambiente e contesto: questa separazione del lavoro non è una revisione umana né un giudizio completamente indipendente. Le controprove usano il consumer reale o confini di concorrenza deterministici.
 
 | Problema osservato | Correzione | Prova |

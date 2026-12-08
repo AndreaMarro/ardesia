@@ -1,4 +1,27 @@
-# Ripresa corrente — preview CRIC v3 pubblicata, primo input protetto
+# Ripresa corrente — 8 dicembre 2026 · Riprova allegati completata
+
+La richiesta «RIPROVA» ha chiuso la verifica hosted rimasta interrotta e ha trovato un difetto concreto di duplicazione, ora corretto. Partire dalla [ricevuta dell'8 dicembre](../../officina-di-fisica/docs/evidence/daiana-20261207/review-v3/retry-20261208.json), dal [dossier aggiornato](../../officina-di-fisica/docs/evidence/daiana-20261207/review-v3/README.md) e dall'[estratto CI](../../officina-di-fisica/docs/evidence/daiana-20261207/review-v3/retry-ci-success.txt). Non ripartire da inventario, questionario, guida o pubblicazione già completati.
+
+**Candidata applicativa:** `a6ec349bbe8bf86b3e22fd4b601d6b62ad7b19ce`, tree `166514c8561c9bf09e2981cac923372514b94c59`, nella PR #391 aperta/draft con base canonica `77ce411db3b95afd45cb2a3ebe51588cbdded07c`. **Preview READY:** `dpl_FhrCuMMeMfASRr9pfV8FPYB6XWyW`; entrambi gli alias della revisione puntano a questa fonte. I grant precedenti sono conservati, fuori da Git. Manifest, health e annotazioni.js servito sono coerenti. Produzione invariata.
+
+**Prova HTTPS completata:** nuovo profilo sintetico, caricamento reale da file JPEG, punto, salvataggio online, due riaperture, una sola annotazione, export JSON e HTML con immagine effettiva. La conversione in PNG conserva gli stessi pixel dell'immagine originale. Le sessioni tecniche sono state chiuse dall'interfaccia. Nessun riscontro di Daiana è stato inventato o importato; i suoi file arriveranno «dopo».
+
+**Difetto corretto:** `page.uri: ''` dell'annotatore hub diventava `https://invalid.local/` all'importazione e produceva una falsa variante. Ora l'assenza dell'URI resta vuota. Nessuna cancellazione delle copie storiche e nessuna modifica alle varianti autentiche. Test unitario RED prima / 10 GREEN dopo; due reload ed export verificati dal nuovo consumer. L'esecuzione browser locale è rimasta NOT_RUN per Chromium mancante; la CI e la prova hosted hanno ricevute distinte.
+
+**CI terminale della SHA applicativa:** 29 check, 27 SUCCESS e due FAILURE. Collaudo completo PASS: 346 Node, 2 contratti, 149 Python; nuovo roundtrip, ripresa su dispositivo vuoto e byte immagine inclusi. Hygiene PASS dopo la rimozione di un solo spazio dall'estratto precedente. Restano rossi corpus evidence (924 test, 15 failure, 27 errori) e C6 WebKit tablet, fermo su «Accesso al materiale» per la lente; il precedente C1 WebKit passa. Non dichiarare verde l'intera pipeline o risolta una causa WebKit non isolata.
+
+## Prossimi quattro passi, subordinati al mandato successivo
+
+1. **Isolare il ritorno/accesso alla lente in WebKit.** Primo passo: leggere job `147245221072` e controllare il percorso C6 tablet con sessione e diritti osservabili. Accettazione: causa riprodotta e controprova mirata, senza aumentare semplicemente i timeout. La correzione delle annotazioni non modifica quel percorso.
+2. **Riconciliare le evidenze del corpus.** Primo passo: leggere job `147245220976` e confrontare runtime/epoca con le ricevute indipendenti. Dipende dal relativo mandato editoriale; niente firma, rigenerazione massiva o bypass impliciti. Accettazione: evidenze reali riferite alla fonte effettiva e gate mantenuti.
+3. **Acquisire il lavoro di Daiana quando arriva.** Primo passo: validare JSON/HTML e origine/versione, mantenendo attribuzione e immagini. Dipendenza: file forniti da Andrea. Accettazione: nessun lavoro già svolto perduto o assegnato automaticamente a un nuovo profilo.
+4. **Raccogliere episodi e scegliere tre miglioramenti.** Primo passo: guida v3, profili distinti e compiti concreti da telefono, tablet e computer. Dipende dai partecipanti; nessun invio automatico. Accettazione: problemi riproducibili, idee motivate e confronto dello stesso compito dopo la modifica; i collaudi sintetici non sono prove umane.
+
+Le sezioni sottostanti sono checkpoint storici. L'attesa della prova hosted degli allegati è superata dalla ricevuta dell'8 dicembre; restano distinti approvazione editoriale, prove fisiche e integrazione nel canone.
+
+---
+
+# Checkpoint precedente — preview CRIC v3 pubblicata, primo input protetto
 
 Leggere prima il [dossier v3](../../officina-di-fisica/docs/evidence/daiana-20261207/review-v3/README.md) e la [ricevuta remota](../../officina-di-fisica/docs/evidence/daiana-20261207/review-v3/publication.json). Il nuovo strumento è online: non ripetere questionario, inventario, implementazione o pubblicazione già completati.
 
