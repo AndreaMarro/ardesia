@@ -394,7 +394,7 @@
       "id": "CRIC-PR-010",
       "type": "principle",
       "title": "Adattatività basata su evidenze",
-      "summary": "Il diario degli errori deve guidare il recupero con ragioni comprensibili. Distinguere, quando le evidenze bastano, lacune teoriche, interpretazione, calcolo, metodo, applicazione meccanica ed errori occasionali. Le raccomandazioni usano dati realmente registrati, prerequisiti e contenuti ammissibili; dichiarano incertezza e confini. AI più potente non equivale a migliore apprendimento. Criterio operativo: Scenari sintetici riproducibili provano la logica della policy; l’efficacia sugli studenti richiede evidenza distinta e non viene dedotta dai test.",
+      "summary": "Il diario degli errori deve guidare il recupero con ragioni comprensibili. Distinguere, quando le evidenze bastano, lacune teoriche, interpretazione, calcolo, metodo, applicazione meccanica ed errori occasionali. Le raccomandazioni usano dati realmente registrati, prerequisiti e contenuti ammissibili; dichiarano incertezza e confini. AI più potente non equivale a migliore apprendimento. Criterio operativo: Scenari sintetici riproducibili provano la logica della policy; l’efficacia sugli studenti richiede evidenza distinta e non viene dedotta dai test. Addendum 8 dicembre: adattività avanzata prioritaria, con esperimento su problemi nuovi e dati affidabili. La causa del singolo errore resta ipotetica e correggibile; gli aiuti e gli esiti differiti rimangono distinti.",
       "work_status": "active",
       "evidence_status": "observed",
       "acceptance_status": "not_applicable",
@@ -419,9 +419,14 @@
           "observed_at": "2026-12-05",
           "method": "read",
           "revision": "8425a780d859fc1f6aa8d8818f8b4b120c2186ca"
+        },
+        {
+          "path": "docs/cric-memory/projects/2026-12-08-studente/01_evoluzione_idee_e_mandato.md",
+          "label": "Direttive espresse nella conversazione dell’8 dicembre",
+          "observed_at": "2026-12-08"
         }
       ],
-      "observed_at": "2026-12-05",
+      "observed_at": "2026-12-08",
       "recorded_at": "2026-12-05",
       "scope": {
         "origin_class": "istruzione primaria di Andrea",
@@ -693,7 +698,7 @@
       "id": "CRIC-PR-017",
       "type": "principle",
       "title": "Fluidità del lavoro docente",
-      "summary": "Cercare, richiamare, annotare, variare, salvare e condividere senza interruzioni sproporzionate. Verificare anche cambi d’argomento imprevisti e indisponibilità AI, non solo dimostrazioni preparate. Criterio operativo: Scenari completi misurano operazioni, latenza e continuità; il docente prosegue la spiegazione quando un servizio esterno manca.",
+      "summary": "Cercare, richiamare, annotare, variare, salvare e condividere senza interruzioni sproporzionate. Verificare anche cambi d’argomento imprevisti e indisponibilità AI, non solo dimostrazioni preparate. Criterio operativo: Scenari completi misurano operazioni, latenza e continuità; il docente prosegue la spiegazione quando un servizio esterno manca. Addendum 8 dicembre: Andrea apre una domanda iniziale sulla lezione precedente e tre dopo gli esercizi. Nessuna interruzione automatica del parlato; una ripresa lunga attende il momento opportuno.",
       "work_status": "active",
       "evidence_status": "observed",
       "acceptance_status": "not_applicable",
@@ -711,9 +716,14 @@
           "observed_at": "2026-12-05",
           "method": "read",
           "revision": "37862c5d76233ec6ac9e0b03b88bb3c6d9978d73"
+        },
+        {
+          "path": "docs/cric-memory/projects/2026-12-08-studente/01_evoluzione_idee_e_mandato.md",
+          "label": "Direttive espresse nella conversazione dell’8 dicembre",
+          "observed_at": "2026-12-08"
         }
       ],
-      "observed_at": "2026-12-05",
+      "observed_at": "2026-12-08",
       "recorded_at": "2026-12-05",
       "scope": {
         "origin_class": "istruzione primaria di Andrea",
@@ -984,7 +994,7 @@
       "id": "CRIC-PR-023",
       "type": "principle",
       "title": "Interoperabilità reale e aperta",
-      "summary": "MCP Core è strategico ma non è l’unica interfaccia né una dipendenza del funzionamento autonomo. API, SDK, link e standard appropriati condividono identificativi, schemi versionati e autorizzazioni. Criterio operativo: Dichiarare la compatibilità solo per consumer e operazioni realmente provati; uno schema valido o uno stub non certifica un’integrazione LMS/host.",
+      "summary": "MCP Core è strategico ma non è l’unica interfaccia né una dipendenza del funzionamento autonomo. API, SDK, link e standard appropriati condividono identificativi, schemi versionati e autorizzazioni. Criterio operativo: Dichiarare la compatibilità solo per consumer e operazioni realmente provati; uno schema valido o uno stub non certifica un’integrazione LMS/host. Addendum 8 dicembre: collegamenti a NotebookLM e piattaforme di esercizio esterne restano priorità esplicite. Distinguere link, segnalazione manuale, importazione autorizzata e sincronizzazione provata; MCP non attribuisce diritti o telemetria.",
       "work_status": "active",
       "evidence_status": "observed",
       "acceptance_status": "not_applicable",
@@ -1007,9 +1017,14 @@
           "path": "docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md",
           "observed_at": "2026-12-06",
           "method": "sintesi tracciata della conversazione e delle fonti effettivamente lette; autorità e limiti distinti"
+        },
+        {
+          "path": "docs/cric-memory/projects/2026-12-08-studente/01_evoluzione_idee_e_mandato.md",
+          "label": "Direttive espresse nella conversazione dell’8 dicembre",
+          "observed_at": "2026-12-08"
         }
       ],
-      "observed_at": "2026-12-05",
+      "observed_at": "2026-12-08",
       "recorded_at": "2026-12-05",
       "scope": {
         "origin_class": "istruzione primaria di Andrea",
@@ -1305,7 +1320,7 @@
       "id": "CRIC-PR-030",
       "type": "principle",
       "title": "Privacy e confini degli strumenti",
-      "summary": "Separare vista del tutor e materiali dello studente quando utile; proteggere note, fonti riservate, dati personali e autorizzazioni. Eventuale acquisizione audio/video o codice generato richiede confini e modalità esplicite. Criterio operativo: Nessun dato privato nel repository pubblico, link o demo; sorgenti private non accessibili non vengono ricostruite o date per studiate.",
+      "summary": "Separare vista del tutor e materiali dello studente quando utile; proteggere note, fonti riservate, dati personali e autorizzazioni. Eventuale acquisizione audio/video o codice generato richiede confini e modalità esplicite. Criterio operativo: Nessun dato privato nel repository pubblico, link o demo; sorgenti private non accessibili non vengono ricostruite o date per studiate. Addendum 8 dicembre: il ruolo docente vede aggregati e non consulta ordinariamente i percorsi individuali. Lo studente può scegliere di condividere un caso per chiedere aiuto; gruppi piccoli e accessi amministrativi richiedono confini espliciti.",
       "work_status": "active",
       "evidence_status": "observed",
       "acceptance_status": "not_applicable",
@@ -1337,9 +1352,14 @@
           "observed_at": "2026-12-05",
           "method": "read",
           "revision": "8425a780d859fc1f6aa8d8818f8b4b120c2186ca"
+        },
+        {
+          "path": "docs/cric-memory/projects/2026-12-08-studente/01_evoluzione_idee_e_mandato.md",
+          "label": "Direttive espresse nella conversazione dell’8 dicembre",
+          "observed_at": "2026-12-08"
         }
       ],
-      "observed_at": "2026-12-05",
+      "observed_at": "2026-12-08",
       "recorded_at": "2026-12-05",
       "scope": {
         "origin_class": "istruzione primaria di Andrea",

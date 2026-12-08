@@ -1,3 +1,17 @@
+# Ripresa CRIC — progetto studente, 8 dicembre 2026
+
+Genera lo stato da AGENTS e riconcilia PR/ownership. Apri [memoria](../cric-memory/README.md), [progetto studente](../cric-memory/projects/2026-12-08-studente/README.md), [riscontri](../cric-memory/projects/2026-12-08-studente/11_decisioni_domande_e_rischi.md) e [RUNLOG](ARDESIA-RUNLOG.md#sessione-20261208-studente). È autorizzata la consegna nella rete del progetto documentale; implementazione UI, scelta visiva, spese e rilascio sono stati distinti. La candidata Daiana e le altre linee sotto conservano il proprio mandato.
+
+1. **WORK-PAPERCLIP-LOCAL-BOOTSTRAP:** usare il [ticket pronto](../cric-memory/projects/2026-12-08-studente/10_paperclip_avvio.md). Il server è ready secondo log e funziona in Safari; non reinstallare. Nessun dispositivo remoto collegato nella ricognizione. Verificare istanza/credito/runtime; un esecutore prova tre condizioni del diario con dati sintetici. Prova: SHA, comandi, stati osservati e costo, nessuna ricostruzione da zero.
+2. **WORK-MANDATE-03/06/09/10 e WORK-HUMAN-ACCEPTANCE:** scelta fra [tre concept](../cric-memory/projects/2026-12-08-studente/04_estetica_e_design.md), poi primo ciclo UI completo. Il controllo read-only non attende quella scelta. Prova: percorso desktop/mobile, aiuti distinti, persistenza e nuova variante; figure controllate e nessuna accettazione umana inventata.
+3. **WORK-C1-C6-QUADERNI / WORK-CORPUS-RECONCILE:** curare sei manifesti di fonti senza promuovere DRAFT. Un notebook pilota va aperto dal ruolo lettore, poi copertura di tutti e sei. Le API preview non dimostrano telemetria dei quiz nativi.
+4. **WORK-MANDATE-26/09:** provare un canale autorizzato per dieci eventi esterni e definire il confronto dell’adattività avanzata. [Fasi e criteri](../cric-memory/projects/2026-12-08-studente/08_fasi_e_criteri_di_accettazione.md). Se mancano dati/diritti, registrare il blocco; nessuna sincronizzazione universale promessa.
+5. **WORK-MANDATE-05/12/13 e WORK-LEARNING-OBSERVATION:** confermare C6, calendario, prezzo e supporto; demo utile e costo del tempo misurato. Il mercato include risorse ufficiali gratuite; non vendere la semplice presenza di AI/quiz come esclusiva. Osservazioni con studenti raccomandate, separate da test tecnici e da claim causali.
+
+Ownership di questa sessione: solo documenti e record memoria su `docs/cric-progetto-studente-20261208`. Nessun file applicativo, infrastruttura o database modificato. La disposizione della PR va riletta prima del prossimo incremento; i checkpoint seguenti sono storici nel loro ambito.
+
+---
+
 # Ingresso corrente CRIC — ripresa del 7 dicembre 2026
 
 **Candidata pubblicata in preview protetta:** `review/cric-daiana-20261207@76072e798031e168569f8437b6faaf5e963382e5`, Vercel `dpl_CFQVA3KgDSKk8pDuxAyZvwvHL5ym` **READY**, [ingresso Daiana](https://cric-daiana-andreamarro.vercel.app/daiana/). Accesso anonimo protetto; concessione privata corrente fino al 14 dicembre 2026, ore 12:28:07 Europe/Rome. Nessun token nella memoria. Il coordinatore ha verificato preflight frontend/backend, sei corsi e quaderno sintetico persistente dopo reload; il collaudo sintetico hosted è PASS in 15 gruppi, con SHA iniziale/finale esatta e zero partecipanti umani. [Identità e prove](../cric-memory/evidence/daiana-review-20261207/publication-continuation.json), [checkpoint](../cric-memory/evidence/daiana-review-20261207/checkpoint.json).
