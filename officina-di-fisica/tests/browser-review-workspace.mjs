@@ -21,6 +21,8 @@ const descriptor=catalog.sections.flatMap(section=>section.items).find(item=>ite
 const allItems=flattenCatalog(catalog,expandCorpus(corpus.records,descriptor));
 const allNative=allItems.filter(item=>item.id.startsWith('native:'));
 const quick=allItems.filter(item=>item.quick);
+// Imported points normalize an omitted optional label to the empty string.
+const normalizedShapes=shapes=>shapes.map(shape=>shape.type==='point'?{...shape,label:shape.label||''}:shape);
 let server,origin=process.env.CRIC_REVIEW_WORKSPACE_ORIGIN,browser,offline=false;
 let corpusRequests=0;
 await mkdir(output,{recursive:true});
@@ -261,6 +263,36 @@ try{
   await closeResource(pageA);
   await check('the annotator gates the first input until draft recovery, then stores a real screenshot and a point with an annotation receipt in the backend');
 
+  for(const cycle of [1,2]){
+    await pageA.reload();await waitSynced(pageA);
+    await openResource(pageA,'route:home');
+    await pageA.locator('#annotate-button').click();
+    await pageA.locator('#hub-annotator .ann-panel[aria-busy="false"]').waitFor();
+    await closeResource(pageA);
+    // Export awaits annotation hydration and its subsequent sync, avoiding an
+    // early count while the server's copy is still being imported locally.
+    await pageA.locator('#export-button').click();
+    const roundTripDownload=pageA.waitForEvent('download');
+    await pageA.locator('#export-json').click();
+    const roundTripFile=await roundTripDownload;
+    const roundTripPath=path.join(output,`synthetic-annotation-roundtrip-${cycle}.json`);
+    await roundTripFile.saveAs(roundTripPath);
+    const roundTrip=JSON.parse(await readFile(roundTripPath,'utf8'));
+    assert.equal(roundTrip.warning,undefined,'The export must finish its real hydration and sync');
+    const localAnnotations=roundTrip.annotations.entries.filter(entry=>entry.kind==='annotation');
+    assert.equal(localAnnotations.length,1,`Reload ${cycle}: the saved hub observation must not duplicate during hydration`);
+    assert.equal(localAnnotations[0].id,originalAnnotation.id);
+    assert.equal(localAnnotations[0].page.uri,'','No target page must remain missing rather than become a placeholder origin');
+    assert.equal(localAnnotations[0].image.dataUrl,originalAnnotation.image.dataUrl);
+    assert.deepEqual(normalizedShapes(localAnnotations[0].imageShapes),normalizedShapes(originalAnnotation.imageShapes));
+    await waitSynced(pageA);
+    const remoteAnnotations=(await records(contextA)).filter(record=>record.value?.type==='annotation');
+    assert.equal(remoteAnnotations.length,1,`Reload ${cycle}: the backend must retain one annotation`);
+    assert.equal(remoteAnnotations[0].value.entry.id,originalAnnotation.id);
+    await pageA.getByRole('button',{name:'Chiudi esportazione',exact:true}).click();
+  }
+  await check('two reloads and synchronized exports preserve one hub annotation with the same ID, empty page URI, image bytes and point locally and in the backend');
+
   await pageA.locator('[data-mode="complete"]').click();
   await pageA.waitForFunction(expected=>document.querySelector('#result-count')?.textContent.startsWith(expected),allItems.length.toLocaleString('it-IT'));
   assert.equal(corpusRequests,1,'The corpus index is loaded once when the full map is requested');
@@ -361,8 +393,6 @@ try{
   assert.ok(annotation,'A real image must be available after server resume, not only a file reference');
   assert.ok(annotation.image.dataUrl.startsWith('data:image/png;base64,'));
   assert.equal(annotation.image.dataUrl,originalAnnotation.image.dataUrl,'Identical actual image bytes survive the server and a new device');
-  // Imported points normalize an omitted optional label to the empty string.
-  const normalizedShapes=shapes=>shapes.map(shape=>shape.type==='point'?{...shape,label:shape.label||''}:shape);
   assert.deepEqual(normalizedShapes(annotation.imageShapes),normalizedShapes(originalAnnotation.imageShapes));
   assert.equal(jsonText.includes(codeA),false);
   downloadPromise=resumed.waitForEvent('download');await resumed.locator('#export-html').click();file=await downloadPromise;

@@ -22,6 +22,23 @@ test('location metadata preserves native route/variant but excludes credentials 
   assert.equal(sanitizeUri('https://candidate.example/#%E0%A4%A'), '');
 });
 
+test('hub annotations keep an absent page URI empty through archive round trips', async () => {
+  for (const uri of ['', '   ', undefined, null]) {
+    assert.equal(sanitizeUri(uri), '', 'Missing page metadata must not become the fallback origin');
+    assert.equal(sanitizeUri(uri, 'https://candidate.example/'), '');
+  }
+  const api = await fresh();
+  const item = record();
+  item.page = {...item.page, uri: '', title: '', viewport: {width: 0, height: 0}, document: {width: 0, height: 0}, scroll: {x: 0, y: 0}, selectedText: '', devicePixelRatio: 1};
+  item.shapes = [];
+  await api.importArchive(archive([item]));
+  const exported = await api.exportArchive();
+  assert.equal(exported.entries[0].page.uri, '');
+  assert.deepEqual(exported.entries[0].page.viewport, {width: 0, height: 0});
+  assert.equal((await api.importArchive(exported)).unchanged, 1);
+  assert.equal((await api.exportArchive()).entries.length, 1);
+});
+
 test('page-only evidence labels its missing background and escapes user content', () => {
   const item = record();
   item.page.title = '<script>alert("x")</script>';

@@ -42,6 +42,8 @@ const candidateValue = (value) => ({version: text(value?.version, 160) || null, 
 
 /** Navigation metadata only: credentials and arbitrary query/hash parameters never enter an archive. */
 export function sanitizeUri(value, base = 'https://invalid.local/') {
+  // The hub has no target page. Keep its missing URI stable on import/sync.
+  if (typeof value !== 'string' || !value.trim()) return '';
   try {
     const url = new URL(value, base);
     if (!['http:', 'https:'].includes(url.protocol)) return '';
