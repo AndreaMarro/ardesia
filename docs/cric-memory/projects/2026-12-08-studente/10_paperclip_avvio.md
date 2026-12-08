@@ -8,6 +8,12 @@ Dai log e dalla risposta health forniti da Andrea: Paperclip `2026.1207.0` è pr
 
 Il controllo health segnala un backup di circa 49 ore rispetto alla soglia di 26: prima delle modifiche operative verificare che esista un backup recente. Il messaggio `Heartbeat enabled (30000ms)` riguarda il servizio e non prova che agenti a pagamento stiano lavorando. Esistono già riferimenti a una società e un agente: controllarli prima di crearne altri.
 
+## Schermate ricevute durante la prosecuzione
+
+Andrea ha mostrato dashboard e chat dell'istanza. La dashboard indica quattro agenti abilitati, zero in esecuzione, uno in pausa, zero task in corso e spesa mensile registrata0,00USD; il budget visualizzato è **Unlimited**. La chat elenca `orchestrator`, `openai`, `openai2`, `vision`, e per la chat aperta compare `gpt-6.2-astra`. Questi dati non dimostrano il saldo del provider, la compatibilità della credenziale o gli eventuali cap dei singoli progetti.
+
+Il passo guidato corrente è chiudere con **Cancel** la domanda iniziale e aprire **More**, per osservare le voci effettive di configurazione. Prima del ticket si riusano gli agenti utili e si controllano connessione, workspace, timer e limiti. Nessuna nuova configurazione, pausa o attivazione è stata eseguita dall'assistente attraverso queste immagini.
+
 ## Credenziale e budget: prima verifica
 
 Il connettore OpenAI documentato offre API key oppure login tramite abbonamento Codex. L'abbonamento autorizza i run compatibili con i suoi limiti, non fornisce una API key universale. Il connettore standard supporta il runtime Codex, incluso Paperclip Runner con provider Codex. [P1]

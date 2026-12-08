@@ -4,7 +4,7 @@ Generato da `python3 bin/cric_memory.py build`; modificare i record, non questo 
 
 Situazione dichiarata: **2026-12-08**. La validazione tecnica non attesta la verità delle affermazioni.
 
-Impronta degli input: `e334165ec7d0b0245cdf7c96f8b6e35d256799daa34c045cd23efe287eea78cf`.
+Impronta degli input: `05c7f1dd7ef1824172ac3f5eff98499baf4f4b432a49fed850a838d48dce468a`.
 
 | Nodo | Tipo | Lavoro | Prove | Accettazione |
 | --- | --- | --- | --- | --- |
@@ -5298,7 +5298,7 @@ Collegamenti e rimandi inversi:
 
 ## WORK-PAPERCLIP-LOCAL-BOOTSTRAP — Rendere osservabile un primo worker locale e il suo costo
 
-Prima ottenere un accesso realmente funzionante o una diagnosi locale leggibile, verificare versione/adapter/API e condizioni del credito, quindi un solo compito delimitato con risultato e costo. Due ruoli distinti non richiedono due processi persistenti. Il MacBook può essere il punto di partenza; la migrazione al Mini è successiva. Non assumere raggiungibile da un runner cloud il localhost del Mac. Paperclip non è un prerequisito: un harness diretto verificato può chiudere il primo compito mentre la sua integrazione resta circoscritta. Aggiornamento 8 dicembre: i log forniti riportano server2026.1207.0 ready e Andrea conferma Safari. Il controllo Remote Desktop Commander non trova dispositivi collegati. Primo worker, credenziale, budget e costo non verificati; ticket ristretto sui tre stati del diario già esistente, senza nuovo inventario o reinstallazione.
+Prima ottenere un accesso realmente funzionante o una diagnosi locale leggibile, verificare versione/adapter/API e condizioni del credito, quindi un solo compito delimitato con risultato e costo. Due ruoli distinti non richiedono due processi persistenti. Il MacBook può essere il punto di partenza; la migrazione al Mini è successiva. Non assumere raggiungibile da un runner cloud il localhost del Mac. Paperclip non è un prerequisito: un harness diretto verificato può chiudere il primo compito mentre la sua integrazione resta circoscritta. Aggiornamento 8 dicembre: i log forniti riportano server2026.1207.0 ready e Andrea conferma Safari. Il controllo Remote Desktop Commander non trova dispositivi collegati. Primo worker, credenziale, budget e costo non verificati; ticket ristretto sui tre stati del diario già esistente, senza nuovo inventario o reinstallazione. Schermate successive: quattro agenti esistenti, zero task in corso, spesa registrata0USD e budget dashboard Unlimited. Invito guidato ad aprire More per osservare impostazioni; nessuna attivazione eseguita, saldo provider non deducibile.
 
 Fonti:
 

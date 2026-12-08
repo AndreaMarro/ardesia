@@ -42,7 +42,7 @@
 | CRIC pubblico | Nel browser cloud la home mostrava «Dati non validi»; documento HTTP200, `/api/state`400 con errore interno di lettura403; stesso esito a un tentativo di riapertura | Indisponibilità universale, causa definitiva o comportamento sul Mac di Andrea |
 | Percorsi | Health del servizio distinto `percorsi-v14-20261012-feedback-tracking`: query DB riuscita, 637 quiz, 90 famiglie, 0/16 risorse scritte marcate revisionate | Qualità di 637 quiz, prontezza editoriale, salute della diversa app CRIC |
 | Sito Andrea | Sito `andreamarro.it` trovato tra i progetti accessibili; WordPress non ha restituito un sito Andrea modificabile nella ricerca eseguita | Necessità di ricreare il sito o assenza assoluta di altri account WordPress |
-| Paperclip | Dai log utente: versione2026.1207.0, startup ready, uso in Safari; warning backup di49,4ore rispetto a26. Il controllo Remote Desktop Commander di questa sessione non trova dispositivi collegati | Backup aggiornato ora, credenziali valide, costi sotto controllo o worker già attivo |
+| Paperclip | Dai log utente: versione2026.1207.0, startup ready, uso in Safari; warning backup di49,4ore rispetto a26. Il controllo Remote Desktop Commander non trova dispositivi collegati; schermate successive mostrano quattro agenti, zero task in corso e budget visualizzato Unlimited (dettagli in10) | Backup aggiornato ora, credenziali valide, costi sotto controllo o worker già attivo |
 
 Il generatore di stato repository è stato eseguito; la CLI GitHub locale non autenticata lascia PR/check non disponibili in quel report. Le letture via connettore sono un riscontro distinto. Non trasferire i conteggi o gli health fra prodotti.
 

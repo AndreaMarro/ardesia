@@ -10,6 +10,8 @@
 
 **Perimetro osservato:** base memoria mainab563bc7; candidata Daiana76072e79 ancora draft; Next26e41477 distinto. Nel browser cloud CRIC mostra errore dati e impedisce il percorso completo: non dimostra guasto universale. Il health Percorsi è di un altro servizio e non certifica CRIC. Paperclip risulta ready dai log forniti e Andrea usa Safari; nessun dispositivo Desktop Commander collegato nel controllo attuale, nessun worker/costo verificato. Il PDF inizialmente indisponibile è stato poi letto parzialmente nelle sezioni indicate nella fonte01.
 
+**Seguito Paperclip da schermate:** quattro agenti già presenti, nessun task in corso, spesa registrata0USD e budget dashboard Unlimited. Il saldo provider non è deducibile; guida da Cancel/More per verificare impostazioni, senza creare duplicati.
+
 **Prossimi incarichi:** primo ticket Paperclip sui tre stati del diario esistente; scelta visiva prima della UI; sei manifesti e notebook pilota con accesso da lettore; canale autorizzato per dieci eventi esterni; calendario/C6/supporto e demo commerciale. Usare gli ID già presenti e le prove di08/10. Nessuna vecchia proposta da250/300euro è il budget attivo: è proposta un’attivazione minima sul credito realmente verificato.
 
 Le sezioni seguenti conservano fotografie e prove precedenti. Il nuovo progetto non le trasforma in risultati del consumer proposto.

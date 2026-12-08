@@ -1,6 +1,6 @@
 # Mercato, posizionamento e sostenibilità commerciale
 
-**Progetto Andrea Marro · CRIC / Ardesia · 8 dicembre 2026**  
+**Progetto Andrea Marro · CRIC / Ardesia · 8 dicembre 2026**
 **Stato:** decisioni di progetto proposte; prezzi Andrea, calendario corsi e risultati commerciali non ancora convalidati. Ricerca documentale su fonti primarie; nessun acquisto, test di checkout, contatto a concorrenti o pubblicazione commerciale.
 
 ## 1. Decisione principale
