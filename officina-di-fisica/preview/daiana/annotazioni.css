@@ -1,0 +1,30 @@
+.ann-panel { color: #242d2b; background: #fffdf8; font: 15px/1.5 system-ui, sans-serif; margin: 0; min-width: 0; padding: 18px; border: 1px solid #d6ddd4; border-radius: 12px; box-sizing: border-box; max-width: 100%; overflow-wrap: anywhere; }
+.ann-panel *, .ann-panel *::before, .ann-panel *::after { box-sizing: border-box; }
+.ann-panel [hidden] { display: none !important; }
+.ann-title { margin: 0 0 8px; font-size: 19px; line-height: 1.25; color: #183c36; }
+.ann-context { font-weight: 650; margin: 6px 0; }
+.ann-help { font-size: 13px; color: #56625b; margin: 8px 0 14px; }
+.ann-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; margin: 10px 0; }
+.ann-button { border: 1px solid #9aa89e; border-radius: 7px; padding: 9px 11px; min-height: 42px; max-width: 100%; background: #fff; color: #263d34; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; white-space: normal; }
+.ann-button:hover { background: #eef4ed; }
+.ann-button[aria-pressed="true"], .ann-button[data-annotation-action="save"] { color: #fff; background: #254f43; border-color: #254f43; }
+.ann-button:disabled { opacity: .5; cursor: default; }
+.ann-panel :focus-visible { outline: 3px solid #cc742b; outline-offset: 3px; }
+.ann-field { display: grid; gap: 6px; margin: 13px 0; font-size: 13px; font-weight: 650; }
+.ann-field textarea { display: block; width: 100%; min-height: 62px; resize: vertical; border: 1px solid #aeb8ac; border-radius: 7px; background: #fff; color: #202c27; padding: 10px; font: 14px/1.45 system-ui, sans-serif; }
+.ann-field input[type="file"] { width: 100%; max-width: 100%; font: 13px/1.4 system-ui, sans-serif; }
+.ann-toolbar input[type="color"] { width: 42px; height: 40px; padding: 3px; border: 1px solid #9aa89e; border-radius: 7px; background: #fff; }
+.ann-selection { border-left: 3px solid #bd752e; padding: 8px 10px; margin: 12px 0; max-height: 150px; overflow: auto; background: #fff3dc; white-space: pre-wrap; font-size: 13px; }
+.ann-attachment { margin-top: 18px; padding-top: 4px; border-top: 1px solid #dae1d8; }
+.ann-image-stage { position: relative; width: 100%; line-height: 0; background: #e7ece5; border: 1px solid #aeb8ac; }
+.ann-image { width: 100%; height: auto; display: block; }
+.ann-image-overlay { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: none; cursor: crosshair; }
+.ann-storage { padding: 10px 12px; background: #fff1d2; border: 1px solid #ae6b15; border-radius: 7px; font-size: 13px; }
+.ann-status { margin: 12px 0; min-height: 22px; font-size: 13px; color: #315746; }
+.ann-status[data-error="true"] { color: #922f21; font-weight: 650; }
+.ann-saved { margin-top: 16px; border-top: 1px solid #dae1d8; padding-top: 12px; }
+.ann-saved summary { font-size: 14px; font-weight: 650; cursor: pointer; }
+.ann-saved-list { max-height: 270px; overflow: auto; }
+.ann-saved-item { padding: 8px 0; border-top: 1px solid #e6eae3; }
+.ann-saved-item p { font-size: 13px; margin: 5px 0; }
+@media (max-width: 480px) { .ann-panel { padding: 13px; } .ann-toolbar { gap: 6px; } .ann-button { padding: 9px; } }

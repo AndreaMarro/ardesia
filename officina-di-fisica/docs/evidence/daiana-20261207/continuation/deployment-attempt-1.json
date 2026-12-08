@@ -1,0 +1,380 @@
+{
+  "schema": "cric-hosted-deployment-attempt/1",
+  "sourceCommit": "621b25a87bb7a2d887244852661a33913be3b9f0",
+  "deployment": {
+    "id": "dpl_3KsuaeWkRyQGE9sdAF27RDHb1aLS",
+    "name": "officina-di-fisica",
+    "url": "officina-di-fisica-1t9a57c6z-andreas-projects-6d4e9791.vercel.app",
+    "type": "LAMBDAS",
+    "state": "ERROR",
+    "createdAt": 1796642069340,
+    "creator": {
+      "uid": "nLK7FT0P8CVIEZurrt0At5lv",
+      "username": "andreamarro"
+    },
+    "project": {
+      "id": "prj_Puka280TiNkA8Cgqfnt0sODFCm1a",
+      "name": "officina-di-fisica",
+      "framework": null
+    },
+    "meta": {
+      "githubCommitRef": "review/cric-daiana-20261207",
+      "githubCommitSha": "621b25a87bb7a2d887244852661a33913be3b9f0",
+      "githubCommitMessage": "CRIC: prepare unified Daiana review candidate and preserve prior evidence\n\nContent-equivalent publication of local candidate 8bc274641a80cd2dab9cd16fc93884d787d640ba and corpus recovery a3e9225f24741769e14b44801882ccdf3c563426, above remote R1.1 base 8bee65dd82c0e6921ccaf4a10f791f04967d4e25.\n\nThe...",
+      "githubRepo": "ardesia",
+      "githubOrg": "AndreaMarro"
+    },
+    "alias": [
+      "officina-di-fisica-git-review-7b123c-andreas-projects-6d4e9791.vercel.app"
+    ],
+    "target": null,
+    "regions": [
+      "dub1"
+    ],
+    "buildingAt": 1796642070529,
+    "ready": 1796642094005,
+    "readyState": "ERROR",
+    "errorCode": "LAMBDA_SIZE_EXCEEDED",
+    "errorMessage": "Total bundle size (895.61 MB) exceeds the maximum function size (500 MB).\n\nReduce the size of your dependencies or split your application into\nsmaller functions.",
+    "errorStep": "buildStep",
+    "errorLink": "https://vercel.com/docs/functions/runtimes/python#controlling-what-gets-bundled"
+  },
+  "logEvents": [
+    {
+      "created": 1796642070270,
+      "date": 1796642070270,
+      "type": "stdout",
+      "text": "Running build in Washington, D.C., USA (East) – iad1",
+      "info": {
+        "type": "build",
+        "name": "bld_6kom5ivc4",
+        "entrypoint": "."
+      }
+    },
+    {
+      "created": 1796642070270,
+      "date": 1796642070270,
+      "type": "stdout",
+      "text": "Build machine configuration: 4 cores, 8 GB (Standard Build Machine)",
+      "info": {
+        "type": "build",
+        "name": "bld_6kom5ivc4",
+        "entrypoint": "."
+      }
+    },
+    {
+      "created": 1796642070359,
+      "date": 1796642070359,
+      "type": "stdout",
+      "text": "Cloning github.com/AndreaMarro/ardesia (Branch: review/cric-daiana-20261207, Commit: 621b25a)",
+      "info": {
+        "type": "build",
+        "name": "bld_6kom5ivc4",
+        "entrypoint": "."
+      }
+    },
+    {
+      "created": 1796642070360,
+      "date": 1796642070360,
+      "type": "stdout",
+      "text": "Previous build caches not available.",
+      "info": {
+        "type": "build",
+        "name": "bld_6kom5ivc4",
+        "entrypoint": "."
+      }
+    },
+    {
+      "created": 1796642088781,
+      "date": 1796642088781,
+      "type": "stdout",
+      "text": "Cloning completed: 18.422s",
+      "info": {
+        "type": "build",
+        "name": "bld_6kom5ivc4",
+        "entrypoint": "."
+      }
+    },
+    {
+      "created": 1796642089181,
+      "date": 1796642089181,
+      "type": "stdout",
+      "text": "Found .vercelignore",
+      "info": {
+        "type": "build",
+        "name": "bld_6kom5ivc4",
+        "entrypoint": "."
+      }
+    },
+    {
+      "created": 1796642089461,
+      "date": 1796642089461,
+      "type": "stdout",
+      "text": "Removed 2991 ignored files defined in .vercelignore",
+      "info": {
+        "type": "build",
+        "name": "bld_6kom5ivc4",
+        "entrypoint": "."
+      }
+    },
+    {
+      "created": 1796642089461,
+      "date": 1796642089461,
+      "type": "stdout",
+      "text": "  /.git/config",
+      "info": {
+        "type": "build",
+        "name": "bld_6kom5ivc4",
+        "entrypoint": "."
+      }
+    },
+    {
+      "created": 1796642089461,
+      "date": 1796642089461,
+      "type": "stdout",
+      "text": "  /.git/description",
+      "info": {
+        "type": "build",
+        "name": "bld_6kom5ivc4",
+        "entrypoint": "."
+      }
+    },
+    {
+      "created": 1796642089461,
+      "date": 1796642089461,
+      "type": "stdout",
+      "text": "  /.git/FETCH_HEAD",
+      "info": {
+        "type": "build",
+        "name": "bld_6kom5ivc4",
+        "entrypoint": "."
+      }
+    },
+    {
+      "created": 1796642089461,
+      "date": 1796642089461,
+      "type": "stdout",
+      "text": "  /.git/HEAD",
+      "info": {
+        "type": "build",
+        "name": "bld_6kom5ivc4",
+        "entrypoint": "."
+      }
+    },
+    {
+      "created": 1796642089461,
+      "date": 1796642089461,
+      "type": "stdout",
+      "text": "  /.git/hooks/applypatch-msg.sample",
+      "info": {
+        "type": "build",
+        "name": "bld_6kom5ivc4",
+        "entrypoint": "."
+      }
+    },
+    {
+      "created": 1796642089461,
+      "date": 1796642089461,
+      "type": "stdout",
+      "text": "  /.git/hooks/commit-msg.sample",
+      "info": {
+        "type": "build",
+        "name": "bld_6kom5ivc4",
+        "entrypoint": "."
+      }
+    },
+    {
+      "created": 1796642089461,
+      "date": 1796642089461,
+      "type": "stdout",
+      "text": "  /.git/hooks/fsmonitor-watchman.sample",
+      "info": {
+        "type": "build",
+        "name": "bld_6kom5ivc4",
+        "entrypoint": "."
+      }
+    },
+    {
+      "created": 1796642089461,
+      "date": 1796642089461,
+      "type": "stdout",
+      "text": "  /.git/hooks/post-update.sample",
+      "info": {
+        "type": "build",
+        "name": "bld_6kom5ivc4",
+        "entrypoint": "."
+      }
+    },
+    {
+      "created": 1796642089461,
+      "date": 1796642089461,
+      "type": "stdout",
+      "text": "  /.git/hooks/pre-applypatch.sample",
+      "info": {
+        "type": "build",
+        "name": "bld_6kom5ivc4",
+        "entrypoint": "."
+      }
+    },
+    {
+      "created": 1796642089461,
+      "date": 1796642089461,
+      "type": "stdout",
+      "text": "  /.git/hooks/pre-commit.sample",
+      "info": {
+        "type": "build",
+        "name": "bld_6kom5ivc4",
+        "entrypoint": "."
+      }
+    },
+    {
+      "created": 1796642090698,
+      "date": 1796642090698,
+      "type": "stdout",
+      "text": "Running \"vercel build\"",
+      "info": {
+        "type": "build",
+        "name": "bld_6kom5ivc4",
+        "entrypoint": "."
+      }
+    },
+    {
+      "created": 1796642090704,
+      "date": 1796642090704,
+      "type": "stderr",
+      "text": "Vercel CLI 68.6.0",
+      "info": {
+        "type": "build",
+        "name": "bld_6kom5ivc4",
+        "entrypoint": "."
+      }
+    },
+    {
+      "created": 1796642091464,
+      "date": 1796642091464,
+      "type": "stdout",
+      "text": "Running \"install\" command: `node --version`...",
+      "info": {
+        "type": "build",
+        "name": "bld_6kom5ivc4",
+        "entrypoint": "."
+      }
+    },
+    {
+      "created": 1796642091504,
+      "date": 1796642091504,
+      "type": "stdout",
+      "text": "v26.13.1",
+      "info": {
+        "type": "build",
+        "name": "bld_6kom5ivc4",
+        "entrypoint": "."
+      }
+    },
+    {
+      "created": 1796642091857,
+      "date": 1796642091857,
+      "type": "stdout",
+      "text": "Using Python 3.12 from officina-di-fisica/.python-version",
+      "info": {
+        "type": "build",
+        "name": "bld_6kom5ivc4",
+        "entrypoint": "."
+      }
+    },
+    {
+      "created": 1796642091884,
+      "date": 1796642091884,
+      "type": "stdout",
+      "text": "Using uv 0.13.9 (x86_64-unknown-linux-gnu)",
+      "info": {
+        "type": "build",
+        "name": "bld_6kom5ivc4",
+        "entrypoint": "."
+      }
+    },
+    {
+      "created": 1796642091885,
+      "date": 1796642091885,
+      "type": "stdout",
+      "text": "Creating virtual environment at \"/vercel/path0/officina-di-fisica/.vercel/python/.venv\"...",
+      "info": {
+        "type": "build",
+        "name": "bld_6kom5ivc4",
+        "entrypoint": "."
+      }
+    },
+    {
+      "created": 1796642092124,
+      "date": 1796642092124,
+      "type": "stdout",
+      "text": "Installing required dependencies from officina-di-fisica/requirements.txt...",
+      "info": {
+        "type": "build",
+        "name": "bld_6kom5ivc4",
+        "entrypoint": "."
+      }
+    },
+    {
+      "created": 1796642093610,
+      "date": 1796642093610,
+      "type": "stderr",
+      "text": "Error: [LAMBDA_SIZE_EXCEEDED] Total bundle size (895.61 MB) exceeds the maximum function size (500 MB).",
+      "level": "error",
+      "info": {
+        "type": "build",
+        "name": "bld_6kom5ivc4",
+        "entrypoint": "."
+      }
+    },
+    {
+      "created": 1796642093610,
+      "date": 1796642093610,
+      "type": "stderr",
+      "text": "",
+      "info": {
+        "type": "build",
+        "name": "bld_6kom5ivc4",
+        "entrypoint": "."
+      }
+    },
+    {
+      "created": 1796642093610,
+      "date": 1796642093610,
+      "type": "stderr",
+      "text": "Reduce the size of your dependencies or split your application into",
+      "info": {
+        "type": "build",
+        "name": "bld_6kom5ivc4",
+        "entrypoint": "."
+      }
+    },
+    {
+      "created": 1796642093610,
+      "date": 1796642093610,
+      "type": "stderr",
+      "text": "smaller functions.",
+      "info": {
+        "type": "build",
+        "name": "bld_6kom5ivc4",
+        "entrypoint": "."
+      }
+    },
+    {
+      "created": 1796642093610,
+      "date": 1796642093610,
+      "type": "stderr",
+      "text": "Learn More: https://vercel.com/docs/functions/runtimes/python#controlling-what-gets-bundled",
+      "info": {
+        "type": "build",
+        "name": "bld_6kom5ivc4",
+        "entrypoint": "."
+      }
+    }
+  ],
+  "outcome": "FAILED_BUILD_NO_HOSTED_CANDIDATE",
+  "nextAction": "Exclude non-runtime archive directories from the Python function bundle, preserve CDN review assets and authorized runtime data, then redeploy the corrected Git revision.",
+  "databaseActions": [],
+  "productionPromoted": false,
+  "humanAcceptance": "NOT_RUN"
+}

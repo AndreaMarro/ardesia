@@ -1,0 +1,95 @@
+[
+  {
+    "name": "original",
+    "outcome": "timeout",
+    "returncode": null,
+    "seconds": 12.006,
+    "pdfBytes": 0,
+    "command": [
+      "/tmp/chromium",
+      "--headless=new",
+      "--disable-gpu",
+      "--disable-background-networking",
+      "--disable-extensions",
+      "--allow-file-access-from-files",
+      "--no-pdf-header-footer",
+      "--run-all-compositor-stages-before-draw",
+      "--virtual-time-budget=3500",
+      "--user-data-dir=/tmp/cric-review-browser-runtime/pdf-diagnosis/original-profile",
+      "--print-to-pdf=/tmp/cric-review-browser-runtime/pdf-diagnosis/original.pdf",
+      "file:///tmp/cric-review-browser-runtime/pdf-diagnosis/sample.html"
+    ],
+    "log": "/tmp/cric-review-browser-runtime/pdf-diagnosis/original.stderr.log"
+  },
+  {
+    "name": "sandbox-runtime",
+    "outcome": "timeout",
+    "returncode": null,
+    "seconds": 12.007,
+    "pdfBytes": 0,
+    "command": [
+      "/tmp/chromium",
+      "--headless=new",
+      "--disable-gpu",
+      "--disable-background-networking",
+      "--disable-extensions",
+      "--allow-file-access-from-files",
+      "--no-pdf-header-footer",
+      "--run-all-compositor-stages-before-draw",
+      "--virtual-time-budget=3500",
+      "--no-sandbox",
+      "--disable-setuid-sandbox",
+      "--no-zygote",
+      "--enable-unsafe-swiftshader",
+      "--user-data-dir=/tmp/cric-review-browser-runtime/pdf-diagnosis/sandbox-runtime-profile",
+      "--print-to-pdf=/tmp/cric-review-browser-runtime/pdf-diagnosis/sandbox-runtime.pdf",
+      "file:///tmp/cric-review-browser-runtime/pdf-diagnosis/sample.html"
+    ],
+    "log": "/tmp/cric-review-browser-runtime/pdf-diagnosis/sandbox-runtime.stderr.log"
+  },
+  {
+    "name": "single-process",
+    "outcome": "timeout",
+    "returncode": null,
+    "seconds": 8.021,
+    "pdfBytes": 0,
+    "command": [
+      "/tmp/chromium",
+      "--headless",
+      "--no-sandbox",
+      "--no-zygote",
+      "--single-process",
+      "--disable-dev-shm-usage",
+      "--disable-gpu",
+      "--enable-unsafe-swiftshader",
+      "--no-pdf-header-footer",
+      "--virtual-time-budget=3500",
+      "--user-data-dir=/tmp/cric-review-browser-runtime/pdf-diagnosis/single-process-profile",
+      "--print-to-pdf=/tmp/cric-review-browser-runtime/pdf-diagnosis/single-process.pdf",
+      "file:///tmp/cric-review-browser-runtime/pdf-diagnosis/sample.html"
+    ],
+    "log": "/tmp/cric-review-browser-runtime/pdf-diagnosis/single-process.stderr.log"
+  },
+  {
+    "name": "minimal-cli",
+    "outcome": "timeout",
+    "returncode": null,
+    "seconds": 8.011,
+    "pdfBytes": 0,
+    "command": [
+      "/tmp/chromium",
+      "--headless",
+      "--no-sandbox",
+      "--no-zygote",
+      "--single-process",
+      "--disable-dev-shm-usage",
+      "--disable-gpu",
+      "--enable-unsafe-swiftshader",
+      "--no-pdf-header-footer",
+      "--user-data-dir=/tmp/cric-review-browser-runtime/pdf-diagnosis/minimal-cli-profile",
+      "--print-to-pdf=/tmp/cric-review-browser-runtime/pdf-diagnosis/minimal-cli.pdf",
+      "file:///tmp/cric-review-browser-runtime/pdf-diagnosis/sample.html"
+    ],
+    "log": "/tmp/cric-review-browser-runtime/pdf-diagnosis/minimal-cli.stderr.log"
+  }
+]

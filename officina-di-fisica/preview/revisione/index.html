@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#faf9f5">
+  <title>Galleggiare, capirlo davvero · CRIC</title>
+  <link rel="icon" href="/identita/segno.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/vendor/katex.min.css">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./review-width.css">
+  <script defer src="./review-width.js"></script>
+  <script defer src="/vendor/katex.min.js"></script>
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#percorso">Vai alla spiegazione</a>
+  <aside class="preview-strip" aria-label="Confronto della revisione">
+    <span>Anteprima R1.2 da valutare</span>
+    <label for="design-choice">Confronta</label>
+    <select id="design-choice">
+      <option value="racconto">A · Racconto continuo</option>
+      <option value="affiancata">B · Spiegazione affiancata</option>
+      <option value="attuale">Versione attuale</option>
+    </select>
+    <button class="plain" id="preview-info" aria-label="Informazioni su questa preview">Informazioni</button>
+  </aside>
+  <header class="masthead">
+    <a class="brand" href="#percorso"><img src="/identita/segno.svg" alt="" width="34" height="34"><strong>CRIC</strong><span>Andrea Marro</span></a>
+    <nav aria-label="Questo percorso"><a href="#prova" id="try-link">Prova tu</a><button id="open-notebook" class="plain">Il mio quaderno</button></nav>
+  </header>
+  <main id="percorso" tabindex="-1">
+    <div id="loading" class="loading" role="status">Apro la spiegazione…</div>
+    <div id="lesson-view" hidden>
+      <section class="hero" aria-labelledby="lesson-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Fluidi · Il galleggiamento</p>
+          <h1 id="lesson-title">Quanto blocco resta <em>fuori dall’acqua?</em></h1>
+          <p class="lead">Una domanda, un disegno, un ragionamento completo. Capisci che cosa sostiene un corpo e impari a trovare la parte che emerge.</p>
+          <p class="route-promise">Partiamo dal significato delle parole. Arriviamo al calcolo, poi provi con un altro blocco.</p>
+          <a class="button primary" href="#problema">Cominciamo</a>
+          <button class="plain resume-latest" hidden>Riprendi il tuo lavoro</button>
+        </div>
+        <figure class="hero-figure"><canvas id="hero-canvas" role="img" aria-label="Schema qualitativo di un blocco che galleggia: una parte sopra e una sotto l’acqua."></canvas><figcaption>La domanda riguarda la parte fuori dall’acqua.<br>Per ora è uno schema: la quota è da trovare.</figcaption></figure>
+      </section>
+      <div id="access-panel" class="access-panel" hidden>
+        <h2>Prova il percorso completo</h2>
+        <p>Apri un quaderno di prova per leggere, sperimentare e conservare il tuo ragionamento in questa copia di CRIC.</p>
+        <button id="start-demo" class="primary">Apri il quaderno di prova</button>
+        <a href="/#studio" class="plain">Accedi con il tuo account della preview</a>
+        <p class="small" id="access-message"></p>
+      </div>
+      <div id="reading-layout" hidden>
+        <aside class="chapter-rail" aria-label="Nella spiegazione"><p class="eyebrow">Il filo del ragionamento</p><nav id="section-links"></nav><p class="small">Puoi leggere con calma o tornare a un passaggio.</p></aside>
+        <div id="sections" class="sections"></div>
+        <aside id="companion" class="companion" aria-label="Il disegno che accompagna la spiegazione">
+          <p class="eyebrow" id="companion-label">Osserva il blocco</p>
+          <figure><canvas id="companion-canvas" role="img"></canvas><figcaption id="companion-caption"></figcaption></figure>
+          <p class="companion-thought" id="companion-thought"></p>
+          <div id="companion-values" class="measure-pair"></div>
+        </aside>
+      </div>
+    </div>
+    <section id="current-view" hidden aria-label="Versione attuale a confronto"><h1>Lo stesso esempio, oggi</h1><p>Apri il lettore completo di CRIC, con i contenuti e i comandi originali dello stesso esempio di galleggiamento.</p><p><a class="button primary" id="original-link" href="/#materiale/C2-E007/C2" target="_blank" rel="noopener">Apri lo stesso esempio in CRIC</a></p><p>Si apre in una seconda scheda. Questa prova rimane qui, con il tuo lavoro: dal selettore in alto puoi tornare alle due proposte.</p></section>
+  </main>
+  <footer class="footer"><span>CRIC · Capire un passaggio, ritrovarlo domani.</span><a href="/#risorse">Strumenti per il tutor</a><a href="/#home">Apri CRIC completo</a><a href="/daiana/">Torna alla revisione</a></footer>
+  <dialog id="notebook-dialog" aria-labelledby="notebook-title"><div class="dialog-head"><h2 id="notebook-title">Il mio quaderno</h2><button class="plain" data-close>Chiudi</button></div><p>Le tracce che hai conservato in questo percorso. Riaprile per ritrovare parametri, tentativi e appunto.</p><div id="notebook-list"></div></dialog>
+  <dialog id="info-dialog" aria-labelledby="info-title"><div class="dialog-head"><h2 id="info-title">Una proposta da provare</h2><button class="plain" data-close>Chiudi</button></div><p>Questa è la candidata del 7 dicembre 2026, derivata dalla revisione R1.1 del 4 dicembre: due strutture funzionanti sullo stesso contenuto. Il riferimento attuale è CRIC <code>77ce411d</code>.</p><p>Le nuove spiegazioni sono una bozza editoriale. Il sito pubblico e le edizioni approvate non sono stati sostituiti.</p><p>Il salvataggio usa il Core e i diritti della candidata. Il quaderno di prova è personale a questo browser; per la ripresa occorre conservare la sessione. Conserva un appunto e un caso; non assegna voti né dichiara acquisita una competenza.</p><p>La qualità di questa esperienza resta da valutare direttamente con Andrea.</p><p><a href="./review.html">Confronto su schermo stretto</a></p></dialog>
+  <div id="status" role="status" aria-live="polite"></div>
+</body>
+</html>

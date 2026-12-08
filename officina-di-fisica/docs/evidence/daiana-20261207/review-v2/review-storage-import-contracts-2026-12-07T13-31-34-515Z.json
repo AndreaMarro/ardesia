@@ -1,0 +1,25 @@
+{
+  "schema": "cric-review-storage-import-contracts/1",
+  "observedAt": "2026-12-07T13:31:34.515Z",
+  "syntheticOnly": true,
+  "sourceHash": "4fc30e857c9cacf3085cf5d6bc48d61fd5b186cb31a1e444f1ec014480ecbdc8",
+  "checks": [
+    {
+      "name": "Unreadable local source survives import of the same key",
+      "pass": false
+    },
+    {
+      "name": "Imported answer remains exportable when source is unreadable",
+      "pass": true
+    },
+    {
+      "name": "Mixed import reports the retained volatile answer",
+      "pass": false
+    },
+    {
+      "name": "Successful second write does not hide an earlier unsaved answer",
+      "pass": false
+    }
+  ],
+  "status": "FAIL"
+}

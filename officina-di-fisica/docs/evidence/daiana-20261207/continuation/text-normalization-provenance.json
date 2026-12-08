@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "sourceCommit": "621b25a87bb7a2d887244852661a33913be3b9f0",
+  "reason": "Normalizzazione delle sole righe vuote terminali delle copie testuali di consultazione per il gate git diff --check. I byte originali sono conservati nello ZIP; nessun esito storico è modificato.",
+  "archive": {
+    "path": "officina-di-fisica/docs/evidence/daiana-20261207/continuation/original-text-artifacts.zip",
+    "bytes": 7969,
+    "sha256": "f39a97635c6b196a276a2e093e8ac44f39816064b23b82d74971d3c91875ea05",
+    "sha1": "ba63a2250f14f8f20e733db34d129484cfbed8f6",
+    "format": "ZIP_STORED",
+    "memberTimestamp": "1980-01-01T00:00:00",
+    "memberMode": "100644",
+    "verifiedOriginalBytes": true,
+    "verifiedDeterministicBytes": true
+  },
+  "files": [
+    {
+      "path": "officina-di-fisica/docs/evidence/daiana-20261207/recovered/reports/pdf-audit.md",
+      "sourceCommit": "621b25a87bb7a2d887244852661a33913be3b9f0",
+      "zipMember": "docs/evidence/daiana-20261207/recovered/reports/pdf-audit.md",
+      "before": {
+        "bytes": 3339,
+        "sha256": "6ad438d9359fe178802e27249d5780546462290fb72f59ecc9033b46f848ad8d",
+        "sha1": "0f4a47c99af198258b9a50b7fb8e4ca00b26b3d1"
+      },
+      "after": {
+        "bytes": 3338,
+        "sha256": "10fb61b939f2f912fd51cf946f691bbdf8fa6facf3826c1967675868fc7fe1b3",
+        "sha1": "1d080798fa11c864f34ad0faea09d6b6374cb505"
+      },
+      "removedTerminalLfBytes": 1
+    },
+    {
+      "path": "officina-di-fisica/preview/materiali/c1-spostamento-originale-20261205.md",
+      "sourceCommit": "621b25a87bb7a2d887244852661a33913be3b9f0",
+      "zipMember": "preview/materiali/c1-spostamento-originale-20261205.md",
+      "before": {
+        "bytes": 4228,
+        "sha256": "afd9e91c099bf50cfe91ea08de7a6730703ade860e57edb6cb00b21530468c5b",
+        "sha1": "8f6a3f456255bdf8fff9de945317bdbfb2407b44"
+      },
+      "after": {
+        "bytes": 4227,
+        "sha256": "da357ebfa02c17c266e348d9597a2f5be6c429378ee90e01728f2e5773ce6b4d",
+        "sha1": "21e09e93163ce63ab23b1568acb70fb7a7b703b5"
+      },
+      "removedTerminalLfBytes": 1
+    }
+  ]
+}

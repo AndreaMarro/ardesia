@@ -1,0 +1,193 @@
+{
+  "schema": "cric-recovered-source-snapshot/1",
+  "recorded_at_utc": "2026-12-07T11:04:50.521273+00:00",
+  "source_checkout": "/workspace/scratch/224aa555e908/ardesia",
+  "source_head": "a3e9225f24741769e14b44801882ccdf3c563426",
+  "source_branch": "review/cric-daiana-20261207",
+  "source_status_porcelain": [
+    " M officina-di-fisica/.gitignore",
+    " M officina-di-fisica/api/index.py",
+    " M officina-di-fisica/multidiscipline/frontend.py",
+    " M officina-di-fisica/preview/revisione/app.js",
+    " M officina-di-fisica/preview/revisione/core-adapter.js",
+    " M officina-di-fisica/preview/revisione/index.html",
+    " M officina-di-fisica/preview/revisione/lesson.json",
+    " M officina-di-fisica/preview/revisione/styles.css",
+    " M officina-di-fisica/tests/browser-review-r11.mjs",
+    " M officina-di-fisica/tests/test_review_r11.py",
+    " M officina-di-fisica/tools/build_review_lesson.py",
+    " M officina-di-fisica/tools/pubblica_statici.py",
+    " M officina-di-fisica/tools/revision_preview.py",
+    " M officina-di-fisica/vercel.json",
+    "?? officina-di-fisica/preview/daiana/",
+    "?? officina-di-fisica/preview/materiali/",
+    "?? officina-di-fisica/preview/revisione/lesson-source.json",
+    "?? officina-di-fisica/preview/revisione/lesson-source.md",
+    "?? officina-di-fisica/tools/review_assets.py"
+  ],
+  "files": [
+    {
+      "path": "package.json",
+      "recovered_source_sha256": "1ceaf4e9313cebcd296324a6ee48eeb0dfd858e20fe0ff8efb4d97d0e90f76f9",
+      "current_checkout_sha256_at_archival": "1ceaf4e9313cebcd296324a6ee48eeb0dfd858e20fe0ff8efb4d97d0e90f76f9",
+      "same_bytes_at_archival": true
+    },
+    {
+      "path": "package-lock.json",
+      "recovered_source_sha256": "4d136237b0f18b6d2c709251be9dd3825fb6b409a5a3f94dfe0c8686440a532c",
+      "current_checkout_sha256_at_archival": "4d136237b0f18b6d2c709251be9dd3825fb6b409a5a3f94dfe0c8686440a532c",
+      "same_bytes_at_archival": true
+    },
+    {
+      "path": "api/index.py",
+      "recovered_source_sha256": "8bb42c8d9490c6836c0e8250302401775fb2d50361e12fccb99f0627f43f14a8",
+      "current_checkout_sha256_at_archival": "8bb42c8d9490c6836c0e8250302401775fb2d50361e12fccb99f0627f43f14a8",
+      "same_bytes_at_archival": true
+    },
+    {
+      "path": "multidiscipline/frontend.py",
+      "recovered_source_sha256": "b1e2339684ce78231169a44607c473012f70765ed4e6c57a44accba61617fd4c",
+      "current_checkout_sha256_at_archival": "b1e2339684ce78231169a44607c473012f70765ed4e6c57a44accba61617fd4c",
+      "same_bytes_at_archival": true
+    },
+    {
+      "path": "tools/revision_preview.py",
+      "recovered_source_sha256": "2fd6c14d43d68b28c006077613a07201903b3baf87e4ccbb210d1c79401997ec",
+      "current_checkout_sha256_at_archival": "2fd6c14d43d68b28c006077613a07201903b3baf87e4ccbb210d1c79401997ec",
+      "same_bytes_at_archival": true
+    },
+    {
+      "path": "tools/review_assets.py",
+      "recovered_source_sha256": "8f82822161b53f59a21fb1fd60e52d6981d449d2f1f1384bb72986715be0c026",
+      "current_checkout_sha256_at_archival": "8f82822161b53f59a21fb1fd60e52d6981d449d2f1f1384bb72986715be0c026",
+      "same_bytes_at_archival": true
+    },
+    {
+      "path": "tools/pubblica_statici.py",
+      "recovered_source_sha256": "8b88194786b46b24eb68fe6c4c06c9259e940b43455e4ae5a92b1c8943e3ff7a",
+      "current_checkout_sha256_at_archival": "8b88194786b46b24eb68fe6c4c06c9259e940b43455e4ae5a92b1c8943e3ff7a",
+      "same_bytes_at_archival": true
+    },
+    {
+      "path": "tools/build_review_lesson.py",
+      "recovered_source_sha256": "d8dcf753e3484ae1ccf91cdb7748652d8ebabef0b7682271b78069ca9849fa38",
+      "current_checkout_sha256_at_archival": "d8dcf753e3484ae1ccf91cdb7748652d8ebabef0b7682271b78069ca9849fa38",
+      "same_bytes_at_archival": true
+    },
+    {
+      "path": "tools/verifica_pdf.py",
+      "recovered_source_sha256": "d8804e1e2723ea1cf3ebdaf91ec170e8175c93723434e7b40f48ecc3736be1ac",
+      "current_checkout_sha256_at_archival": "d8804e1e2723ea1cf3ebdaf91ec170e8175c93723434e7b40f48ecc3736be1ac",
+      "same_bytes_at_archival": true
+    },
+    {
+      "path": "server/adapters/cloud_chrome.py",
+      "recovered_source_sha256": "f619e4dcfa74566fa2cee31197ddf35c1005098ee27f247a5c2b570bf30821aa",
+      "current_checkout_sha256_at_archival": "f619e4dcfa74566fa2cee31197ddf35c1005098ee27f247a5c2b570bf30821aa",
+      "same_bytes_at_archival": true
+    },
+    {
+      "path": "vercel.json",
+      "recovered_source_sha256": "94976db45def0a0508a26bbcff25ca8ced81da70b99f1f25d9a7ecf3fcc63843",
+      "current_checkout_sha256_at_archival": "94976db45def0a0508a26bbcff25ca8ced81da70b99f1f25d9a7ecf3fcc63843",
+      "same_bytes_at_archival": true
+    },
+    {
+      "path": "tests/browser-review-r11.mjs",
+      "recovered_source_sha256": "a860c9dac9e024b09f57a24e16046f79e80b98183d9b31085ea74f09e1b31ddc",
+      "current_checkout_sha256_at_archival": "a860c9dac9e024b09f57a24e16046f79e80b98183d9b31085ea74f09e1b31ddc",
+      "same_bytes_at_archival": true
+    },
+    {
+      "path": "tests/test_review_r11.py",
+      "recovered_source_sha256": "f2913230c908f0a68f34874e3c7e92b9c303d7922c5b1258f7a71ff552dad405",
+      "current_checkout_sha256_at_archival": "f2913230c908f0a68f34874e3c7e92b9c303d7922c5b1258f7a71ff552dad405",
+      "same_bytes_at_archival": true
+    },
+    {
+      "path": "preview/revisione/app.js",
+      "recovered_source_sha256": "bc1cb3d80bca00e7ae0e8fe3654a34b764ff0819fdde515bb98de6b1560e5ac8",
+      "current_checkout_sha256_at_archival": "bc1cb3d80bca00e7ae0e8fe3654a34b764ff0819fdde515bb98de6b1560e5ac8",
+      "same_bytes_at_archival": true
+    },
+    {
+      "path": "preview/revisione/core-adapter.js",
+      "recovered_source_sha256": "7fe0940877094104d9ee815b029c70f86523f410515ec2bde40596063b933edd",
+      "current_checkout_sha256_at_archival": "7fe0940877094104d9ee815b029c70f86523f410515ec2bde40596063b933edd",
+      "same_bytes_at_archival": true
+    },
+    {
+      "path": "preview/revisione/index.html",
+      "recovered_source_sha256": "df6ba83126bc632b7a11f2a7a8ea7f64dfc34ac20341278d180c63404a6851f3",
+      "current_checkout_sha256_at_archival": "df6ba83126bc632b7a11f2a7a8ea7f64dfc34ac20341278d180c63404a6851f3",
+      "same_bytes_at_archival": true
+    },
+    {
+      "path": "preview/revisione/lesson.json",
+      "recovered_source_sha256": "49a66012b6a64a3478208b6828ee5f0b32a24ad0b57d4abca3282e302c02824f",
+      "current_checkout_sha256_at_archival": "49a66012b6a64a3478208b6828ee5f0b32a24ad0b57d4abca3282e302c02824f",
+      "same_bytes_at_archival": true
+    },
+    {
+      "path": "preview/revisione/lesson-source.json",
+      "recovered_source_sha256": "7e8f3846f4955b76d18a6e4000c3a0a9bab313b139d3fcecb9a55ec1039c1276",
+      "current_checkout_sha256_at_archival": "7e8f3846f4955b76d18a6e4000c3a0a9bab313b139d3fcecb9a55ec1039c1276",
+      "same_bytes_at_archival": true
+    },
+    {
+      "path": "preview/revisione/lesson-source.md",
+      "recovered_source_sha256": "dfe0bbf648677bb267966c63856885c7bdb71e788cbb7544c5f03c20d596935c",
+      "current_checkout_sha256_at_archival": "dfe0bbf648677bb267966c63856885c7bdb71e788cbb7544c5f03c20d596935c",
+      "same_bytes_at_archival": true
+    },
+    {
+      "path": "preview/revisione/styles.css",
+      "recovered_source_sha256": "d32aa3877391a27e5ea9b4312d07066c411194b71efa814f80e749611083146f",
+      "current_checkout_sha256_at_archival": "d32aa3877391a27e5ea9b4312d07066c411194b71efa814f80e749611083146f",
+      "same_bytes_at_archival": true
+    },
+    {
+      "path": "preview/daiana/index.html",
+      "recovered_source_sha256": "7ebecca9c4746297cb81727ea1128d7a3c9a83fcec756a6bfe949538f4dd77cc",
+      "current_checkout_sha256_at_archival": "7ebecca9c4746297cb81727ea1128d7a3c9a83fcec756a6bfe949538f4dd77cc",
+      "same_bytes_at_archival": true
+    },
+    {
+      "path": "preview/daiana/app.js",
+      "recovered_source_sha256": "00e3145a725931e8aedfe54e7439bd176f7234b0cd911ac5e11ac19a0d3911c7",
+      "current_checkout_sha256_at_archival": "00e3145a725931e8aedfe54e7439bd176f7234b0cd911ac5e11ac19a0d3911c7",
+      "same_bytes_at_archival": true
+    },
+    {
+      "path": "preview/daiana/styles.css",
+      "recovered_source_sha256": "71ef692f868ec5075da856cde5b93b473cc20eb0ebda2d24f2129f09162b7281",
+      "current_checkout_sha256_at_archival": "71ef692f868ec5075da856cde5b93b473cc20eb0ebda2d24f2129f09162b7281",
+      "same_bytes_at_archival": true
+    },
+    {
+      "path": "preview/daiana/manifest.json",
+      "recovered_source_sha256": "ff5dd1a0ebb4e526d48269aa848c3e9634b51fa77f4003ea71a2c0581761b448",
+      "current_checkout_sha256_at_archival": "ff5dd1a0ebb4e526d48269aa848c3e9634b51fa77f4003ea71a2c0581761b448",
+      "same_bytes_at_archival": true
+    },
+    {
+      "path": "preview/corpus/catalog.json",
+      "recovered_source_sha256": "07f0a0ccf4a4a288d5c0537a45039b53744d1eebd6797fd79fd0d12f0cdb52db",
+      "current_checkout_sha256_at_archival": "07f0a0ccf4a4a288d5c0537a45039b53744d1eebd6797fd79fd0d12f0cdb52db",
+      "same_bytes_at_archival": true
+    },
+    {
+      "path": "preview/materiali/manifest.json",
+      "recovered_source_sha256": "4ef39ae37b40de67ffd8275af749dbea3f07ecf540ee6eb8a2b717ddbfdfb2ff",
+      "current_checkout_sha256_at_archival": "4ef39ae37b40de67ffd8275af749dbea3f07ecf540ee6eb8a2b717ddbfdfb2ff",
+      "same_bytes_at_archival": true
+    },
+    {
+      "path": "preview/materiali/c5-quaderno-20261207.pdf",
+      "recovered_source_sha256": "601f172db15334a41e02f3d97e10decd12646f139801e302498a1092255082ff",
+      "current_checkout_sha256_at_archival": "601f172db15334a41e02f3d97e10decd12646f139801e302498a1092255082ff",
+      "same_bytes_at_archival": true
+    }
+  ],
+  "limit": "Hashes describe the recovered working tree at archival time. The historical test logs did not record source hashes at execution; this snapshot is not a retrospective proof of exact execution bytes."
+}

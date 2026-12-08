@@ -1,0 +1,23 @@
+# Selected CI evidence: annotation synchronization correction
+
+Commit: a6ec349bbe8bf86b3e22fd4b601d6b62ad7b19ce
+Job: https://github.com/AndreaMarro/ardesia/actions/runs/47997769527/job/147245220798
+Result: SUCCESS
+
+This is a selected excerpt, not the complete log. Trailing whitespace is trimmed.
+
+2026-12-08T05:54:12.9323726Z # Subtest: hub annotations keep an absent page URI empty through archive round trips
+2026-12-08T05:54:12.9324412Z ok 46 - hub annotations keep an absent page URI empty through archive round trips
+2026-12-08T05:54:14.3864578Z # tests 346
+2026-12-08T05:54:14.3864937Z # pass 346
+2026-12-08T05:54:14.3865149Z # fail 0
+2026-12-08T05:54:15.8342468Z # tests 2
+2026-12-08T05:54:15.8342864Z # pass 2
+2026-12-08T05:54:15.8343303Z # fail 0
+2026-12-08T05:55:12.0205224Z PASS the annotator gates the first input until draft recovery, then stores a real screenshot and a point with an annotation receipt in the backend
+2026-12-08T05:55:15.4850612Z PASS two reloads and synchronized exports preserve one hub annotation with the same ID, empty page URI, image bytes and point locally and in the backend
+2026-12-08T05:55:20.1730841Z PASS resume on a genuinely empty device restores the same server profile, feedback, draft and progress; mobile map and dialog fit 390/320 CSS px
+2026-12-08T05:55:20.3671020Z PASS downloaded JSON and HTML preserve detailed feedback, unfinished draft, explicit progress and real image bytes after server resume, without the personal code
+2026-12-08T05:55:29.5067706Z Ran 149 tests in 73.480s
+2026-12-08T05:55:29.5067940Z OK
+

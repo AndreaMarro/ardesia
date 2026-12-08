@@ -1,0 +1,33 @@
+{
+  "schema": "cric-review-workspace-browser/1",
+  "startedAt": "2026-12-07T19:58:28.326Z",
+  "humanParticipants": 0,
+  "sourceVersion": "cric-review-20261207.3",
+  "sourceFingerprint": "f0a23a410711d0eeed8723154d1489c0aa57d76590a166be8b8a15a745847d76",
+  "checks": [
+    "v3 is the primary entry; keyboard skip works; identified quick review has 20 concrete cards and no eager corpus download",
+    "actual native opening is stored remotely but never implies seen/tried; explicit confirmations and a blocked continuation are separate",
+    "detailed feedback is persisted with safe text rendering; an unfinished draft and explicit states survive reload",
+    "offline edits are labelled local and queued, then actually reach the server after reconnection with no stale sync error",
+    "the hub accepts a real screenshot and a point annotation, with an annotation receipt in the backend",
+    "every map section and lazy editorial record is searchable with truthful counts; C6 includes its reused native resources exactly once",
+    "a resource can be opened by keyboard; focus stays in the dialog and Escape closes after preserving the draft",
+    "a second participant has independent identity, feedback and progress; changing person clears that browser session without touching the first profile; tablet layout fits",
+    "resume on a genuinely empty device restores the same server profile, feedback, draft and progress; mobile map and dialog fit 390/320 CSS px",
+    "downloaded JSON and HTML preserve detailed feedback, unfinished draft, explicit progress and real image bytes after server resume, without the personal code"
+  ],
+  "pageErrors": [],
+  "httpErrors": [],
+  "failedRequests": [],
+  "expectedOfflineFailures": 1,
+  "status": "PASS",
+  "origin": "http://127.0.0.1:45581",
+  "inventory": {
+    "nativeUnique": 985,
+    "editorialRecords": 4913,
+    "mapCards": 109,
+    "uniqueExpandedCards": 6006,
+    "quickCards": 20
+  },
+  "finishedAt": "2026-12-07T19:58:40.467Z"
+}

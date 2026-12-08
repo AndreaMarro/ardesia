@@ -2,7 +2,7 @@ __pycache__/
 *.pyc
 .DS_Store
 var/
-node_modules/
+node_modules
 *.log
 .ruff_cache/
 .hypothesis/
@@ -12,3 +12,7 @@ public/
 
 # Private editorial packs travel separately from the public application.
 /content/analisi1/
+
+# Generated receipts bind source-file deployments to an existing Git commit.
+/review-source.json
+/review-build.json

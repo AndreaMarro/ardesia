@@ -1,0 +1,57 @@
+{
+  "startedAt": "2026-12-07T20:02:34.394Z",
+  "scope": "Local synthetic native-page annotation module, isolated Chromium; no human or scientific acceptance",
+  "origin": "http://127.0.0.1:37163",
+  "groups": [
+    {
+      "name": "Navigate preserves native range and top-layer dialog",
+      "status": "PASS"
+    },
+    {
+      "name": "Selection, rectangle, pen, point, undo, document coordinates and URL/candidate provenance",
+      "status": "PASS",
+      "marks": 3,
+      "scrollY": 350
+    },
+    {
+      "name": "Voluntary screenshot bytes, separate image marks, persistent save and real annotated PNG decode",
+      "status": "PASS",
+      "png": {
+        "type": "image/png",
+        "size": 29694,
+        "width": 500,
+        "height": 300
+      },
+      "archiveCounts": {
+        "annotations": 1,
+        "drafts": 0,
+        "images": 1,
+        "pageMarks": 3,
+        "imageMarks": 1
+      }
+    },
+    {
+      "name": "Viewport mismatch hides page vectors; reload/load preserves image, marks, candidate and v1 notes",
+      "status": "PASS"
+    },
+    {
+      "name": "Two-tab edit conflict preserves both actual IndexedDB versions",
+      "status": "PASS"
+    },
+    {
+      "name": "Route changes park/restore draft; clear stays cleared after reload without deleting saved observations",
+      "status": "PASS"
+    },
+    {
+      "name": "Complete backup restores into a verified empty archive on a second local origin, decodes PNG and merges identical IDs without duplication",
+      "status": "PASS"
+    },
+    {
+      "name": "Annotation panel at 390 CSS pixels has no internal horizontal overflow",
+      "status": "PASS"
+    }
+  ],
+  "errors": [],
+  "status": "PASS",
+  "finishedAt": "2026-12-07T20:02:37.597Z"
+}

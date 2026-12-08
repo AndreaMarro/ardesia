@@ -1,0 +1,31 @@
+#cric-review-dock{position:fixed;right:16px;bottom:16px;z-index:2147483600;font:14px/1.5 "Work Sans",Arial,sans-serif;color:#272c2a;max-width:calc(100vw - 24px);text-align:left;letter-spacing:normal}
+#cric-review-dock *{box-sizing:border-box}#cric-review-dock [hidden]{display:none!important}
+#cric-review-toggle{display:block;margin-left:auto;border:1px solid #fff8;background:#215951;color:white;border-radius:28px;padding:12px 18px;font:600 14px/1.4 "Work Sans",Arial,sans-serif;box-shadow:0 3px 18px #0003;cursor:pointer;min-height:46px}
+#cric-review-panel{position:absolute;bottom:58px;right:0;width:min(410px,calc(100vw - 24px));max-height:calc(100dvh - 100px);overflow-y:auto;overscroll-behavior:contain;background:#fffef9;border:1px solid #bec9bb;border-radius:8px;box-shadow:0 6px 40px #0003;padding:16px;color:#272c2a}
+#cric-review-dock .cric-review-heading{display:flex;align-items:start;gap:12px;justify-content:space-between}#cric-review-dock h2{font:600 16px/1.4 "Work Sans",Arial,sans-serif;letter-spacing:normal;margin:0 0 8px}#cric-review-dock p{margin:0 0 10px;line-height:1.55}#cric-review-dock .cric-review-task{font-size:12px;font-weight:600;color:#215951}#cric-review-dock .cric-review-help{font-size:12px;color:#596258}
+#cric-review-dock .cric-review-small-button{background:transparent;color:#4b564d;border:0;text-decoration:underline;font:12px/1.4 "Work Sans",Arial,sans-serif;padding:4px;cursor:pointer;min-height:40px}
+#cric-review-dock .cric-review-footer{border-top:1px solid #d5d8ce;margin-top:12px;padding-top:10px;display:flex;gap:8px;flex-wrap:wrap;justify-content:space-between;align-items:center;font-size:12px}#cric-review-dock .cric-review-footer a{color:#215951;min-height:40px;display:inline-flex;align-items:center;text-decoration:underline}
+#cric-review-dock button:focus-visible,#cric-review-dock a:focus-visible,#cric-review-dock input:focus-visible,#cric-review-dock textarea:focus-visible,#cric-review-dock select:focus-visible{outline:3px solid #8a493b;outline-offset:3px}
+#cric-review-dock[data-review-version="3"]{bottom:max(12px,env(safe-area-inset-bottom));right:max(12px,env(safe-area-inset-right))}
+#cric-review-dock[data-review-version="3"] .cric-review-heading>*{min-width:0}
+#cric-review-dock[data-review-version="3"] .cric-review-small-button,#cric-review-dock[data-review-version="3"] .cric-review-footer a{min-height:44px}
+#cric-review-dock .cric-review-controls{border:0;padding:0;margin:0;min-width:0}
+#cric-review-dock .cric-review-controls:disabled{opacity:.72}
+#cric-review-dock .cric-review-sr-only{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#cric-review-dock .cric-review-place{font-weight:600;overflow-wrap:anywhere;font-size:13px}
+#cric-review-dock .cric-review-storage{font-size:12px;padding:8px 10px;background:#edf2e8;border-radius:4px;overflow-wrap:anywhere}
+#cric-review-dock .cric-review-field{display:flex;flex-direction:column;gap:5px;margin:10px 0;font-size:13px;font-weight:600}
+#cric-review-dock .cric-review-field textarea,#cric-review-dock .cric-review-field select{display:block;width:100%;max-width:100%;min-width:0;min-height:44px;background:white;color:#272c2a;border:1px solid #9fa99b;border-radius:4px;padding:8px;font:400 16px/1.5 "Work Sans",Arial,sans-serif;letter-spacing:normal;resize:vertical}
+#cric-review-dock .cric-review-field textarea::placeholder{font-size:13px;color:#666c64}
+#cric-review-dock .cric-review-primary{display:block;width:100%;min-height:46px;background:#215951;color:white;border:1px solid #215951;border-radius:5px;padding:10px 14px;font:600 14px/1.5 "Work Sans",Arial,sans-serif;cursor:pointer;margin:12px 0}
+#cric-review-dock button:disabled{cursor:default;opacity:.65}
+#cric-review-dock .cric-review-details{border-top:1px solid #d5d8ce;padding:8px 0;margin-top:8px}
+#cric-review-dock .cric-review-details>summary{min-height:44px;padding:10px 0;cursor:pointer;font-size:13px;font-weight:600;overflow-wrap:anywhere}
+#cric-review-dock .cric-review-details>summary:focus-visible{outline:3px solid #8a493b;outline-offset:2px}
+#cric-review-dock .cric-review-actions{display:flex;gap:8px;flex-wrap:wrap}
+#cric-review-dock .cric-review-actions button{border:1px solid #aeb8a9;border-radius:5px;padding:8px 12px;text-decoration:none}
+#cric-review-dock .cric-review-actions button[aria-pressed="true"]{background:#e2eddf;border-color:#215951;color:#173c36;font-weight:600}
+#cric-review-dock .cric-review-notice{margin:12px 0;font-size:13px;overflow-wrap:anywhere}
+#cric-review-dock [data-error="true"]{color:#8e2719;background:#fff0eb;padding:8px;border-radius:4px}
+@media(max-width:600px){#cric-review-dock{right:12px;bottom:12px}#cric-review-panel{max-height:65dvh;width:calc(100vw - 24px)}#cric-review-toggle{padding:10px 14px;font-size:13px}}
+@media print{#cric-review-dock{display:none!important}}

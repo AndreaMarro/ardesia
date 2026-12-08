@@ -1,0 +1,53 @@
+{
+  "schema": "cric.daiana.annotation-module-verification/1",
+  "status": "LOCAL_VERIFIED_REMOTE_NOT_RUN",
+  "base_commit": "76072e798031e168569f8437b6faaf5e963382e5",
+  "scope": "Four owned module/test files; native page annotation and local archive only. Questionnaire integration belongs to root. No deployment, publishing or human/scientific acceptance.",
+  "sources": [
+    {
+      "path": "officina-di-fisica/preview/daiana/annotazioni.js",
+      "bytes": 51057,
+      "sha256": "36549207662ed440b2f6e1d137540378ee3da761d7023eb1b0593e5d4fc0a80a"
+    },
+    {
+      "path": "officina-di-fisica/preview/daiana/annotazioni.css",
+      "bytes": 3053,
+      "sha256": "3975773b1c5df0abfd8c0dbd37e8ddc4e4b610b57df62b1fa43fa1b67496de3d"
+    },
+    {
+      "path": "officina-di-fisica/tests/daiana-annotazioni.test.js",
+      "bytes": 6402,
+      "sha256": "c058a4689741e04184ed96ae5b963622d9f90471699cd55330ccafb665ee03c0"
+    },
+    {
+      "path": "officina-di-fisica/tests/browser-daiana-annotations.mjs",
+      "bytes": 15828,
+      "sha256": "2e3b2981a349a92efd598c76e613615a98713ba0ee4537449bfd8f590bab453f"
+    }
+  ],
+  "unit_tests": {
+    "command": "node --test tests/daiana-annotazioni.test.js",
+    "passed": 6,
+    "failed": 0,
+    "exit_code": 0,
+    "node": "24.22.3",
+    "evidence": "Observed functions.exec tool output; no rerun solely to create this summary."
+  },
+  "browser": {
+    "command": "ASTRA_CHROME=<existing isolated Chromium fixture> ANN_OUTPUT_DIR=<scratch evidence directory> node tests/browser-daiana-annotations.mjs",
+    "receipt": "run-6/report.json",
+    "passed_groups": 8,
+    "page_errors": 0,
+    "origin": "http://127.0.0.1:40489",
+    "synthetic_controls": true,
+    "fresh_restore_boundary": "Explicitly empty IndexedDB archive on a second local origin, because fixture browser contexts shared first-origin storage."
+  },
+  "storage": "Dedicated IndexedDB items; localStorage v1 never touched. Memory fallback/export is exercised in Node; denial/stop UI review belongs to independent reviewer/root.",
+  "image_evidence": "Actual voluntarily supplied screenshot, normalized PNG with SHA256. Page marks and image marks are separate. PNG export decoded at 500x300; page-only SVG explicitly says it is not a screenshot.",
+  "limits": [
+    "No browser DOM screenshot is claimed. Native PDF viewer pages use voluntarily supplied screenshots.",
+    "Page vectors are document coordinates; changed URI or viewport suppresses their overlay. Dynamic reflow at the same viewport can change alignment: image evidence preserves appearance.",
+    "All browser interactions were synthetic and local; no Daiana/students or production service involved.",
+    "Storage can be denied or quota exhausted; visible fallback preserves data only in the current page until exported."
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema": "cric-review-workspace-browser/1",
+  "startedAt": "2026-12-07T19:55:09.337Z",
+  "humanParticipants": 0,
+  "sourceVersion": "cric-review-20261207.3",
+  "sourceFingerprint": "f0a23a410711d0eeed8723154d1489c0aa57d76590a166be8b8a15a745847d76",
+  "checks": [
+    "v3 is the primary entry; keyboard skip works; identified quick review has 20 concrete cards and no eager corpus download",
+    "actual native opening is stored remotely but never implies seen/tried; explicit confirmations and a blocked continuation are separate",
+    "detailed feedback is persisted with safe text rendering; an unfinished draft and explicit states survive reload",
+    "offline edits are labelled local and queued, then actually reach the server after reconnection with no stale sync error",
+    "the hub accepts a real screenshot and a point annotation, with an annotation receipt in the backend",
+    "every map section and lazy editorial record is searchable with truthful counts; C6 includes its reused native resources exactly once",
+    "a resource can be opened by keyboard; focus stays in the dialog and Escape closes after preserving the draft",
+    "a second participant has independent identity, feedback and progress; changing person clears that browser session without touching the first profile; tablet layout fits",
+    "resume on a genuinely empty device restores the same server profile, feedback, draft and progress; mobile map and dialog fit 390/320 CSS px"
+  ],
+  "pageErrors": [],
+  "httpErrors": [],
+  "failedRequests": [],
+  "expectedOfflineFailures": 1,
+  "status": "FAIL",
+  "origin": "http://127.0.0.1:43091",
+  "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n    {\n      color: '#b63724',\n+     label: '',\n      type: 'point',\n      width: 3,\n      x: 640,\n      y: 360\n    }\n\n    at file:///workspace/scratch/85e1051e6e7d/ardesia/officina-di-fisica/tests/browser-review-workspace.mjs:344:10",
+  "visibleErrors": [
+    "",
+    "",
+    "",
+    "",
+    "File preparato. Aprilo e verifica il contenuto prima di consegnarlo. Il codice personale non è incluso."
+  ]
+}

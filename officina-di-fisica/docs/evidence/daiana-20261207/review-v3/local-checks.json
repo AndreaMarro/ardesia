@@ -1,0 +1,114 @@
+{
+  "schema": "cric-review-v3-local-checks/1",
+  "at": "2026-12-07T19:59:49.672714+00:00",
+  "applicationBase": "f4135b271ce9f4e027cc011c20194220b2473dbd",
+  "version": "cric-review-20261207.3",
+  "humanParticipants": 0,
+  "node": {
+    "tests": 345,
+    "passed": 345,
+    "failed": 0,
+    "skipped": 0
+  },
+  "contracts": {
+    "typescript": "PASS",
+    "tests": 2,
+    "passed": 2
+  },
+  "coreAndCatalog": {
+    "tests": 25,
+    "passed": 25
+  },
+  "browserWorkspace": {
+    "groups": 10,
+    "status": "PASS"
+  },
+  "browserNativeDock": {
+    "groups": 7,
+    "status": "PASS"
+  },
+  "browserAsyncRaces": {
+    "groups": 3,
+    "status": "PASS"
+  },
+  "legacyBrowser": {
+    "sessionGroups": 5,
+    "annotationGroups": 8,
+    "status": "PASS"
+  },
+  "pythonFullInitial": {
+    "tests": 147,
+    "passed": 145,
+    "failures": 1,
+    "errors": 1,
+    "cause": "Two existing PDF rendering paths timed out with the local serverless Chromium CLI; interaction through Playwright passed. See environment diagnosis and targeted rerun."
+  },
+  "printingCounterproof": {
+    "status": "PASS",
+    "tests": 2,
+    "environment": "Test-only CDP print adapter for the same Chromium binary; native CLI remains RED in this runner",
+    "receipt": "browser-environment.json"
+  },
+  "build": "PASS",
+  "catalogReproduction": "PASS",
+  "gitDiffCheck": "PASS",
+  "hosted": "NOT_RUN",
+  "logs": {
+    "node-final": {
+      "path": "node-final.log.gz",
+      "uncompressedSha256": "f434b7ef7e534363346beef198b44b6fc52d3d311201fd0fd33af73c431354ac",
+      "compressedSha256": "1aee642047f8d0655d601b3086798d4870f29336e084751e7321924a65bfd9d8"
+    },
+    "core-final": {
+      "path": "core-final.log.gz",
+      "uncompressedSha256": "facfc950c33cc4b9e819e88375dfa0e51486fa0a2f60a8175638ea15d1f85ac7",
+      "compressedSha256": "c26dc72540c12d7d97dfe2c0e81753614963dfe6c4eb4ce6da211f49e70f43bc"
+    },
+    "browser-final": {
+      "path": "browser-final.log.gz",
+      "uncompressedSha256": "eabce3b4bf4ee4ff067fd8e50e35d15334fd0dd6a5077638e49d7d516a05c042",
+      "compressedSha256": "f424b849ff5833d2ac2f7e4470e926fab70ee2ae144a36f3fcc60e3c41100c3c"
+    },
+    "python-full-red-environment": {
+      "path": "python-full-red-environment.log.gz",
+      "uncompressedSha256": "0f381bf1fda2f6cf95b12aab687557026d782e70529c9f586de5578bd6438c94",
+      "compressedSha256": "7095a4c3346622f1cc5a2ea3ade75476c233a3cec71ab11e5f0cf2e28779fc56"
+    },
+    "legacy-session": {
+      "path": "legacy-session.log.gz",
+      "uncompressedSha256": "5c2811d4883ae831ff380b6b5e79ade9368cc8fa87be45b4a6d96ed9adfcc3ac",
+      "compressedSha256": "7a4b0d6987c47b79b190f2ae4ab5daf500965c713f808a0df1f61e93287d701a"
+    },
+    "pdf-hosted-countercheck": {
+      "path": "pdf-hosted-countercheck.log.gz",
+      "uncompressedSha256": "a2d42d6cf257181dbe7f034e116609d32d9639ddb425f8336f0081d2991921ef",
+      "compressedSha256": "b37075a8e1220a0e87faaa08447cfcf2d517575e80b1cac8d24ef6f6e634202e"
+    },
+    "pdf-workflow-countercheck": {
+      "path": "pdf-workflow-countercheck.log.gz",
+      "uncompressedSha256": "b8c0d816cd4bf124b8abae1bc8a4425a1ddf3ab0780863ca2c5fab3876e61882",
+      "compressedSha256": "f46cfb121915d478e8e6f57547a48cc799afdd9b9f5c47d8347d5c4009330dc7"
+    },
+    "python-full-red-resize-fixture": {
+      "path": "python-full-red-resize-fixture.log.gz",
+      "uncompressedSha256": "d89bebd569f1b02115355ad78b8cdbcd725291f82a1abe87716df17dd72d5f57"
+    },
+    "legacy-annotations-final": {
+      "path": "legacy-annotations-final.log.gz",
+      "uncompressedSha256": "ba3fec7a1775cb3e5ea631684c4d364dccc125edd17b709c24ef0cee3920be93"
+    }
+  },
+  "pythonFullSecond": {
+    "tests": 149,
+    "passed": 148,
+    "errors": 1,
+    "pdfPaths": "PASS",
+    "cause": "The legacy browser fixture read the overlay before the asynchronous resize event. Its strict zero-mark assertion is retained after an observable-state wait. Focused rerun recorded separately."
+  },
+  "legacyResizeCounterproof": {
+    "status": "PASS",
+    "groups": 8,
+    "productCodeChanged": false,
+    "fixture": "Observable resize state wait; strict zero-mark assertion retained"
+  }
+}

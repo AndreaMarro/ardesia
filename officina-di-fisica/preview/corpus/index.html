@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Corpus in revisione · CRIC</title>
+  <link rel="stylesheet" href="/vendor/katex.min.css">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="/vendor/katex.min.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#filters">Vai alla ricerca</a>
+  <header class="top"><a href="/">CRIC · Revisione</a><a href="/revisione/index.html">Percorso guidato</a></header>
+  <main>
+    <div class="intro"><p class="eyebrow">Banca dei materiali · DRAFT</p><h1>Leggi, confronta, scegli un quesito.</h1>
+      <p>Domande, svolgimenti e schede recuperati per la revisione didattica. Sono bozze: la consultazione non li approva e non modifica il tuo percorso.</p>
+      <p id="inventory" class="inventory" role="status">Caricamento dell’indice…</p>
+    </div>
+    <form id="filters" class="filters" role="search">
+      <label class="search">Cerca titolo o codice<input id="query" type="search" placeholder="Per esempio: Archimede, C6-TR02" autocomplete="off"></label>
+      <label>Corso<select id="course"><option value="">Tutti i corsi</option><option>C1</option><option>C2</option><option>C3</option><option>C4</option><option>C5</option><option>C6</option></select></label>
+      <label>Materiale<select id="kind"><option value="">Tutti</option><option value="question">Quesiti</option><option value="activity">Schede e attività</option></select></label>
+      <label>Provenienza<select id="origin"><option value="">Tutte le bozze</option><option value="RECOVERED">Recuperate dal ramo avanzato</option><option value="BASE">Già nel registro di base</option><option value="SUPPLEMENTAL">Supplementi di pratica C6</option></select></label>
+    </form>
+    <p id="result-count" role="status" aria-live="polite"></p>
+    <div class="workspace">
+      <section id="results" aria-label="Risultati della ricerca"><ol id="list"></ol><nav class="pagination" aria-label="Pagine dei risultati"><button id="previous" type="button">Precedenti</button><span id="page-number"></span><button id="next" type="button">Successivi</button></nav></section>
+      <article id="detail" tabindex="-1" aria-label="Materiale selezionato"><p class="empty">Scegli un materiale per leggere la domanda e aprire il suo svolgimento.</p></article>
+    </div>
+    <p id="error" role="alert" hidden></p>
+  </main>
+  <footer>Ambiente di revisione · Nessuna pubblicazione editoriale · Approvazione scientifica e umana della candidata non eseguita.</footer>
+</body>
+</html>

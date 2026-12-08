@@ -1,0 +1,195 @@
+{
+  "schema": "cric-review-v2-sources/1",
+  "measuredAt": "2026-12-07T13:42:49.874523+00:00",
+  "baseCommit": "76072e798031e168569f8437b6faaf5e963382e5",
+  "scope": "Every new/modified file under preview/daiana, tools and tests in the application working tree; documentation excluded.",
+  "files": [
+    {
+      "path": "officina-di-fisica/preview/daiana/annotazioni.css",
+      "bytes": 3053,
+      "sha256": "3975773b1c5df0abfd8c0dbd37e8ddc4e4b610b57df62b1fa43fa1b67496de3d"
+    },
+    {
+      "path": "officina-di-fisica/preview/daiana/annotazioni.js",
+      "bytes": 51057,
+      "sha256": "36549207662ed440b2f6e1d137540378ee3da761d7023eb1b0593e5d4fc0a80a"
+    },
+    {
+      "path": "officina-di-fisica/preview/daiana/app.js",
+      "bytes": 24835,
+      "sha256": "f492dc8361919cc59000fdaccccfe30bf9f914d551865a636696f0152bc96283"
+    },
+    {
+      "path": "officina-di-fisica/preview/daiana/dossier.js",
+      "bytes": 15176,
+      "sha256": "c340320ce6034169930f2b723c233cbd74d6fa1929f1cede7bb442b8765719ab"
+    },
+    {
+      "path": "officina-di-fisica/preview/daiana/guida-daiana.pdf",
+      "bytes": 71914,
+      "sha256": "c5143f88a5e4e3b8f823ba715148f0c42529f7feaf99b9ae928eefdef4db9c17"
+    },
+    {
+      "path": "officina-di-fisica/preview/daiana/guida.html",
+      "bytes": 23471,
+      "sha256": "5b3eadce460f7d36af67d96d96d626dbe95455700198bba81c385901f3ce4dd5"
+    },
+    {
+      "path": "officina-di-fisica/preview/daiana/guida.md",
+      "bytes": 17635,
+      "sha256": "cb24aaae6c053d22a4072cacc9a781faa1da7c02b21a9db069ae23e097dabcc5"
+    },
+    {
+      "path": "officina-di-fisica/preview/daiana/hub.js",
+      "bytes": 1068,
+      "sha256": "816191ca9658ca34cad99070352d540250e307edb863f1d5c3f654ef74635cff"
+    },
+    {
+      "path": "officina-di-fisica/preview/daiana/index.html",
+      "bytes": 29149,
+      "sha256": "22435df7a8a032d3623f6bde9d17b801261b1bd7630c122bfe9314679551045e"
+    },
+    {
+      "path": "officina-di-fisica/preview/daiana/manifest.json",
+      "bytes": 5161,
+      "sha256": "16533b6f0ce04e8ffd65bba76eb8a0e83482514b628ebe5eff719b31e5cb8fb9"
+    },
+    {
+      "path": "officina-di-fisica/preview/daiana/pagina.css",
+      "bytes": 2256,
+      "sha256": "07862e9183eca05bbb1e6316dd8c5f71d31a00c88c34255275355eb57735c715"
+    },
+    {
+      "path": "officina-di-fisica/preview/daiana/pagina.js",
+      "bytes": 6007,
+      "sha256": "2ce8279163788f60c7068df91bd4cb7531ad5b036e80060057159cc9b60ccba1"
+    },
+    {
+      "path": "officina-di-fisica/preview/daiana/percorso.json",
+      "bytes": 36315,
+      "sha256": "018f58e25c51a08a011a992e62383cf49e34e07c2d08c450bbc8409cb79c3ae9"
+    },
+    {
+      "path": "officina-di-fisica/preview/daiana/quaderno.js",
+      "bytes": 8726,
+      "sha256": "276306590fd9d0de51813eaf1125da1649f9dde60854775bef32f8e29ec60ff7"
+    },
+    {
+      "path": "officina-di-fisica/preview/daiana/sessione.css",
+      "bytes": 6988,
+      "sha256": "5cd53b217cff65eb6570ff471bf0446642b4f21c88e7b4ca39deaa00645f3de7"
+    },
+    {
+      "path": "officina-di-fisica/preview/daiana/sessione.html",
+      "bytes": 3809,
+      "sha256": "92d917dedb21f9017cb29f4be72ae8b8e933cda3cfffcf265ff10e8e73ccac26"
+    },
+    {
+      "path": "officina-di-fisica/preview/daiana/sessione.js",
+      "bytes": 15800,
+      "sha256": "4541e882244bce4596dc6171552925c58b19c846b1864609f9ab7ec9175d672f"
+    },
+    {
+      "path": "officina-di-fisica/tests/browser-daiana-annotations.mjs",
+      "bytes": 15828,
+      "sha256": "2e3b2981a349a92efd598c76e613615a98713ba0ee4537449bfd8f590bab453f"
+    },
+    {
+      "path": "officina-di-fisica/tests/browser-daiana-session.mjs",
+      "bytes": 11786,
+      "sha256": "75047287d7f73e1b99ec4206bb949727f686aa88f56d3073a1d6fd2c42cc159e"
+    },
+    {
+      "path": "officina-di-fisica/tests/daiana-annotazioni.test.js",
+      "bytes": 6402,
+      "sha256": "c058a4689741e04184ed96ae5b963622d9f90471699cd55330ccafb665ee03c0"
+    },
+    {
+      "path": "officina-di-fisica/tests/daiana-questionario.test.js",
+      "bytes": 5465,
+      "sha256": "6c26924f8c3d27b02112f659273504f4590fe6348d70b1708f34d0354fdb3679"
+    },
+    {
+      "path": "officina-di-fisica/tests/test_daiana_review_browser.py",
+      "bytes": 1066,
+      "sha256": "6d5f1e9bb0e1ab1534dfbe97daea921d147492a1b1bd53414e182cc6b7176ea0"
+    },
+    {
+      "path": "officina-di-fisica/tests/test_review_page_bootstrap.py",
+      "bytes": 9748,
+      "sha256": "c27ec9dd1eb940c5d84c28f20b5f5baa433cbe543b74f492e1d020b18a709cb4"
+    },
+    {
+      "path": "officina-di-fisica/tools/review_assets.py",
+      "bytes": 8723,
+      "sha256": "0b898fe1ffc048b61b2b6284bf77e56f479e3ce64c0ef410136124c145c64562"
+    },
+    {
+      "path": "officina-di-fisica/tools/revision_preview.py",
+      "bytes": 7542,
+      "sha256": "39a5609e04d485fc2bf23f8eae1723b48a17ef49c39a5e84c49ffca5d9342fbc"
+    }
+  ],
+  "receiptSourceComparisons": [
+    {
+      "receipt": "independent-review.json",
+      "path": "officina-di-fisica/tools/review_assets.py",
+      "matches": true
+    },
+    {
+      "receipt": "independent-review.json",
+      "path": "officina-di-fisica/tools/revision_preview.py",
+      "matches": true
+    },
+    {
+      "receipt": "independent-review.json",
+      "path": "officina-di-fisica/tests/test_review_page_bootstrap.py",
+      "matches": true
+    },
+    {
+      "receipt": "independent-review.json",
+      "path": "officina-di-fisica/preview/daiana/quaderno.js",
+      "matches": true
+    },
+    {
+      "receipt": "independent-review.json",
+      "path": "officina-di-fisica/preview/daiana/dossier.js",
+      "matches": true
+    },
+    {
+      "receipt": "independent-review.json",
+      "path": "officina-di-fisica/preview/daiana/sessione.js",
+      "matches": true
+    },
+    {
+      "receipt": "independent-review.json",
+      "path": "officina-di-fisica/preview/daiana/pagina.js",
+      "matches": true
+    },
+    {
+      "receipt": "annotations/module-verification.json",
+      "path": "officina-di-fisica/preview/daiana/annotazioni.js",
+      "matches": true
+    },
+    {
+      "receipt": "annotations/module-verification.json",
+      "path": "officina-di-fisica/preview/daiana/annotazioni.css",
+      "matches": true
+    },
+    {
+      "receipt": "annotations/module-verification.json",
+      "path": "officina-di-fisica/tests/daiana-annotazioni.test.js",
+      "matches": true
+    },
+    {
+      "receipt": "annotations/module-verification.json",
+      "path": "officina-di-fisica/tests/browser-daiana-annotations.mjs",
+      "matches": true
+    }
+  ],
+  "limits": [
+    "Measured at archival time after the local runs; use per-receipt source hashes where supplied.",
+    "Browser receipts without source hashes are not retroactively made immutable test-time snapshots.",
+    "No future commit, remote CI or hosted success is asserted."
+  ]
+}

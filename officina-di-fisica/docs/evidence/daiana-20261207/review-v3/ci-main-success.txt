@@ -1,0 +1,53 @@
+CRIC review v3 — selected lines from the successful main CI job
+Application commit: 4780dc634348fdf997461c916198ad33961a4526
+Job: https://github.com/AndreaMarro/ardesia/actions/runs/47939208564/job/147047898588
+This is an excerpt, not the complete job log. The original remains available at the job URL.
+
+2026-12-07T22:57:00.2243900Z # tests 345
+2026-12-07T22:57:00.2244291Z # pass 345
+2026-12-07T22:57:00.2244476Z # fail 0
+2026-12-07T22:57:01.7846878Z # tests 2
+2026-12-07T22:57:01.7847238Z # pass 2
+2026-12-07T22:57:01.7847382Z # fail 0
+2026-12-07T22:57:13.3984361Z {"status":"PASS","groups":8,"output":"/home/runner/work/ardesia/ardesia/officina-di-fisica/var/arch/browser/daiana-annotations"}
+2026-12-07T22:57:16.4352469Z PASS neutral first response persists across navigation and reload; old feedback preserved
+2026-12-07T22:57:19.7462823Z PASS native task opens with original access, page marks and annotated image survive reload
+2026-12-07T22:57:20.6414667Z PASS complete JSON and self-contained HTML include old notes, questionnaire, untried status and actual image bytes; text escaped
+2026-12-07T22:57:22.3646759Z PASS backup restores answers, legacy notes and identical image bytes on a second origin verified empty; no horizontal overflow at 390/320 CSS px
+2026-12-07T22:57:22.4242235Z PASS invalid import is rejected without erasing existing feedback
+2026-12-07T22:57:42.1610970Z PASS typing during awaited feedback submit preserves newer input and confirms both records in Core
+2026-12-07T22:57:42.6575616Z PASS changing resource during awaited submit cannot clear or relabel the next resource draft
+2026-12-07T22:57:42.8076266Z PASS changing person after opening and editing a resource flushes pending work and reaches the logged-out form
+2026-12-07T22:57:45.4372499Z {"status":"PASS","groups":7,"report":"/home/runner/work/ardesia/ardesia/officina-di-fisica/var/arch/browser/review-page/report.json"}
+2026-12-07T22:57:47.4542421Z PASS v3 is the primary entry; keyboard skip works; identified quick review has 20 concrete cards and no eager corpus download
+2026-12-07T22:57:49.5729977Z PASS actual native opening is stored remotely but never implies seen/tried; explicit confirmations and a blocked continuation are separate
+2026-12-07T22:57:51.7539216Z PASS detailed feedback is persisted with safe text rendering; an unfinished draft and explicit states survive reload
+2026-12-07T22:57:52.4920183Z PASS offline edits are labelled local and queued, then actually reach the server after reconnection with no stale sync error
+2026-12-07T22:57:53.6128739Z PASS the annotator gates the first input until draft recovery, then stores a real screenshot and a point with an annotation receipt in the backend
+2026-12-07T22:57:54.0355445Z PASS every map section and lazy editorial record is searchable with truthful counts; C6 includes its reused native resources exactly once
+2026-12-07T22:57:54.1694118Z PASS a resource can be opened by keyboard; focus stays in the dialog and Escape closes after preserving the draft
+2026-12-07T22:57:56.9420790Z PASS a second participant has independent identity, feedback and progress; changing person clears that browser session without touching the first profile; tablet layout fits
+2026-12-07T22:57:58.6633692Z PASS resume on a genuinely empty device restores the same server profile, feedback, draft and progress; mobile map and dialog fit 390/320 CSS px
+2026-12-07T22:57:58.8724784Z PASS downloaded JSON and HTML preserve detailed feedback, unfinished draft, explicit progress and real image bytes after server resume, without the personal code
+2026-12-07T22:58:09.2345404Z Ran 149 tests in 67.109s
+2026-12-07T22:58:09.2345666Z
+2026-12-07T22:58:09.2345813Z OK
+2026-12-07T22:58:09.4914681Z 2 record importati in bozza e pubblicati. Ricalcolati periodo del galleggiante e portata calorimetrica. Verificati storico del tentativo e rifiuto dei duplicati.
+2026-12-07T22:59:05.7196922Z PASS · copertina, catalogo, lezione, esempio, account, bonifico, conferma, ripresa su secondo client, 5 laboratori, simulazione, PDF, accesso autore. Viewport 1440×960, 810×1080, 390×844.
+2026-12-07T23:00:07.3606833Z PASS desktop
+2026-12-07T23:00:09.4369609Z PASS tablet
+2026-12-07T23:00:11.5411074Z PASS mobile
+2026-12-07T23:02:22.6879533Z PASS · chromium-desktop · WebGL2 · 3 stati accessibili controllati.
+2026-12-07T23:02:27.2099761Z PASS · chromium-stretto · 2D · 3 stati accessibili controllati.
+2026-12-07T23:02:32.8633323Z PASS · webkit-desktop · 2D · 3 stati accessibili controllati.
+2026-12-07T23:02:38.2127245Z PASS · webkit-mobile · 2D · 3 stati accessibili controllati.
+2026-12-07T23:02:38.2579546Z PASS · quattro percorsi, ripresa ed esclusione ospite, WebGL2/2D, tabella e storico verificati.
+2026-12-07T23:02:50.9618157Z PASS · cinque configurazioni, quindici scansioni axe, ripresa del focus, paginazione, banco e metodo.
+2026-12-07T23:03:24.6416410Z PASS · cinque configurazioni, 15 scansioni axe, risposta iniziale, retest, ripresa e logout.
+2026-12-07T23:04:31.7256579Z PASS · 56 lezioni, 117 esempi, cinque configurazioni, quindici stati axe e lettura matematica locale.
+2026-12-07T23:04:44.0225634Z PASS · quattro profili, dodici stati axe, 24 svolgimenti, tabulazione e banco con e senza WebGL.
+2026-12-07T23:05:25.9127088Z PASS · quattro profili · sensore e campi, attrito e secanti · C5 9 e C1 17 e C2 13 materiali a 320 px.
+2026-12-07T23:07:59.2066968Z PASS chromium 1440
+2026-12-07T23:08:02.5438595Z PASS chromium 320
+2026-12-07T23:08:12.9859485Z PASS webkit 1440
+2026-12-07T23:08:16.0758636Z PASS webkit 390

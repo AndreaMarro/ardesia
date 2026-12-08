@@ -1,0 +1,43 @@
+{
+  "schema": "cric-review-independent-data-contracts/1",
+  "observedAt": "2026-12-07T13:26:44.104Z",
+  "syntheticOnly": true,
+  "sourceHashes": {
+    "quaderno.js": "4fc30e857c9cacf3085cf5d6bc48d61fd5b186cb31a1e444f1ec014480ecbdc8",
+    "dossier.js": "ceb64320f586a9fe62db86a11da7479cf8d195bb7eb52292b31aaebe2d059909"
+  },
+  "importResult": {
+    "answers": {
+      "added": 0,
+      "conflicts": 0,
+      "storageAvailable": true
+    },
+    "annotations": {
+      "imported": 0,
+      "conflicts": 0,
+      "unchanged": 0,
+      "persisted": true,
+      "storageError": ""
+    },
+    "legacyAdded": 3
+  },
+  "checks": [
+    {
+      "name": "Existing legacy notes and drafts retained",
+      "pass": true
+    },
+    {
+      "name": "Same-ID legacy note with changed structured fields retained",
+      "pass": true
+    },
+    {
+      "name": "Incoming distinct legacy draft retained",
+      "pass": true
+    },
+    {
+      "name": "Incoming distinct first impression retained",
+      "pass": true
+    }
+  ],
+  "status": "PASS"
+}

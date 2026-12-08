@@ -1,0 +1,64 @@
+{
+  "schema": "cric-review-v2-local-checks/1",
+  "observedAt": "2026-12-07T13:42:49.874523+00:00",
+  "baseCommit": "76072e798031e168569f8437b6faaf5e963382e5",
+  "status": "LOCAL_VERIFIED_REMOTE_PENDING",
+  "node": {
+    "command": "npm test",
+    "tests": 323,
+    "passed": 323,
+    "failed": 0,
+    "skipped": 0,
+    "receipt": "npm-test.log.gz",
+    "includes_annotation_tests": 6,
+    "includes_answer_store_tests": 7,
+    "counts_are_not_additive": true
+  },
+  "python": {
+    "command": "python3 -m unittest tests.test_review_page_bootstrap tests.test_hosted_package -v",
+    "passed": 7,
+    "receipt": "python-packaging.log"
+  },
+  "integration": {
+    "passed_groups": 5,
+    "page_errors": 0,
+    "receipt": "session-final-2/report.json"
+  },
+  "annotations": {
+    "passed_groups": 8,
+    "page_errors": 0,
+    "receipt": "annotations/run-6/report.json",
+    "module_receipt": "annotations/module-verification.json"
+  },
+  "bootstrap": {
+    "passed_groups": 5,
+    "page_errors": 0,
+    "study_writes": 0,
+    "receipt": "bootstrap-runtime-2026-12-07T13-29-58-105Z.json"
+  },
+  "contracts": {
+    "legacy_import": 4,
+    "storage_import": 4,
+    "receipts": [
+      "review-data-contracts.json",
+      "review-storage-import-contracts-2026-12-07T13-32-53-817Z.json"
+    ]
+  },
+  "pdf": {
+    "pages": 8,
+    "receipt": "guide-pdf-check.json"
+  },
+  "review": "independent-review.json",
+  "sources": "sources-sha256.json",
+  "history": "execution-history.json",
+  "remote": {
+    "ci": "NOT_RUN_BY_THIS_PACK",
+    "hosted_increment": "NOT_RUN_BY_THIS_PACK",
+    "publication_container": "https://github.com/AndreaMarro/ardesia/pull/391",
+    "candidate_commit": null
+  },
+  "limits": [
+    "All browser interactions were synthetic and local.",
+    "Local successful tests do not imply human acceptance, scientific validation or hosted availability."
+  ]
+}

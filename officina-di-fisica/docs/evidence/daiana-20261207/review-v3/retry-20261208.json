@@ -1,0 +1,421 @@
+{
+  "schema": "cric-review-v3-hosted-retry/1",
+  "observedAt": "2026-12-08 06:08:16 UTC",
+  "application": {
+    "commit": "a6ec349bbe8bf86b3e22fd4b601d6b62ad7b19ce",
+    "tree": "166514c8561c9bf09e2981cac923372514b94c59",
+    "version": "cric-review-20261207.3",
+    "parent": "bad9f36bf47dccc30bccdc8742643bf066642dba",
+    "pullRequest": 391,
+    "draft": true
+  },
+  "deployment": {
+    "id": "dpl_FhrCuMMeMfASRr9pfV8FPYB6XWyW",
+    "state": "READY",
+    "target": null,
+    "url": "https://officina-di-fisica-268dbxnzy-andreas-projects-6d4e9791.vercel.app",
+    "aliases": [
+      {
+        "alias": "cric-revisione-v3-andreamarro.vercel.app",
+        "deploymentId": "dpl_FhrCuMMeMfASRr9pfV8FPYB6XWyW",
+        "grantsPreserved": true
+      },
+      {
+        "alias": "cric-daiana-andreamarro.vercel.app",
+        "deploymentId": "dpl_FhrCuMMeMfASRr9pfV8FPYB6XWyW",
+        "grantsPreserved": true
+      }
+    ],
+    "manifestCommitMatches": true,
+    "healthCommitMatches": true,
+    "servedAnnotationSourceMatches": true,
+    "productionChanged": false
+  },
+  "red": {
+    "commit": "4780dc634348fdf997461c916198ad33961a4526",
+    "environment": "connected Chrome, protected review alias",
+    "singleSave": true,
+    "countBeforeReload": 1,
+    "countAfterReloadAndHydration": 2,
+    "imageAndPointRecovered": true,
+    "cause": "The hub records no target page as page.uri=''. Import normalized that sentinel to https://invalid.local/ and resolveImport retained a spurious conflicting copy.",
+    "unitTestBeforeFix": {
+      "passed": 9,
+      "failed": 1
+    }
+  },
+  "correction": {
+    "annotationBlob": "10e06c4242885fd31f7f0344896116639b18f165",
+    "guard": "Preserve absent, non-string and whitespace-only URI as the empty sentinel before URL construction.",
+    "conflictResolutionChanged": false,
+    "historicalDuplicatesDeleted": false,
+    "independentStaticReview": "No blocking finding; shared environment/context, no human approval."
+  },
+  "localVerification": {
+    "annotationUnitTests": {
+      "passed": 10,
+      "failed": 0
+    },
+    "browserScriptSyntax": "PASS",
+    "diffWhitespace": "PASS",
+    "browserConsumer": "NOT_RUN: Chromium launcher exists but /usr/lib/chromium/chromium is missing; fixture report has no completed checks.",
+    "localPlaywright": "1.62.1",
+    "ciPlaywright": "1.60.0"
+  },
+  "hosted": {
+    "status": "PASS",
+    "environment": "Cloud Chrome through the normal protected HTTPS consumer",
+    "resourceId": "native:C1-L001",
+    "syntheticParticipantsOnly": true,
+    "upload": {
+      "mechanism": "file chooser",
+      "inputFormat": "JPEG",
+      "inputBytes": 76509,
+      "inputSha256": "cbb09dab867ef0d3880a906d5825c394f4c60a95e7777d0e0e7515930471e49b",
+      "storedFormat": "PNG",
+      "storedBytes": 408373,
+      "storedSha256": "b94d77edc679e81a8b6d1d49ce6b489f632c009c53977bc5e99215c1f5aede58",
+      "dimensions": [
+        1314,
+        698
+      ],
+      "decodedPixelsIdentical": true
+    },
+    "saves": 1,
+    "explicitReloads": 2,
+    "annotationCountAfterEachReload": [
+      1,
+      1
+    ],
+    "textRecovered": true,
+    "imageRecovered": true,
+    "pointCount": 1,
+    "export": {
+      "jsonAnnotations": 1,
+      "recordAnnotations": 1,
+      "recordAndArchiveIdsMatch": true,
+      "pageUri": "",
+      "actualImageDataIncluded": true,
+      "htmlContainsExactStoredImageData": true,
+      "jsonPersonalCodePatternAbsent": true,
+      "htmlPersonalCodePatternAbsent": true,
+      "sourceCommit": "a6ec349bbe8bf86b3e22fd4b601d6b62ad7b19ce",
+      "jsonSha256": "76d88d70bd1bc808860abe6a408b7047aaba12baa931ec6e648c9063c545c58e",
+      "htmlSha256": "89a2423f5c8f44c367a1c485857bb1ad0294c65b52c5fb229d5c3b4bca4eebc1"
+    },
+    "screenshot": {
+      "path": "retry-20261208-annotazione.jpg",
+      "bytes": 96505,
+      "sha256": "300879fb360f2da5da8ccd13fba77e364bce990bb5d8d3e1ebd20dcd26a4f9eb"
+    },
+    "syntheticProfilesSignedOut": true,
+    "privateGrantAndPersonalCodeIncluded": false
+  },
+  "toolLimitations": [
+    "Connected Chrome file upload was blocked by the extension file-access permission; clipboard paste worked. No browser permission was changed.",
+    "The cloud file chooser completed successfully but took about 396 seconds at the tool boundary; this is not a measured site-upload latency.",
+    "The local browser consumer could not launch because its Chromium binary was missing; CI and the hosted test are separate observed proofs."
+  ],
+  "ci": {
+    "snapshotTerminal": true,
+    "total": 29,
+    "success": 27,
+    "failure": 2,
+    "mainJob": {
+      "id": 147245220798,
+      "run": 47997769527,
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47997769527/job/147245220798",
+      "conclusion": "success",
+      "nodeTests": 346,
+      "contractTests": 2,
+      "pythonTests": 149,
+      "newRoundTripRegression": "PASS"
+    },
+    "checks": [
+      {
+        "id": 147245221845,
+        "name": "percorso (ubuntu-24.04, firefox, firefox)",
+        "status": "completed",
+        "conclusion": "success",
+        "headSha": "a6ec349bbe8bf86b3e22fd4b601d6b62ad7b19ce",
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47997769508/job/147245221845",
+        "completedAt": "2026-12-08T05:55:02Z"
+      },
+      {
+        "id": 147245221837,
+        "name": "percorso (windows-2025, firefox, firefox)",
+        "status": "completed",
+        "conclusion": "success",
+        "headSha": "a6ec349bbe8bf86b3e22fd4b601d6b62ad7b19ce",
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47997769508/job/147245221837",
+        "completedAt": "2026-12-08T05:54:18Z"
+      },
+      {
+        "id": 147245221670,
+        "name": "percorso (ubuntu-24.04, chromium, chromium, --webgl)",
+        "status": "completed",
+        "conclusion": "success",
+        "headSha": "a6ec349bbe8bf86b3e22fd4b601d6b62ad7b19ce",
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47997769508/job/147245221670",
+        "completedAt": "2026-12-08T05:55:00Z"
+      },
+      {
+        "id": 147245221625,
+        "name": "percorso (windows-2025, edge, msedge)",
+        "status": "completed",
+        "conclusion": "success",
+        "headSha": "a6ec349bbe8bf86b3e22fd4b601d6b62ad7b19ce",
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47997769508/job/147245221625",
+        "completedAt": "2026-12-08T05:55:58Z"
+      },
+      {
+        "id": 147245221611,
+        "name": "study-api (HTTP + shared Core)",
+        "status": "completed",
+        "conclusion": "success",
+        "headSha": "a6ec349bbe8bf86b3e22fd4b601d6b62ad7b19ce",
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47997769613/job/147245221611",
+        "completedAt": "2026-12-08T05:57:10Z"
+      },
+      {
+        "id": 147245221607,
+        "name": "web (typecheck + test + build)",
+        "status": "completed",
+        "conclusion": "success",
+        "headSha": "a6ec349bbe8bf86b3e22fd4b601d6b62ad7b19ce",
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47997769613/job/147245221607",
+        "completedAt": "2026-12-08T05:59:04Z"
+      },
+      {
+        "id": 147245221589,
+        "name": "studio (typecheck + test + build)",
+        "status": "completed",
+        "conclusion": "success",
+        "headSha": "a6ec349bbe8bf86b3e22fd4b601d6b62ad7b19ce",
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47997769613/job/147245221589",
+        "completedAt": "2026-12-08T05:56:32Z"
+      },
+      {
+        "id": 147245221506,
+        "name": "e2e golden path (advisory)",
+        "status": "completed",
+        "conclusion": "success",
+        "headSha": "a6ec349bbe8bf86b3e22fd4b601d6b62ad7b19ce",
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47997769613/job/147245221506",
+        "completedAt": "2026-12-08T05:54:35Z"
+      },
+      {
+        "id": 147245221504,
+        "name": "hygiene (NUL + secrets + boundary + whitespace)",
+        "status": "completed",
+        "conclusion": "success",
+        "headSha": "a6ec349bbe8bf86b3e22fd4b601d6b62ad7b19ce",
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47997769613/job/147245221504",
+        "completedAt": "2026-12-08T05:55:23Z"
+      },
+      {
+        "id": 147245221502,
+        "name": "study-mcp (official SDK stdio + HTTP)",
+        "status": "completed",
+        "conclusion": "success",
+        "headSha": "a6ec349bbe8bf86b3e22fd4b601d6b62ad7b19ce",
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47997769613/job/147245221502",
+        "completedAt": "2026-12-08T05:54:12Z"
+      },
+      {
+        "id": 147245221468,
+        "name": "Simulazioni C2 · webkit",
+        "status": "completed",
+        "conclusion": "success",
+        "headSha": "a6ec349bbe8bf86b3e22fd4b601d6b62ad7b19ce",
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47997769527/job/147245221468",
+        "completedAt": "2026-12-08T05:58:12Z"
+      },
+      {
+        "id": 147245221407,
+        "name": "Simulazioni C5 · webkit",
+        "status": "completed",
+        "conclusion": "success",
+        "headSha": "a6ec349bbe8bf86b3e22fd4b601d6b62ad7b19ce",
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47997769527/job/147245221407",
+        "completedAt": "2026-12-08T05:57:24Z"
+      },
+      {
+        "id": 147245221338,
+        "name": "engine (pytest)",
+        "status": "completed",
+        "conclusion": "success",
+        "headSha": "a6ec349bbe8bf86b3e22fd4b601d6b62ad7b19ce",
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47997769613/job/147245221338",
+        "completedAt": "2026-12-08T05:55:38Z"
+      },
+      {
+        "id": 147245221336,
+        "name": "percorso (macos-15, webkit, webkit)",
+        "status": "completed",
+        "conclusion": "success",
+        "headSha": "a6ec349bbe8bf86b3e22fd4b601d6b62ad7b19ce",
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47997769508/job/147245221336",
+        "completedAt": "2026-12-08T05:54:39Z"
+      },
+      {
+        "id": 147245221314,
+        "name": "Simulazioni C1 · chromium",
+        "status": "completed",
+        "conclusion": "success",
+        "headSha": "a6ec349bbe8bf86b3e22fd4b601d6b62ad7b19ce",
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47997769527/job/147245221314",
+        "completedAt": "2026-12-08T05:59:05Z"
+      },
+      {
+        "id": 147245221310,
+        "name": "Simulazioni C4 · webkit",
+        "status": "completed",
+        "conclusion": "success",
+        "headSha": "a6ec349bbe8bf86b3e22fd4b601d6b62ad7b19ce",
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47997769527/job/147245221310",
+        "completedAt": "2026-12-08T05:57:44Z"
+      },
+      {
+        "id": 147245221303,
+        "name": "Simulazioni C4 · chromium",
+        "status": "completed",
+        "conclusion": "success",
+        "headSha": "a6ec349bbe8bf86b3e22fd4b601d6b62ad7b19ce",
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47997769527/job/147245221303",
+        "completedAt": "2026-12-08T05:57:26Z"
+      },
+      {
+        "id": 147245221211,
+        "name": "Simulazioni C6 · chromium",
+        "status": "completed",
+        "conclusion": "success",
+        "headSha": "a6ec349bbe8bf86b3e22fd4b601d6b62ad7b19ce",
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47997769527/job/147245221211",
+        "completedAt": "2026-12-08T05:55:29Z"
+      },
+      {
+        "id": 147245221210,
+        "name": "Simulazioni C1 · webkit",
+        "status": "completed",
+        "conclusion": "success",
+        "headSha": "a6ec349bbe8bf86b3e22fd4b601d6b62ad7b19ce",
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47997769527/job/147245221210",
+        "completedAt": "2026-12-08T05:58:29Z"
+      },
+      {
+        "id": 147245221208,
+        "name": "Simulazioni C2 · chromium",
+        "status": "completed",
+        "conclusion": "success",
+        "headSha": "a6ec349bbe8bf86b3e22fd4b601d6b62ad7b19ce",
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47997769527/job/147245221208",
+        "completedAt": "2026-12-08T06:02:35Z"
+      },
+      {
+        "id": 147245221203,
+        "name": "Simulazioni C3 · chromium",
+        "status": "completed",
+        "conclusion": "success",
+        "headSha": "a6ec349bbe8bf86b3e22fd4b601d6b62ad7b19ce",
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47997769527/job/147245221203",
+        "completedAt": "2026-12-08T05:59:48Z"
+      },
+      {
+        "id": 147245221145,
+        "name": "Simulazioni C5 · chromium",
+        "status": "completed",
+        "conclusion": "success",
+        "headSha": "a6ec349bbe8bf86b3e22fd4b601d6b62ad7b19ce",
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47997769527/job/147245221145",
+        "completedAt": "2026-12-08T05:57:58Z"
+      },
+      {
+        "id": 147245221143,
+        "name": "Simulazioni C3 · webkit",
+        "status": "completed",
+        "conclusion": "success",
+        "headSha": "a6ec349bbe8bf86b3e22fd4b601d6b62ad7b19ce",
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47997769527/job/147245221143",
+        "completedAt": "2026-12-08T05:58:16Z"
+      },
+      {
+        "id": 147245221072,
+        "name": "Simulazioni C6 · webkit",
+        "status": "completed",
+        "conclusion": "failure",
+        "headSha": "a6ec349bbe8bf86b3e22fd4b601d6b62ad7b19ce",
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47997769527/job/147245221072",
+        "completedAt": "2026-12-08T05:55:16Z"
+      },
+      {
+        "id": 147245220976,
+        "name": "evidence",
+        "status": "completed",
+        "conclusion": "failure",
+        "headSha": "a6ec349bbe8bf86b3e22fd4b601d6b62ad7b19ce",
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47997769517/job/147245220976",
+        "completedAt": "2026-12-08T06:04:00Z"
+      },
+      {
+        "id": 147245220798,
+        "name": "collaudo",
+        "status": "completed",
+        "conclusion": "success",
+        "headSha": "a6ec349bbe8bf86b3e22fd4b601d6b62ad7b19ce",
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47997769527/job/147245220798",
+        "completedAt": "2026-12-08T06:05:51Z"
+      },
+      {
+        "id": 147245220775,
+        "name": "Struttura del metodo e integrità dei contenuti",
+        "status": "completed",
+        "conclusion": "success",
+        "headSha": "a6ec349bbe8bf86b3e22fd4b601d6b62ad7b19ce",
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47997769651/job/147245220775",
+        "completedAt": "2026-12-08T05:53:58Z"
+      },
+      {
+        "id": 147245220748,
+        "name": "PR contract (owner + acceptance + evidence)",
+        "status": "completed",
+        "conclusion": "success",
+        "headSha": "a6ec349bbe8bf86b3e22fd4b601d6b62ad7b19ce",
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47997769670/job/147245220748",
+        "completedAt": "2026-12-08T05:53:45Z"
+      },
+      {
+        "id": 147245220491,
+        "name": "marketing",
+        "status": "completed",
+        "conclusion": "success",
+        "headSha": "a6ec349bbe8bf86b3e22fd4b601d6b62ad7b19ce",
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47997769500/job/147245220491",
+        "completedAt": "2026-12-08T05:56:30Z"
+      }
+    ]
+  },
+  "remainingFindings": [
+    {
+      "name": "Corpus evidence",
+      "job": 147245220976,
+      "tests": 924,
+      "failures": 15,
+      "errors": 27,
+      "reason": "Runtime/epoch/evidence mismatch; no editorial gate waived."
+    },
+    {
+      "name": "Simulazioni C6 WebKit",
+      "job": 147245221072,
+      "reason": "Desktop passed six simulations; tablet remained on Accesso al materiale for SIM-C5-L10-02/laboratori and timed out waiting for the bench. Cause undetermined. C1 WebKit passed on this candidate."
+    }
+  ],
+  "notChecked": [
+    "Physical phones/tablets and assistive technologies",
+    "Human usability or learning outcomes",
+    "Hosted resume on a separate new device in this retry (covered by the exact-candidate CI consumer)",
+    "Daiana's real archive, still expected later",
+    "Automatic removal of previously generated conflicting copies"
+  ]
+}
+

@@ -1,0 +1,63 @@
+{
+  "schema": "cric-review-continuation/1",
+  "observedAt": "2026-12-07T11:07:17.906143+00:00",
+  "origin": "7 December 2026 continuation after recovering previous chat",
+  "baseCommit": "a3e9225f24741769e14b44801882ccdf3c563426",
+  "candidateCommit": null,
+  "recovery": {
+    "sourceWorkspace": "/workspace/scratch/224aa555e908/ardesia",
+    "currentWorkspace": "/workspace/scratch/85e1051e6e7d/ardesia",
+    "previousCheckoutModified": false,
+    "originalPatchSha256": "1c87a8f41200a14851c91c9442f34c1d60d257d369039e1d808c24dda4af99d6",
+    "untrackedFilesRecovered": 18
+  },
+  "currentChecks": [
+    {
+      "command": "npm run test:contracts",
+      "result": "PASS",
+      "tests": 2,
+      "failed": 0,
+      "typescript": "PASS",
+      "receipt": "contracts-typescript.log"
+    },
+    {
+      "command": "python3 -m unittest discover -s tests -p test_hosted_package.py -v",
+      "result": "PASS",
+      "tests": 2
+    },
+    {
+      "command": "python3 -m unittest discover -s tests -p test_review_r11.py -v",
+      "result": "PASS_WITH_BROWSER_SKIPPED",
+      "tests": 3,
+      "passed": 2,
+      "skipped": 1,
+      "reason": "Browser evidence from previous chat is retained separately; new hosted browser pass is pending."
+    },
+    {
+      "command": "git diff --check",
+      "result": "PASS"
+    }
+  ],
+  "materialState": "All 4606 source questions, 302 activity records and 5 C6 supplements are visible in the protected review catalog as DRAFT; native access/publication state unchanged.",
+  "officialFormat": {
+    "source": "https://www.mur.gov.it/it/news/lunedi-13072026/medicina-al-le-iscrizioni-al-semestre-aperto",
+    "retrieval": "official source search result; direct-page opening failed in this session",
+    "policyFile": "policies/exams.json",
+    "choices": 21,
+    "completions": 10,
+    "minutes": 50,
+    "wrongPenalty": 0.1
+  },
+  "additionalChanges": [
+    "Removed trailing whitespace in frontend composition",
+    "Ignored local node_modules symlink as well as directory",
+    "Pointed exam-format attribution to the official MUR statement that describes the format"
+  ],
+  "deployment": {
+    "status": "NOT_RUN",
+    "target": "preview",
+    "project": "officina-di-fisica"
+  },
+  "humanAcceptance": "NOT_RUN",
+  "newSpending": false
+}

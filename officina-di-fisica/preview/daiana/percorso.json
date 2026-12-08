@@ -1,0 +1,905 @@
+{
+  "schema": "cric-daiana-percorso/1",
+  "version": "2026-12-07.1",
+  "contentStatus": "ready-for-integration",
+  "language": "it",
+  "title": "Daiana · Un percorso di prova, con spazio per le tue idee",
+  "introduction": [
+    "Puoi scegliere, saltare, fermarti e riprendere. Stiamo osservando il prodotto, non valutando te.",
+    "Parti dal primo sguardo prima di leggere la visione o i problemi già noti. Poi usa i compiti come piccoli obiettivi realistici.",
+    "Le risposte sono tutte facoltative. Un episodio concreto, una cosa da conservare e poche priorità motivate sono già un contributo utile."
+  ],
+  "sessionPlan": {
+    "coreMinutes": [
+      60,
+      75
+    ],
+    "estimatedCoreMinutes": 70,
+    "blocks": [
+      {
+        "id": "block-1",
+        "title": "Primo sguardo e tre esperienze",
+        "minutes": 22,
+        "steps": [
+          "first-impression",
+          "profile",
+          "c1",
+          "c2",
+          "c3"
+        ]
+      },
+      {
+        "id": "block-2",
+        "title": "Altri tre corsi e un ritorno",
+        "minutes": 22,
+        "steps": [
+          "c4",
+          "c5",
+          "c6",
+          "return-save"
+        ]
+      },
+      {
+        "id": "block-3",
+        "title": "Confronto, schermo piccolo e sintesi",
+        "minutes": 26,
+        "steps": [
+          "r12-comparison",
+          "mobile",
+          "reflection",
+          "close"
+        ]
+      }
+    ],
+    "optionalSteps": [
+      "tutor-future",
+      "depth-feedback",
+      "depth-tutor"
+    ],
+    "breakNote": "Le pause non rientrano nei tempi. Puoi fare un blocco alla volta; conserva una copia prima di cambiare browser o dispositivo. I minuti sono un orientamento, non una misura della tua prestazione.",
+    "completionRule": "Nessuna risposta è obbligatoria. Non provato, non applicabile e non osservato non sono giudizi negativi. Gli approfondimenti si aprono soltanto se vuoi."
+  },
+  "scales": {
+    "ease_7": {
+      "label": "Facilità del compito",
+      "min": 1,
+      "max": 7,
+      "minLabel": "Estremamente difficile",
+      "maxLabel": "Estremamente facile",
+      "naLabel": "Non osservato / non applicabile",
+      "help": "Valuta la facilità percepita del singolo obiettivo provato. È una scala descrittiva di questa revisione, non un test validato né un voto alla persona."
+    }
+  },
+  "responseSets": {
+    "task_core": [
+      {
+        "id": "outcome",
+        "type": "single",
+        "prompt": "Quanto del tuo obiettivo hai raggiunto?",
+        "optional": true,
+        "options": [
+          {
+            "value": "independent",
+            "label": "Raggiunto senza suggerimenti"
+          },
+          {
+            "value": "product_help",
+            "label": "Raggiunto con aiuti del prodotto"
+          },
+          {
+            "value": "external_help",
+            "label": "Raggiunto con aiuto esterno"
+          },
+          {
+            "value": "partial",
+            "label": "Raggiunto in parte"
+          },
+          {
+            "value": "not_reached",
+            "label": "Provato, non raggiunto"
+          },
+          {
+            "value": "not_tried",
+            "label": "Non provato"
+          },
+          {
+            "value": "not_applicable",
+            "label": "Non applicabile"
+          }
+        ],
+        "help": "Gli aiuti del prodotto sono suggerimenti o spiegazioni usati per proseguire; l’aiuto esterno viene da un’altra persona o fonte. Se si sovrappongono, indica quello più esterno e spiegalo nell’appunto."
+      },
+      {
+        "id": "ease",
+        "type": "scale",
+        "prompt": "Nel complesso, quanto è stato facile o difficile raggiungere questo obiettivo?",
+        "optional": true,
+        "scale": "ease_7",
+        "help": "Valuta solo ciò che hai provato. Non osservato non è un voto negativo."
+      },
+      {
+        "id": "evidence",
+        "type": "textarea",
+        "prompt": "Scegli un momento concreto: che cosa volevi ottenere, che cosa ti aspettavi e che cosa è successo?",
+        "optional": true,
+        "help": "Puoi rimandare a un appunto o a un segno sulla pagina. Un esempio utile vale più di un commento su ogni dettaglio; indica anche ciò che vorresti conservare."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "first-impression",
+      "kind": "first_look",
+      "title": "Prima di tutto: il tuo primo sguardo",
+      "phase": "Primo sguardo",
+      "core": true,
+      "minutes": 3,
+      "goal": "Guarda l’ingresso del prodotto e prova a capire che cosa potresti farci, senza leggere prima la visione o commenti altrui. Scegli liberamente la prima azione, poi racconta qui la tua impressione.",
+      "start": {
+        "url": "/#home",
+        "label": "Apri la pagina da provare"
+      },
+      "instructions": [
+        "Se avevi già conservato una prima impressione nel quaderno iniziale, puoi lasciarla com’è: non serve riscriverla dopo aver conosciuto il prodotto.",
+        "Puoi fermarti dove ti fermeresti spontaneamente. Non c’è una risposta corretta."
+      ],
+      "questions": [
+        {
+          "id": "impression",
+          "type": "textarea",
+          "prompt": "Che cosa pensi di poter fare qui? Da dove inizieresti, e dove ti fermeresti?",
+          "optional": true,
+          "help": "Scrivi la tua prima lettura senza cercare una definizione del progetto. Se l’impressione precedente è già presente, puoi lasciare questa risposta vuota."
+        }
+      ]
+    },
+    {
+      "id": "profile",
+      "kind": "profile",
+      "title": "Il punto di vista da cui osservi",
+      "phase": "Contesto",
+      "core": true,
+      "minutes": 4,
+      "goal": "Bastano poche informazioni per interpretare il tuo riscontro. Non servono nome, contatti, età o dati di studenti.",
+      "questions": [
+        {
+          "id": "role",
+          "type": "single",
+          "prompt": "Con quale ruolo stai facendo soprattutto questa prova?",
+          "optional": true,
+          "options": [
+            {
+              "value": "expert_partner",
+              "label": "Collaboratrice o revisora esperta del progetto"
+            },
+            {
+              "value": "teacher_tutor",
+              "label": "Docente o tutor"
+            },
+            {
+              "value": "target_student",
+              "label": "Persona che studierebbe questi contenuti per sé"
+            },
+            {
+              "value": "other",
+              "label": "Un altro punto di vista"
+            },
+            {
+              "value": "not_stated",
+              "label": "Preferisco non indicarlo"
+            }
+          ]
+        },
+        {
+          "id": "product_familiarity",
+          "type": "single",
+          "prompt": "Quanto conoscevi già questo prodotto prima di oggi?",
+          "optional": true,
+          "options": [
+            {
+              "value": "first_visit",
+              "label": "È la prima volta che lo vedo"
+            },
+            {
+              "value": "seen_before",
+              "label": "Lo avevo visto, senza usarlo molto"
+            },
+            {
+              "value": "used_before",
+              "label": "Lo avevo già usato"
+            },
+            {
+              "value": "project_work",
+              "label": "Ho contribuito al progetto o ne conosco il lavoro interno"
+            },
+            {
+              "value": "not_stated",
+              "label": "Preferisco non indicarlo"
+            }
+          ]
+        },
+        {
+          "id": "physics_familiarity",
+          "type": "single",
+          "prompt": "Qual è la tua familiarità attuale con la fisica proposta?",
+          "optional": true,
+          "options": [
+            {
+              "value": "little_recent_use",
+              "label": "Non la pratico da tempo o la conosco poco"
+            },
+            {
+              "value": "studying",
+              "label": "La sto studiando"
+            },
+            {
+              "value": "teaching_or_work",
+              "label": "La uso, la insegno o la seguo per lavoro"
+            },
+            {
+              "value": "varies",
+              "label": "Varia molto secondo l’argomento"
+            },
+            {
+              "value": "not_stated",
+              "label": "Preferisco non indicarlo"
+            }
+          ]
+        },
+        {
+          "id": "device",
+          "type": "single",
+          "prompt": "Quale dispositivo stai usando principalmente per questa prova?",
+          "optional": true,
+          "options": [
+            {
+              "value": "desktop",
+              "label": "Computer"
+            },
+            {
+              "value": "phone",
+              "label": "Telefono"
+            },
+            {
+              "value": "tablet",
+              "label": "Tablet"
+            },
+            {
+              "value": "not_stated",
+              "label": "Preferisco non indicarlo"
+            }
+          ]
+        },
+        {
+          "id": "setup_note",
+          "type": "textarea",
+          "prompt": "C’è qualcosa nella tua situazione d’uso che aiuta a capire la prova?",
+          "optional": true,
+          "detail": true,
+          "help": "Per esempio zoom, tastiera, touch, pennino o cambio di dispositivo. Non occorre cercare dettagli tecnici o aggiungere dati personali."
+        },
+        {
+          "id": "browser",
+          "type": "text",
+          "prompt": "Quale browser stai usando, se lo sai?",
+          "optional": true,
+          "detail": true,
+          "help": "Basta il nome, per esempio Safari, Chrome, Firefox o Edge. Non serve cercare numeri di versione o altri dati tecnici."
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "kind": "task",
+      "title": "C1 · Ricostruire un moto",
+      "phase": "Esperienza",
+      "core": true,
+      "minutes": 5,
+      "courseId": "C1",
+      "goal": "Devi chiarire come viene descritto il moto di un oggetto. Trova un esempio che ti sembri utile; prima di aprire la soluzione, prova a ricostruire che cosa sta succedendo. Poi usa la spiegazione per controllare un passaggio o un grafico.",
+      "start": {
+        "url": "/#corso/C1",
+        "label": "Apri la pagina da provare"
+      },
+      "responseSet": "task_core",
+      "questions": [
+        {
+          "id": "transfer",
+          "type": "textarea",
+          "prompt": "Dopo il caso, quale piccola variazione sapresti affrontare e quale passaggio vorresti ancora chiarire?",
+          "optional": true,
+          "detail": true,
+          "help": "Indica un esempio; non occorre risolvere un secondo esercizio."
+        }
+      ],
+      "instructions": [
+        "Puoi fermarti al primo episodio utile: non occorre completare il corso.",
+        "Se resti senza un prossimo passo, annota il punto e scegli se usare un aiuto, proseguire o saltare."
+      ]
+    },
+    {
+      "id": "c2",
+      "kind": "task",
+      "title": "C2 · Fare e controllare una previsione sui fluidi",
+      "phase": "Esperienza",
+      "core": true,
+      "minutes": 5,
+      "courseId": "C2",
+      "goal": "Vuoi capire come cambia il flusso di un liquido quando cambia una condizione del problema. Scegli un caso di portata o pressione, fai una previsione e usa ciò che trovi per controllarla. Ricostruisci quale grandezza hai variato e quale risultato osservi.",
+      "start": {
+        "url": "/#corso/C2",
+        "label": "Apri la pagina da provare"
+      },
+      "responseSet": "task_core",
+      "questions": [
+        {
+          "id": "feedback",
+          "type": "textarea",
+          "prompt": "Se hai ricevuto un riscontro a una risposta, che cosa ti ha fatto fare dopo?",
+          "optional": true,
+          "detail": true,
+          "help": "Riporta risposta, messaggio e prossimo tentativo quando li hai osservati. Se non è accaduto, lascia vuoto: non devi inventare un errore."
+        }
+      ],
+      "instructions": [
+        "Puoi fermarti al primo episodio utile: non occorre completare il corso.",
+        "Se resti senza un prossimo passo, annota il punto e scegli se usare un aiuto, proseguire o saltare."
+      ]
+    },
+    {
+      "id": "c3",
+      "kind": "task",
+      "title": "C3 · Spiegare un bilancio energetico",
+      "phase": "Esperienza",
+      "core": true,
+      "minutes": 5,
+      "courseId": "C3",
+      "goal": "Vuoi spiegare a una persona che cosa entra o esce da un sistema durante una trasformazione. Scegli un esempio e usa il materiale per ricostruire il bilancio e il significato dei segni, facendo riferimento al caso concreto.",
+      "start": {
+        "url": "/#corso/C3",
+        "label": "Apri la pagina da provare"
+      },
+      "responseSet": "task_core",
+      "questions": [
+        {
+          "id": "meaning",
+          "type": "textarea",
+          "prompt": "C’è un passaggio in cui testo, simboli o rappresentazioni hanno cambiato la tua interpretazione?",
+          "optional": true,
+          "detail": true,
+          "help": "Può essere un chiarimento oppure una nuova ambiguità; cita il punto osservato."
+        }
+      ],
+      "instructions": [
+        "Puoi fermarti al primo episodio utile: non occorre completare il corso.",
+        "Se resti senza un prossimo passo, annota il punto e scegli se usare un aiuto, proseguire o saltare."
+      ]
+    },
+    {
+      "id": "c4",
+      "kind": "task",
+      "title": "C4 · Giustificare un effetto in una rete",
+      "phase": "Esperienza",
+      "core": true,
+      "minutes": 5,
+      "courseId": "C4",
+      "goal": "Devi decidere come cambia il comportamento di una rete quando cambia un collegamento. Trova un esempio di circuito o condensatori; prova a giustificare la previsione usando la figura e una relazione del caso, poi controlla la tua lettura.",
+      "start": {
+        "url": "/#corso/C4",
+        "label": "Apri la pagina da provare"
+      },
+      "responseSet": "task_core",
+      "questions": [
+        {
+          "id": "representation",
+          "type": "textarea",
+          "prompt": "Quale collegamento tra figura, parole e calcolo sei riuscita a ricostruire? Dove, se è successo, hai perso quel collegamento?",
+          "optional": true,
+          "detail": true
+        }
+      ],
+      "instructions": [
+        "Puoi fermarti al primo episodio utile: non occorre completare il corso.",
+        "Se resti senza un prossimo passo, annota il punto e scegli se usare un aiuto, proseguire o saltare."
+      ]
+    },
+    {
+      "id": "c5",
+      "kind": "task",
+      "title": "C5 · Passare dal web a un documento e tornare",
+      "phase": "Esperienza",
+      "core": true,
+      "minutes": 7,
+      "courseId": "C5",
+      "goal": "Vuoi riprendere fuori dallo schermo un caso di ottica, onde o attenuazione. Trova nel corso un caso utile, poi nel materiale PDF il punto che useresti per riprenderlo. Prova a tornare dal documento al contesto web e annota titolo, pagina e destinazione effettiva.",
+      "start": {
+        "url": "/#corso/C5",
+        "label": "Apri la pagina da provare"
+      },
+      "responseSet": "task_core",
+      "questions": [
+        {
+          "id": "pdf_identity",
+          "type": "textarea",
+          "prompt": "Quale documento e quale pagina hai usato? Che rapporto hai riconosciuto con il contenuto web?",
+          "optional": true,
+          "detail": true,
+          "help": "Due documenti possono essere proposte o edizioni diverse. Se non trovi una corrispondenza, descrivi che cosa cercavi senza presumerla."
+        },
+        {
+          "id": "pdf_use",
+          "type": "textarea",
+          "prompt": "Per quale momento di studio useresti quella pagina su carta o in PDF, e quale passaggio faresti sul web?",
+          "optional": true,
+          "detail": true
+        }
+      ],
+      "instructions": [
+        "Puoi fermarti al primo episodio utile: non occorre completare il corso.",
+        "Se resti senza un prossimo passo, annota il punto e scegli se usare un aiuto, proseguire o saltare."
+      ],
+      "links": [
+        {
+          "url": "/materiali-revisione/c5-quaderno-20261207.pdf",
+          "label": "Quaderno C5 in revisione · PDF del 7 dicembre"
+        },
+        {
+          "url": "/download/C5/dispensa",
+          "label": "Dispensa del corso C5 · PDF nativo"
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "kind": "task",
+      "title": "C6 · Scegliere che cosa ripassare",
+      "phase": "Esperienza",
+      "core": true,
+      "minutes": 5,
+      "courseId": "C6",
+      "goal": "Hai pochi minuti per capire che cosa ripassare. Avvia un’attività breve, affronta almeno un quesito e usa il riscontro per scegliere un passo successivo. Interrompi solo secondo le regole mostrate e prova a ritrovare quel tentativo o il punto da cui ripartire.",
+      "start": {
+        "url": "/#corso/C6",
+        "label": "Apri la pagina da provare"
+      },
+      "responseSet": "task_core",
+      "questions": [
+        {
+          "id": "next_action",
+          "type": "textarea",
+          "prompt": "Da quale evidenza hai ricavato il prossimo passo di ripasso? Che cosa avresti fatto diversamente senza quel riscontro?",
+          "optional": true,
+          "detail": true
+        }
+      ],
+      "instructions": [
+        "Scegli una prova compatibile con il tempo che hai: non occorre concludere una simulazione lunga.",
+        "Se una modalità richiede una sessione più lunga o non consente la pausa che ti serve, puoi limitarti alle istruzioni e registrare «Non provato»."
+      ]
+    },
+    {
+      "id": "return-save",
+      "kind": "task",
+      "title": "Tornare a qualcosa che conta",
+      "phase": "Ritorno e ripresa",
+      "core": true,
+      "minutes": 5,
+      "goal": "Scegli un tentativo o un appunto creato durante la prova che vorresti ritrovare domani. Prima di uscire, scrivi che cosa ti aspetti di ritrovare. Usa i comandi che riconosci, passa a un’altra risorsa e torna. Se ti sembra appropriato, ricarica una volta e controlla che cosa è rimasto e dove.",
+      "start": {
+        "url": "/#studio",
+        "label": "Apri la pagina da provare"
+      },
+      "instructions": [
+        "Usa il quaderno di prova e contenuti creati per questa sessione. Non cancellare tracce precedenti per eseguire il compito.",
+        "Il lavoro dentro il corso e gli appunti della revisione sono due oggetti diversi: indica quale dei due stai cercando."
+      ],
+      "responseSet": "task_core",
+      "questions": [
+        {
+          "id": "return_path",
+          "type": "textarea",
+          "prompt": "Quale percorso hai seguito per tornare? Che cosa ti avrebbe fatto riconoscere prima il punto giusto?",
+          "optional": true,
+          "detail": true
+        }
+      ]
+    },
+    {
+      "id": "r12-comparison",
+      "kind": "comparison",
+      "title": "R1.2 · Confrontare due letture dello stesso caso",
+      "phase": "Confronto",
+      "core": true,
+      "minutes": 12,
+      "goal": "Nella prima lettura prova a ricostruire perché il corpo del caso galleggia e quale parte resta immersa, usando testo, passaggi e rappresentazioni. Annota il punto che ha cambiato o confermato il tuo ragionamento. Poi affronta lo stesso obiettivo nell’altra lettura: separa ciò che dipende dall’interfaccia da ciò che ora conosci già.",
+      "links": [
+        {
+          "url": "/revisione/index.html?vista=racconto",
+          "label": "Lettura A · Racconto"
+        },
+        {
+          "url": "/revisione/index.html?vista=affiancata",
+          "label": "Lettura B · Affiancata"
+        }
+      ],
+      "instructions": [
+        "Segui l’ordine A→B oppure B→A indicato dal quaderno. Rimane lo stesso quando riprendi la sessione.",
+        "Se conoscevi già una lettura o cambi l’ordine, annotalo. Non cancellare il tuo lavoro per rendere il confronto apparentemente nuovo.",
+        "Alla seconda lettura conosci già il caso: velocità e successo da soli non dimostrano che una disposizione sia migliore."
+      ],
+      "comparison": {
+        "orderOptions": [
+          "AB",
+          "BA"
+        ],
+        "preserveOrderOnResume": true,
+        "recordActualOrder": true,
+        "assignmentNote": "Ordine assegnato una volta e conservato. Per altre persone si possono alternare gli ordini; una singola revisione non elimina l’effetto di apprendimento."
+      },
+      "questions": [
+        {
+          "id": "actual_order",
+          "type": "single",
+          "prompt": "Quale ordine hai effettivamente seguito?",
+          "optional": true,
+          "options": [
+            {
+              "value": "AB",
+              "label": "Prima A, poi B"
+            },
+            {
+              "value": "BA",
+              "label": "Prima B, poi A"
+            },
+            {
+              "value": "A_only",
+              "label": "Ho provato soltanto A"
+            },
+            {
+              "value": "B_only",
+              "label": "Ho provato soltanto B"
+            },
+            {
+              "value": "not_tried",
+              "label": "Non ho provato il confronto"
+            }
+          ]
+        },
+        {
+          "id": "a_ease",
+          "type": "scale",
+          "prompt": "Nella lettura A, quanto è stato facile o difficile raggiungere l’obiettivo?",
+          "optional": true,
+          "scale": "ease_7"
+        },
+        {
+          "id": "b_ease",
+          "type": "scale",
+          "prompt": "Nella lettura B, quanto è stato facile o difficile raggiungere l’obiettivo?",
+          "optional": true,
+          "scale": "ease_7"
+        },
+        {
+          "id": "difference",
+          "type": "textarea",
+          "prompt": "Quale differenza concreta hai osservato tra le due letture?",
+          "optional": true,
+          "help": "Cita un passaggio, un ritorno al testo o un’interazione. Se non hai osservato differenze, va bene dirlo."
+        },
+        {
+          "id": "preference",
+          "type": "single",
+          "prompt": "Per questo obiettivo, quale lettura sceglieresti?",
+          "optional": true,
+          "options": [
+            {
+              "value": "A",
+              "label": "A · Racconto"
+            },
+            {
+              "value": "B",
+              "label": "B · Affiancata"
+            },
+            {
+              "value": "depends",
+              "label": "Dipende dal momento o dallo scopo"
+            },
+            {
+              "value": "no_difference",
+              "label": "Non ho una preferenza"
+            },
+            {
+              "value": "not_enough",
+              "label": "Non ho abbastanza elementi"
+            }
+          ]
+        },
+        {
+          "id": "preference_reason",
+          "type": "textarea",
+          "prompt": "Quale episodio sostiene la scelta e che cosa conserveresti dell’altra lettura?",
+          "optional": true,
+          "detail": true,
+          "help": "Se avevi già visto il caso o una delle letture, indicalo. Preferenza personale e comprensione osservata possono essere diverse."
+        }
+      ]
+    },
+    {
+      "id": "mobile",
+      "kind": "task",
+      "title": "Riprendere un’azione su uno schermo piccolo",
+      "phase": "Schermo piccolo",
+      "core": true,
+      "minutes": 4,
+      "goal": "Se hai un telefono o tablet disponibile, riprendi una delle azioni appena fatte: per esempio leggere un passaggio, usare un controllo o ritrovare un appunto. Se preferisci restringere una finestra sul computer, indica che è una simulazione. Puoi anche non provare questo passaggio.",
+      "start": {
+        "url": "/daiana/",
+        "label": "Apri il quaderno sul dispositivo scelto"
+      },
+      "instructions": [
+        "Scegli tu una pagina già usata e un obiettivo breve. Un dispositivo reale e una finestra stretta non sono la stessa prova.",
+        "Gli appunti locali non passano automaticamente da un dispositivo all’altro. Conserva una copia prima di cambiare ambiente."
+      ],
+      "responseSet": "task_core",
+      "questions": [
+        {
+          "id": "mode",
+          "type": "single",
+          "prompt": "In quale ambiente hai fatto questa parte?",
+          "optional": true,
+          "options": [
+            {
+              "value": "real_phone",
+              "label": "Telefono reale"
+            },
+            {
+              "value": "real_tablet",
+              "label": "Tablet reale"
+            },
+            {
+              "value": "desktop_narrow",
+              "label": "Finestra stretta sul computer"
+            },
+            {
+              "value": "not_tried",
+              "label": "Non provata"
+            }
+          ]
+        },
+        {
+          "id": "device_observation",
+          "type": "textarea",
+          "prompt": "Quale episodio è cambiato rispetto alla prova precedente?",
+          "optional": true,
+          "detail": true,
+          "help": "Per esempio un tocco, un testo, un grafico, la tastiera o il ritorno alla pagina. Non serve cercare un problema se non lo hai incontrato."
+        }
+      ]
+    },
+    {
+      "id": "reflection",
+      "kind": "reflection",
+      "title": "Che cosa conservare, che cosa cambiare per primo",
+      "phase": "Sintesi",
+      "core": true,
+      "minutes": 7,
+      "goal": "Riparti dagli episodi che hai appena osservato. Non serve giudicare ogni pagina o proporre una soluzione a ogni difficoltà.",
+      "questions": [
+        {
+          "id": "strength",
+          "type": "textarea",
+          "prompt": "Quale cosa ti ha aiutata davvero e vorresti conservare anche dopo una revisione?",
+          "optional": true,
+          "help": "Indica un episodio o un appunto, non soltanto un aggettivo."
+        },
+        {
+          "id": "obstacle",
+          "type": "textarea",
+          "prompt": "Quale ostacolo o ambiguità ha inciso di più sul tuo obiettivo, se ce n’è stato uno?",
+          "optional": true,
+          "help": "Descrivi prima ciò che è successo e il suo effetto. La possibile soluzione può venire dopo."
+        },
+        {
+          "id": "missing",
+          "type": "textarea",
+          "prompt": "Che cosa ti serviva per il tuo obiettivo e non hai trovato, oppure non hai riconosciuto?",
+          "optional": true,
+          "detail": true,
+          "help": "Distingui «non presente» da «non trovato» quando non puoi verificarlo."
+        },
+        {
+          "id": "priorities",
+          "type": "ranking",
+          "prompt": "Quali sono al massimo le tre cose su cui lavoreresti per prime?",
+          "optional": true,
+          "maxItems": 3,
+          "help": "Scrivi appunti o interventi in ordine di impatto sullo studio. Puoi indicarne uno solo o nessuno; non è una lista obbligatoria di difetti."
+        },
+        {
+          "id": "improvement_test",
+          "type": "textarea",
+          "prompt": "Per la prima priorità, che piccolo cambiamento o prova vorresti costruire? Che cosa ti convincerebbe che è utile?",
+          "optional": true,
+          "help": "Descrivi chi dovrebbe fare che cosa, su quale caso, e quale differenza osservabile cercheresti. Puoi proporre anche di verificare meglio il bisogno prima di cambiare l’interfaccia."
+        },
+        {
+          "id": "criteria",
+          "type": "textarea",
+          "prompt": "Se vuoi approfondire: quali criteri hanno sostenuto il tuo giudizio?",
+          "optional": true,
+          "detail": true,
+          "help": "Scegli soltanto ciò che hai osservato: poter spiegare un passaggio; collegare simboli, unità e ipotesi; usare il riscontro per un nuovo tentativo; ritrovare il proprio lavoro; leggere e agire nel proprio ambiente. Cita la prova e lascia aperto ciò che richiede altre persone o una verifica scientifica."
+        }
+      ]
+    },
+    {
+      "id": "tutor-future",
+      "kind": "future",
+      "title": "Facoltativo · Una prossima prova per il tutor",
+      "phase": "Idee per il futuro",
+      "core": false,
+      "minutes": 8,
+      "goal": "Solo dopo l’esperienza attuale, confronta ciò che hai visto con una situazione reale di studio o tutoraggio che conosci. Le idee sul futuro rimangono proposte da verificare.",
+      "start": {
+        "url": "/daiana/#visione",
+        "label": "Leggi la direzione del progetto"
+      },
+      "instructions": [
+        "Parti da una situazione reale, non da una lista di funzioni desiderabili in astratto.",
+        "Se disegni una proposta, intitola l’appunto «Proposta» e collegala all’episodio o al bisogno che l’ha fatta nascere."
+      ],
+      "questions": [
+        {
+          "id": "real_need",
+          "type": "textarea",
+          "prompt": "In quale situazione reale useresti qualcosa di simile? Come affronti oggi quel bisogno?",
+          "optional": true,
+          "help": "Per esempio una domanda inattesa durante una spiegazione, un ripasso interrotto o un passaggio da chiarire. Evita nomi o dati di studenti."
+        },
+        {
+          "id": "future_try",
+          "type": "textarea",
+          "prompt": "Quale piccola prova vorresti costruire insieme, e con chi sarebbe sensato farla?",
+          "optional": true,
+          "help": "Descrivi la scena, l’obiettivo, il materiale necessario e che cosa osserveresti. La tua revisione esperta e una prova con chi studia danno informazioni diverse."
+        },
+        {
+          "id": "idea_value",
+          "type": "textarea",
+          "prompt": "Quale miglioramento desideri, per quale ragione, e che cosa rischierebbe di complicare o far perdere?",
+          "optional": true,
+          "detail": true,
+          "help": "Puoi allegare uno schizzo. Se non hai una soluzione, il bisogno e il suo contesto sono già utili."
+        },
+        {
+          "id": "vision_match",
+          "type": "textarea",
+          "prompt": "Della direzione proposta, che cosa è sostenuto dalla tua esperienza di oggi e che cosa rimane soltanto un’ipotesi?",
+          "optional": true,
+          "detail": true
+        }
+      ]
+    },
+    {
+      "id": "depth-feedback",
+      "kind": "task",
+      "title": "Facoltativo · Seguire un riscontro fino al nuovo tentativo",
+      "phase": "Approfondimenti",
+      "core": false,
+      "minutes": 8,
+      "goal": "Scegli un caso già incontrato in cui vuoi capire meglio il riscontro a una risposta. Fai un tentativo, leggi ciò che il prodotto restituisce e prova a decidere che cosa cambieresti nel ragionamento. Se riprovi, osserva come viene rappresentato il nuovo tentativo.",
+      "start": {
+        "url": "/#corso/C2",
+        "label": "Apri la pagina da provare"
+      },
+      "links": [
+        {
+          "url": "/materiali-revisione/c2-riprova-20261206.html",
+          "label": "Prototipo separato C2 · riscontro e riprova"
+        }
+      ],
+      "instructions": [
+        "Il prototipo separato e il corso nativo sono ambienti distinti: indica quale hai usato. Non presupporre che condividano i tentativi.",
+        "Puoi usare una risposta che ritieni plausibile. Se non osservi un errore o un nuovo tentativo, non occorre crearne uno per compilare una voce."
+      ],
+      "responseSet": "task_core",
+      "questions": [
+        {
+          "id": "feedback_loop",
+          "type": "textarea",
+          "prompt": "Che cosa diceva il riscontro, quale cambiamento hai fatto e che cosa è successo dopo?",
+          "optional": true,
+          "detail": true
+        }
+      ]
+    },
+    {
+      "id": "depth-tutor",
+      "kind": "task",
+      "title": "Facoltativo · Una deviazione durante una spiegazione",
+      "phase": "Approfondimenti",
+      "core": false,
+      "minutes": 8,
+      "goal": "Immagina una spiegazione che conosci: emerge una domanda e ti serve un altro esempio, una figura o un caso con un dato diverso. Parti da una risorsa già usata, cerca ciò che ti serve e prova a tornare al filo iniziale. Usa soltanto i comandi che trovi oggi.",
+      "start": {
+        "url": "/#studio",
+        "label": "Apri la pagina da provare"
+      },
+      "instructions": [
+        "Descrivi prima il bisogno concreto. Se lo strumento che immagini non esiste, registra il limite senza attribuire al prodotto un risultato non osservato.",
+        "Questo compito osserva il prodotto presente; una proposta di tutor futuro può nascere dopo."
+      ],
+      "responseSet": "task_core",
+      "questions": [
+        {
+          "id": "lesson_flow",
+          "type": "textarea",
+          "prompt": "Che cosa volevi mostrare, che percorso hai fatto e dove sei riuscita a riprendere la spiegazione?",
+          "optional": true,
+          "detail": true
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "kind": "close",
+      "title": "Chiudere, conservare e consegnare quando vuoi",
+      "phase": "Consegna",
+      "core": true,
+      "minutes": 3,
+      "goal": "Rileggi gli appunti che ritieni importanti, conserva una copia JSON completa e prepara il rapporto HTML se vuoi condividerlo. Puoi esportare anche singole immagini annotate. Non c’è invio automatico e non occorre completare tutte le risposte.",
+      "instructions": [
+        "Conserva il JSON per mantenere la copia più completa dei dati della revisione; il rapporto HTML serve alla lettura con immagini.",
+        "Controlla ciò che vuoi condividere e invialo ad Andrea quando scegli tu. Una prova incompleta, con il suo contesto, resta utile."
+      ],
+      "questions": [
+        {
+          "id": "coverage",
+          "type": "textarea",
+          "prompt": "Quali parti hai saltato o vorresti riprendere, e per quale ragione?",
+          "optional": true,
+          "help": "Tempo, accesso, interesse, materiale o altro: non occorre giustificare ogni campo vuoto."
+        },
+        {
+          "id": "session_usefulness",
+          "type": "textarea",
+          "prompt": "Che cosa renderebbe questa stessa revisione più utile o meno faticosa?",
+          "optional": true,
+          "detail": true
+        }
+      ]
+    }
+  ],
+  "interpretation": [
+    "Distinguere il riscontro di una collaboratrice esperta dall’osservazione di persone che rappresentano chi studierà con il prodotto.",
+    "Separare ciò che è accaduto, l’interpretazione, il bisogno e la soluzione proposta. Le ipotesi diventano nuove prove, non fatti accertati.",
+    "Una preferenza, un punteggio o una sessione positiva non attribuiscono da soli validità scientifica, efficacia didattica, accettazione umana complessiva o rappresentatività statistica.",
+    "Non aggregare le risposte non osservate come punteggi bassi. Non confrontare i tempi dei compiti come benchmark: i percorsi sono flessibili e non controllati."
+  ],
+  "sources": [
+    {
+      "id": "govuk-usability",
+      "title": "GOV.UK · Using moderated usability testing",
+      "url": "https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing",
+      "use": "Compiti realistici e osservabili, poche indicazioni che non anticipino il percorso, spazio per seguire l’esperienza della persona. Il quaderno adatta questi principi a una revisione autonoma."
+    },
+    {
+      "id": "govuk-notes",
+      "title": "GOV.UK · Taking notes and recording user research sessions",
+      "url": "https://www.gov.uk/service-manual/user-research/taking-notes-and-recording-user-research-sessions",
+      "use": "Appunti legati a episodi e contesto; distinguere ciò che si vede o si sente dall’interpretazione. Schermate e segni servono a rendere riconoscibile un passaggio."
+    },
+    {
+      "id": "nng-leading",
+      "title": "Nielsen Norman Group · Avoid Leading Questions to Get Better Insights from Participants",
+      "url": "https://www.nngroup.com/articles/leading-questions/",
+      "use": "Domande neutrali che non presuppongono una difficoltà, un’emozione o una preferenza. Riscontri positivi, assenza di problemi e mancata osservazione restano risposte valide."
+    },
+    {
+      "id": "nng-tasks",
+      "title": "Nielsen Norman Group · Turn User Goals into Task Scenarios for Usability Testing",
+      "url": "https://www.nngroup.com/articles/task-scenarios-usability-testing/",
+      "use": "Scenari che esprimono un obiettivo e una situazione d’uso, senza trasformarli in istruzioni sui pulsanti. Le azioni effettive accompagnano le opinioni."
+    }
+  ]
+}

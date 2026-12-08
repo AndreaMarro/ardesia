@@ -1,0 +1,16 @@
+{
+  "schema": "cric-review-bootstrap-browser/1",
+  "startedAt": "2026-12-07T13:29:58.105Z",
+  "syntheticOnly": true,
+  "studyWrites": [],
+  "pageErrors": [],
+  "checks": [
+    "Eight actual reader/review routes carry exactly one bootstrap with the original CSP; hub/session/guide excluded",
+    "Live material manifest identifies both original source bytes and actual served HTML bytes",
+    "Cold native page loads only the inert bootstrap; no dock, annotation module, CSS, questionnaire, or review storage",
+    "Explicit query creates the same-page dock; annotation code loads only when opened; no iframe or CSP change",
+    "Activation survives query-free reload within the tab; explicit termination clears activation and stays off on reload"
+  ],
+  "status": "PASS",
+  "finishedAt": "2026-12-07T13:30:05.506Z"
+}

@@ -1,3 +1,116 @@
+# Ripresa corrente — 8 dicembre 2026 · Riprova allegati completata
+
+La richiesta «RIPROVA» ha chiuso la verifica hosted rimasta interrotta e ha trovato un difetto concreto di duplicazione, ora corretto. Partire dalla [ricevuta dell'8 dicembre](../../officina-di-fisica/docs/evidence/daiana-20261207/review-v3/retry-20261208.json), dal [dossier aggiornato](../../officina-di-fisica/docs/evidence/daiana-20261207/review-v3/README.md) e dall'[estratto CI](../../officina-di-fisica/docs/evidence/daiana-20261207/review-v3/retry-ci-success.txt). Non ripartire da inventario, questionario, guida o pubblicazione già completati.
+
+**Candidata applicativa:** `a6ec349bbe8bf86b3e22fd4b601d6b62ad7b19ce`, tree `166514c8561c9bf09e2981cac923372514b94c59`, nella PR #391 aperta/draft con base canonica `77ce411db3b95afd45cb2a3ebe51588cbdded07c`. **Preview READY:** `dpl_FhrCuMMeMfASRr9pfV8FPYB6XWyW`; entrambi gli alias della revisione puntano a questa fonte. I grant precedenti sono conservati, fuori da Git. Manifest, health e annotazioni.js servito sono coerenti. Produzione invariata.
+
+**Prova HTTPS completata:** nuovo profilo sintetico, caricamento reale da file JPEG, punto, salvataggio online, due riaperture, una sola annotazione, export JSON e HTML con immagine effettiva. La conversione in PNG conserva gli stessi pixel dell'immagine originale. Le sessioni tecniche sono state chiuse dall'interfaccia. Nessun riscontro di Daiana è stato inventato o importato; i suoi file arriveranno «dopo».
+
+**Difetto corretto:** `page.uri: ''` dell'annotatore hub diventava `https://invalid.local/` all'importazione e produceva una falsa variante. Ora l'assenza dell'URI resta vuota. Nessuna cancellazione delle copie storiche e nessuna modifica alle varianti autentiche. Test unitario RED prima / 10 GREEN dopo; due reload ed export verificati dal nuovo consumer. L'esecuzione browser locale è rimasta NOT_RUN per Chromium mancante; la CI e la prova hosted hanno ricevute distinte.
+
+**CI terminale della SHA applicativa:** 29 check, 27 SUCCESS e due FAILURE. Collaudo completo PASS: 346 Node, 2 contratti, 149 Python; nuovo roundtrip, ripresa su dispositivo vuoto e byte immagine inclusi. Hygiene PASS dopo la rimozione di un solo spazio dall'estratto precedente. Restano rossi corpus evidence (924 test, 15 failure, 27 errori) e C6 WebKit tablet, fermo su «Accesso al materiale» per la lente; il precedente C1 WebKit passa. Non dichiarare verde l'intera pipeline o risolta una causa WebKit non isolata.
+
+## Prossimi quattro passi, subordinati al mandato successivo
+
+1. **Isolare il ritorno/accesso alla lente in WebKit.** Primo passo: leggere job `147245221072` e controllare il percorso C6 tablet con sessione e diritti osservabili. Accettazione: causa riprodotta e controprova mirata, senza aumentare semplicemente i timeout. La correzione delle annotazioni non modifica quel percorso.
+2. **Riconciliare le evidenze del corpus.** Primo passo: leggere job `147245220976` e confrontare runtime/epoca con le ricevute indipendenti. Dipende dal relativo mandato editoriale; niente firma, rigenerazione massiva o bypass impliciti. Accettazione: evidenze reali riferite alla fonte effettiva e gate mantenuti.
+3. **Acquisire il lavoro di Daiana quando arriva.** Primo passo: validare JSON/HTML e origine/versione, mantenendo attribuzione e immagini. Dipendenza: file forniti da Andrea. Accettazione: nessun lavoro già svolto perduto o assegnato automaticamente a un nuovo profilo.
+4. **Raccogliere episodi e scegliere tre miglioramenti.** Primo passo: guida v3, profili distinti e compiti concreti da telefono, tablet e computer. Dipende dai partecipanti; nessun invio automatico. Accettazione: problemi riproducibili, idee motivate e confronto dello stesso compito dopo la modifica; i collaudi sintetici non sono prove umane.
+
+Le sezioni sottostanti sono checkpoint storici. L'attesa della prova hosted degli allegati è superata dalla ricevuta dell'8 dicembre; restano distinti approvazione editoriale, prove fisiche e integrazione nel canone.
+
+---
+
+# Checkpoint precedente — preview CRIC v3 pubblicata, primo input protetto
+
+Leggere prima il [dossier v3](../../officina-di-fisica/docs/evidence/daiana-20261207/review-v3/README.md) e la [ricevuta remota](../../officina-di-fisica/docs/evidence/daiana-20261207/review-v3/publication.json). Il nuovo strumento è online: non ripetere questionario, inventario, implementazione o pubblicazione già completati.
+
+**Candidata applicativa:** `4780dc634348fdf997461c916198ad33961a4526`, tree `7331b1bf1ad242d2732ae73f3b48479fd926fdf2`, successore di `ece5ce73…`. **Deployment:** `dpl_7JTSKbZ3hN8ghvygJFSxq4L6asbS`, READY; `cric-revisione-v3-andreamarro.vercel.app` e `cric-daiana-andreamarro.vercel.app` puntano a questa preview. Il link con il grant privato è fuori da Git; il grant della nuova origine scade il 14 dicembre 2026 alle 20:11:25 UTC. Produzione e base canonica `officina-di-fisica` non sono state cambiate; PR #391 resta draft.
+
+La prova browser sul primo commit v3 ha confermato ingresso senza login Vercel, profilo tecnico distinto, feedback nativo dettagliato, stato guardato/non provato/da riprendere, salvataggio online, riapertura e inventario di 6.006 schede. La prova hosted dell'immagine è stata interrotta; poi executor e browser sono diventati indisponibili. La correzione è stata salvata via GitHub con lease sulla head attesa e validata in CI, non con test locali inventati.
+
+**RED corretto:** un primo testo poteva essere perso mentre l'annotatore ripristinava la bozza. Il fieldset resta disabilitato fino al recupero completo. La regressione sospende il vero IndexedDB e mantiene immagine, punto, ricevuta backend e confronto dei byte su un nuovo contesto. L'intero `collaudo` è PASS sulla patch: 345/345 JavaScript, 2/2 contratti e 149/149 Python. Snapshot terminale della SHA applicativa: 28 check SUCCESS e due FAILURE (corpus e ritorno mobile WebKit), descritte nella ricevuta. Non dichiarare verde l'intera pipeline.
+
+Se l'executor interrotto ritorna disponibile, confrontare prima `git status`, diff e writer con il commit remoto: il checkout può essere rimasto a ece5ce73 con diagnosi o modifiche non pubblicate. Non cancellare quelle modifiche e non ripubblicarle alla cieca.
+
+**Daiana:** Andrea fornirà i file «dopo». Nessuna opinione è stata inventata o importata. Il precedente host immutabile v2 resta disponibile per esportare l'archivio locale originale; una nuova origine non lo trasferisce automaticamente. I profili della nuova revisione usano il Core e il proprio codice personale.
+
+## Prossimi quattro passi
+
+1. **Chiudere verifiche residue, senza ripartire da zero.** Primo passo: leggere check/job della SHA applicativa e della eventuale chiusura documentale; distinguere timeout WebKit, evidenze editoriali non aggiornate e percorso di revisione già passato. Dipendenza per il solo upload hosted: browser nuovamente disponibile. Accettazione: screenshot annotato riletto online, fonte/versione documentata; nessun gate scientifico indebolito.
+2. **Acquisire il lavoro precedente quando arriva.** Primo passo: validare JSON/HTML di Daiana e origine/versione. Dipendenza: file fornito da Andrea. Accettazione: attribuzione, appunti e immagini conservati, senza rifare le attività già documentate.
+3. **Provare con persone e dispositivi reali.** Primo passo: guida v3 e una scheda concreta da telefono, tablet e computer con ruoli diversi. Accettazione: episodi precisi, non guardato/non provato espliciti, idee motivate; nessun esito umano dedotto dalle fixture.
+4. **Scegliere tre miglioramenti e riprovarli.** Primo passo: raggruppare gli episodi conservando le differenze, assegnare impatto e scenario di verifica. Dipendenza: riscontri reali. Accettazione: confronto dello stesso compito prima/dopo, mantenendo i punti forti e la versione d'origine.
+
+I checkpoint sottostanti sono storici. La loro dicitura REMOTE_PENDING è superata dalla ricevuta della preview; l'approvazione editoriale e il lancio restano distinti.
+
+---
+
+# Ripresa corrente — 7 dicembre 2026 · Revisione CRIC v3 per più persone
+
+**Prima fonte:** [dossier v3](../../officina-di-fisica/docs/evidence/daiana-20261207/review-v3/README.md), [prove](../../officina-di-fisica/docs/evidence/daiana-20261207/review-v3/local-checks.json), [finding e correzioni](../../officina-di-fisica/docs/evidence/daiana-20261207/review-v3/review-findings.md). Il mandato corrente riguarda una revisione rapida/completa, tutte le risorse della candidata, profili separati, feedback dettagliati, annotazioni, conservazione dei non visti/non provati e ripresa fra dispositivi. Non ricominciare il recupero o il questionario v2.
+
+La v2 f4135b271ce9f4e027cc011c20194220b2473dbd era già pubblicata e utilizzabile nella PR #391 draft; la base canonica osservata è officina-di-fisica 77ce411…, non main ab563…. La v3 `cric-review-20261207.3` è implementata e verificata localmente sullo stesso ramo. **Checkpoint LOCAL_VERIFIED_REMOTE_PENDING:** confermare nuova SHA e ricevuta HTTPS nel dossier/PR prima di affermare che sia online. Le tabelle review sono additive nel Core, senza incremento della migrazione globale; non introdurre un secondo backend.
+
+La nuova UI e il catalogo sono provati:20 schede rapide;985 contenuti nativi unici;4.913 record DRAFT;109 card di mappa. Il totale espanso di 6.006 comprende livelli diversi e non è una percentuale del patrimonio. Native/bozze/idee e aree autore riservate restano distinte. `quaderno-precedente.html`, `sessione.html` e guida v2 restano disponibili.
+
+**Daiana ha già lavorato, secondo Andrea.** I suoi file verranno forniti «dopo»: non fermare l'aggiornamento, non inventare riscontri e non chiederle di rifare tutto. Il collegamento v2 effettivamente funzionante era sull'host immutabile del deployment; i dati locali di quell'origine richiedono il backup originale. I nuovi nomi/ruoli sono dichiarazioni, il codice personale riprende l'identità Core e rimane fuori da Git e dossier.
+
+## Quattro passi successivi
+
+1. **Fissare tree e pubblicare la preview.** Confrontare sorgenti e ricevute, usare la stessa PR #391 e lease sulla head attesa; per Vercel specificare rootDirectory=officina-di-fisica e build `python3 tools/pubblica_statici.py`. Accettazione: READY, SHA esatta e consumer online verificato; produzione e accettazione editoriale separate.
+2. **Osservare CI e accesso sulla nuova SHA.** Leggere i check e provare il nuovo ingresso, identità, salvataggio, codice e immagini. Non ereditare CI dalla v2. Conservare i limiti dell'ambiente di stampa e i RED della fixture; i nuovi test browser sono agganciati alla CI esistente.
+3. **Acquisire i riscontri di Daiana quando arrivano.** Primo passo: validare il file originale e riconciliare dati/versione/immagini con attribuzione esplicita. Nessuna auto-migrazione di un archivio locale di altra origine o persona.
+4. **Condurre prove reali e scegliere poche correzioni.** Usare guida v3, episodi concreti e dispositivi reali; tenere non osservati separati. Accettazione: tre priorità motivate e riprova del cambiamento nello stesso scenario, senza approvazione scientifica implicita.
+
+Le sezioni sottostanti restano checkpoint storici. La loro attesa di pubblicazione della v2 è superata dalle ricevute della PR #391; non descrive lo stato della v3 ancora da distribuire in questo checkpoint.
+
+---
+
+# Ripresa corrente — 7 dicembre 2026 · Chiusura locale della revisione guidata
+
+**Leggere il [dossier review-v2](../../officina-di-fisica/docs/evidence/daiana-20261207/review-v2/README.md) e il suo [riepilogo macchina](../../officina-di-fisica/docs/evidence/daiana-20261207/review-v2/local-checks.json).** La revisione guidata è pronta nel working tree successivo alla base applicativa `76072e798031e168569f8437b6faaf5e963382e5`, nella stessa [draft PR #391](https://github.com/AndreaMarro/ardesia/pull/391). Non rifare recupero, questionario, guida o collaudi locali già riusciti.
+
+**Prove locali archiviate:** 323/323 Node (inclusi 6 annotazioni e 7 questionario), 7/7 Python, 5 gruppi del percorso completo, 8 del modulo annotazioni, 5 del bootstrap, 4+4 contratti indipendenti e PDF di 8 pagine verificato. Zero errori di pagina nei run finali; RED, arresti storici e limiti della fixture conservati. Gli hash dei 25 file sorgente sono in `sources-sha256.json`, con corrispondenza delle impronte dichiarate nelle review. Nessun partecipante umano, nuovo hosted o CI remota attribuito a questo checkpoint.
+
+**Stato: LOCAL_VERIFIED_REMOTE_PENDING.** La nuova SHA/tree e la distribuzione restano da registrare. La chiusura precedente su main `ab563…` resta storica; non è il runtime della candidata. Le annotazioni e il questionario sono locali, esportabili e senza invio automatico; le immagini e i backup corposi non fanno parte del pacchetto compatto delle prove.
+
+1. **Fissare e pubblicare il tree esatto.** Primo passo del coordinatore: confrontare allowlist e impronte con i file da pubblicare. Accettazione: stessa candidata e prove collegate nella PR #391; nessun writer sovrascritto o nuovo contenitore duplicato.
+2. **Osservare la CI della nuova SHA.** Usare i check della PR come fonte dinamica; intervenire su fallimenti concreti senza riavvii ciechi o ereditarietà dei PASS. Accettazione: esiti terminali reali, con eventuali limiti espliciti.
+3. **Verificare la nuova preview.** Dopo READY, controllare accesso, identità frontend/backend, percorso, export/import e download della guida PDF. Accettazione: ricevuta HTTPS della SHA distribuita e ripristino preservato; nessuna accettazione editoriale implicita.
+4. **Usare i riscontri di Daiana.** Collegare osservazioni e punti forti a poche priorità e prove del miglioramento. Distinguere esperta e studenti, fatti e ipotesi, usabilità e correttezza scientifica; nessun contatto o invio automatico.
+
+I checkpoint sottostanti sono storici. Le loro attività locali pendenti sono superate dalle ricevute sopra; quelle della nuova pubblicazione restano da osservare sulla PR e sul deployment effettivi.
+
+---
+
+# Ripresa corrente — 7 dicembre 2026 · Revisione guidata di Daiana
+
+**Prima fonte:** [dossier della revisione guidata](../../officina-di-fisica/docs/evidence/daiana-20261207/review-v2/README.md). Il nuovo mandato richiede questionario approfondito, selezioni/disegni e guida operativa. Protocollo e guida sono preparati; UI, annotazioni e dossier sono nel nuovo working tree della candidata. Non rifare il recupero dei materiali o la chiusura documentale precedente.
+
+La base applicativa osservata è `76072e798031e168569f8437b6faaf5e963382e5`, contenitore [draft PR #391](https://github.com/AndreaMarro/ardesia/pull/391). **La nuova SHA e la nuova distribuzione sono ancora da registrare in questo checkpoint.** Main `ab563…` è la chiusura precedente della memoria/CI, non il canone runtime della nuova candidata. I PASS della versione precedente non coprono i nuovi file. Lo stato locale offline lascia PR e check UNAVAILABLE e segnala origin/main non aggiornato: per pubblicare valgono i riscontri remoti del coordinatore.
+
+Il nucleo ha **13 passaggi essenziali, circa 70 minuti in tre blocchi**, più tre approfondimenti selettivi. Primo sguardo, sei corsi, continuità, R1.2 A/B, PDF/web, mobile e sintesi; tutor futuro dopo l’esperienza. Risposte facoltative, prova concreta, punti forti e tre priorità massime. Il PDF è già generato e verificato localmente: otto pagine, testo e link controllati, due render ispezionati; la sua disponibilità HTTPS resta da provare.
+
+## Prossimi quattro passi, con dipendenze e accettazione
+
+1. **Congelare la candidata e raccogliere le prove.** Primo passo: confrontare ownership e impronte nel dossier, integrare le allowlist dei collaudi e fissare SHA/tree. Il coordinatore è l’integratore; non sovrascrivere writer o ricevute. Accettazione: protocollo, pagina, annotazioni, export/import e guida provati sullo stesso contenuto, con fallimenti precedenti conservati.
+2. **Chiudere il percorso consumer.** Leggere le ricevute dei controlli proporzionati, completare soltanto ciò che manca e mantenere i limiti dell’ambiente. Accettazione: primo sguardo, percorso essenziale/facoltativo, A/B persistente, pausa/ripresa, annotazioni, HTML/JSON, import, concorrenza, storage non disponibile e mobile osservati; nessun trasferimento automatico dei vecchi PASS.
+3. **Pubblicare la revisione nello stesso flusso.** Proseguire nella PR #391 secondo il mandato già autorizzato; rilevare gate e deployment della SHA esatta. Accettazione: identità frontend/backend, accesso alla preview, percorso reale e download del PDF, con possibilità di ripristinare la preview precedente. Nessuna nuova accettazione editoriale implicita o mutazione Space da questa bozza.
+4. **Ricavare decisioni dai riscontri.** Dopo l’esperienza di Daiana, mantenere gli episodi con provenienza e distinguere fatto, interpretazione, bisogno e proposta. Accettazione: poche priorità motivate e prove del miglioramento, preservando punti forti e non osservati; revisione esperta, prove con studenti e correttezza scientifica restano ambiti distinti.
+
+Le sezioni sottostanti sono **snapshot storici**. In particolare, il primo deployment fallito e le sue istruzioni di ripresa non sono la situazione della candidata già consegnata prima di questo nuovo mandato. Non usare quelle istruzioni per rifare lavoro concluso.
+
+---
+
+# Ripresa corrente — 7 dicembre 2026 · Candidata Daiana
+
+Leggere prima [dossier e ricevute della candidata](../../officina-di-fisica/docs/evidence/daiana-20261207/README.md) e la memoria comune `docs/cric-memory` sul branch di memoria. Il lavoro precedente è stato recuperato, non va rifatto. Hub, corpus DRAFT e R1.2 sono preparati; il verbale hosted deve identificare commit e URL effettivi. Le istruzioni storiche sottostanti vanno riconciliate con il mandato del 7 dicembre, che autorizza questa preview per Daiana senza accettazione editoriale delle bozze né lancio commerciale.
+
+Il primo deployment della head `621b25a8` è fallito per dimensione del pacchetto Python. La correzione preserva le risorse runtime e supera quattro test; usare la nuova SHA effettivamente pubblicata per il prossimo tentativo. [Diagnosi e ricevuta](../../officina-di-fisica/docs/evidence/daiana-20261207/continuation/packaging-fix.json). Il primo URL fallito non è la candidata consegnabile.
+
+---
+
 ## CRIC — ripresa aggiornata: lettore, versione HTTPS e campione completo
 
 Snapshot del 2 dicembre 2026. Leggere [START HERE](../../officina-di-fisica/docs/START-HERE-20261202.md)
