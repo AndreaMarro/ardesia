@@ -1,5 +1,9 @@
 # Situazione osservata e prossimi incarichi
 
+## Quaderno essenziale — 9 dicembre 2026
+
+[Dossier di recupero](evidence/quaderno-essenziale-20261209/README.md). Scelta attuata nel consumer e ramo prodotto pubblicato su dfbe0210; 476 file verificati con manifest, uno normalizzato nel solo LF terminale (AST identico). Ricevuta Mac 12 gruppi sintetici PASS; CI della nuova head, verifica hosted e accettazione umana ancora pendenti. Nessuna integrazione in main o rilascio. Le sezioni sotto sono snapshot storici.
+
 ## Progetto studente — 8 dicembre 2026
 
 [Dossier completo per argomento](projects/2026-12-08-studente/README.md) · [Riscontri e limiti](projects/2026-12-08-studente/11_decisioni_domande_e_rischi.md) · [Fasi](projects/2026-12-08-studente/08_fasi_e_criteri_di_accettazione.md) · [RUNLOG](../ops/ARDESIA-RUNLOG.md#sessione-20261208-studente).

@@ -2,9 +2,9 @@
 
 Generato da `python3 bin/cric_memory.py build`; modificare i record, non questo file.
 
-Situazione dichiarata: **2026-12-08**. La validazione tecnica non attesta la verità delle affermazioni.
+Situazione dichiarata: **2026-12-09**. La validazione tecnica non attesta la verità delle affermazioni.
 
-Impronta degli input: `05c7f1dd7ef1824172ac3f5eff98499baf4f4b432a49fed850a838d48dce468a`.
+Impronta degli input: `5dddc373955279720531610aefc8891c45d553a31a1b05a22018110233eac9af`.
 
 | Nodo | Tipo | Lavoro | Prove | Accettazione |
 | --- | --- | --- | --- | --- |
@@ -96,6 +96,7 @@ Impronta degli input: `05c7f1dd7ef1824172ac3f5eff98499baf4f4b432a49fed850a838d48
 | [DECISION-FABBRICA-RETIRED — FABBRICA: esperimento fallito da non riattivare come strategia](#node-DECISION-FABBRICA-RETIRED) | decision | active | observed | accepted |
 | [DECISION-MEMORY-GIT — Memoria Git, JSON, CLI e viewer offline](#node-DECISION-MEMORY-GIT) | decision | implemented | observed | not_requested |
 | [DECISION-PAPERCLIP-BOUNDED-20261208 — Proposta: avvio piccolo sul credito verificato](#node-DECISION-PAPERCLIP-BOUNDED-20261208) | decision | proposed | observed | pending |
+| [DECISION-QUADERNO-ESSENZIALE-20261209 — Standard visivo Quaderno essenziale](#node-DECISION-QUADERNO-ESSENZIALE-20261209) | decision | active | observed | accepted |
 | [DECISION-UX-PRIORITY — Priorità vigente: esperienza didattica, F6 sospesa](#node-DECISION-UX-PRIORITY) | decision | active | observed | accepted |
 | [DOC-ARDESIA-RESEARCH-20261205 — Allegato strategico: ricerca Ardesia del 5 dicembre](#node-DOC-ARDESIA-RESEARCH-20261205) | artifact | historical | observed | not_applicable |
 | [DOC-ARDESIA-UNIFIED-PLAN — Piano unico Ardesia V4 e snapshot portabile nel grafo](#node-DOC-ARDESIA-UNIFIED-PLAN) | artifact | active | observed | not_applicable |
@@ -142,6 +143,8 @@ Impronta degli input: `05c7f1dd7ef1824172ac3f5eff98499baf4f4b432a49fed850a838d48
 | [EVIDENCE-DOTS-RECOVERY-20261207 — Recuperate sei Pages e undici artefatti Dots](#node-EVIDENCE-DOTS-RECOVERY-20261207) | evidence | completed | observed | not_applicable |
 | [EVIDENCE-LOCAL-AGENTS-NOT-STARTED — Avvio locale non verificato: Paperclip parziale e Desktop Commander senza dispositivi](#node-EVIDENCE-LOCAL-AGENTS-NOT-STARTED) | evidence | completed | claimed | not_applicable |
 | [EVIDENCE-PUBLIC-HEALTH — Pubblico: health conferma ac3084e0](#node-EVIDENCE-PUBLIC-HEALTH) | evidence | active | verified | not_applicable |
+| [EVIDENCE-QUADERNO-MAC-20261209 — Ricevuta sintetica browser Mac e 19 schermate](#node-EVIDENCE-QUADERNO-MAC-20261209) | evidence | completed | observed | not_applicable |
+| [EVIDENCE-QUADERNO-RECONSTRUCTION-20261209 — Ricostruzione verificata e push del runtime](#node-EVIDENCE-QUADERNO-RECONSTRUCTION-20261209) | evidence | completed | verified | not_applicable |
 | [EVIDENCE-R11-AUDIT — R1.1: audit didattico e 22 catture](#node-EVIDENCE-R11-AUDIT) | evidence | completed | observed | pending |
 | [EVIDENCE-R11-CI — R1.1: CI prodotto e corpus riuscite](#node-EVIDENCE-R11-CI) | evidence | completed | verified | not_applicable |
 | [EVIDENCE-STUDENT-DESIGN-REVIEW-20261208 — Review indipendente del progetto documentale](#node-EVIDENCE-STUDENT-DESIGN-REVIEW-20261208) | evidence | completed | observed | not_applicable |
@@ -165,6 +168,7 @@ Impronta degli input: `05c7f1dd7ef1824172ac3f5eff98499baf4f4b432a49fed850a838d48
 | [SESSION-20261205-06-SUMMA — Serata 5–6 dicembre: visione unificata e stato reale dell’avvio](#node-SESSION-20261205-06-SUMMA) | session | completed | observed | not_applicable |
 | [SESSION-20261207-DAIANA — 7 dicembre: continuità recuperata e candidata Daiana pubblicata in preview](#node-SESSION-20261207-DAIANA) | session | in_progress | observed | not_applicable |
 | [SESSION-20261208-STUDENTE — 8 dicembre: prodotto studente, ricerca e progetto nella rete](#node-SESSION-20261208-STUDENTE) | session | completed | observed | not_applicable |
+| [SESSION-20261209-QUADERNO — 9 dicembre: Quaderno essenziale, recupero e push](#node-SESSION-20261209-QUADERNO) | session | completed | observed | not_applicable |
 | [SOURCE-S01 — Canone applicativo letto via API](#node-SOURCE-S01) | artifact | historical | observed | not_applicable |
 | [SOURCE-S02 — Head della memoria documentale](#node-SOURCE-S02) | artifact | historical | observed | not_applicable |
 | [SOURCE-S03 — PR #386 aperta DRAFT: R1.1](#node-SOURCE-S03) | artifact | historical | observed | not_applicable |
@@ -240,6 +244,7 @@ Impronta degli input: `05c7f1dd7ef1824172ac3f5eff98499baf4f4b432a49fed850a838d48
 | [WORK-MANDATE-37 — 37 · Resoconto di quanto verificato, realizzato e ancora aperto](#node-WORK-MANDATE-37) | work | unknown | claimed | not_applicable |
 | [WORK-MEMORY-MAINTENANCE — Ogni agente mantiene memoria e collegamenti](#node-WORK-MEMORY-MAINTENANCE) | work | active | observed | not_applicable |
 | [WORK-PAPERCLIP-LOCAL-BOOTSTRAP — Rendere osservabile un primo worker locale e il suo costo](#node-WORK-PAPERCLIP-LOCAL-BOOTSTRAP) | work | in_progress | observed | pending |
+| [WORK-QUADERNO-ESSENZIALE-20261209 — Applicazione dello standard al ciclo studente](#node-WORK-QUADERNO-ESSENZIALE-20261209) | work | implemented | observed | pending |
 | [WORK-R11-COHERENCE — R1.1: sincronizzare figura e testo di B](#node-WORK-R11-COHERENCE) | work | in_progress | observed | pending |
 | [WORK-R11-EXPLANATION — R1.1: lessico, approfondimenti e previsione](#node-WORK-R11-EXPLANATION) | work | in_progress | observed | pending |
 | [WORK-R11-FEEDBACK — R1.1: controllo numerico e ragionamento](#node-WORK-R11-FEEDBACK) | work | in_progress | observed | pending |
@@ -2427,6 +2432,23 @@ Collegamenti e rimandi inversi:
 - → `supersedes` [DECISION-AGENTS-GRADUAL-250](#node-DECISION-AGENTS-GRADUAL-250) — Sostituzione della proposta operativa per il nuovo test, conservando il vecchio scenario come storia
 - → `supported_by` [DOC-STUDENT-PAPERCLIP-20261208](#node-DOC-STUDENT-PAPERCLIP-20261208) — La procedura documenta condizioni, tetti proposti e limiti
 
+<a id="node-DECISION-QUADERNO-ESSENZIALE-20261209"></a>
+
+## DECISION-QUADERNO-ESSENZIALE-20261209 — Standard visivo Quaderno essenziale
+
+Un solo sistema; banco affiancato come layout, ripresa quotidiana per Oggi, spiegazione continua e aiuti volontari. Scelta autorizzata; accettazione della UI da verificare.
+
+Fonti:
+
+- [docs/cric-memory/evidence/quaderno-essenziale-20261209/README.md](../../docs/cric-memory/evidence/quaderno-essenziale-20261209/README.md)
+- [docs/cric-memory/projects/2026-12-08-studente/04\_estetica\_e\_design.md](../../docs/cric-memory/projects/2026-12-08-studente/04_estetica_e_design.md)
+
+Collegamenti e rimandi inversi:
+
+- → `part_of` [SESSION-20261209-QUADERNO](#node-SESSION-20261209-QUADERNO) — Decisione presa nella sessione
+- → `motivated_by` [DOC-STUDENT-DESIGN-20261208](#node-DOC-STUDENT-DESIGN-20261208) — Selezione dei tre concept documentati
+- ← `implements` [WORK-QUADERNO-ESSENZIALE-20261209](#node-WORK-QUADERNO-ESSENZIALE-20261209) — Applicazione al ciclo studente
+
 <a id="node-DECISION-UX-PRIORITY"></a>
 
 ## DECISION-UX-PRIORITY — Priorità vigente: esperienza didattica, F6 sospesa
@@ -2830,6 +2852,7 @@ Collegamenti e rimandi inversi:
 - → `documents` [WORK-MANDATE-10](#node-WORK-MANDATE-10) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
 - → `documents` [DECISION-ARDESIA-VISUAL-DIRECTION](#node-DECISION-ARDESIA-VISUAL-DIRECTION) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
 - → `documents` [CRIC-PR-031](#node-CRIC-PR-031) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+- ← `motivated_by` [DECISION-QUADERNO-ESSENZIALE-20261209](#node-DECISION-QUADERNO-ESSENZIALE-20261209) — Selezione dei tre concept documentati
 - ← `part_of` [ARTIFACT-STUDENT-VISUALS-20261208](#node-ARTIFACT-STUDENT-VISUALS-20261208) — Tre alternative visive materializzano la proposta estetica
 
 <a id="node-DOC-STUDENT-EVIDENCE-20261208"></a>
@@ -3299,6 +3322,37 @@ Collegamenti e rimandi inversi:
 
 - → `part_of` [AREA-HISTORY](#node-AREA-HISTORY)
 
+<a id="node-EVIDENCE-QUADERNO-MAC-20261209"></a>
+
+## EVIDENCE-QUADERNO-MAC-20261209 — Ricevuta sintetica browser Mac e 19 schermate
+
+12 gruppi PASS, tre larghezze e zero errori pagina; la ricevuta CSS non è un secondo collaudo. Nessun test su telefono reale o studenti.
+
+Fonti:
+
+- [docs/cric-memory/evidence/quaderno-essenziale-20261209/student-browser-receipt.json](../../docs/cric-memory/evidence/quaderno-essenziale-20261209/student-browser-receipt.json)
+- [docs/cric-memory/evidence/quaderno-essenziale-20261209/final-css-receipt.json](../../docs/cric-memory/evidence/quaderno-essenziale-20261209/final-css-receipt.json)
+- [docs/cric-memory/evidence/quaderno-essenziale-20261209/screenshots-manifest.json](../../docs/cric-memory/evidence/quaderno-essenziale-20261209/screenshots-manifest.json)
+
+Collegamenti e rimandi inversi:
+
+- ← `supported_by` [WORK-QUADERNO-ESSENZIALE-20261209](#node-WORK-QUADERNO-ESSENZIALE-20261209) — Ricevuta della candidata Mac, non della nuova SHA
+
+<a id="node-EVIDENCE-QUADERNO-RECONSTRUCTION-20261209"></a>
+
+## EVIDENCE-QUADERNO-RECONSTRUCTION-20261209 — Ricostruzione verificata e push del runtime
+
+476 file confrontati con manifest, 475 identici e un LF normalizzato con AST invariato; remoto dfbe0210 verificato. Non è recupero degli oggetti Git storici.
+
+Fonti:
+
+- [docs/cric-memory/evidence/quaderno-essenziale-20261209/reconstruction.json](../../docs/cric-memory/evidence/quaderno-essenziale-20261209/reconstruction.json)
+- [https://github.com/AndreaMarro/ardesia/commit/dfbe0210f012910be740b96a985e5b1c2c993874](https://github.com/AndreaMarro/ardesia/commit/dfbe0210f012910be740b96a985e5b1c2c993874)
+
+Collegamenti e rimandi inversi:
+
+- ← `verified_by` [WORK-QUADERNO-ESSENZIALE-20261209](#node-WORK-QUADERNO-ESSENZIALE-20261209) — Solo recupero runtime e push verificati
+
 <a id="node-EVIDENCE-R11-AUDIT"></a>
 
 ## EVIDENCE-R11-AUDIT — R1.1: audit didattico e 22 catture
@@ -3723,6 +3777,7 @@ Fonti:
 
 Collegamenti e rimandi inversi:
 
+- ← `part_of` [SESSION-20261209-QUADERNO](#node-SESSION-20261209-QUADERNO) — Sessione CRIC del 9 dicembre
 - ← `part_of` [SESSION-20261208-STUDENTE](#node-SESSION-20261208-STUDENTE) — Continuità del progetto nella memoria canonica
 - ← `part_of` [AREA-PRINCIPLES](#node-AREA-PRINCIPLES)
 - ← `part_of` [AREA-HISTORY](#node-AREA-HISTORY)
@@ -3807,6 +3862,23 @@ Collegamenti e rimandi inversi:
 - ← `part_of` [DOC-STUDENT-DECISIONS-20261208](#node-DOC-STUDENT-DECISIONS-20261208) — Documento separato del mandato
 - ← `part_of` [DOC-STUDENT-MODELS-20261208](#node-DOC-STUDENT-MODELS-20261208) — Documento separato del mandato
 - ← `part_of` [EVIDENCE-STUDENT-RECON-20261208](#node-EVIDENCE-STUDENT-RECON-20261208) — Conserva il perimetro osservato della sessione
+
+<a id="node-SESSION-20261209-QUADERNO"></a>
+
+## SESSION-20261209-QUADERNO — 9 dicembre: Quaderno essenziale, recupero e push
+
+Scelta visiva delegata e applicata; recupero Mac, pubblicazione Git su ramo separato e memoria ricostruita. Nessun merge o deploy.
+
+Fonti:
+
+- [docs/cric-memory/evidence/quaderno-essenziale-20261209/README.md](../../docs/cric-memory/evidence/quaderno-essenziale-20261209/README.md)
+- [docs/ops/ARDESIA-RUNLOG.md#sessione-20261209-quaderno-recupero](../../docs/ops/ARDESIA-RUNLOG.md#sessione-20261209-quaderno-recupero)
+
+Collegamenti e rimandi inversi:
+
+- → `part_of` [PROJECT-CRIC](#node-PROJECT-CRIC) — Sessione CRIC del 9 dicembre
+- → `implements` [WORK-MEMORY-MAINTENANCE](#node-WORK-MEMORY-MAINTENANCE) — Recupero tracciato nel grafo
+- ← `part_of` [DECISION-QUADERNO-ESSENZIALE-20261209](#node-DECISION-QUADERNO-ESSENZIALE-20261209) — Decisione presa nella sessione
 
 <a id="node-SOURCE-S01"></a>
 
@@ -4406,6 +4478,7 @@ Collegamenti e rimandi inversi:
 - → `depends_on` [WORK-R11-EXPLANATION](#node-WORK-R11-EXPLANATION)
 - → `depends_on` [WORK-R11-FEEDBACK](#node-WORK-R11-FEEDBACK)
 - → `part_of` [AREA-WORK](#node-AREA-WORK)
+- ← `related_to` [WORK-QUADERNO-ESSENZIALE-20261209](#node-WORK-QUADERNO-ESSENZIALE-20261209) — Serve osservazione e decisione umana
 - ← `depends_on` [WORK-C1-C6-QUADERNI](#node-WORK-C1-C6-QUADERNI) — Restano i gate scientifico/editoriale e di fruibilità.
 - ← `related_to` [DECISION-C1-C6-PARALLEL](#node-DECISION-C1-C6-PARALLEL) — Le verifiche umane rimangono distinte e non sono anticipate dal mandato.
 - ← `related_to` [WORK-MANDATE-03](#node-WORK-MANDATE-03) — Attività della revisione corrente pertinente al risultato riaperto; il suo completamento non approva automaticamente l’intero risultato.
@@ -5284,6 +5357,7 @@ Collegamenti e rimandi inversi:
 - → `part_of` [AREA-MEMORY](#node-AREA-MEMORY)
 - → `located_at` [DOC-RUNLOG](#node-DOC-RUNLOG)
 - → `documents` [SESSION-20261207-DAIANA](#node-SESSION-20261207-DAIANA)
+- ← `implements` [SESSION-20261209-QUADERNO](#node-SESSION-20261209-QUADERNO) — Recupero tracciato nel grafo
 - ← `documents` [DOC-STUDENT-PROJECT-20261208](#node-DOC-STUDENT-PROJECT-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
 - ← `related_to` [WORK-MANDATE-35](#node-WORK-MANDATE-35) — L’obbligo corrente di mantenere memoria, fonti e collegamenti prosegue questo requisito documentale; nessuna chiusura totale è inferita.
 - ← `related_to` [WORK-MANDATE-33](#node-WORK-MANDATE-33) — L’obbligo corrente di mantenere memoria, fonti e collegamenti prosegue questo requisito documentale; nessuna chiusura totale è inferita.
@@ -5311,6 +5385,24 @@ Collegamenti e rimandi inversi:
 - → `related_to` [WORK-MEMORY-MAINTENANCE](#node-WORK-MEMORY-MAINTENANCE) — Ogni worker deve leggere contesto limitato e produrre una consegna tracciata.
 - ← `documents` [DOC-STUDENT-PAPERCLIP-20261208](#node-DOC-STUDENT-PAPERCLIP-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
 - ← `depends_on` [DECISION-AGENTS-GRADUAL-250](#node-DECISION-AGENTS-GRADUAL-250) — La scalata non può precedere una prima esecuzione osservabile e misurata.
+
+<a id="node-WORK-QUADERNO-ESSENZIALE-20261209"></a>
+
+## WORK-QUADERNO-ESSENZIALE-20261209 — Applicazione dello standard al ciclo studente
+
+Candidata funzionante sul Mac, ricostruita e pubblicata su ramo prodotto separato; CI esatta e accettazione umana pendenti.
+
+Fonti:
+
+- [docs/cric-memory/evidence/quaderno-essenziale-20261209/README.md](../../docs/cric-memory/evidence/quaderno-essenziale-20261209/README.md)
+- [https://github.com/AndreaMarro/ardesia/commit/dfbe0210f012910be740b96a985e5b1c2c993874](https://github.com/AndreaMarro/ardesia/commit/dfbe0210f012910be740b96a985e5b1c2c993874)
+
+Collegamenti e rimandi inversi:
+
+- → `implements` [DECISION-QUADERNO-ESSENZIALE-20261209](#node-DECISION-QUADERNO-ESSENZIALE-20261209) — Applicazione al ciclo studente
+- → `supported_by` [EVIDENCE-QUADERNO-MAC-20261209](#node-EVIDENCE-QUADERNO-MAC-20261209) — Ricevuta della candidata Mac, non della nuova SHA
+- → `verified_by` [EVIDENCE-QUADERNO-RECONSTRUCTION-20261209](#node-EVIDENCE-QUADERNO-RECONSTRUCTION-20261209) — Solo recupero runtime e push verificati
+- → `related_to` [WORK-HUMAN-ACCEPTANCE](#node-WORK-HUMAN-ACCEPTANCE) — Serve osservazione e decisione umana
 
 <a id="node-WORK-R11-COHERENCE"></a>
 
