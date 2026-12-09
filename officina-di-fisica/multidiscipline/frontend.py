@@ -70,7 +70,15 @@ _FLOAT_BENCH = (
       else closePage = await (await import('/js/banchi/banco.js')).benchPage(...parts);
     }"""),
 )
+_LOGIN_RETURN = (
+    ("  } catch (e) {\n    main.innerHTML =\n      crumb([['Inizio', 'home'], ['Accesso']])",
+     "  } catch (e) {\n    const resumeRoute = !state.user && /^(?:materiale|lab|banco)\\//.test(here) ? here : '';\n    main.innerHTML =\n      crumb([['Inizio', 'home'], ['Accesso']])"),
+    ("${link('Il mio studio', 'studio', true)}${link('Esplora i percorsi', 'percorsi')}",
+     "${resumeRoute ? link('Accedi e torna al materiale', 'accedi/entra/' + resumeRoute, true) : link('Il mio studio', 'studio', true)}${link('Esplora i percorsi', 'percorsi')}"),
+)
+
 _PHYSICS_HOST = (
+    *_LOGIN_RETURN,
     _COURSE_OFFER,
     *_READER_LABS,
     *_READER_BRIEF,
@@ -80,6 +88,7 @@ _PHYSICS_HOST = (
      "    location.replace('/' + location.hash);\n    return;\n  }\n  const originRoute = main.querySelector"),
 )
 _APP = (
+    *_LOGIN_RETURN,
     _COURSE_OFFER,
     *_READER_LABS,
     *_READER_BRIEF,

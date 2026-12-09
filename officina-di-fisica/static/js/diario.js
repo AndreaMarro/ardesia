@@ -48,7 +48,9 @@ function card(entry, index, course, selected) {
   const familiar = entry.retryAvailable && !entry.retryFresh ? 'Hai già incontrato questo esercizio nel quaderno.' : '';
   return `<details class="diary-entry" name="diary-cases" data-diario-item="${index}" data-run="${esc(entry.run)}" data-index="${entry.index}"${selected ? ' open' : ''}>
     <summary><span class="diary-date">${esc(date(entry.at))}</span><strong>${esc(entry.title)}</strong></summary>
-    <div class="diary-body">${original}<h3>${esc(entry.category)}</h3><p>${esc(entry.diagnosis)}</p>
+    <div class="diary-body">${original}<h3>Passaggio da verificare · ${esc(entry.category)}</h3><p>${esc(entry.diagnosis)}</p>
+      <p class="small">È un’indicazione associata al quesito, non una causa accertata del tuo errore.</p>
+      ${question?.id === 'C2-Q044' ? '<section class="c2-help" data-c2-diary-help></section>' : ''}
       <p class="diary-why">${esc(entry.next.reason)} ${entry.next.step === 'retry' ? familiar : ''}</p>${next}
       ${submitted}<details class="diary-steps"><summary>Passaggi del recupero</summary>
         <ol>${resourceStep('prerequisite', 'Prerequisito')}${resourceStep('explanation', 'Spiegazione')}${resourceStep('representation', 'Rappresentazione')}
@@ -93,6 +95,10 @@ export async function diaryPage(course, page = '1', minutes = '5') {
     ${pager.length ? '<nav class="actions" aria-label="Pagine del diario">' + pager.join('') + '</nav>' : ''}
     <div class="actions">${link('Apri l’allenamento', 'allenamento/' + encodeURIComponent(course))}${link('Torna al quaderno', 'studio')}</div></section>`;
   const form = main.querySelector('.diary-filter');
+  if (main.querySelector('[data-c2-diary-help]')) {
+    const { mountC2Help } = await import('./c2-aiuti.js');
+    for (const node of main.querySelectorAll('[data-c2-diary-help]')) mountC2Help(node, { native:true });
+  }
   form.onsubmit = event => { event.preventDefault(); go(route(form.elements.course.value,1,form.elements.minutes.value)); };
   const tokens = new Map();
   const remember = (index) => {

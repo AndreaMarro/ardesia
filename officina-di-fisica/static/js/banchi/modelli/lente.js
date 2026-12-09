@@ -3,16 +3,33 @@ import { n, param, curve, chart } from '../misure.js';
 export const params = [
   param('p', 'Distanza oggetto p', 'cm', 5, 50, 1, 30),
   param('f', 'Focale f', 'cm', 5, 25, 1, 12),
-  param('screen', 'Distanza schermo', 'cm', 5, 65, 1, 20),
+  param('screen', 'Distanza schermo', 'cm', 5, 65, 0.05, 20),
 ];
+const screenLimits = params.find((p) => p.key === 'screen');
 export function solve(p) {
   const s = models.C5(p);
-  return { ...s, sharp: Number.isFinite(s.q) && Math.abs(s.q - p.screen) < 0.05 };
+  const focusState = !Number.isFinite(s.q)
+    ? 'infinite'
+    : s.q < 0
+      ? 'virtual'
+      : s.q < screenLimits.min || s.q > screenLimits.max
+        ? 'outside'
+        : Math.abs(s.q - p.screen) < 0.05
+          ? 'sharp'
+          : 'blur';
+  return { ...s, sharp: focusState === 'sharp', focusState };
 }
+const screenReadings = {
+  infinite: 'nessun fuoco a distanza finita',
+  virtual: 'immagine virtuale, non proiettabile',
+  outside: 'fuoco oltre la corsa dello schermo',
+  sharp: 'a fuoco',
+  blur: 'fuori fuoco',
+};
 export const readings = (p, s) => [
   ['Distanza immagine q', Number.isFinite(s.q) ? s.q : '∞', 'cm'],
   ['Ingrandimento', s.m, '×'],
-  ['Schermo', s.sharp ? 'a fuoco' : 'fuori fuoco', ''],
+  ['Schermo', screenReadings[s.focusState], ''],
 ];
 export const steps = (p, s) => [
   [

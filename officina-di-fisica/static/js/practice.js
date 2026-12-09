@@ -191,6 +191,15 @@ export async function runPage(id, initial, returnDraft) {
       const reader = run.mode === 'practice' && !run.sealed ? lettorePersonale : installaPassaggi;
       await reader(main.querySelector('.feedback'), { kind: 'worked', blocks: q.solution });
     }
+    if (q.id === 'C2-Q044' && feedback && q.correct === false && !run.sealed) {
+      const { mountC2Help } = await import('./c2-aiuti.js');
+      if (closed) return;
+      const node = document.createElement('section');
+      node.className = 'c2-help';
+      node.dataset.c2HelpPanel = '';
+      main.querySelector('.feedback h3').after(node);
+      mountC2Help(node, { native:true });
+    }
     if (q.formative) {
       const {montaRecupero} = await import('./recupero/campo.js');
       if (closed) return;

@@ -319,6 +319,7 @@ async function material(id, course) {
 }
 let closePage, returnPage, displayedRoute;
 async function router() {
+  if (!location.hash && document.body.hasAttribute('data-student-shell')) history.replaceState(null, '', '#oggi');
   const [page = 'home', ...parts] = (location.hash.slice(1) || 'home').split('/').map(decodeURIComponent);
   if (page === 'main') {
     main.focus();
@@ -361,7 +362,10 @@ async function router() {
   if (!restore && page !== 'banco') returnPage = undefined;
   displayedRoute = here;
   main.setAttribute('aria-busy', 'true');
-  const section = {
+  const section = document.body.hasAttribute('data-student-shell') ? ({
+    corso:'microcorsi', materiale:'microcorsi', percorsi:'microcorsi', allenamento:'microcorsi',
+    studio:'quaderno', prova:'quaderno', accedi:'quaderno', metodo:'oggi',
+  }[page] || page) : {
     corso: 'percorsi', materiale: 'percorsi', acquisto: 'percorsi', allenamento: 'percorsi',
     prova: 'studio', lab: 'laboratori', banco: 'laboratori', accedi: 'studio',
   }[page] || page;
@@ -384,6 +388,9 @@ async function router() {
       return;
     }
     if (page === 'home') home();
+    else if (['oggi','microcorsi','quaderno','metodo'].includes(page)) {
+      await (await import('./studente.js')).studentPage(page, parts);
+    }
     else if (page === 'percorsi') {
       const { catalogPage } = await import('./ricerca.js');
       focusOnArrival = await catalogPage(parts[0], parts[1], catalog);
@@ -484,7 +491,8 @@ window.addEventListener('hashchange', schedule);
 window.addEventListener('pagehide', () => segnaleLettori(main, 'lettura:sospendi'));
 let leavingSession = false;
 function privateActivity(route = '') {
-  return /^(?:materiale\/|prova\/|studio\/diario(?:\/|$))/.test(route.replace(/^#/, ''));
+  return /^(?:materiale\/|prova\/|studio\/diario(?:\/|$))/.test(route.replace(/^#/, '')) ||
+    /^(?:oggi|quaderno)(?:\/|$)/.test(route.replace(/^#/, ''));
 }
 function changedSession() {
   segnaleLettori(main, 'lettura:sospendi');

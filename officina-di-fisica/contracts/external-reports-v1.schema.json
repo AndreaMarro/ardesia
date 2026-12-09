@@ -1,0 +1,440 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Segnalazioni volontarie personali, distinte dagli esiti nativi",
+  "$ref": "#/$defs/page",
+  "$defs": {
+    "draft": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "schemaVersion": {
+          "const": 1
+        },
+        "reportId": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{7,127}$"
+        },
+        "provider": {
+          "enum": [
+            "notebook",
+            "alpha_test",
+            "testbusters",
+            "personal_material"
+          ]
+        },
+        "sourceUrl": {
+          "oneOf": [
+            {
+              "type": "string"
+            },
+            {
+              "const": null
+            }
+          ]
+        },
+        "sourceItemId": {
+          "oneOf": [
+            {
+              "type": "string"
+            },
+            {
+              "const": null
+            }
+          ]
+        },
+        "sourceVersion": {
+          "oneOf": [
+            {
+              "type": "string"
+            },
+            {
+              "const": null
+            }
+          ]
+        },
+        "occurredAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "course": {
+          "type": "string"
+        },
+        "skill": {
+          "type": "string"
+        },
+        "outcome": {
+          "enum": [
+            "incorrect",
+            "uncertain",
+            "correct"
+          ]
+        },
+        "aided": {
+          "oneOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "const": null
+            }
+          ]
+        },
+        "originalResponse": {
+          "oneOf": [
+            {
+              "type": "string"
+            },
+            {
+              "const": null
+            }
+          ]
+        },
+        "note": {
+          "oneOf": [
+            {
+              "type": "string"
+            },
+            {
+              "const": null
+            }
+          ]
+        },
+        "confirmed": {
+          "const": true
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "reportId",
+        "provider",
+        "occurredAt",
+        "course",
+        "skill",
+        "outcome",
+        "confirmed"
+      ]
+    },
+    "report": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "schemaVersion": {
+          "const": 1
+        },
+        "reportId": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{7,127}$"
+        },
+        "provider": {
+          "enum": [
+            "notebook",
+            "alpha_test",
+            "testbusters",
+            "personal_material"
+          ]
+        },
+        "sourceUrl": {
+          "oneOf": [
+            {
+              "type": "string"
+            },
+            {
+              "const": null
+            }
+          ]
+        },
+        "sourceItemId": {
+          "oneOf": [
+            {
+              "type": "string"
+            },
+            {
+              "const": null
+            }
+          ]
+        },
+        "sourceVersion": {
+          "oneOf": [
+            {
+              "type": "string"
+            },
+            {
+              "const": null
+            }
+          ]
+        },
+        "occurredAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "course": {
+          "type": "string"
+        },
+        "skill": {
+          "type": "string"
+        },
+        "outcome": {
+          "enum": [
+            "incorrect",
+            "uncertain",
+            "correct"
+          ]
+        },
+        "aided": {
+          "oneOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "const": null
+            }
+          ]
+        },
+        "originalResponse": {
+          "oneOf": [
+            {
+              "type": "string"
+            },
+            {
+              "const": null
+            }
+          ]
+        },
+        "note": {
+          "oneOf": [
+            {
+              "type": "string"
+            },
+            {
+              "const": null
+            }
+          ]
+        },
+        "eventId": {
+          "type": "string",
+          "pattern": "^external:[a-f0-9]{64}$"
+        },
+        "createdAt": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "withdrawnAt": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "const": null
+            }
+          ]
+        },
+        "status": {
+          "const": "active"
+        },
+        "contentHash": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "evidence": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "origin": {
+              "const": "learner_report"
+            },
+            "confirmedByLearner": {
+              "const": true
+            },
+            "verifiedCorrectness": {
+              "const": null
+            },
+            "masteryEligible": {
+              "const": false
+            },
+            "transferEligible": {
+              "const": false
+            },
+            "delayedTransferEligible": {
+              "const": false
+            }
+          },
+          "required": [
+            "origin",
+            "confirmedByLearner",
+            "verifiedCorrectness",
+            "masteryEligible",
+            "transferEligible",
+            "delayedTransferEligible"
+          ]
+        },
+        "next": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "kind": {
+              "const": "native_diagnostic"
+            },
+            "course": {
+              "type": "string"
+            },
+            "skill": {
+              "type": "string"
+            },
+            "reason": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "kind",
+            "course",
+            "skill",
+            "reason"
+          ]
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "reportId",
+        "provider",
+        "sourceUrl",
+        "sourceItemId",
+        "sourceVersion",
+        "occurredAt",
+        "course",
+        "skill",
+        "outcome",
+        "aided",
+        "originalResponse",
+        "note",
+        "eventId",
+        "createdAt",
+        "withdrawnAt",
+        "status",
+        "contentHash",
+        "evidence",
+        "next"
+      ]
+    },
+    "withdrawn": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "eventId": {
+          "type": "string",
+          "pattern": "^external:[a-f0-9]{64}$"
+        },
+        "course": {
+          "type": "string"
+        },
+        "createdAt": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "withdrawnAt": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "status": {
+          "const": "withdrawn"
+        }
+      },
+      "required": [
+        "eventId",
+        "course",
+        "createdAt",
+        "withdrawnAt",
+        "status"
+      ]
+    },
+    "page": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "course": {
+          "type": "string"
+        },
+        "page": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "pageSize": {
+          "const": 12
+        },
+        "total": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "skills": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "title": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "title"
+            ]
+          }
+        },
+        "items": {
+          "type": "array",
+          "maxItems": 12,
+          "items": {
+            "$ref": "#/$defs/report"
+          }
+        }
+      },
+      "required": [
+        "course",
+        "page",
+        "pageSize",
+        "total",
+        "skills",
+        "items"
+      ]
+    },
+    "submission": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "report": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/report"
+            },
+            {
+              "$ref": "#/$defs/withdrawn"
+            }
+          ]
+        },
+        "duplicate": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "report",
+        "duplicate"
+      ]
+    },
+    "withdrawal": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "report": {
+          "$ref": "#/$defs/withdrawn"
+        }
+      },
+      "required": [
+        "report"
+      ]
+    }
+  }
+}
