@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "canonicalBase": "77ce411db3b95afd45cb2a3ebe51588cbdded07c",
+  "historicalBaseReported": "fd30887eb1c124efbaaef0f6d957727a52266fcb",
+  "historicalUiReported": "d5e5ee3",
+  "recoveredBase": "7bc8978de24e61003489a8ec08ba039f6e0ce970",
+  "recoveredUi": "dfbe0210f012910be740b96a985e5b1c2c993874",
+  "manifestCount": 476,
+  "byteIdentical": 475,
+  "normalization": [
+    {
+      "path": "server/adapters/external_report_sources.py",
+      "original": "d01f5c12e1d57738645cef94b162bf6cd5e43ad7d82a76104ef06f78b48f8f9a",
+      "published": "0686b79f0027182f3cd389882f6e9ec311fd1598c13f2bba62d078eb3704a7d2",
+      "change": "remove extra terminal blank line, AST identical"
+    }
+  ],
+  "note": "Recovered from verified Mac runtime snapshot, not original Git objects. Other repository paths retained from canonical base. Browser receipt belongs to Mac candidate snapshot, CI on this reconstructed head pending."
+}

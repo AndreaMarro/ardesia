@@ -1,3 +1,14 @@
+# Ripresa CRIC — Quaderno essenziale, 9 dicembre 2026
+
+Prima di scrivere genera lo stato da AGENTS. [Dossier e prove recuperate](../cric-memory/evidence/quaderno-essenziale-20261209/README.md) · [RUNLOG](ARDESIA-RUNLOG.md#sessione-20261209-quaderno-recupero) · [head prodotto](https://github.com/AndreaMarro/ardesia/commit/dfbe0210f012910be740b96a985e5b1c2c993874). Il ramo prodotto feat/cric-quaderno-essenziale-20261209 è pubblicato; non è main né un merge/deploy. La scelta Quaderno essenziale è definita. La candidata Mac ha ricevuta sintetica PASS 12 gruppi, non un'approvazione umana.
+
+1. Verificare PR/check sulla SHA effettiva; non ripetere recupero dei byte, non trasferire le prove Mac alla nuova head. Poi preview protetta se autorizzata e prova reale del ciclo Oggi → esercizio → feedback → quaderno → ripresa.
+2. WORK-HUMAN-ACCEPTANCE: osservazioni di Andrea/Daiana, conservando il perimetro di revisione precedente; nessuna promozione scientifica o commerciale automatica.
+3. WORK-C1-C6-QUADERNI / WORK-MANDATE-26/09: verificare gli identificativi Notebook e accesso lettore del precedente checkpoint, senza duplicare; test segnalazione esterna, origine, riapertura, revoca. Non ricostruire il diario e non dedurre sincronizzazione nativa esterna.
+4. WORK-PAPERCLIP-LOCAL-BOOTSTRAP: riconciliare i riscontri storici prima di avviare worker o acquistare credito; nessuna nuova spesa implicita.
+
+---
+
 # Ripresa CRIC — progetto studente, 8 dicembre 2026
 
 Genera lo stato da AGENTS e riconcilia PR/ownership. Apri [memoria](../cric-memory/README.md), [progetto studente](../cric-memory/projects/2026-12-08-studente/README.md), [riscontri](../cric-memory/projects/2026-12-08-studente/11_decisioni_domande_e_rischi.md) e [RUNLOG](ARDESIA-RUNLOG.md#sessione-20261208-studente). È autorizzata la consegna nella rete del progetto documentale; implementazione UI, scelta visiva, spese e rilascio sono stati distinti. La candidata Daiana e le altre linee sotto conservano il proprio mandato.

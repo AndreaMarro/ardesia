@@ -1,0 +1,200 @@
+{
+  "nodes": [
+    {
+      "id": "SESSION-20261209-QUADERNO",
+      "type": "session",
+      "title": "9 dicembre: Quaderno essenziale, recupero e push",
+      "summary": "Scelta visiva delegata e applicata; recupero Mac, pubblicazione Git su ramo separato e memoria ricostruita. Nessun merge o deploy.",
+      "work_status": "completed",
+      "evidence_status": "observed",
+      "acceptance_status": "not_applicable",
+      "sources": [
+        {
+          "path": "docs/cric-memory/evidence/quaderno-essenziale-20261209/README.md",
+          "observed_at": "2026-12-09"
+        },
+        {
+          "path": "docs/ops/ARDESIA-RUNLOG.md#sessione-20261209-quaderno-recupero"
+        }
+      ],
+      "observed_at": "2026-12-09",
+      "recorded_at": "2026-12-09",
+      "tags": [
+        "progetto-studente",
+        "quaderno-essenziale",
+        "2026-12-09"
+      ]
+    },
+    {
+      "id": "DECISION-QUADERNO-ESSENZIALE-20261209",
+      "type": "decision",
+      "title": "Standard visivo Quaderno essenziale",
+      "summary": "Un solo sistema; banco affiancato come layout, ripresa quotidiana per Oggi, spiegazione continua e aiuti volontari. Scelta autorizzata; accettazione della UI da verificare.",
+      "work_status": "active",
+      "evidence_status": "observed",
+      "acceptance_status": "accepted",
+      "sources": [
+        {
+          "path": "docs/cric-memory/evidence/quaderno-essenziale-20261209/README.md",
+          "observed_at": "2026-12-09"
+        },
+        {
+          "path": "docs/cric-memory/projects/2026-12-08-studente/04_estetica_e_design.md"
+        }
+      ],
+      "observed_at": "2026-12-09",
+      "recorded_at": "2026-12-09",
+      "tags": [
+        "progetto-studente",
+        "quaderno-essenziale",
+        "2026-12-09"
+      ]
+    },
+    {
+      "id": "WORK-QUADERNO-ESSENZIALE-20261209",
+      "type": "work",
+      "title": "Applicazione dello standard al ciclo studente",
+      "summary": "Candidata funzionante sul Mac, ricostruita e pubblicata su ramo prodotto separato; CI esatta e accettazione umana pendenti.",
+      "work_status": "implemented",
+      "evidence_status": "observed",
+      "acceptance_status": "pending",
+      "sources": [
+        {
+          "path": "docs/cric-memory/evidence/quaderno-essenziale-20261209/README.md",
+          "observed_at": "2026-12-09"
+        },
+        {
+          "url": "https://github.com/AndreaMarro/ardesia/commit/dfbe0210f012910be740b96a985e5b1c2c993874",
+          "revision": "dfbe0210f012910be740b96a985e5b1c2c993874",
+          "observed_at": "2026-12-09"
+        }
+      ],
+      "observed_at": "2026-12-09",
+      "recorded_at": "2026-12-09",
+      "tags": [
+        "progetto-studente",
+        "quaderno-essenziale",
+        "2026-12-09"
+      ]
+    },
+    {
+      "id": "EVIDENCE-QUADERNO-MAC-20261209",
+      "type": "evidence",
+      "title": "Ricevuta sintetica browser Mac e 19 schermate",
+      "summary": "12 gruppi PASS, tre larghezze e zero errori pagina; la ricevuta CSS non è un secondo collaudo. Nessun test su telefono reale o studenti.",
+      "work_status": "completed",
+      "evidence_status": "observed",
+      "acceptance_status": "not_applicable",
+      "sources": [
+        {
+          "path": "docs/cric-memory/evidence/quaderno-essenziale-20261209/student-browser-receipt.json",
+          "observed_at": "2026-12-09"
+        },
+        {
+          "path": "docs/cric-memory/evidence/quaderno-essenziale-20261209/final-css-receipt.json",
+          "observed_at": "2026-12-09"
+        },
+        {
+          "path": "docs/cric-memory/evidence/quaderno-essenziale-20261209/screenshots-manifest.json",
+          "observed_at": "2026-12-09"
+        }
+      ],
+      "observed_at": "2026-12-09",
+      "recorded_at": "2026-12-09",
+      "tags": [
+        "progetto-studente",
+        "quaderno-essenziale",
+        "2026-12-09"
+      ]
+    },
+    {
+      "id": "EVIDENCE-QUADERNO-RECONSTRUCTION-20261209",
+      "type": "evidence",
+      "title": "Ricostruzione verificata e push del runtime",
+      "summary": "476 file confrontati con manifest, 475 identici e un LF normalizzato con AST invariato; remoto dfbe0210 verificato. Non è recupero degli oggetti Git storici.",
+      "work_status": "completed",
+      "evidence_status": "verified",
+      "acceptance_status": "not_applicable",
+      "sources": [
+        {
+          "path": "docs/cric-memory/evidence/quaderno-essenziale-20261209/reconstruction.json",
+          "observed_at": "2026-12-09"
+        },
+        {
+          "url": "https://github.com/AndreaMarro/ardesia/commit/dfbe0210f012910be740b96a985e5b1c2c993874",
+          "revision": "dfbe0210f012910be740b96a985e5b1c2c993874",
+          "observed_at": "2026-12-09"
+        }
+      ],
+      "observed_at": "2026-12-09",
+      "recorded_at": "2026-12-09",
+      "tags": [
+        "progetto-studente",
+        "quaderno-essenziale",
+        "2026-12-09"
+      ],
+      "scope": {
+        "claim": "Confronto byte e AST dei file recuperati e verifica del ramo remoto",
+        "revision": "dfbe0210f012910be740b96a985e5b1c2c993874"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "E-20261209-Q-01",
+      "from": "SESSION-20261209-QUADERNO",
+      "to": "PROJECT-CRIC",
+      "type": "part_of",
+      "reason": "Sessione CRIC del 9 dicembre"
+    },
+    {
+      "id": "E-20261209-Q-02",
+      "from": "DECISION-QUADERNO-ESSENZIALE-20261209",
+      "to": "SESSION-20261209-QUADERNO",
+      "type": "part_of",
+      "reason": "Decisione presa nella sessione"
+    },
+    {
+      "id": "E-20261209-Q-03",
+      "from": "DECISION-QUADERNO-ESSENZIALE-20261209",
+      "to": "DOC-STUDENT-DESIGN-20261208",
+      "type": "motivated_by",
+      "reason": "Selezione dei tre concept documentati"
+    },
+    {
+      "id": "E-20261209-Q-04",
+      "from": "WORK-QUADERNO-ESSENZIALE-20261209",
+      "to": "DECISION-QUADERNO-ESSENZIALE-20261209",
+      "type": "implements",
+      "reason": "Applicazione al ciclo studente"
+    },
+    {
+      "id": "E-20261209-Q-05",
+      "from": "WORK-QUADERNO-ESSENZIALE-20261209",
+      "to": "EVIDENCE-QUADERNO-MAC-20261209",
+      "type": "supported_by",
+      "reason": "Ricevuta della candidata Mac, non della nuova SHA"
+    },
+    {
+      "id": "E-20261209-Q-06",
+      "from": "WORK-QUADERNO-ESSENZIALE-20261209",
+      "to": "EVIDENCE-QUADERNO-RECONSTRUCTION-20261209",
+      "type": "verified_by",
+      "reason": "Solo recupero runtime e push verificati"
+    },
+    {
+      "id": "E-20261209-Q-07",
+      "from": "WORK-QUADERNO-ESSENZIALE-20261209",
+      "to": "WORK-HUMAN-ACCEPTANCE",
+      "type": "related_to",
+      "reason": "Serve osservazione e decisione umana"
+    },
+    {
+      "id": "E-20261209-Q-08",
+      "from": "SESSION-20261209-QUADERNO",
+      "to": "WORK-MEMORY-MAINTENANCE",
+      "type": "implements",
+      "reason": "Recupero tracciato nel grafo"
+    }
+  ]
+}

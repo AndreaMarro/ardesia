@@ -1,0 +1,125 @@
+{
+  "status": "PASS",
+  "provenance": "Derived from the final full browser PASS and its exact runtime manifest; no additional execution",
+  "sourceReceipt": "student-browser-receipt.json",
+  "scope": "Final CSS and inline answer error in the full 12-group replay",
+  "navigation": [
+    {
+      "page": "welcome",
+      "width": 1280,
+      "controls": [
+        {
+          "label": "Oggi",
+          "width": 44,
+          "height": 44
+        },
+        {
+          "label": "Microcorsi",
+          "width": 75.734375,
+          "height": 44
+        },
+        {
+          "label": "Il mio quaderno",
+          "width": 113.734375,
+          "height": 44
+        },
+        {
+          "label": "Prova un primo passo",
+          "width": 188.96875,
+          "height": 44.75
+        }
+      ]
+    },
+    {
+      "page": "welcome",
+      "width": 390,
+      "controls": [
+        {
+          "label": "Oggi",
+          "width": 44,
+          "height": 46.265625
+        },
+        {
+          "label": "Microcorsi",
+          "width": 67.765625,
+          "height": 46.265625
+        },
+        {
+          "label": "Il mio quaderno",
+          "width": 101.75,
+          "height": 46.265625
+        },
+        {
+          "label": "Prova un primo passo",
+          "width": 188.96875,
+          "height": 44.75
+        }
+      ]
+    },
+    {
+      "page": "welcome",
+      "width": 320,
+      "controls": [
+        {
+          "label": "Oggi",
+          "width": 44,
+          "height": 46.265625
+        },
+        {
+          "label": "Microcorsi",
+          "width": 67.765625,
+          "height": 46.265625
+        },
+        {
+          "label": "Il mio quaderno",
+          "width": 101.75,
+          "height": 46.265625
+        },
+        {
+          "label": "Prova un primo passo",
+          "width": 188.96875,
+          "height": 44.75
+        }
+      ]
+    }
+  ],
+  "answerErrorAssertions": {
+    "duplicateToastEmpty": true,
+    "retryButtonVisible": true,
+    "source": "tests/browser-studente.mjs, assertions before the failed-save screenshot"
+  },
+  "runtimeFiles": [
+    {
+      "path": "static/js/diario.js",
+      "sha256": "8890584414372fc86969fdfa710326ee2a2d9f73911994cbc91674d0c8cf32b8",
+      "bytes": 9610
+    },
+    {
+      "path": "static/js/practice.js",
+      "sha256": "f7d8c84f691872a897802702dac2aa3b63b4d0ea0e81586cd8f04cddaffe4d06",
+      "bytes": 17948
+    },
+    {
+      "path": "static/js/studente.js",
+      "sha256": "f63fc354a8f9ae4a8b56710b51ad97adce9d2e081096ec06429d37a3fb2c7eb6",
+      "bytes": 17346
+    },
+    {
+      "path": "static/js/ui.js",
+      "sha256": "43d64f6e098b804f83caff6d3f9b30f565617cdde837bf1139c421ddc3d13585",
+      "bytes": 8822
+    },
+    {
+      "path": "static/studente.css",
+      "sha256": "3bddc1509e1a8bc8af4302279d48e62723809957848cad87abfad6e94fe7d673",
+      "bytes": 20577
+    },
+    {
+      "path": "static/studente.html",
+      "sha256": "26bce8e656df3c162ee7c0fb515ec91b4eb042fcc0800c15f326324c34329181",
+      "bytes": 2031
+    }
+  ],
+  "allSourceFilesMatched": 476,
+  "synthetic": true
+}

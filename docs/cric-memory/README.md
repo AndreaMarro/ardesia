@@ -1,5 +1,7 @@
 # CRIC — memoria del progetto e grafo delle prove
 
+**9 dicembre — Quaderno essenziale:** [scelta, ramo prodotto e prove recuperate](evidence/quaderno-essenziale-20261209/README.md). Il consumer è pubblicato su ramo separato, non integrato; i risultati Mac hanno un perimetro sintetico. La memoria del recupero conserva SHA, manifest, screenshot, limiti e priorità.
+
 **Progetto studente dell’8 dicembre:** [indice dei documenti separati](projects/2026-12-08-studente/README.md), [mandato ed evoluzione delle idee](projects/2026-12-08-studente/01_evoluzione_idee_e_mandato.md), [specifiche](projects/2026-12-08-studente/03_prodotto_definitivo.md), [tre concept e design](projects/2026-12-08-studente/04_estetica_e_design.md), [Paperclip](projects/2026-12-08-studente/10_paperclip_avvio.md). Andrea chiede un’esperienza più semplice, riuso selettivo e priorità a integrazioni/adattività. La ricerca conferma patrimonio utile nel diario esistente e alternative gratuite sul mercato. Progetto proposto e documentato, non nuova app implementata o approvata; nessun notebook o connettore esterno creato. Il caricamento nella rete è autorizzato, distinto da spese, incassi e rilascio del prodotto.
 
 **Ingresso per qualsiasi agente, modello o chat.** Questa memoria collega intenzioni, decisioni, codice, prove, problemi e storia. Non sostituisce il Core, i registri del corpus o il RUNLOG. È una fotografia documentata al **8 dicembre 2026**: prima di agire riconcilia le fonti correnti.
