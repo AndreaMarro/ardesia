@@ -133,6 +133,9 @@ export async function trainPage(id) {
 let timer = 0;
 export async function runPage(id, initial, returnDraft) {
   clearInterval(timer);
+  const studentShell = document.body.hasAttribute('data-student-shell');
+  const notebookRoute = studentShell ? 'quaderno' : 'studio';
+  const notebookLabel = studentShell ? 'Il mio quaderno' : 'Il mio studio';
   let recovery, closed = false;
   let run = await api('/run/' + id),
     idx = Math.min(
@@ -141,10 +144,21 @@ export async function runPage(id, initial, returnDraft) {
     );
   const jump = (n) => go('prova/' + id + '/' + n);
   const send = async (action, extra = {}) => {
-    run = await api('/run/' + id, { action, idx, ...extra });
-    if (closed) return;
-    await draw();
-    if (action === 'answer') main.querySelector('[data-campo-entry]')?.focus();
+    const status = studentShell ? main.querySelector('#action-status') : null;
+    if (studentShell) {
+      if (status) {
+        status.setAttribute('data-saving', '');
+        status.textContent = ({ answer:'Salvataggio della risposta…', hint:'Registrazione dell’indizio…', reveal:'Registrazione della soluzione consultata…', finish:'Consegna in corso…' })[action] || 'Salvataggio in corso…';
+      }
+    }
+    try {
+      run = await api('/run/' + id, { action, idx, ...extra });
+      if (closed) return;
+      await draw();
+      if (action === 'answer') (main.querySelector('[data-campo-entry]') || (studentShell ? main.querySelector('.feedback h3') : null))?.focus();
+    } finally {
+      status?.removeAttribute('data-saving');
+    }
   };
   async function draw() {
     if (closed) return;
@@ -158,6 +172,8 @@ export async function runPage(id, initial, returnDraft) {
     if (q.formative && location.hash === '#prova/' + id)
       history.replaceState(history.state, '', '#prova/' + encodeURIComponent(id) + '/' + idx);
     const feedback = q.correct !== undefined;
+    const checkLabel = studentShell ? (q.type === 'numeric' ? 'Controlla il risultato' : 'Controlla la risposta') : 'Verifica risposta';
+    const saveNote = !studentShell ? '' : `<p class="student-save-note" data-student-save>${q.sent ? (q.answer != null ? 'Risposta salvata nel quaderno.' : 'Attività salvata nel quaderno.') : q.aided ? 'Aiuto registrato nel quaderno. La risposta sarà salvata quando la invii.' : 'La risposta sarà salvata quando la invii.'}</p>`;
     const noEdit = Boolean(run.finished || (!run.sealed && q.sent) || (exam && (q.blank || q.changes >= 2)));
     const editable = run.mode === 'practice' && !run.sealed && !run.finished && !q.sent && q.answer == null;
     const key = JSON.stringify([id,idx,q.id,q.version]);
@@ -178,12 +194,12 @@ export async function runPage(id, initial, returnDraft) {
       ? `<section class="sheetpanel intro-card"><h2>Esito della consegna</h2><div class="meters"><div class="meter"><span>Corrette</span><b>${score.right}</b></div><div class="meter"><span>Errate</span><b>${score.wrong}</b></div><div class="meter"><span>Omesse</span><b>${score.omitted}</b></div>${exam ? `<div class="meter"><span>Punteggio grezzo</span><b>${num(score.score, 4)} / ${run.items.length}</b></div>` : ''}</div>${exam && run.assessmentProfile?.medicalScale ? `<p>${score.score === 31 ? 'Equivalente di carriera: 30 e lode.' : score.score >= 18 ? 'Equivalente di carriera: ' + Math.floor(score.score + 0.5) + '/30.' : 'Soglia di 18 punti grezzi non raggiunta.'}</p>` : ''}<p class="helper">Seleziona un numero per rivedere consegna, risposta e svolgimento.</p></section>`
       : '';
     main.innerHTML =
-      crumb([['Il mio studio', 'studio'], [modeNames[run.mode]]]) +
-      `<article class="question-shell"><div class="kickerline"><h2>${esc(modeNames[run.mode])}</h2>${exam && !run.finished ? '<b id="clock" role="timer" aria-live="off" aria-label="Tempo rimanente"></b>' : ''}</div>${result}<nav class="pager" aria-label="Quesiti">${run.items.map((k, i) => `<button aria-label="Quesito ${i + 1}${k.sent ? ', registrato' : ''}" aria-current="${idx === i ? 'step' : 'false'}" class="${idx === i ? 'chosen ' : ''}${k.sent ? 'done' : ''}" data-jump="${i}">${i + 1}</button>`).join('')}</nav><div class="meta">Quesito ${idx + 1} / ${run.items.length}</div><h1 class="exercise-prompt">${esc(q.prompt)}</h1>${blocks(q.figures)}<form id="response"><fieldset ${noEdit ? 'disabled' : ''} style="border:0;padding:0;margin:0">${inputFor(q, shown)}<div class="actions">${!noEdit ? `<button class="solid">${q.sent && run.sealed ? 'Salva correzione' : run.sealed ? 'Registra risposta' : 'Verifica risposta'}</button>` : ''}${!noEdit && exam ? button('Ometti definitivamente', 'blank') : ''}</div></fieldset><p id="action-status" role="status"></p></form>${q.sent && !feedback ? `<p class="notice good">${q.blank ? 'Omissione definitiva registrata.' : 'Risposta registrata.'} ${exam && !q.blank ? (q.changes === 1 ? 'È disponibile una correzione.' : 'Correzione utilizzata.') : ''}</p>` : ''}
- ${!run.sealed && !q.sent && !run.finished ? `<div class="actions">${q.hasHint ? button('Leggi un suggerimento', 'hint') : ''}${button('Leggi lo svolgimento', 'reveal')}</div>${(q.hintTexts || []).map((s) => '<p class="notice">' + esc(s) + '</p>').join('')}` : ''}
- ${feedback ? `<section class="feedback"><h3>${q.correct === true ? 'Risposta corretta' : q.correct === false ? 'Rivediamo il ragionamento' : q.aided ? 'Svolgimento consultato' : 'Quesito omesso'}</h3>${q.aided ? '<p class="small">Questa attività è registrata come assistita.</p>' : ''}${blocks(q.solution)}<p class="notice good"><b>Risposta</b> · ${esc(answerText(q, q.key))}</p>${diagnosis}${run.course === 'C1' && run.items.length === 1 && run.mode === 'practice' ? listLine('Continua con gli esercizi prioritari', 'corso/C1/esercizi') : ''}</section>` : ''}
+      crumb([[notebookLabel, notebookRoute], [modeNames[run.mode]]]) +
+      `<article class="question-shell">${studentShell ? '<p class="student-run-meta">' + esc(run.course) + ' · Il tuo tentativo</p>' : ''}<div class="kickerline"><h2>${esc(modeNames[run.mode])}</h2>${exam && !run.finished ? '<b id="clock" role="timer" aria-live="off" aria-label="Tempo rimanente"></b>' : ''}</div>${result}<nav class="pager" aria-label="Quesiti">${run.items.map((k, i) => `<button aria-label="Quesito ${i + 1}${k.sent ? ', registrato' : ''}" aria-current="${idx === i ? 'step' : 'false'}" class="${idx === i ? 'chosen ' : ''}${k.sent ? 'done' : ''}" data-jump="${i}">${i + 1}</button>`).join('')}</nav><div class="meta">Quesito ${idx + 1} / ${run.items.length}</div><h1 class="exercise-prompt">${esc(q.prompt)}</h1>${blocks(q.figures)}<form id="response"><fieldset ${noEdit ? 'disabled' : ''} style="border:0;padding:0;margin:0">${inputFor(q, shown)}<div class="actions">${!noEdit ? `<button class="solid">${q.sent && run.sealed ? 'Salva correzione' : run.sealed ? 'Registra risposta' : checkLabel}</button>` : ''}${!noEdit && exam ? button('Ometti definitivamente', 'blank') : ''}</div></fieldset><p id="action-status" role="status"></p></form>${saveNote}${q.sent && !feedback ? `<p class="notice good">${q.blank ? 'Omissione definitiva registrata.' : 'Risposta registrata.'} ${exam && !q.blank ? (q.changes === 1 ? 'È disponibile una correzione.' : 'Correzione utilizzata.') : ''}</p>` : ''}
+ ${!run.sealed && !q.sent && !run.finished ? `<div class="actions">${q.hasHint ? button(studentShell ? 'Mostrami un indizio' : 'Leggi un suggerimento', 'hint') : ''}${button(studentShell ? 'Apri la soluzione completa' : 'Leggi lo svolgimento', 'reveal')}</div>${(q.hintTexts || []).map((s) => '<p class="notice">' + esc(s) + '</p>').join('')}` : ''}
+ ${feedback ? `<section class="feedback"><h3${studentShell ? ' tabindex="-1"' : ''}>${q.correct === true ? 'Risposta corretta' : q.correct === false ? 'Rivediamo il ragionamento' : q.aided ? 'Svolgimento consultato' : 'Quesito omesso'}</h3>${q.aided ? '<p class="small">Questa attività è registrata come assistita.</p>' : ''}${studentShell && q.type === 'numeric' ? '<p class="student-note">Il controllo riguarda il risultato numerico. Nello svolgimento puoi confrontare anche i passaggi.</p>' : ''}${blocks(q.solution)}<p class="notice good"><b>Risposta</b> · ${esc(answerText(q, q.key))}</p>${diagnosis}${run.course === 'C1' && run.items.length === 1 && run.mode === 'practice' ? listLine('Continua con gli esercizi prioritari', 'corso/C1/esercizi') : ''}</section>` : ''}
  ${!run.sealed || run.finished ? benchLinks(q.id) : ''}
- <div class="actions">${idx > 0 ? button('← Precedente', 'prev') : ''}${idx < run.items.length - 1 ? button('Successivo →', 'next', true) : ''}${!run.finished ? button('Consegna l’attività', 'finish') : link('Il mio studio', 'studio')}</div></article>`;
+ <div class="actions student-return-actions">${idx > 0 ? button('← Precedente', 'prev') : ''}${idx < run.items.length - 1 ? button('Successivo →', 'next', true) : ''}${!run.finished ? button('Consegna l’attività', 'finish') : link(studentShell ? 'Torna al quaderno' : 'Il mio studio', notebookRoute)}${studentShell && !run.finished ? link('Torna al quaderno', notebookRoute) : ''}</div></article>`;
     main.querySelector('.question-shell').dataset.route = location.hash.slice(1);
     if (editable) main.querySelector('#response').dataset.practiceKey = key;
     typeset();

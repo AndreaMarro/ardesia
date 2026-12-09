@@ -4,7 +4,7 @@ import { courseProfiles, diaryCourses, evidenceLabel, todaySuggestion } from './
 import { mountC2Help } from './c2-aiuti.js';
 import { notebookPilots } from './notebook-pilots.js';
 
-const page = body => '<div class="student-page">' + body + '</div>';
+const page = (body, cover = false) => '<div class="student-page ' + (cover ? 'student-cover' : 'student-working-page') + '">' + body + '</div>';
 const stateTag = entry => { const s = evidenceLabel(entry); return `<span class="student-state" data-state="${s.key}">${s.label}</span>`; };
 const diaryRoute = course => 'studio/diario/' + encodeURIComponent(course) + '/1/5';
 const shortDate = seconds => new Intl.DateTimeFormat('it-IT', { day:'numeric', month:'long' }).format(seconds * 1000);
@@ -35,8 +35,8 @@ function welcome() {
     <div class="actions">${link('Prova un primo passo', 'metodo', true)}${link('Esplora i sei microcorsi', 'microcorsi')}</div>
     <p class="student-note">L’esempio iniziale si prova senza registrazione.</p></div>${fluidFigure()}</section>
     <section class="student-divider"><p class="student-kicker">Il metodo</p><h2>Seguire una soluzione è l’inizio.</h2>${methodSteps()}</section>
-    <section class="student-divider"><h2>Un docente, anche fra un incontro e l’altro.</h2><p>La proposta unisce microcorsi in piccolo gruppo, esempi spiegati e pratica personale. In questa candidata puoi già provare i materiali e il quaderno; calendario e condizioni dei nuovi incontri sono da confermare.</p>
-    <div class="actions">${link('Vedi i microcorsi', 'microcorsi')}${link('Accedi al tuo quaderno', 'accedi/entra/oggi')}</div></section>`);
+    <section class="student-divider"><h2>Un docente, anche fra un incontro e l’altro.</h2><p>La proposta unisce microcorsi in piccolo gruppo, esempi spiegati e pratica personale. Puoi già provare i materiali e il quaderno; calendario e condizioni dei nuovi incontri sono da confermare.</p>
+    <div class="actions">${link('Vedi i microcorsi', 'microcorsi')}${link('Accedi al tuo quaderno', 'accedi/entra/oggi')}</div></section>`, true);
 }
 
 async function loadDiaries() {
@@ -78,7 +78,7 @@ async function today() {
   }
   main.innerHTML = page(`<p class="student-kicker">Il tuo studio</p><h1>Oggi, un passo alla volta.</h1>${task}
     <div class="actions">${link('Scegli un altro argomento', 'microcorsi')}${link('Apri il mio quaderno', 'quaderno')}</div>
-    <section class="student-divider"><h2>Il prossimo incontro</h2><p>Non è ancora presente un calendario confermato in questa candidata. I materiali restano accessibili dai microcorsi.</p></section>`);
+    <section class="student-divider"><h2>Il prossimo incontro</h2><p>Le date dei prossimi incontri sono in preparazione. Puoi già esplorare i materiali dei microcorsi.</p></section>`);
   bindDiaryLinks();
 }
 
@@ -105,10 +105,16 @@ async function notebook() {
   const [study, pages] = await Promise.all([api('/studio'), loadDiaries()]);
   const entries = pages.flatMap(p => p.items.map(entry => ({ entry, course:p.course }))).sort((a,b) => b.entry.at - a.entry.at);
   const total = pages.reduce((n,p) => n + p.total, 0);
+  const suggestion = todaySuggestion(pages);
+  const historyEntries = suggestion ? entries.filter(({ entry }) => entry.run !== suggestion.entry.run || entry.index !== suggestion.entry.index) : entries;
+  const next = suggestion ? `<section class="student-suggestion" data-student-suggestion aria-labelledby="student-next-title"><p class="student-kicker">Un passaggio da riprendere</p>
+    ${stateTag(suggestion.entry)}<h2 id="student-next-title">${esc(suggestion.entry.title)}</h2><p>${esc(suggestion.entry.next.reason)}</p>
+    <p class="student-note">Tentativo del ${esc(date(suggestion.entry.at))}. La proposta segue i passaggi registrati nel diario.</p>
+    ${entryLink(suggestion.entry, suggestion.course, 'Riprendi da qui', true)}</section>` : '';
   main.innerHTML = page(`<p class="student-kicker">Tentativi, aiuti e riprese</p><h1>Il mio quaderno</h1><p class="student-lead">Ritrovi che cosa hai provato e da dove continuare. Una risposta corretta con aiuto resta distinta da una nuova prova svolta da solo.</p>
-    <div class="student-diary-list">${entries.map(({ entry, course }) => `<article class="student-diary-entry">${stateTag(entry)}<h3>${esc(entry.title)}</h3><p>${esc(entry.next.reason)}</p>
+    ${next}<section class="student-diary-list" aria-labelledby="student-history-title"><h2 id="student-history-title">${suggestion ? 'Gli altri passaggi' : 'Passaggi da riprendere'}</h2>${historyEntries.map(({ entry, course }) => `<article class="student-diary-entry">${stateTag(entry)}<h3>${esc(entry.title)}</h3><p>${esc(entry.next.reason)}</p>
       <p class="student-note">Diario ${esc(course)} · tentativo del ${esc(date(entry.at))}${Number.isFinite(entry.observed?.due) && !Number.isFinite(entry.observed?.delayedAt) ? ' · ripresa dal ' + esc(shortDate(entry.observed.due)) : ''}</p>
-      ${entryLink(entry, course, 'Rivedi tentativo e recupero')}</article>`).join('') || '<p>Non ci sono errori da riprendere nel diario. Le attività registrate restano nella sezione «Le ultime attività», qui sotto.</p>'}</div>
+      ${entryLink(entry, course, 'Rivedi tentativo e recupero')}</article>`).join('') || (suggestion ? '<p>Il passaggio proposto qui sopra è l’unico attualmente presente nel diario.</p>' : '<p>Non ci sono errori da riprendere nel diario. Le attività registrate restano nella sezione «Le ultime attività», qui sotto.</p>')}</section>
     ${total > entries.length ? '<p class="student-note">Qui trovi ' + entries.length + ' casi recenti su ' + total + '. Il diario completo conserva anche i precedenti.</p>' : ''}
     <div class="actions">${link('Apri il diario completo', 'studio/diario')}${link('Scegli un esercizio', 'microcorsi')}</div>
     <section class="student-divider"><h2>Le ultime attività</h2>${study.lastRuns.slice(0,5).map(r => `<p>${link((r.finished ? 'Rivedi' : 'Riprendi') + ' · ' + r.course + ' · ' + date(r.start), 'prova/' + encodeURIComponent(r.id))}</p>`).join('') || '<p>Nessuna attività ancora registrata.</p>'}
@@ -124,7 +130,7 @@ function nativePractice() {
   const action = owned ? '<button type="button" class="solid" data-native-practice>Prova una situazione nuova</button>' :
     !state.user && state.mode === 'verifica' ? '<button type="button" class="solid" data-native-practice>Apri un quaderno di prova e continua</button>' :
     link(state.user ? 'Controlla l’accesso a C2' : 'Accedi e continua', state.user ? 'corso/C2' : 'accedi/entra/metodo/continua', true);
-  return `<section class="student-divider" id="native-practice"><h2>Ora prova con dati diversi.</h2><p>La prossima attività usa il quaderno CRIC: risposta, edizione e aiuti sono registrati dal servizio. Puoi ritrovarla dopo aver chiuso la pagina.</p>
+  return `<section class="student-divider" id="native-practice"><h2>Ora prova con dati diversi.</h2><p>La tua risposta e gli aiuti consultati restano nel quaderno. Puoi ritrovare l’attività dopo aver chiuso la pagina.</p>
     <div class="actions">${action}${link('Vai al mio quaderno', 'quaderno')}</div><p id="action-status" role="status"></p>
     ${!state.user && state.mode === 'verifica' ? '<p class="student-note">Il quaderno di prova appartiene alla sessione di questo browser. Non richiede email. Per ritrovarlo su un altro dispositivo serve un account personale.</p>' : ''}</section>`;
 }
@@ -145,13 +151,13 @@ function method(part) {
     return;
   }
   main.innerHTML = page(`<div class="student-demo"><p class="student-kicker">Prova il metodo · C2, fluidi</p><h1>Prima dei conti, scegli il primo passo.</h1><p class="student-lead">In un raccordo entrano 36 mL/s. Dal primo ramo escono 840 mL/min. Quanto esce dal secondo ramo?</p>
-    ${fluidFigure()}<form data-first-step><fieldset><legend>Da dove cominceresti?</legend>
+    <div class="student-problem-layout"><div class="student-problem-figure">${fluidFigure()}</div><div class="student-problem-task"><form data-first-step><fieldset><legend>Da dove cominceresti?</legend>
     <label class="choice"><input type="radio" name="step" value="units" required><span>Esprimo le due portate nella stessa unità di misura.</span></label>
     <label class="choice"><input type="radio" name="step" value="split"><span>Divido la portata in ingresso in due parti uguali.</span></label>
     <label class="choice"><input type="radio" name="step" value="subtract"><span>Sottraggo 840 da 36.</span></label>
     <label class="choice"><input type="radio" name="step" value="unknown"><span>Non so ancora da dove partire.</span></label></fieldset>
     <div class="actions"><button class="solid">Confronta il primo passo</button></div></form>
-    <p class="student-note">Questo esempio pubblico non viene salvato. La prova successiva usa il tuo quaderno.</p><div data-method-feedback></div></div>`);
+    <p class="student-note">Questo esempio pubblico non viene salvato. La prova successiva usa il tuo quaderno.</p></div></div><div data-method-feedback></div></div>`);
   main.querySelector('[data-first-step]').onsubmit = event => {
     event.preventDefault();
     const selection = new FormData(event.currentTarget).get('step');

@@ -65,10 +65,13 @@ function card(entry, index, course, selected) {
 
 export async function diaryPage(course, page = '1', minutes = '5') {
   await refresh();
+  const studentShell = document.body.hasAttribute('data-student-shell');
+  const notebookRoute = studentShell ? 'quaderno' : 'studio';
+  const notebookLabel = studentShell ? 'Il mio quaderno' : 'Il mio studio';
   if (!state.user) return login(['entra', 'studio', 'diario', ...(course ? [course, page, minutes] : [])]);
   const owned = state.courses.filter(item => item.owned);
   if (!owned.length && !course) {
-    main.innerHTML = crumb([['Il mio studio', 'studio'], ['Diario degli errori']]) +
+    main.innerHTML = crumb([[notebookLabel, notebookRoute], ['Diario degli errori']]) +
       '<h1>Diario degli errori</h1><p>Apri un percorso per ritrovare gli errori dei tuoi tentativi.</p>' + link('Vai ai percorsi', 'percorsi');
     return;
   }
@@ -84,7 +87,7 @@ export async function diaryPage(course, page = '1', minutes = '5') {
   const pager = [];
   if (result.page > 1) pager.push(link('Precedente', route(course, Math.min(result.page - 1, pages || 1), minutes)));
   if (result.page < pages) pager.push(link('Successiva', route(course, result.page + 1, minutes)));
-  main.innerHTML = crumb([['Il mio studio', 'studio'], ['Diario degli errori']]) + `<section class="diary-page">
+  main.innerHTML = crumb([[notebookLabel, notebookRoute], ['Diario degli errori']]) + `<section class="diary-page">
     <h1>Diario degli errori</h1><form class="diary-filter">
       <div><label for="diary-course">Percorso</label><select id="diary-course" name="course">${opts(owned.map(c => [c.id,c.id+' · '+c.title]), course)}</select></div>
       <div><label for="diary-minutes">Tempo disponibile</label><select id="diary-minutes" name="minutes">${opts([[5,'5 minuti'],[15,'15 minuti']], minutes)}</select></div>
@@ -93,7 +96,7 @@ export async function diaryPage(course, page = '1', minutes = '5') {
     ${pages > 1 ? '<p>Pagina ' + result.page + ' di ' + pages + '</p>' : ''}
     ${result.items.map((e,i) => card(e,i,course,i===chosen)).join('') || '<p>' + (result.total ? 'Questa pagina è fuori dall’elenco.' : 'Qui ritroverai i passaggi da riprendere dopo una risposta errata. Puoi iniziare con un esercizio del percorso.') + '</p>'}
     ${pager.length ? '<nav class="actions" aria-label="Pagine del diario">' + pager.join('') + '</nav>' : ''}
-    <div class="actions">${link('Apri l’allenamento', 'allenamento/' + encodeURIComponent(course))}${link('Torna al quaderno', 'studio')}</div></section>`;
+    <div class="actions student-return-actions">${link('Apri l’allenamento', 'allenamento/' + encodeURIComponent(course))}${link('Torna al quaderno', notebookRoute)}</div></section>`;
   const form = main.querySelector('.diary-filter');
   if (main.querySelector('[data-c2-diary-help]')) {
     const { mountC2Help } = await import('./c2-aiuti.js');

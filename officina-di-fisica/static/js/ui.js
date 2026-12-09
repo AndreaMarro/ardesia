@@ -144,8 +144,9 @@ export async function runAction(el, fn) {
   try {
     return await fn();
   } catch (e) {
-    toast(e.message || String(e));
     const status = $('#action-status');
+    const inlineStudentError = document.body.hasAttribute('data-student-shell') && el?.closest('#response') && status;
+    if (!inlineStudentError) toast(e.message || String(e));
     if (status) status.textContent = e.message || String(e);
   } finally {
     if (el) el.disabled = false;
