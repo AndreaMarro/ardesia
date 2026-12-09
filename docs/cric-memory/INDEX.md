@@ -4,7 +4,7 @@ Generato da `python3 bin/cric_memory.py build`; modificare i record, non questo 
 
 Situazione dichiarata: **2026-12-09**. La validazione tecnica non attesta la verità delle affermazioni.
 
-Impronta degli input: `5dddc373955279720531610aefc8891c45d553a31a1b05a22018110233eac9af`.
+Impronta degli input: `d090823d4265c3aaeee56e3e83a46aba8ac0833f6068f8c3554a5ce43c8ec037`.
 
 | Nodo | Tipo | Lavoro | Prove | Accettazione |
 | --- | --- | --- | --- | --- |
@@ -141,7 +141,8 @@ Impronta degli input: `5dddc373955279720531610aefc8891c45d553a31a1b05a2201811023
 | [EVIDENCE-CORPUS-PAIRED-PINS-20261206 — Corpus: ricevuta congelata confrontata su F5 e bd36dc01](#node-EVIDENCE-CORPUS-PAIRED-PINS-20261206) | evidence | historical | observed | not_applicable |
 | [EVIDENCE-DAIANA-HOSTED-20261207 — Candidata Daiana: quindici gruppi hosted PASS sulla SHA distribuita](#node-EVIDENCE-DAIANA-HOSTED-20261207) | evidence | completed | observed | not_applicable |
 | [EVIDENCE-DOTS-RECOVERY-20261207 — Recuperate sei Pages e undici artefatti Dots](#node-EVIDENCE-DOTS-RECOVERY-20261207) | evidence | completed | observed | not_applicable |
-| [EVIDENCE-LOCAL-AGENTS-NOT-STARTED — Avvio locale non verificato: Paperclip parziale e Desktop Commander senza dispositivi](#node-EVIDENCE-LOCAL-AGENTS-NOT-STARTED) | evidence | completed | claimed | not_applicable |
+| [EVIDENCE-LOCAL-AGENTS-NOT-STARTED — Avvio locale non verificato: Paperclip parziale e Desktop Commander senza dispositivi](#node-EVIDENCE-LOCAL-AGENTS-NOT-STARTED) | evidence | historical | claimed | not_applicable |
+| [EVIDENCE-PAPERCLIP-20261209 — Paperclip: incarico reale e rettifica delle inferenze](#node-EVIDENCE-PAPERCLIP-20261209) | evidence | completed | observed | not_applicable |
 | [EVIDENCE-PUBLIC-HEALTH — Pubblico: health conferma ac3084e0](#node-EVIDENCE-PUBLIC-HEALTH) | evidence | active | verified | not_applicable |
 | [EVIDENCE-QUADERNO-MAC-20261209 — Ricevuta sintetica browser Mac e 19 schermate](#node-EVIDENCE-QUADERNO-MAC-20261209) | evidence | completed | observed | not_applicable |
 | [EVIDENCE-QUADERNO-RECONSTRUCTION-20261209 — Ricostruzione verificata e push del runtime](#node-EVIDENCE-QUADERNO-RECONSTRUCTION-20261209) | evidence | completed | verified | not_applicable |
@@ -243,7 +244,7 @@ Impronta degli input: `5dddc373955279720531610aefc8891c45d553a31a1b05a2201811023
 | [WORK-MANDATE-36 — 36 · Sistema efficace di passaggio di consegne tra agenti, provider e conversazioni](#node-WORK-MANDATE-36) | work | unknown | claimed | not_applicable |
 | [WORK-MANDATE-37 — 37 · Resoconto di quanto verificato, realizzato e ancora aperto](#node-WORK-MANDATE-37) | work | unknown | claimed | not_applicable |
 | [WORK-MEMORY-MAINTENANCE — Ogni agente mantiene memoria e collegamenti](#node-WORK-MEMORY-MAINTENANCE) | work | active | observed | not_applicable |
-| [WORK-PAPERCLIP-LOCAL-BOOTSTRAP — Rendere osservabile un primo worker locale e il suo costo](#node-WORK-PAPERCLIP-LOCAL-BOOTSTRAP) | work | in_progress | observed | pending |
+| [WORK-PAPERCLIP-LOCAL-BOOTSTRAP — Rendere osservabile un primo worker locale e il suo costo](#node-WORK-PAPERCLIP-LOCAL-BOOTSTRAP) | work | completed | observed | pending |
 | [WORK-QUADERNO-ESSENZIALE-20261209 — Applicazione dello standard al ciclo studente](#node-WORK-QUADERNO-ESSENZIALE-20261209) | work | implemented | observed | pending |
 | [WORK-R11-COHERENCE — R1.1: sincronizzare figura e testo di B](#node-WORK-R11-COHERENCE) | work | in_progress | observed | pending |
 | [WORK-R11-EXPLANATION — R1.1: lessico, approfondimenti e previsione](#node-WORK-R11-EXPLANATION) | work | in_progress | observed | pending |
@@ -2978,11 +2979,12 @@ Collegamenti e rimandi inversi:
 
 ## DOC-STUDENT-PAPERCLIP-20261208 — Paperclip: avvio dal server funzionante
 
-Server pronto secondo log utente, nessun dispositivo remoto collegato, credito/runtime da verificare. Primo ticket sui tre stati del diario, non una nuova app.
+Documento d’avvio dell’8 dicembre aggiornato con i riscontri del 9: AND-2 eseguito, rettifica del consumo di due inferenze, AND-3 riuscito con test e patch ottica; nove osservazioni candidate nel browser conformi. Le istruzioni iniziali restano storiche. Ricevute globali e accettazione umana separate; nessuna nuova installazione o ricostruzione del diario richiesta.
 
 Fonti:
 
 - [Paperclip: avvio dal server funzionante](../../docs/cric-memory/projects/2026-12-08-studente/10_paperclip_avvio.md)
+- [docs/cric-memory/evidence/paperclip-optics-20261209/checkpoint.json](../../docs/cric-memory/evidence/paperclip-optics-20261209/checkpoint.json)
 
 Collegamenti e rimandi inversi:
 
@@ -3305,7 +3307,33 @@ Fonti:
 Collegamenti e rimandi inversi:
 
 - → `part_of` [SESSION-20261205-06-SUMMA](#node-SESSION-20261205-06-SUMMA) — Conserva la parte finale operativa, inclusi tentativi non riusciti.
-- ← `blocked_by` [WORK-PAPERCLIP-LOCAL-BOOTSTRAP](#node-WORK-PAPERCLIP-LOCAL-BOOTSTRAP) — Accesso e runtime non verificati richiedono prima un riscontro concreto.
+- ← `supersedes` [EVIDENCE-PAPERCLIP-20261209](#node-EVIDENCE-PAPERCLIP-20261209) — Supera il precedente blocco operativo nello stato corrente, conservando il riscontro storico.
+- ← `related_to` [WORK-PAPERCLIP-LOCAL-BOOTSTRAP](#node-WORK-PAPERCLIP-LOCAL-BOOTSTRAP) — Riscontro storico del 6 dicembre, conservato; il blocco corrente di accesso/avvio è superato dalla prima esecuzione osservata del 9 dicembre.
+
+<a id="node-EVIDENCE-PAPERCLIP-20261209"></a>
+
+## EVIDENCE-PAPERCLIP-20261209 — Paperclip: incarico reale e rettifica delle inferenze
+
+AND-2 completato e consumo rettificato a due inferenze; AND-3 riuscito con riproduzione di 143 falsi stati a fuoco e candidata senza errori su 1.160.166 stati UI più 17 casi. Input invariati. Il tentativo 43ac ha inferenza avviata ma ricevuta unavailable, non consumo nullo. Difetto originale riprodotto nel browser; nove osservazioni candidate in 3D e Tavola 2D conformi. Nessun gate globale o approvazione scientifica impliciti. AND-3 done, worker idle; draft PR #397 aperta, integrazione pendente.
+
+Fonti:
+
+- [docs/cric-memory/evidence/paperclip-optics-20261209/checkpoint.json](../../docs/cric-memory/evidence/paperclip-optics-20261209/checkpoint.json)
+- [docs/cric-memory/evidence/paperclip-optics-20261209/run-receipts-initial.json](../../docs/cric-memory/evidence/paperclip-optics-20261209/run-receipts-initial.json)
+- [docs/ops/ARDESIA-RUNLOG.md#sessione-20261209-paperclip-ottica](../../docs/ops/ARDESIA-RUNLOG.md#sessione-20261209-paperclip-ottica)
+- [docs/cric-memory/evidence/paperclip-optics-20261209/and3/run-receipt.json](../../docs/cric-memory/evidence/paperclip-optics-20261209/and3/run-receipt.json)
+- [docs/cric-memory/evidence/paperclip-optics-20261209/and3/input-validation.json](../../docs/cric-memory/evidence/paperclip-optics-20261209/and3/input-validation.json)
+- [docs/cric-memory/evidence/paperclip-optics-20261209/and3/report.md](../../docs/cric-memory/evidence/paperclip-optics-20261209/and3/report.md)
+- [docs/cric-memory/evidence/paperclip-optics-20261209/browser-receipt.json](../../docs/cric-memory/evidence/paperclip-optics-20261209/browser-receipt.json)
+- [docs/cric-memory/evidence/paperclip-optics-20261209/closure-receipt.json](../../docs/cric-memory/evidence/paperclip-optics-20261209/closure-receipt.json)
+- [docs/cric-memory/evidence/paperclip-optics-20261209/code-pr-receipt.json](../../docs/cric-memory/evidence/paperclip-optics-20261209/code-pr-receipt.json)
+
+Collegamenti e rimandi inversi:
+
+- → `supersedes` [EVIDENCE-LOCAL-AGENTS-NOT-STARTED](#node-EVIDENCE-LOCAL-AGENTS-NOT-STARTED) — Supera il precedente blocco operativo nello stato corrente, conservando il riscontro storico.
+- ← `supported_by` [WORK-PAPERCLIP-LOCAL-BOOTSTRAP](#node-WORK-PAPERCLIP-LOCAL-BOOTSTRAP) — Prima esecuzione osservata e conteggio corretto delle inferenze, con ambito circoscritto.
+- ← `supported_by` [WORK-CORPUS-RECONCILE](#node-WORK-CORPUS-RECONCILE) — La diagnosi identifica una divergenza di byte; il seguito ottico resta separato dal profilo globale.
+- ← `documents` [WORK-MEMORY-MAINTENANCE](#node-WORK-MEMORY-MAINTENANCE) — Rettifica tracciata e raccordo delle ricevute al lavoro esistente.
 
 <a id="node-EVIDENCE-PUBLIC-HEALTH"></a>
 
@@ -4371,7 +4399,7 @@ Collegamenti e rimandi inversi:
 
 ## WORK-CORPUS-RECONCILE — Riconciliare il patrimonio avanzato senza importarlo ciecamente
 
-Patrimonio avanzato recuperato nella candidata 76072e79: manifest 4.606 quesiti, 302 schede di attività e cinque casi C6 supplementari; banca di review con 4.913 record DRAFT. Il collaudo hosted rende sei esempi, uno per corso: non è nuova revisione scientifica completa. Il run rosso storico e la diagnosi dei pin restano distinti; la CI corrente ha ancora due suite in corso allo snapshot. Approvazione editoriale e integrazione nel canone prodotto pendenti. La riconciliazione per ID trova tutte le 83 attività storiche non completamente revisionate nei sorgenti nativi: 385 totali = 302 schede registrate + 83 ulteriori. Le 83 interazioni individuali hosted non sono state collaudate.
+AND-2 ha identificato un mismatch lente.js sulla head PR #395 4a35. AND-3 ha riprodotto 143 falsi stati a fuoco sul bordo della tolleranza e scritto una patch: la candidata passa 1.160.166 stati UI più 17 casi discriminanti; cinque test Node originali PASS. Equazioni C5 invariate. Il coordinatore ha riprodotto il difetto nella UI originale e verificato nove osservazioni candidate in 3D e Tavola 2D, tutte conformi; 1.320 file controllati, una sola modifica. Prova circoscritta: profilo globale, 22 casi storici, pin e accettazione scientifica separati. Patrimonio e prove precedenti restano nel proprio ambito, senza promozione DRAFT. Correzione pubblicata nella draft PR #397, head d8c9b0cb sopra #395; integrazione pendente.
 
 Fonti:
 
@@ -4381,9 +4409,12 @@ Fonti:
 - [docs/cric-memory/evidence/daiana-review-20261207/checkpoint.json](../../docs/cric-memory/evidence/daiana-review-20261207/checkpoint.json)
 - [docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json](../../docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json)
 - [docs/cric-memory/evidence/daiana-review-20261207/hosted/open-activity-reconciliation.json](../../docs/cric-memory/evidence/daiana-review-20261207/hosted/open-activity-reconciliation.json)
+- [docs/cric-memory/evidence/paperclip-optics-20261209/README.md](../../docs/cric-memory/evidence/paperclip-optics-20261209/README.md)
+- [docs/cric-memory/evidence/paperclip-optics-20261209/code-pr-receipt.json](../../docs/cric-memory/evidence/paperclip-optics-20261209/code-pr-receipt.json)
 
 Collegamenti e rimandi inversi:
 
+- → `supported_by` [EVIDENCE-PAPERCLIP-20261209](#node-EVIDENCE-PAPERCLIP-20261209) — La diagnosi identifica una divergenza di byte; il seguito ottico resta separato dal profilo globale.
 - → `blocked_by` [EVIDENCE-CORPUS-FAILURE](#node-EVIDENCE-CORPUS-FAILURE)
 - → `supported_by` [EVIDENCE-CORPUS-PAIRED-PINS-20261206](#node-EVIDENCE-CORPUS-PAIRED-PINS-20261206)
 - → `supported_by` [CLAIM-CORPUS-ADVANCED](#node-CLAIM-CORPUS-ADVANCED)
@@ -5352,6 +5383,7 @@ Fonti:
 
 Collegamenti e rimandi inversi:
 
+- → `documents` [EVIDENCE-PAPERCLIP-20261209](#node-EVIDENCE-PAPERCLIP-20261209) — Rettifica tracciata e raccordo delle ricevute al lavoro esistente.
 - → `located_at` [DOC-NEXT](#node-DOC-NEXT)
 - → `implements` [CRIC-PR-044](#node-CRIC-PR-044)
 - → `part_of` [AREA-MEMORY](#node-AREA-MEMORY)
@@ -5372,16 +5404,19 @@ Collegamenti e rimandi inversi:
 
 ## WORK-PAPERCLIP-LOCAL-BOOTSTRAP — Rendere osservabile un primo worker locale e il suo costo
 
-Prima ottenere un accesso realmente funzionante o una diagnosi locale leggibile, verificare versione/adapter/API e condizioni del credito, quindi un solo compito delimitato con risultato e costo. Due ruoli distinti non richiedono due processi persistenti. Il MacBook può essere il punto di partenza; la migrazione al Mini è successiva. Non assumere raggiungibile da un runner cloud il localhost del Mac. Paperclip non è un prerequisito: un harness diretto verificato può chiudere il primo compito mentre la sua integrazione resta circoscritta. Aggiornamento 8 dicembre: i log forniti riportano server2026.1207.0 ready e Andrea conferma Safari. Il controllo Remote Desktop Commander non trova dispositivi collegati. Primo worker, credenziale, budget e costo non verificati; ticket ristretto sui tre stati del diario già esistente, senza nuovo inventario o reinstallazione. Schermate successive: quattro agenti esistenti, zero task in corso, spesa registrata0USD e budget dashboard Unlimited. Invito guidato ad aprire More per osservare impostazioni; nessuna attivazione eseguita, saldo provider non deducibile.
+Paperclip/Codex ha eseguito AND-2 e AND-3. AND-2: 19/20 impronte e 38 input invariati; rettifica a due inferenze riuscite, 71.672 input non in cache, 597.632 in cache, 6.186 output. AND-3: run 0c6e3cc0 riuscito, test indipendente e patch candidata; 22 input/23 file tracciati invariati. Nove osservazioni candidate nel browser sono conformi. Ricevuta riuscita inclusa nell’abbonamento, ma il consumo del tentativo interrotto 43ac è unavailable: gli zeri non sono una misura. Bootstrap circoscritto completato; AND-1 resta bloccato/openai2 in pausa. Nessuna autonomia generale o rivalidazione globale dedotta. AND-3 è done; worker idle, nessun run attivo e heartbeat disattivato al controllo finale.
 
 Fonti:
 
 - [docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md](../../docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md)
 - [Avvio dal server funzionante riferito e ticket ristretto](../../docs/cric-memory/projects/2026-12-08-studente/10_paperclip_avvio.md)
+- [docs/cric-memory/evidence/paperclip-optics-20261209/checkpoint.json](../../docs/cric-memory/evidence/paperclip-optics-20261209/checkpoint.json)
+- [docs/cric-memory/evidence/paperclip-optics-20261209/closure-receipt.json](../../docs/cric-memory/evidence/paperclip-optics-20261209/closure-receipt.json)
 
 Collegamenti e rimandi inversi:
 
-- → `blocked_by` [EVIDENCE-LOCAL-AGENTS-NOT-STARTED](#node-EVIDENCE-LOCAL-AGENTS-NOT-STARTED) — Accesso e runtime non verificati richiedono prima un riscontro concreto.
+- → `supported_by` [EVIDENCE-PAPERCLIP-20261209](#node-EVIDENCE-PAPERCLIP-20261209) — Prima esecuzione osservata e conteggio corretto delle inferenze, con ambito circoscritto.
+- → `related_to` [EVIDENCE-LOCAL-AGENTS-NOT-STARTED](#node-EVIDENCE-LOCAL-AGENTS-NOT-STARTED) — Riscontro storico del 6 dicembre, conservato; il blocco corrente di accesso/avvio è superato dalla prima esecuzione osservata del 9 dicembre.
 - → `related_to` [WORK-MEMORY-MAINTENANCE](#node-WORK-MEMORY-MAINTENANCE) — Ogni worker deve leggere contesto limitato e produrre una consegna tracciata.
 - ← `documents` [DOC-STUDENT-PAPERCLIP-20261208](#node-DOC-STUDENT-PAPERCLIP-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
 - ← `depends_on` [DECISION-AGENTS-GRADUAL-250](#node-DECISION-AGENTS-GRADUAL-250) — La scalata non può precedere una prima esecuzione osservabile e misurata.

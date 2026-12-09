@@ -311,7 +311,7 @@
       "id": "WORK-CORPUS-RECONCILE",
       "type": "work",
       "title": "Riconciliare il patrimonio avanzato senza importarlo ciecamente",
-      "summary": "Patrimonio avanzato recuperato nella candidata 76072e79: manifest 4.606 quesiti, 302 schede di attività e cinque casi C6 supplementari; banca di review con 4.913 record DRAFT. Il collaudo hosted rende sei esempi, uno per corso: non è nuova revisione scientifica completa. Il run rosso storico e la diagnosi dei pin restano distinti; la CI corrente ha ancora due suite in corso allo snapshot. Approvazione editoriale e integrazione nel canone prodotto pendenti. La riconciliazione per ID trova tutte le 83 attività storiche non completamente revisionate nei sorgenti nativi: 385 totali = 302 schede registrate + 83 ulteriori. Le 83 interazioni individuali hosted non sono state collaudate.",
+      "summary": "AND-2 ha identificato un mismatch lente.js sulla head PR #395 4a35. AND-3 ha riprodotto 143 falsi stati a fuoco sul bordo della tolleranza e scritto una patch: la candidata passa 1.160.166 stati UI più 17 casi discriminanti; cinque test Node originali PASS. Equazioni C5 invariate. Il coordinatore ha riprodotto il difetto nella UI originale e verificato nove osservazioni candidate in 3D e Tavola 2D, tutte conformi; 1.320 file controllati, una sola modifica. Prova circoscritta: profilo globale, 22 casi storici, pin e accettazione scientifica separati. Patrimonio e prove precedenti restano nel proprio ambito, senza promozione DRAFT. Correzione pubblicata nella draft PR #397, head d8c9b0cb sopra #395; integrazione pendente.",
       "work_status": "in_progress",
       "evidence_status": "observed",
       "acceptance_status": "pending",
@@ -346,9 +346,19 @@
           "path": "docs/cric-memory/evidence/daiana-review-20261207/hosted/open-activity-reconciliation.json",
           "observed_at": "2026-12-07",
           "method": "Riconciliazione root per ID con fonte GitHub immutabile; curatore verifica 83 ID unici, conteggi per corso e hash dei quattro sorgenti nativi, non interazioni individuali hosted"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-optics-20261209/README.md",
+          "observed_at": "2026-12-09",
+          "method": "Raccordo della diagnosi Paperclip con lettura indipendente del codice e delle revisioni GitHub; nessuna nuova esecuzione del curatore"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-optics-20261209/code-pr-receipt.json",
+          "observed_at": "2026-12-09",
+          "method": "Metadati PR e due blob riletti direttamente via GitHub; byte confrontati con le copie verificate"
         }
       ],
-      "observed_at": "2026-12-07",
+      "observed_at": "2026-12-09",
       "recorded_at": "2026-12-05",
       "scope": {
         "repository": "AndreaMarro/ardesia",
@@ -369,6 +379,31 @@
           "historical_open_activity_ids": 83,
           "open_activity_ids_present_in_native_candidate": 83,
           "all_83_individual_hosted_interactions_tested": false
+        },
+        "historical_checkpoint_20261207": {
+          "summary": "Patrimonio avanzato recuperato nella candidata 76072e79: manifest 4.606 quesiti, 302 schede di attività e cinque casi C6 supplementari; banca di review con 4.913 record DRAFT. Il collaudo hosted rende sei esempi, uno per corso: non è nuova revisione scientifica completa. Il run rosso storico e la diagnosi dei pin restano distinti; la CI corrente ha ancora due suite in corso allo snapshot. Approvazione editoriale e integrazione nel canone prodotto pendenti. La riconciliazione per ID trova tutte le 83 attività storiche non completamente revisionate nei sorgenti nativi: 385 totali = 302 schede registrate + 83 ulteriori. Le 83 interazioni individuali hosted non sono state collaudate.",
+          "evidence_status": "observed"
+        },
+        "paperclip_20261209": {
+          "receipt": "docs/cric-memory/evidence/paperclip-optics-20261209/checkpoint.json",
+          "head": "4a35df2e6e7cd32c7a6435e7a90884842df827ca",
+          "and2": "diagnostic_mismatch",
+          "and3": "succeeded",
+          "global_browser_revalidated": false,
+          "humanApproval": "NOT_RUN",
+          "publicationAction": "DRAFT_CODE_PR_ONLY",
+          "candidate_browser": "PASS_FOCUSED_9_CASES",
+          "ui_grid_states": 1160166,
+          "discriminant_cases": 17,
+          "false_sharp_original_ui_states": 143,
+          "candidate_failures": 0,
+          "candidate_sha256": "507968894afce56c49b0305e2c9719780f2b3987493ddd2aea3dc572bff51cf6",
+          "candidate_browser_3d": 4,
+          "candidate_browser_2d": 5,
+          "webgl_loss_tested": false,
+          "code_pr": 397,
+          "code_head": "d8c9b0cbb1c85478c4cffb61ddf0565034105772",
+          "integration": "pending"
         }
       },
       "tags": [

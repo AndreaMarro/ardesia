@@ -1,3 +1,16 @@
+# Ripresa CRIC — Paperclip e correzione ottica, 9 dicembre 2026
+
+Leggere [checkpoint e ricevute](../cric-memory/evidence/paperclip-optics-20261209/README.md) e [RUNLOG](ARDESIA-RUNLOG.md#sessione-20261209-paperclip-ottica). AND-2/AND-3 riusciti; il secondo ha prodotto test indipendente e patch candidata: 143 falsi stati «a fuoco» riprodotti nell’originale, zero errori nella candidata su 1.160.166 stati UI più 17 casi. Nove osservazioni candidate in 3D e Tavola 2D sono conformi. Due inferenze AND-2 sono correttamente contabilizzate; il consumo del tentativo AND-3 interrotto 43ac è indisponibile, non zero. AND-1 resta bloccato.
+
+1. **WORK-CORPUS-RECONCILE:** leggere il diff e i check della [draft PR #397](https://github.com/AndreaMarro/ardesia/pull/397), head d8c9b0cb, sopra la #395. Dipendenza: ownership e normale flusso PR. Prova: patch minima, test archiviato e ricevute collegate ai byte realmente integrabili; nessun trasferimento automatico delle prove a una nuova revisione.
+2. **WORK-CORPUS-RECONCILE:** rinnovare consumer e profilo completi prima dei pin. Primo passo: confrontare il protocollo storico di 22 casi con il runtime candidato. Dipendenza: runtime completo. Prova: ricevute e gate sulla revisione esatta, distinti dal test Node e dalle nove osservazioni mirate.
+3. **WORK-PAPERCLIP-LOCAL-BOOTSTRAP:** approfondire la ricevuta mancante di 43ac soltanto con accounting effettivamente disponibile. Primo passo: leggere la chiusura AND-3 done e lo stato idle già attestati, senza rilanciare il job. Prova: consumo recuperato oppure indisponibilità mantenuta esplicita; nessuna riattivazione automatica di AND-1.
+4. **WORK-MEMORY-MAINTENANCE:** consegnare questa memoria nel normale flusso PR/check e rileggerne la disposizione. Primo passo: applicare la patch sulla base canonica corrente e risolvere eventuali delta senza sovrascrivere altre linee. Prova: record, RUNLOG e NEXT coerenti, viste generate e check sulla head effettiva.
+
+Non riaprire installazione o recupero già compiuti. I mandati e gli snapshot delle altre linee sotto conservano il proprio ambito; nessuna approvazione di DRAFT o rilascio implicita.
+
+---
+
 # Ripresa CRIC — Quaderno essenziale, 9 dicembre 2026
 
 Prima di scrivere genera lo stato da AGENTS. [Dossier e prove recuperate](../cric-memory/evidence/quaderno-essenziale-20261209/README.md) · [RUNLOG](ARDESIA-RUNLOG.md#sessione-20261209-quaderno-recupero) · [head prodotto](https://github.com/AndreaMarro/ardesia/commit/dfbe0210f012910be740b96a985e5b1c2c993874). Il ramo prodotto feat/cric-quaderno-essenziale-20261209 è pubblicato; non è main né un merge/deploy. La scelta Quaderno essenziale è definita. La candidata Mac ha ricevuta sintetica PASS 12 gruppi, non un'approvazione umana.

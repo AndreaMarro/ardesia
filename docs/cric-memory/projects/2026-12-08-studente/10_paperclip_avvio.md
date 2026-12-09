@@ -1,5 +1,7 @@
 # Avvio operativo con Paperclip
 
+**Aggiornamento operativo del 9 dicembre:** leggere [dossier, ricevute e limiti](../../evidence/paperclip-optics-20261209/README.md). AND-2 e AND-3 sono stati eseguiti: diagnosi, riproduzione del difetto numerico e patch candidata verificata sulla griglia; nove osservazioni candidate in 3D e Tavola 2D sono conformi. Consumo rettificato AND-2; tentativo AND-3 interrotto con ricevuta indisponibile. Le istruzioni dell’8 dicembre conservate sotto sono una fotografia storica.
+
 **8 dicembre 2026 — istruzioni preparate, configurazione non eseguita.** Questo documento riguarda gli agenti che costruiranno il prodotto; Paperclip non è il servizio destinato agli studenti.
 
 ## Punto di partenza reale
