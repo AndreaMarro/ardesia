@@ -4,7 +4,7 @@ Generato da `python3 bin/cric_memory.py build`; modificare i record, non questo 
 
 Situazione dichiarata: **2026-12-09**. La validazione tecnica non attesta la verità delle affermazioni.
 
-Impronta degli input: `867d020d7005474236652cecabacc8cb6b128d93b4d7f955300352456caecbfb`.
+Impronta degli input: `93311ca693f9b61c4f830dd073ee56690515f25831a8cce1a6c3110f8db87db7`.
 
 | Nodo | Tipo | Lavoro | Prove | Accettazione |
 | --- | --- | --- | --- | --- |
@@ -3340,12 +3340,14 @@ Collegamenti e rimandi inversi:
 
 ## EVIDENCE-PAPERCLIP-20261210 — Paperclip · sei esecutori e due revisioni su CRIC
 
-Contributi AND-4–11 acquisiti. AND-12 solo per escalation. PR #399 in bozza, riprova dopo aiuto accessibile nel browser locale. Produzione e corpus non risolti.
+AND-4–11 e AND-13–20 consegnati. Sei schede con 18 attività in bozza. PR #399 con continuità pubblica provata in preview protetta. AND-21 attende quota Codex. Restano Turso, corpus e accettazione.
 
 Fonti:
 
 - [docs/cric-memory/evidence/paperclip-20261210/receipt.json](../../docs/cric-memory/evidence/paperclip-20261210/receipt.json)
 - [docs/ops/ARDESIA-RUNLOG.md#sessione-20261210-paperclip](../../docs/ops/ARDESIA-RUNLOG.md#sessione-20261210-paperclip)
+- [docs/cric-memory/evidence/paperclip-20261210/session-2/receipt.json](../../docs/cric-memory/evidence/paperclip-20261210/session-2/receipt.json)
+- [docs/cric-memory/evidence/paperclip-20261210/session-2/README.md](../../docs/cric-memory/evidence/paperclip-20261210/session-2/README.md)
 
 Collegamenti e rimandi inversi:
 

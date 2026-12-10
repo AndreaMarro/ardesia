@@ -1,0 +1,26 @@
+{
+  "C1": {
+    "prova": "Un ascensore passa dalla quota di 8 m a quella di 14 m in 3 s. Lo zero viene spostato di 2 m verso l’alto. Verso positivo e unità restano invariati. Tra quote, spostamento, velocità media e durata, quali valori cambiano? Calcola e controlla.",
+    "soluzione": "Si descrivono gli stessi eventi con lo stesso orologio. Cambia solo lo zero delle quote. Le nuove quote sono 8−2=6 m e 14−2=12 m. Lo spostamento resta 12−6=6 m, la velocità media resta 6/3=2 m/s e la durata resta 3 s. Cambiano solo le quote. Per verifica, 14−8=12−6=6 m. Sottrarre la stessa lunghezza alle due quote non cambia la loro differenza."
+  },
+  "C2": {
+    "prova": "Un centro riceve 18 pacchi/min e li smista su due nastri. Sul primo passano 360 pacchi/ora. Quanti pacchi/min passano sul secondo, se il flusso è costante e nessun pacco si perde o si accumula?",
+    "soluzione": "Nessuna perdita e nessun accumulo. Converto la portata del primo nastro. Un'ora contiene 60 minuti, quindi 360 ÷ 60 = 6 pacchi/min. Per conservazione, sul secondo passano 18 − 6 = 12 pacchi/min. Per verifica, le uscite sommano 6 + 12 = 18 pacchi/min, pari all'ingresso."
+  },
+  "C3": {
+    "prova": "Il gas di un motore a pistone compie un ciclo quasi statico orario, triangolare nel piano pressione-volume. Il triangolo ha base 3 L e altezza 40 kPa. Qual è il lavoro netto compiuto dal gas, in joule? Considera positivo il lavoro ceduto all’esterno.",
+    "soluzione": "Ciclo quasi statico e lavoro positivo se compiuto dal gas. Il lavoro netto è l’area del triangolo, positiva per il verso orario. W = (3 L × 40 kPa)/2 = 60 kPa·L. Poiché 1 kPa·L = 1000 Pa × 0,001 m³ = 1 J, risulta W = +60 J. Per verifica, il rettangolo con la stessa base e altezza vale 120 J. Il triangolo ne occupa metà."
+  },
+  "C4": {
+    "prova": "In un punto il campo elettrico è di 4 N/C verso sinistra. Una carica di prova di −3 nC viene sostituita da una di +1 nC. Le cariche non perturbano le sorgenti. Come cambiano il campo e la forza?",
+    "soluzione": "Scegliamo il verso positivo a destra. Il campo resta E = −4 N/C perché le sorgenti sono invariate. Con F = q E, prima si ha (−3 nC) × (−4 N/C) = +12 nN verso destra. Poi si ha (+1 nC) × (−4 N/C) = −4 nN verso sinistra. La forza cambia verso e il suo modulo scende a un terzo, come il modulo della carica."
+  },
+  "C6": {
+    "prova": "Un carrello passa a velocità costante di 4 m/s davanti a due fotocellule distanti 80 cm lungo il percorso. Il suo bordo anteriore attiva prima l’una e poi l’altra. Un cronometro misura l’intervallo tra le attivazioni, senza ritardi. Quanto indica in ms?",
+    "soluzione": "Si assumono velocità costante e ritardi nulli. Entrambe le fotocellule rilevano lo stesso bordo. Converto le unità. 80 cm = 0,8 m. Divido la distanza per la velocità: t = 0,8 m / (4 m/s) = 0,2 s. Poiché 1 s = 1000 ms, la lettura è 200 ms. Per verifica, 4 m/s × 0,2 s = 0,8 m = 80 cm."
+  },
+  "C5": {
+    "prova": "Uno specchio sferico concavo ha focale 6 cm. Un punto luminoso si trova sull’asse a 18 cm dal vertice, davanti allo specchio. Nell’approssimazione parassiale, dove si forma l’immagine?",
+    "soluzione": "Consideriamo positive le distanze davanti allo specchio. Dalla relazione 1/f = 1/p + 1/q ricaviamo 1/q = (1/6 − 1/18) cm⁻¹ = 2/18 cm⁻¹ = 1/9 cm⁻¹. Quindi q = 9 cm. L’immagine è reale e cade davanti allo specchio, fra il fuoco a 6 cm e il centro di curvatura a 12 cm. Come verifica, 1/18 + 1/9 = 3/18 = 1/6."
+  }
+}

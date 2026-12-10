@@ -1364,3 +1364,8 @@ Il primo avvio AND-6 si è fermato per la CA mancante, risolto usando la CA di s
 **WORK-QUADERNO-ESSENZIALE-20261209.** In produzione 400 per indisponibilità della lettura libSQL 403. La candidata rende 503 senza esporre dettagli o leggere autorizzazioni scadute e circoscrive la cache pubblica. La vista studente legge il diario v2 e riusa la riprova v1. Nel browser un tentativo aiutato resta accessibile dopo una nuova prova. Il modello resta disponibile per il ripasso breve, poi ritorna la riprova autonoma. Su 77ac549e superati 12 gruppi browser, 4 test diario e 7 priorità. Sul precedente c1ce3197 superati 8 test storage/HTTP simulati. CI della nuova head da leggere. Nessuna pubblicazione.
 
 **Ripresa.** Verificare Turso in sola lettura, rinnovare i consumer del corpus, distinguere i pacchetti di revisione e controllare l’accesso lettore C1–C6. Dettaglio e dipendenze nel NEXT.
+
+
+## Sessione 20261210 continuità CRIC
+
+[Consegne e ripresa](../cric-memory/evidence/paperclip-20261210/session-2/README.md) · [Ricevute](../cric-memory/evidence/paperclip-20261210/session-2/receipt.json). PR #399 a 96653c1. AND-13–20 consegnati con stima di 0,100616 USD per il secondo ciclo. Vista pubblica provata in preview protetta durante il guasto del servizio. AND-21 attende disponibilità del piano. Nessun rilascio. I dati riservati e il corpus rimangono da riconciliare.
