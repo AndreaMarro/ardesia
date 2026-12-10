@@ -1,5 +1,7 @@
 # Vetrina di anteprime · 11 dicembre 2026
 
+**Aggiornamento acquisito l’11 dicembre 2026, ore 00:07 CET:** [candidata di fruibilità](fruibilita-20261211/README.md), con libro sfogliabile, sei esempi spiegati per passaggi e 39 file. Il suo builder e il suo manifest sono la consegna più recente. Questo dossier conserva la precedente candidata di 35 file e le sue prove; tali prove non certificano la nuova versione.
+
 **Candidata commerciale isolata, non pubblicata.** Deriva dalla vetrina #406, conservata integralmente nell'adiacente `site/` come archivio storico. Non distribuire quel sito storico in quanto contiene il manuale completo.
 
 - Pacchetto di destinazione: `Ardesia-CRIC-vetrina-anteprime.zip`, 35 file.
