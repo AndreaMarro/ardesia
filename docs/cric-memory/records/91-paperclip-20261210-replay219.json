@@ -1,0 +1,64 @@
+{
+  "nodes": [
+    {
+      "id": "EVIDENCE-PAPERCLIP-20261210-REPLAY-035",
+      "type": "evidence",
+      "title": "AND-219 · replay corrente 035 e riproduzione storica",
+      "summary": "Commit locale c7ccad50b: cinque test correnti, undici mutazioni, sei combinazioni parziali; nove test storici su d5963c823. Dieci osservazioni browser correnti e 378 controprove runtime, record scientifici identici allo storico. Patch da riesaminare; CI base ancora 42 esiti negativi. Zero nuovi invii API, gate non soddisfatto.",
+      "work_status": "implemented",
+      "evidence_status": "verified",
+      "acceptance_status": "pending",
+      "scope": {
+        "localCommit": "c7ccad50b9e229733b5ee9cb80ff4e93740aff0e",
+        "base": "1351da1aab8c2a557db37dcc406c89f52f7bf475",
+        "historicalCommit": "d5963c823bc063d060b67feb3fd9c380a35e6d83",
+        "currentRuntime": "6c14b612b2af801ea070dbbc55eae314d0671676052583ece84a018074461abf",
+        "tests": "5 current, 9 historical; no CI on local commit; no publication"
+      },
+      "observed_at": "2026-12-10T09:54:04.863109+01:00",
+      "recorded_at": "2026-12-10",
+      "sources": [
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/session-5/README.md"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/session-5/receipt.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/session-5/current-proof.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/session-5/historical-proof.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/session-5/ci-failures.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/session-5/product-replay035.diff"
+        }
+      ],
+      "tags": [
+        "Paperclip",
+        "corpus",
+        "AND-219",
+        "replay"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "E-PC10-REPLAY-01",
+      "from": "WORK-CORPUS-RECONCILE",
+      "to": "EVIDENCE-PAPERCLIP-20261210-REPLAY-035",
+      "type": "supported_by",
+      "reason": "Replay distinti e prova locale, riconciliazione generale non conclusa."
+    },
+    {
+      "id": "E-PC10-REPLAY-02",
+      "from": "EVIDENCE-PAPERCLIP-20261210-REPLAY-035",
+      "to": "EVIDENCE-PAPERCLIP-20261210",
+      "type": "related_to",
+      "reason": "Successivo al manuale illustrato, senza ripeterne il lavoro."
+    }
+  ]
+}

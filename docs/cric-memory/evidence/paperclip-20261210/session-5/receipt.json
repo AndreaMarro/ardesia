@@ -1,0 +1,92 @@
+{
+  "at": "2026-12-10T09:54:04.863109+01:00",
+  "ticket": "AND-219",
+  "base": "1351da1aab8c2a557db37dcc406c89f52f7bf475",
+  "localCommit": "c7ccad50b9e229733b5ee9cb80ff4e93740aff0e",
+  "stage": "LOCAL_CURRENT_AND_HISTORICAL_REPLAY_VERIFIED_PENDING_REVIEW",
+  "productIntegrated": false,
+  "ciOnLocalCommit": "NOT_RUN",
+  "releaseGate": "BLOCKED_PENDING_EVIDENCE",
+  "manual": {
+    "figures": 57,
+    "inserted": 57,
+    "approved": 57,
+    "sha": "4dfac58ba06e6535789707df1c9bdb040ec2ff5f657081ed3b491681197552a3"
+  },
+  "localTests": {
+    "current": 5,
+    "historical": 9,
+    "negativeMutations": 11,
+    "partialSelections": 6
+  },
+  "current": {
+    "acceptedCount": 5,
+    "actualBrowserCases": 10,
+    "batch": "bench-mechanics-fluids-035",
+    "browserInstrumentSha256": "945b2e6272f77c6a37dbef4954b3162eb464b8b9d60c0e416cc4c9942accd2bf",
+    "browserReportSha256": "0c236937643b04e4aa1d5f690ab49f6ad74c78461133135aa73fdb69bccaea88",
+    "browserRuntimeFingerprint": "6c14b612b2af801ea070dbbc55eae314d0671676052583ece84a018074461abf",
+    "historicalBrowserSha256": "0c4c2393a150f2be6e7d6c23af4c859b72b7811202465f08afe65fd1abe47b50",
+    "historicalGateUnchanged": true,
+    "historicalScienceSha256": "58a852e94a591b06c30669845dce32bafbedacae514eb7970e07597dc48c27c4",
+    "humanApproval": "NOT_RUN",
+    "newlyPublished": 0,
+    "publicationAction": "NONE",
+    "runtimeCaseCount": 378,
+    "schemaVersion": "1.0.0",
+    "scientificRecordsSha256": "64e04ebdf953b514d9b7c9535754ee99915378d1962eefe6069f0b9de07ecfdf",
+    "scope": "CURRENT_OBSERVATION_AND_UNCHANGED_SCIENCE_ONLY"
+  },
+  "historical": {
+    "commit": "d5963c823bc063d060b67feb3fd9c380a35e6d83",
+    "runtime": "1a3502eb7459884e9278fd10c11211d5dfae3fa89c4fe489e4c3d116c72a8bba",
+    "browserSha": "0c4c2393a150f2be6e7d6c23af4c859b72b7811202465f08afe65fd1abe47b50",
+    "frozenScienceSha256": "58a852e94a591b06c30669845dce32bafbedacae514eb7970e07597dc48c27c4",
+    "accepted": 5,
+    "runtimeCases": 378,
+    "browserCases": 10,
+    "frozenEquality": true,
+    "approval": "NOT_RUN",
+    "action": "NONE"
+  },
+  "api": {
+    "newRequests": 0,
+    "oldOfficina": [
+      112,
+      912550,
+      358000
+    ],
+    "projectObservedCents": 219.40024,
+    "projectRemainingCents": 780.5997600000001,
+    "pendingRunCount": 2,
+    "activeRunsObserved": 0,
+    "scopeUnpriced": 0,
+    "dataQualityEvents": 18,
+    "uncertainAdmissions": 13,
+    "uncertainReservedMicros": 508000,
+    "paidDispatchAuthorized": false,
+    "observedScopeCapsCents": {
+      "CRIC · Revisore B · scienza e didattica": 200,
+      "CRIC · Revisore A · architettura": 200,
+      "CRIC — verifica runtime Paperclip": 1000,
+      "Andrea Marro": 1200
+    },
+    "authorizedCapsCents": {
+      "project": 300,
+      "company": 500,
+      "eachReviewer": 75
+    },
+    "capDivergence": true,
+    "capChangedByThisRun": false,
+    "reason": "External scope caps increased during observation; 18 cost-quality events and 13 uncertain reservations. Original authorization retained; zero new paid requests."
+  },
+  "codex": {
+    "AND21": "backlog",
+    "notBefore": "2026-12-10T10:23:14+01:00",
+    "technicalHandoff": "handoff219.py prepared, no invocation; waits for AND-21 terminal receipt and fresh ChatGPT plan quota"
+  },
+  "publication": "NOT_RUN",
+  "humanApproval": "NOT_RUN",
+  "publicationAuthorized": false,
+  "productPatchSha256": "4ff4168cfe909f7378b4e30db890faadb511e1d0d79839a9cae4179c3fabd487"
+}

@@ -152,3 +152,8 @@ Riparti dalla [memoria canonica](../cric-memory/README.md) e dal nodo `DECISION-
 ### Aggiornamento CRIC: scadenza di prontezza, non rilascio
 
 Il mandato successivo rende il 10 dicembre una scadenza per la prontezza completa dei sei corsi. Ripartire dalla [mappa C1–C6](../cric-memory/evidence/c1-c6-20261205/README.md). (1) Provare il renderer vigente con C5/ordine di lettura e fissare il tema e il manifest link. (2) Preparare i 13 fascicoli con marker/byte e accessi coerenti con la stessa SHA. (3) Distinguere il PDF C6 di pratica dalla misura a prima esposizione. (4) Congelare inventario e candidato e chiudere percorso reale, accessibilità e revisione per C1–C6. Il corpus avanzato non diventa pronto per implicazione. Nessun merge, rilascio o incasso autorizzato.
+
+
+## CRIC 10 dicembre — ripresa AND-219
+
+Leggi il [dossier locale riproducibile](../cric-memory/evidence/paperclip-20261210/session-5/README.md) e la ricevuta. Verifica prima head #399 e #400, STOP, budget e quota. Non rigenerare il manuale o il replay 035 sulla stessa base. (1) Riesame indipendente del patch c7ccad50b, con quota Codex effettiva dopo AND-21; (2) integrazione solo nel draft #399 e nuova CI dopo modifica reale, senza indebolire i gate; (3) ripresa C2–C6 e banchi, inventario delle 42 anomalie con oracoli e controprove; (4) verifica Turso/preview in sola lettura. Non rinnovare il lotto 1,40 USD o usare tetti più elevati osservati senza mandato; nessuna spesa con riserve e prezzi non chiariti.
