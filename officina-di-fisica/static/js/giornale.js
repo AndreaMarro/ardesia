@@ -42,6 +42,35 @@ export function sample() {
   ];
   return {now:t(10,10),rows:items.map(([course,title,start,aid,alone,due,delayed,note,tip,formula,exercise,solution],i)=>({course,page:1,entry:{index:0,run:'esempio-'+i,skill:course,title,at:t(start,12),note,tip,formula,exercise,solution,observed:{assistedCorrectAt:t(aid,14),transferAt:alone?t(alone,15):null,delayedAt:delayed?t(delayed,9):null,due:t(due,15)},next:{reason:tip}}}))};
 }
+export function latestPosition(list) {
+  if (!Array.isArray(list)) return null;
+  const valid = list.filter(e => {
+    if (!e || typeof e.day !== "string" ||
+        !/^\d{4}-\d{2}-\d{2}$/.test(e.day) ||
+        !Number.isFinite(e.t) || typeof e.kind !== "string" || !e.kind.trim()) return false;
+    const d = new Date(e.day);
+    return Number.isFinite(d.getTime()) &&
+      d.toISOString().slice(0, 10) === e.day;
+  });
+  let best = -1;
+  for (let i = 0; i < valid.length; i++)
+    if (valid[i].kind !== "due" &&
+        (best < 0 || valid[i].t > valid[best].t)) best = i;
+  if (best < 0) return null;
+  const event = valid[best];
+  let index = 0;
+  for (let i = 0; i < valid.length; i++)
+    if (valid[i].day === event.day &&
+        (valid[i].t > event.t || (valid[i].t === event.t && i < best))) index++;
+  return { day: event.day, index };
+}
+
+export function readingTime(now, example, started, current) {
+  if (example || ![now, started, current].every(t => Number.isFinite(t) && t >= 0) || current < started) return now;
+  const result = now + Math.floor((current - started) / 1000);
+  return Number.isFinite(result) ? result : now;
+}
+
 export function firstRecall(list) {
   return list.findIndex(x => x?.kind === 'due' && Number.isFinite(x.t) && Number.isInteger(x.t) && typeof x.day === 'string' && x.day.trim().length > 0);
 }
@@ -75,7 +104,12 @@ function installRecall(target, list, now, jump, labels, short) {
 
 export function mountBook(target,{rows,now,example=false,open,more,ink=()=>{}}) {
  let active='', topic='', selected=0;
+ const started=performance.now(), initialTime=now;
+ let refresh;
+
  const render=(focus='')=>{
+  clearTimeout(refresh);
+  now=readingTime(initialTime,example,started,performance.now());
   const all=story(rows,now), topics=new Map(rows.map(({entry:a})=>[a.skill,a.skill+' · '+a.title]));
   const list=all.filter(x=>!topic||topic===x.entry.skill);
   if(!list.length){
@@ -83,7 +117,8 @@ export function mountBook(target,{rows,now,example=false,open,more,ink=()=>{}}) 
   }
   const days=[...new Set(list.map(x=>x.day))];
   if(example&&!active&&!topic)active=days[0];
-  if(!days.includes(active))active=[...list].reverse().find(x=>x.kind!=='due')?.day||days[0];
+  const latest=latestPosition(list);
+  if(!days.includes(active)){active=latest?.day||days[0];selected=latest?.index??0;}
   const idx=days.indexOf(active), items=list.filter(x=>x.day===active).sort((a,b)=>b.t-a.t);
   selected=Math.min(selected,items.length-1);
   const chosen=items[selected],a=chosen.entry,o=a.observed||{},key=x=>x.entry.run===a.run&&x.entry.index===a.index;
@@ -94,8 +129,8 @@ export function mountBook(target,{rows,now,example=false,open,more,ink=()=>{}}) 
   const button=(d,label,disabled,body)=>'<button type="button" data-day="'+d+'" aria-label="'+e(label)+'" '+(disabled?'disabled':'')+'>'+body+'</button>';
   const status=x=>x.kind==='activity'?(x.entry.finished?'Conclusa':'In corso'):x.kind==='due'?(x.planned?'In programma':'Da riprendere'):x.kind==='attempt'?(x.entry.assisted?'Tentativo con aiuto':'Da chiarire'):words[x.kind];
   const clue=chosen.kind==='attempt' ? a.note || a.question?.prompt || 'Per proteggere la prova, il testo originale rimane riservato.' : copy[chosen.kind];
-  const todo=({attempt:'Il punto da chiarire',assisted:'Ora prova da solo',independent:'Riprova a distanza',delayed:'Spiegalo a parole',activity:'Continua lo studio',review:'Il prossimo passo',due:'È tempo di riprovare'})[chosen.kind];
-  const lastNote=chosen.kind==='delayed'?'Ripeti a voce il passaggio decisivo e spiega perché funziona.':chosen.kind==='activity'?(a.finished?'Puoi rivedere il lavoro svolto.':'Riapri l’attività per continuare da dove ti sei fermato.'):chosen.kind==='attempt'?(a.diagnosis||a.next?.reason):chosen.kind==='assisted'?'Riparti dal testo e scrivi il primo passaggio prima di riaprire la spiegazione.':chosen.kind==='independent'?'Per verificare se il metodo ti è rimasto, prova un altro caso dopo almeno tre giorni.':a.next?.reason;
+  const todo=({attempt:'Il punto da chiarire',assisted:'Ora prova da solo',independent:'Riprova a distanza',delayed:'Spiegalo a parole',activity:'Continua lo studio',review:'Il prossimo passo',due:chosen.planned?'Il prossimo ripasso':'È il momento del ripasso'})[chosen.kind];
+  const lastNote=chosen.planned?'Il richiamo è previsto per le '+clock.format(chosen.t*1000)+'. Puoi tornare qui allora.':chosen.kind==='delayed'?'Ripeti a voce il passaggio decisivo e spiega perché funziona.':chosen.kind==='activity'?(a.finished?'Puoi rivedere il lavoro svolto.':'Riapri l’attività per continuare da dove ti sei fermato.'):chosen.kind==='attempt'?(a.diagnosis||a.next?.reason):chosen.kind==='assisted'?'Riparti dal testo e scrivi il primo passaggio prima di riaprire la spiegazione.':chosen.kind==='independent'?'Per verificare se il metodo ti è rimasto, prova un altro caso dopo almeno tre giorni.':a.next?.reason;
   const seen=new Set();
   const dayEntries=items.map((x,i)=>{
    const id=JSON.stringify([x.entry.run,x.entry.index]),first=!seen.has(id);seen.add(id);
@@ -129,7 +164,8 @@ export function mountBook(target,{rows,now,example=false,open,more,ink=()=>{}}) 
   el('[data-topic]').onchange=ev=>{topic=ev.target.value;selected=0;render('topic')};
   el('[data-jump]').onchange=ev=>jump(ev.target.value);
   installRecall(target,list,now,jump,{"past": "Vai al richiamo già dovuto", "future": "Vai al prossimo richiamo", "empty": "Non ci sono richiami"},short);
-  el('[data-latest]').onclick=()=>jump([...list].reverse().find(x=>x.kind!=='due')?.day||days[0]);
+  el('[data-latest]').disabled=!latest;
+  el('[data-latest]').onclick=()=>{if(latest)jump(latest.day,latest.index)};
   for(const b of target.querySelectorAll('button[data-day]'))b.onclick=()=>jump(b.dataset.day);
   for(const b of target.querySelectorAll('[data-note]'))b.onclick=()=>{selected=Number(b.dataset.note);render('note')};
   for(const b of target.querySelectorAll('[data-event]'))b.onclick=()=>{
@@ -155,6 +191,22 @@ export function mountBook(target,{rows,now,example=false,open,more,ink=()=>{}}) 
   rail.scrollLeft=mark.getBoundingClientRect().left-rail.getBoundingClientRect().left-(rail.clientWidth-mark.offsetWidth)/2;
   if(focus){(focus==='topic'?el('[data-topic]'):focus==='note'?el('[aria-pressed=true]'):mark).focus({preventScroll:true})}
   ink(target);
+  const upcoming=list.find(x=>x.planned);
+  if(!example&&upcoming){
+   const owner=el('.jb-axis');
+   const wait=Math.min(3600000,Math.max(350,(upcoming.t-now)*1000));
+   refresh=setTimeout(()=>{
+    if(!target.isConnected||el('.jb-axis')!==owner)return;
+    const item=document.activeElement;
+    const buttons=[...target.querySelectorAll('button,select,summary,a')];
+    const pos=buttons.indexOf(item);
+    const opened=[...target.querySelectorAll('details')].map(x=>x.open);
+    render();
+    target.querySelectorAll('details').forEach((x,i)=>{x.open=!!opened[i]});
+    if(pos>=0)target.querySelectorAll('button,select,summary,a')[pos]?.focus({preventScroll:true});
+   },wait);
+   refresh?.unref?.();
+  }
  };
  render();
 }

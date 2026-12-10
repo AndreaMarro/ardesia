@@ -250,7 +250,12 @@ export const fluidi = {
     }
     const A = [-1.62, 1.05, 0],
       B = [1.62, 1.05, 0];
-    tubo(b, [-2.6, 1.05, 0], A, 0.15);
+    if (s.ingresso === 1) {
+      tubo(b, [-2.84, 1.05, 0], A, 0.15);
+      b.arrow([-2.78, 1.25, 0], [-1.68, 1.25, 0], c.verde);
+    } else {
+      tubo(b, [-2.6, 1.05, 0], A, 0.15);
+    }
     tubo(b, B, [2.6, 1.05, 0], 0.15);
     for (const [k, f] of [
       [-1, s.alto],

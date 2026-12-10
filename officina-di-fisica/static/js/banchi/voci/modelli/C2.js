@@ -119,7 +119,7 @@ export const experiments = {
   'SIM-C2-L005-05': {
     observe: "Parti dal nodo e segui le due uscite. Aggiungi le portate dei due rami e confronta la somma con l’ingresso.",
     measure: (x) => 12 - x,
-    apparatus: (x, y) => ({ alto: x / 12, basso: y / 12 }),
+    apparatus: (x, y) => ({ ingresso: 1, alto: x / 12, basso: y / 12 }),
   },
   // Teorema di Bernoulli
   'SIM-C2-L006-01': {
