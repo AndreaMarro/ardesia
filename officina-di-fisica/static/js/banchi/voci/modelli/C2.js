@@ -35,6 +35,11 @@ export const experiments = {
   'SIM-C2-L002-01': {
     observe: "Abbassa la sonda di un metro, poi di un altro metro. Confronta i due incrementi di pressione nella stessa acqua.",
     measure: (x) => 9.81 * x,
+    transfer: {
+      prompt: 'Un sensore azzerato in superficie viene immerso a {x} nell’acqua. Di quanti kPa sale la lettura usando g = 10 m/s²?',
+      measure: (depth) => 10 * depth,
+      substitution: '10 × {x}',
+    },
     apparatus: (x, y) => ({ profondita: x / 3 }),
   },
   // Pressione con la profondità

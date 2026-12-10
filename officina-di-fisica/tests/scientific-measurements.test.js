@@ -25,3 +25,17 @@ for (const [id, handAnswers] of exercises) {
     }
   });
 }
+
+
+test('Stevino grades the stated acceleration in its transfer question', async () => {
+  const data = new URL('../content/esperienze-C2.json', import.meta.url);
+  const record = JSON.parse(readFileSync(data)).find((item) => item.id === 'SIM-C2-L002-01');
+  const { record: teaching } = await esperienza(record);
+  const [instrument, transfer] = teaching.assessment;
+  assert.equal(instrument.value, 19.62);
+  assert.match(transfer.prompt, /1,5 m.*g = 10/);
+  assert.equal(transfer.value, 15);
+  assert.match(transfer.worked, /10 × 1,5 = 15 kPa/);
+  const edited = await esperienza({ ...record, version: 2, transferPrompt: 'A {x}, quale valore indica il manometro?' });
+  assert.ok(Math.abs(edited.record.assessment[1].value - 14.715) < 1e-10);
+});
