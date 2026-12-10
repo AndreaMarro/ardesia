@@ -1,0 +1,35 @@
+name: Compare bounded CRIC frames on the migration runtime
+on:
+  push:
+    branches: ['ops/cric-science-neon-20261210']
+    paths: ['.github/workflows/cric-neon-sheets.yml', '.github/cric-neon/visual-groups.json', '.github/cric-neon/sheets.py']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  compare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          sparse-checkout: |
+            officina-di-fisica/editorial/reviews/c1-grouped-visibility-independent-b9fa-20261210
+            officina-di-fisica/editorial/reviews/normal-visibility-independent-b9fa-20261210
+            officina-di-fisica/editorial/reviews/current/035
+            .github/cric-neon
+          persist-credentials: false
+      - name: Authenticate source jobs, then compare individual pixels on every frame
+        working-directory: officina-di-fisica
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 -m venv var/pixel-venv
+          var/pixel-venv/bin/pip install pillow==11.3.0
+          var/pixel-venv/bin/python ../.github/cric-neon/fetch.py --visual
+          var/pixel-venv/bin/python ../.github/cric-neon/sheets.py
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: cric-neon-visual-${{ github.sha }}
+          path: officina-di-fisica/var/neon-visual/
+          retention-days: 7
