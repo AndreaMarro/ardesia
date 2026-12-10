@@ -35,7 +35,7 @@ async function directory() {
       <label class="resource-search">Cerca uno strumento<input type="search" data-resource-search placeholder="Argomento o nome" autocomplete="off"></label>
       <p class="helper">L’uso libero apre subito i comandi. Puoi sempre passare all’attività guidata e alla lezione associata.</p>
       <div data-resource-list class="rows"></div><p data-resource-count role="status"></p></section>
-    <div class="resource-footer-links">${link('Tutte le simulazioni di lezione', 'laboratori')}${link('Percorsi e microcorsi', 'discipline')}</div>`;
+    <div class="resource-footer-links">${state.user?.role === 'autore' ? link('Prepara la lezione', 'autore/lezione') : ''}${link('Tutte le simulazioni di lezione', 'laboratori')}${link('Percorsi e microcorsi', 'discipline')}</div>`;
   const benches = [...(state.benches || [])];
   const field = main.querySelector('[data-resource-search]');
   const render = query => {

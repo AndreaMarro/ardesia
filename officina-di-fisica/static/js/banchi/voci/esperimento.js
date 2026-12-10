@@ -13,9 +13,8 @@ export async function esperienza(record) {
     m = record.measure,
     [[x0, y0], [x1, y1]] = record.references;
   const choices = a.choices;
-  function calculation(x, y) {
-    const z = n(x),
-      sub = record.substitution;
+  function calculation(x, y, sub = record.substitution) {
+    const z = n(x);
     let expr = Array.isArray(sub) ? sub[x - a.min] : sub;
     if (expr === 'tratti') expr = x <= 2 ? '2 × {x}' : '4 − 2 × ({x} − 2)';
     if (expr === 'ritorno') expr = x <= 2 ? '2 × {x}' : '4 − ({x} − 2)';
@@ -85,15 +84,20 @@ export async function esperienza(record) {
   ).filter((x) => Math.abs(x - x0) > 1e-7 && Math.abs(x - x1) > 1e-7);
   const transfer = extra[Math.floor(extra.length / 2)] ?? x0;
   const selectedPoints = assessmentPoints(record, [x1, transfer]);
-  const assessment = selectedPoints.map((x, i) => ({
-    prompt:
-      i === 1
-        ? record.transferPrompt.replace('{x}', fmt(x))
-        : 'Imposta «' + a.label + '» su ' + fmt(x) + '. Quale valore ottieni per «' + m.label + '»?',
-    value: calc(x),
-    unit: m.unit === '1' ? 'numero puro' : m.unit,
-    worked: record.formula + '. ' + calculation(x, calc(x)) + '.',
-  }));
+  const assessment = selectedPoints.map((x, i) => {
+    const transferLaw = i === 1 && law.transfer?.prompt === record.transferPrompt ? law.transfer : null;
+    const value = transferLaw ? transferLaw.measure(x) : calc(x);
+    return {
+      prompt:
+        i === 1
+          ? record.transferPrompt.replace('{x}', fmt(x))
+          : 'Imposta «' + a.label + '» su ' + fmt(x) + '. Quale valore ottieni per «' + m.label + '»?',
+      ...(law.manualAid?.[x] ? { manualAid: law.manualAid[x] } : {}),
+      value,
+      unit: m.unit === '1' ? 'numero puro' : m.unit,
+      worked: record.formula + '. ' + calculation(x, value, transferLaw?.substitution) + '.',
+    };
+  });
   const teaching = {
     ...record,
     prediction: {

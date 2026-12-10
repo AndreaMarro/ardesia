@@ -81,8 +81,8 @@ class Disciplines(unittest.TestCase):
         self.event("open", "visit")
         store.initialize()
         self.assertEqual(before, legacy())
-        # Old code sees the same user_version and tables, even after new evidence was created.
-        self.assertEqual(before[-1], 4)
+        # The additive discipline installation must leave the current schema and legacy rows intact.
+        self.assertEqual(before[-1], 5)
         self.assertEqual(self.call(["misure","me"], user=self.reader)["resume"]["unitId"], "tessere")
         course = self.catalog.parent / "courses" / "rettangoli.json"
         old = course.read_text()

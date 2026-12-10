@@ -34,6 +34,9 @@ class ManagedConnection(sqlite3.Connection):
 def connect(*, readonly=False, request_snapshot=False):
     from .adapters import hosted
     if hosted.enabled():
+        if os.environ.get("CRIC_NEON_ARCHIVE") or os.environ.get("CRIC_NEON_DATABASE_URL"):
+            from .adapters import neon_archive
+            return neon_archive.connect(readonly=readonly, request_snapshot=request_snapshot)
         return hosted.reader(ManagedConnection) if readonly else hosted.Primary(request_snapshot)
     db = sqlite3.connect(
         DATA / "officina.sqlite3", timeout=20, factory=ManagedConnection

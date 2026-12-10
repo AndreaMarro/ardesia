@@ -599,6 +599,224 @@
           }
         ]
       }
+    },
+    "/v2/courses/{course}/error-diary": {
+      "get": {
+        "summary": "Riapre gli stessi errori distinguendo un successivo esito corretto assistito",
+        "security": [
+          {
+            "session": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "course",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 99999
+            }
+          },
+          {
+            "name": "minutes",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "enum": [
+                5,
+                15
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Pagina degli errori autorizzati",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schemas/error-diary-v2.schema.json"
+                }
+              }
+            }
+          },
+          "default": {
+            "$ref": "#/components/responses/Problem"
+          }
+        }
+      }
+    },
+    "/v1/courses/{course}/external-reports": {
+      "get": {
+        "summary": "Elenca le proprie segnalazioni attive e gli argomenti autorizzati",
+        "security": [
+          {
+            "session": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "course",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 99999
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Segnalazione personale; nessun esito di apprendimento attribuito",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schemas/external-reports-v1.schema.json#/$defs/page"
+                }
+              }
+            }
+          },
+          "default": {
+            "$ref": "#/components/responses/Problem"
+          }
+        }
+      },
+      "post": {
+        "summary": "Registra una dichiarazione volontaria con identificatore idempotente",
+        "security": [
+          {
+            "session": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "course",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-Officina-Session",
+            "in": "header",
+            "required": true,
+            "description": "draftSession restituito da /api/state per la sessione che ha aperto il form.",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "./schemas/external-reports-v1.schema.json#/$defs/draft"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Segnalazione personale; nessun esito di apprendimento attribuito",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schemas/external-reports-v1.schema.json#/$defs/submission"
+                }
+              }
+            }
+          },
+          "default": {
+            "$ref": "#/components/responses/Problem"
+          }
+        }
+      }
+    },
+    "/v1/courses/{course}/external-reports/{report}/withdraw": {
+      "post": {
+        "summary": "Ritira una propria segnalazione e ne rimuove il contenuto dal registro",
+        "security": [
+          {
+            "session": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "course",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "report",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "description": "Parte esadecimale dell’eventId, senza il prefisso external:."
+          },
+          {
+            "name": "X-Officina-Session",
+            "in": "header",
+            "required": true,
+            "description": "draftSession restituito da /api/state per la sessione che ha aperto il form.",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {},
+                "required": []
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Segnalazione personale; nessun esito di apprendimento attribuito",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schemas/external-reports-v1.schema.json#/$defs/withdrawal"
+                }
+              }
+            }
+          },
+          "default": {
+            "$ref": "#/components/responses/Problem"
+          }
+        }
+      }
     }
   },
   "components": {

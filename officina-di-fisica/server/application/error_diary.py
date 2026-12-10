@@ -62,13 +62,16 @@ class ErrorDiary:
         families = {a["family"] for a in self.history[skill]}
         return choose_retest(self.original(error), self.resources[skill]["question"], self.seen, families)
 
-    def entry(self, error, minutes):
+    def entry(self, error, minutes, extended=False):
         original = self.original(error)
         skill = error["skill"]
         lesson = self.index.get(skill)
         protected = bool(original.get("exam") or error["mode"] == "exam")
         category = original.get("error", {}).get("category", "")
         observed = follow_up(error, self.history[skill])
+        if not extended:
+            # V1 has a closed JSON schema. The additional evidence is opt-in via V2.
+            observed.pop("assistedCorrectAt", None)
         prior = [self.index[k] for k in dict.fromkeys(original.get("prerequisites", []) + (lesson or {}).get("prerequisites", []))
                  if k != skill and k in self.index and self.index[k]["kind"] == "lesson"]
         weak = next((r for r in prior if self.mastery.get(r["id"], {}).get("state") == "da consolidare"), None)
@@ -109,7 +112,7 @@ class ErrorDiary:
                 "retryAvailable": bool(alternate), "retryFresh": bool(alternate and alternate["id"] not in self.seen),
                 "next": next_step}
 
-    def page(self, params):
+    def page(self, params, extended=False):
         require(set(params) <= {"page", "minutes"}, "Filtro del diario sconosciuto.")
         raw = params.get("page", "1")
         require(re.fullmatch(r"[1-9][0-9]{0,4}", raw), "Pagina del diario non valida.")
@@ -119,7 +122,7 @@ class ErrorDiary:
         offset = (page - 1) * PAGE_SIZE
         latest = self.errors[::-1][offset:offset + PAGE_SIZE]
         return {"course": self.course, "total": len(self.errors), "page": page, "pageSize": PAGE_SIZE,
-                "minutes": int(minutes), "now": self.now, "items": [self.entry(a, int(minutes)) for a in latest]}
+                "minutes": int(minutes), "now": self.now, "items": [self.entry(a, int(minutes), extended) for a in latest]}
 
     def retry(self, data):
         require(set(data) == {"run", "index", "requestId"} and isinstance(data["run"], str) and type(data["index"]) is int,

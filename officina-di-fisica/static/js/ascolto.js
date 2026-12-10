@@ -2,9 +2,21 @@
 const vendor = '/vendor/sre-4.1.5/';
 let engine;
 
-// Editorial reading of this exact published expression. An edited formula goes back to MathML.
-const echo = String.raw`s=v\Delta t,\qquad d_{\rm eco}=\frac{s}{2}`;
-const echoReading = 'Il cammino totale, esse, è la velocità di propagazione per il tempo di andata e ritorno. La distanza del riflettore è il cammino totale diviso per due.';
+// Bind editorial narration only to exact TeX annotations. Edited expressions
+// use their own MathML, as do all other pages and activities.
+const editorialReadings = new Map([
+  [String.raw`s=v\Delta t,\qquad d_{\rm eco}=\frac{s}{2}`,
+    'Il cammino totale, esse, è la velocità di propagazione per il tempo di andata e ritorno. La distanza del riflettore è il cammino totale diviso per due.'],
+  [String.raw`27\,\mathrm{cm}`, 'ventisette centimetri'],
+  [String.raw`10\,\mathrm{cm}`, 'dieci centimetri'],
+  [String.raw`\frac1f=\frac1p+\frac1q,\qquad q=\frac{fp}{p-f}.`,
+    'Uno su effe è uguale a uno su pi più uno su cu. Cu è uguale a effe per pi, diviso la differenza tra pi ed effe.'],
+  [String.raw`1/q=(1/10-1/27)\,\mathrm{cm}^{-1}=(17/270)\,\mathrm{cm}^{-1}`,
+    'Uno su cu è uguale alla differenza tra un decimo e un ventisettesimo, in centimetri alla meno uno. Il risultato è diciassette diviso duecentosettanta centimetri alla meno uno'],
+  [String.raw`q=\frac{270}{17}\,\mathrm{cm}\simeq15{,}9\,\mathrm{cm}.`,
+    'Cu è uguale a duecentosettanta diviso diciassette centimetri, circa quindici virgola nove centimetri.'],
+  [String.raw`17\cdot16=272`, 'diciassette per sedici è uguale a duecentosettantadue'],
+]);
 
 async function mathReader() {
   if (!engine) {
@@ -45,16 +57,29 @@ export function italianVoice(voices) {
   return Array.from(voices).find(voice => voice.localService === true && /^it(?:[-_]|$)/i.test(voice.lang));
 }
 
+async function readMath(math) {
+  const tex = math.querySelector('annotation[encoding="application/x-tex"]')?.textContent;
+  const spoken = editorialReadings.get(tex) ?? (await mathReader()).toSpeech(math.outerHTML);
+  if (!spoken.trim()) throw Error('La formula richiede il MathML disponibile nel testo.');
+  return spoken;
+}
+
 export async function transcript(scope) {
   const paragraphs = [];
   for (const node of scope.children) {
     if (node.hidden) continue;
     const math = node.querySelector('math');
     let words;
-    if (math) {
-      const tex = math.querySelector('annotation[encoding="application/x-tex"]')?.textContent;
-      words = tex === echo ? echoReading : (await mathReader()).toSpeech(math.outerHTML);
-      if (!words.trim()) throw Error('La formula richiede il MathML disponibile nel testo.');
+    if (math && node.matches('p') && !node.querySelector('.katex')) {
+      // The manual includes native MathML within sentences. Keep the surrounding
+      // prose and read each expression in its original position.
+      const paragraph = node.cloneNode(true);
+      for (const expression of paragraph.querySelectorAll('math')) {
+        expression.replaceWith(' ' + await readMath(expression) + ' ');
+      }
+      words = paragraph.textContent.replace(/\s+/gu, ' ').trim();
+    } else if (math) {
+      words = await readMath(math);
     } else if (node.matches('.math')) {
       throw Error('La formula non è disponibile per la lettura a voce. Consulta il testo.');
     } else {

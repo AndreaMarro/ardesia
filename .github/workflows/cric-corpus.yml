@@ -28,12 +28,16 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
-          sparse-checkout: officina-di-fisica
+          sparse-checkout: |
+            officina-di-fisica
+            .github
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
         with:
           node-version: '22'
       - name: Sorgenti immutabili e strumenti solo editoriali
         run: |
+          git fetch --depth=1 --filter=blob:none origin d5963c823bc063d060b67feb3fd9c380a35e6d83
+          git fetch --depth=1 --filter=blob:none origin 1351da1aab8c2a557db37dcc406c89f52f7bf475
           git fetch --depth=1 --filter=blob:none origin 5cfbdcb055ba3ba136f97fb56e997f06e6cf3605
           git fetch --depth=1 --filter=blob:none origin 5d1dc8dc7b601aef959d10d564c75462be74708d
           git fetch --depth=1 --filter=blob:none origin 493df796527bdb31b71f223343384656258e8e3a
@@ -44,7 +48,7 @@ jobs:
           var/corpus-venv/bin/python -m tools.corpus_engineering.git_provenance --fetch-missing
       - name: Controprove scientifiche e importazione canonica senza pubblicazione
         run: |
-          var/corpus-venv/bin/python -m unittest discover -s tests/corpus -v
+          var/corpus-venv/bin/python -m tools.corpus_engineering.run_tests
           var/corpus-venv/bin/python -m tools.corpus_engineering.batches
           var/corpus-venv/bin/python -m tools.corpus_engineering.integration --registry --output var/corpus-coexistence.json
           cmp editorial/reviews/registry-coexistence.json var/corpus-coexistence.json

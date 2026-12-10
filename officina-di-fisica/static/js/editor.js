@@ -60,6 +60,7 @@ const brandHeader = (name, detail) =>
 function authorNav(active) {
   const tabs = [
     ['autore', 'Materiali'],
+    ['autore/lezione', 'Prepara la lezione'],
     ['autore/lotti', 'Importa ed esporta'],
     ['amministrazione', 'Ordini e incassi'],
     ['edizioni', 'Edizioni PDF'],
@@ -1302,6 +1303,12 @@ export async function authorPage(parts = []) {
     throw error;
   }
   const [page, id] = parts;
+  if (page === 'lezione') {
+    const { teachingGuide } = await import('./guida-docente.js');
+    await teachingGuide(id || 'C1', brandHeader('Prepara la lezione',
+      'Parti dal ragionamento dello studente. Scegli una domanda, poi proponi una riprova.'), authorNav('autore/lezione'));
+    return;
+  }
   if (page === 'lotti') {
     exchangePage();
     return;

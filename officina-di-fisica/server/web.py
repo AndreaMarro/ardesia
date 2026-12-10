@@ -21,6 +21,9 @@ from . import commerce, editor, learning
 from .domain.catalog_search import search_catalog
 from .application.error_diary import ErrorDiary
 from .adapters.study_repository import SQLiteStudy
+from .application.external_reports import ExternalReports
+from .adapters.external_reports import SQLiteExternalReports
+from .adapters.external_report_sources import normalize_source_url
 from .adapters import reading_preferences
 from .application.pathways import learning_path
 from .application.formative import attach_formative_variant
@@ -175,15 +178,19 @@ class Handler(BaseHTTPRequestHandler):
         self.send_header("Content-Type", mime)
         self.send_header("Content-Length", str(len(data)))
         if "Cache-Control" not in (headers or {}):
-            self.send_header("Cache-Control", "public, max-age=604800" if self.path.startswith("/vendor/") else "no-store")
+            self.send_header("Cache-Control", "no-store")
         self.send_header("X-Content-Type-Options", "nosniff")
         self.send_header("Referrer-Policy", "same-origin")
         self.send_header(
             "Content-Security-Policy",
             "default-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; form-action 'self'",
         )
-        if getattr(self, "cookie_header", None):
-            self.send_header("Set-Cookie", self.cookie_header)
+        # A session is staged before the transaction commits. A rollback or failed
+        # commit must not replace the browser’s current session.
+        pending_cookie = getattr(self, "cookie_header", None)
+        self.cookie_header = None
+        if 200 <= status < 400 and pending_cookie:
+            self.send_header("Set-Cookie", pending_cookie)
         for k, v in (headers or {}).items():
             self.send_header(k, v)
         self.end_headers()
@@ -203,6 +210,7 @@ class Handler(BaseHTTPRequestHandler):
             "INSERT INTO sessions VALUES(?,?,?)", (digest(token), uid, NOW() + age)
         )
         self.cookie(token, age)
+        self.authenticated_scope = draft_scope(token)
         return {"ok": True}
 
     def client_ip(self):
@@ -253,6 +261,7 @@ class Handler(BaseHTTPRequestHandler):
                 return self.response(
                     f.read_bytes(),
                     mime=mimetypes.guess_type(f.name)[0] or "application/octet-stream",
+                    headers={"Cache-Control": "public, max-age=604800"} if path.startswith("vendor/") else None,
                 )
             data = {}
             if write:
@@ -269,7 +278,8 @@ class Handler(BaseHTTPRequestHandler):
                     403,
                 )
                 size = int(self.headers.get("Content-Length", "0"))
-                require(0 < size <= 40_000_000, "Richiesta troppo grande o vuota.", 413)
+                limit = 3_000_000 if path.startswith('/api/v1/review/') else 40_000_000
+                require(0 < size <= limit, "Richiesta troppo grande o vuota.", 413)
                 data = json.loads(self.rfile.read(size))
                 require(isinstance(data, dict), "Dati JSON non validi.")
             raw = cookies.SimpleCookie(self.headers.get("Cookie", ""))
@@ -319,12 +329,66 @@ class Handler(BaseHTTPRequestHandler):
         require(len(pairs) == len(dict(pairs)), "Parametro ripetuto.")
         return dict(pairs)
 
+    def product_review(self, db, user, tail, data, post, token):
+        from .application.review import Review
+        from .adapters.review_repository import SQLiteReviewRepository
+
+        require(config(db).get('mode', 'verifica') == 'verifica',
+                'La raccolta dei riscontri è disponibile nella versione di verifica.', 403)
+        service = Review(SQLiteReviewRepository(db), user)
+        if not post and tail == ['me']:
+            return {'profile': service.me(), 'sessionScope': draft_scope(token) if user else None, 'enabled': True}
+        if post and tail == ['resume']:
+            limit = digest('product-review:' + self.client_ip())
+            auth_limit(db, limit)
+            try:
+                result = service.resume(data)
+            except Problem as failure:
+                if failure.status == 401:
+                    fail_login(db, limit)
+                raise
+            self.login(db, result['profile']['id'])
+            return dict(result, sessionScope=self.authenticated_scope)
+        expected = self.headers.get('X-Officina-Review')
+        if expected is not None and tail != ['join']:
+            need_user(user)
+            require(hmac.compare_digest(expected.encode(), user['id'].encode()),
+                    'La persona collegata è cambiata. Riapri la revisione prima di continuare.', 409)
+        if post:
+            if user:
+                scope = self.headers.get('X-Officina-Session', '')
+                require(hmac.compare_digest(scope.encode(), draft_scope(token).encode()),
+                        'La persona collegata è cambiata. Riapri la revisione prima di salvare.', 409)
+            elif tail != ['join']:
+                need_user(user)
+        if post and tail == ['join']:
+            result = service.join(data)
+            self.login(db, result['profile']['id'])
+            return dict(result, sessionScope=self.authenticated_scope)
+        if post and tail == ['rotate-code']:
+            result = service.rotate()
+            return dict(result, sessionScope=draft_scope(token))
+        if post and tail == ['logout']:
+            service.require_profile()
+            db.execute('DELETE FROM sessions WHERE token=?', (digest(token),))
+            self.cookie('', 0)
+            return {'ok': True}
+        if tail == ['records']:
+            return service.save(data) if post else service.records(self.query_params())
+        if post and tail == ['blobs']:
+            return service.upload(data)
+        if not post and len(tail) == 2 and tail[0] == 'blobs':
+            return service.blob(tail[1], self.query_params())
+        raise Problem('Operazione di revisione non disponibile.', 404)
+
     def route(self, db, u, p, d, post, token):
         path = "/".join(p)
+        if p[:3] == ['api', 'v1', 'review']:
+            return self.product_review(db, u, p[3:], d, post, token)
         if not post and path == "api/v1/openapi.json":
             return json.loads((CONTRACTS / "openapi.json").read_text())
         if not post and p[:3] == ["api", "v1", "schemas"] and len(p) == 4:
-            names = {"engine-ref-v1", "engine-v1", "proposal-v1", "exam-v1", "pathway-v1", "library-v1", "catalog-search-v1", "error-diary-v1", "reading-preferences-v1"}
+            names = {"engine-ref-v1", "engine-v1", "proposal-v1", "exam-v1", "pathway-v1", "library-v1", "catalog-search-v1", "error-diary-v1", "error-diary-v2", "reading-preferences-v1", "external-reports-v1"}
             name = p[3].removesuffix(".schema.json")
             require(p[3] == name + ".schema.json" and name in names, "Schema assente.", 404)
             return json.loads((CONTRACTS / p[3]).read_text())
@@ -438,6 +502,23 @@ class Handler(BaseHTTPRequestHandler):
             return reading_preferences.read(db, u["id"])
         if not post and path == "api/v1/catalog/search":
             return search_catalog(published(db), self.query_params())
+        if p[:3] == ["api", "v1", "courses"] and len(p) >= 5 and p[4] == "external-reports":
+            need_user(u)
+            if post:
+                scope = self.headers.get("X-Officina-Session", "")
+                require(hmac.compare_digest(scope.encode(), draft_scope(token).encode()),
+                        "Il quaderno è cambiato. Riaprilo prima di salvare o ritirare una segnalazione.", 409)
+            service = ExternalReports(SQLiteExternalReports(db), u, published(db), p[3], normalize_source_url)
+            if len(p) == 5:
+                return service.submit(d) if post else service.page(self.query_params())
+            if len(p) == 7 and p[6] == "withdraw":
+                require(post, "Metodo non disponibile.", 405)
+                return service.withdraw(p[5], d)
+            raise Problem("Segnalazione assente.", 404)
+        if p[:3] == ["api", "v2", "courses"] and p[4:] == ["error-diary"]:
+            need_user(u)
+            require(not post, "Metodo non disponibile.", 405)
+            return ErrorDiary(SQLiteStudy(db), u, published(db), p[3]).page(self.query_params(), extended=True)
         if p[:3] == ["api", "v1", "courses"] and p[4:] in (["error-diary"], ["error-diary", "retest"]):
             need_user(u)
             diary = ErrorDiary(SQLiteStudy(db), u, published(db), p[3])
@@ -460,6 +541,7 @@ class Handler(BaseHTTPRequestHandler):
                 "editorialTransfer": bool(os.environ.get("ASTRA_HOSTED") == "1" and u and u["role"] == "autore"),
                 "draftSession": draft_scope(token) if u else None,
                 "readingPreferences": reading_preferences.read(db, u["id"] if u else None),
+                "recuperoArchivioPrecedente": os.environ.get("CRIC_RECUPERO_STORICO") == "1",
                 "mode": config(db).get("mode", "verifica"),
                 "courses": [
                     dict(
@@ -722,6 +804,8 @@ class Handler(BaseHTTPRequestHandler):
 
     def author(self, db, u, p, d, post):
         route = "/".join(p)
+        if not post and p == ["teaching-notes"]:
+            return json.loads((ROOT / "server/domain/teaching-notes.json").read_text(encoding="utf-8"))
         if not post and len(p) == 2 and p[0] == "editorial-library":
             require(safe_key(p[1]), "Corso sconosciuto.")
             library = editorial_library(published(db), p[1])

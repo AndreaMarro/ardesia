@@ -72,6 +72,8 @@ jobs:
           xvfb-run -a node tests/browser-recupero-campo.mjs
           xvfb-run -a node tests/browser-catalogo.mjs
           xvfb-run -a node tests/browser-diario.mjs
+          ASTRA_SHOTS=var/arch/browser/studente xvfb-run -a node tests/browser-studente.mjs
+          ASTRA_SHOTS=var/arch/browser/external-reports xvfb-run -a node tests/browser-external-reports.mjs
           xvfb-run -a node tests/browser-ritmo.mjs
           xvfb-run -a node tests/browser-lettore.mjs
           xvfb-run -a node tests/browser-edizione-c4.mjs

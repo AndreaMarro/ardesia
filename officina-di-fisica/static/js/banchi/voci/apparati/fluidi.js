@@ -47,12 +47,15 @@ export const fluidi = {
   strati(b, s) {
     const h = 0.55 + 1.25 * (s.spessore ?? 0.55);
     b.box([0, 0.13, 0], [3.4, 0.16, 1.8], c.metallo);
-    b.box([0, 0.22 + h, 0], [3.4, 0.14, 1.8], c.ocra);
+    b.box([0, 0.29 + h, 0], [3.4, 0.14, 1.8], c.ocra);
     b.box([0, 0.22 + h / 2, 0], [3, h, 1.48], c.acqua, 0.2);
+    // The profile is a vector overlay on the front of the apparatus. Keep the
+    // entire cone clear of both plates while sampling the no-slip wall value.
+    const profileDepth = 1.01;
     for (let i = 0; i <= 5; i++) {
-      const f = i / 5,
-        y = 0.22 + h * f;
-      b.arrow([-1, y, 0.78], [-1 + 1.8 * s.velocita * f, y, 0.78], c.verde);
+      const fraction = i / 5;
+      const y = 0.22 + h * fraction;
+      b.arrow([-1, y, profileDepth], [-1 + 1.8 * s.velocita * fraction, y, profileDepth], c.verde);
     }
     if (s.sforzo !== undefined) b.arrow([-0.7, h + 0.6, 0], [-0.7 + s.sforzo, h + 0.6, 0], c.viola);
     b.label([0, 0.57 + h, 0], s.sforzo === undefined ? 'Lastra mobile' : 'Sforzo sulla lastra');
@@ -80,8 +83,10 @@ export const fluidi = {
       true,
     );
     if (s.superficie !== undefined) b.arrow([0, 2.75, 0], [0, 2.75 - 0.45 * s.superficie, 0], c.rosso);
-    b.label([-1.17, y + 0.18, 0.55], 'Sonda');
-    b.label([0.6, 2.52, -0.45], 'Superficie');
+    // In the surface-pressure experiment the fixed bottom probe has its own layout.
+    const fixedBottomProbe = s.superficie !== undefined && s.profondita === 1;
+    b.label(fixedBottomProbe ? [-1.17, y + 0.18, 0.55] : [-2.05, y + 0.05, 0.4], 'Sonda');
+    b.label(fixedBottomProbe ? [0.6, 2.52, -0.45] : [1.5, 2.95, -0.35], 'Superficie');
   },
   manometro(b, s) {
     if (s.barometro) {
@@ -112,7 +117,7 @@ export const fluidi = {
     }
     b.rod([-0.82, 0.27, 0], [0.82, 0.27, 0], 0.145, c.verde);
     b.arrow([1.36, left, 0], [1.36, right, 0], c.viola);
-    b.label([1.74, (left + right) / 2, 0], 'Δh');
+    b.label([2.35, (left + right) / 2, 0], 'Δh');
   },
   pressa(b, s) {
     if (s.singola) {
@@ -140,8 +145,10 @@ export const fluidi = {
         i ? c.verde : c.rosso,
       );
     }
-    b.label([-1.15, 2.65, 0], 'A₁');
-    b.label([1.15, 2.65, 0], '4 A₁');
+    // With force as the control, keep the captions beside the two changing arrows.
+    const labelX = s.forza === undefined ? 1.15 : 2.0;
+    b.label([-labelX, 2.65, 0], 'A₁');
+    b.label([labelX, 2.65, 0], '4 A₁');
   },
   galleggia(b, s) {
     const top = 1.56,
@@ -187,7 +194,10 @@ export const fluidi = {
         [-1.4, h1],
         [1.4, h2],
       ]) {
-        b.rod([x, 1.05, 0], [x, 2.75, 0], 0.09, c.acqua, 0.25);
+        // Both Pitot tubes have a fixed common height. Only the liquid
+        // head changes with velocity; max fill on the legal grid is 2.893125.
+        const top = s.pitot ? 3.05 : 2.75;
+        b.rod([x, 1.05, 0], [x, top, 0], 0.09, c.acqua, 0.25);
         b.rod([x, 1.05, 0], [x, 1.64 + h, 0], 0.062, c.verde);
       }
     }
@@ -250,7 +260,12 @@ export const fluidi = {
     }
     const A = [-1.62, 1.05, 0],
       B = [1.62, 1.05, 0];
-    tubo(b, [-2.6, 1.05, 0], A, 0.15);
+    if (s.ingresso === 1) {
+      tubo(b, [-2.84, 1.05, 0], A, 0.15);
+      b.arrow([-2.78, 1.25, 0], [-1.68, 1.25, 0], c.verde);
+    } else {
+      tubo(b, [-2.6, 1.05, 0], A, 0.15);
+    }
     tubo(b, B, [2.6, 1.05, 0], 0.15);
     for (const [k, f] of [
       [-1, s.alto],

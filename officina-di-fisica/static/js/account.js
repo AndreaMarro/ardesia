@@ -29,6 +29,12 @@ export async function login(parts = []) {
   main.innerHTML =
     studioCrumb() +
     `<section class="authbox">${head(register ? 'Apri il tuo quaderno' : 'Il mio studio', register ? 'Salva letture, risposte e ordini nel tuo account.' : 'Riprendi le letture e ritrova gli esercizi da consolidare.')}<form class="form" id="auth"><label>Email<input name="email" type="email" autocomplete="email" maxlength="254" required></label><label>Password<input name="password" type="password" autocomplete="${register ? 'new-password' : 'current-password'}" ${register ? 'minlength="10"' : ''} maxlength="512" required></label>${register ? '<p class="helper">Usa almeno 10 caratteri.</p>' : ''}<div class="actions"><button class="solid">${register ? 'Crea account' : 'Accedi'}</button>${link(register ? 'Ho già un account' : 'Crea un account', 'accedi/' + (register ? 'entra' : 'nuovo') + '/' + next)}</div><p role="status" id="action-status"></p></form>${state.mode === 'verifica' ? `<div class="sheetpanel intro-card"><h3>Quaderno di prova</h3><p>Esplora tutti i corsi con un profilo di lettura personale a questo browser. Per provare un ordine o ritrovarti su un altro dispositivo usa un account con password.</p><div class="actions">${button('Apri un quaderno di prova', 'demo')}</div></div>` : ''}</section>`;
+  if (state.recuperoArchivioPrecedente) {
+    const historicalNotice = document.createElement('p');
+    historicalNotice.className = 'helper';
+    historicalNotice.textContent = 'Qui puoi aprire un nuovo quaderno e ritrovarlo con email e password. Se studiavi sul sito precedente, il tuo storico è in recupero. I due account restano separati.';
+    main.querySelector('#auth').before(historicalNotice);
+  }
   on('#auth', 'submit', async (e, el) => {
     await api(register ? '/register' : '/login', Object.fromEntries(new FormData(el)));
     await refresh();

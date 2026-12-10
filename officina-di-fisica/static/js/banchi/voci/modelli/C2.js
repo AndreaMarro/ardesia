@@ -35,6 +35,11 @@ export const experiments = {
   'SIM-C2-L002-01': {
     observe: "Abbassa la sonda di un metro, poi di un altro metro. Confronta i due incrementi di pressione nella stessa acqua.",
     measure: (x) => 9.81 * x,
+    transfer: {
+      prompt: 'Un sensore azzerato in superficie viene immerso a {x} nell’acqua. Di quanti kPa sale la lettura usando g = 10 m/s²?',
+      measure: (depth) => 10 * depth,
+      substitution: '10 × {x}',
+    },
     apparatus: (x, y) => ({ profondita: x / 3 }),
   },
   // Pressione con la profondità
@@ -119,7 +124,7 @@ export const experiments = {
   'SIM-C2-L005-05': {
     observe: "Parti dal nodo e segui le due uscite. Aggiungi le portate dei due rami e confronta la somma con l’ingresso.",
     measure: (x) => 12 - x,
-    apparatus: (x, y) => ({ alto: x / 12, basso: y / 12 }),
+    apparatus: (x, y) => ({ ingresso: 1, alto: x / 12, basso: y / 12 }),
   },
   // Teorema di Bernoulli
   'SIM-C2-L006-01': {
@@ -185,13 +190,19 @@ export const experiments = {
   'SIM-C2-L008-02': {
     observe: "Cambia una sola condizione per prova. Il raddoppio del raggio e il raddoppio della lunghezza producono effetti diversi sulla portata.",
     measure: (x) => [16, 0.5, 0.5, 2][x - 1],
-    apparatus: (x, y) => ({
-      r1: x === 1 ? 0.7 : 0.35,
-      r2: x === 1 ? 0.7 : 0.35,
-      v1: x === 1 ? 1.5 : y / 2,
-      v2: x === 1 ? 1.5 : y / 2,
-      lungo: x === 2,
-    }),
+    apparatus: (x) => {
+      // One shared reference scale: Q/A gives the displayed mean speed.
+      // Radius doubled: Q×16 over area×4 => v×4; viscosity doubled: v/2.
+      const referenceSpeed = 0.375;
+      const speed = referenceSpeed * [4, 0.5, 0.5, 2][x - 1];
+      return {
+        r1: x === 1 ? 0.7 : 0.35,
+        r2: x === 1 ? 0.7 : 0.35,
+        v1: speed,
+        v2: speed,
+        lungo: x === 2,
+      };
+    },
   },
   // Resistenza idraulica
   'SIM-C2-L008-03': {

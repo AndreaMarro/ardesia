@@ -1,0 +1,27 @@
+"""Run standard corpus discovery with the configured immutable historical fixtures."""
+from pathlib import Path
+import sys
+import unittest
+
+
+def main():
+    directory = Path(__file__).resolve().parents[2] / 'tests/corpus'
+    sys.path.insert(0, str(directory))
+    from archived_consumer import DATED_SUITES, bind_discovered_epochs
+
+    loader = unittest.defaultTestLoader
+    # Named modules are supported for developer counterprobes. Both CI gates
+    # use standard discovery without a module filter.
+    if sys.argv[1:]:
+        tests = loader.loadTestsFromNames(sys.argv[1:])
+    else:
+        tests = loader.discover(str(directory))
+        missing = DATED_SUITES.keys() - sys.modules.keys()
+        if missing:
+            raise RuntimeError('Missing historical suites: ' + ', '.join(sorted(missing)))
+    bind_discovered_epochs(sys.modules)
+    return 0 if unittest.TextTestRunner(verbosity=2).run(tests).wasSuccessful() else 1
+
+
+if __name__ == '__main__':
+    sys.exit(main())

@@ -76,11 +76,15 @@ jobs:
           PYCODE
       - name: Fetch immutable source and historical fixture commits
         run: |
+          git fetch --depth=1 --filter=blob:none origin d5963c823bc063d060b67feb3fd9c380a35e6d83
+          git fetch --depth=1 --filter=blob:none origin 1351da1aab8c2a557db37dcc406c89f52f7bf475
           git fetch --depth=1 --filter=blob:none origin "$CRIC_SOURCE_REF"
           git fetch --depth=1 --filter=blob:none origin "$CRIC_ORIGINAL_REF"
           git fetch --depth=1 --filter=blob:none origin 493df796527bdb31b71f223343384656258e8e3a
           git fetch --depth=1 --filter=blob:none origin da2d1ad10542c0d5054650aa8a8e6c46d9ca4f1b
           var/corpus-venv/bin/python -m tools.corpus_engineering.git_provenance --fetch-missing
+      - name: Verify the original and revised scientific oracle sources
+        run: var/corpus-venv/bin/python -m tools.corpus_engineering.release_oracles
       - name: Recover actual producer artifacts, preserving their origin
         env:
           GH_TOKEN: ${{ github.token }}
@@ -92,9 +96,11 @@ jobs:
           producer = json.loads(Path('var/preview-producer.json').read_text())
           if producer['head_sha'] != os.environ['CRIC_PREVIEW_HEAD_SHA'] or producer['path'] != os.environ['CRIC_PRODUCER_WORKFLOW']:
               raise ValueError('Unexpected preview artifact producer')
-          if producer['status'] != 'completed':
-              raise ValueError('Preview producer has not reached a real terminal state')
+          if producer['status'] != 'completed' or producer['conclusion'] != 'success':
+              raise ValueError('A successful terminal producer is required for release integration')
           PYCODE
+          git fetch --depth=1 --filter=blob:none origin "$CRIC_PREVIEW_HEAD_SHA"
+          var/corpus-venv/bin/python -m tools.corpus_engineering.preview_registry "$CRIC_PREVIEW_HEAD_SHA"
           gh run download "$CRIC_PREVIEW_RUN_ID" --repo "$GITHUB_REPOSITORY" --name "$CRIC_PRODUCER_ARTIFACT_PREFIX-$CRIC_PREVIEW_HEAD_SHA" --dir var/recovered-producer
           python3 - <<'PYCODE'
           import os, shutil
@@ -189,7 +195,7 @@ jobs:
       - name: Run the full tracked corpus test suite on these actual artifacts
         run: |
           set -o pipefail
-          python3 -m unittest discover -s tests/corpus -v 2>&1 | tee var/preintegration-full-tests.log
+          python3 -m tools.corpus_engineering.run_tests 2>&1 | tee var/preintegration-full-tests.log
           python3 -m tools.corpus_engineering.batches > var/preintegration-batches.log
       - name: Build and verify the unchanged release boundary
         run: |
@@ -213,6 +219,41 @@ jobs:
           PYCODE
           cp -R "editorial/reviews/runtime${CRIC_EXPECTED_RUNTIME_SHA:0:12}-terminal-evidence" var/preintegration/delivery/editorial/reviews/
           cp var/preview-producer.json var/preintegration/
+      - name: Prepare the verified Git delta for a fast-forward integration
+        run: |
+          export GIT_INDEX_FILE="$RUNNER_TEMP/cric-delivery-index"
+          git read-tree "$GITHUB_SHA"
+          python3 - <<'PYCODE'
+          from pathlib import Path
+          import subprocess
+          delivery = Path('var/preintegration/delivery')
+          for source in sorted(delivery.rglob('*')):
+              if source.is_symlink():
+                  raise ValueError('Unexpected delivery symlink')
+              if not source.is_file():
+                  continue
+              relative = source.relative_to(delivery)
+              if relative.parts[:2] not in (('editorial', 'reviews'), ('editorial', 'corpus')):
+                  raise ValueError('Unexpected delivery file: ' + str(relative))
+              if not relative.is_file() or source.read_bytes() != relative.read_bytes():
+                  raise ValueError('Tested bytes differ from delivery: ' + str(relative))
+              subprocess.run(['git', 'add', '--', str(relative)], check=True)
+          PYCODE
+          tree=$(git write-tree)
+          commit=$(git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit-tree "$tree" -p "$GITHUB_SHA" -m 'Persist independently verified CRIC corpus and browser evidence')
+          git update-ref refs/heads/cric-verified-delivery "$commit"
+          git bundle create var/cric-verified-delivery.bundle refs/heads/cric-verified-delivery "^$GITHUB_SHA"
+          git bundle verify var/cric-verified-delivery.bundle
+          sha256sum var/cric-verified-delivery.bundle > var/cric-verified-delivery.sha256
+      - name: Retain the compact tested Git objects
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: cric-verified-delivery-${{ github.sha }}
+          path: |
+            officina-di-fisica/var/cric-verified-delivery.bundle
+            officina-di-fisica/var/cric-verified-delivery.sha256
+          compression-level: 0
+          retention-days: 14
       - name: Retain actual outputs even on failure; no automatic integration
         if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9

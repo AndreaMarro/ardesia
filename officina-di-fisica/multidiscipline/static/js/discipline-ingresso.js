@@ -30,7 +30,7 @@ export async function updateCover() {
   index.textContent = 'Fisica per Medicina';
   index.parentElement.classList.add('discipline-intro');
   index.parentElement.querySelector('p').innerHTML =
-    'Lezioni e pratica, con strumenti collegati agli argomenti. <a href="#sprint">Preparazione all’esame</a>';
+    '<a href="/scopri/index.html">Scopri i sei microcorsi</a> · <a href="/manuale.html">Sfoglia il manuale</a> · <a href="#sprint">Preparazione all’esame</a>';
 }
 
 export function updateSearch(page, subject) {

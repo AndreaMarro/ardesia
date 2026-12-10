@@ -6,6 +6,9 @@ import time
 import threading
 from pathlib import Path
 
+from ..domain.errors import Problem
+
+_UNAVAILABLE = "Archivio temporaneamente non disponibile. Riprova più tardi."
 _replication = threading.Lock()
 _writers = threading.Lock()
 _replica = None
@@ -17,9 +20,10 @@ def enabled():
 
 
 def credentials():
-    url, token = os.environ["TURSO_DATABASE_URL"], os.environ["TURSO_AUTH_TOKEN"]
+    url = os.environ.get("TURSO_DATABASE_URL", "")
+    token = os.environ.get("TURSO_AUTH_TOKEN", "")
     if not url.startswith("libsql://") or not token:
-        raise RuntimeError("Archivio remoto non configurato.")
+        raise Problem(_UNAVAILABLE, 503)
     return url, token
 
 
@@ -67,8 +71,11 @@ class Primary:
     def open_primary(self):
         import libsql
         url, token = credentials()
-        self.connection = libsql.connect(url, auth_token=token, isolation_level="DEFERRED")
-        self.connection.execute("PRAGMA foreign_keys=ON")
+        try:
+            self.connection = libsql.connect(url, auth_token=token, isolation_level="DEFERRED")
+            self.connection.execute("PRAGMA foreign_keys=ON")
+        except (ValueError, ConnectionError, TimeoutError) as exc:
+            raise Problem(_UNAVAILABLE, 503) from exc
 
     def finish_snapshot(self):
         if self.snapshot is not None:
@@ -114,7 +121,6 @@ class Primary:
                     self.open_primary()
                     continue
                 if busy:
-                    from ..domain.errors import Problem
                     raise Problem("Archivio occupato. Riprova tra un momento.", 503) from exc
                 raise RuntimeError("Operazione sull’archivio remoto interrotta.") from exc
 
@@ -129,7 +135,11 @@ class Primary:
 
     def commit(self):
         self.finish_snapshot()
-        self.connection.commit()
+        try:
+            self.connection.commit()
+        except (ValueError, ConnectionError, TimeoutError) as exc:
+            # The server may have committed already. Do not retry a write automatically.
+            raise Problem("Salvataggio non confermato. Controlla lo stato prima di ripetere l’operazione.", 503) from exc
         self.release_writer()
 
     def close(self):
@@ -161,14 +171,17 @@ def reader(connection_factory):
     import libsql
     global _replica, _replica_path
     with _replication:
-        if _replica is None:
-            url, token = credentials()
-            directory = Path(tempfile.mkdtemp(prefix="officina-replica-"))
-            _replica_path = directory / "quaderni.sqlite3"
-            _replica = libsql.connect(str(_replica_path), sync_url=url, auth_token=token)
-        # A revocation or a logout on another instance must be visible before an authorized read.
-        # Failure propagates. Serving the last cached authorization would disclose private work.
-        _replica.sync()
+        try:
+            if _replica is None:
+                url, token = credentials()
+                directory = Path(tempfile.mkdtemp(prefix="officina-replica-"))
+                _replica_path = directory / "quaderni.sqlite3"
+                _replica = libsql.connect(str(_replica_path), sync_url=url, auth_token=token)
+            # A revocation or a logout on another instance must be visible before an authorized read.
+            _replica.sync()
+        except (ValueError, ConnectionError, TimeoutError) as exc:
+            # libSQL reports blocked reads as ValueError. Never expose its details or use stale access.
+            raise Problem(_UNAVAILABLE, 503) from exc
         db = sqlite3.connect(_replica_path.as_uri() + "?mode=ro", uri=True, timeout=10, factory=connection_factory)
         db.row_factory = sqlite3.Row
         return db

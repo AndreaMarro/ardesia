@@ -70,7 +70,15 @@ _FLOAT_BENCH = (
       else closePage = await (await import('/js/banchi/banco.js')).benchPage(...parts);
     }"""),
 )
+_LOGIN_RETURN = (
+    ("  } catch (e) {\n    main.innerHTML =\n      crumb([['Inizio', 'home'], ['Accesso']])",
+     "  } catch (e) {\n    const resumeRoute = !state.user && /^(?:materiale|lab|banco)\\//.test(here) ? here : '';\n    main.innerHTML =\n      crumb([['Inizio', 'home'], ['Accesso']])"),
+    ("${link('Il mio studio', 'studio', true)}${link('Esplora i percorsi', 'percorsi')}",
+     "${resumeRoute ? link('Accedi e torna al materiale', 'accedi/entra/' + resumeRoute, true) : link('Il mio studio', 'studio', true)}${link('Esplora i percorsi', 'percorsi')}"),
+)
+
 _PHYSICS_HOST = (
+    *_LOGIN_RETURN,
     _COURSE_OFFER,
     *_READER_LABS,
     *_READER_BRIEF,
@@ -80,6 +88,7 @@ _PHYSICS_HOST = (
      "    location.replace('/' + location.hash);\n    return;\n  }\n  const originRoute = main.querySelector"),
 )
 _APP = (
+    *_LOGIN_RETURN,
     _COURSE_OFFER,
     *_READER_LABS,
     *_READER_BRIEF,
@@ -118,7 +127,7 @@ _APP = (
     ("    prova: 'studio', lab: 'laboratori', banco: 'laboratori',", "    disciplina: 'discipline', strumento: 'risorse', caso: 'risorse', raccolte: 'risorse', raccolta: 'risorse', condivisione: 'risorse', assegnazione: 'risorse', prova: 'studio', lab: 'risorse', banco: 'risorse',"),
     ("  for (const a of document.querySelectorAll('.mast nav a')) {",
      "  updateSearch(page, parts[0]);\n  for (const a of document.querySelectorAll('.mast nav a, .mast-tools a')) {"),
-    ("    if (page === 'home') home();", """    if (page === 'home') {
+    ("if (page === 'home') home();", """if (page === 'home') {
       home();
       await updateCover();
     } else if (page === 'discipline') await (await import('/multidiscipline/js/discipline.js')).directoryPage();

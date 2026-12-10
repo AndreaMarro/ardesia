@@ -92,7 +92,8 @@ def runtime_values(sources):
 
 def near(value,want):return type(value) in (int,float) and math.isfinite(value) and math.isclose(value,float(want),rel_tol=1e-10,abs_tol=1e-10)
 
-def compare_runtime(actual):
+def compare_runtime(actual, *, grade_delivered_question=False):
+    """Check instrument readings and the specified physical basis of each task."""
     out={}
     predictions=[2,2,2,0,2,2,0,2,2,2]
     for (key,spec),prediction in zip(SPECS.items(),predictions):
@@ -124,7 +125,8 @@ def compare_runtime(actual):
         if len(assessment)!=2:errors.append('Two generated tasks missing')
         for i,a in enumerate(assessment[:2]):
             model=exact_value(key,spec[4+i]);required=assigned_value(key,i)
-            if not near(a.get('value'),model) or a.get('unit')!={'cm^3':'cm³'}.get(unit,unit):errors.append('Generated answer/unit differs from independently derived installed model')
+            grading_basis = required if grade_delivered_question else model
+            if not near(a.get('value'),grading_basis) or a.get('unit')!={'cm^3':'cm³'}.get(unit,unit):errors.append('Generated answer/unit differs from independently derived installed model')
             tasks.append({'index':i,'input':spec[4+i],'modelExact':str(model),'requiredByDeliveredQuestion':str(required),'agreement':near(a.get('value'),required),'actualPrompt':a.get('prompt'),'actualWorked':a.get('worked')})
         out[key]={'ok':not errors,'errors':errors,'caseCount':len(cases),'plannedCaseCount':count,'clockSampleCount':0,'tasks':tasks,'requestedTaskAgreement':len(tasks)==2 and all(a['agreement'] for a in tasks),'formatRoundtrip':item.get('formatRoundtrip',[])}
     return out

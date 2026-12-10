@@ -15,13 +15,15 @@ CATEGORIES = {
 
 def follow_up(error, skill_history):
     """Only a later, unaided answer in a different family constitutes a transfer observation."""
-    transfer = delayed = None
+    transfer = delayed = assisted_correct = None
     assisted = 0
     for attempt in skill_history:
         if (attempt["stamp"], attempt["seq"]) <= (error["stamp"], error["seq"]):
             continue
         if attempt["aided"]:
             assisted += 1
+            if attempt["correct"] and assisted_correct is None:
+                assisted_correct = attempt["stamp"]
         elif attempt["correct"] and attempt["family"] != error["family"]:
             if transfer is None:
                 transfer = attempt
@@ -30,7 +32,8 @@ def follow_up(error, skill_history):
                 delayed = attempt
     due = transfer["stamp"] + TRANSFER_INTERVAL if transfer else error["stamp"] + DAY
     reviewed = next((a["stamp"] for a in skill_history if a["stamp"] >= due and a["correct"]), None)
-    return {"assistedAfter": assisted, "transferAt": transfer["stamp"] if transfer else None,
+    return {"assistedAfter": assisted, "assistedCorrectAt": assisted_correct,
+            "transferAt": transfer["stamp"] if transfer else None,
             "reviewedAt": reviewed, "delayedAt": delayed["stamp"] if delayed else None, "due": due}
 
 
@@ -45,10 +48,9 @@ def choose_retest(original, questions, seen_ids, tried_families):
 
 
 def recommendation(observed, repetitions, weak_prerequisite, minutes, now, assisted=False):
-    if observed["delayedAt"] is not None:
+    if observed.get("delayedAt") is not None:
         return {"step": "representation", "reason": "Hai risolto anche un'altra famiglia a distanza di giorni. Confronta il risultato con una rappresentazione."}
-    if observed["reviewedAt"] is not None:
-        return {"step": "representation", "reason": "Hai ripreso la competenza a distanza. Usa il modello per spiegare che cosa cambierebbe modificando un dato."}
+    # A correct aided or familiar answer records a review but cannot complete this recall.
     if observed["transferAt"] is not None:
         if now >= observed["due"]:
             return {"step": "retry", "reason": "È arrivato il giorno del richiamo. Prova a ricostruire il procedimento senza aprire gli aiuti."}

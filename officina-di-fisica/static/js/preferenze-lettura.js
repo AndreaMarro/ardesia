@@ -9,6 +9,7 @@ let nextReader = 0;
 export function installReader(container, record) {
   const copy = container?.querySelector('.copy');
   if (!copy || !container.isConnected) return;
+  const temporary = container.hasAttribute('data-lettura-temporanea');
   const scope = state.draftSession;
   const layout = container.closest('.layout') || container;
   const id = 'preferenze-lettore-' + ++nextReader;
@@ -85,7 +86,11 @@ export function installReader(container, record) {
   if (!controls) get('[name=pace]').parentElement.hidden = true;
   (container.querySelector('.lettura-strumenti') || copy).before(panel);
   container.dataset.lettore = '';
+  // With the archive unavailable the controls work for the current page only.
+  // Read defaults from the controls, without consulting a previous guest or account.
+  const pageDefaults = Object.fromEntries(inputs.map(el => [el.name, el.type === 'checkbox' ? el.defaultChecked : el.options[0].value]));
   const profile = () => {
+    if (temporary) return { ...pageDefaults };
     const base = { ...state.readingPreferences };
     if (scope) return base;
     try {
@@ -113,6 +118,11 @@ export function installReader(container, record) {
   function save(changes) {
     const version = ++serial;
     const reset = changes.reset === true;
+    if (temporary) {
+      apply(reset ? { ...pageDefaults } : { ...selected, ...changes });
+      message.textContent = 'Scelta applicata per questa pagina.';
+      return;
+    }
     if (!scope) {
       const next = reset ? { ...state.readingPreferences } : {...selected, ...changes};
       apply(next);
