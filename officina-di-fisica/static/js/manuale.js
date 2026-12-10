@@ -102,7 +102,7 @@ function bindExercise(card) {
     const correct = new FormData(form).get('scelta') === card.giusta;
     feedback.innerHTML = `<h3>${correct ? 'Risposta corretta' : 'Rileggi questo passaggio'}</h3>
       <p>${correct ? '' : '<strong>' + escape(card.giusta) + '</strong> '}${escape(card.spiega)}</p>
-      <button type="button">Riprova senza indizio</button>`;
+      <button type="button">Rifai questa domanda</button>`;
     form.hidden = true;
     feedback.hidden = false;
     feedback.focus();
