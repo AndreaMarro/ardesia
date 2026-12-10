@@ -33,9 +33,9 @@ function methodSteps() {
 
 function welcome(publicOnly = false) {
   main.innerHTML = page(`<section class="student-hero"><div><p class="student-kicker">Fisica per Medicina · con Andrea Marro</p>
-    <h1>Il primo passo diventa più chiaro.</h1><p class="student-lead">Quando un esercizio ti blocca, partiamo dal passaggio che manca. Una spiegazione, una prova da solo, un punto da cui riprendere.</p>
-    <div class="actions">${link('Prova un primo passo', 'metodo', true)}${link('Esplora i sei microcorsi', 'microcorsi')}</div>
-    <p class="student-note">L’esempio iniziale si prova senza registrazione.</p><a href="#quaderno/esempio">Sfoglia il diario di esempio →</a></div>${fluidFigure()}</section>
+    <h1>Fisica per Medicina.</h1><p class="student-lead">Dal libro alla prova. Segui una spiegazione, leggi la figura e risolvi un problema senza calcolatrice.</p>
+    <div class="actions"><a href="/manuale.html" class="button solid">Apri il manuale</a>${link('Prova un primo passo', 'metodo')}</div>
+    <p class="student-note">L’esempio iniziale si prova senza registrazione.</p><a href="#quaderno/esempio">Sfoglia il diario di esempio →</a></div><a class="student-book-cover" href="/manuale.html" aria-label="Sfoglia Fisica per Medicina"><img src="/manuale/copertina.webp" width="1024" height="1536" alt="Copertina Ardesia–CRIC blu e gialla"></a></section>
     <section class="student-divider"><p class="student-kicker">Il metodo</p><h2>Seguire una soluzione è l’inizio.</h2>${publicOnly ? '<p>Scegli il primo passo, confrontalo con la soluzione e verifica il risultato. Puoi ripetere l’esempio tutte le volte che vuoi.</p>' : methodSteps()}</section>
     <section class="student-divider"><h2>Un docente, anche fra un incontro e l’altro.</h2><p>La proposta unisce microcorsi in piccolo gruppo, esempi spiegati e pratica personale. ${publicOnly ? 'Calendario e condizioni dei nuovi incontri sono da confermare.' : 'Puoi già provare i materiali e il quaderno; calendario e condizioni dei nuovi incontri sono da confermare.'}</p>
     <div class="actions">${link('Vedi i microcorsi', 'microcorsi')}${publicOnly ? '' : link('Accedi al tuo quaderno', 'accedi/entra/oggi')}</div></section>`, true);
@@ -80,7 +80,7 @@ async function today() {
     task = `<section class="student-suggestion"><p class="student-kicker">Cominciamo</p><h2>Parti da un esempio.</h2><p>Non ci sono ancora passaggi da riprendere nel diario. Scegli un argomento o prova il metodo: una prima risposta non diventa una diagnosi della tua preparazione.</p>${link('Prova un primo passo', 'metodo', true)}</section>`;
   }
   main.innerHTML = page(`<p class="student-kicker">Il tuo studio</p><h1>Oggi, un passo alla volta.</h1>${task}
-    <div class="actions">${link('Scegli un altro argomento', 'microcorsi')}${link('Apri il mio quaderno', 'quaderno')}</div>
+    <div class="actions"><a href="/manuale.html" class="button">Apri il manuale</a>${link('Scegli un altro argomento', 'microcorsi')}${link('Apri il mio quaderno', 'quaderno')}</div>
     <section class="student-divider"><h2>Il prossimo incontro</h2><p>Le date dei prossimi incontri sono in preparazione. Puoi già esplorare i materiali dei microcorsi.</p></section>`);
   bindDiaryLinks();
 }
@@ -93,7 +93,7 @@ function courses(selected, publicOnly = false) {
     return `<article class="student-course" id="microcorso-${id}"><span class="student-course-code">${id}</span><div><h2>${profile.title}</h2><p>${profile.focus}</p>
       <details${selected === id ? ' open' : ''}><summary>Obiettivo e prerequisiti</summary><dl><dt>Da dove partiamo</dt><dd>${profile.prerequisite}</dd><dt>Su cosa lavoriamo</dt><dd>${profile.goal}</dd></dl>
       <p class="student-note">Programma dettagliato, lezioni, esempi e fascicoli sono nel percorso. Lo stato di revisione dei materiali resta quello dell’edizione.</p></details></div>
-      <div class="student-course-aside">${link('Prova un esercizio di ' + id, 'microcorsi/' + id + '/prova', true)}
+      <div class="student-course-aside">${link('Prova un esercizio di ' + id, 'microcorsi/' + id + '/prova', true)}<a class="button" href="/manuale.html#${id}">Capitolo del manuale · ${id}</a>
       <span>Incontri in preparazione</span><p>${profile.hours} ore proposte<br>Calendario da confermare</p>${course ? link(course.owned ? 'Apri i materiali' : 'Esplora il programma', 'corso/' + id) : '<span>Catalogo temporaneamente indisponibile</span>'}
       ${pilot ? `<p class="student-note">Esempio pilota in NotebookLM · bozza</p><a class="button" data-notebook-pilot="${id}" href="${esc(pilot.url)}" target="_blank" rel="noopener noreferrer">Apri l’esempio nel notebook</a>` : ''}</div></article>`;
   }).join('');
@@ -109,9 +109,10 @@ function sampleBook(){
     <div class="actions">${link('Prova un esercizio','microcorsi',true)}${link('Torna a Oggi','oggi')}</div>`);
   mountBook(main.querySelector('.jb'), {...sample(),example:true});
 }
-async function notebook() {
+async function notebook(parts = []) {
+  const pageId = parts[0] === 'manuale' && /^[a-z0-9]{2,12}$/.test(parts[1] || '') ? parts[1] : '';
   await refresh();
-  if (!state.user) return login(['entra','quaderno']);
+  if (!state.user) return login(pageId ? ['entra','quaderno','manuale',pageId] : ['entra','quaderno']);
   const [study, pages] = await Promise.all([api('/studio'), loadDiaries()]);
   const current = state.draftSession;
   const flatten = ps => ps.flatMap(p=>p.items.map(entry=>({entry,course:p.course,page:p.page})));
@@ -151,7 +152,7 @@ async function notebook() {
     ink:root=>{bindDiaryLinks(root);typeset(root);}
   });
   const reports = main.querySelector('[data-external-reports]');
-  await (await import('./external-reports.js')).mountExternalReports(reports);
+  await (await import('./external-reports.js')).mountExternalReports(reports, pageId);
 }
 
 function nativePractice() {
@@ -210,6 +211,10 @@ export function publicStudentPage(route, parts = []) {
   else if (route === 'microcorsi' && isFirstExample(parts)) firstExample(main, parts[0], courseProfiles[parts[0]].title);
   else if (route === 'microcorsi' && parts.length <= 1) courses(parts[0], true);
   else if (route === 'metodo' && !parts.length) method(undefined, true);
+  else if (route === 'quaderno' && parts[0] === 'manuale' && /^[a-z0-9]{2,12}$/.test(parts[1] || '')) {
+    main.innerHTML = page(`<h1>Il quaderno è temporaneamente indisponibile.</h1><p>Puoi ritornare alla stessa pagina e annotare il dubbio quando la connessione al servizio è ripristinata.</p>
+      <a class="button" href="/manuale.html#${parts[1]}">Torna alla pagina del manuale</a>`);
+  }
   else main.innerHTML = page(`<h1>Questa pagina richiede una connessione al servizio.</h1>
     <div class="actions">${link('Sfoglia il diario di esempio', 'quaderno/esempio', true)}${link('Esplora i microcorsi', 'microcorsi')}</div>`);
   main.insertAdjacentHTML('afterbegin', `<div class="notice" role="status" data-public-only>
@@ -223,6 +228,6 @@ export async function studentPage(route, parts = []) {
   else if (route === 'microcorsi' && isFirstExample(parts)) firstExample(main, parts[0], courseProfiles[parts[0]].title);
   else if (route === 'microcorsi') courses(parts[0]);
   else if (route === 'quaderno' && parts.length===1 && parts[0]==='esempio') sampleBook();
-  else if (route === 'quaderno') await notebook();
+  else if (route === 'quaderno') await notebook(parts);
   else method(parts[0]);
 }

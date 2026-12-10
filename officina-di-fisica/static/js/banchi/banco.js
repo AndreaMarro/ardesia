@@ -86,11 +86,12 @@ function exercises(record) {
     )
     .join('');
 }
-function bancoMarkup(r, activity, focus, back, model, pilot, logged, origin) {
+function bancoMarkup(r, activity, focus, returnLink, model, pilot, logged, initialParameters, bookPage) {
   const kind = activity ? 'Simulazione di lezione' : 'Banco ' + r.id.slice(-2);
   return (
     crumb([['Simulazioni 3D', 'laboratori'], [r.course + ' · ' + (areas[r.course] || state.courses.find(c => c.id === r.course)?.title || r.course)]]) +
     `<article class="bench-room" data-bench="${esc(r.id)}">
+    ${bookPage ? '<p class="book-origin">' + returnLink + '</p>' : ''}
     <header class="bench-head"><div><div class="meta">${esc(kind)} · ${esc((areas[r.course] || state.courses.find(c => c.id === r.course)?.title || r.course))}</div><h1>${esc(r.title)}</h1><p>${esc(focus?.question || r.summary)}</p></div><img src="/identita/cric-al-banco.svg" width="90" height="76" alt="Cric"></header>
     ${sequenza()}<div class="bench-work">
     <section class="bench-instrument" aria-label="Strumento di osservazione">
@@ -109,19 +110,34 @@ function bancoMarkup(r, activity, focus, back, model, pilot, logged, origin) {
       <details class="initial-choice"><summary>La tua previsione iniziale</summary><p data-response></p></details><details class="initial-choice" data-reference hidden><summary>Passaggi e misure di riferimento</summary><div data-reference-content></div></details></div>
     </aside>
     <section data-experiment hidden class="bench-experiment">
-      <details class="settings-drawer" data-controls><summary>Parametri del banco</summary><div class="bench-params">${controls(model.params, defaults(model.params))}</div><div class="setting-actions"><button data-reset>${activity ? 'Prima misura' : 'Valori iniziali'}</button>${activity ? '<button data-compare>Seconda misura</button>' : ''}</div></details>
+      <details class="settings-drawer" data-controls><summary>Parametri del banco</summary><div class="bench-params">${controls(model.params, initialParameters)}</div><div class="setting-actions"><button data-reset>${activity ? 'Prima misura' : 'Valori iniziali'}</button>${activity ? '<button data-compare>Seconda misura</button>' : ''}</div></details>
       <details class="graph-drawer" data-plots><summary>Grafici e misure</summary><div data-graphs></div></details>
     </section></div></div>
     ${activity ? '<section class="bench-comparison" data-comparison hidden></section>' : ''}
     ${activity && r.blocks?.length ? '<details class="sheetpanel reader" data-authored-reading hidden><summary>Ragionamento e calcoli a mano</summary><div class="lettura-contenuto">' + blocks(r.blocks) + '</div></details>' : ''}
     <section data-assess hidden><h2>Metti alla prova la spiegazione</h2><div class="bench-checks">${exercises(r)}</div>${logged ? '<form class="bench-note"><label>Che cosa hai osservato?<textarea required name="note" rows="2"></textarea></label><button>Salva nel quaderno</button><p role="status"></p></form>' : ''}</section>
-    <footer>${link(origin ? 'Torna all’attività' : 'Torna ai laboratori', back)} <a href="#materiale/${esc(r.skill)}/${esc(r.course)}">Lezione associata</a></footer></article>`
+    <footer>${returnLink} <a href="#materiale/${esc(r.skill)}/${esc(r.course)}">Lezione associata</a></footer></article>`
   );
 }
 
 export async function benchPage(id, origin, topicIndex) {
   const route = location.hash;
-  const item = await api('/item/' + encodeURIComponent(id));
+  const bookPage = /^manuale-(u[0-6][lt][1-9]\d?)$/.exec(origin || '')?.[1];
+  const bookLink = bookPage && `<a class="button" href="/manuale.html#${bookPage}">Torna alla pagina del manuale</a>`;
+  let item;
+  try {
+    item = await api('/item/' + encodeURIComponent(id));
+  } catch (error) {
+    if (!bookPage || error.status !== 403) throw error;
+    if (location.hash !== route) return;
+    const bench = state.benches?.find(b => b.id === id);
+    const action = state.user ? link('Vedi il microcorso', bench ? 'corso/' + bench.course : 'microcorsi')
+      : link('Accedi al banco', 'accedi/entra/' + route.slice(1), true);
+    main.innerHTML = `<section class="student-page"><p class="student-kicker">Dal manuale al laboratorio</p>
+      <h1>${esc(bench?.title || 'Laboratorio del microcorso')}</h1><p>Per modificare il modello serve un quaderno con accesso al microcorso.</p>
+      <div class="actions">${action}${bookLink}</div></section>`;
+    return;
+  }
   const activity =
     item.kind === 'experiment' ? await (await import('./voci/esperimento.js')).esperienza(item) : null;
   const pilot = piloti[id];
@@ -140,7 +156,13 @@ export async function benchPage(id, origin, topicIndex) {
   const focus = topicIndex === undefined ? null : r.topics?.[Number(topicIndex)];
   const back =
     origin && /^(?:materiale|corso|prova|lab|laboratori|percorsi|studio\/diario)(?:\/|$)/.test(origin) ? origin : 'laboratori';
-  const markup = bancoMarkup(r, activity, focus, back, model, pilot, state.user, origin);
+  const returnLink = bookLink || link(origin ? 'Torna all’attività' : 'Torna ai laboratori', back);
+  const initialParameters = defaults(model.params);
+  if (id === 'LAB3D-09' && bookPage === 'u5t11') {
+    initialParameters.p = 27;
+    initialParameters.f = 10;
+  }
+  const markup = bancoMarkup(r, activity, focus, returnLink, model, pilot, state.user, initialParameters, bookPage);
   if (!await mostraBanco(markup, route)) return;
   const root = main.querySelector('.bench-room'),
     get = (sel) => root.querySelector(sel),
@@ -153,7 +175,7 @@ export async function benchPage(id, origin, topicIndex) {
   const pair = activity ? confrontoMisure(pairNode, activity, () => get('[data-compare]').click()) : null;
   let mathStep = 0,
     answered = false;
-  let p = defaults(model.params),
+  let p = { ...initialParameters },
     s = model.solve(p),
     stage = -1,
     t = 0,
@@ -697,7 +719,7 @@ export async function benchPage(id, origin, topicIndex) {
     };
   get('[data-reset]').onclick = () => {
     stop();
-    p = defaults(model.params);
+    p = { ...initialParameters };
     t = timeline ? Number(p.x) : 0;
     pair?.reset();
     s = model.solve(p);

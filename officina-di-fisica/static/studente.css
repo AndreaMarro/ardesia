@@ -236,3 +236,10 @@ body[data-student-shell] .foot { border-top-width: 1px; margin-top: 2rem; paddin
   body[data-student-shell] .question-shell { padding-block: 0; }
   body[data-student-shell] .student-problem-layout { display: block; }
 }
+
+body[data-student-shell] .student-book-cover { display: block; justify-self: center; width: min(73%, 18rem); }
+body[data-student-shell] .student-book-cover img { display: block; width: 100%; height: auto; box-shadow: 2px 3px 0 #f6f2e7, 4px 5px 0 #c5c3b9, 6px 10px 24px #172a471b; }
+@media (max-width: 700px) {
+  body[data-student-shell] .student-hero:has(.student-book-cover) { grid-template-columns: minmax(0,1fr) minmax(4.5rem,25%); gap: .75rem; align-items: start; }
+  body[data-student-shell] .student-book-cover { width: 100%; margin-top: 1.6rem; }
+}
