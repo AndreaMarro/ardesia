@@ -1,0 +1,19 @@
+.teacher-layout { display: grid; grid-template-columns: minmax(12rem, 19rem) minmax(0, 42rem); align-items: start; gap: clamp(1.25rem, 4vw, 4.5rem); margin-block: 2rem; }
+.teacher-courses { display: grid; align-content: start; border-block-start: 1px solid currentColor; }
+.teacher-courses a { display: flex; align-items: baseline; gap: .75rem; min-height: 44px; padding: .8rem .65rem; line-height: 1.45; color: inherit; text-decoration: none; border-block-end: 1px solid #b8b2a7; }
+.teacher-courses a[aria-current] { border-inline-start: .25rem solid #493685; padding-inline-start: .4rem; background: #eae4f2; color: #332654; }
+.teacher-layout :is(a, summary):focus-visible { outline: 3px solid #493685; outline-offset: 3px; }
+.teacher-caption { margin: 0 0 .4rem; font-size: .9rem; font-weight: 650; color: #544573; }
+.teacher-sheet h2 { margin: 0 0 1rem; line-height: 1.15; }
+.teacher-sheet p { max-width: 62ch; line-height: 1.65; }
+.teacher-prompt { font-size: 1.15rem; }
+.teacher-sheet section { margin-block: 1.3rem; }
+.teacher-sheet h3 { margin: 0; font-size: 1.15rem; }
+.teacher-sheet h3 + p { margin-block: .3rem .6rem; }
+.teacher-sheet summary { padding: .65rem 0; min-height: 44px; font-weight: 600; cursor: pointer; }
+.teacher-sheet details { border-block: 1px solid #b8b2a7; }
+@media (max-width: 760px) {
+  .teacher-layout { grid-template-columns: 1fr; }
+  .teacher-courses { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .teacher-courses a { flex-wrap: wrap; gap: .2rem .5rem; }
+}

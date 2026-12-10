@@ -803,6 +803,8 @@ class Handler(BaseHTTPRequestHandler):
 
     def author(self, db, u, p, d, post):
         route = "/".join(p)
+        if not post and p == ["teaching-notes"]:
+            return json.loads((ROOT / "server/domain/teaching-notes.json").read_text(encoding="utf-8"))
         if not post and len(p) == 2 and p[0] == "editorial-library":
             require(safe_key(p[1]), "Corso sconosciuto.")
             library = editorial_library(published(db), p[1])
