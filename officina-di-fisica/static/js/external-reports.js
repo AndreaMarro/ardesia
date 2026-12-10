@@ -8,6 +8,7 @@ const requestId = () => globalThis.crypto?.randomUUID?.() || 'report-' + Date.no
 function card(report, skills) {
   const skill = skills.find(s => s.id === report.skill);
   const title = skill?.title || report.skill;
+  const bookPage = report.provider === 'personal_material' && report.note?.match(/^Manuale CRIC · p\. \d+ \[([a-z0-9]{2,12})\]/)?.[1];
   const assistance = report.aided === null ? 'Non ricordo' : report.aided ? 'Sì' : 'No';
   return `<article class="student-diary-entry" data-external-report="${esc(report.eventId)}">
     <span class="student-kicker">Segnalazione personale · non verificata</span><h3>${esc(title)}</h3>
@@ -16,13 +17,13 @@ function card(report, skills) {
     ${report.originalResponse ? `<p><strong>La tua risposta:</strong></p><pre class="external-report-text">${esc(report.originalResponse)}</pre>` : ''}
     ${report.note ? `<p><strong>La tua annotazione:</strong></p><p class="external-report-text">${esc(report.note)}</p>` : ''}
     <p class="student-note">Questa segnalazione non attesta correttezza, autonomia o padronanza dell’argomento.</p>
-    <div class="actions">${skill ? link('Riprendi l’argomento', 'materiale/' + report.skill) : ''}
+    <div class="actions">${bookPage ? `<a class="button" href="/manuale.html#${bookPage}">Riapri la pagina del manuale</a>` : ''}${skill ? link('Riprendi l’argomento', 'materiale/' + report.skill) : ''}
       ${report.sourceUrl?.startsWith('https://') ? `<a class="button" href="${esc(report.sourceUrl)}" target="_blank" rel="noopener noreferrer">Apri la fonte</a>` : ''}
       <button type="button" data-withdraw-report="${esc(report.eventId)}">Ritira la segnalazione</button></div></article>`;
 }
 
 /** A voluntary declaration is displayed separately from the native error diary. */
-export async function mountExternalReports(node) {
+export async function mountExternalReports(node, pageId = '') {
   if (!state.user || !node) return;
   const session = state.draftSession;
   const courses = state.courses.filter(c => c.owned);
@@ -34,6 +35,22 @@ export async function mountExternalReports(node) {
   const select = node.querySelector('[data-external-course]');
   const content = node.querySelector('[data-external-content]');
   let generation = 0;
+  let bookPage;
+  if (pageId) {
+    try {
+      const response = await fetch('/manuale/indice.json');
+      if (response.ok) bookPage = (await response.json()).find(p => p.id === pageId);
+    } catch { /* The ordinary form remains available when the index cannot load. */ }
+    if (!node.isConnected || state.draftSession !== session) return;
+    if (bookPage) {
+      const target = bookPage.chapter === 'base' ? 'C1' : bookPage.chapter;
+      if (courses.some(course => course.id === target)) select.value = target;
+      else {
+        node.insertAdjacentHTML('afterbegin','<p role="status">Il tuo accesso non comprende il microcorso di questa pagina.</p>');
+        bookPage = null;
+      }
+    }
+  }
 
   async function load(pageNumber = 1, message = '') {
     const mine = ++generation;
@@ -75,6 +92,17 @@ export async function mountExternalReports(node) {
       form.elements.sourceUrl.disabled = personal;
       if (personal) form.elements.sourceUrl.value = '';
     };
+    if (bookPage) {
+      content.querySelector('details').open = true;
+      form.elements.provider.value = 'personal_material';
+      form.elements.provider.onchange();
+      form.elements.note.value = `Manuale CRIC · p. ${bookPage.page} [${bookPage.id}] · ${bookPage.title}
+`;
+      form.elements.skill.insertBefore(new Option('Scegli l’argomento', '', true, true), form.elements.skill.firstChild);
+      form.elements.skill.value = '';
+      form.elements.skill.focus();
+      bookPage = null;
+    }
     form.onsubmit = async event => {
       event.preventDefault();
       const submit = event.submitter;
