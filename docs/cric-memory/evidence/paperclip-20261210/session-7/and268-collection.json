@@ -1,0 +1,112 @@
+{
+  "base": "2752bd80273bcbb0533c34916cc4178eef9cafbe",
+  "commit": "3e5c8b4feb86808c60349b0d685bf3fed5ebf5bf",
+  "runtime": "2ba67fb76cf37a27c1bb490c8b72dd98328a8d3dacd9304025ed039c10efa9cf",
+  "prepatchRuntime": "6c14b612b2af801ea070dbbc55eae314d0671676052583ece84a018074461abf",
+  "runtimeFiles": 442,
+  "groups": [
+    {
+      "group": "hydraulics-buoyancy",
+      "rawSha256": "8a38b6c4f4db345a3d9dd3fd5f7b115a23e2a560455fc58529773b3e4fe5130a",
+      "protocolSha256": "27abb1c5a24b8d021f4a7ec80f1bd5112dffa9557e5965afe09bff3914080e0d",
+      "priorRawSha256": "8a38b6c4f4db345a3d9dd3fd5f7b115a23e2a560455fc58529773b3e4fe5130a",
+      "records": 5,
+      "states": 77,
+      "clockFrames": 0
+    },
+    {
+      "group": "flow-continuity",
+      "rawSha256": "8d90f687fff8f4d2210d808b9dec885e9f3bffcd46b501540526f5f6f27c1827",
+      "protocolSha256": "97bfa582144f3bb8608fa290211bd16a23620b449336543250ece590cd7ee89b",
+      "priorRawSha256": "8d90f687fff8f4d2210d808b9dec885e9f3bffcd46b501540526f5f6f27c1827",
+      "records": 5,
+      "states": 68,
+      "clockFrames": 130
+    },
+    {
+      "group": "bernoulli",
+      "rawSha256": "96a6a5272485c3ae70f66bf72243feae55f4492c073a64dae23d027624676e8b",
+      "protocolSha256": "97bfa582144f3bb8608fa290211bd16a23620b449336543250ece590cd7ee89b",
+      "priorRawSha256": "2b490fb0cd7d27289a7a40b8ed88a054c63aec15a9a3d9dd32854aa957618b0f",
+      "records": 4,
+      "states": 58,
+      "clockFrames": 0
+    },
+    {
+      "group": "viscosity-poiseuille",
+      "rawSha256": "f6d5e946103213c959b1808f5be26bf8846fc5ce2821586ea26d64521a29a8b2",
+      "protocolSha256": "97bfa582144f3bb8608fa290211bd16a23620b449336543250ece590cd7ee89b",
+      "priorRawSha256": "0b4c694bb2d658a4f5f0c7e67a7ab14d108b320ec023e97da36695328415dac8",
+      "records": 9,
+      "states": 116,
+      "clockFrames": 190
+    },
+    {
+      "group": "networks",
+      "rawSha256": "57a7082a98d183068d96d4ad1aa1e622290307d227af9c4fdf8e4601e697a2af",
+      "protocolSha256": "97bfa582144f3bb8608fa290211bd16a23620b449336543250ece590cd7ee89b",
+      "priorRawSha256": "57a7082a98d183068d96d4ad1aa1e622290307d227af9c4fdf8e4601e697a2af",
+      "records": 3,
+      "states": 24,
+      "clockFrames": 0
+    },
+    {
+      "group": "capillarity",
+      "rawSha256": "f976c9ab722bf0567f9c51a7565e9d6549e1e788a2b8e2af76d33de2af5311df",
+      "protocolSha256": "97bfa582144f3bb8608fa290211bd16a23620b449336543250ece590cd7ee89b",
+      "priorRawSha256": "f976c9ab722bf0567f9c51a7565e9d6549e1e788a2b8e2af76d33de2af5311df",
+      "records": 5,
+      "states": 72,
+      "clockFrames": 0
+    }
+  ],
+  "records": 31,
+  "states": 415,
+  "clockFrames": 320,
+  "changedIds": [
+    "SIM-C2-L006-02",
+    "SIM-C2-L007-03",
+    "SIM-C2-L007-04",
+    "SIM-C2-L008-02"
+  ],
+  "nonGeometryChanges": {
+    "SIM-C2-L006-02": [],
+    "SIM-C2-L007-03": [],
+    "SIM-C2-L007-04": [],
+    "SIM-C2-L008-02": []
+  },
+  "diagnostics": [
+    {
+      "id": "SIM-C2-L006-02",
+      "cases": 21,
+      "geometry": "PASS_FIXED_TUBE_AND_SQUARE_LAW"
+    },
+    {
+      "id": "SIM-C2-L007-03",
+      "cases": 20,
+      "minimumConeClearance": 0.018800000000000094,
+      "geometry": "PASS_CONE_AND_LINEAR_PROFILE"
+    },
+    {
+      "id": "SIM-C2-L007-04",
+      "cases": 8,
+      "minimumConeClearance": 0.018799999999999872,
+      "geometry": "PASS_CONE_AND_LINEAR_PROFILE"
+    },
+    {
+      "id": "SIM-C2-L008-02",
+      "cases": 4,
+      "speedRatio": 8.000000000000005,
+      "flowRatio": 32.00000000000002,
+      "geometry": "PASS_COMMON_SCALE"
+    }
+  ],
+  "scope": "LOCAL_CURRENT_CODE_PRIMITIVES_ONLY",
+  "originalPythonComparator": "NOT_RUN_DEPENDENCIES_UNAVAILABLE",
+  "browser": "NOT_RUN",
+  "humanApproval": "NOT_RUN",
+  "scientificApproval": false,
+  "activityCredit": 0,
+  "publicationAction": "NONE",
+  "at": 1796899604
+}

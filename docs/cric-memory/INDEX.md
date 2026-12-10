@@ -4,7 +4,7 @@ Generato da `python3 bin/cric_memory.py build`; modificare i record, non questo 
 
 Situazione dichiarata: **2026-12-09**. La validazione tecnica non attesta la verità delle affermazioni.
 
-Impronta degli input: `cefa8252e7366605dd480623f362a3b67ae9483871a4e87aca15e35d890143cd`.
+Impronta degli input: `8b19ca0ab13b3228d79713219347ac04fc0ec77205de8ed88d20024342ab40f5`.
 
 | Nodo | Tipo | Lavoro | Prove | Accettazione |
 | --- | --- | --- | --- | --- |
@@ -144,6 +144,7 @@ Impronta degli input: `cefa8252e7366605dd480623f362a3b67ae9483871a4e87aca15e35d8
 | [EVIDENCE-LOCAL-AGENTS-NOT-STARTED — Avvio locale non verificato: Paperclip parziale e Desktop Commander senza dispositivi](#node-EVIDENCE-LOCAL-AGENTS-NOT-STARTED) | evidence | historical | claimed | not_applicable |
 | [EVIDENCE-PAPERCLIP-20261209 — Paperclip: incarico reale e rettifica delle inferenze](#node-EVIDENCE-PAPERCLIP-20261209) | evidence | completed | observed | not_applicable |
 | [EVIDENCE-PAPERCLIP-20261210 — Paperclip · manuale illustrato, diario e ripresa del corpus](#node-EVIDENCE-PAPERCLIP-20261210) | evidence | completed | observed | not_applicable |
+| [EVIDENCE-PAPERCLIP-20261210-AND268-LOCAL — AND-268 · quattro correzioni C2 e raccolta locale verificata](#node-EVIDENCE-PAPERCLIP-20261210-AND268-LOCAL) | evidence | implemented | verified | pending |
 | [EVIDENCE-PAPERCLIP-20261210-CURRENT-COLLECTION — AND-219 · wrapper 035 integrato e raccolta C2–C6 verificata](#node-EVIDENCE-PAPERCLIP-20261210-CURRENT-COLLECTION) | evidence | implemented | verified | pending |
 | [EVIDENCE-PAPERCLIP-20261210-REPLAY-035 — AND-219 · replay corrente 035 e riproduzione storica](#node-EVIDENCE-PAPERCLIP-20261210-REPLAY-035) | evidence | implemented | verified | pending |
 | [EVIDENCE-PUBLIC-HEALTH — Pubblico: health conferma ac3084e0](#node-EVIDENCE-PUBLIC-HEALTH) | evidence | active | verified | not_applicable |
@@ -3368,6 +3369,27 @@ Collegamenti e rimandi inversi:
 - ← `supported_by` [WORK-CORPUS-RECONCILE](#node-WORK-CORPUS-RECONCILE) — AND-53 collega diagnosi, campionamento C2 e nuova raccolta 035 sulla candidata 1351da1aa. La riconciliazione completa rimane aperta.
 - ← `related_to` [EVIDENCE-PAPERCLIP-20261210-REPLAY-035](#node-EVIDENCE-PAPERCLIP-20261210-REPLAY-035) — Successivo al manuale illustrato, senza ripeterne il lavoro.
 
+<a id="node-EVIDENCE-PAPERCLIP-20261210-AND268-LOCAL"></a>
+
+## EVIDENCE-PAPERCLIP-20261210-AND268-LOCAL — AND-268 · quattro correzioni C2 e raccolta locale verificata
+
+Commit locale 3e5c8b4fe, base della linea scienza: sei test Node, sei gruppi, 31 record, 415 stati, 320 campioni. Cambiamenti solo geometrici nei quattro ID previsti; C2-L005-05 immutato. Riesami, raster, comparatore Python, integrazione e CI ancora pendenti.
+
+Fonti:
+
+- [docs/cric-memory/evidence/paperclip-20261210/session-7/README.md](../../docs/cric-memory/evidence/paperclip-20261210/session-7/README.md)
+- [docs/cric-memory/evidence/paperclip-20261210/session-7/and268-collection.json](../../docs/cric-memory/evidence/paperclip-20261210/session-7/and268-collection.json)
+- [docs/cric-memory/evidence/paperclip-20261210/session-7/and268-tests.log](../../docs/cric-memory/evidence/paperclip-20261210/session-7/and268-tests.log)
+- [docs/cric-memory/evidence/paperclip-20261210/session-7/and268-local-receipt.json](../../docs/cric-memory/evidence/paperclip-20261210/session-7/and268-local-receipt.json)
+- [docs/cric-memory/evidence/paperclip-20261210/session-7/and268-product.diff](../../docs/cric-memory/evidence/paperclip-20261210/session-7/and268-product.diff)
+- [docs/cric-memory/evidence/paperclip-20261210/session-7/and268-changed-observations.zip](../../docs/cric-memory/evidence/paperclip-20261210/session-7/and268-changed-observations.zip)
+- [docs/cric-memory/evidence/paperclip-20261210/session-7/archive-sha256.txt](../../docs/cric-memory/evidence/paperclip-20261210/session-7/archive-sha256.txt)
+
+Collegamenti e rimandi inversi:
+
+- → `related_to` [EVIDENCE-PAPERCLIP-20261210-CURRENT-COLLECTION](#node-EVIDENCE-PAPERCLIP-20261210-CURRENT-COLLECTION) — Confronto prima/dopo con gli stessi sei protocolli C2 e l'archivio verificato della sessione 6.
+- ← `supported_by` [WORK-CORPUS-RECONCILE](#node-WORK-CORPUS-RECONCILE) — Raccolta locale circoscritta e correzioni effettive, senza attribuzione di credito o accettazione.
+
 <a id="node-EVIDENCE-PAPERCLIP-20261210-CURRENT-COLLECTION"></a>
 
 ## EVIDENCE-PAPERCLIP-20261210-CURRENT-COLLECTION — AND-219 · wrapper 035 integrato e raccolta C2–C6 verificata
@@ -3385,6 +3407,7 @@ Fonti:
 Collegamenti e rimandi inversi:
 
 - → `related_to` [EVIDENCE-PAPERCLIP-20261210-REPLAY-035](#node-EVIDENCE-PAPERCLIP-20261210-REPLAY-035) — Rettifica verificata del wrapper e prosecuzione della prova storica.
+- ← `related_to` [EVIDENCE-PAPERCLIP-20261210-AND268-LOCAL](#node-EVIDENCE-PAPERCLIP-20261210-AND268-LOCAL) — Confronto prima/dopo con gli stessi sei protocolli C2 e l'archivio verificato della sessione 6.
 - ← `supported_by` [WORK-CORPUS-RECONCILE](#node-WORK-CORPUS-RECONCILE) — Raccolta reale e confronti parziali; difetti residui hanno incarichi dedicati.
 
 <a id="node-EVIDENCE-PAPERCLIP-20261210-REPLAY-035"></a>
@@ -4490,6 +4513,7 @@ Collegamenti e rimandi inversi:
 
 - → `supported_by` [EVIDENCE-PAPERCLIP-20261209](#node-EVIDENCE-PAPERCLIP-20261209) — La diagnosi identifica una divergenza di byte; il seguito ottico resta separato dal profilo globale.
 - → `supported_by` [EVIDENCE-PAPERCLIP-20261210](#node-EVIDENCE-PAPERCLIP-20261210) — AND-53 collega diagnosi, campionamento C2 e nuova raccolta 035 sulla candidata 1351da1aa. La riconciliazione completa rimane aperta.
+- → `supported_by` [EVIDENCE-PAPERCLIP-20261210-AND268-LOCAL](#node-EVIDENCE-PAPERCLIP-20261210-AND268-LOCAL) — Raccolta locale circoscritta e correzioni effettive, senza attribuzione di credito o accettazione.
 - → `supported_by` [EVIDENCE-PAPERCLIP-20261210-CURRENT-COLLECTION](#node-EVIDENCE-PAPERCLIP-20261210-CURRENT-COLLECTION) — Raccolta reale e confronti parziali; difetti residui hanno incarichi dedicati.
 - → `supported_by` [EVIDENCE-PAPERCLIP-20261210-REPLAY-035](#node-EVIDENCE-PAPERCLIP-20261210-REPLAY-035) — Replay distinti e prova locale, riconciliazione generale non conclusa.
 - → `blocked_by` [EVIDENCE-CORPUS-FAILURE](#node-EVIDENCE-CORPUS-FAILURE)

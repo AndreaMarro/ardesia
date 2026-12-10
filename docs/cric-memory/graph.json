@@ -115,6 +115,20 @@
     },
     {
       "from": "WORK-CORPUS-RECONCILE",
+      "id": "E-PC10-AND268-01",
+      "reason": "Raccolta locale circoscritta e correzioni effettive, senza attribuzione di credito o accettazione.",
+      "to": "EVIDENCE-PAPERCLIP-20261210-AND268-LOCAL",
+      "type": "supported_by"
+    },
+    {
+      "from": "EVIDENCE-PAPERCLIP-20261210-AND268-LOCAL",
+      "id": "E-PC10-AND268-02",
+      "reason": "Confronto prima/dopo con gli stessi sei protocolli C2 e l'archivio verificato della sessione 6.",
+      "to": "EVIDENCE-PAPERCLIP-20261210-CURRENT-COLLECTION",
+      "type": "related_to"
+    },
+    {
+      "from": "WORK-CORPUS-RECONCILE",
       "id": "E-PC10-COLLECTION-01",
       "reason": "Raccolta reale e confronti parziali; difetti residui hanno incarichi dedicati.",
       "to": "EVIDENCE-PAPERCLIP-20261210-CURRENT-COLLECTION",
@@ -5844,10 +5858,10 @@
   "entry_id": "PROJECT-CRIC",
   "manifest": {
     "counts": {
-      "edges": 882,
-      "nodes": 245,
-      "record_files": 13,
-      "sources": 664
+      "edges": 884,
+      "nodes": 246,
+      "record_files": 14,
+      "sources": 671
     },
     "generator": "bin/cric_memory.py",
     "inputs": [
@@ -5912,11 +5926,15 @@
         "sha256": "11c7ddc2f54ab438378586794f7c9a91b70702d5edcdda761d8bfad2008cb5b2"
       },
       {
+        "path": "docs/cric-memory/records/93-paperclip-20261210-and268.json",
+        "sha256": "dc85a45b4ab0226ffb25e0e9e1dcebc1b939ceebd92369582b6981d583a34573"
+      },
+      {
         "path": "docs/cric-memory/viewer.template.html",
         "sha256": "537f28ebe91737c97df35edb3279dc06f556f841581fd2d0d1de7feee10db944"
       }
     ],
-    "source_hash": "cefa8252e7366605dd480623f362a3b67ae9483871a4e87aca15e35d890143cd"
+    "source_hash": "8b19ca0ab13b3228d79713219347ac04fc0ec77205de8ed88d20024342ab40f5"
   },
   "nodes": [
     {
@@ -10752,6 +10770,56 @@
       "title": "Paperclip · manuale illustrato, diario e ripresa del corpus",
       "type": "evidence",
       "work_status": "completed"
+    },
+    {
+      "acceptance_status": "pending",
+      "evidence_status": "verified",
+      "id": "EVIDENCE-PAPERCLIP-20261210-AND268-LOCAL",
+      "observed_at": "2026-12-10T11:48:30+01:00",
+      "recorded_at": "2026-12-10",
+      "scope": {
+        "activityCredit": 0,
+        "base": "2752bd80273bcbb0533c34916cc4178eef9cafbe",
+        "changedIds": 4,
+        "clockFrames": 320,
+        "localCommit": "3e5c8b4feb86808c60349b0d685bf3fed5ebf5bf",
+        "records": 31,
+        "runtime": "2ba67fb76cf37a27c1bb490c8b72dd98328a8d3dacd9304025ed039c10efa9cf",
+        "states": 415
+      },
+      "sources": [
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/session-7/README.md"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/session-7/and268-collection.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/session-7/and268-tests.log"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/session-7/and268-local-receipt.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/session-7/and268-product.diff"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/session-7/and268-changed-observations.zip"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/session-7/archive-sha256.txt"
+        }
+      ],
+      "summary": "Commit locale 3e5c8b4fe, base della linea scienza: sei test Node, sei gruppi, 31 record, 415 stati, 320 campioni. Cambiamenti solo geometrici nei quattro ID previsti; C2-L005-05 immutato. Riesami, raster, comparatore Python, integrazione e CI ancora pendenti.",
+      "tags": [
+        "Paperclip",
+        "corpus",
+        "AND-268",
+        "C2"
+      ],
+      "title": "AND-268 · quattro correzioni C2 e raccolta locale verificata",
+      "type": "evidence",
+      "work_status": "implemented"
     },
     {
       "acceptance_status": "pending",

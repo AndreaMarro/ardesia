@@ -1399,3 +1399,8 @@ Il coordinatore riconcilia errori conclusi e pause rilasciate, conserva riserve 
 ## 10 dicembre 2026 · AND-219, raccolta corrente e draft
 
 [Dossier](../cric-memory/evidence/paperclip-20261210/session-6/README.md). Wrapper 035 rettificato e integrato solo nella draft #399 a 2752bd802 dopo 9 test e due riesami statici Codex favorevoli; CI completa non terminale al checkpoint. CI diagnostica 48520395081 SUCCESS, 20 gruppi e 129 record, 2004 stati, 2615 campioni. Comparatore originale: 16 ID negativi, zero nuovi, uno non ricompare; AND-268–272. Dieci moduli Paperclip respinti, nessuno integrato; regia corretta senza nuovi invii API. Nessuna pubblicazione/accettazione.
+
+
+## 10 dicembre 2026 · AND-268 · correzioni locali e raccolta C2
+
+[Prova e diff](../cric-memory/evidence/paperclip-20261210/session-7/README.md). Nodo EVIDENCE-PAPERCLIP-20261210-AND268-LOCAL. Codex terminato; controllo tecnico ha corretto la geometria del cono e il campionamento lineare Couette, stabilizzato l'altezza delle prese Pitot. Commit locale 3e5c8b4feb86808c60349b0d685bf3fed5ebf5bf, sei test Node, 31 record/415 stati/320 campioni nei sei gruppi originali. Solo quattro ID cambiano geometria; nessuna altra variazione. AND-268 in_review. Non duplicare il commit già nella base della linea scienza; coordinare con worktree libro e rilascio. Prossimo: due riesami della stessa SHA, verifica browser/raster e comparatore Python su ambiente adeguato; consolidare C3–C6 e rilascio draft con regia. PR #399 evidence ancora rossa; nessun deploy o approvazione umana.
