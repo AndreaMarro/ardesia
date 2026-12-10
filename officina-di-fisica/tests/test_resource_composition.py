@@ -79,6 +79,19 @@ class ResourceComposition(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, "hook needs review"):
                     compose_resource_bench(altered)
 
+    def test_book_and_legacy_initializers_preserve_the_resource_case(self):
+        source = BENCH.read_text()
+        current = "  let p = { ...initialParameters },"
+        legacy = "  let p = defaults(model.params),"
+        for anchor in (current, legacy):
+            with self.subTest(anchor=anchor):
+                composed = compose_resource_bench(source.replace(current, anchor)).decode()
+                fallback = anchor.removeprefix("  let p = ")
+                self.assertIn("options.initialCase ? { ...options.initialCase.parameters } : " + fallback, composed)
+        for ambiguous in (source + legacy, source + current, source.replace(current, "")):
+            with self.assertRaisesRegex(ValueError, "hook needs review"):
+                compose_resource_bench(ambiguous)
+
     def test_native_and_requested_scientific_sources_compile(self):
         node = shutil.which("node")
         self.assertIsNotNone(node, "Node is required to verify the generated browser module.")

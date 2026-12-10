@@ -31,8 +31,6 @@ _HOOKS = (
     ("  const leaveFocus = concentrazione(get('.bench-instrument'));",
      "  const leaveFocus = concentrazione(get(options.explore ? '.bench-work' : '.bench-instrument'));"),
     ('    answered = false;', '    answered = !!options.explore;'),
-    ('  let p = defaults(model.params),',
-     '  let p = options.initialCase ? { ...options.initialCase.parameters } : defaults(model.params),'),
     ('    t = 0,', '    t = options.initialCase?.time ?? 0,'),
     ("    desiredView = 'orbit',", "    desiredView = options.initialCase?.view ?? 'orbit',"),
     ('  function goStep(next) {',
@@ -75,7 +73,17 @@ _HOOKS = (
 def compose_resource_bench(source=None):
     """Accept source in tests to verify hooks against the exact scientific head."""
     source = _BENCH.read_text(encoding="utf-8") if source is None else source
-    for anchor, replacement in _HOOKS:
+    # Before the book integration the native bench initialized directly from
+    # model defaults. Both exact sources are used by the scientific replay.
+    parameter_anchors = ("defaults(model.params)", "{ ...initialParameters }")
+    initializers = [expression for expression in parameter_anchors
+                    if f"  let p = {expression}," in source]
+    if len(initializers) != 1:
+        raise ValueError("Resource bench hook needs review: parameter initializer")
+    fallback = initializers[0]
+    parameter_hook = (f"  let p = {fallback},",
+                      f"  let p = options.initialCase ? {{ ...options.initialCase.parameters }} : {fallback},")
+    for anchor, replacement in (*_HOOKS, parameter_hook):
         if source.count(anchor) != 1:
             raise ValueError(f"Resource bench hook needs review: {anchor[:80]!r}")
         source = source.replace(anchor, replacement, 1)
