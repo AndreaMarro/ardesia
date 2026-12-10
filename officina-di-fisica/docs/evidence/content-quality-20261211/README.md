@@ -128,3 +128,23 @@ C5 e C6 sono letti direttamente dai loro JSON dal controllo originale `tools/c56
 | `python3 tools/inventario.py` | PASS ripetuto; 991 record, 105 obiettivi, 38 punti MUR, 0 riferimenti assenti | Tutti e tre gli output hanno esattamente gli stessi blob della precedente rigenerazione. |
 
 Il controllo GitHub sulla nuova head va letto dopo il commit: gli esiti delle head precedenti restano storici. Nessun esito di ricalcolo automatico equivale a revisione scientifica completa dei 606 quesiti, ad approvazione umana o a distribuzione.
+
+## PDF effettivi e collaudo di consegna · aggiornamento 11 dicembre 2026, 00:54 Europe/Rome
+
+Il collaudo della head `3b1095e451dc1beeca84255eac264f60668e7ed2` ha superato integrità, inventari e audit C1–C6, oltre a 339 test Node e a un secondo gruppo di 2 test Node. Nei 132 test Python ha trovato un errore concreto: il PDF C1 confezionato aveva ancora l'impronta della vecchia spiegazione. Una prova era saltata. Il [log originale](https://github.com/AndreaMarro/ardesia/actions/runs/48674537768/job/149608991241) conserva l'assert in `test_all_thirteen_packaged_books_return_release_bytes`; i passi browser successivi non erano stati eseguiti. La soluzione è rigenerare i documenti effettivi, non cambiare soltanto gli stamp o l'assert.
+
+Il coordinatore ha autorizzato una copia isolata sul Mac. È stato estratto `git archive` del commit base esatto, aggiunti soltanto i sei JSON candidati verificati per SHA-256 e creato un database temporaneo con `ASTRA_DATA` dedicato e `ASTRA_HOSTED=0`. Il catalogo pubblicato della fixture contiene 991 record. Il generatore originale `server/printing.py`, blob `c64d0471ddd946e86d9da1467735b428a601b0f8`, è rimasto invariato. La chiamata eseguita per ciascuna coppia è `printing.generate(rows, course, book, output_directory)`, con `rows = store.published(db)` dopo `store.initialize()` nella fixture nuova; al massimo due render simultanei.
+
+Il confronto delle 13 impronte richiedeva esattamente **C1–C5 esercizi e C6 simulazioni**. C6-Q053 ha `exam: 2`: per questo cambia il fascicolo delle simulazioni, mentre C6 esercizi resta identico. Sono stati generati i sei PDF reali con Chrome 158.0.8127.108 e profili temporanei privi di account. I sei stamp provengono dal generatore originale. Gli altri sette PDF e i rispettivi stamp risultano identici alla base; il checkout sorgente è rimasto invariato. Nessuna modifica a Paperclip, memoria canonica, applicazione servita o server delle anteprime.
+
+La ricevuta [pdf-generation-verification.json](pdf-generation-verification.json) registra tutti e 13 gli stamp prima/dopo, gli input, i sei hash SHA-256 e blob Git dei PDF, le date effettive del render e il controllo del trasferimento. I PDF generati sono stati collocati solo nella copia isolata per eseguire il test originale seguente:
+
+```bash
+python3 -m unittest tests.test_hosted_pdf_delivery.HostedPdfDelivery.test_all_thirteen_packaged_books_return_release_bytes -v
+```
+
+**PASS, 1 test**, con confronto tramite l'handler HTTP reale di tutti i 13 fascicoli e dei byte dell'edizione. La fixture apre e chiude il proprio server HTTP locale; il render non avvia l'applicazione. Test e assert rimangono invariati.
+
+L'ispezione visiva riguarda le sei spiegazioni aggiornate: C1 pagina 21/56; C2 pagine 35–36/52; C3 35–36/51; C4 42–43/61; C5 33/46; C6 29–30/42. Formule, figure e passaggi fra pagine sono leggibili; non sono stati osservati tagli o sovrapposizioni in queste pagine. Il segno di uguaglianza della formula lunga C4 è stato verificato anche a ingrandimento maggiore. Non è un audit visivo di tutte le pagine né una prova del consumer web. La precedente indisponibilità del browser nel runtime locale resta una ricevuta storica; questa prova PDF usa il runtime Mac disponibile.
+
+Questi derivati completano il percorso sorgente → scheda → inventari → PDF per i sei record. I controlli della nuova head devono ancora concludersi; restano distinti gli esiti automatici, la revisione scientifica/editoriale, la prova del consumer e l'adozione nelle installazioni esistenti. Non si amplia il campione scientifico oltre i sei quesiti.
