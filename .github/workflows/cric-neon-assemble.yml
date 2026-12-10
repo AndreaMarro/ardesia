@@ -1,0 +1,86 @@
+name: Recompute and preserve independently re-observed CRIC science
+on:
+  push:
+    branches: ['ops/cric-science-neon-20261210']
+    paths: ['.github/workflows/cric-neon-assemble.yml', '.github/cric-neon/derive.py', '.github/cric-neon/inspection.json']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  assemble:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          sparse-checkout: |
+            officina-di-fisica
+            .github/cric-neon
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: '22'
+      - name: Fetch immutable apparatus, grid and scientific readings
+        working-directory: officina-di-fisica
+        run: |
+          git fetch --depth=1 --filter=blob:none origin ad819785f079404e81bdc9e814c80adc98148ea4 4df42bd41c7cbd5b8c294ddb9f0d6dd335de716f 1351da1aab8c2a557db37dcc406c89f52f7bf475 5cfbdcb055ba3ba136f97fb56e997f06e6cf3605 5d1dc8dc7b601aef959d10d564c75462be74708d 493df796527bdb31b71f223343384656258e8e3a da2d1ad10542c0d5054650aa8a8e6c46d9ca4f1b d5963c823bc063d060b67feb3fd9c380a35e6d83
+          python3 -m venv var/corpus-venv
+          var/corpus-venv/bin/pip install -r tools/corpus_engineering/requirements.txt
+          npm ci --no-audit --no-fund
+          var/corpus-venv/bin/python -m tools.corpus_engineering.git_provenance --fetch-missing
+      - name: Authenticate upstream artifacts and re-run all individual verifiers
+        working-directory: officina-di-fisica
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          var/corpus-venv/bin/python ../.github/cric-neon/fetch.py
+          var/corpus-venv/bin/python ../.github/cric-neon/derive.py
+      - name: Reproduce targeted tests on the exact new records
+        working-directory: officina-di-fisica
+        env:
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          var/corpus-venv/bin/python - <<'PYCODE'
+          import sys,unittest
+          from pathlib import Path
+          sys.path.insert(0,str(Path('tests/corpus').resolve()))
+          names=['test_bench_mechanics_fluids_current_replay','test_bench_mechanics_fluids_review','test_bench_fields_optics_review',
+                 'test_experiments_kinematics_review','test_experiments_accelerated_review','test_experiments_c1_corrected_048_049_review',
+                 'test_experiments_revisions_review','test_release_science.ReleaseAcceptance','test_release_science.ReleaseScience']
+          result=unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.loadTestsFromNames(names))
+          if not result.wasSuccessful(): raise SystemExit(1)
+          PYCODE
+      - name: Write only verified scientific outputs to an isolated staging ref
+        env:
+          SOURCE: ad819785f079404e81bdc9e814c80adc98148ea4
+          STAGING: refs/heads/ops/cric-science-receipt-f7a1-20261210
+        run: |
+          export GIT_INDEX_FILE="$RUNNER_TEMP/scientific-index"
+          git read-tree "$SOURCE"
+          python3 - <<'PYCODE'
+          import json,os,subprocess
+          from pathlib import Path
+          import re
+          def git(*args):return subprocess.check_output(['git',*args],text=True).strip()
+          # Review data, bounded protocols and literal scientific pins. No application paths.
+          candidates=git('status','--porcelain','--untracked-files=all','--','officina-di-fisica/editorial/acceptance/',
+                         'officina-di-fisica/editorial/batches/registry.json','officina-di-fisica/editorial/reviews/',
+                         'officina-di-fisica/tests/corpus/','officina-di-fisica/tools/corpus_engineering/').splitlines()
+          paths=[]
+          for line in candidates:
+              path=line[line.index('officina-di-fisica/'):]
+              p=Path(path)
+              if not p.is_file() or p.is_symlink():raise ValueError('Unexpected deletion or symlink: '+path)
+              if path.startswith(('officina-di-fisica/tests/','officina-di-fisica/tools/')) and not git('ls-files','--',path):
+                  raise ValueError('Unreviewed protocol file: '+path)
+              if '/__pycache__/' in path or p.suffix not in {'.json','.png','.svg','.py','.mjs'}:raise ValueError('Unreviewed artifact: '+path)
+              paths.append(path)
+          assert paths and any(p.endswith('/six-acceptance-closures.json') for p in paths)
+          subprocess.run(['git','add','-f','--',*paths],check=True)
+          tree=git('write-tree')
+          commit=git('-c','user.name=github-actions[bot]','-c','user.email=41898282+github-actions[bot]@users.noreply.github.com','commit-tree',tree,'-p',os.environ['SOURCE'],'-m','Reobserve bounded physics, browser geometry and six acceptance closures on the migration runtime')
+          old=git('ls-remote','origin',os.environ['STAGING'])
+          if old:raise ValueError('Staging ref already exists')
+          subprocess.run(['git','push','origin',commit+':'+os.environ['STAGING']],check=True)
+          print(json.dumps({'commit':commit,'tree':tree,'parent':os.environ['SOURCE'],'paths':len(paths)},indent=2))
+          PYCODE
