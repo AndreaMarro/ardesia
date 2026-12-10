@@ -1,5 +1,11 @@
 # Ripresa CRIC · 10 dicembre 2026
 
+### Dopo il rilascio del 10 dicembre
+
+1. **Archivio storico.** Quando sarà disponibile una copia leggibile e aggiornata di Turso, confrontare utenti e attività con la copia custodita del 3 dicembre. Verificare su un ripristino separato l’identità e la completezza prima di riunire i quaderni.
+2. **Cartiglio C1.** Riprendere la sola correzione locale `bab5132d6`. Per integrarla, rieseguire sul commit candidato i controlli scientifici e ripetere il confronto WebGL/SVG alle due larghezze riportate nel [dossier](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/README.md#quaderni-pubblici-del-10-dicembre).
+3. **Prossima versione dei quaderni.** Usare di nuovo il normale ingresso studente e docente con sessioni pulite. Confrontare lo storico di un utente di prova prima e dopo il cambio della versione. Allegare SHA, ricevuta dei sei corsi e isolamento del secondo profilo.
+
 ### Ripresa dei nuovi quaderni · ore 15:43
 
 1. **Versione pubblicabile.** Controllare testa, risultato scientifico e CI della [#403](https://github.com/AndreaMarro/ardesia/pull/403). Associare il commit candidato al run concluso prima della promozione.

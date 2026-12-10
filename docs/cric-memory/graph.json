@@ -5889,7 +5889,7 @@
       "edges": 888,
       "nodes": 247,
       "record_files": 15,
-      "sources": 696
+      "sources": 702
     },
     "generator": "bin/cric_memory.py",
     "inputs": [
@@ -5959,14 +5959,14 @@
       },
       {
         "path": "docs/cric-memory/records/94-rilascio-integrato-20261210.json",
-        "sha256": "e3c7f8b5ab15515cc1de5bdc576f8579fff0b1a710df53f4421b4536dea188d7"
+        "sha256": "976ce903518717011f0654079074a827872e0280dcd5a18dbf49a6d23e975180"
       },
       {
         "path": "docs/cric-memory/viewer.template.html",
         "sha256": "537f28ebe91737c97df35edb3279dc06f556f841581fd2d0d1de7feee10db944"
       }
     ],
-    "source_hash": "612581f43c7b737b5e3a725ce8b9b116ac51f5ebb447c898d817b3f22892a472"
+    "source_hash": "6971f01d6ce1efbe64ea2d39778dd258a49337a22307f5ef94b6a07b1c578619"
   },
   "nodes": [
     {
@@ -10552,7 +10552,7 @@
       "acceptance_status": "pending",
       "evidence_status": "verified",
       "id": "EVIDENCE-CRIC-20261210-PRODOTTO-KIT",
-      "observed_at": "2026-12-10T15:43:00+01:00",
+      "observed_at": "2026-12-10T17:20:09+01:00",
       "recorded_at": "2026-12-10",
       "scope": {
         "applicationFilesComparedToGit": 603,
@@ -10579,16 +10579,27 @@
         "marketingAssetsArchiveSha256": "9aa7a5b10223abf215b8f69877992eb2112091facf4bbee9fd92692cf1293c11",
         "marketingFilesVerifiedAnonymously": 6,
         "neonDecember10": {
+          "c1LocalCorrection": "bab5132d61ddbe917dc9aad073cc119e1ef513d6",
           "historicalBackupActive": false,
           "historicalBackupDate": "2026-12-03",
           "historicalBackupRestoredIdentically": true,
           "marketingPublicFiles": 17,
+          "marketingPublicManifestSha256": "18edd5c952c47e9998e638e1a7b019e026ce909e717f11e41e413abb6cd9818d",
           "plan": "Free",
           "previewVerifiedLessons": 6,
           "previewVerifiedPdfs": 13,
           "previewVerifiedTeacherCourses": 6,
-          "publicStudentContinuity": "pending",
+          "publicCommit": "8079b09e302d114fc2bd507009e09382ae47a617",
+          "publicCrossPlatformRun": 48590783466,
+          "publicManualAnnotationPage": 176,
+          "publicSessionsLoggedOut": 3,
+          "publicStudentContinuity": "verified",
+          "publicVerifiedLessons": 6,
+          "publicVerifiedProfiles": 5,
+          "publicVerifiedTeacherCourses": 6,
           "region": "Francoforte",
+          "releaseSnapshotBytes": 36528128,
+          "scientificEvidenceRun": 48581571608,
           "sourcePR": 403,
           "stagedCommit": "4df42bd41c7cbd5b8c294ddb9f0d6dd335de716f",
           "stagedVerifiedLessons": 6
@@ -10690,9 +10701,27 @@
         },
         {
           "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/landing-pubblica.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/neon-continuita-pubblica.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/cartiglio-c1-prova.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/landing-pubblica-con-ingresso.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/landing-delta-index.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/neon-nota-pagina-176.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/neon-copia-dopo-promozione.json"
         }
       ],
-      "summary": "Il manuale integrale e le sei guide docente accompagnano i nuovi quaderni su Neon Free. In anteprima sono confermati sei salvataggi, riaccesso e separazione dei ruoli. Lo storico del 3 dicembre è custodito separatamente. La verifica del dominio pubblico dei quaderni attende i gate della #403.",
+      "summary": "Sul dominio pubblico i nuovi quaderni Neon Free conservano le letture di tutti i sei microcorsi e il tentativo aiutato dopo il cambio di versione e browser. Accessi studente e docente verificati. La copia storica del 3 dicembre rimane separata dai nuovi quaderni.",
       "tags": [
         "manuale",
         "docente",
