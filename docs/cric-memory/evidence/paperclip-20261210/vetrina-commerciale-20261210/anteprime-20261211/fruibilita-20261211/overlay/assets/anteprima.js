@@ -23,10 +23,12 @@
     function move(step) {
       const target = Math.max(0, Math.min(pages.length - 1, index + step));
       if (!opened || target === index) return;
+      // Disabling a focused button may move browser focus to the document.
+      const focusedControl = document.activeElement;
       index = target;
       render();
-      if (document.activeElement === next && next.disabled) previous.focus({preventScroll: true});
-      if (document.activeElement === previous && previous.disabled) next.focus({preventScroll: true});
+      if (focusedControl === next && next.disabled) previous.focus({preventScroll: true});
+      if (focusedControl === previous && previous.disabled) next.focus({preventScroll: true});
       pages[index].classList.remove('page-enter');
       // Start a short page transition; reduced-motion users get a static change.
       requestAnimationFrame(() => { pages[index].classList.add('page-enter'); });

@@ -1,0 +1,717 @@
+{
+  "started_at": "2026-12-10T23:40:26.734Z",
+  "timezone": "Europe/Rome",
+  "authorization": "Parent relays explicit user consent: Sì, esegui il collaudo locale isolato.",
+  "candidate_base_sha": "e847732ee5e87dfd5f3c134f9fe3a8bd0b1ac3dd",
+  "candidate_status": "UNCOMMITTED_FOCUS_FIX",
+  "base_url": "http://127.0.0.1:3183",
+  "browser_profile": "Fresh Playwright launch and new contexts; no user profile, cookies, account or storage state",
+  "network_scope": "Local origin only; other context requests aborted",
+  "source_files": {
+    "index.html": "482590fb02b45807eaa30df97fb65f833290931b5f858a6433a7cb6363bae125",
+    "diario/index.html": "6bfe257a3fd4d59c43aac276cc921938cca8435a180543b59c9e7c99dea288ff",
+    "assets/anteprima.js": "676e1da56b2e42b52effed6888e38c3f65f201889f0f3730a78c50232796ca0c",
+    "assets/edizione.css": "9bdd7932c9e85cff85c6fe5b2699291207203f61c4e0f63f33c17b7b3d4a4dd4"
+  },
+  "viewports": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "checks": [
+        {
+          "label": "Landing HTTP and source",
+          "status": "PASS",
+          "evidence": {
+            "status": 200,
+            "sha256": "482590fb02b45807eaa30df97fb65f833290931b5f858a6433a7cb6363bae125"
+          }
+        },
+        {
+          "label": "Landing no horizontal overflow",
+          "status": "PASS",
+          "evidence": {
+            "width": 1440,
+            "scrollWidth": 1440,
+            "bodyWidth": 1440,
+            "overflow": false,
+            "visibleOutside": []
+          }
+        },
+        {
+          "label": "Hero image and heading rendered",
+          "status": "PASS",
+          "evidence": {
+            "heading": "Fisica per\nMedicina.",
+            "image": {
+              "loaded": true,
+              "width": 1024
+            }
+          }
+        },
+        {
+          "label": "Book starts closed",
+          "status": "PASS",
+          "evidence": {
+            "status": "Tre pagine da esplorare"
+          }
+        },
+        {
+          "label": "Book opens and places keyboard focus",
+          "status": "PASS",
+          "evidence": {
+            "status": "Pagina 72 · 1 di 3",
+            "focus": "next",
+            "expanded": "true"
+          }
+        },
+        {
+          "label": "Book forward buttons and boundary focus",
+          "status": "PASS",
+          "evidence": {
+            "status": "Pagina 74 · 3 di 3",
+            "focus": "previous"
+          }
+        },
+        {
+          "label": "Arrow keys and first-page boundary focus",
+          "status": "PASS",
+          "evidence": {
+            "status": "Pagina 73 · 2 di 3"
+          }
+        },
+        {
+          "label": "Close book restores focus and state",
+          "status": "PASS",
+          "evidence": {
+            "focus": "open",
+            "closed": true
+          }
+        },
+        {
+          "label": "Reduced motion removes animation and transition",
+          "status": "PASS",
+          "evidence": {
+            "animation": "none",
+            "transition": "0s",
+            "scroll": "auto",
+            "coverVisibility": "hidden"
+          }
+        },
+        {
+          "label": "Fluidi link opens matching course",
+          "status": "PASS",
+          "evidence": {
+            "href": "#c2",
+            "opened": true
+          }
+        },
+        {
+          "label": "Six examples reveal four explanation steps each",
+          "status": "PASS",
+          "evidence": {
+            "steps": [
+              4,
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "layout": {
+              "width": 1440,
+              "scrollWidth": 1440,
+              "bodyWidth": 1440,
+              "overflow": false,
+              "visibleOutside": []
+            }
+          }
+        },
+        {
+          "label": "PDF preview link returns exact excerpt",
+          "status": "PASS",
+          "evidence": {
+            "status": 200,
+            "bytes": 132342,
+            "sha256": "fad2978f55bdc5cf5951689511c70929e0046cdd874503a5b9fcefda4874a890"
+          }
+        },
+        {
+          "label": "Diary navigation reaches demonstration",
+          "status": "PASS",
+          "evidence": {
+            "url": "http://127.0.0.1:3183/diario/",
+            "heading": "Riesci a rifarlo\nda solo?",
+            "layout": {
+              "width": 1440,
+              "scrollWidth": 1440,
+              "bodyWidth": 1440,
+              "overflow": false,
+              "visibleOutside": []
+            }
+          }
+        },
+        {
+          "label": "Diary sample chronology is dated and visible",
+          "status": "PASS",
+          "evidence": {
+            "texts": [
+              "2 dicembre 2026",
+              "4 dicembre 2026",
+              "6 dicembre 2026",
+              "9 dicembre 2026"
+            ],
+            "visible": true
+          }
+        },
+        {
+          "label": "No script errors or failed local resources",
+          "status": "PASS",
+          "evidence": {
+            "page_errors": [],
+            "failed_local_requests": [],
+            "console_errors": []
+          }
+        }
+      ],
+      "console_errors": [],
+      "page_errors": [],
+      "failed_local_requests": [],
+      "external_requests_blocked": []
+    },
+    {
+      "name": "tablet",
+      "width": 768,
+      "height": 1024,
+      "checks": [
+        {
+          "label": "Landing HTTP and source",
+          "status": "PASS",
+          "evidence": {
+            "status": 200,
+            "sha256": "482590fb02b45807eaa30df97fb65f833290931b5f858a6433a7cb6363bae125"
+          }
+        },
+        {
+          "label": "Landing no horizontal overflow",
+          "status": "PASS",
+          "evidence": {
+            "width": 768,
+            "scrollWidth": 768,
+            "bodyWidth": 768,
+            "overflow": false,
+            "visibleOutside": []
+          }
+        },
+        {
+          "label": "Hero image and heading rendered",
+          "status": "PASS",
+          "evidence": {
+            "heading": "Fisica per\nMedicina.",
+            "image": {
+              "loaded": true,
+              "width": 1024
+            }
+          }
+        },
+        {
+          "label": "Book starts closed",
+          "status": "PASS",
+          "evidence": {
+            "status": "Tre pagine da esplorare"
+          }
+        },
+        {
+          "label": "Book opens and places keyboard focus",
+          "status": "PASS",
+          "evidence": {
+            "status": "Pagina 72 · 1 di 3",
+            "focus": "next",
+            "expanded": "true"
+          }
+        },
+        {
+          "label": "Book forward buttons and boundary focus",
+          "status": "PASS",
+          "evidence": {
+            "status": "Pagina 74 · 3 di 3",
+            "focus": "previous"
+          }
+        },
+        {
+          "label": "Arrow keys and first-page boundary focus",
+          "status": "PASS",
+          "evidence": {
+            "status": "Pagina 73 · 2 di 3"
+          }
+        },
+        {
+          "label": "Close book restores focus and state",
+          "status": "PASS",
+          "evidence": {
+            "focus": "open",
+            "closed": true
+          }
+        },
+        {
+          "label": "Reduced motion removes animation and transition",
+          "status": "PASS",
+          "evidence": {
+            "animation": "none",
+            "transition": "0s",
+            "scroll": "auto",
+            "coverVisibility": "hidden"
+          }
+        },
+        {
+          "label": "Fluidi link opens matching course",
+          "status": "PASS",
+          "evidence": {
+            "href": "#c2",
+            "opened": true
+          }
+        },
+        {
+          "label": "Six examples reveal four explanation steps each",
+          "status": "PASS",
+          "evidence": {
+            "steps": [
+              4,
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "layout": {
+              "width": 768,
+              "scrollWidth": 768,
+              "bodyWidth": 768,
+              "overflow": false,
+              "visibleOutside": []
+            }
+          }
+        },
+        {
+          "label": "PDF preview link returns exact excerpt",
+          "status": "PASS",
+          "evidence": {
+            "status": 200,
+            "bytes": 132342,
+            "sha256": "fad2978f55bdc5cf5951689511c70929e0046cdd874503a5b9fcefda4874a890"
+          }
+        },
+        {
+          "label": "Diary navigation reaches demonstration",
+          "status": "PASS",
+          "evidence": {
+            "url": "http://127.0.0.1:3183/diario/",
+            "heading": "Riesci a rifarlo\nda solo?",
+            "layout": {
+              "width": 768,
+              "scrollWidth": 768,
+              "bodyWidth": 768,
+              "overflow": false,
+              "visibleOutside": []
+            }
+          }
+        },
+        {
+          "label": "Diary sample chronology is dated and visible",
+          "status": "PASS",
+          "evidence": {
+            "texts": [
+              "2 dicembre 2026",
+              "4 dicembre 2026",
+              "6 dicembre 2026",
+              "9 dicembre 2026"
+            ],
+            "visible": true
+          }
+        },
+        {
+          "label": "No script errors or failed local resources",
+          "status": "PASS",
+          "evidence": {
+            "page_errors": [],
+            "failed_local_requests": [],
+            "console_errors": []
+          }
+        }
+      ],
+      "console_errors": [],
+      "page_errors": [],
+      "failed_local_requests": [],
+      "external_requests_blocked": []
+    },
+    {
+      "name": "mobile",
+      "width": 390,
+      "height": 844,
+      "checks": [
+        {
+          "label": "Landing HTTP and source",
+          "status": "PASS",
+          "evidence": {
+            "status": 200,
+            "sha256": "482590fb02b45807eaa30df97fb65f833290931b5f858a6433a7cb6363bae125"
+          }
+        },
+        {
+          "label": "Landing no horizontal overflow",
+          "status": "PASS",
+          "evidence": {
+            "width": 390,
+            "scrollWidth": 390,
+            "bodyWidth": 390,
+            "overflow": false,
+            "visibleOutside": []
+          }
+        },
+        {
+          "label": "Hero image and heading rendered",
+          "status": "PASS",
+          "evidence": {
+            "heading": "Fisica per\nMedicina.",
+            "image": {
+              "loaded": true,
+              "width": 1024
+            }
+          }
+        },
+        {
+          "label": "Book starts closed",
+          "status": "PASS",
+          "evidence": {
+            "status": "Tre pagine da esplorare"
+          }
+        },
+        {
+          "label": "Book opens and places keyboard focus",
+          "status": "PASS",
+          "evidence": {
+            "status": "Pagina 72 · 1 di 3",
+            "focus": "next",
+            "expanded": "true"
+          }
+        },
+        {
+          "label": "Book forward buttons and boundary focus",
+          "status": "PASS",
+          "evidence": {
+            "status": "Pagina 74 · 3 di 3",
+            "focus": "previous"
+          }
+        },
+        {
+          "label": "Arrow keys and first-page boundary focus",
+          "status": "PASS",
+          "evidence": {
+            "status": "Pagina 73 · 2 di 3"
+          }
+        },
+        {
+          "label": "Close book restores focus and state",
+          "status": "PASS",
+          "evidence": {
+            "focus": "open",
+            "closed": true
+          }
+        },
+        {
+          "label": "Reduced motion removes animation and transition",
+          "status": "PASS",
+          "evidence": {
+            "animation": "none",
+            "transition": "0s",
+            "scroll": "auto",
+            "coverVisibility": "hidden"
+          }
+        },
+        {
+          "label": "Fluidi link opens matching course",
+          "status": "PASS",
+          "evidence": {
+            "href": "#c2",
+            "opened": true
+          }
+        },
+        {
+          "label": "Six examples reveal four explanation steps each",
+          "status": "PASS",
+          "evidence": {
+            "steps": [
+              4,
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "layout": {
+              "width": 390,
+              "scrollWidth": 390,
+              "bodyWidth": 390,
+              "overflow": false,
+              "visibleOutside": []
+            }
+          }
+        },
+        {
+          "label": "PDF preview link returns exact excerpt",
+          "status": "PASS",
+          "evidence": {
+            "status": 200,
+            "bytes": 132342,
+            "sha256": "fad2978f55bdc5cf5951689511c70929e0046cdd874503a5b9fcefda4874a890"
+          }
+        },
+        {
+          "label": "Diary navigation reaches demonstration",
+          "status": "PASS",
+          "evidence": {
+            "url": "http://127.0.0.1:3183/diario/",
+            "heading": "Riesci a rifarlo\nda solo?",
+            "layout": {
+              "width": 390,
+              "scrollWidth": 390,
+              "bodyWidth": 390,
+              "overflow": false,
+              "visibleOutside": []
+            }
+          }
+        },
+        {
+          "label": "Diary sample chronology is dated and visible",
+          "status": "PASS",
+          "evidence": {
+            "texts": [
+              "2 dicembre 2026",
+              "4 dicembre 2026",
+              "6 dicembre 2026",
+              "9 dicembre 2026"
+            ],
+            "visible": true
+          }
+        },
+        {
+          "label": "No script errors or failed local resources",
+          "status": "PASS",
+          "evidence": {
+            "page_errors": [],
+            "failed_local_requests": [],
+            "console_errors": []
+          }
+        }
+      ],
+      "console_errors": [],
+      "page_errors": [],
+      "failed_local_requests": [],
+      "external_requests_blocked": []
+    },
+    {
+      "name": "small-mobile",
+      "width": 320,
+      "height": 720,
+      "checks": [
+        {
+          "label": "Landing HTTP and source",
+          "status": "PASS",
+          "evidence": {
+            "status": 200,
+            "sha256": "482590fb02b45807eaa30df97fb65f833290931b5f858a6433a7cb6363bae125"
+          }
+        },
+        {
+          "label": "Landing no horizontal overflow",
+          "status": "PASS",
+          "evidence": {
+            "width": 320,
+            "scrollWidth": 320,
+            "bodyWidth": 320,
+            "overflow": false,
+            "visibleOutside": []
+          }
+        },
+        {
+          "label": "Hero image and heading rendered",
+          "status": "PASS",
+          "evidence": {
+            "heading": "Fisica per\nMedicina.",
+            "image": {
+              "loaded": true,
+              "width": 1024
+            }
+          }
+        },
+        {
+          "label": "Book starts closed",
+          "status": "PASS",
+          "evidence": {
+            "status": "Tre pagine da esplorare"
+          }
+        },
+        {
+          "label": "Book opens and places keyboard focus",
+          "status": "PASS",
+          "evidence": {
+            "status": "Pagina 72 · 1 di 3",
+            "focus": "next",
+            "expanded": "true"
+          }
+        },
+        {
+          "label": "Book forward buttons and boundary focus",
+          "status": "PASS",
+          "evidence": {
+            "status": "Pagina 74 · 3 di 3",
+            "focus": "previous"
+          }
+        },
+        {
+          "label": "Arrow keys and first-page boundary focus",
+          "status": "PASS",
+          "evidence": {
+            "status": "Pagina 73 · 2 di 3"
+          }
+        },
+        {
+          "label": "Close book restores focus and state",
+          "status": "PASS",
+          "evidence": {
+            "focus": "open",
+            "closed": true
+          }
+        },
+        {
+          "label": "Reduced motion removes animation and transition",
+          "status": "PASS",
+          "evidence": {
+            "animation": "none",
+            "transition": "0s",
+            "scroll": "auto",
+            "coverVisibility": "hidden"
+          }
+        },
+        {
+          "label": "Fluidi link opens matching course",
+          "status": "PASS",
+          "evidence": {
+            "href": "#c2",
+            "opened": true
+          }
+        },
+        {
+          "label": "Six examples reveal four explanation steps each",
+          "status": "PASS",
+          "evidence": {
+            "steps": [
+              4,
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "layout": {
+              "width": 320,
+              "scrollWidth": 320,
+              "bodyWidth": 320,
+              "overflow": false,
+              "visibleOutside": []
+            }
+          }
+        },
+        {
+          "label": "PDF preview link returns exact excerpt",
+          "status": "PASS",
+          "evidence": {
+            "status": 200,
+            "bytes": 132342,
+            "sha256": "fad2978f55bdc5cf5951689511c70929e0046cdd874503a5b9fcefda4874a890"
+          }
+        },
+        {
+          "label": "Diary navigation reaches demonstration",
+          "status": "PASS",
+          "evidence": {
+            "url": "http://127.0.0.1:3183/diario/",
+            "heading": "Riesci a rifarlo\nda solo?",
+            "layout": {
+              "width": 320,
+              "scrollWidth": 320,
+              "bodyWidth": 320,
+              "overflow": false,
+              "visibleOutside": []
+            }
+          }
+        },
+        {
+          "label": "Diary sample chronology is dated and visible",
+          "status": "PASS",
+          "evidence": {
+            "texts": [
+              "2 dicembre 2026",
+              "4 dicembre 2026",
+              "6 dicembre 2026",
+              "9 dicembre 2026"
+            ],
+            "visible": true
+          }
+        },
+        {
+          "label": "No script errors or failed local resources",
+          "status": "PASS",
+          "evidence": {
+            "page_errors": [],
+            "failed_local_requests": [],
+            "console_errors": []
+          }
+        }
+      ],
+      "console_errors": [],
+      "page_errors": [],
+      "failed_local_requests": [],
+      "external_requests_blocked": []
+    }
+  ],
+  "screenshots": [
+    "desktop-hero.png",
+    "desktop-book-closed.png",
+    "desktop-book-open.png",
+    "desktop-fluidi.png",
+    "desktop-diary.png",
+    "desktop-diary-timeline.png",
+    "tablet-hero.png",
+    "tablet-book-open.png",
+    "tablet-diary.png",
+    "mobile-hero.png",
+    "mobile-book-closed.png",
+    "mobile-book-open.png",
+    "mobile-fluidi.png",
+    "mobile-diary.png",
+    "mobile-diary-timeline.png",
+    "small-mobile-hero.png",
+    "small-mobile-book-open.png",
+    "small-mobile-diary.png"
+  ],
+  "limitations": [
+    "Local Chromium test; not hosted HTTPS/SSO verification",
+    "No screen-reader test",
+    "No external destinations opened; contact links not submitted"
+  ],
+  "executable": "<HOME>/Library/Caches/ms-playwright/chromium-1223/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing",
+  "browser_version": "148.0.7778.96",
+  "finished_at": "2026-12-10T23:41:04.554Z",
+  "summary": {
+    "checks": 60,
+    "failed": [],
+    "fatal": null
+  },
+  "export": {
+    "raw_report_sha256": "4d2c852aea79c441b7abedca6f8b7d608f0fd906895ee1584fa7fe67e0f25847",
+    "substitution": "Only the executable path home directory was replaced with <HOME>; original observations preserved.",
+    "exported_at": "2026-12-10T23:44:20.828Z"
+  }
+}
+

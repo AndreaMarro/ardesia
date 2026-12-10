@@ -1,5 +1,9 @@
 # Fruibilità della vetrina · 11 dicembre 2026
 
+**Aggiornamento dell’11 dicembre 2026, ore 00:46 CET:** collaudo locale isolato eseguito dopo autorizzazione esplicita dell’utente. I 15 controlli ripetuti su quattro viewport sono **60/60 PASS** dopo la correzione del focus dello sfogliatore; due verifiche aggiuntive senza JavaScript sono superate. [Rapporto, limiti e schermate](browser-20261211/README.md). Il manifest identifica la nuova candidata di 39 file; la precedente preview HTTPS contiene ancora il JavaScript precedente. La nuova versione non è ancora promossa.
+
+## Checkpoint precedenti
+
 **Stato acquisito l’11 dicembre 2026, ore 00:14 CET:** candidata distribuita in **preview HTTPS READY**, con i 39 file previsti. [Ricevuta del deployment e dei controlli](preview-deployment.json). La preview e il suo alias richiedono ancora SSO; il collaudo visivo e interattivo resta bloccato. Produzione non promossa, protezioni non modificate.
 
 [Apri la preview con un account autorizzato](https://cric-anteprima-11-dicembre.vercel.app/). Il browser automatico ha rifiutato il passaggio al dominio generale di Vercel per il rischio di aprire il pannello privato dell’account. Non è stato seguito quel percorso. I 39 identificativi della sorgente distribuita corrispondono alle impronte SHA-1 dei file assemblati; questa verifica non sostituisce il browser.
@@ -39,14 +43,14 @@ Lo ZIP `Ardesia-CRIC-vetrina-anteprime.zip` e le prove `browser.json` nel dossie
 
 `static-checks.json` registra collegamenti locali, frammenti, unicità degli ID, risorse delle immagini e assenza di payload esclusi. La sintassi di `assets/anteprima.js` è stata verificata con `node --check`. `review-six-examples.json` conserva il perimetro della review scientifica e linguistica indipendente.
 
-Il browser cloud ha mostrato la vetrina pubblica precedente. Non ha raggiunto il server locale della nuova candidata: connessione rifiutata, poi blocco della pagina d’errore da parte della policy URL. Non sono state usate vie alternative per controllare quella pagina. Le prove visive e interattive della nuova candidata restano **NOT_RUN**, così come l’accessibilità con lettore di schermo. I controlli statici non dimostrano queste proprietà.
+Il browser cloud ha mostrato la vetrina pubblica precedente. Non ha raggiunto il server locale della nuova candidata: connessione rifiutata, poi blocco della pagina d’errore da parte della policy URL. Non sono state usate vie alternative per controllare quella pagina. Questo era il limite registrato alle ore 00:07: le prove visive e interattive non erano state eseguite. Il successivo collaudo locale delle ore 00:40–00:45 è descritto nel rapporto collegato sopra. Il controllo della preview protetta e l’accessibilità con lettore di schermo restano non eseguiti; i controlli locali non dimostrano queste proprietà.
 
 ## Prima della diffusione
 
-1. La candidata `e847732` è distribuita in preview HTTPS separata. Completare il percorso di accesso autorizzato e provare 320, 375, 820 e 1280 px senza debordamenti, immagini mancanti o testo tagliato. Il browser automatico non ha ricevuto approvazione per l’origine generale Vercel; non rimuovere o aggirare le protezioni per dichiarare il controllo eseguito.
-2. Provare apertura del libro, avanti/indietro e limiti delle tre pagine; tastiera, focus, movimento ridotto e assenza di JavaScript. Il PDF completo deve restare assente dalla radice della vetrina.
-3. Aprire i sei esempi e controllare che le spiegazioni restino leggibili su telefono; verificare il collegamento Fluidi dal diario e dal notebook.
-4. Verificare destinazioni HTTPS e QR, accesso effettivo alle anteprime e condizioni commerciali prima della distribuzione. Il dato Superprof è una verifica datata, non un contatore in tempo reale.
-5. Registrare SHA, browser e viewport delle nuove prove. La review dei sei esempi non approva il resto della banca di quiz, il manuale o i notebook.
+1. Il pacchetto aggiornato è assemblato e verificato: 39 file, con il solo delta JavaScript rispetto a `e847732`. Pubblicare questa versione soltanto dopo la verifica delle prove da parte del coordinatore; poi controllare la destinazione HTTPS effettiva.
+2. Apertura, pagine 72–74, limiti, frecce, focus, chiusura, movimento ridotto, overflow e collegamenti interni sono stati provati nel browser locale. Le schermate di tutti e quattro i viewport sono state osservate. Senza JavaScript le tre pagine restano visibili a 1440 e 320 px.
+3. Le destinazioni esterne dei notebook e del diario, i QR e le condizioni commerciali richiedono un controllo distinto prima della diffusione. Nessun contatto è stato inviato. Il dato Superprof resta una verifica datata, non un contatore in tempo reale.
+4. La review scientifica e linguistica dei sei esempi non approva il resto della banca di quiz, il manuale o i notebook. Il collaudo non è una certificazione di accessibilità, né una verifica dell’apprendimento.
 
 Campagna Paperclip AND-273, incarichi AND-275 e AND-276. Coordinamento canonico: issue #367; aggiornamenti a State Space, record della memoria e RUNLOG sono integrati dal coordinatore nella stessa sessione.
+

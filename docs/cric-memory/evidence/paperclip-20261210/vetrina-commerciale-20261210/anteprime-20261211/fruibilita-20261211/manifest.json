@@ -1,5 +1,5 @@
 {
-  "observedAt": "2026-12-11T00:07:21.677275+01:00",
+  "observedAt": "2026-12-11T00:45:36.360117+01:00",
   "eventDate": "2026-12-11",
   "timezone": "Europe/Rome",
   "basePR": 406,
@@ -17,7 +17,7 @@
   ],
   "files": {
     "assets/andrea-marro.webp": "509e194a7df12af2c542324d3d21f46167bd12fc152aa887645e5bcc3948fb48",
-    "assets/anteprima.js": "127d932f82b859f90c10002d55dfd47141c77dbc262d1578e28108e5fe205c03",
+    "assets/anteprima.js": "676e1da56b2e42b52effed6888e38c3f65f201889f0f3730a78c50232796ca0c",
     "assets/banco-c1.webp": "7f037381cbcf9f7d89f299bee1fa8f6ad1cc99e9f1d1fed1871c0c5163395a17",
     "assets/baskervville-OFL.txt": "1eb924b634a41586eb2ea9776cde83c30822647086762ef534756bfea7b91126",
     "assets/baskervville1.woff2": "b5575f64623c031fb1cda07069f6c2b8a2a1b0fceec115af5b518bd0b5e6cc93",
@@ -56,10 +56,23 @@
     "stampa/manuale-a4.pdf": "d8d2edbbe18ea5f6d0b777996fd592f876f360dbbad4fb3100bdb0650dcb6f3c",
     "stampa/manuale-social.png": "123cc69c9bf52a3526c2377bd543d4baa5f767ee6ee0f413f5f92ea3c1eeab2e"
   },
-  "publication": "NOT_RUN",
+  "publication": "NOT_RUN_FOR_FOCUS_FIX",
   "humanApproval": "NOT_RUN",
-  "visualReview": "BLOCKED_LOCALHOST_UNREACHABLE",
-  "browserAutomatedTesting": "NOT_RUN",
-  "scientificReview": "SIX_INTRODUCTORY_EXAMPLES_REVISED_REVIEW_REQUIRED",
-  "fullManualIncluded": false
+  "visualReview": "LOCAL_SCREENSHOTS_REVIEWED_FOUR_VIEWPORTS",
+  "browserAutomatedTesting": "LOCAL_60_PASS_0_FAIL",
+  "scientificReview": "INDEPENDENT_REVIEW_OF_SIX_LANDING_EXAMPLES_ONLY",
+  "fullManualIncluded": false,
+  "previousObservedAt": "2026-12-11T00:07:21.677275+01:00",
+  "update": {
+    "observedAt": "2026-12-11T00:45:36.360117+01:00",
+    "baseSourceSHA": "e847732ee5e87dfd5f3c134f9fe3a8bd0b1ac3dd",
+    "changedFiles": [
+      "assets/anteprima.js"
+    ],
+    "reason": "Preserve keyboard focus when disabling the current page control",
+    "evidence": "browser-20261211/focus-fix.json",
+    "hostedBrowser": "BLOCKED_SSO",
+    "fullManualIncluded": false,
+    "noJavascript": "PASS_AT_1440_AND_320"
+  }
 }
