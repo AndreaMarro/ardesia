@@ -541,6 +541,7 @@ class Handler(BaseHTTPRequestHandler):
                 "editorialTransfer": bool(os.environ.get("ASTRA_HOSTED") == "1" and u and u["role"] == "autore"),
                 "draftSession": draft_scope(token) if u else None,
                 "readingPreferences": reading_preferences.read(db, u["id"] if u else None),
+                "recuperoArchivioPrecedente": os.environ.get("CRIC_RECUPERO_STORICO") == "1",
                 "mode": config(db).get("mode", "verifica"),
                 "courses": [
                     dict(
