@@ -32,7 +32,8 @@ export const campi = {
         b.line([o, [o[0] + 1.4 * Math.cos(a), y, 1.4 * Math.sin(a)]], c.ocra);
       }
       b.ball([px, y, 0], 0.09, c.verde);
-      b.arrow([px, y, 0], [px + s.campo, y, 0], c.viola);
+      const vectorHeight = y + 0.19;
+      b.arrow([px, vectorHeight, 0], [px + s.campo, vectorHeight, 0], c.viola);
       b.label([px, y + 0.45, 0], 'P');
       return;
     }
@@ -223,7 +224,8 @@ export const campi = {
     b.ball(o, 0.15, c.rosso);
     b.arrow(o, [1.4 * Math.cos(a), 1.33, -1.4 * Math.sin(a)], c.verde);
     // B points along +x. A velocity component toward −z gives a force toward −y.
-    b.arrow(o, [0, 1.33 - 0.95 * s.forza, 0], c.viola);
+    const forceOrigin = [0, o[1] - 0.16, 0];
+    b.arrow(forceOrigin, [0, forceOrigin[1] - 0.95 * s.forza, 0], c.viola);
     b.label([1.73, 0.79, -0.82], 'B');
     b.label([1.4 * Math.cos(a), 1.67, -1.4 * Math.sin(a)], 'v', c.verde);
   },

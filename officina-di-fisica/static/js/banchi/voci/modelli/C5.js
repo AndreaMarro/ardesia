@@ -3,6 +3,10 @@ const sin = (degrees) => Math.sin((degrees * Math.PI) / 180);
 export const experiments = {
   // Oscillatore armonico come sorgente
   'SIM-C5-L01-01': {
+    manualAid: {
+      1: "Un periodo dura 2 s. Parti dall’estremo positivo e individua dove si trova la massa dopo mezzo periodo.",
+      2.125: "Togli un periodo intero. I 0,125 s rimasti valgono un sedicesimo di periodo. Usa cos(π/8) ≈ 0,924 e moltiplica per l’ampiezza con il segno corretto.",
+    },
     observe: "Segui il blocco dal massimo positivo a quello negativo. Passa per l’equilibrio due volte in un periodo completo.",
     measure: (x) => 4 * Math.cos(Math.PI * x),
     apparatus: (x, y) => ({ pos: y / 4 }),
@@ -27,6 +31,10 @@ export const experiments = {
   },
   // Equazione armonica di propagazione
   'SIM-C5-L02-03': {
+    manualAid: {
+      0.75: "Alla sonda x = 0 la fase è 2πt. In tre quarti di giro il seno è −1.",
+      1.125: "Togli un giro completo di fase. Rimane π/4. Usa sen(π/4) = √2/2 e √2 ≈ 1,414.",
+    },
     observe: "Ferma l’onda quando la sonda all’origine è a un massimo e poi a un minimo. Leggi sul grafico i corrispondenti spostamenti con segno.",
     measure: (x) => 3 * Math.sin(2 * Math.PI * x),
     apparatus: (x, y) => ({ cicli: 2, fase: 2 * Math.PI * x, ampiezza: 0.7, sonda: true }),
@@ -45,6 +53,10 @@ export const experiments = {
   },
   // Interferenza costruttiva e distruttiva
   'SIM-C5-L03-02': {
+    manualAid: {
+      0.5: "La differenza di cammino è mezzo ciclo. Disegna le due oscillazioni di uguale ampiezza sfasate di mezzo periodo e sommale.",
+      0.55: "L’ampiezza vale 4 · |cos(π · 0,55)| cm. Scarta il segno dopo aver usato cos(π/2 + α) = −sen α. Per α = π/20 usa sen α ≈ 0,1564.",
+    },
     observe: "Confronta cammini che differiscono di mezza onda e di un’onda intera. Segui come cambia l’ampiezza della somma in P.",
     measure: (x) => 4 * Math.abs(Math.cos(Math.PI * x)),
     apparatus: (x, y) => ({ differenza: x }),
@@ -111,6 +123,10 @@ export const experiments = {
   },
   // Assorbimento e legge di Lambert–Beer
   'SIM-C5-L07-02': {
+    manualAid: {
+      3: "A ogni strato emivalente si dimezza l’intensità. Parti dal 100% e ripeti il dimezzamento per ogni strato intero.",
+      2.5: "Per due strati dividi per 4. Per il mezzo strato successivo moltiplica per 1/√2, pari a √2/2. Usa √2 ≈ 1,414.",
+    },
     observe: "Aggiungi uno strato emivalente alla volta. Guarda il fascio dopo la lastra e verifica quale frazione dell’intensità precedente rimane.",
     measure: (x) => 100 * 0.5 ** x,
     apparatus: (x, y) => ({ spessore: x / 5, trasmessa: y / 100 }),
@@ -129,6 +145,10 @@ export const experiments = {
   },
   // Attività, legge di decadimento e tempo di dimezzamento
   'SIM-C5-L08-02': {
+    manualAid: {
+      3: "Parti da 64 nuclei e dimezza il numero medio una volta per ogni emivita trascorsa.",
+      2.5: "Dopo due emivite resta un quarto del numero iniziale. Per la mezza emivita ulteriore moltiplica per √2/2, con √2 ≈ 1,414. Un numero medio può essere decimale.",
+    },
     observe: "Avanza di un’emivita alla volta. Confronta il conteggio medio rimasto con il precedente, distinguendo una previsione statistica dal destino di un singolo nucleo.",
     measure: (x) => 64 * 0.5 ** x,
     apparatus: (x, y) => ({ rimasti: y }),
@@ -147,6 +167,10 @@ export const experiments = {
   },
   // Indice di rifrazione e legge di Snell
   'SIM-C5-L09-02': {
+    manualAid: {
+      30: "Dividi sen 30° = 0,5 per 1,5. Nella tavola breve sen 19,4° ≈ 0,3322 e sen 19,5° ≈ 0,3338. Interpola tra i due angoli.",
+      45: "Dividi sen 45° ≈ 0,7071 per 1,5. Usa la tavola breve: sen 28,1° ≈ 0,4710 e sen 28,2° ≈ 0,4726. Stima l’angolo tra i due valori.",
+    },
     observe: "Segui il raggio dall’aria al vetro. Confronta gli angoli rispetto alla normale e osserva da che parte devia il raggio.",
     measure: (x) => (Math.asin(sin(x) / 1.5) * 180) / Math.PI,
     apparatus: (x, y) => ({ angolo: x, rifratto: y }),

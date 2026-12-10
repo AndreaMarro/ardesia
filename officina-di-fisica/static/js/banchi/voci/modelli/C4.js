@@ -142,6 +142,10 @@ export const experiments = {
   },
   // Forza di Lorentz su una carica in moto e su un filo
   'SIM-C4-L09-02': {
+    manualAid: {
+      90: "La forza è qvB · sen θ. A 90° il seno vale 1. Usa la carica in µC per ottenere la forza in µN.",
+      95: "Riscrivi sen 95° come cos 5°. Per la stima a mano usa cos 5° ≈ 0,996. Moltiplica per qvB e arrotonda a due decimali.",
+    },
     observe: "Ruota la velocità rispetto al campo. Individua la direzione della forza perpendicolare al loro piano e il caso in cui si annulla.",
     measure: (x) => 6 * sin(x),
     apparatus: (x, y) => ({ angolo: x, forza: y / 6 }),
