@@ -4,6 +4,26 @@
 
 [Dossier di recupero](evidence/quaderno-essenziale-20261209/README.md). Scelta attuata nel consumer e ramo prodotto pubblicato su dfbe0210; 476 file verificati con manifest, uno normalizzato nel solo LF terminale (AST identico). Ricevuta Mac 12 gruppi sintetici PASS; CI della nuova head, verifica hosted e accettazione umana ancora pendenti. Nessuna integrazione in main o rilascio. Le sezioni sotto sono snapshot storici.
 
+## Verifiche del 10 dicembre 2026, ore 13
+
+Il video docente del raccordo è consegnato. Il produttore del corpus e la preintegrazione della candidata sono in corso. Il quaderno ospitato richiede il ripristino delle letture su due database. [Ricevute di video, controlli, costi e archivio](evidence/paperclip-20261210/rilascio-integrato/README.md)
+
+Sulla candidata c3b6a47ca con il richiamo scaduto corretto, le sei schede AND-11 si aprono dalla guida docente. Le etichette dei cinque banchi C2 lasciano visibili gli strumenti su telefono, iPad e desktop. Il run 48539052210 verifica il corpus aggiornato. Vercel serve il libro e la landing. La prova degli archivi remoti restituiva 503. [Dossier e ricevute](evidence/paperclip-20261210/rilascio-integrato/README.md)
+
+## 10 dicembre 2026 · Manuale, aula e kit commerciale
+
+[Consegne e prove della candidata integrata](evidence/paperclip-20261210/rilascio-integrato/README.md). Il manuale è percorribile sul web e le guide coprono C1–C6. Il kit commerciale è stato confezionato alle 12:01. Build Vercel completata. Validazione del corpus e disponibilità dei quaderni remoti ancora aperte.
+
+## 10 dicembre 2026 · AND-219, stato corrente
+
+[Dossier con ricevute e osservazioni](evidence/paperclip-20261210/session-6/README.md). Draft #399 a 2752bd802 con wrapper 035 rettificato, 9 test locali e due riesami statici favorevoli; CI completa pendente. CI diagnostica isolata verde: 129 record C2–C6, 2004 stati e 2615 campioni; 16 ID negativi, zero nuovi. AND-268–272 circoscrivono i residui. Nessuna approvazione o pubblicazione. Gli snapshot successivi sono storici.
+
+## Paperclip e seguito ottico — 9 dicembre 2026
+
+[Dossier e rettifica](evidence/paperclip-optics-20261209/README.md). AND-2 e AND-3 sono esecuzioni riuscite con input invariati. Il test indipendente trova 143 falsi stati «a fuoco» nell’originale; la candidata passa 1.160.166 stati UI più 17 casi. Il coordinatore riproduce il difetto in 3D, applica la sola patch a un export isolato di 1.320 file e verifica nove osservazioni candidate in 3D e Tavola 2D: tutte conformi, console senza errori registrati. I 22 casi storici e il profilo globale restano da rinnovare; nessuna approvazione scientifica implicita.
+
+AND-2 comprende due inferenze riuscite: 71.672 input non in cache, 597.632 in cache, 6.186 output. AND-3 riuscito: 31.047/809.856/13.862. Il tentativo AND-3 interrotto 43ac ha consumo indisponibile, non zero misurato. AND-1 rimane bloccato/openai2 in pausa; nessuna autonomia generale dedotta. AND-3 è done, il worker è idle; la correzione è nella [draft PR #397](https://github.com/AndreaMarro/ardesia/pull/397), integrazione pendente.
+
 ## Progetto studente — 8 dicembre 2026
 
 [Dossier completo per argomento](projects/2026-12-08-studente/README.md) · [Riscontri e limiti](projects/2026-12-08-studente/11_decisioni_domande_e_rischi.md) · [Fasi](projects/2026-12-08-studente/08_fasi_e_criteri_di_accettazione.md) · [RUNLOG](../ops/ARDESIA-RUNLOG.md#sessione-20261208-studente).

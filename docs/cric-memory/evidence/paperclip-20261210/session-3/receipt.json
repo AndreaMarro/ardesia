@@ -1,0 +1,372 @@
+{
+  "batches": [
+    {
+      "batch": "lezione-01",
+      "source": "96653c10590aaacac2cf4e84a97387e7c8dfe02f",
+      "stage": "draft",
+      "estimatedUSD": 0.0874,
+      "contributions": [
+        {
+          "role": "design",
+          "model": "gpt-6.1-sol",
+          "usage": {
+            "input_tokens": 541,
+            "output_tokens": 461,
+            "cached_input_tokens": 0
+          },
+          "sha256": "5c68a3465b80f3b098245b0f69b3e7d7dbcec824aa2bca0093d5033f55fc3ddf"
+        },
+        {
+          "role": "didattica",
+          "model": "gpt-6.1-sol",
+          "usage": {
+            "input_tokens": 572,
+            "output_tokens": 620,
+            "cached_input_tokens": 0
+          },
+          "sha256": "f09c0aa69315897dc417a8b1b99edd190154e52e78bd007c1c82035f3a4a9a95"
+        },
+        {
+          "role": "corpus",
+          "model": "gpt-6.1-sol",
+          "usage": {
+            "input_tokens": 582,
+            "output_tokens": 993,
+            "cached_input_tokens": 0
+          },
+          "sha256": "e9326ef61b2eae4f00626df4412e9c49a9d35fe9c9e1f1584fd14eb3d31e0008"
+        },
+        {
+          "role": "diario",
+          "model": "gpt-6.1-sol",
+          "usage": {
+            "input_tokens": 559,
+            "output_tokens": 393,
+            "cached_input_tokens": 0
+          },
+          "sha256": "ece167355a734cba4976a66e442dace743fcc0d1dc95e5dff807f9c2d3742a62"
+        },
+        {
+          "role": "prodotto",
+          "model": "gpt-6.1-sol",
+          "usage": {
+            "input_tokens": 583,
+            "output_tokens": 854,
+            "cached_input_tokens": 0
+          },
+          "sha256": "004f58fb0afd2759c96d5940d01f791011e507c16d421e605582a477040fab53"
+        },
+        {
+          "role": "runtime",
+          "model": "gpt-6.1-sol",
+          "usage": {
+            "input_tokens": 605,
+            "output_tokens": 1141,
+            "cached_input_tokens": 0
+          },
+          "sha256": "26cd64233c9e7fa3688af05cb71170f9a389eca9ec05f226b919c3a0cbf0a3b5"
+        },
+        {
+          "role": "revisore-b",
+          "model": "gpt-6.2-sol",
+          "usage": {
+            "input_tokens": 1497,
+            "output_tokens": 1835,
+            "cached_input_tokens": 0
+          },
+          "sha256": "da699e11b74e313b809da9f2f04eafa5420547e8f8ef4b5f739271b9ab5ed971"
+        },
+        {
+          "role": "revisore-a",
+          "model": "gpt-6.2-sol",
+          "usage": {
+            "input_tokens": 1091,
+            "output_tokens": 1237,
+            "cached_input_tokens": 0
+          },
+          "sha256": "aed7fbf32ff883582f7a97068ecab2f788109520cdc2e11d1cd92677bcd33a16"
+        }
+      ]
+    },
+    {
+      "batch": "diario-02",
+      "source": "67c4fefe8d5d4804a242da822421b485425d9d6c",
+      "stage": "changes_requested",
+      "estimatedUSD": 0.072434,
+      "contributions": [
+        {
+          "role": "diario",
+          "model": "gpt-6.1-sol",
+          "usage": {
+            "input_tokens": 1045,
+            "output_tokens": 197,
+            "cached_input_tokens": 0
+          },
+          "sha256": "836cd07c15edcc72a065d3ebcd4585e58b2848cb35fef8aa046bd3cdf84c45af"
+        },
+        {
+          "role": "design",
+          "model": "gpt-6.1-sol",
+          "usage": {
+            "input_tokens": 391,
+            "output_tokens": 212,
+            "cached_input_tokens": 0
+          },
+          "sha256": "5da7b7fc1fcd1ed02eef513debb1b8b47be8e0a3584594c3b49a6c9e3a35edbc"
+        },
+        {
+          "role": "didattica",
+          "model": "gpt-6.1-sol",
+          "usage": {
+            "input_tokens": 385,
+            "output_tokens": 291,
+            "cached_input_tokens": 0
+          },
+          "sha256": "ff3325c98e4885a6f4d255ff07e60fe21cb71273d3c549fb172768262a5efec4"
+        },
+        {
+          "role": "corpus",
+          "model": "gpt-6.1-sol",
+          "usage": {
+            "input_tokens": 1095,
+            "output_tokens": 982,
+            "cached_input_tokens": 0
+          },
+          "sha256": "68cacce6f73f4e6970e5e5cec19cd77338869642e6f9eb9d534409adda0243cb"
+        },
+        {
+          "role": "runtime",
+          "model": "gpt-6.1-sol",
+          "usage": {
+            "input_tokens": 1274,
+            "output_tokens": 652,
+            "cached_input_tokens": 0
+          },
+          "sha256": "2f153fe63b5ad87213f729771746daeede62f9e7ae3a97b7d30a0535d18740c4"
+        },
+        {
+          "role": "prodotto",
+          "model": "gpt-6.1-sol",
+          "usage": {
+            "input_tokens": 1340,
+            "output_tokens": 1623,
+            "cached_input_tokens": 0
+          },
+          "sha256": "8d8415344fee9dc5b235d2e55095ee7b584df2afff8c9fca5d58c7d0dd3a6957"
+        },
+        {
+          "role": "revisore-b",
+          "model": "gpt-6.2-sol",
+          "usage": {
+            "input_tokens": 726,
+            "output_tokens": 692,
+            "cached_input_tokens": 0
+          },
+          "sha256": "ed2f72d46fe50db02c1667e618cb17cd8a6e13bd92e1068bcdb11e9e48707ff0"
+        },
+        {
+          "role": "revisore-a",
+          "model": "gpt-6.2-sol",
+          "usage": {
+            "input_tokens": 2446,
+            "output_tokens": 854,
+            "cached_input_tokens": 0
+          },
+          "sha256": "d5fc7d9d9b47dd4a0073bb80da4607f7c1f207fb09aee3b54fb1631e0835b976"
+        }
+      ]
+    },
+    {
+      "batch": "diario-03",
+      "source": "67c4fefe8d5d4804a242da822421b485425d9d6c",
+      "stage": "changes_requested",
+      "estimatedUSD": 0.049474,
+      "contributions": [
+        {
+          "role": "prodotto",
+          "model": "gpt-6.1-sol",
+          "usage": {
+            "input_tokens": 1144,
+            "output_tokens": 301,
+            "cached_input_tokens": 0
+          },
+          "sha256": "ea715a218eb1df913d4d83425589e47f2bfadc21a9cc23ac0f85aa05feb9c913"
+        },
+        {
+          "role": "corpus",
+          "model": "gpt-6.1-sol",
+          "usage": {
+            "input_tokens": 1252,
+            "output_tokens": 1069,
+            "cached_input_tokens": 0
+          },
+          "sha256": "713fc9243c2aced2a04357ac45056ac8c4f6f56977ade51cea98b3c8b9573adf"
+        },
+        {
+          "role": "revisore-b",
+          "model": "gpt-6.2-sol",
+          "usage": {
+            "input_tokens": 1571,
+            "output_tokens": 1343,
+            "cached_input_tokens": 0
+          },
+          "sha256": "270bafb126651ea590da6f5592fe22b071d8f9026289b7a834d24ed9b1180d2b"
+        },
+        {
+          "role": "revisore-a",
+          "model": "gpt-6.2-sol",
+          "usage": {
+            "input_tokens": 1565,
+            "output_tokens": 1128,
+            "cached_input_tokens": 0
+          },
+          "sha256": "ab1a8b7b22b8bd741db8bfa47dd176fc5cf75f3b9038dc8c0652465f74435fd6"
+        }
+      ]
+    },
+    {
+      "batch": "verifica-04",
+      "source": "67c4fefe8d5d4804a242da822421b485425d9d6c",
+      "stage": "changes_requested",
+      "estimatedUSD": 0.03249,
+      "contributions": [
+        {
+          "role": "revisore-b",
+          "model": "gpt-6.2-sol",
+          "usage": {
+            "input_tokens": 3390,
+            "output_tokens": 1113,
+            "cached_input_tokens": 0
+          },
+          "sha256": "015b859caeec6ef9311d1fda23574f5408016daca876aa023b76ac9badbaf214"
+        },
+        {
+          "role": "revisore-a",
+          "model": "gpt-6.2-sol",
+          "usage": {
+            "input_tokens": 3385,
+            "output_tokens": 781,
+            "cached_input_tokens": 0
+          },
+          "sha256": "2ceaa890916d11002c3887b942fbfd375774799f439029c9e8c9c471ef55c919"
+        }
+      ]
+    },
+    {
+      "batch": "scadenza-05",
+      "source": "67c4fefe8d5d4804a242da822421b485425d9d6c",
+      "stage": "in_review",
+      "estimatedUSD": 0.012938,
+      "contributions": [
+        {
+          "role": "revisore-b",
+          "model": "gpt-6.2-sol",
+          "usage": {
+            "input_tokens": 1499,
+            "output_tokens": 994,
+            "cached_input_tokens": 0
+          },
+          "sha256": "9733c2e60c9036a268e551c284866662c4e011e55ba59e5d471a912a150e708b"
+        }
+      ]
+    },
+    {
+      "batch": "corpus-06",
+      "source": "67c4fefe8d5d4804a242da822421b485425d9d6c",
+      "stage": "changes_requested",
+      "estimatedUSD": 0.077134,
+      "contributions": [
+        {
+          "role": "runtime",
+          "model": "gpt-6.1-sol",
+          "usage": {
+            "input_tokens": 1377,
+            "output_tokens": 1197,
+            "cached_input_tokens": 0
+          },
+          "sha256": "5f78177a3d3da53ed5df20faf74656aece769ed24c17a0340b1c69ae7dcc10d8"
+        },
+        {
+          "role": "corpus",
+          "model": "gpt-6.1-sol",
+          "usage": {
+            "input_tokens": 1514,
+            "output_tokens": 2589,
+            "cached_input_tokens": 0
+          },
+          "sha256": "129c0ce73bd97c5c595f35a27acec31d3a73d58a744de9b47f7acdba04cd1a16"
+        },
+        {
+          "role": "revisore-b",
+          "model": "gpt-6.2-sol",
+          "usage": {
+            "input_tokens": 2187,
+            "output_tokens": 913,
+            "cached_input_tokens": 0
+          },
+          "sha256": "4962fe0e3d2eb5f4c7b3be52131158a20a7b5d73f34cc7be4dee6d98ae553394"
+        },
+        {
+          "role": "revisore-a",
+          "model": "gpt-6.2-sol",
+          "usage": {
+            "input_tokens": 2194,
+            "output_tokens": 1560,
+            "cached_input_tokens": 0
+          },
+          "sha256": "60b2ab5c334a887538b189d635486a9658986e8e427038fdd7f3f3fe62adcd48"
+        }
+      ]
+    },
+    {
+      "batch": "profilo-07",
+      "source": "67c4fefe8d5d4804a242da822421b485425d9d6c",
+      "stage": "in_review",
+      "estimatedUSD": 0.04367,
+      "contributions": [
+        {
+          "role": "runtime",
+          "model": "gpt-6.1-sol",
+          "usage": {
+            "input_tokens": 994,
+            "output_tokens": 790,
+            "cached_input_tokens": 0
+          },
+          "sha256": "781693da4a685fbf27e42fd7dce398b41c1e29d9af36c1182da5eef2cd1a7e30"
+        },
+        {
+          "role": "corpus",
+          "model": "gpt-6.1-sol",
+          "usage": {
+            "input_tokens": 1044,
+            "output_tokens": 999,
+            "cached_input_tokens": 0
+          },
+          "sha256": "4fbf0d61d5ed8bfce7b630bb9741a5e4d17920e45fcb4c86732d32f7b1bd0c0f"
+        },
+        {
+          "role": "revisore-b",
+          "model": "gpt-6.2-sol",
+          "usage": {
+            "input_tokens": 2153,
+            "output_tokens": 645,
+            "cached_input_tokens": 0
+          },
+          "sha256": "e551844133b448eb1afd50e0fbc932e52ff5aea404656b5aaf1ed863d62c7502"
+        },
+        {
+          "role": "revisore-a",
+          "model": "gpt-6.2-sol",
+          "usage": {
+            "input_tokens": 2164,
+            "output_tokens": 662,
+            "cached_input_tokens": 0
+          },
+          "sha256": "0b9947feb81f56a6e718ecd04fb89b7faaab69d18d8d6bdcbe01b868401252b6"
+        }
+      ]
+    }
+  ],
+  "estimatedUSD": 0.37554,
+  "published": false
+}

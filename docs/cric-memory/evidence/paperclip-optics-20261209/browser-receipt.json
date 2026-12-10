@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "source": "Observed UI through Chrome Browser plugin; normal radio/buttons/keyboard sliders; no page script mutations",
+  "sourceRef": "4a35df2e6e7cd32c7a6435e7a90884842df827ca",
+  "originalLensSha256": "9ce9d6c7c459583a64b288100673fcdf97d45cd647f08969de87604fa4c07baa",
+  "candidateLensSha256": "507968894afce56c49b0305e2c9719780f2b3987493ddd2aea3dc572bff51cf6",
+  "sourceManifestSha256": "afa76dcdeb8124d870e19ba17710c57d8a3f3b45083fe531375eb6bb31b1282d",
+  "url": "http://localhost:52882/#banco/LAB3D-09",
+  "observationCount": 11,
+  "candidateCases": 9,
+  "consoleErrors": [],
+  "observations": [
+    {
+      "case": "original-small-boundary",
+      "at": "2026-12-09T18:25:36.813Z",
+      "parameters": {
+        "f": "5",
+        "p": "30",
+        "screen": "6.05"
+      },
+      "display": "3D interattivo\nConcentrazione\nObliqua\nAlto\nLaterale\nTavola 2D\n↺ Ripristina vista\nLegenda e gesti\nDistanza immagine q\n6 cm\nIngrandimento\n-0,2 ×\nSchermo\na fuoco",
+      "observedFocusText": "a fuoco",
+      "expectedFocusText": "a fuoco",
+      "check": "pass",
+      "meaning": "reproduced-defect"
+    },
+    {
+      "case": "original-large-boundary",
+      "at": "2026-12-09T18:25:58.963Z",
+      "parameters": {
+        "f": "12",
+        "p": "30",
+        "screen": "20.05"
+      },
+      "display": "3D interattivo\nConcentrazione\nObliqua\nAlto\nLaterale\nTavola 2D\n↺ Ripristina vista\nLegenda e gesti\nDistanza immagine q\n20 cm\nIngrandimento\n-0,6667 ×\nSchermo\nfuori fuoco",
+      "observedFocusText": "fuori fuoco",
+      "expectedFocusText": "fuori fuoco",
+      "check": "pass",
+      "meaning": "control"
+    },
+    {
+      "case": "candidate-large-boundary",
+      "at": "2026-12-09T18:28:06.518Z",
+      "parameters": {
+        "f": "12",
+        "p": "30",
+        "screen": "20.05"
+      },
+      "display": "3D interattivo\nConcentrazione\nObliqua\nAlto\nLaterale\nTavola 2D\n↺ Ripristina vista\nLegenda e gesti\nDistanza immagine q\n20 cm\nIngrandimento\n-0,6667 ×\nSchermo\nfuori fuoco",
+      "observedFocusText": "fuori fuoco",
+      "expectedFocusText": "fuori fuoco",
+      "check": "pass",
+      "meaning": "candidate-behavior"
+    },
+    {
+      "case": "candidate-small-boundary",
+      "at": "2026-12-09T18:28:27.584Z",
+      "parameters": {
+        "f": "5",
+        "p": "30",
+        "screen": "6.05"
+      },
+      "display": "3D interattivo\nConcentrazione\nObliqua\nAlto\nLaterale\nTavola 2D\n↺ Ripristina vista\nLegenda e gesti\nDistanza immagine q\n6 cm\nIngrandimento\n-0,2 ×\nSchermo\nfuori fuoco",
+      "observedFocusText": "fuori fuoco",
+      "expectedFocusText": "fuori fuoco",
+      "check": "pass",
+      "meaning": "candidate-behavior"
+    },
+    {
+      "case": "candidate-small-boundary-2d",
+      "at": "2026-12-09T18:28:52.262Z",
+      "parameters": {
+        "f": "5",
+        "p": "30",
+        "screen": "6.05"
+      },
+      "display": "Tavola di misura\nConcentrazione\nF′\nObliqua\nAlto\nLaterale\nTavola 2D\n↺ Ripristina vista\nLegenda e gesti\nDistanza immagine q\n6 cm\nIngrandimento\n-0,2 ×\nSchermo\nfuori fuoco",
+      "observedFocusText": "fuori fuoco",
+      "expectedFocusText": "fuori fuoco",
+      "check": "pass",
+      "meaning": "candidate-behavior"
+    },
+    {
+      "case": "candidate-sharp-2d",
+      "at": "2026-12-09T18:29:01.300Z",
+      "parameters": {
+        "f": "5",
+        "p": "30",
+        "screen": "6"
+      },
+      "display": "Tavola di misura\nConcentrazione\nF′\nObliqua\nAlto\nLaterale\nTavola 2D\n↺ Ripristina vista\nLegenda e gesti\nDistanza immagine q\n6 cm\nIngrandimento\n-0,2 ×\nSchermo\na fuoco",
+      "observedFocusText": "a fuoco",
+      "expectedFocusText": "a fuoco",
+      "check": "pass",
+      "meaning": "candidate-behavior"
+    },
+    {
+      "case": "candidate-virtual-2d",
+      "at": "2026-12-09T18:29:06.039Z",
+      "parameters": {
+        "f": "10",
+        "p": "5",
+        "screen": "6"
+      },
+      "display": "Tavola di misura\nConcentrazione\nF′\nObliqua\nAlto\nLaterale\nTavola 2D\n↺ Ripristina vista\nLegenda e gesti\nDistanza immagine q\n-10 cm\nIngrandimento\n2 ×\nSchermo\nimmagine virtuale, non proiettabile",
+      "observedFocusText": "immagine virtuale, non proiettabile",
+      "expectedFocusText": "immagine virtuale, non proiettabile",
+      "check": "pass",
+      "meaning": "candidate-behavior"
+    },
+    {
+      "case": "candidate-infinite-2d",
+      "at": "2026-12-09T18:29:26.844Z",
+      "parameters": {
+        "f": "12",
+        "p": "12",
+        "screen": "6"
+      },
+      "display": "Tavola di misura\nConcentrazione\nF′\nObliqua\nAlto\nLaterale\nTavola 2D\n↺ Ripristina vista\nLegenda e gesti\nDistanza immagine q\n∞ cm\nIngrandimento\n×\nSchermo\nnessun fuoco a distanza finita",
+      "observedFocusText": "nessun fuoco a distanza finita",
+      "expectedFocusText": "nessun fuoco a distanza finita",
+      "check": "pass",
+      "meaning": "candidate-behavior"
+    },
+    {
+      "case": "candidate-outside-2d",
+      "at": "2026-12-09T18:29:43.324Z",
+      "parameters": {
+        "f": "25",
+        "p": "26",
+        "screen": "65"
+      },
+      "display": "Tavola di misura\nConcentrazione\nF′\nObliqua\nAlto\nLaterale\nTavola 2D\n↺ Ripristina vista\nLegenda e gesti\nDistanza immagine q\n650 cm\nIngrandimento\n-25 ×\nSchermo\nfuoco oltre la corsa dello schermo",
+      "observedFocusText": "fuoco oltre la corsa dello schermo",
+      "expectedFocusText": "fuoco oltre la corsa dello schermo",
+      "check": "pass",
+      "meaning": "candidate-behavior"
+    },
+    {
+      "case": "candidate-outside-3d",
+      "at": "2026-12-09T18:29:45.519Z",
+      "parameters": {
+        "f": "25",
+        "p": "26",
+        "screen": "65"
+      },
+      "display": "3D interattivo\nConcentrazione\nObliqua\nAlto\nLaterale\nTavola 2D\n↺ Ripristina vista\nLegenda e gesti\nDistanza immagine q\n650 cm\nIngrandimento\n-25 ×\nSchermo\nfuoco oltre la corsa dello schermo",
+      "observedFocusText": "fuoco oltre la corsa dello schermo",
+      "expectedFocusText": "fuoco oltre la corsa dello schermo",
+      "check": "pass",
+      "meaning": "candidate-behavior"
+    },
+    {
+      "case": "candidate-default-3d",
+      "at": "2026-12-09T18:30:08.671Z",
+      "parameters": {
+        "f": "12",
+        "p": "30",
+        "screen": "20"
+      },
+      "display": "3D interattivo\nConcentrazione\nObliqua\nAlto\nLaterale\nTavola 2D\n↺ Ripristina vista\nLegenda e gesti\nDistanza immagine q\n20 cm\nIngrandimento\n-0,6667 ×\nSchermo\na fuoco",
+      "observedFocusText": "a fuoco",
+      "expectedFocusText": "a fuoco",
+      "check": "pass",
+      "meaning": "candidate-behavior"
+    }
+  ],
+  "limitations": [
+    "Focused LAB3D-09 UI checks; not replay of the historical 22-case suite",
+    "2D selected through the visible Tavola 2D button; WebGL loss was not simulated",
+    "Geometry, graphics and screenshots were not independently measured",
+    "No full global runtime fingerprint or human scientific approval"
+  ],
+  "serverPid": 63752,
+  "syntheticData": true
+}

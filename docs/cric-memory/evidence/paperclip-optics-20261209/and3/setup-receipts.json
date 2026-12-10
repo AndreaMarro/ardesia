@@ -1,0 +1,105 @@
+{
+  "at": "2026-12-09T18:20:29.653853+00:00",
+  "runs": [
+    {
+      "id": "47bb553c-a3b9-452a-8503-bd24def55679",
+      "issueId": "e3b13995-ad89-4d62-b01b-a7eef68a203e",
+      "status": "failed",
+      "startedAt": "2026-12-09T18:11:29.608Z",
+      "finishedAt": "2026-12-09T18:11:32.277Z",
+      "exitCode": 1,
+      "error": "CRIC launcher: working directory is outside this task's source and isolated attempts",
+      "errorCode": "adapter_failed",
+      "costAccountingPending": false,
+      "costAccountedAt": "2026-12-09T18:11:32.595Z",
+      "lastOutputAt": "2026-12-09T18:11:31.951Z",
+      "usage": {
+        "model": "gpt-5.6-sol",
+        "billingType": "subscription_included",
+        "costStatus": "unpriced",
+        "costUsd": null,
+        "inputTokens": 0,
+        "cachedInputTokens": 0,
+        "outputTokens": 0,
+        "accountingReceiptReady": false,
+        "accountingReceiptUnavailable": true,
+        "rawInputIncludesCached": false
+      }
+    },
+    {
+      "id": "17dfef90-2181-4df6-bf93-27aed1cea84b",
+      "issueId": "e3b13995-ad89-4d62-b01b-a7eef68a203e",
+      "status": "failed",
+      "startedAt": "2026-12-09T18:13:59.350Z",
+      "finishedAt": "2026-12-09T18:14:03.542Z",
+      "exitCode": 1,
+      "error": "/usr/local/bin/node: OpenSSL configuration error:",
+      "errorCode": "adapter_failed",
+      "costAccountingPending": false,
+      "costAccountedAt": "2026-12-09T18:14:05.840Z",
+      "lastOutputAt": "2026-12-09T18:14:03.320Z",
+      "usage": {
+        "model": "gpt-5.6-sol",
+        "billingType": "subscription_included",
+        "costStatus": "unpriced",
+        "costUsd": null,
+        "inputTokens": 0,
+        "cachedInputTokens": 0,
+        "outputTokens": 0,
+        "accountingReceiptReady": false,
+        "accountingReceiptUnavailable": true,
+        "rawInputIncludesCached": false
+      }
+    },
+    {
+      "id": "43acdbc9-fc9a-4811-a441-e27c430153ef",
+      "issueId": "e3b13995-ad89-4d62-b01b-a7eef68a203e",
+      "status": "failed",
+      "startedAt": "2026-12-09T18:15:38.666Z",
+      "finishedAt": "2026-12-09T18:18:26.441Z",
+      "exitCode": null,
+      "error": "monitor: no codex activity (output or process) for 1m 0s",
+      "errorCode": "codex_output_inactivity_monitor",
+      "costAccountingPending": false,
+      "costAccountedAt": "2026-12-09T18:18:27.974Z",
+      "lastOutputAt": "2026-12-09T18:18:25.995Z",
+      "usage": {
+        "model": "gpt-5.6-sol",
+        "billingType": "subscription_included",
+        "costStatus": "unpriced",
+        "costUsd": null,
+        "inputTokens": 0,
+        "cachedInputTokens": 0,
+        "outputTokens": 0,
+        "accountingReceiptReady": false,
+        "accountingReceiptUnavailable": true,
+        "rawInputIncludesCached": false
+      }
+    },
+    {
+      "id": "0c6e3cc0-ff4d-4e04-ae23-1f13d95fb1a1",
+      "issueId": "e3b13995-ad89-4d62-b01b-a7eef68a203e",
+      "status": "running",
+      "startedAt": "2026-12-09T18:19:38.565Z",
+      "finishedAt": null,
+      "exitCode": null,
+      "error": null,
+      "errorCode": null,
+      "costAccountingPending": true,
+      "costAccountedAt": null,
+      "lastOutputAt": "2026-12-09T18:19:43.003Z",
+      "usage": {
+        "model": "gpt-5.6-sol",
+        "billingType": "subscription_included",
+        "costStatus": "unpriced",
+        "costUsd": null,
+        "inputTokens": 0,
+        "cachedInputTokens": 0,
+        "outputTokens": 0,
+        "accountingReceiptReady": false,
+        "accountingReceiptUnavailable": null,
+        "rawInputIncludesCached": null
+      }
+    }
+  ]
+}

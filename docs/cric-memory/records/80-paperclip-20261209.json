@@ -1,0 +1,100 @@
+{
+  "nodes": [
+    {
+      "id": "EVIDENCE-PAPERCLIP-20261209",
+      "type": "evidence",
+      "title": "Paperclip: incarico reale e rettifica delle inferenze",
+      "summary": "AND-2 completato e consumo rettificato a due inferenze; AND-3 riuscito con riproduzione di 143 falsi stati a fuoco e candidata senza errori su 1.160.166 stati UI più 17 casi. Input invariati. Il tentativo 43ac ha inferenza avviata ma ricevuta unavailable, non consumo nullo. Difetto originale riprodotto nel browser; nove osservazioni candidate in 3D e Tavola 2D conformi. Nessun gate globale o approvazione scientifica impliciti. AND-3 done, worker idle; draft PR #397 aperta, integrazione pendente.",
+      "work_status": "completed",
+      "evidence_status": "observed",
+      "acceptance_status": "not_applicable",
+      "sources": [
+        {
+          "path": "docs/cric-memory/evidence/paperclip-optics-20261209/checkpoint.json",
+          "observed_at": "2026-12-09"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-optics-20261209/run-receipts-initial.json",
+          "observed_at": "2026-12-09"
+        },
+        {
+          "path": "docs/ops/ARDESIA-RUNLOG.md#sessione-20261209-paperclip-ottica"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-optics-20261209/and3/run-receipt.json",
+          "observed_at": "2026-12-09"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-optics-20261209/and3/input-validation.json",
+          "observed_at": "2026-12-09"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-optics-20261209/and3/report.md",
+          "observed_at": "2026-12-09"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-optics-20261209/browser-receipt.json",
+          "observed_at": "2026-12-09",
+          "method": "Undici osservazioni del coordinatore, due originali e nove candidate; ricevuta letta integralmente dal curatore"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-optics-20261209/closure-receipt.json",
+          "observed_at": "2026-12-09"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-optics-20261209/code-pr-receipt.json",
+          "observed_at": "2026-12-09"
+        }
+      ],
+      "scope": {
+        "coordinator": "Esecuzioni/API Paperclip, input, contabilizzazione, chiusura AND-2 e collaudo browser mirato, chiusura AND-3 e verifica finale del worker",
+        "curator": "Ricevute sanitizzate, sorgenti GitHub immutabili, hash blob e coerenza memoria",
+        "excluded": [
+          "Esecuzione prodotto del curatore",
+          "Rivalidazione browser completa",
+          "Approvazione umana",
+          "Risoluzione AND-1"
+        ]
+      },
+      "observed_at": "2026-12-09",
+      "recorded_at": "2026-12-09",
+      "tags": [
+        "Paperclip",
+        "Codex",
+        "ottica",
+        "ricevuta",
+        "rettifica"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "E-PAPERCLIP-20261209-01",
+      "from": "WORK-PAPERCLIP-LOCAL-BOOTSTRAP",
+      "to": "EVIDENCE-PAPERCLIP-20261209",
+      "type": "supported_by",
+      "reason": "Prima esecuzione osservata e conteggio corretto delle inferenze, con ambito circoscritto."
+    },
+    {
+      "id": "E-PAPERCLIP-20261209-02",
+      "from": "WORK-CORPUS-RECONCILE",
+      "to": "EVIDENCE-PAPERCLIP-20261209",
+      "type": "supported_by",
+      "reason": "La diagnosi identifica una divergenza di byte; il seguito ottico resta separato dal profilo globale."
+    },
+    {
+      "id": "E-PAPERCLIP-20261209-03",
+      "from": "EVIDENCE-PAPERCLIP-20261209",
+      "to": "EVIDENCE-LOCAL-AGENTS-NOT-STARTED",
+      "type": "supersedes",
+      "reason": "Supera il precedente blocco operativo nello stato corrente, conservando il riscontro storico."
+    },
+    {
+      "id": "E-PAPERCLIP-20261209-04",
+      "from": "WORK-MEMORY-MAINTENANCE",
+      "to": "EVIDENCE-PAPERCLIP-20261209",
+      "type": "documents",
+      "reason": "Rettifica tracciata e raccordo delle ricevute al lavoro esistente."
+    }
+  ]
+}

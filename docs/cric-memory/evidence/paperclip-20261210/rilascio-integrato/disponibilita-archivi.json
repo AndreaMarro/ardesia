@@ -1,0 +1,26 @@
+{
+  "ora": "2026-12-10T12:54:10+01:00",
+  "ambienti": {
+    "preview": {
+      "check": "SELECT 1",
+      "http": 200,
+      "esitoSQL": "BLOCKED",
+      "lettureConsentite": false
+    },
+    "production": {
+      "check": "SELECT 1",
+      "http": 200,
+      "esitoSQL": "BLOCKED",
+      "lettureConsentite": false
+    }
+  },
+  "variazioneFatturazioneApplicata": false,
+  "pianoProposto": {
+    "fornitore": "Turso Cloud tramite Vercel Marketplace",
+    "nome": "Developer senza addebiti per uso eccedente",
+    "cadenza": "mensile",
+    "USD_al_mese": 5.99,
+    "imposte": "aggiuntive secondo fattura",
+    "ambito": "Un’unica installazione con tre database collegati, di cui due per CRIC."
+  }
+}

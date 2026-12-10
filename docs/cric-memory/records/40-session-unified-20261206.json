@@ -255,7 +255,7 @@
       "type": "evidence",
       "title": "Avvio locale non verificato: Paperclip parziale e Desktop Commander senza dispositivi",
       "summary": "Nella parte finale della conversazione il MacBook ospita una configurazione Paperclip parziale riferita dall’utente. L’ultima lettura Desktop Commander riferita dal coordinatore il 6 dicembre, circa 02:07 Europe/Rome, non mostra dispositivi collegati. Mancano errore del Terminale e ispezione runtime: causa non accertata. Non sono attestati gerarchia configurata, worker esterni avviati o spesa eseguita. Il tentativo Work rifiutato non va riproposto come prerequisito.",
-      "work_status": "completed",
+      "work_status": "historical",
       "evidence_status": "claimed",
       "acceptance_status": "not_applicable",
       "sources": [
@@ -288,8 +288,8 @@
       "id": "WORK-PAPERCLIP-LOCAL-BOOTSTRAP",
       "type": "work",
       "title": "Rendere osservabile un primo worker locale e il suo costo",
-      "summary": "Prima ottenere un accesso realmente funzionante o una diagnosi locale leggibile, verificare versione/adapter/API e condizioni del credito, quindi un solo compito delimitato con risultato e costo. Due ruoli distinti non richiedono due processi persistenti. Il MacBook può essere il punto di partenza; la migrazione al Mini è successiva. Non assumere raggiungibile da un runner cloud il localhost del Mac. Paperclip non è un prerequisito: un harness diretto verificato può chiudere il primo compito mentre la sua integrazione resta circoscritta. Aggiornamento 8 dicembre: i log forniti riportano server2026.1207.0 ready e Andrea conferma Safari. Il controllo Remote Desktop Commander non trova dispositivi collegati. Primo worker, credenziale, budget e costo non verificati; ticket ristretto sui tre stati del diario già esistente, senza nuovo inventario o reinstallazione. Schermate successive: quattro agenti esistenti, zero task in corso, spesa registrata0USD e budget dashboard Unlimited. Invito guidato ad aprire More per osservare impostazioni; nessuna attivazione eseguita, saldo provider non deducibile.",
-      "work_status": "in_progress",
+      "summary": "Paperclip/Codex ha eseguito AND-2 e AND-3. AND-2: 19/20 impronte e 38 input invariati; rettifica a due inferenze riuscite, 71.672 input non in cache, 597.632 in cache, 6.186 output. AND-3: run 0c6e3cc0 riuscito, test indipendente e patch candidata; 22 input/23 file tracciati invariati. Nove osservazioni candidate nel browser sono conformi. Ricevuta riuscita inclusa nell’abbonamento, ma il consumo del tentativo interrotto 43ac è unavailable: gli zeri non sono una misura. Bootstrap circoscritto completato; AND-1 resta bloccato/openai2 in pausa. Nessuna autonomia generale o rivalidazione globale dedotta. AND-3 è done; worker idle, nessun run attivo e heartbeat disattivato al controllo finale.",
+      "work_status": "completed",
       "evidence_status": "observed",
       "acceptance_status": "pending",
       "sources": [
@@ -302,9 +302,18 @@
           "path": "docs/cric-memory/projects/2026-12-08-studente/10_paperclip_avvio.md",
           "label": "Avvio dal server funzionante riferito e ticket ristretto",
           "observed_at": "2026-12-08"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-optics-20261209/checkpoint.json",
+          "observed_at": "2026-12-09",
+          "method": "Ricevute API lette dal coordinatore, poi rilette dal curatore; integrità input verificata dal coordinatore"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-optics-20261209/closure-receipt.json",
+          "observed_at": "2026-12-09"
         }
       ],
-      "observed_at": "2026-12-08",
+      "observed_at": "2026-12-09",
       "recorded_at": "2026-12-06",
       "tags": [
         "Paperclip",
@@ -312,7 +321,41 @@
         "costo",
         "MacBook",
         "Mac mini"
-      ]
+      ],
+      "scope": {
+        "historical_checkpoint_20261208": {
+          "summary": "Prima ottenere un accesso realmente funzionante o una diagnosi locale leggibile, verificare versione/adapter/API e condizioni del credito, quindi un solo compito delimitato con risultato e costo. Due ruoli distinti non richiedono due processi persistenti. Il MacBook può essere il punto di partenza; la migrazione al Mini è successiva. Non assumere raggiungibile da un runner cloud il localhost del Mac. Paperclip non è un prerequisito: un harness diretto verificato può chiudere il primo compito mentre la sua integrazione resta circoscritta. Aggiornamento 8 dicembre: i log forniti riportano server2026.1207.0 ready e Andrea conferma Safari. Il controllo Remote Desktop Commander non trova dispositivi collegati. Primo worker, credenziale, budget e costo non verificati; ticket ristretto sui tre stati del diario già esistente, senza nuovo inventario o reinstallazione. Schermate successive: quattro agenti esistenti, zero task in corso, spesa registrata0USD e budget dashboard Unlimited. Invito guidato ad aprire More per osservare impostazioni; nessuna attivazione eseguita, saldo provider non deducibile.",
+          "work_status": "in_progress",
+          "evidence_status": "observed"
+        },
+        "current_checkpoint": "2026-12-09",
+        "successful_bounded_job": "AND-2",
+        "and2_inference_runs": 2,
+        "and2_total_usage": {
+          "inputTokens": 71672,
+          "cachedInputTokens": 597632,
+          "outputTokens": 6186
+        },
+        "billing": "subscription_included",
+        "followup": "AND-3 succeeded; nove osservazioni browser candidate PASS, distinte dal protocollo globale",
+        "excluded": [
+          "Autonomia generale",
+          "Risoluzione AND-1",
+          "Rivalidazione scientifica globale",
+          "Approvazione umana"
+        ],
+        "and3_success_usage": {
+          "inputTokens": 31047,
+          "cachedInputTokens": 809856,
+          "outputTokens": 13862
+        },
+        "and3_all_attempt_usage_known": false,
+        "and3_issue_status": "done",
+        "worker_status": "idle",
+        "live_runs": [],
+        "heartbeat_enabled": false,
+        "wake_on_demand": false
+      }
     },
     {
       "id": "EVIDENCE-C1-BLIND-PILOT-20261205",
@@ -574,8 +617,8 @@
       "id": "EDGE-SUMMA26-033",
       "from": "WORK-PAPERCLIP-LOCAL-BOOTSTRAP",
       "to": "EVIDENCE-LOCAL-AGENTS-NOT-STARTED",
-      "type": "blocked_by",
-      "reason": "Accesso e runtime non verificati richiedono prima un riscontro concreto."
+      "type": "related_to",
+      "reason": "Riscontro storico del 6 dicembre, conservato; il blocco corrente di accesso/avvio è superato dalla prima esecuzione osservata del 9 dicembre."
     },
     {
       "id": "EDGE-SUMMA26-034",

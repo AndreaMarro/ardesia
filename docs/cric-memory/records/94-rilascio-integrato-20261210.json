@@ -1,0 +1,120 @@
+{
+  "nodes": [
+    {
+      "id": "EVIDENCE-CRIC-20261210-PRODOTTO-KIT",
+      "type": "evidence",
+      "title": "Manuale, sei guide docente e kit commerciale integrati",
+      "summary": "Lettore e quaderno nativi, sei casi dalla guida docente e richiamo dopo l’aiuto verificati in locale. Kit pronto alle 12:01. Video docente integrativo verificato per intero. Build ospitata verificata. Quota del provider blocca le due basi remote; il corpus della candidata è in verifica.",
+      "work_status": "implemented",
+      "evidence_status": "verified",
+      "acceptance_status": "pending",
+      "scope": {
+        "readerCommit": "1d36c065243eeb1a9b09bb8ab3aa9fba2ff800d1",
+        "buildCommit": "e1ad7188a80c064e303439543ac613eef974df76",
+        "pdfPages": 233,
+        "courseGuides": 6,
+        "marketingAssetsArchiveSha256": "9aa7a5b10223abf215b8f69877992eb2112091facf4bbee9fd92692cf1293c11",
+        "integratedProduct": "c3b6a47ca14f3dec91f54a7f7e9d780386bdd10c",
+        "currentEvidenceRun": 48539052210,
+        "profiledViews": 3,
+        "publicArchiveHealth": 503,
+        "nodeTestsPassed": 339,
+        "pythonTestsPassed": 132,
+        "recoveredReviews": [
+          "AND-10",
+          "AND-11"
+        ],
+        "visualComparisons": 32,
+        "overlapsAfter": 0,
+        "demoDocenteSeconds": 28.294218,
+        "demoDocenteSha256": "bd508d656045e22686bfec838731b122179f57981d0612e11e6bc880021e349b",
+        "preIntegrationRun": 48541110057
+      },
+      "observed_at": "2026-12-10T13:08:00+01:00",
+      "recorded_at": "2026-12-10",
+      "sources": [
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/README.md"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/prove-lettore.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/prove-docente.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/esercizi-ricalcolati.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/kit-commerciale.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/richiamo-dopo-ripasso.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/pacchetto.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/percorsi-vercel.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/pacchetto-finale.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/audit-anteprima-finale.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/percorsi-anteprima-finale.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/materiali-anteprima-finale.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/regia-paperclip.md"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/disponibilita-archivi.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/checkpoint-docente-controlli.json"
+        }
+      ],
+      "tags": [
+        "manuale",
+        "docente",
+        "marketing",
+        "rilascio"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "E-CRIC-1210-PRODOTTO-01",
+      "to": "EVIDENCE-CRIC-20261210-PRODOTTO-KIT",
+      "type": "supported_by",
+      "reason": "Percorsi nativi e lezioni dei sei microcorsi.",
+      "from": "WORK-C1-C6-QUADERNI"
+    },
+    {
+      "id": "E-CRIC-1210-PRODOTTO-02",
+      "to": "EVIDENCE-CRIC-20261210-PRODOTTO-KIT",
+      "type": "supported_by",
+      "reason": "Materiale di prodotto e prova di percorso.",
+      "from": "WORK-MANDATE-04"
+    },
+    {
+      "id": "E-CRIC-1210-PRODOTTO-03",
+      "to": "EVIDENCE-CRIC-20261210-PRODOTTO-KIT",
+      "type": "supported_by",
+      "reason": "Consegna del prodotto con prove riproducibili.",
+      "from": "WORK-MANDATE-19"
+    },
+    {
+      "id": "E-CRIC-1210-PRODOTTO-04",
+      "to": "EVIDENCE-PAPERCLIP-20261210",
+      "type": "related_to",
+      "reason": "Referti originali AND-10 e AND-11 riconciliati con il comportamento del prodotto corrente.",
+      "from": "EVIDENCE-CRIC-20261210-PRODOTTO-KIT"
+    }
+  ]
+}

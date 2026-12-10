@@ -1329,3 +1329,88 @@ Con i due file terminali il manifest CI finale verifica 19 file; il passaggio lo
 **Mandato e risultato.** Andrea ha autorizzato il push. Recupero runtime da due manifest Mac, nuova base 7bc8978d e head dfbe0210f012910be740b96a985e5b1c2c993874; ramo verificato sul remoto. Dossier [Quaderno essenziale](../cric-memory/evidence/quaderno-essenziale-20261209/README.md), ricevute e 19 PNG. Le vecchie SHA non sono state ritrovate e non sono attribuite ai nuovi commit. Un LF terminale Python normalizzato per hygiene, AST invariato; 475/476 byte identici, tutti verificati. La candidata Mac ha 12 gruppi browser PASS su tre larghezze. Check GitHub e accettazione umana separati. Nessun merge o pubblicazione in produzione. Memoria ricostruita in un ramo separato, non recuperata integralmente.
 
 **Seguito.** (1) aprire/releggere la PR prodotto, eseguire check sulla head reale e prova del consumer hosted protetto; (2) osservazione Andrea/Daiana ed eventuale correzione senza promuovere materiali DRAFT; (3) verificare sei notebook da lettore e le integrazioni autorizzate senza dedurre telemetria esterna; (4) riconciliare il checkpoint Paperclip (worker/costi e limiti) prima di riattivare.
+
+
+<a id="sessione-20261209-paperclip-ottica"></a>
+## 9 dicembre 2026 — Paperclip eseguito, difetto ottico e rettifica della contabilità
+
+**Mandato e risultato.** Andrea chiede di usare Paperclip, poi di continuare. AND-2 / run 11a4e904 conclude la diagnosi: 19/20 impronte, mismatch lente.js, 38 input invariati. AND-3 / run 0c6e3cc0 è riuscito dalle 19:19:38 alle 19:25:03 Europe/Rome: test indipendente BigInt, 143 falsi stati a fuoco nell’originale, patch candidata senza errori su 1.160.166 stati UI più 17 casi; cinque test Node originali PASS. [Dossier e ricevute](../cric-memory/evidence/paperclip-optics-20261209/README.md). Il coordinatore verifica 22 input / 23 file tracciati invariati e quattro dipendenze identiche. Il curatore legge rapporto, test e ricevute e verifica dieci hash; non riesegue il prodotto.
+
+**Interpretazione precisa.** I 143 stati UI falliti sono distinti dai 438 confronti falliti: tre esempi aggiuntivi riproducono falsi positivi già compresi fra i 143, portando a 146 errori ciascuno in sharp/focusState/readings. Nessun errore q/m/type. La patch preserva equazioni e soglia stretta con una guardia di arrotondamento; casi programmatici entro circa un’ULP dal bordo possono restare conservativamente fuori fuoco. Head 4a35 distinta dal merge tree 7590; nessun PASS globale del corpus.
+
+**Errori conservati.** AND-3 ha due preparazioni fallite prima del modello (47bb: worktree; 17df: configurazione pubblica OpenSSL) e 43ac fallito dopo avvio del modello per inattività di 60 secondi. Corretto il parametro effettivo outputInactivityTimeoutMs a 300000 e timeout totale di 600 secondi, senza ampliare i permessi. Il consumo di 43ac è unavailable/unpriced: gli zeri registrati sono placeholder. AND-1 resta bloccato/openai2 in pausa.
+
+**Rettifica AND-2.** La prima consegna descriveva entrambe le continuazioni come fermate prima del modello. Cadbbba0 è invece riuscita con inferenza; solo 28f07e72 è stata rifiutata prima del modello. Totale corretto AND-2: 71.672 input non in cache, 597.632 in cache, 6.186 output. AND-3 riuscito: 31.047/809.856/13.862. Ricevute riuscite subscription_included; quota consumata e costUsd null distinto da fattura API zero. Totale completo dei tentativi AND-3 indisponibile. Vecchi eventi non prezzati conservati.
+
+**Browser mirato completato.** Il coordinatore osserva il difetto originale nel banco 3D e applica la candidata solo a un export isolato: 1.320 file verificati prima/dopo, uno modificato, SHA 50796889 esatta. La [ricevuta browser](../cric-memory/evidence/paperclip-optics-20261209/browser-receipt.json) contiene due osservazioni originali e nove candidate: quattro in 3D e cinque in Tavola 2D selezionata, tutte le attese candidate rispettate, consoleErrors vuoto. Il falso fuoco a p=30, f=5, schermo=6,05 è corretto in entrambe le modalità. La perdita WebGL e la geometria non sono state collaudate. Protocollo storico di 22 casi, profilo globale, pin, CI e accettazione umana restano separati.
+
+**Disposizione.** AND-3 done alle 19:34:19 Europe/Rome, worker idle, nessun run attivo, heartbeat e wakeOnDemand disattivati. [Draft PR #397](https://github.com/AndreaMarro/ardesia/pull/397) aperta sulla head d8c9b0cb, un commit e due file sopra #395; byte del modulo e del test riletti e identici alle prove. Integrazione e CI della nuova head pendenti. La ricevuta browser archiviata è la serializzazione scratch con hash proprio, senza identità byte dichiarata con la copia Mac.
+
+**Correzione del contratto PR.** Il primo controllo del body della #397 ha segnalato depends_on in forma di URL; il gate richiede oggetti con pr e reason. Il coordinatore ha corretto il body e verificato il validatore offline. Il revisore ha poi osservato [pr-contract SUCCESS](https://github.com/AndreaMarro/ardesia/actions/runs/48376022592/job/148560838587) alle 19:37:31 Europe/Rome sulla head d8c9. Codice e prove invariati; il primo errore rimane storico, la CI complessiva non è ancora dichiarata verde.
+
+**Memoria.** Riutilizzati WORK-PAPERCLIP-LOCAL-BOOTSTRAP, WORK-CORPUS-RECONCILE e WORK-MEMORY-MAINTENANCE. Una prova collegata; storico di avvio conservato. Copia documentale di 92 blob / 6,4 MB, più tre generati per il diff. Baseline validate 241/870 e 33 test originali PASS; patch iniziale validate/build/check 242/874 PASS. Stato tecnico offline non eseguibile senza repository Git; riscontri GitHub separati. Validazione finale: validate/build/check PASS su 242 nodi e 874 relazioni; 33 test originali PASS nella stessa preparazione, con script invariati. Link delle fonti dei record: 246 destinazioni, 100 verificate, zero errori e 146 non verificate, senza HTTP. La scansione Markdown della copia parziale segnala 127 destinazioni locali assenti già nella baseline, tutte invariate; nessun nuovo errore, nessun PASS globale dei link dichiarato. [Ricevuta e limiti](../cric-memory/evidence/paperclip-optics-20261209/memory-validation.json). Il report originale del worker, che aveva una riga vuota terminale, è preservato integralmente in JSON/base64; la copia Markdown normalizzata ha hash distinto nel manifest. Test, patch e modulo invariati. Modifica documentale locale, pubblicazione della memoria pendente.
+
+**Prossimi quattro passi.** (1) Diff/check della correzione sulla head effettiva; (2) nuove ricevute consumer/profilo/gate completi prima dei pin; (3) approfondimento del consumo indisponibile di 43ac senza rilanciare il job; (4) memoria nel normale flusso PR/check. Dipendenze e accettazione nel dossier e NEXT; nessuna nuova spesa o pubblicazione implicita.
+
+
+## sessione-20261210-paperclip
+
+[Otto ricevute e ambito](../cric-memory/evidence/paperclip-20261210/receipt.json) · [#399](https://github.com/AndreaMarro/ardesia/pull/399) · [coordinamento Dot](https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7546362496). Piano V4, Mappa, sei esperienze e convergenza riletti. Prima della sessione main 0910deb9 (#396), canone CRIC 77ce411d. #386 antenata di #391. #391 diverge da #395. Mantenere review-build.json nel perimetro di revisione e distinguere preview Daiana a6ec349b dalla head 26b2bb59. #397 aggiunge l’ottica a #395, #398 ne conserva le prove. Nessun merge.
+
+**WORK-PAPERCLIP-LOCAL-BOOTSTRAP.** MacBook di Andrea, Paperclip privato. Cartella di lavoro sotto la home in `Paperclip-Workspaces/ardesia-ops-20261210`. Otto agenti a richiesta tramite codex_local con ponte Responses limitato, senza shell concessa al modello. Sol 6.1 su AND-4–9, Sol 6.2 High su AND-10/11, orchestrator configurato Astra High in attesa su AND-12. Codice applicato dal coordinatore, proposte conservate nei ticket. Le schede C1–C6 restano DRAFT. AND-1 preesistente bloccato. Nessun doppione di AND-2/3 o dei sei notebook. Nessun nuovo riscontro umano.
+
+Il primo avvio AND-6 si è fermato per la CA mancante, risolto usando la CA di sistema. Il listino mancante di Sol 6.2 ha provocato una pausa. Prezzo Standard stimato sulle ricevute, con rettifiche tracciate nel registro e ripresa senza allentare le policy. AND-10 interrotto una volta, ricevuta mancante, poi un solo recupero sul diff aggiornato, duplicato automatico cancellato. Otto risposte complete stimate in 0,189176 USD, fuori conteggio il tentativo interrotto e gli eventi storici senza prezzo. Verificare prima di ogni nuovo ciclo. Budget aziendale 500 centesimi USD e progetto 200 invariati. Nessun timer attivo per la squadra.
+
+**WORK-QUADERNO-ESSENZIALE-20261209.** In produzione 400 per indisponibilità della lettura libSQL 403. La candidata rende 503 senza esporre dettagli o leggere autorizzazioni scadute e circoscrive la cache pubblica. La vista studente legge il diario v2 e riusa la riprova v1. Nel browser un tentativo aiutato resta accessibile dopo una nuova prova. Il modello resta disponibile per il ripasso breve, poi ritorna la riprova autonoma. Su 77ac549e superati 12 gruppi browser, 4 test diario e 7 priorità. Sul precedente c1ce3197 superati 8 test storage/HTTP simulati. CI della nuova head da leggere. Nessuna pubblicazione.
+
+**Ripresa.** Verificare Turso in sola lettura, rinnovare i consumer del corpus, distinguere i pacchetti di revisione e controllare l’accesso lettore C1–C6. Dettaglio e dipendenze nel NEXT.
+
+
+## Sessione 20261210 continuità CRIC
+
+[Consegne e ripresa](../cric-memory/evidence/paperclip-20261210/session-2/README.md) · [Ricevute](../cric-memory/evidence/paperclip-20261210/session-2/receipt.json). PR #399 a 96653c1. AND-13–20 consegnati con stima di 0,100616 USD per il secondo ciclo. Vista pubblica provata in preview protetta durante il guasto del servizio. AND-21 attende disponibilità del piano. Nessun rilascio. I dati riservati e il corpus rimangono da riconciliare.
+
+
+## 10 dicembre 2026 · Paperclip e profili del corpus
+
+[Consegne del diario e confronto delle versioni](../cric-memory/evidence/paperclip-20261210/session-3/README.md). Diario verificato localmente in bozza 7c12dd89b. Profilo storico riprodotto. Nessuna modifica alle firme o al rilascio.
+
+## Paperclip allenamento 20261210
+
+Sulla [candidata 7c12dd89b](https://github.com/AndreaMarro/ardesia/pull/399), il diario e la guida precedono questa verifica. Il fascicolo sperimentale separato è una bozza locale. Nessuna pubblicazione o accettazione.
+
+- AND-59 ha fissato l’ordine C6, C1, C2, C4, C3, C5. Gli autori hanno prodotto 16 schede. Ciascuna è passata per un controllo numerico e due valutazioni indipendenti. La prima revisione ha richiesto di specificare lo stesso fluido incomprimibile, il lavoro della forza elettrica e il significato del bilancio di energia. AND-88–92 documentano correzioni e nuovo esame.
+- AND-93–105 hanno aggiunto 11 domande di orientamento attivate da risposte specifiche. La corrispondenza numerica permette di fare una domanda allo studente. Da sola non basta a identificare la causa dell’errore.
+- In Chromium offline a 375 e 1280 px sono stati esercitati i due indizi successivi, la soluzione su richiesta, la navigazione e la riprova autonoma per tutte le schede. Verificati i riscontri su 11 valori errati. I tentativi del fascicolo restano nella sessione, separati dal diario. Impronta SHA-256 del file locale Allenamento-C1-C6.html `1ed25dfbe96bf8bb23307cdf13f06b1463ef795fc5d773e4c98fb3d8699c0c38`.
+- Per C2, AND-54 e AND-55 hanno controllato 68 stati e 169 campioni temporali contando gli estremi. La verifica di funzioni pure non riproduce i 130 fotogrammi della prova storica. Sulla revisione indicata la verifica evidence resta rossa e 23 controlli risultano verdi. Restano da verificare le letture online e il corpus, mantenendo le firme originali.
+
+## Paperclip manuale 20261210
+
+La [consegna del manuale e le prove](../cric-memory/evidence/paperclip-20261210/session-4/README.md) collegano le PR #399 e #401. Dieci lotti Paperclip hanno completato 57 prove sulle figure con due revisioni, affiancate dalle 184 autoverifiche del libro. Il diario offline distingue prova immediata e richiamo. Il diario dell’app è nella candidata 1351da1aa con la freccia in ingresso C2. Ventotto prove locali sono superate. La CI osservata ha 23 successi e evidence fallita. Il nuovo replay 035 è registrato senza modificare le firme storiche.
+
+Il coordinatore riconcilia errori conclusi e pause rilasciate, conserva riserve e identità degli invii. La soglia di avviso del budget consente di continuare entro il limite effettivo. Il tetto di progetto è stato riallocato a 3 USD entro i 5 USD dell’azienda. Il ciclo illustrato ha un limite applicato di 1,40 USD. Il lavoro successivo riguarda il consumer 035, con rettifica richiesta dai due revisori. L’avvio di Codex resta subordinato alla quota effettivamente disponibile. Produzione invariata.
+
+
+## 10 dicembre 2026 · AND-219 replay 035
+
+[Dossier con patch e ricevute](../cric-memory/evidence/paperclip-20261210/session-5/README.md). Candidata #399 ancora 1351da1aa, ramo locale c7ccad50b. Cinque test sul nuovo consumer, undici mutazioni e sei combinazioni parziali; nove test del replay storico su d5963c823. Entrambi 378 controprove, cinque record scientifici identici e dieci osservazioni browser vincolate al rispettivo runtime. I gate originali e la raccolta storica restano intatti. La CI della base conta ancora 15 fallimenti e 27 errori; nuova CI non avviata senza integrazione. Zero richieste API nuove: riserve incerte e divergenza dei tetti osservati. AND-219 resta aperto per riesame e C2–C6; AND-21 conservato. Handoff tecnico Codex isolato e non avviato. Nessuna pubblicazione.
+
+
+## 10 dicembre 2026 · AND-219, raccolta corrente e draft
+
+[Dossier](../cric-memory/evidence/paperclip-20261210/session-6/README.md). Wrapper 035 rettificato e integrato solo nella draft #399 a 2752bd802 dopo 9 test e due riesami statici Codex favorevoli; CI completa non terminale al checkpoint. CI diagnostica 48520395081 SUCCESS, 20 gruppi e 129 record, 2004 stati, 2615 campioni. Comparatore originale: 16 ID negativi, zero nuovi, uno non ricompare; AND-268–272. Dieci moduli Paperclip respinti, nessuno integrato; regia corretta senza nuovi invii API. Nessuna pubblicazione/accettazione.
+
+
+## 10 dicembre 2026 · AND-268 · correzioni locali e raccolta C2
+
+[Prova e diff](../cric-memory/evidence/paperclip-20261210/session-7/README.md). Nodo EVIDENCE-PAPERCLIP-20261210-AND268-LOCAL. Codex terminato; controllo tecnico ha corretto la geometria del cono e il campionamento lineare Couette, stabilizzato l'altezza delle prese Pitot. Commit locale 3e5c8b4feb86808c60349b0d685bf3fed5ebf5bf, sei test Node, 31 record/415 stati/320 campioni nei sei gruppi originali. Solo quattro ID cambiano geometria; nessuna altra variazione. AND-268 in_review. Non duplicare il commit già nella base della linea scienza; coordinare con worktree libro e rilascio. Prossimo: due riesami della stessa SHA, verifica browser/raster e comparatore Python su ambiente adeguato; consolidare C3–C6 e rilascio draft con regia. PR #399 evidence ancora rossa; nessun deploy o approvazione umana.
+
+## 10 dicembre 2026 · Prodotto e kit commerciale
+
+[Manuale, aula e materiali](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/README.md). Il lettore integra il libro #401 e i percorsi docente riusano le consegne Paperclip. Kit commerciale pronto alle 12:01. Il build Vercel della composizione e1ad7188 è riuscito. In attesa delle prove aggiornate del corpus e di una lettura effettiva dai quaderni remoti.
+
+Sulla candidata 7d59cec3c con il richiamo scaduto corretto, le sei schede AND-11 si aprono dalla guida docente. Il run 48536504293 verifica il corpus aggiornato. Vercel serve il libro e la landing. La prova degli archivi remoti restituiva 503. [Dossier e ricevute](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/README.md)
+
+Sul composto c3b6a47ca sono passati il collaudo dello ZIP e nove audit HTTPS. Cinque banchi C2 hanno etichette riposizionate. Il produttore 48539052210 è in corso. [Ricevute della candidata](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/README.md)
+
+Checkpoint delle 13 del 10 dicembre. Demo docente C2 verificata a 1×; 48 ammissioni Paperclip, 43 ricevute terminali, 1,255061 USD riconciliati. Il produttore 48539052210 e la preintegrazione 48541110057 attendono l’esito terminale. Le due connessioni dati restituivano SQL BLOCKED alle 12:54. [Ricevute, costi e stato dei controlli](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/README.md).

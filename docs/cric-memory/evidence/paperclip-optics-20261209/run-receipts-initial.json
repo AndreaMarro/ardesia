@@ -1,0 +1,106 @@
+{
+  "at": "2026-12-09T18:12:17.297249+00:00",
+  "runs": [
+    {
+      "id": "11a4e904-eb07-45ff-a2c9-38f29a8d39dc",
+      "issueId": "b71e6809-6943-4a4d-bb87-0c6eb0464439",
+      "status": "succeeded",
+      "startedAt": "2026-12-09T17:15:01.747Z",
+      "finishedAt": "2026-12-09T17:16:45.183Z",
+      "exitCode": 0,
+      "error": null,
+      "errorCode": null,
+      "costAccountingPending": false,
+      "costAccountedAt": "2026-12-09T17:16:45.302Z",
+      "lastOutputAt": "2026-12-09T17:16:44.838Z",
+      "usage": {
+        "model": "gpt-5.6-sol",
+        "billingType": "subscription_included",
+        "costStatus": "reported",
+        "costUsd": null,
+        "inputTokens": 40913,
+        "cachedInputTokens": 295680,
+        "outputTokens": 4205,
+        "accountingReceiptReady": true,
+        "accountingReceiptUnavailable": null,
+        "rawInputIncludesCached": false
+      }
+    },
+    {
+      "id": "cadbbba0-0a70-4c33-a189-d55f9c105555",
+      "issueId": "b71e6809-6943-4a4d-bb87-0c6eb0464439",
+      "status": "succeeded",
+      "startedAt": "2026-12-09T17:16:46.070Z",
+      "finishedAt": "2026-12-09T17:17:49.137Z",
+      "exitCode": 0,
+      "error": null,
+      "errorCode": null,
+      "costAccountingPending": false,
+      "costAccountedAt": "2026-12-09T17:17:49.336Z",
+      "lastOutputAt": "2026-12-09T17:17:48.582Z",
+      "usage": {
+        "model": "gpt-5.6-sol",
+        "billingType": "subscription_included",
+        "costStatus": "reported",
+        "costUsd": null,
+        "inputTokens": 30759,
+        "cachedInputTokens": 301952,
+        "outputTokens": 1981,
+        "accountingReceiptReady": true,
+        "accountingReceiptUnavailable": null,
+        "rawInputIncludesCached": false
+      }
+    },
+    {
+      "id": "28f07e72-b7c4-4a15-b05c-1fa557940cda",
+      "issueId": "b71e6809-6943-4a4d-bb87-0c6eb0464439",
+      "status": "failed",
+      "startedAt": "2026-12-09T17:18:56.023Z",
+      "finishedAt": "2026-12-09T17:18:58.494Z",
+      "exitCode": 1,
+      "error": "CRIC launcher: unexpected exec options",
+      "errorCode": "adapter_failed",
+      "costAccountingPending": false,
+      "costAccountedAt": "2026-12-09T17:18:58.872Z",
+      "lastOutputAt": "2026-12-09T17:18:58.402Z",
+      "usage": {
+        "model": "gpt-5.6-sol",
+        "billingType": "subscription_included",
+        "costStatus": "unpriced",
+        "costUsd": null,
+        "inputTokens": 0,
+        "cachedInputTokens": 0,
+        "outputTokens": 0,
+        "accountingReceiptReady": false,
+        "accountingReceiptUnavailable": true,
+        "rawInputIncludesCached": false
+      }
+    },
+    {
+      "id": "47bb553c-a3b9-452a-8503-bd24def55679",
+      "issueId": "e3b13995-ad89-4d62-b01b-a7eef68a203e",
+      "status": "failed",
+      "startedAt": "2026-12-09T18:11:29.608Z",
+      "finishedAt": "2026-12-09T18:11:32.277Z",
+      "exitCode": 1,
+      "error": "CRIC launcher: working directory is outside this task's source and isolated attempts",
+      "errorCode": "adapter_failed",
+      "costAccountingPending": false,
+      "costAccountedAt": "2026-12-09T18:11:32.595Z",
+      "lastOutputAt": "2026-12-09T18:11:31.951Z",
+      "usage": {
+        "model": "gpt-5.6-sol",
+        "billingType": "subscription_included",
+        "costStatus": "unpriced",
+        "costUsd": null,
+        "inputTokens": 0,
+        "cachedInputTokens": 0,
+        "outputTokens": 0,
+        "accountingReceiptReady": false,
+        "accountingReceiptUnavailable": true,
+        "rawInputIncludesCached": false
+      },
+      "stderrTail": "[paperclip] Company observability configuration could not be prepared; execution continues with export disabled.\nCRIC launcher: working directory is outside this task's source and isolated attempts\n"
+    }
+  ]
+}

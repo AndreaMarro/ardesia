@@ -1,0 +1,239 @@
+{
+  "tema": "Richiamo scaduto dopo ripasso aiutato · Sol 6.2 High, AND-10",
+  "base": "aed42d3cf9e5c153e70c40d281abdc701a872f3a",
+  "correzione": "388d03c2d211d2d82be809944d2ef7e2e53b61ce",
+  "metodo": "Cliente HTTP sulla pratica nativa con account sintetico e database SQLite temporaneo. Orologio del servizio di studio controllato per verificare la soglia dei tre giorni; scelta di Oggi letta in Chrome. Confronto delle API v1 e v2, sessione di cinque minuti.",
+  "sequenza": [
+    "Errore in C2-Q002 nella famiglia della pressione media al contatto",
+    "Primo trasferimento autonomo in C2-Q004 nella famiglia del sensore con riferimento atmosferico",
+    "Secondo errore su altra competenza non ancora scaduto",
+    "Ripasso con indizio in C2-Q005 al momento del richiamo",
+    "Risposta autonoma nella stessa famiglia del primo trasferimento, in C2-Q004",
+    "Nuova famiglia risolta in autonomia, in C2-Q007"
+  ],
+  "prima": {
+    "prima": {
+      "v1": {
+        "observed": {
+          "assistedAfter": 0,
+          "delayedAt": null,
+          "due": 1800259200,
+          "reviewedAt": null,
+          "transferAt": 1800000000
+        },
+        "next": "review"
+      },
+      "v2": {
+        "observed": {
+          "assistedAfter": 0,
+          "assistedCorrectAt": null,
+          "delayedAt": null,
+          "due": 1800259200,
+          "reviewedAt": null,
+          "transferAt": 1800000000
+        },
+        "next": "review"
+      },
+      "browser": {
+        "prioritaRichiamo": false,
+        "schermata": "UNA RIPRESA DAL TUO QUADERNO\n\nDa chiarire\nUn livello sotto la superficie\n\nPer la sessione breve, ricostruisci il passaggio indicato e scegli quando provare il nuovo caso.\n\nRiprendi da qui\n\nSessione orientativa: 5 minuti. Puoi cambiare attività o tempo nel diario."
+      }
+    },
+    "aiutato_alla_scadenza": {
+      "v1": {
+        "observed": {
+          "assistedAfter": 1,
+          "delayedAt": null,
+          "due": 1800259200,
+          "reviewedAt": 1800259200,
+          "transferAt": 1800000000
+        },
+        "next": "representation"
+      },
+      "v2": {
+        "observed": {
+          "assistedAfter": 1,
+          "assistedCorrectAt": 1800259200,
+          "delayedAt": null,
+          "due": 1800259200,
+          "reviewedAt": 1800259200,
+          "transferAt": 1800000000
+        },
+        "next": "representation"
+      },
+      "browser": {
+        "prioritaRichiamo": false,
+        "schermata": "UNA RIPRESA DAL TUO QUADERNO\n\nDa chiarire\nUn livello sotto la superficie\n\nPer la sessione breve, ricostruisci il passaggio indicato e scegli quando provare il nuovo caso.\n\nRiprendi da qui\n\nSessione orientativa: 5 minuti. Puoi cambiare attività o tempo nel diario."
+      }
+    },
+    "stessa_famiglia": {
+      "v1": {
+        "observed": {
+          "assistedAfter": 2,
+          "delayedAt": null,
+          "due": 1800259200,
+          "reviewedAt": 1800259200,
+          "transferAt": 1800000000
+        },
+        "next": "representation"
+      },
+      "v2": {
+        "observed": {
+          "assistedAfter": 2,
+          "assistedCorrectAt": 1800259200,
+          "delayedAt": null,
+          "due": 1800259200,
+          "reviewedAt": 1800259200,
+          "transferAt": 1800000000
+        },
+        "next": "representation"
+      },
+      "browser": {
+        "prioritaRichiamo": false,
+        "schermata": "UNA RIPRESA DAL TUO QUADERNO\n\nDa chiarire\nUn livello sotto la superficie\n\nPer la sessione breve, ricostruisci il passaggio indicato e scegli quando provare il nuovo caso.\n\nRiprendi da qui\n\nSessione orientativa: 5 minuti. Puoi cambiare attività o tempo nel diario."
+      }
+    },
+    "nuova_famiglia_autonoma": {
+      "v1": {
+        "observed": {
+          "assistedAfter": 2,
+          "delayedAt": 1800259202,
+          "due": 1800259200,
+          "reviewedAt": 1800259200,
+          "transferAt": 1800000000
+        },
+        "next": "representation"
+      },
+      "v2": {
+        "observed": {
+          "assistedAfter": 2,
+          "assistedCorrectAt": 1800259200,
+          "delayedAt": 1800259202,
+          "due": 1800259200,
+          "reviewedAt": 1800259200,
+          "transferAt": 1800000000
+        },
+        "next": "representation"
+      },
+      "browser": {
+        "prioritaRichiamo": false,
+        "schermata": "UNA RIPRESA DAL TUO QUADERNO\n\nDa chiarire\nUn livello sotto la superficie\n\nPer la sessione breve, ricostruisci il passaggio indicato e scegli quando provare il nuovo caso.\n\nRiprendi da qui\n\nSessione orientativa: 5 minuti. Puoi cambiare attività o tempo nel diario."
+      }
+    }
+  },
+  "dopo": {
+    "prima": {
+      "v1": {
+        "observed": {
+          "assistedAfter": 0,
+          "delayedAt": null,
+          "due": 1800259200,
+          "reviewedAt": null,
+          "transferAt": 1800000000
+        },
+        "next": "review"
+      },
+      "v2": {
+        "observed": {
+          "assistedAfter": 0,
+          "assistedCorrectAt": null,
+          "delayedAt": null,
+          "due": 1800259200,
+          "reviewedAt": null,
+          "transferAt": 1800000000
+        },
+        "next": "review"
+      },
+      "browser": {
+        "prioritaRichiamo": false,
+        "schermata": "UNA RIPRESA DAL TUO QUADERNO\n\nDa chiarire\nUn livello sotto la superficie\n\nPer la sessione breve, ricostruisci il passaggio indicato e scegli quando provare il nuovo caso.\n\nRiprendi da qui\n\nSessione orientativa: 5 minuti. Puoi cambiare attività o tempo nel diario."
+      }
+    },
+    "aiutato_alla_scadenza": {
+      "v1": {
+        "observed": {
+          "assistedAfter": 1,
+          "delayedAt": null,
+          "due": 1800259200,
+          "reviewedAt": 1800259200,
+          "transferAt": 1800000000
+        },
+        "next": "retry"
+      },
+      "v2": {
+        "observed": {
+          "assistedAfter": 1,
+          "assistedCorrectAt": 1800259200,
+          "delayedAt": null,
+          "due": 1800259200,
+          "reviewedAt": 1800259200,
+          "transferAt": 1800000000
+        },
+        "next": "retry"
+      },
+      "browser": {
+        "prioritaRichiamo": true,
+        "schermata": "UNA RIPRESA DAL TUO QUADERNO\n\nRiuscito da solo su un caso diverso\nUna pressione media al contatto\n\nÈ arrivato il giorno del richiamo. Prova a ricostruire il procedimento senza aprire gli aiuti. Il livello è lo stesso del primo quesito (2 su 3).\n\nRiprendi da qui\n\nSessione orientativa: 5 minuti. Puoi cambiare attività o tempo nel diario."
+      }
+    },
+    "stessa_famiglia": {
+      "v1": {
+        "observed": {
+          "assistedAfter": 2,
+          "delayedAt": null,
+          "due": 1800259200,
+          "reviewedAt": 1800259200,
+          "transferAt": 1800000000
+        },
+        "next": "retry"
+      },
+      "v2": {
+        "observed": {
+          "assistedAfter": 2,
+          "assistedCorrectAt": 1800259200,
+          "delayedAt": null,
+          "due": 1800259200,
+          "reviewedAt": 1800259200,
+          "transferAt": 1800000000
+        },
+        "next": "retry"
+      },
+      "browser": {
+        "prioritaRichiamo": true,
+        "schermata": "UNA RIPRESA DAL TUO QUADERNO\n\nRiuscito da solo su un caso diverso\nUna pressione media al contatto\n\nÈ arrivato il giorno del richiamo. Prova a ricostruire il procedimento senza aprire gli aiuti. Il livello è lo stesso del primo quesito (2 su 3).\n\nRiprendi da qui\n\nSessione orientativa: 5 minuti. Puoi cambiare attività o tempo nel diario."
+      }
+    },
+    "nuova_famiglia_autonoma": {
+      "v1": {
+        "observed": {
+          "assistedAfter": 2,
+          "delayedAt": 1800259202,
+          "due": 1800259200,
+          "reviewedAt": 1800259200,
+          "transferAt": 1800000000
+        },
+        "next": "representation"
+      },
+      "v2": {
+        "observed": {
+          "assistedAfter": 2,
+          "assistedCorrectAt": 1800259200,
+          "delayedAt": 1800259202,
+          "due": 1800259200,
+          "reviewedAt": 1800259200,
+          "transferAt": 1800000000
+        },
+        "next": "representation"
+      },
+      "browser": {
+        "prioritaRichiamo": false,
+        "schermata": "UNA RIPRESA DAL TUO QUADERNO\n\nDa chiarire\nUn livello sotto la superficie\n\nPer la sessione breve, ricostruisci il passaggio indicato e scegli quando provare il nuovo caso.\n\nRiprendi da qui\n\nSessione orientativa: 5 minuti. Puoi cambiare attività o tempo nel diario."
+      }
+    }
+  },
+  "unitari": {
+    "dominio_python": 4,
+    "priorita_js": 8,
+    "api_corsi_ed_edizioni": 1
+  }
+}

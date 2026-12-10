@@ -1,0 +1,771 @@
+{
+  "schemaVersion": 1,
+  "observedAt": "2026-12-09T18:41:32.645789+00:00",
+  "memoryBase": "0910deb95825505589a578b2cb87a66de2d71d60",
+  "scope": "Canonical memory partial filesystem copy, no Git checkout and no application suite execution by curator",
+  "graph": {
+    "nodes": 242,
+    "edges": 874,
+    "recordFiles": 10,
+    "sources": 640,
+    "sourceHash": "d090823d4265c3aaeee56e3e83a46aba8ac0833f6068f8c3554a5ce43c8ec037"
+  },
+  "commands": [
+    {
+      "command": [
+        "python",
+        "bin/cric_memory.py",
+        "validate",
+        "--json"
+      ],
+      "exitCode": 0,
+      "stdout": "{\n  \"command\": \"validate\",\n  \"counts\": {\n    \"edges\": 874,\n    \"nodes\": 242,\n    \"record_files\": 10,\n    \"sources\": 640\n  },\n  \"generated\": [],\n  \"ok\": true,\n  \"remote_sources_checked\": false,\n  \"source_hash\": \"d090823d4265c3aaeee56e3e83a46aba8ac0833f6068f8c3554a5ce43c8ec037\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "bin/cric_memory.py",
+        "build",
+        "--json"
+      ],
+      "exitCode": 0,
+      "stdout": "{\n  \"command\": \"build\",\n  \"counts\": {\n    \"edges\": 874,\n    \"nodes\": 242,\n    \"record_files\": 10,\n    \"sources\": 640\n  },\n  \"generated\": [\n    \"INDEX.md\",\n    \"graph.json\",\n    \"index.html\"\n  ],\n  \"ok\": true,\n  \"remote_sources_checked\": false,\n  \"source_hash\": \"d090823d4265c3aaeee56e3e83a46aba8ac0833f6068f8c3554a5ce43c8ec037\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "bin/cric_memory.py",
+        "check",
+        "--generated",
+        "--json"
+      ],
+      "exitCode": 0,
+      "stdout": "{\n  \"command\": \"check\",\n  \"counts\": {\n    \"edges\": 874,\n    \"nodes\": 242,\n    \"record_files\": 10,\n    \"sources\": 640\n  },\n  \"generated\": [\n    \"INDEX.md\",\n    \"graph.json\",\n    \"index.html\"\n  ],\n  \"ok\": true,\n  \"remote_sources_checked\": false,\n  \"source_hash\": \"d090823d4265c3aaeee56e3e83a46aba8ac0833f6068f8c3554a5ce43c8ec037\"\n}\n",
+      "stderr": ""
+    }
+  ],
+  "unitTests": {
+    "command": "python -m unittest discover -s tests -p 'test_cric_memory*.py'",
+    "exitCode": 0,
+    "passed": 33,
+    "runPhase": "Earlier in this same preparation, before final prose updates; scripts, tests and viewer template checked byte-identical to source afterward",
+    "rerunAfterFinalText": false
+  },
+  "recordSourceLinks": {
+    "command": "python bin/cric_memory_links.py --no-markdown",
+    "exitCode": 0,
+    "summary": {
+      "http_cache_hits": 0,
+      "http_requests": 0,
+      "known_errors": 0,
+      "references": 640,
+      "statuses": {
+        "LOCAL_VERIFIED": 100,
+        "REMOTE_NOT_CHECKED": 146
+      },
+      "unique_destinations": 246,
+      "unverified": 146,
+      "verified": 100
+    },
+    "observedAt": "2026-12-09T18:37:50+00:00",
+    "inputChanges": [],
+    "inputErrors": []
+  },
+  "partialMarkdownLinks": {
+    "command": "python bin/cric_memory_links.py --markdown docs/ops/NEXT-SESSION-PROMPT.md --markdown docs/ops/ARDESIA-RUNLOG.md",
+    "exitCode": 1,
+    "baselineSummary": {
+      "http_cache_hits": 0,
+      "http_requests": 0,
+      "known_errors": 127,
+      "references": 4312,
+      "statuses": {
+        "LOCAL_MISSING": 127,
+        "LOCAL_VERIFIED": 394,
+        "REMOTE_NOT_CHECKED": 342
+      },
+      "unique_destinations": 863,
+      "unverified": 342,
+      "verified": 394
+    },
+    "candidateSummary": {
+      "http_cache_hits": 0,
+      "http_requests": 0,
+      "known_errors": 127,
+      "references": 4385,
+      "statuses": {
+        "LOCAL_MISSING": 127,
+        "LOCAL_VERIFIED": 415,
+        "REMOTE_NOT_CHECKED": 345
+      },
+      "unique_destinations": 887,
+      "unverified": 345,
+      "verified": 415
+    },
+    "missingDestinationsIdenticalToBaseline": true,
+    "newKnownErrors": 0,
+    "sharedMissingDestinations": [
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/CANON-INDEX.md",
+        "target": "../CANON-INDEX.md"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/c1-c6-20261205/CRIC-dossier-10-dicembre.md",
+        "target": "CRIC-dossier-10-dicembre.md#1-conservare-il-lavoro-di-riorganizzazione"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/c1-c6-20261205/CRIC-dossier-10-dicembre.md",
+        "target": "CRIC-dossier-10-dicembre.md"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/c1-c6-20261205/CRIC-matrice-prontezza.json",
+        "target": "CRIC-matrice-prontezza.json"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/c1-c6-20261205/c2-transfer/C2-recupero-portate.html",
+        "target": "../c1-c6-20261205/c2-transfer/C2-recupero-portate.html"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/c1-c6-20261205/c2-transfer/README.md",
+        "target": "c2-transfer/README.md"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/c1-c6-20261205/c5-native/cold-check.cjs",
+        "target": "cold-check.cjs"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/c1-c6-20261205/c5-native/cold-check.json",
+        "target": "cold-check.json"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/c1-c6-20261205/c5-native/cold-entry-block.txt",
+        "target": "cold-entry-block.txt"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/c1-c6-20261205/c5-native/cold-entry.patch",
+        "target": "cold-entry.patch"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/c1-c6-20261205/c5-native/pilot.py",
+        "target": "pilot.py"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/c1-c6-20261205/c5-native/verify_access_matrix.py",
+        "target": "verify_access_matrix.py"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/c1-c6-20261205/prototipo-r2/CRIC-sei-prototipi-R2.html",
+        "target": "prototipo-r2/CRIC-sei-prototipi-R2.html"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/c1-c6-20261205/prototipo-r2/VERIFICA.txt",
+        "target": "prototipo-r2/VERIFICA.txt"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/c1-c6-20261205/prototipo-r2/casi.json",
+        "target": "prototipo-r2/casi.json"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/c1-c6-20261205/prototipo-r2/test-prototipo.cjs",
+        "target": "prototipo-r2/test-prototipo.cjs"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/c1-c6-20261205/quaderno-c5/CRIC-Quaderno-C5-ottica.pdf",
+        "target": "quaderno-c5/CRIC-Quaderno-C5-ottica.pdf"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/c1-c6-20261205/quaderno-c5/crea_quaderno.py",
+        "target": "quaderno-c5/crea_quaderno.py"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/c1-c6-20261205/verifica_prontezza.py",
+        "target": "verifica_prontezza.py"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/daiana-review-20261207/README.md",
+        "target": "evidence/daiana-review-20261207/README.md"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/daiana-review-20261207/ci/course-exit-baseline.log",
+        "target": "course-exit-baseline.log"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/daiana-review-20261207/ci/course-exit-fix.patch",
+        "target": "course-exit-fix.patch"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/daiana-review-20261207/ci/course-exit-green.log",
+        "target": "course-exit-green.log"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/daiana-review-20261207/ci/course-exit-red.log",
+        "target": "course-exit-red.log"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/daiana-review-20261207/ci/course-exit-red.patch",
+        "target": "course-exit-red.patch"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/daiana-review-20261207/ci/log-copy-provenance.json",
+        "target": "log-copy-provenance.json"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/daiana-review-20261207/ci/manifest.json",
+        "target": "manifest.json"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/daiana-review-20261207/ci/memory-validation.json",
+        "target": "evidence/daiana-review-20261207/ci/memory-validation.json"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/daiana-review-20261207/ci/original-ci-log-bytes.zip",
+        "target": "original-ci-log-bytes.zip"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/daiana-review-20261207/ci/postmerge-web-failure-excerpt.log",
+        "target": "postmerge-web-failure-excerpt.log"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/daiana-review-20261207/ci/pr393-ci-16b45b67-terminal.json",
+        "target": "pr393-ci-16b45b67-terminal.json"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/daiana-review-20261207/ci/pr393-web-16b45b67-log.txt",
+        "target": "pr393-web-16b45b67-log.txt"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/daiana-review-20261207/ci/s19-failure-16b45b67-log.txt",
+        "target": "s19-failure-16b45b67-log.txt"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/daiana-review-20261207/ci/web-full.log",
+        "target": "web-full.log"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/daiana-review-20261207/ci/web-typecheck.log",
+        "target": "web-typecheck.log"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/daiana-review-20261207/hosted/deployment.json",
+        "target": "deployment.json"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/daiana-review-20261207/hosted/http-preflight.json",
+        "target": "http-preflight.json"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/daiana-review-20261207/hosted/hub-live-desktop.jpg",
+        "target": "hub-live-desktop.jpg"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/daiana-review-20261207/hosted/manifest.json",
+        "target": "manifest.json"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/PUBLIC-MANIFEST.json",
+        "target": "synthetic/PUBLIC-MANIFEST.json"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/README.md",
+        "target": "synthetic/README.md"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/daiana-review-20261207/memory-validation-final.json",
+        "target": "evidence/daiana-review-20261207/memory-validation-final.json"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/dots-recovery-20261207/original-c1-text-artifacts.zip",
+        "target": "original-c1-text-artifacts.zip"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/dots-recovery-20261207/text-normalization-provenance.json",
+        "target": "text-normalization-provenance.json"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/links-remote-20261205.json",
+        "target": "evidence/links-remote-20261205.json"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/quaderno-essenziale-20261209/baseline-runtime-manifest.json",
+        "target": "baseline-runtime-manifest.json"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/quaderno-essenziale-20261209/candidate-runtime-manifest.json",
+        "target": "candidate-runtime-manifest.json"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/quaderno-essenziale-20261209/student-courses-320.png",
+        "target": "student-courses-320.png"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/quaderno-essenziale-20261209/student-exercise-1280.png",
+        "target": "student-exercise-1280.png"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/quaderno-essenziale-20261209/student-exercise-320.png",
+        "target": "student-exercise-320.png"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/quaderno-essenziale-20261209/student-exercise-390.png",
+        "target": "student-exercise-390.png"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/quaderno-essenziale-20261209/student-feedback-1280.png",
+        "target": "student-feedback-1280.png"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/quaderno-essenziale-20261209/student-feedback-320.png",
+        "target": "student-feedback-320.png"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/quaderno-essenziale-20261209/student-feedback-390.png",
+        "target": "student-feedback-390.png"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/quaderno-essenziale-20261209/student-method-1280.png",
+        "target": "student-method-1280.png"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/quaderno-essenziale-20261209/student-method-320.png",
+        "target": "student-method-320.png"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/quaderno-essenziale-20261209/student-method-390.png",
+        "target": "student-method-390.png"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/quaderno-essenziale-20261209/student-notebook-1280-viewport-middle.png",
+        "target": "student-notebook-1280-viewport-middle.png"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/quaderno-essenziale-20261209/student-notebook-1280-viewport-top.png",
+        "target": "student-notebook-1280-viewport-top.png"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/quaderno-essenziale-20261209/student-notebook-1280.png",
+        "target": "student-notebook-1280.png"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/quaderno-essenziale-20261209/student-notebook-320.png",
+        "target": "student-notebook-320.png"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/quaderno-essenziale-20261209/student-notebook-390.png",
+        "target": "student-notebook-390.png"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/quaderno-essenziale-20261209/student-save-error-320.png",
+        "target": "student-save-error-320.png"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/quaderno-essenziale-20261209/student-welcome-1280.png",
+        "target": "student-welcome-1280.png"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/quaderno-essenziale-20261209/student-welcome-320.png",
+        "target": "student-welcome-320.png"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/quaderno-essenziale-20261209/student-welcome-390.png",
+        "target": "student-welcome-390.png"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/r11-audit-20261205/fig-01.jpg",
+        "target": "fig-01.jpg"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/r11-audit-20261205/fig-02.jpg",
+        "target": "fig-02.jpg"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/r11-audit-20261205/fig-03.jpg",
+        "target": "fig-03.jpg"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/r11-audit-20261205/fig-04.jpg",
+        "target": "fig-04.jpg"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/r11-audit-20261205/fig-05.jpg",
+        "target": "fig-05.jpg"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/r11-audit-20261205/fig-06.jpg",
+        "target": "fig-06.jpg"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/r11-audit-20261205/fig-07.jpg",
+        "target": "fig-07.jpg"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/r11-audit-20261205/fig-08.jpg",
+        "target": "fig-08.jpg"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/r11-audit-20261205/fig-09.jpg",
+        "target": "fig-09.jpg"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/r11-audit-20261205/fig-10.jpg",
+        "target": "fig-10.jpg"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/r11-audit-20261205/fig-11.jpg",
+        "target": "fig-11.jpg"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/r11-audit-20261205/fig-12.jpg",
+        "target": "fig-12.jpg"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/r11-audit-20261205/fig-13.jpg",
+        "target": "fig-13.jpg"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/r11-audit-20261205/fig-14.jpg",
+        "target": "fig-14.jpg"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/r11-audit-20261205/fig-15.jpg",
+        "target": "fig-15.jpg"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/r11-audit-20261205/fig-16.jpg",
+        "target": "fig-16.jpg"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/r11-audit-20261205/fig-17.jpg",
+        "target": "fig-17.jpg"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/r11-audit-20261205/fig-18.jpg",
+        "target": "fig-18.jpg"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/r11-audit-20261205/fig-19.jpg",
+        "target": "fig-19.jpg"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/r11-audit-20261205/fig-20.jpg",
+        "target": "fig-20.jpg"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/r11-audit-20261205/fig-21.jpg",
+        "target": "fig-21.jpg"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/r11-audit-20261205/fig-22.jpg",
+        "target": "fig-22.jpg"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/cric-memory/evidence/session-20261206/verification.json",
+        "target": "../cric-memory/evidence/session-20261206/verification.json"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/deliveries/2026-10-24-audio-v2/README.md",
+        "target": "../deliveries/2026-10-24-audio-v2/README.md"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/deliveries/2026-10-24-audio-v2/evidence/catalog/diagnosis.md",
+        "target": "../deliveries/2026-10-24-audio-v2/evidence/catalog/diagnosis.md"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/deliveries/2026-10-24-audio-v2/evidence/rea/README.md",
+        "target": "../deliveries/2026-10-24-audio-v2/evidence/rea/README.md"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/deliveries/2026-10-24-audio-v2/evidence/review/independent-review.md",
+        "target": "../deliveries/2026-10-24-audio-v2/evidence/review/independent-review.md"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/deliveries/2026-10-24-audio-v2/validation.md",
+        "target": "../deliveries/2026-10-24-audio-v2/validation.md"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/deliveries/2026-10-24-convergence/README.md",
+        "target": "../deliveries/2026-10-24-convergence/README.md#5-marketing-gate-del-26-ottobre"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/deliveries/2026-10-24-convergence/README.md",
+        "target": "../deliveries/2026-10-24-convergence/README.md"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/deliveries/2026-10-24-convergence/multimodal-mcp-contracts.md",
+        "target": "../deliveries/2026-10-24-convergence/multimodal-mcp-contracts.md#2-ponte-audio-e-lavagna-cosa-manca-realmente"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/deliveries/2026-10-24-convergence/multimodal-mcp-contracts.md",
+        "target": "../deliveries/2026-10-24-convergence/multimodal-mcp-contracts.md#3-dimostrazione-unica-il-vincolo-nella-legge-di-poiseuille"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/deliveries/2026-10-24-convergence/validation.md",
+        "target": "../deliveries/2026-10-24-convergence/validation.md#browser-percorso-e-screenshot"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/deliveries/2026-10-24-convergence/validation.md",
+        "target": "../deliveries/2026-10-24-convergence/validation.md"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/deliveries/2026-10-24-r1/README.md",
+        "target": "../deliveries/2026-10-24-r1/README.md"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/deliveries/2026-10-24-r1/validation.md",
+        "target": "../deliveries/2026-10-24-r1/validation.md"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/deliveries/2026-10-24-r2/README.md",
+        "target": "../deliveries/2026-10-24-r2/README.md"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/deliveries/2026-10-24-r2/operations.md",
+        "target": "../deliveries/2026-10-24-r2/operations.md"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/deliveries/2026-10-24-r2/prompts/MANDATO-R2B-PLUGIN-RISORSE.md",
+        "target": "../deliveries/2026-10-24-r2/prompts/MANDATO-R2B-PLUGIN-RISORSE.md"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/deliveries/2026-10-24-r2/research.md",
+        "target": "../deliveries/2026-10-24-r2/research.md"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/deliveries/2026-10-24-r2/validation.md",
+        "target": "../deliveries/2026-10-24-r2/validation.md"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/deliveries/2026-10-24-rea-deep-build/README.md",
+        "target": "../deliveries/2026-10-24-rea-deep-build/README.md"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/deliveries/2026-10-24-rea-deep-build/historical-recovery.md",
+        "target": "../deliveries/2026-10-24-rea-deep-build/historical-recovery.md"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/deliveries/2026-10-24-rea-deep-build/validation.md",
+        "target": "../deliveries/2026-10-24-rea-deep-build/validation.md"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/design/visual-reference-library/ACCEPTANCE.md",
+        "target": "../design/visual-reference-library/ACCEPTANCE.md"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/design/visual-reference-library/ARDESIA_atlante_visivo_36_modelli_2026-10-28.html",
+        "target": "../design/visual-reference-library/ARDESIA_atlante_visivo_36_modelli_2026-10-28.html"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/design/visual-reference-library/PHYSICS_3D_REFERENCE_ATLAS.md",
+        "target": "../design/visual-reference-library/PHYSICS_3D_REFERENCE_ATLAS.md"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/design/visual-reference-library/README.md",
+        "target": "../design/visual-reference-library/README.md"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/ops/PROJECT-CONVERGENCE.md",
+        "target": "PROJECT-CONVERGENCE.md"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/ops/closure1-20261028/integration-evidence.json",
+        "target": "closure1-20261028/integration-evidence.json"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/ops/convergence-2026-10-25/matrix.md",
+        "target": "convergence-2026-10-25/matrix.md"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/ops/convergence-2026-10-25/pr-outcomes.json",
+        "target": "convergence-2026-10-25/pr-outcomes.json"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/ops/convergence-2026-10-25/rea-summary.json",
+        "target": "convergence-2026-10-25/rea-summary.json"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/ops/convergence-2026-10-25/repro/README.md",
+        "target": "convergence-2026-10-25/repro/README.md"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/ops/four-courses-2026-10-25/README.md",
+        "target": "four-courses-2026-10-25/README.md"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/ops/four-courses-2026-10-25/objective-evidence.json",
+        "target": "four-courses-2026-10-25/objective-evidence.json"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/ops/public-demo-2026-10-25/README.md",
+        "target": "public-demo-2026-10-25/README.md"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/ops/public-demo-2026-10-25/public-release-authorization.json",
+        "target": "public-demo-2026-10-25/public-release-authorization.json"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "docs/product/ARDESIA_specifiche_integrali_ricostruite_2026-10-28.md",
+        "target": "../product/ARDESIA_specifiche_integrali_ricostruite_2026-10-28.md"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "handoffs/swarm-v2/README.md",
+        "target": "../../handoffs/swarm-v2/README.md"
+      },
+      {
+        "status": "LOCAL_MISSING",
+        "path": "handoffs/swarm-v2/S00/kirchhoff-composition.md",
+        "target": "../../handoffs/swarm-v2/S00/kirchhoff-composition.md"
+      }
+    ],
+    "meaning": "These paths were not materialized in either partial copy. This is not a full repository link PASS or proof those remote repository paths are missing. No HTTP requests; new PR and code blobs separately read via authenticated GitHub connector."
+  },
+  "whitespace": {
+    "command": "git diff --no-index --check source candidate",
+    "output": "",
+    "meaning": "No whitespace findings; no-index exit 1 denotes differences. Original worker report preserved in base64 archive before removing its one extra terminal LF from readable Markdown."
+  },
+  "technicalState": {
+    "command": "python bin/state/project_state.py --offline --print",
+    "exitCode": 2,
+    "output": "non sono in un repo git",
+    "status": "UNAVAILABLE in partial filesystem copy, no generated current state fabricated"
+  },
+  "recall": {
+    "context": "python bin/cric_memory.py context Paperclip --limit 4 --json",
+    "path": "python bin/cric_memory.py path WORK-PAPERCLIP-LOCAL-BOOTSTRAP WORK-CORPUS-RECONCILE --json",
+    "exitCode": 0
+  },
+  "remoteMemoryDisposition": "LOCAL_CANDIDATE_NOT_YET_PUBLISHED",
+  "limitations": [
+    "No full repository/HTTP link assertion",
+    "No application tests repeated by memory curator",
+    "No whole CI green claim for PR397",
+    "No historical 22-case replay, global fingerprint renewal, merge, deploy or human acceptance"
+  ]
+}

@@ -1,0 +1,415 @@
+{
+  "revisione": "1d36c065243eeb1a9b09bb8ab3aa9fba2ff800d1",
+  "inizio": "2026-12-10T12:08:06.639194+01:00",
+  "fine": "2026-12-10T12:09:49.753131+01:00",
+  "ambiente": "Server Python locale con database SQLite di prova. Chromium desktop e mobile; WebKit con viewport iPad.",
+  "tipo_di_prova": "Prove automatiche su browser reali, identità sintetiche e viewport emulati.",
+  "pubblicazione": "Questa verifica non distribuisce il servizio né misura l’apprendimento con persone.",
+  "originale_pdf_sha256": "1be062c0d62385c28614ad9adb174382e68000464d8e210dca5854d266493b22",
+  "copertina_web_sha256": "e8d4ae18e47a22903d85ce82c71a49369080754917c65b97b70436b5b04eb7ed",
+  "build_statico": {
+    "comando": "python3 tools/pubblica_statici.py",
+    "esito": "PASS"
+  },
+  "composizione": {
+    "test": 5,
+    "esito": "PASS",
+    "dettaglio": {
+      "resourceComposition": [
+        {
+          "composedSha256": "70e3add18412ab6bc1b0c9269f6d584074798b66ce9128b4a5c45d0311784cc9",
+          "javascriptSyntax": "PASS",
+          "nativeSha256": "a98368e315dbe09e7195c49044ae05689bee9a47bc85bb6a719ac15cf2004353",
+          "ref": "working-tree"
+        },
+        {
+          "composedSha256": "1a49184309bd52a2a030f0581638393819ce85b66cf97ba63604be5fa69ec537",
+          "javascriptSyntax": "PASS",
+          "nativeSha256": "8200aa5adf026372699790c21f60e0cf3f5fffcb705ef5ee36f609ac3c1e3ed9",
+          "ref": "2752bd80273bcbb0533c34916cc4178eef9cafbe"
+        }
+      ]
+    }
+  },
+  "esperienza_libro": {
+    "base": "http://127.0.0.1:8937",
+    "checks": [
+      {
+        "name": "PDF #401 identico"
+      },
+      {
+        "name": "Contenuto servito",
+        "detail": {
+          "index": 232,
+          "figure": 57,
+          "autoverifiche": 184,
+          "testi": 184
+        }
+      },
+      {
+        "name": "Identità pagina desktop"
+      },
+      {
+        "name": "Nessuno scorrimento orizzontale · desktop",
+        "detail": "Fisica per Medicina · Manuale Ardesia–CRIC"
+      },
+      {
+        "name": "Nessuno scorrimento orizzontale · desktop",
+        "detail": "Due colonne per misurare la pressione · Manuale Ardesia–CRIC"
+      },
+      {
+        "name": "Autoverifica e soluzione · desktop"
+      },
+      {
+        "name": "Dato di 12 cm indicato come ipotesi · desktop"
+      },
+      {
+        "name": "Indizio chiuso alla riprova · desktop"
+      },
+      {
+        "name": "Esercizio nativo raggiunto · desktop"
+      },
+      {
+        "name": "Nota precompilata sulla pagina corretta"
+      },
+      {
+        "name": "Corso precompilato C2"
+      },
+      {
+        "name": "Salvataggio volontario"
+      },
+      {
+        "name": "Segnalazione nel registro corrente dopo reload e ritorno alla pagina"
+      },
+      {
+        "name": "Console e runtime · desktop",
+        "detail": {
+          "errors": [],
+          "logs": []
+        }
+      },
+      {
+        "name": "Identità pagina telefono"
+      },
+      {
+        "name": "Nessuno scorrimento orizzontale · telefono",
+        "detail": "Fisica per Medicina · Manuale Ardesia–CRIC"
+      },
+      {
+        "name": "Nessuno scorrimento orizzontale · telefono",
+        "detail": "Due colonne per misurare la pressione · Manuale Ardesia–CRIC"
+      },
+      {
+        "name": "Autoverifica e soluzione · telefono"
+      },
+      {
+        "name": "Dato di 12 cm indicato come ipotesi · telefono"
+      },
+      {
+        "name": "Indizio chiuso alla riprova · telefono"
+      },
+      {
+        "name": "Esercizio nativo raggiunto · telefono"
+      },
+      {
+        "name": "Console e runtime · telefono",
+        "detail": {
+          "errors": [],
+          "logs": []
+        }
+      },
+      {
+        "name": "Identità pagina ipad"
+      },
+      {
+        "name": "Nessuno scorrimento orizzontale · ipad",
+        "detail": "Fisica per Medicina · Manuale Ardesia–CRIC"
+      },
+      {
+        "name": "Nessuno scorrimento orizzontale · ipad",
+        "detail": "Due colonne per misurare la pressione · Manuale Ardesia–CRIC"
+      },
+      {
+        "name": "Autoverifica e soluzione · ipad"
+      },
+      {
+        "name": "Dato di 12 cm indicato come ipotesi · ipad"
+      },
+      {
+        "name": "Indizio chiuso alla riprova · ipad"
+      },
+      {
+        "name": "Esercizio nativo raggiunto · ipad"
+      },
+      {
+        "name": "Console e runtime · ipad",
+        "detail": {
+          "errors": [],
+          "logs": []
+        }
+      },
+      {
+        "name": "Identità pagina 320px"
+      },
+      {
+        "name": "Nessuno scorrimento orizzontale · 320px",
+        "detail": "Fisica per Medicina · Manuale Ardesia–CRIC"
+      },
+      {
+        "name": "Nessuno scorrimento orizzontale · 320px",
+        "detail": "Due colonne per misurare la pressione · Manuale Ardesia–CRIC"
+      },
+      {
+        "name": "Autoverifica e soluzione · 320px"
+      },
+      {
+        "name": "Dato di 12 cm indicato come ipotesi · 320px"
+      },
+      {
+        "name": "Indizio chiuso alla riprova · 320px"
+      },
+      {
+        "name": "Esercizio nativo raggiunto · 320px"
+      },
+      {
+        "name": "Decodifica delle 57 figure",
+        "detail": {
+          "errors": []
+        }
+      },
+      {
+        "name": "232 pagine visitate a 320 px senza overflow",
+        "detail": []
+      },
+      {
+        "name": "Console e runtime · 320px",
+        "detail": {
+          "errors": [],
+          "logs": []
+        }
+      }
+    ],
+    "failures": []
+  },
+  "caso_pagina_176": [
+    {
+      "mode": "desktop",
+      "initial": {
+        "p": 27,
+        "f": 10,
+        "screen": 20
+      },
+      "modifica": 17,
+      "reset": 27,
+      "q_cm": 15.882352941176471,
+      "reading": "Distanza immagine q\n15,88 cm\nIngrandimento\n-0,5882 ×\nSchermo\nfuori fuoco",
+      "returnPage": "u5t11",
+      "default": {
+        "p": 30,
+        "f": 12,
+        "screen": 20
+      },
+      "errors": []
+    },
+    {
+      "mode": "ipad",
+      "initial": {
+        "p": 27,
+        "f": 10,
+        "screen": 20
+      },
+      "modifica": 17,
+      "reset": 27,
+      "q_cm": 15.882352941176471,
+      "reading": "Distanza immagine q\n15,88 cm\nIngrandimento\n-0,5882 ×\nSchermo\nfuori fuoco",
+      "returnPage": "u5t11",
+      "default": {
+        "p": 30,
+        "f": 12,
+        "screen": 20
+      },
+      "errors": []
+    }
+  ],
+  "accessibilita": [
+    {
+      "fragment": "indice",
+      "version": "4.14.1",
+      "rulesPassed": 25,
+      "violations": []
+    },
+    {
+      "fragment": "C5",
+      "version": "4.14.1",
+      "rulesPassed": 24,
+      "violations": []
+    },
+    {
+      "fragment": "u2t3",
+      "version": "4.14.1",
+      "rulesPassed": 21,
+      "violations": []
+    },
+    {
+      "fragment": "u5t11",
+      "version": "4.14.1",
+      "rulesPassed": 19,
+      "violations": []
+    }
+  ],
+  "studente": {
+    "browser": "158.0.8127.108",
+    "prova": [
+      {
+        "name": "All six public exercises, contextual corrections and signed retries work during an outage without additional API requests",
+        "status": "PASS"
+      },
+      {
+        "name": "Illustrative journal navigates by day, keyboard, topic and linked steps without private requests",
+        "status": "PASS"
+      },
+      {
+        "name": "Failed state load permits only bundled public activities, then reconnects",
+        "status": "PASS"
+      },
+      {
+        "name": "Native and multidiscipline JavaScript composition serves successfully",
+        "status": "PASS"
+      },
+      {
+        "name": "Public entry and three navigation sections at 1280/390/320 px",
+        "status": "PASS"
+      },
+      {
+        "name": "Six comparable courses with explicit proposal status",
+        "status": "PASS"
+      },
+      {
+        "name": "Public method and chosen support do not create an account or diagnose a number",
+        "status": "PASS"
+      },
+      {
+        "name": "Pending and failed saves preserve the answer and show no false success; retry saves it",
+        "status": "PASS"
+      },
+      {
+        "name": "Public demo enters a real native attempt and assistance survives reload",
+        "status": "PASS"
+      },
+      {
+        "name": "Native feedback returns to the notebook and Today resumes the same saved activity",
+        "status": "PASS"
+      },
+      {
+        "name": "C2 chosen help is integrated in native feedback and diary; original and V1 contract preserved",
+        "status": "PASS"
+      },
+      {
+        "name": "Assisted correct answer remains distinct from independent and delayed transfer",
+        "status": "PASS"
+      },
+      {
+        "name": "Loaded typography, primary control sizes and local high-contrast reader remain available",
+        "status": "PASS"
+      },
+      {
+        "name": "Logout and a new session cannot read the previous learner’s work",
+        "status": "PASS"
+      },
+      {
+        "name": "Legacy native practice and diary retain their labels and studio destinations",
+        "status": "PASS"
+      },
+      {
+        "name": "Book prose and inline formulas share native reading tools; p. 176 opens its authenticated optical case and returns",
+        "status": "PASS"
+      }
+    ],
+    "errori": []
+  },
+  "docente": {
+    "browser": "158.0.8127.108",
+    "prove": [
+      "Free tool, keyboard parameters, 2D view and presentation controls without prediction gating",
+      "Self-contained model case reopens with identical parameters, time and view in a second browser context",
+      "Public resource case is usable before login, with account access required for personal saves",
+      "Saved case persists across navigation/reload; a different account cannot read its private record",
+      "Collection → lesson → example → native practice → wrong answer → recovery → exact live case; reload and browser history preserve the reference without granting access",
+      "Teacher collection persists, shares only intended content, and student opens the same case and its real lesson",
+      "Revocation denies the old shared collection and reactivation creates a different token",
+      "Logout in another tab removes private collection and saved-case content from existing tabs",
+      "320/390px layouts and WCAG automated audits; ledger unchanged by tool/collection/reading navigation, with only explicit native practice recorded"
+    ],
+    "audit": [
+      {
+        "label": "resource-directory-desktop",
+        "violations": [],
+        "incomplete": [
+          "color-contrast"
+        ],
+        "passes": 23
+      },
+      {
+        "label": "free-tool-desktop",
+        "violations": [],
+        "incomplete": [
+          "color-contrast"
+        ],
+        "passes": 28
+      },
+      {
+        "label": "collection-desktop",
+        "violations": [],
+        "incomplete": [
+          "label-content-name-mismatch"
+        ],
+        "passes": 30
+      },
+      {
+        "label": "contextual-lesson-desktop",
+        "violations": [],
+        "incomplete": [
+          "color-contrast"
+        ],
+        "passes": 20
+      },
+      {
+        "label": "contextual-recovery-390",
+        "violations": [],
+        "incomplete": [
+          "color-contrast"
+        ],
+        "passes": 20
+      },
+      {
+        "label": "free-tool-320",
+        "violations": [],
+        "incomplete": [
+          "color-contrast"
+        ],
+        "passes": 29
+      },
+      {
+        "label": "collection-320",
+        "violations": [],
+        "incomplete": [],
+        "passes": 18
+      }
+    ],
+    "errori": []
+  },
+  "immagini": [
+    {
+      "file": "indice-desktop.png",
+      "sha256": "ec68de7f8cf83324c7fede7bd3976f3809953274e5c5b8d454e5c0daf3ef5546"
+    },
+    {
+      "file": "indice-telefono.png",
+      "sha256": "a11abe09f6e8b176d794a079786acf7aa976ab05e11fe2b41d15da0e17eba8be"
+    },
+    {
+      "file": "lettura-ipad.png",
+      "sha256": "92d3796ad00a4de5165f306d346c6f7ae3dd4bfeef4173912898c5e6573a630d"
+    }
+  ]
+}

@@ -1,0 +1,1751 @@
+{
+  "schemaVersion": 1,
+  "status": "fail",
+  "startedAt": "2026-12-09T18:22:24.684Z",
+  "finishedAt": "2026-12-09T18:22:27.143Z",
+  "runtime": {
+    "node": "v22.14.0",
+    "platform": "darwin",
+    "arch": "arm64"
+  },
+  "subject": {
+    "path": "input/head/officina-di-fisica/static/js/banchi/modelli/lente.js",
+    "sha256": "9ce9d6c7c459583a64b288100673fcdf97d45cd647f08969de87604fa4c07baa"
+  },
+  "oracle": "Intersezione razionale BigInt dei raggi y=-x/p e y=1-x/f; soglia stretta esatta |q-screen|<1/20.",
+  "uiGrid": {
+    "ranges": {
+      "p": "5..50 step 1",
+      "f": "5..25 step 1",
+      "screen": "5..65 step 1/20"
+    },
+    "states": 1160166,
+    "expectedStates": {
+      "infinite": 25221,
+      "virtual": 252210,
+      "outside": 133311,
+      "sharp": 1088,
+      "blur": 748336
+    },
+    "actualStates": {
+      "infinite": 25221,
+      "virtual": 252210,
+      "outside": 133311,
+      "sharp": 1231,
+      "blur": 748193,
+      "unknown": 0
+    }
+  },
+  "checks": 1160183,
+  "failures": {
+    "q": {
+      "count": 0,
+      "examples": []
+    },
+    "m": {
+      "count": 0,
+      "examples": []
+    },
+    "type": {
+      "count": 0,
+      "examples": []
+    },
+    "sharp": {
+      "count": 146,
+      "examples": [
+        {
+          "scope": "ui-grid",
+          "input": {
+            "p": 7,
+            "f": 6,
+            "screen": 41.95
+          },
+          "expected": false,
+          "actual": true
+        },
+        {
+          "scope": "ui-grid",
+          "input": {
+            "p": 7,
+            "f": 6,
+            "screen": 42.05
+          },
+          "expected": false,
+          "actual": true
+        },
+        {
+          "scope": "ui-grid",
+          "input": {
+            "p": 8,
+            "f": 7,
+            "screen": 55.95
+          },
+          "expected": false,
+          "actual": true
+        },
+        {
+          "scope": "ui-grid",
+          "input": {
+            "p": 8,
+            "f": 7,
+            "screen": 56.05
+          },
+          "expected": false,
+          "actual": true
+        },
+        {
+          "scope": "ui-grid",
+          "input": {
+            "p": 10,
+            "f": 8,
+            "screen": 39.95
+          },
+          "expected": false,
+          "actual": true
+        },
+        {
+          "scope": "ui-grid",
+          "input": {
+            "p": 10,
+            "f": 8,
+            "screen": 40.05
+          },
+          "expected": false,
+          "actual": true
+        },
+        {
+          "scope": "ui-grid",
+          "input": {
+            "p": 11,
+            "f": 6,
+            "screen": 13.15
+          },
+          "expected": false,
+          "actual": true
+        },
+        {
+          "scope": "ui-grid",
+          "input": {
+            "p": 11,
+            "f": 9,
+            "screen": 49.45
+          },
+          "expected": false,
+          "actual": true
+        },
+        {
+          "scope": "ui-grid",
+          "input": {
+            "p": 11,
+            "f": 9,
+            "screen": 49.55
+          },
+          "expected": false,
+          "actual": true
+        },
+        {
+          "scope": "ui-grid",
+          "input": {
+            "p": 12,
+            "f": 9,
+            "screen": 35.95
+          },
+          "expected": false,
+          "actual": true
+        },
+        {
+          "scope": "ui-grid",
+          "input": {
+            "p": 12,
+            "f": 9,
+            "screen": 36.05
+          },
+          "expected": false,
+          "actual": true
+        },
+        {
+          "scope": "ui-grid",
+          "input": {
+            "p": 12,
+            "f": 10,
+            "screen": 59.95
+          },
+          "expected": false,
+          "actual": true
+        }
+      ]
+    },
+    "focusState": {
+      "count": 146,
+      "examples": [
+        {
+          "scope": "ui-grid",
+          "input": {
+            "p": 7,
+            "f": 6,
+            "screen": 41.95
+          },
+          "expected": "blur",
+          "actual": "sharp"
+        },
+        {
+          "scope": "ui-grid",
+          "input": {
+            "p": 7,
+            "f": 6,
+            "screen": 42.05
+          },
+          "expected": "blur",
+          "actual": "sharp"
+        },
+        {
+          "scope": "ui-grid",
+          "input": {
+            "p": 8,
+            "f": 7,
+            "screen": 55.95
+          },
+          "expected": "blur",
+          "actual": "sharp"
+        },
+        {
+          "scope": "ui-grid",
+          "input": {
+            "p": 8,
+            "f": 7,
+            "screen": 56.05
+          },
+          "expected": "blur",
+          "actual": "sharp"
+        },
+        {
+          "scope": "ui-grid",
+          "input": {
+            "p": 10,
+            "f": 8,
+            "screen": 39.95
+          },
+          "expected": "blur",
+          "actual": "sharp"
+        },
+        {
+          "scope": "ui-grid",
+          "input": {
+            "p": 10,
+            "f": 8,
+            "screen": 40.05
+          },
+          "expected": "blur",
+          "actual": "sharp"
+        },
+        {
+          "scope": "ui-grid",
+          "input": {
+            "p": 11,
+            "f": 6,
+            "screen": 13.15
+          },
+          "expected": "blur",
+          "actual": "sharp"
+        },
+        {
+          "scope": "ui-grid",
+          "input": {
+            "p": 11,
+            "f": 9,
+            "screen": 49.45
+          },
+          "expected": "blur",
+          "actual": "sharp"
+        },
+        {
+          "scope": "ui-grid",
+          "input": {
+            "p": 11,
+            "f": 9,
+            "screen": 49.55
+          },
+          "expected": "blur",
+          "actual": "sharp"
+        },
+        {
+          "scope": "ui-grid",
+          "input": {
+            "p": 12,
+            "f": 9,
+            "screen": 35.95
+          },
+          "expected": "blur",
+          "actual": "sharp"
+        },
+        {
+          "scope": "ui-grid",
+          "input": {
+            "p": 12,
+            "f": 9,
+            "screen": 36.05
+          },
+          "expected": "blur",
+          "actual": "sharp"
+        },
+        {
+          "scope": "ui-grid",
+          "input": {
+            "p": 12,
+            "f": 10,
+            "screen": 59.95
+          },
+          "expected": "blur",
+          "actual": "sharp"
+        }
+      ]
+    },
+    "readings": {
+      "count": 146,
+      "examples": [
+        {
+          "scope": "ui-grid",
+          "input": {
+            "p": 7,
+            "f": 6,
+            "screen": 41.95
+          },
+          "expected": [
+            [
+              "Distanza immagine q",
+              42,
+              "cm"
+            ],
+            [
+              "Ingrandimento",
+              -6,
+              "×"
+            ],
+            [
+              "Schermo",
+              "fuori fuoco",
+              ""
+            ]
+          ],
+          "actual": [
+            [
+              "Distanza immagine q",
+              42,
+              "cm"
+            ],
+            [
+              "Ingrandimento",
+              -6,
+              "×"
+            ],
+            [
+              "Schermo",
+              "a fuoco",
+              ""
+            ]
+          ]
+        },
+        {
+          "scope": "ui-grid",
+          "input": {
+            "p": 7,
+            "f": 6,
+            "screen": 42.05
+          },
+          "expected": [
+            [
+              "Distanza immagine q",
+              42,
+              "cm"
+            ],
+            [
+              "Ingrandimento",
+              -6,
+              "×"
+            ],
+            [
+              "Schermo",
+              "fuori fuoco",
+              ""
+            ]
+          ],
+          "actual": [
+            [
+              "Distanza immagine q",
+              42,
+              "cm"
+            ],
+            [
+              "Ingrandimento",
+              -6,
+              "×"
+            ],
+            [
+              "Schermo",
+              "a fuoco",
+              ""
+            ]
+          ]
+        },
+        {
+          "scope": "ui-grid",
+          "input": {
+            "p": 8,
+            "f": 7,
+            "screen": 55.95
+          },
+          "expected": [
+            [
+              "Distanza immagine q",
+              56,
+              "cm"
+            ],
+            [
+              "Ingrandimento",
+              -7,
+              "×"
+            ],
+            [
+              "Schermo",
+              "fuori fuoco",
+              ""
+            ]
+          ],
+          "actual": [
+            [
+              "Distanza immagine q",
+              56,
+              "cm"
+            ],
+            [
+              "Ingrandimento",
+              -7,
+              "×"
+            ],
+            [
+              "Schermo",
+              "a fuoco",
+              ""
+            ]
+          ]
+        },
+        {
+          "scope": "ui-grid",
+          "input": {
+            "p": 8,
+            "f": 7,
+            "screen": 56.05
+          },
+          "expected": [
+            [
+              "Distanza immagine q",
+              56,
+              "cm"
+            ],
+            [
+              "Ingrandimento",
+              -7,
+              "×"
+            ],
+            [
+              "Schermo",
+              "fuori fuoco",
+              ""
+            ]
+          ],
+          "actual": [
+            [
+              "Distanza immagine q",
+              56,
+              "cm"
+            ],
+            [
+              "Ingrandimento",
+              -7,
+              "×"
+            ],
+            [
+              "Schermo",
+              "a fuoco",
+              ""
+            ]
+          ]
+        },
+        {
+          "scope": "ui-grid",
+          "input": {
+            "p": 10,
+            "f": 8,
+            "screen": 39.95
+          },
+          "expected": [
+            [
+              "Distanza immagine q",
+              40,
+              "cm"
+            ],
+            [
+              "Ingrandimento",
+              -4,
+              "×"
+            ],
+            [
+              "Schermo",
+              "fuori fuoco",
+              ""
+            ]
+          ],
+          "actual": [
+            [
+              "Distanza immagine q",
+              40,
+              "cm"
+            ],
+            [
+              "Ingrandimento",
+              -4,
+              "×"
+            ],
+            [
+              "Schermo",
+              "a fuoco",
+              ""
+            ]
+          ]
+        },
+        {
+          "scope": "ui-grid",
+          "input": {
+            "p": 10,
+            "f": 8,
+            "screen": 40.05
+          },
+          "expected": [
+            [
+              "Distanza immagine q",
+              40,
+              "cm"
+            ],
+            [
+              "Ingrandimento",
+              -4,
+              "×"
+            ],
+            [
+              "Schermo",
+              "fuori fuoco",
+              ""
+            ]
+          ],
+          "actual": [
+            [
+              "Distanza immagine q",
+              40,
+              "cm"
+            ],
+            [
+              "Ingrandimento",
+              -4,
+              "×"
+            ],
+            [
+              "Schermo",
+              "a fuoco",
+              ""
+            ]
+          ]
+        },
+        {
+          "scope": "ui-grid",
+          "input": {
+            "p": 11,
+            "f": 6,
+            "screen": 13.15
+          },
+          "expected": [
+            [
+              "Distanza immagine q",
+              13.2,
+              "cm"
+            ],
+            [
+              "Ingrandimento",
+              -1.2,
+              "×"
+            ],
+            [
+              "Schermo",
+              "fuori fuoco",
+              ""
+            ]
+          ],
+          "actual": [
+            [
+              "Distanza immagine q",
+              13.2,
+              "cm"
+            ],
+            [
+              "Ingrandimento",
+              -1.2,
+              "×"
+            ],
+            [
+              "Schermo",
+              "a fuoco",
+              ""
+            ]
+          ]
+        },
+        {
+          "scope": "ui-grid",
+          "input": {
+            "p": 11,
+            "f": 9,
+            "screen": 49.45
+          },
+          "expected": [
+            [
+              "Distanza immagine q",
+              49.5,
+              "cm"
+            ],
+            [
+              "Ingrandimento",
+              -4.5,
+              "×"
+            ],
+            [
+              "Schermo",
+              "fuori fuoco",
+              ""
+            ]
+          ],
+          "actual": [
+            [
+              "Distanza immagine q",
+              49.5,
+              "cm"
+            ],
+            [
+              "Ingrandimento",
+              -4.5,
+              "×"
+            ],
+            [
+              "Schermo",
+              "a fuoco",
+              ""
+            ]
+          ]
+        },
+        {
+          "scope": "ui-grid",
+          "input": {
+            "p": 11,
+            "f": 9,
+            "screen": 49.55
+          },
+          "expected": [
+            [
+              "Distanza immagine q",
+              49.5,
+              "cm"
+            ],
+            [
+              "Ingrandimento",
+              -4.5,
+              "×"
+            ],
+            [
+              "Schermo",
+              "fuori fuoco",
+              ""
+            ]
+          ],
+          "actual": [
+            [
+              "Distanza immagine q",
+              49.5,
+              "cm"
+            ],
+            [
+              "Ingrandimento",
+              -4.5,
+              "×"
+            ],
+            [
+              "Schermo",
+              "a fuoco",
+              ""
+            ]
+          ]
+        },
+        {
+          "scope": "ui-grid",
+          "input": {
+            "p": 12,
+            "f": 9,
+            "screen": 35.95
+          },
+          "expected": [
+            [
+              "Distanza immagine q",
+              36,
+              "cm"
+            ],
+            [
+              "Ingrandimento",
+              -3,
+              "×"
+            ],
+            [
+              "Schermo",
+              "fuori fuoco",
+              ""
+            ]
+          ],
+          "actual": [
+            [
+              "Distanza immagine q",
+              36,
+              "cm"
+            ],
+            [
+              "Ingrandimento",
+              -3,
+              "×"
+            ],
+            [
+              "Schermo",
+              "a fuoco",
+              ""
+            ]
+          ]
+        },
+        {
+          "scope": "ui-grid",
+          "input": {
+            "p": 12,
+            "f": 9,
+            "screen": 36.05
+          },
+          "expected": [
+            [
+              "Distanza immagine q",
+              36,
+              "cm"
+            ],
+            [
+              "Ingrandimento",
+              -3,
+              "×"
+            ],
+            [
+              "Schermo",
+              "fuori fuoco",
+              ""
+            ]
+          ],
+          "actual": [
+            [
+              "Distanza immagine q",
+              36,
+              "cm"
+            ],
+            [
+              "Ingrandimento",
+              -3,
+              "×"
+            ],
+            [
+              "Schermo",
+              "a fuoco",
+              ""
+            ]
+          ]
+        },
+        {
+          "scope": "ui-grid",
+          "input": {
+            "p": 12,
+            "f": 10,
+            "screen": 59.95
+          },
+          "expected": [
+            [
+              "Distanza immagine q",
+              60,
+              "cm"
+            ],
+            [
+              "Ingrandimento",
+              -5,
+              "×"
+            ],
+            [
+              "Schermo",
+              "fuori fuoco",
+              ""
+            ]
+          ],
+          "actual": [
+            [
+              "Distanza immagine q",
+              60,
+              "cm"
+            ],
+            [
+              "Ingrandimento",
+              -5,
+              "×"
+            ],
+            [
+              "Schermo",
+              "a fuoco",
+              ""
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "totalFailures": 438,
+  "discriminants": [
+    {
+      "input": {
+        "p": 30,
+        "f": 12,
+        "screen": 20
+      },
+      "expected": {
+        "q": 20,
+        "m": -0.6666666666666666,
+        "type": "reale, capovolta",
+        "sharp": true,
+        "focusState": "sharp",
+        "readings": [
+          [
+            "Distanza immagine q",
+            20,
+            "cm"
+          ],
+          [
+            "Ingrandimento",
+            -0.6666666666666666,
+            "×"
+          ],
+          [
+            "Schermo",
+            "a fuoco",
+            ""
+          ]
+        ]
+      },
+      "actual": {
+        "q": 20,
+        "m": -0.6666666666666666,
+        "type": "reale, capovolta",
+        "sharp": true,
+        "focusState": "sharp",
+        "readings": [
+          [
+            "Distanza immagine q",
+            20,
+            "cm"
+          ],
+          [
+            "Ingrandimento",
+            -0.6666666666666666,
+            "×"
+          ],
+          [
+            "Schermo",
+            "a fuoco",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "input": {
+        "p": 20,
+        "f": 10,
+        "screen": 20
+      },
+      "expected": {
+        "q": 20,
+        "m": -1,
+        "type": "reale, capovolta",
+        "sharp": true,
+        "focusState": "sharp",
+        "readings": [
+          [
+            "Distanza immagine q",
+            20,
+            "cm"
+          ],
+          [
+            "Ingrandimento",
+            -1,
+            "×"
+          ],
+          [
+            "Schermo",
+            "a fuoco",
+            ""
+          ]
+        ]
+      },
+      "actual": {
+        "q": 20,
+        "m": -1,
+        "type": "reale, capovolta",
+        "sharp": true,
+        "focusState": "sharp",
+        "readings": [
+          [
+            "Distanza immagine q",
+            20,
+            "cm"
+          ],
+          [
+            "Ingrandimento",
+            -1,
+            "×"
+          ],
+          [
+            "Schermo",
+            "a fuoco",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "input": {
+        "p": 5,
+        "f": 10,
+        "screen": 10
+      },
+      "expected": {
+        "q": -10,
+        "m": 2,
+        "type": "virtuale, diritta",
+        "sharp": false,
+        "focusState": "virtual",
+        "readings": [
+          [
+            "Distanza immagine q",
+            -10,
+            "cm"
+          ],
+          [
+            "Ingrandimento",
+            2,
+            "×"
+          ],
+          [
+            "Schermo",
+            "immagine virtuale, non proiettabile",
+            ""
+          ]
+        ]
+      },
+      "actual": {
+        "q": -10,
+        "m": 2,
+        "type": "virtuale, diritta",
+        "sharp": false,
+        "focusState": "virtual",
+        "readings": [
+          [
+            "Distanza immagine q",
+            -10,
+            "cm"
+          ],
+          [
+            "Ingrandimento",
+            2,
+            "×"
+          ],
+          [
+            "Schermo",
+            "immagine virtuale, non proiettabile",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "input": {
+        "p": 12,
+        "f": 12,
+        "screen": 20
+      },
+      "expected": {
+        "q": "Infinity",
+        "m": null,
+        "type": "all’infinito",
+        "sharp": false,
+        "focusState": "infinite",
+        "readings": [
+          [
+            "Distanza immagine q",
+            "∞",
+            "cm"
+          ],
+          [
+            "Ingrandimento",
+            null,
+            "×"
+          ],
+          [
+            "Schermo",
+            "nessun fuoco a distanza finita",
+            ""
+          ]
+        ]
+      },
+      "actual": {
+        "q": "Infinity",
+        "m": null,
+        "type": "all’infinito",
+        "sharp": false,
+        "focusState": "infinite",
+        "readings": [
+          [
+            "Distanza immagine q",
+            "∞",
+            "cm"
+          ],
+          [
+            "Ingrandimento",
+            null,
+            "×"
+          ],
+          [
+            "Schermo",
+            "nessun fuoco a distanza finita",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "input": {
+        "p": 26,
+        "f": 25,
+        "screen": 65
+      },
+      "expected": {
+        "q": 650,
+        "m": -25,
+        "type": "reale, capovolta",
+        "sharp": false,
+        "focusState": "outside",
+        "readings": [
+          [
+            "Distanza immagine q",
+            650,
+            "cm"
+          ],
+          [
+            "Ingrandimento",
+            -25,
+            "×"
+          ],
+          [
+            "Schermo",
+            "fuoco oltre la corsa dello schermo",
+            ""
+          ]
+        ]
+      },
+      "actual": {
+        "q": 650,
+        "m": -25,
+        "type": "reale, capovolta",
+        "sharp": false,
+        "focusState": "outside",
+        "readings": [
+          [
+            "Distanza immagine q",
+            650,
+            "cm"
+          ],
+          [
+            "Ingrandimento",
+            -25,
+            "×"
+          ],
+          [
+            "Schermo",
+            "fuoco oltre la corsa dello schermo",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "input": {
+        "p": 31,
+        "f": 12,
+        "screen": 19.55
+      },
+      "expected": {
+        "q": 19.57894736842105,
+        "m": -0.631578947368421,
+        "type": "reale, capovolta",
+        "sharp": true,
+        "focusState": "sharp",
+        "readings": [
+          [
+            "Distanza immagine q",
+            19.57894736842105,
+            "cm"
+          ],
+          [
+            "Ingrandimento",
+            -0.631578947368421,
+            "×"
+          ],
+          [
+            "Schermo",
+            "a fuoco",
+            ""
+          ]
+        ]
+      },
+      "actual": {
+        "q": 19.57894736842105,
+        "m": -0.631578947368421,
+        "type": "reale, capovolta",
+        "sharp": true,
+        "focusState": "sharp",
+        "readings": [
+          [
+            "Distanza immagine q",
+            19.57894736842105,
+            "cm"
+          ],
+          [
+            "Ingrandimento",
+            -0.631578947368421,
+            "×"
+          ],
+          [
+            "Schermo",
+            "a fuoco",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "input": {
+        "p": 31,
+        "f": 12,
+        "screen": 19.6
+      },
+      "expected": {
+        "q": 19.57894736842105,
+        "m": -0.631578947368421,
+        "type": "reale, capovolta",
+        "sharp": true,
+        "focusState": "sharp",
+        "readings": [
+          [
+            "Distanza immagine q",
+            19.57894736842105,
+            "cm"
+          ],
+          [
+            "Ingrandimento",
+            -0.631578947368421,
+            "×"
+          ],
+          [
+            "Schermo",
+            "a fuoco",
+            ""
+          ]
+        ]
+      },
+      "actual": {
+        "q": 19.57894736842105,
+        "m": -0.631578947368421,
+        "type": "reale, capovolta",
+        "sharp": true,
+        "focusState": "sharp",
+        "readings": [
+          [
+            "Distanza immagine q",
+            19.57894736842105,
+            "cm"
+          ],
+          [
+            "Ingrandimento",
+            -0.631578947368421,
+            "×"
+          ],
+          [
+            "Schermo",
+            "a fuoco",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "input": {
+        "p": 31,
+        "f": 12,
+        "screen": 19.65
+      },
+      "expected": {
+        "q": 19.57894736842105,
+        "m": -0.631578947368421,
+        "type": "reale, capovolta",
+        "sharp": false,
+        "focusState": "blur",
+        "readings": [
+          [
+            "Distanza immagine q",
+            19.57894736842105,
+            "cm"
+          ],
+          [
+            "Ingrandimento",
+            -0.631578947368421,
+            "×"
+          ],
+          [
+            "Schermo",
+            "fuori fuoco",
+            ""
+          ]
+        ]
+      },
+      "actual": {
+        "q": 19.57894736842105,
+        "m": -0.631578947368421,
+        "type": "reale, capovolta",
+        "sharp": false,
+        "focusState": "blur",
+        "readings": [
+          [
+            "Distanza immagine q",
+            19.57894736842105,
+            "cm"
+          ],
+          [
+            "Ingrandimento",
+            -0.631578947368421,
+            "×"
+          ],
+          [
+            "Schermo",
+            "fuori fuoco",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "input": {
+        "p": 30,
+        "f": 5,
+        "screen": 6.05
+      },
+      "expected": {
+        "q": 6,
+        "m": -0.2,
+        "type": "reale, capovolta",
+        "sharp": false,
+        "focusState": "blur",
+        "readings": [
+          [
+            "Distanza immagine q",
+            6,
+            "cm"
+          ],
+          [
+            "Ingrandimento",
+            -0.2,
+            "×"
+          ],
+          [
+            "Schermo",
+            "fuori fuoco",
+            ""
+          ]
+        ]
+      },
+      "actual": {
+        "q": 6,
+        "m": -0.2,
+        "type": "reale, capovolta",
+        "sharp": true,
+        "focusState": "sharp",
+        "readings": [
+          [
+            "Distanza immagine q",
+            6,
+            "cm"
+          ],
+          [
+            "Ingrandimento",
+            -0.2,
+            "×"
+          ],
+          [
+            "Schermo",
+            "a fuoco",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "input": {
+        "p": 30,
+        "f": 12,
+        "screen": 20.05
+      },
+      "expected": {
+        "q": 20,
+        "m": -0.6666666666666666,
+        "type": "reale, capovolta",
+        "sharp": false,
+        "focusState": "blur",
+        "readings": [
+          [
+            "Distanza immagine q",
+            20,
+            "cm"
+          ],
+          [
+            "Ingrandimento",
+            -0.6666666666666666,
+            "×"
+          ],
+          [
+            "Schermo",
+            "fuori fuoco",
+            ""
+          ]
+        ]
+      },
+      "actual": {
+        "q": 20,
+        "m": -0.6666666666666666,
+        "type": "reale, capovolta",
+        "sharp": false,
+        "focusState": "blur",
+        "readings": [
+          [
+            "Distanza immagine q",
+            20,
+            "cm"
+          ],
+          [
+            "Ingrandimento",
+            -0.6666666666666666,
+            "×"
+          ],
+          [
+            "Schermo",
+            "fuori fuoco",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "input": {
+        "p": 25,
+        "f": 5,
+        "screen": 6.2
+      },
+      "expected": {
+        "q": 6.25,
+        "m": -0.25,
+        "type": "reale, capovolta",
+        "sharp": false,
+        "focusState": "blur",
+        "readings": [
+          [
+            "Distanza immagine q",
+            6.25,
+            "cm"
+          ],
+          [
+            "Ingrandimento",
+            -0.25,
+            "×"
+          ],
+          [
+            "Schermo",
+            "fuori fuoco",
+            ""
+          ]
+        ]
+      },
+      "actual": {
+        "q": 6.25,
+        "m": -0.25,
+        "type": "reale, capovolta",
+        "sharp": true,
+        "focusState": "sharp",
+        "readings": [
+          [
+            "Distanza immagine q",
+            6.25,
+            "cm"
+          ],
+          [
+            "Ingrandimento",
+            -0.25,
+            "×"
+          ],
+          [
+            "Schermo",
+            "a fuoco",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "input": {
+        "p": 25,
+        "f": 5,
+        "screen": 6.3
+      },
+      "expected": {
+        "q": 6.25,
+        "m": -0.25,
+        "type": "reale, capovolta",
+        "sharp": false,
+        "focusState": "blur",
+        "readings": [
+          [
+            "Distanza immagine q",
+            6.25,
+            "cm"
+          ],
+          [
+            "Ingrandimento",
+            -0.25,
+            "×"
+          ],
+          [
+            "Schermo",
+            "fuori fuoco",
+            ""
+          ]
+        ]
+      },
+      "actual": {
+        "q": 6.25,
+        "m": -0.25,
+        "type": "reale, capovolta",
+        "sharp": true,
+        "focusState": "sharp",
+        "readings": [
+          [
+            "Distanza immagine q",
+            6.25,
+            "cm"
+          ],
+          [
+            "Ingrandimento",
+            -0.25,
+            "×"
+          ],
+          [
+            "Schermo",
+            "a fuoco",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "input": {
+        "p": 39,
+        "f": 24.375,
+        "screen": 65
+      },
+      "expected": {
+        "q": 65,
+        "m": -1.6666666666666667,
+        "type": "reale, capovolta",
+        "sharp": true,
+        "focusState": "sharp",
+        "readings": [
+          [
+            "Distanza immagine q",
+            65,
+            "cm"
+          ],
+          [
+            "Ingrandimento",
+            -1.6666666666666667,
+            "×"
+          ],
+          [
+            "Schermo",
+            "a fuoco",
+            ""
+          ]
+        ]
+      },
+      "actual": {
+        "q": 65,
+        "m": -1.6666666666666667,
+        "type": "reale, capovolta",
+        "sharp": true,
+        "focusState": "sharp",
+        "readings": [
+          [
+            "Distanza immagine q",
+            65,
+            "cm"
+          ],
+          [
+            "Ingrandimento",
+            -1.6666666666666667,
+            "×"
+          ],
+          [
+            "Schermo",
+            "a fuoco",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "input": {
+        "p": 39,
+        "f": 24.374999046325684,
+        "screen": 65
+      },
+      "expected": {
+        "q": 64.99999321831642,
+        "m": -1.666666492777344,
+        "type": "reale, capovolta",
+        "sharp": true,
+        "focusState": "sharp",
+        "readings": [
+          [
+            "Distanza immagine q",
+            64.99999321831642,
+            "cm"
+          ],
+          [
+            "Ingrandimento",
+            -1.666666492777344,
+            "×"
+          ],
+          [
+            "Schermo",
+            "a fuoco",
+            ""
+          ]
+        ]
+      },
+      "actual": {
+        "q": 64.99999321831642,
+        "m": -1.666666492777344,
+        "type": "reale, capovolta",
+        "sharp": true,
+        "focusState": "sharp",
+        "readings": [
+          [
+            "Distanza immagine q",
+            64.99999321831642,
+            "cm"
+          ],
+          [
+            "Ingrandimento",
+            -1.666666492777344,
+            "×"
+          ],
+          [
+            "Schermo",
+            "a fuoco",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "input": {
+        "p": 39,
+        "f": 24.375000953674316,
+        "screen": 65
+      },
+      "expected": {
+        "q": 65.00000678168448,
+        "m": -1.666666840556012,
+        "type": "reale, capovolta",
+        "sharp": false,
+        "focusState": "outside",
+        "readings": [
+          [
+            "Distanza immagine q",
+            65.00000678168448,
+            "cm"
+          ],
+          [
+            "Ingrandimento",
+            -1.666666840556012,
+            "×"
+          ],
+          [
+            "Schermo",
+            "fuoco oltre la corsa dello schermo",
+            ""
+          ]
+        ]
+      },
+      "actual": {
+        "q": 65.00000678168448,
+        "m": -1.666666840556012,
+        "type": "reale, capovolta",
+        "sharp": false,
+        "focusState": "outside",
+        "readings": [
+          [
+            "Distanza immagine q",
+            65.00000678168448,
+            "cm"
+          ],
+          [
+            "Ingrandimento",
+            -1.666666840556012,
+            "×"
+          ],
+          [
+            "Schermo",
+            "fuoco oltre la corsa dello schermo",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "input": {
+        "p": 11.999999046325684,
+        "f": 12,
+        "screen": 20
+      },
+      "expected": {
+        "q": -150994932,
+        "m": 12582912,
+        "type": "virtuale, diritta",
+        "sharp": false,
+        "focusState": "virtual",
+        "readings": [
+          [
+            "Distanza immagine q",
+            -150994932,
+            "cm"
+          ],
+          [
+            "Ingrandimento",
+            12582912,
+            "×"
+          ],
+          [
+            "Schermo",
+            "immagine virtuale, non proiettabile",
+            ""
+          ]
+        ]
+      },
+      "actual": {
+        "q": -150994932,
+        "m": 12582912,
+        "type": "virtuale, diritta",
+        "sharp": false,
+        "focusState": "virtual",
+        "readings": [
+          [
+            "Distanza immagine q",
+            -150994932,
+            "cm"
+          ],
+          [
+            "Ingrandimento",
+            12582912,
+            "×"
+          ],
+          [
+            "Schermo",
+            "immagine virtuale, non proiettabile",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "input": {
+        "p": 12.000000953674316,
+        "f": 12,
+        "screen": 20
+      },
+      "expected": {
+        "q": 150994956,
+        "m": -12582912,
+        "type": "reale, capovolta",
+        "sharp": false,
+        "focusState": "outside",
+        "readings": [
+          [
+            "Distanza immagine q",
+            150994956,
+            "cm"
+          ],
+          [
+            "Ingrandimento",
+            -12582912,
+            "×"
+          ],
+          [
+            "Schermo",
+            "fuoco oltre la corsa dello schermo",
+            ""
+          ]
+        ]
+      },
+      "actual": {
+        "q": 150994956,
+        "m": -12582912,
+        "type": "reale, capovolta",
+        "sharp": false,
+        "focusState": "outside",
+        "readings": [
+          [
+            "Distanza immagine q",
+            150994956,
+            "cm"
+          ],
+          [
+            "Ingrandimento",
+            -12582912,
+            "×"
+          ],
+          [
+            "Schermo",
+            "fuoco oltre la corsa dello schermo",
+            ""
+          ]
+        ]
+      }
+    }
+  ]
+}

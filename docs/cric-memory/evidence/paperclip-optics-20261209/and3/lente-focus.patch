@@ -1,0 +1,20 @@
+--- a/officina-di-fisica/static/js/banchi/modelli/lente.js
++++ b/officina-di-fisica/static/js/banchi/modelli/lente.js
+@@ -8,13 +8,16 @@
+ const screenLimits = params.find((p) => p.key === 'screen');
+ export function solve(p) {
+   const s = models.C5(p);
++  const focusDelta = Math.abs(s.q - p.screen);
++  const focusRoundingGuard =
++    Number.EPSILON * Math.max(1, Math.abs(s.q), Math.abs(p.screen));
+   const focusState = !Number.isFinite(s.q)
+     ? 'infinite'
+     : s.q < 0
+       ? 'virtual'
+       : s.q < screenLimits.min || s.q > screenLimits.max
+         ? 'outside'
+-        : Math.abs(s.q - p.screen) < 0.05
++        : focusDelta + focusRoundingGuard < 0.05
+           ? 'sharp'
+           : 'blur';
+   return { ...s, sharp: focusState === 'sharp', focusState };

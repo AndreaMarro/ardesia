@@ -1,0 +1,71 @@
+{
+  "revisions": [
+    {
+      "commit": "d5963c823bc063d060b67feb3fd9c380a35e6d83",
+      "profile": "1a3502eb7459884e9278fd10c11211d5dfae3fa89c4fe489e4c3d116c72a8bba",
+      "files": 421
+    },
+    {
+      "commit": "67c4fefe8d5d4804a242da822421b485425d9d6c",
+      "profile": "d0ef3da7f46e3bd7becf0f6089a9918ed261bb3c69d51dd292d81643583c6736",
+      "files": 442
+    },
+    {
+      "commit": "7c12dd89bec4d6bd4edfc9743e02d01da70015ed",
+      "profile": "bb92213b3df3c1bbfb237d00834ecf25eab6acfc9e4b16ec9656506f6707a806",
+      "files": 442
+    }
+  ],
+  "previousCI": {
+    "added": [
+      "contracts/error-diary-v2.schema.json",
+      "contracts/external-reports-v1.schema.json",
+      "migrations/005_external_reports.sql",
+      "server/adapters/external_report_sources.py",
+      "server/adapters/external_reports.py",
+      "server/adapters/review_repository.py",
+      "server/application/external_reports.py",
+      "server/application/review.py",
+      "server/domain/external_reports.py",
+      "static/giornale.css",
+      "static/js/c2-aiuti.js",
+      "static/js/external-reports.js",
+      "static/js/giornale.js",
+      "static/js/notebook-pilots.js",
+      "static/js/primo-passo.js",
+      "static/js/primopasso.js",
+      "static/js/studente-model.js",
+      "static/js/studente.js",
+      "static/primo-passo.css",
+      "static/studente.css",
+      "static/studente.html"
+    ],
+    "removed": [],
+    "changed": [
+      "contracts/openapi.json",
+      "server/adapters/hosted.py",
+      "server/application/error_diary.py",
+      "server/domain/error_diary.py",
+      "server/web.py",
+      "static/index.html",
+      "static/js/app.js",
+      "static/js/banchi/modelli/lente.js",
+      "static/js/diario.js",
+      "static/js/practice.js"
+    ],
+    "protocolChanged": false,
+    "sameProfile": false
+  },
+  "diaryDelta": {
+    "added": [],
+    "removed": [],
+    "changed": [
+      "static/giornale.css",
+      "static/js/giornale.js"
+    ],
+    "protocolChanged": false,
+    "sameProfile": false
+  },
+  "externalPathRejected": true,
+  "scientificApproval": false
+}

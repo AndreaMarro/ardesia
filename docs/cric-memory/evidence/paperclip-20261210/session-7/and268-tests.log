@@ -1,0 +1,40 @@
+TAP version 13
+# Subtest: Pitot liquid column stays inside its containing tube over the whole grid
+ok 1 - Pitot liquid column stays inside its containing tube over the whole grid
+  ---
+  duration_ms: 1.280958
+  ...
+# Subtest: Couette velocity arrows point with the moving plate and their cones clear it
+ok 2 - Couette velocity arrows point with the moving plate and their cones clear it
+  ---
+  duration_ms: 0.292541
+  ...
+# Subtest: Poiseuille comparison uses one scale: speed ratio 8 and flow ratio 32
+ok 3 - Poiseuille comparison uses one scale: speed ratio 8 and flow ratio 32
+  ---
+  duration_ms: 0.680625
+  ...
+# Subtest: SIM-C2-L005-05 bifurcation law remains unchanged
+ok 4 - SIM-C2-L005-05 bifurcation law remains unchanged
+  ---
+  duration_ms: 0.083875
+  ...
+# Subtest: actual Couette primitives clear full cone and sample the linear law on every legal setting
+ok 5 - actual Couette primitives clear full cone and sample the linear law on every legal setting
+  ---
+  duration_ms: 1.114083
+  ...
+# Subtest: actual Pitot glass geometry is invariant while dynamic head follows speed squared
+ok 6 - actual Pitot glass geometry is invariant while dynamic head follows speed squared
+  ---
+  duration_ms: 9.01275
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 89.612375
