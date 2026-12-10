@@ -4,6 +4,14 @@
 
 [Dossier di recupero](evidence/quaderno-essenziale-20261209/README.md). Scelta attuata nel consumer e ramo prodotto pubblicato su dfbe0210; 476 file verificati con manifest, uno normalizzato nel solo LF terminale (AST identico). Ricevuta Mac 12 gruppi sintetici PASS; CI della nuova head, verifica hosted e accettazione umana ancora pendenti. Nessuna integrazione in main o rilascio. Le sezioni sotto sono snapshot storici.
 
+## Stato al 10 dicembre 2026, ore 14:28
+
+Lo ZIP con i due ingressi Mac è stato collaudato su Chrome e WebKit. Il kit commerciale è pronto e sei file sono stati riscaricati via link pubblico. Il run 48551098428 ha superato i 940 test. La #399 è aperta per revisione su `42cd993b0`. Il primo collaudo multipiattaforma e la simulazione C2 WebKit hanno segnalato errori. La produzione usa ancora la versione precedente. L’installazione Turso rimane su Starter gratuito con letture bloccate. Al prossimo periodo di quota, dal 1° gennaio, ripetere una lettura indipendente su ciascun archivio per conoscere lo stato effettivo. [Dossier e prove](evidence/paperclip-20261210/rilascio-integrato/README.md)
+
+## Stato al 10 dicembre 2026, ore 13:53
+
+Andrea ha mantenuto Starter gratuito. Le letture di entrambi gli archivi remoti restano bloccate; produzione non promossa. In locale due lettori e 13 fascicoli hanno superato la prova su due istanze. Il produttore del corpus è verde. La preintegrazione in #399, ora su base `officina-di-fisica`, ha superato compilazione e coesistenza, poi ha rilevato tre errori nella verifica di una fixture congelata. [Decisione e prove](evidence/paperclip-20261210/rilascio-integrato/README.md)
+
 ## Verifiche del 10 dicembre 2026, ore 13
 
 Il video docente del raccordo è consegnato. Il produttore del corpus e la preintegrazione della candidata sono in corso. Il quaderno ospitato richiede il ripristino delle letture su due database. [Ricevute di video, controlli, costi e archivio](evidence/paperclip-20261210/rilascio-integrato/README.md)

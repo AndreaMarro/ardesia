@@ -1,5 +1,15 @@
 # Ripresa CRIC · 10 dicembre 2026
 
+### Ripresa dal controllo delle 14:28
+
+Controllare la testa effettiva della #399 e gli esiti successivi al checkpoint di `42cd993b0`. Per il corpus utilizzare il run 48551098428 da 940 test superati. Il kit commerciale e lo ZIP Mac a due ingressi sono consegnati. Mantenere Starter gratuito. Sul successivo periodo di quota, eseguire `SELECT 1` distintamente in Preview e Production. Verificare poi i percorsi remoti di studente e docente prima della promozione. [Istantanea GitHub](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/candidata-399.json) · [Consegna e disponibilità](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/README.md)
+
+### Checkpoint precedente, ore 13:53
+
+Dal checkpoint delle 13:53, proseguire dalla fixture congelata della [preintegrazione 48545329528](https://github.com/AndreaMarro/ardesia/actions/runs/48545329528). Conservare produttore già riuscito, impronta degli input e base `officina-di-fisica` della #399. Aggiornare lo stesso nodo di memoria con gli esiti successivi. La [scelta Starter](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/archivi-decisione-starter.json) mantiene invariata la fatturazione; la [prova dei 13 PDF](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/quaderno-e-fascicoli.json) riguarda due istanze locali.
+
+### Checkpoint precedente, ore 13
+
 Per riprendere dal checkpoint delle 13 del 10 dicembre, leggere la [ricevuta del video, del produttore e della preintegrazione](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/checkpoint-docente-controlli.json). Registrare gli esiti terminali dei run 48539052210 e 48541110057, l’impronta del corpus e la disponibilità effettiva dei due archivi prima di aggiornare lo stato del rilascio. Il [verbale Paperclip](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/regia-paperclip.md) distingue impegni aperti e consumi riconciliati.
 
 Sulla candidata c3b6a47ca con il richiamo scaduto corretto, le sei schede AND-11 si aprono dalla guida docente. Le etichette dei cinque banchi C2 lasciano visibili gli strumenti su telefono, iPad e desktop. Il run 48539052210 verifica il corpus aggiornato. Vercel serve il libro e la landing. La prova degli archivi remoti restituiva 503. [Dossier e ricevute](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/README.md)
