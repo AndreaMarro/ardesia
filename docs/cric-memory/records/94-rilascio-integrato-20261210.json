@@ -4,7 +4,7 @@
       "id": "EVIDENCE-CRIC-20261210-PRODOTTO-KIT",
       "type": "evidence",
       "title": "Manuale, sei guide docente e kit commerciale integrati",
-      "summary": "Lettore e quaderno nativi, sei casi dalla guida docente e richiamo dopo l’aiuto verificati in locale. Kit pronto alle 12:01. Video docente integrativo verificato per intero. Build ospitata verificata. Quota del provider blocca le due basi remote; il corpus della candidata è in verifica.",
+      "summary": "Sei casi docente e demo del raccordo. Due identità sintetiche e 13 PDF verificati in locale. Il produttore del corpus è riuscito. L’ultima preintegrazione fallisce su una fixture congelata. Andrea ha mantenuto Starter gratuito; letture remote bloccate e produzione non promossa.",
       "work_status": "implemented",
       "evidence_status": "verified",
       "acceptance_status": "pending",
@@ -28,9 +28,15 @@
         "overlapsAfter": 0,
         "demoDocenteSeconds": 28.294218,
         "demoDocenteSha256": "bd508d656045e22686bfec838731b122179f57981d0612e11e6bc880021e349b",
-        "preIntegrationRun": 48541110057
+        "preIntegrationRun": 48545329528,
+        "preIntegrationConclusion": "failure",
+        "producerConclusion": "success",
+        "localPdfDownloadsVerified": 13,
+        "remoteReadStateAtCheckpoint": "BLOCKED",
+        "remoteStoragePlan": "Starter",
+        "productionPromoted": false
       },
-      "observed_at": "2026-12-10T13:08:00+01:00",
+      "observed_at": "2026-12-10T13:56:01+01:00",
       "recorded_at": "2026-12-10",
       "sources": [
         {
@@ -77,6 +83,15 @@
         },
         {
           "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/checkpoint-docente-controlli.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/archivi-decisione-starter.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/quaderno-e-fascicoli.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/esiti-preintegrazione-e-decisione.json"
         }
       ],
       "tags": [

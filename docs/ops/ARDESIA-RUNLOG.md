@@ -1414,3 +1414,7 @@ Sulla candidata 7d59cec3c con il richiamo scaduto corretto, le sei schede AND-11
 Sul composto c3b6a47ca sono passati il collaudo dello ZIP e nove audit HTTPS. Cinque banchi C2 hanno etichette riposizionate. Il produttore 48539052210 è in corso. [Ricevute della candidata](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/README.md)
 
 Checkpoint delle 13 del 10 dicembre. Demo docente C2 verificata a 1×; 48 ammissioni Paperclip, 43 ricevute terminali, 1,255061 USD riconciliati. Il produttore 48539052210 e la preintegrazione 48541110057 attendono l’esito terminale. Le due connessioni dati restituivano SQL BLOCKED alle 12:54. [Ricevute, costi e stato dei controlli](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/README.md).
+
+## 10 dicembre 2026 · Starter gratuito e preintegrazione
+
+Alle 13:40 Andrea ha mantenuto Starter gratuito e annullato l’acquisto. Due archivi restano bloccati, produzione non promossa. Collaudati in locale due lettori e 13 PDF. È riuscito il produttore 48539052210. Dopo i controlli superati su compilazione nuova, ripresa e coesistenza, la preintegrazione 48545329528 ha registrato tre errori su una fixture congelata in 933 test. La #399 ha per base `officina-di-fisica`. [Dossier e ricevute](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/README.md)

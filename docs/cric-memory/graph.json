@@ -5889,7 +5889,7 @@
       "edges": 888,
       "nodes": 247,
       "record_files": 15,
-      "sources": 686
+      "sources": 689
     },
     "generator": "bin/cric_memory.py",
     "inputs": [
@@ -5959,14 +5959,14 @@
       },
       {
         "path": "docs/cric-memory/records/94-rilascio-integrato-20261210.json",
-        "sha256": "4d22dd36fbe8f3b0e823032aee7fb7df7396e31b92ea6231cc2bb7ca2eeac2a5"
+        "sha256": "dd4b5ac287b848897ad95c6c9efd7209b8b2e133afba832cef286a1f93047388"
       },
       {
         "path": "docs/cric-memory/viewer.template.html",
         "sha256": "537f28ebe91737c97df35edb3279dc06f556f841581fd2d0d1de7feee10db944"
       }
     ],
-    "source_hash": "024e5ba0b89088a5b9f993a39deb9544a6fd3b1136fb00a859d16b20e7a3c797"
+    "source_hash": "546c9cf642cc5d5e90db76a72b29ba011a4ffd9aa6965a4b743f0f93d0d340f6"
   },
   "nodes": [
     {
@@ -10552,7 +10552,7 @@
       "acceptance_status": "pending",
       "evidence_status": "verified",
       "id": "EVIDENCE-CRIC-20261210-PRODOTTO-KIT",
-      "observed_at": "2026-12-10T13:08:00+01:00",
+      "observed_at": "2026-12-10T13:56:01+01:00",
       "recorded_at": "2026-12-10",
       "scope": {
         "buildCommit": "e1ad7188a80c064e303439543ac613eef974df76",
@@ -10561,11 +10561,15 @@
         "demoDocenteSeconds": 28.294218,
         "demoDocenteSha256": "bd508d656045e22686bfec838731b122179f57981d0612e11e6bc880021e349b",
         "integratedProduct": "c3b6a47ca14f3dec91f54a7f7e9d780386bdd10c",
+        "localPdfDownloadsVerified": 13,
         "marketingAssetsArchiveSha256": "9aa7a5b10223abf215b8f69877992eb2112091facf4bbee9fd92692cf1293c11",
         "nodeTestsPassed": 339,
         "overlapsAfter": 0,
         "pdfPages": 233,
-        "preIntegrationRun": 48541110057,
+        "preIntegrationConclusion": "failure",
+        "preIntegrationRun": 48545329528,
+        "producerConclusion": "success",
+        "productionPromoted": false,
         "profiledViews": 3,
         "publicArchiveHealth": 503,
         "pythonTestsPassed": 132,
@@ -10574,6 +10578,8 @@
           "AND-10",
           "AND-11"
         ],
+        "remoteReadStateAtCheckpoint": "BLOCKED",
+        "remoteStoragePlan": "Starter",
         "visualComparisons": 32
       },
       "sources": [
@@ -10621,9 +10627,18 @@
         },
         {
           "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/checkpoint-docente-controlli.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/archivi-decisione-starter.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/quaderno-e-fascicoli.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/esiti-preintegrazione-e-decisione.json"
         }
       ],
-      "summary": "Lettore e quaderno nativi, sei casi dalla guida docente e richiamo dopo l’aiuto verificati in locale. Kit pronto alle 12:01. Video docente integrativo verificato per intero. Build ospitata verificata. Quota del provider blocca le due basi remote; il corpus della candidata è in verifica.",
+      "summary": "Sei casi docente e demo del raccordo. Due identità sintetiche e 13 PDF verificati in locale. Il produttore del corpus è riuscito. L’ultima preintegrazione fallisce su una fixture congelata. Andrea ha mantenuto Starter gratuito; letture remote bloccate e produzione non promossa.",
       "tags": [
         "manuale",
         "docente",

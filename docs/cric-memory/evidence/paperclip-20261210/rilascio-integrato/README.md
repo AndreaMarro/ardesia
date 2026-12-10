@@ -35,3 +35,19 @@ Paperclip registra 48 ammissioni su 64, 43 ricevute terminali riconciliate per 1
 Nella prova delle 12:54, le due connessioni di destinazione hanno risposto separatamente HTTP 200 al provider, ma SELECT 1 ha restituito SQL BLOCKED sia in Preview sia in Production per superamento della quota gratuita. La piattaforma segnala l’indisponibilità con HTTP 503. Il preventivo Turso Developer è 5,99 USD al mese, più imposte o commissioni applicabili, con addebiti per uso eccedente disabilitati. Copre un’installazione con tre database collegati, di cui due per CRIC. La fatturazione è rimasta invariata. Il preventivo appartiene al servizio dati e non entra nel consumo Paperclip. [Prova di disponibilità e preventivo](disponibilita-archivi.json)
 
 Alla rilevazione di questo checkpoint, il [produttore 48539052210](https://github.com/AndreaMarro/ardesia/actions/runs/48539052210) lavorava sugli input firmati della candidata e la [preintegrazione 48541110057](https://github.com/AndreaMarro/ardesia/actions/runs/48541110057) attendeva il mutex. I run precedenti conservano soltanto artefatti parziali. L’esito terminale sulla stessa impronta e il successivo controllo della candidata restano da registrare.
+
+## Decisione sullo Starter e prove della candidata · 10 dicembre, dalle 13:40
+
+Alle 13:40 Andrea ha scelto di mantenere il piano Starter gratuito dell’installazione Turso. Il preventivo Developer è stato annullato; addebiti per l’acquisto pari a zero. La scelta è stata registrata alle 13:41. Nell’ultima doppia lettura, HTTP 200 dal provider e SQL BLOCKED a SELECT 1 in Preview e Production. Nessuna migrazione eseguita; produzione non promossa. [Ricevuta aggiornata della scelta e delle letture](archivi-decisione-starter.json)
+
+Due identità sintetiche hanno aperto il quaderno su due istanze HTTP locali successive con la stessa SQLite e cache separate. Dopo lo spegnimento della prima, lo studente ha ritrovato quesito, risposta e aiuto. Il secondo diario era vuoto e il tentativo dell’altro lettore restituiva 404. I 13 fascicoli scaricati (13.505.837 byte) coincidono con le rispettive impronte. La dispensa C6 è stata rigenerata in 8 pagine A4 e 3 parti durevoli. Le scritture remote sono state zero; la continuità fra deployment HTTPS resta da provare. [Ricevuta integrale del quaderno e dei fascicoli](quaderno-e-fascicoli.json)
+
+Il [produttore 48539052210](https://github.com/AndreaMarro/ardesia/actions/runs/48539052210) ha concluso con successo alle 13:16 italiane su 534 input con impronta `b9fa19b68afb957a16c10ac27bef8a5e2e0498ee6e75b0d646dd741b1e5409ee`. Artefatto `16403849414` di 100.313.609 byte, SHA-256 `69e23634fa5cfc48766194862ea552c6d6efd33e282364ec819fa825e839d2c9`.
+
+| Preintegrazione | Fine, ora italiana | Esito sulla revisione indicata |
+| --- | --- | --- |
+| [48541110057](https://github.com/AndreaMarro/ardesia/actions/runs/48541110057) · `558183d0f` | 13:15 | Cancellata prima dell’avvio dei job. |
+| [48543735505](https://github.com/AndreaMarro/ardesia/actions/runs/48543735505) · `5cc2096e9` | 13:20 | Fallita al controllo ETL sulle sei chiusure C1 ancora riferite alla vecchia revisione. |
+| [48545329528](https://github.com/AndreaMarro/ardesia/actions/runs/48545329528) · `71e8005c2` | 13:52 | Compilazioni da zero e in ripresa e prova di coesistenza riuscite. La suite completa ha eseguito 933 test con 3 errori sul confronto dei byte di una fixture congelata C2. |
+
+La correzione in corso riguarda `tests/corpus/test_C2_hydraulics_buoyancy_code_partial.py`. Il successivo esito va acquisito sullo stesso input. La [candidata #399](https://github.com/AndreaMarro/ardesia/pull/399) punta direttamente alla base `officina-di-fisica`. [Impronte, passaggi ed esiti GitHub](esiti-preintegrazione-e-decisione.json).

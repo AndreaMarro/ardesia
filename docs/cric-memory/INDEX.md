@@ -4,7 +4,7 @@ Generato da `python3 bin/cric_memory.py build`; modificare i record, non questo 
 
 Situazione dichiarata: **2026-12-09**. La validazione tecnica non attesta la verità delle affermazioni.
 
-Impronta degli input: `024e5ba0b89088a5b9f993a39deb9544a6fd3b1136fb00a859d16b20e7a3c797`.
+Impronta degli input: `546c9cf642cc5d5e90db76a72b29ba011a4ffd9aa6965a4b743f0f93d0d340f6`.
 
 | Nodo | Tipo | Lavoro | Prove | Accettazione |
 | --- | --- | --- | --- | --- |
@@ -3257,7 +3257,7 @@ Collegamenti e rimandi inversi:
 
 ## EVIDENCE-CRIC-20261210-PRODOTTO-KIT — Manuale, sei guide docente e kit commerciale integrati
 
-Lettore e quaderno nativi, sei casi dalla guida docente e richiamo dopo l’aiuto verificati in locale. Kit pronto alle 12:01. Video docente integrativo verificato per intero. Build ospitata verificata. Quota del provider blocca le due basi remote; il corpus della candidata è in verifica.
+Sei casi docente e demo del raccordo. Due identità sintetiche e 13 PDF verificati in locale. Il produttore del corpus è riuscito. L’ultima preintegrazione fallisce su una fixture congelata. Andrea ha mantenuto Starter gratuito; letture remote bloccate e produzione non promossa.
 
 Fonti:
 
@@ -3276,6 +3276,9 @@ Fonti:
 - [docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/regia-paperclip.md](../../docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/regia-paperclip.md)
 - [docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/disponibilita-archivi.json](../../docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/disponibilita-archivi.json)
 - [docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/checkpoint-docente-controlli.json](../../docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/checkpoint-docente-controlli.json)
+- [docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/archivi-decisione-starter.json](../../docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/archivi-decisione-starter.json)
+- [docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/quaderno-e-fascicoli.json](../../docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/quaderno-e-fascicoli.json)
+- [docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/esiti-preintegrazione-e-decisione.json](../../docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/esiti-preintegrazione-e-decisione.json)
 
 Collegamenti e rimandi inversi:
 
