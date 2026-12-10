@@ -303,7 +303,7 @@ export const meccanica = {
     b.line([path[0], path[4]], c.verde, true);
     b.ball(path[0], 0.08, c.verde);
     b.ball(path[4], 0.08, c.ocra);
-    b.label([0, 1.12, 0], 'Due estremi alla stessa quota');
+    b.label([0, 1.2, path[0][2]], 'Due estremi alla stessa quota');
   },
   urto(b, s) {
     rail(b);
