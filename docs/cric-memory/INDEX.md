@@ -4,7 +4,7 @@ Generato da `python3 bin/cric_memory.py build`; modificare i record, non questo 
 
 Situazione dichiarata: **2026-12-09**. La validazione tecnica non attesta la verità delle affermazioni.
 
-Impronta degli input: `c6a9edcd58d494fdc523e86791459208e2bbf80301e5d74491f16a22d7f3250b`.
+Impronta degli input: `b3b681082ca927c1c1f7b13611a518bbf53981c22ed24f7e746b06824f41d8a0`.
 
 | Nodo | Tipo | Lavoro | Prove | Accettazione |
 | --- | --- | --- | --- | --- |
@@ -143,7 +143,7 @@ Impronta degli input: `c6a9edcd58d494fdc523e86791459208e2bbf80301e5d74491f16a22d
 | [EVIDENCE-DOTS-RECOVERY-20261207 — Recuperate sei Pages e undici artefatti Dots](#node-EVIDENCE-DOTS-RECOVERY-20261207) | evidence | completed | observed | not_applicable |
 | [EVIDENCE-LOCAL-AGENTS-NOT-STARTED — Avvio locale non verificato: Paperclip parziale e Desktop Commander senza dispositivi](#node-EVIDENCE-LOCAL-AGENTS-NOT-STARTED) | evidence | historical | claimed | not_applicable |
 | [EVIDENCE-PAPERCLIP-20261209 — Paperclip: incarico reale e rettifica delle inferenze](#node-EVIDENCE-PAPERCLIP-20261209) | evidence | completed | observed | not_applicable |
-| [EVIDENCE-PAPERCLIP-20261210 — Paperclip · diario e allenamento C1–C6 con doppia revisione](#node-EVIDENCE-PAPERCLIP-20261210) | evidence | completed | observed | not_applicable |
+| [EVIDENCE-PAPERCLIP-20261210 — Paperclip · manuale illustrato, diario e ripresa del corpus](#node-EVIDENCE-PAPERCLIP-20261210) | evidence | completed | observed | not_applicable |
 | [EVIDENCE-PUBLIC-HEALTH — Pubblico: health conferma ac3084e0](#node-EVIDENCE-PUBLIC-HEALTH) | evidence | active | verified | not_applicable |
 | [EVIDENCE-QUADERNO-MAC-20261209 — Ricevuta sintetica browser Mac e 19 schermate](#node-EVIDENCE-QUADERNO-MAC-20261209) | evidence | completed | observed | not_applicable |
 | [EVIDENCE-QUADERNO-RECONSTRUCTION-20261209 — Ricostruzione verificata e push del runtime](#node-EVIDENCE-QUADERNO-RECONSTRUCTION-20261209) | evidence | completed | verified | not_applicable |
@@ -3338,9 +3338,9 @@ Collegamenti e rimandi inversi:
 
 <a id="node-EVIDENCE-PAPERCLIP-20261210"></a>
 
-## EVIDENCE-PAPERCLIP-20261210 — Paperclip · diario e allenamento C1–C6 con doppia revisione
+## EVIDENCE-PAPERCLIP-20261210 — Paperclip · manuale illustrato, diario e ripresa del corpus
 
-Candidata 7c12dd89b. Il diario è nella PR #399. Allenamento offline separato in bozza con 16 schede, 3 corrette e riesaminate, 11 riscontri mirati. Il controllo parziale C2 non risolve evidence. Restano letture online e accettazione umana.
+Candidata 1351da1aa, 28 prove locali superate, CI con 23 successi e evidence fallita. Libro #401 collegato a 57 prove sulle figure con due revisioni e 184 autoverifiche originali. Dieci lotti completati. Nuova raccolta 035 da riconciliare. Bozza, nessuna pubblicazione.
 
 Fonti:
 
@@ -3356,13 +3356,14 @@ Fonti:
 - [docs/cric-memory/evidence/paperclip-20261210/session-3/compare\_profiles.py](../../docs/cric-memory/evidence/paperclip-20261210/session-3/compare_profiles.py)
 - [docs/cric-memory/evidence/paperclip-20261210/session-3/teaching.json](../../docs/cric-memory/evidence/paperclip-20261210/session-3/teaching.json)
 - [docs/ops/ARDESIA-RUNLOG.md#paperclip-allenamento-20261210](../../docs/ops/ARDESIA-RUNLOG.md#paperclip-allenamento-20261210)
+- [docs/cric-memory/evidence/paperclip-20261210/session-4/README.md](../../docs/cric-memory/evidence/paperclip-20261210/session-4/README.md)
 
 Collegamenti e rimandi inversi:
 
 - ← `supported_by` [WORK-PAPERCLIP-LOCAL-BOOTSTRAP](#node-WORK-PAPERCLIP-LOCAL-BOOTSTRAP) — Configurazione locale e ricevute delle inferenze.
 - ← `supported_by` [WORK-QUADERNO-ESSENZIALE-20261209](#node-WORK-QUADERNO-ESSENZIALE-20261209) — Azione dopo aiuto e collaudo locale su #399.
-- ← `supported_by` [WORK-C1-C6-QUADERNI](#node-WORK-C1-C6-QUADERNI) — Dalle sei schede di AND-7 alla bozza offline AND-59–105 con due revisioni e riprova.
-- ← `supported_by` [WORK-CORPUS-RECONCILE](#node-WORK-CORPUS-RECONCILE) — AND-5 delimita la diagnosi. AND-54 e AND-55 verificano leggi e clock C2 senza sostituire le prove storiche.
+- ← `supported_by` [WORK-C1-C6-QUADERNI](#node-WORK-C1-C6-QUADERNI) — Dalle consegne iniziali al lettore del libro, 57 prove sulle figure e 184 autoverifiche originali, con diario offline.
+- ← `supported_by` [WORK-CORPUS-RECONCILE](#node-WORK-CORPUS-RECONCILE) — AND-53 collega diagnosi, campionamento C2 e nuova raccolta 035 sulla candidata 1351da1aa. La riconciliazione completa rimane aperta.
 
 <a id="node-EVIDENCE-PUBLIC-HEALTH"></a>
 
@@ -4410,7 +4411,7 @@ Fonti:
 
 Collegamenti e rimandi inversi:
 
-- → `supported_by` [EVIDENCE-PAPERCLIP-20261210](#node-EVIDENCE-PAPERCLIP-20261210) — Dalle sei schede di AND-7 alla bozza offline AND-59–105 con due revisioni e riprova.
+- → `supported_by` [EVIDENCE-PAPERCLIP-20261210](#node-EVIDENCE-PAPERCLIP-20261210) — Dalle consegne iniziali al lettore del libro, 57 prove sulle figure e 184 autoverifiche originali, con diario offline.
 - → `supported_by` [EVIDENCE-C5-QUADERNO](#node-EVIDENCE-C5-QUADERNO) — Design preliminare, non idoneità dei fascicoli nativi.
 - → `depends_on` [WORK-HUMAN-ACCEPTANCE](#node-WORK-HUMAN-ACCEPTANCE) — Restano i gate scientifico/editoriale e di fruibilità.
 - → `related_to` [EVIDENCE-C1-C6-NATIVE-RECOVERY](#node-EVIDENCE-C1-C6-NATIVE-RECOVERY) — Raccordo con risorse e tentativo esistente.
@@ -4445,7 +4446,7 @@ Fonti:
 Collegamenti e rimandi inversi:
 
 - → `supported_by` [EVIDENCE-PAPERCLIP-20261209](#node-EVIDENCE-PAPERCLIP-20261209) — La diagnosi identifica una divergenza di byte; il seguito ottico resta separato dal profilo globale.
-- → `supported_by` [EVIDENCE-PAPERCLIP-20261210](#node-EVIDENCE-PAPERCLIP-20261210) — AND-5 delimita la diagnosi. AND-54 e AND-55 verificano leggi e clock C2 senza sostituire le prove storiche.
+- → `supported_by` [EVIDENCE-PAPERCLIP-20261210](#node-EVIDENCE-PAPERCLIP-20261210) — AND-53 collega diagnosi, campionamento C2 e nuova raccolta 035 sulla candidata 1351da1aa. La riconciliazione completa rimane aperta.
 - → `blocked_by` [EVIDENCE-CORPUS-FAILURE](#node-EVIDENCE-CORPUS-FAILURE)
 - → `supported_by` [EVIDENCE-CORPUS-PAIRED-PINS-20261206](#node-EVIDENCE-CORPUS-PAIRED-PINS-20261206)
 - → `supported_by` [CLAIM-CORPUS-ADVANCED](#node-CLAIM-CORPUS-ADVANCED)

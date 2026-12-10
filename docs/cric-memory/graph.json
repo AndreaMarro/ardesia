@@ -102,14 +102,14 @@
     {
       "from": "WORK-C1-C6-QUADERNI",
       "id": "E-PC10-03",
-      "reason": "Dalle sei schede di AND-7 alla bozza offline AND-59–105 con due revisioni e riprova.",
+      "reason": "Dalle consegne iniziali al lettore del libro, 57 prove sulle figure e 184 autoverifiche originali, con diario offline.",
       "to": "EVIDENCE-PAPERCLIP-20261210",
       "type": "supported_by"
     },
     {
       "from": "WORK-CORPUS-RECONCILE",
       "id": "E-PC10-04",
-      "reason": "AND-5 delimita la diagnosi. AND-54 e AND-55 verificano leggi e clock C2 senza sostituire le prove storiche.",
+      "reason": "AND-53 collega diagnosi, campionamento C2 e nuova raccolta 035 sulla candidata 1351da1aa. La riconciliazione completa rimane aperta.",
       "to": "EVIDENCE-PAPERCLIP-20261210",
       "type": "supported_by"
     },
@@ -5819,7 +5819,7 @@
       "edges": 878,
       "nodes": 243,
       "record_files": 11,
-      "sources": 652
+      "sources": 653
     },
     "generator": "bin/cric_memory.py",
     "inputs": [
@@ -5873,14 +5873,14 @@
       },
       {
         "path": "docs/cric-memory/records/90-paperclip-20261210.json",
-        "sha256": "e5e0521c670906b616dc579ba5dbbc81bad338dff07cb81b3c4cb64fd6b86ed0"
+        "sha256": "a17ffcbabc87960b0966323ef30cddb3ac0dd5bda257e3cdc5cdd93fdd79c376"
       },
       {
         "path": "docs/cric-memory/viewer.template.html",
         "sha256": "537f28ebe91737c97df35edb3279dc06f556f841581fd2d0d1de7feee10db944"
       }
     ],
-    "source_hash": "c6a9edcd58d494fdc523e86791459208e2bbf80301e5d74491f16a22d7f3250b"
+    "source_hash": "b3b681082ca927c1c1f7b13611a518bbf53981c22ed24f7e746b06824f41d8a0"
   },
   "nodes": [
     {
@@ -10700,16 +10700,20 @@
         {
           "observed_at": "2026-12-10",
           "path": "docs/ops/ARDESIA-RUNLOG.md#paperclip-allenamento-20261210"
+        },
+        {
+          "observed_at": "2026-12-10",
+          "path": "docs/cric-memory/evidence/paperclip-20261210/session-4/README.md"
         }
       ],
-      "summary": "Candidata 7c12dd89b. Il diario è nella PR #399. Allenamento offline separato in bozza con 16 schede, 3 corrette e riesaminate, 11 riscontri mirati. Il controllo parziale C2 non risolve evidence. Restano letture online e accettazione umana.",
+      "summary": "Candidata 1351da1aa, 28 prove locali superate, CI con 23 successi e evidence fallita. Libro #401 collegato a 57 prove sulle figure con due revisioni e 184 autoverifiche originali. Dieci lotti completati. Nuova raccolta 035 da riconciliare. Bozza, nessuna pubblicazione.",
       "tags": [
         "Paperclip",
         "CRIC",
         "diario",
         "C1-C6"
       ],
-      "title": "Paperclip · diario e allenamento C1–C6 con doppia revisione",
+      "title": "Paperclip · manuale illustrato, diario e ripresa del corpus",
       "type": "evidence",
       "work_status": "completed"
     },
