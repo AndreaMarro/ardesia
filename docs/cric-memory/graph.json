@@ -5889,7 +5889,7 @@
       "edges": 888,
       "nodes": 247,
       "record_files": 15,
-      "sources": 689
+      "sources": 692
     },
     "generator": "bin/cric_memory.py",
     "inputs": [
@@ -5959,14 +5959,14 @@
       },
       {
         "path": "docs/cric-memory/records/94-rilascio-integrato-20261210.json",
-        "sha256": "dd4b5ac287b848897ad95c6c9efd7209b8b2e133afba832cef286a1f93047388"
+        "sha256": "d48fc6c0032cec4b08a36ee18a10263f290877fc3fd86cf9c72e8cd8bc3f9f6c"
       },
       {
         "path": "docs/cric-memory/viewer.template.html",
         "sha256": "537f28ebe91737c97df35edb3279dc06f556f841581fd2d0d1de7feee10db944"
       }
     ],
-    "source_hash": "546c9cf642cc5d5e90db76a72b29ba011a4ffd9aa6965a4b743f0f93d0d340f6"
+    "source_hash": "c94e9e8216ca42e0f7004513dbde09517e0cfd76f8b0643fed9c40d0dda54ebc"
   },
   "nodes": [
     {
@@ -10552,34 +10552,52 @@
       "acceptance_status": "pending",
       "evidence_status": "verified",
       "id": "EVIDENCE-CRIC-20261210-PRODOTTO-KIT",
-      "observed_at": "2026-12-10T13:56:01+01:00",
+      "observed_at": "2026-12-10T14:28:06+01:00",
       "recorded_at": "2026-12-10",
       "scope": {
+        "applicationFilesComparedToGit": 603,
         "buildCommit": "e1ad7188a80c064e303439543ac613eef974df76",
+        "candidateBaseAtCheckpoint": "officina-di-fisica",
+        "candidateHeadAtCheckpoint": "42cd993b05e4da4c98720ba6409731145589c310",
+        "candidateReviewAtCheckpoint": "ready",
+        "corpusTestsPassed": 940,
         "courseGuides": 6,
         "currentEvidenceRun": 48539052210,
         "demoDocenteSeconds": 28.294218,
         "demoDocenteSha256": "bd508d656045e22686bfec838731b122179f57981d0612e11e6bc880021e349b",
         "integratedProduct": "c3b6a47ca14f3dec91f54a7f7e9d780386bdd10c",
+        "launchersEnginesVerified": [
+          "Chrome",
+          "WebKit"
+        ],
+        "localBundleSha256": "531d07298e0b232af3e96452caf8bc0165c31aaa16e4281c90475c2206603aed",
+        "localEntryPoints": [
+          "studente",
+          "docente"
+        ],
         "localPdfDownloadsVerified": 13,
         "marketingAssetsArchiveSha256": "9aa7a5b10223abf215b8f69877992eb2112091facf4bbee9fd92692cf1293c11",
+        "marketingFilesVerifiedAnonymously": 6,
         "nodeTestsPassed": 339,
         "overlapsAfter": 0,
         "pdfPages": 233,
-        "preIntegrationConclusion": "failure",
-        "preIntegrationRun": 48545329528,
+        "preIntegrationConclusion": "success",
+        "preIntegrationRun": 48551098428,
+        "previewArchiveHealthAtTest": 503,
         "producerConclusion": "success",
         "productionPromoted": false,
         "profiledViews": 3,
-        "publicArchiveHealth": 503,
+        "publicArchiveHealth": 400,
         "pythonTestsPassed": 132,
         "readerCommit": "1d36c065243eeb1a9b09bb8ab3aa9fba2ff800d1",
         "recoveredReviews": [
           "AND-10",
           "AND-11"
         ],
+        "registeredDraftsAtCoexistence": 3329,
         "remoteReadStateAtCheckpoint": "BLOCKED",
         "remoteStoragePlan": "Starter",
+        "unchangedPublishedAtCoexistence": 991,
         "visualComparisons": 32
       },
       "sources": [
@@ -10636,9 +10654,18 @@
         },
         {
           "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/esiti-preintegrazione-e-decisione.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/materiali-condivisibili.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/pacchetto-due-ingressi.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/candidata-399.json"
         }
       ],
-      "summary": "Sei casi docente e demo del raccordo. Due identità sintetiche e 13 PDF verificati in locale. Il produttore del corpus è riuscito. L’ultima preintegrazione fallisce su una fixture congelata. Andrea ha mantenuto Starter gratuito; letture remote bloccate e produzione non promossa.",
+      "summary": "Sei casi docente ripresi da Sol e manuale integrale. Confermati 13 PDF locali, sei risorse commerciali condivisibili e 940 test del corpus. La produzione usa ancora il deployment precedente e l’archivio Turso Starter rifiuta le letture.",
       "tags": [
         "manuale",
         "docente",

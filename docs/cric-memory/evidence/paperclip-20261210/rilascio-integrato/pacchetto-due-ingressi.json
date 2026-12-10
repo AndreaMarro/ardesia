@@ -1,0 +1,89 @@
+{
+  "SHA_git": "c3b6a47ca14f3dec91f54a7f7e9d780386bdd10c",
+  "SHA256_ZIP": "531d07298e0b232af3e96452caf8bc0165c31aaa16e4281c90475c2206603aed",
+  "numero_file": 607,
+  "file_identici_a_git": 603,
+  "permessi_git_identici": 603,
+  "byte_estratti": 27525241,
+  "byte_zip": 16982265,
+  "CRC_completo": true,
+  "elementi_di_consegna": [
+    "Avvia Docente.command",
+    "Avvia Studente.command",
+    "LEGGIMI.txt",
+    "avvio/locale.py"
+  ],
+  "nessun_archivio_sessione_db_chiave_o_biglietto_allegato": true,
+  "ora": "2026-12-10T14:24:26+01:00",
+  "ambiente": "macOS, Chrome e WebKit reali, identità di prova. Il test esegue i due file .command estratti, apre nel browser le destinazioni richieste e verifica le risposte HTTP. Il doppio clic nel Finder non è stato automatizzato.",
+  "esito": "superato",
+  "avvio_launcher_mac": true,
+  "prove_ingressi_chrome": {
+    "migrazione": "Quaderno e risposta aiutata C2 creati con il vecchio Avvia CRIC.command e ritrovati dal nuovo lanciatore.",
+    "studente_poi_docente": {
+      "origine_unica": true,
+      "intestazione_studente": "Oggi, un passo alla volta.",
+      "intestazione_docente": "Area autore",
+      "seconda_finestra_terminata": true
+    },
+    "docente_poi_studente": {
+      "riapertura_stessa_porta": true,
+      "quaderno_ripreso": true,
+      "risposta_e_aiuto_conservati": true
+    },
+    "avvio_contemporaneo": {
+      "due_aperture": true,
+      "una_sola_istanza": true,
+      "ASTRA_PORT_rispettata": true,
+      "altro_archivio_sulla_stessa_porta_rifiutato": true
+    },
+    "biglietto": {
+      "generati": 3,
+      "tutti_distinti": true,
+      "ruolo_autore_confermato": true,
+      "secondo_utilizzo_rifiutato_HTTP": 403
+    },
+    "porta_precedente_occupata": "Riapertura su altra porta libera con il medesimo quaderno.",
+    "nessun_segreto_generato_nello_zip": true,
+    "browser": "158.0.8127.108"
+  },
+  "seconda_verifica_webkit": {
+    "data": "2026-12-10T14:22+01:00",
+    "sha256Zip": "531d07298e0b232af3e96452caf8bc0165c31aaa16e4281c90475c2206603aed",
+    "motore": "WebKit",
+    "studente": "Fisica per Medicina.",
+    "stessaOrigineLocale": true,
+    "guidaDocenteHTTP": 200,
+    "guidaComeStudenteHTTP": 401,
+    "riusoBigliettoSuAltroProfiloHTTP": 401
+  },
+  "continuita_603_blob": {
+    "SHA256_ZIP_precedente": "3baddf0ed3bf22b60b735d28560e6f0e85f394d1f3342ca91752babec7f073b0",
+    "prove_sui_medesimi_blob": [
+      {
+        "name": "home",
+        "evidence": "Capire,\nin pratica."
+      },
+      {
+        "name": "ingresso studente",
+        "evidence": "#oggi"
+      },
+      {
+        "name": "libro e autoverifica p.176",
+        "evidence": true
+      },
+      {
+        "name": "landing a corso C4 con verifica",
+        "evidence": "#microcorsi/C4/prova"
+      },
+      {
+        "name": "utente di prova e persistenza al ricaricamento",
+        "evidence": {
+          "intestazione": "Il mio quaderno",
+          "utenteAttivo": true
+        }
+      }
+    ],
+    "file_git_contenuto_e_permessi": 603
+  }
+}

@@ -1418,3 +1418,7 @@ Checkpoint delle 13 del 10 dicembre. Demo docente C2 verificata a 1×; 48 ammiss
 ## 10 dicembre 2026 · Starter gratuito e preintegrazione
 
 Alle 13:40 Andrea ha mantenuto Starter gratuito e annullato l’acquisto. Due archivi restano bloccati, produzione non promossa. Collaudati in locale due lettori e 13 PDF. È riuscito il produttore 48539052210. Dopo i controlli superati su compilazione nuova, ripresa e coesistenza, la preintegrazione 48545329528 ha registrato tre errori su una fixture congelata in 933 test. La #399 ha per base `officina-di-fisica`. [Dossier e ricevute](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/README.md)
+
+## 10 dicembre 2026 · Corpus verificato, kit pubblico e due ingressi Mac
+
+Alle 14:28 la #399 era pronta per revisione su `42cd993b0`. La CI ha registrato i primi fallimenti del percorso multipiattaforma e del banco C2 WebKit. Il run di preintegrazione era riuscito alle 14:21 con 940 test e 991 materiali pubblicati invariati. Sei risorse del kit sono state verificate in accesso anonimo. Lo ZIP locale ha superato le prove di accesso studente e docente e la migrazione del quaderno. La verifica del dominio pubblico alle 14:20 restituiva HTTP 400. La scelta Starter rimane in vigore. Un nuovo periodo di quota inizia il 1° gennaio 2027, la ripresa effettiva richiederà due letture remote. [Dossier, impronte e ricevute](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/README.md)
