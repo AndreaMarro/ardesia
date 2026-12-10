@@ -30,6 +30,12 @@ La prima è la scelta di riferimento per la prossima composizione; la seconda è
 - [Relazione della seconda ricerca](ricerca/02-ricerca-parallela/relazione.md): riferisce 109 record e 33 competenze. I sette allegati separati con URL di sessione non sono stati recuperati; la relazione è conservata senza i collegamenti temporanei. Non sommare i conteggi delle due ricerche senza deduplicazione.
 - [Perimetro delle copie pubbliche, esclusioni e hash](ricerca/PERIMETRO-PUBBLICO.json). Il repository è pubblico: archivio v0.1 integrale (95 file), inventario interno, sezioni docente, chiavi e link privati dei notebook rimangono nello Space.
 
+## Copie leggibili e conservazione degli originali
+
+La correzione tecnica della PR #401 elimina 560 terminatori CRLF nei 12 CSV e un solo spazio terminale nel LEGGIMI dei quaderni. Le celle e le righe CSV sono identiche; nessun contenuto scientifico è cambiato. I sette artefatti esatti del manifest, compresi PDF, LaTeX, ZIP e copertine, rimangono byte per byte invariati.
+
+Gli [originali dei 13 file](originali-prima-normalizzazione.zip) sono conservati con i loro byte e hash precedenti. La [ricevuta di normalizzazione](NORMALIZZAZIONE.json) collega ogni copia leggibile al membro ZIP originale e alle due impronte SHA-256. I due manifest originali sono conservati nello stesso ZIP. `MANIFEST.json` mantiene immutate le impronte dei sette artefatti esatti e aggiunge il rinvio alla normalizzazione; `ricerca/PERIMETRO-PUBBLICO.json` descrive gli hash dei file leggibili correnti. La ricevuta conserva tutte le coppie di hash precedenti e attuali. Il controllo whitespace mantiene le proprie regole.
+
 ## Raccordo e limiti
 
 Per prima cosa recuperare il [progetto studente](../../projects/2026-12-08-studente/README.md), il [programma comune](../../README.md) e il [piano V4](https://chatgpt.com/space/page_6bc21ec3547c8191b5f109cf64959fed). Conservare la priorità C1–C6 e il metodo senza calcolatrice. Integrare solo dopo il confronto dei contenuti con il syllabus, la verifica delle licenze, la revisione scientifico-editoriale umana, il controllo dei link e delle prove. Separare pratica con soluzioni e valutazione realmente inedita. Nessun deployment o cambiamento del codice. Il dossier è un riferimento navigabile; le relazioni della biblioteca v0.1 restano proposte nell'archivio privato e non costituiscono nodi già integrati nel grafo generato.
