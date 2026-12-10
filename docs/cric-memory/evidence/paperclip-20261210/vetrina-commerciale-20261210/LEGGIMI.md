@@ -1,0 +1,5 @@
+# Consegna della vetrina recuperata
+Candidata autonoma: estrarre lo ZIP in una directory servita come radice del sito statico; non sovrascrivere l'applicazione CRIC. Contiene 36 file pubblici previsti: landing, pagina diario, quattro video con VTT, libro, presentazione, estratto, quattro locandine, immagini e licenze. I file precedenti sono conservati. MANIFEST identifica ogni byte e il pacchetto completo.
+Non pubblicata: la nuova vetrina locale ha superato otto prove Chrome responsive, i quattro QR sono leggibili; in produzione la pagina marketing del diario è ancora 404. I 12 collegamenti ai microcorsi e alle pagine del libro sono stati aperti anonimamente e corrispondono alle destinazioni attese; la demo nativa del diario è accessibile senza account.
+Conservare separatamente il kit NotebookLM privato: la copia versionata comprende 49 fonti, 55 file e 54 impronte verificate; non inserire i suoi contenuti nel repository pubblico.
+Le verifiche non attestano un nuovo deployment, acquisti, efficacia didattica, approvazione umana o accesso Google da un secondo account.
