@@ -1,5 +1,11 @@
 # Ripresa CRIC · 10 dicembre 2026
 
+### Ripresa dei nuovi quaderni · ore 15:43
+
+1. **Versione pubblicabile.** Controllare testa, risultato scientifico e CI della [#403](https://github.com/AndreaMarro/ardesia/pull/403). Associare il commit candidato al run concluso prima della promozione.
+2. **Continuità dopo la promozione.** Riprendere lo studente sintetico che ha salvato sul deployment di produzione. Verificare su tre profili nuovi del dominio pubblico le sei letture, il tentativo C2, la separazione del secondo quaderno e l’ingresso docente. Registrare entrambe le versioni e l’esito nel [dossier](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/README.md#quaderni-su-neon-free--10-dicembre-ore-1543).
+3. **Recupero storico.** Quando entrambi gli archivi Turso accetteranno di nuovo le letture, acquisire la copia corrente e riconciliare in una destinazione isolata utenti e attività successive al 3 dicembre. Servono un confronto delle identità e delle attività e un ripristino verificato prima di offrire il recupero dei quaderni storici.
+
 ### Ripresa dal controllo delle 14:28
 
 Controllare la testa effettiva della #399 e gli esiti successivi al checkpoint di `42cd993b0`. Per il corpus utilizzare il run 48551098428 da 940 test superati. Il kit commerciale e lo ZIP Mac a due ingressi sono consegnati. Mantenere Starter gratuito. Sul successivo periodo di quota, eseguire `SELECT 1` distintamente in Preview e Production. Verificare poi i percorsi remoti di studente e docente prima della promozione. [Istantanea GitHub](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/candidata-399.json) · [Consegna e disponibilità](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/README.md)
