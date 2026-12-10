@@ -43,7 +43,8 @@ jobs:
           git fetch --no-tags --depth=1 --filter=blob:none origin 5d1dc8dc7b601aef959d10d564c75462be74708d 97e148137232b6c643bb123e704deb7524d4e1dc 96fe9695a4f5a253d121a4b7438e3c7beda9d912
           cd officina-di-fisica
           python3 -m venv "$RUNNER_TEMP/venv047"
-          "$RUNNER_TEMP/venv047/bin/pip" install -q -r tools/corpus_engineering/requirements.txt
+          "$RUNNER_TEMP/venv047/bin/pip" install -q -r tools/corpus_engineering/requirements.txt Pillow==11.3.0
+          "$RUNNER_TEMP/venv047/bin/python" -c "from PIL import Image, ImageDraw"
           npm ci --no-audit --no-fund
           google-chrome --version
           sudo mkdir -p /private
@@ -57,7 +58,8 @@ jobs:
         run: |
           export PYTHON="$RUNNER_TEMP/venv047/bin/python"
           "$PYTHON" -B .github/cric-assemble/capture047.py
-      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+      - if: ${{ always() }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
           name: catture-047-5f74
           path: ${{ runner.temp }}/consegna-047/
