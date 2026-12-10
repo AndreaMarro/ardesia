@@ -5,17 +5,13 @@ import json
 from pathlib import Path
 import subprocess
 
-from . import experiments_C2_code_partial_review as flow_geometry
-from . import experiments_C2_flows_interfaces_code_verifier as interfaces
-from . import experiments_flow_continuity_code_verifier as continuity
-from . import experiments_hydraulics_buoyancy_code_verifier as hydraulics
 from .pipeline import canonical, sha
+from .release_oracles import PROVENANCE, verify_oracles
 from .runtime_fingerprint import runtime_fingerprint
 
 APP = Path(__file__).resolve().parents[2]
 # These historical files fix the identity, grids and actual collector. They are
 # never used in place of observations produced by the installed application.
-PROVENANCE = '1351da1aab8c2a557db37dcc406c89f52f7bf475'
 SOURCE = '5d1dc8dc7b601aef959d10d564c75462be74708d'
 GROUPS = {
     'C2': ('hydraulics-buoyancy', 'flow-continuity', 'bernoulli', 'viscosity-poiseuille', 'networks', 'capillarity'),
@@ -58,9 +54,13 @@ def records_for_group(course, group):
             require(candidate['sourceRecord'] == sources[row['id']], 'Changed experiment: ' + row['id'])
         require([c['x'] for c in candidate['cases']] == [c['x'] for c in row['cases']], 'Control grid differs: ' + row['id'])
     if special:
+        from . import experiments_hydraulics_buoyancy_code_verifier as hydraulics
         checks = hydraulics.exact_checks()
         rows = {key: (all(c['ok'] for c in checks[key]) and bool(checks[key]) and obs['ok']) for key, obs in hydraulics.compare_installed(actual).items()}
     elif course == 'C2':
+        from . import experiments_C2_code_partial_review as flow_geometry
+        from . import experiments_C2_flows_interfaces_code_verifier as interfaces
+        from . import experiments_flow_continuity_code_verifier as continuity
         comparator = continuity if group == 'flow-continuity' else interfaces.for_group(group)
         checks = comparator.exact_checks()
         rows = {key: (bool(checks[key]) and all(c['ok'] for c in checks[key]) and obs['installedScalarTasksAndClocksOk'] and obs['geometryCodeOk']) for key, obs in flow_geometry.compare(comparator, actual, sources).items()}
@@ -72,13 +72,14 @@ def records_for_group(course, group):
 
 
 def verify(expected_runtime):
+    oracles = verify_oracles()
     before = runtime_fingerprint(APP)
     require(before['sha256'] == expected_runtime, 'Installed release runtime differs from its reviewed request')
     rows = [records_for_group(course, group) for course, groups in GROUPS.items() for group in groups]
     ids = [key for row in rows for key in row['ids']]
     require(len(ids) == len(set(ids)) == 129 and sum(r['controlStates'] for r in rows) == 2004, 'Incomplete installed science coverage')
     require(runtime_fingerprint(APP) == before, 'Installed release runtime changed during observation')
-    return {'runtimeSha256': expected_runtime, 'sourceCommit': SOURCE, 'collectorProvenance': PROVENANCE, 'groups': rows, 'publicationAction': 'NONE', 'activityCredit': 0}
+    return {'runtimeSha256': expected_runtime, 'sourceCommit': SOURCE, 'collectorProvenance': PROVENANCE, 'oracleSha256': oracles, 'groups': rows, 'publicationAction': 'NONE', 'activityCredit': 0}
 
 
 if __name__ == '__main__':

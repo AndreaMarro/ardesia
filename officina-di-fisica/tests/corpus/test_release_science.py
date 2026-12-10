@@ -2,6 +2,7 @@
 import json
 from copy import deepcopy
 from pathlib import Path
+from tempfile import TemporaryDirectory
 import unittest
 from tools.corpus_engineering import release_physics
 
@@ -13,6 +14,22 @@ class ReleaseScience(unittest.TestCase):
         report = release_physics.verify(runtime)
         self.assertEqual(len(report['groups']), 20)
         self.assertEqual(report['publicationAction'], 'NONE')
+
+    def test_edited_oracle_cannot_inherit_the_historical_reading(self):
+        from tools.corpus_engineering.release_oracles import ENGINE, verify_oracles
+
+        source = release_physics.APP
+        expected = verify_oracles()
+        changed = ENGINE / 'experiments_C6_code_partial_verifier.py'
+        with TemporaryDirectory() as tmp:
+            sample = Path(tmp)
+            (sample / ENGINE).mkdir(parents=True)
+            for relative in expected:
+                (sample / relative).write_bytes((source / relative).read_bytes())
+            with (sample / changed).open('ab') as stream:
+                stream.write(b'\n# simulated unreviewed oracle change\n')
+            with self.assertRaisesRegex(ValueError, 'Unreviewed scientific oracle: .*C6'):
+                verify_oracles(sample)
 
     def test_other_runtime_cannot_claim_the_observations(self):
         with self.assertRaisesRegex(ValueError, 'runtime differs'):

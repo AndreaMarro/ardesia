@@ -10,6 +10,7 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 from tools.corpus_engineering.runtime_fingerprint import runtime_fingerprint
+from tools.corpus_engineering.release_oracles import verify_oracles
 
 APP = Path(__file__).resolve().parents[2]
 COMMIT = 'd5963c823bc063d060b67feb3fd9c380a35e6d83'
@@ -18,6 +19,7 @@ RUNTIME = '1a3502eb7459884e9278fd10c11211d5dfae3fa89c4fe489e4c3d116c72a8bba'
 
 @lru_cache(maxsize=1)
 def archived_app():
+    verify_oracles()
     # Keep git ancestry available for the source checks in the dated verifiers.
     work = APP / 'var'
     work.mkdir(exist_ok=True)
