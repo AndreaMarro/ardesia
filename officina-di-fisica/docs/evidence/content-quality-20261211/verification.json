@@ -1,8 +1,21 @@
 {
-  "observed_at": "2026-12-11T00:22:00.047117+01:00",
+  "observed_at": "2026-12-11T00:30:32.145588+01:00",
   "base_commit": "b9e34a00a3c29579478288dffd38ece37608d207",
   "status": "PASS_LOCAL_SAMPLE",
   "scope": "Six edited questions; unchanged unrelated fields and records",
+  "denominators": {
+    "primary_six_json_records": 767,
+    "primary_six_json_questions": 605,
+    "full_current_catalog_records": 991,
+    "full_current_catalog_questions": 606,
+    "full_current_study_questions": 513,
+    "full_current_exam_questions": 93,
+    "additional_question": {
+      "id": "C6-AQ01",
+      "source": "content/lotto-001.json"
+    },
+    "legacy_draft_scope": "Separate historical corpus, not audited here"
+  },
   "files": [
     {
       "path": "officina-di-fisica/content/C1.json",
@@ -179,7 +192,7 @@
   },
   "limits": [
     "No empirical validation of mastery thresholds",
-    "No scientific review of the remaining 599 questions",
+    "No scientific review of the remaining 599 questions in C1-C6 or the additional C6-AQ01",
     "No human editorial approval or publication",
     "The full database import and live HTTP workflow are separate checks"
   ]

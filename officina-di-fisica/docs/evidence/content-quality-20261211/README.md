@@ -10,6 +10,12 @@ Il riepilogo del percorso chiamava «risultati stabili» anche tre risposte corr
 
 Questo incremento riguarda **sei dei 605 quesiti** presenti nei file C1–C6. Il controllo strutturale e il rendering delle formule non equivalgono a una revisione scientifica degli altri 599 quesiti, a una validazione delle soglie di adattività o a un'approvazione umana.
 
+## Denominatori distinti · osservazione 11 dicembre 2026, 00:30 Europe/Rome
+
+Il conteggio iniziale riguarda i **sei JSON principali C1–C6: 767 record, di cui 605 quesiti**. Il catalogo corrente completo, costruito con `server.store.catalog_seed()` dalla stessa base e dagli altri file di contenuto, contiene **991 record e 606 quesiti: 513 di studio e 93 di simulazione**. Il quesito aggiuntivo è `C6-AQ01`, in `content/lotto-001.json`, blob di base `7a916f67ef55d1ecb8098519acea7a9e070f4de5`.
+
+La fonte è il conteggio dei file materializzati dalla SHA `b9e34a00a3c29579478288dffd38ece37608d207`, registrato in `verification.json` e confermato dal comando originale `python3 tools/inventario.py` sulla candidata. I sei record modificati non alterano questi totali. «Altri 599» si riferisce ai sei JSON principali; il quesito aggiuntivo è anch'esso fuori dalla revisione scientifica. Il patrimonio storico di **4606 DRAFT** appartiene a un altro perimetro: non è stato nuovamente censito o revisionato da questo incremento. Nessuna deduzione di perdita di dati viene fatta confrontando questi denominatori.
+
 ## Base e coordinamento
 
 Base riletta prima delle modifiche: [`officina-di-fisica` a `b9e34a00a3c29579478288dffd38ece37608d207`](https://github.com/AndreaMarro/ardesia/tree/b9e34a00a3c29579478288dffd38ece37608d207/officina-di-fisica), albero `4a29ad3ccb1d0dab3dd3b5e6bb258a40cfb4534b`.
@@ -92,3 +98,13 @@ I sei ID non compaiono nel registro `migrations/edizioni-iniziali.json` della ba
 Prima di un'eventuale integrazione: revisione del diff completo, riconciliazione con il collector #405 e con l'edizione effettiva, CI della head esatta, gate scientifico/editoriale esistente senza sostituzione delle vecchie ricevute con nuovi hash, e controllo del consumer. Per la prova browser circoscritta già preparata localmente vanno osservati almeno: testo nuovo nel controesempio C4, testo invariato senza evidenze, tasto «Prova un problema» con stessi corso/competenza/modalità, layout a 320 e 1440 px, formule e figure dei sei quesiti dopo la risposta, navigazione per passaggi e ritorno al percorso.
 
 Una PR draft costituisce una candidata esaminabile. Non attesta distribuzione, adozione nel database, esecuzione sui dispositivi degli studenti o efficacia didattica.
+
+## Inventari derivati · aggiornamento 11 dicembre 2026, 00:30 Europe/Rome
+
+Il primo collaudo GitHub della head `790be4d7f155b2bb017d8b1216115b403bac5d3a` ha eseguito con esito positivo il validator dell'intera banca (**991 record**) e il controllo delle **894 formule**, poi si è fermato perché i tre inventari generati differivano dai file versionati. Il [log del job](https://github.com/AndreaMarro/ardesia/actions/runs/48672274253/job/149601157684) conserva sia gli esiti sia il diff. Il primo PR contract ha inoltre rifiutato il campo owner, che richiede un login GitHub: corretto soltanto il metadata della PR, il nuovo [controllo](https://github.com/AndreaMarro/ardesia/actions/runs/48672459003/job/149601799190) è SUCCESS sulla stessa head.
+
+Su incarico del coordinatore, sono stati rigenerati i tre derivati con il comando originale `python3 tools/inventario.py`, senza modificare il generatore (blob `4a4fcdde5e10e0c4bd9cec5bf600757e7b8bdac3`) o i criteri di verifica. Input: catalogo e codice della base, con i sei JSON candidati già verificati. Output osservato: **991 record, 105 obiettivi, 38 punti MUR, 0 riferimenti assenti**. La ricevuta `derived-verification.json` riporta input, hash e confronto dei risultati.
+
+Il diff di `inventario-record.csv` riguarda esattamente sei righe: versioni, consegne dove precisate, numero di blocchi/formule, provenienza editoriale e impronte. `inventario-copertura.csv` cambia una sola riga, aggiornando la consegna di C6-Q053. `inventario.md` aggiunge i sei ID all'elenco **«Riferimenti da ricontrollare»**. Il criterio scientifico è quindi conservato: le nuove versioni richiedono controllo, non ereditano automaticamente una certificazione.
+
+La #405 è stata riletta alla head `25965bf8da689883f7a1a4ac28bbf629ae65b52a`: i suoi quattro file modificati non includono i tre inventari né i sei JSON di questa candidata. Non è stato osservato un conflitto fra i diff; non è stato eseguito un merge. Se il collector cambia quei file in seguito, la versione combinata dovrà essere nuovamente rigenerata e verificata.
