@@ -1,5 +1,15 @@
 # Ripresa CRIC · 10 dicembre 2026
 
+## Ripresa biblioteca PR #401 — 10 dicembre 2026
+
+La candidata documentale conserva il [manuale, i sorgenti e le ricerche](../cric-memory/evidence/biblioteca-manuale-20261210/README.md) e corregge i soli blocchi tecnici del primo caricamento. Main corrente è stato unito con merge ordinario; nessun gate indebolito e nessuna accettazione editoriale dedotta.
+
+1. Leggere head/body correnti della [PR #401](https://github.com/AndreaMarro/ardesia/pull/401), attendere i gate pertinenti della stessa SHA e confrontare il merge tree. Accettazione tecnica: contract, hygiene e memoria riusciti, con prove applicative separate.
+2. Verificare che gli originali e le copie leggibili restino riconciliati con `python3 docs/cric-memory/evidence/biblioteca-manuale-20261210/verifica_normalizzazione.py`. Attesi 13 trasformazioni esatte, 560 record CSV, 95 hash correnti e sette artefatti intatti.
+3. Seguire la [PR #405](https://github.com/AndreaMarro/ardesia/pull/405), bozza su `25965bf8`, per cartiglio C1 e copertina nel PDF; recuperare dal Mac le consegne successive del marketing, distinguendo file locali, versionati e pubblicati. Dipendenza: accesso effettivo al dispositivo; accettazione: inventario con hash, URL e versione, senza rigenerare automaticamente il patrimonio già presente.
+4. Raccordare gli incarichi con la [Page Convergenza e incarichi](https://chatgpt.com/space/page_d508e072e97c8191adc5e8ce4573dd8a), il presidio dot e Paperclip: un proprietario per file/ramo, lavoro a pagamento solo nel budget già verificato, nessun worker dichiarato avviato senza ricevuta. I sette allegati della seconda ricerca e la revisione scientifico-editoriale rimangono aperti.
+
+
 ### Dopo il rilascio del 10 dicembre
 
 1. **Archivio storico.** Quando sarà disponibile una copia leggibile e aggiornata di Turso, confrontare utenti e attività con la copia custodita del 3 dicembre. Verificare su un ripristino separato l’identità e la completezza prima di riunire i quaderni.
