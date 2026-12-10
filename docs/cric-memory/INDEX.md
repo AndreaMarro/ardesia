@@ -4,7 +4,7 @@ Generato da `python3 bin/cric_memory.py build`; modificare i record, non questo 
 
 Situazione dichiarata: **2026-12-09**. La validazione tecnica non attesta la verità delle affermazioni.
 
-Impronta degli input: `0ca3411d1cec27917d7bf60a343e238d6a71d1b3e79390617804f670b53f9c39`.
+Impronta degli input: `660a7850e5aec74bf598de4a61e2d9bc59e6acce38417c71874f0209e4212d7f`.
 
 | Nodo | Tipo | Lavoro | Prove | Accettazione |
 | --- | --- | --- | --- | --- |
@@ -3257,7 +3257,7 @@ Collegamenti e rimandi inversi:
 
 ## EVIDENCE-CRIC-20261210-PRODOTTO-KIT — Manuale, sei guide docente e kit commerciale integrati
 
-Lettore e quaderno nativi, itinerari docente e studente, calcoli indipendenti e kit commerciale consegnato alle 12:01. Build ospitata riuscita. Persistenza remota e gate scientifico ancora da verificare.
+Lettore e quaderno nativi, itinerari docente e studente, due referti Sol 6.2 High recuperati, richiamo a 72 ore corretto e sei casi ricalcolati nelle guide autore. Kit pronto alle 12:01. Build ospitata verificata. Persistenza remota e gate scientifico in attesa.
 
 Fonti:
 
@@ -3266,9 +3266,13 @@ Fonti:
 - [docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/prove-docente.json](../../docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/prove-docente.json)
 - [docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/esercizi-ricalcolati.json](../../docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/esercizi-ricalcolati.json)
 - [docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/kit-commerciale.json](../../docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/kit-commerciale.json)
+- [docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/richiamo-dopo-ripasso.json](../../docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/richiamo-dopo-ripasso.json)
+- [docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/pacchetto.json](../../docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/pacchetto.json)
+- [docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/percorsi-vercel.json](../../docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/percorsi-vercel.json)
 
 Collegamenti e rimandi inversi:
 
+- → `related_to` [EVIDENCE-PAPERCLIP-20261210](#node-EVIDENCE-PAPERCLIP-20261210) — Referti originali AND-10 e AND-11 riconciliati con il comportamento del prodotto corrente.
 - ← `supported_by` [WORK-C1-C6-QUADERNI](#node-WORK-C1-C6-QUADERNI) — Percorsi nativi e lezioni dei sei microcorsi.
 - ← `supported_by` [WORK-MANDATE-04](#node-WORK-MANDATE-04) — Materiale di prodotto e prova di percorso.
 - ← `supported_by` [WORK-MANDATE-19](#node-WORK-MANDATE-19) — Consegna del prodotto con prove riproducibili.
@@ -3384,6 +3388,7 @@ Fonti:
 
 Collegamenti e rimandi inversi:
 
+- ← `related_to` [EVIDENCE-CRIC-20261210-PRODOTTO-KIT](#node-EVIDENCE-CRIC-20261210-PRODOTTO-KIT) — Referti originali AND-10 e AND-11 riconciliati con il comportamento del prodotto corrente.
 - ← `supported_by` [WORK-PAPERCLIP-LOCAL-BOOTSTRAP](#node-WORK-PAPERCLIP-LOCAL-BOOTSTRAP) — Configurazione locale e ricevute delle inferenze.
 - ← `supported_by` [WORK-QUADERNO-ESSENZIALE-20261209](#node-WORK-QUADERNO-ESSENZIALE-20261209) — Azione dopo aiuto e collaudo locale su #399.
 - ← `supported_by` [WORK-C1-C6-QUADERNI](#node-WORK-C1-C6-QUADERNI) — Dalle consegne iniziali al lettore del libro, 57 prove sulle figure e 184 autoverifiche originali, con diario offline.

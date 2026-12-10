@@ -1,5 +1,7 @@
 # Situazione osservata e prossimi incarichi
 
+Sulla candidata 7d59cec3c con il richiamo scaduto corretto, le sei schede AND-11 si aprono dalla guida docente. Il run 48536504293 verifica il corpus aggiornato. Vercel serve il libro e la landing. La prova degli archivi remoti restituiva 503. [Dossier e ricevute](evidence/paperclip-20261210/rilascio-integrato/README.md)
+
 ## 10 dicembre 2026 · Manuale, aula e kit commerciale
 
 [Consegne e prove della candidata integrata](evidence/paperclip-20261210/rilascio-integrato/README.md). Il manuale è percorribile sul web e le guide coprono C1–C6. Il kit commerciale è stato confezionato alle 12:01. Build Vercel completata. Validazione del corpus e disponibilità dei quaderni remoti ancora aperte.

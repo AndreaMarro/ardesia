@@ -4,7 +4,7 @@
       "id": "EVIDENCE-CRIC-20261210-PRODOTTO-KIT",
       "type": "evidence",
       "title": "Manuale, sei guide docente e kit commerciale integrati",
-      "summary": "Lettore e quaderno nativi, itinerari docente e studente, calcoli indipendenti e kit commerciale consegnato alle 12:01. Build ospitata riuscita. Persistenza remota e gate scientifico ancora da verificare.",
+      "summary": "Lettore e quaderno nativi, itinerari docente e studente, due referti Sol 6.2 High recuperati, richiamo a 72 ore corretto e sei casi ricalcolati nelle guide autore. Kit pronto alle 12:01. Build ospitata verificata. Persistenza remota e gate scientifico in attesa.",
       "work_status": "implemented",
       "evidence_status": "verified",
       "acceptance_status": "pending",
@@ -13,9 +13,19 @@
         "buildCommit": "e1ad7188a80c064e303439543ac613eef974df76",
         "pdfPages": 233,
         "courseGuides": 6,
-        "marketingAssetsArchiveSha256": "9aa7a5b10223abf215b8f69877992eb2112091facf4bbee9fd92692cf1293c11"
+        "marketingAssetsArchiveSha256": "9aa7a5b10223abf215b8f69877992eb2112091facf4bbee9fd92692cf1293c11",
+        "integratedProduct": "7d59cec3c2acd999652a4ca7c61babaf955f4a9a",
+        "currentEvidenceRun": 48536504293,
+        "profiledViews": 3,
+        "publicArchiveHealth": 503,
+        "nodeTestsPassed": 334,
+        "pythonTestsPassed": 132,
+        "recoveredReviews": [
+          "AND-10",
+          "AND-11"
+        ]
       },
-      "observed_at": "2026-12-10T12:12:39+01:00",
+      "observed_at": "2026-12-10T12:35:53+01:00",
       "recorded_at": "2026-12-10",
       "sources": [
         {
@@ -32,6 +42,15 @@
         },
         {
           "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/kit-commerciale.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/richiamo-dopo-ripasso.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/pacchetto.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/percorsi-vercel.json"
         }
       ],
       "tags": [
@@ -63,6 +82,13 @@
       "type": "supported_by",
       "reason": "Consegna del prodotto con prove riproducibili.",
       "from": "WORK-MANDATE-19"
+    },
+    {
+      "id": "E-CRIC-1210-PRODOTTO-04",
+      "to": "EVIDENCE-PAPERCLIP-20261210",
+      "type": "related_to",
+      "reason": "Referti originali AND-10 e AND-11 riconciliati con il comportamento del prodotto corrente.",
+      "from": "EVIDENCE-CRIC-20261210-PRODOTTO-KIT"
     }
   ]
 }

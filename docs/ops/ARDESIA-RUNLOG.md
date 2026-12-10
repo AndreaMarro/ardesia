@@ -1408,3 +1408,5 @@ Il coordinatore riconcilia errori conclusi e pause rilasciate, conserva riserve 
 ## 10 dicembre 2026 · Prodotto e kit commerciale
 
 [Manuale, aula e materiali](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/README.md). Il lettore integra il libro #401 e i percorsi docente riusano le consegne Paperclip. Kit commerciale pronto alle 12:01. Il build Vercel della composizione e1ad7188 è riuscito. In attesa delle prove aggiornate del corpus e di una lettura effettiva dai quaderni remoti.
+
+Sulla candidata 7d59cec3c con il richiamo scaduto corretto, le sei schede AND-11 si aprono dalla guida docente. Il run 48536504293 verifica il corpus aggiornato. Vercel serve il libro e la landing. La prova degli archivi remoti restituiva 503. [Dossier e ricevute](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/README.md)

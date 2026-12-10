@@ -1,5 +1,7 @@
 # Ripresa CRIC · 10 dicembre 2026
 
+Sulla candidata 7d59cec3c con il richiamo scaduto corretto, le sei schede AND-11 si aprono dalla guida docente. Il run 48536504293 verifica il corpus aggiornato. Vercel serve il libro e la landing. La prova degli archivi remoti restituiva 503. [Dossier e ricevute](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/README.md)
+
 [Checkpoint del prodotto integrato e del kit commerciale](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/README.md). Riprendi da questa ricevuta per manuale, aula e marketing. Controlla il produttore sul ramo feat/cric-rilascio-20261210 e lo stato HTTP dei due database prima di promuovere.
 
 [Manuale, ciclo autonomo e corpus al 10 dicembre](../cric-memory/evidence/paperclip-20261210/session-4/README.md). Prima di assegnare controlla officina/status.json, esiti.json e corpus-riscontro.json sul Mac. La candidata osservata è 1351da1aa. Rileggi HEAD e CI. Il lettore è completo per le 57 figure, il corpus rimane aperto. Conserva gli invii esistenti e la distinta accettazione umana.
