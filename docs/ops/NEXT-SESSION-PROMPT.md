@@ -1,3 +1,63 @@
+# Ripresa CRIC · 10 dicembre 2026
+
+### Dopo il rilascio del 10 dicembre
+
+1. **Archivio storico.** Quando sarà disponibile una copia leggibile e aggiornata di Turso, confrontare utenti e attività con la copia custodita del 3 dicembre. Verificare su un ripristino separato l’identità e la completezza prima di riunire i quaderni.
+2. **Cartiglio C1.** Riprendere la sola correzione locale `bab5132d6`. Per integrarla, rieseguire sul commit candidato i controlli scientifici e ripetere il confronto WebGL/SVG alle due larghezze riportate nel [dossier](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/README.md#quaderni-pubblici-del-10-dicembre).
+3. **Prossima versione dei quaderni.** Usare di nuovo il normale ingresso studente e docente con sessioni pulite. Confrontare lo storico di un utente di prova prima e dopo il cambio della versione. Allegare SHA, ricevuta dei sei corsi e isolamento del secondo profilo.
+
+### Ripresa dei nuovi quaderni · ore 15:43
+
+1. **Versione pubblicabile.** Controllare testa, risultato scientifico e CI della [#403](https://github.com/AndreaMarro/ardesia/pull/403). Associare il commit candidato al run concluso prima della promozione.
+2. **Continuità dopo la promozione.** Riprendere lo studente sintetico che ha salvato sul deployment di produzione. Verificare su tre profili nuovi del dominio pubblico le sei letture, il tentativo C2, la separazione del secondo quaderno e l’ingresso docente. Registrare entrambe le versioni e l’esito nel [dossier](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/README.md#quaderni-su-neon-free--10-dicembre-ore-1543).
+3. **Recupero storico.** Quando entrambi gli archivi Turso accetteranno di nuovo le letture, acquisire la copia corrente e riconciliare in una destinazione isolata utenti e attività successive al 3 dicembre. Servono un confronto delle identità e delle attività e un ripristino verificato prima di offrire il recupero dei quaderni storici.
+
+### Ripresa dal controllo delle 14:28
+
+Controllare la testa effettiva della #399 e gli esiti successivi al checkpoint di `42cd993b0`. Per il corpus utilizzare il run 48551098428 da 940 test superati. Il kit commerciale e lo ZIP Mac a due ingressi sono consegnati. Mantenere Starter gratuito. Sul successivo periodo di quota, eseguire `SELECT 1` distintamente in Preview e Production. Verificare poi i percorsi remoti di studente e docente prima della promozione. [Istantanea GitHub](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/candidata-399.json) · [Consegna e disponibilità](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/README.md)
+
+### Checkpoint precedente, ore 13:53
+
+Dal checkpoint delle 13:53, proseguire dalla fixture congelata della [preintegrazione 48545329528](https://github.com/AndreaMarro/ardesia/actions/runs/48545329528). Conservare produttore già riuscito, impronta degli input e base `officina-di-fisica` della #399. Aggiornare lo stesso nodo di memoria con gli esiti successivi. La [scelta Starter](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/archivi-decisione-starter.json) mantiene invariata la fatturazione; la [prova dei 13 PDF](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/quaderno-e-fascicoli.json) riguarda due istanze locali.
+
+### Checkpoint precedente, ore 13
+
+Per riprendere dal checkpoint delle 13 del 10 dicembre, leggere la [ricevuta del video, del produttore e della preintegrazione](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/checkpoint-docente-controlli.json). Registrare gli esiti terminali dei run 48539052210 e 48541110057, l’impronta del corpus e la disponibilità effettiva dei due archivi prima di aggiornare lo stato del rilascio. Il [verbale Paperclip](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/regia-paperclip.md) distingue impegni aperti e consumi riconciliati.
+
+Sulla candidata c3b6a47ca con il richiamo scaduto corretto, le sei schede AND-11 si aprono dalla guida docente. Le etichette dei cinque banchi C2 lasciano visibili gli strumenti su telefono, iPad e desktop. Il run 48539052210 verifica il corpus aggiornato. Vercel serve il libro e la landing. La prova degli archivi remoti restituiva 503. [Dossier e ricevute](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/README.md)
+
+[Checkpoint del prodotto integrato e del kit commerciale](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/README.md). Riprendi da questa ricevuta per manuale, aula e marketing. Controlla il produttore sul ramo feat/cric-rilascio-20261210 e lo stato HTTP dei due database prima di promuovere.
+
+[Manuale, ciclo autonomo e corpus al 10 dicembre](../cric-memory/evidence/paperclip-20261210/session-4/README.md). Prima di assegnare controlla officina/status.json, esiti.json e corpus-riscontro.json sul Mac. La candidata osservata è 1351da1aa. Rileggi HEAD e CI. Il lettore è completo per le 57 figure, il corpus rimane aperto. Conserva gli invii esistenti e la distinta accettazione umana.
+
+[Allenamento e limiti della verifica C2](ARDESIA-RUNLOG.md#paperclip-allenamento-20261210). Stato locale in AND-12 e AND-53. AND-21 usa i testi già prodotti per evitare duplicati. Prima di affidare altri incarichi controllare lo stato effettivo, la revisione e le ricevute pendenti.
+
+[Consegne del diario e confronto delle versioni](../cric-memory/evidence/paperclip-20261210/session-3/README.md). Ripartire dalla candidata 7c12dd89b. Verificare la revisione effettiva prima di riusare prove o modificare il lavoro.
+
+**Prima consegna del 10 dicembre.** Leggere le [prove della candidata 96653c1](../cric-memory/evidence/paperclip-20261210/session-2/README.md). AND-13–20 conclusi, AND-21 in attesa al checkpoint. Rileggere lo stato prima di avviare altri incarichi. Quattro differenze 2D nel nuovo replay 035. Preview protetta utilizzabile per programmi e metodo, quaderno remoto ancora bloccato.
+
+[RUNLOG](ARDESIA-RUNLOG.md#sessione-20261210-paperclip) · [ricevute](../cric-memory/evidence/paperclip-20261210/receipt.json) · [candidata #399](https://github.com/AndreaMarro/ardesia/pull/399). Rieseguire lo stato e riconciliare eventuali nuove head.
+
+1. **Disponibilità.** Verificare autorizzazioni e quote Turso per produzione e preview separate. Esigere health e lettura corso autorizzata. Non cambiare piani, dati o chiavi.
+2. **Corpus.** Riesaminare i log #399 e la prima divergenza C2. Confrontare la prova browser 035 e i consumer sul tree integrabile. Nessuna sostituzione automatica dei pin.
+3. **Studente.** Provare dopo aiuto la nuova famiglia e il richiamo differito con persone. Verificare le schede AND-7/11 e l’accesso lettore ai sei notebook, senza duplicarli.
+4. **Paperclip.** Leggere roles.json e status.py nel percorso indicato nel RUNLOG. I risultati sono nei ticket esistenti. Per nuovi incarichi prepare_task.py prepara un input specifico. Prima del dispatch verificare ancora costo, limiti e disponibilità effettiva. Non riavviare la configurazione iniziale. Astra solo per conflitti reali.
+
+---
+
+# Ripresa CRIC — Paperclip e correzione ottica, 9 dicembre 2026
+
+Leggere [checkpoint e ricevute](../cric-memory/evidence/paperclip-optics-20261209/README.md) e [RUNLOG](ARDESIA-RUNLOG.md#sessione-20261209-paperclip-ottica). AND-2/AND-3 riusciti; il secondo ha prodotto test indipendente e patch candidata: 143 falsi stati «a fuoco» riprodotti nell’originale, zero errori nella candidata su 1.160.166 stati UI più 17 casi. Nove osservazioni candidate in 3D e Tavola 2D sono conformi. Due inferenze AND-2 sono correttamente contabilizzate; il consumo del tentativo AND-3 interrotto 43ac è indisponibile, non zero. AND-1 resta bloccato.
+
+1. **WORK-CORPUS-RECONCILE:** leggere il diff e i check della [draft PR #397](https://github.com/AndreaMarro/ardesia/pull/397), head d8c9b0cb, sopra la #395. Dipendenza: ownership e normale flusso PR. Prova: patch minima, test archiviato e ricevute collegate ai byte realmente integrabili; nessun trasferimento automatico delle prove a una nuova revisione.
+2. **WORK-CORPUS-RECONCILE:** rinnovare consumer e profilo completi prima dei pin. Primo passo: confrontare il protocollo storico di 22 casi con il runtime candidato. Dipendenza: runtime completo. Prova: ricevute e gate sulla revisione esatta, distinti dal test Node e dalle nove osservazioni mirate.
+3. **WORK-PAPERCLIP-LOCAL-BOOTSTRAP:** approfondire la ricevuta mancante di 43ac soltanto con accounting effettivamente disponibile. Primo passo: leggere la chiusura AND-3 done e lo stato idle già attestati, senza rilanciare il job. Prova: consumo recuperato oppure indisponibilità mantenuta esplicita; nessuna riattivazione automatica di AND-1.
+4. **WORK-MEMORY-MAINTENANCE:** consegnare questa memoria nel normale flusso PR/check e rileggerne la disposizione. Primo passo: applicare la patch sulla base canonica corrente e risolvere eventuali delta senza sovrascrivere altre linee. Prova: record, RUNLOG e NEXT coerenti, viste generate e check sulla head effettiva.
+
+Non riaprire installazione o recupero già compiuti. I mandati e gli snapshot delle altre linee sotto conservano il proprio ambito; nessuna approvazione di DRAFT o rilascio implicita.
+
+---
+
 # Ripresa CRIC — Quaderno essenziale, 9 dicembre 2026
 
 Prima di scrivere genera lo stato da AGENTS. [Dossier e prove recuperate](../cric-memory/evidence/quaderno-essenziale-20261209/README.md) · [RUNLOG](ARDESIA-RUNLOG.md#sessione-20261209-quaderno-recupero) · [head prodotto](https://github.com/AndreaMarro/ardesia/commit/dfbe0210f012910be740b96a985e5b1c2c993874). Il ramo prodotto feat/cric-quaderno-essenziale-20261209 è pubblicato; non è main né un merge/deploy. La scelta Quaderno essenziale è definita. La candidata Mac ha ricevuta sintetica PASS 12 gruppi, non un'approvazione umana.
@@ -120,3 +180,8 @@ Riparti dalla [memoria canonica](../cric-memory/README.md) e dal nodo `DECISION-
 ### Aggiornamento CRIC: scadenza di prontezza, non rilascio
 
 Il mandato successivo rende il 10 dicembre una scadenza per la prontezza completa dei sei corsi. Ripartire dalla [mappa C1–C6](../cric-memory/evidence/c1-c6-20261205/README.md). (1) Provare il renderer vigente con C5/ordine di lettura e fissare il tema e il manifest link. (2) Preparare i 13 fascicoli con marker/byte e accessi coerenti con la stessa SHA. (3) Distinguere il PDF C6 di pratica dalla misura a prima esposizione. (4) Congelare inventario e candidato e chiudere percorso reale, accessibilità e revisione per C1–C6. Il corpus avanzato non diventa pronto per implicazione. Nessun merge, rilascio o incasso autorizzato.
+
+
+## CRIC 10 dicembre — ripresa AND-219
+
+Leggi il [dossier locale riproducibile](../cric-memory/evidence/paperclip-20261210/session-5/README.md) e la ricevuta. Verifica prima head #399 e #400, STOP, budget e quota. Non rigenerare il manuale o il replay 035 sulla stessa base. (1) Riesame indipendente del patch c7ccad50b, con quota Codex effettiva dopo AND-21; (2) integrazione solo nel draft #399 e nuova CI dopo modifica reale, senza indebolire i gate; (3) ripresa C2–C6 e banchi, inventario delle 42 anomalie con oracoli e controprove; (4) verifica Turso/preview in sola lettura. Non rinnovare il lotto 1,40 USD o usare tetti più elevati osservati senza mandato; nessuna spesa con riserve e prezzi non chiariti.

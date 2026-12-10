@@ -1,0 +1,490 @@
+{
+  "osservatoAlle": "2026-12-10T13:56:01+01:00",
+  "prodottoLocale": "c3b6a47ca14f3dec91f54a7f7e9d780386bdd10c",
+  "candidataGitHub": {
+    "baseRefName": "officina-di-fisica",
+    "headRefName": "fix/cric-continuita-20261210",
+    "headRefOid": "2752bd80273bcbb0533c34916cc4178eef9cafbe",
+    "number": 399,
+    "state": "OPEN",
+    "url": "https://github.com/AndreaMarro/ardesia/pull/399"
+  },
+  "improntaInput": "b9fa19b68afb957a16c10ac27bef8a5e2e0498ee6e75b0d646dd741b1e5409ee",
+  "fileInput": 534,
+  "esecuzioni": [
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-10T11:48:12Z",
+      "headSha": "ce4ef083a8e15ffa6ebbe8de31f2cf7a02a6659a",
+      "jobs": [
+        {
+          "name": "Private preview evidence only",
+          "conclusion": "success",
+          "steps": [
+            {
+              "name": "Set up job",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "conclusion": "success"
+            },
+            {
+              "name": "Install the existing editorial test dependencies",
+              "conclusion": "success"
+            },
+            {
+              "name": "Require exact runtime, registry and canonical protocols",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run the unchanged canonical preview protocol on all registered packages",
+              "conclusion": "success"
+            },
+            {
+              "name": "Retain authentic raw reports and terminal markers",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "conclusion": "success"
+            },
+            {
+              "name": "Complete job",
+              "conclusion": "success"
+            }
+          ]
+        }
+      ],
+      "name": "Cric preview evidence (manual)",
+      "status": "completed",
+      "updatedAt": "2026-12-10T12:16:17Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/48539052210",
+      "id": 48539052210,
+      "artifacts": [
+        {
+          "id": 16403849414,
+          "size_in_bytes": 100313609,
+          "name": "cric-preview-evidence-ce4ef083a8e15ffa6ebbe8de31f2cf7a02a6659a",
+          "digest": "sha256:69e23634fa5cfc48766194862ea552c6d6efd33e282364ec819fa825e839d2c9",
+          "expired": false
+        }
+      ]
+    },
+    {
+      "conclusion": "cancelled",
+      "createdAt": "2026-12-10T12:00:33Z",
+      "headSha": "558183d0f8d449ad8da20791e6eff3660c3da246",
+      "jobs": [],
+      "name": "Cric preintegration evidence (manual)",
+      "status": "completed",
+      "updatedAt": "2026-12-10T12:15:42Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/48541110057",
+      "id": 48541110057,
+      "artifacts": []
+    },
+    {
+      "conclusion": "failure",
+      "createdAt": "2026-12-10T12:15:41Z",
+      "headSha": "5cc2096e996a4a77faa16537063b1c072c75e0f0",
+      "jobs": [
+        {
+          "name": "Reproducible corpus preparation only",
+          "conclusion": "failure",
+          "steps": [
+            {
+              "name": "Set up job",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "conclusion": "success"
+            },
+            {
+              "name": "Install existing editorial dependencies",
+              "conclusion": "success"
+            },
+            {
+              "name": "Validate request, exact runtime and source pins",
+              "conclusion": "success"
+            },
+            {
+              "name": "Fetch immutable source and historical fixture commits",
+              "conclusion": "success"
+            },
+            {
+              "name": "Verify the original and revised scientific oracle sources",
+              "conclusion": "success"
+            },
+            {
+              "name": "Recover actual producer artifacts, preserving their origin",
+              "conclusion": "success"
+            },
+            {
+              "name": "Resume only genuine matching cases, then persist complete evidence",
+              "conclusion": "success"
+            },
+            {
+              "name": "Reexecute only separately reread independent scientific verifiers",
+              "conclusion": "success"
+            },
+            {
+              "name": "Compile fresh and resume incrementally using the existing ETL",
+              "conclusion": "failure"
+            },
+            {
+              "name": "Exercise the canonical coexistence and retain its actual report",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Run the full tracked corpus test suite on these actual artifacts",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Build and verify the unchanged release boundary",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Assemble reproducible technical delivery without publication",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Prepare the verified Git delta for a fast-forward integration",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Retain the compact tested Git objects",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Retain actual outputs even on failure; no automatic integration",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "conclusion": "success"
+            },
+            {
+              "name": "Complete job",
+              "conclusion": "success"
+            }
+          ]
+        }
+      ],
+      "name": "Cric preintegration evidence (manual)",
+      "status": "completed",
+      "updatedAt": "2026-12-10T12:20:10Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/48543735505",
+      "id": 48543735505,
+      "artifacts": [
+        {
+          "id": 16403868041,
+          "size_in_bytes": 100396183,
+          "name": "cric-preintegration-evidence-5cc2096e996a4a77faa16537063b1c072c75e0f0",
+          "digest": "sha256:a1f1d86d1dbc683011ce23b5e98585debba7cac4283465d249d67b287605c7ac",
+          "expired": false
+        }
+      ]
+    },
+    {
+      "conclusion": "failure",
+      "createdAt": "2026-12-10T12:24:58Z",
+      "headSha": "71e8005c2f2f67cc9205603e6b2c759b1343d1c9",
+      "jobs": [
+        {
+          "name": "Reproducible corpus preparation only",
+          "conclusion": "failure",
+          "steps": [
+            {
+              "name": "Set up job",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "conclusion": "success"
+            },
+            {
+              "name": "Install existing editorial dependencies",
+              "conclusion": "success"
+            },
+            {
+              "name": "Validate request, exact runtime and source pins",
+              "conclusion": "success"
+            },
+            {
+              "name": "Fetch immutable source and historical fixture commits",
+              "conclusion": "success"
+            },
+            {
+              "name": "Verify the original and revised scientific oracle sources",
+              "conclusion": "success"
+            },
+            {
+              "name": "Recover actual producer artifacts, preserving their origin",
+              "conclusion": "success"
+            },
+            {
+              "name": "Resume only genuine matching cases, then persist complete evidence",
+              "conclusion": "success"
+            },
+            {
+              "name": "Reexecute only separately reread independent scientific verifiers",
+              "conclusion": "success"
+            },
+            {
+              "name": "Compile fresh and resume incrementally using the existing ETL",
+              "conclusion": "success"
+            },
+            {
+              "name": "Exercise the canonical coexistence and retain its actual report",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run the full tracked corpus test suite on these actual artifacts",
+              "conclusion": "failure"
+            },
+            {
+              "name": "Build and verify the unchanged release boundary",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Assemble reproducible technical delivery without publication",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Prepare the verified Git delta for a fast-forward integration",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Retain the compact tested Git objects",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Retain actual outputs even on failure; no automatic integration",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "conclusion": "skipped"
+            },
+            {
+              "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "conclusion": "success"
+            },
+            {
+              "name": "Complete job",
+              "conclusion": "success"
+            }
+          ]
+        }
+      ],
+      "name": "Cric preintegration evidence (manual)",
+      "status": "completed",
+      "updatedAt": "2026-12-10T12:52:00Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/48545329528",
+      "id": 48545329528,
+      "artifacts": [
+        {
+          "id": 16407657251,
+          "size_in_bytes": 101473631,
+          "name": "cric-preintegration-evidence-71e8005c2f2f67cc9205603e6b2c759b1343d1c9",
+          "digest": "sha256:f6b1d52bca11ca868bab6cfe8d63027768a3ff82355e8b1ea71b1deb0b20fcd1",
+          "expired": false
+        }
+      ]
+    },
+    {
+      "conclusion": "success",
+      "createdAt": "2026-12-10T12:57:57Z",
+      "headSha": "7f4fb693585c02e039d7c6a18cc92e391ee15413",
+      "jobs": [
+        {
+          "name": "Reproducible corpus preparation only",
+          "conclusion": "success",
+          "steps": [
+            {
+              "name": "Set up job",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "conclusion": "success"
+            },
+            {
+              "name": "Install existing editorial dependencies",
+              "conclusion": "success"
+            },
+            {
+              "name": "Validate request, exact runtime and source pins",
+              "conclusion": "success"
+            },
+            {
+              "name": "Fetch immutable source and historical fixture commits",
+              "conclusion": "success"
+            },
+            {
+              "name": "Verify the original and revised scientific oracle sources",
+              "conclusion": "success"
+            },
+            {
+              "name": "Recover actual producer artifacts, preserving their origin",
+              "conclusion": "success"
+            },
+            {
+              "name": "Resume only genuine matching cases, then persist complete evidence",
+              "conclusion": "success"
+            },
+            {
+              "name": "Reexecute only separately reread independent scientific verifiers",
+              "conclusion": "success"
+            },
+            {
+              "name": "Compile fresh and resume incrementally using the existing ETL",
+              "conclusion": "success"
+            },
+            {
+              "name": "Exercise the canonical coexistence and retain its actual report",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run the full tracked corpus test suite on these actual artifacts",
+              "conclusion": "success"
+            },
+            {
+              "name": "Build and verify the unchanged release boundary",
+              "conclusion": "success"
+            },
+            {
+              "name": "Assemble reproducible technical delivery without publication",
+              "conclusion": "success"
+            },
+            {
+              "name": "Prepare the verified Git delta for a fast-forward integration",
+              "conclusion": "success"
+            },
+            {
+              "name": "Retain the compact tested Git objects",
+              "conclusion": "success"
+            },
+            {
+              "name": "Retain actual outputs even on failure; no automatic integration",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "conclusion": "success"
+            },
+            {
+              "name": "Complete job",
+              "conclusion": "success"
+            }
+          ]
+        }
+      ],
+      "name": "Cric preintegration evidence (manual)",
+      "status": "completed",
+      "updatedAt": "2026-12-10T13:21:52Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/48551098428",
+      "id": 48551098428,
+      "artifacts": [
+        {
+          "id": 16411115104,
+          "size_in_bytes": 1139023,
+          "name": "cric-verified-delivery-7f4fb693585c02e039d7c6a18cc92e391ee15413",
+          "digest": "sha256:c609d5376a2a6c40c9eab9387448e476147e7ac4ce88ebd27c176827c8863461",
+          "expired": false
+        },
+        {
+          "id": 16410870659,
+          "size_in_bytes": 149716089,
+          "name": "cric-preintegration-evidence-7f4fb693585c02e039d7c6a18cc92e391ee15413",
+          "digest": "sha256:3c19bdd8ba2016024092ec02c38cbd7b8bb16ae793c75b960cd1e25f6b253e77",
+          "expired": false
+        }
+      ]
+    }
+  ],
+  "decisioneAndrea": {
+    "oraLocale": "2026-12-10T13:40:00+01:00",
+    "StarterGratuitoMantenuto": true,
+    "acquistoAnnullato": true,
+    "addebitoEseguito": false,
+    "migrazioneEseguita": false,
+    "produzionePromossa": false
+  },
+  "impronteRicevute": {
+    "archivi-decisione-starter.json": "c129edceabbaa14836c5d962932ac63e80b5fb4fd465227b8b46a2c54d490e47",
+    "quaderno-e-fascicoli.json": "cb43b753e327aee915576b9de68b9aaa05df393906bb47c85ac29b0719dccc62",
+    "materiali-condivisibili.json": "933af0a43763d8ec45d407fc28188aefc8bbaff9508c57ca7d61bb389bfbb2d5"
+  },
+  "aggiornatoAlle": "2026-12-10T14:24:14+01:00",
+  "suitePreintegrazione48545329528": {
+    "eseguiti": 933,
+    "errori": 3,
+    "risultato": "failure",
+    "fileCongelato": "tests/corpus/test_C2_hydraulics_buoyancy_code_partial.py",
+    "diagnosi": "Il confronto dei byte del file presente fallisce. La copia di archivio non può mascherare lo scostamento.",
+    "faseInCorrezione": true
+  },
+  "presidioDots": {
+    "run": "b58e7d8f-3748-832b-8b10-e79f3b78612f",
+    "finestraLocale": "2026-12-10T13:45:00+01:00",
+    "chiusaAlle": "2026-12-10T13:51:00+01:00",
+    "fonte": "Riepilogo del coordinatore della missione.",
+    "ambito": "Presidio di ricerca e controllo delle consegne. Le finestre successive mantengono lo stesso ambito. Nessuna modifica di fatturazione."
+  },
+  "suitePreintegrazione48551098428": {
+    "testSuperati": 940,
+    "durataSuiteSecondi": 652.274,
+    "coesistenza": {
+      "bozze": 3329,
+      "pubblicatiInvariati": 991
+    },
+    "esito": "success"
+  },
+  "quotaFree": {
+    "fontePannello": "Vercel Marketplace · Turso Cloud · Current Period Dec 1, 2026 – Dec 31, 2026",
+    "fontiPubbliche": [
+      "https://turso.tech/pricing",
+      "https://docs.turso.tech/help/usage-and-billing"
+    ],
+    "quotaSyncMensileGB": 3,
+    "inizioProssimoPeriodo": "2027-01-01",
+    "verificaDaRipetere": "SELECT 1 in Preview e Production. Il cambio di periodo non certifica la riattivazione."
+  },
+  "dominioPubblicoAlControllo": {
+    "rilevazione": "2026-12-10T14:20:00+01:00",
+    "url": "https://officina-di-fisica.vercel.app/api/health",
+    "http": 400,
+    "letturaProvider": "forbidden",
+    "ambiente": "Deployment di produzione preesistente"
+  }
+}

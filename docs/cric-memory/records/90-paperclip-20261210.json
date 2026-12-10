@@ -1,0 +1,104 @@
+{
+  "nodes": [
+    {
+      "id": "EVIDENCE-PAPERCLIP-20261210",
+      "type": "evidence",
+      "title": "Paperclip · manuale illustrato, diario e ripresa del corpus",
+      "summary": "Candidata 1351da1aa, 28 prove locali superate, CI con 23 successi e evidence fallita. Libro #401 collegato a 57 prove sulle figure con due revisioni e 184 autoverifiche originali. Dieci lotti completati. Nuova raccolta 035 da riconciliare. Bozza, nessuna pubblicazione.",
+      "work_status": "completed",
+      "evidence_status": "observed",
+      "acceptance_status": "not_applicable",
+      "sources": [
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/receipt.json",
+          "observed_at": "2026-12-10"
+        },
+        {
+          "path": "docs/ops/ARDESIA-RUNLOG.md#sessione-20261210-paperclip"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/session-2/receipt.json",
+          "observed_at": "2026-12-10"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/session-2/README.md",
+          "observed_at": "2026-12-10"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/session-3/README.md",
+          "observed_at": "2026-12-10"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/session-3/receipt.json",
+          "observed_at": "2026-12-10"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/session-3/comparison.json",
+          "observed_at": "2026-12-10"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/session-3/diary.json",
+          "observed_at": "2026-12-10"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/session-3/Guida-docente.html",
+          "observed_at": "2026-12-10"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/session-3/compare_profiles.py",
+          "observed_at": "2026-12-10"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/session-3/teaching.json",
+          "observed_at": "2026-12-10"
+        },
+        {
+          "path": "docs/ops/ARDESIA-RUNLOG.md#paperclip-allenamento-20261210",
+          "observed_at": "2026-12-10"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/session-4/README.md",
+          "observed_at": "2026-12-10"
+        }
+      ],
+      "observed_at": "2026-12-10",
+      "recorded_at": "2026-12-10",
+      "tags": [
+        "Paperclip",
+        "CRIC",
+        "diario",
+        "C1-C6"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "E-PC10-01",
+      "from": "WORK-PAPERCLIP-LOCAL-BOOTSTRAP",
+      "to": "EVIDENCE-PAPERCLIP-20261210",
+      "type": "supported_by",
+      "reason": "Configurazione locale e ricevute delle inferenze."
+    },
+    {
+      "id": "E-PC10-02",
+      "from": "WORK-QUADERNO-ESSENZIALE-20261209",
+      "to": "EVIDENCE-PAPERCLIP-20261210",
+      "type": "supported_by",
+      "reason": "Azione dopo aiuto e collaudo locale su #399."
+    },
+    {
+      "id": "E-PC10-03",
+      "from": "WORK-C1-C6-QUADERNI",
+      "to": "EVIDENCE-PAPERCLIP-20261210",
+      "type": "supported_by",
+      "reason": "Dalle consegne iniziali al lettore del libro, 57 prove sulle figure e 184 autoverifiche originali, con diario offline."
+    },
+    {
+      "id": "E-PC10-04",
+      "from": "WORK-CORPUS-RECONCILE",
+      "to": "EVIDENCE-PAPERCLIP-20261210",
+      "type": "supported_by",
+      "reason": "AND-53 collega diagnosi, campionamento C2 e nuova raccolta 035 sulla candidata 1351da1aa. La riconciliazione completa rimane aperta."
+    }
+  ]
+}

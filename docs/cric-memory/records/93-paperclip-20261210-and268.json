@@ -1,0 +1,70 @@
+{
+  "nodes": [
+    {
+      "id": "EVIDENCE-PAPERCLIP-20261210-AND268-LOCAL",
+      "type": "evidence",
+      "title": "AND-268 · quattro correzioni C2 e raccolta locale verificata",
+      "summary": "Commit locale 3e5c8b4fe, base della linea scienza: sei test Node, sei gruppi, 31 record, 415 stati, 320 campioni. Cambiamenti solo geometrici nei quattro ID previsti; C2-L005-05 immutato. Riesami, raster, comparatore Python, integrazione e CI ancora pendenti.",
+      "work_status": "implemented",
+      "evidence_status": "verified",
+      "acceptance_status": "pending",
+      "scope": {
+        "localCommit": "3e5c8b4feb86808c60349b0d685bf3fed5ebf5bf",
+        "base": "2752bd80273bcbb0533c34916cc4178eef9cafbe",
+        "runtime": "2ba67fb76cf37a27c1bb490c8b72dd98328a8d3dacd9304025ed039c10efa9cf",
+        "records": 31,
+        "states": 415,
+        "clockFrames": 320,
+        "changedIds": 4,
+        "activityCredit": 0
+      },
+      "observed_at": "2026-12-10T11:48:30+01:00",
+      "recorded_at": "2026-12-10",
+      "sources": [
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/session-7/README.md"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/session-7/and268-collection.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/session-7/and268-tests.log"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/session-7/and268-local-receipt.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/session-7/and268-product.diff"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/session-7/and268-changed-observations.zip"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/session-7/archive-sha256.txt"
+        }
+      ],
+      "tags": [
+        "Paperclip",
+        "corpus",
+        "AND-268",
+        "C2"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "E-PC10-AND268-01",
+      "from": "WORK-CORPUS-RECONCILE",
+      "to": "EVIDENCE-PAPERCLIP-20261210-AND268-LOCAL",
+      "type": "supported_by",
+      "reason": "Raccolta locale circoscritta e correzioni effettive, senza attribuzione di credito o accettazione."
+    },
+    {
+      "id": "E-PC10-AND268-02",
+      "from": "EVIDENCE-PAPERCLIP-20261210-AND268-LOCAL",
+      "to": "EVIDENCE-PAPERCLIP-20261210-CURRENT-COLLECTION",
+      "type": "related_to",
+      "reason": "Confronto prima/dopo con gli stessi sei protocolli C2 e l'archivio verificato della sessione 6."
+    }
+  ]
+}
