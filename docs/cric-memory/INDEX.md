@@ -4,7 +4,7 @@ Generato da `python3 bin/cric_memory.py build`; modificare i record, non questo 
 
 Situazione dichiarata: **2026-12-09**. La validazione tecnica non attesta la verità delle affermazioni.
 
-Impronta degli input: `8b19ca0ab13b3228d79713219347ac04fc0ec77205de8ed88d20024342ab40f5`.
+Impronta degli input: `0ca3411d1cec27917d7bf60a343e238d6a71d1b3e79390617804f670b53f9c39`.
 
 | Nodo | Tipo | Lavoro | Prove | Accettazione |
 | --- | --- | --- | --- | --- |
@@ -139,6 +139,7 @@ Impronta degli input: `8b19ca0ab13b3228d79713219347ac04fc0ec77205de8ed88d2002434
 | [EVIDENCE-C6-PDF-EXAM-OVERLAP — C6: il PDF riusa tutti i 93 ID/versione delle simulazioni a tempo](#node-EVIDENCE-C6-PDF-EXAM-OVERLAP) | evidence | completed | verified | not_applicable |
 | [EVIDENCE-CORPUS-FAILURE — Riconciliazione: 1.806 test, 17 failure, 28 errori](#node-EVIDENCE-CORPUS-FAILURE) | evidence | completed | verified | not_applicable |
 | [EVIDENCE-CORPUS-PAIRED-PINS-20261206 — Corpus: ricevuta congelata confrontata su F5 e bd36dc01](#node-EVIDENCE-CORPUS-PAIRED-PINS-20261206) | evidence | historical | observed | not_applicable |
+| [EVIDENCE-CRIC-20261210-PRODOTTO-KIT — Manuale, sei guide docente e kit commerciale integrati](#node-EVIDENCE-CRIC-20261210-PRODOTTO-KIT) | evidence | implemented | verified | pending |
 | [EVIDENCE-DAIANA-HOSTED-20261207 — Candidata Daiana: quindici gruppi hosted PASS sulla SHA distribuita](#node-EVIDENCE-DAIANA-HOSTED-20261207) | evidence | completed | observed | not_applicable |
 | [EVIDENCE-DOTS-RECOVERY-20261207 — Recuperate sei Pages e undici artefatti Dots](#node-EVIDENCE-DOTS-RECOVERY-20261207) | evidence | completed | observed | not_applicable |
 | [EVIDENCE-LOCAL-AGENTS-NOT-STARTED — Avvio locale non verificato: Paperclip parziale e Desktop Commander senza dispositivi](#node-EVIDENCE-LOCAL-AGENTS-NOT-STARTED) | evidence | historical | claimed | not_applicable |
@@ -3252,6 +3253,26 @@ Collegamenti e rimandi inversi:
 - → `related_to` [EVIDENCE-CORPUS-FAILURE](#node-EVIDENCE-CORPUS-FAILURE) — Un gate obsoleto spiegato nel proprio perimetro; il run rosso completo resta storico.
 - ← `supported_by` [WORK-CORPUS-RECONCILE](#node-WORK-CORPUS-RECONCILE)
 
+<a id="node-EVIDENCE-CRIC-20261210-PRODOTTO-KIT"></a>
+
+## EVIDENCE-CRIC-20261210-PRODOTTO-KIT — Manuale, sei guide docente e kit commerciale integrati
+
+Lettore e quaderno nativi, itinerari docente e studente, calcoli indipendenti e kit commerciale consegnato alle 12:01. Build ospitata riuscita. Persistenza remota e gate scientifico ancora da verificare.
+
+Fonti:
+
+- [docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/README.md](../../docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/README.md)
+- [docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/prove-lettore.json](../../docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/prove-lettore.json)
+- [docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/prove-docente.json](../../docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/prove-docente.json)
+- [docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/esercizi-ricalcolati.json](../../docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/esercizi-ricalcolati.json)
+- [docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/kit-commerciale.json](../../docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/kit-commerciale.json)
+
+Collegamenti e rimandi inversi:
+
+- ← `supported_by` [WORK-C1-C6-QUADERNI](#node-WORK-C1-C6-QUADERNI) — Percorsi nativi e lezioni dei sei microcorsi.
+- ← `supported_by` [WORK-MANDATE-04](#node-WORK-MANDATE-04) — Materiale di prodotto e prova di percorso.
+- ← `supported_by` [WORK-MANDATE-19](#node-WORK-MANDATE-19) — Consegna del prodotto con prove riproducibili.
+
 <a id="node-EVIDENCE-DAIANA-HOSTED-20261207"></a>
 
 ## EVIDENCE-DAIANA-HOSTED-20261207 — Candidata Daiana: quindici gruppi hosted PASS sulla SHA distribuita
@@ -4477,6 +4498,7 @@ Fonti:
 
 Collegamenti e rimandi inversi:
 
+- → `supported_by` [EVIDENCE-CRIC-20261210-PRODOTTO-KIT](#node-EVIDENCE-CRIC-20261210-PRODOTTO-KIT) — Percorsi nativi e lezioni dei sei microcorsi.
 - → `supported_by` [EVIDENCE-PAPERCLIP-20261210](#node-EVIDENCE-PAPERCLIP-20261210) — Dalle consegne iniziali al lettore del libro, 57 prove sulle figure e 184 autoverifiche originali, con diario offline.
 - → `supported_by` [EVIDENCE-C5-QUADERNO](#node-EVIDENCE-C5-QUADERNO) — Design preliminare, non idoneità dei fascicoli nativi.
 - → `depends_on` [WORK-HUMAN-ACCEPTANCE](#node-WORK-HUMAN-ACCEPTANCE) — Restano i gate scientifico/editoriale e di fruibilità.
@@ -4723,6 +4745,7 @@ Fonti:
 
 Collegamenti e rimandi inversi:
 
+- → `supported_by` [EVIDENCE-CRIC-20261210-PRODOTTO-KIT](#node-EVIDENCE-CRIC-20261210-PRODOTTO-KIT) — Materiale di prodotto e prova di percorso.
 - → `related_to` [WORK-F6-PAUSED](#node-WORK-F6-PAUSED) — La riga conserva un rinvio F6; il nodo corrente ne esplicita la sospensione. Non è un incarico a riprendere F6.
 - → `related_to` [PHASE-F2](#node-PHASE-F2) — Fase indicata nella riga o nel dossier di prova citato. Collegamento al perimetro storico, non trasferimento di PASS o nuova accettazione.
 - → `motivated_by` [CRIC-PR-014](#node-CRIC-PR-014) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
@@ -5057,6 +5080,7 @@ Fonti:
 
 Collegamenti e rimandi inversi:
 
+- → `supported_by` [EVIDENCE-CRIC-20261210-PRODOTTO-KIT](#node-EVIDENCE-CRIC-20261210-PRODOTTO-KIT) — Consegna del prodotto con prove riproducibili.
 - → `motivated_by` [CRIC-PR-017](#node-CRIC-PR-017) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
 - → `implements` [DOC-MANDATE](#node-DOC-MANDATE) — Il risultato atteso appartiene al mandato originale; la relazione indica tracciabilità del requisito, non completamento o approvazione.
 - → `related_to` [PHASE-F5](#node-PHASE-F5) — Fase indicata nella riga o nel dossier di prova citato. Collegamento al perimetro storico, non trasferimento di PASS o nuova accettazione.

@@ -1,0 +1,68 @@
+{
+  "nodes": [
+    {
+      "id": "EVIDENCE-CRIC-20261210-PRODOTTO-KIT",
+      "type": "evidence",
+      "title": "Manuale, sei guide docente e kit commerciale integrati",
+      "summary": "Lettore e quaderno nativi, itinerari docente e studente, calcoli indipendenti e kit commerciale consegnato alle 12:01. Build ospitata riuscita. Persistenza remota e gate scientifico ancora da verificare.",
+      "work_status": "implemented",
+      "evidence_status": "verified",
+      "acceptance_status": "pending",
+      "scope": {
+        "readerCommit": "1d36c065243eeb1a9b09bb8ab3aa9fba2ff800d1",
+        "buildCommit": "e1ad7188a80c064e303439543ac613eef974df76",
+        "pdfPages": 233,
+        "courseGuides": 6,
+        "marketingAssetsArchiveSha256": "9aa7a5b10223abf215b8f69877992eb2112091facf4bbee9fd92692cf1293c11"
+      },
+      "observed_at": "2026-12-10T12:12:39+01:00",
+      "recorded_at": "2026-12-10",
+      "sources": [
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/README.md"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/prove-lettore.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/prove-docente.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/esercizi-ricalcolati.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/kit-commerciale.json"
+        }
+      ],
+      "tags": [
+        "manuale",
+        "docente",
+        "marketing",
+        "rilascio"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "E-CRIC-1210-PRODOTTO-01",
+      "to": "EVIDENCE-CRIC-20261210-PRODOTTO-KIT",
+      "type": "supported_by",
+      "reason": "Percorsi nativi e lezioni dei sei microcorsi.",
+      "from": "WORK-C1-C6-QUADERNI"
+    },
+    {
+      "id": "E-CRIC-1210-PRODOTTO-02",
+      "to": "EVIDENCE-CRIC-20261210-PRODOTTO-KIT",
+      "type": "supported_by",
+      "reason": "Materiale di prodotto e prova di percorso.",
+      "from": "WORK-MANDATE-04"
+    },
+    {
+      "id": "E-CRIC-1210-PRODOTTO-03",
+      "to": "EVIDENCE-CRIC-20261210-PRODOTTO-KIT",
+      "type": "supported_by",
+      "reason": "Consegna del prodotto con prove riproducibili.",
+      "from": "WORK-MANDATE-19"
+    }
+  ]
+}

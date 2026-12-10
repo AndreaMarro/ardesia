@@ -1404,3 +1404,7 @@ Il coordinatore riconcilia errori conclusi e pause rilasciate, conserva riserve 
 ## 10 dicembre 2026 · AND-268 · correzioni locali e raccolta C2
 
 [Prova e diff](../cric-memory/evidence/paperclip-20261210/session-7/README.md). Nodo EVIDENCE-PAPERCLIP-20261210-AND268-LOCAL. Codex terminato; controllo tecnico ha corretto la geometria del cono e il campionamento lineare Couette, stabilizzato l'altezza delle prese Pitot. Commit locale 3e5c8b4feb86808c60349b0d685bf3fed5ebf5bf, sei test Node, 31 record/415 stati/320 campioni nei sei gruppi originali. Solo quattro ID cambiano geometria; nessuna altra variazione. AND-268 in_review. Non duplicare il commit già nella base della linea scienza; coordinare con worktree libro e rilascio. Prossimo: due riesami della stessa SHA, verifica browser/raster e comparatore Python su ambiente adeguato; consolidare C3–C6 e rilascio draft con regia. PR #399 evidence ancora rossa; nessun deploy o approvazione umana.
+
+## 10 dicembre 2026 · Prodotto e kit commerciale
+
+[Manuale, aula e materiali](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/README.md). Il lettore integra il libro #401 e i percorsi docente riusano le consegne Paperclip. Kit commerciale pronto alle 12:01. Il build Vercel della composizione e1ad7188 è riuscito. In attesa delle prove aggiornate del corpus e di una lettura effettiva dai quaderni remoti.

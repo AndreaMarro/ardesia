@@ -1,5 +1,9 @@
 # Situazione osservata e prossimi incarichi
 
+## 10 dicembre 2026 · Manuale, aula e kit commerciale
+
+[Consegne e prove della candidata integrata](evidence/paperclip-20261210/rilascio-integrato/README.md). Il manuale è percorribile sul web e le guide coprono C1–C6. Il kit commerciale è stato confezionato alle 12:01. Build Vercel completata. Validazione del corpus e disponibilità dei quaderni remoti ancora aperte.
+
 ## 10 dicembre 2026 · AND-219, stato corrente
 
 [Dossier con ricevute e osservazioni](evidence/paperclip-20261210/session-6/README.md). Draft #399 a 2752bd802 con wrapper 035 rettificato, 9 test locali e due riesami statici favorevoli; CI completa pendente. CI diagnostica isolata verde: 129 record C2–C6, 2004 stati e 2615 campioni; 16 ID negativi, zero nuovi. AND-268–272 circoscrivono i residui. Nessuna approvazione o pubblicazione. Gli snapshot successivi sono storici.

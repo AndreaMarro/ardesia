@@ -1,5 +1,7 @@
 # Ripresa CRIC · 10 dicembre 2026
 
+[Checkpoint del prodotto integrato e del kit commerciale](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/README.md). Riprendi da questa ricevuta per manuale, aula e marketing. Controlla il produttore sul ramo feat/cric-rilascio-20261210 e lo stato HTTP dei due database prima di promuovere.
+
 [Manuale, ciclo autonomo e corpus al 10 dicembre](../cric-memory/evidence/paperclip-20261210/session-4/README.md). Prima di assegnare controlla officina/status.json, esiti.json e corpus-riscontro.json sul Mac. La candidata osservata è 1351da1aa. Rileggi HEAD e CI. Il lettore è completo per le 57 figure, il corpus rimane aperto. Conserva gli invii esistenti e la distinta accettazione umana.
 
 [Allenamento e limiti della verifica C2](ARDESIA-RUNLOG.md#paperclip-allenamento-20261210). Stato locale in AND-12 e AND-53. AND-21 usa i testi già prodotti per evitare duplicati. Prima di affidare altri incarichi controllare lo stato effettivo, la revisione e le ricevute pendenti.

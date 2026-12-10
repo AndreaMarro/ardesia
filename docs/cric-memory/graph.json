@@ -58,6 +58,27 @@
       "type": "implements"
     },
     {
+      "from": "WORK-C1-C6-QUADERNI",
+      "id": "E-CRIC-1210-PRODOTTO-01",
+      "reason": "Percorsi nativi e lezioni dei sei microcorsi.",
+      "to": "EVIDENCE-CRIC-20261210-PRODOTTO-KIT",
+      "type": "supported_by"
+    },
+    {
+      "from": "WORK-MANDATE-04",
+      "id": "E-CRIC-1210-PRODOTTO-02",
+      "reason": "Materiale di prodotto e prova di percorso.",
+      "to": "EVIDENCE-CRIC-20261210-PRODOTTO-KIT",
+      "type": "supported_by"
+    },
+    {
+      "from": "WORK-MANDATE-19",
+      "id": "E-CRIC-1210-PRODOTTO-03",
+      "reason": "Consegna del prodotto con prove riproducibili.",
+      "to": "EVIDENCE-CRIC-20261210-PRODOTTO-KIT",
+      "type": "supported_by"
+    },
+    {
       "from": "WORK-PAPERCLIP-LOCAL-BOOTSTRAP",
       "id": "E-PAPERCLIP-20261209-01",
       "reason": "Prima esecuzione osservata e conteggio corretto delle inferenze, con ambito circoscritto.",
@@ -5858,10 +5879,10 @@
   "entry_id": "PROJECT-CRIC",
   "manifest": {
     "counts": {
-      "edges": 884,
-      "nodes": 246,
-      "record_files": 14,
-      "sources": 671
+      "edges": 887,
+      "nodes": 247,
+      "record_files": 15,
+      "sources": 676
     },
     "generator": "bin/cric_memory.py",
     "inputs": [
@@ -5930,11 +5951,15 @@
         "sha256": "dc85a45b4ab0226ffb25e0e9e1dcebc1b939ceebd92369582b6981d583a34573"
       },
       {
+        "path": "docs/cric-memory/records/94-rilascio-integrato-20261210.json",
+        "sha256": "6778f4d114df846c8dbac664a21fdd2486106f32ed1d2cf8b91ac207e62fb5ec"
+      },
+      {
         "path": "docs/cric-memory/viewer.template.html",
         "sha256": "537f28ebe91737c97df35edb3279dc06f556f841581fd2d0d1de7feee10db944"
       }
     ],
-    "source_hash": "8b19ca0ab13b3228d79713219347ac04fc0ec77205de8ed88d20024342ab40f5"
+    "source_hash": "0ca3411d1cec27917d7bf60a343e238d6a71d1b3e79390617804f670b53f9c39"
   },
   "nodes": [
     {
@@ -10515,6 +10540,47 @@
       "title": "Corpus: ricevuta congelata confrontata su F5 e bd36dc01",
       "type": "evidence",
       "work_status": "historical"
+    },
+    {
+      "acceptance_status": "pending",
+      "evidence_status": "verified",
+      "id": "EVIDENCE-CRIC-20261210-PRODOTTO-KIT",
+      "observed_at": "2026-12-10T12:12:39+01:00",
+      "recorded_at": "2026-12-10",
+      "scope": {
+        "buildCommit": "e1ad7188a80c064e303439543ac613eef974df76",
+        "courseGuides": 6,
+        "marketingAssetsArchiveSha256": "9aa7a5b10223abf215b8f69877992eb2112091facf4bbee9fd92692cf1293c11",
+        "pdfPages": 233,
+        "readerCommit": "1d36c065243eeb1a9b09bb8ab3aa9fba2ff800d1"
+      },
+      "sources": [
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/README.md"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/prove-lettore.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/prove-docente.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/esercizi-ricalcolati.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/kit-commerciale.json"
+        }
+      ],
+      "summary": "Lettore e quaderno nativi, itinerari docente e studente, calcoli indipendenti e kit commerciale consegnato alle 12:01. Build ospitata riuscita. Persistenza remota e gate scientifico ancora da verificare.",
+      "tags": [
+        "manuale",
+        "docente",
+        "marketing",
+        "rilascio"
+      ],
+      "title": "Manuale, sei guide docente e kit commerciale integrati",
+      "type": "evidence",
+      "work_status": "implemented"
     },
     {
       "acceptance_status": "not_applicable",
