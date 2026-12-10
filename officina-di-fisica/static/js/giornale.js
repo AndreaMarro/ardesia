@@ -42,6 +42,37 @@ export function sample() {
   ];
   return {now:t(10,10),rows:items.map(([course,title,start,aid,alone,due,delayed,note,tip,formula,exercise,solution],i)=>({course,page:1,entry:{index:0,run:'esempio-'+i,skill:course,title,at:t(start,12),note,tip,formula,exercise,solution,observed:{assistedCorrectAt:t(aid,14),transferAt:alone?t(alone,15):null,delayedAt:delayed?t(delayed,9):null,due:t(due,15)},next:{reason:tip}}}))};
 }
+export function firstRecall(list) {
+  return list.findIndex(x => x?.kind === 'due' && Number.isFinite(x.t) && Number.isInteger(x.t) && typeof x.day === 'string' && x.day.trim().length > 0);
+}
+
+export function recallPosition(list,index){
+ if(!Array.isArray(list)||!Number.isInteger(index)||index<0||index>=list.length)return null;
+ const item=list[index];
+ if(!item||item.kind!=='due'||!Number.isInteger(item.t))return null;
+ const day=item.day;
+ const ix=list.filter(x=>x.day===day).sort((a,b)=>b.t-a.t).indexOf(item);
+ return {day,ix};
+}
+
+function installRecall(target, list, now, jump, labels, short) {
+  const index = firstRecall(list);
+  if (index < 0) return;
+  const toolbar = target.querySelector('.jb-toolbar');
+  if (!toolbar) return;
+  const item = list[index];
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'jb-recall';
+  button.textContent = (item.t <= now ? labels.past : labels.future) + ' ' + short.format(item.t * 1000);
+  button.addEventListener('click', () => {
+    const position = recallPosition(list, index);
+    if (!position) return;
+    jump(position.day, position.ix);
+  });
+  toolbar.append(button);
+}
+
 export function mountBook(target,{rows,now,example=false,open,more,ink=()=>{}}) {
  let active='', topic='', selected=0;
  const render=(focus='')=>{
@@ -97,6 +128,7 @@ export function mountBook(target,{rows,now,example=false,open,more,ink=()=>{}}) 
   const el=s=>target.querySelector(s);
   el('[data-topic]').onchange=ev=>{topic=ev.target.value;selected=0;render('topic')};
   el('[data-jump]').onchange=ev=>jump(ev.target.value);
+  installRecall(target,list,now,jump,{"past": "Vai al richiamo già dovuto", "future": "Vai al prossimo richiamo", "empty": "Non ci sono richiami"},short);
   el('[data-latest]').onclick=()=>jump([...list].reverse().find(x=>x.kind!=='due')?.day||days[0]);
   for(const b of target.querySelectorAll('button[data-day]'))b.onclick=()=>jump(b.dataset.day);
   for(const b of target.querySelectorAll('[data-note]'))b.onclick=()=>{selected=Number(b.dataset.note);render('note')};
