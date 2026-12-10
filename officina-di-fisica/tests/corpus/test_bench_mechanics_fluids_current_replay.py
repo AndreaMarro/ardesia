@@ -11,8 +11,8 @@ from tools.corpus_engineering import replay_benches_035 as m
 from tools.corpus_engineering.pipeline import sha
 
 CURRENT = (m.APP / "editorial/reviews/current/035"
-           / "f7a1de4d30197d184f0ea4cd1efd1266f7c02cdc1eb565d5edc6e4337eae9744")
-DIGEST='26a6521c7d5cbe6659cc4c98c1dd1620a2fed6693bcd28f87dccbb3bc03491d5'
+           / "5f74a678c57878aad183ff9773e857099ba8478d16e6cec0281e355315b01859")
+DIGEST='799e11cc3e8cb20311717f9ee603eb5d0f0283b08430245f408f3cd3e606d955'
 
 
 class Current035Replay(unittest.TestCase):

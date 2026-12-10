@@ -285,10 +285,10 @@ def report(sources, package=None, bindings=None):
     return family_report(sys.modules[__name__],sources,package,bindings)
 
 
-READ_NORMAL_VISIBILITY_MANIFEST_SHA256='32b2a26ca6495c8f36310a05785894f8991451b0343cb981e2ce79992f6f332b'
+READ_NORMAL_VISIBILITY_MANIFEST_SHA256='5e8e8a1e220ca3b68d8cabf467b9f1694b9fb9269084ff8f705445dad159d620'
 def normal_visibility_evidence():
     from .experiments_revision_review import REVIEWED_RUNTIME
-    folder=APP/'editorial/reviews/normal-visibility-independent-f7a1-20261210';file=folder/'manifest.json'
+    folder=APP/'editorial/reviews/normal-visibility-independent-5f74-20261210';file=folder/'manifest.json'
     if not file.is_file():return {'ok':False,'errors':['Normal full-glyph evidence missing']}
     try:
         raw=file.read_bytes();m=json.loads(raw);proof=json.loads((folder/'diagnostic.json').read_text());geometry=json.loads((folder/'complete-glyph-geometry.json').read_text());errors=[]

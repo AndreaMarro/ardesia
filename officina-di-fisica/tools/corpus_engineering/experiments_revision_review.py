@@ -10,12 +10,12 @@ from .pipeline import digest,sha
 from .review_contract import reviewed_rows
 from .runtime_fingerprint import runtime_fingerprint
 
-REVIEWED_RUNTIME='f7a1de4d30197d184f0ea4cd1efd1266f7c02cdc1eb565d5edc6e4337eae9744'
+REVIEWED_RUNTIME='5f74a678c57878aad183ff9773e857099ba8478d16e6cec0281e355315b01859'
 PROOF='experiments-revisions-118-119-140-independent-browser.json'
 PROTOCOL='browser-experiment-revisions-independent.mjs'
 # Filled only after observing the complete terminal replay of the exact protocol.
-READ_PROOF_SHA256='2b0da0d2dbd563c6dcd2a8f056bd50906451c5baad4ae6fcec073b127a7a46f4'
-READ_PROTOCOL_SHA256='feb08c6d91ca1cb97c3b4c786176797b57df972b16b72fa8ab0a70749d8a7469'
+READ_PROOF_SHA256='2b3a175ef631c42f6e8173fbfe29f07dc8f19ce2f098ea8ff5249d8aea8a022f'
+READ_PROTOCOL_SHA256='19183736b527fed70f8e9304f17fe0366d654513bce8035d94e8218df07ff5ed'
 ALL_IDS=tuple('SIM-C1-L%03d-%02d'%(lesson,index) for lesson,count in ((1,6),(2,4),(5,6)) for index in range(1,count+1))
 TARGETS={'SIM-C1-L001-06','SIM-C1-L002-04','SIM-C1-L005-05'}
 PACKAGE_FILES={'experiment-projection-revision-118':'38c312f80c4c2051be7b39cf79880fe58a87d0f189ccb40ab306b20d87e5095d',

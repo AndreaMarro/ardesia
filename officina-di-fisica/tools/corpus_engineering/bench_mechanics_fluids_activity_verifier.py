@@ -143,7 +143,7 @@ ASSUMPTIONS={
 
 
 def browser_evidence():
-    capture=APP/'editorial/reviews/current/035'/'f7a1de4d30197d184f0ea4cd1efd1266f7c02cdc1eb565d5edc6e4337eae9744'
+    capture=APP/'editorial/reviews/current/035'/'5f74a678c57878aad183ff9773e857099ba8478d16e6cec0281e355315b01859'
     file=capture/'report.json';r=json.loads(file.read_text())
     instrument=APP/'tools/corpus_engineering/browser_benches_035.mjs'
     if r.get('instrumentSha256')!=sha(instrument.read_bytes()) or r.get('runtimeFingerprint')!=runtime_fingerprint(APP):raise ValueError('Bench UI evidence instrument/runtime stale')
