@@ -92,3 +92,46 @@ class InstalledPressureVisibility(unittest.TestCase):
         self.assertEqual(census['actualRuntimeSha256'], review['files']['actual-runtime.json'])
         self.assertEqual(census['frames'], 140)
         self.assertEqual(census['failedFrames'], [])
+
+
+
+class ReleaseAcceptance(unittest.TestCase):
+    def test_only_the_acceptance_ledger_pointer_may_differ_for_a_preview(self):
+        from tools.corpus_engineering.preview_registry import verify_registries
+
+        old = {'batches': [{'id': 'batch', 'questionIds': ['A']}], 'activityBatches': [], 'acceptanceWithdrawals': {'sha256': 'a' * 64}}
+        renewed = deepcopy(old)
+        renewed['acceptanceWithdrawals']['sha256'] = 'b' * 64
+        verify_registries(old, renewed)
+        changed = deepcopy(renewed)
+        changed['batches'][0]['questionIds'] = ['B']
+        with self.assertRaisesRegex(ValueError, 'browser registries differ'):
+            verify_registries(old, changed)
+        del renewed['acceptanceWithdrawals']
+        with self.assertRaisesRegex(ValueError, 'dropped'):
+            verify_registries(old, renewed)
+
+    def test_six_renewed_closures_retain_each_original_withdrawal(self):
+        from tools.corpus_engineering.acceptance_withdrawals import acceptance_audit, load_ledger
+        from tools.corpus_engineering.pipeline import digest, sha
+
+        app = release_physics.APP
+        loaded = load_ledger(app)
+        expected = json.loads((app.parent / '.github/cric-preview-request.json').read_bytes())['runtimeSha256']
+        receipt = json.loads((app / 'editorial/reviews/current' / expected / 'six-acceptance-closures.json').read_bytes())
+        original = (app / receipt['priorLedgerPath']).read_bytes()
+        self.assertEqual(sha(original), receipt['priorLedger']['sha256'])
+        old = {r['recordId']: r for r in json.loads(original)['withdrawals']}
+        checks = {r['recordId']: r for r in receipt['closures']}
+        self.assertEqual(loaded['ledger'], receipt['currentLedger'])
+        self.assertEqual(len(checks), 6)
+        self.assertEqual(set(checks), set(old))
+        for row in loaded['withdrawals']:
+            key = row['recordId']
+            without_closure = lambda entry: {k: v for k, v in entry.items() if k != 'closure'}
+            self.assertEqual(without_closure(old[key]), without_closure(row))
+            self.assertEqual(digest(old[key]['closure']), checks[key]['oldClosureSha256'])
+            audited = acceptance_audit({'id': row['batchId']}, {key}, app)['withdrawals']
+            self.assertEqual(len(audited), 1)
+            self.assertEqual(audited[0]['closure']['runtimeSha256'], expected)
+            self.assertEqual(audited[0]['closureSha256'], checks[key]['currentClosureSha256'])

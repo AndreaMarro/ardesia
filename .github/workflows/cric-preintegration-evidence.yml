@@ -96,9 +96,11 @@ jobs:
           producer = json.loads(Path('var/preview-producer.json').read_text())
           if producer['head_sha'] != os.environ['CRIC_PREVIEW_HEAD_SHA'] or producer['path'] != os.environ['CRIC_PRODUCER_WORKFLOW']:
               raise ValueError('Unexpected preview artifact producer')
-          if producer['status'] != 'completed':
-              raise ValueError('Preview producer has not reached a real terminal state')
+          if producer['status'] != 'completed' or producer['conclusion'] != 'success':
+              raise ValueError('A successful terminal producer is required for release integration')
           PYCODE
+          git fetch --depth=1 --filter=blob:none origin "$CRIC_PREVIEW_HEAD_SHA"
+          var/corpus-venv/bin/python -m tools.corpus_engineering.preview_registry "$CRIC_PREVIEW_HEAD_SHA"
           gh run download "$CRIC_PREVIEW_RUN_ID" --repo "$GITHUB_REPOSITORY" --name "$CRIC_PRODUCER_ARTIFACT_PREFIX-$CRIC_PREVIEW_HEAD_SHA" --dir var/recovered-producer
           python3 - <<'PYCODE'
           import os, shutil
