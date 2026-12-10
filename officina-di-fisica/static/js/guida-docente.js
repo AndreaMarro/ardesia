@@ -27,5 +27,13 @@ export async function teachingGuide(id, heading, nav) {
       <details><summary>Verifica il risultato</summary><p>${esc(exercise.retry.solution)}</p></details></section>
       <div class="actions"><a class="button" href="/studente.html#microcorsi/${id}/prova">Apri l’esercizio dello studente</a>
       <a class="button" href="/manuale.html#${id}">Apri il capitolo del manuale</a></div>
+
+      <details class="teacher-followup"><summary>Un altro problema da discutere</summary>
+        <p><strong>${esc(note.quesito.orale)}</strong></p>
+        <p>${esc(note.quesito.ragionamento)}</p>
+        <h3>Cambia i dati</h3><p>${esc(note.quesito.variante)}</p>
+        <p>${esc(note.quesito.risposta)}</p>
+        <a href="/studente.html#materiale/${esc(note.quesito.id)}/${id}">Apri il quesito ${esc(note.quesito.id)}</a>
+      </details>
     </article></div>`;
 }
