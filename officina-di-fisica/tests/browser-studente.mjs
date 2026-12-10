@@ -372,6 +372,10 @@ try {
   await paragraph.waitFor();
   assert.match(await paragraph.innerText(), /Su un banco ottico poni un oggetto/);
   assert.match(await paragraph.innerText(), /lente convergente di focale/);
+  const narration = await book.locator('[data-transcript]').innerText();
+  for (const phrase of ['ventisette centimetri','dieci centimetri','centimetri alla meno uno',
+    'circa quindici virgola nove centimetri','diciassette per sedici']) assert.ok(narration.includes(phrase), phrase);
+  assert.doesNotMatch(narration, /asintoticamente|c normale m normale/);
   await book.getByText('Testo e ascolto', {exact:true}).click();
   await book.getByRole('button', {name:'Un passaggio alla volta'}).click();
   assert.equal(await book.locator('.book-prose .copy > :visible').count(),1);
