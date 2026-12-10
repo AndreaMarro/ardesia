@@ -90,6 +90,7 @@ export async function esperienza(record) {
       i === 1
         ? record.transferPrompt.replace('{x}', fmt(x))
         : 'Imposta «' + a.label + '» su ' + fmt(x) + '. Quale valore ottieni per «' + m.label + '»?',
+    ...(law.manualAid?.[x] ? { manualAid: law.manualAid[x] } : {}),
     value: calc(x),
     unit: m.unit === '1' ? 'numero puro' : m.unit,
     worked: record.formula + '. ' + calculation(x, calc(x)) + '.',

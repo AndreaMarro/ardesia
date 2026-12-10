@@ -185,13 +185,19 @@ export const experiments = {
   'SIM-C2-L008-02': {
     observe: "Cambia una sola condizione per prova. Il raddoppio del raggio e il raddoppio della lunghezza producono effetti diversi sulla portata.",
     measure: (x) => [16, 0.5, 0.5, 2][x - 1],
-    apparatus: (x, y) => ({
-      r1: x === 1 ? 0.7 : 0.35,
-      r2: x === 1 ? 0.7 : 0.35,
-      v1: x === 1 ? 1.5 : y / 2,
-      v2: x === 1 ? 1.5 : y / 2,
-      lungo: x === 2,
-    }),
+    apparatus: (x) => {
+      // One shared reference scale: Q/A gives the displayed mean speed.
+      // Radius doubled: Q×16 over area×4 => v×4; viscosity doubled: v/2.
+      const referenceSpeed = 0.375;
+      const speed = referenceSpeed * [4, 0.5, 0.5, 2][x - 1];
+      return {
+        r1: x === 1 ? 0.7 : 0.35,
+        r2: x === 1 ? 0.7 : 0.35,
+        v1: speed,
+        v2: speed,
+        lungo: x === 2,
+      };
+    },
   },
   // Resistenza idraulica
   'SIM-C2-L008-03': {

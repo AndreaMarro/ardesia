@@ -147,7 +147,7 @@ export const ondulatoria = {
       b.box([wall + 0.065, 1, 0], [0.13, 1.65, 1.04], c.metallo, 0.43);
       b.ball([left, 0.82, 0], 0.15, c.ocra);
       b.arrow([left, 1.24, 0], [wall, 1.24, 0], c.verde);
-      b.arrow([wall, 0.7, 0], [left, 0.7, 0], c.viola);
+      b.arrow([wall, 0.52, 0], [left, 0.52, 0], c.viola);
       if (s.frazioneEco !== undefined) {
         const at = left + d * s.frazioneEco;
         b.ball([at, 1.01, 0.34], 0.13, c.viola);
@@ -190,7 +190,7 @@ export const ondulatoria = {
       b.rod([receiver, 0.1, 0], [receiver, 0.91, 0], 0.085, c.metallo);
       b.ball([receiver, 0.78, 0], 0.11, c.viola);
       if (s.pressioneRel !== undefined)
-        b.arrow([receiver, 1.18, 0], [receiver, 1.18 + 0.35 * s.pressioneRel, 0], c.viola);
+        b.arrow([receiver, 1.18, 0.23], [receiver, 1.18 + 0.35 * s.pressioneRel, 0.23], c.viola);
       b.label([sourceAt(time), 1.72, 0], 'Sorgente');
       b.label([receiver, 1.99, 0], 'Ricevitore');
       return;
@@ -368,7 +368,9 @@ export const ondulatoria = {
       );
       b.arrow([-l * Math.sin(a), y + l * Math.cos(a), 0], O, c.ocra);
       const r = s.riflesso ? a : rad(s.rifratto);
-      b.arrow(O, [l * Math.sin(r), y + (s.riflesso ? 1 : -1) * l * Math.cos(r), 0], c.verde);
+      // The transmitted ray ends inside the glass slab at every incidence.
+      const outgoingLength = s.riflesso ? l : 0.98;
+      b.arrow(O, [outgoingLength * Math.sin(r), y + (s.riflesso ? 1 : -1) * outgoingLength * Math.cos(r), 0], c.verde);
       b.label([-1.65, 2.64, 0], 'Incidente', c.ocra);
       b.label([0.43, 2.97, 0], 'Normale');
       return;

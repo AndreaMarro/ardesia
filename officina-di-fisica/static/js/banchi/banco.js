@@ -82,7 +82,7 @@ function exercises(record) {
   return record.assessment
     .map(
       (a, i) =>
-        `<form class="bench-check" data-check="${i}"><h3>${['Verifica la misura', 'Un caso diverso', 'Verifica del fenomeno', 'Problema di trasferimento'][i] || 'Verifica'}</h3><p>${esc(a.prompt)}</p><label>Risposta (${esc(a.unit)}) <input name="answer" inputmode="decimal" required autocomplete="off"></label><button>Verifica</button><p role="status"></p></form>`,
+        `<form class="bench-check" data-check="${i}"><h3>${['Verifica la misura', 'Un caso diverso', 'Verifica del fenomeno', 'Problema di trasferimento'][i] || 'Verifica'}</h3><p>${esc(a.prompt)}</p>${a.manualAid ? `<details><summary>Aiuto per il calcolo a mano</summary><p>${esc(a.manualAid)}</p></details>` : ''}<label>Risposta (${esc(a.unit)}) <input name="answer" inputmode="decimal" required autocomplete="off"></label><button>Verifica</button><p role="status"></p></form>`,
     )
     .join('');
 }
