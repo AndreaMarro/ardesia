@@ -46,7 +46,9 @@ function card(entry, index, course, selected) {
   const retry = action(entry, 'retry', index, course);
   const next = action(entry, entry.next.step, index, course, true);
   const showRetry = retry && entry.next.step !== 'retry' &&
-    Number.isFinite(evidence.assistedCorrectAt) && !Number.isFinite(evidence.transferAt);
+    !Number.isFinite(evidence.delayedAt) &&
+    (Number.isFinite(evidence.reviewedAt) ||
+      (Number.isFinite(evidence.assistedCorrectAt) && !Number.isFinite(evidence.transferAt)));
   const familiar = entry.retryAvailable && !entry.retryFresh ? 'Hai già incontrato questo esercizio nel quaderno.' : '';
   return `<details class="diary-entry" name="diary-cases" data-diario-item="${index}" data-run="${esc(entry.run)}" data-index="${entry.index}"${selected ? ' open' : ''}>
     <summary><span class="diary-date">${esc(date(entry.at))}</span><strong>${esc(entry.title)}</strong></summary>

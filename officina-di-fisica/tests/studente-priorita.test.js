@@ -8,7 +8,7 @@ const entry = (at, due, observed = {}, step = 'retry') => ({
   at, next: { step },
   observed: { due, transferAt: null, assistedCorrectAt: null, reviewedAt: null, delayedAt: null, ...observed },
 });
-const assisted = entry(1, 86401, { assistedCorrectAt: 86401, reviewedAt: 86401 }, 'representation');
+const assisted = entry(1, 86401, { assistedCorrectAt: 86401, reviewedAt: 86401 }, 'explanation');
 const reviewed = entry(2, 259220, { transferAt: 20, reviewedAt: 259220 }, 'representation');
 const delayed = entry(3, 259221, { transferAt: 21, reviewedAt: 259221, delayedAt: 259221 }, 'representation');
 
@@ -54,4 +54,12 @@ test('A review without transfer is still active before future work and completed
   const pick = todaySuggestion([page('C2', future, nextTry, reviewed)]);
   assert.equal(pick.entry, nextTry);
   assert.equal(evidenceLabel(pick.entry).key, 'assisted');
+});
+
+test('A follow-up still requested after a review precedes ordinary practice', () => {
+  const retry = entry(2, 259220, { transferAt: 20, reviewedAt: 259220, assistedCorrectAt: 259220 });
+  const open = entry(220000, 306400, {}, 'explanation');
+  const chosen = todaySuggestion([page('C1', open), page('C2', retry)]);
+  assert.equal(chosen.entry, retry);
+  assert.equal(evidenceLabel(retry).key, 'independent');
 });

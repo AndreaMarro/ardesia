@@ -30,7 +30,9 @@ export function todaySuggestion(pages) {
     const transferred = Number.isFinite(entry.observed?.transferAt);
     if (transferred && entry.observed.due > now) return 5;
     // A review can include help. Without independent transfer it still needs a follow-up.
-    if (Number.isFinite(entry.observed?.reviewedAt)) return transferred ? 4 : 1;
+    if (Number.isFinite(entry.observed?.reviewedAt)) {
+      return transferred && entry.next?.step !== 'retry' ? 4 : 1;
+    }
     if (entry.observed?.due <= now) return 0;
     if (entry.next?.step === 'prerequisite') return 2;
     return 3;

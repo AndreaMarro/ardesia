@@ -56,6 +56,8 @@ class DiaryEvidence(unittest.TestCase):
         familiar = follow_up(source,rows)
         self.assertEqual((familiar["reviewedAt"],familiar["delayedAt"]),(34+3*day,None))
         self.assertEqual(recommendation(familiar,1,False,5,34+3*day)["step"],"representation")
+        self.assertEqual(recommendation(familiar,1,False,15,34+3*day)["step"],"retry")
+        self.assertEqual(recommendation(familiar,1,False,5,34+4*day)["step"],"retry")
         rows += [event(7,34+3*day,"D"),event(8,35+3*day,"E",aided=True)]
         after = follow_up(source, rows)
         self.assertEqual((after["delayedAt"],after["assistedAfter"]),(34+3*day,3))
