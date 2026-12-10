@@ -1,6 +1,7 @@
 """Replay 035 on the current runtime without transferring historical credit."""
 from copy import deepcopy
 import json
+import shutil
 from pathlib import Path
 import tempfile
 import unittest
@@ -23,7 +24,12 @@ class Current035Replay(unittest.TestCase):
         result = m.replay_current(CURRENT / "report.json", CURRENT, DIGEST)
         self.assertEqual(result["browserRuntimeFingerprint"], CURRENT.name)
         self.assertEqual(result["actualBrowserCases"], 10)
-        self.assertEqual(result["acceptedCount"], 5)
+        self.assertEqual(result["verifiedScientificRecords"], 5)
+        self.assertEqual(result["acceptedCount"], 0)
+        self.assertEqual(result["activityCredit"], 0)
+        self.assertFalse(result["overallComplete"])
+        self.assertEqual(result["captureSourceCommit"], m.CAPTURE_SOURCE_COMMIT)
+        self.assertEqual(result["historicalRuntimeSha256"], m.HISTORICAL_RUNTIME_SHA)
         self.assertEqual(result["runtimeCaseCount"], 378)
         self.assertEqual(result["humanApproval"], "NOT_RUN")
         self.assertEqual(result["newlyPublished"], 0)
@@ -79,6 +85,67 @@ class Current035Replay(unittest.TestCase):
         with patch.object(m.historical, "verify", return_value=[]):
             with self.assertRaisesRegex(ValueError, "incomplete or duplicate IDs"):
                 m.replay_current(CURRENT / "report.json", CURRENT, DIGEST)
+
+
+    def test_historical_originals_raw_bytes_are_frozen(self):
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp)
+            archived = m.APP / "editorial/reviews"
+            for suffix in ("", "-originals"):
+                name = m.historical.BATCH + suffix + ".json"
+                shutil.copyfile(archived / name, path / name)
+            m._historical_science(path)
+            originals = path / (m.historical.BATCH + "-originals.json")
+            data = json.loads(originals.read_bytes())
+            originals.write_text(json.dumps(data, indent=4))
+            self.assertEqual(json.loads(originals.read_bytes()), data)
+            with self.assertRaisesRegex(ValueError, "Historical scientific evidence changed"):
+                m._historical_science(path)
+
+    def test_receipt_mismatch_and_rehashed_report_rejected(self):
+        with tempfile.TemporaryDirectory() as temp:
+            dest = Path(temp) / "capture"
+            shutil.copytree(CURRENT, dest)
+            receipt = dest / "capture.json"
+            original = receipt.read_bytes()
+            for field, value in (("commit", "0"*40), ("runtime", m.HISTORICAL_RUNTIME_SHA),
+                                 ("reportSha256", "0"*64), ("publicationAuthorized", True)):
+                changed = json.loads(original)
+                changed[field] = value
+                receipt.write_text(json.dumps(changed))
+                with self.subTest(field=field), self.assertRaisesRegex(ValueError, "Capture receipt digest mismatch"):
+                    m.replay_current(dest / "report.json", dest, DIGEST)
+            receipt.write_bytes(original)
+            report = dest / "report.json"
+            changed = json.loads(report.read_bytes())
+            changed["extraNonScientificField"] = "different bytes"
+            report.write_text(json.dumps(changed))
+            with self.assertRaisesRegex(ValueError, "Capture receipt/report provenance mismatch"):
+                m.replay_current(report, dest, sha(report.read_bytes()))
+
+    def test_evidence_mutated_after_read_is_rejected(self):
+        with tempfile.TemporaryDirectory() as temp:
+            dest = Path(temp) / "capture"
+            shutil.copytree(CURRENT, dest)
+            verify = m.historical.verify
+            def change_after_read(sources):
+                records = verify(sources)
+                image = dest / "LAB3D-01-2d.png"
+                image.write_bytes(image.read_bytes() + b"changed")
+                return records
+            with patch.object(m.historical, "verify", side_effect=change_after_read):
+                with self.assertRaisesRegex(ValueError, "Evidence changed during replay"):
+                    m.replay_current(dest / "report.json", dest, DIGEST)
+
+    def test_symlink_evidence_rejected(self):
+        with tempfile.TemporaryDirectory() as temp:
+            dest = Path(temp) / "capture"
+            shutil.copytree(CURRENT, dest)
+            image = dest / "LAB3D-01-2d.png"
+            image.unlink()
+            image.symlink_to(CURRENT / image.name)
+            with self.assertRaisesRegex(ValueError, "Evidence must be a regular file"):
+                m.replay_current(dest / "report.json", dest, DIGEST)
 
 
 if __name__ == "__main__":

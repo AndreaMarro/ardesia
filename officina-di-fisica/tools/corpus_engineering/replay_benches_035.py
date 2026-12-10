@@ -6,6 +6,8 @@ historical verifier, registry, reports and original images are untouched.
 """
 import argparse
 import json
+import os
+import stat
 from pathlib import Path
 from . import bench_mechanics_fluids_activity_verifier as historical
 from .batches import assert_activity_identity
@@ -16,6 +18,80 @@ APP = historical.APP
 READ_SOURCE_SHA256 = historical.READ_SOURCE_SHA256
 HISTORICAL_SCIENCE_SHA = "58a852e94a591b06c30669845dce32bafbedacae514eb7970e07597dc48c27c4"
 HISTORICAL_BROWSER_SHA = "0c4c2393a150f2be6e7d6c23af4c859b72b7811202465f08afe65fd1abe47b50"
+
+HISTORICAL_ORIGINALS_SHA = HISTORICAL_SCIENCE_SHA
+HISTORICAL_RUNTIME_SHA = "1a3502eb7459884e9278fd10c11211d5dfae3fa89c4fe489e4c3d116c72a8bba"
+CAPTURE_SOURCE_COMMIT = "1351da1aab8c2a557db37dcc406c89f52f7bf475"
+CAPTURE_RUNTIME_SHA = "6c14b612b2af801ea070dbbc55eae314d0671676052583ece84a018074461abf"
+CAPTURE_MANIFEST_SHA = "8b66c8e7ee55751e049d21f74f691a974a26fab75b0df386540b549f817ced79"
+CAPTURE_REPORT_SHA = "0c236937643b04e4aa1d5f690ab49f6ad74c78461133135aa73fdb69bccaea88"
+
+
+def _stat_identity(st):
+    return st.st_dev, st.st_ino, st.st_mode, st.st_size, st.st_mtime_ns, st.st_ctime_ns
+
+
+def _evidence_snapshot(paths):
+    """Stable byte/identity observations; reject symlinks and mixed reads.
+
+    This is a conservative before/after check, not a filesystem sandbox.
+    """
+    result = {}
+    for path in paths:
+        path = Path(path)
+        try:
+            before = path.lstat()
+            if not stat.S_ISREG(before.st_mode):
+                raise ValueError("Evidence must be a regular file")
+            with os.fdopen(os.open(path, os.O_RDONLY | os.O_NOFOLLOW), "rb") as stream:
+                opened = os.fstat(stream.fileno())
+                raw = stream.read()
+                after = os.fstat(stream.fileno())
+            current = path.lstat()
+        except OSError as exc:
+            raise ValueError("Evidence file missing or unreadable") from exc
+        identity = _stat_identity(before)
+        if any(_stat_identity(x) != identity for x in (opened, after, current)):
+            raise ValueError("Evidence changed during replay")
+        result[str(path)] = (identity, sha(raw))
+    return result
+
+
+def _historical_science(archive):
+    frozen = (archive / (historical.BATCH + ".json")).read_bytes()
+    originals = (archive / (historical.BATCH + "-originals.json")).read_bytes()
+    if (sha(frozen) != HISTORICAL_SCIENCE_SHA
+            or sha(originals) != HISTORICAL_ORIGINALS_SHA
+            or originals != frozen):
+        raise ValueError("Historical scientific evidence changed")
+    return json.loads(frozen)
+
+
+def _capture_receipt(file, images, expected_sha, observed, old_browser):
+    if file.name != "report.json" or file.parent.resolve() != images.resolve():
+        raise ValueError("Current report and capture directory differ")
+    raw = (images / "capture.json").read_bytes()
+    if sha(raw) != CAPTURE_MANIFEST_SHA:
+        raise ValueError("Capture receipt digest mismatch")
+    capture = json.loads(raw)
+    # The observations were made on the candidate BASE. The later editorial
+    # wrapper commit did not exist then; it may reuse them only if every
+    # fingerprinted runtime byte is unchanged. The historical epoch is separate.
+    changed = sorted(name for name, value in observed["imageSha256ByName"].items()
+                     if value != old_browser["imageSha256ByName"][name])
+    if (set(capture) != {"status", "commit", "runtime", "cases", "changedImages",
+                        "reportSha256", "publicationAuthorized"}
+            or capture["status"] != "CAPTURED_035_ONLY"
+            or capture["commit"] != CAPTURE_SOURCE_COMMIT
+            or capture["runtime"] != CAPTURE_RUNTIME_SHA
+            or observed["runtimeFingerprint"]["sha256"] != CAPTURE_RUNTIME_SHA
+            or type(capture["cases"]) is not int or capture["cases"] != 10
+            or capture["reportSha256"] != CAPTURE_REPORT_SHA
+            or expected_sha != CAPTURE_REPORT_SHA
+            or capture["changedImages"] != changed
+            or capture["publicationAuthorized"] is not False):
+        raise ValueError("Capture receipt/report provenance mismatch")
+    return capture
 
 
 def browser_evidence(file=None, images=None, expected_sha=None):
@@ -62,6 +138,21 @@ def replay_current(file, images, expected_sha):
     """
     if not expected_sha:
         raise ValueError("Current report digest required")
+    file, images = Path(file), Path(images)
+    archived = APP / "editorial/reviews"
+    old_images = APP / "editorial/assets/reviews" / historical.BATCH
+    names = {key + "-" + mode + ".png" for key in READ_SOURCE_SHA256
+             for mode in ("2d", "3d")}
+    tracked = [file, images / "capture.json",
+               *(images / n for n in sorted(names)),
+               *(old_images / n for n in sorted(names)),
+               archived / (historical.BATCH + ".json"),
+               archived / (historical.BATCH + "-originals.json"),
+               archived / (historical.BATCH + "-browser.json"),
+               APP / "content/banchi.json",
+               APP / "tools/corpus_engineering/browser_benches_035.mjs",
+               Path(historical.__file__), Path(__file__).with_name("review_contract.py")]
+    evidence_before = _evidence_snapshot(tracked)
     before = runtime_fingerprint(APP)
     ui = browser_evidence(file=file, images=images, expected_sha=expected_sha)
     raw = file.read_bytes()
@@ -74,12 +165,7 @@ def replay_current(file, images, expected_sha):
             or any(c.get("predictionChoice") != historical.EXPECTED_PREDICTIONS[c["id"]]
                    or c.get("figureCaptured") is not True for c in observed["records"])):
         raise ValueError("Current observation identity or prediction differs")
-    archived = APP / "editorial/reviews"
-    frozen = (archived / (historical.BATCH + ".json")).read_bytes()
-    originals = (archived / (historical.BATCH + "-originals.json")).read_bytes()
-    if sha(frozen) != HISTORICAL_SCIENCE_SHA or json.loads(originals) != json.loads(frozen):
-        raise ValueError("Historical scientific evidence changed")
-    old = json.loads(frozen)
+    old = _historical_science(archived)
     if (old["browserReportSha256"] != HISTORICAL_BROWSER_SHA
             or sha((archived / (historical.BATCH + "-browser.json")).read_bytes()) != HISTORICAL_BROWSER_SHA
             or old["verifierSha256"] != sha(Path(historical.__file__).read_bytes())
@@ -87,6 +173,10 @@ def replay_current(file, images, expected_sha):
             or old["dependencyVersions"] != {"sympy": historical.sp.__version__, "pint": historical.pint.__version__}):
         raise ValueError("Historical inputs or independent oracle changed")
     old_browser = json.loads((archived / (historical.BATCH + "-browser.json")).read_bytes())
+    if (old_browser["runtimeFingerprint"]["sha256"] != HISTORICAL_RUNTIME_SHA
+            or old["browserRuntimeFingerprint"] != HISTORICAL_RUNTIME_SHA):
+        raise ValueError("Historical runtime identity changed")
+    capture = _capture_receipt(file, images, expected_sha, observed, old_browser)
     for name, value in old_browser["imageSha256ByName"].items():
         if sha((APP / "editorial/assets/reviews" / historical.BATCH / name).read_bytes()) != value:
             raise ValueError("Historical image changed")
@@ -103,12 +193,20 @@ def replay_current(file, images, expected_sha):
     assert_activity_identity(records, set(READ_SOURCE_SHA256), selected)
     if records != old["records"] or sum(len(r["consumerChecks"]) for r in records) != 378:
         raise ValueError("Independent scientific evidence differs from frozen records")
-    if runtime_fingerprint(APP) != before or ui["browserRuntimeFingerprint"] != before["sha256"]:
+    if (runtime_fingerprint(APP) != before
+            or ui["browserRuntimeFingerprint"] != before["sha256"]
+            or before["sha256"] != CAPTURE_RUNTIME_SHA):
         raise ValueError("Runtime changed during current replay")
+    if _evidence_snapshot(tracked) != evidence_before:
+        raise ValueError("Evidence changed during replay")
     return dict(schemaVersion="1.0.0", batch=historical.BATCH, **ui,
                 historicalScienceSha256=HISTORICAL_SCIENCE_SHA,
+                historicalOriginalsSha256=HISTORICAL_ORIGINALS_SHA,
                 historicalBrowserSha256=HISTORICAL_BROWSER_SHA,
-                scientificRecordsSha256=digest(records), acceptedCount=len(records),
+                historicalRuntimeSha256=HISTORICAL_RUNTIME_SHA,
+                captureSourceCommit=capture["commit"], captureManifestSha256=CAPTURE_MANIFEST_SHA,
+                scientificRecordsSha256=digest(records), verifiedScientificRecords=len(records),
+                acceptedCount=0, activityCredit=0, overallComplete=False,
                 runtimeCaseCount=378, historicalGateUnchanged=True,
                 humanApproval="NOT_RUN", publicationAction="NONE", newlyPublished=0,
                 scope="CURRENT_OBSERVATION_AND_UNCHANGED_SCIENCE_ONLY")
