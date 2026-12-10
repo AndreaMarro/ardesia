@@ -1374,3 +1374,12 @@ Il primo avvio AND-6 si è fermato per la CA mancante, risolto usando la CA di s
 ## 10 dicembre 2026 · Paperclip e profili del corpus
 
 [Consegne del diario e confronto delle versioni](../cric-memory/evidence/paperclip-20261210/session-3/README.md). Diario verificato localmente in bozza 7c12dd89b. Profilo storico riprodotto. Nessuna modifica alle firme o al rilascio.
+
+## Paperclip allenamento 20261210
+
+Sulla [candidata 7c12dd89b](https://github.com/AndreaMarro/ardesia/pull/399), il diario e la guida precedono questa verifica. Il fascicolo sperimentale separato è una bozza locale. Nessuna pubblicazione o accettazione.
+
+- AND-59 ha fissato l’ordine C6, C1, C2, C4, C3, C5. Gli autori hanno prodotto 16 schede. Ciascuna è passata per un controllo numerico e due valutazioni indipendenti. La prima revisione ha richiesto di specificare lo stesso fluido incomprimibile, il lavoro della forza elettrica e il significato del bilancio di energia. AND-88–92 documentano correzioni e nuovo esame.
+- AND-93–105 hanno aggiunto 11 domande di orientamento attivate da risposte specifiche. La corrispondenza numerica permette di fare una domanda allo studente. Da sola non basta a identificare la causa dell’errore.
+- In Chromium offline a 375 e 1280 px sono stati esercitati i due indizi successivi, la soluzione su richiesta, la navigazione e la riprova autonoma per tutte le schede. Verificati i riscontri su 11 valori errati. I tentativi del fascicolo restano nella sessione, separati dal diario. Impronta SHA-256 del file locale Allenamento-C1-C6.html `1ed25dfbe96bf8bb23307cdf13f06b1463ef795fc5d773e4c98fb3d8699c0c38`.
+- Per C2, AND-54 e AND-55 hanno controllato 68 stati e 169 campioni temporali contando gli estremi. La verifica di funzioni pure non riproduce i 130 fotogrammi della prova storica. Sulla revisione indicata la verifica evidence resta rossa e 23 controlli risultano verdi. Restano da verificare le letture online e il corpus, mantenendo le firme originali.
