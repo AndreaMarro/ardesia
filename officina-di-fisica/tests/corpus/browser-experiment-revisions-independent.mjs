@@ -9,7 +9,7 @@ import fs from 'node:fs/promises';
 import {chromium} from 'playwright';
 const root=fileURLToPath(new URL('../../',import.meta.url)).replace(/\/$/,'');
 const python=process.env.PYTHON||'python3';
-const reviewedProfile='b9fa19b68afb957a16c10ac27bef8a5e2e0498ee6e75b0d646dd741b1e5409ee';
+const reviewedProfile='f7a1de4d30197d184f0ea4cd1efd1266f7c02cdc1eb565d5edc6e4337eae9744';
 const names=['experiment-projection-revision-118','experiment-products-revision-119','experiment-normal-revision-140'];
 const sha=bytes=>createHash('sha256').update(bytes).digest('hex');
 const profile=()=>JSON.parse(execFileSync(python,['-m','tools.corpus_engineering.runtime_fingerprint'],{cwd:root,encoding:'utf8'}));
