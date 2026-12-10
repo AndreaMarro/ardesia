@@ -1412,3 +1412,5 @@ Il coordinatore riconcilia errori conclusi e pause rilasciate, conserva riserve 
 Sulla candidata 7d59cec3c con il richiamo scaduto corretto, le sei schede AND-11 si aprono dalla guida docente. Il run 48536504293 verifica il corpus aggiornato. Vercel serve il libro e la landing. La prova degli archivi remoti restituiva 503. [Dossier e ricevute](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/README.md)
 
 Sul composto c3b6a47ca sono passati il collaudo dello ZIP e nove audit HTTPS. Cinque banchi C2 hanno etichette riposizionate. Il produttore 48539052210 è in corso. [Ricevute della candidata](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/README.md)
+
+Checkpoint delle 13 del 10 dicembre. Demo docente C2 verificata a 1×; 48 ammissioni Paperclip, 43 ricevute terminali, 1,255061 USD riconciliati. Il produttore 48539052210 e la preintegrazione 48541110057 attendono l’esito terminale. Le due connessioni dati restituivano SQL BLOCKED alle 12:54. [Ricevute, costi e stato dei controlli](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/README.md).

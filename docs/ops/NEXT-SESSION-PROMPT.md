@@ -1,5 +1,7 @@
 # Ripresa CRIC · 10 dicembre 2026
 
+Per riprendere dal checkpoint delle 13 del 10 dicembre, leggere la [ricevuta del video, del produttore e della preintegrazione](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/checkpoint-docente-controlli.json). Registrare gli esiti terminali dei run 48539052210 e 48541110057, l’impronta del corpus e la disponibilità effettiva dei due archivi prima di aggiornare lo stato del rilascio. Il [verbale Paperclip](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/regia-paperclip.md) distingue impegni aperti e consumi riconciliati.
+
 Sulla candidata c3b6a47ca con il richiamo scaduto corretto, le sei schede AND-11 si aprono dalla guida docente. Le etichette dei cinque banchi C2 lasciano visibili gli strumenti su telefono, iPad e desktop. Il run 48539052210 verifica il corpus aggiornato. Vercel serve il libro e la landing. La prova degli archivi remoti restituiva 503. [Dossier e ricevute](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/README.md)
 
 [Checkpoint del prodotto integrato e del kit commerciale](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/README.md). Riprendi da questa ricevuta per manuale, aula e marketing. Controlla il produttore sul ramo feat/cric-rilascio-20261210 e lo stato HTTP dei due database prima di promuovere.
