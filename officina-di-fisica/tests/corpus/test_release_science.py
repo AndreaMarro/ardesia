@@ -68,7 +68,7 @@ class InstalledPressureVisibility(unittest.TestCase):
 
         app = release_physics.APP
         request = json.loads((app.parent / '.github/cric-preview-request.json').read_bytes())
-        folder = app / 'editorial/reviews/experiments-pressure-hydrostatics-047-b9fa-20261210'
+        folder = app / 'editorial/reviews/experiments-pressure-hydrostatics-047-f7a1-20261210'
         read = lambda name: json.loads((folder / name).read_bytes())
         review = read('review.json')
         self.assertEqual(review['runtimeProfileSha256'], request['runtimeSha256'])
