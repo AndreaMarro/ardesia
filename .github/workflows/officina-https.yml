@@ -42,7 +42,7 @@ jobs:
       run:
         working-directory: officina-di-fisica
     env:
-      OFFICINA_BASE_URL: https://officina-di-fisica.vercel.app
+      OFFICINA_BASE_URL: https://quaderni-ardesia-cric.vercel.app
       ASTRA_EVIDENCE: prove-https
       # PR: smoke della release osservata, non prova del codice candidato.
       OFFICINA_HTTPS_MODE: ${{ github.event_name == 'pull_request' && 'smoke' || 'release' }}
