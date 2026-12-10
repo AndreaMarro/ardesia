@@ -1,5 +1,5 @@
 import { courseProfiles } from './studente-model.js';
-import { installaPassaggi, lettorePersonale, segnaleLettori } from './lettura.js';
+import { lettorePersonale, segnaleLettori } from './lettura.js';
 import { refresh } from './ui.js';
 
 const root = document.querySelector('#contenuto');
@@ -130,12 +130,11 @@ async function readingTools(container) {
   const copy = container.querySelector('.copy');
   const record = {kind:'lesson', blocks:Array.from(copy.children, () => ({type:'text'}))};
   // Reuse the current account and its preferences. An unavailable service still
-  // allows local, non-persistent reading one paragraph at a time.
+  // allows the same reading and accessibility tools without saving to an account.
   readingSession ??= refresh().then(() => true, () => false);
   const online = await readingSession;
   if (!container.isConnected) return;
-  if (online) await lettorePersonale(container, record);
-  else installaPassaggi(container, record);
+  await lettorePersonale(container, record, { temporary: !online });
 }
 
 function renderPage(p, content) {

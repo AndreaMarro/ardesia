@@ -362,6 +362,25 @@ try {
   assert.equal(await page.getByRole('link',{name:'Torna al quaderno',exact:true}).getAttribute('href'),'#studio');
   record('Legacy native practice and diary retain their labels and studio destinations');
 
+  const offlineBook = await context.newPage();
+  const bookRequests = [];
+  await offlineBook.route('**/api/**', route => {
+    bookRequests.push([route.request().method(), new URL(route.request().url()).pathname]);
+    return route.fulfill({ status:503, json:{error:'Archivio indisponibile'} });
+  });
+  await offlineBook.goto(origin + '/manuale.html#u5t11');
+  await offlineBook.getByText('Testo e ascolto', {exact:true}).click();
+  const oldGuestSettings = await offlineBook.evaluate(() => localStorage.getItem('officina.lettura.ospite.v1'));
+  await offlineBook.getByLabel('Contrasto', {exact:true}).selectOption('high');
+  await offlineBook.getByText('Scelta applicata per questa pagina.', {exact:true}).waitFor();
+  await offlineBook.getByRole('button', {name:'Leggi la trascrizione'}).click();
+  await offlineBook.locator('[data-transcript] p').first().waitFor();
+  assert.match(await offlineBook.locator('[data-transcript]').innerText(), /ventisette centimetri/);
+  assert.equal(await offlineBook.evaluate(() => localStorage.getItem('officina.lettura.ospite.v1')), oldGuestSettings);
+  assert.deepEqual(bookRequests, [['GET', '/api/state']]);
+  await offlineBook.close();
+  record('Public book keeps temporary contrast and its math transcript during an archive outage');
+
   const bookContext = await browser.newContext({viewport:{width:390,height:844},reducedMotion:'reduce'});
   const book = await bookContext.newPage();
   book.on('pageerror', e => errors.push(e.message));
