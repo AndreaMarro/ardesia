@@ -5889,7 +5889,7 @@
       "edges": 888,
       "nodes": 247,
       "record_files": 15,
-      "sources": 679
+      "sources": 683
     },
     "generator": "bin/cric_memory.py",
     "inputs": [
@@ -5959,14 +5959,14 @@
       },
       {
         "path": "docs/cric-memory/records/94-rilascio-integrato-20261210.json",
-        "sha256": "68a73cb0e1735f09622e6e8e8dfae9efc9bf4b1a7e0c1a43b7ce03875bd0b0e0"
+        "sha256": "daf5031de2d15f6d709e964598bf11c4b918c3e4e66cc652e3a87c62a884ef00"
       },
       {
         "path": "docs/cric-memory/viewer.template.html",
         "sha256": "537f28ebe91737c97df35edb3279dc06f556f841581fd2d0d1de7feee10db944"
       }
     ],
-    "source_hash": "660a7850e5aec74bf598de4a61e2d9bc59e6acce38417c71874f0209e4212d7f"
+    "source_hash": "6f7b374220f1aeb0fc9707193153a1e7af56b3ff002fcb91ce474224c92cbf02"
   },
   "nodes": [
     {
@@ -10552,15 +10552,16 @@
       "acceptance_status": "pending",
       "evidence_status": "verified",
       "id": "EVIDENCE-CRIC-20261210-PRODOTTO-KIT",
-      "observed_at": "2026-12-10T12:35:53+01:00",
+      "observed_at": "2026-12-10T12:50:14+01:00",
       "recorded_at": "2026-12-10",
       "scope": {
         "buildCommit": "e1ad7188a80c064e303439543ac613eef974df76",
         "courseGuides": 6,
-        "currentEvidenceRun": 48536504293,
-        "integratedProduct": "7d59cec3c2acd999652a4ca7c61babaf955f4a9a",
+        "currentEvidenceRun": 48539052210,
+        "integratedProduct": "c3b6a47ca14f3dec91f54a7f7e9d780386bdd10c",
         "marketingAssetsArchiveSha256": "9aa7a5b10223abf215b8f69877992eb2112091facf4bbee9fd92692cf1293c11",
-        "nodeTestsPassed": 334,
+        "nodeTestsPassed": 339,
+        "overlapsAfter": 0,
         "pdfPages": 233,
         "profiledViews": 3,
         "publicArchiveHealth": 503,
@@ -10569,7 +10570,8 @@
         "recoveredReviews": [
           "AND-10",
           "AND-11"
-        ]
+        ],
+        "visualComparisons": 32
       },
       "sources": [
         {
@@ -10595,6 +10597,18 @@
         },
         {
           "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/percorsi-vercel.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/pacchetto-finale.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/audit-anteprima-finale.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/percorsi-anteprima-finale.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/materiali-anteprima-finale.json"
         }
       ],
       "summary": "Lettore e quaderno nativi, itinerari docente e studente, due referti Sol 6.2 High recuperati, richiamo a 72 ore corretto e sei casi ricalcolati nelle guide autore. Kit pronto alle 12:01. Build ospitata verificata. Persistenza remota e gate scientifico in attesa.",

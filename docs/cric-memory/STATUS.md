@@ -1,6 +1,6 @@
 # Situazione osservata e prossimi incarichi
 
-Sulla candidata 7d59cec3c con il richiamo scaduto corretto, le sei schede AND-11 si aprono dalla guida docente. Il run 48536504293 verifica il corpus aggiornato. Vercel serve il libro e la landing. La prova degli archivi remoti restituiva 503. [Dossier e ricevute](evidence/paperclip-20261210/rilascio-integrato/README.md)
+Sulla candidata c3b6a47ca con il richiamo scaduto corretto, le sei schede AND-11 si aprono dalla guida docente. Le etichette dei cinque banchi C2 lasciano visibili gli strumenti su telefono, iPad e desktop. Il run 48539052210 verifica il corpus aggiornato. Vercel serve il libro e la landing. La prova degli archivi remoti restituiva 503. [Dossier e ricevute](evidence/paperclip-20261210/rilascio-integrato/README.md)
 
 ## 10 dicembre 2026 · Manuale, aula e kit commerciale
 

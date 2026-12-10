@@ -4,7 +4,7 @@ Generato da `python3 bin/cric_memory.py build`; modificare i record, non questo 
 
 Situazione dichiarata: **2026-12-09**. La validazione tecnica non attesta la verità delle affermazioni.
 
-Impronta degli input: `660a7850e5aec74bf598de4a61e2d9bc59e6acce38417c71874f0209e4212d7f`.
+Impronta degli input: `6f7b374220f1aeb0fc9707193153a1e7af56b3ff002fcb91ce474224c92cbf02`.
 
 | Nodo | Tipo | Lavoro | Prove | Accettazione |
 | --- | --- | --- | --- | --- |
@@ -3269,6 +3269,10 @@ Fonti:
 - [docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/richiamo-dopo-ripasso.json](../../docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/richiamo-dopo-ripasso.json)
 - [docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/pacchetto.json](../../docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/pacchetto.json)
 - [docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/percorsi-vercel.json](../../docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/percorsi-vercel.json)
+- [docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/pacchetto-finale.json](../../docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/pacchetto-finale.json)
+- [docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/audit-anteprima-finale.json](../../docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/audit-anteprima-finale.json)
+- [docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/percorsi-anteprima-finale.json](../../docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/percorsi-anteprima-finale.json)
+- [docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/materiali-anteprima-finale.json](../../docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/materiali-anteprima-finale.json)
 
 Collegamenti e rimandi inversi:
 

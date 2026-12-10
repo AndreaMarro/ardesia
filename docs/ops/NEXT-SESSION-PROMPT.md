@@ -1,6 +1,6 @@
 # Ripresa CRIC · 10 dicembre 2026
 
-Sulla candidata 7d59cec3c con il richiamo scaduto corretto, le sei schede AND-11 si aprono dalla guida docente. Il run 48536504293 verifica il corpus aggiornato. Vercel serve il libro e la landing. La prova degli archivi remoti restituiva 503. [Dossier e ricevute](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/README.md)
+Sulla candidata c3b6a47ca con il richiamo scaduto corretto, le sei schede AND-11 si aprono dalla guida docente. Le etichette dei cinque banchi C2 lasciano visibili gli strumenti su telefono, iPad e desktop. Il run 48539052210 verifica il corpus aggiornato. Vercel serve il libro e la landing. La prova degli archivi remoti restituiva 503. [Dossier e ricevute](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/README.md)
 
 [Checkpoint del prodotto integrato e del kit commerciale](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/README.md). Riprendi da questa ricevuta per manuale, aula e marketing. Controlla il produttore sul ramo feat/cric-rilascio-20261210 e lo stato HTTP dei due database prima di promuovere.
 
