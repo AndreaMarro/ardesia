@@ -50,17 +50,27 @@ class DiaryEvidence(unittest.TestCase):
         rows += [event(4,34,"B"), event(5,34+3*day-1,"C")]
         before = follow_up(source, rows)
         self.assertEqual((before["transferAt"],before["delayedAt"],before["due"]),(34,None,34+3*day))
+        self.assertEqual(recommendation(before,1,False,5,before["due"]-1)["step"],"review")
         self.assertEqual(recommendation(before,1,False,15,before["due"]-1)["step"],"review")
         self.assertEqual(recommendation(before,1,False,15,before["due"])["step"],"retry")
         rows.append(event(6,34+3*day,"B",aided=True))
         familiar = follow_up(source,rows)
         self.assertEqual((familiar["reviewedAt"],familiar["delayedAt"]),(34+3*day,None))
-        self.assertEqual(recommendation(familiar,1,False,5,34+3*day)["step"],"representation")
-        self.assertEqual(recommendation(familiar,1,False,15,34+3*day)["step"],"retry")
+        for minutes in (5, 15):
+            for stamp in (familiar["due"], familiar["due"] + 1):
+                self.assertEqual(recommendation(familiar, 1, False, minutes, stamp)["step"], "retry")
+        legacy = {key: value for key, value in familiar.items() if key != "assistedCorrectAt"}
+        self.assertEqual(recommendation(legacy, 1, False, 5, familiar["due"])["step"], "retry")
+        # A numerical variant of B has a different item ID but the same family.
+        variant = dict(event(7, familiar["due"] + 1, "B"), id="B-con-altri-dati")
+        repeated = follow_up(source, [*rows, variant])
+        self.assertIsNone(repeated["delayedAt"])
+        self.assertEqual(recommendation(repeated, 1, False, 5, variant["stamp"])["step"], "retry")
         self.assertEqual(recommendation(familiar,1,False,5,34+4*day)["step"],"retry")
         rows += [event(7,34+3*day,"D"),event(8,35+3*day,"E",aided=True)]
         after = follow_up(source, rows)
         self.assertEqual((after["delayedAt"],after["assistedAfter"]),(34+3*day,3))
+        self.assertEqual(recommendation(after, 1, False, 5, after["due"])["step"], "representation")
         self.assertIsNone(follow_up(source,[event(9,12,"Z")])["transferAt"])
         self.assertEqual(recommendation(first,1,True,5,40)["step"],"prerequisite")
         self.assertEqual(recommendation(first,2,False,15,40)["step"],"representation")

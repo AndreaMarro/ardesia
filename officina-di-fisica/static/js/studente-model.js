@@ -28,7 +28,9 @@ export function todaySuggestion(pages) {
   const rank = ({ entry, now }) => {
     if (Number.isFinite(entry.observed?.delayedAt)) return 6;
     const transferred = Number.isFinite(entry.observed?.transferAt);
-    if (transferred && entry.observed.due > now) return 5;
+    if (transferred && Number.isFinite(entry.observed.due)) {
+      return entry.observed.due <= now ? 0 : 5;
+    }
     // A review can include help. Without independent transfer it still needs a follow-up.
     if (Number.isFinite(entry.observed?.reviewedAt)) {
       return transferred && entry.next?.step !== 'retry' ? 4 : 1;
