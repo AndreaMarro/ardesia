@@ -6,9 +6,10 @@ const guestKey = 'officina.lettura.ospite.v1';
 let writes = Promise.resolve();
 let nextReader = 0;
 
-export function installReader(container, record, { temporary = false } = {}) {
+export function installReader(container, record) {
   const copy = container?.querySelector('.copy');
   if (!copy || !container.isConnected) return;
+  const temporary = container.hasAttribute('data-lettura-temporanea');
   const scope = state.draftSession;
   const layout = container.closest('.layout') || container;
   const id = 'preferenze-lettore-' + ++nextReader;

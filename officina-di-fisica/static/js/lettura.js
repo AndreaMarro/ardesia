@@ -106,7 +106,7 @@ export function installaPassaggi(container, record, onChange = () => {}) {
   return { setMode };
 }
 
-export async function lettorePersonale(container, record, options) {
+export async function lettorePersonale(container, record) {
   let reader;
   try {
     reader = await import('./preferenze-lettura.js');
@@ -120,7 +120,7 @@ export async function lettorePersonale(container, record, options) {
     container.prepend(notice);
     return;
   }
-  if (container?.isConnected) reader.installReader(container, record, options);
+  if (container?.isConnected) reader.installReader(container, record);
 }
 
 export function segnaleLettori(root, event) {

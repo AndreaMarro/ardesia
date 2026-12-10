@@ -134,7 +134,8 @@ async function readingTools(container) {
   readingSession ??= refresh().then(() => true, () => false);
   const online = await readingSession;
   if (!container.isConnected) return;
-  await lettorePersonale(container, record, { temporary: !online });
+  container.toggleAttribute('data-lettura-temporanea', !online);
+  await lettorePersonale(container, record);
 }
 
 function renderPage(p, content) {
