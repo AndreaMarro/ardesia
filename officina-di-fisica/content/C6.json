@@ -2661,14 +2661,50 @@
     "prerequisites": [
       "C5-L10"
     ],
-    "version": 1,
-    "prompt": "Lente sottile tra oggetto e schermo, distanti 64 cm. L’immagine è nitida e con lo stesso modulo di altezza dell’oggetto. Quanto vale la focale?",
+    "version": 2,
+    "prompt": "Una lente sottile si trova tra un oggetto e uno schermo distanti 64 cm. Sullo schermo si forma un’immagine nitida con altezza uguale, in valore assoluto, a quella dell’oggetto. Quanto vale la distanza focale della lente?",
     "family": "una-focale-da-due-distanze-uguali",
     "difficulty": 2,
     "blocks": [
       {
         "type": "text",
-        "text": "I due tratti sono uguali e sommano 64 cm, quindi p = q = 32 cm. La legge 1/f = 1/32 + 1/32 = 1/16 cm⁻¹ dà f = 16 cm."
+        "text": "L’immagine si raccoglie su uno schermo, quindi è reale. Indichiamo con p la distanza dell’oggetto dalla lente e con q la distanza dell’immagine dalla lente. Per questo caso prendiamo positive entrambe le distanze."
+      },
+      {
+        "type": "text",
+        "text": "L’oggetto e lo schermo sono ai lati opposti della lente. Perciò la distanza totale di 64 cm è la somma p + q, non una delle due distanze."
+      },
+      {
+        "type": "formula",
+        "text": "p+q=64\\,\\mathrm{cm}"
+      },
+      {
+        "type": "text",
+        "text": "L’ingrandimento trasversale vale m = −q/p. Il segno meno descrive l’immagine capovolta. Le altezze sono uguali in valore assoluto: dunque |m| = 1 e, poiché p e q sono positive, q = p."
+      },
+      {
+        "type": "formula",
+        "text": "\\left|m\\right|=\\frac{q}{p}=1\\quad\\Rightarrow\\quad q=p,\\qquad 2p=64\\,\\mathrm{cm}"
+      },
+      {
+        "type": "formula",
+        "text": "p=q=32\\,\\mathrm{cm}"
+      },
+      {
+        "type": "text",
+        "text": "Applichiamo ora la legge della lente sottile e sommiamo i reciproci. Non sommiamo direttamente p e q per trovare la focale."
+      },
+      {
+        "type": "formula",
+        "text": "\\frac1f=\\frac1p+\\frac1q=\\frac{1}{32\\,\\mathrm{cm}}+\\frac{1}{32\\,\\mathrm{cm}}=\\frac{2}{32\\,\\mathrm{cm}}=\\frac{1}{16\\,\\mathrm{cm}}"
+      },
+      {
+        "type": "text",
+        "text": "Invertendo entrambi i membri otteniamo f = 16 cm. Controllo geometrico: oggetto e immagine si trovano entrambi a 2f = 32 cm dalla lente, condizione coerente con un’immagine reale della stessa dimensione."
+      },
+      {
+        "type": "text",
+        "text": "I 64 cm descrivono il percorso oggetto–lente–schermo; i 32 cm descrivono ciascuna delle due distanze dalla lente; i 16 cm sono la distanza focale. Sono tre grandezze diverse, da non confondere."
       }
     ],
     "answer": {

@@ -3636,18 +3636,46 @@
     "prerequisites": [
       "C4-L05"
     ],
-    "version": 1,
+    "version": 2,
     "blocks": [
       {
-        "type": "formula",
-        "text": "R_p=\\frac{30\\cdot60}{30+60}=20\\ \\Omega,\\quad R_{\\rm eq}=10+20=30\\ \\Omega,\\quad I=9/30=0{,}30\\ \\mathrm A"
+        "type": "text",
+        "text": "Cerchiamo la corrente fornita dal generatore all’intero circuito. Riduciamo prima il parallelo da 30 Ω e 60 Ω; poi aggiungiamo il resistore da 10 Ω, che si trova in serie con il gruppo."
       },
       {
         "type": "text",
-        "text": "Il parallelo ha valore inferiore a 30 Ω. L’aggiunta del tratto in serie aumenta la resistenza totale."
+        "text": "I due resistori in parallelo sono collegati agli stessi due nodi e hanno la stessa tensione ai capi. Le correnti dei due rami si sommano. Da queste due proprietà si ricava la relazione fra le resistenze."
+      },
+      {
+        "type": "formula",
+        "text": "\\frac{1}{R_p}=\\frac{1}{R_1}+\\frac{1}{R_2}=\\frac{1}{30\\,\\Omega}+\\frac{1}{60\\,\\Omega}=\\frac{2+1}{60\\,\\Omega}=\\frac{1}{20\\,\\Omega}"
+      },
+      {
+        "type": "text",
+        "text": "Quest’ultimo valore è il reciproco della resistenza: invertendo entrambi i membri otteniamo Rₚ = 20 Ω. Il risultato è minore di 30 Ω, come deve accadere per due resistenze positive in parallelo."
+      },
+      {
+        "type": "formula",
+        "text": "R_{\\mathrm{eq}}=10\\,\\Omega+R_p=10\\,\\Omega+20\\,\\Omega=30\\,\\Omega"
+      },
+      {
+        "type": "text",
+        "text": "La stessa corrente totale attraversa il resistore da 10 Ω e arriva al parallelo, dove si divide fra i due rami. Applichiamo la legge di Ohm all’intero circuito: la tensione totale è 9 V e la resistenza equivalente è 30 Ω."
+      },
+      {
+        "type": "formula",
+        "text": "I=\\frac{V}{R_{\\mathrm{eq}}}=\\frac{9\\,\\mathrm V}{30\\,\\Omega}=0{,}30\\,\\mathrm A"
+      },
+      {
+        "type": "text",
+        "text": "Verifica indipendente delle tensioni: sul resistore da 10 Ω cadono 0,30 × 10 = 3 V; sul parallelo restano 9 − 3 = 6 V. Le correnti dei rami sono allora 6/30 = 0,20 A e 6/60 = 0,10 A. La loro somma restituisce 0,30 A."
+      },
+      {
+        "type": "text",
+        "text": "Errore da evitare: applicare tutti i 9 V a ciascun resistore del parallelo. Una parte della tensione del generatore cade sul resistore in serie; i due rami ricevono entrambi 6 V."
       }
     ],
-    "prompt": "Due resistori da 30 Ω e 60 Ω sono in parallelo. L’insieme è in serie con 10 Ω ai capi di 9 V. Trova la corrente totale in A.",
+    "prompt": "Due resistori da 30 Ω e 60 Ω sono collegati in parallelo. Questo gruppo è collegato in serie con un resistore da 10 Ω. La tensione applicata all’intero circuito è 9 V. Calcola la corrente totale in ampere.",
     "difficulty": 2,
     "family": "un-parallelo-dentro-una-serie",
     "review": "revisione editoriale e scientifica assistita; controllo strutturale automatico",

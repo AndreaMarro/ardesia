@@ -3408,7 +3408,7 @@
       "C3-L02",
       "C3-L03"
     ],
-    "version": 1,
+    "version": 2,
     "blocks": [
       {
         "type": "text",
@@ -3421,19 +3421,19 @@
       },
       {
         "type": "text",
-        "text": "Trascrivo i dati: pressione costante p = 120 kPa, volume iniziale Vᵢ = 1,5 L, volume finale V𝒇 = 2,0 L, calore ricevuto Q = +35 J. Cerco ΔU. Prima di utilizzare il primo principio devo trovare il lavoro W."
+        "text": "Trascrivo i dati: pressione esterna costante pₑₛₜ = 120 kPa, volume iniziale Vᵢ = 1,5 L, volume finale V𝒇 = 2,0 L, calore ricevuto Q = +35 J. Cerco ΔU. Prima di utilizzare il primo principio devo trovare il lavoro W."
       },
       {
         "type": "text",
-        "text": "Il testo dice che il gas si espande contro una pressione esterna costante. Il lavoro di espansione contro questa pressione vale W = pₑₓₜ ΔV. Non serve supporre che la pressione interna del gas sia uguale a quella esterna per tutto il processo. Il volume finale è maggiore di quello iniziale, dunque ΔV è positivo."
+        "text": "Il testo dice che il gas si espande contro una pressione esterna costante. Il lavoro di espansione contro questa pressione vale W = pₑₛₜ ΔV. Non serve supporre che la pressione interna del gas sia uguale a quella esterna per tutto il processo. Il volume finale è maggiore di quello iniziale, dunque ΔV è positivo."
       },
       {
         "type": "formula",
-        "text": "\\Delta V=V_f-V_i=2{,}0-1{,}5=+0{,}5\\,\\mathrm L"
+        "text": "\\Delta V=V_f-V_i=(2{,}0-1{,}5)\\,\\mathrm L=+0{,}5\\,\\mathrm L"
       },
       {
         "type": "formula",
-        "text": "W=p\\Delta V"
+        "text": "W=p_{\\mathrm{est}}\\Delta V"
       },
       {
         "type": "text",

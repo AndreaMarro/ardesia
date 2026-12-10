@@ -1,0 +1,94 @@
+# Sei spiegazioni e un riepilogo più preciso
+
+**Data del dossier:** 11 dicembre 2026, 00:24 Europe/Rome. **Autore:** Astra, agente `content_audit`. **Stato:** candidata di prodotto in PR draft; integrazione, approvazione umana e pubblicazione non eseguite. Tutti gli orari locali di questo dossier sono Europe/Rome; i timestamp ISO delle ricevute dichiarano il proprio offset.
+
+## Problema e risultato della candidata
+
+Sei quesiti rappresentativi avevano bisogno di passaggi più espliciti, oppure di una precisazione sulle grandezze usate. La candidata conserva le risposte corrette e sviluppa il collegamento fra dati, modello, calcolo, risultato e controllo. Ogni quesito passa dalla versione 1 alla versione 2; identità, famiglia, competenza, difficoltà, indizi, metadati d'esame, tolleranze e materiali collegati sono preservati. Gli altri record dei sei file restano identici come dati JSON.
+
+Il riepilogo del percorso chiamava «risultati stabili» anche tre risposte corrette a quesiti definitori facili. Il renderer ora presenta quel valore tecnico come **«Almeno tre risposte corrette senza aiuti nelle prove recenti»**, accompagnato da: «Il riepilogo riguarda i quesiti già tentati. Prova anche altri tipi di problema e torna sull’argomento a distanza di tempo». Il conteggio è descritto come «Casi considerati nelle prove recenti senza aiuti». L'algoritmo, le soglie, i dati persistiti, l'API e il calendario di richiamo sono invariati.
+
+Questo incremento riguarda **sei dei 605 quesiti** presenti nei file C1–C6. Il controllo strutturale e il rendering delle formule non equivalgono a una revisione scientifica degli altri 599 quesiti, a una validazione delle soglie di adattività o a un'approvazione umana.
+
+## Base e coordinamento
+
+Base riletta prima delle modifiche: [`officina-di-fisica` a `b9e34a00a3c29579478288dffd38ece37608d207`](https://github.com/AndreaMarro/ardesia/tree/b9e34a00a3c29579478288dffd38ece37608d207/officina-di-fisica), albero `4a29ad3ccb1d0dab3dd3b5e6bb258a40cfb4534b`.
+
+Branch della candidata: `fix/cric-spiegazioni-adattivita-20261211`. [Handoff precedente alle scritture, issue #367](https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7603781067). Il raccordo operativo resta AND-273, con AND-276 per i contenuti e AND-277 per il percorso. La #405 e AND-219 restano al loro titolare per il libro e la raccolta del corpus; questa candidata non modifica quel branch. L'overlay della #406 e la memoria canonica restano agli altri titolari.
+
+Sono stati letti AGENTS di radice e prodotto, protocollo di memoria, START-HERE e commenti aggiornati della #367. Le prove locali usano una materializzazione mirata dei file esatti della base; non un checkout completo. Per questo `bin/state/project_state.py`, l'intero import del database e la suite globale non sono dichiarati eseguiti. La riconciliazione della memoria canonica resta al coordinatore.
+
+## Cosa cambia nei sei quesiti
+
+| Quesito | Miglioramento | Risposta e controcontrollo |
+|---|---|---|
+| C1-Q009 | Rapporti di conversione uguali a uno; cancellazione delle unità; distinzione fra velocità e valore numerico. | 1,25 m/s × 3600/1000 = 4,5 km/h; conversione inversa. |
+| C2-Q051 | Italiano della consegna; velocità uniforme in ciascuna sezione; continuità, Bernoulli, quota, densità positiva e limiti del condotto ideale. | Nel restringimento aumenta la velocità e diminuisce la pressione statica; portata costante. Un controcalcolo con area dimezzata verifica il segno. |
+| C3-Q051 | Precisazione della pressione **esterna**; notazione coerente; unità esplicita nella sottrazione dei volumi. I passaggi già articolati sono conservati. | W = 120 kPa × 0,5 L = 60 J; ΔU = 35 J − 60 J = −25 J; Q = ΔU + W. |
+| C4-Q051 | Tensione applicata all'intero circuito; proprietà del parallelo; inversione del reciproco; riduzione della serie e distinzione delle tensioni. | Rp = 20 Ω, Req = 30 Ω, I = 0,30 A; 6 V sui rami, 0,20 A + 0,10 A. |
+| C5-Q051 | Distinzione fra onde elettromagnetiche e meccaniche; spiegazione dei tre distrattori; intensità distinta dalla necessità di un mezzo. | L'impulso luminoso può propagarsi nel vuoto. |
+| C6-Q053 | Immagine reale sullo schermo; altezze in valore assoluto; segno dell'ingrandimento; distanze p e q; legge della lente e verifica geometrica. | p + q = 64 cm, p = q = 32 cm, f = 16 cm; oggetto e immagine a 2f. |
+
+La revisione indipendente del testo e dei conti è descritta in [independent-review.md](independent-review.md). La leggibilità è stata giudicata sul testo; non è attestata una prova con studenti.
+
+## Fonti e impronte
+
+Le fonti immediate sono i sei record del catalogo nella base indicata, le relative consegne, risposte e risorse; i passaggi sono stati esplicitati e ricontrollati. Questa modifica non dichiara di aver importato nuove fonti da NotebookLM o di aver revisionato integralmente il manuale.
+
+| File sorgente | Blob Git della base |
+|---|---|
+| `content/C1.json` | `15da80a2f3a45e8b997f5b37aff97a04515f4cfe` |
+| `content/C2.json` | `e9221db5dabf744a20d457fb9ee13249ec999565` |
+| `content/C3.json` | `22d6b819c0329d35f5d42699e98287acee378432` |
+| `content/C4.json` | `37a74b46479fc9d6d596ff7a9aa497dea1304efe` |
+| `content/C5.json` | `b08c67dfc1758ae9eebf8167b341bdde1a9721ad` |
+| `content/C6.json` | `b5b44c1c2619f0a09e13d8e24d9203621778c5ba` |
+| `static/js/percorso.js` | `9d055b72ce4eac62309c3f8513f266476157a9cd` |
+
+[verification.json](verification.json) contiene blob Git e SHA-256 dei sei file risultanti, campi modificati, data e controesempio reale del percorso. Il renderer candidato ha SHA-256 `6969628344010a9c6da3714e1fcfdf19f1b4323982216dabe4f04c280a7676e7` e blob Git `187ac5129230c91a0f6b580b499519dec8acc984`. Le prove sono vincolate ai contenuti di quei file; un cambio successivo richiede una nuova lettura. I vecchi campi `review` già presenti in C3/C4 sono conservati come metadati storici e non valgono come nuova approvazione di questa candidata.
+
+Per il manuale e le fonti bibliografiche rimane il [dossier canonico archiviato in main il 10 dicembre](https://github.com/AndreaMarro/ardesia/tree/45a781a20b51fde3dad9990b24815975cbe2ce18/docs/cric-memory/evidence/biblioteca-manuale-20261210). La presente PR non trasferisce alcun esito di quel dossier ai nuovi record.
+
+## Prove osservate
+
+Esecuzione locale finale: 11 dicembre 2026, 00:23 Europe/Rome. Il comando del campione è stato eseguito alle 00:22; le ricevute riportano l'istante esatto.
+
+| Prova | Esito | Portata |
+|---|---|---|
+| `verify-samples.py` | PASS | Sei record attraverso il validator autore reale; confronto semantico con blob della base; risposte corrette, esempi di risultati errati e controcalcoli; controesempio del percorso con il vero `assessment.trace`. |
+| `python3 -m unittest discover -s tests -p test_error_diary.py -v` | 4/4 PASS | Distinzione fra aiuto, tentativo autonomo, nuovo caso e richiamo. Il test delle famiglie verifica una proprietà strutturale, non la loro diversità concettuale. |
+| `node --test tests/lettura.test.js` | 3/3 PASS | Ordine e completezza dei blocchi; 117 esempi e 8 lezioni a più figure; gestione dei quesiti svolti. |
+| `node tools/check-formulas.cjs` | 894 formule, 0 errori | Parsing e rendering KaTeX sintatticamente valido dei file di contenuto materializzati; non correttezza scientifica di tutte le formule. |
+| `node --check static/js/percorso.js` | PASS | Sintassi del renderer. |
+| Chromium / prova visiva del componente | BLOCKED_ENVIRONMENT | Il pacchetto Playwright è presente, ma il browser non è installato. `/usr/bin/chromium` è un wrapper che termina perché manca `/usr/lib/chromium/chromium`. Nessuno screenshot o PASS browser dichiarato. |
+| App completa, account reale, HTTPS, approvazione umana | NOT_RUN | Da verificare nella filiera esistente prima dell'eventuale distribuzione. |
+
+Due prime esecuzioni del controllo mirato hanno segnalato una fixture incompleta: `catalog.json` non contiene direttamente il campo `kind` e mancavano due SVG invariati nella materializzazione. La fixture ora usa il tipo corso previsto da `catalog_seed()` e gli SVG reali della stessa base. Nessuna correzione di prodotto è stata introdotta per aggirare quei risultati.
+
+### Ripetizione in un checkout completo
+
+Da `officina-di-fisica`, con il commit base disponibile nella storia:
+
+```bash
+python3 docs/evidence/content-quality-20261211/verify-samples.py
+python3 -m unittest discover -s tests -p test_error_diary.py -v
+node --test tests/lettura.test.js
+node tools/check-formulas.cjs
+node --check static/js/percorso.js
+```
+
+Il controllo del campione usa `git show` sulla base esatta. L'opzione `--base-dir` è riservata alla riproduzione con file materializzati: ogni file viene ricontrollato contro il suo blob Git noto. La normalizzazione tollera soltanto un eventuale newline finale aggiunto dalla materializzazione, e soltanto quando la sua rimozione ripristina quel blob.
+
+## Limite dell'adattività riprodotto
+
+I quesiti C4-Q003, C4-Q007 e C4-Q009 appartengono a C4-L01, hanno difficoltà 1 e richiedono risposte definitorie. Tre risposte corrette senza aiuti fanno produrre al codice corrente `state = "risultati stabili"`, `good = 3`, `families = 3`, richiamo dopo sette giorni. La lezione include anche la legge di Coulomb: quelle tre risposte non dimostrano che lo studente sappia eseguirne i calcoli.
+
+La candidata limita la formulazione mostrata all'evidenza disponibile. Non introduce una nuova tassonomia di famiglie, un modello statistico di competenza, una soglia validata o una prova di mantenimento nel tempo. Questi richiedono dati e una revisione progettuale distinta.
+
+## Adozione e accettazione
+
+I sei ID non compaiono nel registro `migrations/edizioni-iniziali.json` della base, blob `f478296177f165e50a0265d6ea2ff3f008fe7e39`. `store.initialize()` non aggiorna in modo generale i record già presenti: la modifica del catalogo nel repository **non garantisce l'aggiornamento delle installazioni esistenti**. L'adozione deve passare attraverso la filiera autore/pubblicazione e il controllo della versione di partenza già previsti. Questa PR non aggiunge una migrazione né altera quel comportamento.
+
+Prima di un'eventuale integrazione: revisione del diff completo, riconciliazione con il collector #405 e con l'edizione effettiva, CI della head esatta, gate scientifico/editoriale esistente senza sostituzione delle vecchie ricevute con nuovi hash, e controllo del consumer. Per la prova browser circoscritta già preparata localmente vanno osservati almeno: testo nuovo nel controesempio C4, testo invariato senza evidenze, tasto «Prova un problema» con stessi corso/competenza/modalità, layout a 320 e 1440 px, formule e figure dei sei quesiti dopo la risposta, navigazione per passaggi e ritorno al percorso.
+
+Una PR draft costituisce una candidata esaminabile. Non attesta distribuzione, adozione nel database, esecuzione sui dispositivi degli studenti o efficacia didattica.
