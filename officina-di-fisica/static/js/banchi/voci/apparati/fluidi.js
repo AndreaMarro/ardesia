@@ -83,8 +83,10 @@ export const fluidi = {
       true,
     );
     if (s.superficie !== undefined) b.arrow([0, 2.75, 0], [0, 2.75 - 0.45 * s.superficie, 0], c.rosso);
-    b.label([-1.17, y + 0.18, 0.55], 'Sonda');
-    b.label([0.6, 2.52, -0.45], 'Superficie');
+    // In the surface-pressure experiment the fixed bottom probe has its own layout.
+    const fixedBottomProbe = s.superficie !== undefined && s.profondita === 1;
+    b.label(fixedBottomProbe ? [-1.17, y + 0.18, 0.55] : [-2.05, y + 0.05, 0.4], 'Sonda');
+    b.label(fixedBottomProbe ? [0.6, 2.52, -0.45] : [1.5, 2.95, -0.35], 'Superficie');
   },
   manometro(b, s) {
     if (s.barometro) {
@@ -115,7 +117,7 @@ export const fluidi = {
     }
     b.rod([-0.82, 0.27, 0], [0.82, 0.27, 0], 0.145, c.verde);
     b.arrow([1.36, left, 0], [1.36, right, 0], c.viola);
-    b.label([1.74, (left + right) / 2, 0], 'Δh');
+    b.label([2.35, (left + right) / 2, 0], 'Δh');
   },
   pressa(b, s) {
     if (s.singola) {
@@ -143,8 +145,10 @@ export const fluidi = {
         i ? c.verde : c.rosso,
       );
     }
-    b.label([-1.15, 2.65, 0], 'A₁');
-    b.label([1.15, 2.65, 0], '4 A₁');
+    // With force as the control, keep the captions beside the two changing arrows.
+    const labelX = s.forza === undefined ? 1.15 : 2.0;
+    b.label([-labelX, 2.65, 0], 'A₁');
+    b.label([labelX, 2.65, 0], '4 A₁');
   },
   galleggia(b, s) {
     const top = 1.56,
