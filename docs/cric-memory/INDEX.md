@@ -4,7 +4,7 @@ Generato da `python3 bin/cric_memory.py build`; modificare i record, non questo 
 
 Situazione dichiarata: **2026-12-09**. La validazione tecnica non attesta la verità delle affermazioni.
 
-Impronta degli input: `93311ca693f9b61c4f830dd073ee56690515f25831a8cce1a6c3110f8db87db7`.
+Impronta degli input: `138ff1a08696753eb74ae3a9d017150ad0dd858b2be0e8adc3d0ec01096c62b8`.
 
 | Nodo | Tipo | Lavoro | Prove | Accettazione |
 | --- | --- | --- | --- | --- |
@@ -3340,7 +3340,7 @@ Collegamenti e rimandi inversi:
 
 ## EVIDENCE-PAPERCLIP-20261210 — Paperclip · sei esecutori e due revisioni su CRIC
 
-AND-4–11 e AND-13–20 consegnati. Sei schede con 18 attività in bozza. PR #399 con continuità pubblica provata in preview protetta. AND-21 attende quota Codex. Restano Turso, corpus e accettazione.
+Diario in bozza 7c12dd89b e guida C1–C6. Due profili ricostruiti con impronte corrispondenti. La prova storica rimane distinta da quella della candidata. Restano servizio dati, corpus corrente e accettazione.
 
 Fonti:
 
@@ -3348,6 +3348,13 @@ Fonti:
 - [docs/ops/ARDESIA-RUNLOG.md#sessione-20261210-paperclip](../../docs/ops/ARDESIA-RUNLOG.md#sessione-20261210-paperclip)
 - [docs/cric-memory/evidence/paperclip-20261210/session-2/receipt.json](../../docs/cric-memory/evidence/paperclip-20261210/session-2/receipt.json)
 - [docs/cric-memory/evidence/paperclip-20261210/session-2/README.md](../../docs/cric-memory/evidence/paperclip-20261210/session-2/README.md)
+- [docs/cric-memory/evidence/paperclip-20261210/session-3/README.md](../../docs/cric-memory/evidence/paperclip-20261210/session-3/README.md)
+- [docs/cric-memory/evidence/paperclip-20261210/session-3/receipt.json](../../docs/cric-memory/evidence/paperclip-20261210/session-3/receipt.json)
+- [docs/cric-memory/evidence/paperclip-20261210/session-3/comparison.json](../../docs/cric-memory/evidence/paperclip-20261210/session-3/comparison.json)
+- [docs/cric-memory/evidence/paperclip-20261210/session-3/diary.json](../../docs/cric-memory/evidence/paperclip-20261210/session-3/diary.json)
+- [docs/cric-memory/evidence/paperclip-20261210/session-3/Guida-docente.html](../../docs/cric-memory/evidence/paperclip-20261210/session-3/Guida-docente.html)
+- [docs/cric-memory/evidence/paperclip-20261210/session-3/compare\_profiles.py](../../docs/cric-memory/evidence/paperclip-20261210/session-3/compare_profiles.py)
+- [docs/cric-memory/evidence/paperclip-20261210/session-3/teaching.json](../../docs/cric-memory/evidence/paperclip-20261210/session-3/teaching.json)
 
 Collegamenti e rimandi inversi:
 

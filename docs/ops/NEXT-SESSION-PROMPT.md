@@ -1,5 +1,7 @@
 # Ripresa CRIC · 10 dicembre 2026
 
+[Consegne del diario e confronto delle versioni](../cric-memory/evidence/paperclip-20261210/session-3/README.md). Ripartire dalla candidata 7c12dd89b. Verificare la revisione effettiva prima di riusare prove o modificare il lavoro.
+
 **Ultima consegna del 10 dicembre.** Leggere le [prove della candidata 96653c1](../cric-memory/evidence/paperclip-20261210/session-2/README.md). AND-13–20 conclusi, AND-21 in attesa al checkpoint. Rileggere lo stato prima di avviare altri incarichi. Quattro differenze 2D nel nuovo replay 035. Preview protetta utilizzabile per programmi e metodo, quaderno remoto ancora bloccato.
 
 [RUNLOG](ARDESIA-RUNLOG.md#sessione-20261210-paperclip) · [ricevute](../cric-memory/evidence/paperclip-20261210/receipt.json) · [candidata #399](https://github.com/AndreaMarro/ardesia/pull/399). Rieseguire lo stato e riconciliare eventuali nuove head.

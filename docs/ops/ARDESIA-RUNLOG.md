@@ -1369,3 +1369,8 @@ Il primo avvio AND-6 si è fermato per la CA mancante, risolto usando la CA di s
 ## Sessione 20261210 continuità CRIC
 
 [Consegne e ripresa](../cric-memory/evidence/paperclip-20261210/session-2/README.md) · [Ricevute](../cric-memory/evidence/paperclip-20261210/session-2/receipt.json). PR #399 a 96653c1. AND-13–20 consegnati con stima di 0,100616 USD per il secondo ciclo. Vista pubblica provata in preview protetta durante il guasto del servizio. AND-21 attende disponibilità del piano. Nessun rilascio. I dati riservati e il corpus rimangono da riconciliare.
+
+
+## 10 dicembre 2026 · Paperclip e profili del corpus
+
+[Consegne del diario e confronto delle versioni](../cric-memory/evidence/paperclip-20261210/session-3/README.md). Diario verificato localmente in bozza 7c12dd89b. Profilo storico riprodotto. Nessuna modifica alle firme o al rilascio.
