@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { experiments } from '../static/js/banchi/voci/modelli/C2.js';
 import { fluidi } from '../static/js/banchi/voci/apparati/fluidi.js';
-import { colore } from '../static/js/banchi/voci/geometria.js';
+import { colore, tavolo } from '../static/js/banchi/voci/geometria.js';
 
 function render(draw, state) {
   const elements = [];
@@ -42,12 +42,12 @@ test('Couette velocity arrows point with the moving plate and their cones clear 
       const elements = render(fluidi.strati, law.apparatus(x, law.measure(x)));
       const plate = elements.find((e) => e.kind === 'box' && e.c === colore.ocra);
       assert.ok(plate);
-      const plateBottom = plate.p[1] - plate.size[1] / 2;
+      const plateFront = plate.p[2] + plate.size[2] / 2;
       const arrows = elements.filter((e) => e.kind === 'arrow' && e.c === colore.verde);
       assert.ok(arrows.length > 0);
       for (const arrow of arrows) {
         assert.ok(arrow.b[0] >= arrow.a[0], `${id} reverses flow direction`);
-        assert.ok(arrow.b[1] < plateBottom, `${id} arrow cone enters opaque plate`);
+        assert.ok(arrow.b[2] - 0.0812 > plateFront, `${id} arrow cone enters opaque plate`);
       }
     }
   }
@@ -76,28 +76,35 @@ test('SIM-C2-L005-05 bifurcation law remains unchanged', () => {
 });
 
 
-import { tavolo } from '../static/js/banchi/voci/geometria.js';
-test('actual Couette primitives clear full cone and sample the linear law on every legal setting', () => {
-  for (const [id, values] of [
-    ['SIM-C2-L007-03', Array.from({length:20}, (_,i)=>(i+1)/10)],
-    ['SIM-C2-L007-04', Array.from({length:8}, (_,i)=>i+1)],
-  ]) {
-    const law=experiments[id];
+test('Couette samples the no-slip wall and every velocity cone clears both opaque plates', () => {
+  const inputs = [
+    ['SIM-C2-L001-02', Array.from({ length: 9 }, (_, i) => i)],
+    ['SIM-C2-L007-03', Array.from({ length: 20 }, (_, i) => (i + 1) / 10)],
+    ['SIM-C2-L007-04', Array.from({ length: 8 }, (_, i) => i + 1)],
+  ];
+  for (const [id, values] of inputs) {
+    const law = experiments[id];
     for (const x of values) {
-      const state=law.apparatus(x,law.measure(x));
-      const b=tavolo(2); fluidi.strati(b,state);
-      const h=0.55+1.25*(state.spessore??0.55);
-      const plate=b.elementi.find(e=>e.kind==='box'&&e.c===colore.ocra&&e.alpha===1);
-      const bottom=b.elementi.find(e=>e.kind==='box'&&e.c===colore.metallo);
-      assert.ok(plate&&bottom);
-      const arrows=b.elementi.filter(e=>e.kind==='arrow'&&e.c===colore.verde);
-      assert.equal(arrows.length,5);
-      for(const e of arrows) {
-        const radius=0.028*2.9;
-        assert.ok(e.a[1]+radius<plate.p[1]-plate.size[1]/2);
-        assert.ok(e.a[1]-radius>bottom.p[1]+bottom.size[1]/2);
-        assert.ok(Math.abs((e.b[0]-e.a[0])-1.8*state.velocita*(e.a[1]-0.22)/h)<1e-12);
+      const state = law.apparatus(x, law.measure(x));
+      const board = tavolo(2);
+      fluidi.strati(board, state);
+      const boxes = board.elementi.filter(e => e.kind === 'box' && e.alpha === 1);
+      const top = boxes.find(e => e.c === colore.ocra && e.size[1] === 0.14);
+      const bottom = boxes.find(e => e.c === colore.metallo && e.size[1] === 0.16);
+      assert.ok(top && bottom);
+      const arrows = board.elementi.filter(e => e.kind === 'arrow' && e.c === colore.verde);
+      assert.equal(arrows.length, state.velocita === 0 ? 0 : 5);
+      for (const [i, arrow] of arrows.entries()) {
+        const fraction = (i + 1) / 5;
+        assert.ok(Math.abs((arrow.b[0] - arrow.a[0]) - 1.8 * state.velocita * fraction) < 1e-12);
+        assert.equal(arrow.a[1], arrow.b[1]);
+        assert.equal(arrow.a[2], arrow.b[2]);
+        for (const plate of [top, bottom]) {
+          const front = plate.p[2] + plate.size[2] / 2;
+          assert.ok(Math.min(arrow.a[2], arrow.b[2]) - 0.0812 > front);
+        }
       }
+      if (arrows.length) assert.ok(Math.abs(arrows.at(-1).b[1] - (top.p[1] - top.size[1] / 2)) < 1e-12);
     }
   }
 });

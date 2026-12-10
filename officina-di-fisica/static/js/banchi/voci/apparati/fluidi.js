@@ -47,17 +47,15 @@ export const fluidi = {
   strati(b, s) {
     const h = 0.55 + 1.25 * (s.spessore ?? 0.55);
     b.box([0, 0.13, 0], [3.4, 0.16, 1.8], c.metallo);
-    // Keep the opaque upper plate outside the fluid domain. Profile arrows
-    // can end at the moving wall without being hidden by it.
     b.box([0, 0.29 + h, 0], [3.4, 0.14, 1.8], c.ocra);
     b.box([0, 0.22 + h / 2, 0], [3, h, 1.48], c.acqua, 0.2);
+    // The profile is a vector overlay on the front of the apparatus. Keep the
+    // entire cone clear of both plates while sampling the no-slip wall value.
+    const profileDepth = 1.01;
     for (let i = 0; i <= 5; i++) {
-      const f = i / 5,
-        // Sample the actual linear profile inside the fluid. The 0.10
-        // clearance exceeds the rendered cone radius (0.0812).
-        offset = (h - 0.10) * f,
-        y = 0.22 + offset;
-      b.arrow([-1, y, 0.78], [-1 + 1.8 * s.velocita * (offset / h), y, 0.78], c.verde);
+      const fraction = i / 5;
+      const y = 0.22 + h * fraction;
+      b.arrow([-1, y, profileDepth], [-1 + 1.8 * s.velocita * fraction, y, profileDepth], c.verde);
     }
     if (s.sforzo !== undefined) b.arrow([-0.7, h + 0.6, 0], [-0.7 + s.sforzo, h + 0.6, 0], c.viola);
     b.label([0, 0.57 + h, 0], s.sforzo === undefined ? 'Lastra mobile' : 'Sforzo sulla lastra');
