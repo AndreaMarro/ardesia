@@ -29,14 +29,14 @@ function methodSteps() {
     <li><h3>Ritornarci a distanza</h3><p>Il quaderno conserva tentativi e aiuti e propone quando riprendere.</p></li></ol>`;
 }
 
-function welcome() {
+function welcome(publicOnly = false) {
   main.innerHTML = page(`<section class="student-hero"><div><p class="student-kicker">Fisica per Medicina · con Andrea Marro</p>
     <h1>Il primo passo diventa più chiaro.</h1><p class="student-lead">Quando un esercizio ti blocca, partiamo dal passaggio che manca. Una spiegazione, una prova da solo, un punto da cui riprendere.</p>
     <div class="actions">${link('Prova un primo passo', 'metodo', true)}${link('Esplora i sei microcorsi', 'microcorsi')}</div>
     <p class="student-note">L’esempio iniziale si prova senza registrazione.</p></div>${fluidFigure()}</section>
-    <section class="student-divider"><p class="student-kicker">Il metodo</p><h2>Seguire una soluzione è l’inizio.</h2>${methodSteps()}</section>
-    <section class="student-divider"><h2>Un docente, anche fra un incontro e l’altro.</h2><p>La proposta unisce microcorsi in piccolo gruppo, esempi spiegati e pratica personale. Puoi già provare i materiali e il quaderno; calendario e condizioni dei nuovi incontri sono da confermare.</p>
-    <div class="actions">${link('Vedi i microcorsi', 'microcorsi')}${link('Accedi al tuo quaderno', 'accedi/entra/oggi')}</div></section>`, true);
+    <section class="student-divider"><p class="student-kicker">Il metodo</p><h2>Seguire una soluzione è l’inizio.</h2>${publicOnly ? '<p>Scegli il primo passo, confrontalo con la soluzione e verifica il risultato. Puoi ripetere l’esempio tutte le volte che vuoi.</p>' : methodSteps()}</section>
+    <section class="student-divider"><h2>Un docente, anche fra un incontro e l’altro.</h2><p>La proposta unisce microcorsi in piccolo gruppo, esempi spiegati e pratica personale. ${publicOnly ? 'Calendario e condizioni dei nuovi incontri sono da confermare.' : 'Puoi già provare i materiali e il quaderno; calendario e condizioni dei nuovi incontri sono da confermare.'}</p>
+    <div class="actions">${link('Vedi i microcorsi', 'microcorsi')}${publicOnly ? '' : link('Accedi al tuo quaderno', 'accedi/entra/oggi')}</div></section>`, true);
 }
 
 async function loadDiaries() {
@@ -83,20 +83,20 @@ async function today() {
   bindDiaryLinks();
 }
 
-function courses(selected) {
+function courses(selected, publicOnly = false) {
   if (!Object.hasOwn(courseProfiles, selected)) selected = undefined;
   const list = Object.entries(courseProfiles).map(([id, profile]) => {
-    const course = state.courses.find(c => c.id === id);
-    const pilot = notebookPilots[id];
+    const course = !publicOnly && state.courses.find(c => c.id === id);
+    const pilot = !publicOnly && notebookPilots[id];
     return `<article class="student-course" id="microcorso-${id}"><span class="student-course-code">${id}</span><div><h2>${profile.title}</h2><p>${profile.focus}</p>
       <details${selected === id ? ' open' : ''}><summary>Obiettivo e prerequisiti</summary><dl><dt>Da dove partiamo</dt><dd>${profile.prerequisite}</dd><dt>Su cosa lavoriamo</dt><dd>${profile.goal}</dd></dl>
       <p class="student-note">Programma dettagliato, lezioni, esempi e fascicoli sono nel percorso. Lo stato di revisione dei materiali resta quello dell’edizione.</p></details></div>
       <div class="student-course-aside"><span>Incontri in preparazione</span><p>${profile.hours} ore proposte<br>Calendario da confermare</p>${course ? link(course.owned ? 'Apri i materiali' : 'Esplora il programma', 'corso/' + id) : '<span>Catalogo temporaneamente indisponibile</span>'}
       ${pilot ? `<p class="student-note">Esempio pilota in NotebookLM · bozza</p><a class="button" data-notebook-pilot="${id}" href="${esc(pilot.url)}" target="_blank" rel="noopener noreferrer">Apri l’esempio nel notebook</a>` : ''}</div></article>`;
   }).join('');
-  main.innerHTML = page(`<p class="student-kicker">Sei microcorsi · un metodo comune</p><h1>Scegli il passaggio da chiarire.</h1><p class="student-lead">Puoi concentrarti su un argomento o collegare più temi nel ripasso complessivo. I percorsi digitali si aprono con gli accessi già previsti dal tuo quaderno.</p>
+  main.innerHTML = page(`<p class="student-kicker">Sei microcorsi · un metodo comune</p><h1>Scegli il passaggio da chiarire.</h1><p class="student-lead">Puoi concentrarti su un argomento o collegare più temi nel ripasso complessivo. ${publicOnly ? 'Qui puoi consultare gli obiettivi e i prerequisiti.' : 'I percorsi digitali si aprono con gli accessi già previsti dal tuo quaderno.'}</p>
     <div class="student-course-list">${list}</div><section class="student-divider"><h2>Come saranno gli incontri</h2><p>La proposta prevede gruppi di 6–10 studenti, lezioni online con Andrea e materiali di lavoro. Prezzi, date, attivazione dei gruppi e ruolo del ripasso C6 devono essere confermati prima dell’iscrizione.</p>
-    <p class="student-note">Questa pagina non accetta prenotazioni o pagamenti. Ogni notebook collegato contiene un esempio pilota con fonti proprie; puoi riportare volontariamente un dubbio nel tuo quaderno. Le risposte date in NotebookLM non vengono sincronizzate.</p>${link('Prima, prova il metodo', 'metodo', true)}</section>`);
+    <p class="student-note">Questa pagina non accetta prenotazioni o pagamenti. ${publicOnly ? '' : 'Ogni notebook collegato contiene un esempio pilota con fonti proprie; puoi riportare volontariamente un dubbio nel tuo quaderno. Le risposte date in NotebookLM non vengono sincronizzate.'}</p>${link('Prima, prova il metodo', 'metodo', true)}</section>`);
   if (selected) main.querySelector('#microcorso-' + selected)?.scrollIntoView({ block:'start' });
 }
 
@@ -145,8 +145,8 @@ function bindNativePractice() {
   });
 }
 
-function method(part) {
-  if (part === 'continua') {
+function method(part, publicOnly = false) {
+  if (!publicOnly && part === 'continua') {
     main.innerHTML = page(`<div class="student-demo"><p class="student-kicker">Dal caso guidato alla prova personale</p><h1>Un problema nuovo.</h1>${nativePractice()}</div>`);
     bindNativePractice();
     return;
@@ -158,7 +158,7 @@ function method(part) {
     <label class="choice"><input type="radio" name="step" value="subtract"><span>Sottraggo 840 da 36.</span></label>
     <label class="choice"><input type="radio" name="step" value="unknown"><span>Non so ancora da dove partire.</span></label></fieldset>
     <div class="actions"><button class="solid">Confronta il primo passo</button></div></form>
-    <p class="student-note">Questo esempio pubblico non viene salvato. La prova successiva usa il tuo quaderno.</p></div></div><div data-method-feedback></div></div>`);
+    <p class="student-note">Questo esempio pubblico non viene salvato. ${publicOnly ? '' : 'La prova successiva usa il tuo quaderno.'}</p></div></div><div data-method-feedback></div></div>`);
   main.querySelector('[data-first-step]').onsubmit = event => {
     event.preventDefault();
     const selection = new FormData(event.currentTarget).get('step');
@@ -168,11 +168,24 @@ function method(part) {
       <p class="student-equation">Q₁ = 840 ÷ 60 = 14 mL/s</p><p>Nel raccordo il liquido non si accumula e non si perde. Tutto ciò che entra deve uscire: le due portate in uscita, sommate, valgono 36 mL/s.</p>
       <p class="student-equation">36 = 14 + Q₂</p><p>Per isolare la portata sconosciuta, sottrai 14 mL/s da entrambi i membri.</p><p class="student-equation">Q₂ = 36 − 14 = 22 mL/s</p>
       <p><strong>Controllo:</strong> 14 + 22 = 36 mL/s. Le due uscite ricostruiscono esattamente l’ingresso.</p><p>La stessa idea aiuta a leggere modelli semplificati di reti fluidiche. Un vaso biologico reale richiede di verificare le ipotesi del modello.</p></section>
-      <section class="c2-help" data-method-help></section>${nativePractice()}`;
+      <section class="c2-help" data-method-help></section>${publicOnly ? link('Esplora i microcorsi', 'microcorsi') : nativePractice()}`;
     mountC2Help(feedback.querySelector('[data-method-help]'));
-    bindNativePractice();
+    if (!publicOnly) bindNativePractice();
     feedback.querySelector('h2').focus();
   };
+}
+
+// No user data, notebook links, account actions or writes in this path.
+export function publicStudentPage(route, parts = []) {
+  if (route === 'oggi' && !parts.length) welcome(true);
+  else if (route === 'microcorsi' && parts.length <= 1) courses(parts[0], true);
+  else if (route === 'metodo' && !parts.length) method(undefined, true);
+  else main.innerHTML = page(`<h1>Questa pagina richiede una connessione al servizio.</h1>
+    <div class="actions">${link('Prova l’esempio sui fluidi', 'metodo', true)}${link('Esplora i microcorsi', 'microcorsi')}</div>`);
+  main.insertAdjacentHTML('afterbegin', `<div class="notice" role="status" data-public-only>
+    Il quaderno e i materiali riservati sono temporaneamente indisponibili. Puoi consultare i sei microcorsi e provare l’esempio sui fluidi. Le risposte non vengono salvate.
+    <button type="button" data-retry-session>Riprova a connetterti</button></div>`);
+  main.querySelector('[data-retry-session]').onclick = () => location.reload();
 }
 
 export async function studentPage(route, parts = []) {

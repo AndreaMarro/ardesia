@@ -41,6 +41,7 @@ import { installActivities } from './attivita-metodo.js';
 import { metodoContent, sprintContent } from './metodo.js';
 const authorPage = async (parts) => (await import('./editor.js')).authorPage(parts);
 let ready = false,
+  publicOnly = false,
   routing = false,
   pending = false;
 const courseUrl = (c, tab = 'parti') => 'corso/' + c + '/' + tab;
@@ -328,8 +329,18 @@ async function router() {
   const focusBeforeRender = document.activeElement;
   segnaleLettori(main, 'lettura:sospendi');
   const here = location.hash.slice(1);
-  if (!ready) await refresh();
-  ready = true;
+  if (!ready && !publicOnly) {
+    try {
+      await refresh();
+      ready = true;
+    } catch (error) {
+      // Only a cold start of the student shell can use the bundled, public content.
+      // A private session, a previous route or a suspended reader must never be restored here.
+      if (!document.body.hasAttribute('data-student-shell') || displayedRoute !== undefined ||
+          state.user || state.draftSession || returnPage) throw error;
+      publicOnly = true;
+    }
+  }
   if (here !== location.hash.slice(1)) return;
   const originRoute = main.querySelector('.question-shell')?.dataset.route || displayedRoute;
   closePage?.();
@@ -387,7 +398,10 @@ async function router() {
       window.scrollTo({top: prior.scroll, behavior: 'instant'});
       return;
     }
-    if (page === 'home') home();
+    if (publicOnly) {
+      const { publicStudentPage } = await import('./studente.js');
+      publicStudentPage(page, parts);
+    } else if (page === 'home') home();
     else if (['oggi','microcorsi','quaderno','metodo'].includes(page)) {
       await (await import('./studente.js')).studentPage(page, parts);
     }

@@ -127,7 +127,7 @@ _APP = (
     ("    prova: 'studio', lab: 'laboratori', banco: 'laboratori',", "    disciplina: 'discipline', strumento: 'risorse', caso: 'risorse', raccolte: 'risorse', raccolta: 'risorse', condivisione: 'risorse', assegnazione: 'risorse', prova: 'studio', lab: 'risorse', banco: 'risorse',"),
     ("  for (const a of document.querySelectorAll('.mast nav a')) {",
      "  updateSearch(page, parts[0]);\n  for (const a of document.querySelectorAll('.mast nav a, .mast-tools a')) {"),
-    ("    if (page === 'home') home();", """    if (page === 'home') {
+    ("if (page === 'home') home();", """if (page === 'home') {
       home();
       await updateCover();
     } else if (page === 'discipline') await (await import('/multidiscipline/js/discipline.js')).directoryPage();

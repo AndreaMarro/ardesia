@@ -79,7 +79,40 @@ try {
       }
     }
   };
+  // Exercise the real public flow while the initial state request is unavailable.
+  const requestsDuringOutage = [];
+  const outage = async route => {
+    const request = route.request();
+    requestsDuringOutage.push(request.method() + ' ' + new URL(request.url()).pathname);
+    await route.fulfill({ status:400, json:{ error:'private backend detail' } });
+  };
+  await page.route('**/api/**', outage);
   await visit('oggi');
+  assert.match(await page.locator('[data-public-only]').innerText(), /non vengono salvate/);
+  await page.locator('main a[href="#microcorsi"]').first().click();
+  await page.locator('.student-course').first().waitFor();
+  assert.equal(await page.locator('.student-course').count(), 6);
+  assert.equal(await page.locator('main [data-notebook-pilot], main a[href^="#corso/"]').count(), 0);
+  await page.locator('main a[href="#metodo"]').click();
+  await page.locator('[data-first-step] [value="units"]').check();
+  await page.locator('[data-first-step] button').click();
+  await page.locator('[data-method-feedback] h2').waitFor();
+  assert.match(await page.locator('[data-method-feedback]').innerText(), /22 mL\/s/);
+  assert.equal(await page.locator('main [data-native-practice], main a[href^="#accedi"]').count(), 0);
+  for (const route of ['quaderno','metodo/continua','materiale/C2']) {
+    await page.goto(origin + '/studente.html#' + route);
+    await page.locator('main h1').filter({hasText:'richiede una connessione'}).waitFor();
+    assert.equal(await page.locator('main form, main [data-native-practice]').count(), 0);
+    assert.doesNotMatch(await page.locator('main').innerText(), /private backend detail/);
+  }
+  assert.deepEqual(requestsDuringOutage, ['GET /api/state']);
+  await page.locator('.student-mast > nav a[href="#oggi"]').click();
+  await page.locator('.student-hero').waitFor();
+  await page.unroute('**/api/**', outage);
+  await page.locator('[data-retry-session]').click();
+  await page.locator('main a[href="#accedi/entra/oggi"]').waitFor();
+  assert.equal(await page.locator('[data-public-only]').count(), 0);
+  record('Failed state load leaves only public courses and the unsaved C2 example, then reconnects');
   assert.equal(await page.locator('.student-mast > nav a').count(),3);
   assert.equal((await api('/state')).user, null);
   visualChecks.typography = await page.evaluate(async () => {
