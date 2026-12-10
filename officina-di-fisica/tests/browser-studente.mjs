@@ -361,6 +361,36 @@ try {
   assert.equal(await page.locator('.crumb a[href="#studio"]').count(),1);
   assert.equal(await page.getByRole('link',{name:'Torna al quaderno',exact:true}).getAttribute('href'),'#studio');
   record('Legacy native practice and diary retain their labels and studio destinations');
+
+  const bookContext = await browser.newContext({viewport:{width:390,height:844},reducedMotion:'reduce'});
+  const book = await bookContext.newPage();
+  book.on('pageerror', e => errors.push(e.message));
+  await book.goto(origin + '/manuale.html#u5t11');
+  await book.getByText('Testo e ascolto', {exact:true}).click();
+  await book.getByRole('button', {name:'Leggi la trascrizione'}).click();
+  const paragraph = book.locator('[data-transcript] p').first();
+  await paragraph.waitFor();
+  assert.match(await paragraph.innerText(), /Su un banco ottico poni un oggetto/);
+  assert.match(await paragraph.innerText(), /lente convergente di focale/);
+  await book.getByText('Testo e ascolto', {exact:true}).click();
+  await book.getByRole('button', {name:'Un passaggio alla volta'}).click();
+  assert.equal(await book.locator('.book-prose .copy > :visible').count(),1);
+  await book.getByRole('button', {name:'Mostra tutto'}).click();
+  await book.getByRole('link', {name:'Simulazione · Banco ottico'}).click();
+  await book.getByRole('link', {name:'Accedi al banco'}).click();
+  await book.getByRole('button', {name:'Apri un quaderno di prova'}).click();
+  await book.locator('[data-predict] input').first().check();
+  await book.locator('[data-predict] button').click();
+  await book.locator('[data-phase="2"]').click();
+  assert.equal(await book.locator('#bp-p').inputValue(), '27');
+  assert.equal(await book.locator('#bp-f').inputValue(), '10');
+  assert.match(await book.locator('[data-readings]').innerText(), /15,88 cm/);
+  await book.getByRole('link', {name:'Torna alla pagina del manuale'}).first().click();
+  await book.locator('.book-check').waitFor();
+  assert.equal(new URL(book.url()).hash, '#u5t11');
+  await bookContext.close();
+  record('Book prose and inline formulas share native reading tools; p. 176 opens its authenticated optical case and returns');
+
   assert.deepEqual(errors,[]);
   await writeFile(path.join(output,'student-browser-receipt.json'),JSON.stringify({status:'PASS',results,pageErrors:errors,browser:browser.version(),viewports:[1280,390,320],visualChecks,synthetic:true,limitations:['No human acceptance','No physical device test','No external notebook integration','No full corpus certification']},null,2)+'\n');
 } catch (error) {

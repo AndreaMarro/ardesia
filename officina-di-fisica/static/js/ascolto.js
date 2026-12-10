@@ -45,16 +45,29 @@ export function italianVoice(voices) {
   return Array.from(voices).find(voice => voice.localService === true && /^it(?:[-_]|$)/i.test(voice.lang));
 }
 
+async function readMath(math) {
+  const tex = math.querySelector('annotation[encoding="application/x-tex"]')?.textContent;
+  const spoken = tex === echo ? echoReading : (await mathReader()).toSpeech(math.outerHTML);
+  if (!spoken.trim()) throw Error('La formula richiede il MathML disponibile nel testo.');
+  return spoken;
+}
+
 export async function transcript(scope) {
   const paragraphs = [];
   for (const node of scope.children) {
     if (node.hidden) continue;
     const math = node.querySelector('math');
     let words;
-    if (math) {
-      const tex = math.querySelector('annotation[encoding="application/x-tex"]')?.textContent;
-      words = tex === echo ? echoReading : (await mathReader()).toSpeech(math.outerHTML);
-      if (!words.trim()) throw Error('La formula richiede il MathML disponibile nel testo.');
+    if (math && node.matches('p') && !node.querySelector('.katex')) {
+      // The manual includes native MathML within sentences. Keep the surrounding
+      // prose and read each expression in its original position.
+      const paragraph = node.cloneNode(true);
+      for (const expression of paragraph.querySelectorAll('math')) {
+        expression.replaceWith(' ' + await readMath(expression) + ' ');
+      }
+      words = paragraph.textContent.replace(/\s+/gu, ' ').trim();
+    } else if (math) {
+      words = await readMath(math);
     } else if (node.matches('.math')) {
       throw Error('La formula non è disponibile per la lettura a voce. Consulta il testo.');
     } else {
