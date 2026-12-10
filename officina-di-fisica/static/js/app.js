@@ -490,7 +490,8 @@ async function schedule() {
       await router();
     }
   } catch (e) {
-    main.innerHTML = errMsg(e) + button('Riapri la piattaforma', 'retry');
+    main.innerHTML = errMsg(e) + button('Riapri la piattaforma', 'retry') +
+      '<p><a href="/manuale.html">Leggi il manuale</a> · <a href="/studente.html#microcorsi">Apri gli esercizi pubblici</a></p>';
     on('#retry', 'click', () => location.reload());
   } finally {
     routing = false;
@@ -506,7 +507,7 @@ window.addEventListener('pagehide', () => segnaleLettori(main, 'lettura:sospendi
 let leavingSession = false;
 function privateActivity(route = '') {
   return /^(?:materiale\/|prova\/|studio\/diario(?:\/|$))/.test(route.replace(/^#/, '')) ||
-    /^(?:oggi|quaderno)(?:\/|$)/.test(route.replace(/^#/, ''));
+    /^(?:oggi|quaderno|autore|amministrazione|edizioni)(?:\/|$)/.test(route.replace(/^#/, ''));
 }
 function changedSession() {
   segnaleLettori(main, 'lettura:sospendi');
