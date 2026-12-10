@@ -1,0 +1,47 @@
+name: CRIC AND-219 current installed-code observations
+on:
+  push:
+    branches: ['audit/cric-and219-collection-20261210']
+    paths:
+      - '.github/workflows/cric-and219-current-collection.yml'
+      - '.github/cric-and219-collection/**'
+permissions:
+  contents: read
+concurrency:
+  group: cric-and219-current-collection
+  cancel-in-progress: false
+jobs:
+  collect:
+    if: github.ref == 'refs/heads/audit/cric-and219-collection-20261210'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+          sparse-checkout: |
+            .github
+            officina-di-fisica
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: '22'
+      - name: Fetch immutable source and install pinned dependencies
+        run: |
+          git fetch --depth=1 --filter=blob:none origin 5d1dc8dc7b601aef959d10d564c75462be74708d
+          cd officina-di-fisica
+          npm ci --no-audit --no-fund --ignore-scripts
+      - name: Check frozen raw protocol contracts without granting credit
+        run: CRIC_BASE_REPO="$GITHUB_WORKSPACE" python3 -I .github/cric-and219-collection/test_collect.py -v
+      - name: Collect current installed-code observations once
+        run: python3 -I .github/cric-and219-collection/collect.py --repo "$GITHUB_WORKSPACE" --out "$RUNNER_TEMP/cric-and219-observations"
+      - name: Preserve raw collection and failure receipts
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: cric-and219-observations-${{ github.sha }}
+          path: ${{ runner.temp }}/cric-and219-observations/
+          if-no-files-found: warn
+          retention-days: 7
