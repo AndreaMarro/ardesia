@@ -6,6 +6,8 @@ import time
 import threading
 from pathlib import Path
 
+from ..domain.errors import Problem
+
 _replication = threading.Lock()
 _writers = threading.Lock()
 _replica = None
@@ -161,14 +163,17 @@ def reader(connection_factory):
     import libsql
     global _replica, _replica_path
     with _replication:
-        if _replica is None:
-            url, token = credentials()
-            directory = Path(tempfile.mkdtemp(prefix="officina-replica-"))
-            _replica_path = directory / "quaderni.sqlite3"
-            _replica = libsql.connect(str(_replica_path), sync_url=url, auth_token=token)
-        # A revocation or a logout on another instance must be visible before an authorized read.
-        # Failure propagates. Serving the last cached authorization would disclose private work.
-        _replica.sync()
+        try:
+            if _replica is None:
+                url, token = credentials()
+                directory = Path(tempfile.mkdtemp(prefix="officina-replica-"))
+                _replica_path = directory / "quaderni.sqlite3"
+                _replica = libsql.connect(str(_replica_path), sync_url=url, auth_token=token)
+            # A revocation or a logout on another instance must be visible before an authorized read.
+            _replica.sync()
+        except (ValueError, ConnectionError, TimeoutError) as exc:
+            # libSQL reports blocked reads as ValueError. Never expose its details or use stale access.
+            raise Problem("Archivio temporaneamente non disponibile. Riprova più tardi.", 503) from exc
         db = sqlite3.connect(_replica_path.as_uri() + "?mode=ro", uri=True, timeout=10, factory=connection_factory)
         db.row_factory = sqlite3.Row
         return db

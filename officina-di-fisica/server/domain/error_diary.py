@@ -50,9 +50,10 @@ def choose_retest(original, questions, seen_ids, tried_families):
 def recommendation(observed, repetitions, weak_prerequisite, minutes, now, assisted=False):
     if observed["delayedAt"] is not None:
         return {"step": "representation", "reason": "Hai risolto anche un'altra famiglia a distanza di giorni. Confronta il risultato con una rappresentazione."}
-    if observed["reviewedAt"] is not None:
-        return {"step": "representation", "reason": "Hai ripreso la competenza a distanza. Usa il modello per spiegare che cosa cambierebbe modificando un dato."}
+    # A review may be aided or repeat the original family. Keep the first transfer open.
     if observed["transferAt"] is not None:
+        if observed["reviewedAt"] is not None:
+            return {"step": "representation", "reason": "Hai ripreso la competenza a distanza. Usa il modello per spiegare che cosa cambierebbe modificando un dato."}
         if now >= observed["due"]:
             return {"step": "retry", "reason": "È arrivato il giorno del richiamo. Prova a ricostruire il procedimento senza aprire gli aiuti."}
         return {"step": "review", "reason": "Hai già risposto da solo su una famiglia diversa. Il diario conserva la data per un nuovo richiamo."}

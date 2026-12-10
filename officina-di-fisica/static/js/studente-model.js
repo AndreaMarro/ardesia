@@ -26,11 +26,14 @@ export function diaryCourses(courses) {
 export function todaySuggestion(pages) {
   const candidates = pages.flatMap(page => page.items.map(entry => ({ entry, course: page.course, now: page.now })));
   const rank = ({ entry, now }) => {
-    if (Number.isFinite(entry.observed?.delayedAt)) return 4;
-    if (Number.isFinite(entry.observed?.transferAt) && entry.observed.due > now) return 3;
+    if (Number.isFinite(entry.observed?.delayedAt)) return 6;
+    const transferred = Number.isFinite(entry.observed?.transferAt);
+    if (transferred && entry.observed.due > now) return 5;
+    // A review can include help. Without independent transfer it still needs a follow-up.
+    if (Number.isFinite(entry.observed?.reviewedAt)) return transferred ? 4 : 1;
     if (entry.observed?.due <= now) return 0;
-    if (entry.next?.step === 'prerequisite') return 1;
-    return 2;
+    if (entry.next?.step === 'prerequisite') return 2;
+    return 3;
   };
   return candidates.sort((a, b) => rank(a) - rank(b) || (a.entry.observed?.due ?? Infinity) - (b.entry.observed?.due ?? Infinity) || b.entry.at - a.entry.at)[0] || null;
 }

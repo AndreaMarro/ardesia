@@ -8,6 +8,35 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class DiaryEvidence(unittest.TestCase):
+    def test_aided_review_does_not_replace_first_independent_transfer(self):
+        source = dict(seq=1, stamp=0, family="A", correct=False, aided=False)
+        due = 24 * 60 * 60
+        for stamp in (due - 1, due, due + 1):
+            for family in ("A", "B"):
+                with self.subTest(stamp=stamp, family=family):
+                    assisted = dict(seq=2, stamp=stamp, family=family, correct=True, aided=True)
+                    observed = follow_up(source, [source, assisted])
+                    self.assertEqual(observed["reviewedAt"], stamp if stamp >= due else None)
+                    self.assertEqual(observed["assistedCorrectAt"], stamp)
+                    self.assertIsNone(observed["transferAt"])
+                    self.assertIsNone(observed["delayedAt"])
+                    self.assertEqual(recommendation(observed, 1, False, 15, due + 1)["step"], "retry")
+                    self.assertEqual(recommendation(observed, 1, False, 5, due + 1)["step"], "explanation")
+
+    def test_revisiting_the_same_family_keeps_the_new_case_available(self):
+        source = dict(seq=1, stamp=0, family="A", correct=False, aided=False)
+        same = dict(seq=2, stamp=86400, family="A", correct=True, aided=False)
+        observed = follow_up(source, [source, same])
+        self.assertEqual(observed["reviewedAt"], same["stamp"])
+        self.assertIsNone(observed["transferAt"])
+        self.assertEqual(recommendation(observed, 1, False, 15, 86400)["step"], "retry")
+        self.assertEqual(recommendation(observed, 1, True, 15, 86400)["step"], "prerequisite")
+        self.assertEqual(recommendation(observed, 2, False, 15, 86400)["step"], "representation")
+        other = dict(seq=3, stamp=86401, family="B", correct=True, aided=False)
+        transferred = follow_up(source, [source, same, other])
+        self.assertEqual(transferred["transferAt"], other["stamp"])
+        self.assertEqual(recommendation(transferred, 1, False, 15, 86401)["step"], "review")
+
     # La distinzione fra famiglie richiede anche il confronto didattico dei problemi.
     # https://github.com/AndreaMarro/ardesia/blob/docs/cric-launch-radar-20261202/officina-di-fisica/docs/RESEARCH-RADAR-20261202.md
     def test_transfer_and_due_need_independent_observations(self):
