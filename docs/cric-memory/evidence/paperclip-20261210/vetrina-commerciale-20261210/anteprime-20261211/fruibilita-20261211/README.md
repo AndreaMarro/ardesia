@@ -1,6 +1,10 @@
 # Fruibilità della vetrina · 11 dicembre 2026
 
-**Candidata incrementale sulla PR #406. Non pubblicata; revisione visiva e collaudo nel browser della candidata ancora da eseguire.** Base osservata il 10 dicembre 2026: `5af5acbde0dc2ebd74bfd8fcf964ae929b2dc8e2`. Manifest e prove hanno un orario di acquisizione in `Europe/Rome`.
+**Stato acquisito l’11 dicembre 2026, ore 00:14 CET:** candidata distribuita in **preview HTTPS READY**, con i 39 file previsti. [Ricevuta del deployment e dei controlli](preview-deployment.json). La preview e il suo alias richiedono ancora SSO; il collaudo visivo e interattivo resta bloccato. Produzione non promossa, protezioni non modificate.
+
+[Apri la preview con un account autorizzato](https://cric-anteprima-11-dicembre.vercel.app/). Il browser automatico ha rifiutato il passaggio al dominio generale di Vercel per il rischio di aprire il pannello privato dell’account. Non è stato seguito quel percorso. I 39 identificativi della sorgente distribuita corrispondono alle impronte SHA-1 dei file assemblati; questa verifica non sostituisce il browser.
+
+**Preparazione delle ore 00:07 CET:** candidata incrementale sulla PR #406. Base osservata il 10 dicembre 2026: `5af5acbde0dc2ebd74bfd8fcf964ae929b2dc8e2`. Manifest e prove hanno un orario di acquisizione in `Europe/Rome`.
 
 ## Che cosa cambia
 
@@ -20,7 +24,7 @@ python3 build.py /percorso/nuovo-output
 
 Il builder richiama prima quello del dossier padre, che ricostruisce e verifica la precedente candidata di 35 file. Poi applica i sette file dell’overlay e verifica tutte le 39 impronte della nuova candidata. L’output è la radice autonoma della vetrina. Non sovrapporla all’applicazione didattica.
 
-Lo ZIP `Ardesia-CRIC-vetrina-anteprime.zip` e le prove `browser.json` nel dossier padre sono lo snapshot precedente di 35 file. **Non rappresentano questo incremento.** Il builder, il manifest e l’overlay di questa cartella sono la consegna corrente da verificare. Non è stato eseguito alcun deploy.
+Lo ZIP `Ardesia-CRIC-vetrina-anteprime.zip` e le prove `browser.json` nel dossier padre sono lo snapshot precedente di 35 file. **Non rappresentano questo incremento.** Il builder, il manifest e l’overlay di questa cartella sono la consegna corrente da verificare. Alla preparazione delle ore 00:07 non era ancora stato eseguito il deploy; l’aggiornamento delle ore 00:14 e la ricevuta sopra registrano la successiva preview protetta.
 
 ## Provenienza e perimetro
 
@@ -39,7 +43,7 @@ Il browser cloud ha mostrato la vetrina pubblica precedente. Non ha raggiunto il
 
 ## Prima della diffusione
 
-1. Assemblare la candidata dalla SHA della PR e pubblicarla in preview HTTPS separata. Provare 320, 375, 820 e 1280 px senza debordamenti, immagini mancanti o testo tagliato.
+1. La candidata `e847732` è distribuita in preview HTTPS separata. Completare il percorso di accesso autorizzato e provare 320, 375, 820 e 1280 px senza debordamenti, immagini mancanti o testo tagliato. Il browser automatico non ha ricevuto approvazione per l’origine generale Vercel; non rimuovere o aggirare le protezioni per dichiarare il controllo eseguito.
 2. Provare apertura del libro, avanti/indietro e limiti delle tre pagine; tastiera, focus, movimento ridotto e assenza di JavaScript. Il PDF completo deve restare assente dalla radice della vetrina.
 3. Aprire i sei esempi e controllare che le spiegazioni restino leggibili su telefono; verificare il collegamento Fluidi dal diario e dal notebook.
 4. Verificare destinazioni HTTPS e QR, accesso effettivo alle anteprime e condizioni commerciali prima della distribuzione. Il dato Superprof è una verifica datata, non un contatore in tempo reale.
