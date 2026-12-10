@@ -3,9 +3,6 @@ import copy,json,unittest
 from unittest.mock import patch
 from tools.corpus_engineering import experiments_C3_code_partial_verifier as v
 
-from archived_consumer import dated_observations
-
-@dated_observations(v)
 class C3CodePartial(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

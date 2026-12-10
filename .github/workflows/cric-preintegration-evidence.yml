@@ -195,7 +195,7 @@ jobs:
       - name: Run the full tracked corpus test suite on these actual artifacts
         run: |
           set -o pipefail
-          python3 -m unittest discover -s tests/corpus -v 2>&1 | tee var/preintegration-full-tests.log
+          python3 -m tools.corpus_engineering.run_tests 2>&1 | tee var/preintegration-full-tests.log
           python3 -m tools.corpus_engineering.batches > var/preintegration-batches.log
       - name: Build and verify the unchanged release boundary
         run: |

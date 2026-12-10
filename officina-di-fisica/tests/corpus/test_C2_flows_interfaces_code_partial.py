@@ -12,9 +12,6 @@ GROUPS={'bernoulli':(58,0,{'SIM-C2-L006-02'}),
  'viscosity-poiseuille':(116,190,{'SIM-C2-L007-03','SIM-C2-L007-04','SIM-C2-L008-02'}),
  'networks':(24,0,set()),'capillarity':(72,0,set())}
 
-from archived_consumer import dated_observations
-
-@dated_observations(m, boundary)
 class RemainingC2CodePartial(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

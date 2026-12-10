@@ -4,9 +4,6 @@ import json,unittest
 from unittest.mock import patch
 from tools.corpus_engineering import experiments_hydraulics_buoyancy_code_verifier as r
 
-from archived_consumer import dated_observations
-
-@dated_observations(r)
 class HydraulicsBuoyancyCodePartial(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

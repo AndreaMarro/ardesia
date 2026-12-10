@@ -55,22 +55,45 @@ def archived_app():
     return dest
 
 
-def dated_observations(*modules):
-    """Use on the dated observation suites paired with the current release gate."""
-    def decorate(cls):
-        prepare = cls.setUpClass
+# These historical classes are independently frozen repository inputs. Configure
+# their fixtures at discovery time so their source and documented negatives remain exact.
+DATED_SUITES = {
+    'test_C2_flow_continuity_code_partial': ('FlowContinuityCodePartial', ('m', 'boundary')),
+    'test_C2_flows_interfaces_code_partial': ('RemainingC2CodePartial', ('m', 'boundary')),
+    'test_C2_hydraulics_buoyancy_code_partial': ('HydraulicsBuoyancyCodePartial', ('r',)),
+    'test_C3_code_partial': ('C3CodePartial', ('v',)),
+    'test_C4_code_partial': ('C4CodePartial', ('v',)),
+    'test_C5_code_partial': ('C5CodePartial', ('v',)),
+    'test_C6_code_partial': ('C6CodePartial', ('v',)),
+    'test_experiments_pressure_hydrostatics_047_review': ('Original047Review', ('r',)),
+}
 
-        @classmethod
-        def start(case):
-            scope = ExitStack()
-            case.addClassCleanup(scope.close)
-            fixture = archived_app()
-            for module in modules:
-                if hasattr(module, 'APP'):
-                    scope.enter_context(patch.object(module, 'APP', fixture))
-                    name = Path(module.__file__).relative_to(APP)
-                    scope.enter_context(patch.object(module, '__file__', str(fixture / name)))
-            prepare()
-        cls.setUpClass = start
-        return cls
-    return decorate
+
+def bind_epoch(test_module, cls, aliases):
+    from tools.corpus_engineering import experiments_pressure_hydrostatics_047_1a35_verifier as original_047
+
+    prepare = cls.setUpClass
+
+    @classmethod
+    def start(case):
+        scope = ExitStack()
+        case.addClassCleanup(scope.close)
+        fixture = archived_app()
+        if test_module.__name__ == 'test_experiments_pressure_hydrostatics_047_review':
+            scope.enter_context(patch.object(test_module, 'r', original_047))
+        for alias in aliases:
+            module = getattr(test_module, alias)
+            if hasattr(module, 'APP'):
+                name = Path(module.__file__).relative_to(APP)
+                scope.enter_context(patch.object(module, 'APP', fixture))
+                scope.enter_context(patch.object(module, '__file__', str(fixture / name)))
+        prepare()
+
+    cls.setUpClass = start
+
+
+def bind_discovered_epochs(modules):
+    for name, (cls, aliases) in DATED_SUITES.items():
+        test_module = modules.get(name)
+        if test_module is not None:
+            bind_epoch(test_module, getattr(test_module, cls), aliases)
