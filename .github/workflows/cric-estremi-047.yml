@@ -1,0 +1,65 @@
+name: CRIC 047, cattura isolata del runtime 5f74
+on:
+  push:
+    branches: [ops/cric-assemble-estremi-20261210]
+    paths:
+      - '.github/cric-assemble/capture047.py'
+      - '.github/workflows/cric-estremi-047.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  catture:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 2
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/cric-assemble/capture047.py
+            /.github/cric-preview-request.json
+            /officina-di-fisica/package*.json
+            /officina-di-fisica/server/
+            /officina-di-fisica/static/
+            /officina-di-fisica/content/
+            /officina-di-fisica/contracts/
+            /officina-di-fisica/policies/
+            /officina-di-fisica/migrations/
+            /officina-di-fisica/extensions/
+            /officina-di-fisica/materials/
+            /officina-di-fisica/multidiscipline/
+            /officina-di-fisica/tools/corpus_engineering/
+            /officina-di-fisica/tests/corpus/test_release_science.py
+            /officina-di-fisica/editorial/reviews/experiments-pressure-hydrostatics-047-f7a1-20261210/*.mjs
+            /officina-di-fisica/editorial/reviews/experiments-pressure-hydrostatics-047-f7a1-20261210/review.json
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: '22'
+      - name: Prepara i soli input del protocollo indipendente
+        run: |
+          set -eu
+          git fetch --no-tags --depth=1 --filter=blob:none origin 5d1dc8dc7b601aef959d10d564c75462be74708d 97e148137232b6c643bb123e704deb7524d4e1dc 96fe9695a4f5a253d121a4b7438e3c7beda9d912
+          cd officina-di-fisica
+          python3 -m venv "$RUNNER_TEMP/venv047"
+          "$RUNNER_TEMP/venv047/bin/pip" install -q -r tools/corpus_engineering/requirements.txt
+          npm ci --no-audit --no-fund
+          google-chrome --version
+          sudo mkdir -p /private
+          sudo ln -s /tmp /private/tmp
+      - name: Rileva attività, immagini, geometria e proiezioni
+        env:
+          GIT_AUTHOR_NAME: CRIC evidence
+          GIT_AUTHOR_EMAIL: evidence@users.noreply.github.com
+          GIT_COMMITTER_NAME: CRIC evidence
+          GIT_COMMITTER_EMAIL: evidence@users.noreply.github.com
+        run: |
+          export PYTHON="$RUNNER_TEMP/venv047/bin/python"
+          "$PYTHON" -B .github/cric-assemble/capture047.py
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: catture-047-5f74
+          path: ${{ runner.temp }}/consegna-047/
+          if-no-files-found: error
+          retention-days: 7
