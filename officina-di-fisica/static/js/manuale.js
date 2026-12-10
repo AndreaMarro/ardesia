@@ -1,4 +1,6 @@
 import { courseProfiles } from './studente-model.js';
+import { installaPassaggi, lettorePersonale, segnaleLettori } from './lettura.js';
+import { refresh } from './ui.js';
 
 const root = document.querySelector('#contenuto');
 const intro = root.firstElementChild.cloneNode(true);
@@ -12,6 +14,7 @@ const groups = new Map();
 const filters = new Map();
 let pages = [];
 let generation = 0;
+let readingSession;
 
 const escape = text => String(text).replace(/[&<>"']/g, c => ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'}[c]));
 const clean = text => text.normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim().toLowerCase();
@@ -123,6 +126,18 @@ function bridge(p, bench) {
     <a href="/studente.html#quaderno/manuale/${p.id}">Annota un dubbio sulla pagina</a></div></section>`;
 }
 
+async function readingTools(container) {
+  const copy = container.querySelector('.copy');
+  const record = {kind:'lesson', blocks:Array.from(copy.children, () => ({type:'text'}))};
+  // Reuse the current account and its preferences. An unavailable service still
+  // allows local, non-persistent reading one paragraph at a time.
+  readingSession ??= refresh().then(() => true, () => false);
+  const online = await readingSession;
+  if (!container.isConnected) return;
+  if (online) await lettorePersonale(container, record);
+  else installaPassaggi(container, record);
+}
+
 function renderPage(p, content) {
   const position = pages.indexOf(p);
   const plate = content.card ? `<figure class="book-plate"><a href="/manuale/tavole/${p.id}.svg" aria-label="Apri la figura a dimensione intera">
@@ -132,12 +147,13 @@ function renderPage(p, content) {
   root.innerHTML = `<article class="book-leaf">
     <div class="book-crumb"><a href="#${p.chapter}">← ${escape(chapters[p.chapter])}</a>${pdfLink(p)}</div>
     <p class="student-kicker">Fisica per Medicina · p. ${p.page}</p><h1>${escape(p.title)}</h1>
-    ${content.text ? '<div class="book-prose">' + content.text + '</div>' : `<p>Consulta questa pagina nell’impaginazione originale del manuale.</p><a class="button solid" href="${pdf}#page=${p.page}">Leggi pagina ${p.page}</a>`}
+    ${content.text ? '<div class="book-prose"><div class="copy">' + content.text + '</div></div>' : `<p>Consulta questa pagina nell’impaginazione originale del manuale.</p><a class="button solid" href="${pdf}#page=${p.page}">Leggi pagina ${p.page}</a>`}
     ${plate}${self}${content.card ? exercise(content.card) : ''}${bridge(p, content.bench)}
     <nav class="book-page-nav" aria-label="Pagine del manuale">
     ${position > 0 ? `<a href="#${pages[position-1].id}">← Pagina ${p.page-1}</a>` : ''}
     <a href="#indice">Tutto l’indice</a>
     ${position < pages.length-1 ? `<a href="#${pages[position+1].id}">Pagina ${p.page+1} →</a>` : ''}</nav></article>`;
+  if (content.text) readingTools(root.querySelector('.book-prose'));
   if (content.card) bindExercise(content.card);
   for (const formula of root.querySelectorAll('math[display="block"]')) {
     if (formula.scrollWidth > formula.clientWidth) formula.tabIndex = 0;
@@ -148,6 +164,7 @@ async function route() {
   const ticket = ++generation;
   const target = location.hash.slice(1) || 'indice';
   if (target === 'contenuto') { root.focus(); return; }
+  segnaleLettori(root, 'lettura:sospendi');
   try {
     if (!pages.length) pages = await json('indice');
     if (ticket !== generation) return;
@@ -175,5 +192,7 @@ async function route() {
     root.querySelector('button').onclick = route;
   }
 }
+window.addEventListener('pagehide', () => segnaleLettori(root, 'lettura:sospendi'));
+window.addEventListener('pageshow', event => { if (event.persisted) segnaleLettori(root, 'lettura:riprendi'); });
 window.addEventListener('hashchange', route);
 route();

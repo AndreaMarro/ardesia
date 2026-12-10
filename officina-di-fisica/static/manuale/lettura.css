@@ -57,3 +57,7 @@
 }
 
 .book-row .book-row-arrow{flex:none}
+
+.libro .book-prose .copy{margin:0}
+.libro .book-prose[data-density=spacious] .copy p{line-height:1.9;letter-spacing:.025em;word-spacing:.085em}
+.libro .book-prose[data-contrast=high]{padding:.75rem;color:#15111b;background:white}
