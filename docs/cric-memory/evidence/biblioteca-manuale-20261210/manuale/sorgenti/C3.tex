@@ -1,0 +1,627 @@
+% Fisica per Medicina - Semestre filtro | Ardesia, edizione 2026/27. Sorgente autonomo per pdfLaTeX.
+\documentclass[11pt]{article}
+\usepackage[paperwidth=153mm,paperheight=224mm,left=15mm,right=15mm,top=11mm,bottom=11mm,noheadfoot]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo,helvet,microtype}
+\usepackage{tikz}
+\usetikzlibrary{calc,arrows.meta,decorations.pathmorphing,patterns,angles,quotes}
+\usepackage{graphicx,xcolor}
+\usepackage[unicode,pdfencoding=auto,hidelinks,bookmarksopen=false,pdfstartview=Fit,pdflang=it-IT]{hyperref}
+\usepackage{bookmark}
+\usepackage{ragged2e}
+\definecolor{ink}{HTML}{142936}
+\definecolor{accent}{HTML}{006761}
+\definecolor{muted}{HTML}{485F6A}
+\definecolor{warm}{HTML}{B04421}
+\definecolor{cream}{HTML}{F8F5EB}
+\definecolor{lime}{HTML}{D4F37B}
+\definecolor{paper}{HTML}{FFFFFC}
+\colorlet{pale}{accent!9!paper}
+\pagestyle{empty}\setlength{\parindent}{0pt}\setlength{\parskip}{0pt}
+\hyphenpenalty=10000\exhyphenpenalty=1500\emergencystretch=2em
+\pretolerance=1200\tolerance=2400
+\newcommand{\sans}[2]{\sffamily\fontsize{#1}{#2}\selectfont}
+\newcommand{\tagg}[1]{{\sans{8.2}{10}\bfseries\textls[95]{#1}}}
+\newcommand{\jump}[2]{\hyperlink{#1}{\textcolor{accent}{#2}}}
+\newcommand{\web}[2]{\href{#1}{\textcolor{accent}{#2\kern.12em\raisebox{.17em}{\scriptsize$\nearrow$}}}}
+\newcommand{\ruleline}{\par\nointerlineskip{\color{ink!21}\hrule height .45pt}\nointerlineskip}
+\newcommand{\change}[1]{\definecolor{accent}{HTML}{#1}\colorlet{pale}{accent!9!paper}}
+\newcommand{\head}[4]{\noindent\hbox to\linewidth{\jump{go3}{\tagg{CRIC}}\hspace{7pt}{\color{muted}\tagg{/}}\hspace{7pt}\jump{#1}{\tagg{#2}}\hfill\tagg{#3}\hspace{9pt}\jump{#4}{\tagg{INDICE}}}\par\vskip 6pt\ruleline\vskip 12pt}
+\newcommand{\titleline}[2]{\begingroup\sans{#1}{#1}\bfseries\setbox2=\hbox{#2}\ifdim\wd2>\linewidth\resizebox{\linewidth}{!}{\box2}\else\box2\fi\par\endgroup}
+\newcommand{\banner}[2]{{\color{accent}\tagg{#1}}\par\vskip7pt\titleline{21}{#2}\vskip 9pt}
+\newcommand{\sub}[1]{{\color{accent}\sffamily\bfseries #1}\hspace{.42em}\ignorespaces}
+\newcommand{\ex}[1]{{\color{warm}\sffamily\bfseries #1}\hspace{.42em}\ignorespaces}
+\newcommand{\fig}[1]{\par\begingroup\centering\vskip3pt\setbox2=\hbox{\begin{tikzpicture}[font=\sffamily\fontsize{9}{10}\selectfont,>=Stealth,draw=ink,text=ink,line cap=round,line join=round]#1\end{tikzpicture}}\hbox to \linewidth{\hfil\ifdim\wd2>\linewidth\resizebox{\linewidth}{!}{\box2}\else\box2\fi\hfil}\par\endgroup}
+\renewcommand{\check}[2]{\par\vskip 5pt\nointerlineskip\begingroup\setlength{\fboxsep}{8pt}\colorbox{pale}{\parbox{\dimexpr\linewidth-16pt\relax}{\raggedright\setlength{\parskip}{4pt}\textcolor{accent}{\tagg{PROVA}}\enspace #1\par{\color{muted}\textbf{Risposta}\enspace #2}}}\par\endgroup}
+\newcommand{\nav}[4]{\vfill\ruleline\vskip7pt\hbox to \linewidth{\sans{8.5}{10}\bfseries #1\hfill#2}\vskip5pt\hbox to \linewidth{\sans{8.5}{10}\bfseries #3\hfill#4\hspace{9pt}{\color{ink}\thepage}}\par}
+\newcommand{\plainfoot}[2]{\vfill\ruleline\vskip7pt\hbox to\linewidth{\sans{9}{11}\bfseries #1\hfill#2\hspace{10pt}\thepage}\par}
+\newcommand{\markpage}[3]{\clearpage\hypertarget{#1}{}\bookmark[level=#2,dest=#1]{#3}\vspace*{-\baselineskip}\par}
+\newcommand{\matter}[4]{\begingroup\fontsize{#1}{#2}\selectfont\setlength{\parskip}{#3pt}
+\abovedisplayskip=6pt\belowdisplayskip=4pt\abovedisplayshortskip=4pt\belowdisplayshortskip=3pt
+\setbox0=\vbox{\hsize=\linewidth\raggedright\rightskip=0pt plus 2.8em\parfillskip=0pt plus 1fil\relax #4\par}
+\typeout{BOXMAP: \thepage: \the\ht0+\the\dp0}\box0\endgroup}
+\newcommand{\indgap}{2.9pt}\newcommand{\idx}[3]{\par\hbox to\linewidth{\sans{10.2}{12}\jump{#1}{\makebox[24pt][l]{\bfseries #2}#3}\hfill\jump{#1}{$\rightarrow$}}\vskip\indgap}
+\newcommand{\bookrow}[4]{\par\noindent\hbox to\linewidth{\sans{10.6}{12}\bfseries\jump{#1}{#2}\hfill\textcolor{muted}{\sans{8.4}{10}#3}}\par\vskip2pt{\raggedright #4\par}\vskip 9pt}
+\newcommand{\minor}[1]{\par\vskip6pt{\color{warm}\tagg{#1}}\par\vskip5pt}
+\newcommand{\itemq}[2]{\par\textcolor{accent}{\sffamily\bfseries #1}\enspace #2\par}
+\newcommand{\opt}[2]{\textcolor{accent}{\sffamily\bfseries #1}\,#2\hspace{.55em plus .2em}}
+\newcommand{\ask}[2]{\par\noindent\hypertarget{q#1}{}\textcolor{accent}{\sffamily\bfseries #1}\enspace #2\par}
+\newcommand{\ans}[3]{\par\noindent\hypertarget{r#1}{}\jump{q#1}{\sffamily\bfseries #1\enspace #2}\enspace #3\par}
+\newcommand{\blank}{\rule{1.65cm}{.5pt}}
+\newcommand{\note}[1]{\par{\color{muted}\sans{9.6}{12.2}\raggedright#1\par}}
+\newcommand{\ways}[6]{\vfill\ruleline\vskip 6pt\hbox to\linewidth{\sans{8.5}{10}\bfseries #1\hfill #2}\vskip 5pt\hbox to\linewidth{\sans{8.5}{10}\bfseries #3\hfill #4}\vskip5pt\hbox to\linewidth{\sans{8.5}{10}\bfseries #5\hfill #6\hspace{10pt}\thepage}\par}
+\newcommand{\bookrowplain}[3]{\par\noindent\hbox to\linewidth{\sans{10.2}{12}\bfseries #1\hfill\textcolor{muted}{\sans{8.4}{10}#2}}\par\vskip2pt{\raggedright #3\par}\vskip 8pt}
+\hypersetup{pdftitle={Fisica per Medicina - Semestre filtro 2026/27 - C3 Termodinamica},pdfsubject={Semestre filtro (semestre aperto) 2026/27, meccanica, fluidi, termodinamica, campi, onde e radiazioni}}
+\begin{document}
+\color{ink}
+\definecolor{lime}{HTML}{FFBA8C}
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture,overlay,x=1mm,y=1mm]
+\begin{scope}[shift={(current page.south west)}]
+\clip (0,0) rectangle (153,224);
+\fill[ink] (0,0) rectangle (153,224);
+\node[anchor=west,inner sep=0pt,text=cream] at (13,212) {\tagg{ARDESIA\hspace{6pt}/\hspace{6pt}CRIC}};
+\node[anchor=east,inner sep=0pt,text=cream] at (140,212) {\tagg{A MENTE\hspace{6pt}/\hspace{6pt}2026/27}};
+\fill[lime] (13,182) rectangle (140,201);
+\node[anchor=west,inner sep=0pt,text=ink] at (17,191.5) {\sans{25}{26}\bfseries\textls[15]{SEMESTRE FILTRO}};
+\node[anchor=west,inner sep=0pt,text=cream] at (12,164) {\sans{68}{70}\bfseries\textls[-45]{Fisica}};
+\node[anchor=west,inner sep=0pt,text=cream] at (13,143) {\sans{37}{39}\bfseries\textls[-32]{per Medicina}};
+\draw[cream!35!ink,line width=.55pt] (13,130)--(140,130);
+\node[anchor=west,inner sep=0pt,text=lime] at (13,121) {\tagg{MICROCORSO C3\hspace{8pt}/\hspace{8pt}UNITÀ MUR 5}};
+\node[anchor=west,inner sep=0pt,text=cream] at (13,103) {\sans{26}{31}\bfseries\textls[-30]{Termodinamica}};
+\node[anchor=west,inner sep=0pt,text=lime] at (13,69) {\sans{16}{18}\bfseries Capire. Ragionare. Risolvere.};
+\fill[cream] (0,0) rectangle (153,46);
+\node[anchor=west,inner sep=0pt,text=ink] at (13,35) {\tagg{PROGRAMMA MUR\hspace{8pt}/\hspace{8pt}2026/27}};
+\draw[ink!25!cream,line width=.5pt] (13,29)--(140,29);
+\node[anchor=west,inner sep=0pt,text=ink] at (13,20) {\sans{11.5}{14}\bfseries Teoria da zero. Esempi guidati. Calcoli a mente.};
+\node[anchor=west,inner sep=0pt,text=ink] at (13,10.5) {\sans{8.8}{11} Edizione per il semestre aperto 2026/27};
+\node[anchor=east,inner sep=0pt,text=ink] at (140,12) {\hyperlink{go3}{\sans{20}{22}$\longrightarrow$}};
+\end{scope}
+\end{tikzpicture}\null\clearpage
+\begingroup
+
+\endgroup
+\change{97401B}
+\begingroup
+
+\markpage{go3}{0}{C3 / Termodinamica}\head{go3}{FISICA A MENTE}{C3}{idx3}\banner{QUATTRO INCONTRI DA 90 MINUTI}{Termodinamica}
+\fontsize{11}{14.4}\selectfont\raggedright
+\sub{Dove sono finiti i joule forniti al gas?} Traccia il confine del sistema prima di assegnare i segni. Nel corso il calore entrante e il lavoro compiuto dal sistema sono positivi. Per i rapporti di temperatura usa la scala kelvin.\par\vskip12pt
+\bookrow{u3t1}{1\quad Stato e gas ideali}{01 -- 05}{Usa una compressione per trovare un volume che non vedi.\enspace \jump{u3l1}{Apri il laboratorio}.}
+\bookrow{u3t6}{2\quad Calore e trasferimento}{06 -- 10}{Misura quanta energia assorbe il contenitore.\enspace \jump{u3l2}{Apri il laboratorio}.}
+\bookrow{u3t11}{3\quad Primo principio}{11 -- 16}{Leggi il lavoro quando la pressione varia con il volume.\enspace \jump{u3l3}{Apri il laboratorio}.}
+\bookrow{u3t17}{4\quad Cicli ed entropia}{17 -- 22}{Segui gli scambi fra frigorifero e ambiente.\enspace \jump{u3l4}{Apri il laboratorio}.}
+\minor{PER CONTROLLARE IL METODO}
+Può entrare calore senza che aumenti la temperatura? Cerca un esempio con un cambio di fase e uno con un gas. \jump{u3t7}{Riprendi il passaggio}.\par\vskip9pt\note{I dati di laboratorio sono esempi didattici. Le applicazioni al corpo umano usano modelli semplificati. \jump{form3}{Formulario} \quad \jump{bib3}{Letture e simulazioni} \quad \jump{norme}{Programma MUR}}\plainfoot{\jump{idx3}{Indice del quaderno}}{\jump{u3t1}{Inizia la prima lezione}}
+
+\markpage{idx3}{1}{Indice 1 · Termodinamica}\head{go3}{FISICA A MENTE}{C3}{go3}\banner{INDICE}{Termodinamica}
+\renewcommand{\indgap}{.55pt}
+\vskip5pt\hbox to \linewidth{\color{warm}\tagg{1\quad STATO E GAS IDEALI}\hfill \jump{u3l1}{\tagg{LAB 1}}}\vskip5pt
+\idx{u3t1}{01}{Dove finisce il sistema?}
+\idx{u3t2}{02}{Temperatura, equilibrio e scale}
+\idx{u3t3}{03}{Una relazione fra quattro grandezze}
+\idx{u3t4}{04}{Due recipienti, due pendenze}
+\idx{u3t5}{05}{Leggere un piano pressione-volume}
+\vskip5pt\hbox to \linewidth{\color{warm}\tagg{2\quad CALORE E TRASFERIMENTO}\hfill \jump{u3l2}{\tagg{LAB 2}}}\vskip5pt
+\idx{u3t6}{06}{Quanto calore per un kelvin?}
+\idx{u3t7}{07}{Un tratto piatto durante la fusione}
+\idx{u3t8}{08}{Il bilancio dentro il calorimetro}
+\idx{u3t9}{09}{Calore attraverso una parete}
+\idx{u3t10}{10}{Irraggiamento e bilancio corporeo}
+\vskip5pt\hbox to \linewidth{\color{warm}\tagg{3\quad PRIMO PRINCIPIO}\hfill \jump{u3l3}{\tagg{LAB 3}}}\vskip5pt
+\idx{u3t11}{11}{Primo principio e verso degli scambi}
+\idx{u3t12}{12}{L'area che misura il lavoro}
+\idx{u3t13}{13}{Riscaldare a volume o pressione fissi}
+\idx{u3t14}{14}{Si può tornare indietro?}
+\idx{u3t15}{15}{Isoterma e adiabatica}
+\idx{u3t16}{16}{Riconoscere una trasformazione}
+\vskip5pt\hbox to \linewidth{\color{warm}\tagg{4\quad CICLI ED ENTROPIA}\hfill \jump{u3l4}{\tagg{LAB 4}}}\vskip5pt
+\idx{u3t17}{17}{Il lavoro di un ciclo}
+\idx{u3t18}{18}{Perché una macchina deve cedere calore}
+\idx{u3t19}{19}{Il limite di Carnot}
+\idx{u3t20}{20}{L'entropia e il verso del calore}
+\idx{u3t21}{21}{Contare i modi di occupare uno spazio}
+\idx{u3t22}{22}{Verifica finale di termodinamica}
+\plainfoot{\jump{go3}{Percorso}}{\jump{form3}{Formulario}}
+\endgroup
+
+% 3t1 / Dove finisce il sistema?
+\markpage{u3t1}{2}{Dove finisce il sistema?}
+\head{idx3}{C3~~TERMODINAMICA}{MUR~~U5}{idx3}
+\banner{C3.01\quad/\quad STATO E GAS IDEALI}{Dove finisce il sistema?}
+\typeout{UNIT=3t1}\matter{11.2}{14.95}{6}{
+Un flacone sigillato viene immerso in acqua calda. Quale parte dell'esperimento deve comparire nel bilancio energetico? Disegna un confine. Tutto ciò che si trova all'interno costituisce il sistema, il resto appartiene all'ambiente.
+
+\sub{Che cosa può attraversare il confine} Un sistema aperto scambia materia ed energia con l'ambiente. Un sistema chiuso può scambiare energia mantenendo invariata la quantità di materia. Un sistema isolato non scambia né materia né energia. Un buon contenitore termico si avvicina all'isolamento per intervalli di tempo limitati.
+
+\sub{Lo stato macroscopico} Per un campione semplice in equilibrio misura \jump{u3t3}{pressione} $p$, volume $V$ e temperatura $T$. A quantità di sostanza e composizione fissate, un'equazione di stato lega queste variabili. Una funzione di stato come l'energia interna $U$ ha una variazione che dipende soltanto dagli estremi.
+\[ \Delta U=U_{\mathrm f}-U_{\mathrm i}. \]
+\ex{Due scelte legittime} Se il sistema è il solo contenuto del flacone, il calore che attraversa la parete entra nel bilancio. Se includi flacone e bagno, lo stesso trasferimento avviene all'interno del sistema complessivo.
+
+\check{Un cilindro sigillato con pistone mobile e pareti termicamente isolanti è necessariamente isolato?}{È chiuso. Una compressione può trasferire energia mediante lavoro attraverso il pistone, anche senza passaggio di calore. Per l'isolamento occorre escludere anche questo trasferimento.}
+}
+\ways{\jump{u3t2}{C3.02\enspace Temperatura, equilibrio e scale}}{\jump{u3l1}{Laboratorio 1}}{\jump{u3t11}{C3.11\enspace Primo principio e verso degli scambi}}{\jump{form3}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/15-1-the-first-law-of-thermodynamics/}{Douglas 1207 · 5.13}}{\jump{idx3}{$\leftarrow$}\quad \jump{bib3}{Fonti}\quad \jump{u3t2}{$\rightarrow$}}
+
+% 3t2 / Temperatura, equilibrio e scale
+\markpage{u3t2}{2}{Temperatura, equilibrio e scale}
+\head{idx3}{C3~~TERMODINAMICA}{MUR~~U5}{idx3}
+\banner{C3.02\quad/\quad STATO E GAS IDEALI}{Temperatura, equilibrio e scale}
+\typeout{UNIT=3t2}\matter{11.2}{14.95}{6}{
+Un termometro lasciato abbastanza a lungo in un bagno raggiunge l'equilibrio termico con l'acqua. Una volta cessato lo scambio netto di calore, la sua indicazione permette di attribuire una temperatura al bagno. Un termometro grande rispetto al campione potrebbe però modificarne sensibilmente la temperatura iniziale.
+
+\sub{Il criterio del confronto} Il principio zero afferma che due sistemi separatamente in equilibrio termico con un terzo sono in equilibrio termico fra loro. Questa proprietà permette di confrontare campioni senza metterli in contatto diretto.
+
+\sub{Un'origine diversa} Indichiamo con $t$ la temperatura Celsius e con $T$ quella assoluta. Fra i valori numerici vale
+\[ \frac{T}{\mathrm K}=\frac{t}{{}^\circ\mathrm C}+273{,}15. \]
+Un kelvin ha la stessa ampiezza di un grado Celsius. Lo zero assoluto corrisponde a $-273{,}15\,{}^\circ\mathrm C$. Il simbolo del kelvin si scrive $\mathrm K$ senza segno di grado.
+
+\ex{Un campione riscaldato} Passando da $20$ a $40\,{}^\circ\mathrm C$, la temperatura sale da $293{,}15$ a $313{,}15\,\mathrm K$. L'aumento vale $20\,\mathrm K$. Il rapporto assoluto vale circa $1{,}07$, ben lontano dal raddoppio.
+
+\check{Due recipienti contengono masse diverse d'acqua a $37\,{}^\circ\mathrm C$. Quale trasferimento netto di calore prevedi mettendoli a contatto termico in un ambiente isolato?}{Nessuno, se ciascun recipiente è già in equilibrio. La temperatura comune è $310{,}15\,\mathrm K$. Masse diverse comportano capacità termiche diverse.}
+}
+\ways{\jump{u3t3}{C3.03\enspace Una relazione fra quattro grandezze}}{\jump{u3l1}{Laboratorio 1}}{\jump{u3t4}{C3.04\enspace Due recipienti, due pendenze}}{\jump{form3}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/13-1-temperature/}{Douglas 1207 · 5.1}}{\jump{u3t1}{$\leftarrow$}\quad \jump{bib3}{Fonti}\quad \jump{u3t3}{$\rightarrow$}}
+
+% 3t3 / Una relazione fra quattro grandezze
+\markpage{u3t3}{2}{Una relazione fra quattro grandezze}
+\head{idx3}{C3~~TERMODINAMICA}{MUR~~U5}{idx3}
+\banner{C3.03\quad/\quad STATO E GAS IDEALI}{Una relazione fra quattro grandezze}
+\typeout{UNIT=3t3}\matter{11.9}{16.2}{7.5}{
+La stessa quantità di gas può occupare un palloncino oppure un piccolo cilindro compresso. Pressione, volume e \jump{u3t2}{temperatura} devono cambiare in modo compatibile. Il modello dei gas perfetti fornisce il vincolo più semplice.
+
+\sub{Le ipotesi del modello} Le particelle hanno volume proprio trascurabile rispetto al recipiente e le interazioni fra loro sono trascurabili salvo gli urti elastici. La pressione nasce dal trasferimento di quantità di moto alle pareti. Il modello descrive meglio i gas diluiti, lontani dalla condensazione.
+\[ pV=nRT,\qquad R\simeq8{,}31\,\mathrm{J/(mol\,K)}. \]
+La quantità di sostanza $n$ si misura in moli. Usa la pressione assoluta in pascal e il volume in metri cubi. Il prodotto $pV$ ha dimensioni di energia. Per i conti è utile ricordare che $1\,\mathrm{kPa}\cdot1\,\mathrm L=1\,\mathrm J$.
+
+\ex{Una stima mentale} Una mole a $300\,\mathrm K$ e $100\,\mathrm{kPa}$ occupa circa $8{,}3\cdot300/100=24{,}9\,\mathrm L$. Con il doppio delle moli a uguale pressione e temperatura servirebbe il doppio del volume.
+
+\check{Un manometro segna $50\,\mathrm{kPa}$ sopra un'atmosfera locale di $100\,\mathrm{kPa}$. Che errore commetti usando $50\,\mathrm{kPa}$ per ricavare $n$?}{La pressione assoluta è $150\,\mathrm{kPa}$. Poiché $n=pV/(RT)$, a volume e temperatura fissati ricaveresti appena un terzo delle moli effettive.}
+}
+\ways{\jump{u3t4}{C3.04\enspace Due recipienti, due pendenze}}{\jump{u3l1}{Laboratorio 1}}{\jump{u3t5}{C3.05\enspace Leggere un piano pressione-volume}}{\jump{form3}{Formulario}}{\web{https://pressbooks.bccampus.ca/collegephysics/chapter/the-ideal-gas-law/}{College Physics · 13.3}}{\jump{u3t2}{$\leftarrow$}\quad \jump{bib3}{Fonti}\quad \jump{u3t4}{$\rightarrow$}}
+
+% 3t4 / Due recipienti, due pendenze
+\markpage{u3t4}{2}{Due recipienti, due pendenze}
+\head{idx3}{C3~~TERMODINAMICA}{MUR~~U5}{idx3}
+\banner{C3.04\quad/\quad STATO E GAS IDEALI}{Due recipienti, due pendenze}
+\typeout{UNIT=3t4}\matter{11.9}{16.2}{7.5}{
+Un recipiente rigido contiene gas ideale a $27\,{}^\circ\mathrm C$ e $100\,\mathrm{kPa}$ assoluti. Lo riscaldi fino a $327\,{}^\circ\mathrm C$. Un secondo recipiente contiene le stesse moli, ma ha volume doppio. Quale \jump{u3t3}{pressione} finale misuri in ciascuno?
+
+\sub{Una retta per ogni volume} A volume costante $p/T=nR/V$. Approssima $273{,}15$ con $273$. Passi da $300$ a $600\,\mathrm K$, quindi in ciascun recipiente la pressione raddoppia rispetto al proprio valore iniziale.
+
+\fig{\draw[->] (0,0)--(6.65,0) node[right] {$T\,(\mathrm K)$};\draw[->] (0,0)--(0,2.37) node[right] {$p\,(\mathrm{kPa})$};\draw[dashed] (3,0) node[below] {$300$}--(3,1)--(0,1) node[left] {$100$} (6,0) node[below] {$600$}--(6,2)--(0,2) node[left] {$200$} (0,.5) node[left] {$50$}--(3,.5) (3,1)--(6,1);\draw[accent,very thick] (0,0)--(6,2) node[right] {$V$};\draw[ink,very thick] (0,0)--(6,1) node[right] {$2V$};\fill[accent] (3,1) circle (.065) (6,2) circle (.065);\fill[ink] (3,.5) circle (.065) (6,1) circle (.065);}
+
+\ex{Leggi prima in verticale} A $300\,\mathrm K$ il recipiente di volume $2V$ parte da $50\,\mathrm{kPa}$. A $600\,\mathrm K$ raggiunge $100\,\mathrm{kPa}$, mentre il primo arriva a $200\,\mathrm{kPa}$. Il prolungamento all'origine appartiene al modello ideale.
+
+\check{Se un solo campione passa da $(V,300\,\mathrm K)$ a $(2V,600\,\mathrm K)$, la pressione raddoppia?}{Resta uguale. Nell'espressione $p=nRT/V$ il fattore due al numeratore si cancella con quello al denominatore. Il rapporto $p/T$ cambia perché cambia il volume.}
+}
+\ways{\jump{u3t2}{C3.02\enspace Temperatura, equilibrio e scale}}{\jump{u3l1}{Laboratorio 1}}{\jump{u3t3}{C3.03\enspace Una relazione fra quattro grandezze}}{\jump{form3}{Formulario}}{\web{https://pressbooks.bccampus.ca/collegephysics/chapter/the-ideal-gas-law/}{College Physics · 13.3}}{\jump{u3t3}{$\leftarrow$}\quad \jump{bib3}{Fonti}\quad \jump{u3t5}{$\rightarrow$}}
+
+% 3t5 / Leggere un piano pressione-volume
+\markpage{u3t5}{2}{Leggere un piano pressione-volume}
+\head{idx3}{C3~~TERMODINAMICA}{MUR~~U5}{idx3}
+\banner{C3.05\quad/\quad STATO E GAS IDEALI}{Leggere un piano pressione-volume}
+\typeout{UNIT=3t5}\matter{11.9}{16.2}{7.5}{
+Un punto del piano $p,V$ specifica \jump{u3t3}{pressione} e volume. Se conosci la quantità di gas ideale, puoi risalire anche alla temperatura. Per confrontare due stati spesso basta moltiplicare le coordinate.
+
+\sub{Quale combinazione resta costante?} A numero di moli fisso la legge dei gas dà
+\[ \frac{p_1V_1}{T_1}=\frac{p_2V_2}{T_2},\qquad \frac{T_2}{T_1}=\frac{p_2}{p_1}\frac{V_2}{V_1}. \]
+Con il volume in ascissa e la pressione in ordinata, un segmento verticale mantiene fisso il volume. Uno orizzontale mantiene fissa la pressione. A temperatura costante il prodotto $pV$ resta invariato e si percorre un ramo di iperbole.
+
+\ex{Tre stati possibili} Lo stato A ha volume $2\,\mathrm L$, pressione $300\,\mathrm{kPa}$ e temperatura $300\,\mathrm K$. In B il gas occupa $6\,\mathrm L$ a $100\,\mathrm{kPa}$. Il prodotto vale ancora $600\,\mathrm J$, quindi B è alla stessa temperatura di A. In C, a $6\,\mathrm L$ e $150\,\mathrm{kPa}$, il prodotto sale a $900\,\mathrm J$. Trovi $T_C=300\cdot900/600=450\,\mathrm K$.
+
+\check{A e B hanno la stessa temperatura. Ogni percorso fra i due è isotermo?}{No. Passando per C il gas prima si riscalda e poi si raffredda. Gli estremi fissano la variazione di temperatura, mentre per conoscere gli scambi energetici serve descrivere il percorso.}
+}
+\ways{\jump{u3t4}{C3.04\enspace Due recipienti, due pendenze}}{\jump{u3l1}{Laboratorio 1}}{\jump{u3t12}{C3.12\enspace L'area che misura il lavoro}}{\jump{form3}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/15-2-the-first-law-of-thermodynamics-and-some-simple-processes/}{Douglas 1207 · 5.14}}{\jump{u3t4}{$\leftarrow$}\quad \jump{bib3}{Fonti}\quad \jump{u3t6}{$\rightarrow$}}
+
+% 3l1 / Il volume nascosto di un raccordo
+\markpage{u3l1}{2}{Il volume nascosto di un raccordo}
+\head{idx3}{C3~~TERMODINAMICA}{MUR~~U5}{idx3}
+\banner{LAB 1\quad/\quad STATO E GAS IDEALI}{Il volume nascosto di un raccordo}
+\typeout{UNIT=3l1}\matter{11.9}{16.2}{7.5}{
+Una siringa graduata chiusa comunica con un sensore di pressione assoluta attraverso un raccordo rigido. Il raccordo contiene parte del gas, ma il suo volume $x$ non compare sulla scala della siringa. Confronta due stati dopo aver atteso ogni volta il ritorno alla temperatura ambiente.
+
+\sub{Una discrepanza utile} A $40\,\mathrm{mL}$ il sensore indica $100\,\mathrm{kPa}$. A $20\,\mathrm{mL}$ indica $180\,\mathrm{kPa}$. Un gas ideale dimezzato di volume a temperatura costante dovrebbe raddoppiare la pressione. Il risultato fa sospettare che il volume totale non si sia dimezzato.
+\[ 100(40+x)=180(20+x). \]
+\ex{Ricostruire il volume} Usa pressioni in kilopascal e volumi in millilitri. Riordinando trovi $4000-3600=(180-100)x$, quindi $x=5\,\mathrm{mL}$. I volumi effettivi sono $45$ e $25\,\mathrm{mL}$. I due prodotti valgono entrambi $4500\,\mathrm{kPa\,mL}$. Il modello richiede tenuta della siringa e temperatura finale uguale nelle due prove. Una perdita di gas cambierebbe anche la quantità di sostanza.
+
+\check{Con una lettura di $25\,\mathrm{mL}$ sulla siringa, quale pressione assoluta prevedi nelle stesse condizioni?}{Il volume complessivo è $25+5=30\,\mathrm{mL}$. Dal prodotto costante ricavi $p=4500/30=150\,\mathrm{kPa}$. Una terza misura permette di mettere alla prova la stima di $x$.}
+}
+\ways{\jump{u3t3}{C3.03\enspace Una relazione fra quattro grandezze}}{\jump{form3}{Formulario}}{\jump{u3t5}{C3.05\enspace Leggere un piano pressione-volume}}{\jump{go3}{Percorso completo}}{\web{https://pressbooks.bccampus.ca/collegephysics/chapter/the-ideal-gas-law/}{College Physics · 13.3}}{\jump{idx3}{$\leftarrow$}\quad \jump{bib3}{Fonti}\quad \jump{u3l2}{$\rightarrow$}}
+
+% 3t6 / Quanto calore per un kelvin?
+\markpage{u3t6}{2}{Quanto calore per un kelvin?}
+\head{idx3}{C3~~TERMODINAMICA}{MUR~~U5}{idx3}
+\banner{C3.06\quad/\quad CALORE E TRASFERIMENTO}{Quanto calore per un kelvin?}
+\typeout{UNIT=3t6}\matter{11.9}{16.2}{7.5}{
+Immergi due resistenze elettriche identiche in due recipienti isolati, uno con $100\,\mathrm g$ d'acqua e l'altro con $200\,\mathrm g$. A parità di energia trasferita all'acqua, quale temperatura aumenta di più? Trascura l'energia assorbita dai recipienti.
+
+\sub{Il campione e il materiale} Il calore $Q$ è energia trasferita per effetto di una differenza di temperatura. La capacità termica $C$ indica quanta energia occorre trasferire come calore per aumentare di un kelvin la temperatura di un corpo, in condizioni specificate. Il calore specifico $c$ è la capacità per unità di massa.
+\[ C=mc,\qquad Q=C\Delta T=mc\Delta T. \]
+Usa questa relazione in assenza di transizioni di fase, con $c$ circa costante nel processo considerato. Misura $C$ in $\mathrm{J/K}$ e $c$ in $\mathrm{J/(kg\,K)}$. Per un gas occorre distinguere il riscaldamento a \jump{u3t3}{pressione} costante da quello a volume costante.
+
+\ex{Un doppio confronto} Per l'acqua usa $c\simeq4200\,\mathrm{J/(kg\,K)}$. I due campioni hanno capacità $420$ e $840\,\mathrm{J/K}$. Fornendo a ciascuno $840\,\mathrm J$, le temperature aumentano rispettivamente di $2$ e $1\,\mathrm K$.
+
+\check{Un blocco di massa $0{,}5\,\mathrm{kg}$ cede $900\,\mathrm J$ e si raffredda di $4\,\mathrm K$. Quanto vale $c$?}{Sia $Q$ sia $\Delta T$ sono negativi. Il rapporto $(-900)/(0{,}5\cdot(-4))$ dà $450\,\mathrm{J/(kg\,K)}$.}
+}
+\ways{\jump{u3t7}{C3.07\enspace Un tratto piatto durante la fusione}}{\jump{u3l2}{Laboratorio 2}}{\jump{u3t13}{C3.13\enspace Riscaldare a volume o pressione fissi}}{\jump{form3}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/14-2-temperature-change-and-heat-capacity/}{Douglas 1207 · 5.4}}{\jump{u3t5}{$\leftarrow$}\quad \jump{bib3}{Fonti}\quad \jump{u3t7}{$\rightarrow$}}
+
+% 3t7 / Un tratto piatto durante la fusione
+\markpage{u3t7}{2}{Un tratto piatto durante la fusione}
+\head{idx3}{C3~~TERMODINAMICA}{MUR~~U5}{idx3}
+\banner{C3.07\quad/\quad CALORE E TRASFERIMENTO}{Un tratto piatto durante la fusione}
+\typeout{UNIT=3t7}\matter{12.15}{16.65}{8}{
+Fornisci calore a ghiaccio puro a $0\,{}^\circ\mathrm C$ alla \jump{u3t3}{pressione} atmosferica ordinaria. Finché ghiaccio e acqua liquida coesistono in equilibrio, il termometro resta fermo. L'energia trasferita modifica le proporzioni delle due fasi.
+
+\sub{Cambiare fase} Il calore latente specifico $L$ si misura in $\mathrm{J/kg}$. Per fondere o vaporizzare una massa $m$ alla temperatura di transizione occorre $Q=mL$. Solidificazione e condensazione restituiscono la stessa energia a parità di condizioni.
+
+\fig{\draw[->] (0,0)--(7.6,0) node[right] {$Q$};\draw[->] (0,0)--(0,2.25) node[right] {$T$};\draw[accent,very thick] (.4,.25)--(2,1.1)--(5.2,1.1)--(7,2.1);\draw[dotted] (2,1.1)--(2,0) (5.2,1.1)--(5.2,0);\draw[<->,warm] (2,.55)--(5.2,.55) node[midway,above] {$mL$};\node at (3.6,1.55){fusione};\node at (1.05,1.25){ghiaccio};\node at (6.5,.65){acqua};}
+
+\ex{Due passaggi} Per fondere $10\,\mathrm g$ di ghiaccio già a $0\,{}^\circ\mathrm C$ usa $L_f\simeq334\,\mathrm{kJ/kg}$. Servono $3{,}34\,\mathrm{kJ}$. Per portare poi l'acqua a $10\,{}^\circ\mathrm C$ aggiungi $0{,}010\cdot4200\cdot10=420\,\mathrm J$. In totale servono $3{,}76\,\mathrm{kJ}$.
+
+\check{Cosa ottieni fornendo solo $1670\,\mathrm J$ al ghiaccio iniziale?}{Si fondono $1670/334\,000=0{,}005\,\mathrm{kg}$. Restano $5\,\mathrm g$ di ghiaccio insieme a $5\,\mathrm g$ di acqua liquida, sempre a $0\,{}^\circ\mathrm C$.}
+}
+\ways{\jump{u3t6}{C3.06\enspace Quanto calore per un kelvin?}}{\jump{u3l2}{Laboratorio 2}}{\jump{u3t8}{C3.08\enspace Il bilancio dentro il calorimetro}}{\jump{form3}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/14-3-phase-change-and-latent-heat/}{Douglas 1207 · 5.5}}{\jump{u3t6}{$\leftarrow$}\quad \jump{bib3}{Fonti}\quad \jump{u3t8}{$\rightarrow$}}
+
+% 3t8 / Il bilancio dentro il calorimetro
+\markpage{u3t8}{2}{Il bilancio dentro il calorimetro}
+\head{idx3}{C3~~TERMODINAMICA}{MUR~~U5}{idx3}
+\banner{C3.08\quad/\quad CALORE E TRASFERIMENTO}{Il bilancio dentro il calorimetro}
+\typeout{UNIT=3t8}\matter{11.9}{16.2}{7.5}{
+Versi $100\,\mathrm g$ d'acqua a $80\,{}^\circ\mathrm C$ in un calorimetro che ne contiene $200\,\mathrm g$ a $20\,{}^\circ\mathrm C$. Prima dei calcoli chiediti se la \jump{u3t2}{temperatura} finale sarà maggiore o minore di $50\,{}^\circ\mathrm C$. Il campione freddo ha capacità termica doppia e sposterà l'equilibrio verso la sua temperatura.
+
+\sub{Un segno per ogni corpo} Supponi trascurabili dispersioni, lavoro e capacità del recipiente. Ogni corpo assorbe $Q_i=C_i(T_f-T_i)$ con il proprio segno. All'equilibrio la temperatura è comune.
+\[ \sum_i Q_i=0,\qquad T_f=\frac{C_1T_1+C_2T_2}{C_1+C_2}. \]
+Puoi usare i gradi Celsius perché nel bilancio iniziale compaiono differenze di temperatura. La media pesata richiede capacità costanti e assenza di cambiamenti di fase.
+
+\ex{Risultato e controllo} Il calore specifico è comune e si semplifica. Ottieni $(80+2\cdot20)/3=40\,{}^\circ\mathrm C$. L'acqua calda perde $40\,\mathrm K$, quella fredda guadagna $20\,\mathrm K$. Le energie scambiate hanno uguale modulo, $16{,}8\,\mathrm{kJ}$.
+
+\check{Il calorimetro è inizialmente a $20\,{}^\circ\mathrm C$ e ha capacità equivalente ad altri $100\,\mathrm g$ d'acqua. Che temperatura prevedi?}{La parte fredda ha ora peso termico triplo rispetto alla calda. Trovi $(80+3\cdot20)/4=35\,{}^\circ\mathrm C$. Il recipiente assorbe parte dell'energia ceduta dall'acqua calda.}
+}
+\ways{\jump{u3t6}{C3.06\enspace Quanto calore per un kelvin?}}{\jump{u3l2}{Laboratorio 2}}{\jump{u3t7}{C3.07\enspace Un tratto piatto durante la fusione}}{\jump{form3}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/14-2-temperature-change-and-heat-capacity/}{Douglas 1207 · 5.4}}{\jump{u3t7}{$\leftarrow$}\quad \jump{bib3}{Fonti}\quad \jump{u3t9}{$\rightarrow$}}
+
+% 3t9 / Calore attraverso una parete
+\markpage{u3t9}{2}{Calore attraverso una parete}
+\head{idx3}{C3~~TERMODINAMICA}{MUR~~U5}{idx3}
+\banner{C3.09\quad/\quad CALORE E TRASFERIMENTO}{Calore attraverso una parete}
+\typeout{UNIT=3t9}\matter{11.6}{15.6}{7}{
+Una finestra fredda sottrae energia all'aria della stanza. Attraverso il vetro l'energia passa per conduzione. Vicino alla superficie l'aria si raffredda e può scendere, lasciando spazio ad aria più calda. Qui interviene anche la convezione.
+
+\sub{Conduzione} Il trasferimento avviene attraverso le interazioni microscopiche senza trasporto macroscopico di materia. In uno strato piano omogeneo di spessore $d$, area $A$ e conducibilità $k$ in $\mathrm{W/(m\,K)}$, a regime stazionario la potenza termica in modulo è
+\[ P=\frac{|Q|}{\Delta t}=\frac{kA|\Delta T|}{d}. \]
+$\Delta T$ è la differenza fra le temperature delle due facce. Un watt corrisponde a un joule trasferito ogni secondo.
+
+\ex{Una piastra isolante} Con $k=0{,}04\,\mathrm{W/(m\,K)}$, $A=0{,}5\,\mathrm{m^2}$, $d=0{,}02\,\mathrm m$ e $|\Delta T|=10\,\mathrm K$, la potenza vale $10\,\mathrm W$. In un minuto passano $600\,\mathrm J$.
+
+\sub{Convezione} Il moto del fluido trasporta energia. Può essere naturale, favorito dalle differenze di densità in un campo gravitazionale, oppure forzato da un ventilatore o da una pompa. Anche la circolazione del sangue ridistribuisce energia nei tessuti.
+
+\check{Raddoppiare lo spessore della piastra dimezza sempre le dispersioni della stanza?}{Dimezza la potenza condotta attraverso quella piastra a temperature delle facce fissate. Le altre vie di scambio possono rimanere attive.}
+}
+\ways{\jump{u3t6}{C3.06\enspace Quanto calore per un kelvin?}}{\jump{u3l2}{Laboratorio 2}}{\jump{u3t10}{C3.10\enspace Irraggiamento e bilancio corporeo}}{\jump{form3}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/14-5-conduction/}{Douglas 1207 · 5.10}}{\jump{u3t8}{$\leftarrow$}\quad \jump{bib3}{Fonti}\quad \jump{u3t10}{$\rightarrow$}}
+
+% 3t10 / Irraggiamento e bilancio corporeo
+\markpage{u3t10}{2}{Irraggiamento e bilancio corporeo}
+\head{idx3}{C3~~TERMODINAMICA}{MUR~~U5}{idx3}
+\banner{C3.10\quad/\quad CALORE E TRASFERIMENTO}{Irraggiamento e bilancio corporeo}
+\typeout{UNIT=3t10}\matter{11.6}{15.6}{7}{
+In una stanza con pareti fredde si può perdere energia anche se l'aria è immobile. Le superfici emettono e assorbono radiazione elettromagnetica. Questo scambio avviene anche attraverso il vuoto.
+
+\sub{Conta lo scambio netto} Per una superficie grigia di area $A$ circondata da un grande ambiente uniforme, la potenza radiativa netta uscente è approssimativamente
+\[ P_{\mathrm{rad}}=\varepsilon\sigma A(T_s^4-T_a^4). \]
+$T_s$ è la \jump{u3t2}{temperatura} della superficie e $T_a$ quella delle superfici circostanti, entrambe in kelvin. L'emissività $\varepsilon$ è compresa fra zero e uno. La costante di Stefan--Boltzmann vale circa $5{,}67\cdot10^{-8}\,\mathrm{W/(m^2\,K^4)}$. A temperature uguali l'emissione prosegue, compensata dall'assorbimento.
+
+\ex{Evaporazione dalla pelle} In un modello semplificato restano da dissipare $40\,\mathrm W$ dopo gli scambi radiativi, conduttivi e convettivi. In $10$ minuti sono $40\cdot600=24\,000\,\mathrm J$. Con calore latente di evaporazione $2{,}4\cdot10^6\,\mathrm{J/kg}$ basta l'evaporazione di $0{,}010\,\mathrm{kg}$ d'acqua. Il sudore che gocciola via senza evaporare non fornisce quel raffreddamento latente.
+
+\check{A parità di temperatura e area della pelle, le pareti diventano più calde della pelle. Come cambia il segno della potenza radiativa uscente?}{Diventa negativo, perché $T_a^4>T_s^4$. La pelle riceve energia netta per irraggiamento. Gli altri meccanismi vanno valutati separatamente.}
+}
+\ways{\jump{u3t9}{C3.09\enspace Calore attraverso una parete}}{\jump{u3l2}{Laboratorio 2}}{\jump{u3t11}{C3.11\enspace Primo principio e verso degli scambi}}{\jump{form3}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/14-7-radiation/}{Douglas 1207 · 5.12}}{\jump{u3t9}{$\leftarrow$}\quad \jump{bib3}{Fonti}\quad \jump{u3t11}{$\rightarrow$}}
+
+% 3l2 / Calibrare il calorimetro
+\markpage{u3l2}{2}{Calibrare il calorimetro}
+\head{idx3}{C3~~TERMODINAMICA}{MUR~~U5}{idx3}
+\banner{LAB 2\quad/\quad CALORE E TRASFERIMENTO}{Calibrare il calorimetro}
+\typeout{UNIT=3l2}\matter{12.15}{16.65}{8}{
+Un calorimetro contiene $100\,\mathrm g$ d'acqua a $20\,{}^\circ\mathrm C$. Il recipiente è in equilibrio con l'acqua. Si aggiungono rapidamente altri $100\,\mathrm g$ d'acqua a $60\,{}^\circ\mathrm C$. La temperatura finale misurata è $36\,{}^\circ\mathrm C$. Supponi trascurabili le dispersioni verso l'esterno.
+
+\sub{Dove è finita l'energia?} Ogni porzione d'acqua ha capacità termica $0{,}1\cdot4200=420\,\mathrm{J/K}$. Quella calda perde $24\,\mathrm K$ e quella fredda guadagna $16\,\mathrm K$. Il recipiente guadagna gli stessi $16\,\mathrm K$ dell'acqua inizialmente fredda.
+\[ 420\cdot24=420\cdot16+C_{\mathrm{rec}}\cdot16. \]
+\ex{Un parametro per le prove successive} Il recipiente assorbe $420\cdot8=3360\,\mathrm J$. Dividendo per $16\,\mathrm K$ ottieni $C_{\mathrm{rec}}=210\,\mathrm{J/K}$. In un bilancio successivo potrai trattarlo come $210/4200=0{,}050\,\mathrm{kg}$ d'acqua alla temperatura iniziale del recipiente. Se parte dell'energia fosse uscita dal calorimetro, questo metodo la attribuirebbe erroneamente al recipiente, sovrastimandone la capacità.
+
+\check{Ripeti la prova con il recipiente inizialmente a $20\,{}^\circ\mathrm C$ ma con l'acqua calda a $70\,{}^\circ\mathrm C$. Quanto vale la temperatura finale?}{La parte fredda equivale a $150\,\mathrm g$ d'acqua. La media pesata vale $(150\cdot20+100\cdot70)/250=40\,{}^\circ\mathrm C$.}
+}
+\ways{\jump{u3t6}{C3.06\enspace Quanto calore per un kelvin?}}{\jump{form3}{Formulario}}{\jump{u3t8}{C3.08\enspace Il bilancio dentro il calorimetro}}{\jump{go3}{Percorso completo}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/14-2-temperature-change-and-heat-capacity/}{Douglas 1207 · 5.4}}{\jump{u3l1}{$\leftarrow$}\quad \jump{bib3}{Fonti}\quad \jump{u3l3}{$\rightarrow$}}
+
+% 3t11 / Primo principio e verso degli scambi
+\markpage{u3t11}{2}{Primo principio e verso degli scambi}
+\head{idx3}{C3~~TERMODINAMICA}{MUR~~U5}{idx3}
+\banner{C3.11\quad/\quad PRIMO PRINCIPIO}{Primo principio e verso degli scambi}
+\typeout{UNIT=3t11}\matter{11.2}{14.95}{6}{
+Un gas riceve calore e contemporaneamente solleva un pistone. Quanto aumenta la sua energia interna? Per rispondere assegna un segno ai due trasferimenti, poi calcola la variazione della grandezza di stato.
+
+\sub{Una convenzione unica} Per un sistema chiuso con variazioni trascurabili di energia cinetica e potenziale macroscopiche, scegli $Q>0$ se il calore entra e $W>0$ se il sistema compie lavoro sull'ambiente. Il primo principio esprime la conservazione dell'energia.
+\[ \Delta U=Q-W. \]
+L'energia interna comprende i contributi microscopici, come il moto disordinato delle particelle e le energie di interazione. In un gas ideale a composizione e quantità fissate dipende solo dalla \jump{u3t2}{temperatura}. Calore e lavoro descrivono invece trasferimenti durante una trasformazione.
+
+\ex{Espansione} Il gas assorbe $150\,\mathrm J$ e compie $40\,\mathrm J$ di lavoro. Ricavi $\Delta U=150-40=110\,\mathrm J$. Se il gas è ideale la temperatura aumenta, benché il volume sia cresciuto.
+
+\sub{Compressione} L'ambiente compie $40\,\mathrm J$ di lavoro sul gas. Con la convenzione adottata scrivi $W=-40\,\mathrm J$. Se il gas cede $15\,\mathrm J$ di calore, trovi $\Delta U=-15-(-40)=25\,\mathrm J$.
+
+\check{Durante una trasformazione il sistema cede $90\,\mathrm J$ e la sua energia interna diminuisce di $30\,\mathrm J$. Chi compie lavoro?}{$W=Q-\Delta U=-90+30=-60\,\mathrm J$. L'ambiente compie $60\,\mathrm J$ di lavoro sul sistema.}
+}
+\ways{\jump{u3t1}{C3.01\enspace Dove finisce il sistema?}}{\jump{u3l3}{Laboratorio 3}}{\jump{u3t12}{C3.12\enspace L'area che misura il lavoro}}{\jump{form3}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/15-1-the-first-law-of-thermodynamics/}{Douglas 1207 · 5.13}}{\jump{u3t10}{$\leftarrow$}\quad \jump{bib3}{Fonti}\quad \jump{u3t12}{$\rightarrow$}}
+
+% 3t12 / L'area che misura il lavoro
+\markpage{u3t12}{2}{L'area che misura il lavoro}
+\head{idx3}{C3~~TERMODINAMICA}{MUR~~U5}{idx3}
+\banner{C3.12\quad/\quad PRIMO PRINCIPIO}{L'area che misura il lavoro}
+\typeout{UNIT=3t12}\matter{11.6}{15.6}{7}{
+Un pistone di area $A$ avanza di un tratto $dx$ contro una \jump{u3t3}{pressione} esterna $p_{\mathrm{est}}$. Il gas sposta un volume $dV=A\,dx$. Il lavoro trasferito al carico vale $p_{\mathrm{est}}A\,dx$. Sommare tante piccole strisce dà il lavoro di volume.
+\[ W=\int_{V_i}^{V_f}p_{\mathrm{est}}\,dV. \]
+\sub{Due percorsi fra A e B} In equilibrio meccanico quasi statico, con pistone ideale, usa la pressione del gas. I tratti verticali hanno larghezza nulla. L'area sotto il tratto orizzontale cambia secondo il percorso.
+
+\fig{\draw[->] (0,0)--(6.3,0) node[right] {$V\,(\mathrm L)$};\draw[->] (0,0)--(0,2.3) node[right] {$p\,(\mathrm{kPa})$};\fill[pale] (1.7,0) rectangle (5.1,.85);\draw[dashed] (0,.85) node[left] {$100$}--(1.7,.85) (0,1.7) node[left] {$200$}--(1.7,1.7) (1.7,0) node[below] {$1$}--(1.7,.85) (5.1,0) node[below] {$3$}--(5.1,.85);\draw[accent,thick,->] (1.7,1.7)--(5.1,1.7)--(5.1,.85);\draw[ink,thick,->] (1.7,1.7)--(1.7,.85)--(5.1,.85);\node[above] at (1.7,1.7){A};\node[right] at (5.1,.85){B};}
+
+\ex{Due risultati} In alto si espande a $200\,\mathrm{kPa}$ e si compiono $200\cdot2=400\,\mathrm J$. In basso si espande a $100\,\mathrm{kPa}$ e si compiono $200\,\mathrm J$. La variazione di energia interna è identica. Il primo percorso richiede $200\,\mathrm J$ di calore in più.
+
+\check{Percorri il ramo superiore da B ad A. Quale lavoro calcoli?}{Il volume diminuisce. La variazione è $-2\,\mathrm L$ e $W=-400\,\mathrm J$. Il lavoro compiuto sul gas vale $400\,\mathrm J$.}
+}
+\ways{\jump{u3t5}{C3.05\enspace Leggere un piano pressione-volume}}{\jump{u3l3}{Laboratorio 3}}{\jump{u3t17}{C3.17\enspace Il lavoro di un ciclo}}{\jump{form3}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/15-2-the-first-law-of-thermodynamics-and-some-simple-processes/}{Douglas 1207 · 5.14}}{\jump{u3t11}{$\leftarrow$}\quad \jump{bib3}{Fonti}\quad \jump{u3t13}{$\rightarrow$}}
+
+% 3t13 / Riscaldare a volume o pressione fissi
+\markpage{u3t13}{2}{Riscaldare a volume o pressione fissi}
+\head{idx3}{C3~~TERMODINAMICA}{MUR~~U5}{idx3}
+\banner{C3.13\quad/\quad PRIMO PRINCIPIO}{Riscaldare a volume o pressione fissi}
+\typeout{UNIT=3t13}\matter{11.6}{15.6}{7}{
+Due cilindri contengono ciascuno una mole dello stesso gas ideale. Il primo pistone è bloccato. Il secondo è libero di sollevare lentamente un carico costante. A quale cilindro devi fornire più calore per lo stesso aumento di temperatura?
+
+\sub{La trasformazione isocora} A volume costante il pistone rimane fermo. Supponendo che il solo lavoro possibile sia quello di volume, $W=0$ e tutto il calore assorbito aumenta l'energia interna. Indichiamo con $C_{V,m}$ e $C_{p,m}$ le capacità termiche molari a volume e \jump{u3t3}{pressione} costanti, in $\mathrm{J/(mol\,K)}$.
+\[ Q_V=\Delta U=nC_{V,m}\Delta T,\qquad Q_p=nC_{p,m}\Delta T. \]
+\sub{La trasformazione isobara} A pressione costante il gas si espande e compie lavoro $p\Delta V=nR\Delta T$. La variazione di energia interna è la stessa a uguale incremento termico per lo stesso campione ideale. Per il primo principio $Q_p-Q_V=nR\Delta T$, dunque $C_{p,m}-C_{V,m}=R$. Supponiamo capacità circa costanti nell'intervallo.
+
+\ex{Il calore aggiuntivo} Per una mole riscaldata di $10\,\mathrm K$ servono circa $8{,}31\cdot10=83\,\mathrm J$ in più nel secondo cilindro.
+
+\check{Un gas ideale ha $C_{V,m}=3R/2$. A pari moli e incremento termico quanto vale $Q_p/Q_V$?}{Somma $R$ e ottieni $C_{p,m}=5R/2$. Il rapporto è $(5/2)/(3/2)=5/3$. Il valore $3R/2$ descrive il gas ideale monoatomico.}
+}
+\ways{\jump{u3t6}{C3.06\enspace Quanto calore per un kelvin?}}{\jump{u3l3}{Laboratorio 3}}{\jump{u3t11}{C3.11\enspace Primo principio e verso degli scambi}}{\jump{form3}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/15-2-the-first-law-of-thermodynamics-and-some-simple-processes/}{Douglas 1207 · 5.14}}{\jump{u3t12}{$\leftarrow$}\quad \jump{bib3}{Fonti}\quad \jump{u3t14}{$\rightarrow$}}
+
+% 3t14 / Si può tornare indietro?
+\markpage{u3t14}{2}{Si può tornare indietro?}
+\head{idx3}{C3~~TERMODINAMICA}{MUR~~U5}{idx3}
+\banner{C3.14\quad/\quad PRIMO PRINCIPIO}{Si può tornare indietro?}
+\typeout{UNIT=3t14}\matter{11.6}{15.6}{7}{
+Appoggia un piccolo peso sul pistone di un cilindro e osserva l'assestamento del gas. Se togli il peso, il pistone può tornare alla quota di partenza. Per sapere se la trasformazione sia reversibile devi esaminare anche ciò che è accaduto all'ambiente.
+
+\sub{Una condizione esigente} Una trasformazione reversibile può essere invertita mediante variazioni infinitesime, ripristinando sistema e ambiente senza altri effetti. La si idealizza come successione di stati di equilibrio con differenze infinitesime di \jump{u3t3}{pressione} e temperatura dove avvengono gli scambi. Procedere lentamente aiuta a conservare l'equilibrio interno, ma un attrito persistente rende irreversibile il processo anche se lento.
+
+\ex{L'espansione libera} In un recipiente rigido e isolato si apre una comunicazione fra un gas ideale e una camera vuota. Il gas occupa il volume disponibile senza spingere contro una pressione esterna. Attraverso il confine esterno non passa calore.
+\[ Q=0,\qquad W=0,\qquad \Delta U=0. \]
+All'equilibrio finale la temperatura del gas ideale è invariata. Durante l'espansione manca una pressione uniforme con cui disegnare un percorso di equilibrio.
+
+\check{Il volume accessibile raddoppia. Quale pressione finale prevedi? L'inversione è spontanea?}{Per il gas ideale alla stessa temperatura $p_f=p_i/2$. Il gas macroscopico non si raccoglie spontaneamente nella camera iniziale. Per ricomprimerlo occorre un intervento esterno.}
+}
+\ways{\jump{u3t15}{C3.15\enspace Isoterma e adiabatica}}{\jump{u3l3}{Laboratorio 3}}{\jump{u3t20}{C3.20\enspace L'entropia e il verso del calore}}{\jump{form3}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/15-3-introduction-to-the-second-law-of-thermodynamics-heat-engines-and-their-efficiency/}{Douglas 1207 · 5.15}}{\jump{u3t13}{$\leftarrow$}\quad \jump{bib3}{Fonti}\quad \jump{u3t15}{$\rightarrow$}}
+
+% 3t15 / Isoterma e adiabatica
+\markpage{u3t15}{2}{Isoterma e adiabatica}
+\head{idx3}{C3~~TERMODINAMICA}{MUR~~U5}{idx3}
+\banner{C3.15\quad/\quad PRIMO PRINCIPIO}{Isoterma e adiabatica}
+\typeout{UNIT=3t15}\matter{11.6}{15.6}{7}{
+In entrambi gli esperimenti un gas ideale si espande lentamente e solleva un piccolo carico. Nel primo il cilindro è a contatto con un bagno a temperatura costante. Nel secondo le pareti impediscono il passaggio di calore. Quale curva scende più rapidamente?
+
+\sub{Isoterma} Il bagno fornisce l'energia necessaria al lavoro. Con $T$ costante si ha $\Delta U=0$, quindi $Q=W>0$. Il grafico segue $pV=\text{costante}$.
+
+\fig{\draw[->] (0,0)--(6.7,0) node[right] {$V$};\draw[->] (0,0)--(0,2.35) node[right] {$p$};\draw[thick,accent,domain=1.15:5.3,samples=50] plot (\x,{2.30/\x});\draw[thick,ink,domain=1.15:5.3,samples=50] plot (\x,{2*(1.15/\x)^1.5});\fill[ink] (1.15,2) circle (.06) node[right] {partenza};\draw[accent] (3,.767)--(4.65,1.65) node[right]{isoterma};\draw[ink] (5.3,.202)--(5.85,.33) node[right]{adiabatica};}
+
+\sub{Adiabatica} Con $Q=0$, il lavoro positivo riduce l'energia interna. Il gas si raffredda e, a uguale volume finale, la \jump{u3t3}{pressione} è inferiore. Per un gas ideale con capacità costanti in un'adiabatica reversibile vale $pV^\gamma=\text{costante}$, con $\gamma=C_{p,m}/C_{V,m}>1$.
+
+\ex{Un lavoro di $60$ joule} Nell'isoterma entrano $60\,\mathrm J$. Nell'adiabatica, a parità di lavoro, l'energia interna diminuisce di $60\,\mathrm J$.
+
+\check{Come cambia la temperatura comprimendo adiabaticamente il gas?}{Il lavoro del gas è negativo. Con $Q=0$, $\Delta U=-W>0$. Il gas ideale si riscalda.}
+}
+\ways{\jump{u3t13}{C3.13\enspace Riscaldare a volume o pressione fissi}}{\jump{u3l3}{Laboratorio 3}}{\jump{u3t14}{C3.14\enspace Si può tornare indietro?}}{\jump{form3}{Formulario}}{\web{https://pressbooks.bccampus.ca/collegephysics/chapter/the-first-law-of-thermodynamics-and-some-simple-processes/}{College Physics · 15.2}}{\jump{u3t14}{$\leftarrow$}\quad \jump{bib3}{Fonti}\quad \jump{u3t16}{$\rightarrow$}}
+
+% 3t16 / Riconoscere una trasformazione
+\markpage{u3t16}{2}{Riconoscere una trasformazione}
+\head{idx3}{C3~~TERMODINAMICA}{MUR~~U5}{idx3}
+\banner{C3.16\quad/\quad PRIMO PRINCIPIO}{Riconoscere una trasformazione}
+\typeout{UNIT=3t16}\matter{11.9}{16.2}{7.5}{
+Tre esperimenti partono dallo stesso stato di un gas ideale chiuso. In ciascuno si misura almeno uno scambio energetico. Per dare un nome alla trasformazione cerca il vincolo rispettato durante tutto il processo. Il solo valore finale di una variabile può essere ambiguo.
+
+\sub{Una misura meccanica} Nel primo il pistone resta bloccato e il gas riceve $90\,\mathrm J$ di calore. Il processo è isocoro. In assenza di altri lavori $\Delta U=90\,\mathrm J$. La temperatura cresce e con essa la \jump{u3t3}{pressione}.
+
+\ex{Un carico costante} Nel secondo il gas assorbe ancora $90\,\mathrm J$, ma si espande a pressione costante di $100\,\mathrm{kPa}$ passando da $1$ a $1{,}3\,\mathrm L$. La trasformazione è isobara.
+\[ W=100\cdot0{,}3\,\mathrm J=30\,\mathrm J,\qquad \Delta U=90\,\mathrm J-30\,\mathrm J=60\,\mathrm J. \]
+\sub{Un dato insufficiente} Nel terzo esperimento il gas assorbe in totale $90\,\mathrm J$ e compie $90\,\mathrm J$ di lavoro. La variazione complessiva di energia interna è nulla. Le temperature iniziale e finale coincidono. Un riscaldamento intermedio seguito da raffreddamento è compatibile con questi dati.
+
+\check{Una quarta prova si svolge senza alcuno scambio termico e il gas compie $25\,\mathrm J$ di lavoro. Quale vincolo riconosci?}{È un'adiabatica. L'energia interna diminuisce di $25\,\mathrm J$. La temperatura scende. Per parlare di adiabatica reversibile servirebbero anche informazioni su equilibrio e dissipazioni.}
+}
+\ways{\jump{u3t11}{C3.11\enspace Primo principio e verso degli scambi}}{\jump{u3l3}{Laboratorio 3}}{\jump{u3t15}{C3.15\enspace Isoterma e adiabatica}}{\jump{form3}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/15-2-the-first-law-of-thermodynamics-and-some-simple-processes/}{Douglas 1207 · 5.14}}{\jump{u3t15}{$\leftarrow$}\quad \jump{bib3}{Fonti}\quad \jump{u3t17}{$\rightarrow$}}
+
+% 3l3 / Un pistone con una molla
+\markpage{u3l3}{2}{Un pistone con una molla}
+\head{idx3}{C3~~TERMODINAMICA}{MUR~~U5}{idx3}
+\banner{LAB 3\quad/\quad PRIMO PRINCIPIO}{Un pistone con una molla}
+\typeout{UNIT=3l3}\matter{11.6}{15.6}{7}{
+In un cilindro orizzontale un pistone scorre senza attrito contro una molla. Un gas ideale si espande lentamente da $1$ a $3\,\mathrm L$ mentre la pressione assoluta cresce linearmente da $100$ a $200\,\mathrm{kPa}$. Durante la prova il gas riceve $1050\,\mathrm J$ di calore.
+
+\sub{Prima della misura} Un'espansione accompagnata da un aumento di pressione richiede un forte aumento di temperatura. Per il campione chiuso, $T_f/T_i=(200\cdot3)/(100\cdot1)=6$. Qui il riscaldamento permette al gas di comprimere la molla mentre aumenta di volume.
+
+\fig{\fill[pale] (1.8,0)--(1.8,.9)--(5.4,1.8)--(5.4,0)--cycle;\draw[->] (0,0)--(6.3,0) node[right] {$V\,(\mathrm L)$};\draw[->] (0,0)--(0,2.3) node[right] {$p\,(\mathrm{kPa})$};\draw[dashed] (0,.9) node[left] {$100$}--(5.4,.9) (0,1.8) node[left] {$200$}--(5.4,1.8) (1.8,0) node[below] {$1$}--(1.8,.9) (5.4,0) node[below] {$3$}--(5.4,1.8);\draw[->,accent,very thick] (1.8,.9)--(5.4,1.8);\node at (3.6,.4){$200\,\mathrm J$};\node at (4.65,1.2){$100\,\mathrm J$};}
+
+\ex{Rettangolo e triangolo} L'area sotto il segmento comprende un rettangolo di area $100\cdot2=200\,\mathrm J$ e un triangolo di area $100\cdot2/2=100\,\mathrm J$. Il lavoro totale vale $300\,\mathrm J$. Il primo principio dà $\Delta U=1050-300=750\,\mathrm J$.
+
+\check{I dati sono compatibili con un gas ideale monoatomico, per cui $\Delta U=3nR\Delta T/2$?}{Sì. Il prodotto $pV$ cresce di $600-100=500\,\mathrm J$. Moltiplicando per $3/2$ ritrovi $750\,\mathrm J$.}
+}
+\ways{\jump{u3t11}{C3.11\enspace Primo principio e verso degli scambi}}{\jump{form3}{Formulario}}{\jump{u3t12}{C3.12\enspace L'area che misura il lavoro}}{\jump{go3}{Percorso completo}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/15-2-the-first-law-of-thermodynamics-and-some-simple-processes/}{Douglas 1207 · 5.14}}{\jump{u3l2}{$\leftarrow$}\quad \jump{bib3}{Fonti}\quad \jump{u3l4}{$\rightarrow$}}
+
+% 3t17 / Il lavoro di un ciclo
+\markpage{u3t17}{2}{Il lavoro di un ciclo}
+\head{idx3}{C3~~TERMODINAMICA}{MUR~~U5}{idx3}
+\banner{C3.17\quad/\quad CICLI ED ENTROPIA}{Il lavoro di un ciclo}
+\typeout{UNIT=3t17}\matter{11.6}{15.6}{7}{
+Un gas torna allo stato iniziale dopo un'espansione e una compressione lungo percorsi diversi. Temperatura, volume, \jump{u3t3}{pressione} ed energia interna recuperano i valori di partenza. Che cosa resta all'esterno dopo un giro?
+
+\sub{Rileggi il primo principio} Per ogni ciclo $\Delta U=0$. Il calore netto assorbito uguaglia il lavoro netto compiuto. In un ciclo quasi statico con solo lavoro di volume, l'area racchiusa nel piano $p,V$ misura il modulo del lavoro. Il verso orario dà lavoro positivo.
+
+\fig{\draw[->] (0,0)--(6,0) node[right] {$V\,(\mathrm L)$};\draw[->] (0,0)--(0,2.3) node[right] {$p\,(\mathrm{kPa})$};\draw[dashed] (0,.65) node[left] {$100$}--(1.2,.65)--(1.2,0) node[below] {$1$} (0,1.95) node[left] {$300$}--(1.2,1.95) (4.8,.65)--(4.8,0) node[below] {$4$};\draw[accent,thick,fill=pale] (1.2,.65) rectangle (4.8,1.95);\draw[->,accent,very thick] (1.2,.65)--(1.2,1.52);\draw[->,accent,very thick] (1.2,1.95)--(3.3,1.95);\draw[->,accent,very thick] (4.8,1.95)--(4.8,1.05);\draw[->,accent,very thick] (4.8,.65)--(2.7,.65);\node at (3,1.3){$W_{\mathrm{netto}}$};}
+
+\ex{Il rettangolo} Espandendosi a $300\,\mathrm{kPa}$ il gas compie $300\cdot3=900\,\mathrm J$. La compressione a $100\,\mathrm{kPa}$ dà $-300\,\mathrm J$. Sui lati verticali il volume è costante. Restano $600\,\mathrm J$ di lavoro per giro, pari al calore netto assorbito.
+
+\check{Inverti il verso e completa cinque giri al secondo. Qual è la potenza meccanica richiesta?}{Ogni giro richiede $600\,\mathrm J$ dall'esterno. La potenza assorbita è $5\cdot600=3000\,\mathrm W$. La sostanza di lavoro cede in totale $3000\,\mathrm J$ di calore al secondo, al netto degli scambi.}
+}
+\ways{\jump{u3t12}{C3.12\enspace L'area che misura il lavoro}}{\jump{u3l4}{Laboratorio 4}}{\jump{u3t18}{C3.18\enspace Perché una macchina deve cedere calore}}{\jump{form3}{Formulario}}{\web{https://pressbooks.bccampus.ca/collegephysics/chapter/the-first-law-of-thermodynamics-and-some-simple-processes/}{College Physics · 15.2}}{\jump{u3t16}{$\leftarrow$}\quad \jump{bib3}{Fonti}\quad \jump{u3t18}{$\rightarrow$}}
+
+% 3t18 / Perché una macchina deve cedere calore
+\markpage{u3t18}{2}{Perché una macchina deve cedere calore}
+\head{idx3}{C3~~TERMODINAMICA}{MUR~~U5}{idx3}
+\banner{C3.18\quad/\quad CICLI ED ENTROPIA}{Perché una macchina deve cedere calore}
+\typeout{UNIT=3t18}\matter{11.6}{15.6}{7}{
+Una macchina ciclica riceve $Q_h$ dalla sorgente calda, cede $Q_c$ a quella fredda e produce \jump{u3t12}{lavoro} netto $W$. Usiamo $Q_h$ e $Q_c$ come quantità positive, cioè moduli delle energie scambiate. Il segno della cessione compare nel bilancio.
+\[ W=Q_h-Q_c,\qquad \eta=\frac{W}{Q_h}=1-\frac{Q_c}{Q_h}. \]
+\sub{Il vincolo di Kelvin e Planck} È impossibile realizzare un dispositivo ciclico il cui unico effetto sia assorbire calore da una sola sorgente e convertirlo integralmente in lavoro. Il primo principio da solo ammetterebbe $Q_c=0$. Il secondo principio esclude questa possibilità per una macchina termica ciclica.
+
+\sub{L'enunciato di Clausius} È impossibile un processo il cui unico effetto sia trasferire calore da un corpo freddo a uno caldo. Un frigorifero funzionante ha un altro effetto, il consumo di lavoro fornito dall'esterno.
+
+\ex{Rendimento} Per $Q_h=800\,\mathrm J$ e $Q_c=600\,\mathrm J$ il lavoro vale $200\,\mathrm J$ e il rendimento $200/800=0{,}25$, ossia il $25\%$. Per giudicare se il risultato è raggiungibile servono le temperature delle sorgenti.
+
+\check{Un frigorifero sottrae $400\,\mathrm J$ all'interno e assorbe $100\,\mathrm J$ di lavoro per ciclo. Quanto cede alla stanza?}{Il fluido torna allo stato iniziale. L'energia ceduta alla stanza è $400+100=500\,\mathrm J$.}
+}
+\ways{\jump{u3t17}{C3.17\enspace Il lavoro di un ciclo}}{\jump{u3l4}{Laboratorio 4}}{\jump{u3t19}{C3.19\enspace Il limite di Carnot}}{\jump{form3}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/15-3-introduction-to-the-second-law-of-thermodynamics-heat-engines-and-their-efficiency/}{Douglas 1207 · 5.15}}{\jump{u3t17}{$\leftarrow$}\quad \jump{bib3}{Fonti}\quad \jump{u3t19}{$\rightarrow$}}
+
+% 3t19 / Il limite di Carnot
+\markpage{u3t19}{2}{Il limite di Carnot}
+\head{idx3}{C3~~TERMODINAMICA}{MUR~~U5}{idx3}
+\banner{C3.19\quad/\quad CICLI ED ENTROPIA}{Il limite di Carnot}
+\typeout{UNIT=3t19}\matter{11.6}{15.6}{7}{
+Una sorgente termica ideale mantiene la propria \jump{u3t2}{temperatura} mentre scambia calore. Fra due sorgenti a temperature assolute $T_h>T_c$ nessun motore ciclico può superare il rendimento di una macchina reversibile che scambia calore soltanto con quelle sorgenti.
+
+\sub{Le quattro trasformazioni} Nel ciclo di Carnot il gas si espande isotermicamente a $T_h$ assorbendo $Q_h$. Un'espansione adiabatica reversibile lo raffredda fino a $T_c$. Durante la compressione isoterma cede $Q_c$. Infine una compressione adiabatica reversibile lo riscalda riportandolo allo stato iniziale.
+\[ \frac{Q_c}{Q_h}=\frac{T_c}{T_h},\qquad \eta_{\mathrm{Carnot}}=1-\frac{T_c}{T_h}. \]
+\ex{Quanto lavoro al massimo?} Fra $500\,\mathrm K$ e $300\,\mathrm K$ il rendimento limite vale $1-3/5=2/5$. Da $1000\,\mathrm J$ assorbiti il motore può ottenere al massimo $400\,\mathrm J$ e deve cederne almeno $600$. Attriti e scambi con differenze finite di temperatura abbassano il rendimento.
+
+\sub{Stessa differenza, altro limite} Fra $800$ e $600\,\mathrm K$ restano $200\,\mathrm K$ di differenza. Il limite scende però a $1-6/8=25\%$. Conta il rapporto tra le temperature assolute.
+
+\check{È compatibile un rendimento del $35\%$ con sorgenti a $127\,{}^\circ\mathrm C$ e $27\,{}^\circ\mathrm C$?}{Converti le temperature in circa $400$ e $300\,\mathrm K$. Il massimo è $25\%$. Il rendimento dichiarato supera il limite.}
+}
+\ways{\jump{u3t15}{C3.15\enspace Isoterma e adiabatica}}{\jump{u3l4}{Laboratorio 4}}{\jump{u3t20}{C3.20\enspace L'entropia e il verso del calore}}{\jump{form3}{Formulario}}{\web{https://pressbooks.bccampus.ca/collegephysics/chapter/carnots-perfect-heat-engine-the-second-law-of-thermodynamics-restated/}{College Physics · 15.4}}{\jump{u3t18}{$\leftarrow$}\quad \jump{bib3}{Fonti}\quad \jump{u3t20}{$\rightarrow$}}
+
+% 3t20 / L'entropia e il verso del calore
+\markpage{u3t20}{2}{L'entropia e il verso del calore}
+\head{idx3}{C3~~TERMODINAMICA}{MUR~~U5}{idx3}
+\banner{C3.20\quad/\quad CICLI ED ENTROPIA}{L'entropia e il verso del calore}
+\typeout{UNIT=3t20}\matter{11}{14.85}{6}{
+Trasferisci $600\,\mathrm J$ da una sorgente a $600\,\mathrm K$ a una a $300\,\mathrm K$. La prima perde esattamente l'energia che la seconda riceve. Perché il trasferimento opposto non avviene spontaneamente?
+
+\sub{Una funzione di stato} L'entropia $S$ si misura in $\mathrm{J/K}$. Per calcolarne la variazione fra due stati di equilibrio scegli un percorso reversibile che li colleghi, anche quando il processo reale è irreversibile.
+\[ \Delta S=\int_i^f\frac{\delta Q_{\mathrm{rev}}}{T},\qquad \Delta S_{\mathrm{tot}}\geq0. \]
+Il segno $\int$ somma i piccoli scambi reversibili $\delta Q_{\mathrm{rev}}$, ciascuno diviso per la \jump{u3t2}{temperatura} di quel passo. Per una sorgente a temperatura costante la variazione è $Q/T$, con il segno del calore ricevuto. La seconda relazione riguarda l'insieme isolato di sistema e ambiente. L'uguaglianza vale nel limite reversibile.
+
+\ex{Due contributi diversi} La sorgente calda perde $600/600=1\,\mathrm{J/K}$. Quella fredda guadagna $600/300=2\,\mathrm{J/K}$. In totale l'entropia aumenta di $1\,\mathrm{J/K}$. Invertire il solo trasferimento darebbe una variazione totale negativa. L'entropia della singola sorgente calda può invece diminuire.
+
+\check{Un corpo torna allo stato iniziale dopo un ciclo irreversibile. La sua entropia è aumentata?}{La variazione del corpo è zero perché l'entropia è una funzione di stato. Per l'insieme isolato che comprende anche l'ambiente la variazione è positiva. La produzione di entropia ha effetti all'esterno del corpo.}
+}
+\ways{\jump{u3t14}{C3.14\enspace Si può tornare indietro?}}{\jump{u3l4}{Laboratorio 4}}{\jump{u3t21}{C3.21\enspace Contare i modi di occupare uno spazio}}{\jump{form3}{Formulario}}{\web{https://pressbooks.bccampus.ca/collegephysics/chapter/entropy-and-the-second-law-of-thermodynamics-disorder-and-the-unavailability-of-energy/}{College Physics · 15.6}}{\jump{u3t19}{$\leftarrow$}\quad \jump{bib3}{Fonti}\quad \jump{u3t21}{$\rightarrow$}}
+
+% 3t21 / Contare i modi di occupare uno spazio
+\markpage{u3t21}{2}{Contare i modi di occupare uno spazio}
+\head{idx3}{C3~~TERMODINAMICA}{MUR~~U5}{idx3}
+\banner{C3.21\quad/\quad CICLI ED ENTROPIA}{Contare i modi di occupare uno spazio}
+\typeout{UNIT=3t21}\matter{11}{14.8}{6}{
+In una scatola divisa idealmente in due metà uguali si muovono quattro particelle distinguibili e indipendenti. Annota per ciascuna soltanto il lato occupato. Hai $2^4=16$ configurazioni di lato equiprobabili all'equilibrio.
+
+\sub{Macrostato e microstati} Il macrostato descrive quante particelle sono a sinistra. Una descrizione microscopica distingue anche quali. Il grafico conta le configurazioni compatibili con ciascun numero $N_s$ a sinistra.
+
+\fig{\draw[->] (0,0)--(7.55,0) node[right] {$N_s$};\foreach \x/\n/\c in {1/0/1,2.35/1/4,3.7/2/6,5.05/3/4,6.4/4/1}{\draw[accent,fill=pale] (\x-.38,0) rectangle (\x+.38,{.29*\c});\node[above] at (\x,{.29*\c}) {$\c$};\node[below] at (\x,0){$\n$};}}
+
+\ex{Il caso più frequente} Ci sono sei modi di scegliere due particelle fra quattro. Tutte a sinistra è una sola configurazione. Con $N$ particelle la probabilità di trovarle tutte nella metà sinistra è $2^{-N}$, trascurabile per quantità macroscopiche.
+
+\sub{La relazione di Boltzmann} Per microstati equiprobabili l'entropia è $S=k_B\ln\Omega$, con $k_B$ costante di Boltzmann e $\Omega$ molteplicità del macrostato. Il conteggio dei lati illustra solo una parte della descrizione microscopica.
+
+\check{Nell'espansione libera ideale verso una metà vuota, perché aumenta l'entropia anche se $Q=0$?}{Raddoppiare il \jump{u3t3}{volume} accessibile moltiplica per $2^N$ le possibilità spaziali. Si ottiene $\Delta S=Nk_B\ln 2>0$. Il percorso reale è irreversibile.}
+}
+\ways{\jump{u3t14}{C3.14\enspace Si può tornare indietro?}}{\jump{u3l4}{Laboratorio 4}}{\jump{u3t20}{C3.20\enspace L'entropia e il verso del calore}}{\jump{form3}{Formulario}}{\web{https://pressbooks.bccampus.ca/collegephysics/chapter/statistical-interpretation-of-entropy-and-the-second-law-of-thermodynamics-the-underlying-explanation/}{College Physics · 15.7}}{\jump{u3t20}{$\leftarrow$}\quad \jump{bib3}{Fonti}\quad \jump{u3t22}{$\rightarrow$}}
+
+% 3t22 / Verifica finale di termodinamica
+\markpage{u3t22}{2}{Verifica finale di termodinamica}
+\head{idx3}{C3~~TERMODINAMICA}{MUR~~U5}{idx3}
+\banner{C3.22\quad/\quad CICLI ED ENTROPIA}{Verifica finale di termodinamica}
+\typeout{UNIT=3t22}\matter{11.6}{15.6}{7}{
+Una macchina lavora ciclicamente fra due serbatoi a $450\,\mathrm K$ e $300\,\mathrm K$. Il costruttore dichiara che per ogni $900\,\mathrm J$ prelevati dal serbatoio caldo il dispositivo fornisce $360\,\mathrm J$ di \jump{u3t12}{lavoro}. Prova a controllare questa promessa in tre modi.
+
+\sub{Bilancio energetico} La sostanza di lavoro torna allo stato iniziale. Dovrebbe dunque cedere $900-360=540\,\mathrm J$ al serbatoio freddo. Il conto conserva l'energia. Per valutare la possibilità fisica serve un secondo controllo.
+
+\ex{Limite di rendimento} Il rendimento dichiarato è $360/900=40\%$. Quello di Carnot è $1-300/450=1/3$. Il massimo lavoro ottenibile da $900\,\mathrm J$ è quindi $300\,\mathrm J$. La promessa eccede il limite di $60\,\mathrm J$ per giro.
+
+\sub{Bilancio di entropia} L'entropia della macchina torna al valore iniziale. Restano i due serbatoi, assumendo che il lavoro prodotto sia immagazzinato senza dissipazioni.
+\[ \Delta S_{\mathrm{tot}}=\left(-\frac{900}{450}+\frac{540}{300}\right)\mathrm{J/K}=-0{,}2\,\mathrm{J/K}. \]
+Il segno negativo conferma l'impossibilità del processo.
+
+\check{Con gli stessi serbatoi e lo stesso calore in ingresso sarebbe ammissibile un lavoro di $270\,\mathrm J$?}{Sì. Il rendimento è $30\%$ e il calore ceduto vale $630\,\mathrm J$. L'entropia totale cresce di $630/300-900/450=0{,}1\,\mathrm{J/K}$ per ciclo. È compatibile con una macchina irreversibile.}
+}
+\ways{\jump{u3t18}{C3.18\enspace Perché una macchina deve cedere calore}}{\jump{u3l4}{Laboratorio 4}}{\jump{u3t20}{C3.20\enspace L'entropia e il verso del calore}}{\jump{form3}{Formulario}}{\web{https://pressbooks.bccampus.ca/collegephysics/chapter/carnots-perfect-heat-engine-the-second-law-of-thermodynamics-restated/}{College Physics · 15.4}}{\jump{u3t21}{$\leftarrow$}\quad \jump{bib3}{Fonti}\quad \jump{bib3}{$\rightarrow$}}
+
+% 3l4 / Il frigorifero del laboratorio
+\markpage{u3l4}{2}{Il frigorifero del laboratorio}
+\head{idx3}{C3~~TERMODINAMICA}{MUR~~U5}{idx3}
+\banner{LAB 4\quad/\quad CICLI ED ENTROPIA}{Il frigorifero del laboratorio}
+\typeout{UNIT=3l4}\matter{12.15}{16.65}{8}{
+Nel nostro modello un frigorifero mantiene un comparto a $270\,\mathrm K$ in un locale a $300\,\mathrm K$. Per ogni ciclo il fluido di lavoro sottrae $900\,\mathrm J$ al comparto freddo e il compressore riceve $150\,\mathrm J$ di lavoro. Tratta comparto e stanza come sorgenti termiche.
+
+\sub{Dal bilancio al limite} Per il primo principio il fluido restituisce al locale $900+150=1050\,\mathrm J$. Calcola la variazione totale di entropia tenendo conto che il fluido torna allo stato di partenza.
+\[ \Delta S_{\mathrm{tot}}=\left(\frac{1050}{300}-\frac{900}{270}\right)\mathrm{J/K}. \]
+\ex{Una prestazione migliorabile} Si ottiene $7/2-10/3=1/6$ di joule per kelvin. La produzione di entropia è positiva. Per trovare il minimo lavoro teorico a parità di energia sottratta al freddo, imponi variazione totale nulla. Il calore ceduto al locale scenderebbe a $300\cdot900/270=1000\,\mathrm J$. Il lavoro minimo sarebbe $1000-900=100\,\mathrm J$.
+
+\check{Una modifica promette lo stesso raffreddamento con $75\,\mathrm J$ di lavoro e le stesse due sorgenti. È possibile?}{No. Il calore ceduto sarebbe $975\,\mathrm J$, inferiore ai $1000\,\mathrm J$ necessari per compensare la diminuzione di entropia della sorgente fredda. Il secondo principio esclude la modifica.}
+}
+\ways{\jump{u3t18}{C3.18\enspace Perché una macchina deve cedere calore}}{\jump{form3}{Formulario}}{\jump{u3t20}{C3.20\enspace L'entropia e il verso del calore}}{\jump{go3}{Percorso completo}}{\web{https://pressbooks.bccampus.ca/collegephysics/chapter/applications-of-thermodynamics-heat-pumps-and-refrigerators/}{College Physics · 15.5}}{\jump{u3l3}{$\leftarrow$}\quad \jump{bib3}{Fonti}\quad \jump{bib3}{$\rightarrow$}}
+\begingroup
+\markpage{form3}{1}{Formulario}\head{go3}{FISICA A MENTE}{C3}{idx3}\banner{RIPASSO   /   TERMODINAMICA}{Formulario ragionato}
+\fontsize{10.85}{14.2}\selectfont\raggedright
+\jump{u3t2}{\sffamily\bfseries C3.02\enspace Temperatura assoluta}\par\vskip2pt Il valore in kelvin si ottiene aggiungendo $273{,}15$ al numero di gradi Celsius. Per una differenza di temperature l'offset si cancella.\par\vskip8pt
+\jump{u3t3}{\sffamily\bfseries C3.03\enspace Equazione di stato}\par\vskip2pt $pV=nRT$. Usa pressione assoluta e temperatura in kelvin. Per una quantità fissa di gas ideale, $pV/T$ è costante fra due stati di equilibrio.\par\vskip8pt
+\jump{u3t6}{\sffamily\bfseries C3.06\enspace Scambio termico}\par\vskip2pt $Q=mc\Delta T$ se il calore specifico è costante nel processo e non cambia la fase. In un calorimetro isolato somma tutti i calori con segno.\par\vskip8pt
+\jump{u3t7}{\sffamily\bfseries C3.07\enspace Cambi di fase}\par\vskip2pt Il modulo del calore latente scambiato è $mL$, con $L$ in joule per chilogrammo. Usa solo la massa che ha cambiato fase.\par\vskip8pt
+\jump{u3t11}{\sffamily\bfseries C3.11\enspace Primo principio}\par\vskip2pt $\Delta U=Q-W$. Il gas assorbe calore positivo e compie lavoro positivo. A pressione esterna costante il lavoro di volume è $p_{\mathrm{est}}\Delta V$.\par\vskip8pt
+\jump{u3t19}{\sffamily\bfseries C3.19\enspace Rendimento}\par\vskip2pt $\eta=W_{\mathrm{netto}}/Q_h$ per una macchina termica. Con due sorgenti la soglia reversibile è $1-T_c/T_h$, con $T_c<T_h$.\par\vskip8pt
+\jump{u3t20}{\sffamily\bfseries C3.20\enspace Entropia}\par\vskip2pt Per una sorgente a temperatura costante $\Delta S=Q/T$ con il segno del calore ricevuto. Per giudicare il verso spontaneo includi l'ambiente.\par\vskip8pt
+\plainfoot{\jump{idx3}{Indice}}{\jump{bib3}{Letture e attività}}
+
+\markpage{bib3}{1}{C3 / Bibliografia e attività}\head{go3}{FISICA A MENTE}{C3}{idx3}\banner{BIBLIOGRAFIA COMMENTATA}{Letture e attività}
+\fontsize{10.7}{13.6}\selectfont\raggedright
+\bookrowplain{\web{https://pressbooks.bccampus.ca/collegephysics/chapter/the-ideal-gas-law/}{OpenStax · The Ideal Gas Law}}{}{Confronta i volumi di un gas a pressione costante. Esprimi le due temperature in kelvin prima di formare il rapporto.}
+\bookrowplain{\web{https://www.youtube.com/watch?v=HLcKl6-e1hQ}{V. Rocco · Primo principio ed energia interna}}{}{Videolezione in italiano. Annota la convenzione sul lavoro e traducila in quella di C3.11.}
+\bookrowplain{\web{https://oyc.yale.edu/physics/phys-200/lecture-24}{R. Shankar · Yale PHYS 200, lezione 24}}{}{Secondo principio ed entropia. Segui il verso dello scambio tra due corpi a temperature diverse.}
+\bookrowplain{\web{https://openstax.org/books/anatomy-and-physiology/pages/1-5-homeostasis}{OpenStax · Homeostasis}}{}{Come interviene l’organismo quando riceve o cede energia? Confronta il modello passivo della parete con la regolazione della temperatura.}
+\minor{SIMULAZIONI PHET   /   UNIVERSITY OF COLORADO BOULDER}\web{https://phet.colorado.edu/it/simulations/gas-properties}{Proprietà dei gas}\enspace Blocca il volume e raddoppia la temperatura assoluta.\par\vskip4pt
+\web{https://phet.colorado.edu/it/simulations/energy-forms-and-changes}{Scambi termici}\enspace Scalda due materiali e confronta le variazioni di temperatura.\par\vskip4pt
+\web{https://phet.colorado.edu/it/simulations/gases-intro}{Gas ideali}\enspace Mantieni la quantità di gas e varia il volume.\par\vskip4pt
+\vskip3pt\note{Alcune attività richiedono un browser aggiornato. Se il link diretto cambia, cerca il titolo nel \web{https://phet.colorado.edu/it/simulations/browse}{catalogo PhET}. Le prove su carta hanno dati propri e si possono svolgere senza accedere ai siti.}\plainfoot{\jump{idx3}{Indice del quaderno}}{\jump{fonti}{Bibliografia generale}}
+\endgroup
+\begingroup\change{00695E}
+\markpage{norme}{0}{Le sette unità di Fisica}\head{go3}{FISICA A MENTE}{MUR}{go3}\banner{ANNO ACCADEMICO 2026/27}{Le sette unità di Fisica}
+\fontsize{10.9}{14}\selectfont\raggedright
+Il programma assegna sei crediti formativi universitari (CFU). La percentuale indica la quota minima di esercitazioni di ciascuna unità. La distribuzione dei quesiti nella prova può essere diversa.\par\vskip10pt
+\hbox to\linewidth{\sans{10.5}{13}\bfseries U1\quad Metodi e misure\hfill C1\qquad 0,2 CFU\quad 20\%}\vskip4pt{\color{accent!12}\hrule height 2pt}\vskip7pt
+\hbox to\linewidth{\sans{10.5}{13}\bfseries U2\quad Meccanica\hfill C1\qquad 1,4 CFU\quad 25\%}\vskip4pt{\color{accent!12}\hrule height 2pt}\vskip7pt
+\hbox to\linewidth{\sans{10.5}{13}\bfseries U3\quad Meccanica dei fluidi\hfill C2\qquad 1,2 CFU\quad 25\%}\vskip4pt{\color{accent!12}\hrule height 2pt}\vskip7pt
+\hbox to\linewidth{\sans{10.5}{13}\bfseries U4\quad Onde meccaniche\hfill C5\qquad 0,4 CFU\quad 20\%}\vskip4pt{\color{accent!12}\hrule height 2pt}\vskip7pt
+\hbox to\linewidth{\sans{10.5}{13}\bfseries \jump{u3t1}{U5\quad Termodinamica}\hfill C3\qquad 1,0 CFU\quad 30\%}\vskip4pt{\color{accent!12}\hrule height 2pt}\vskip7pt
+\hbox to\linewidth{\sans{10.5}{13}\bfseries U6\quad Elettricità e magnetismo\hfill C4\qquad 1,2 CFU\quad 30\%}\vskip4pt{\color{accent!12}\hrule height 2pt}\vskip7pt
+\hbox to\linewidth{\sans{10.5}{13}\bfseries U7\quad Radiazioni e ottica\hfill C5\qquad 0,6 CFU\quad 20\%}\vskip4pt{\color{accent!12}\hrule height 2pt}\vskip7pt
+Il percorso C5 riunisce le onde meccaniche di U4 e la fisica delle radiazioni di U7. In C6 puoi esercitarti a riconoscere una legge quando il testo non anticipa il capitolo. Le schede M forniscono strumenti matematici utili in più unità.\par
+\minor{DOCUMENTI E RISCONTRI}
+\web{https://www.mur.gov.it/sites/default/files/2026-06/Syllabus_FISICA_\%20finale\%202026.pdf}{MUR · Syllabus di Fisica}\enspace Programma 2026/27, pp. 2--5. In alternativa apri la \web{https://www.mur.gov.it/it/news/venerdi-19062026/semestre-aperto-aa-2026-2027}{pagina di pubblicazione} del 19 giugno 2026.\par\vskip5pt
+\web{https://www.mur.gov.it/it/atti-e-normativa/decreto-ministeriale-n-941-del-10-7-2026}{MUR · D.M. 941 del 10 luglio 2026}\enspace Decreto e allegati del semestre filtro. Vedi anche la \web{https://www.mur.gov.it/it/news/lunedi-13072026/medicina-al-le-iscrizioni-al-semestre-aperto}{presentazione delle prove}.\par\vskip5pt
+\web{https://www.unibo.it/it/studiare/insegnamenti-competenze-trasversali-moocs/insegnamenti/insegnamento/2026/568098}{Università di Bologna · Fisica (A)}\enspace Programma D0119, Medicina e chirurgia, a.a. 2026/27. Confronto delle unità e delle attività richieste.\par\vskip5pt
+\plainfoot{\jump{go3}{Percorso}}{\jump{fonti}{Bibliografia generale}}
+
+\markpage{fonti}{0}{Bibliografia generale}\head{go3}{FISICA A MENTE}{FONTI}{go3}\banner{TESTI E CONVENZIONI}{Bibliografia generale}
+\fontsize{10.85}{13.95}\selectfont\raggedright
+\bookrowplain{\web{https://www.bipm.org/en/si-brochure-9}{BIPM · The International System of Units}}{9a ed.}{Riferimento per prefissi, unità di base e derivate, simboli e regole di scrittura delle misure.}
+\bookrowplain{\web{https://openstax.org/books/college-physics-2e/pages/preface}{OpenStax · College Physics 2e}}{2022}{P. P. Urone e R. Hinrichs. Testo di riferimento a base algebrica. I capitoli 11--15 trattano fluidi e calore, i capitoli 16--25 onde, elettricità e ottica.}
+\bookrowplain{\web{https://pressbooks.bccampus.ca/collegephysics/}{College Physics · OpenStax su BCcampus}}{EN}{Edizione aperta usata per i collegamenti alle sezioni su fluidi, gas, secondo principio e quanti di luce. La numerazione segue il testo collegato.}
+\bookrowplain{\web{https://pressbooks.bccampus.ca/douglasphys1107/}{Douglas College · Physics 1107}}{EN}{OpenStax e Department of Physics and Astronomy. Meccanica nei capitoli 1--8, oscillazioni, onde e acustica nei capitoli 10--12.}
+\bookrowplain{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/}{Douglas College · Physics 1207}}{EN}{Edizione per argomenti con esempi sulla materia, il calore, i campi, le onde e il nucleo. I numeri a piè di pagina rimandano alle sezioni del volume.}
+\bookrowplain{\web{https://opentextbc.ca/foundationsofphysics/}{T. Berg · Foundations of Physics}}{BCcampus}{Percorso di recupero per gli strumenti quantitativi, le unità e i primi problemi di meccanica.}
+\note{Le letture orientano lo studio. Figure, esempi e quesiti sono costruiti per questo manuale. I contenuti esterni si consultano sui siti degli autori. La selezione parte dalla Biblioteca Ardesia C1--C6 v0.1 e dalla ricerca integrativa CRIC del dicembre 2026. Le risorse web possono cambiare.}\plainfoot{\jump{norme}{Programma MUR}}{\jump{go3}{Percorso}}
+\endgroup
+\end{document}

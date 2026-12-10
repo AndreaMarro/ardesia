@@ -1,5 +1,9 @@
 # Situazione osservata e prossimi incarichi
 
+## Biblioteca, manuale e copertine — 10 dicembre 2026
+
+[Dossier e manifest](evidence/biblioteca-manuale-20261210/README.md). Archiviazione documentale richiesta: manuale PDF 233 pagine, sorgenti integrali e separati, sei quaderni, due copertine e ricerche C1–C6. Il manuale mantiene la precedente copertina; la versione ARDESIA-CRIC blu/giallo è il riferimento grafico successivo. Archivio privato completo nello Space; il secondo report non dispone dei sette allegati strutturati originari. Non è un'accettazione editoriale o una modifica prodotto.
+
 ## Quaderno essenziale — 9 dicembre 2026
 
 [Dossier di recupero](evidence/quaderno-essenziale-20261209/README.md). Scelta attuata nel consumer e ramo prodotto pubblicato su dfbe0210; 476 file verificati con manifest, uno normalizzato nel solo LF terminale (AST identico). Ricevuta Mac 12 gruppi sintetici PASS; CI della nuova head, verifica hosted e accettazione umana ancora pendenti. Nessuna integrazione in main o rilascio. Le sezioni sotto sono snapshot storici.
