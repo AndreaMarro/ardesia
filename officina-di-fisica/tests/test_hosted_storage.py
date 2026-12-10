@@ -1,12 +1,67 @@
+import os
 import sqlite3
 import sys
 import tempfile
 import unittest
+from http.client import HTTPConnection
+from http.server import HTTPServer
 from pathlib import Path
 from unittest.mock import Mock, patch
 
 from server.adapters import hosted
 from server.domain.errors import Problem
+from server.web import Handler
+
+
+class HostedHTTP(unittest.TestCase):
+    def request(self, method, path, body=None):
+        with HTTPServer(("127.0.0.1", 0), Handler) as server:
+            server.timeout = 3
+            client = HTTPConnection(*server.server_address, timeout=3)
+            try:
+                headers = {"Content-Type": "application/json", "X-Astra-Request": "1"}
+                client.request(method, path, body, headers)
+                server.handle_request()
+                response = client.getresponse()
+                return response.status, response.getheader("Cache-Control"), response.read()
+            finally:
+                client.close()
+
+    def test_primary_failure_is_private_and_invalid_json_is_still_client_input(self):
+        driver = Mock()
+        driver.connect.side_effect = ValueError("private endpoint")
+        with (
+            patch.dict(os.environ, ASTRA_HOSTED="1"),
+            patch.dict(sys.modules, libsql=driver),
+            patch.object(hosted, "credentials", return_value=("libsql://example.invalid", "test")),
+        ):
+            status, cache, body = self.request("POST", "/api/login", "{}")
+            self.assertEqual((status, cache), (503, "no-store"))
+            self.assertNotIn(b"private endpoint", body)
+            self.assertEqual(self.request("POST", "/api/login", "{")[0], 400)
+            driver.connect.assert_called_once()
+
+    def test_missing_configuration_is_not_invalid_client_input(self):
+        with (
+            patch.dict(os.environ, {"ASTRA_HOSTED": "1"}, clear=True),
+            patch.dict(sys.modules, libsql=Mock()),
+            patch.object(hosted, "_replica", None),
+        ):
+            status, cache, body = self.request("GET", "/api/health")
+            self.assertEqual((status, cache), (503, "no-store"))
+            self.assertNotIn(b"TURSO", body)
+
+    def test_vendor_prefix_cannot_make_a_private_response_public(self):
+        with patch.object(Handler, "authorized_request", return_value={"user": "synthetic"}) as request:
+            status, cache, _ = self.request("GET", "/vendor/%2e%2e/api/state")
+            self.assertEqual(request.call_args.args[0], "/api/state")
+            self.assertEqual((status, cache), (200, "no-store"))
+        with tempfile.TemporaryDirectory() as folder, patch("server.web.ROOT", Path(folder).resolve()):
+            vendor = Path(folder) / "static" / "vendor"
+            vendor.mkdir(parents=True)
+            (vendor / "sample.js").write_text("ok", encoding="utf-8")
+            self.assertEqual(self.request("GET", "/vendor/sample.js"), (200, "public, max-age=604800", b"ok"))
+            self.assertEqual(self.request("GET", "/vendor/missing.js")[:2], (404, "no-store"))
 
 
 class HostedStorage(unittest.TestCase):

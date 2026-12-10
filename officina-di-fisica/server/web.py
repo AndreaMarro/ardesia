@@ -178,7 +178,7 @@ class Handler(BaseHTTPRequestHandler):
         self.send_header("Content-Type", mime)
         self.send_header("Content-Length", str(len(data)))
         if "Cache-Control" not in (headers or {}):
-            self.send_header("Cache-Control", "public, max-age=604800" if self.path.startswith("/vendor/") else "no-store")
+            self.send_header("Cache-Control", "no-store")
         self.send_header("X-Content-Type-Options", "nosniff")
         self.send_header("Referrer-Policy", "same-origin")
         self.send_header(
@@ -257,6 +257,7 @@ class Handler(BaseHTTPRequestHandler):
                 return self.response(
                     f.read_bytes(),
                     mime=mimetypes.guess_type(f.name)[0] or "application/octet-stream",
+                    headers={"Cache-Control": "public, max-age=604800"} if path.startswith("vendor/") else None,
                 )
             data = {}
             if write:
