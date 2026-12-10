@@ -1,0 +1,44 @@
+name: Reobserve bounded CRIC science on the migration runtime
+on:
+  push:
+    branches: ['ops/cric-science-neon-20261210']
+    paths: ['.github/workflows/cric-neon-observe.yml', '.github/cric-neon/collect.py']
+permissions:
+  contents: read
+jobs:
+  measure:
+    strategy:
+      fail-fast: false
+      matrix:
+        group: [benches, mechanics, c1-grouped-visibility-independent, normal-visibility-independent]
+    runs-on: macos-15
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          sparse-checkout: |
+            officina-di-fisica
+            .github/cric-neon
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: '22'
+      - name: Install existing immutable browser dependencies
+        working-directory: officina-di-fisica
+        run: |
+          python3 -m venv var/corpus-venv
+          var/corpus-venv/bin/pip install -r tools/corpus_engineering/requirements.txt
+          npm ci --no-audit --no-fund
+          test -x "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+      - name: Observe the original numerical and browser protocols
+        working-directory: officina-di-fisica
+        env:
+          GROUP: ${{ matrix.group }}
+        run: var/corpus-venv/bin/python ../.github/cric-neon/collect.py "$GROUP"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        if: always()
+        with:
+          name: cric-neon-observations-${{ matrix.group }}-${{ github.sha }}
+          path: officina-di-fisica/var/neon-observations/
+          if-no-files-found: warn
+          retention-days: 7
