@@ -1,0 +1,20 @@
+{
+  "commitBase": "8079b09e302d114fc2bd507009e09382ae47a617",
+  "percorsoGit": "officina-di-fisica/static/scopri/index.html",
+  "sorgenteBase": "https://github.com/AndreaMarro/ardesia/blob/8079b09e302d114fc2bd507009e09382ae47a617/officina-di-fisica/static/scopri/index.html",
+  "sha256Base": "26e5d96fc373bc6472fdc9cd95dea2d2edd92f652bd90a41b788a448c74e57bf",
+  "sha256Finale": "d41478c625662d74c28fb14ed3e1cd4b4d45c2f95cf07c4fca9584533596ebed",
+  "istruzioni": "Partire dai byte della base e applicare le sostituzioni in ordine inverso. A ogni offset, rimuovere il numero di byte indicato e inserire il testo codificato in UTF-8. Confrontare lo SHA-256 finale.",
+  "sostituzioni": [
+    {
+      "offset": 1519,
+      "rimuovereByte": 58,
+      "inserireUTF8": "<a class=\"primary\" href=\"https://quaderni-ardesia-cric.vercel.app/studente.html#microcorsi\" data-route=\"/studente.html#microcorsi\">Entra nei microcorsi "
+    },
+    {
+      "offset": 1602,
+      "rimuovereByte": 3,
+      "inserireUTF8": "→"
+    }
+  ]
+}

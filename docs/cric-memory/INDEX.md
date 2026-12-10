@@ -4,7 +4,7 @@ Generato da `python3 bin/cric_memory.py build`; modificare i record, non questo 
 
 Situazione dichiarata: **2026-12-09**. La validazione tecnica non attesta la verità delle affermazioni.
 
-Impronta degli input: `c94e9e8216ca42e0f7004513dbde09517e0cfd76f8b0643fed9c40d0dda54ebc`.
+Impronta degli input: `6971f01d6ce1efbe64ea2d39778dd258a49337a22307f5ef94b6a07b1c578619`.
 
 | Nodo | Tipo | Lavoro | Prove | Accettazione |
 | --- | --- | --- | --- | --- |
@@ -3257,7 +3257,7 @@ Collegamenti e rimandi inversi:
 
 ## EVIDENCE-CRIC-20261210-PRODOTTO-KIT — Manuale, sei guide docente e kit commerciale integrati
 
-Sei casi docente ripresi da Sol e manuale integrale. Confermati 13 PDF locali, sei risorse commerciali condivisibili e 940 test del corpus. La produzione usa ancora il deployment precedente e l’archivio Turso Starter rifiuta le letture.
+Sul dominio pubblico i nuovi quaderni Neon Free conservano le letture di tutti i sei microcorsi e il tentativo aiutato dopo il cambio di versione e browser. Accessi studente e docente verificati. La copia storica del 3 dicembre rimane separata dai nuovi quaderni.
 
 Fonti:
 
@@ -3282,6 +3282,16 @@ Fonti:
 - [docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/materiali-condivisibili.json](../../docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/materiali-condivisibili.json)
 - [docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/pacchetto-due-ingressi.json](../../docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/pacchetto-due-ingressi.json)
 - [docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/candidata-399.json](../../docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/candidata-399.json)
+- [docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/neon-sei-corsi.json](../../docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/neon-sei-corsi.json)
+- [docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/neon-prima-promozione.json](../../docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/neon-prima-promozione.json)
+- [docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/custodia-storico.json](../../docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/custodia-storico.json)
+- [docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/landing-pubblica.json](../../docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/landing-pubblica.json)
+- [docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/neon-continuita-pubblica.json](../../docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/neon-continuita-pubblica.json)
+- [docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/cartiglio-c1-prova.json](../../docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/cartiglio-c1-prova.json)
+- [docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/landing-pubblica-con-ingresso.json](../../docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/landing-pubblica-con-ingresso.json)
+- [docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/landing-delta-index.json](../../docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/landing-delta-index.json)
+- [docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/neon-nota-pagina-176.json](../../docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/neon-nota-pagina-176.json)
+- [docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/neon-copia-dopo-promozione.json](../../docs/cric-memory/evidence/paperclip-20261210/rilascio-integrato/neon-copia-dopo-promozione.json)
 
 Collegamenti e rimandi inversi:
 

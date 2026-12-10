@@ -1,0 +1,70 @@
+{
+  "commit_base": "4df42bd41c7cbd5b8c294ddb9f0d6dd335de716f",
+  "commit_correzione": "bab5132d61ddbe917dc9aad073cc119e1ef513d6",
+  "ramo_locale": "fix/cric-estremi-lavoro-20261210",
+  "browser": "158.0.8127.108",
+  "strumento": "SIM-C1-L008-01: lavoro dell’attrito e lavoro del peso su un piano",
+  "prove": "Chrome locale reale, WebGL e fallback SVG; tastiera sulla pagina reale. Fixture SQLite temporanea e separata. Le immagini prima sono identiche in byte all’edizione della cattura verificata del runner 48571975961.",
+  "effetto": "Il cartiglio prima copriva il marcatore iniziale WebGL. Diminuiva la possibilità di confrontare visivamente gli estremi; accesso, controlli, modello fisico e letture numeriche sono riusciti anche prima.",
+  "letture_tastiera": {
+    "percorso_m": [
+      1,
+      1.5,
+      5
+    ],
+    "lavoro_attrito_J": [
+      -2,
+      -3,
+      -10
+    ],
+    "lavoro_peso_J": [
+      0,
+      0,
+      0
+    ]
+  },
+  "png_originali_sha256": {
+    "prima-320-native.png": "07c65df07a018f1601daa7d9f2946c5b21881cb7cedf564a6fb011513d9c1dc8",
+    "prima-320-fallback.png": "7939cad6d7d7de89389efda047fcedaaa7fc57f91c453762af84763ab2722441",
+    "prima-1280-native.png": "3b145f2afe87035bde69aaca263dbd1695105f5a354e9153c33f2fcea5f907ed",
+    "prima-1280-fallback.png": "989c08c84db8faf6bb28ff7ddd6cd034c75b15da066f0211a0321a0746d14e27"
+  },
+  "dopo": [
+    {
+      "larghezza": 320,
+      "renderer": "native",
+      "png": "dopo-320-native.png",
+      "png_sha256": "30937dde63ad68babb34e0c1f01de3e26769ca0cd261985f1ccbf49113fabaeb",
+      "margine_minimo_px_sui_9_valori": 9.36464242338704,
+      "quota_uguale": true
+    },
+    {
+      "larghezza": 320,
+      "renderer": "fallback",
+      "png": "dopo-320-fallback.png",
+      "png_sha256": "0c53383eaced03ae05fcb0be87817a67d6a21713e49ba65024d03cea66ea8de5",
+      "margine_minimo_px_sui_9_valori": 17.72503662109375,
+      "quota_uguale": true
+    },
+    {
+      "larghezza": 1280,
+      "renderer": "native",
+      "png": "dopo-1280-native.png",
+      "png_sha256": "ad2729271d5082c936e2b072f1be640af19d7f365045ddb154979c9f1694225f",
+      "margine_minimo_px_sui_9_valori": 35.43419794264628,
+      "quota_uguale": true
+    },
+    {
+      "larghezza": 1280,
+      "renderer": "fallback",
+      "png": "dopo-1280-fallback.png",
+      "png_sha256": "8c62a9b80553156c83a717ffd27b60a132e14f96eae1de2a3259e76da1b62946",
+      "margine_minimo_px_sui_9_valori": 61.03961181640625,
+      "quota_uguale": true
+    }
+  ],
+  "misure_sha256": "6c9c892a994280bfc57503ccb960940536b4fba2a280d1ec152551e4c6ed8e27",
+  "limiti": "Vista predefinita, 320 e 1280 CSS px, riduzione movimento, x da 1 a 5 m a intervalli di 0,5. La profondità della proiezione crea una lieve diagonale nella vista WebGL; entrambi i marcatori hanno quota geometrica identica.",
+  "statoDellaCorrezione": "Verificata sulla sola candidata locale separata dai gate del rilascio.",
+  "patchLocaleSha256": "37b044dda5e879b786ce7903a575a4d04980f1d8231f9856d70981f00a7687e4"
+}

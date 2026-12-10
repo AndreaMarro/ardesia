@@ -1422,3 +1422,19 @@ Alle 13:40 Andrea ha mantenuto Starter gratuito e annullato l’acquisto. Due ar
 ## 10 dicembre 2026 · Corpus verificato, kit pubblico e due ingressi Mac
 
 Alle 14:28 la #399 era pronta per revisione su `42cd993b0`. La CI ha registrato i primi fallimenti del percorso multipiattaforma e del banco C2 WebKit. Il run di preintegrazione era riuscito alle 14:21 con 940 test e 991 materiali pubblicati invariati. Sei risorse del kit sono state verificate in accesso anonimo. Lo ZIP locale ha superato le prove di accesso studente e docente e la migrazione del quaderno. La verifica del dominio pubblico alle 14:20 restituiva HTTP 400. La scelta Starter rimane in vigore. Un nuovo periodo di quota inizia il 1° gennaio 2027, la ripresa effettiva richiederà due letture remote. [Dossier, impronte e ricevute](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/README.md)
+
+## 10 dicembre 2026 · Nuovi quaderni e custodia dello storico
+
+Alle 15:43 la [#403](https://github.com/AndreaMarro/ardesia/pull/403) era aperta e il gate scientifico richiedeva una nuova esecuzione. I due ambienti Neon Free sono separati. Su `4df42bd41` abbiamo verificato nell’anteprima protetta l’accesso studente/docente, la riapertura di sei letture e di un tentativo aiutato e il download dei 13 PDF. La revisione ha individuato una perdita della versione di schema durante la conversione Turso. Il riproduttore della correzione conserva il livello 5. Nel deployment di produzione prima della promozione uno studente ha salvato i dati per la successiva prova da nuovo browser. L’archivio del 3 dicembre, cifrato e verificato separatamente, precede altre scritture. Mantenuti Starter e Neon gratuiti. [Nodo e ricevute di rilascio](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/README.md#quaderni-su-neon-free--10-dicembre-ore-1543)
+
+La rigenerazione conserva 247 nodi e 888 relazioni. Sono riusciti i 33 test della memoria. Con un massimo di 18 richieste HTTP, la verifica dei link ha censito 939 destinazioni, 634 verificate, 305 non verificate e zero errori accertati. Il riscontro diretto ha inoltre aperto la #403 e ottenuto HTTP 200 dalla landing.
+
+Priorità in ordine: acquisire la prova scientifica della SHA destinata alla produzione, registrare i tre accessi sul dominio promosso, recuperare e confrontare una copia Turso più recente quando il servizio lo consentirà. Per ciascuna azione il [NEXT](NEXT-SESSION-PROMPT.md) riporta dipendenze e criterio di verifica.
+
+## 10 dicembre 2026 · Quaderni pubblici e prova di continuità
+
+Il [gate scientifico](https://github.com/AndreaMarro/ardesia/actions/runs/48581571608) è riuscito sulla versione `8079b09e3`. Alle 17:17 un browser nuovo ha recuperato dal dominio pubblico le sei letture e il tentativo C2 con indizio salvati su `4df42bd41`. Verificati il secondo quaderno vuoto, l’ingresso docente di consegna, le sei soluzioni e la chiusura di tre sessioni. La correzione del marcatore C1 a 320 e 1280 px è documentata sul ramo locale separato. La copertura dello storico del 3 dicembre rimane invariata. [Dossier e ricevute](../cric-memory/evidence/paperclip-20261210/rilascio-integrato/README.md#quaderni-pubblici-del-10-dicembre) · [Priorità successive](NEXT-SESSION-PROMPT.md)
+
+Il secondo controllo ha riletto su WebKit iPad la nota del libro a pagina 176 e seguito il rinvio alla pagina. La landing promossa ha restituito 17 file identici all’edizione e completato tre passaggi al catalogo. Il dossier conserva soltanto l’HTML differenziale rispetto alla candidata, in due sostituzioni. Verificati la copia SQLite attiva e lo snapshot manuale Neon delle 17:18:27.
+
+Alle 17:20 il collaudo HTTPS sul dominio pubblico è riuscito sui cinque profili della stessa SHA. Windows ha eseguito Firefox ed Edge, macOS WebKit e Ubuntu Firefox e Chromium con WebGL. [Run pubblico 48590783466](https://github.com/AndreaMarro/ardesia/actions/runs/48590783466)

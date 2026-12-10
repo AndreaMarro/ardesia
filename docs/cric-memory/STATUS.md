@@ -4,6 +4,14 @@
 
 [Dossier di recupero](evidence/quaderno-essenziale-20261209/README.md). Scelta attuata nel consumer e ramo prodotto pubblicato su dfbe0210; 476 file verificati con manifest, uno normalizzato nel solo LF terminale (AST identico). Ricevuta Mac 12 gruppi sintetici PASS; CI della nuova head, verifica hosted e accettazione umana ancora pendenti. Nessuna integrazione in main o rilascio. Le sezioni sotto sono snapshot storici.
 
+## Quaderni pubblici · 10 dicembre 2026
+
+Sei letture e un tentativo precedentemente salvati sono ricomparsi sul dominio pubblico dopo il cambio di versione e un nuovo login. Verificati anche la separazione del secondo quaderno e il collegamento di ingresso del docente. La copia storica del 3 dicembre precede scritture confermate e rimane custodita separatamente. [Prove sui tre accessi e limite del cartiglio C1](evidence/paperclip-20261210/rilascio-integrato/README.md#quaderni-pubblici-del-10-dicembre)
+
+## Nuovi quaderni · 10 dicembre 2026, ore 15:43
+
+Il login da un browser nuovo recupera le sei letture sull’anteprima Neon Free. Sul deployment di produzione uno studente ha già salvato sei letture e un tentativo per la verifica dopo la promozione. Lo storico cifrato del 3 dicembre precede scritture note e resta in custodia separata. Il riscontro sul dominio pubblico segue i gate della #403. [Dossier e ricevute](evidence/paperclip-20261210/rilascio-integrato/README.md#quaderni-su-neon-free--10-dicembre-ore-1543)
+
 ## Stato al 10 dicembre 2026, ore 14:28
 
 Lo ZIP con i due ingressi Mac è stato collaudato su Chrome e WebKit. Il kit commerciale è pronto e sei file sono stati riscaricati via link pubblico. Il run 48551098428 ha superato i 940 test. La #399 è aperta per revisione su `42cd993b0`. Il primo collaudo multipiattaforma e la simulazione C2 WebKit hanno segnalato errori. La produzione usa ancora la versione precedente. L’installazione Turso rimane su Starter gratuito con letture bloccate. Al prossimo periodo di quota, dal 1° gennaio, ripetere una lettura indipendente su ciascun archivio per conoscere lo stato effettivo. [Dossier e prove](evidence/paperclip-20261210/rilascio-integrato/README.md)
