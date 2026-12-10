@@ -1,0 +1,60 @@
+{
+  "nodes": [
+    {
+      "id": "EVIDENCE-PAPERCLIP-20261210",
+      "type": "evidence",
+      "title": "Paperclip · sei esecutori e due revisioni su CRIC",
+      "summary": "Contributi AND-4–11 acquisiti. AND-12 solo per escalation. PR #399 in bozza, riprova dopo aiuto accessibile nel browser locale. Produzione e corpus non risolti.",
+      "work_status": "completed",
+      "evidence_status": "observed",
+      "acceptance_status": "not_applicable",
+      "sources": [
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/receipt.json",
+          "observed_at": "2026-12-10"
+        },
+        {
+          "path": "docs/ops/ARDESIA-RUNLOG.md#sessione-20261210-paperclip"
+        }
+      ],
+      "observed_at": "2026-12-10",
+      "recorded_at": "2026-12-10",
+      "tags": [
+        "Paperclip",
+        "CRIC",
+        "diario",
+        "C1-C6"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "E-PC10-01",
+      "from": "WORK-PAPERCLIP-LOCAL-BOOTSTRAP",
+      "to": "EVIDENCE-PAPERCLIP-20261210",
+      "type": "supported_by",
+      "reason": "Configurazione locale e ricevute delle inferenze."
+    },
+    {
+      "id": "E-PC10-02",
+      "from": "WORK-QUADERNO-ESSENZIALE-20261209",
+      "to": "EVIDENCE-PAPERCLIP-20261210",
+      "type": "supported_by",
+      "reason": "Azione dopo aiuto e collaudo locale su #399."
+    },
+    {
+      "id": "E-PC10-03",
+      "from": "WORK-C1-C6-QUADERNI",
+      "to": "EVIDENCE-PAPERCLIP-20261210",
+      "type": "supported_by",
+      "reason": "Sei schede draft in AND-7, riesame AND-11."
+    },
+    {
+      "id": "E-PC10-04",
+      "from": "WORK-CORPUS-RECONCILE",
+      "to": "EVIDENCE-PAPERCLIP-20261210",
+      "type": "supported_by",
+      "reason": "AND-5 delimita la diagnosi, senza sostituire le prove storiche."
+    }
+  ]
+}

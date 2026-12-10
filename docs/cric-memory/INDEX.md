@@ -4,7 +4,7 @@ Generato da `python3 bin/cric_memory.py build`; modificare i record, non questo 
 
 Situazione dichiarata: **2026-12-09**. La validazione tecnica non attesta la verità delle affermazioni.
 
-Impronta degli input: `d090823d4265c3aaeee56e3e83a46aba8ac0833f6068f8c3554a5ce43c8ec037`.
+Impronta degli input: `867d020d7005474236652cecabacc8cb6b128d93b4d7f955300352456caecbfb`.
 
 | Nodo | Tipo | Lavoro | Prove | Accettazione |
 | --- | --- | --- | --- | --- |
@@ -143,6 +143,7 @@ Impronta degli input: `d090823d4265c3aaeee56e3e83a46aba8ac0833f6068f8c3554a5ce43
 | [EVIDENCE-DOTS-RECOVERY-20261207 — Recuperate sei Pages e undici artefatti Dots](#node-EVIDENCE-DOTS-RECOVERY-20261207) | evidence | completed | observed | not_applicable |
 | [EVIDENCE-LOCAL-AGENTS-NOT-STARTED — Avvio locale non verificato: Paperclip parziale e Desktop Commander senza dispositivi](#node-EVIDENCE-LOCAL-AGENTS-NOT-STARTED) | evidence | historical | claimed | not_applicable |
 | [EVIDENCE-PAPERCLIP-20261209 — Paperclip: incarico reale e rettifica delle inferenze](#node-EVIDENCE-PAPERCLIP-20261209) | evidence | completed | observed | not_applicable |
+| [EVIDENCE-PAPERCLIP-20261210 — Paperclip · sei esecutori e due revisioni su CRIC](#node-EVIDENCE-PAPERCLIP-20261210) | evidence | completed | observed | not_applicable |
 | [EVIDENCE-PUBLIC-HEALTH — Pubblico: health conferma ac3084e0](#node-EVIDENCE-PUBLIC-HEALTH) | evidence | active | verified | not_applicable |
 | [EVIDENCE-QUADERNO-MAC-20261209 — Ricevuta sintetica browser Mac e 19 schermate](#node-EVIDENCE-QUADERNO-MAC-20261209) | evidence | completed | observed | not_applicable |
 | [EVIDENCE-QUADERNO-RECONSTRUCTION-20261209 — Ricostruzione verificata e push del runtime](#node-EVIDENCE-QUADERNO-RECONSTRUCTION-20261209) | evidence | completed | verified | not_applicable |
@@ -3335,6 +3336,24 @@ Collegamenti e rimandi inversi:
 - ← `supported_by` [WORK-CORPUS-RECONCILE](#node-WORK-CORPUS-RECONCILE) — La diagnosi identifica una divergenza di byte; il seguito ottico resta separato dal profilo globale.
 - ← `documents` [WORK-MEMORY-MAINTENANCE](#node-WORK-MEMORY-MAINTENANCE) — Rettifica tracciata e raccordo delle ricevute al lavoro esistente.
 
+<a id="node-EVIDENCE-PAPERCLIP-20261210"></a>
+
+## EVIDENCE-PAPERCLIP-20261210 — Paperclip · sei esecutori e due revisioni su CRIC
+
+Contributi AND-4–11 acquisiti. AND-12 solo per escalation. PR #399 in bozza, riprova dopo aiuto accessibile nel browser locale. Produzione e corpus non risolti.
+
+Fonti:
+
+- [docs/cric-memory/evidence/paperclip-20261210/receipt.json](../../docs/cric-memory/evidence/paperclip-20261210/receipt.json)
+- [docs/ops/ARDESIA-RUNLOG.md#sessione-20261210-paperclip](../../docs/ops/ARDESIA-RUNLOG.md#sessione-20261210-paperclip)
+
+Collegamenti e rimandi inversi:
+
+- ← `supported_by` [WORK-PAPERCLIP-LOCAL-BOOTSTRAP](#node-WORK-PAPERCLIP-LOCAL-BOOTSTRAP) — Configurazione locale e ricevute delle inferenze.
+- ← `supported_by` [WORK-QUADERNO-ESSENZIALE-20261209](#node-WORK-QUADERNO-ESSENZIALE-20261209) — Azione dopo aiuto e collaudo locale su #399.
+- ← `supported_by` [WORK-C1-C6-QUADERNI](#node-WORK-C1-C6-QUADERNI) — Sei schede draft in AND-7, riesame AND-11.
+- ← `supported_by` [WORK-CORPUS-RECONCILE](#node-WORK-CORPUS-RECONCILE) — AND-5 delimita la diagnosi, senza sostituire le prove storiche.
+
 <a id="node-EVIDENCE-PUBLIC-HEALTH"></a>
 
 ## EVIDENCE-PUBLIC-HEALTH — Pubblico: health conferma ac3084e0
@@ -4381,6 +4400,7 @@ Fonti:
 
 Collegamenti e rimandi inversi:
 
+- → `supported_by` [EVIDENCE-PAPERCLIP-20261210](#node-EVIDENCE-PAPERCLIP-20261210) — Sei schede draft in AND-7, riesame AND-11.
 - → `supported_by` [EVIDENCE-C5-QUADERNO](#node-EVIDENCE-C5-QUADERNO) — Design preliminare, non idoneità dei fascicoli nativi.
 - → `depends_on` [WORK-HUMAN-ACCEPTANCE](#node-WORK-HUMAN-ACCEPTANCE) — Restano i gate scientifico/editoriale e di fruibilità.
 - → `related_to` [EVIDENCE-C1-C6-NATIVE-RECOVERY](#node-EVIDENCE-C1-C6-NATIVE-RECOVERY) — Raccordo con risorse e tentativo esistente.
@@ -4415,6 +4435,7 @@ Fonti:
 Collegamenti e rimandi inversi:
 
 - → `supported_by` [EVIDENCE-PAPERCLIP-20261209](#node-EVIDENCE-PAPERCLIP-20261209) — La diagnosi identifica una divergenza di byte; il seguito ottico resta separato dal profilo globale.
+- → `supported_by` [EVIDENCE-PAPERCLIP-20261210](#node-EVIDENCE-PAPERCLIP-20261210) — AND-5 delimita la diagnosi, senza sostituire le prove storiche.
 - → `blocked_by` [EVIDENCE-CORPUS-FAILURE](#node-EVIDENCE-CORPUS-FAILURE)
 - → `supported_by` [EVIDENCE-CORPUS-PAIRED-PINS-20261206](#node-EVIDENCE-CORPUS-PAIRED-PINS-20261206)
 - → `supported_by` [CLAIM-CORPUS-ADVANCED](#node-CLAIM-CORPUS-ADVANCED)
@@ -5416,6 +5437,7 @@ Fonti:
 Collegamenti e rimandi inversi:
 
 - → `supported_by` [EVIDENCE-PAPERCLIP-20261209](#node-EVIDENCE-PAPERCLIP-20261209) — Prima esecuzione osservata e conteggio corretto delle inferenze, con ambito circoscritto.
+- → `supported_by` [EVIDENCE-PAPERCLIP-20261210](#node-EVIDENCE-PAPERCLIP-20261210) — Configurazione locale e ricevute delle inferenze.
 - → `related_to` [EVIDENCE-LOCAL-AGENTS-NOT-STARTED](#node-EVIDENCE-LOCAL-AGENTS-NOT-STARTED) — Riscontro storico del 6 dicembre, conservato; il blocco corrente di accesso/avvio è superato dalla prima esecuzione osservata del 9 dicembre.
 - → `related_to` [WORK-MEMORY-MAINTENANCE](#node-WORK-MEMORY-MAINTENANCE) — Ogni worker deve leggere contesto limitato e produrre una consegna tracciata.
 - ← `documents` [DOC-STUDENT-PAPERCLIP-20261208](#node-DOC-STUDENT-PAPERCLIP-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
@@ -5438,6 +5460,7 @@ Collegamenti e rimandi inversi:
 - → `supported_by` [EVIDENCE-QUADERNO-MAC-20261209](#node-EVIDENCE-QUADERNO-MAC-20261209) — Ricevuta della candidata Mac, non della nuova SHA
 - → `verified_by` [EVIDENCE-QUADERNO-RECONSTRUCTION-20261209](#node-EVIDENCE-QUADERNO-RECONSTRUCTION-20261209) — Solo recupero runtime e push verificati
 - → `related_to` [WORK-HUMAN-ACCEPTANCE](#node-WORK-HUMAN-ACCEPTANCE) — Serve osservazione e decisione umana
+- → `supported_by` [EVIDENCE-PAPERCLIP-20261210](#node-EVIDENCE-PAPERCLIP-20261210) — Azione dopo aiuto e collaudo locale su #399.
 
 <a id="node-WORK-R11-COHERENCE"></a>
 

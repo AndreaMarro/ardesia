@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-10",
+  "revision": "77ac549e33cf1bf118c97ca95578be90840a6975",
+  "base": "d8c9b0cbb1c85478c4cffb61ddf0565034105772",
+  "pr": 399,
+  "memoryBase": "0cd863c5c4da7461ea7cf3dd3597a5dc854a889c",
+  "roles": [
+    {
+      "key": "runtime",
+      "ref": "AND-4",
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "hash": "7a25cfaa01e9b861c602507f40bad1eefe0c639ee8f8a6f6b5614d3aa2ac397b",
+      "dependencies": [],
+      "ticketStatus": "done",
+      "run": "56872586-5f26-48bf-bd73-2f637d48d50c",
+      "status": "completed",
+      "usage": {
+        "input_tokens": 2205,
+        "output_tokens": 2549,
+        "cached_input_tokens": 0
+      },
+      "service_tier": "default",
+      "output_sha256": "c227d5dbc2048772390caf6c722dd1ec0c5103ba5ec1649f85be011e2e621cf9"
+    },
+    {
+      "key": "corpus",
+      "ref": "AND-5",
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "hash": "e82bc76174e5d5f57c57388462f9a42e71609d3957468d9b244f1e8e1836307c",
+      "dependencies": [],
+      "ticketStatus": "done",
+      "run": "3b253784-09c7-41ca-ab4a-eaac35bb34dc",
+      "status": "completed",
+      "usage": {
+        "input_tokens": 413,
+        "output_tokens": 2158,
+        "cached_input_tokens": 0
+      },
+      "service_tier": "default",
+      "output_sha256": "0c4243f86796a95f4707071c81081e1592d14e3a49be41d81fb1e5b038d7d836"
+    },
+    {
+      "key": "design",
+      "ref": "AND-6",
+      "model": "gpt-6.1-sol",
+      "effort": "medium",
+      "hash": "b37929dd717db52305afd147f4a2e73ef23972a612ac0e6ac7a2aece5b596f21",
+      "dependencies": [],
+      "ticketStatus": "done",
+      "run": "d3802fab-e852-480d-9b3d-9962cfa04ca1",
+      "status": "completed",
+      "usage": {
+        "input_tokens": 2789,
+        "output_tokens": 1354,
+        "cached_input_tokens": 0
+      },
+      "service_tier": "default",
+      "output_sha256": "c1f6dc7e58efd424a9eac08e3d9e2f6793780a3c93881faf9f98e67ff1accca5"
+    },
+    {
+      "key": "didattica",
+      "ref": "AND-7",
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "hash": "07b4b157131559e356d1f6c876ba40716f5bdb95560640bbada58ace3eb3ae83",
+      "dependencies": [],
+      "ticketStatus": "done",
+      "run": "87c4706b-aa1c-4c5a-bc31-c5c6cbb114f1",
+      "status": "completed",
+      "usage": {
+        "input_tokens": 871,
+        "output_tokens": 2764,
+        "cached_input_tokens": 0
+      },
+      "service_tier": "default",
+      "output_sha256": "3ec23efd98572d570c8c4e3d5d290d996fc20cfdaa6341176f664a6e987bc064"
+    },
+    {
+      "key": "diario",
+      "ref": "AND-8",
+      "model": "gpt-6.1-sol",
+      "effort": "medium",
+      "hash": "266891ca24df5dcf5288d2c83e0133c561a2faa7198db585db61776e318f5399",
+      "dependencies": [],
+      "ticketStatus": "done",
+      "run": "78a52ea0-4c7a-4fb6-ad56-9688626e750c",
+      "status": "completed",
+      "usage": {
+        "input_tokens": 1297,
+        "output_tokens": 1351,
+        "cached_input_tokens": 0
+      },
+      "service_tier": "default",
+      "output_sha256": "3df667c6c5512c468962840688f14cc68c2bd278241e77564c3bd7f0723c2785"
+    },
+    {
+      "key": "prodotto",
+      "ref": "AND-9",
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "hash": "fd9f18be0851c9184eb4f1efd29ed1e3b559715fc57215666fafa7c30f3ea1af",
+      "dependencies": [],
+      "ticketStatus": "done",
+      "run": "9338822b-e889-4b40-929f-3d620fd541f4",
+      "status": "completed",
+      "usage": {
+        "input_tokens": 1734,
+        "output_tokens": 1699,
+        "cached_input_tokens": 0
+      },
+      "service_tier": "default",
+      "output_sha256": "c14635662f4ac0807db093d86f27bed7bf4a4576fcac40eae95df2765b8a5008"
+    },
+    {
+      "key": "revisore-a",
+      "ref": "AND-10",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "hash": "ff4b7d8de971af01fb7bc9cec220f3e99dc795d78762fe0355dea960ed3f9af7",
+      "dependencies": [
+        "AND-4",
+        "AND-8",
+        "AND-9"
+      ],
+      "ticketStatus": "done",
+      "run": "4f58bde4-0baa-4f97-8379-8c80df0e4ea8",
+      "status": "completed",
+      "usage": {
+        "input_tokens": 3782,
+        "output_tokens": 2037,
+        "cached_input_tokens": 0
+      },
+      "service_tier": "default",
+      "output_sha256": "99f4b8023eb9a5d18cf258c1dbac462695b60a1e2340f3d241a8e853aa7c42a5"
+    },
+    {
+      "key": "revisore-b",
+      "ref": "AND-11",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "hash": "fb76fa31a8b1696baceafa467078ee33d77f37dafa3249b1b4c79eaaf3bec6e1",
+      "dependencies": [
+        "AND-5",
+        "AND-6",
+        "AND-7"
+      ],
+      "ticketStatus": "done",
+      "run": "90ff15ae-b4c7-4906-9227-47930d621025",
+      "status": "completed",
+      "usage": {
+        "input_tokens": 4122,
+        "output_tokens": 1563,
+        "cached_input_tokens": 0
+      },
+      "service_tier": "default",
+      "output_sha256": "581fc92b375451f8b95a25dd742b3e3b267f04ab42469b1c2f9427a8f8099243"
+    },
+    {
+      "key": "astra",
+      "ref": "AND-12",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "hash": "df1e9e51dd4e89c1eda038b10cef4394a8ca5942dabed61fe7b18ca9faf83f75",
+      "dependencies": [
+        "AND-10",
+        "AND-11"
+      ],
+      "ticketStatus": "backlog"
+    }
+  ],
+  "local_browser": [
+    "Native and multidiscipline JavaScript composition serves successfully",
+    "Public entry and three navigation sections at 1280/390/320 px",
+    "Six comparable courses with explicit proposal status",
+    "Public method and chosen support do not create an account or diagnose a number",
+    "Pending and failed saves preserve the answer and show no false success; retry saves it",
+    "Public demo enters a real native attempt and assistance survives reload",
+    "Native feedback returns to the notebook and Today resumes the same saved activity",
+    "C2 chosen help is integrated in native feedback and diary; original and V1 contract preserved",
+    "Assisted correct answer remains distinct from independent and delayed transfer",
+    "Loaded typography, primary control sizes and local high-contrast reader remain available",
+    "Logout and a new session cannot read the previous learner’s work",
+    "Legacy native practice and diary retain their labels and studio destinations"
+  ],
+  "api_usd_estimated": "0.189176",
+  "credits_before_usd": "50.00",
+  "pending_run": "a4f23aad-9273-4934-942c-5b2dc9c19b6e",
+  "excluded": [
+    "first failed TLS handshake before inference",
+    "cancelled automated retry before dispatch",
+    "historical unpriced usage",
+    "human acceptance",
+    "production recovery",
+    "CI pass"
+  ]
+}

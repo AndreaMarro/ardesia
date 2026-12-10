@@ -86,6 +86,34 @@
       "type": "documents"
     },
     {
+      "from": "WORK-PAPERCLIP-LOCAL-BOOTSTRAP",
+      "id": "E-PC10-01",
+      "reason": "Configurazione locale e ricevute delle inferenze.",
+      "to": "EVIDENCE-PAPERCLIP-20261210",
+      "type": "supported_by"
+    },
+    {
+      "from": "WORK-QUADERNO-ESSENZIALE-20261209",
+      "id": "E-PC10-02",
+      "reason": "Azione dopo aiuto e collaudo locale su #399.",
+      "to": "EVIDENCE-PAPERCLIP-20261210",
+      "type": "supported_by"
+    },
+    {
+      "from": "WORK-C1-C6-QUADERNI",
+      "id": "E-PC10-03",
+      "reason": "Sei schede draft in AND-7, riesame AND-11.",
+      "to": "EVIDENCE-PAPERCLIP-20261210",
+      "type": "supported_by"
+    },
+    {
+      "from": "WORK-CORPUS-RECONCILE",
+      "id": "E-PC10-04",
+      "reason": "AND-5 delimita la diagnosi, senza sostituire le prove storiche.",
+      "to": "EVIDENCE-PAPERCLIP-20261210",
+      "type": "supported_by"
+    },
+    {
       "from": "SESSION-20261208-STUDENTE",
       "id": "E-STUDENT-20261208-001",
       "reason": "Continuità del progetto nella memoria canonica",
@@ -5788,10 +5816,10 @@
   "entry_id": "PROJECT-CRIC",
   "manifest": {
     "counts": {
-      "edges": 874,
-      "nodes": 242,
-      "record_files": 10,
-      "sources": 640
+      "edges": 878,
+      "nodes": 243,
+      "record_files": 11,
+      "sources": 642
     },
     "generator": "bin/cric_memory.py",
     "inputs": [
@@ -5844,11 +5872,15 @@
         "sha256": "9fb604ca3c81b996a5137153f75862e851513da862367ae428b838d3acdc1ca7"
       },
       {
+        "path": "docs/cric-memory/records/90-paperclip-20261210.json",
+        "sha256": "ab7ddd51724a801d14d108ff59cc992910960094df6c316045bf96c166b87e8c"
+      },
+      {
         "path": "docs/cric-memory/viewer.template.html",
         "sha256": "537f28ebe91737c97df35edb3279dc06f556f841581fd2d0d1de7feee10db944"
       }
     ],
-    "source_hash": "d090823d4265c3aaeee56e3e83a46aba8ac0833f6068f8c3554a5ce43c8ec037"
+    "source_hash": "867d020d7005474236652cecabacc8cb6b128d93b4d7f955300352456caecbfb"
   },
   "nodes": [
     {
@@ -10612,6 +10644,32 @@
         "rettifica"
       ],
       "title": "Paperclip: incarico reale e rettifica delle inferenze",
+      "type": "evidence",
+      "work_status": "completed"
+    },
+    {
+      "acceptance_status": "not_applicable",
+      "evidence_status": "observed",
+      "id": "EVIDENCE-PAPERCLIP-20261210",
+      "observed_at": "2026-12-10",
+      "recorded_at": "2026-12-10",
+      "sources": [
+        {
+          "observed_at": "2026-12-10",
+          "path": "docs/cric-memory/evidence/paperclip-20261210/receipt.json"
+        },
+        {
+          "path": "docs/ops/ARDESIA-RUNLOG.md#sessione-20261210-paperclip"
+        }
+      ],
+      "summary": "Contributi AND-4–11 acquisiti. AND-12 solo per escalation. PR #399 in bozza, riprova dopo aiuto accessibile nel browser locale. Produzione e corpus non risolti.",
+      "tags": [
+        "Paperclip",
+        "CRIC",
+        "diario",
+        "C1-C6"
+      ],
+      "title": "Paperclip · sei esecutori e due revisioni su CRIC",
       "type": "evidence",
       "work_status": "completed"
     },

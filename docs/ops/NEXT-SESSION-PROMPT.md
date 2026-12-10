@@ -1,3 +1,14 @@
+# Ripresa CRIC · 10 dicembre 2026
+
+[RUNLOG](ARDESIA-RUNLOG.md#sessione-20261210-paperclip) · [ricevute](../cric-memory/evidence/paperclip-20261210/receipt.json) · [candidata #399](https://github.com/AndreaMarro/ardesia/pull/399). Rieseguire lo stato e riconciliare eventuali nuove head.
+
+1. **Disponibilità.** Verificare autorizzazioni e quote Turso per produzione e preview separate. Esigere health e lettura corso autorizzata. Non cambiare piani, dati o chiavi.
+2. **Corpus.** Riesaminare i log #399 e la prima divergenza C2. Confrontare la prova browser 035 e i consumer sul tree integrabile. Nessuna sostituzione automatica dei pin.
+3. **Studente.** Provare dopo aiuto la nuova famiglia e il richiamo differito con persone. Verificare le schede AND-7/11 e l’accesso lettore ai sei notebook, senza duplicarli.
+4. **Paperclip.** Leggere roles.json e status.py nel percorso indicato nel RUNLOG. I risultati sono nei ticket esistenti. Per nuovi incarichi prepare_task.py prepara un input specifico. Prima del dispatch verificare ancora costo, limiti e disponibilità effettiva. Non riavviare la configurazione iniziale. Astra solo per conflitti reali.
+
+---
+
 # Ripresa CRIC — Paperclip e correzione ottica, 9 dicembre 2026
 
 Leggere [checkpoint e ricevute](../cric-memory/evidence/paperclip-optics-20261209/README.md) e [RUNLOG](ARDESIA-RUNLOG.md#sessione-20261209-paperclip-ottica). AND-2/AND-3 riusciti; il secondo ha prodotto test indipendente e patch candidata: 143 falsi stati «a fuoco» riprodotti nell’originale, zero errori nella candidata su 1.160.166 stati UI più 17 casi. Nove osservazioni candidate in 3D e Tavola 2D sono conformi. Due inferenze AND-2 sono correttamente contabilizzate; il consumo del tentativo AND-3 interrotto 43ac è indisponibile, non zero. AND-1 resta bloccato.
