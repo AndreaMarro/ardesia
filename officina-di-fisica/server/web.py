@@ -185,8 +185,12 @@ class Handler(BaseHTTPRequestHandler):
             "Content-Security-Policy",
             "default-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; form-action 'self'",
         )
-        if getattr(self, "cookie_header", None):
-            self.send_header("Set-Cookie", self.cookie_header)
+        # A session is staged before the transaction commits. A rollback or failed
+        # commit must not replace the browser’s current session.
+        pending_cookie = getattr(self, "cookie_header", None)
+        self.cookie_header = None
+        if 200 <= status < 400 and pending_cookie:
+            self.send_header("Set-Cookie", pending_cookie)
         for k, v in (headers or {}).items():
             self.send_header(k, v)
         self.end_headers()

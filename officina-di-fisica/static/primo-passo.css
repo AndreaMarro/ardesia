@@ -1,0 +1,37 @@
+.first-example { max-width: 48rem; margin-inline: auto; overflow-wrap: anywhere; }
+.first-example fieldset { min-width: 0; margin: 1.7rem 0 0; padding: 0; border: 0; }
+.first-example legend, .first-example [data-step-retry] > label {
+  display: block; padding: 0; font-weight: 700; line-height: 1.45;
+}
+.first-example .step-choices {
+  display: grid; gap: .65rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
+}
+.first-example .step-choices .choice {
+  display: flex; align-items: center; gap: .7rem; min-height: 3.45rem;
+  padding: .85rem 1rem; margin: 0; border: 1px solid #829392; border-radius: .4rem; cursor: pointer;
+}
+.first-example .choice input { margin: 0; width: 1.15rem; height: 1.15rem; accent-color: #2448a1; }
+.first-example .choice:has(input:checked) { border-color: #2448a1; background: #edf3ff; color: #172b30; }
+.first-example .step-input { display: flex; flex-wrap: wrap; align-items: center; gap: .7rem; margin-top: .5rem; }
+.first-example [data-step-number] {
+  width: 8rem; max-width: 100%; min-height: 2.8rem; font-size: 1.15rem;
+  padding: .5rem .75rem; background: #fff; border: 1px solid #526965; border-radius: .35rem; color: #172b30;
+}
+.first-example [data-step-number][aria-invalid] { border-color: #993c20; }
+.first-example :is(input, button, a, h2):focus-visible { outline: 3px solid #2448a1; outline-offset: 3px; }
+.first-example :is(h2, input) { scroll-margin-top: 7rem; }
+.first-example .actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1rem; }
+.first-example :is(button, .button) { min-height: 2.75rem; max-width: 100%; white-space: normal; }
+.first-example .step-check, .first-example [data-step-result]:not(:empty) {
+  padding: .75rem 1rem; margin-block: 1rem; border-left: 4px solid #2448a1; background: #edf3ff; color: #172b30;
+}
+.first-example [data-step-result] p { margin: 0; }
+.first-example [data-result="correct"] strong { color: #155d45; }
+.first-example [data-step-result]:is([data-result="review"], [data-result="invalid"]) {
+  background: #fff4eb; border-color: #993c20;
+}
+.first-example [data-step-feedback][data-result="review"] h2:first-child { color: #923c21; }
+@media (max-width: 36rem) {
+  .first-example .step-choices { grid-template-columns: 1fr; }
+  .first-example .actions > * { width: 100%; justify-content: center; }
+}

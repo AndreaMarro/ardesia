@@ -135,7 +135,11 @@ class Primary:
 
     def commit(self):
         self.finish_snapshot()
-        self.connection.commit()
+        try:
+            self.connection.commit()
+        except (ValueError, ConnectionError, TimeoutError) as exc:
+            # The server may have committed already. Do not retry a write automatically.
+            raise Problem("Salvataggio non confermato. Controlla lo stato prima di ripetere l’operazione.", 503) from exc
         self.release_writer()
 
     def close(self):

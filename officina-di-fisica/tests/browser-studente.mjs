@@ -93,6 +93,51 @@ try {
   await page.locator('.student-course').first().waitFor();
   assert.equal(await page.locator('.student-course').count(), 6);
   assert.equal(await page.locator('main [data-notebook-pilot], main a[href^="#corso/"]').count(), 0);
+  // The public examples must work from the course list without another API request.
+  {
+    const examples = [
+      ['C1', 1, -3, 320], ['C2', 2, 8, 390], ['C3', 0, 40, 1280],
+      ['C4', 1, 4, 320], ['C5', 2, 40, 390], ['C6', 0, 6, 1280],
+    ];
+    for (const [course, answer, expected, width] of examples) {
+      await page.setViewportSize({ width, height:900 });
+      await page.locator(`main a[href="#microcorsi/${course}/prova"]`).click();
+      const example = page.locator(`main [data-first-example="${course}"]`);
+      await example.waitFor();
+      assert.equal(await page.locator('main [data-public-only]').count(), 1);
+      assert.equal(await page.locator('main [data-notebook-pilot], main [data-native-practice], main a[href^="#corso/"], main a[href^="#accedi"]').count(), 0);
+      const choice = example.locator('[data-step-choice]');
+      assert.equal(await choice.locator('input[type="radio"]').count(), 3);
+      for (const [index, status] of [[(answer + 1) % 3, 'review'], [answer, 'correct']]) {
+        await choice.locator(`input[value="${index}"]`).check();
+        await choice.locator('button[type="submit"]').click();
+        assert.equal(await example.locator('[data-step-feedback]').getAttribute('data-result'), status);
+        assert.ok((await example.locator('#step-why').innerText()).trim());
+      }
+      const number = example.locator('[data-step-number]');
+      const checkAnswer = async status => {
+        await example.locator('[data-step-retry] button[type="submit"]').click();
+        assert.equal(await example.locator('[data-step-result]').getAttribute('data-result'), status);
+      };
+      await checkAnswer('invalid');
+      await number.fill('0');
+      await checkAnswer('review');
+      await number.fill(String(Math.abs(expected)));
+      if (expected < 0) await example.locator('[data-step-sign]').click();
+      assert.equal(await number.inputValue(), String(expected));
+      await checkAnswer('correct');
+      await noOverflow();
+      await example.locator('[data-step-reset]').click();
+      assert.equal(await choice.locator('input:checked').count(), 0);
+      assert.equal(await example.locator('[data-step-retry]').count(), 0);
+      await example.locator('a[href="#microcorsi"]').click();
+      await page.locator('.student-course').first().waitFor();
+      assert.equal(new URL(page.url()).hash, '#microcorsi');
+      assert.deepEqual(requestsDuringOutage, ['GET /api/state']);
+    }
+    await page.setViewportSize({ width:1280, height:900 });
+    record('All six public exercises, contextual corrections and signed retries work during an outage without additional API requests');
+  }
   await page.locator('main a[href="#metodo"]').click();
   await page.locator('[data-first-step] [value="units"]').check();
   await page.locator('[data-first-step] button').click();
@@ -105,6 +150,27 @@ try {
     assert.equal(await page.locator('main form, main [data-native-practice]').count(), 0);
     assert.doesNotMatch(await page.locator('main').innerText(), /private backend detail/);
   }
+  await visit('quaderno/esempio');
+  await page.locator('.jb-book').waitFor();
+  assert.ok(await page.locator('.jb-track [data-day]').count()>4);
+  const activeDate=()=>page.locator('.jb-axis [aria-current=date]').getAttribute('data-day');
+  await page.locator('[data-latest]').click();
+  const initialDate=await activeDate();
+  await page.getByRole('button',{name:'Giorno precedente'}).click();
+  assert.notEqual(await activeDate(),initialDate);
+  await page.locator('.jb-axis [aria-current=date]').press('ArrowRight');
+  assert.equal(await activeDate(),initialDate);
+  await page.locator('[data-topic]').selectOption('C2');
+  assert.equal(await page.locator('.jb-entry').count(),1);
+  await page.locator('.jb-path [data-event]').first().click();
+  assert.equal(await activeDate(),'2026-12-02');
+  await captureViewports('diario-esempio');
+  await page.setViewportSize({width:1280,height:900});
+  await page.locator('[data-topic]').selectOption('C1');
+  await page.locator('[data-jump]').selectOption('2026-12-10');
+  assert.equal(await page.locator('.jb-track [aria-current=date].jb-future').count(),1);
+  assert.equal(await page.locator('[data-native-diary]').count(),0);
+  record('Illustrative journal navigates by day, keyboard, topic and linked steps without private requests');
   assert.deepEqual(requestsDuringOutage, ['GET /api/state']);
   await page.locator('.student-mast > nav a[href="#oggi"]').click();
   await page.locator('.student-hero').waitFor();
@@ -112,7 +178,7 @@ try {
   await page.locator('[data-retry-session]').click();
   await page.locator('main a[href="#accedi/entra/oggi"]').waitFor();
   assert.equal(await page.locator('[data-public-only]').count(), 0);
-  record('Failed state load leaves only public courses and the unsaved C2 example, then reconnects');
+  record('Failed state load permits only bundled public activities, then reconnects');
   assert.equal(await page.locator('.student-mast > nav a').count(),3);
   assert.equal((await api('/state')).user, null);
   visualChecks.typography = await page.evaluate(async () => {
@@ -237,6 +303,8 @@ try {
   assert.equal(await page.locator('[data-student-suggestion]').count(),1);
   const diaryLinks = await page.locator('[data-native-diary]').evaluateAll(links=>links.map(el=>el.dataset.run+'/'+el.dataset.index));
   assert.ok(diaryLinks.length>0); assert.equal(new Set(diaryLinks).size,diaryLinks.length,'The suggested diary case must not be duplicated in history');
+  assert.equal(await page.locator('.jb-book').count(),1);
+  assert.equal(await page.locator('.jb-track [aria-current=date]').count(),1);
   await captureViewports('notebook');
   const observed=(await api('/v2/courses/C2/error-diary?page=1&minutes=5')).items.find(e=>e.run===original.id).observed;
   assert.ok(Number.isFinite(observed.assistedCorrectAt)); assert.equal(observed.transferAt,null); assert.equal(observed.delayedAt,null);

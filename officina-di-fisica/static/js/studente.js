@@ -1,12 +1,14 @@
-import { api, esc, main, state, refresh, link, date, runAction, startRun } from './ui.js';
+import { mountBook, sample } from './giornale.js';
+import { api, typeset, esc, main, state, refresh, link, date, runAction, startRun } from './ui.js';
 import { login } from './account.js';
 import { courseProfiles, diaryCourses, evidenceLabel, todaySuggestion } from './studente-model.js';
 import { mountC2Help } from './c2-aiuti.js';
 import { notebookPilots } from './notebook-pilots.js';
+import { firstExample, isFirstExample } from './primo-passo.js';
 
 const page = (body, cover = false) => '<div class="student-page ' + (cover ? 'student-cover' : 'student-working-page') + '">' + body + '</div>';
 const stateTag = entry => { const s = evidenceLabel(entry); return `<span class="student-state" data-state="${s.key}">${s.label}</span>`; };
-const diaryRoute = course => 'studio/diario/' + encodeURIComponent(course) + '/1/5';
+const diaryRoute = (course,n=1) => 'studio/diario/' + encodeURIComponent(course) + '/' + n + '/5';
 const shortDate = seconds => new Intl.DateTimeFormat('it-IT', { day:'numeric', month:'long' }).format(seconds * 1000);
 
 function fluidFigure() {
@@ -33,7 +35,7 @@ function welcome(publicOnly = false) {
   main.innerHTML = page(`<section class="student-hero"><div><p class="student-kicker">Fisica per Medicina · con Andrea Marro</p>
     <h1>Il primo passo diventa più chiaro.</h1><p class="student-lead">Quando un esercizio ti blocca, partiamo dal passaggio che manca. Una spiegazione, una prova da solo, un punto da cui riprendere.</p>
     <div class="actions">${link('Prova un primo passo', 'metodo', true)}${link('Esplora i sei microcorsi', 'microcorsi')}</div>
-    <p class="student-note">L’esempio iniziale si prova senza registrazione.</p></div>${fluidFigure()}</section>
+    <p class="student-note">L’esempio iniziale si prova senza registrazione.</p><a href="#quaderno/esempio">Sfoglia il diario di esempio →</a></div>${fluidFigure()}</section>
     <section class="student-divider"><p class="student-kicker">Il metodo</p><h2>Seguire una soluzione è l’inizio.</h2>${publicOnly ? '<p>Scegli il primo passo, confrontalo con la soluzione e verifica il risultato. Puoi ripetere l’esempio tutte le volte che vuoi.</p>' : methodSteps()}</section>
     <section class="student-divider"><h2>Un docente, anche fra un incontro e l’altro.</h2><p>La proposta unisce microcorsi in piccolo gruppo, esempi spiegati e pratica personale. ${publicOnly ? 'Calendario e condizioni dei nuovi incontri sono da confermare.' : 'Puoi già provare i materiali e il quaderno; calendario e condizioni dei nuovi incontri sono da confermare.'}</p>
     <div class="actions">${link('Vedi i microcorsi', 'microcorsi')}${publicOnly ? '' : link('Accedi al tuo quaderno', 'accedi/entra/oggi')}</div></section>`, true);
@@ -47,8 +49,8 @@ function entryLink(entry, course, label = 'Riprendi questo passaggio', primary =
   return `<a class="button${primary ? ' solid' : ''}" data-native-diary data-run="${esc(entry.run)}" data-index="${entry.index}" href="#${diaryRoute(course)}">${esc(label)}</a>`;
 }
 
-function bindDiaryLinks() {
-  for (const a of main.querySelectorAll('[data-native-diary]')) a.addEventListener('click', event => {
+function bindDiaryLinks(root=main) {
+  for (const a of root.querySelectorAll('[data-native-diary]')) a.addEventListener('click', event => {
     if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
     // The chosen case belongs to the destination entry, not the page we leave.
@@ -91,37 +93,63 @@ function courses(selected, publicOnly = false) {
     return `<article class="student-course" id="microcorso-${id}"><span class="student-course-code">${id}</span><div><h2>${profile.title}</h2><p>${profile.focus}</p>
       <details${selected === id ? ' open' : ''}><summary>Obiettivo e prerequisiti</summary><dl><dt>Da dove partiamo</dt><dd>${profile.prerequisite}</dd><dt>Su cosa lavoriamo</dt><dd>${profile.goal}</dd></dl>
       <p class="student-note">Programma dettagliato, lezioni, esempi e fascicoli sono nel percorso. Lo stato di revisione dei materiali resta quello dell’edizione.</p></details></div>
-      <div class="student-course-aside"><span>Incontri in preparazione</span><p>${profile.hours} ore proposte<br>Calendario da confermare</p>${course ? link(course.owned ? 'Apri i materiali' : 'Esplora il programma', 'corso/' + id) : '<span>Catalogo temporaneamente indisponibile</span>'}
+      <div class="student-course-aside">${link('Prova un esercizio di ' + id, 'microcorsi/' + id + '/prova', true)}
+      <span>Incontri in preparazione</span><p>${profile.hours} ore proposte<br>Calendario da confermare</p>${course ? link(course.owned ? 'Apri i materiali' : 'Esplora il programma', 'corso/' + id) : '<span>Catalogo temporaneamente indisponibile</span>'}
       ${pilot ? `<p class="student-note">Esempio pilota in NotebookLM · bozza</p><a class="button" data-notebook-pilot="${id}" href="${esc(pilot.url)}" target="_blank" rel="noopener noreferrer">Apri l’esempio nel notebook</a>` : ''}</div></article>`;
   }).join('');
-  main.innerHTML = page(`<p class="student-kicker">Sei microcorsi · un metodo comune</p><h1>Scegli il passaggio da chiarire.</h1><p class="student-lead">Puoi concentrarti su un argomento o collegare più temi nel ripasso complessivo. ${publicOnly ? 'Qui puoi consultare gli obiettivi e i prerequisiti.' : 'I percorsi digitali si aprono con gli accessi già previsti dal tuo quaderno.'}</p>
+  main.innerHTML = page(`<p class="student-kicker">Sei microcorsi · un metodo comune</p><h1>Scegli il passaggio da chiarire.</h1><p class="student-lead">Per ogni corso puoi provare un esercizio e rifarlo con dati diversi, senza registrarti. ${publicOnly ? 'Qui puoi consultare gli obiettivi e i prerequisiti.' : 'I percorsi digitali si aprono con gli accessi già previsti dal tuo quaderno.'}</p>
     <div class="student-course-list">${list}</div><section class="student-divider"><h2>Come saranno gli incontri</h2><p>La proposta prevede gruppi di 6–10 studenti, lezioni online con Andrea e materiali di lavoro. Prezzi, date, attivazione dei gruppi e ruolo del ripasso C6 devono essere confermati prima dell’iscrizione.</p>
     <p class="student-note">Questa pagina non accetta prenotazioni o pagamenti. ${publicOnly ? '' : 'Ogni notebook collegato contiene un esempio pilota con fonti proprie; puoi riportare volontariamente un dubbio nel tuo quaderno. Le risposte date in NotebookLM non vengono sincronizzate.'}</p>${link('Prima, prova il metodo', 'metodo', true)}</section>`);
   if (selected) main.querySelector('#microcorso-' + selected)?.scrollIntoView({ block:'start' });
 }
 
+function sampleBook(){
+  main.innerHTML = page(`<p class="student-kicker">Esempio interattivo · dati inventati</p><h1>Diario di studio</h1>
+    <section class="jb" aria-label="Diario di esempio"></section>
+    <div class="actions">${link('Prova un esercizio','microcorsi',true)}${link('Torna a Oggi','oggi')}</div>`);
+  mountBook(main.querySelector('.jb'), {...sample(),example:true});
+}
 async function notebook() {
   await refresh();
   if (!state.user) return login(['entra','quaderno']);
   const [study, pages] = await Promise.all([api('/studio'), loadDiaries()]);
-  const entries = pages.flatMap(p => p.items.map(entry => ({ entry, course:p.course }))).sort((a,b) => b.entry.at - a.entry.at);
-  const total = pages.reduce((n,p) => n + p.total, 0);
-  const suggestion = todaySuggestion(pages);
-  const historyEntries = suggestion ? entries.filter(({ entry }) => entry.run !== suggestion.entry.run || entry.index !== suggestion.entry.index) : entries;
-  const next = suggestion ? `<section class="student-suggestion" data-student-suggestion aria-labelledby="student-next-title"><p class="student-kicker">Un passaggio da riprendere</p>
-    ${stateTag(suggestion.entry)}<h2 id="student-next-title">${esc(suggestion.entry.title)}</h2><p>${esc(suggestion.entry.next.reason)}</p>
-    <p class="student-note">Tentativo del ${esc(date(suggestion.entry.at))}. La proposta segue i passaggi registrati nel diario.</p>
-    ${entryLink(suggestion.entry, suggestion.course, 'Riprendi da qui', true)}</section>` : '';
-  main.innerHTML = page(`<p class="student-kicker">Tentativi, aiuti e riprese</p><h1>Il mio quaderno</h1><p class="student-lead">Ritrovi che cosa hai provato e da dove continuare. Una risposta corretta con aiuto resta distinta da una nuova prova svolta da solo.</p>
-    ${next}<section class="student-diary-list" aria-labelledby="student-history-title"><h2 id="student-history-title">${suggestion ? 'Gli altri passaggi' : 'Passaggi da riprendere'}</h2>${historyEntries.map(({ entry, course }) => `<article class="student-diary-entry">${stateTag(entry)}<h3>${esc(entry.title)}</h3><p>${esc(entry.next.reason)}</p>
-      <p class="student-note">Diario ${esc(course)} · tentativo del ${esc(date(entry.at))}${Number.isFinite(entry.observed?.due) && !Number.isFinite(entry.observed?.delayedAt) ? ' · ripresa dal ' + esc(shortDate(entry.observed.due)) : ''}</p>
-      ${entryLink(entry, course, 'Rivedi tentativo e recupero')}</article>`).join('') || (suggestion ? '<p>Il passaggio proposto qui sopra è l’unico attualmente presente nel diario.</p>' : '<p>Non ci sono errori da riprendere nel diario. Le attività registrate restano nella sezione «Le ultime attività», qui sotto.</p>')}</section>
-    ${total > entries.length ? '<p class="student-note">Qui trovi ' + entries.length + ' casi recenti su ' + total + '. Il diario completo conserva anche i precedenti.</p>' : ''}
-    <div class="actions">${link('Apri il diario completo', 'studio/diario')}${link('Scegli un esercizio', 'microcorsi')}</div>
-    <section class="student-divider"><h2>Le ultime attività</h2>${study.lastRuns.slice(0,5).map(r => `<p>${link((r.finished ? 'Rivedi' : 'Riprendi') + ' · ' + r.course + ' · ' + date(r.start), 'prova/' + encodeURIComponent(r.id))}</p>`).join('') || '<p>Nessuna attività ancora registrata.</p>'}
-    <p>${link('Letture, note e account', 'studio')}</p></section>
+  const current = state.draftSession;
+  const flatten = ps => ps.flatMap(p=>p.items.map(entry=>({entry,course:p.course,page:p.page})));
+  const pending = ps => ps.filter(p=>p.page*p.pageSize<p.total);
+  let earlier=pending(pages);
+  const load=async()=>{
+    const older=await Promise.all(earlier.map(p=>api('/v2/courses/'+encodeURIComponent(p.course)+'/error-diary?page='+(p.page+1)+'&minutes=5')));
+    if (!state.user || current!==state.draftSession) throw Error('Sessione cambiata');
+    earlier=pending(older);
+    return {rows:flatten(older),more:earlier.length?load:null};
+  };
+  const suggestion=todaySuggestion(pages);
+  main.innerHTML=page(`<p class="student-kicker">Diario di studio · Fisica</p><h1>Il mio quaderno</h1>
+    <section class="jb" aria-label="Diario per giorno e argomento"></section>
+    ${suggestion?`<section class="student-divider" data-student-suggestion><h2>Da dove ripartire</h2>${stateTag(suggestion.entry)}<h3>${esc(suggestion.entry.title)}</h3><p>${esc(suggestion.entry.next.reason)}</p>
+    <a href="#${diaryRoute(suggestion.course)}" class="button solid" data-suggested-run>Riprendi da qui</a></section>`:''}
+    <div class="actions">${link('Apri il diario completo','studio/diario')}${link('Scegli un esercizio','microcorsi')}</div>
+    <section class="student-divider"><details><summary>Le ultime attività</summary>${study.lastRuns.slice(0,5).map(r=>`<p>${link((r.finished?'Rivedi':'Riprendi')+' · '+r.course+' · '+date(r.start),'prova/'+encodeURIComponent(r.id))}</p>`).join('')||'<p>Nessuna attività ancora registrata.</p>'}
+    <p>${link('Letture, note e account','studio')}</p></section>
     <section class="student-divider" data-external-reports></section>`);
-  bindDiaryLinks();
+  if(suggestion){
+    main.querySelector('[data-suggested-run]').addEventListener('click',event=>{
+      if(event.button || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey)return;
+      event.preventDefault();
+      history.pushState({diary:{session:current,run:suggestion.entry.run,index:suggestion.entry.index}},'',event.currentTarget.href);
+      window.dispatchEvent(new Event('hashchange'));
+    });
+  }
+  const errors=flatten(pages);
+  const known=new Set(errors.map(x=>x.entry.run));
+  const recent=study.lastRuns.filter(r=>!known.has(r.id)).map(r=>({course:r.course,entry:{
+    activity:true,at:r.start,run:r.id,index:-1,finished:r.finished,skill:'Attività '+r.course,
+    title:(courseProfiles[r.course]?.title || r.course) + ' · '+(r.mode==='exam'?'Simulazione':'Esercitazione')
+  }}));
+  mountBook(main.querySelector('.jb'),{rows:[...errors,...recent],now:pages[0]?.now??Math.floor(Date.now()/1000),more:earlier.length?load:null,
+    open:({entry,course,page:n})=>entry.activity?link(entry.finished?'Rivedi l’attività':'Continua l’attività','prova/'+encodeURIComponent(entry.run)):`<a data-native-diary data-run="${esc(entry.run)}" data-index="${entry.index}" href="#${diaryRoute(course,n)}">Apri il tentativo e il recupero →</a>`,
+    ink:root=>{bindDiaryLinks(root);typeset(root);}
+  });
   const reports = main.querySelector('[data-external-reports]');
   await (await import('./external-reports.js')).mountExternalReports(reports);
 }
@@ -177,20 +205,24 @@ function method(part, publicOnly = false) {
 
 // No user data, notebook links, account actions or writes in this path.
 export function publicStudentPage(route, parts = []) {
+  if(route==='quaderno' && parts.length===1 && parts[0]==='esempio') {sampleBook();return;}
   if (route === 'oggi' && !parts.length) welcome(true);
+  else if (route === 'microcorsi' && isFirstExample(parts)) firstExample(main, parts[0], courseProfiles[parts[0]].title);
   else if (route === 'microcorsi' && parts.length <= 1) courses(parts[0], true);
   else if (route === 'metodo' && !parts.length) method(undefined, true);
   else main.innerHTML = page(`<h1>Questa pagina richiede una connessione al servizio.</h1>
-    <div class="actions">${link('Prova l’esempio sui fluidi', 'metodo', true)}${link('Esplora i microcorsi', 'microcorsi')}</div>`);
+    <div class="actions">${link('Sfoglia il diario di esempio', 'quaderno/esempio', true)}${link('Esplora i microcorsi', 'microcorsi')}</div>`);
   main.insertAdjacentHTML('afterbegin', `<div class="notice" role="status" data-public-only>
-    Il quaderno e i materiali riservati sono temporaneamente indisponibili. Puoi consultare i sei microcorsi e provare l’esempio sui fluidi. Le risposte non vengono salvate.
+    Il quaderno e i materiali riservati sono temporaneamente indisponibili. Puoi provare un esercizio per ciascuno dei sei microcorsi e l’esempio sui fluidi. Le risposte non vengono salvate.
     <button type="button" data-retry-session>Riprova a connetterti</button></div>`);
   main.querySelector('[data-retry-session]').onclick = () => location.reload();
 }
 
 export async function studentPage(route, parts = []) {
   if (route === 'oggi') await today();
+  else if (route === 'microcorsi' && isFirstExample(parts)) firstExample(main, parts[0], courseProfiles[parts[0]].title);
   else if (route === 'microcorsi') courses(parts[0]);
+  else if (route === 'quaderno' && parts.length===1 && parts[0]==='esempio') sampleBook();
   else if (route === 'quaderno') await notebook();
   else method(parts[0]);
 }

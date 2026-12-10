@@ -143,6 +143,17 @@ export async function runPage(id, initial, returnDraft) {
       run.items.length - 1,
     );
   const jump = (n) => go('prova/' + id + '/' + n);
+  // Student answer errors belong to the form that initiated the request.
+  const onResponse = (selector, event, handler) =>
+    on(selector, event, async (e, el) => {
+      const status = studentShell ? el.closest('#response')?.querySelector('#action-status') : null;
+      try {
+        return await handler(e, el);
+      } catch (error) {
+        if (!status?.isConnected) throw error;
+        status.textContent = error.message || String(error);
+      }
+    });
   const send = async (action, extra = {}) => {
     const status = studentShell ? main.querySelector('#action-status') : null;
     if (studentShell) {
@@ -229,7 +240,7 @@ export async function runPage(id, initial, returnDraft) {
       recovery = montaRecupero(main.querySelector('.question-shell'), entry, run, q);
     }
     $$('[data-jump]').forEach((el) => (el.onclick = () => jump(Number(el.dataset.jump))));
-    on('#response', 'submit', async (e, f) => {
+    onResponse('#response', 'submit', async (e, f) => {
       const value = new FormData(f).get('value');
       if (value === null || String(value).trim() === '') throw Error('Scegli o inserisci una risposta.');
       await send('answer', { value });
@@ -238,7 +249,7 @@ export async function runPage(id, initial, returnDraft) {
     on('#next', 'click', () => jump(idx + 1));
     on('#hint', 'click', () => send('hint'));
     on('#reveal', 'click', () => send('reveal'));
-    on('#blank', 'click', () => {
+    onResponse('#blank', 'click', () => {
       if (confirm('Confermi l’omissione definitiva di questo quesito?')) return send('blank');
     });
     on('#finish', 'click', () => {
