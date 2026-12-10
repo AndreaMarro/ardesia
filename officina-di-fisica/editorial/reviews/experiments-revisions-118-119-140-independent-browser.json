@@ -68,6 +68,7 @@
       "server/adapters/hosted_transfer.py": "b3e7d7894b4ed207dd8e2cb5c3be40a48a7e2f9ba9301e763b5ae17ed6d0d9d5",
       "server/adapters/learning_repository.py": "69bb24698577f3edeb1d8fa84d18a404e34cf5e6619dd861aa3ba6e8c60ba487",
       "server/adapters/migrations.py": "d0e262abde2ecc9f22b04504749c4f067827d76c2152fd72335196416a73e465",
+      "server/adapters/neon_archive.py": "50c2a63317c5294d96785dc11d98c6d0c124e31668b11f1f6558646c0f8db178",
       "server/adapters/orders.py": "71e374176da5ec20d0b1aa91296d5b3ba694c05546aba046882dbe138ff22b3e",
       "server/adapters/providers.py": "f37b7edf4d70269db25b7970ddf0fd30a604db15f602d4f7ebae9466dde17550",
       "server/adapters/publication.py": "5c652b4d48350164af45059ac35050c0e34bb0b67515e79005dd7d2458d15cde",
@@ -103,8 +104,8 @@
       "server/learning.py": "518a5ccb6e0e250afa354eec51f21a2036e944129eaca18bcf861fcde029f596",
       "server/method.py": "621ac9eeafd304ac10d2a8f061cce31a738b5990a7c04c77c0e86836033452f8",
       "server/printing.py": "39a13eab4b5c692b2d96ac0bf75e783704129138f5bf05dc7fe3978ed3606605",
-      "server/store.py": "ec6b25e347ab5c432ea4e1a01657d167583f63f10393d669084709dc683f02a8",
-      "server/web.py": "3a89dd577313e8e6b771c24fcd0f07655232e8a30d41fc770ff1a49349f8f111",
+      "server/store.py": "f60548e76bac29257fbaa095f7537711d73d131b74e1e16d573281f8fa3ad228",
+      "server/web.py": "7db502502f2ac61e6afaf52f1046edff3e356a9b8e0d2a15492b111f39175ef7",
       "static/banchi.css": "e7f77ff24d451bd5f77d2512d2ef2de089173e805a96e453dd7bf7dc2c5deed7",
       "static/figures/C1-Q008-1.svg": "6fff43981024c5897d51504b20ff39642b8a945301896b411fbb666a9b55dfd7",
       "static/figures/C1-Q008-2.svg": "e7654f92fe828d4e365ada9a67bd9f3be3c0a73fd6a408ac7d74fcfa41d56b3b",
@@ -282,7 +283,7 @@
       "static/identita/gesti.svg": "81876ddfaa2b3449b7ff898841296eabdf12fb06b31818a49f954c175ed7f265",
       "static/identita/segno.svg": "5cda75bb72e616b30793ff9c901be37f79ed515f1ee8db0f2423630bf817cdd2",
       "static/index.html": "ccdc165e68a698ad48db11229dfe596283a99f1ca8b93b5d21abbad447e07939",
-      "static/js/account.js": "74256853e630c17c5ac4f33b2cb898351e20cc4f0a4d47fa1e626fbd78a0ba65",
+      "static/js/account.js": "37dfc2930b10430b0952994aac18d275bb3eded73237bf83edf572a0f203da04",
       "static/js/anteprima.js": "141ccb1814a105bff935ee85847a92bba10a45885878bcf5abb0ab23af208bfa",
       "static/js/app.js": "51d466642452e53e655b6cfd7b099d16f5f79de0165a5ee96d612c8fe9f350c5",
       "static/js/ascolto.js": "4d39a6d70c7c4cd5137f2a9eccb1250cfa1816fd89b9047c3d371779a080b983",
@@ -547,9 +548,9 @@
       "tools/corpus_engineering/draft_import.py": "bac465af65d315fd8a0d10ad5608b344bb2cbcabfcdc8dcf73365cb5eff67ce4"
     },
     "protocolSha256": "c23abf00cb3665ac9d5b90c1f8256852045a7582fa5e8bae5acf31462b619ab8",
-    "sha256": "b9fa19b68afb957a16c10ac27bef8a5e2e0498ee6e75b0d646dd741b1e5409ee"
+    "sha256": "f7a1de4d30197d184f0ea4cd1efd1266f7c02cdc1eb565d5edc6e4337eae9744"
   },
-  "protocolSha256": "eb570b32791de5f9ce95d4f52fb4a0b5cec71dcb20348b5fabfa5086889be13f",
+  "protocolSha256": "feb08c6d91ca1cb97c3b4c786176797b57df972b16b72fa8ab0a70749d8a7469",
   "expectedEffectiveIds": [
     "SIM-C1-L001-01",
     "SIM-C1-L001-02",
@@ -1156,7 +1157,7 @@
         200
       ],
       "reading": null,
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L001-01-1280-native-bench.png",
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L001-01-1280-native-bench.png",
       "screenshotSha256": "fe732e9fe505ea81ff53ac05badfed6791f1cc5afaef14541f9b493928ab9c8b"
     },
     {
@@ -1474,7 +1475,7 @@
         64
       ],
       "reading": null,
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L001-02-1280-native-bench.png",
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L001-02-1280-native-bench.png",
       "screenshotSha256": "9119d0c8d7cdefc8e46771fb97920d4151ace6afc3d41076679d43926ca6b382"
     },
     {
@@ -2507,7 +2508,7 @@
         2.6
       ],
       "reading": null,
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L001-03-1280-native-bench.png",
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L001-03-1280-native-bench.png",
       "screenshotSha256": "d676c883fc567ba9f1ae8161f4de873e4afe742f039773e4481957ff65a3e060"
     },
     {
@@ -2759,7 +2760,7 @@
         64000
       ],
       "reading": null,
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L001-04-1280-native-bench.png",
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L001-04-1280-native-bench.png",
       "screenshotSha256": "5b3e0bf2fa6303f28d96c4699ec95ddbca0414721168c6e5373f1743d0c36915"
     },
     {
@@ -2880,7 +2881,7 @@
         180
       ],
       "reading": null,
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L001-05-1280-native-bench.png",
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L001-05-1280-native-bench.png",
       "screenshotSha256": "838d8122620f1acd2c418ed684174a6151f72af9fe7dadc6dfe069c10e70142c"
     },
     {
@@ -3130,10 +3131,10 @@
             }
           ]
         },
-        "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L001-06-1440-native-reading.png",
+        "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L001-06-1440-native-reading.png",
         "screenshotSha256": "88fdb24b59852a58a3b99b4ae03023ed5b88c8f7ad17ba586ec588fe94d29442"
       },
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L001-06-1440-native-bench.png",
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L001-06-1440-native-bench.png",
       "screenshotSha256": "4393d6cf0d1707f8175e422f87b0d00a02e62b792e07446ac7de167f5690ef2f"
     },
     {
@@ -3383,10 +3384,10 @@
             }
           ]
         },
-        "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L001-06-768-native-reading.png",
+        "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L001-06-768-native-reading.png",
         "screenshotSha256": "4f6c8a92bc50bdc8b9f84c9e3cd3f8ed752b37c5d0e788e845bb25b157c5db60"
       },
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L001-06-768-native-bench.png",
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L001-06-768-native-bench.png",
       "screenshotSha256": "e1a8561faa032d99c99416fca18330eb910432b0368a281e2a35e1014f70b983"
     },
     {
@@ -3636,10 +3637,10 @@
             }
           ]
         },
-        "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L001-06-320-native-reading.png",
+        "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L001-06-320-native-reading.png",
         "screenshotSha256": "69c18f338b872e8088a41530413fcf141f2bd57b3e32de98ecb0dfeadc09fb75"
       },
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L001-06-320-native-bench.png",
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L001-06-320-native-bench.png",
       "screenshotSha256": "73447070f0c31043cdf15f25f65b0cf60a70bedc8add3ebb908e9c6302b2e220"
     },
     {
@@ -3848,7 +3849,7 @@
         7.07
       ],
       "reading": null,
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L002-01-1280-native-bench.png",
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L002-01-1280-native-bench.png",
       "screenshotSha256": "d748665ff235cea8bbdb1d8cf718be127d8f6d929dad72275fcb9259e40287ee"
     },
     {
@@ -4040,7 +4041,7 @@
         5.83
       ],
       "reading": null,
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L002-02-1280-native-bench.png",
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L002-02-1280-native-bench.png",
       "screenshotSha256": "4130d304590447238c445f1aa9316cfa732f0b9f45d4440ea4c4da0347094e4c"
     },
     {
@@ -4229,7 +4230,7 @@
         3
       ],
       "reading": null,
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L002-03-1280-native-bench.png",
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L002-03-1280-native-bench.png",
       "screenshotSha256": "3c235310307c21e038d339f186f7f991834c29e75ac7e89e38d89322183de910"
     },
     {
@@ -4486,10 +4487,10 @@
             }
           ]
         },
-        "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L002-04-1440-native-reading.png",
+        "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L002-04-1440-native-reading.png",
         "screenshotSha256": "c5c8a8f4847f2b435f90066e1d4b974acbd5fb02725637de08283c2b46698835"
       },
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L002-04-1440-native-bench.png",
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L002-04-1440-native-bench.png",
       "screenshotSha256": "d87b2d1965465f9fc217bea85f8e8563d173d50b97772e5d28a2e6aa998f7f91"
     },
     {
@@ -4746,10 +4747,10 @@
             }
           ]
         },
-        "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L002-04-768-native-reading.png",
+        "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L002-04-768-native-reading.png",
         "screenshotSha256": "f83896a67ace42b7d186ffb44f73349a258f3721a8c63466c6722100835855af"
       },
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L002-04-768-native-bench.png",
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L002-04-768-native-bench.png",
       "screenshotSha256": "483831ac8d3ced25a65c0a079bc36f855058076016f71207c80782e13ffee8b2"
     },
     {
@@ -5006,10 +5007,10 @@
             }
           ]
         },
-        "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L002-04-320-native-reading.png",
+        "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L002-04-320-native-reading.png",
         "screenshotSha256": "b79bcd65d9cc88811e1aa7b2536745f398ef6c6b3d635ca2444aae518c51befe"
       },
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L002-04-320-native-bench.png",
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L002-04-320-native-bench.png",
       "screenshotSha256": "2a29f71ed32a17682ce5b3b77e6fb6b4eaf7b8228298b62e34a1da649099ddc0"
     },
     {
@@ -5442,7 +5443,7 @@
         3.75
       ],
       "reading": null,
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L005-01-1280-native-bench.png",
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L005-01-1280-native-bench.png",
       "screenshotSha256": "d851b741ac4b6f37032a9b8aea01db9a8c09d245f75109dd7ced68b7aa7a88cf"
     },
     {
@@ -5576,7 +5577,7 @@
         -2
       ],
       "reading": null,
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L005-02-1280-native-bench.png",
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L005-02-1280-native-bench.png",
       "screenshotSha256": "66b248d0a22b903c1498420e7900219fa0dcd943b730246ead1d500ea156fa4a"
     },
     {
@@ -5710,7 +5711,7 @@
         0
       ],
       "reading": null,
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L005-03-1280-native-bench.png",
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L005-03-1280-native-bench.png",
       "screenshotSha256": "d3150c1301a11b88ae27de5edf1291aad043571c0f74eed6a6a525e810ff1eee"
     },
     {
@@ -6248,7 +6249,7 @@
         -6
       ],
       "reading": null,
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L005-04-1280-native-bench.png",
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L005-04-1280-native-bench.png",
       "screenshotSha256": "acd647ed0d85ac4613b95e14a0fae397a901f5111ac9380aeecb07ade0d91cb7"
     },
     {
@@ -6563,10 +6564,10 @@
             }
           ]
         },
-        "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L005-05-1440-native-reading.png",
+        "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L005-05-1440-native-reading.png",
         "screenshotSha256": "e798f15051c412e155a8c37db9653d6bace29c2760bb8bbfd998235909d8f45d"
       },
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L005-05-1440-native-bench.png",
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L005-05-1440-native-bench.png",
       "screenshotSha256": "7ad692e04753a3ea75aa2505cfa3bd19e07cc92e30eed838dc2a82cf6c8f522e"
     },
     {
@@ -6881,10 +6882,10 @@
             }
           ]
         },
-        "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L005-05-768-native-reading.png",
+        "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L005-05-768-native-reading.png",
         "screenshotSha256": "c082676c02f1ab11120dab103b866c0d419ffbcefaa512baae675c25f9ee699d"
       },
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L005-05-768-native-bench.png",
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L005-05-768-native-bench.png",
       "screenshotSha256": "c5de85765d5fe5d130ea123e0116143b8f1a7ccd230ef3b4451833da89beccf9"
     },
     {
@@ -7199,10 +7200,10 @@
             }
           ]
         },
-        "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L005-05-320-native-reading.png",
+        "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L005-05-320-native-reading.png",
         "screenshotSha256": "29dfc3defae83e9da003c5bbafc7fa310736a03108f880a812544dfa1a726723"
       },
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L005-05-320-native-bench.png",
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L005-05-320-native-bench.png",
       "screenshotSha256": "7d159e04d1e935dca2e15b930a98c22c737f0f073b1492c6d2f450f13edb6092"
     },
     {
@@ -7549,7 +7550,7 @@
         18
       ],
       "reading": null,
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L005-06-1280-native-bench.png",
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L005-06-1280-native-bench.png",
       "screenshotSha256": "c8945fb2ba9c7eebc398943737cb4f5c238d208b3bfe53e9a40444d8444c6038"
     },
     {
@@ -7593,8 +7594,8 @@
         }
       },
       "ratio": 0.9999999999999992,
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L005-06-scale0-native-toggle.png",
-      "screenshotSha256": "809f02c46025903939397fb4cc693240ba428e92b61a3b21d0ace3959f8661a7"
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L005-06-scale0-native-toggle.png",
+      "screenshotSha256": "2b8ccaacf41b0978c2df4b81a222ac5af829b59d621a2bf4c251c450231b756a"
     },
     {
       "id": "SIM-C1-L005-06",
@@ -7613,8 +7614,8 @@
         }
       },
       "ratio": 0.6999999999999994,
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L005-06-scale-3-native-toggle.png",
-      "screenshotSha256": "f872d41d8eab89d431821fbc86a7f4091cc0ee1e664c504054ef6f02299fb99e"
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L005-06-scale-3-native-toggle.png",
+      "screenshotSha256": "ca190da05f3d5ec66cb3f9b73cbf18b67128e34f3c0f14d7019531232bcb88b6"
     },
     {
       "id": "SIM-C1-L005-05",
@@ -7633,8 +7634,8 @@
         }
       },
       "ratio": 0.9999999999999996,
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L005-05-scale0-native-toggle.png",
-      "screenshotSha256": "1212cbbb815e2467db238084743c2e48959fb8171e3c76a808f840134e75c730"
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L005-05-scale0-native-toggle.png",
+      "screenshotSha256": "7dec7873aabae8cf31b67888425d2222b9ee14e3b7f98a2340c92898369c968b"
     },
     {
       "id": "SIM-C1-L005-05",
@@ -7653,8 +7654,8 @@
         }
       },
       "ratio": 0.5000000000000002,
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L005-05-scale60-native-toggle.png",
-      "screenshotSha256": "7ed97d3adefbf51176b586c221348e1c7c2145b428033c7686522d0d13266d64"
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L005-05-scale60-native-toggle.png",
+      "screenshotSha256": "ee55d421dbc7e3f9d685daf34a6f045a6dc418cb93de98c6e611d3249b4e0529"
     },
     {
       "id": "SIM-C1-L001-01",
@@ -8243,7 +8244,7 @@
         200
       ],
       "reading": null,
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L001-01-1280-fallback-bench.png",
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L001-01-1280-fallback-bench.png",
       "screenshotSha256": "969c4a360fdb3ae43d3ffa8351cb7b961774651124f6cebba9b71b996337c462"
     },
     {
@@ -8561,7 +8562,7 @@
         64
       ],
       "reading": null,
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L001-02-1280-fallback-bench.png",
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L001-02-1280-fallback-bench.png",
       "screenshotSha256": "de8fc1e0875dafa0eb8bc9b8ae9af5221b92b6279f2d1af7237db28fd2674600"
     },
     {
@@ -9594,7 +9595,7 @@
         2.6
       ],
       "reading": null,
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L001-03-1280-fallback-bench.png",
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L001-03-1280-fallback-bench.png",
       "screenshotSha256": "83ad626afea54763234c70b1c984c2c3f3d47f2a886a94db9fcfd75a82d71c40"
     },
     {
@@ -9846,7 +9847,7 @@
         64000
       ],
       "reading": null,
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L001-04-1280-fallback-bench.png",
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L001-04-1280-fallback-bench.png",
       "screenshotSha256": "90865e7a96da0ec9e62ef9007f19290063df09ef863ae5d30e0c2d58d5512400"
     },
     {
@@ -9967,7 +9968,7 @@
         180
       ],
       "reading": null,
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L001-05-1280-fallback-bench.png",
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L001-05-1280-fallback-bench.png",
       "screenshotSha256": "c9fc7e2b68839a7d9b55d622fbde2ebf973d6e2e5d219c1b97dd2ea3159cfb27"
     },
     {
@@ -10217,10 +10218,10 @@
             }
           ]
         },
-        "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L001-06-1440-fallback-reading.png",
-        "screenshotSha256": "5eff1660c33132ebe120c0ad3fc551a8fbac6e64864050333c3ca6659d101535"
+        "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L001-06-1440-fallback-reading.png",
+        "screenshotSha256": "88fdb24b59852a58a3b99b4ae03023ed5b88c8f7ad17ba586ec588fe94d29442"
       },
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L001-06-1440-fallback-bench.png",
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L001-06-1440-fallback-bench.png",
       "screenshotSha256": "30c88d0baba0413a3194c3e2cd438da096435ef99e98668197c6647d48c4ab4a"
     },
     {
@@ -10470,10 +10471,10 @@
             }
           ]
         },
-        "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L001-06-768-fallback-reading.png",
+        "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L001-06-768-fallback-reading.png",
         "screenshotSha256": "4f6c8a92bc50bdc8b9f84c9e3cd3f8ed752b37c5d0e788e845bb25b157c5db60"
       },
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L001-06-768-fallback-bench.png",
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L001-06-768-fallback-bench.png",
       "screenshotSha256": "9580ba128d422ad0428775a6ab138a4fd446271df8f49bb201f2b8b4986fb432"
     },
     {
@@ -10723,10 +10724,10 @@
             }
           ]
         },
-        "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L001-06-320-fallback-reading.png",
+        "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L001-06-320-fallback-reading.png",
         "screenshotSha256": "69c18f338b872e8088a41530413fcf141f2bd57b3e32de98ecb0dfeadc09fb75"
       },
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L001-06-320-fallback-bench.png",
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L001-06-320-fallback-bench.png",
       "screenshotSha256": "56b77962fd94ca89ba9f565ac2e236bc69e4564b0890198693e3b9707b17ab58"
     },
     {
@@ -10935,8 +10936,8 @@
         7.07
       ],
       "reading": null,
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L002-01-1280-fallback-bench.png",
-      "screenshotSha256": "e5962b774db82e6ecdc0327dbef882ebf85548ac52347fbcb4224f3cf4eb226a"
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L002-01-1280-fallback-bench.png",
+      "screenshotSha256": "b503902000da1ad6df86f53924c37814e228755bbf1e4182274a7539af4163ce"
     },
     {
       "id": "SIM-C1-L002-02",
@@ -11127,8 +11128,8 @@
         5.83
       ],
       "reading": null,
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L002-02-1280-fallback-bench.png",
-      "screenshotSha256": "c784d2e834e1e0eb66fbfb5b959745afbbca909bd2f523075e50fc048d831937"
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L002-02-1280-fallback-bench.png",
+      "screenshotSha256": "2b3531b9419ef78f96b908e1bddac20d0701532a98b3adb11b741d3ec4adcbbf"
     },
     {
       "id": "SIM-C1-L002-03",
@@ -11316,8 +11317,8 @@
         3
       ],
       "reading": null,
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L002-03-1280-fallback-bench.png",
-      "screenshotSha256": "dce0b48ac5c535a16a37b9bef34036797c32aaef3af797bb1758148d8085ad56"
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L002-03-1280-fallback-bench.png",
+      "screenshotSha256": "718a4256b426535d74d61b66007254802d6e375d2a344942afb407951bf6cb45"
     },
     {
       "id": "SIM-C1-L002-04",
@@ -11573,10 +11574,10 @@
             }
           ]
         },
-        "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L002-04-1440-fallback-reading.png",
+        "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L002-04-1440-fallback-reading.png",
         "screenshotSha256": "c5c8a8f4847f2b435f90066e1d4b974acbd5fb02725637de08283c2b46698835"
       },
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L002-04-1440-fallback-bench.png",
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L002-04-1440-fallback-bench.png",
       "screenshotSha256": "22bf3ec8c5de9f6532aa421b1c7bd7b25f0ade394e609bf2da1f96f235ee2b10"
     },
     {
@@ -11833,10 +11834,10 @@
             }
           ]
         },
-        "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L002-04-768-fallback-reading.png",
+        "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L002-04-768-fallback-reading.png",
         "screenshotSha256": "f83896a67ace42b7d186ffb44f73349a258f3721a8c63466c6722100835855af"
       },
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L002-04-768-fallback-bench.png",
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L002-04-768-fallback-bench.png",
       "screenshotSha256": "899903717ecf0938f4a3d9d7a57544eb037913ed615a28586677985e1b67a518"
     },
     {
@@ -12093,10 +12094,10 @@
             }
           ]
         },
-        "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L002-04-320-fallback-reading.png",
+        "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L002-04-320-fallback-reading.png",
         "screenshotSha256": "b79bcd65d9cc88811e1aa7b2536745f398ef6c6b3d635ca2444aae518c51befe"
       },
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L002-04-320-fallback-bench.png",
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L002-04-320-fallback-bench.png",
       "screenshotSha256": "698b91f6f3925b0cda25150a1ebfdd89c1d7ed7fba0286159a4ce52ea89a7542"
     },
     {
@@ -12529,8 +12530,8 @@
         3.75
       ],
       "reading": null,
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L005-01-1280-fallback-bench.png",
-      "screenshotSha256": "11038c2451354728867bfdbf3f45f54633c4f91dff8f5efdda662b3bfd9666a2"
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L005-01-1280-fallback-bench.png",
+      "screenshotSha256": "5c368568ccf3c127d7c2aed130db935cc5c7b59b4a2fc6a446558b337d140147"
     },
     {
       "id": "SIM-C1-L005-02",
@@ -12663,8 +12664,8 @@
         -2
       ],
       "reading": null,
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L005-02-1280-fallback-bench.png",
-      "screenshotSha256": "7dea58574bf0f64ad3e0b0c902fe3d3b5163518ea03ca687cc99c991b8a36282"
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L005-02-1280-fallback-bench.png",
+      "screenshotSha256": "f04701e12208754b5d4eb7371170eab83be9299bc8a4126df44c82dec3371636"
     },
     {
       "id": "SIM-C1-L005-03",
@@ -12797,8 +12798,8 @@
         0
       ],
       "reading": null,
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L005-03-1280-fallback-bench.png",
-      "screenshotSha256": "23150452da446806829da7cb1c4f7037d39e0bf0484be80a488b95b0931a2acf"
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L005-03-1280-fallback-bench.png",
+      "screenshotSha256": "8b498c5f4ed967ae44cb093377855ac28619bd5a188222de48ac30649ddf0698"
     },
     {
       "id": "SIM-C1-L005-04",
@@ -13335,7 +13336,7 @@
         -6
       ],
       "reading": null,
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L005-04-1280-fallback-bench.png",
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L005-04-1280-fallback-bench.png",
       "screenshotSha256": "e3bf768e4c22f6d8036231dd097f82e248a11f7a0a2c999714c2a612aad188e1"
     },
     {
@@ -13650,10 +13651,10 @@
             }
           ]
         },
-        "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L005-05-1440-fallback-reading.png",
+        "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L005-05-1440-fallback-reading.png",
         "screenshotSha256": "e798f15051c412e155a8c37db9653d6bace29c2760bb8bbfd998235909d8f45d"
       },
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L005-05-1440-fallback-bench.png",
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L005-05-1440-fallback-bench.png",
       "screenshotSha256": "eada3e6e73d4e36937982c3c335a3651a938600666f278f9c5b71647635e28e2"
     },
     {
@@ -13968,10 +13969,10 @@
             }
           ]
         },
-        "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L005-05-768-fallback-reading.png",
+        "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L005-05-768-fallback-reading.png",
         "screenshotSha256": "c082676c02f1ab11120dab103b866c0d419ffbcefaa512baae675c25f9ee699d"
       },
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L005-05-768-fallback-bench.png",
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L005-05-768-fallback-bench.png",
       "screenshotSha256": "4bcdbbfc941182e949383e9c9c95babef7975200c1e6c58f363486d1d02891f8"
     },
     {
@@ -14286,10 +14287,10 @@
             }
           ]
         },
-        "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L005-05-320-fallback-reading.png",
+        "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L005-05-320-fallback-reading.png",
         "screenshotSha256": "29dfc3defae83e9da003c5bbafc7fa310736a03108f880a812544dfa1a726723"
       },
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L005-05-320-fallback-bench.png",
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L005-05-320-fallback-bench.png",
       "screenshotSha256": "f78fe6e51d714b1fa185c5ff4f0d39f093f1330c8871c04e51d9e1bb87483764"
     },
     {
@@ -14636,7 +14637,7 @@
         18
       ],
       "reading": null,
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L005-06-1280-fallback-bench.png",
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L005-06-1280-fallback-bench.png",
       "screenshotSha256": "b596125bcd3707d55e6d8c0dd8bf4491bf68db6f9b2e094e6473fd81df3eeccd"
     },
     {
@@ -14680,8 +14681,8 @@
         }
       },
       "ratio": 0.9999999999999992,
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L005-06-scale0-fallback.png",
-      "screenshotSha256": "ae7465d3866629a54593ab18059e55e7ce348aaa7ed7a98972235e34256caf07"
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L005-06-scale0-fallback.png",
+      "screenshotSha256": "2e728e6ce26f053c2b6d8b0678512103c443ebcaa7af7a83c38a5f8f39e9c37d"
     },
     {
       "id": "SIM-C1-L005-06",
@@ -14700,8 +14701,8 @@
         }
       },
       "ratio": 0.6999999999999994,
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L005-06-scale-3-fallback.png",
-      "screenshotSha256": "4bf2db9bed267d197eebdddbd033a01263ea79db9164cd21752c850569b4e904"
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L005-06-scale-3-fallback.png",
+      "screenshotSha256": "7e6c9ae16e0b1dc5d2c172473b39d90a58c74a8ffbb136f4d4b013a1a6d6ece5"
     },
     {
       "id": "SIM-C1-L005-05",
@@ -14720,7 +14721,7 @@
         }
       },
       "ratio": 0.9999999999999996,
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L005-05-scale0-fallback.png",
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L005-05-scale0-fallback.png",
       "screenshotSha256": "209fdd91d96b04e71f817c55bdd0b2e875c299fe277f3f8aa0c34389e872878b"
     },
     {
@@ -14740,8 +14741,8 @@
         }
       },
       "ratio": 0.5000000000000002,
-      "screenshot": "/Users/andreamarro/Documents/Codex/2026-12-10/missione-ardesia-cric-10-dicembre-2026/work/paperclip/current-browser-definitive/experiment-revisions-independent/SIM-C1-L005-05-scale60-fallback.png",
-      "screenshotSha256": "0575822a06bd69f20ea4b32b84795eccf9d7c02270555eddfe4f8dbf4d3e3c82"
+      "screenshot": "/Users/runner/work/ardesia/ardesia/officina-di-fisica/var/neon-observations/experiment-revisions-independent/SIM-C1-L005-05-scale60-fallback.png",
+      "screenshotSha256": "c5b62857224b938f0e28ee8d54f4023774b9073eb00701f3b1cc45f29d319c7b"
     }
   ],
   "errors": [],
