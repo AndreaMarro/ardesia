@@ -1,5 +1,7 @@
 # Fruibilità della vetrina · 11 dicembre 2026
 
+**Aggiornamento delle ore 00:55 CET:** la candidata di 39 file è pubblica su [ardesia-cric-medicina.vercel.app](https://ardesia-cric-medicina.vercel.app/). La [ricevuta di rilascio](production-release-20261211.json) registra deployment, versione, confronto dei 39 file e richieste anonime. Il successivo [smoke sul sito pubblico](hosted-smoke-20261211/README.md) verifica apertura del libro, immagini delle tre pagine, frecce, diario ed estratto PDF: 5/5 PASS. Il payload resta quello della SHA `08227b5b959fa33e3adceae7f7d6e151e0d5991f`; gli aggiornamenti successivi del dossier non cambiano i 39 file pubblicati.
+
 **Aggiornamento dell’11 dicembre 2026, ore 00:46 CET:** collaudo locale isolato eseguito dopo autorizzazione esplicita dell’utente. I 15 controlli ripetuti su quattro viewport sono **60/60 PASS** dopo la correzione del focus dello sfogliatore; due verifiche aggiuntive senza JavaScript sono superate. [Rapporto, limiti e schermate](browser-20261211/README.md). Il manifest identifica la nuova candidata di 39 file; la precedente preview HTTPS contiene ancora il JavaScript precedente. La nuova versione non è ancora promossa.
 
 ## Checkpoint precedenti
@@ -45,12 +47,11 @@ Lo ZIP `Ardesia-CRIC-vetrina-anteprime.zip` e le prove `browser.json` nel dossie
 
 Il browser cloud ha mostrato la vetrina pubblica precedente. Non ha raggiunto il server locale della nuova candidata: connessione rifiutata, poi blocco della pagina d’errore da parte della policy URL. Non sono state usate vie alternative per controllare quella pagina. Questo era il limite registrato alle ore 00:07: le prove visive e interattive non erano state eseguite. Il successivo collaudo locale delle ore 00:40–00:45 è descritto nel rapporto collegato sopra. Il controllo della preview protetta e l’accessibilità con lettore di schermo restano non eseguiti; i controlli locali non dimostrano queste proprietà.
 
-## Prima della diffusione
+## Verifiche e prossimi passi
 
-1. Il pacchetto aggiornato è assemblato e verificato: 39 file, con il solo delta JavaScript rispetto a `e847732`. Pubblicare questa versione soltanto dopo la verifica delle prove da parte del coordinatore; poi controllare la destinazione HTTPS effettiva.
+1. Il pacchetto aggiornato è assemblato e verificato: 39 file, con il solo delta JavaScript rispetto a `e847732`. Il coordinatore ha verificato le prove e le 39 impronte; la versione è pubblicata. Il successivo controllo HTTPS e smoke nel browser pubblico sono documentati sopra.
 2. Apertura, pagine 72–74, limiti, frecce, focus, chiusura, movimento ridotto, overflow e collegamenti interni sono stati provati nel browser locale. Le schermate di tutti e quattro i viewport sono state osservate. Senza JavaScript le tre pagine restano visibili a 1440 e 320 px.
 3. Le destinazioni esterne dei notebook e del diario, i QR e le condizioni commerciali richiedono un controllo distinto prima della diffusione. Nessun contatto è stato inviato. Il dato Superprof resta una verifica datata, non un contatore in tempo reale.
 4. La review scientifica e linguistica dei sei esempi non approva il resto della banca di quiz, il manuale o i notebook. Il collaudo non è una certificazione di accessibilità, né una verifica dell’apprendimento.
 
 Campagna Paperclip AND-273, incarichi AND-275 e AND-276. Coordinamento canonico: issue #367; aggiornamenti a State Space, record della memoria e RUNLOG sono integrati dal coordinatore nella stessa sessione.
-

@@ -53,4 +53,3 @@ for(const size of [{name:'desktop',width:1440,height:1000},{name:'tablet',width:
  await fs.writeFile(out+'/report.json',JSON.stringify(report,null,2)+'\n');
 }
 }catch(e){report.fatal_error=String(e.stack||e);}finally{await browser.close();report.finished_at=new Date().toISOString();report.summary={checks:report.viewports.reduce((n,v)=>n+v.checks.length,0),failed:report.viewports.flatMap(v=>v.checks.filter(c=>c.status==='FAIL').map(c=>({viewport:v.name,...c}))),fatal:report.fatal_error||null};await fs.writeFile(out+'/report.json',JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report.summary));if(report.summary.failed.length||report.summary.fatal)process.exitCode=1;}
-
