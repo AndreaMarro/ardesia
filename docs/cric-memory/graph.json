@@ -5889,7 +5889,7 @@
       "edges": 888,
       "nodes": 247,
       "record_files": 15,
-      "sources": 702
+      "sources": 706
     },
     "generator": "bin/cric_memory.py",
     "inputs": [
@@ -5919,7 +5919,7 @@
       },
       {
         "path": "docs/cric-memory/records/30-work.json",
-        "sha256": "305d0c68bdff10bd12dc0beaa88aae3941c2ecf776e78d5f9a04ff6997098609"
+        "sha256": "7d0c10c1c37edd4da26b43df647af803ee2764733ff3958ffcef25103911d52e"
       },
       {
         "path": "docs/cric-memory/records/40-session-unified-20261206.json",
@@ -5966,7 +5966,7 @@
         "sha256": "537f28ebe91737c97df35edb3279dc06f556f841581fd2d0d1de7feee10db944"
       }
     ],
-    "source_hash": "6971f01d6ce1efbe64ea2d39778dd258a49337a22307f5ef94b6a07b1c578619"
+    "source_hash": "fef6fe17ee3dc9548fbf45f7ae6790842b4e0b65e323aa029a740d1b87647619"
   },
   "nodes": [
     {
@@ -13015,7 +13015,7 @@
       "acceptance_status": "pending",
       "evidence_status": "observed",
       "id": "WORK-C1-C6-QUADERNI",
-      "observed_at": "2026-12-07",
+      "observed_at": "2026-12-10",
       "recorded_at": "2026-12-05",
       "scope": {
         "current_review": {
@@ -13047,9 +13047,14 @@
           "method": "Fresh complete reads of the two assigned blocks before guarded edits; exact saved Markdown readback, block hashes and sequences retained; not a new whole-page reread",
           "observed_at": "2026-12-07",
           "path": "docs/cric-memory/evidence/dots-recovery-20261207/space-current-followup.json"
+        },
+        {
+          "method": "Archivio e provenienza verificati; nessuna nuova revisione scientifico-editoriale o prova d’importazione NotebookLM.",
+          "observed_at": "2026-12-10",
+          "path": "docs/cric-memory/evidence/biblioteca-manuale-20261210/README.md"
         }
       ],
-      "summary": "Tredici PDF nativi C1–C6 scaricati nella candidata 76072e79 con byte e SHA-256 registrati; quaderno Core e ripresa R1.2 provati nel browser hosted. Distribuiti anche il C5 Dots da 25 pagine e il campione da due, preservando la separazione fra materiali di review e edizioni native. Restano patch sorgente dell’indice/banco C5, accessibilità assistiva e valutazione scientifico-editoriale completa; i piloti C1/C2 non diventano nativi per implicazione. Seguito Space: Dot riferisce il banco esteso LAB3D-09 ancora a passi di 1 cm, con correzione locale non inclusa nella build e nessuna nuova patch nel blocco; resta distinto dal LAB-C5 semplice e dal collaudo dei PDF.",
+      "summary": "Tredici PDF nativi C1–C6 scaricati nella candidata 76072e79 con byte e SHA-256 registrati; quaderno Core e ripresa R1.2 provati nel browser hosted. Distribuiti anche il C5 Dots da 25 pagine e il campione da due, preservando la separazione fra materiali di review e edizioni native. Restano patch sorgente dell’indice/banco C5, accessibilità assistiva e valutazione scientifico-editoriale completa; i piloti C1/C2 non diventano nativi per implicazione. Seguito Space: Dot riferisce il banco esteso LAB3D-09 ancora a passi di 1 cm, con correzione locale non inclusa nella build e nessuna nuova patch nel blocco; resta distinto dal LAB-C5 semplice e dal collaudo dei PDF. Archivio del 10 dicembre nella PR #401: PDF integrale di 233 pagine, sorgenti e fascicoli C1–C6, copertine separate e ricerche; correzione tecnica delle copie leggibili senza variazioni scientifiche. La presenza dei file e il superamento dei gate non approvano il materiale.",
       "tags": [
         "C1-C6",
         "PDF",
@@ -15986,9 +15991,27 @@
       "acceptance_status": "not_applicable",
       "evidence_status": "observed",
       "id": "WORK-MEMORY-MAINTENANCE",
-      "observed_at": "2026-12-07",
+      "observed_at": "2026-12-10",
       "recorded_at": "2026-12-05",
       "scope": {
+        "archive_gate_fix": {
+          "coordination": {
+            "canonical_page_sequence_observed": 31,
+            "dot_schedule_reported_by_coordinator": "hourly_without_end",
+            "macbook_air_last_observation": "offline",
+            "paperclip_restart_attested": false,
+            "product_candidate_head": "25965bf8da689883f7a1a4ac28bbf629ae65b52a",
+            "product_candidate_pr": 405,
+            "product_candidate_status": "open_draft"
+          },
+          "exact_artifacts_unchanged": 7,
+          "main_integrated_into_candidate": "e4e2a9efe8fd4ac0dc2bbfe15c319b1195c77f9c",
+          "normalized_files": 13,
+          "pull_request": 401,
+          "remote_verification": "pending_new_head_ci",
+          "scientific_acceptance": "pending",
+          "source_commit": "b837bcf584b7bc5e54186992ee28956a5791e195"
+        },
         "latest_integration": "PR392 merged at 8a2f1a478cbc63d1b065cc296386a11572749d54",
         "postmerge_followup": "Local fixture correction verified; exact remote fix PR/CI still to be observed.",
         "repository": "AndreaMarro/ardesia",
@@ -16032,14 +16055,32 @@
           "method": "Ricevuta selezionata e 22 righe diagnostiche del collega lette integralmente; hash delle due copie e unica sostituzione del runner riconfermati. Non è lettura del log completo né esecuzione della CI dopo il pin.",
           "observed_at": "2026-12-07",
           "path": "docs/cric-memory/evidence/daiana-review-20261207/ci/s19-failure-16b45b67.json"
+        },
+        {
+          "method": "Trasformazioni esatte ricontrollate dal verificatore offline: celle CSV identiche, originali ZIP e 95 hash correnti.",
+          "observed_at": "2026-12-10",
+          "path": "docs/cric-memory/evidence/biblioteca-manuale-20261210/NORMALIZZAZIONE.json"
+        },
+        {
+          "method": "Raccordo operativo e limiti della candidata, distinto dal rilascio del prodotto.",
+          "observed_at": "2026-12-10",
+          "path": "docs/ops/ARDESIA-RUNLOG.md#sessione-20261210-biblioteca-pr401"
+        },
+        {
+          "method": "Metadati PR letti tramite GitHub: bozza aperta, quattro file, base officina-di-fisica; nessun esito terminale CI dedotto.",
+          "observed_at": "2026-12-10",
+          "revision": "25965bf8da689883f7a1a4ac28bbf629ae65b52a",
+          "url": "https://github.com/AndreaMarro/ardesia/pull/405"
         }
       ],
-      "summary": "Aggiornare i nodi esistenti, fonti e relazioni significative nello stesso incremento, appendere RUNLOG, aggiornare NEXT, validare e rigenerare. Nessuna seconda autorità. PR392 integra il dossier su main 8a2f; il workflow memoria riesce, il web fallisce per una fixture errata. Riproduzione e correzione locale verificate nel seguito, con CI e integrazione remote da leggere nella PR effettiva. Nella stessa PR #393 il failure S19 della head 16b è circoscritto al runner Ubuntu 26.04 non supportato da Playwright 1.60; pin a Ubuntu 24.04 preparato e da verificare in CI.",
+      "summary": "Aggiornare i nodi esistenti, fonti e relazioni significative nello stesso incremento, appendere RUNLOG, aggiornare NEXT, validare e rigenerare. Nessuna seconda autorità. PR392 integra il dossier su main 8a2f; il workflow memoria riesce, il web fallisce per una fixture errata. Riproduzione e correzione locale verificate nel seguito, con CI e integrazione remote da leggere nella PR effettiva. Nella stessa PR #393 il failure S19 della head 16b è circoscritto al runner Ubuntu 26.04 non supportato da Playwright 1.60; pin a Ubuntu 24.04 preparato e da verificare in CI. Seguito 10 dicembre, PR #401: archivio bibliografico riconciliato con main corrente; 13 copie leggibili normalizzate conservando originali e manifest storici nello ZIP, 95 hash correnti e sette artefatti esatti verificati. Contratto PR e whitespace corretti nella candidata; nuova CI e integrazione restano da osservare.",
       "tags": [
         "memoria",
         "agenti",
         "protocollo",
-        "futuro"
+        "futuro",
+        "biblioteca",
+        "PR401"
       ],
       "title": "Ogni agente mantiene memoria e collegamenti",
       "type": "work",

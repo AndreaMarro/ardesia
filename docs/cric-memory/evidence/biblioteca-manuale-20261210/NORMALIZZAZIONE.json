@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-10",
+  "scope": "Correzione delle copie di lettura; originali e manifest storici invariati; nessuna modifica scientifica o approvazione editoriale",
+  "source_commit": "b837bcf584b7bc5e54186992ee28956a5791e195",
+  "original_manifest_unchanged": false,
+  "original_public_scope_manifest_unchanged": false,
+  "original_hash_resolution": "Gli hash correnti di ricerca/PERIMETRO-PUBBLICO.json corrispondono ai file leggibili. La copia originale dei due manifest e i 13 file sorgenti sono conservati nello ZIP; le coppie original_sha256/readable_sha256 mantengono la derivazione.",
+  "archive": {
+    "path": "originali-prima-normalizzazione.zip",
+    "sha256": "5fe98185f3b8d4891f0c2c32892fb81061a4992cbf30281db925acbd36292c66",
+    "bytes": 54193,
+    "members": 15,
+    "crc": "passed"
+  },
+  "verification": {
+    "csv_files": 12,
+    "csv_records_including_headers": 560,
+    "csv_cells_identical": true,
+    "single_trailing_space_removed": true,
+    "exact_artifacts_unchanged": 7,
+    "historical_manifest_hashes_preserved": true,
+    "ci_reexecuted": false
+  },
+  "files": [
+    {
+      "path": "manuale/quaderni-guide/LEGGIMI.md",
+      "original_sha256": "4e7dcaf4b9a31337b8685a6d12dcc3abbb8da9ed3e93f200a95cd4d65a6d0ccc",
+      "original_git_blob_sha": "49d626a08d5a777cad9ec40927ea6a389b706ff1",
+      "original_bytes": 851,
+      "readable_sha256": "15e752734c03760368f04e8580ff3279717379693d72317b1db3e83c45ce711e",
+      "readable_bytes": 850,
+      "transformation": "Rimosso un solo spazio terminale, non hard break Markdown",
+      "csv_rows_including_header": null,
+      "original_storage": {
+        "archive": "originali-prima-normalizzazione.zip",
+        "member": "manuale/quaderni-guide/LEGGIMI.md"
+      }
+    },
+    {
+      "path": "manuale/sorgenti/Bibliografia.csv",
+      "original_sha256": "5f9cb77c9d0f735906c7f38add35514287182f50e08ccdf507914e5b4a4bd671",
+      "original_git_blob_sha": "373eb53b91331b0278fb3b62c9cf5f1c3ecf3672",
+      "original_bytes": 27242,
+      "readable_sha256": "02ae1523cc098b575057b11bb2c959fb3850605448728646dd715b1a1bd5a1a7",
+      "readable_bytes": 27093,
+      "transformation": "CRLF -> LF; celle e righe CSV identiche",
+      "csv_rows_including_header": 149,
+      "original_storage": {
+        "archive": "originali-prima-normalizzazione.zip",
+        "member": "manuale/sorgenti/Bibliografia.csv"
+      }
+    },
+    {
+      "path": "manuale/sorgenti/Mappa_MUR.csv",
+      "original_sha256": "0d14176920b5b6bdea61b7076f07fd1e8986ac62df12e6522f6d239f8e34d77e",
+      "original_git_blob_sha": "420f5ea73c858ac416daeda8047c843b19206385",
+      "original_bytes": 7933,
+      "readable_sha256": "a3db526933c27512266ca8807c3f20ca50edf7d4b9ae58f411a556bd795983a0",
+      "readable_bytes": 7881,
+      "transformation": "CRLF -> LF; celle e righe CSV identiche",
+      "csv_rows_including_header": 52,
+      "original_storage": {
+        "archive": "originali-prima-normalizzazione.zip",
+        "member": "manuale/sorgenti/Mappa_MUR.csv"
+      }
+    },
+    {
+      "path": "ricerca/01-biblioteca-v0.1/04_catalogo.csv",
+      "original_sha256": "8e81d25018f08e0a5670f419afbfc24886c77cfddf119cd05ad6c50be8ce52ec",
+      "original_git_blob_sha": "77bb9ce7ccea311b1b0965ba67ddabf3b56de838",
+      "original_bytes": 53044,
+      "readable_sha256": "3630101fa9901b8813615e51a8b756df699c93f8b2d2ff6a0dc29bf65aebbef9",
+      "readable_bytes": 52964,
+      "transformation": "CRLF -> LF; celle e righe CSV identiche",
+      "csv_rows_including_header": 80,
+      "original_storage": {
+        "archive": "originali-prima-normalizzazione.zip",
+        "member": "ricerca/01-biblioteca-v0.1/04_catalogo.csv"
+      }
+    },
+    {
+      "path": "ricerca/01-biblioteca-v0.1/05_diritti.csv",
+      "original_sha256": "ffc9f472ab86f1aa23e7f780a6e0d52df7723230936faea0451535deffd0ee80",
+      "original_git_blob_sha": "09cf38769a2d438bb76f9017290777530daa9c98",
+      "original_bytes": 29055,
+      "readable_sha256": "831f53318dd8b62629f0446ee04cc057ff8100601e26e988e5febe0fd082a8a1",
+      "readable_bytes": 28975,
+      "transformation": "CRLF -> LF; celle e righe CSV identiche",
+      "csv_rows_including_header": 80,
+      "original_storage": {
+        "archive": "originali-prima-normalizzazione.zip",
+        "member": "ricerca/01-biblioteca-v0.1/05_diritti.csv"
+      }
+    },
+    {
+      "path": "ricerca/01-biblioteca-v0.1/06_atlante_simulazioni.csv",
+      "original_sha256": "3d994f14d1994c0bce2b418e2c447c442a868b9416d30299ba43fb6da0f1520e",
+      "original_git_blob_sha": "7463f9f2a9db7346572f57e3a3f3523a7aa442b8",
+      "original_bytes": 6951,
+      "readable_sha256": "89c81b99ca6ed88a2713e40baf0f504024c56835ab869de4cf7eece84a95f9d6",
+      "readable_bytes": 6929,
+      "transformation": "CRLF -> LF; celle e righe CSV identiche",
+      "csv_rows_including_header": 22,
+      "original_storage": {
+        "archive": "originali-prima-normalizzazione.zip",
+        "member": "ricerca/01-biblioteca-v0.1/06_atlante_simulazioni.csv"
+      }
+    },
+    {
+      "path": "ricerca/01-biblioteca-v0.1/07_strumenti.csv",
+      "original_sha256": "563eca441e3ba443988e22bc5ef0d8273bdd3803781d0513da678f1eabf0753d",
+      "original_git_blob_sha": "4641d677944b99e923854a2d13f5e6186ebda357",
+      "original_bytes": 3212,
+      "readable_sha256": "e0e183a3953bbd4c0967da613dffa6e0ffcb8b539b56150377f77bc10b9b62a3",
+      "readable_bytes": 3206,
+      "transformation": "CRLF -> LF; celle e righe CSV identiche",
+      "csv_rows_including_header": 6,
+      "original_storage": {
+        "archive": "originali-prima-normalizzazione.zip",
+        "member": "ricerca/01-biblioteca-v0.1/07_strumenti.csv"
+      }
+    },
+    {
+      "path": "ricerca/01-biblioteca-v0.1/notebooklm/C1/05_manifest_fonti.csv",
+      "original_sha256": "e428d5d6fb5328ba2cd89f5840842603e4e472a7292572fad3ecd87151199fe2",
+      "original_git_blob_sha": "ecf2d506f115f01c225353352ef41c348be51ad1",
+      "original_bytes": 14186,
+      "readable_sha256": "83da87402c653a6a24d7d94dd4afa2b2e5a5c45bf76e2be51c298f24a6c291d5",
+      "readable_bytes": 14150,
+      "transformation": "CRLF -> LF; celle e righe CSV identiche",
+      "csv_rows_including_header": 36,
+      "original_storage": {
+        "archive": "originali-prima-normalizzazione.zip",
+        "member": "ricerca/01-biblioteca-v0.1/notebooklm/C1/05_manifest_fonti.csv"
+      }
+    },
+    {
+      "path": "ricerca/01-biblioteca-v0.1/notebooklm/C2/05_manifest_fonti.csv",
+      "original_sha256": "451f60a0179daa1d60dd8209c91137315611f50424a6b3709781dc135c7fa9ca",
+      "original_git_blob_sha": "9b35c8b7d98841b59c46e37d093190faa438e725",
+      "original_bytes": 7851,
+      "readable_sha256": "1194852444beecc96e5550ee2ebc4c5059d882d47c15efdda2c6f28594a15e1c",
+      "readable_bytes": 7829,
+      "transformation": "CRLF -> LF; celle e righe CSV identiche",
+      "csv_rows_including_header": 22,
+      "original_storage": {
+        "archive": "originali-prima-normalizzazione.zip",
+        "member": "ricerca/01-biblioteca-v0.1/notebooklm/C2/05_manifest_fonti.csv"
+      }
+    },
+    {
+      "path": "ricerca/01-biblioteca-v0.1/notebooklm/C3/05_manifest_fonti.csv",
+      "original_sha256": "a16d7cbb23e595cc01978ee9c751da576abe2351eef3df84ce856070976c0020",
+      "original_git_blob_sha": "6c703ac58830e7aa8b290428afa563d50fedd664",
+      "original_bytes": 8391,
+      "readable_sha256": "ac6b654465297eca3af92b55ab2c5a9c9f82cae6d5345a944bea49863184ebfc",
+      "readable_bytes": 8368,
+      "transformation": "CRLF -> LF; celle e righe CSV identiche",
+      "csv_rows_including_header": 23,
+      "original_storage": {
+        "archive": "originali-prima-normalizzazione.zip",
+        "member": "ricerca/01-biblioteca-v0.1/notebooklm/C3/05_manifest_fonti.csv"
+      }
+    },
+    {
+      "path": "ricerca/01-biblioteca-v0.1/notebooklm/C4/05_manifest_fonti.csv",
+      "original_sha256": "dc5c57810a04112a2a76669564b32db89ab4ad9cb5a265cb35c8ea85aac55d4f",
+      "original_git_blob_sha": "a7d9f0ef01d10f6483fff04fd78c9b45d38fbc39",
+      "original_bytes": 10329,
+      "readable_sha256": "1e2dcc3306b936de1845117edbc9bafd3c3e5fa8f35fc9f2b189da207278613e",
+      "readable_bytes": 10303,
+      "transformation": "CRLF -> LF; celle e righe CSV identiche",
+      "csv_rows_including_header": 26,
+      "original_storage": {
+        "archive": "originali-prima-normalizzazione.zip",
+        "member": "ricerca/01-biblioteca-v0.1/notebooklm/C4/05_manifest_fonti.csv"
+      }
+    },
+    {
+      "path": "ricerca/01-biblioteca-v0.1/notebooklm/C5/05_manifest_fonti.csv",
+      "original_sha256": "494418e42a750743280ff28ac609fa88695ebb3aea1d8e3140cbc9a60546f4e8",
+      "original_git_blob_sha": "907469ad41da78e33b8a8182fbf0a6f8f4ec144b",
+      "original_bytes": 12896,
+      "readable_sha256": "5f87169a927c0b5d7a5e72abff4bf005453bb87943fc29c418c9a7d88c721c78",
+      "readable_bytes": 12863,
+      "transformation": "CRLF -> LF; celle e righe CSV identiche",
+      "csv_rows_including_header": 33,
+      "original_storage": {
+        "archive": "originali-prima-normalizzazione.zip",
+        "member": "ricerca/01-biblioteca-v0.1/notebooklm/C5/05_manifest_fonti.csv"
+      }
+    },
+    {
+      "path": "ricerca/01-biblioteca-v0.1/notebooklm/C6/05_manifest_fonti.csv",
+      "original_sha256": "9af4ee66e19321a609916e21d5a024b3a5225aa98a74d8fcf1b615ddbb1b1ecc",
+      "original_git_blob_sha": "e0c68b97c50f00a72f07f92f5d0eb52a99cf9ae8",
+      "original_bytes": 10675,
+      "readable_sha256": "9a19ecc6ce51b043e9eba40413913b02f9b9d44d70de0e5ab16929ae03d96179",
+      "readable_bytes": 10644,
+      "transformation": "CRLF -> LF; celle e righe CSV identiche",
+      "csv_rows_including_header": 31,
+      "original_storage": {
+        "archive": "originali-prima-normalizzazione.zip",
+        "member": "ricerca/01-biblioteca-v0.1/notebooklm/C6/05_manifest_fonti.csv"
+      }
+    }
+  ],
+  "manifest_originals": [
+    {
+      "path": "MANIFEST.json",
+      "archive_member": "_manifest/MANIFEST.json",
+      "sha256": "2fe1de58c5335a207091ed0eaa89908df7744186813a96ff2083c4ec2df3d865"
+    },
+    {
+      "path": "ricerca/PERIMETRO-PUBBLICO.json",
+      "archive_member": "_manifest/ricerca/PERIMETRO-PUBBLICO.json",
+      "sha256": "9522d2fb8215ea1cf458da2c73e2d4738bc0e23447eab9d666c6e7be676b1cd7"
+    }
+  ]
+}

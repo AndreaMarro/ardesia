@@ -1,0 +1,1189 @@
+% Fisica per Medicina - Semestre filtro | Ardesia, edizione 2026/27. Sorgente autonomo per pdfLaTeX.
+\documentclass[11pt]{article}
+\usepackage[paperwidth=153mm,paperheight=224mm,left=15mm,right=15mm,top=11mm,bottom=11mm,noheadfoot]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo,helvet,microtype}
+\usepackage{tikz}
+\usetikzlibrary{calc,arrows.meta,decorations.pathmorphing,patterns,angles,quotes}
+\usepackage{graphicx,xcolor}
+\usepackage[unicode,pdfencoding=auto,hidelinks,bookmarksopen=false,pdfstartview=Fit,pdflang=it-IT]{hyperref}
+\usepackage{bookmark}
+\usepackage{ragged2e}
+\definecolor{ink}{HTML}{142936}
+\definecolor{accent}{HTML}{006761}
+\definecolor{muted}{HTML}{485F6A}
+\definecolor{warm}{HTML}{B04421}
+\definecolor{cream}{HTML}{F8F5EB}
+\definecolor{lime}{HTML}{D4F37B}
+\definecolor{paper}{HTML}{FFFFFC}
+\colorlet{pale}{accent!9!paper}
+\pagestyle{empty}\setlength{\parindent}{0pt}\setlength{\parskip}{0pt}
+\hyphenpenalty=10000\exhyphenpenalty=1500\emergencystretch=2em
+\pretolerance=1200\tolerance=2400
+\newcommand{\sans}[2]{\sffamily\fontsize{#1}{#2}\selectfont}
+\newcommand{\tagg}[1]{{\sans{8.2}{10}\bfseries\textls[95]{#1}}}
+\newcommand{\jump}[2]{\hyperlink{#1}{\textcolor{accent}{#2}}}
+\newcommand{\web}[2]{\href{#1}{\textcolor{accent}{#2\kern.12em\raisebox{.17em}{\scriptsize$\nearrow$}}}}
+\newcommand{\ruleline}{\par\nointerlineskip{\color{ink!21}\hrule height .45pt}\nointerlineskip}
+\newcommand{\change}[1]{\definecolor{accent}{HTML}{#1}\colorlet{pale}{accent!9!paper}}
+\newcommand{\head}[4]{\noindent\hbox to\linewidth{\jump{go1}{\tagg{CRIC}}\hspace{7pt}{\color{muted}\tagg{/}}\hspace{7pt}\jump{#1}{\tagg{#2}}\hfill\tagg{#3}\hspace{9pt}\jump{#4}{\tagg{INDICE}}}\par\vskip 6pt\ruleline\vskip 12pt}
+\newcommand{\titleline}[2]{\begingroup\sans{#1}{#1}\bfseries\setbox2=\hbox{#2}\ifdim\wd2>\linewidth\resizebox{\linewidth}{!}{\box2}\else\box2\fi\par\endgroup}
+\newcommand{\banner}[2]{{\color{accent}\tagg{#1}}\par\vskip7pt\titleline{21}{#2}\vskip 9pt}
+\newcommand{\sub}[1]{{\color{accent}\sffamily\bfseries #1}\hspace{.42em}\ignorespaces}
+\newcommand{\ex}[1]{{\color{warm}\sffamily\bfseries #1}\hspace{.42em}\ignorespaces}
+\newcommand{\fig}[1]{\par\begingroup\centering\vskip3pt\setbox2=\hbox{\begin{tikzpicture}[font=\sffamily\fontsize{9}{10}\selectfont,>=Stealth,draw=ink,text=ink,line cap=round,line join=round]#1\end{tikzpicture}}\hbox to \linewidth{\hfil\ifdim\wd2>\linewidth\resizebox{\linewidth}{!}{\box2}\else\box2\fi\hfil}\par\endgroup}
+\renewcommand{\check}[2]{\par\vskip 5pt\nointerlineskip\begingroup\setlength{\fboxsep}{8pt}\colorbox{pale}{\parbox{\dimexpr\linewidth-16pt\relax}{\raggedright\setlength{\parskip}{4pt}\textcolor{accent}{\tagg{PROVA}}\enspace #1\par{\color{muted}\textbf{Risposta}\enspace #2}}}\par\endgroup}
+\newcommand{\nav}[4]{\vfill\ruleline\vskip7pt\hbox to \linewidth{\sans{8.5}{10}\bfseries #1\hfill#2}\vskip5pt\hbox to \linewidth{\sans{8.5}{10}\bfseries #3\hfill#4\hspace{9pt}{\color{ink}\thepage}}\par}
+\newcommand{\plainfoot}[2]{\vfill\ruleline\vskip7pt\hbox to\linewidth{\sans{9}{11}\bfseries #1\hfill#2\hspace{10pt}\thepage}\par}
+\newcommand{\markpage}[3]{\clearpage\hypertarget{#1}{}\bookmark[level=#2,dest=#1]{#3}\vspace*{-\baselineskip}\par}
+\newcommand{\matter}[4]{\begingroup\fontsize{#1}{#2}\selectfont\setlength{\parskip}{#3pt}
+\abovedisplayskip=6pt\belowdisplayskip=4pt\abovedisplayshortskip=4pt\belowdisplayshortskip=3pt
+\setbox0=\vbox{\hsize=\linewidth\raggedright\rightskip=0pt plus 2.8em\parfillskip=0pt plus 1fil\relax #4\par}
+\typeout{BOXMAP: \thepage: \the\ht0+\the\dp0}\box0\endgroup}
+\newcommand{\indgap}{2.9pt}\newcommand{\idx}[3]{\par\hbox to\linewidth{\sans{10.2}{12}\jump{#1}{\makebox[24pt][l]{\bfseries #2}#3}\hfill\jump{#1}{$\rightarrow$}}\vskip\indgap}
+\newcommand{\bookrow}[4]{\par\noindent\hbox to\linewidth{\sans{10.6}{12}\bfseries\jump{#1}{#2}\hfill\textcolor{muted}{\sans{8.4}{10}#3}}\par\vskip2pt{\raggedright #4\par}\vskip 9pt}
+\newcommand{\minor}[1]{\par\vskip6pt{\color{warm}\tagg{#1}}\par\vskip5pt}
+\newcommand{\itemq}[2]{\par\textcolor{accent}{\sffamily\bfseries #1}\enspace #2\par}
+\newcommand{\opt}[2]{\textcolor{accent}{\sffamily\bfseries #1}\,#2\hspace{.55em plus .2em}}
+\newcommand{\ask}[2]{\par\noindent\hypertarget{q#1}{}\textcolor{accent}{\sffamily\bfseries #1}\enspace #2\par}
+\newcommand{\ans}[3]{\par\noindent\hypertarget{r#1}{}\jump{q#1}{\sffamily\bfseries #1\enspace #2}\enspace #3\par}
+\newcommand{\blank}{\rule{1.65cm}{.5pt}}
+\newcommand{\note}[1]{\par{\color{muted}\sans{9.6}{12.2}\raggedright#1\par}}
+\newcommand{\ways}[6]{\vfill\ruleline\vskip 6pt\hbox to\linewidth{\sans{8.5}{10}\bfseries #1\hfill #2}\vskip 5pt\hbox to\linewidth{\sans{8.5}{10}\bfseries #3\hfill #4}\vskip5pt\hbox to\linewidth{\sans{8.5}{10}\bfseries #5\hfill #6\hspace{10pt}\thepage}\par}
+\newcommand{\bookrowplain}[3]{\par\noindent\hbox to\linewidth{\sans{10.2}{12}\bfseries #1\hfill\textcolor{muted}{\sans{8.4}{10}#2}}\par\vskip2pt{\raggedright #3\par}\vskip 8pt}
+\hypersetup{pdftitle={Fisica per Medicina - Semestre filtro 2026/27 - C1 Strumenti e meccanica},pdfsubject={Semestre filtro (semestre aperto) 2026/27, meccanica, fluidi, termodinamica, campi, onde e radiazioni}}
+\begin{document}
+\color{ink}
+\definecolor{lime}{HTML}{9BEDD2}
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture,overlay,x=1mm,y=1mm]
+\begin{scope}[shift={(current page.south west)}]
+\clip (0,0) rectangle (153,224);
+\fill[ink] (0,0) rectangle (153,224);
+\node[anchor=west,inner sep=0pt,text=cream] at (13,212) {\tagg{ARDESIA\hspace{6pt}/\hspace{6pt}CRIC}};
+\node[anchor=east,inner sep=0pt,text=cream] at (140,212) {\tagg{A MENTE\hspace{6pt}/\hspace{6pt}2026/27}};
+\fill[lime] (13,182) rectangle (140,201);
+\node[anchor=west,inner sep=0pt,text=ink] at (17,191.5) {\sans{25}{26}\bfseries\textls[15]{SEMESTRE FILTRO}};
+\node[anchor=west,inner sep=0pt,text=cream] at (12,164) {\sans{68}{70}\bfseries\textls[-45]{Fisica}};
+\node[anchor=west,inner sep=0pt,text=cream] at (13,143) {\sans{37}{39}\bfseries\textls[-32]{per Medicina}};
+\draw[cream!35!ink,line width=.55pt] (13,130)--(140,130);
+\node[anchor=west,inner sep=0pt,text=lime] at (13,121) {\tagg{MICROCORSO C1\hspace{8pt}/\hspace{8pt}UNITÀ MUR 1 + 2}};
+\node[anchor=west,inner sep=0pt,text=cream] at (13,103) {\sans{29}{31}\bfseries\textls[-30]{Strumenti e}};
+\node[anchor=west,inner sep=0pt,text=cream] at (13,89) {\sans{29}{31}\bfseries\textls[-30]{meccanica}};
+\node[anchor=west,inner sep=0pt,text=lime] at (13,69) {\sans{16}{18}\bfseries Capire. Ragionare. Risolvere.};
+\fill[cream] (0,0) rectangle (153,46);
+\node[anchor=west,inner sep=0pt,text=ink] at (13,35) {\tagg{PROGRAMMA MUR\hspace{8pt}/\hspace{8pt}2026/27}};
+\draw[ink!25!cream,line width=.5pt] (13,29)--(140,29);
+\node[anchor=west,inner sep=0pt,text=ink] at (13,20) {\sans{11.5}{14}\bfseries Teoria da zero. Esempi guidati. Calcoli a mente.};
+\node[anchor=west,inner sep=0pt,text=ink] at (13,10.5) {\sans{8.8}{11} Edizione per il semestre aperto 2026/27};
+\node[anchor=east,inner sep=0pt,text=ink] at (140,12) {\hyperlink{go1}{\sans{20}{22}$\longrightarrow$}};
+\end{scope}
+\end{tikzpicture}\null\clearpage
+\begingroup
+
+\endgroup
+\change{006359}
+\begingroup
+
+\markpage{go1}{0}{C1 / Strumenti e meccanica}\head{go1}{FISICA A MENTE}{C1}{idx1}\banner{QUATTRO INCONTRI DA 90 MINUTI}{Strumenti e meccanica}
+\fontsize{11}{14.4}\selectfont\raggedright
+\sub{Quanta strada percorre un corpo che torna alla partenza?} Disegna un asse e scrivi quale verso hai scelto come positivo. Poi distingui la posizione dalla distanza letta da un contachilometri.\par\vskip12pt
+\bookrow{u1t1}{1\quad Misure, grafici e vettori}{01 -- 09}{Misura la lunghezza apparente di una cellula e ricava la scala.\enspace \jump{u1l1}{Apri il laboratorio}.}
+\bookrow{u1t10}{2\quad Cinematica}{10 -- 19}{Segui la caviglia in una breve sequenza di fotogrammi.\enspace \jump{u1l2}{Apri il laboratorio}.}
+\bookrow{u1t20}{3\quad Forze ed equilibrio}{20 -- 29}{Usa due letture della pedana per localizzare un carico.\enspace \jump{u1l3}{Apri il laboratorio}.}
+\bookrow{u1t30}{4\quad Energia e quantità di moto}{30 -- 39}{Ricostruisci un salto a partire da forze e tempi.\enspace \jump{u1l4}{Apri il laboratorio}.}
+\minor{PER CONTROLLARE IL METODO}
+Al punto più alto di un lancio verticale, velocità e accelerazione si annullano insieme? Confronta la tua previsione con la caduta libera. \jump{u1t16}{Riprendi il passaggio}.\par\vskip9pt\note{I dati di laboratorio sono esempi didattici. Le applicazioni al corpo umano usano modelli semplificati. \jump{form1}{Formulario} \quad \jump{bib1}{Letture e simulazioni} \quad \jump{idx0}{Matematica di base}\quad\jump{norme}{Programma MUR}}\plainfoot{\jump{idx1}{Indice del quaderno}}{\jump{u1t1}{Inizia la prima lezione}}
+
+\markpage{idx1}{1}{Indice 1 · Strumenti e meccanica}\head{go1}{FISICA A MENTE}{C1}{go1}\banner{INDICE   /   1 DI 2}{Strumenti e meccanica}
+\vskip5pt\hbox to \linewidth{\color{warm}\tagg{1\quad MISURE, GRAFICI E VETTORI}\hfill \jump{u1l1}{\tagg{LAB 1}}}\vskip5pt
+\idx{u1t1}{01}{Che cosa misura quel numero?}
+\idx{u1t2}{02}{Dal millimetro al nanometro}
+\idx{u1t3}{03}{Il prefisso va elevato al cubo}
+\idx{u1t4}{04}{Le dimensioni smascherano un errore}
+\idx{u1t5}{05}{Che cosa raddoppia in provetta?}
+\idx{u1t6}{06}{Leggere una retta sperimentale}
+\idx{u1t7}{07}{Una trazione vista lungo due assi}
+\idx{u1t8}{08}{Sommare e sottrarre frecce}
+\idx{u1t9}{09}{Due modi di moltiplicare vettori}
+\vskip5pt\hbox to \linewidth{\color{warm}\tagg{2\quad CINEMATICA}\hfill \jump{u1l2}{\tagg{LAB 2}}}\vskip5pt
+\idx{u1t10}{10}{Posizione, percorso e spostamento}
+\idx{u1t11}{11}{Un intervallo o un istante?}
+\idx{u1t12}{12}{Dove si incontrano i due carrelli?}
+\idx{u1t13}{13}{Quando l'accelerazione è costante}
+\idx{u1t14}{14}{L'inversione al settimo secondo}
+\idx{u1t15}{15}{La stessa corsa in tre grafici}
+\idx{u1t16}{16}{La gravità agisce anche in cima}
+\idx{u1t17}{17}{Due moti con lo stesso orologio}
+\idx{u1t18}{18}{Dal numero di giri alla velocità}
+\idx{u1t19}{19}{Accelerare in curva}
+\plainfoot{\jump{go1}{Percorso}}{\jump{idx1b}{Seconda parte}}
+
+\markpage{idx1b}{1}{Indice 2 · Strumenti e meccanica}\head{go1}{FISICA A MENTE}{C1}{go1}\banner{INDICE   /   2 DI 2}{Strumenti e meccanica}
+\vskip5pt\hbox to \linewidth{\color{warm}\tagg{3\quad FORZE ED EQUILIBRIO}\hfill \jump{u1l3}{\tagg{LAB 3}}}\vskip5pt
+\idx{u1t20}{20}{Che cosa cambia una forza?}
+\idx{u1t21}{21}{Azione e reazione durante il passo}
+\idx{u1t22}{22}{Il peso cambia con la distanza}
+\idx{u1t23}{23}{La forza normale su una rampa}
+\idx{u1t24}{24}{Quando comincia lo scivolamento?}
+\idx{u1t25}{25}{Tensione e trazione con due funi}
+\idx{u1t26}{26}{La forza di richiamo di una molla}
+\idx{u1t27}{27}{Il braccio di una forza}
+\idx{u1t28}{28}{Le tre famiglie di leve}
+\idx{u1t29}{29}{Il gomito e la forza del muscolo}
+\vskip5pt\hbox to \linewidth{\color{warm}\tagg{4\quad ENERGIA E QUANTITÀ DI MOTO}\hfill \jump{u1l4}{\tagg{LAB 4}}}\vskip5pt
+\idx{u1t30}{30}{Il lavoro di una forza}
+\idx{u1t31}{31}{Quanto rapidamente si compie lavoro?}
+\idx{u1t32}{32}{Il teorema dell'energia cinetica}
+\idx{u1t33}{33}{Energia di quota ed energia elastica}
+\idx{u1t34}{34}{Il bilancio dell'energia meccanica}
+\idx{u1t35}{35}{Arrestare una palla in più tempo}
+\idx{u1t36}{36}{Quale sistema è isolato?}
+\idx{u1t37}{37}{Urti con e senza aggancio}
+\idx{u1t38}{38}{Il punto che segue la massa totale}
+\idx{u1t39}{39}{Verifica finale su una guida}
+\plainfoot{\jump{idx1}{Prima parte}}{\jump{form1}{Formulario}}
+\endgroup
+
+% 1t1 / Che cosa misura quel numero?
+\markpage{u1t1}{2}{Che cosa misura quel numero?}
+\head{idx1}{C1~~MECCANICA}{MUR~~U1}{idx1}
+\banner{C1.01\quad/\quad MISURE, GRAFICI E VETTORI}{Che cosa misura quel numero?}
+\typeout{UNIT=1t1}\matter{12.15}{16.65}{8}{
+Sul display compare 12. Potrebbe essere la durata di un passo in decimi di secondo, oppure la lunghezza di un segmento in centimetri. Per interpretare la lettura servono la grandezza osservata e l'unità scelta come riferimento.
+
+\sub{Le sette basi del SI} Il Sistema internazionale associa alla lunghezza il metro ($\mathrm m$), alla \jump{u1t5}{massa} il chilogrammo ($\mathrm{kg}$), al tempo il secondo ($\mathrm s$), alla corrente elettrica l'ampere ($\mathrm A$), alla temperatura termodinamica il kelvin ($\mathrm K$), alla quantità di sostanza la mole ($\mathrm{mol}$) e all'intensità luminosa la candela ($\mathrm{cd}$). Le unità derivate combinano queste basi.
+
+\ex{Una misura ripetibile} Per misurare la durata media di un ciclo di cammino, avvia il cronometro al contatto del tallone destro e fermalo all'undicesimo contatto dello stesso tallone. Hai delimitato dieci intervalli. Se leggi $12{,}0\,\mathrm s$, ottieni $1{,}20\,\mathrm s$ per ciclo. Cronometrare più cicli riduce il peso relativo dell'errore di avvio e arresto. Un cronometro che ritarda sistematicamente continua però a falsare la misura.
+
+\check{Dal primo al sesto contatto dello stesso tallone passano $7{,}5\,\mathrm s$. Quanto dura in media un ciclo?}{$6-1=5$ intervalli. Dividi $7{,}5\,\mathrm s$ per 5 e ottieni $1{,}5\,\mathrm s$.}
+}
+\ways{\jump{u1t2}{C1.02\enspace Dal millimetro al nanometro}}{\jump{u1l1}{Laboratorio 1}}{\jump{u1t4}{C1.04\enspace Le dimensioni smascherano un errore}}{\jump{u0t4}{M04 $\cdot$ proporzioni}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/1-2-physical-quantities-and-units/}{Douglas 1107 · 1.2}}{\jump{idx1}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u1t2}{$\rightarrow$}}
+
+% 1t2 / Dal millimetro al nanometro
+\markpage{u1t2}{2}{Dal millimetro al nanometro}
+\head{idx1}{C1~~MECCANICA}{MUR~~U1}{idx1}
+\banner{C1.02\quad/\quad MISURE, GRAFICI E VETTORI}{Dal millimetro al nanometro}
+\typeout{UNIT=1t2}\matter{12.5}{17.5}{9}{
+Un oggetto lungo $0{,}000\,008\,\mathrm m$ si descrive più facilmente come $8\,\mu\mathrm m$. Il prefisso indica il fattore che moltiplica l'unità. Cambiando unità, cambia il numero che esprime la stessa lunghezza.
+
+\sub{Una scala di potenze} Milli (m), micro ($\mu$), nano (n) e pico (p) valgono rispettivamente $10^{-3}$, $10^{-6}$, $10^{-9}$ e $10^{-12}$. Nella direzione opposta, kilo (k), mega (M) e giga (G) valgono $10^3$, $10^6$ e $10^9$. Per la \jump{u1t5}{massa} si applicano i prefissi al grammo. Un milligrammo vale $10^{-6}\,\mathrm{kg}$.
+
+\sub{Stima} In notazione scientifica scrivi un valore positivo come $a\cdot10^n$, con $1\leq a<10$. Qui scegliamo come ordine di grandezza la potenza di dieci più vicina su scala logaritmica. Per $a>\sqrt{10}\simeq3{,}16$ saliamo a $10^{n+1}$. Esplicita la convenzione quando confronti stime diverse.
+
+\ex{Due diametri} Fra $8\,\mu\mathrm m$ e $80\,\mathrm{nm}$ il rapporto è $8000/80=100$. Ci sono due ordini di grandezza di differenza.
+
+\check{Esprimi $0{,}024\,\mathrm{mm}$ in metri e in micrometri.}{$2{,}4\cdot10^{-2}\cdot10^{-3}\,\mathrm m=2{,}4\cdot10^{-5}\,\mathrm m$, cioè $24\,\mu\mathrm m$.}
+}
+\ways{\jump{u1t1}{C1.01\enspace Che cosa misura quel numero?}}{\jump{u1l1}{Laboratorio 1}}{\jump{u1t3}{C1.03\enspace Il prefisso va elevato al cubo}}{\jump{u0t7}{M07 $\cdot$ potenze}}{\web{https://www.bipm.org/en/si-brochure-9}{BIPM · Sistema internazionale}}{\jump{u1t1}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u1t3}{$\rightarrow$}}
+
+% 1t3 / Il prefisso va elevato al cubo
+\markpage{u1t3}{2}{Il prefisso va elevato al cubo}
+\head{idx1}{C1~~MECCANICA}{MUR~~U1}{idx1}
+\banner{C1.03\quad/\quad MISURE, GRAFICI E VETTORI}{Il prefisso va elevato al cubo}
+\typeout{UNIT=1t3}\matter{11.9}{16.2}{7.5}{
+Un cubetto di lato $1\,\mathrm{cm}$ contiene dieci strati di cento cubetti di lato $1\,\mathrm{mm}$. Il fattore dieci compare una volta per ciascuna delle tre dimensioni.
+
+\fig{\draw[fill=pale,draw=accent] (0,0) rectangle (1.6,1.6); \draw[accent,thin,step=.16] (0,0) grid (1.6,1.6); \draw[ink] (0,1.6)--(.55,2.05)--(2.15,2.05)--(2.15,.45)--(1.6,0) (1.6,1.6)--(2.15,2.05); \foreach \j in {1,...,9}{\draw[accent,thin] (1.6,.16*\j)--(2.15,{.45+.16*\j});} \node[below] at (.8,0) {$1\,\mathrm{cm}$}; \node[anchor=west] at (2.7,1.5) {Faccia \quad $10\times10$}; \node[anchor=west] at (2.7,.65) {Volume \quad $10\times10\times10$};}
+
+\sub{Aree e volumi} Centi significa $10^{-2}$. Perciò $1\,\mathrm{cm^2}=10^{-4}\,\mathrm{m^2}$. Il litro corrisponde al decimetro cubo e vale $10^{-3}\,\mathrm{m^3}$. Il millilitro coincide con il centimetro cubo.
+\[ 1\,\mathrm{mL}=(10^{-2}\,\mathrm m)^3=10^{-6}\,\mathrm{m^3}. \]
+\ex{Volume per unità di tempo} Una pompa di laboratorio sposta $12\,\mathrm{mL}$ ogni minuto. Moltiplica per $10^{-6}\,\mathrm{m^3/mL}$ e dividi per $60\,\mathrm{s/min}$. Le vecchie unità si cancellano. Il risultato è $(12/60)\cdot10^{-6}=2\cdot10^{-7}$ metri cubi al secondo. Esprimere la portata al secondo rende il numero sessanta volte più piccolo a parità di unità di volume.
+
+\check{Una camera ha base di $6\,\mathrm{cm^2}$ e profondità uniforme di $2\,\mathrm{mm}$. Qual è il volume in millilitri?}{Porta la profondità a $0{,}2\,\mathrm{cm}$. Il prodotto dà $1{,}2\,\mathrm{cm^3}$, ossia $1{,}2\,\mathrm{mL}$.}
+}
+\ways{\jump{u1t2}{C1.02\enspace Dal millimetro al nanometro}}{\jump{u1l1}{Laboratorio 1}}{\jump{u1t5}{C1.05\enspace Che cosa raddoppia in provetta?}}{\jump{u0t8}{M08 $\cdot$ aree}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/1-8/}{Douglas 1207 · 1.8}}{\jump{u1t2}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u1t4}{$\rightarrow$}}
+
+% 1t4 / Le dimensioni smascherano un errore
+\markpage{u1t4}{2}{Le dimensioni smascherano un errore}
+\head{idx1}{C1~~MECCANICA}{MUR~~U1}{idx1}
+\banner{C1.04\quad/\quad MISURE, GRAFICI E VETTORI}{Le dimensioni smascherano un errore}
+\typeout{UNIT=1t4}\matter{11.9}{16.2}{7.5}{
+In un appunto compare $x=vt+at$. Potresti accorgerti di un errore prima di conoscere i valori della velocità $v$, dell'accelerazione $a$ e del tempo $t$?
+
+\sub{Togli le unità particolari} Una durata misurata in minuti o in secondi ha sempre dimensione tempo $T$. Indichiamo lunghezza e massa con $L$ e $M$. Le parentesi quadre restituiscono la dimensione fisica. Dividendo uno \jump{u1t10}{spostamento} per una durata si ottiene una velocità. Dividendo una variazione di velocità per una durata si ottiene un'accelerazione.
+\[ [v]=LT^{-1},\qquad [a]=LT^{-2}. \]
+Nell'appunto $vt$ è una lunghezza e $at$ una velocità. Non si possono sommare. Per ottenere una lunghezza occorre un altro fattore tempo. Anche $3at^2$ e $at^2/2$ hanno la dimensione giusta. Il controllo dimensionale lascia aperta la scelta del coefficiente numerico.
+
+\ex{Unità composte} La forza risultante è massa per accelerazione. Ha dimensione $MLT^{-2}$ e si misura in newton, con $1\,\mathrm N=1\,\mathrm{kg\,m/s^2}$.
+
+\check{La durata di una caduta da fermo può essere proporzionale a $h/g$? $h$ è un'altezza, $g$ un'accelerazione.}{Il rapporto ha dimensione $L/(LT^{-2})=T^2$. La radice $\sqrt{h/g}$ ha dimensione di una durata.}
+}
+\ways{\jump{u1t1}{C1.01\enspace Che cosa misura quel numero?}}{\jump{u1l1}{Laboratorio 1}}{\jump{u1t13}{C1.13\enspace Quando l'accelerazione è costante}}{\jump{form1}{Formulario}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/1-2-physical-quantities-and-units/}{Douglas 1107 · 1.2}}{\jump{u1t3}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u1t5}{$\rightarrow$}}
+
+% 1t5 / Che cosa raddoppia in provetta?
+\markpage{u1t5}{2}{Che cosa raddoppia in provetta?}
+\head{idx1}{C1~~MECCANICA}{MUR~~U1}{idx1}
+\banner{C1.05\quad/\quad MISURE, GRAFICI E VETTORI}{Che cosa raddoppia in provetta?}
+\typeout{UNIT=1t5}\matter{11.9}{16.2}{7.5}{
+Dividi in due volumi uguali una soluzione omogenea, senza cambiare temperatura e pressione. Ogni metà contiene meno materia. Una goccia prelevata da una metà ha ancora la stessa composizione di una goccia iniziale.
+
+\sub{Estensive e intensive} Massa $m$ e volume $V$ sono grandezze estensive. Sommando le due porzioni recuperi i valori iniziali. La temperatura e la densità $\rho=m/V$ sono intensive. Se dimezzi sia il numeratore sia il denominatore, il rapporto rimane invariato.
+\[ \rho=\frac{m}{V},\qquad m=\rho V,\qquad V=\frac{m}{\rho}. \]
+\ex{Dalla bilancia al volume} Una provetta vuota ha massa $12\,\mathrm g$ e piena $33\,\mathrm g$. Sottrai la tara. Con $21\,\mathrm g$ di soluzione di densità $1{,}05\,\mathrm{g/mL}$ il volume è $21/1{,}05=20\,\mathrm{mL}$. In unità SI quella densità vale $1050\,\mathrm{kg/m^3}$, poiché un grammo è $10^{-3}\,\mathrm{kg}$ e un millilitro è $10^{-6}\,\mathrm{m^3}$.
+
+Se la soluzione sedimenta, la densità media dell'intera colonna può differire da quella di un piccolo prelievo sul fondo. L'ipotesi di omogeneità conta.
+
+\check{Due campioni identici hanno ciascuno massa $9\,\mathrm g$ e volume $10\,\mathrm{mL}$. Quale densità hanno insieme?}{$18\,\mathrm g$ in $20\,\mathrm{mL}$ danno ancora $0{,}9\,\mathrm{g/mL}$.}
+}
+\ways{\jump{u1t3}{C1.03\enspace Il prefisso va elevato al cubo}}{\jump{u1l1}{Laboratorio 1}}{\jump{u1t6}{C1.06\enspace Leggere una retta sperimentale}}{\jump{form1}{Formulario}}{\web{https://pressbooks.bccampus.ca/collegephysics/chapter/density/}{College Physics · 11.2}}{\jump{u1t4}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u1t6}{$\rightarrow$}}
+
+% 1t6 / Leggere una retta sperimentale
+\markpage{u1t6}{2}{Leggere una retta sperimentale}
+\head{idx1}{C1~~MECCANICA}{MUR~~U1}{idx1}
+\banner{C1.06\quad/\quad MISURE, GRAFICI E VETTORI}{Leggere una retta sperimentale}
+\typeout{UNIT=1t6}\matter{11.6}{15.6}{7}{
+Aggiungi liquido in un recipiente posto sulla bilancia. Riporta il volume $V$ aggiunto in ascissa e la \jump{u1t5}{massa} totale $m$ in ordinata. Ogni punto rappresenta una coppia di misure.
+
+\fig{\draw[->] (0,0)--(6,0) node[right] {$V$ (mL)}; \draw[->] (0,0)--(0,2.23) node[left] {$m$ (g)}; \draw[accent,very thick] (0,.55)--(5.1,1.9525); \draw[warm,dashed] (1.6,.99)--(4.8,.99)--(4.8,1.87); \foreach \x/\y/\u/\v in {0/.55/0/5,1.6/.99/4/9,4.8/1.87/12/17}{\draw[ink,dotted] (0,\y) node[left] {\v}--(\x,\y)--(\x,0) node[below] {\u}; \fill[accent] (\x,\y) circle (1.8pt);} }
+
+\sub{Due letture distinte} L'intercetta verticale vale $5\,\mathrm g$, la massa del recipiente vuoto. La pendenza indica quanti grammi aggiungi per ogni millilitro. Leggila scegliendo due punti distanti sulla retta.
+\[ \frac{\Delta m}{\Delta V}=\frac{17-9}{12-4}\,\mathrm{g/mL}=1\,\mathrm{g/mL}. \]
+\ex{Un rapporto ingannevole} Calcolando soltanto $17/12$ includeresti la tara. La legge $m=m_0+\rho V$ è lineare nel senso grafico, ma solo la massa netta $m-m_0$ è direttamente proporzionale a $V$. Raddoppiando il volume raddoppia la massa netta.
+
+Se la densità varia durante l'aggiunta, i punti potrebbero seguire una curva. La pendenza fra due punti lontani riassume allora l'intervallo intero.
+
+\check{Con lo stesso recipiente e lo stesso liquido, a quale volume leggi $25\,\mathrm g$?}{Sottrai $5\,\mathrm g$ e dividi i $20\,\mathrm g$ rimasti per $1\,\mathrm{g/mL}$. Servono $20\,\mathrm{mL}$.}
+}
+\ways{\jump{u1t5}{C1.05\enspace Che cosa raddoppia in provetta?}}{\jump{u1l1}{Laboratorio 1}}{\jump{u1t12}{C1.12\enspace Dove si incontrano i due carrelli?}}{\jump{u0t13}{M13 $\cdot$ grafici}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/2-5-graphical-analysis-of-one-dimensional-motion/}{Douglas 1107 · 2.5}}{\jump{u1t5}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u1t7}{$\rightarrow$}}
+
+% 1t7 / Una trazione vista lungo due assi
+\markpage{u1t7}{2}{Una trazione vista lungo due assi}
+\head{idx1}{C1~~MECCANICA}{MUR~~U1}{idx1}
+\banner{C1.07\quad/\quad MISURE, GRAFICI E VETTORI}{Una trazione vista lungo due assi}
+\typeout{UNIT=1t7}\matter{12.15}{16.65}{8}{
+La \jump{u1t5}{massa} di una sacca è uno scalare. Per specificarla bastano valore e unità. Una trazione è vettoriale. A parità di intensità, sollevare la sacca e trascinarla orizzontalmente hanno effetti diversi.
+
+\sub{Orienta la freccia} Il modulo $F$ indica l'intensità, la direzione è quella della retta che contiene la freccia e il verso è indicato dalla punta. Per un corpo esteso annota anche il punto di applicazione. Scegli $x$ verso destra e $y$ verso l'alto. Misura l'angolo $\theta$ in senso antiorario a partire da $+x$.
+\[ F_x=F\cos\theta,\qquad F_y=F\sin\theta. \]
+Nel primo quadrante il coseno è il rapporto fra cateto adiacente e ipotenusa, il seno fra cateto opposto e ipotenusa. La tangente vale $F_y/F_x$ quando $F_x\ne0$. Negli altri quadranti mantieni i segni delle proiezioni.
+
+\ex{Una cinghia} A $30^\circ$ sopra l'orizzontale, verso destra, una trazione di $40\,\mathrm N$ solleva con $40/2=20\,\mathrm N$ e tira lateralmente con $20\sqrt3\,\mathrm N$.
+
+\check{La stessa cinghia tira verso sinistra a $30^\circ$ sopra l'orizzontale. Che cosa cambia?}{$\theta=150^\circ$. Cambia segno solo $F_x$, che diventa $-20\sqrt3\,\mathrm N$. Il modulo resta $40\,\mathrm N$.}
+}
+\ways{\jump{u1t8}{C1.08\enspace Sommare e sottrarre frecce}}{\jump{u1l1}{Laboratorio 1}}{\jump{u1t23}{C1.23\enspace La forza normale su una rampa}}{\jump{u0t11}{M11 $\cdot$ angoli}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/3-3-vector-addition-and-subtraction-analytical-methods/}{Douglas 1107 · 3.3}}{\jump{u1t6}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u1t8}{$\rightarrow$}}
+
+% 1t8 / Sommare e sottrarre frecce
+\markpage{u1t8}{2}{Sommare e sottrarre frecce}
+\head{idx1}{C1~~MECCANICA}{MUR~~U1}{idx1}
+\banner{C1.08\quad/\quad MISURE, GRAFICI E VETTORI}{Sommare e sottrarre frecce}
+\typeout{UNIT=1t8}\matter{12.15}{16.65}{8}{
+Il punto luminoso di un dispositivo si sposta di $4\,\mathrm{cm}$ verso destra e poi di $3\,\mathrm{cm}$ verso l'alto. Quanto dista dalla partenza? Disegna i due spostamenti in successione, in scala.
+
+\fig{\draw[accent,very thick,->] (0,0)--(2.4,0) node[midway,below] {$\vec A$}; \draw[accent,very thick,->] (2.4,0)--(2.4,1.8) node[midway,right] {$\vec B$}; \draw[warm,very thick,->] (0,0)--(2.4,1.8) node[midway,above left] {$\vec A+\vec B$}; \draw[accent,very thick,->] (5,0)--(7.4,0) node[midway,below] {$\vec A$}; \draw[accent,very thick,->] (5,0)--(5,1.8) node[midway,left] {$\vec B$}; \draw[warm,very thick,->] (5,1.8)--(7.4,0) node[midway,above right] {$\vec A-\vec B$};}
+
+\sub{La somma} Unisci la coda della prima freccia alla punta dell'ultima. Le \jump{u1t7}{componenti} si sommano asse per asse. Qui $(4,0)+(0,3)=(4,3)$ in centimetri. Per Pitagora il modulo è $\sqrt{4^2+3^2}=5\,\mathrm{cm}$. Il cammino misura invece $7\,\mathrm{cm}$.
+
+\ex{La differenza} Sottrarre $\vec B$ equivale a sommare il suo opposto, di uguale modulo e verso invertito. Con le code sovrapposte, $\vec A-\vec B$ va dalla punta di $\vec B$ alla punta di $\vec A$. Le componenti sono $(4,-3)$. Anche qui il modulo vale 5 perché i vettori iniziali sono perpendicolari.
+
+\check{Per $\vec A=(3,-1)$ e $\vec B=(-2,4)$, quanto valgono somma e differenza?}{La somma è $(1,3)$. Per la differenza ottieni $(3+2,-1-4)=(5,-5)$.}
+}
+\ways{\jump{u1t7}{C1.07\enspace Una trazione vista lungo due assi}}{\jump{u1l1}{Laboratorio 1}}{\jump{u1t10}{C1.10\enspace Posizione, percorso e spostamento}}{\jump{form1}{Formulario}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/3-3-vector-addition-and-subtraction-analytical-methods/}{Douglas 1107 · 3.3}}{\jump{u1t7}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u1t9}{$\rightarrow$}}
+
+% 1t9 / Due modi di moltiplicare vettori
+\markpage{u1t9}{2}{Due modi di moltiplicare vettori}
+\head{idx1}{C1~~MECCANICA}{MUR~~U1}{idx1}
+\banner{C1.09\quad/\quad MISURE, GRAFICI E VETTORI}{Due modi di moltiplicare vettori}
+\typeout{UNIT=1t9}\matter{11.9}{16.2}{7.5}{
+Se trascini un oggetto, conta la parte della forza lungo lo \jump{u1t10}{spostamento}. Se provi ad aprire una porta, conta la parte della forza perpendicolare al raggio, nel piano di rotazione. Le due domande richiedono prodotti diversi.
+
+\sub{Prodotto scalare} Dati due vettori di moduli $A$ e $B$, con angolo compreso $\theta$, moltiplica un modulo per la proiezione dell'altro. Il risultato è un numero con segno. Nel piano cartesiano vale
+\[ \vec A\cdot\vec B=AB\cos\theta=A_xB_x+A_yB_y. \]
+\sub{Prodotto vettoriale} Ottieni un vettore perpendicolare a entrambi quando non sono paralleli e hanno modulo non nullo. Piega le dita della mano destra dal primo al secondo lungo l'angolo minore. Il pollice dà il verso. Invertendo l'ordine il verso si ribalta.
+\[ |\vec A\times\vec B|=AB\sin\theta. \]
+\ex{Nel piano} Per $\vec A=(2,1)$ e $\vec B=(-1,2)$ il prodotto scalare è $-2+2=0$. Sono ortogonali. Il prodotto vettoriale esce dal foglio e ha modulo $\sqrt5\sqrt5=5$.
+
+\check{Vettori di moduli 6 e 4 hanno versi opposti sulla stessa retta. Quali prodotti ottieni?}{L'angolo è $180^\circ$. Il prodotto scalare vale $-24$ e quello vettoriale è il vettore nullo.}
+}
+\ways{\jump{u1t27}{C1.27\enspace Il braccio di una forza}}{\jump{u1l1}{Laboratorio 1}}{\jump{u1t30}{C1.30\enspace Il lavoro di una forza}}{\jump{form1}{Formulario}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/3-3-vector-addition-and-subtraction-analytical-methods/}{Douglas 1107 · 3.3}}{\jump{u1t8}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u1t10}{$\rightarrow$}}
+
+% 1l1 / Una scala per la microfotografia
+\markpage{u1l1}{2}{Una scala per la microfotografia}
+\head{idx1}{C1~~MECCANICA}{MUR~~U1}{idx1}
+\banner{LAB 1\quad/\quad MISURE, GRAFICI E VETTORI}{Una scala per la microfotografia}
+\typeout{UNIT=1l1}\matter{12.15}{16.65}{8}{
+In una microfotografia stampata la barra di scala che rappresenta $20\,\mu\mathrm m$ misura $4\,\mathrm{cm}$. Una struttura quasi circolare sullo stesso foglio ha diametro $1{,}6\,\mathrm{cm}$. Come recuperi le dimensioni reali se il foglio è stato ingrandito?
+
+\sub{Costruisci una calibrazione} Traccia su carta due assi. Riporta in orizzontale i centimetri sulla stampa e in verticale i micrometri reali. Segna l'origine e il punto $(4,20)$. Congiungili. La pendenza è $20/4=5\,\mu\mathrm m$ per centimetro di stampa. L'ipotesi è che tutto il campo abbia lo stesso ingrandimento in entrambe le direzioni.
+
+\ex{Dal diametro all'area} Leggi sulla retta, oppure moltiplica $1{,}6$ per 5. Il diametro reale è $8\,\mu\mathrm m$. Approssimando il profilo con un cerchio ottieni un'area di $\pi(4\,\mu\mathrm m)^2=16\pi\,\mu\mathrm m^2$, circa $50\,\mu\mathrm m^2$. Un'incertezza di lettura di $1\,\mathrm{mm}$ sul diametro stampato corrisponde a $0{,}5\,\mu\mathrm m$ sul diametro reale, assumendo la scala esatta.
+
+\check{Ristampi il foglio raddoppiando entrambe le dimensioni. Qual è la nuova pendenza? Cambia l'area reale stimata?}{La barra ora misura $8\,\mathrm{cm}$, quindi la pendenza è $2{,}5\,\mu\mathrm m$ per centimetro. Il diametro stampato è $3{,}2\,\mathrm{cm}$. Il prodotto resta $8\,\mu\mathrm m$ e l'area reale rimane invariata.}
+}
+\ways{\jump{u1t2}{C1.02\enspace Dal millimetro al nanometro}}{\jump{form1}{Formulario}}{\jump{u1t6}{C1.06\enspace Leggere una retta sperimentale}}{\jump{go1}{Percorso completo}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/1-8/}{Douglas 1207 · 1.8}}{\jump{idx1}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u1l2}{$\rightarrow$}}
+
+% 1t10 / Posizione, percorso e spostamento
+\markpage{u1t10}{2}{Posizione, percorso e spostamento}
+\head{idx1}{C1~~MECCANICA}{MUR~~U2}{idx1}
+\banner{C1.10\quad/\quad CINEMATICA}{Posizione, percorso e spostamento}
+\typeout{UNIT=1t10}\matter{12.15}{16.65}{8}{
+Una videocamera segue un marcatore sulla scarpa. In una ripresa laterale il marcatore avanza, sale e scende. Possiamo trattarlo come punto materiale se ci interessa dove si trova e possiamo trascurare le sue dimensioni.
+
+\sub{Costruisci il riferimento} Fissa l'origine nel laboratorio, orienta gli assi e scegli l'istante zero. Il vettore posizione $\vec r(t)$ va dall'origine al punto. La legge oraria associa a ogni istante le coordinate del punto. La traiettoria è l'insieme delle posizioni occupate e, da sola, non indica quanto rapidamente vengano percorse.
+\[ \Delta\vec r=\vec r_{\mathrm f}-\vec r_{\mathrm i}. \]
+\ex{Lungo una corsia} Su un asse orientato verso la finestra parti da $x=2\,\mathrm m$, avanzi fino a $8\,\mathrm m$ e torni a $3\,\mathrm m$. Lo spostamento vale $3-2=+1\,\mathrm m$. La distanza percorsa è $6+5=11\,\mathrm m$. Se sposti l'origine alla finestra, lasciando invariato il verso, cambiano le coordinate. Le differenze fra coordinate restano identiche.
+
+\check{Un marcatore compie un giro completo su una circonferenza di raggio $10\,\mathrm{cm}$. Quanto valgono distanza e spostamento?}{La distanza è $2\pi r=20\pi\,\mathrm{cm}$. Posizione finale e iniziale coincidono, quindi lo spostamento è nullo.}
+}
+\ways{\jump{u1t8}{C1.08\enspace Sommare e sottrarre frecce}}{\jump{u1l2}{Laboratorio 2}}{\jump{u1t11}{C1.11\enspace Un intervallo o un istante?}}{\jump{u0t2}{M02 $\cdot$ segni}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/2-3-time-velocity-and-speed/}{Douglas 1107 · 2.3}}{\jump{u1t9}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u1t11}{$\rightarrow$}}
+
+% 1t11 / Un intervallo o un istante?
+\markpage{u1t11}{2}{Un intervallo o un istante?}
+\head{idx1}{C1~~MECCANICA}{MUR~~U2}{idx1}
+\banner{C1.11\quad/\quad CINEMATICA}{Un intervallo o un istante?}
+\typeout{UNIT=1t11}\matter{11.9}{16.2}{7.5}{
+Un carrello passa per due sensori distanti $6\,\mathrm m$ a distanza di $3\,\mathrm s$. Puoi affermare che al secondo sensore procedesse a $2\,\mathrm{m/s}$? Fra i sensori avrebbe potuto accelerare.
+
+\sub{Due rapporti} La velocità media mette in rapporto \jump{u1t10}{spostamento} e tempo impiegato. L'accelerazione media descrive come varia la velocità vettoriale nello stesso intervallo.
+\[ \vec v_{\mathrm m}=\frac{\Delta\vec r}{\Delta t},\qquad \vec a_{\mathrm m}=\frac{\Delta\vec v}{\Delta t}. \]
+La rapidità media usa invece la distanza complessiva al numeratore. Si misura anch'essa in metri al secondo. L'accelerazione si esprime in $\mathrm{m/s^2}$.
+
+\sub{Restringi la finestra} Su un asse, la pendenza della secante che unisce due punti del grafico $x(t)$ dà la velocità media. Avvicinando il secondo punto al primo, dove la curva è regolare, la secante tende alla tangente. La sua pendenza è la velocità istantanea. Ripeti su $v(t)$ per l'accelerazione istantanea.
+
+\ex{Una frenata} Da $+5$ a $+1\,\mathrm{m/s}$ in $2\,\mathrm s$ ottieni $(1-5)/2=-2\,\mathrm{m/s^2}$ di accelerazione media.
+
+\check{Passando da $-1$ a $-5\,\mathrm{m/s}$ in $2\,\mathrm s$ il corpo rallenta?}{La rapidità cresce da 1 a 5. L'accelerazione media vale ancora $-2\,\mathrm{m/s^2}$.}
+}
+\ways{\jump{u1t10}{C1.10\enspace Posizione, percorso e spostamento}}{\jump{u1l2}{Laboratorio 2}}{\jump{u1t15}{C1.15\enspace La stessa corsa in tre grafici}}{\jump{form1}{Formulario}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/2-3-time-velocity-and-speed/}{Douglas 1107 · 2.3}}{\jump{u1t10}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u1t12}{$\rightarrow$}}
+
+% 1t12 / Dove si incontrano i due carrelli?
+\markpage{u1t12}{2}{Dove si incontrano i due carrelli?}
+\head{idx1}{C1~~MECCANICA}{MUR~~U2}{idx1}
+\banner{C1.12\quad/\quad CINEMATICA}{Dove si incontrano i due carrelli?}
+\typeout{UNIT=1t12}\matter{11.6}{15.6}{7}{
+Due carrelli procedono l'uno verso l'altro su una guida rettilinea. Considerali puntiformi. Ciascuno mantiene costante la propria velocità fino all'incontro. È un moto rettilineo uniforme, abbreviato MRU.
+\[ x(t)=x_0+vt. \]
+\fig{\draw[->] (0,0)--(5.4,0) node[right] {$t$ (s)}; \draw[->] (0,0)--(0,2.25) node[left] {$x$ (m)}; \draw[accent,very thick] (0,0)--(3.6,1.2) node[above left,midway] {A}; \draw[warm,very thick] (0,1.8) node[left] {9}--(3.6,1.2) node[above,midway] {B}; \draw[ink,dashed] (0,1.2) node[left] {6}--(3.6,1.2)--(3.6,0) node[below] {3}; \fill[ink] (3.6,1.2) circle (2pt); \node[below left] at (0,0) {0};}
+
+\sub{Leggi gli assi} La quota iniziale della retta dà la posizione $x_0$. Una retta discendente indica velocità negativa. Il punto d'incrocio appartiene a entrambe le rette, quindi i carrelli hanno la stessa posizione nello stesso istante.
+
+\ex{Conferma algebrica} Con tempi in secondi e coordinate in metri le leggi sono $x_A=2t$ e $x_B=9-t$. Uguagliandole ottieni $2t=9-t$, quindi $3t=9$ e $t=3\,\mathrm s$. Sostituendo in ciascuna trovi $6\,\mathrm m$. Fra i due carrelli la distanza si riduce di 3 metri ogni secondo.
+
+\check{Se le due rette nel piano posizione-tempo fossero parallele e distinte, i carrelli si incontrerebbero?}{No. Le pendenze uguali indicano velocità uguali, quindi la distanza rimane costante.}
+}
+\ways{\jump{u1t6}{C1.06\enspace Leggere una retta sperimentale}}{\jump{u1l2}{Laboratorio 2}}{\jump{u1t13}{C1.13\enspace Quando l'accelerazione è costante}}{\jump{u0t5}{M05 $\cdot$ formule inverse}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/2-5-graphical-analysis-of-one-dimensional-motion/}{Douglas 1107 · 2.5}}{\jump{u1t11}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u1t13}{$\rightarrow$}}
+
+% 1t13 / Quando l'accelerazione è costante
+\markpage{u1t13}{2}{Quando l'accelerazione è costante}
+\head{idx1}{C1~~MECCANICA}{MUR~~U2}{idx1}
+\banner{C1.13\quad/\quad CINEMATICA}{Quando l'accelerazione è costante}
+\typeout{UNIT=1t13}\matter{11.9}{16.2}{7.5}{
+Un piccolo veicolo avanza a $2\,\mathrm{m/s}$ e guadagna $1\,\mathrm{m/s}$ ogni secondo. Il guadagno di velocità è sempre uguale. Gli spostamenti in secondi successivi diventano via via maggiori.
+
+\sub{Due leggi collegate} Nel moto rettilineo uniformemente accelerato (MRUA) l'accelerazione $a$ è costante. Partendo all'istante zero con velocità $v_0$ si ha
+\[ v=v_0+at,\qquad x=x_0+v_0t+\tfrac12 at^2. \]
+Per capire il fattore un mezzo, osserva che la velocità varia linearmente. La media sull'intero intervallo vale $(v_0+v)/2=v_0+at/2$. Moltiplica per la durata e aggiungi alla posizione iniziale $x_0$. Se manca il tempo, moltiplica $v-v_0=at$ per $v+v_0$ e usa $(v+v_0)t=2\Delta x$.
+\[ v^2-v_0^2=2a\Delta x. \]
+\ex{Quattro secondi} Nel caso iniziale $v=2+4=6\,\mathrm{m/s}$. Lo \jump{u1t10}{spostamento} è $2\cdot4+16/2=16\,\mathrm m$. Lo conferma la media di $4\,\mathrm{m/s}$ mantenuta per quattro secondi.
+
+\check{Un carrello viaggia a $4\,\mathrm{m/s}$ con $a=-2\,\mathrm{m/s^2}$. Quanto avanza prima dell'arresto?}{Poni $v=0$. Da $0-16=-4\Delta x$ in unità SI ottieni $\Delta x=4\,\mathrm m$.}
+}
+\ways{\jump{u1t4}{C1.04\enspace Le dimensioni smascherano un errore}}{\jump{u1l2}{Laboratorio 2}}{\jump{u1t14}{C1.14\enspace L'inversione al settimo secondo}}{\jump{form1}{Formulario}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/2-6-motion-equations-for-constant-acceleration-in-one-dimension/}{Douglas 1107 · 2.6}}{\jump{u1t12}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u1t14}{$\rightarrow$}}
+
+% 1t14 / L'inversione al settimo secondo
+\markpage{u1t14}{2}{L'inversione al settimo secondo}
+\head{idx1}{C1~~MECCANICA}{MUR~~U2}{idx1}
+\banner{C1.14\quad/\quad CINEMATICA}{L'inversione al settimo secondo}
+\typeout{UNIT=1t14}\matter{11.9}{16.2}{7.5}{
+Un cursore si muove su un binario. La sua velocità diminuisce linearmente da $+7$ a $-3\,\mathrm{m/s}$ in dieci secondi. La pendenza del grafico è $(-3-7)/10=-1\,\mathrm{m/s^2}$.
+
+\fig{\fill[pale] (0,0)--(0,1.4)--(4.2,0)--cycle; \fill[warm!25] (4.2,0)--(6,0)--(6,-.6)--cycle; \draw[->] (0,-.75)--(0,1.85) node[left] {$v$ (m/s)}; \draw[->] (0,0)--(6.6,0) node[right] {$t$ (s)}; \draw[accent,very thick] (0,1.4) node[left] {7}--(6,-.6) node[right] {$-3$}; \draw[dashed] (6,0) node[above] {10}--(6,-.6); \node[below left] at (4.2,0) {7}; \node at (1.15,.48) {$+$}; \node at (5.65,-.23) {$-$};}
+
+\sub{Prima il verso} Il cursore rallenta finché $v=0$ a $t=7\,\mathrm s$. Da quel momento torna indietro sempre più rapidamente. L'accelerazione resta negativa anche durante l'inversione.
+
+\ex{Poi le aree} Un rettangolo di altezza $v$ e base $\Delta t$ rappresenta lo \jump{u1t10}{spostamento} a velocità costante. Per velocità variabile somma rettangoli sempre più stretti. Qui bastano due triangoli. Il primo contribuisce $7\cdot7/2=24{,}5\,\mathrm m$. Il secondo, sotto l'asse, contribuisce $-3\cdot3/2=-4{,}5\,\mathrm m$. Lo spostamento vale $20\,\mathrm m$, la distanza $29\,\mathrm m$.
+
+\check{Quali sono velocità media e rapidità media nei dieci secondi?}{Dividi rispettivamente spostamento e distanza per la durata. Ottieni $+2\,\mathrm{m/s}$ e $2{,}9\,\mathrm{m/s}$.}
+}
+\ways{\jump{u1t13}{C1.13\enspace Quando l'accelerazione è costante}}{\jump{u1l2}{Laboratorio 2}}{\jump{u1t15}{C1.15\enspace La stessa corsa in tre grafici}}{\jump{form1}{Formulario}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/2-5-graphical-analysis-of-one-dimensional-motion/}{Douglas 1107 · 2.5}}{\jump{u1t13}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u1t15}{$\rightarrow$}}
+
+% 1t15 / La stessa corsa in tre grafici
+\markpage{u1t15}{2}{La stessa corsa in tre grafici}
+\head{idx1}{C1~~MECCANICA}{MUR~~U2}{idx1}
+\banner{C1.15\quad/\quad CINEMATICA}{La stessa corsa in tre grafici}
+\typeout{UNIT=1t15}\matter{11.9}{16.2}{7.5}{
+Un cursore parte dall'origine con $v_0=7\,\mathrm{m/s}$ e mantiene $a=-1\,\mathrm{m/s^2}$. Come apparirebbe la sua corsa su tre fogli trasparenti che riportano lo stesso asse dei tempi?
+
+\sub{Posizione} In metri, con $t$ espresso in secondi, $x(t)=7t-t^2/2$. La curva sale, si appiattisce e poi scende. La tangente orizzontale a $7\,\mathrm s$ indica l'inversione in questo moto. La coordinata massima è $49-49/2=24{,}5\,\mathrm m$. Il binario resta rettilineo anche se sul foglio compare una parabola.
+
+\sub{Velocità} La retta $v(t)=7-t$ in unità SI attraversa l'asse del tempo a $7\,\mathrm s$. Quando il cursore torna indietro, la posizione può essere ancora positiva.
+
+\sub{Accelerazione} La retta orizzontale a $-1\,\mathrm{m/s^2}$ delimita in dieci secondi un'area con segno di $-10\,\mathrm{m/s}$. Sommandola alla velocità iniziale ottieni $-3\,\mathrm{m/s}$.
+
+\ex{Un controllo} A $10\,\mathrm s$ la quota sul primo grafico è $70-50=20\,\mathrm m$, proprio lo \jump{u1t10}{spostamento} ricostruito dalle aree sul secondo.
+
+\check{Se l'accelerazione resta invariata, quando il cursore torna all'origine?}{Poni $x=0$. Da $t(7-t/2)=0$ ottieni la partenza e il ritorno a $14\,\mathrm s$.}
+}
+\ways{\jump{u1t11}{C1.11\enspace Un intervallo o un istante?}}{\jump{u1l2}{Laboratorio 2}}{\jump{u1t14}{C1.14\enspace L'inversione al settimo secondo}}{\jump{form1}{Formulario}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/2-5-graphical-analysis-of-one-dimensional-motion/}{Douglas 1107 · 2.5}}{\jump{u1t14}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u1t16}{$\rightarrow$}}
+
+% 1t16 / La gravità agisce anche in cima
+\markpage{u1t16}{2}{La gravità agisce anche in cima}
+\head{idx1}{C1~~MECCANICA}{MUR~~U2}{idx1}
+\banner{C1.16\quad/\quad CINEMATICA}{La gravità agisce anche in cima}
+\typeout{UNIT=1t16}\matter{12.15}{16.65}{8}{
+Una pallina sale verticalmente, si arresta per un istante e ricade. Dal distacco dalla mano al successivo contatto la trattiamo in caduta libera, cioè soggetta alla sola gravità. L'approssimazione è utile quando l'aria oppone poca resistenza.
+
+\sub{Una scelta di segno} Vicino alla superficie terrestre, su dislivelli modesti, il modulo dell'\jump{u1t13}{accelerazione} gravitazionale è circa $g=9{,}81\,\mathrm{m/s^2}$. Per i conti mentali useremo $10\,\mathrm{m/s^2}$. Orienta $y$ verso l'alto. Allora $a_y=-g$ durante la salita, al culmine e durante la discesa.
+\[ v_y=v_0-gt,\qquad y=y_0+v_0t-\tfrac12 gt^2. \]
+\ex{Un lancio da terra} Con $v_0=10\,\mathrm{m/s}$, dopo un secondo $v_y=0$ e la pallina ha guadagnato $10-5=5\,\mathrm m$. Dopo due secondi il guadagno è $20-20=0$ e la velocità è $-10\,\mathrm{m/s}$. Se anche l'accelerazione restasse nulla dal culmine in poi, la pallina rimarrebbe sospesa.
+
+\check{Lascia cadere da ferma una seconda pallina da $1{,}25\,\mathrm m$. Quando tocca terra e con quale velocità?}{Da $1{,}25=5t^2$ ricavi $t^2=1/4$ e $t=0{,}5\,\mathrm s$. Quindi $v_y=-5\,\mathrm{m/s}$.}
+}
+\ways{\jump{u1t13}{C1.13\enspace Quando l'accelerazione è costante}}{\jump{u1l2}{Laboratorio 2}}{\jump{u1t17}{C1.17\enspace Due moti con lo stesso orologio}}{\jump{form1}{Formulario}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/2-8-falling-objects/}{Douglas 1107 · 2.8}}{\jump{u1t15}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u1t17}{$\rightarrow$}}
+
+% 1t17 / Due moti con lo stesso orologio
+\markpage{u1t17}{2}{Due moti con lo stesso orologio}
+\head{idx1}{C1~~MECCANICA}{MUR~~U2}{idx1}
+\banner{C1.17\quad/\quad CINEMATICA}{Due moti con lo stesso orologio}
+\typeout{UNIT=1t17}\matter{11.6}{15.6}{7}{
+Una pallina rotola oltre un bordo orizzontale. Una seconda viene lasciata cadere da ferma nello stesso istante e dalla stessa altezza. Trascurando l'aria, raggiungono il pavimento insieme. La prima si sposta anche lateralmente.
+
+\fig{\draw[->] (0,0)--(6.15,0) node[right] {$x$}; \draw[->] (0,0)--(0,2.25) node[left] {$y$}; \draw[accent,thick,domain=0:5,samples=40] plot (\x,{1.8-.072*\x*\x}); \foreach \i in {0,1,2,3,4}{\draw[dashed,ink!55] (0,{1.8-.1125*\i*\i})--({1.25*\i},{1.8-.1125*\i*\i}); \fill[accent] ({1.25*\i},{1.8-.1125*\i*\i}) circle (1.28pt); \fill[warm] (0,{1.8-.1125*\i*\i}) circle (1.28pt);} \node[align=left] at (6.1,1.65) {Istanti\\equidistanti};}
+
+\sub{Le componenti} Parti da $(0,h)$ con velocità iniziale $(v_{0x},v_{0y})$. Lungo $x$ l'\jump{u1t13}{accelerazione} è nulla. Lungo $y$ agisce la gravità verso il basso.
+\[ x=v_{0x}t,\qquad y=h+v_{0y}t-\tfrac12 gt^2. \]
+Se $v_{0x}\ne0$, sostituendo $t=x/v_{0x}$ nella seconda relazione ottieni una parabola. Anche in un lancio obliquo, al culmine resta la componente orizzontale della velocità.
+
+\ex{Dal bordo} Per $h=1{,}25\,\mathrm m$, $v_{0y}=0$ e $g=10\,\mathrm{m/s^2}$ la caduta dura mezzo secondo. Con $v_{0x}=4\,\mathrm{m/s}$ la gittata è $4\cdot0{,}5=2\,\mathrm m$.
+
+\check{Se raddoppi solo la velocità orizzontale iniziale, come cambiano tempo e gittata?}{L'equazione verticale resta identica. La durata è ancora mezzo secondo e la gittata raddoppia a $4\,\mathrm m$.}
+}
+\ways{\jump{u1t7}{C1.07\enspace Una trazione vista lungo due assi}}{\jump{u1l2}{Laboratorio 2}}{\jump{u1t16}{C1.16\enspace La gravità agisce anche in cima}}{\jump{form1}{Formulario}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/3-4-projectile-motion/}{Douglas 1107 · 3.4}}{\jump{u1t16}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u1t18}{$\rightarrow$}}
+
+% 1t18 / Dal numero di giri alla velocità
+\markpage{u1t18}{2}{Dal numero di giri alla velocità}
+\head{idx1}{C1~~MECCANICA}{MUR~~U2}{idx1}
+\banner{C1.18\quad/\quad CINEMATICA}{Dal numero di giri alla velocità}
+\typeout{UNIT=1t18}\matter{12.15}{16.65}{8}{
+Su una piattaforma rotante due marcatori sono fissati a distanze diverse dall'asse. Completano il giro insieme. Quello più esterno percorre una circonferenza più lunga, quindi deve muoversi più rapidamente.
+
+\sub{Il ritmo della rotazione} Nel moto circolare uniforme il tempo di un giro è il periodo $T$, in secondi. La frequenza $f=1/T$ conta i giri per secondo e si esprime in hertz, $\mathrm{Hz}=\mathrm{s^{-1}}$. Un angolo in radianti è il rapporto tra arco e raggio. Un giro misura quindi $2\pi$ radianti.
+\[ \omega=\frac{2\pi}{T}=2\pi f,\qquad v=\frac{2\pi r}{T}=\omega r. \]
+Qui $\omega$ è il modulo della velocità angolare in radianti al secondo e $v$ il modulo della velocità tangenziale. La freccia della velocità è tangente alla circonferenza in ciascun punto.
+
+\ex{Un rotore da banco} A 120 giri al minuto hai $120/60=2\,\mathrm{Hz}$, quindi $T=0{,}5\,\mathrm s$ e $\omega=4\pi\,\mathrm{rad/s}$. A $25\,\mathrm{cm}$ dall'asse trovi $v=4\pi\cdot0{,}25=\pi\,\mathrm{m/s}$.
+
+\check{Portando il marcatore a $5\,\mathrm{cm}$ dall'asse, a parità di frequenza, quanto vale la rapidità?}{Il raggio si riduce a un quinto e così anche $v$, che vale $\pi/5\,\mathrm{m/s}$.}
+}
+\ways{\jump{u1t10}{C1.10\enspace Posizione, percorso e spostamento}}{\jump{u1l2}{Laboratorio 2}}{\jump{u1t19}{C1.19\enspace Accelerare in curva}}{\jump{u0t12}{M12 $\cdot$ radianti}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/10-4-simple-harmonic-motion-a-special-periodic-motion/}{Douglas 1107 · 10.4}}{\jump{u1t17}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u1t19}{$\rightarrow$}}
+
+% 1t19 / Accelerare in curva
+\markpage{u1t19}{2}{Accelerare in curva}
+\head{idx1}{C1~~MECCANICA}{MUR~~U2}{idx1}
+\banner{C1.19\quad/\quad CINEMATICA}{Accelerare in curva}
+\typeout{UNIT=1t19}\matter{11.6}{15.6}{7}{
+Un punto percorre una circonferenza a rapidità costante. Disegna la sua velocità in due istanti vicini. Le frecce hanno uguale lunghezza, ma quando le sovrapponi per la coda le punte restano separate.
+
+\fig{\draw[ink] (0,0) circle (.98); \fill[ink] (0,0) circle (1.4pt); \draw[accent,thick,->] (.98,0)--(.98,1.08) node[right] {$\vec v$}; \draw[warm,thick,->] (.98,0)--(.1,0) node[midway,below] {$\vec a$}; \draw[accent,thick,->] (0,.98)--(-1.12,.98) node[left] {$\vec v$}; \draw[warm,thick,->] (0,.98)--(0,.12) node[midway,left] {$\vec a$}; \draw[->,accent,thick] (4,-.8)--(4,1) node[right] {$\vec v_1$}; \draw[->,accent,thick] (4,-.8)--(2.92,.64) node[left] {$\vec v_2$}; \draw[->,warm,thick] (4,1)--(2.92,.64) node[midway,above] {$\Delta\vec v$};}
+
+\sub{Una variazione verso il centro} Durante una piccola rotazione di angolo $\Delta\theta$ in radianti, anche la velocità ruota dello stesso angolo. Il modulo della differenza delle frecce è circa $v\Delta\theta$. Dividi per $\Delta t$ e restringi l'intervallo. L'\jump{u1t13}{accelerazione} istantanea è diretta verso il centro e ha modulo
+\[ a_{\mathrm c}=v\omega=\frac{v^2}{r}=\omega^2r. \]
+\ex{In centrifuga} Per $\omega=100\,\mathrm{rad/s}$ e $r=0{,}10\,\mathrm m$ ottieni $a_{\mathrm c}=1000\,\mathrm{m/s^2}$, circa cento volte l'accelerazione di gravità. Raddoppiando la frequenza il valore quadruplica. Per mantenere il moto circolare uniforme la risultante delle forze deve puntare verso il centro.
+
+\check{Raddoppiando il raggio l'accelerazione aumenta o diminuisce?}{Dipende dal vincolo. A parità di rapidità $v$ si dimezza. A parità di velocità angolare $\omega$ raddoppia.}
+}
+\ways{\jump{u1t18}{C1.18\enspace Dal numero di giri alla velocità}}{\jump{u1l2}{Laboratorio 2}}{\jump{u1t20}{C1.20\enspace Che cosa cambia una forza?}}{\jump{form1}{Formulario}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/5-1-centripetal-acceleration/}{Douglas 1107 · 5.1}}{\jump{u1t18}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u1t20}{$\rightarrow$}}
+
+% 1l2 / La caviglia in cinque fotogrammi
+\markpage{u1l2}{2}{La caviglia in cinque fotogrammi}
+\head{idx1}{C1~~MECCANICA}{MUR~~U2}{idx1}
+\banner{LAB 2\quad/\quad CINEMATICA}{La caviglia in cinque fotogrammi}
+\typeout{UNIT=1l2}\matter{11.9}{16.2}{7.5}{
+Una videocamera fissa riprende lateralmente un marcatore alla caviglia. In una breve fase di avanzamento osservi le coordinate orizzontali $0$, $2$, $8$, $18$ e $32\,\mathrm{cm}$. Sono dati simulati e ogni coppia di letture successive dista $0{,}10\,\mathrm s$.
+
+\fig{\draw[->] (-.25,0)--(7.15,0) node[right] {$x$ (cm)}; \foreach \x/\u/\v in {0/0/0,.4/2/1,1.6/8/2,3.6/18/3,6.4/32/4}{\fill[accent] (\x,0) circle (2pt); \node[below] at (\x,-.06) {$\u$}; \node[above] at (\x,.18) {$\v$};} \node[above] at (3.3,.84) {Numero della lettura};}
+
+\sub{Ricostruisci il moto} Copri le righe successive. Prima di calcolare, osserva come cambiano le distanze tra i punti. Disegna il grafico della posizione rispetto al tempo. Poi calcola le quattro velocità medie e riporta ciascuna al centro del suo intervallo.
+
+\ex{Lettura dei dati} Gli spostamenti sono $2$, $6$, $10$ e $14\,\mathrm{cm}$. Dividi ciascun valore per dieci per ottenere le velocità in metri al secondo. Infatti $1\,\mathrm{cm}/(0{,}10\,\mathrm s)=0{,}1\,\mathrm{m/s}$. Ottieni $0{,}2$, $0{,}6$, $1{,}0$ e $1{,}4\,\mathrm{m/s}$. Ogni incremento vale $0{,}4\,\mathrm{m/s}$ in un decimo di secondo. I dati sono compatibili con un'accelerazione costante di $4\,\mathrm{m/s^2}$, senza dimostrarne la costanza fra due letture.
+
+\check{Quale velocità stimi a $0{,}20\,\mathrm s$ usando le letture immediatamente precedente e successiva?}{Dividi $18-2=16\,\mathrm{cm}$ per $0{,}20\,\mathrm s$. Ottieni $0{,}80\,\mathrm{m/s}$. La stima è esatta nel modello ad accelerazione costante.}
+}
+\ways{\jump{u1t11}{C1.11\enspace Un intervallo o un istante?}}{\jump{form1}{Formulario}}{\jump{u1t15}{C1.15\enspace La stessa corsa in tre grafici}}{\jump{go1}{Percorso completo}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/2-5-graphical-analysis-of-one-dimensional-motion/}{Douglas 1107 · 2.5}}{\jump{u1l1}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u1l3}{$\rightarrow$}}
+
+% 1t20 / Che cosa cambia una forza?
+\markpage{u1t20}{2}{Che cosa cambia una forza?}
+\head{idx1}{C1~~MECCANICA}{MUR~~U2}{idx1b}
+\banner{C1.20\quad/\quad FORZE ED EQUILIBRIO}{Che cosa cambia una forza?}
+\typeout{UNIT=1t20}\matter{11.6}{15.6}{7}{
+Spingi un carrello e poi lascia la presa. Continua a muoversi pur rallentando. Se riduci le resistenze al moto, impiega più tempo a fermarsi. Che cosa accadrebbe eliminandole del tutto su una guida orizzontale?
+
+\sub{Primo principio di Newton} Un riferimento inerziale è quello in cui vale la legge di inerzia. Se la risultante delle forze è nulla un corpo mantiene la propria velocità vettoriale. La quiete è il caso particolare con velocità nulla. Per gli esempi di laboratorio possiamo trattare il pavimento come riferimento inerziale. Un ascensore che accelera richiede invece cautela.
+
+\sub{Secondo principio} Per un punto materiale di massa costante $m$, la somma vettoriale delle forze determina l'\jump{u1t13}{accelerazione} nello stesso riferimento.
+\[ \sum_i\vec F_i=m\vec a. \]
+La massa misura l'inerzia. Con la stessa risultante, raddoppiare la massa dimezza l'accelerazione.
+
+\ex{Due spinte} Su $8\,\mathrm{kg}$ agiscono $20\,\mathrm N$ a destra e $12\,\mathrm N$ a sinistra. In verticale le forze si bilanciano. Scegliendo positivo verso destra, trovi $a_x=(20-12)/8=+1\,\mathrm{m/s^2}$.
+
+\check{Se il carrello sta andando verso sinistra, la risultante dell'esempio lo fa subito andare a destra?}{Prima riduce il modulo della velocità. Se persiste, lo ferma e poi lo accelera verso destra.}
+}
+\ways{\jump{u1t19}{C1.19\enspace Accelerare in curva}}{\jump{u1l3}{Laboratorio 3}}{\jump{u1t21}{C1.21\enspace Azione e reazione durante il passo}}{\jump{form1}{Formulario}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/4-3-newtons-second-law-of-motion-concept-of-a-system/}{Douglas 1107 · 4.3}}{\jump{u1t19}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u1t21}{$\rightarrow$}}
+
+% 1t21 / Azione e reazione durante il passo
+\markpage{u1t21}{2}{Azione e reazione durante il passo}
+\head{idx1}{C1~~MECCANICA}{MUR~~U2}{idx1b}
+\banner{C1.21\quad/\quad FORZE ED EQUILIBRIO}{Azione e reazione durante il passo}
+\typeout{UNIT=1t21}\matter{11.6}{15.6}{7}{
+Durante la fase propulsiva del passo il piede spinge il suolo all'indietro. Il suolo esercita sul piede una forza in avanti. Se le due forze sono uguali e opposte, come può accelerare la persona?
+
+\fig{\draw[fill=pale,draw=ink] (0,.25)--(0,1.23)--(.74,1.23)--(.94,.75)--(2.05,.5) to[out=0,in=90] (2.34,.25)--cycle; \draw[ink,thick] (-.6,0)--(3,0); \draw[accent,very thick,->] (1.2,.25)--(3.45,.25) node[right] {suolo sul piede}; \draw[warm,very thick,->] (1.2,-.1)--(-1.05,-.1); \node at (.13,-.48) {piede sul suolo}; \node[above] at (3,1.25) {Componenti orizzontali};}
+
+\sub{Terzo principio} Nell'interazione fra A e B, le due forze sono simultanee e agiscono su corpi diversi.
+\[ \vec F_{A\to B}=-\vec F_{B\to A}. \]
+\sub{Diagramma di corpo libero} Isola la persona. Disegna il suo peso, le normali del pavimento e le forze tangenziali ai contatti. La spinta esercitata dal piede sul terreno appartiene al diagramma del terreno. Se consideri insieme persona e Terra, le due spinte sono interne al sistema.
+
+\ex{Un modello} Per una persona di $60\,\mathrm{kg}$, una risultante orizzontale di $30\,\mathrm N$ dà al centro di \jump{u1t5}{massa} $0{,}5\,\mathrm{m/s^2}$.
+
+\check{Qual è la reazione al peso della persona?}{È la forza gravitazionale della persona sulla Terra. La normale del pavimento appartiene a una diversa interazione, quella di contatto.}
+}
+\ways{\jump{u1t20}{C1.20\enspace Che cosa cambia una forza?}}{\jump{u1l3}{Laboratorio 3}}{\jump{u1t24}{C1.24\enspace Quando comincia lo scivolamento?}}{\jump{form1}{Formulario}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/4-4-newtons-third-law-of-motion-symmetry-in-forces/}{Douglas 1107 · 4.4}}{\jump{u1t20}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u1t22}{$\rightarrow$}}
+
+% 1t22 / Il peso cambia con la distanza
+\markpage{u1t22}{2}{Il peso cambia con la distanza}
+\head{idx1}{C1~~MECCANICA}{MUR~~U2}{idx1b}
+\banner{C1.22\quad/\quad FORZE ED EQUILIBRIO}{Il peso cambia con la distanza}
+\typeout{UNIT=1t22}\matter{11.9}{16.2}{7.5}{
+Un campione conserva la sua massa se viene trasferito su un altro pianeta. Il peso dipende anche dal corpo celeste che lo attrae e dalla distanza dal suo centro.
+
+\sub{Gravitazione universale} Due punti materiali di masse $M$ e $m$ a distanza $r$ si attraggono lungo la retta che li congiunge. Il modulo della forza è
+\[ F=G\frac{Mm}{r^2},\qquad g=\frac Fm=\frac{GM}{r^2}. \]
+La costante universale $G$ vale circa $6{,}67\cdot10^{-11}\,\mathrm{N\,m^2/kg^2}$. Fuori da un pianeta sferico a strati concentrici uniformi puoi misurare $r$ dal centro come se tutta la massa fosse concentrata lì. Trascuriamo gli effetti della rotazione.
+
+\ex{Peso locale} Il peso $\vec P=m\vec g$ di un oggetto di $2\,\mathrm{kg}$ sulla Terra vale circa $19{,}6\,\mathrm N$. In caduta libera anche un oggetto dieci volte più pesante ha la stessa \jump{u1t13}{accelerazione}, perché crescono nello stesso rapporto sia la forza sia l'inerzia.
+
+\check{Un oggetto viene portato a un'altezza pari al raggio terrestre $R$. Quale frazione del peso iniziale conserva?}{La distanza dal centro passa da $R$ a $2R$. Per la dipendenza dall'inverso del quadrato rimane $1/2^2=1/4$ del peso.}
+}
+\ways{\jump{u1t16}{C1.16\enspace La gravità agisce anche in cima}}{\jump{u1l3}{Laboratorio 3}}{\jump{u1t23}{C1.23\enspace La forza normale su una rampa}}{\jump{form1}{Formulario}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/5-3-newtons-universal-law-of-gravitation/}{Douglas 1107 · 5.3}}{\jump{u1t21}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u1t23}{$\rightarrow$}}
+
+% 1t23 / La forza normale su una rampa
+\markpage{u1t23}{2}{La forza normale su una rampa}
+\head{idx1}{C1~~MECCANICA}{MUR~~U2}{idx1b}
+\banner{C1.23\quad/\quad FORZE ED EQUILIBRIO}{La forza normale su una rampa}
+\typeout{UNIT=1t23}\matter{11.9}{16.2}{7.5}{
+Una cassa appoggia su una rampa. Il contatto può esercitare sia una forza perpendicolare alla superficie, la normale, sia una forza tangenziale di \jump{u1t24}{attrito}. Per distinguerle conviene ruotare gli assi.
+
+\fig{\draw[ink,thick] (0,0)--(4.8,1.92)--(4.8,0)--cycle; \draw[ink] (.9,0) arc[start angle=0,end angle=21.8,radius=.9]; \node at (1.34,.25) {$\alpha$}; \begin{scope}[shift={(2.6,1.04)},rotate=21.8]\draw[fill=pale] (-.46,0) rectangle (.46,.55); \draw[->,thick,accent] (0,.28)--(0,1.32) node[above left] {$N$}; \fill (0,.28) circle (1.5pt); \draw[->,ink,thick] (-.55,.28)--(-1.57,.28) node[above] {$x$}; \end{scope} \draw[->,thick,warm] (2.496,1.3)--(2.496,.18) node[right] {$mg$}; \node[anchor=west] at (5.15,1.15) {Piano liscio};}
+
+\sub{Scomponi il peso} Scegli l'asse $x$ lungo la discesa e $y$ uscente dalla rampa. Se l'inclinazione rispetto all'orizzontale è $\alpha$, il peso ha componenti $mg\sin\alpha$ e $-mg\cos\alpha$. Su un piano liscio, senza altre spinte e mantenendo il contatto, $a_y=0$. Il secondo principio dà
+\[ N=mg\cos\alpha,\qquad a_x=g\sin\alpha. \]
+\ex{Pendenza di trenta gradi} Con $m=4\,\mathrm{kg}$ e $g=10\,\mathrm{m/s^2}$ il peso vale $40\,\mathrm N$. La componente lungo la discesa vale $20\,\mathrm N$, quindi $a_x=20/4=5\,\mathrm{m/s^2}$. La normale vale $20\sqrt3\,\mathrm N$.
+
+\check{Una forza aggiuntiva di $5\,\mathrm N$ preme la cassa perpendicolarmente contro la rampa. Che cosa cambia?}{$N$ aumenta di $5\,\mathrm N$. Sul piano liscio la risultante lungo la rampa rimane identica.}
+}
+\ways{\jump{u1t7}{C1.07\enspace Una trazione vista lungo due assi}}{\jump{u1l3}{Laboratorio 3}}{\jump{u1t24}{C1.24\enspace Quando comincia lo scivolamento?}}{\jump{form1}{Formulario}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/4-5-normal-tension-spring-forces/}{Douglas 1107 · 4.5}}{\jump{u1t22}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u1t24}{$\rightarrow$}}
+
+% 1t24 / Quando comincia lo scivolamento?
+\markpage{u1t24}{2}{Quando comincia lo scivolamento?}
+\head{idx1}{C1~~MECCANICA}{MUR~~U2}{idx1b}
+\banner{C1.24\quad/\quad FORZE ED EQUILIBRIO}{Quando comincia lo scivolamento?}
+\typeout{UNIT=1t24}\matter{12.15}{16.65}{8}{
+Una scatola resiste a una spinta laterale debole. Se aumenti lentamente la spinta, inizialmente la scatola rimane ferma. Ciò significa che anche l'attrito sta aumentando.
+
+\sub{Aderenza} L'attrito statico si oppone alla tendenza delle superfici a scorrere l'una sull'altra. Il suo modulo $f_s$ si adatta fino a una soglia. La normale ha modulo $N$ e il coefficiente statico $\mu_s$ è adimensionale.
+\[ 0\le f_s\le\mu_sN,\qquad f_d\simeq\mu_dN. \]
+\sub{Scorrimento} La seconda espressione descrive l'attrito dinamico durante lo scivolamento, opposto alla velocità relativa delle superfici. Il coefficiente dinamico $\mu_d$ dipende dalla coppia di materiali. Queste relazioni sono modelli empirici per contatti asciutti.
+
+\ex{Oltre la soglia} Su un piano orizzontale $N=50\,\mathrm N$, $\mu_s=0{,}4$ e $\mu_d=0{,}3$. La soglia è $20\,\mathrm N$. Una spinta orizzontale di $12\,\mathrm N$ è bilanciata da $12\,\mathrm N$ di attrito statico. Con $22\,\mathrm N$ la scatola inizia a scivolare e l'attrito scende a circa $15\,\mathrm N$. Restano $7\,\mathrm N$ nella direzione della spinta.
+
+\check{Se smetti di spingere mentre la scatola scivola ancora, l'attrito si annulla subito?}{Finché c'è scorrimento resta circa $15\,\mathrm N$. Raggiunta la quiete, senza altre spinte orizzontali, è nullo.}
+}
+\ways{\jump{u1t21}{C1.21\enspace Azione e reazione durante il passo}}{\jump{u1l3}{Laboratorio 3}}{\jump{u1t23}{C1.23\enspace La forza normale su una rampa}}{\jump{form1}{Formulario}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/4-6-friction/}{Douglas 1107 · 4.6}}{\jump{u1t23}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u1t25}{$\rightarrow$}}
+
+% 1t25 / Tensione e trazione con due funi
+\markpage{u1t25}{2}{Tensione e trazione con due funi}
+\head{idx1}{C1~~MECCANICA}{MUR~~U2}{idx1b}
+\banner{C1.25\quad/\quad FORZE ED EQUILIBRIO}{Tensione e trazione con due funi}
+\typeout{UNIT=1t25}\matter{12.15}{16.65}{8}{
+Un peso è sospeso a una fune. Sul peso la fune esercita una trazione lungo il proprio asse, diretta verso il sostegno. Se la fune si allenta, la trazione si annulla. Una fune flessibile può tirare, ma non spingere.
+
+\sub{Scegli il corpo} Indichiamo con $T$ il modulo della tensione. In una fune ideale di \jump{u1t5}{massa} trascurabile, anche passando su una carrucola ideale, il modulo resta uguale lungo la fune. Il verso della forza applicata a ciascun oggetto si determina disegnando il tratto che parte da quell'oggetto.
+
+\ex{Sollevamento} Con asse verticale positivo verso l'alto, per una massa $m$ tirata da una sola fune verticale vale $T-mg=ma_y$. Con $m=3\,\mathrm{kg}$ e $g=10\,\mathrm{m/s^2}$, a velocità costante servono $30\,\mathrm N$. Accelerando verso l'alto a $2\,\mathrm{m/s^2}$ ne servono $3(10+2)=36$.
+
+\sub{Due sostegni} Due funi simmetriche formano ciascuna un angolo $\theta$ con la verticale. Le componenti orizzontali si cancellano. In quiete $2T\cos\theta=mg$.
+
+\check{Per lo stesso peso di $30\,\mathrm N$, che tensione sostiene ogni fune se $\theta=60^\circ$?}{$2T\cdot(1/2)=30\,\mathrm N$. Ogni fune sostiene una tensione di $30\,\mathrm N$ e contribuisce verticalmente con $15\,\mathrm N$.}
+}
+\ways{\jump{u1t7}{C1.07\enspace Una trazione vista lungo due assi}}{\jump{u1l3}{Laboratorio 3}}{\jump{u1t28}{C1.28\enspace Le tre famiglie di leve}}{\jump{form1}{Formulario}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/4-5-normal-tension-spring-forces/}{Douglas 1107 · 4.5}}{\jump{u1t24}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u1t26}{$\rightarrow$}}
+
+% 1t26 / La forza di richiamo di una molla
+\markpage{u1t26}{2}{La forza di richiamo di una molla}
+\head{idx1}{C1~~MECCANICA}{MUR~~U2}{idx1b}
+\banner{C1.26\quad/\quad FORZE ED EQUILIBRIO}{La forza di richiamo di una molla}
+\typeout{UNIT=1t26}\matter{11.9}{16.2}{7.5}{
+Una molla orizzontale è fissata a una parete. Segna lo zero dove si trova l'estremo libero alla lunghezza naturale. Se tiri l'estremo verso destra, senti una forza verso sinistra. Se lo comprimi avviene il contrario.
+
+\sub{Legge di Hooke} Scegli positivo il verso dell'allungamento. Entro il regime elastico lineare, la componente della forza che la molla esercita sul corpo agganciato è
+\[ F_x=-kx. \]
+La deformazione $x$ è la differenza fra lunghezza attuale e naturale. La costante elastica $k$, positiva e misurata in newton al metro, quantifica la rigidità. Sul grafico della forza elastica in funzione di $x$ la pendenza vale $-k$.
+
+\ex{Calibrare un dinamometro} Una molla verticale di \jump{u1t5}{massa} trascurabile si allunga di $4\,\mathrm{cm}$ sotto un peso di $8\,\mathrm N$ in equilibrio. Quindi $k=8/0{,}04=200\,\mathrm{N/m}$. Un ulteriore centimetro di allungamento richiede altri $2\,\mathrm N$. Applicare la stessa proporzione a un tendine richiederebbe di verificare sperimentalmente l'intervallo di linearità.
+
+\check{Se comprimi di $3\,\mathrm{cm}$ una molla con $k=200\,\mathrm{N/m}$, quale forza elastica ottieni?}{$x=-0{,}03\,\mathrm m$, quindi $F_x=-200(-0{,}03)=+6\,\mathrm N$, nel verso dell'allungamento.}
+}
+\ways{\jump{u1t6}{C1.06\enspace Leggere una retta sperimentale}}{\jump{u1l3}{Laboratorio 3}}{\jump{u1t33}{C1.33\enspace Energia di quota ed energia elastica}}{\jump{form1}{Formulario}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/10-1-hookes-law-oscillations/}{Douglas 1107 · 10.1}}{\jump{u1t25}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u1t27}{$\rightarrow$}}
+
+% 1t27 / Il braccio di una forza
+\markpage{u1t27}{2}{Il braccio di una forza}
+\head{idx1}{C1~~MECCANICA}{MUR~~U2}{idx1b}
+\banner{C1.27\quad/\quad FORZE ED EQUILIBRIO}{Il braccio di una forza}
+\typeout{UNIT=1t27}\matter{11.9}{16.2}{7.5}{
+Per aprire una porta spingi vicino alla maniglia. Spingendo con la stessa intensità vicino alle cerniere fai più fatica. Esiste anche un verso di spinta che rende inutile la maniglia.
+
+\fig{\draw[ink,ultra thick] (0,0)--(4.5,0); \fill[ink] (0,0) circle (2.5pt) node[below left] {$O$}; \node[below] at (2.25,0) {$r$}; \draw[ink,dashed] (1,-1.4)--(6,.6); \draw[accent,very thick,->] (4.5,0)--(6.5,.8) node[right] {$\vec F$}; \draw[warm,thick] (0,0)--(.621,-1.552) node[midway,left] {$b$}; \draw[ink,dashed] (.621,-1.552)--(1,-1.4); \draw[warm] (.546,-1.366)--(.732,-1.292)--(.807,-1.478); \node[below] at (4.15,-.52) {Retta d'azione};}
+
+\sub{Momento torcente} Dal polo $O$ al punto di applicazione traccia $\vec r$. La distanza perpendicolare fra $O$ e la retta d'azione della forza è il braccio $b$. Se $\theta$ è l'angolo fra $\vec r$ e $\vec F$, allora
+\[ \vec\tau_O=\vec r\times\vec F,\qquad |\vec\tau_O|=rF\sin\theta=bF. \]
+Nel piano scegli positivo il momento antiorario. L'unità è il newton metro ($\mathrm{N\,m}$).
+
+\ex{Una spinta obliqua} Con $r=0{,}8\,\mathrm m$, $F=10\,\mathrm N$ e $\theta=30^\circ$ il braccio è $0{,}4\,\mathrm m$. Il momento ha modulo $4\,\mathrm{N\,m}$, metà del massimo possibile a quella distanza.
+
+\check{Che momento produce una spinta diretta esattamente verso il polo?}{La sua retta d'azione passa per il polo. Il braccio vale zero, quindi anche il momento è nullo.}
+}
+\ways{\jump{u1t9}{C1.09\enspace Due modi di moltiplicare vettori}}{\jump{u1l3}{Laboratorio 3}}{\jump{u1t29}{C1.29\enspace Il gomito e la forza del muscolo}}{\jump{form1}{Formulario}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/8-2-the-second-condition-for-equilibrium/}{Douglas 1107 · 8.2}}{\jump{u1t26}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u1t28}{$\rightarrow$}}
+
+% 1t28 / Le tre famiglie di leve
+\markpage{u1t28}{2}{Le tre famiglie di leve}
+\head{idx1}{C1~~MECCANICA}{MUR~~U2}{idx1b}
+\banner{C1.28\quad/\quad FORZE ED EQUILIBRIO}{Le tre famiglie di leve}
+\typeout{UNIT=1t28}\matter{12.15}{16.65}{8}{
+Una coppia di forze uguali e opposte applicate su rette parallele distinte può far ruotare un oggetto pur avendo risultante nulla. Per tenere fermo un corpo rigido, nel quale le distanze fra i punti restano costanti, occorrono due bilanci.
+\[ \sum\vec F=\vec 0,\qquad \sum\vec\tau_O=\vec 0. \]
+\sub{Il fulcro come polo} Per una leva piana con perno ideale scegli il fulcro. La sua reazione ha braccio nullo. Se restano solo la forza motrice $F$ e la resistenza $R$, con momenti opposti, allora $Fb_F=Rb_R$. Il vantaggio meccanico $R/F$ vale $b_F/b_R$.
+
+\sub{Chi sta in mezzo?} Nel primo genere è intermedio il fulcro, come nell'equilibrio della testa fra peso anteriore e trazione dei muscoli posteriori del collo. Nel secondo è intermedia la resistenza, come nel modello del piede in punta con fulcro sull'avampiede e trazione del tendine d'Achille. Nel terzo è intermedia la forza motrice, come nella flessione del gomito.
+
+\ex{Bracci diversi} Con $b_F=3b_R$, la forza necessaria è $R/3$.
+
+\check{Una leva di primo genere è sempre vantaggiosa?}{Dipende dai bracci. Se $b_F<b_R$, l'equilibrio richiede $F>R$.}
+}
+\ways{\jump{u1t27}{C1.27\enspace Il braccio di una forza}}{\jump{u1l3}{Laboratorio 3}}{\jump{u1t29}{C1.29\enspace Il gomito e la forza del muscolo}}{\jump{form1}{Formulario}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/8-4-forces-and-torques-in-muscles-and-joints/}{Douglas 1107 · 8.4}}{\jump{u1t27}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u1t29}{$\rightarrow$}}
+
+% 1t29 / Il gomito e la forza del muscolo
+\markpage{u1t29}{2}{Il gomito e la forza del muscolo}
+\head{idx1}{C1~~MECCANICA}{MUR~~U2}{idx1b}
+\banner{C1.29\quad/\quad FORZE ED EQUILIBRIO}{Il gomito e la forza del muscolo}
+\typeout{UNIT=1t29}\matter{11.9}{16.2}{7.5}{
+Tieni un peso nella mano con l'avambraccio orizzontale. Quanto deve tirare il muscolo flessore? Rappresenta il gomito come un perno, l'avambraccio e la mano come un unico segmento rigido e tutte le forze come verticali.
+
+\fig{\draw[line width=3pt,ink] (0,0)--(6,0); \fill[accent] (0,0) circle (3pt) node[above] {Gomito}; \draw[accent,very thick,->] (.8,0)--(.8,1.05) node[right] {$F$}; \draw[warm,thick,->] (3,0)--(3,-1) node[right] {$12\,\mathrm N$}; \draw[warm,thick,->] (6,0)--(6,-1) node[right] {$20\,\mathrm N$}; \draw[->,ink,thick] (0,0)--(0,-.98) node[left] {$R$}; \node[above] at (3,0) {15 cm}; \node[above] at (6,0) {30 cm}; \node[below] at (.8,0) {4 cm};}
+
+\sub{Prima le rotazioni} Il peso del segmento agisce al suo baricentro. Il muscolo tira verso l'alto a $4\,\mathrm{cm}$ dal gomito. Con distanze in centimetri il bilancio dei momenti rispetto al perno dà
+\[ 4F=12\cdot15+20\cdot30=780,\qquad F=195\,\mathrm N. \]
+\ex{Poi le traslazioni} Scegli positivo verso l'alto. La reazione articolare $R$ soddisfa $R+195-12-20=0$, quindi $R=-163\,\mathrm N$. Il perno spinge verso il basso. Il piccolo braccio muscolare spiega la grande intensità richiesta. In un'articolazione reale intervengono più muscoli e angoli variabili.
+
+\check{Se il muscolo tira a $30^\circ$ rispetto al segmento, con la stessa inserzione, quanto deve tirare?}{Il braccio efficace diventa $4\sin30^\circ=2\,\mathrm{cm}$. Serve $780/2=390\,\mathrm N$.}
+}
+\ways{\jump{u1t25}{C1.25\enspace Tensione e trazione con due funi}}{\jump{u1l3}{Laboratorio 3}}{\jump{u1t28}{C1.28\enspace Le tre famiglie di leve}}{\jump{form1}{Formulario}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/8-4-forces-and-torques-in-muscles-and-joints/}{Douglas 1107 · 8.4}}{\jump{u1t28}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u1t30}{$\rightarrow$}}
+
+% 1l3 / Dove cade il peso fra due appoggi?
+\markpage{u1l3}{2}{Dove cade il peso fra due appoggi?}
+\head{idx1}{C1~~MECCANICA}{MUR~~U2}{idx1b}
+\banner{LAB 3\quad/\quad FORZE ED EQUILIBRIO}{Dove cade il peso fra due appoggi?}
+\typeout{UNIT=1l3}\matter{12.15}{16.65}{8}{
+Una tavola rigida poggia su due sensori verticali distanti $2\,\mathrm m$. Un modello anatomico è disteso sulla tavola. Puoi localizzare lungo la tavola il suo baricentro senza conoscere le masse dei singoli segmenti?
+
+\sub{Misura prima la tara} Con la tavola vuota entrambi i sensori leggono $50\,\mathrm N$. Con il modello, quello di sinistra legge $410\,\mathrm N$ e quello di destra $290\,\mathrm N$. Sottrai a ciascun valore la sua lettura iniziale. Restano rispettivamente $360$ e $240\,\mathrm N$. Dal bilancio verticale ottieni il peso del modello, $600\,\mathrm N$.
+
+\ex{Usa un appoggio come polo} Rispetto al sensore sinistro l'incremento della reazione destra produce un momento antiorario di $240\cdot2=480\,\mathrm{N\,m}$. Il peso del modello agisce a distanza orizzontale $x$ dal polo. Per l'equilibrio $600x=480$ in unità SI. Il baricentro si proietta a $0{,}80\,\mathrm m$ dall'appoggio sinistro. Il sensore più carico è il più vicino alla proiezione, come prevedibile.
+
+\check{Spostando un segmento verso destra, la lettura destra aumenta di $30\,\mathrm N$ a peso totale invariato. Quanto si sposta la proiezione?}{Il momento aggiuntivo è $30\cdot2=60\,\mathrm{N\,m}$. Dividi per $600\,\mathrm N$. La proiezione avanza di $0{,}10\,\mathrm m$ verso destra e la lettura sinistra diminuisce di $30\,\mathrm N$.}
+}
+\ways{\jump{u1t28}{C1.28\enspace Le tre famiglie di leve}}{\jump{form1}{Formulario}}{\jump{u1t38}{C1.38\enspace Il punto che segue la massa totale}}{\jump{go1}{Percorso completo}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/8-4-forces-and-torques-in-muscles-and-joints/}{Douglas 1107 · 8.4}}{\jump{u1l2}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u1l4}{$\rightarrow$}}
+
+% 1t30 / Il lavoro di una forza
+\markpage{u1t30}{2}{Il lavoro di una forza}
+\head{idx1}{C1~~MECCANICA}{MUR~~U2}{idx1b}
+\banner{C1.30\quad/\quad ENERGIA E QUANTITÀ DI MOTO}{Il lavoro di una forza}
+\typeout{UNIT=1t30}\matter{12.15}{16.65}{8}{
+Sostieni una borsa e cammini orizzontalmente mantenendola alla stessa altezza. Quanto lavoro compie sulla borsa la componente verticale della forza della mano? Benché i muscoli consumino energia, il lavoro meccanico di quella componente è nullo.
+
+\sub{Conta la proiezione} Per una forza costante $\vec F$ il lavoro $L$ è il prodotto scalare con lo \jump{u1t10}{spostamento} $\Delta\vec r$ del suo punto di applicazione. Con $s=|\Delta\vec r|$ e angolo compreso $\theta$,
+\[ L=\vec F\cdot\Delta\vec r=Fs\cos\theta. \]
+L'unità è il joule, $1\,\mathrm J=1\,\mathrm{N\,m}$. Il lavoro è positivo quando la forza favorisce il moto, negativo quando lo ostacola. Se la forza varia lungo una guida rettilinea, somma i contributi di piccoli tratti. Ottieni l'area con segno sotto il grafico della componente $F_x$ in funzione di $x$, procedendo verso $x$ crescenti.
+
+\ex{Un traino} Una cinghia tira con $50\,\mathrm N$ a $60^\circ$ sopra l'orizzontale. Su $4\,\mathrm m$ orizzontali il lavoro è $50\cdot4\cdot(1/2)=100\,\mathrm J$.
+
+\check{Un attrito costante di $10\,\mathrm N$ si oppone al traino. Quanto lavoro compie?}{Le frecce sono opposte. Con $\cos180^\circ=-1$ ottieni $-10\cdot4=-40\,\mathrm J$.}
+}
+\ways{\jump{u1t9}{C1.09\enspace Due modi di moltiplicare vettori}}{\jump{u1l4}{Laboratorio 4}}{\jump{u1t32}{C1.32\enspace Il teorema dell'energia cinetica}}{\jump{form1}{Formulario}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/6-1-work-the-scientific-definition/}{Douglas 1107 · 6.1}}{\jump{u1t29}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u1t31}{$\rightarrow$}}
+
+% 1t31 / Quanto rapidamente si compie lavoro?
+\markpage{u1t31}{2}{Quanto rapidamente si compie lavoro?}
+\head{idx1}{C1~~MECCANICA}{MUR~~U2}{idx1b}
+\banner{C1.31\quad/\quad ENERGIA E QUANTITÀ DI MOTO}{Quanto rapidamente si compie lavoro?}
+\typeout{UNIT=1t31}\matter{12.15}{16.65}{8}{
+Due persone della stessa \jump{u1t5}{massa} salgono la stessa scala. Una impiega il doppio del tempo. Se partono e arrivano ferme, il lavoro necessario contro la gravità è uguale. La potenza meccanica media cambia.
+
+\sub{Energia per secondo} La potenza media è il rapporto fra il lavoro e il tempo impiegato. Per una forza applicata a un punto che si muove con velocità $\vec v$, lo stesso rapporto valutato su intervalli sempre più brevi dà la potenza istantanea.
+\[ P_{\mathrm m}=\frac{L}{\Delta t},\qquad P=\vec F\cdot\vec v. \]
+Il watt equivale a un joule al secondo. Una forza frenante sviluppa potenza negativa, perché sottrae energia al moto.
+
+\ex{Una rampa di scale} Per sollevare il centro di massa di $60\,\mathrm{kg}$ di $3\,\mathrm m$, con $g=10\,\mathrm{m/s^2}$, il lavoro contro il peso è $600\cdot3=1800\,\mathrm J$. In $6\,\mathrm s$ la potenza utile media è $300\,\mathrm W$, in $12\,\mathrm s$ è $150\,\mathrm W$. La spesa metabolica include anche il movimento degli arti e l'energia dispersa in calore.
+
+\check{Quanta potenza sviluppa un cavo che tira con $200\,\mathrm N$ nello stesso verso di una velocità di $0{,}25\,\mathrm{m/s}$?}{$P=200\cdot0{,}25=50\,\mathrm W$. In un secondo, a valori costanti, il cavo compie $50\,\mathrm J$.}
+}
+\ways{\jump{u1t30}{C1.30\enspace Il lavoro di una forza}}{\jump{u1l4}{Laboratorio 4}}{\jump{u1t34}{C1.34\enspace Il bilancio dell'energia meccanica}}{\jump{form1}{Formulario}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/6-7-power/}{Douglas 1107 · 6.7}}{\jump{u1t30}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u1t32}{$\rightarrow$}}
+
+% 1t32 / Il teorema dell'energia cinetica
+\markpage{u1t32}{2}{Il teorema dell'energia cinetica}
+\head{idx1}{C1~~MECCANICA}{MUR~~U2}{idx1b}
+\banner{C1.32\quad/\quad ENERGIA E QUANTITÀ DI MOTO}{Il teorema dell'energia cinetica}
+\typeout{UNIT=1t32}\matter{12.15}{16.65}{8}{
+Un carrello riceve $100\,\mathrm J$ di lavoro dalla trazione e $-40\,\mathrm J$ dall'\jump{u1t24}{attrito}. Peso e normale sono perpendicolari al moto. Dove ritrovi i $60\,\mathrm J$ di lavoro totale?
+
+\sub{Dal moto all'energia} Per un punto di massa costante su una retta, con risultante costante, scrivi $L_{\mathrm{tot}}=ma\Delta x$. Sostituisci $2a\Delta x=v_{\mathrm f}^2-v_{\mathrm i}^2$. Emerge la differenza fra due valori della stessa grandezza, l'energia cinetica $K$.
+\[ K=\tfrac12 mv^2,\qquad L_{\mathrm{tot}}=K_{\mathrm f}-K_{\mathrm i}. \]
+Il teorema vale anche con forze variabili e traiettorie curve. Sommando i lavori di tratti brevissimi, le energie intermedie si cancellano. Il valore di $K$ dipende dalla rapidità nel riferimento prescelto.
+
+\ex{Ritorno al carrello} Per $m=10\,\mathrm{kg}$ e $v_{\mathrm i}=2\,\mathrm{m/s}$, $K_{\mathrm i}=20\,\mathrm J$. Il lavoro totale porta $K_{\mathrm f}$ a $80\,\mathrm J$. Allora $v_{\mathrm f}^2=2\cdot80/10=16\,\mathrm{m^2/s^2}$ e la rapidità finale è $4\,\mathrm{m/s}$.
+
+\check{A parità di forza frenante costante, come cambia lo spazio d'arresto se raddoppi la rapidità iniziale?}{L'energia da sottrarre quadruplica. Da $Fs=K_{\mathrm i}$ anche lo spazio quadruplica.}
+}
+\ways{\jump{u1t13}{C1.13\enspace Quando l'accelerazione è costante}}{\jump{u1l4}{Laboratorio 4}}{\jump{u1t30}{C1.30\enspace Il lavoro di una forza}}{\jump{form1}{Formulario}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/6-2-kinetic-energy-and-the-work-energy-theorem/}{Douglas 1107 · 6.2}}{\jump{u1t31}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u1t33}{$\rightarrow$}}
+
+% 1t33 / Energia di quota ed energia elastica
+\markpage{u1t33}{2}{Energia di quota ed energia elastica}
+\head{idx1}{C1~~MECCANICA}{MUR~~U2}{idx1b}
+\banner{C1.33\quad/\quad ENERGIA E QUANTITÀ DI MOTO}{Energia di quota ed energia elastica}
+\typeout{UNIT=1t33}\matter{11.6}{15.6}{7}{
+Due rampe di diversa lunghezza collegano gli stessi piani. Il peso compie lo stesso lavoro nelle due discese perché conta soltanto il dislivello. Una forza con lavoro indipendente dal percorso si dice conservativa.
+
+\sub{Quota e deformazione} Per una forza conservativa definisci l'energia potenziale $U$ dell'interazione in modo che $L_{\mathrm{cons}}=-\Delta U$. Con gravità uniforme e quota $h$ crescente verso l'alto, $U_g=mgh$. Cambiare lo zero delle quote lascia invariate le differenze.
+
+\fig{\draw[->] (0,0)--(4.1,0) node[right] {$x$ (m)}; \draw[->] (0,0)--(0,2.03) node[left] {$F$ (N)}; \fill[pale] (0,0)--(3.5,0)--(3.5,1.7)--cycle; \draw[accent,very thick] (0,0)--(3.5,1.7); \draw[dashed] (0,1.7) node[left] {10}--(3.5,1.7)--(3.5,0) node[below] {$0{,}10$}; \node at (2.4,.43) {$U_{\mathrm{el}}$}; \node[anchor=west] at (4.35,1.27) {Trazione esterna};}
+
+\ex{Allungare lentamente una molla} La trazione esterna che bilancia il richiamo cresce da zero a $kx$. Il lavoro necessario è l'area del triangolo, $U_{\mathrm{el}}=kx^2/2$, scegliendo zero alla lunghezza naturale. In figura vale $0{,}10\cdot10/2=0{,}50\,\mathrm J$. Anche comprimendo la molla ideale della stessa quantità accumuli la stessa energia.
+
+\check{Quanto lavoro compie la molla tornando dalla deformazione in figura alla lunghezza naturale?}{$\Delta U_{\mathrm{el}}=-0{,}50\,\mathrm J$. La forza elastica compie quindi $+0{,}50\,\mathrm J$ di lavoro.}
+}
+\ways{\jump{u1t26}{C1.26\enspace La forza di richiamo di una molla}}{\jump{u1l4}{Laboratorio 4}}{\jump{u1t34}{C1.34\enspace Il bilancio dell'energia meccanica}}{\jump{form1}{Formulario}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/6-4-conservative-forces-and-potential-energy/}{Douglas 1107 · 6.4}}{\jump{u1t32}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u1t34}{$\rightarrow$}}
+
+% 1t34 / Il bilancio dell'energia meccanica
+\markpage{u1t34}{2}{Il bilancio dell'energia meccanica}
+\head{idx1}{C1~~MECCANICA}{MUR~~U2}{idx1b}
+\banner{C1.34\quad/\quad ENERGIA E QUANTITÀ DI MOTO}{Il bilancio dell'energia meccanica}
+\typeout{UNIT=1t34}\matter{11.9}{16.2}{7.5}{
+Un blocchetto scende lungo una guida e poi risale dal lato opposto. Se la guida è liscia e il blocchetto parte da fermo, fino a che altezza arriva?
+
+\sub{Scegli le interazioni} Somma l'energia cinetica e le energie potenziali delle interazioni conservative incluse nel modello. Dal teorema dell'energia cinetica, sostituendo $L_{\mathrm{cons}}=-\Delta U$, resta
+\[ \Delta E_{\mathrm{mecc}}=\Delta(K+U)=L_{\mathrm{altre}}. \]
+Se le altre forze compiono lavoro totale nullo, l'energia meccanica si conserva. La normale di una guida fissa liscia è perpendicolare al moto. Al punto più alto della risalita il blocchetto si arresta un istante, quindi recupera tutta la quota iniziale.
+
+\ex{Guida ruvida} Con $m=2\,\mathrm{kg}$, $g=10\,\mathrm{m/s^2}$ e quota iniziale $1{,}5\,\mathrm m$, hai $30\,\mathrm J$. Se l'\jump{u1t24}{attrito} compie $-8\,\mathrm J$ sull'intero tragitto fino all'arresto, restano $22\,\mathrm J$. Da $mgh=22\,\mathrm J$ trovi $h=1{,}1\,\mathrm m$. L'attrito è non conservativo. Il suo lavoro dipende dalla strada percorsa. L'energia dissipata aumenta principalmente l'energia interna delle superfici.
+
+\check{Sulla guida liscia, quale rapidità raggiunge il blocchetto alla quota di $1{,}05\,\mathrm m$?}{Perde $20\cdot0{,}45=9\,\mathrm J$ di energia potenziale. Da $mv^2/2=9\,\mathrm J$ segue $v=3\,\mathrm{m/s}$.}
+}
+\ways{\jump{u1t32}{C1.32\enspace Il teorema dell'energia cinetica}}{\jump{u1l4}{Laboratorio 4}}{\jump{u1t33}{C1.33\enspace Energia di quota ed energia elastica}}{\jump{form1}{Formulario}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/6-6-conservation-of-energy/}{Douglas 1107 · 6.6}}{\jump{u1t33}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u1t35}{$\rightarrow$}}
+
+% 1t35 / Arrestare una palla in più tempo
+\markpage{u1t35}{2}{Arrestare una palla in più tempo}
+\head{idx1}{C1~~MECCANICA}{MUR~~U2}{idx1b}
+\banner{C1.35\quad/\quad ENERGIA E QUANTITÀ DI MOTO}{Arrestare una palla in più tempo}
+\typeout{UNIT=1t35}\matter{12.15}{16.65}{8}{
+Quando ricevi una palla accompagni il moto con le mani. Se la palla finisce ferma, perché arretrare le mani può ridurre la forza media necessaria per arrestarla?
+
+\sub{Quantità di moto} Per una \jump{u1t5}{massa} $m$ con velocità $\vec v$ definiamo $\vec p=m\vec v$. È un vettore e si misura in $\mathrm{kg\,m/s}$. A massa costante la seconda legge di Newton lega la variazione di $\vec p$ all'impulso $\vec J$ della risultante.
+\[ \vec J=\vec F_{\mathrm{media}}\Delta t=\Delta\vec p. \]
+Se la forza cambia, l'area con segno sotto il grafico di ciascuna componente della forza in funzione del tempo dà la componente corrispondente dell'impulso. Un newton secondo equivale a un chilogrammo metro al secondo.
+
+\ex{Una presa} Considera solo il moto orizzontale. Una palla di $0{,}5\,\mathrm{kg}$ arriva a $+8\,\mathrm{m/s}$. Per fermarla occorre un impulso di $0-4=-4\,\mathrm{N\,s}$. In $0{,}1\,\mathrm s$ servono in media $-40\,\mathrm N$. In $0{,}2\,\mathrm s$ bastano $-20\,\mathrm N$. Il picco dipende dal profilo della forza.
+
+\check{E se la palla rimbalza a $-2\,\mathrm{m/s}$?}{La quantità di moto finale è $-1\,\mathrm{kg\,m/s}$. L'impulso è $-1-4=-5\,\mathrm{N\,s}$.}
+}
+\ways{\jump{u1t20}{C1.20\enspace Che cosa cambia una forza?}}{\jump{u1l4}{Laboratorio 4}}{\jump{u1t36}{C1.36\enspace Quale sistema è isolato?}}{\jump{form1}{Formulario}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/7-2-impulse/}{Douglas 1107 · 7.2}}{\jump{u1t34}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u1t36}{$\rightarrow$}}
+
+% 1t36 / Quale sistema è isolato?
+\markpage{u1t36}{2}{Quale sistema è isolato?}
+\head{idx1}{C1~~MECCANICA}{MUR~~U2}{idx1b}
+\banner{C1.36\quad/\quad ENERGIA E QUANTITÀ DI MOTO}{Quale sistema è isolato?}
+\typeout{UNIT=1t36}\matter{11.9}{16.2}{7.5}{
+Due carrelli fermi su una guida orizzontale liscia si separano grazie a una molla compressa fra loro. Il carrello più leggero parte più rapidamente. Come prevedere le due velocità a partire dal moto di uno solo?
+
+\sub{Disegna il confine} Includi entrambi i carrelli e la molla di massa trascurabile. Per il terzo principio le forze interne si compensano a coppie. La variazione della quantità di moto totale $\vec P$ è dovuta all'impulso esterno.
+\[ \vec P=\sum_i m_i\vec v_i,\qquad \Delta\vec P=\vec J_{\mathrm{est}}. \]
+In un sistema isolato, privo di interazioni esterne, $\vec P$ si conserva. Puoi applicare la conservazione anche lungo un solo asse se l'impulso esterno lungo quell'asse è nullo. Per eventi molto brevi può bastare che sia trascurabile rispetto agli impulsi scambiati.
+
+\ex{La separazione} La quantità di moto iniziale è zero. Un carrello di $2\,\mathrm{kg}$ parte a $+3\,\mathrm{m/s}$. L'altro ha massa $6\,\mathrm{kg}$. In unità SI $2\cdot3+6v=0$, perciò $v=-1\,\mathrm{m/s}$.
+
+\check{Come può aumentare l'\jump{u1t32}{energia cinetica} totale se la quantità di moto rimane nulla?}{Le quantità di moto opposte si cancellano. Le energie cinetiche positive si sommano, qui $9+3=12\,\mathrm J$, forniti dalla molla.}
+}
+\ways{\jump{u1t21}{C1.21\enspace Azione e reazione durante il passo}}{\jump{u1l4}{Laboratorio 4}}{\jump{u1t37}{C1.37\enspace Urti con e senza aggancio}}{\jump{form1}{Formulario}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/7-3-conservation-of-momentum/}{Douglas 1107 · 7.3}}{\jump{u1t35}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u1t37}{$\rightarrow$}}
+
+% 1t37 / Urti con e senza aggancio
+\markpage{u1t37}{2}{Urti con e senza aggancio}
+\head{idx1}{C1~~MECCANICA}{MUR~~U2}{idx1b}
+\banner{C1.37\quad/\quad ENERGIA E QUANTITÀ DI MOTO}{Urti con e senza aggancio}
+\typeout{UNIT=1t37}\matter{12.15}{16.65}{8}{
+Due carrelli uguali di massa $2\,\mathrm{kg}$ possono rimbalzare o agganciarsi. Prima dell'urto il primo avanza a $4\,\mathrm{m/s}$ e il secondo è fermo. Trascuriamo l'impulso esterno orizzontale.
+
+\fig{\foreach \j/\testo in {2/Prima,1/Aggancio,0/Elastico}{\node[anchor=east] at (0,\j) {\testo};} \foreach \x/\y in {.3/2,2.4/1,2.4/0}{\draw[accent,fill=pale] (\x,{\y-.22}) rectangle ({\x+.79},{\y+.22});} \foreach \x/\y in {3.2/2,3.2/1,4.6/0}{\draw[warm,fill=warm!25] (\x,{\y-.22}) rectangle ({\x+.79},{\y+.22});} \draw[->,ink,thick] (1.17,2)--(2.77,2); \draw[->,ink,thick] (4.07,1)--(4.87,1); \draw[->,ink,thick] (5.47,0)--(7.07,0);}
+
+\sub{Urto completamente anelastico} Dopo l'aggancio i carrelli hanno la stessa velocità. Dividi la quantità di moto iniziale di $8\,\mathrm{kg\,m/s}$ per la massa totale di $4\,\mathrm{kg}$. Trovi $2\,\mathrm{m/s}$. L'\jump{u1t32}{energia cinetica} scende da $16$ a $8\,\mathrm J$. La differenza alimenta deformazioni, riscaldamento e suono. Un urto anelastico può anche lasciare i corpi separati.
+
+\ex{Urto elastico frontale} Si conserva anche l'energia cinetica. Per masse uguali i carrelli si scambiano le velocità. Il primo si arresta e il secondo parte a $4\,\mathrm{m/s}$. Verifica entrambi i bilanci.
+
+\check{Sono possibili velocità finali di $1$ e $3\,\mathrm{m/s}$ rispettivamente?}{Sì. La quantità di moto vale $2(1+3)=8\,\mathrm{kg\,m/s}$. Restano $1^2+3^2=10\,\mathrm J$ di energia cinetica. L'urto è anelastico.}
+}
+\ways{\jump{u1t32}{C1.32\enspace Il teorema dell'energia cinetica}}{\jump{u1l4}{Laboratorio 4}}{\jump{u1t36}{C1.36\enspace Quale sistema è isolato?}}{\jump{form1}{Formulario}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/7-5-inelastic-collisions-in-one-dimension/}{Douglas 1107 · 7.5}}{\jump{u1t36}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u1t38}{$\rightarrow$}}
+
+% 1t38 / Il punto che segue la massa totale
+\markpage{u1t38}{2}{Il punto che segue la massa totale}
+\head{idx1}{C1~~MECCANICA}{MUR~~U2}{idx1b}
+\banner{C1.38\quad/\quad ENERGIA E QUANTITÀ DI MOTO}{Il punto che segue la massa totale}
+\typeout{UNIT=1t38}\matter{11.9}{16.2}{7.5}{
+Una persona in volo può raccogliere le gambe e muovere le braccia. Trascurando l'aria, un punto associato all'insieme dei segmenti continua a seguire la traiettoria determinata dalla velocità di stacco e dalla gravità.
+
+\sub{Centro di \jump{u1t5}{massa}} Ogni posizione $\vec r_i$ pesa nella media in proporzione alla massa $m_i$ del segmento, rappresentato dal proprio centro di massa. Se $M$ è la massa totale,
+\[ \vec r_{\mathrm{CM}}=\frac{\sum_i m_i\vec r_i}{M},\qquad M\vec a_{\mathrm{CM}}=\sum\vec F_{\mathrm{est}}. \]
+Infatti $M\vec v_{\mathrm{CM}}$ è la quantità di moto totale. Le azioni interne possono modificare la postura senza alterare il moto del centro di massa. In un campo gravitazionale uniforme il baricentro, punto di applicazione del peso risultante, coincide con il centro di massa.
+
+\ex{Un modello a due masse} Metti $3\,\mathrm{kg}$ in $x=0$ e $1\,\mathrm{kg}$ in $x=40\,\mathrm{cm}$. Ottieni $x_{\mathrm{CM}}=(3\cdot0+1\cdot40)/4=10\,\mathrm{cm}$, più vicino alla massa maggiore.
+
+\check{Dove deve cadere la verticale del baricentro per l'equilibrio statico su un piano orizzontale, sotto il solo peso e le reazioni d'appoggio?}{Dentro la base di appoggio o sul suo bordo. Al di fuori, il momento del peso tende a ribaltare il corpo attorno al bordo.}
+}
+\ways{\jump{u1t28}{C1.28\enspace Le tre famiglie di leve}}{\jump{u1l4}{Laboratorio 4}}{\jump{u1t36}{C1.36\enspace Quale sistema è isolato?}}{\jump{u0t4}{M04 $\cdot$ proporzioni}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/7-1-linear-momentum-and-force/}{Douglas 1107 · 7.1}}{\jump{u1t37}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u1t39}{$\rightarrow$}}
+
+% 1t39 / Verifica finale su una guida
+\markpage{u1t39}{2}{Verifica finale su una guida}
+\head{idx1}{C1~~MECCANICA}{MUR~~U2}{idx1b}
+\banner{C1.39\quad/\quad ENERGIA E QUANTITÀ DI MOTO}{Verifica finale su una guida}
+\typeout{UNIT=1t39}\matter{12.15}{16.65}{8}{
+Un carrello di massa $500\,\mathrm g$ è fermo su una guida rettilinea. Dall'istante zero una forza risultante costante di $+1\,\mathrm N$ agisce per $2\,\mathrm s$. Appena cessa la forza, il carrello si aggancia a un secondo carrello fermo di massa $1{,}5\,\mathrm{kg}$. Durante l'urto l'impulso esterno è trascurabile.
+
+\sub{Prima dell'urto} Disegna il grafico velocità-tempo. Calcola accelerazione, rapidità finale e \jump{u1t10}{spostamento}. Trova il lavoro risultante e controllalo attraverso l'energia cinetica.
+
+\sub{Durante l'urto} Scegli il sistema. Trova la velocità comune e l'energia cinetica che si trasforma in altre forme.
+
+\ex{Indizio per il controllo} Sul grafico la velocità cresce linearmente da zero. L'area che cerchi è un triangolo. Dopo l'aggancio la massa in moto è quattro volte quella iniziale.
+
+\check{Quali risultati ottieni?}{Con $m=0{,}5\,\mathrm{kg}$, $a=1/0{,}5=2\,\mathrm{m/s^2}$ e $v=4\,\mathrm{m/s}$. L'area vale $2\cdot4/2=4\,\mathrm m$. Il lavoro è $4\,\mathrm J$, pari a $0{,}5\cdot16/2$ joule. Per i due carrelli insieme si conserva la quantità di moto, $2\,\mathrm{kg\,m/s}$. Dividendo per $2\,\mathrm{kg}$ ottieni $1\,\mathrm{m/s}$. Resta $1\,\mathrm J$, quindi si trasformano $3\,\mathrm J$.}
+}
+\ways{\jump{u1t14}{C1.14\enspace L'inversione al settimo secondo}}{\jump{u1l4}{Laboratorio 4}}{\jump{u1t37}{C1.37\enspace Urti con e senza aggancio}}{\jump{form1}{Formulario}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/6-6-conservation-of-energy/}{Douglas 1107 · 6.6}}{\jump{u1t38}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{bib1}{$\rightarrow$}}
+
+% 1l4 / Dalla pedana alla quota di un salto
+\markpage{u1l4}{2}{Dalla pedana alla quota di un salto}
+\head{idx1}{C1~~MECCANICA}{MUR~~U2}{idx1b}
+\banner{LAB 4\quad/\quad ENERGIA E QUANTITÀ DI MOTO}{Dalla pedana alla quota di un salto}
+\typeout{UNIT=1l4}\matter{11.6}{15.6}{7}{
+Una pedana registra la forza verticale esercitata dal suolo su una persona di $60\,\mathrm{kg}$. Nei dati simulati la spinta dura $0{,}40\,\mathrm s$. All'inizio il centro di massa è fermo. Usa $g=10\,\mathrm{m/s^2}$.
+
+\fig{\draw[->] (0,0)--(6,0) node[right] {$t$ (s)}; \draw[->] (0,0)--(0,2.25) node[left] {$N$ (N)}; \fill[pale] (0,0)--(0,1)--(3,2)--(5,0)--cycle; \draw[accent,thick] (0,1)--(3,2)--(5,0); \draw[warm,dashed] (0,1) node[left] {600}--(5,1) node[right] {Peso}; \draw[ink,dotted] (0,2) node[left] {1200}--(3,2)--(3,0) node[below] {$0{,}24$}; \node[below] at (5,0) {$0{,}40$};}
+
+\sub{Integra con la geometria} La normale cresce linearmente da $600$ a $1200\,\mathrm N$ nei primi $0{,}24\,\mathrm s$ e torna linearmente a zero nei successivi $0{,}16\,\mathrm s$. Calcola l'area di un trapezio e di un triangolo. Ottieni $900\cdot0{,}24+600\cdot0{,}16=312\,\mathrm{N\,s}$.
+
+\ex{Quale impulso accelera il corpo?} Il peso agisce anche mentre la persona spinge. Il suo impulso verso il basso ha modulo $600\cdot0{,}40=240\,\mathrm{N\,s}$. Restano $72\,\mathrm{N\,s}$ verso l'alto. Dividendo per la massa, ricavi una velocità di stacco di $1{,}2\,\mathrm{m/s}$. Il centro di massa rallenta già poco prima dello stacco, quando la normale scende sotto il peso.
+
+\check{Quanti centimetri guadagna il centro di massa dopo lo stacco, trascurando l'aria?}{Al culmine la velocità verticale è nulla. Con $h=v_0^2/(2g)$ ottieni $1{,}44/20=0{,}072\,\mathrm m$, ossia $7{,}2\,\mathrm{cm}$ sopra la quota allo stacco.}
+}
+\ways{\jump{u1t16}{C1.16\enspace La gravità agisce anche in cima}}{\jump{form1}{Formulario}}{\jump{u1t35}{C1.35\enspace Arrestare una palla in più tempo}}{\jump{go1}{Percorso completo}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/7-2-impulse/}{Douglas 1107 · 7.2}}{\jump{u1l3}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{bib1}{$\rightarrow$}}
+\begingroup
+\markpage{form1}{1}{Formulario}\head{go1}{FISICA A MENTE}{C1}{idx1}\banner{RIPASSO   /   MECCANICA}{Formulario ragionato}
+\fontsize{10.85}{14.2}\selectfont\raggedright
+\jump{u1t10}{\sffamily\bfseries C1.10\enspace Lo spostamento}\par\vskip2pt $\Delta x=x_f-x_i$. Somma i moduli dei tratti per la distanza. Usa la differenza fra gli estremi per la velocità media $\Delta x/\Delta t$.\par\vskip8pt
+\jump{u1t13}{\sffamily\bfseries C1.13\enspace Accelerazione costante}\par\vskip2pt $v=v_0+at$ e $x=x_0+v_0t+at^2/2$. Il tempo parte da zero. In caduta prendi $a=-g$ se il verso positivo è in alto.\par\vskip8pt
+\jump{u1t19}{\sffamily\bfseries C1.19\enspace Una traiettoria circolare}\par\vskip2pt $a_c=v^2/r$. A modulo della velocità costante, l'accelerazione punta al centro. La forza centripeta è la risultante radiale delle forze presenti.\par\vskip8pt
+\jump{u1t20}{\sffamily\bfseries C1.20\enspace Le forze su un solo corpo}\par\vskip2pt $\sum\vec F=m\vec a$ con massa costante in un riferimento inerziale. La reazione esercitata sull'altro corpo va in un disegno separato.\par\vskip8pt
+\jump{u1t27}{\sffamily\bfseries C1.27\enspace Rotazioni}\par\vskip2pt $\tau=Fb$ in modulo. Il braccio $b$ è la distanza perpendicolare della retta d'azione dal fulcro. Per l'equilibrio statico servono momento e forza risultanti nulli.\par\vskip8pt
+\jump{u1t32}{\sffamily\bfseries C1.32\enspace Lavoro e potenza}\par\vskip2pt $L=Fs\cos\theta$ per forza costante. $L_{\mathrm{tot}}=\Delta K$ con $K=mv^2/2$. La potenza media è $L/\Delta t$.\par\vskip8pt
+\jump{u1t35}{\sffamily\bfseries C1.35\enspace Impulso e urti}\par\vskip2pt $\vec J=\Delta\vec p$, con $\vec p=m\vec v$. Se l'impulso esterno è trascurabile conserva la quantità di moto del sistema anche quando i corpi si agganciano.\par\vskip8pt
+\plainfoot{\jump{idx1}{Indice}}{\jump{bib1}{Letture e attività}}
+
+\markpage{bib1}{1}{C1 / Bibliografia e attività}\head{go1}{FISICA A MENTE}{C1}{idx1}\banner{BIBLIOGRAFIA COMMENTATA}{Letture e attività}
+\fontsize{10.7}{13.6}\selectfont\raggedright
+\bookrowplain{\web{https://opentextbc.ca/foundationsofphysics/}{T. Berg · Foundations of Physics}}{}{Da usare se un passaggio sulle unità di misura o sulla notazione scientifica blocca il problema.}
+\bookrowplain{\web{https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/resources/lecture-videos/}{MIT OpenCourseWare · 8.01SC}}{}{Nell’indice video di meccanica scegli il moto in due dimensioni, poi il momento di una forza. Ricostruisci il disegno prima dei calcoli.}
+\bookrowplain{\web{https://www.youtube.com/watch?v=7AmHfFNB3_w}{Dott. Bucci · Meccanica per il semestre filtro}}{}{Videolezione in italiano. Cerca la distinzione fra spostamento e percorso e confrontala con C1.14.}
+\bookrowplain{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/8-4-forces-and-torques-in-muscles-and-joints/}{Douglas 1107 · Forces and Torques in Muscles}}{}{Segui il braccio della forza muscolare e rifai il bilancio dei momenti cambiando il fulcro.}
+\minor{SIMULAZIONI PHET   /   UNIVERSITY OF COLORADO BOULDER}\web{https://phet.colorado.edu/it/simulations/vector-addition}{Somma vettoriale}\enspace Componi due vettori di uguale modulo prima paralleli e poi opposti.\par\vskip4pt
+\web{https://phet.colorado.edu/it/simulations/projectile-motion}{Moto parabolico}\enspace Cambia solo la velocità orizzontale e confronta i tempi di caduta.\par\vskip4pt
+\web{https://phet.colorado.edu/it/simulations/forces-and-motion-basics}{Forze e moto}\enspace Aumenta la spinta a piccoli passi fino al primo scorrimento.\par\vskip4pt
+\web{https://phet.colorado.edu/it/simulations/collision-lab}{Urti}\enspace Modifica l’elasticità e controlla la quantità di moto totale.\par\vskip4pt
+\vskip3pt\note{Alcune attività richiedono un browser aggiornato. Se il link diretto cambia, cerca il titolo nel \web{https://phet.colorado.edu/it/simulations/browse}{catalogo PhET}. Le prove su carta hanno dati propri e si possono svolgere senza accedere ai siti.}\plainfoot{\jump{idx1}{Indice del quaderno}}{\jump{fonti}{Bibliografia generale}}
+\endgroup
+\change{00695E}
+\begingroup
+
+\markpage{idx0}{0}{Matematica di base}\head{go1}{FISICA A MENTE}{M}{go1}\banner{INDICE}{Matematica di base}
+\note{Ogni scheda parte da una domanda che puoi risolvere a mano. Se hai già confidenza con i rapporti, comincia dai triangoli. Le formule tornano con le stesse convenzioni nelle lezioni di fisica.}\vskip8pt\minor{NUMERI E RAPPORTI}\idx{u0t1}{01}{Quanto vale una parte?}
+\idx{u0t2}{02}{Il segno appartiene al numero}
+\idx{u0t3}{03}{Semplificare prima di moltiplicare}
+\idx{u0t4}{04}{Leggere una proporzione}
+\idx{u0t5}{05}{La lettera che vuoi lasciare sola}
+\minor{POTENZE E SCALE}\idx{u0t6}{06}{Potenze e radici senza tasti}
+\idx{u0t7}{07}{La virgola e l'esponente}
+\idx{u0t8}{08}{Dalla circonferenza al volume}
+\idx{u0t9}{09}{Il logaritmo conta i fattori}
+\minor{TRIANGOLI E GRAFICI}\idx{u0t10}{10}{Il triangolo che serve in fisica}
+\idx{u0t11}{11}{Perché il seno di trenta vale metà}
+\idx{u0t12}{12}{Radianti e segni sul cerchio}
+\idx{u0t13}{13}{Dalla pendenza all'area}
+\idx{u0t14}{14}{Dalla somma all'integrale}
+\idx{u0t15}{15}{Una quantità che si dimezza}
+\minor{DUE ESERCIZI PER ORIENTARSI}\note{Quanto misura in metri quadrati un quadrato di lato 3 centimetri? Ottieni $9\cdot10^{-4}\,\mathrm{m^2}$. Se il fattore di conversione ti ha sorpreso, passa a \jump{u1t3}{C1.03\enspace Il prefisso va elevato al cubo}. Se invece stai cercando il lato opposto a un angolo, riparti da \jump{u0t10}{M10\enspace Il triangolo che serve in fisica}.}\plainfoot{\jump{go1}{Percorso}}{\jump{form1}{Formulario}}
+\endgroup
+
+% 0t1 / Quanto vale una parte?
+\markpage{u0t1}{2}{Quanto vale una parte?}
+\head{idx0}{MATEMATICA}{BASE}{idx0}
+\banner{M01\quad/\quad PRIMA DEI CORSI}{Quanto vale una parte?}
+\typeout{UNIT=0t1}\matter{12.15}{16.65}{8}{
+Un tubo contiene $12\,\mathrm{mL}$ di liquido. Ne prelevi tre quarti. Dividi il tratto da 0 a 12 millilitri in quattro intervalli uguali. Che numero leggi sulla terza tacca dopo lo zero?
+
+\fig{\foreach \x in {0,1,2,3}{\fill[pale] (\x*2,0) rectangle ++(2,.68);} \fill[accent] (0,0) rectangle (6,.68); \foreach \x/\t in {0/0,2/3,4/6,6/9,8/12}{\draw[ink] (\x,-.12) -- (\x,.8); \node[below] at (\x,-.15){$\t$};} \node[right] at (8,.34){mL};}
+
+La barra di frazione indica una divisione. Il numero sotto la barra, il denominatore, dice in quante parti uguali suddividere l'intero. Il numeratore conta le parti che prendi. Un quarto del tubo vale $12/4=3$ millilitri. Tre quarti valgono $3\cdot3=9$ millilitri. Il punto a mezza altezza indica una moltiplicazione.
+
+\sub{Quanti zeri servono?} Un quarto equivale a $25/100$ perché moltiplicando sopra e sotto per 25 la quota rimane la stessa. In forma decimale scrivi $0{,}25$. In percentuale scrivi $25\%$, cioè venticinque parti su cento.
+
+\check{Un recipiente pieno al $75\%$ contiene $15\,\mathrm{mL}$. Qual è la capacità?}{Tre parti valgono 15. Una vale $15/3=5$. Servono quattro parti, quindi $20\,\mathrm{mL}$.}
+}
+\ways{\jump{u0t2}{M02\enspace Il segno appartiene al numero}}{\jump{idx1}{C1 · Meccanica}}{\jump{u0t4}{M04\enspace Leggere una proporzione}}{\jump{u1t3}{C1.03 $\cdot$ meccanica}}{\web{https://opentextbc.ca/foundationsofphysics/}{BCcampus · Fondamenti}}{\jump{idx0}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u0t2}{$\rightarrow$}}
+
+% 0t2 / Il segno appartiene al numero
+\markpage{u0t2}{2}{Il segno appartiene al numero}
+\head{idx0}{MATEMATICA}{BASE}{idx0}
+\banner{M02\quad/\quad PRIMA DEI CORSI}{Il segno appartiene al numero}
+\typeout{UNIT=0t2}\matter{12.15}{16.65}{8}{
+Ti trovi al secondo piano interrato. Se chiami zero il pianterreno e numeri i piani verso l'alto, parti da $-2$. L'ascensore si ferma al terzo piano. A quanti piani di distanza sei dalla partenza?
+
+\fig{\draw[->] (-3.9,0)--(4.6,0); \foreach \x in {-3,...,4}{\draw (\x,.1)--(\x,-.1)node[below]{$\x$};} \draw[accent,->,very thick](-2,.23)--(-2,.7)--(3,.7)--(3,.23); \node[above] at (.5,.7){$+5$};}
+
+\sub{Una differenza orientata} La variazione di una quantità $x$ si scrive $\Delta x$. La lettera greca delta invita a sottrarre il valore iniziale da quello finale. Ottieni $3-(-2)=3+2=5$. Sottrarre un negativo equivale ad aggiungere il suo opposto. Inverti il viaggio e trovi $-2-3=-5$. La distanza fra i piani resta cinque.
+
+\ex{Il valore assoluto} Due barre verticali chiedono quanto il numero dista da zero. Perciò $|-5|=|5|=5$. Il segno della variazione dice in quale verso ti sei mosso fra gli estremi, senza raccontare eventuali deviazioni.
+
+\check{Da $-3$ a $-8$ gradi, quanto cambia la temperatura?}{Calcola $-8-(-3)=-5$ gradi. Il calo ha ampiezza 5 gradi.}
+}
+\ways{\jump{u0t1}{M01\enspace Quanto vale una parte?}}{\jump{idx1}{C1 · Meccanica}}{\jump{u0t5}{M05\enspace La lettera che vuoi lasciare sola}}{\jump{u1t10}{C1.10 $\cdot$ meccanica}}{\web{https://opentextbc.ca/foundationsofphysics/}{BCcampus · Fondamenti}}{\jump{u0t1}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u0t3}{$\rightarrow$}}
+
+% 0t3 / Semplificare prima di moltiplicare
+\markpage{u0t3}{2}{Semplificare prima di moltiplicare}
+\head{idx0}{MATEMATICA}{BASE}{idx0}
+\banner{M03\quad/\quad PRIMA DEI CORSI}{Semplificare prima di moltiplicare}
+\typeout{UNIT=0t3}\matter{12.15}{16.65}{8}{
+In una formula compare $18\cdot25/45$. Potresti fare il prodotto, ma poi dovresti dividere 450 per 45. Cerca invece un divisore comune fra un fattore al numeratore e uno al denominatore. Sia 18 sia 45 sono multipli di 9.
+\[ \frac{18\cdot25}{45}=\frac{2\cdot25}{5}=2\cdot5=10. \]
+Dividere sopra e sotto per 9 conserva il \jump{u0t4}{rapporto}. Immagina di cambiare l'unità di misura di due lunghezze da millimetri a centimetri. Entrambi i numeri si dividono per dieci e il confronto fra le lunghezze rimane identico.
+
+\sub{Dove si può cancellare?} In $(6+9)/3$ la barra divide tutta la somma. Distribuisci la divisione e trovi $6/3+9/3=2+3=5$. Cancellare il 3 solo con il 6 darebbe $2+9=11$. Una stima lo esclude subito, perché il numeratore è inferiore a 30.
+
+\ex{Frazioni dentro frazioni} Quante mezze ore stanno in tre ore? Due per ora. Dividere per $1/2$ equivale a moltiplicare per il reciproco $2/1$.
+
+\check{Quanto vale $(3/4)/(3/8)$?}{Capovolgi il divisore e moltiplica. Ottieni $(3/4)\cdot(8/3)=8/4=2$.}
+}
+\ways{\jump{u0t1}{M01\enspace Quanto vale una parte?}}{\jump{idx1}{C1 · Meccanica}}{\jump{u0t6}{M06\enspace Potenze e radici senza tasti}}{\jump{form1}{Formulario}}{\web{https://opentextbc.ca/foundationsofphysics/}{BCcampus · Fondamenti}}{\jump{u0t2}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u0t4}{$\rightarrow$}}
+
+% 0t4 / Leggere una proporzione
+\markpage{u0t4}{2}{Leggere una proporzione}
+\head{idx0}{MATEMATICA}{BASE}{idx0}
+\banner{M04\quad/\quad PRIMA DEI CORSI}{Leggere una proporzione}
+\typeout{UNIT=0t4}\matter{12.15}{16.65}{8}{
+Una piccola pompa trasferisce $120\,\mathrm{mL}$ in 3 minuti. Quanto trasferirà in 5 minuti? Dai dati da soli non puoi saperlo. Se la portata rimane costante, in ogni minuto passa la stessa quantità.
+
+\sub{Il passaggio per uno} Dividi 120 per 3. Ottieni $40\,\mathrm{mL/min}$. La barra nelle unità si legge «per ogni». Cinque gruppi di 40 danno $200\,\mathrm{mL}$. Se indichi con $t$ il tempo trascorso e con $V$ il volume trasferito, il rapporto $V/t$ rimane fisso per $t>0$. È una proporzionalità diretta.
+
+\ex{La domanda inversa} Devi invece trasferire sempre $120\,\mathrm{mL}$. A $60\,\mathrm{mL/min}$ bastano due minuti. A $30\,\mathrm{mL/min}$ ne servono quattro. Qui rimane costante il \jump{u0t3}{prodotto} fra portata e tempo. Se una grandezza dimezza, l'altra raddoppia. È una proporzionalità inversa.
+
+Prima di usare una proporzione prova a dire ad alta voce che cosa resta uguale. In questi due problemi la stessa pompa ha cambiato ruolo perché hai scelto due vincoli diversi.
+
+\check{Se la portata aumenta del $50\%$, di quanto si riduce il tempo a volume fissato?}{Il nuovo fattore è $1+1/2=3/2$. Il tempo diventa $2/3$ del precedente. Risparmi un terzo.}
+}
+\ways{\jump{u0t1}{M01\enspace Quanto vale una parte?}}{\jump{idx1}{C1 · Meccanica}}{\jump{u0t7}{M07\enspace La virgola e l'esponente}}{\jump{form1}{Formulario}}{\web{https://opentextbc.ca/foundationsofphysics/}{BCcampus · Fondamenti}}{\jump{u0t3}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u0t5}{$\rightarrow$}}
+
+% 0t5 / La lettera che vuoi lasciare sola
+\markpage{u0t5}{2}{La lettera che vuoi lasciare sola}
+\head{idx0}{MATEMATICA}{BASE}{idx0}
+\banner{M05\quad/\quad PRIMA DEI CORSI}{La lettera che vuoi lasciare sola}
+\typeout{UNIT=0t5}\matter{12.5}{17.5}{9}{
+Una bilancia a due piatti è in equilibrio. Da una parte ci sono tre scatole uguali e un peso da $2\,\mathrm{kg}$. Dall'altra ci sono $14\,\mathrm{kg}$. Chiama $x$ la massa di una scatola, espressa in chilogrammi. Scrivere $3x$ equivale a scrivere $x+x+x$.
+\[ 3x+2=14\quad\Longrightarrow\quad3x=12\quad\Longrightarrow\quad x=4. \]
+Togli due chilogrammi a entrambe le parti. Poi dividi entrambi i membri per tre. Una freccia fra due righe significa che la seconda segue dalla prima. Reinserisci il risultato nell'uguaglianza iniziale e trovi $3\cdot4+2=14$.
+
+\sub{Quando la lettera sta sotto} Da $v=s/t$ con $t>0$ moltiplica ambo i lati per $t$. A destra $t/t=1$ e resta $vt=s$. Se $v$ è diversa da zero puoi dividere per $v$, ottenendo $t=s/v$. Se sia $s$ sia $v$ valgono zero, l'equazione iniziale è vera per ogni tempo positivo e non determina un tempo preciso.
+
+\check{Ricava $m$ da $Q=mc\Delta T$.}{Il fattore che moltiplica $m$ è tutto $c\Delta T$. Se è diverso da zero, dividi per quel \jump{u0t3}{prodotto}. Ottieni $m=Q/(c\Delta T)$.}
+}
+\ways{\jump{u0t2}{M02\enspace Il segno appartiene al numero}}{\jump{idx1}{C1 · Meccanica}}{\jump{u0t3}{M03\enspace Semplificare prima di moltiplicare}}{\jump{form1}{Formulario}}{\web{https://opentextbc.ca/foundationsofphysics/}{BCcampus · Fondamenti}}{\jump{u0t4}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u0t6}{$\rightarrow$}}
+
+% 0t6 / Potenze e radici senza tasti
+\markpage{u0t6}{2}{Potenze e radici senza tasti}
+\head{idx0}{MATEMATICA}{BASE}{idx0}
+\banner{M06\quad/\quad PRIMA DEI CORSI}{Potenze e radici senza tasti}
+\typeout{UNIT=0t6}\matter{12.5}{17.5}{9}{
+Quante piastrelle di lato un metro coprono un cortile quadrato di lato cinque metri? Cinque file di cinque danno $5^2=25$. Il piccolo 2 è l'esponente. Conta quante copie della base moltiplichi tra loro. Con tre copie ottieni il cubo $5^3=125$.
+
+\sub{La strada di ritorno} Se conosci l'area e cerchi il lato, devi trovare il numero positivo che, moltiplicato per sé, dia 25. Si scrive $\sqrt{25}=5$. L'equazione $x^2=25$ ha anche la soluzione $-5$ perché il \jump{u0t3}{prodotto} di due numeri negativi è positivo. Una lunghezza fisica richiede la radice non negativa.
+
+\ex{Racchiudere un risultato} Da $v^2=50\,\mathrm{m^2/s^2}$, con $v$ modulo della velocità, osserva che $7^2=49$ e $8^2=64$. Quindi $7<v<8$ in metri al secondo. Se le opzioni sono 2, 5, $7{,}1$, 10 e 25, hai già finito.
+
+\check{Se $E=mv^2/2$ e la massa positiva resta la stessa, quale fattore sulla velocità quadruplica l'energia?}{Serve un numero il cui quadrato sia quattro. Raddoppia il modulo della velocità.}
+}
+\ways{\jump{u0t3}{M03\enspace Semplificare prima di moltiplicare}}{\jump{idx1}{C1 · Meccanica}}{\jump{u0t7}{M07\enspace La virgola e l'esponente}}{\jump{u1t32}{C1.32 $\cdot$ meccanica}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/1-4-approximation/}{Douglas 1107 · 1.4}}{\jump{u0t5}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u0t7}{$\rightarrow$}}
+
+% 0t7 / La virgola e l'esponente
+\markpage{u0t7}{2}{La virgola e l'esponente}
+\head{idx0}{MATEMATICA}{BASE}{idx0}
+\banner{M07\quad/\quad PRIMA DEI CORSI}{La virgola e l'esponente}
+\typeout{UNIT=0t7}\matter{12.5}{17.5}{9}{
+Raddoppiare dieci volte e moltiplicare per dieci sono operazioni diverse. Per leggere $10^3$ espandi il prodotto $10\cdot10\cdot10=1000$. Togli un fattore alla volta dividendo per dieci. Arrivi a $10^1=10$, poi a $10^0=1$ e ancora a $10^{-1}=1/10$.
+
+\sub{Moltiplicare e dividere} Le copie di dieci si contano insieme nel prodotto. In una divisione si cancellano quelle comuni. Perciò $10^3\cdot10^2=10^5$ e $10^3/10^5=10^{-2}$. Vale anche quando gli esponenti sono negativi. Per esempio $10^{-3}/10^{-5}=10^{-3-(-5)}=10^2$.
+
+\ex{Cambiare scala} La distanza $0{,}00024\,\mathrm m$ equivale a $2{,}4\cdot10^{-4}\,\mathrm m$. Hai ingrandito il numero davanti di diecimila volte, quindi devi compensare con un fattore un decimillesimo. Il segno meno in alto fa piccolo il fattore positivo. Una coordinata negativa avrebbe il meno davanti al numero.
+
+\check{Rendi leggibile $(6\cdot10^{-6})/(2\cdot10^{-3})$.}{Separa i fattori. Il \jump{u0t4}{rapporto} vale $6/2=3$ moltiplicato per $10^{-6+3}=10^{-3}$. Ottieni $0{,}003$.}
+}
+\ways{\jump{u0t3}{M03\enspace Semplificare prima di moltiplicare}}{\jump{idx1}{C1 · Meccanica}}{\jump{u0t6}{M06\enspace Potenze e radici senza tasti}}{\jump{u1t2}{C1.02 $\cdot$ meccanica}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/1-6-expressing-numbers-scientific-notation-originally-from-open-stax-college-chemisty-1st-canadian-edition/}{Douglas 1207 · 1.6}}{\jump{u0t6}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u0t8}{$\rightarrow$}}
+
+% 0t8 / Dalla circonferenza al volume
+\markpage{u0t8}{2}{Dalla circonferenza al volume}
+\head{idx0}{MATEMATICA}{BASE}{idx0}
+\banner{M08\quad/\quad PRIMA DEI CORSI}{Dalla circonferenza al volume}
+\typeout{UNIT=0t8}\matter{12.5}{17.5}{9}{
+Avvolgi un filo attorno a un bicchiere cilindrico. Se dividi la lunghezza del filo per il diametro del bicchiere, trovi sempre lo stesso numero, chiamato $\pi$. Per una stima puoi usare $3{,}14$, o lasciare $\pi$ nei conti finché si semplifica.
+
+\fig{\fill[pale](0,0)circle(.95);\draw[accent,thick](0,0)circle(.95);\draw[->](0,0)--(.95,0)node[midway,above]{$r$};\draw[<->](-.95,-1.16)--(.95,-1.16)node[midway,below]{$2r$};\draw[accent] (3,-.9)--(6,-.9) (3,.9)--(6,.9); \foreach \x in {3,3.5,...,6}{\draw[accent!60] (\x,0)ellipse(.22 and .9);}\draw[<->](3,-1.16)--(6,-1.16)node[midway,below]{$L$};}
+
+Il raggio $r$ è metà diametro. Il contorno misura $2\pi r$. Taglia il disco in tanti spicchi e affiancali a punte alterne. Si avvicinano a un rettangolo alto $r$ e lungo mezzo contorno. L'area vale dunque $\pi r^2$. Impila dischi fino alla lunghezza $L$ per ottenere un cilindro di volume $\pi r^2 L$.
+
+\check{Quante volte cresce il volume di un tubo se raddoppia il diametro e la lunghezza scende a metà?}{Anche il raggio raddoppia. Il fattore totale è $2^2\cdot(1/2)=2$.}
+}
+\ways{\jump{u0t4}{M04\enspace Leggere una proporzione}}{\jump{idx1}{C1 · Meccanica}}{\jump{u0t6}{M06\enspace Potenze e radici senza tasti}}{\jump{form1}{Formulario}}{\web{https://opentextbc.ca/foundationsofphysics/}{BCcampus · Fondamenti}}{\jump{u0t7}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u0t9}{$\rightarrow$}}
+
+% 0t9 / Il logaritmo conta i fattori
+\markpage{u0t9}{2}{Il logaritmo conta i fattori}
+\head{idx0}{MATEMATICA}{BASE}{idx0}
+\banner{M09\quad/\quad PRIMA DEI CORSI}{Il logaritmo conta i fattori}
+\typeout{UNIT=0t9}\matter{12.5}{17.5}{9}{
+La luce attraversa tre filtri identici. Ogni filtro lascia passare un decimo di ciò che riceve. All'uscita hai un millesimo della luce iniziale. Ora leggi il problema al contrario. Se conosci il \jump{u0t4}{rapporto} fra ingresso e uscita, quanti filtri ci sono?
+\[ 10^3=1000\quad\Longleftrightarrow\quad\log_{10}(1000)=3. \]
+Il logaritmo in base dieci chiede quale esponente dare a dieci per ottenere il numero fra parentesi. Quel numero dev'essere positivo. Per $1$ l'esponente è zero. Per $0{,}01$ è $-2$. Il numero di fattori può anche essere frazionario. Fra 10 e 100 il logaritmo sta fra 1 e 2.
+
+\sub{Cosa accade a un prodotto} Due filtri seguiti da altri tre danno cinque filtri. I fattori di attenuazione si moltiplicano, i logaritmi si sommano. La scrittura $\ln$ usa come base il numero $e\simeq2{,}718$, comodo nei processi di decadimento. Anche qui $\ln(1)=0$.
+
+\check{Un livello è $10\log_{10}(I/I_0)$ decibel. Quanto aumenta se l'intensità diventa cento volte tanto?}{Il rapporto acquista un fattore $10^2$. Il logaritmo aumenta di 2 e il livello sale di $20\,\mathrm{dB}$.}
+}
+\ways{\jump{u0t6}{M06\enspace Potenze e radici senza tasti}}{\jump{idx1}{C1 · Meccanica}}{\jump{u0t7}{M07\enspace La virgola e l'esponente}}{\jump{form1}{Formulario}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/12-3-sound-intensity-and-sound-level-2/}{Douglas 1107 · 12.3}}{\jump{u0t8}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u0t10}{$\rightarrow$}}
+
+% 0t10 / Il triangolo che serve in fisica
+\markpage{u0t10}{2}{Il triangolo che serve in fisica}
+\head{idx0}{MATEMATICA}{BASE}{idx0}
+\banner{M10\quad/\quad PRIMA DEI CORSI}{Il triangolo che serve in fisica}
+\typeout{UNIT=0t10}\matter{11.9}{16.1}{7.5}{
+Un angolo retto misura $90^\circ$. In un triangolo che ne contiene uno, i lati che formano il retto si chiamano cateti. Il lato di fronte al retto, il più lungo, è l'ipotenusa. Il teorema di Pitagora lega le aree dei quadrati costruiti sui tre lati.
+
+\fig{\draw[thick] (0,0)node[left]{$A$}--(3.2,0)node[right]{$B$}--(3.2,2.4)node[right]{$C$}--cycle;\draw(2.95,0)--(2.95,.25)--(3.2,.25);\node[below]at(1.6,0){4};\node[right]at(3.2,1.2){3};\node[above left]at(1.6,1.2){5};\draw[accent] (.7,0) arc(0:36.87:.7);\node[accent]at(1.06,.32){$\theta$};\node at(6.25,1.65){$3^2+4^2=9+16$};\node at(6.25,.85){$\sqrt{25}=5$};}
+
+\sub{Scegli un angolo} Guarda da $A$. Il cateto vicino misura 4 e quello opposto 3. Il coseno dell'angolo $\theta$ è vicino su ipotenusa, $4/5$. Il seno è opposto su ipotenusa, $3/5$. La tangente è opposto su vicino, $3/4$. Se ingrandisci il disegno, tutti i lati cambiano dello stesso fattore e i tre rapporti rimangono uguali.
+
+\check{Che cosa vedi da $C$?}{Ora il cateto opposto misura 4. Il seno diventa $4/5$, il coseno $3/5$ e la tangente $4/3$. L'ipotenusa resta la stessa.}
+}
+\ways{\jump{u0t6}{M06\enspace Potenze e radici senza tasti}}{\jump{idx1}{C1 · Meccanica}}{\jump{u0t11}{M11\enspace Perché il seno di trenta vale metà}}{\jump{u1t7}{C1.07 $\cdot$ meccanica}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/3-3-vector-addition-and-subtraction-analytical-methods/}{Douglas 1107 · 3.3}}{\jump{u0t9}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u0t11}{$\rightarrow$}}
+
+% 0t11 / Perché il seno di trenta vale metà
+\markpage{u0t11}{2}{Perché il seno di trenta vale metà}
+\head{idx0}{MATEMATICA}{BASE}{idx0}
+\banner{M11\quad/\quad PRIMA DEI CORSI}{Perché il seno di trenta vale metà}
+\typeout{UNIT=0t11}\matter{11.9}{16.1}{7.5}{
+Disegna un triangolo equilatero di lato 2. I tre lati uguali danno tre angoli uguali. La loro somma è $180^\circ$, quindi ciascuno misura $60^\circ$. Traccia dal vertice in alto la perpendicolare alla base. Per simmetria divide sia la base sia l'angolo in due parti uguali.
+
+\fig{\draw[thick] (0,0)--(2.8,0)--(1.4,2.425)--cycle;\draw[accent,dashed](1.4,0)--(1.4,2.425);\node[below] at(.7,0){1};\node[below] at(2.1,0){1};\node[left] at(.56,1.2){2};\node[right] at(1.4,.65){$\sqrt3$};\node[anchor=west] at(4.1,1.78){$\sin30^\circ=1/2$};\node[anchor=west]at(4.1,.82){$\cos30^\circ=\sqrt3/2$};}
+
+Guarda il mezzo triangolo dal vertice in alto. All'angolo di $30^\circ$ si oppone il lato 1, mentre l'ipotenusa vale 2. L'altezza è $\sqrt{2^2-1^2}=\sqrt3$. Guardando invece dall'angolo alla base, seno e coseno si scambiano.
+
+\check{E per $45^\circ$?}{Taglia lungo la diagonale un quadrato di lato 1. I due cateti sono uguali e la diagonale vale $\sqrt2$. Seno e coseno valgono entrambi $1/\sqrt2=\sqrt2/2$.}
+}
+\ways{\jump{u0t10}{M10\enspace Il triangolo che serve in fisica}}{\jump{idx1}{C1 · Meccanica}}{\jump{u0t12}{M12\enspace Radianti e segni sul cerchio}}{\jump{u1t7}{C1.07 $\cdot$ meccanica}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/3-3-vector-addition-and-subtraction-analytical-methods/}{Douglas 1107 · 3.3}}{\jump{u0t10}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u0t12}{$\rightarrow$}}
+
+% 0t12 / Radianti e segni sul cerchio
+\markpage{u0t12}{2}{Radianti e segni sul cerchio}
+\head{idx0}{MATEMATICA}{BASE}{idx0}
+\banner{M12\quad/\quad PRIMA DEI CORSI}{Radianti e segni sul cerchio}
+\typeout{UNIT=0t12}\matter{11.9}{16.1}{7.5}{
+Una ruota di raggio $r$ gira senza slittare. Dopo un giro ha percorso $2\pi r$, dopo mezzo giro $\pi r$. Dividendo la lunghezza dell'arco per il raggio ottieni l'angolo in radianti. Se l'arco è lungo quanto il raggio, l'angolo vale un radiante. Un giro intero vale $2\pi$ radianti, equivalenti a $360^\circ$.
+
+\fig{\draw[->](-1.45,0)--(1.6,0)node[right]{$x$};\draw[->](0,-1.15)--(0,1.3)node[right]{$y$};\draw[ink!60](0,0)circle(1);\draw[accent,very thick,->](0,0)--(-.866,.5);\draw[warm,dashed](-.866,0)--(-.866,.5)--(0,.5);\draw[accent,->](.46,0)arc(0:150:.46);\node[right] at(2.4,.45){$150^\circ=5\pi/6$};\node[right]at(2.4,-.36){$(\cos\theta,\sin\theta)=(-\sqrt3/2,1/2)$};}
+
+Sul cerchio di raggio 1 parti dal punto a destra e gira in senso antiorario. La coordinata orizzontale della punta è il coseno, la verticale è il seno. A $150^\circ$ la punta è a sinistra e in alto. Rispetto a $30^\circ$ cambia segno solo il coseno.
+
+\check{Quanto vale il seno a tre quarti di giro?}{A $3\pi/2$ radianti la punta è in basso, nel punto $(0,-1)$. La coordinata verticale vale $-1$.}
+}
+\ways{\jump{u0t8}{M08\enspace Dalla circonferenza al volume}}{\jump{idx1}{C1 · Meccanica}}{\jump{u0t11}{M11\enspace Perché il seno di trenta vale metà}}{\jump{u1t18}{C1.18 $\cdot$ meccanica}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/10-4-simple-harmonic-motion-a-special-periodic-motion/}{Douglas 1107 · 10.4}}{\jump{u0t11}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u0t13}{$\rightarrow$}}
+
+% 0t13 / Dalla pendenza all'area
+\markpage{u0t13}{2}{Dalla pendenza all'area}
+\head{idx0}{MATEMATICA}{BASE}{idx0}
+\banner{M13\quad/\quad PRIMA DEI CORSI}{Dalla pendenza all'area}
+\typeout{UNIT=0t13}\matter{11.9}{16.1}{7.5}{
+Scrivere $y=f(x)$ significa che a ogni valore ammesso di $x$ la regola $f$ assegna un valore di $y$. Su un foglio scegli scale distinte per i due assi. Da ogni tacca orizzontale spostati in verticale fino al valore assegnato. Le coppie ottenute disegnano il grafico.
+
+\sub{Un piccolo serbatoio} Il volume in litri segue $V(t)=3+2t$, con il tempo in minuti. All'inizio ci sono 3 litri. A $t=1$ ce ne sono 5, a $t=4$ ce ne sono 11. La pendenza è la salita divisa per lo spostamento orizzontale, $(11-5)/(4-1)=2$ litri al minuto.
+
+\ex{Inverti la lettura} Disegna ora la portata in funzione del tempo. Ottieni una linea orizzontale all'altezza 2. Sotto quella linea, tra 1 e 4 minuti, l'area è un rettangolo di base 3 e altezza 2. Ritrovi $6$ litri aggiunti. I 3 litri iniziali restano invisibili su questo secondo grafico.
+
+\check{Se raddoppi l'altezza del disegno lasciando identiche le letture sulle tacche, cambia la portata?}{No. La pendenza fisica si misura dividendo variazioni nelle unità degli assi. L'angolo disegnato sul foglio dipende dalla scala.}
+}
+\ways{\jump{u0t4}{M04\enspace Leggere una proporzione}}{\jump{idx1}{C1 · Meccanica}}{\jump{u0t5}{M05\enspace La lettera che vuoi lasciare sola}}{\jump{u1t6}{C1.06 $\cdot$ meccanica}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/2-5-graphical-analysis-of-one-dimensional-motion/}{Douglas 1107 · 2.5}}{\jump{u0t12}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u0t14}{$\rightarrow$}}
+
+% 0t14 / Dalla somma all'integrale
+\markpage{u0t14}{2}{Dalla somma all'integrale}
+\head{idx0}{MATEMATICA}{BASE}{idx0}
+\banner{M14\quad/\quad PRIMA DEI CORSI}{Dalla somma all'integrale}
+\typeout{UNIT=0t14}\matter{11.9}{16.1}{7.5}{
+La lettera greca maiuscola $\Sigma$ significa «somma». Se tre forze lungo una retta valgono $+3$, $-2$ e $+4$ newton, l'espressione $\sum_i F_i$ chiede di prenderle una alla volta, usando il pedice $i$ come numero d'ordine. Il risultato è $3-2+4=5$ newton.
+
+\sub{Quando la grandezza varia} Un gas spinge un pistone. Nei primi due litri di espansione incontra una pressione esterna di 3 kilopascal e nel litro successivo di 5 kilopascal. Per ogni tratto moltiplica la pressione per il volume guadagnato. Sommando trovi $3\cdot2+5\cdot1=11$ joule.
+
+\ex{Tanti tratti sottili} Se la pressione varia continuamente, spezza il volume in fette sempre più piccole. Il valore cui tende la somma dei lavori si indica con $\int_{V_i}^{V_f}p\,dV$. Leggi $\int$ come una somma al limite, $dV$ come l'ampiezza di ogni fetta, $V_i$ e $V_f$ come estremi iniziale e finale.
+
+\check{A pressione costante di 4 kilopascal, espandendo da 2 a 5 litri, quanta area sommi?}{Un unico rettangolo basta. La base è $5-2=3$ litri e l'area è $4\cdot3=12$ joule.}
+}
+\ways{\jump{u0t5}{M05\enspace La lettera che vuoi lasciare sola}}{\jump{idx1}{C1 · Meccanica}}{\jump{u0t13}{M13\enspace Dalla pendenza all'area}}{\jump{form1}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/15-2-the-first-law-of-thermodynamics-and-some-simple-processes/}{Douglas 1207 · 5.14}}{\jump{u0t13}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{u0t15}{$\rightarrow$}}
+
+% 0t15 / Una quantità che si dimezza
+\markpage{u0t15}{2}{Una quantità che si dimezza}
+\head{idx0}{MATEMATICA}{BASE}{idx0}
+\banner{M15\quad/\quad PRIMA DEI CORSI}{Una quantità che si dimezza}
+\typeout{UNIT=0t15}\matter{11.9}{16.1}{7.5}{
+Ogni ora rimane metà della quantità presente un'ora prima. Partendo da 64, dopo un'ora trovi 32, dopo due 16, dopo tre 8. Scrivi la stessa storia come $N=64\cdot(1/2)^n$. Qui $n$ conta le ore trascorse, o più in generale il numero di intervalli di dimezzamento.
+
+\sub{E dopo mezz'ora?} Per prolungare la legge in modo uniforme, supponi che due mezze ore consecutive applichino lo stesso fattore positivo $a$. Il loro \jump{u0t3}{prodotto} deve dare metà, quindi $a^2=1/2$ e $a=1/\sqrt2$. Dopo mezz'ora rimane più di metà del valore iniziale.
+
+\ex{La forma esponenziale} Poiché $\ln 2$ è l'esponente che dà 2 partendo dalla base $e$, scrivi $2=e^{\ln 2}$. Prendendo il reciproco e ripetendo il fattore $n$ volte ottieni $(1/2)^n=e^{-n\ln 2}$. Quando leggi $e^{-\lambda t}$, è il prodotto $\lambda t$ a occupare il posto di $n\ln 2$.
+
+\check{Che valore deve avere $\lambda t$ per lasciare un quarto del campione?}{Un quarto corrisponde a due dimezzamenti, quindi $\lambda t=2\ln 2$. Il prodotto è un numero senza unità.}
+}
+\ways{\jump{u0t7}{M07\enspace La virgola e l'esponente}}{\jump{idx1}{C1 · Meccanica}}{\jump{u0t9}{M09\enspace Il logaritmo conta i fattori}}{\jump{form1}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/31-5-half-life-and-activity/}{Douglas 1207 · 14.5}}{\jump{u0t14}{$\leftarrow$}\quad \jump{bib1}{Fonti}\quad \jump{idx1}{$\rightarrow$}}
+\begingroup\change{00695E}
+\markpage{norme}{0}{Le sette unità di Fisica}\head{go1}{FISICA A MENTE}{MUR}{go1}\banner{ANNO ACCADEMICO 2026/27}{Le sette unità di Fisica}
+\fontsize{10.9}{14}\selectfont\raggedright
+Il programma assegna sei crediti formativi universitari (CFU). La percentuale indica la quota minima di esercitazioni di ciascuna unità. La distribuzione dei quesiti nella prova può essere diversa.\par\vskip10pt
+\hbox to\linewidth{\sans{10.5}{13}\bfseries \jump{u1t1}{U1\quad Metodi e misure}\hfill C1\qquad 0,2 CFU\quad 20\%}\vskip4pt{\color{accent!12}\hrule height 2pt}\vskip7pt
+\hbox to\linewidth{\sans{10.5}{13}\bfseries \jump{u1t10}{U2\quad Meccanica}\hfill C1\qquad 1,4 CFU\quad 25\%}\vskip4pt{\color{accent!12}\hrule height 2pt}\vskip7pt
+\hbox to\linewidth{\sans{10.5}{13}\bfseries U3\quad Meccanica dei fluidi\hfill C2\qquad 1,2 CFU\quad 25\%}\vskip4pt{\color{accent!12}\hrule height 2pt}\vskip7pt
+\hbox to\linewidth{\sans{10.5}{13}\bfseries U4\quad Onde meccaniche\hfill C5\qquad 0,4 CFU\quad 20\%}\vskip4pt{\color{accent!12}\hrule height 2pt}\vskip7pt
+\hbox to\linewidth{\sans{10.5}{13}\bfseries U5\quad Termodinamica\hfill C3\qquad 1,0 CFU\quad 30\%}\vskip4pt{\color{accent!12}\hrule height 2pt}\vskip7pt
+\hbox to\linewidth{\sans{10.5}{13}\bfseries U6\quad Elettricità e magnetismo\hfill C4\qquad 1,2 CFU\quad 30\%}\vskip4pt{\color{accent!12}\hrule height 2pt}\vskip7pt
+\hbox to\linewidth{\sans{10.5}{13}\bfseries U7\quad Radiazioni e ottica\hfill C5\qquad 0,6 CFU\quad 20\%}\vskip4pt{\color{accent!12}\hrule height 2pt}\vskip7pt
+Il percorso C5 riunisce le onde meccaniche di U4 e la fisica delle radiazioni di U7. In C6 puoi esercitarti a riconoscere una legge quando il testo non anticipa il capitolo. Le schede M forniscono strumenti matematici utili in più unità.\par
+\minor{DOCUMENTI E RISCONTRI}
+\web{https://www.mur.gov.it/sites/default/files/2026-06/Syllabus_FISICA_\%20finale\%202026.pdf}{MUR · Syllabus di Fisica}\enspace Programma 2026/27, pp. 2--5. In alternativa apri la \web{https://www.mur.gov.it/it/news/venerdi-19062026/semestre-aperto-aa-2026-2027}{pagina di pubblicazione} del 19 giugno 2026.\par\vskip5pt
+\web{https://www.mur.gov.it/it/atti-e-normativa/decreto-ministeriale-n-941-del-10-7-2026}{MUR · D.M. 941 del 10 luglio 2026}\enspace Decreto e allegati del semestre filtro. Vedi anche la \web{https://www.mur.gov.it/it/news/lunedi-13072026/medicina-al-le-iscrizioni-al-semestre-aperto}{presentazione delle prove}.\par\vskip5pt
+\web{https://www.unibo.it/it/studiare/insegnamenti-competenze-trasversali-moocs/insegnamenti/insegnamento/2026/568098}{Università di Bologna · Fisica (A)}\enspace Programma D0119, Medicina e chirurgia, a.a. 2026/27. Confronto delle unità e delle attività richieste.\par\vskip5pt
+\plainfoot{\jump{go1}{Percorso}}{\jump{fonti}{Bibliografia generale}}
+
+\markpage{fonti}{0}{Bibliografia generale}\head{go1}{FISICA A MENTE}{FONTI}{go1}\banner{TESTI E CONVENZIONI}{Bibliografia generale}
+\fontsize{10.85}{13.95}\selectfont\raggedright
+\bookrowplain{\web{https://www.bipm.org/en/si-brochure-9}{BIPM · The International System of Units}}{9a ed.}{Riferimento per prefissi, unità di base e derivate, simboli e regole di scrittura delle misure.}
+\bookrowplain{\web{https://openstax.org/books/college-physics-2e/pages/preface}{OpenStax · College Physics 2e}}{2022}{P. P. Urone e R. Hinrichs. Testo di riferimento a base algebrica. I capitoli 11--15 trattano fluidi e calore, i capitoli 16--25 onde, elettricità e ottica.}
+\bookrowplain{\web{https://pressbooks.bccampus.ca/collegephysics/}{College Physics · OpenStax su BCcampus}}{EN}{Edizione aperta usata per i collegamenti alle sezioni su fluidi, gas, secondo principio e quanti di luce. La numerazione segue il testo collegato.}
+\bookrowplain{\web{https://pressbooks.bccampus.ca/douglasphys1107/}{Douglas College · Physics 1107}}{EN}{OpenStax e Department of Physics and Astronomy. Meccanica nei capitoli 1--8, oscillazioni, onde e acustica nei capitoli 10--12.}
+\bookrowplain{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/}{Douglas College · Physics 1207}}{EN}{Edizione per argomenti con esempi sulla materia, il calore, i campi, le onde e il nucleo. I numeri a piè di pagina rimandano alle sezioni del volume.}
+\bookrowplain{\web{https://opentextbc.ca/foundationsofphysics/}{T. Berg · Foundations of Physics}}{BCcampus}{Percorso di recupero per gli strumenti quantitativi, le unità e i primi problemi di meccanica.}
+\note{Le letture orientano lo studio. Figure, esempi e quesiti sono costruiti per questo manuale. I contenuti esterni si consultano sui siti degli autori. La selezione parte dalla Biblioteca Ardesia C1--C6 v0.1 e dalla ricerca integrativa CRIC del dicembre 2026. Le risorse web possono cambiare.}\plainfoot{\jump{idx0}{Matematica di base}\quad\jump{norme}{Programma MUR}}{\jump{go1}{Percorso}}
+\endgroup
+\end{document}

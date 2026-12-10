@@ -4,7 +4,7 @@ Generato da `python3 bin/cric_memory.py build`; modificare i record, non questo 
 
 Situazione dichiarata: **2026-12-09**. La validazione tecnica non attesta la verità delle affermazioni.
 
-Impronta degli input: `6971f01d6ce1efbe64ea2d39778dd258a49337a22307f5ef94b6a07b1c578619`.
+Impronta degli input: `fef6fe17ee3dc9548fbf45f7ae6790842b4e0b65e323aa029a740d1b87647619`.
 
 | Nodo | Tipo | Lavoro | Prove | Accettazione |
 | --- | --- | --- | --- | --- |
@@ -4515,7 +4515,7 @@ Collegamenti e rimandi inversi:
 
 ## WORK-C1-C6-QUADERNI — Quaderni CRIC, accesso e continuità fra risorse
 
-Tredici PDF nativi C1–C6 scaricati nella candidata 76072e79 con byte e SHA-256 registrati; quaderno Core e ripresa R1.2 provati nel browser hosted. Distribuiti anche il C5 Dots da 25 pagine e il campione da due, preservando la separazione fra materiali di review e edizioni native. Restano patch sorgente dell’indice/banco C5, accessibilità assistiva e valutazione scientifico-editoriale completa; i piloti C1/C2 non diventano nativi per implicazione. Seguito Space: Dot riferisce il banco esteso LAB3D-09 ancora a passi di 1 cm, con correzione locale non inclusa nella build e nessuna nuova patch nel blocco; resta distinto dal LAB-C5 semplice e dal collaudo dei PDF.
+Tredici PDF nativi C1–C6 scaricati nella candidata 76072e79 con byte e SHA-256 registrati; quaderno Core e ripresa R1.2 provati nel browser hosted. Distribuiti anche il C5 Dots da 25 pagine e il campione da due, preservando la separazione fra materiali di review e edizioni native. Restano patch sorgente dell’indice/banco C5, accessibilità assistiva e valutazione scientifico-editoriale completa; i piloti C1/C2 non diventano nativi per implicazione. Seguito Space: Dot riferisce il banco esteso LAB3D-09 ancora a passi di 1 cm, con correzione locale non inclusa nella build e nessuna nuova patch nel blocco; resta distinto dal LAB-C5 semplice e dal collaudo dei PDF. Archivio del 10 dicembre nella PR #401: PDF integrale di 233 pagine, sorgenti e fascicoli C1–C6, copertine separate e ricerche; correzione tecnica delle copie leggibili senza variazioni scientifiche. La presenza dei file e il superamento dei gate non approvano il materiale.
 
 Fonti:
 
@@ -4523,6 +4523,7 @@ Fonti:
 - [docs/cric-memory/evidence/daiana-review-20261207/checkpoint.json](../../docs/cric-memory/evidence/daiana-review-20261207/checkpoint.json)
 - [docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json](../../docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json)
 - [docs/cric-memory/evidence/dots-recovery-20261207/space-current-followup.json](../../docs/cric-memory/evidence/dots-recovery-20261207/space-current-followup.json)
+- [docs/cric-memory/evidence/biblioteca-manuale-20261210/README.md](../../docs/cric-memory/evidence/biblioteca-manuale-20261210/README.md)
 
 Collegamenti e rimandi inversi:
 
@@ -5523,7 +5524,7 @@ Collegamenti e rimandi inversi:
 
 ## WORK-MEMORY-MAINTENANCE — Ogni agente mantiene memoria e collegamenti
 
-Aggiornare i nodi esistenti, fonti e relazioni significative nello stesso incremento, appendere RUNLOG, aggiornare NEXT, validare e rigenerare. Nessuna seconda autorità. PR392 integra il dossier su main 8a2f; il workflow memoria riesce, il web fallisce per una fixture errata. Riproduzione e correzione locale verificate nel seguito, con CI e integrazione remote da leggere nella PR effettiva. Nella stessa PR #393 il failure S19 della head 16b è circoscritto al runner Ubuntu 26.04 non supportato da Playwright 1.60; pin a Ubuntu 24.04 preparato e da verificare in CI.
+Aggiornare i nodi esistenti, fonti e relazioni significative nello stesso incremento, appendere RUNLOG, aggiornare NEXT, validare e rigenerare. Nessuna seconda autorità. PR392 integra il dossier su main 8a2f; il workflow memoria riesce, il web fallisce per una fixture errata. Riproduzione e correzione locale verificate nel seguito, con CI e integrazione remote da leggere nella PR effettiva. Nella stessa PR #393 il failure S19 della head 16b è circoscritto al runner Ubuntu 26.04 non supportato da Playwright 1.60; pin a Ubuntu 24.04 preparato e da verificare in CI. Seguito 10 dicembre, PR #401: archivio bibliografico riconciliato con main corrente; 13 copie leggibili normalizzate conservando originali e manifest storici nello ZIP, 95 hash correnti e sette artefatti esatti verificati. Contratto PR e whitespace corretti nella candidata; nuova CI e integrazione restano da osservare.
 
 Fonti:
 
@@ -5533,6 +5534,9 @@ Fonti:
 - [docs/cric-memory/evidence/daiana-review-20261207/ci/postmerge-web-failure.json](../../docs/cric-memory/evidence/daiana-review-20261207/ci/postmerge-web-failure.json)
 - [docs/cric-memory/evidence/daiana-review-20261207/ci/course-exit-fix.json](../../docs/cric-memory/evidence/daiana-review-20261207/ci/course-exit-fix.json)
 - [docs/cric-memory/evidence/daiana-review-20261207/ci/s19-failure-16b45b67.json](../../docs/cric-memory/evidence/daiana-review-20261207/ci/s19-failure-16b45b67.json)
+- [docs/cric-memory/evidence/biblioteca-manuale-20261210/NORMALIZZAZIONE.json](../../docs/cric-memory/evidence/biblioteca-manuale-20261210/NORMALIZZAZIONE.json)
+- [docs/ops/ARDESIA-RUNLOG.md#sessione-20261210-biblioteca-pr401](../../docs/ops/ARDESIA-RUNLOG.md#sessione-20261210-biblioteca-pr401)
+- [https://github.com/AndreaMarro/ardesia/pull/405](https://github.com/AndreaMarro/ardesia/pull/405)
 
 Collegamenti e rimandi inversi:
 

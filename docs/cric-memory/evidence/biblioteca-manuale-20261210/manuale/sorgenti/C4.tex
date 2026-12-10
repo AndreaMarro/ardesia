@@ -1,0 +1,667 @@
+% Fisica per Medicina - Semestre filtro | Ardesia, edizione 2026/27. Sorgente autonomo per pdfLaTeX.
+\documentclass[11pt]{article}
+\usepackage[paperwidth=153mm,paperheight=224mm,left=15mm,right=15mm,top=11mm,bottom=11mm,noheadfoot]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo,helvet,microtype}
+\usepackage{tikz}
+\usetikzlibrary{calc,arrows.meta,decorations.pathmorphing,patterns,angles,quotes}
+\usepackage{graphicx,xcolor}
+\usepackage[unicode,pdfencoding=auto,hidelinks,bookmarksopen=false,pdfstartview=Fit,pdflang=it-IT]{hyperref}
+\usepackage{bookmark}
+\usepackage{ragged2e}
+\definecolor{ink}{HTML}{142936}
+\definecolor{accent}{HTML}{006761}
+\definecolor{muted}{HTML}{485F6A}
+\definecolor{warm}{HTML}{B04421}
+\definecolor{cream}{HTML}{F8F5EB}
+\definecolor{lime}{HTML}{D4F37B}
+\definecolor{paper}{HTML}{FFFFFC}
+\colorlet{pale}{accent!9!paper}
+\pagestyle{empty}\setlength{\parindent}{0pt}\setlength{\parskip}{0pt}
+\hyphenpenalty=10000\exhyphenpenalty=1500\emergencystretch=2em
+\pretolerance=1200\tolerance=2400
+\newcommand{\sans}[2]{\sffamily\fontsize{#1}{#2}\selectfont}
+\newcommand{\tagg}[1]{{\sans{8.2}{10}\bfseries\textls[95]{#1}}}
+\newcommand{\jump}[2]{\hyperlink{#1}{\textcolor{accent}{#2}}}
+\newcommand{\web}[2]{\href{#1}{\textcolor{accent}{#2\kern.12em\raisebox{.17em}{\scriptsize$\nearrow$}}}}
+\newcommand{\ruleline}{\par\nointerlineskip{\color{ink!21}\hrule height .45pt}\nointerlineskip}
+\newcommand{\change}[1]{\definecolor{accent}{HTML}{#1}\colorlet{pale}{accent!9!paper}}
+\newcommand{\head}[4]{\noindent\hbox to\linewidth{\jump{go4}{\tagg{CRIC}}\hspace{7pt}{\color{muted}\tagg{/}}\hspace{7pt}\jump{#1}{\tagg{#2}}\hfill\tagg{#3}\hspace{9pt}\jump{#4}{\tagg{INDICE}}}\par\vskip 6pt\ruleline\vskip 12pt}
+\newcommand{\titleline}[2]{\begingroup\sans{#1}{#1}\bfseries\setbox2=\hbox{#2}\ifdim\wd2>\linewidth\resizebox{\linewidth}{!}{\box2}\else\box2\fi\par\endgroup}
+\newcommand{\banner}[2]{{\color{accent}\tagg{#1}}\par\vskip7pt\titleline{21}{#2}\vskip 9pt}
+\newcommand{\sub}[1]{{\color{accent}\sffamily\bfseries #1}\hspace{.42em}\ignorespaces}
+\newcommand{\ex}[1]{{\color{warm}\sffamily\bfseries #1}\hspace{.42em}\ignorespaces}
+\newcommand{\fig}[1]{\par\begingroup\centering\vskip3pt\setbox2=\hbox{\begin{tikzpicture}[font=\sffamily\fontsize{9}{10}\selectfont,>=Stealth,draw=ink,text=ink,line cap=round,line join=round]#1\end{tikzpicture}}\hbox to \linewidth{\hfil\ifdim\wd2>\linewidth\resizebox{\linewidth}{!}{\box2}\else\box2\fi\hfil}\par\endgroup}
+\renewcommand{\check}[2]{\par\vskip 5pt\nointerlineskip\begingroup\setlength{\fboxsep}{8pt}\colorbox{pale}{\parbox{\dimexpr\linewidth-16pt\relax}{\raggedright\setlength{\parskip}{4pt}\textcolor{accent}{\tagg{PROVA}}\enspace #1\par{\color{muted}\textbf{Risposta}\enspace #2}}}\par\endgroup}
+\newcommand{\nav}[4]{\vfill\ruleline\vskip7pt\hbox to \linewidth{\sans{8.5}{10}\bfseries #1\hfill#2}\vskip5pt\hbox to \linewidth{\sans{8.5}{10}\bfseries #3\hfill#4\hspace{9pt}{\color{ink}\thepage}}\par}
+\newcommand{\plainfoot}[2]{\vfill\ruleline\vskip7pt\hbox to\linewidth{\sans{9}{11}\bfseries #1\hfill#2\hspace{10pt}\thepage}\par}
+\newcommand{\markpage}[3]{\clearpage\hypertarget{#1}{}\bookmark[level=#2,dest=#1]{#3}\vspace*{-\baselineskip}\par}
+\newcommand{\matter}[4]{\begingroup\fontsize{#1}{#2}\selectfont\setlength{\parskip}{#3pt}
+\abovedisplayskip=6pt\belowdisplayskip=4pt\abovedisplayshortskip=4pt\belowdisplayshortskip=3pt
+\setbox0=\vbox{\hsize=\linewidth\raggedright\rightskip=0pt plus 2.8em\parfillskip=0pt plus 1fil\relax #4\par}
+\typeout{BOXMAP: \thepage: \the\ht0+\the\dp0}\box0\endgroup}
+\newcommand{\indgap}{2.9pt}\newcommand{\idx}[3]{\par\hbox to\linewidth{\sans{10.2}{12}\jump{#1}{\makebox[24pt][l]{\bfseries #2}#3}\hfill\jump{#1}{$\rightarrow$}}\vskip\indgap}
+\newcommand{\bookrow}[4]{\par\noindent\hbox to\linewidth{\sans{10.6}{12}\bfseries\jump{#1}{#2}\hfill\textcolor{muted}{\sans{8.4}{10}#3}}\par\vskip2pt{\raggedright #4\par}\vskip 9pt}
+\newcommand{\minor}[1]{\par\vskip6pt{\color{warm}\tagg{#1}}\par\vskip5pt}
+\newcommand{\itemq}[2]{\par\textcolor{accent}{\sffamily\bfseries #1}\enspace #2\par}
+\newcommand{\opt}[2]{\textcolor{accent}{\sffamily\bfseries #1}\,#2\hspace{.55em plus .2em}}
+\newcommand{\ask}[2]{\par\noindent\hypertarget{q#1}{}\textcolor{accent}{\sffamily\bfseries #1}\enspace #2\par}
+\newcommand{\ans}[3]{\par\noindent\hypertarget{r#1}{}\jump{q#1}{\sffamily\bfseries #1\enspace #2}\enspace #3\par}
+\newcommand{\blank}{\rule{1.65cm}{.5pt}}
+\newcommand{\note}[1]{\par{\color{muted}\sans{9.6}{12.2}\raggedright#1\par}}
+\newcommand{\ways}[6]{\vfill\ruleline\vskip 6pt\hbox to\linewidth{\sans{8.5}{10}\bfseries #1\hfill #2}\vskip 5pt\hbox to\linewidth{\sans{8.5}{10}\bfseries #3\hfill #4}\vskip5pt\hbox to\linewidth{\sans{8.5}{10}\bfseries #5\hfill #6\hspace{10pt}\thepage}\par}
+\newcommand{\bookrowplain}[3]{\par\noindent\hbox to\linewidth{\sans{10.2}{12}\bfseries #1\hfill\textcolor{muted}{\sans{8.4}{10}#2}}\par\vskip2pt{\raggedright #3\par}\vskip 8pt}
+\hypersetup{pdftitle={Fisica per Medicina - Semestre filtro 2026/27 - C4 Elettricità e magnetismo},pdfsubject={Semestre filtro (semestre aperto) 2026/27, meccanica, fluidi, termodinamica, campi, onde e radiazioni}}
+\begin{document}
+\color{ink}
+\definecolor{lime}{HTML}{D0BEFF}
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture,overlay,x=1mm,y=1mm]
+\begin{scope}[shift={(current page.south west)}]
+\clip (0,0) rectangle (153,224);
+\fill[ink] (0,0) rectangle (153,224);
+\node[anchor=west,inner sep=0pt,text=cream] at (13,212) {\tagg{ARDESIA\hspace{6pt}/\hspace{6pt}CRIC}};
+\node[anchor=east,inner sep=0pt,text=cream] at (140,212) {\tagg{A MENTE\hspace{6pt}/\hspace{6pt}2026/27}};
+\fill[lime] (13,182) rectangle (140,201);
+\node[anchor=west,inner sep=0pt,text=ink] at (17,191.5) {\sans{25}{26}\bfseries\textls[15]{SEMESTRE FILTRO}};
+\node[anchor=west,inner sep=0pt,text=cream] at (12,164) {\sans{68}{70}\bfseries\textls[-45]{Fisica}};
+\node[anchor=west,inner sep=0pt,text=cream] at (13,143) {\sans{37}{39}\bfseries\textls[-32]{per Medicina}};
+\draw[cream!35!ink,line width=.55pt] (13,130)--(140,130);
+\node[anchor=west,inner sep=0pt,text=lime] at (13,121) {\tagg{MICROCORSO C4\hspace{8pt}/\hspace{8pt}UNITÀ MUR 6}};
+\node[anchor=west,inner sep=0pt,text=cream] at (13,103) {\sans{29}{31}\bfseries\textls[-30]{Elettricità e}};
+\node[anchor=west,inner sep=0pt,text=cream] at (13,89) {\sans{29}{31}\bfseries\textls[-30]{magnetismo}};
+\node[anchor=west,inner sep=0pt,text=lime] at (13,69) {\sans{16}{18}\bfseries Capire. Ragionare. Risolvere.};
+\fill[cream] (0,0) rectangle (153,46);
+\node[anchor=west,inner sep=0pt,text=ink] at (13,35) {\tagg{PROGRAMMA MUR\hspace{8pt}/\hspace{8pt}2026/27}};
+\draw[ink!25!cream,line width=.5pt] (13,29)--(140,29);
+\node[anchor=west,inner sep=0pt,text=ink] at (13,20) {\sans{11.5}{14}\bfseries Teoria da zero. Esempi guidati. Calcoli a mente.};
+\node[anchor=west,inner sep=0pt,text=ink] at (13,10.5) {\sans{8.8}{11} Edizione per il semestre aperto 2026/27};
+\node[anchor=east,inner sep=0pt,text=ink] at (140,12) {\hyperlink{go4}{\sans{20}{22}$\longrightarrow$}};
+\end{scope}
+\end{tikzpicture}\null\clearpage
+\begingroup
+
+\endgroup
+\change{594395}
+\begingroup
+
+\markpage{go4}{0}{C4 / Elettricità e magnetismo}\head{go4}{FISICA A MENTE}{C4}{idx4}\banner{QUATTRO INCONTRI DA 90 MINUTI}{Elettricità e magnetismo}
+\fontsize{11}{14.4}\selectfont\raggedright
+\sub{Quale grandezza tiene fissa il generatore?} Indica i due punti tra cui misuri la tensione. Per una carica scrivi anche il segno. Nel passaggio al magnetismo disegna il verso della velocità prima di cercare quello della forza.\par\vskip12pt
+\bookrow{u4t1}{1\quad Cariche, forze e campo}{01 -- 05}{Bilancia una forza elettrica e una gravitazionale.\enspace \jump{u4l1}{Apri il laboratorio}.}
+\bookrow{u4t6}{2\quad Potenziale e capacità}{06 -- 12}{Stima la capacità di una piccola membrana.\enspace \jump{u4l2}{Apri il laboratorio}.}
+\bookrow{u4t13}{3\quad Correnti e circuiti}{13 -- 18}{Dalla forma del conduttore risali alla sua resistenza.\enspace \jump{u4l3}{Apri il laboratorio}.}
+\bookrow{u4t19}{4\quad Magnetismo e induzione}{19 -- 25}{Distingui flusso e variazione di flusso.\enspace \jump{u4l4}{Apri il laboratorio}.}
+\minor{PER CONTROLLARE IL METODO}
+Che cosa cambia quando stacchi la pila prima di spostare le piastre? Segui la carica in entrambi i casi. \jump{u4t10}{Riprendi il passaggio}.\par\vskip9pt\note{I dati di laboratorio sono esempi didattici. Le applicazioni al corpo umano usano modelli semplificati. \jump{form4}{Formulario} \quad \jump{bib4}{Letture e simulazioni} \quad \jump{norme}{Programma MUR}}\plainfoot{\jump{idx4}{Indice del quaderno}}{\jump{u4t1}{Inizia la prima lezione}}
+
+\markpage{idx4}{1}{Indice 1 · Elettricità e magnetismo}\head{go4}{FISICA A MENTE}{C4}{go4}\banner{INDICE}{Elettricità e magnetismo}
+\renewcommand{\indgap}{.55pt}
+\vskip5pt\hbox to \linewidth{\color{warm}\tagg{1\quad CARICHE, FORZE E CAMPO}\hfill \jump{u4l1}{\tagg{LAB 1}}}\vskip5pt
+\idx{u4t1}{01}{Contare le cariche}
+\idx{u4t2}{02}{La distanza nella legge di Coulomb}
+\idx{u4t3}{03}{Una sonda per il campo elettrico}
+\idx{u4t4}{04}{Quando due campi si cancellano}
+\idx{u4t5}{05}{Deviare un fascio di ioni}
+\vskip5pt\hbox to \linewidth{\color{warm}\tagg{2\quad POTENZIALE E CAPACITÀ}\hfill \jump{u4l2}{\tagg{LAB 2}}}\vskip5pt
+\idx{u4t6}{06}{Il costo di avvicinare due cariche}
+\idx{u4t7}{07}{Dal potenziale alla velocità}
+\idx{u4t8}{08}{Dal metallo al dielettrico}
+\idx{u4t9}{09}{Quanta carica per ogni volt}
+\idx{u4t10}{10}{Inserire un isolante fra le piastre}
+\idx{u4t11}{11}{Energia tra le armature}
+\idx{u4t12}{12}{Condensatori in rete}
+\vskip5pt\hbox to \linewidth{\color{warm}\tagg{3\quad CORRENTI E CIRCUITI}\hfill \jump{u4l3}{\tagg{LAB 3}}}\vskip5pt
+\idx{u4t13}{13}{Quante cariche attraversano un filo}
+\idx{u4t14}{14}{Cosa mantiene fisso una pila ideale}
+\idx{u4t15}{15}{Il materiale e la forma del filo}
+\idx{u4t16}{16}{In serie passa la stessa corrente}
+\idx{u4t17}{17}{Più rami fra gli stessi due nodi}
+\idx{u4t18}{18}{Dove finisce l'energia elettrica}
+\vskip5pt\hbox to \linewidth{\color{warm}\tagg{4\quad MAGNETISMO E INDUZIONE}\hfill \jump{u4l4}{\tagg{LAB 4}}}\vskip5pt
+\idx{u4t19}{19}{La bussola accanto al filo}
+\idx{u4t20}{20}{La forza di Lorentz}
+\idx{u4t21}{21}{Un filo che riceve una spinta}
+\idx{u4t22}{22}{Una curva a velocità costante in modulo}
+\idx{u4t23}{23}{Il flusso dipende dalla normale}
+\idx{u4t24}{24}{Faraday e Lenz, dal flusso al verso}
+\idx{u4t25}{25}{Verifica finale di elettromagnetismo}
+\plainfoot{\jump{go4}{Percorso}}{\jump{form4}{Formulario}}
+\endgroup
+
+% 4t1 / Contare le cariche
+\markpage{u4t1}{2}{Contare le cariche}
+\head{idx4}{C4~~ELETTROMAGNETISMO}{MUR~~U6}{idx4}
+\banner{C4.01\quad/\quad CARICHE, FORZE E CAMPO}{Contare le cariche}
+\typeout{UNIT=4t1}\matter{11.9}{16.2}{7.5}{
+Un atomo di calcio perde due elettroni. Il nucleo resta identico, ma ora i protoni superano gli elettroni di due unità. Lo ione $\mathrm{Ca}^{2+}$ ha quindi carica positiva doppia rispetto a uno ione $\mathrm{Na}^{+}$. La massa dei portatori non entra in questo conteggio.
+
+\sub{Una somma con segno} La carica si misura in coulomb ($\mathrm C$). Il protone porta $+e$, l'elettrone $-e$, con $e\simeq1{,}60\cdot10^{-19}\,\mathrm C$. Per un corpo ordinario con $N_p$ protoni e $N_e$ elettroni la carica netta vale
+\[ Q=(N_p-N_e)e. \]
+Un corpo neutro contiene moltissime cariche dei due segni in ugual numero. In un sistema isolato la somma algebrica delle cariche si conserva anche quando cambia la loro distribuzione.
+
+\ex{Due compartimenti} Attraverso un canale passano da sinistra a destra $500$ ioni calcio bivalenti. A destra arrivano $1000e=1{,}6\cdot10^{-16}\,\mathrm C$. A sinistra la variazione è uguale e opposta. Sommando le due variazioni si ritrova zero, qualunque fosse la carica iniziale delle regioni.
+
+\check{Quanti ioni cloruro, ciascuno di carica $-e$, devono passare nello stesso verso per compensare il trasferimento di $300$ ioni calcio bivalenti?}{Occorrono $600$ cloruri. Il bilancio a destra diventa $300(2e)+600(-e)=0$. Anche a sinistra la variazione netta è nulla.}
+}
+\ways{\jump{u4t2}{C4.02\enspace La distanza nella legge di Coulomb}}{\jump{u4l1}{Laboratorio 1}}{\jump{u4t13}{C4.13\enspace Quante cariche attraversano un filo}}{\jump{form4}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/18-1-static-electricity-and-charge-conservation-of-charge/}{Douglas 1207 · 2.5}}{\jump{idx4}{$\leftarrow$}\quad \jump{bib4}{Fonti}\quad \jump{u4t2}{$\rightarrow$}}
+
+% 4t2 / La distanza nella legge di Coulomb
+\markpage{u4t2}{2}{La distanza nella legge di Coulomb}
+\head{idx4}{C4~~ELETTROMAGNETISMO}{MUR~~U6}{idx4}
+\banner{C4.02\quad/\quad CARICHE, FORZE E CAMPO}{La distanza nella legge di Coulomb}
+\typeout{UNIT=4t2}\matter{11.9}{16.2}{7.5}{
+Due sferette cariche si respingono. Raddoppi la distanza fra i centri e la forza scende a un quarto. Per prevedere questa variazione hai trattato le sferette come cariche puntiformi, una buona prima approssimazione se le loro dimensioni sono piccole rispetto alla separazione.
+
+\sub{Modulo e verso} Per due cariche puntiformi ferme nel vuoto, a distanza $r$, la legge di Coulomb dà il modulo della forza reciproca in newton.
+\[ F=k\frac{|q_1q_2|}{r^2},\qquad k\simeq9\cdot10^9\,\mathrm{N\,m^2/C^2}. \]
+Le forze seguono la congiungente. Cariche concordi si respingono, cariche discordi si attraggono. Anche se una \jump{u4t1}{carica} è dieci volte più grande dell'altra, le due forze hanno uguale modulo e versi opposti. Agiscono su corpi distinti.
+
+\ex{Prima le unità} Con $+2\,\mathrm{nC}$ e $-3\,\mathrm{nC}$ separate da $3\,\mathrm{cm}$ hai $|q_1q_2|=6\cdot10^{-18}\,\mathrm C^2$ e $r^2=9\cdot10^{-4}\,\mathrm m^2$. I due fattori $9$ si semplificano e resta $6\cdot10^{-5}\,\mathrm N$, attrattiva. Il quadrato coinvolge anche il prefisso centi.
+
+\check{Triplichi una delle cariche e porti la distanza a $6\,\mathrm{cm}$. Quale forza ottieni?}{Il rapporto è $3/2^2=3/4$. La forza resta attrattiva e vale $4{,}5\cdot10^{-5}\,\mathrm N$.}
+}
+\ways{\jump{u4t3}{C4.03\enspace Una sonda per il campo elettrico}}{\jump{u4l1}{Laboratorio 1}}{\jump{u4t6}{C4.06\enspace Il costo di avvicinare due cariche}}{\jump{form4}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/18-3-coulombs-law/}{Douglas 1207 · 2.7}}{\jump{u4t1}{$\leftarrow$}\quad \jump{bib4}{Fonti}\quad \jump{u4t3}{$\rightarrow$}}
+
+% 4t3 / Una sonda per il campo elettrico
+\markpage{u4t3}{2}{Una sonda per il campo elettrico}
+\head{idx4}{C4~~ELETTROMAGNETISMO}{MUR~~U6}{idx4}
+\banner{C4.03\quad/\quad CARICHE, FORZE E CAMPO}{Una sonda per il campo elettrico}
+\typeout{UNIT=4t3}\matter{11.9}{16.2}{7.5}{
+Immagina di portare una minuscola \jump{u4t1}{carica} positiva in un punto $P$. La forza per unità di carica di prova $q_0$ misura il campo elettrico esterno in quel punto. Scegli la sonda abbastanza piccola da lasciare inalterate le sorgenti.
+\[ \vec E=\frac{\vec F}{q_0},\qquad \vec F=q\vec E. \]
+\fig{\foreach \x/\s in {0/+,4.6/-}{\draw[ink] (\x,0) circle (.26) node {$\s$};}\foreach \a in {0,45,...,315}{\draw[accent,thick,->] (\a:.34)--(\a:1.06);\draw[accent,thick,<-] ([shift={(4.6,0)}]\a:.34)--([shift={(4.6,0)}]\a:1.06);}\node[ink] at (2.3,0) {due casi};}
+
+\sub{Leggere le frecce} Per una singola carica $Q$ nel vuoto, $E=k|Q|/r^2$ in $\mathrm{N/C}$. Le linee escono dalle cariche positive ed entrano nelle negative. La tangente indica la direzione locale, la freccia il verso. Con la stessa convenzione grafica, linee più fitte segnalano un campo più intenso.
+
+\ex{Una sonda negativa} Con $\vec E$ verso destra di $300\,\mathrm{N/C}$, una carica di $-2\,\mathrm{nC}$ subisce $600\,\mathrm{nN}$ verso sinistra. La linea descrive il campo. Per tracciare la traiettoria serve anche la velocità iniziale.
+
+\check{Se sostituisci la sonda con $+4\,\mathrm{nC}$, cosa cambia in $P$?}{Il campo resta invariato. La forza cambia verso e raddoppia in modulo, arrivando a $1{,}2\,\mu\mathrm N$ verso destra.}
+}
+\ways{\jump{u4t4}{C4.04\enspace Quando due campi si cancellano}}{\jump{u4l1}{Laboratorio 1}}{\jump{u4t5}{C4.05\enspace Deviare un fascio di ioni}}{\jump{form4}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/18-4-electric-field-concept-of-a-field-revisited/}{Douglas 1207 · 2.8}}{\jump{u4t2}{$\leftarrow$}\quad \jump{bib4}{Fonti}\quad \jump{u4t4}{$\rightarrow$}}
+
+% 4t4 / Quando due campi si cancellano
+\markpage{u4t4}{2}{Quando due campi si cancellano}
+\head{idx4}{C4~~ELETTROMAGNETISMO}{MUR~~U6}{idx4}
+\banner{C4.04\quad/\quad CARICHE, FORZE E CAMPO}{Quando due campi si cancellano}
+\typeout{UNIT=4t4}\matter{12.15}{16.65}{8}{
+Tra due cariche positive uguali, nel punto medio, una piccola sonda è in equilibrio. Cambia il segno della \jump{u4t1}{carica} di destra. A parità di distanze, ora entrambe le sorgenti spingono la sonda positiva verso destra. È il verso di uno dei due campi a essere cambiato.
+
+\sub{Sovrapposizione} Per ogni sorgente disegna il campo che produrrebbe da sola nello stesso punto. Fissa gli assi e somma separatamente le componenti. Solo alla fine calcola il modulo del vettore risultante.
+\[ \vec E(P)=\sum_i\vec E_i(P),\qquad E=\sqrt{E_x^2+E_y^2}\quad\text{nel piano}. \]
+\ex{Uno zero fuori centro} Tra $+Q$ a sinistra e $+4Q$ a destra, separate da $9\,\mathrm{cm}$, i campi sono opposti. Per pareggiarne i moduli imponi $Q/r_1^2=4Q/r_2^2$. Ne segue $r_2=2r_1$. Poiché $r_1+r_2=9\,\mathrm{cm}$, il campo si annulla a $3\,\mathrm{cm}$ dalla carica più piccola. All'esterno del segmento, lungo la retta delle cariche, i campi sono concordi.
+
+\check{Due sorgenti producono nello stesso punto $30\,\mathrm{N/C}$ verso est e $40\,\mathrm{N/C}$ verso nord. Qual è il campo totale?}{I contributi sono perpendicolari. Il modulo vale $\sqrt{30^2+40^2}=50\,\mathrm{N/C}$. La direzione è verso nord-est, più vicina al nord.}
+}
+\ways{\jump{u4t3}{C4.03\enspace Una sonda per il campo elettrico}}{\jump{u4l1}{Laboratorio 1}}{\jump{u4t7}{C4.07\enspace Dal potenziale alla velocità}}{\jump{form4}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/18-5-electric-field-lines-multiple-charges/}{Douglas 1207 · 2.9}}{\jump{u4t3}{$\leftarrow$}\quad \jump{bib4}{Fonti}\quad \jump{u4t5}{$\rightarrow$}}
+
+% 4t5 / Deviare un fascio di ioni
+\markpage{u4t5}{2}{Deviare un fascio di ioni}
+\head{idx4}{C4~~ELETTROMAGNETISMO}{MUR~~U6}{idx4}
+\banner{C4.05\quad/\quad CARICHE, FORZE E CAMPO}{Deviare un fascio di ioni}
+\typeout{UNIT=4t5}\matter{11.9}{16.2}{7.5}{
+Uno ione entra orizzontalmente nello spazio fra due piastre. Nella regione centrale il \jump{u4t3}{campo elettrico} è uniforme e verticale. Senza urti e trascurando il peso, quale parte del moto rimane invariata? La componente orizzontale della velocità, perché lungo quell'asse manca una forza.
+
+\sub{Due moti simultanei} Prendi l'origine all'ingresso, $x$ nel verso della velocità iniziale $v_0$ e $y$ verso l'alto. Per una particella di massa $m$ e carica $q$, a velocità molto inferiori a quella della luce, valgono
+\[ a_y=\frac{qE_y}{m},\qquad x=v_0t,\qquad y=\frac{qE_y}{2m}t^2. \]
+La traiettoria è parabolica finché agisce il campo. Se invece la particella parte da ferma, si muove lungo la retta del campo, nel verso fissato dal segno di $q$.
+
+\ex{Tempo di transito} Con piastre lunghe $4\,\mathrm{cm}$ e $v_0=2\cdot10^4\,\mathrm{m/s}$, il transito dura $2\,\mu\mathrm s$. Se $a_y=10^9\,\mathrm{m/s^2}$, la deviazione all'uscita è $10^9(2\cdot10^{-6})^2/2=0{,}002\,\mathrm m$, ossia $2\,\mathrm{mm}$, purché lo ione non urti una piastra.
+
+\check{Raddoppi la velocità d'ingresso lasciando invariati campo e piastre. Quanto vale la deviazione?}{Il tempo si dimezza. La deviazione dipende dal suo quadrato, quindi si riduce a $2/4=0{,}5\,\mathrm{mm}$.}
+}
+\ways{\jump{u4t3}{C4.03\enspace Una sonda per il campo elettrico}}{\jump{u4l1}{Laboratorio 1}}{\jump{u4t7}{C4.07\enspace Dal potenziale alla velocità}}{\jump{form4}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/19-2-electric-potential-in-a-uniform-electric-field/}{Douglas 1207 · 3.2}}{\jump{u4t4}{$\leftarrow$}\quad \jump{bib4}{Fonti}\quad \jump{u4t6}{$\rightarrow$}}
+
+% 4l1 / Una microsfera sospesa nel campo
+\markpage{u4l1}{2}{Una microsfera sospesa nel campo}
+\head{idx4}{C4~~ELETTROMAGNETISMO}{MUR~~U6}{idx4}
+\banner{LAB 1\quad/\quad CARICHE, FORZE E CAMPO}{Una microsfera sospesa nel campo}
+\typeout{UNIT=4l1}\matter{11.65}{15.6}{7}{
+In una simulazione una microsfera di massa $2\,\mu\mathrm g$ porta una carica di $-4\,\mathrm{pC}$. La lasci da ferma fra due piastre orizzontali nel vuoto. Puoi variare il campo verticale fino a tenerla sospesa. Prima di regolare il campo disegna le forze sulla microsfera.
+
+\fig{\draw[ink,thick] (-3,1.14)--(3,1.14) (-3,-1.14)--(3,-1.14);\foreach \x in {-2.4,-1.7,1.7,2.4}{\draw[accent,->,thick] (\x,.82)--(\x,-.82);}\node[ink] at (-2.05,0){$\vec E$};\draw[ink,fill=pale] (0,0) circle (.21) node {$-$};\draw[warm,thick,->] (0,.21)--(0,.94) node[midway,right,ink] {$\vec F_e$};\draw[ink,thick,->] (0,-.21)--(0,-.94) node[midway,right] {$m\vec g$};}
+
+\sub{La condizione di equilibrio} Il peso punta in basso. La forza elettrica deve puntare in alto, quindi il campo deve essere diretto verso il basso perché la carica è negativa. Le due forze si bilanciano quando $|q|E=mg$.
+
+\ex{Ricostruire il campo} Converti la massa in $2\cdot10^{-9}\,\mathrm{kg}$. Con $g\simeq10\,\mathrm{m/s^2}$ il peso vale $2\cdot10^{-8}\,\mathrm N$. Dividendo per $4\cdot10^{-12}\,\mathrm C$ trovi $E=5\cdot10^3\,\mathrm{N/C}$. Un campo uniforme mantiene in equilibrio la sfera inizialmente ferma, senza richiamarla a una quota precisa.
+
+\check{Dimezzi il modulo della carica senza cambiare campo né massa. Quale accelerazione osservi?}{La forza elettrica ora bilancia metà del peso. Resta una forza netta $mg/2$ verso il basso. L'accelerazione è $g/2$, circa $5\,\mathrm{m/s^2}$ verso il basso.}
+}
+\ways{\jump{u4t3}{C4.03\enspace Una sonda per il campo elettrico}}{\jump{form4}{Formulario}}{\jump{u4t5}{C4.05\enspace Deviare un fascio di ioni}}{\jump{go4}{Percorso completo}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/18-4-electric-field-concept-of-a-field-revisited/}{Douglas 1207 · 2.8}}{\jump{idx4}{$\leftarrow$}\quad \jump{bib4}{Fonti}\quad \jump{u4l2}{$\rightarrow$}}
+
+% 4t6 / Il costo di avvicinare due cariche
+\markpage{u4t6}{2}{Il costo di avvicinare due cariche}
+\head{idx4}{C4~~ELETTROMAGNETISMO}{MUR~~U6}{idx4}
+\banner{C4.06\quad/\quad POTENZIALE E CAPACITÀ}{Il costo di avvicinare due cariche}
+\typeout{UNIT=4t6}\matter{11.6}{15.6}{7}{
+Spingere lentamente due cariche positive l'una verso l'altra richiede lavoro. Se le lasci libere, parte dell'energia accumulata può diventare energia cinetica. Per quantificare l'energia \jump{u4t7}{potenziale} elettrica $U$ della coppia scegli come zero la configurazione a distanza infinita.
+
+\sub{Il segno dell'energia} Per cariche puntiformi nel vuoto, distanti $r$, l'energia in joule dipende dal prodotto con il suo segno. Una coppia di segno opposto ha energia negativa. Per separarla fino all'infinito, a parità di energia cinetica, devi fornire energia.
+\[ U_{12}=k\frac{q_1q_2}{r},\qquad U_{\rm tot}=\sum_{i<j}k\frac{q_iq_j}{r_{ij}}. \]
+Per più cariche considera ogni coppia una sola volta. Puoi immaginare di assemblare il sistema portando le cariche dall'infinito una dopo l'altra. La prima arriva senza trovare altre sorgenti, la terza interagisce con entrambe le precedenti.
+
+\ex{Tre vertici} Su un triangolo equilatero di lato $a$ disponi $+Q,+Q,-Q$. Ponendo $u=kQ^2/a$, la prima coppia contribuisce con $+u$, le altre con $-u$ ciascuna. Ottieni $U_{\rm tot}=-u$.
+
+\check{Tieni ferme le due cariche positive e allontana lentamente quella negativa fino all'infinito. Quanto lavoro compie l'agente esterno?}{L'energia finale è $+u$. A velocità iniziale e finale nulle il lavoro esterno vale $\Delta U=u-(-u)=2u$.}
+}
+\ways{\jump{u4t2}{C4.02\enspace La distanza nella legge di Coulomb}}{\jump{u4l2}{Laboratorio 2}}{\jump{u4t7}{C4.07\enspace Dal potenziale alla velocità}}{\jump{form4}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/19-3-electrical-potential-due-to-a-point-charge/}{Douglas 1207 · 3.3}}{\jump{u4t5}{$\leftarrow$}\quad \jump{bib4}{Fonti}\quad \jump{u4t7}{$\rightarrow$}}
+
+% 4t7 / Dal potenziale alla velocità
+\markpage{u4t7}{2}{Dal potenziale alla velocità}
+\head{idx4}{C4~~ELETTROMAGNETISMO}{MUR~~U6}{idx4}
+\banner{C4.07\quad/\quad POTENZIALE E CAPACITÀ}{Dal potenziale alla velocità}
+\typeout{UNIT=4t7}\matter{12.15}{16.65}{8}{
+Un elettrodo legge una tensione rispetto a un riferimento. Cambiando lo zero cambiano i valori assegnati ai singoli punti, mentre la differenza $\Delta V=V_B-V_A$ fra gli stessi punti rimane invariata. Un volt corrisponde a un joule per coulomb.
+
+\sub{Una mappa di numeri} Il potenziale $V$ è l'energia potenziale per unità di \jump{u4t1}{carica} di prova. Per sorgenti puntiformi fisse nel vuoto, con zero all'infinito, somma gli scalari $V_i=kQ_i/r_i$. A metà fra due cariche opposte uguali in modulo $V=0$, anche se i campi si sommano nello stesso verso.
+\[ \Delta U=q\Delta V,\qquad W_{\rm campo}=-\Delta U=\Delta K. \]
+L'ultima uguaglianza per l'energia cinetica $K$ vale se solo la forza elettrica compie lavoro. Scrivi $K=mv^2/2$ a basse velocità.
+
+\ex{Partenza da ferma} Una particella con $q=+2\,\mathrm{nC}$, $m=10^{-9}\,\mathrm{kg}$ passa da $9$ a $5\,\mathrm V$. Perde $8\,\mathrm{nJ}$ di energia potenziale. Ricavi $v^2=2\Delta K/m=16\,\mathrm{m^2/s^2}$, quindi $v=4\,\mathrm{m/s}$.
+
+\check{Una carica negativa di $-2\,\mathrm{nC}$ può fare lo stesso tragitto partendo da ferma per sola azione elettrostatica?}{No. Acquisterebbe $8\,\mathrm{nJ}$ di energia potenziale a spese di un'energia cinetica iniziale nulla.}
+}
+\ways{\jump{u4t4}{C4.04\enspace Quando due campi si cancellano}}{\jump{u4l2}{Laboratorio 2}}{\jump{u4t6}{C4.06\enspace Il costo di avvicinare due cariche}}{\jump{form4}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/19-1-electric-potential-energy-potential-difference/}{Douglas 1207 · 3.1}}{\jump{u4t6}{$\leftarrow$}\quad \jump{bib4}{Fonti}\quad \jump{u4t8}{$\rightarrow$}}
+
+% 4t8 / Dal metallo al dielettrico
+\markpage{u4t8}{2}{Dal metallo al dielettrico}
+\head{idx4}{C4~~ELETTROMAGNETISMO}{MUR~~U6}{idx4}
+\banner{C4.08\quad/\quad POTENZIALE E CAPACITÀ}{Dal metallo al dielettrico}
+\typeout{UNIT=4t8}\matter{11.9}{16.2}{7.5}{
+Avvicina una bacchetta positiva a una sfera metallica neutra e isolata. Gli elettroni mobili si spostano verso la bacchetta lasciando un difetto di elettroni sul lato lontano. Puoi ottenere questa separazione di cariche, detta induzione elettrostatica, senza contatto.
+
+\fig{\node[ink] at (-1.2,0){$+\ +\ +$};\draw[accent,thick,fill=pale] (0.4,0) circle (.86);\foreach \y in {-.45,0,.45}{\node[ink] at (-.14,\y){$-$};\node[ink] at (.94,\y){$+$};}\node[ink] at (.4,-1.18){metallo};\draw[accent,thick] (3,-.85) rectangle (6,.85);\foreach \x in {3.7,5.3}{\foreach \y in {-.4,.4}{\draw[ink] (\x,\y) ellipse (.58 and .31) node {$-\ \ +$};}}\node[ink] at (4.5,-1.18){isolante};\draw[accent,->,thick] (2,0)--(2.85,0) node[midway,above] {$\vec E_0$};}
+
+\sub{Due risposte al campo} All'equilibrio elettrostatico il campo totale nel metallo è nullo, altrimenti le cariche mobili continuerebbero a spostarsi. Il conduttore è equipotenziale. In un dielettrico le cariche legate possono spostarsi leggermente entro le molecole e i dipoli permanenti possono orientarsi. Questa polarizzazione modifica il campo interno.
+
+\ex{Carta attratta} Il lato polarizzato più vicino a un pettine carico ha segno opposto. Lì il campo è più intenso e l'attrazione supera la repulsione sul lato lontano. La carta resta complessivamente neutra.
+
+\check{Allontani la bacchetta dalla sfera senza toccarla. Quale \jump{u4t1}{carica} netta rimane?}{Zero. Gli elettroni si sono ridistribuiti entro la sfera isolata. Nessuna carica ne ha attraversato il confine.}
+}
+\ways{\jump{u4t3}{C4.03\enspace Una sonda per il campo elettrico}}{\jump{u4l2}{Laboratorio 2}}{\jump{u4t9}{C4.09\enspace Quanta carica per ogni volt}}{\jump{form4}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/18-2-conductors-and-insulators/}{Douglas 1207 · 2.6}}{\jump{u4t7}{$\leftarrow$}\quad \jump{bib4}{Fonti}\quad \jump{u4t9}{$\rightarrow$}}
+
+% 4t9 / Quanta carica per ogni volt
+\markpage{u4t9}{2}{Quanta carica per ogni volt}
+\head{idx4}{C4~~ELETTROMAGNETISMO}{MUR~~U6}{idx4}
+\banner{C4.09\quad/\quad POTENZIALE E CAPACITÀ}{Quanta carica per ogni volt}
+\typeout{UNIT=4t9}\matter{11.9}{16.2}{7.5}{
+Due piastre conduttrici parallele portano cariche $+Q$ e $-Q$. Il condensatore nel suo insieme è neutro. Quando leggi che immagazzina una \jump{u4t1}{carica} $Q$, considera il modulo della carica su una sola armatura. Indica con $V$ la tensione positiva fra le piastre.
+
+\sub{Capacità} Per un condensatore lineare il rapporto $C=Q/V$ è costante e si misura in farad, $\mathrm F=\mathrm{C/V}$. Se la distanza $d$ è piccola rispetto alle dimensioni laterali delle piastre di area $A$, trascurando i bordi,
+\[ C=\varepsilon_0\varepsilon_r\frac{A}{d},\qquad E\simeq\frac{V}{d}. \]
+La permittività del vuoto vale circa $8{,}85\cdot10^{-12}\,\mathrm{F/m}$. Il fattore relativo $\varepsilon_r$ del materiale fra le piastre è adimensionale. Il campo punta dall'armatura positiva a quella negativa, verso potenziali decrescenti.
+
+\ex{Una membrana ideale} Il doppio strato lipidico separa liquidi conduttori. Una tensione di $60\,\mathrm{mV}$ distribuita su $5\,\mathrm{nm}$ dà $E\simeq0{,}060/(5\cdot10^{-9})=1{,}2\cdot10^7\,\mathrm{V/m}$. Il modello capacitivo trascura il passaggio di ioni attraverso i canali.
+
+\check{Un tratto di membrana ha capacità $20\,\mathrm{pF}$. Quale carica corrisponde a $50\,\mathrm{mV}$?}{Moltiplica $20\cdot10^{-12}$ per $50\cdot10^{-3}$. Ottieni $10^{-12}\,\mathrm C$, ossia $1\,\mathrm{pC}$.}
+}
+\ways{\jump{u4t8}{C4.08\enspace Dal metallo al dielettrico}}{\jump{u4l2}{Laboratorio 2}}{\jump{u4t10}{C4.10\enspace Inserire un isolante fra le piastre}}{\jump{form4}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/19-5-capacitors-and-dielectrics/}{Douglas 1207 · 3.5}}{\jump{u4t8}{$\leftarrow$}\quad \jump{bib4}{Fonti}\quad \jump{u4t10}{$\rightarrow$}}
+
+% 4t10 / Inserire un isolante fra le piastre
+\markpage{u4t10}{2}{Inserire un isolante fra le piastre}
+\head{idx4}{C4~~ELETTROMAGNETISMO}{MUR~~U6}{idx4}
+\banner{C4.10\quad/\quad POTENZIALE E CAPACITÀ}{Inserire un isolante fra le piastre}
+\typeout{UNIT=4t10}\matter{11.9}{16.2}{7.5}{
+Un condensatore piano nel vuoto viene caricato e poi riempito con un dielettrico lineare. La capacità aumenta. Per prevedere che cosa succede alla tensione devi sapere se i morsetti sono ancora collegati al generatore.
+
+\sub{Piastre isolate} Se non c'è un percorso per le cariche libere, $Q$ resta costante. Le cariche legate sulle facce del dielettrico producono un campo opposto al campo delle piastre. Il campo totale diminuisce e con esso la tensione. A geometria fissa e riempimento completo,
+\[ C'=\varepsilon_r C,\qquad V'=\frac{Q}{C'}=\frac{V}{\varepsilon_r}. \]
+\sub{Generatore ideale collegato} Il generatore mantiene la tensione. Carica aggiuntiva raggiunge le armature finché il campo totale torna a $V/d$. La nuova \jump{u4t1}{carica} in modulo è $Q'=\varepsilon_r Q$.
+
+\ex{Due prove} Parti da $C=3\,\mu\mathrm F$ e $V=8\,\mathrm V$, quindi $Q=24\,\mu\mathrm C$. Con $\varepsilon_r=4$ ottieni sempre $12\,\mu\mathrm F$. A piastre isolate leggi $24/12=2\,\mathrm V$. Con il generatore collegato ritrovi $8\,\mathrm V$ e misuri $96\,\mu\mathrm C$ su un'armatura in valore assoluto.
+
+\check{Nella seconda prova scolleghi il generatore e poi estrai il dielettrico. Quanto vale la tensione finale, in assenza di perdite?}{Restano $96\,\mu\mathrm C$ e la capacità torna a $3\,\mu\mathrm F$. Il rapporto dà $32\,\mathrm V$.}
+}
+\ways{\jump{u4t9}{C4.09\enspace Quanta carica per ogni volt}}{\jump{u4l2}{Laboratorio 2}}{\jump{u4t11}{C4.11\enspace Energia tra le armature}}{\jump{form4}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/19-5-capacitors-and-dielectrics/}{Douglas 1207 · 3.5}}{\jump{u4t9}{$\leftarrow$}\quad \jump{bib4}{Fonti}\quad \jump{u4t11}{$\rightarrow$}}
+
+% 4t11 / Energia tra le armature
+\markpage{u4t11}{2}{Energia tra le armature}
+\head{idx4}{C4~~ELETTROMAGNETISMO}{MUR~~U6}{idx4}
+\banner{C4.11\quad/\quad POTENZIALE E CAPACITÀ}{Energia tra le armature}
+\typeout{UNIT=4t11}\matter{11.6}{15.6}{7}{
+All'inizio caricare un condensatore richiede poco lavoro per coulomb. Quando le armature hanno già accumulato cariche opposte, trasferire altra \jump{u4t1}{carica} richiede più energia. Durante una carica lenta la tensione istantanea $v=q/C$ cresce in proporzione alla carica già trasferita.
+
+\fig{\fill[pale] (0,0)--(4,0)--(4,1.65)--cycle;\draw[ink,->] (0,0)--(5,0) node[right] {$q$};\draw[ink,->] (0,0)--(0,2.1) node[above] {$v$};\draw[accent,very thick] (0,0)--(4,1.65);\draw[ink,dashed] (0,1.65) node[left] {$V$}--(4,1.65)--(4,0) node[below] {$Q$};\node[ink] at (2.7,.46){$U$};\node[ink] at (6.7,1.2){pendenza $1/C$};}
+
+\sub{L'area del triangolo} Una striscia stretta ha area $v\,\Delta q$, il lavoro per quel piccolo trasferimento. Sommando le strisce fino a $Q$ trovi l'energia del campo in joule.
+\[ U=\frac{QV}{2}=\frac{CV^2}{2}=\frac{Q^2}{2C}. \]
+\ex{Un accumulatore impulsivo} Con $C=100\,\mu\mathrm F$ e $V=1000\,\mathrm V$ ottieni $10^{-4}\cdot10^6/2=50\,\mathrm J$. Questa è l'energia disponibile prima delle perdite nel circuito. Dimezzare la tensione a capacità costante lascia solo $12{,}5\,\mathrm J$.
+
+\check{A piastre isolate triplichi la capacità inserendo un dielettrico. Come cambia l'energia?}{La carica resta fissa. Dalla forma $Q^2/(2C)$ risulta $U'=U/3$. La diminuzione può tradursi in lavoro meccanico sul materiale.}
+}
+\ways{\jump{u4t9}{C4.09\enspace Quanta carica per ogni volt}}{\jump{u4l2}{Laboratorio 2}}{\jump{u4t10}{C4.10\enspace Inserire un isolante fra le piastre}}{\jump{form4}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/19-7-energy-stored-in-capacitors/}{Douglas 1207 · 3.7}}{\jump{u4t10}{$\leftarrow$}\quad \jump{bib4}{Fonti}\quad \jump{u4t12}{$\rightarrow$}}
+
+% 4t12 / Condensatori in rete
+\markpage{u4t12}{2}{Condensatori in rete}
+\head{idx4}{C4~~ELETTROMAGNETISMO}{MUR~~U6}{idx4}
+\banner{C4.12\quad/\quad POTENZIALE E CAPACITÀ}{Condensatori in rete}
+\typeout{UNIT=4t12}\matter{12.15}{16.65}{8}{
+Segui i fili ideali e colora ogni insieme di punti collegati direttamente. Due condensatori fra gli stessi due colori sono in parallelo. Hanno la stessa tensione $V$ e le cariche fornite dal generatore si sommano. Dividendo $Q_{\rm tot}=C_1V+C_2V$ per $V$ ottieni la capacità equivalente.
+\[ C_{\rm par}=C_1+C_2,\qquad \frac1{C_{\rm ser}}=\frac1{C_1}+\frac1{C_2}. \]
+\sub{Il nodo isolato} In serie le armature interne sono collegate fra loro senza altre diramazioni. Se il nodo interno è inizialmente neutro rimane tale. Sulle due armature interne si accumulano cariche opposte di uguale modulo $Q$. La tensione complessiva è quindi $Q/C_1+Q/C_2$. La capacità equivalente risulta minore della più piccola.
+
+\ex{Stessi pezzi, due reti} Collega $3$ e $6\,\mu\mathrm F$ a $12\,\mathrm V$. In parallelo ottieni $9\,\mu\mathrm F$ e il generatore trasferisce $108\,\mu\mathrm C$. In serie $C_{\rm ser}=18/9=2\,\mu\mathrm F$, quindi $Q=24\,\mu\mathrm C$. Le cadute sono $24/3=8$ e $24/6=4\,\mathrm V$.
+
+\check{Nella serie, quale dei due condensatori accumula più energia?}{Quello da $3\,\mu\mathrm F$. A parità di \jump{u4t1}{carica}, dimezzare $C$ raddoppia $Q^2/(2C)$. Le energie sono rispettivamente $96$ e $48\,\mu\mathrm J$.}
+}
+\ways{\jump{u4t9}{C4.09\enspace Quanta carica per ogni volt}}{\jump{u4l2}{Laboratorio 2}}{\jump{u4t16}{C4.16\enspace In serie passa la stessa corrente}}{\jump{form4}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/19-6-capacitors-in-series-and-parallel/}{Douglas 1207 · 3.6}}{\jump{u4t11}{$\leftarrow$}\quad \jump{bib4}{Fonti}\quad \jump{u4t13}{$\rightarrow$}}
+
+% 4l2 / Una membrana vista dai due lati
+\markpage{u4l2}{2}{Una membrana vista dai due lati}
+\head{idx4}{C4~~ELETTROMAGNETISMO}{MUR~~U6}{idx4}
+\banner{LAB 2\quad/\quad POTENZIALE E CAPACITÀ}{Una membrana vista dai due lati}
+\typeout{UNIT=4l2}\matter{11.65}{15.6}{7}{
+Una cellula modello presenta una differenza di potenziale $V_m=V_{\rm int}-V_{\rm est}$. Un sistema di misura simula il trasferimento di carica positiva dall'esterno all'interno. La lettura passa da $-70$ a $-50\,\mathrm{mV}$ con un trasferimento netto di $0{,}40\,\mathrm{pC}$. Supponi costante la capacità e trascurabili le correnti attraverso i canali.
+
+\sub{Misurare una variazione} La faccia interna parte con carica negativa. L'arrivo di carica positiva la rende meno negativa. La variazione di tensione è $-50-(-70)=+20\,\mathrm{mV}$. Poiché la carica con segno sulla faccia interna è $Q_{\rm int}=CV_m$, usa le variazioni per ricavare la capacità.
+\[ C=\frac{\Delta Q_{\rm int}}{\Delta V_m}=\frac{0{,}40\cdot10^{-12}}{20\cdot10^{-3}}\,\mathrm F=20\,\mathrm{pF}. \]
+\ex{Ricostruisci le letture} All'inizio ottieni $Q_{\rm int}=20\cdot10^{-12}(-0{,}070)=-1{,}4\,\mathrm{pC}$. Alla fine hai $-1{,}0\,\mathrm{pC}$. La differenza riproduce il dato di partenza. La variazione di carica sulla faccia esterna ha segno opposto. Se una quota della carica attraversasse canali aperti, dovresti separare quella quota dal contributo capacitivo.
+
+\check{Quale ulteriore trasferimento netto di carica positiva porterebbe il potenziale interno da $-50$ a $-35\,\mathrm{mV}$?}{La variazione richiesta è $+15\,\mathrm{mV}$. Moltiplicando per $20\,\mathrm{pF}$ ottieni $300\cdot10^{-15}\,\mathrm C$, ossia $0{,}30\,\mathrm{pC}$.}
+}
+\ways{\jump{u4t7}{C4.07\enspace Dal potenziale alla velocità}}{\jump{form4}{Formulario}}{\jump{u4t9}{C4.09\enspace Quanta carica per ogni volt}}{\jump{go4}{Percorso completo}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/18-6-electric-forces-in-biology/}{Douglas 1207 · 2.10}}{\jump{u4l1}{$\leftarrow$}\quad \jump{bib4}{Fonti}\quad \jump{u4l3}{$\rightarrow$}}
+
+% 4t13 / Quante cariche attraversano un filo
+\markpage{u4t13}{2}{Quante cariche attraversano un filo}
+\head{idx4}{C4~~ELETTROMAGNETISMO}{MUR~~U6}{idx4}
+\banner{C4.13\quad/\quad CORRENTI E CIRCUITI}{Quante cariche attraversano un filo}
+\typeout{UNIT=4t13}\matter{11.9}{16.2}{7.5}{
+Immagina una sezione trasversale del filo e scegli un verso positivo. Conta la \jump{u4t1}{carica} netta che attraversa la sezione in un intervallo di tempo. Una carica negativa che passa nel verso opposto contribuisce come una carica positiva nel verso scelto.
+
+\sub{Corrente continua} L'intensità media di corrente è il rapporto fra la carica netta trasferita e la durata dell'osservazione. Se la corrente è costante, intervalli uguali corrispondono a uguali trasferimenti di carica.
+\[ I=\frac{\Delta Q}{\Delta t},\qquad 1\,\mathrm A=1\,\mathrm{C/s}. \]
+Nei metalli la deriva degli elettroni è opposta al verso convenzionale della corrente. In una soluzione elettrolitica possono contribuire insieme ioni positivi e negativi. Nel circuito esterno puramente resistivo la corrente va dal polo positivo al negativo del generatore.
+
+\ex{Due specie ioniche} In $2\,\mathrm{ms}$ attraversano una sezione $6\,\mathrm{nC}$ di carica positiva verso destra e $-4\,\mathrm{nC}$ verso sinistra. Scegliendo positivo il verso destro ottieni $6-(-4)=10\,\mathrm{nC}$. La corrente media è $10^{-8}/(2\cdot10^{-3})=5\,\mu\mathrm A$.
+
+\check{E se le cariche negative attraversassero la stessa sezione verso destra nello stesso tempo?}{Si sottrarrebbero ai contributi positivi. La carica netta sarebbe $2\,\mathrm{nC}$, quindi la corrente media varrebbe $1\,\mu\mathrm A$ verso destra.}
+}
+\ways{\jump{u4t1}{C4.01\enspace Contare le cariche}}{\jump{u4l3}{Laboratorio 3}}{\jump{u4t14}{C4.14\enspace Cosa mantiene fisso una pila ideale}}{\jump{form4}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/20-1-current/}{Douglas 1207 · 4.1}}{\jump{u4t12}{$\leftarrow$}\quad \jump{bib4}{Fonti}\quad \jump{u4t14}{$\rightarrow$}}
+
+% 4t14 / Cosa mantiene fisso una pila ideale
+\markpage{u4t14}{2}{Cosa mantiene fisso una pila ideale}
+\head{idx4}{C4~~ELETTROMAGNETISMO}{MUR~~U6}{idx4}
+\banner{C4.14\quad/\quad CORRENTI E CIRCUITI}{Cosa mantiene fisso una pila ideale}
+\typeout{UNIT=4t14}\matter{11.9}{16.2}{7.5}{
+Colleghi un resistore a un generatore ideale di tensione continua. Poi lo sostituisci con un resistore diverso. Il generatore mantiene la differenza di \jump{u4t7}{potenziale} ai morsetti. Il valore della corrente si ricava tenendo conto del carico collegato.
+
+\sub{Prima legge di Ohm} Per un conduttore ohmico a temperatura e condizioni fisiche costanti, la caduta di tensione $V$ e la corrente $I$ sono proporzionali. La resistenza $R$ è la pendenza del grafico con $V$ in ordinata e $I$ in ascissa.
+\[ V=RI,\qquad 1\,\Omega=1\,\mathrm{V/A}. \]
+Rovesciando gli assi, la pendenza diventa $1/R$, la conduttanza, misurata in siemens. Un solo punto sperimentale permette di calcolare $V/I$ ma per verificare la proporzionalità servono più misure.
+
+\ex{Un piccolo sensore} Con $2\,\mathrm V$ misuri $0{,}5\,\mathrm{mA}$. Se il comportamento è ohmico, $R=2/(5\cdot10^{-4})=4000\,\Omega$. Portando la tensione a $6\,\mathrm V$ prevedi $1{,}5\,\mathrm{mA}$. Un valore diverso suggerisce di controllare, fra le altre cose, il riscaldamento del sensore.
+
+\check{Un generatore ideale da $6\,\mathrm V$ resta a circuito aperto. Che valori leggi ai morsetti e nel ramo interrotto?}{La tensione rimane $6\,\mathrm V$. La corrente continua nel ramo vale zero perché manca un percorso chiuso.}
+}
+\ways{\jump{u4t13}{C4.13\enspace Quante cariche attraversano un filo}}{\jump{u4l3}{Laboratorio 3}}{\jump{u4t17}{C4.17\enspace Più rami fra gli stessi due nodi}}{\jump{form4}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/20-2-ohms-law-resistance-and-simple-circuits/}{Douglas 1207 · 4.2}}{\jump{u4t13}{$\leftarrow$}\quad \jump{bib4}{Fonti}\quad \jump{u4t15}{$\rightarrow$}}
+
+% 4t15 / Il materiale e la forma del filo
+\markpage{u4t15}{2}{Il materiale e la forma del filo}
+\head{idx4}{C4~~ELETTROMAGNETISMO}{MUR~~U6}{idx4}
+\banner{C4.15\quad/\quad CORRENTI E CIRCUITI}{Il materiale e la forma del filo}
+\typeout{UNIT=4t15}\matter{11.9}{16.2}{7.5}{
+Due fili dello stesso metallo possono offrire resistenze diverse. Raddoppiare la lunghezza equivale ad aggiungere un secondo tratto identico in serie. Raddoppiare la sezione offre alla \jump{u4t13}{corrente} l'equivalente di due percorsi uguali affiancati.
+
+\sub{Seconda legge di Ohm} Per un filo omogeneo di lunghezza $L$, sezione uniforme di area $A$ e temperatura fissata, la resistività $\rho$ caratterizza il materiale. La resistenza $R$ descrive il pezzo nelle sue dimensioni effettive.
+\[ R=\rho\,\frac{L}{A},\qquad [\rho]=\Omega\,\mathrm m. \]
+Se conosci il diametro $D$, usa $A=\pi D^2/4$. Un millimetro quadrato vale $10^{-6}\,\mathrm m^2$. La conversione dell'area richiede il quadrato del fattore di conversione delle lunghezze.
+
+\ex{Dimensionare un filo} Con $\rho=5\cdot10^{-7}\,\Omega\,\mathrm m$, $L=2\,\mathrm m$ e $A=0{,}50\,\mathrm{mm^2}$, ottieni $R=10^{-6}/(5\cdot10^{-7})=2\,\Omega$. Un filo lungo il doppio con diametro doppio ha resistenza $2\cdot2/4=1\,\Omega$ nelle stesse condizioni.
+
+\check{Allunghi un filo fino al doppio mantenendo volume, uniformità e resistività. Da $2\,\Omega$ a quanto passi?}{Il volume $AL$ è costante, perciò $A$ si dimezza. Il rapporto $L/A$ quadruplica. Ottieni $8\,\Omega$.}
+}
+\ways{\jump{u4t14}{C4.14\enspace Cosa mantiene fisso una pila ideale}}{\jump{u4l3}{Laboratorio 3}}{\jump{u4t17}{C4.17\enspace Più rami fra gli stessi due nodi}}{\jump{form4}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/20-3-resistance-and-resistivity/}{Douglas 1207 · 4.3}}{\jump{u4t14}{$\leftarrow$}\quad \jump{bib4}{Fonti}\quad \jump{u4t16}{$\rightarrow$}}
+
+% 4t16 / In serie passa la stessa corrente
+\markpage{u4t16}{2}{In serie passa la stessa corrente}
+\head{idx4}{C4~~ELETTROMAGNETISMO}{MUR~~U6}{idx4}
+\banner{C4.16\quad/\quad CORRENTI E CIRCUITI}{In serie passa la stessa corrente}
+\typeout{UNIT=4t16}\matter{12.15}{16.65}{8}{
+Un amperometro ideale prima del primo resistore e uno dopo il secondo danno la stessa lettura. Se in un collegamento senza diramazioni arrivasse più carica di quanta ne parte, la carica si accumulerebbe nel punto intermedio. In regime stazionario questo non accade.
+
+\fig{\draw[ink] (0,0)--(1,0) (2.6,0)--(4.4,0) (6,0)--(7,0);\draw[accent,thick,fill=pale] (1,-.35) rectangle (2.6,.35) node[midway,ink] {$3\,\Omega$};\draw[accent,thick,fill=pale] (4.4,-.35) rectangle (6,.35) node[midway,ink] {$9\,\Omega$};\foreach \x/\v in {0/12,3.5/9,7/0}{\fill[ink] (\x,0) circle (.055) node[below=5pt] {$\v\,\mathrm V$};}\draw[accent,->,thick] (2.8,.58)--(4.2,.58) node[midway,above] {$I$};}
+
+\sub{Somma delle cadute} Percorri i resistori nel verso della corrente. A ogni passaggio il \jump{u4t7}{potenziale} diminuisce di $IR_i$. La somma delle cadute uguaglia la tensione applicata agli estremi.
+\[ V=I(R_1+R_2),\qquad R_{\rm ser}=R_1+R_2. \]
+\ex{Tre punti del circuito} Con $12\,\mathrm V$ su $3$ e $9\,\Omega$ in serie, la corrente vale $12/(3+9)=1\,\mathrm A$. Il primo resistore assorbe $3\,\mathrm J$ per coulomb, il secondo $9$. Il nodo intermedio è a $9\,\mathrm V$ rispetto all'estremo destro.
+
+\check{Inverti l'ordine dei due resistori. Quanto segna ora il voltmetro fra il nodo centrale e l'estremo destro?}{La corrente rimane $1\,\mathrm A$. Il resistore di destra è ora da $3\,\Omega$, quindi leggi $3\,\mathrm V$.}
+}
+\ways{\jump{u4t12}{C4.12\enspace Condensatori in rete}}{\jump{u4l3}{Laboratorio 3}}{\jump{u4t17}{C4.17\enspace Più rami fra gli stessi due nodi}}{\jump{form4}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/21-1-resistors-in-series-and-parallel/}{Douglas 1207 · 4.8}}{\jump{u4t15}{$\leftarrow$}\quad \jump{bib4}{Fonti}\quad \jump{u4t17}{$\rightarrow$}}
+
+% 4t17 / Più rami fra gli stessi due nodi
+\markpage{u4t17}{2}{Più rami fra gli stessi due nodi}
+\head{idx4}{C4~~ELETTROMAGNETISMO}{MUR~~U6}{idx4}
+\banner{C4.17\quad/\quad CORRENTI E CIRCUITI}{Più rami fra gli stessi due nodi}
+\typeout{UNIT=4t17}\matter{12.15}{16.65}{8}{
+Se i terminali di due resistori sono collegati agli stessi due nodi, entrambi vedono la medesima tensione. Puoi ridisegnare i fili, accorciarli o piegarli. Finché i collegamenti ideali restano gli stessi, il circuito si comporta allo stesso modo.
+
+\sub{Resistori in parallelo} La \jump{u4t1}{carica} che arriva al bivio si distribuisce fra i rami. A regime $I_{\rm tot}=V/R_1+V/R_2$. Ogni nuovo ramo di resistenza finita e positiva permette di far passare altra corrente a tensione fissata. Perciò la resistenza equivalente scende sotto la più piccola delle resistenze presenti.
+\[ \frac{1}{R_{\rm par}}=\sum_i\frac{1}{R_i},\qquad R_{\rm par}=\frac{R_1R_2}{R_1+R_2}\ \text{per due rami}. \]
+\ex{Un circuito misto} Metti $4$ e $12\,\Omega$ in parallelo. Ottieni $48/16=3\,\Omega$. Aggiungi $2\,\Omega$ in serie al gruppo e collega il tutto a $10\,\mathrm V$. La corrente totale è $10/5=2\,\mathrm A$. Sul resistore in serie misuri $4\,\mathrm V$ di caduta, quindi restano $6\,\mathrm V$ sul parallelo.
+
+\check{Quali correnti attraversano i due rami? Verifica il totale.}{Nel ramo da $4\,\Omega$ passano $6/4=1{,}5\,\mathrm A$. Nel ramo da $12\,\Omega$ passano $6/12=0{,}5\,\mathrm A$. La somma restituisce $2\,\mathrm A$.}
+}
+\ways{\jump{u4t16}{C4.16\enspace In serie passa la stessa corrente}}{\jump{u4l3}{Laboratorio 3}}{\jump{u4t18}{C4.18\enspace Dove finisce l'energia elettrica}}{\jump{form4}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/21-1-resistors-in-series-and-parallel/}{Douglas 1207 · 4.8}}{\jump{u4t16}{$\leftarrow$}\quad \jump{bib4}{Fonti}\quad \jump{u4t18}{$\rightarrow$}}
+
+% 4t18 / Dove finisce l'energia elettrica
+\markpage{u4t18}{2}{Dove finisce l'energia elettrica}
+\head{idx4}{C4~~ELETTROMAGNETISMO}{MUR~~U6}{idx4}
+\banner{C4.18\quad/\quad CORRENTI E CIRCUITI}{Dove finisce l'energia elettrica}
+\typeout{UNIT=4t18}\matter{11.9}{16.2}{7.5}{
+Una \jump{u4t1}{carica} che attraversa un resistore cede energia al materiale. L'agitazione termica aumenta e il resistore può riscaldarsi. Se la temperatura si stabilizza, l'energia ceduta ogni secondo viene trasferita all'ambiente allo stesso ritmo.
+
+\sub{Effetto Joule} Il prodotto fra energia ceduta per coulomb e coulomb trasferiti ogni secondo dà la potenza $P$ in watt. Per un resistore ohmico, in corrente continua, sostituisci $V=RI$ oppure $I=V/R$.
+\[ P=VI=RI^2=\frac{V^2}{R},\qquad W=P\Delta t. \]
+L'energia dissipata $W$ in joule è il prodotto indicato se la potenza è costante. Per confrontare resistori in serie usa $RI^2$ perché hanno la stessa corrente. In parallelo usa $V^2/R$ perché hanno la stessa tensione.
+
+\ex{Due resistenze riscaldanti} Collega $6$ e $12\,\Omega$ in parallelo a $6\,\mathrm V$. Dissipano rispettivamente $36/6=6\,\mathrm W$ e $36/12=3\,\mathrm W$. In due minuti l'energia totale vale $(6+3)\cdot120=1080\,\mathrm J$. Il generatore eroga $1{,}5\,\mathrm A$ e quindi $9\,\mathrm W$, come verifica indipendente.
+
+\check{Se colleghi i due resistori in serie agli stessi $6\,\mathrm V$, quale dissipa di più e quanto vale la potenza totale?}{A parità di corrente quello da $12\,\Omega$ dissipa il doppio dell'altro. Il totale è $36/18=2\,\mathrm W$.}
+}
+\ways{\jump{u4t14}{C4.14\enspace Cosa mantiene fisso una pila ideale}}{\jump{u4l3}{Laboratorio 3}}{\jump{u4t17}{C4.17\enspace Più rami fra gli stessi due nodi}}{\jump{form4}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/20-4-electric-power-and-energy/}{Douglas 1207 · 4.4}}{\jump{u4t17}{$\leftarrow$}\quad \jump{bib4}{Fonti}\quad \jump{u4t19}{$\rightarrow$}}
+
+% 4l3 / Il sensore di una fascia elastica
+\markpage{u4l3}{2}{Il sensore di una fascia elastica}
+\head{idx4}{C4~~ELETTROMAGNETISMO}{MUR~~U6}{idx4}
+\banner{LAB 3\quad/\quad CORRENTI E CIRCUITI}{Il sensore di una fascia elastica}
+\typeout{UNIT=4l3}\matter{11.65}{15.6}{7}{
+Una fascia elastica da laboratorio incorpora una pista resistiva che si allunga con la fascia. Per seguirne la deformazione un circuito simulato misura la tensione ai capi della pista. La pista e un resistore fisso da $2\,\mathrm{k}\Omega$ sono collegati in serie a un generatore ideale da $6\,\mathrm V$.
+
+\sub{Prima della deformazione} A riposo la pista vale $2\,\mathrm{k}\Omega$. La corrente è $6/4000=1{,}5\,\mathrm{mA}$. I due componenti uguali si dividono la tensione a metà. Prevedi quindi una lettura di $3\,\mathrm V$ con un voltmetro ideale che non assorbe corrente.
+
+\ex{Dal segnale alla resistenza} Durante l'allungamento la lettura sulla pista sale a $4\,\mathrm V$. Sul resistore fisso rimangono $6-4=2\,\mathrm V$. La nuova corrente comune è $2/2000=1\,\mathrm{mA}$. Dividi la lettura sulla pista per questa corrente.
+\[ R_{\rm pista}=\frac{4\,\mathrm V}{10^{-3}\,\mathrm A}=4\,\mathrm{k}\Omega. \]
+La resistenza è raddoppiata. Per ricostruire l'allungamento effettivo serve una calibrazione che colleghi resistenza e deformazione.
+
+\check{In una terza prova misuri $2\,\mathrm V$ sulla pista. Quanto vale la sua resistenza?}{Sul resistore fisso cadono $4\,\mathrm V$, quindi la corrente è $2\,\mathrm{mA}$. La pista vale $2/0{,}002=1000\,\Omega$.}
+}
+\ways{\jump{u4t14}{C4.14\enspace Cosa mantiene fisso una pila ideale}}{\jump{form4}{Formulario}}{\jump{u4t16}{C4.16\enspace In serie passa la stessa corrente}}{\jump{go4}{Percorso completo}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/20-3-resistance-and-resistivity/}{Douglas 1207 · 4.3}}{\jump{u4l2}{$\leftarrow$}\quad \jump{bib4}{Fonti}\quad \jump{u4l4}{$\rightarrow$}}
+
+% 4t19 / La bussola accanto al filo
+\markpage{u4t19}{2}{La bussola accanto al filo}
+\head{idx4}{C4~~ELETTROMAGNETISMO}{MUR~~U6}{idx4}
+\banner{C4.19\quad/\quad MAGNETISMO E INDUZIONE}{La bussola accanto al filo}
+\typeout{UNIT=4t19}\matter{12.15}{16.65}{8}{
+Una bussola vicino a un filo rettilineo cambia orientazione quando chiudi il circuito. Invertendo la \jump{u4t13}{corrente} si inverte il contributo del filo alla deviazione. L'esperimento di Oersted mostra che una corrente elettrica genera un campo magnetico $\vec B$, misurato in tesla ($\mathrm T$).
+
+\sub{Avvolgi il filo con la destra} Per un filo rettilineo molto lungo, immagina circonferenze concentriche nei piani perpendicolari al filo. Il campo è tangente a queste linee. Punta il pollice della mano destra nel verso convenzionale della corrente. Le altre dita che si chiudono attorno al filo danno il verso del campo.
+
+\ex{Vista dall'alto} Un filo attraversa il foglio. Se la corrente esce verso di te, rappresentala con $\odot$, la punta di una freccia. Il campo gira in senso antiorario. A destra del filo punta verso l'alto della pagina, sopra il filo verso sinistra. Per una corrente entrante usa $\otimes$ e inverti i versi. La bussola reale risente anche del campo terrestre.
+
+\check{Due fili perpendicolari al foglio portano correnti uguali uscenti. Qual è il campo dei soli fili a metà fra loro?}{I due campi hanno lo stesso modulo per simmetria e versi opposti perché il punto si trova su lati opposti dei due fili. La somma è nulla.}
+}
+\ways{\jump{u4t20}{C4.20\enspace La forza di Lorentz}}{\jump{u4l4}{Laboratorio 4}}{\jump{u4t24}{C4.24\enspace Faraday e Lenz, dal flusso al verso}}{\jump{form4}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/22-9-magnetic-fields-produced-by-currents-amperes-law/}{Douglas 1207 · 7.0}}{\jump{u4t18}{$\leftarrow$}\quad \jump{bib4}{Fonti}\quad \jump{u4t20}{$\rightarrow$}}
+
+% 4t20 / La forza di Lorentz
+\markpage{u4t20}{2}{La forza di Lorentz}
+\head{idx4}{C4~~ELETTROMAGNETISMO}{MUR~~U6}{idx4}
+\banner{C4.20\quad/\quad MAGNETISMO E INDUZIONE}{La forza di Lorentz}
+\typeout{UNIT=4t20}\matter{11.9}{16.2}{7.5}{
+Una particella attraversa un campo magnetico uniforme. Per prevedere se devia, osserva l'angolo $\theta$ fra velocità $\vec v$ e campo $\vec B$. La componente parallela della velocità non contribuisce alla forza magnetica.
+\[ \vec F_B=q\,\vec v\times\vec B,\qquad F_B=|q|vB\sin\theta. \]
+\fig{\foreach \x/\s/\d in {0/+/1,4.6/-/-1}{\foreach \u in {-1,1.7}{\foreach \w in {-.8,.8}{\node[ink] at (\x+\u,\w){$\otimes$};}}\draw[ink] (\x,0) circle (.2) node {$\s$};\draw[accent,very thick,->] (\x+.25,0)--(\x+1.45,0) node[right] {$\vec v$};\draw[warm,very thick,->] (\x,.24*\d)--(\x,1.03*\d) node[right,ink] {$\vec F_B$};}\node[ink] at (2.3,-1.12){$\vec B$ entrante};}
+
+\sub{Usa tre direzioni} Con la destra orienta l'indice lungo $\vec v$ e il medio lungo $\vec B$ nel caso perpendicolare. Il pollice dà il verso per $q>0$. Per una carica negativa inverti il risultato. Se è presente anche un \jump{u4t3}{campo elettrico}, alla forza magnetica si somma $q\vec E$.
+
+\ex{Ione positivo} Con $q=1{,}6\cdot10^{-19}\,\mathrm C$, $v=10^5\,\mathrm{m/s}$ e $B=0{,}5\,\mathrm T$ perpendicolare alla velocità, il modulo è $8\cdot10^{-15}\,\mathrm N$. Il tesla equivale a $\mathrm{N/(A\,m)}$.
+
+\check{Lo stesso ione entra formando $30^\circ$ con il campo. Qual è il modulo della forza magnetica?}{Poiché $\sin30^\circ=1/2$, ottieni $4\cdot10^{-15}\,\mathrm N$. Con velocità parallela o antiparallela la forza magnetica si annullerebbe.}
+}
+\ways{\jump{u4t19}{C4.19\enspace La bussola accanto al filo}}{\jump{u4l4}{Laboratorio 4}}{\jump{u4t22}{C4.22\enspace Una curva a velocità costante in modulo}}{\jump{form4}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/22-5-force-on-a-moving-charge-in-a-magnetic-field-examples-and-applications/}{Douglas 1207 · 6.5}}{\jump{u4t19}{$\leftarrow$}\quad \jump{bib4}{Fonti}\quad \jump{u4t21}{$\rightarrow$}}
+
+% 4t21 / Un filo che riceve una spinta
+\markpage{u4t21}{2}{Un filo che riceve una spinta}
+\head{idx4}{C4~~ELETTROMAGNETISMO}{MUR~~U6}{idx4}
+\banner{C4.21\quad/\quad MAGNETISMO E INDUZIONE}{Un filo che riceve una spinta}
+\typeout{UNIT=4t21}\matter{11.9}{16.2}{7.5}{
+Un tratto di filo percorso da \jump{u4t13}{corrente} si trova fra i poli di un magnete. Il campo esterno esercita una forza sui portatori in moto. L'interazione con il materiale trasmette la spinta al filo. Se lo tieni fermo, il vincolo deve bilanciare anche questa forza.
+
+\sub{Dal portatore al tratto} Per un segmento rettilineo immerso in un campo uniforme usa il vettore $\vec L$ lungo il filo, nel verso convenzionale della corrente, con modulo pari alla lunghezza immersa. Se $\theta$ è l'angolo tra $\vec L$ e $\vec B$,
+\[ \vec F=I\vec L\times\vec B,\qquad F=ILB\sin\theta. \]
+Il verso convenzionale tiene già conto del segno dei portatori. In un metallo invertire di nuovo il verso a causa degli elettroni darebbe un risultato errato.
+
+\ex{Solo un tratto immerso} Di un filo lungo un metro, $8\,\mathrm{cm}$ sono in un campo entrante nel foglio da $0{,}25\,\mathrm T$. Con $2\,\mathrm A$ verso destra la forza punta in alto e vale $2\cdot0{,}08\cdot0{,}25=0{,}04\,\mathrm N$.
+
+\check{Cosa succede se inverti contemporaneamente la corrente e il campo?}{Il modulo rimane uguale. Ogni inversione cambierebbe da sola il verso della forza. Facendole entrambe, la forza punta ancora in alto.}
+}
+\ways{\jump{u4t19}{C4.19\enspace La bussola accanto al filo}}{\jump{u4l4}{Laboratorio 4}}{\jump{u4t20}{C4.20\enspace La forza di Lorentz}}{\jump{form4}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/22-7-magnetic-force-on-a-current-carrying-conductor/}{Douglas 1207 · 6.7}}{\jump{u4t20}{$\leftarrow$}\quad \jump{bib4}{Fonti}\quad \jump{u4t22}{$\rightarrow$}}
+
+% 4t22 / Una curva a velocità costante in modulo
+\markpage{u4t22}{2}{Una curva a velocità costante in modulo}
+\head{idx4}{C4~~ELETTROMAGNETISMO}{MUR~~U6}{idx4}
+\banner{C4.22\quad/\quad MAGNETISMO E INDUZIONE}{Una curva a velocità costante in modulo}
+\typeout{UNIT=4t22}\matter{11.9}{16.2}{7.5}{
+La forza magnetica su una \jump{u4t1}{carica} puntiforme è sempre perpendicolare alla sua velocità quando è diversa da zero. Il lavoro elementare lungo lo spostamento è quindi nullo. Sotto la sola azione di un campo magnetico statico l'energia cinetica rimane costante.
+
+\sub{Raggio dell'orbita} Se la velocità iniziale è perpendicolare a un campo uniforme, la forza ha modulo costante e cambia continuamente direzione. Fornisce esattamente la forza centripeta. Nel limite non relativistico, per una carica di massa $m$,
+\[ |q|vB=\frac{mv^2}{r},\qquad r=\frac{mv}{|q|B}. \]
+Il verso di curvatura dipende dal segno della carica. Con ingresso obliquo usa $v_\perp$ nella formula del raggio. La componente parallela resta costante e il moto diventa elicoidale.
+
+\ex{Due tipi di ioni} Uno ione con $m/|q|=2\cdot10^{-8}\,\mathrm{kg/C}$ entra perpendicolarmente a $10^5\,\mathrm{m/s}$ in $0{,}20\,\mathrm T$. Il raggio è $2\cdot10^{-3}/0{,}20=0{,}010\,\mathrm m$. A stessa velocità e stessa carica, uno ione di massa doppia descrive un arco di raggio $2\,\mathrm{cm}$.
+
+\check{Raddoppi la velocità perpendicolare dello stesso ione. Cambia il periodo di rivoluzione?}{No. Il raggio raddoppia insieme alla velocità. In $T=2\pi r/v=2\pi m/(|q|B)$ la velocità si semplifica.}
+}
+\ways{\jump{u4t5}{C4.05\enspace Deviare un fascio di ioni}}{\jump{u4l4}{Laboratorio 4}}{\jump{u4t20}{C4.20\enspace La forza di Lorentz}}{\jump{form4}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/22-5-force-on-a-moving-charge-in-a-magnetic-field-examples-and-applications/}{Douglas 1207 · 6.5}}{\jump{u4t21}{$\leftarrow$}\quad \jump{bib4}{Fonti}\quad \jump{u4t23}{$\rightarrow$}}
+
+% 4t23 / Il flusso dipende dalla normale
+\markpage{u4t23}{2}{Il flusso dipende dalla normale}
+\head{idx4}{C4~~ELETTROMAGNETISMO}{MUR~~U6}{idx4}
+\banner{C4.23\quad/\quad MAGNETISMO E INDUZIONE}{Il flusso dipende dalla normale}
+\typeout{UNIT=4t23}\matter{11.9}{16.2}{7.5}{
+Una spira piana ruota in un campo uniforme. Guardala di taglio. Segna una freccia perpendicolare al suo piano, la normale unitaria $\hat n$, e immaginala incollata alla spira. L'angolo $\theta$ da usare è quello fra questa freccia e il campo.
+\[ \Phi_B=\vec B\cdot(A\hat n)=BA\cos\theta. \]
+\fig{\foreach \x/\a/\s in {0/0/{+BA},3.1/90/{0},6.2/180/{-BA}}{\begin{scope}[shift={(\x,0)}]\draw[accent,->,thick] (-1,.98)--(1,.98) node[right] {$\vec B$};\draw[ink,ultra thick] ({\a+90}:.68)--({\a-90}:.68);\draw[warm,very thick,->] (0,0)--(\a:.82);\node[ink] at ({\a+35}:.75) {$\hat n$};\node[ink] at (0,-1){$\s$};\end{scope}}}
+
+\sub{La superficie orientata} Il flusso attraverso l'area $A$ si misura in weber, $\mathrm{Wb}=\mathrm{T\,m^2}$. È massimo in modulo quando il campo attraversa perpendicolarmente il piano e nullo quando gli è parallelo.
+
+\ex{Mezzo giro reale} Con $A=20\,\mathrm{cm^2}=2\cdot10^{-3}\,\mathrm m^2$ e $B=0{,}5\,\mathrm T$, ruotando dal primo all'ultimo caso passi da $+1$ a $-1\,\mathrm{mWb}$. La variazione è $-2\,\mathrm{mWb}$. Cambiare soltanto convenzione di segno a spira ferma non genera \jump{u4t14}{tensione}.
+
+\check{Il campo forma $30^\circ$ con il piano e un angolo acuto con la normale. Qual è il flusso nella stessa spira?}{Con la normale forma $60^\circ$. Il flusso vale $BA\cos60^\circ=0{,}5\,\mathrm{mWb}$.}
+}
+\ways{\jump{u4t19}{C4.19\enspace La bussola accanto al filo}}{\jump{u4l4}{Laboratorio 4}}{\jump{u4t24}{C4.24\enspace Faraday e Lenz, dal flusso al verso}}{\jump{form4}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/23-1-induced-emf-and-magnetic-flux/}{Douglas 1207 · 8.1}}{\jump{u4t22}{$\leftarrow$}\quad \jump{bib4}{Fonti}\quad \jump{u4t24}{$\rightarrow$}}
+
+% 4t24 / Faraday e Lenz, dal flusso al verso
+\markpage{u4t24}{2}{Faraday e Lenz, dal flusso al verso}
+\head{idx4}{C4~~ELETTROMAGNETISMO}{MUR~~U6}{idx4}
+\banner{C4.24\quad/\quad MAGNETISMO E INDUZIONE}{Faraday e Lenz, dal flusso al verso}
+\typeout{UNIT=4t24}\matter{11.6}{15.6}{7}{
+Due spire ferme vedono un campo uscente dal foglio. A sinistra il campo cresce, a destra diminuisce. Le correnti indotte nei due circuiti chiusi resistivi generano campi che contrastano ciascuna variazione di flusso.
+
+\fig{\foreach \x/\a/\t/\s in {0/-1/cresce/{\otimes},4.5/1/diminuisce/{\odot}}{\begin{scope}[shift={(\x,0)}]\draw[ink] (0,0) circle (.8);\draw[accent,very thick,->] (0,.8) arc[start angle=90,delta angle={135*\a},radius=.8];\node[ink] at (0,0){$\s$};\node[ink] at (0,-1.16){$B$ uscente \t};\end{scope}}\node[ink] at (2.25,.36){campo};\node[ink] at (2.25,-.04){indotto};}
+
+\sub{Faraday--Neumann--Lenz} Scegli la normale positiva uscente e il verso positivo antiorario, legati dalla mano destra. Per $N$ avvolgimenti concatenati allo stesso flusso per spira, la forza elettromotrice media in volt è
+\[ \overline{\mathcal E}=-N\frac{\Delta\Phi_B}{\Delta t}. \]
+La legge istantanea usa $-N\,d\Phi_B/dt$. A circuito aperto può esserci una forza elettromotrice anche senza \jump{u4t13}{corrente} persistente.
+
+\ex{Un flusso che cala} Con $50$ spire, una diminuzione uniforme di $2\,\mathrm{mWb}$ per spira in $0{,}10\,\mathrm s$ dà $+1\,\mathrm V$. La corrente antioraria rinforza il campo uscente che sta diminuendo.
+
+\check{Se il campo poi resta costante, spira e area ferme, quanto vale la forza elettromotrice indotta?}{Zero. Può restare un grande flusso attraverso la spira, ma la sua variazione temporale è nulla.}
+}
+\ways{\jump{u4t19}{C4.19\enspace La bussola accanto al filo}}{\jump{u4l4}{Laboratorio 4}}{\jump{u4t23}{C4.23\enspace Il flusso dipende dalla normale}}{\jump{form4}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/23-2-faradays-law-of-induction-lenzs-law/}{Douglas 1207 · 8.2}}{\jump{u4t23}{$\leftarrow$}\quad \jump{bib4}{Fonti}\quad \jump{u4t25}{$\rightarrow$}}
+
+% 4t25 / Verifica finale di elettromagnetismo
+\markpage{u4t25}{2}{Verifica finale di elettromagnetismo}
+\head{idx4}{C4~~ELETTROMAGNETISMO}{MUR~~U6}{idx4}
+\banner{C4.25\quad/\quad MAGNETISMO E INDUZIONE}{Verifica finale di elettromagnetismo}
+\typeout{UNIT=4t25}\matter{11.9}{16.2}{7.5}{
+Un banco didattico contiene due moduli indipendenti. Il primo usa una sorgente di tensione continua. Nel secondo una bobina ruota in un campo magnetico. Prima di fare i conti segna quali grandezze rimangono costanti durante ciascuna prova.
+
+\sub{Primo modulo} Colleghi in parallelo a $6\,\mathrm V$ un condensatore da $5\,\mu\mathrm F$ e un resistore da $3\,\mathrm{k}\Omega$. A regime calcola \jump{u4t1}{carica}, energia immagazzinata e corrente del generatore. Poi prevedi cosa succede a uno ione negativo libero fra le piastre nel vuoto.
+
+\ex{Controllo del primo modulo} La carica vale $CV=30\,\mu\mathrm C$ e l'energia $QV/2=90\,\mu\mathrm J$. Il condensatore ideale a regime non assorbe corrente continua. Il resistore richiede $6/3000=2\,\mathrm{mA}$. Lo ione accelera verso la piastra positiva, in verso opposto al campo.
+
+\check{Una bobina da $100$ spire di area $10\,\mathrm{cm^2}$ ciascuna ruota in $0{,}20\,\mathrm T$. In $0{,}10\,\mathrm s$ la normale passa da parallela e concorde con il campo a perpendicolare. Trova la forza elettromotrice media e il verso della corrente visto dalla punta della normale solidale alla bobina.}{Il flusso per spira scende da $2\cdot10^{-4}\,\mathrm{Wb}$ a zero. La media vale $100\cdot2\cdot10^{-4}/0{,}10=+0{,}20\,\mathrm V$. Per una rotazione monotona e un circuito chiuso resistivo la corrente è antioraria e sostiene il flusso positivo.}
+}
+\ways{\jump{u4t11}{C4.11\enspace Energia tra le armature}}{\jump{u4l4}{Laboratorio 4}}{\jump{u4t24}{C4.24\enspace Faraday e Lenz, dal flusso al verso}}{\jump{form4}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/19-7-energy-stored-in-capacitors/}{Douglas 1207 · 3.7}}{\jump{u4t24}{$\leftarrow$}\quad \jump{bib4}{Fonti}\quad \jump{bib4}{$\rightarrow$}}
+
+% 4l4 / Un sensore legge il movimento
+\markpage{u4l4}{2}{Un sensore legge il movimento}
+\head{idx4}{C4~~ELETTROMAGNETISMO}{MUR~~U6}{idx4}
+\banner{LAB 4\quad/\quad MAGNETISMO E INDUZIONE}{Un sensore legge il movimento}
+\typeout{UNIT=4l4}\matter{11.65}{15.6}{7}{
+Una bobina ferma di $50$ spire uguali è collegata a un registratore ideale di tensione. Un magnete si avvicina, resta fermo e poi si allontana più rapidamente. Il grafico mostra il flusso esterno per spira in un modello a tratti lineari.
+
+\fig{\draw[ink,->] (0,0)--(7.25,0) node[right] {$t$ (s)};\draw[ink,->] (0,0)--(0,2) node[right] {$\Phi$ (mWb)};\draw[ink,dashed] (0,1.15) node[left] {$4$}--(2.4,1.15)--(2.4,0) (4.8,1.15)--(4.8,0);\draw[accent,very thick] (0,0)--(2.4,1.15)--(4.8,1.15)--(6,0);\foreach \x/\a in {0/0,2.4/{0{,}2},4.8/{0{,}4},6/{0{,}5}}{\node[below] at (\x,0){$\a$};}}
+
+\sub{Dal grafico alla tensione} Scegli come positivo il verso di percorrenza associato alla normale usata per il flusso. In ciascun tratto calcola la pendenza in weber al secondo e moltiplicala per $-50$. Il segnale dipende dalla rapidità della variazione.
+
+\ex{Tre letture} Nei primi $0{,}2\,\mathrm s$ ottieni $-50\cdot0{,}004/0{,}2=-1\,\mathrm V$. Durante la sosta leggi zero. Negli ultimi $0{,}1\,\mathrm s$ il flusso perde $4\,\mathrm{mWb}$ e la tensione vale $+2\,\mathrm V$. Il tratto più breve ha la stessa variazione in modulo e una pendenza doppia.
+
+\check{Quanto vale la tensione media sull'intero mezzo secondo?}{Il flusso finale coincide con quello iniziale, quindi la media è nulla. Anche le aree con segno sotto il grafico della tensione si compensano, $(-1\,\mathrm V)(0{,}2\,\mathrm s)+(2\,\mathrm V)(0{,}1\,\mathrm s)=0\,\mathrm{V\,s}$.}
+}
+\ways{\jump{u4t23}{C4.23\enspace Il flusso dipende dalla normale}}{\jump{form4}{Formulario}}{\jump{u4t24}{C4.24\enspace Faraday e Lenz, dal flusso al verso}}{\jump{go4}{Percorso completo}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/23-2-faradays-law-of-induction-lenzs-law/}{Douglas 1207 · 8.2}}{\jump{u4l3}{$\leftarrow$}\quad \jump{bib4}{Fonti}\quad \jump{bib4}{$\rightarrow$}}
+\begingroup
+\markpage{form4}{1}{Formulario}\head{go4}{FISICA A MENTE}{C4}{idx4}\banner{RIPASSO   /   ELETTROMAGNETISMO}{Formulario ragionato}
+\fontsize{10.85}{14.2}\selectfont\raggedright
+\jump{u4t3}{\sffamily\bfseries C4.03\enspace Campo e forza}\par\vskip2pt $\vec F=q\vec E$. Il campo di una carica puntiforme nel vuoto ha modulo $k\,|Q|/r^2$. Somma i contributi come frecce.\par\vskip8pt
+\jump{u4t7}{\sffamily\bfseries C4.07\enspace Differenza di potenziale}\par\vskip2pt $\Delta U=q\Delta V$. Con la sola forza elettrostatica $\Delta K=-q\Delta V$. Tieni il segno della carica nel prodotto.\par\vskip8pt
+\jump{u4t9}{\sffamily\bfseries C4.09\enspace Capacità}\par\vskip2pt $Q=CV$ e $U=CV^2/2$ per un condensatore lineare. A batteria scollegata senza dispersioni resta fissa la carica. A generatore ideale collegato resta fissa la tensione.\par\vskip8pt
+\jump{u4t14}{\sffamily\bfseries C4.14\enspace Conduttore ohmico}\par\vskip2pt $V=RI$ e $P=VI=I^2R$. Se la tensione è imposta, usa $P=V^2/R$. Il materiale e la geometria fissano $R=\rho L/A$ per un filo omogeneo.\par\vskip8pt
+\jump{u4t17}{\sffamily\bfseries C4.17\enspace Reti}\par\vskip2pt Somma le resistenze in serie e le capacità in parallelo. Negli altri due casi somma i reciproci e inverti il risultato.\par\vskip8pt
+\jump{u4t20}{\sffamily\bfseries C4.20\enspace Forza magnetica}\par\vskip2pt $F=|q|vB\sin\theta$ con angolo fra velocità e campo. Nel moto perpendicolare uniforme in modulo, $r=mv/(|q|B)$.\par\vskip8pt
+\jump{u4t24}{\sffamily\bfseries C4.24\enspace Induzione}\par\vskip2pt $\Phi=BA\cos\theta$ per campo uniforme su superficie piana, angolo con la normale. Per $N$ spire uguali la tensione indotta media è $-N\Delta\Phi/\Delta t$.\par\vskip8pt
+\plainfoot{\jump{idx4}{Indice}}{\jump{bib4}{Letture e attività}}
+
+\markpage{bib4}{1}{C4 / Bibliografia e attività}\head{go4}{FISICA A MENTE}{C4}{idx4}\banner{BIBLIOGRAFIA COMMENTATA}{Letture e attività}
+\fontsize{10.7}{13.6}\selectfont\raggedright
+\bookrowplain{\web{https://ocw.mit.edu/courses/8-02x-physics-ii-electricity-magnetism-with-an-experimental-focus-spring-2005/}{MIT OpenCourseWare · 8.02x}}{}{Elettricità e magnetismo con taglio sperimentale. Scegli la dimostrazione più vicina al circuito che hai disegnato.}
+\bookrowplain{\web{https://www.youtube.com/watch?v=WmzqDjl_7Z8}{Videolaboratorio · Condensatore piano}}{}{Confronta le misure reali con il modello di armature estese. Nel secondo video sui \web{https://www.youtube.com/watch?v=pqr0omhZlO4}{dielettrici} controlla se la sorgente rimane connessa.}
+\bookrowplain{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/20-7-nerve-conduction-electrocardiograms/}{Douglas 1207 · Nerve Conduction}}{}{Estensione biologica. Individua il ruolo dell’isolante e le ragioni per cui un modello puramente capacitivo è parziale.}
+\bookrowplain{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/23-2-faradays-law-of-induction-lenzs-law/}{Douglas 1207 · Faraday e Lenz}}{}{Scegli la normale e ricostruisci la corrente indotta partendo dal segno della variazione di flusso.}
+\minor{SIMULAZIONI PHET   /   UNIVERSITY OF COLORADO BOULDER}\web{https://phet.colorado.edu/it/simulations/charges-and-fields}{Cariche e campi}\enspace Cerca il punto a campo nullo fra due cariche positive uguali.\par\vskip4pt
+\web{https://phet.colorado.edu/it/simulations/capacitor-lab-basics}{Condensatori}\enspace Allontana le piastre prima con e poi senza batteria.\par\vskip4pt
+\web{https://phet.colorado.edu/it/simulations/circuit-construction-kit-dc}{Circuiti in continua}\enspace Confronta la corrente nei rami con quella del generatore.\par\vskip4pt
+\web{https://phet.colorado.edu/it/simulations/faradays-law}{Legge di Faraday}\enspace Inverti il moto del magnete e osserva il verso del segnale.\par\vskip4pt
+\vskip3pt\note{Alcune attività richiedono un browser aggiornato. Se il link diretto cambia, cerca il titolo nel \web{https://phet.colorado.edu/it/simulations/browse}{catalogo PhET}. Le prove su carta hanno dati propri e si possono svolgere senza accedere ai siti.}\plainfoot{\jump{idx4}{Indice del quaderno}}{\jump{fonti}{Bibliografia generale}}
+\endgroup
+\begingroup\change{00695E}
+\markpage{norme}{0}{Le sette unità di Fisica}\head{go4}{FISICA A MENTE}{MUR}{go4}\banner{ANNO ACCADEMICO 2026/27}{Le sette unità di Fisica}
+\fontsize{10.9}{14}\selectfont\raggedright
+Il programma assegna sei crediti formativi universitari (CFU). La percentuale indica la quota minima di esercitazioni di ciascuna unità. La distribuzione dei quesiti nella prova può essere diversa.\par\vskip10pt
+\hbox to\linewidth{\sans{10.5}{13}\bfseries U1\quad Metodi e misure\hfill C1\qquad 0,2 CFU\quad 20\%}\vskip4pt{\color{accent!12}\hrule height 2pt}\vskip7pt
+\hbox to\linewidth{\sans{10.5}{13}\bfseries U2\quad Meccanica\hfill C1\qquad 1,4 CFU\quad 25\%}\vskip4pt{\color{accent!12}\hrule height 2pt}\vskip7pt
+\hbox to\linewidth{\sans{10.5}{13}\bfseries U3\quad Meccanica dei fluidi\hfill C2\qquad 1,2 CFU\quad 25\%}\vskip4pt{\color{accent!12}\hrule height 2pt}\vskip7pt
+\hbox to\linewidth{\sans{10.5}{13}\bfseries U4\quad Onde meccaniche\hfill C5\qquad 0,4 CFU\quad 20\%}\vskip4pt{\color{accent!12}\hrule height 2pt}\vskip7pt
+\hbox to\linewidth{\sans{10.5}{13}\bfseries U5\quad Termodinamica\hfill C3\qquad 1,0 CFU\quad 30\%}\vskip4pt{\color{accent!12}\hrule height 2pt}\vskip7pt
+\hbox to\linewidth{\sans{10.5}{13}\bfseries \jump{u4t1}{U6\quad Elettricità e magnetismo}\hfill C4\qquad 1,2 CFU\quad 30\%}\vskip4pt{\color{accent!12}\hrule height 2pt}\vskip7pt
+\hbox to\linewidth{\sans{10.5}{13}\bfseries U7\quad Radiazioni e ottica\hfill C5\qquad 0,6 CFU\quad 20\%}\vskip4pt{\color{accent!12}\hrule height 2pt}\vskip7pt
+Il percorso C5 riunisce le onde meccaniche di U4 e la fisica delle radiazioni di U7. In C6 puoi esercitarti a riconoscere una legge quando il testo non anticipa il capitolo. Le schede M forniscono strumenti matematici utili in più unità.\par
+\minor{DOCUMENTI E RISCONTRI}
+\web{https://www.mur.gov.it/sites/default/files/2026-06/Syllabus_FISICA_\%20finale\%202026.pdf}{MUR · Syllabus di Fisica}\enspace Programma 2026/27, pp. 2--5. In alternativa apri la \web{https://www.mur.gov.it/it/news/venerdi-19062026/semestre-aperto-aa-2026-2027}{pagina di pubblicazione} del 19 giugno 2026.\par\vskip5pt
+\web{https://www.mur.gov.it/it/atti-e-normativa/decreto-ministeriale-n-941-del-10-7-2026}{MUR · D.M. 941 del 10 luglio 2026}\enspace Decreto e allegati del semestre filtro. Vedi anche la \web{https://www.mur.gov.it/it/news/lunedi-13072026/medicina-al-le-iscrizioni-al-semestre-aperto}{presentazione delle prove}.\par\vskip5pt
+\web{https://www.unibo.it/it/studiare/insegnamenti-competenze-trasversali-moocs/insegnamenti/insegnamento/2026/568098}{Università di Bologna · Fisica (A)}\enspace Programma D0119, Medicina e chirurgia, a.a. 2026/27. Confronto delle unità e delle attività richieste.\par\vskip5pt
+\plainfoot{\jump{go4}{Percorso}}{\jump{fonti}{Bibliografia generale}}
+
+\markpage{fonti}{0}{Bibliografia generale}\head{go4}{FISICA A MENTE}{FONTI}{go4}\banner{TESTI E CONVENZIONI}{Bibliografia generale}
+\fontsize{10.85}{13.95}\selectfont\raggedright
+\bookrowplain{\web{https://www.bipm.org/en/si-brochure-9}{BIPM · The International System of Units}}{9a ed.}{Riferimento per prefissi, unità di base e derivate, simboli e regole di scrittura delle misure.}
+\bookrowplain{\web{https://openstax.org/books/college-physics-2e/pages/preface}{OpenStax · College Physics 2e}}{2022}{P. P. Urone e R. Hinrichs. Testo di riferimento a base algebrica. I capitoli 11--15 trattano fluidi e calore, i capitoli 16--25 onde, elettricità e ottica.}
+\bookrowplain{\web{https://pressbooks.bccampus.ca/collegephysics/}{College Physics · OpenStax su BCcampus}}{EN}{Edizione aperta usata per i collegamenti alle sezioni su fluidi, gas, secondo principio e quanti di luce. La numerazione segue il testo collegato.}
+\bookrowplain{\web{https://pressbooks.bccampus.ca/douglasphys1107/}{Douglas College · Physics 1107}}{EN}{OpenStax e Department of Physics and Astronomy. Meccanica nei capitoli 1--8, oscillazioni, onde e acustica nei capitoli 10--12.}
+\bookrowplain{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/}{Douglas College · Physics 1207}}{EN}{Edizione per argomenti con esempi sulla materia, il calore, i campi, le onde e il nucleo. I numeri a piè di pagina rimandano alle sezioni del volume.}
+\bookrowplain{\web{https://opentextbc.ca/foundationsofphysics/}{T. Berg · Foundations of Physics}}{BCcampus}{Percorso di recupero per gli strumenti quantitativi, le unità e i primi problemi di meccanica.}
+\note{Le letture orientano lo studio. Figure, esempi e quesiti sono costruiti per questo manuale. I contenuti esterni si consultano sui siti degli autori. La selezione parte dalla Biblioteca Ardesia C1--C6 v0.1 e dalla ricerca integrativa CRIC del dicembre 2026. Le risorse web possono cambiare.}\plainfoot{\jump{norme}{Programma MUR}}{\jump{go4}{Percorso}}
+\endgroup
+\end{document}
