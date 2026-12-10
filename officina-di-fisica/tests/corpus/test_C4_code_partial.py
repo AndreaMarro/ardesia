@@ -3,6 +3,9 @@ import copy,json,unittest,subprocess
 from unittest.mock import patch
 from tools.corpus_engineering import experiments_C4_code_partial_verifier as v
 
+from archived_consumer import dated_observations
+
+@dated_observations(v)
 class C4CodePartial(unittest.TestCase):
  @classmethod
  def setUpClass(cls):

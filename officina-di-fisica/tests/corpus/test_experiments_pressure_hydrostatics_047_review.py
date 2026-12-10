@@ -6,6 +6,9 @@ import json,subprocess,unittest
 import sympy as sp
 from tools.corpus_engineering import experiments_pressure_hydrostatics_047_verifier as r
 from tools.corpus_engineering.pipeline import sha,digest
+from archived_consumer import dated_observations
+
+@dated_observations(r)
 class Original047Review(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

@@ -9,7 +9,7 @@ import json
 import os
 import stat
 from pathlib import Path
-from . import bench_mechanics_fluids_activity_verifier as historical
+from . import bench_mechanics_fluids_1a35_verifier as historical
 from .batches import assert_activity_identity
 from .pipeline import canonical, digest, sha
 from .runtime_fingerprint import runtime_fingerprint
@@ -21,10 +21,16 @@ HISTORICAL_BROWSER_SHA = "0c4c2393a150f2be6e7d6c23af4c859b72b7811202465f08afe65f
 
 HISTORICAL_ORIGINALS_SHA = HISTORICAL_SCIENCE_SHA
 HISTORICAL_RUNTIME_SHA = "1a3502eb7459884e9278fd10c11211d5dfae3fa89c4fe489e4c3d116c72a8bba"
-CAPTURE_SOURCE_COMMIT = "1351da1aab8c2a557db37dcc406c89f52f7bf475"
-CAPTURE_RUNTIME_SHA = "6c14b612b2af801ea070dbbc55eae314d0671676052583ece84a018074461abf"
-CAPTURE_MANIFEST_SHA = "8b66c8e7ee55751e049d21f74f691a974a26fab75b0df386540b549f817ced79"
-CAPTURE_REPORT_SHA = "0c236937643b04e4aa1d5f690ab49f6ad74c78461133135aa73fdb69bccaea88"
+# Independently observed epochs. The release includes a reviewed rendering
+# change to banco.js; archived 035 did not read those bytes.
+CAPTURE_SOURCE_COMMIT = "c3b6a47ca14f3dec91f54a7f7e9d780386bdd10c"
+CAPTURE_RUNTIME_SHA = "b9fa19b68afb957a16c10ac27bef8a5e2e0498ee6e75b0d646dd741b1e5409ee"
+CAPTURE_MANIFEST_SHA = "f2b731ca7cf590f5a5402bca08ac6c06986a1d020e05e56b456e790d11c395a5"
+CAPTURE_REPORT_SHA = "82a76660fddfd9631f28289a7b730f213f0db269e056bb7b0781b957aad74235"
+CAPTURE_READ_CHANGES = {
+    "static/js/banchi/banco.js": "d76d1baf964e819b717394221478edae57e0877ffb70c87db4a4d5c75b38efb3",
+}
+
 
 
 def _stat_identity(st):
@@ -139,7 +145,7 @@ def replay_current(file, images, expected_sha):
     if not expected_sha:
         raise ValueError("Current report digest required")
     file, images = Path(file), Path(images)
-    archived = APP / "editorial/reviews"
+    archived = APP / "editorial/reviews/archive" / historical.BATCH / "1a35"
     old_images = APP / "editorial/assets/reviews" / historical.BATCH
     names = {key + "-" + mode + ".png" for key in READ_SOURCE_SHA256
              for mode in ("2d", "3d")}
@@ -190,9 +196,23 @@ def replay_current(file, images, expected_sha):
         records = historical.verify(selected)
     finally:
         historical.runtime_values.cache_clear()
-    assert_activity_identity(records, set(READ_SOURCE_SHA256), selected)
-    if records != old["records"] or sum(len(r["consumerChecks"]) for r in records) != 378:
-        raise ValueError("Independent scientific evidence differs from frozen records")
+    # The historical reader explicitly rejects a different rendering file.
+    # Require exactly that diagnostic, its measured digest, and equality of
+    # every other field (including the independently recomputed source,
+    # dimensional checks, legal-state grid, predictions and output values).
+    # No result produced by the historical reader is rewritten or approved.
+    old_records = old["records"]
+    assert_activity_identity(old_records, set(READ_SOURCE_SHA256), selected)
+    if len(records) != len(old_records):
+        raise ValueError("Current observations have incomplete or duplicate IDs")
+    for record, original in zip(records, old_records):
+        known = dict(original["consumerSha256"], **CAPTURE_READ_CHANGES)
+        expected = dict(original, consumerSha256=known, ok=False,
+                        errors=["Consumer changed since scientific reading"])
+        if (record != expected or not all(before["files"].get(name) == pin for name, pin in known.items())):
+            raise ValueError("Independent scientific evidence differs from frozen records")
+    if sum(len(r["consumerChecks"]) for r in records) != 378:
+        raise ValueError("Independent scientific grid is incomplete")
     if (runtime_fingerprint(APP) != before
             or ui["browserRuntimeFingerprint"] != before["sha256"]
             or before["sha256"] != CAPTURE_RUNTIME_SHA):

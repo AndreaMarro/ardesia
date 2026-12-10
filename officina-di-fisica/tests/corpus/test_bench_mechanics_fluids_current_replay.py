@@ -11,8 +11,8 @@ from tools.corpus_engineering import replay_benches_035 as m
 from tools.corpus_engineering.pipeline import sha
 
 CURRENT = (m.APP / "editorial/reviews/current/035"
-           / "6c14b612b2af801ea070dbbc55eae314d0671676052583ece84a018074461abf")
-DIGEST = "0c236937643b04e4aa1d5f690ab49f6ad74c78461133135aa73fdb69bccaea88"
+           / "b9fa19b68afb957a16c10ac27bef8a5e2e0498ee6e75b0d646dd741b1e5409ee")
+DIGEST = "82a76660fddfd9631f28289a7b730f213f0db269e056bb7b0781b957aad74235"
 
 
 class Current035Replay(unittest.TestCase):
@@ -90,7 +90,7 @@ class Current035Replay(unittest.TestCase):
     def test_historical_originals_raw_bytes_are_frozen(self):
         with tempfile.TemporaryDirectory() as temp:
             path = Path(temp)
-            archived = m.APP / "editorial/reviews"
+            archived = m.APP / "editorial/reviews/archive" / m.historical.BATCH / "1a35"
             for suffix in ("", "-originals"):
                 name = m.historical.BATCH + suffix + ".json"
                 shutil.copyfile(archived / name, path / name)

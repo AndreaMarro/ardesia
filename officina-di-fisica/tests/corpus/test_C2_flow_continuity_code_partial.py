@@ -6,6 +6,9 @@ from unittest.mock import patch
 from tools.corpus_engineering import experiments_flow_continuity_code_verifier as m
 from tools.corpus_engineering import experiments_C2_code_partial_review as boundary
 
+from archived_consumer import dated_observations
+
+@dated_observations(m, boundary)
 class FlowContinuityCodePartial(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
