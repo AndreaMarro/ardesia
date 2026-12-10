@@ -1,0 +1,63 @@
+{
+  "nodes": [
+    {
+      "id": "EVIDENCE-PAPERCLIP-20261210-CURRENT-COLLECTION",
+      "type": "evidence",
+      "title": "AND-219 · wrapper 035 integrato e raccolta C2–C6 verificata",
+      "summary": "Draft #399 a 2752bd802; nove test e due revisioni statiche favorevoli. CI diagnostica isolata SUCCESS: 129 record, 2004 stati, 2615 campioni; 16 ID negativi residui, zero nuovi, uno non ricompare nel confronto parziale. Cinque ticket AND-268–272. CI completa e accettazione pendenti; nessuna pubblicazione.",
+      "work_status": "implemented",
+      "evidence_status": "verified",
+      "acceptance_status": "pending",
+      "scope": {
+        "candidateDraftHead": "2752bd80273bcbb0533c34916cc4178eef9cafbe",
+        "diagnosticBase": "1351da1aab8c2a557db37dcc406c89f52f7bf475",
+        "diagnosticRun": "48520395081",
+        "candidateCorpusRun": "48520968978",
+        "records": 129,
+        "negativeIds": 16,
+        "activityCredit": 0
+      },
+      "observed_at": "2026-12-10T11:06:00+01:00",
+      "recorded_at": "2026-12-10",
+      "sources": [
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/session-6/README.md"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/session-6/receipt.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/session-6/summary-verified.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/session-6/comparison-verified.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/session-6/next-tickets.json"
+        }
+      ],
+      "tags": [
+        "Paperclip",
+        "corpus",
+        "AND-219",
+        "replay"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "E-PC10-COLLECTION-01",
+      "from": "WORK-CORPUS-RECONCILE",
+      "to": "EVIDENCE-PAPERCLIP-20261210-CURRENT-COLLECTION",
+      "type": "supported_by",
+      "reason": "Raccolta reale e confronti parziali; difetti residui hanno incarichi dedicati."
+    },
+    {
+      "id": "E-PC10-COLLECTION-02",
+      "from": "EVIDENCE-PAPERCLIP-20261210-CURRENT-COLLECTION",
+      "to": "EVIDENCE-PAPERCLIP-20261210-REPLAY-035",
+      "type": "related_to",
+      "reason": "Rettifica verificata del wrapper e prosecuzione della prova storica."
+    }
+  ]
+}

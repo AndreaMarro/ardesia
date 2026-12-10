@@ -1,5 +1,9 @@
 # Situazione osservata e prossimi incarichi
 
+## 10 dicembre 2026 · AND-219, stato corrente
+
+[Dossier con ricevute e osservazioni](evidence/paperclip-20261210/session-6/README.md). Draft #399 a 2752bd802 con wrapper 035 rettificato, 9 test locali e due riesami statici favorevoli; CI completa pendente. CI diagnostica isolata verde: 129 record C2–C6, 2004 stati e 2615 campioni; 16 ID negativi, zero nuovi. AND-268–272 circoscrivono i residui. Nessuna approvazione o pubblicazione. Gli snapshot successivi sono storici.
+
 ## Paperclip e seguito ottico — 9 dicembre 2026
 
 [Dossier e rettifica](evidence/paperclip-optics-20261209/README.md). AND-2 e AND-3 sono esecuzioni riuscite con input invariati. Il test indipendente trova 143 falsi stati «a fuoco» nell’originale; la candidata passa 1.160.166 stati UI più 17 casi. Il coordinatore riproduce il difetto in 3D, applica la sola patch a un export isolato di 1.320 file e verifica nove osservazioni candidate in 3D e Tavola 2D: tutte conformi, console senza errori registrati. I 22 casi storici e il profilo globale restano da rinnovare; nessuna approvazione scientifica implicita.

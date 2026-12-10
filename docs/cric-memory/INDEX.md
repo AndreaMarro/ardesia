@@ -4,7 +4,7 @@ Generato da `python3 bin/cric_memory.py build`; modificare i record, non questo 
 
 Situazione dichiarata: **2026-12-09**. La validazione tecnica non attesta la verità delle affermazioni.
 
-Impronta degli input: `b0fd774c6131e74ec3493dc1c98d6197263aeea9ac31a3167fb219777dbba1bd`.
+Impronta degli input: `cefa8252e7366605dd480623f362a3b67ae9483871a4e87aca15e35d890143cd`.
 
 | Nodo | Tipo | Lavoro | Prove | Accettazione |
 | --- | --- | --- | --- | --- |
@@ -144,6 +144,7 @@ Impronta degli input: `b0fd774c6131e74ec3493dc1c98d6197263aeea9ac31a3167fb219777
 | [EVIDENCE-LOCAL-AGENTS-NOT-STARTED — Avvio locale non verificato: Paperclip parziale e Desktop Commander senza dispositivi](#node-EVIDENCE-LOCAL-AGENTS-NOT-STARTED) | evidence | historical | claimed | not_applicable |
 | [EVIDENCE-PAPERCLIP-20261209 — Paperclip: incarico reale e rettifica delle inferenze](#node-EVIDENCE-PAPERCLIP-20261209) | evidence | completed | observed | not_applicable |
 | [EVIDENCE-PAPERCLIP-20261210 — Paperclip · manuale illustrato, diario e ripresa del corpus](#node-EVIDENCE-PAPERCLIP-20261210) | evidence | completed | observed | not_applicable |
+| [EVIDENCE-PAPERCLIP-20261210-CURRENT-COLLECTION — AND-219 · wrapper 035 integrato e raccolta C2–C6 verificata](#node-EVIDENCE-PAPERCLIP-20261210-CURRENT-COLLECTION) | evidence | implemented | verified | pending |
 | [EVIDENCE-PAPERCLIP-20261210-REPLAY-035 — AND-219 · replay corrente 035 e riproduzione storica](#node-EVIDENCE-PAPERCLIP-20261210-REPLAY-035) | evidence | implemented | verified | pending |
 | [EVIDENCE-PUBLIC-HEALTH — Pubblico: health conferma ac3084e0](#node-EVIDENCE-PUBLIC-HEALTH) | evidence | active | verified | not_applicable |
 | [EVIDENCE-QUADERNO-MAC-20261209 — Ricevuta sintetica browser Mac e 19 schermate](#node-EVIDENCE-QUADERNO-MAC-20261209) | evidence | completed | observed | not_applicable |
@@ -3367,6 +3368,25 @@ Collegamenti e rimandi inversi:
 - ← `supported_by` [WORK-CORPUS-RECONCILE](#node-WORK-CORPUS-RECONCILE) — AND-53 collega diagnosi, campionamento C2 e nuova raccolta 035 sulla candidata 1351da1aa. La riconciliazione completa rimane aperta.
 - ← `related_to` [EVIDENCE-PAPERCLIP-20261210-REPLAY-035](#node-EVIDENCE-PAPERCLIP-20261210-REPLAY-035) — Successivo al manuale illustrato, senza ripeterne il lavoro.
 
+<a id="node-EVIDENCE-PAPERCLIP-20261210-CURRENT-COLLECTION"></a>
+
+## EVIDENCE-PAPERCLIP-20261210-CURRENT-COLLECTION — AND-219 · wrapper 035 integrato e raccolta C2–C6 verificata
+
+Draft #399 a 2752bd802; nove test e due revisioni statiche favorevoli. CI diagnostica isolata SUCCESS: 129 record, 2004 stati, 2615 campioni; 16 ID negativi residui, zero nuovi, uno non ricompare nel confronto parziale. Cinque ticket AND-268–272. CI completa e accettazione pendenti; nessuna pubblicazione.
+
+Fonti:
+
+- [docs/cric-memory/evidence/paperclip-20261210/session-6/README.md](../../docs/cric-memory/evidence/paperclip-20261210/session-6/README.md)
+- [docs/cric-memory/evidence/paperclip-20261210/session-6/receipt.json](../../docs/cric-memory/evidence/paperclip-20261210/session-6/receipt.json)
+- [docs/cric-memory/evidence/paperclip-20261210/session-6/summary-verified.json](../../docs/cric-memory/evidence/paperclip-20261210/session-6/summary-verified.json)
+- [docs/cric-memory/evidence/paperclip-20261210/session-6/comparison-verified.json](../../docs/cric-memory/evidence/paperclip-20261210/session-6/comparison-verified.json)
+- [docs/cric-memory/evidence/paperclip-20261210/session-6/next-tickets.json](../../docs/cric-memory/evidence/paperclip-20261210/session-6/next-tickets.json)
+
+Collegamenti e rimandi inversi:
+
+- → `related_to` [EVIDENCE-PAPERCLIP-20261210-REPLAY-035](#node-EVIDENCE-PAPERCLIP-20261210-REPLAY-035) — Rettifica verificata del wrapper e prosecuzione della prova storica.
+- ← `supported_by` [WORK-CORPUS-RECONCILE](#node-WORK-CORPUS-RECONCILE) — Raccolta reale e confronti parziali; difetti residui hanno incarichi dedicati.
+
 <a id="node-EVIDENCE-PAPERCLIP-20261210-REPLAY-035"></a>
 
 ## EVIDENCE-PAPERCLIP-20261210-REPLAY-035 — AND-219 · replay corrente 035 e riproduzione storica
@@ -3385,6 +3405,7 @@ Fonti:
 Collegamenti e rimandi inversi:
 
 - → `related_to` [EVIDENCE-PAPERCLIP-20261210](#node-EVIDENCE-PAPERCLIP-20261210) — Successivo al manuale illustrato, senza ripeterne il lavoro.
+- ← `related_to` [EVIDENCE-PAPERCLIP-20261210-CURRENT-COLLECTION](#node-EVIDENCE-PAPERCLIP-20261210-CURRENT-COLLECTION) — Rettifica verificata del wrapper e prosecuzione della prova storica.
 - ← `supported_by` [WORK-CORPUS-RECONCILE](#node-WORK-CORPUS-RECONCILE) — Replay distinti e prova locale, riconciliazione generale non conclusa.
 
 <a id="node-EVIDENCE-PUBLIC-HEALTH"></a>
@@ -4469,6 +4490,7 @@ Collegamenti e rimandi inversi:
 
 - → `supported_by` [EVIDENCE-PAPERCLIP-20261209](#node-EVIDENCE-PAPERCLIP-20261209) — La diagnosi identifica una divergenza di byte; il seguito ottico resta separato dal profilo globale.
 - → `supported_by` [EVIDENCE-PAPERCLIP-20261210](#node-EVIDENCE-PAPERCLIP-20261210) — AND-53 collega diagnosi, campionamento C2 e nuova raccolta 035 sulla candidata 1351da1aa. La riconciliazione completa rimane aperta.
+- → `supported_by` [EVIDENCE-PAPERCLIP-20261210-CURRENT-COLLECTION](#node-EVIDENCE-PAPERCLIP-20261210-CURRENT-COLLECTION) — Raccolta reale e confronti parziali; difetti residui hanno incarichi dedicati.
 - → `supported_by` [EVIDENCE-PAPERCLIP-20261210-REPLAY-035](#node-EVIDENCE-PAPERCLIP-20261210-REPLAY-035) — Replay distinti e prova locale, riconciliazione generale non conclusa.
 - → `blocked_by` [EVIDENCE-CORPUS-FAILURE](#node-EVIDENCE-CORPUS-FAILURE)
 - → `supported_by` [EVIDENCE-CORPUS-PAIRED-PINS-20261206](#node-EVIDENCE-CORPUS-PAIRED-PINS-20261206)

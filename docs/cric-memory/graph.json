@@ -115,6 +115,20 @@
     },
     {
       "from": "WORK-CORPUS-RECONCILE",
+      "id": "E-PC10-COLLECTION-01",
+      "reason": "Raccolta reale e confronti parziali; difetti residui hanno incarichi dedicati.",
+      "to": "EVIDENCE-PAPERCLIP-20261210-CURRENT-COLLECTION",
+      "type": "supported_by"
+    },
+    {
+      "from": "EVIDENCE-PAPERCLIP-20261210-CURRENT-COLLECTION",
+      "id": "E-PC10-COLLECTION-02",
+      "reason": "Rettifica verificata del wrapper e prosecuzione della prova storica.",
+      "to": "EVIDENCE-PAPERCLIP-20261210-REPLAY-035",
+      "type": "related_to"
+    },
+    {
+      "from": "WORK-CORPUS-RECONCILE",
       "id": "E-PC10-REPLAY-01",
       "reason": "Replay distinti e prova locale, riconciliazione generale non conclusa.",
       "to": "EVIDENCE-PAPERCLIP-20261210-REPLAY-035",
@@ -5830,10 +5844,10 @@
   "entry_id": "PROJECT-CRIC",
   "manifest": {
     "counts": {
-      "edges": 880,
-      "nodes": 244,
-      "record_files": 12,
-      "sources": 659
+      "edges": 882,
+      "nodes": 245,
+      "record_files": 13,
+      "sources": 664
     },
     "generator": "bin/cric_memory.py",
     "inputs": [
@@ -5894,11 +5908,15 @@
         "sha256": "da3c47ab234971cc68ef363f57515fdc08776d725d8736d86928d01b29036582"
       },
       {
+        "path": "docs/cric-memory/records/92-paperclip-20261210-collection219.json",
+        "sha256": "11c7ddc2f54ab438378586794f7c9a91b70702d5edcdda761d8bfad2008cb5b2"
+      },
+      {
         "path": "docs/cric-memory/viewer.template.html",
         "sha256": "537f28ebe91737c97df35edb3279dc06f556f841581fd2d0d1de7feee10db944"
       }
     ],
-    "source_hash": "b0fd774c6131e74ec3493dc1c98d6197263aeea9ac31a3167fb219777dbba1bd"
+    "source_hash": "cefa8252e7366605dd480623f362a3b67ae9483871a4e87aca15e35d890143cd"
   },
   "nodes": [
     {
@@ -10734,6 +10752,49 @@
       "title": "Paperclip · manuale illustrato, diario e ripresa del corpus",
       "type": "evidence",
       "work_status": "completed"
+    },
+    {
+      "acceptance_status": "pending",
+      "evidence_status": "verified",
+      "id": "EVIDENCE-PAPERCLIP-20261210-CURRENT-COLLECTION",
+      "observed_at": "2026-12-10T11:06:00+01:00",
+      "recorded_at": "2026-12-10",
+      "scope": {
+        "activityCredit": 0,
+        "candidateCorpusRun": "48520968978",
+        "candidateDraftHead": "2752bd80273bcbb0533c34916cc4178eef9cafbe",
+        "diagnosticBase": "1351da1aab8c2a557db37dcc406c89f52f7bf475",
+        "diagnosticRun": "48520395081",
+        "negativeIds": 16,
+        "records": 129
+      },
+      "sources": [
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/session-6/README.md"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/session-6/receipt.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/session-6/summary-verified.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/session-6/comparison-verified.json"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/session-6/next-tickets.json"
+        }
+      ],
+      "summary": "Draft #399 a 2752bd802; nove test e due revisioni statiche favorevoli. CI diagnostica isolata SUCCESS: 129 record, 2004 stati, 2615 campioni; 16 ID negativi residui, zero nuovi, uno non ricompare nel confronto parziale. Cinque ticket AND-268–272. CI completa e accettazione pendenti; nessuna pubblicazione.",
+      "tags": [
+        "Paperclip",
+        "corpus",
+        "AND-219",
+        "replay"
+      ],
+      "title": "AND-219 · wrapper 035 integrato e raccolta C2–C6 verificata",
+      "type": "evidence",
+      "work_status": "implemented"
     },
     {
       "acceptance_status": "pending",

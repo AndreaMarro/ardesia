@@ -1394,3 +1394,8 @@ Il coordinatore riconcilia errori conclusi e pause rilasciate, conserva riserve 
 ## 10 dicembre 2026 · AND-219 replay 035
 
 [Dossier con patch e ricevute](../cric-memory/evidence/paperclip-20261210/session-5/README.md). Candidata #399 ancora 1351da1aa, ramo locale c7ccad50b. Cinque test sul nuovo consumer, undici mutazioni e sei combinazioni parziali; nove test del replay storico su d5963c823. Entrambi 378 controprove, cinque record scientifici identici e dieci osservazioni browser vincolate al rispettivo runtime. I gate originali e la raccolta storica restano intatti. La CI della base conta ancora 15 fallimenti e 27 errori; nuova CI non avviata senza integrazione. Zero richieste API nuove: riserve incerte e divergenza dei tetti osservati. AND-219 resta aperto per riesame e C2–C6; AND-21 conservato. Handoff tecnico Codex isolato e non avviato. Nessuna pubblicazione.
+
+
+## 10 dicembre 2026 · AND-219, raccolta corrente e draft
+
+[Dossier](../cric-memory/evidence/paperclip-20261210/session-6/README.md). Wrapper 035 rettificato e integrato solo nella draft #399 a 2752bd802 dopo 9 test e due riesami statici Codex favorevoli; CI completa non terminale al checkpoint. CI diagnostica 48520395081 SUCCESS, 20 gruppi e 129 record, 2004 stati, 2615 campioni. Comparatore originale: 16 ID negativi, zero nuovi, uno non ricompare; AND-268–272. Dieci moduli Paperclip respinti, nessuno integrato; regia corretta senza nuovi invii API. Nessuna pubblicazione/accettazione.
