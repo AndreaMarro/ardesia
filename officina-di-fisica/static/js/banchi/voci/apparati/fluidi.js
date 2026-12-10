@@ -47,12 +47,17 @@ export const fluidi = {
   strati(b, s) {
     const h = 0.55 + 1.25 * (s.spessore ?? 0.55);
     b.box([0, 0.13, 0], [3.4, 0.16, 1.8], c.metallo);
-    b.box([0, 0.22 + h, 0], [3.4, 0.14, 1.8], c.ocra);
+    // Keep the opaque upper plate outside the fluid domain. Profile arrows
+    // can end at the moving wall without being hidden by it.
+    b.box([0, 0.29 + h, 0], [3.4, 0.14, 1.8], c.ocra);
     b.box([0, 0.22 + h / 2, 0], [3, h, 1.48], c.acqua, 0.2);
     for (let i = 0; i <= 5; i++) {
       const f = i / 5,
-        y = 0.22 + h * f;
-      b.arrow([-1, y, 0.78], [-1 + 1.8 * s.velocita * f, y, 0.78], c.verde);
+        // Sample the actual linear profile inside the fluid. The 0.10
+        // clearance exceeds the rendered cone radius (0.0812).
+        offset = (h - 0.10) * f,
+        y = 0.22 + offset;
+      b.arrow([-1, y, 0.78], [-1 + 1.8 * s.velocita * (offset / h), y, 0.78], c.verde);
     }
     if (s.sforzo !== undefined) b.arrow([-0.7, h + 0.6, 0], [-0.7 + s.sforzo, h + 0.6, 0], c.viola);
     b.label([0, 0.57 + h, 0], s.sforzo === undefined ? 'Lastra mobile' : 'Sforzo sulla lastra');
@@ -187,7 +192,10 @@ export const fluidi = {
         [-1.4, h1],
         [1.4, h2],
       ]) {
-        b.rod([x, 1.05, 0], [x, 2.75, 0], 0.09, c.acqua, 0.25);
+        // Both Pitot tubes have a fixed common height. Only the liquid
+        // head changes with velocity; max fill on the legal grid is 2.893125.
+        const top = s.pitot ? 3.05 : 2.75;
+        b.rod([x, 1.05, 0], [x, top, 0], 0.09, c.acqua, 0.25);
         b.rod([x, 1.05, 0], [x, 1.64 + h, 0], 0.062, c.verde);
       }
     }
