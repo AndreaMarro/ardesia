@@ -207,6 +207,15 @@ try {
   await captureViewports('notebook');
   const observed=(await api('/v2/courses/C2/error-diary?page=1&minutes=5')).items.find(e=>e.run===original.id).observed;
   assert.ok(Number.isFinite(observed.assistedCorrectAt)); assert.equal(observed.transferAt,null); assert.equal(observed.delayedAt,null);
+  await page.locator('[data-native-diary][data-run="'+original.id+'"]').click();
+  const selectedCase = page.locator('.diary-entry[open][data-run="'+original.id+'"]');
+  await selectedCase.waitFor();
+  assert.equal(await selectedCase.locator('[data-diario-retest]').count(), 1);
+  assert.ok(await selectedCase.locator('[data-diario-retest]').isVisible());
+  await selectedCase.locator('[data-diario-retest]').click();
+  await page.locator('#response input[name=value]').waitFor();
+  assert.equal((await api('/run/'+original.id)).items[0].answer,'-804');
+  await visit('quaderno');
   record('Assisted correct answer remains distinct from independent and delayed transfer');
   const readerSource = (await api('/course/C2')).items.find(item=>item.kind==='lesson' && item.course==='C2');
   assert.ok(readerSource,'C2 catalogue must expose a reading destination');

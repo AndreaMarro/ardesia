@@ -70,8 +70,9 @@ async function today() {
       ${link('Continua l’attività', 'prova/' + encodeURIComponent(active.id), true)}</section>`;
   } else if (suggestion) {
     const { entry, course } = suggestion;
+    const retryAfterHelp = entry.retryAvailable && evidenceLabel(entry).key === 'assisted' && entry.next.step === 'explanation';
     task = `<section class="student-suggestion"><p class="student-kicker">Una ripresa dal tuo quaderno</p>${stateTag(entry)}<h2>${esc(entry.title)}</h2>
-      <p>${esc(entry.next.reason)}</p>${entryLink(entry, course, 'Riprendi da qui', true)}
+      <p>${retryAfterHelp ? 'Rileggi il passaggio, poi scegli «Prova un caso diverso». Prima di aprire un aiuto, prova a impostarlo da solo.' : esc(entry.next.reason)}</p>${entryLink(entry, course, retryAfterHelp ? 'Apri il passaggio nel quaderno' : 'Riprendi da qui', true)}
       <p class="student-note">Sessione orientativa: 5 minuti. Puoi cambiare attività o tempo nel diario.</p></section>`;
   } else {
     task = `<section class="student-suggestion"><p class="student-kicker">Cominciamo</p><h2>Parti da un esempio.</h2><p>Non ci sono ancora passaggi da riprendere nel diario. Scegli un argomento o prova il metodo: una prima risposta non diventa una diagnosi della tua preparazione.</p>${link('Prova un primo passo', 'metodo', true)}</section>`;

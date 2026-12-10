@@ -45,6 +45,8 @@ function card(entry, index, course, selected) {
   ].filter(Boolean);
   const retry = action(entry, 'retry', index, course);
   const next = action(entry, entry.next.step, index, course, true);
+  const showRetry = retry && entry.next.step !== 'retry' &&
+    Number.isFinite(evidence.assistedCorrectAt) && !Number.isFinite(evidence.transferAt);
   const familiar = entry.retryAvailable && !entry.retryFresh ? 'Hai già incontrato questo esercizio nel quaderno.' : '';
   return `<details class="diary-entry" name="diary-cases" data-diario-item="${index}" data-run="${esc(entry.run)}" data-index="${entry.index}"${selected ? ' open' : ''}>
     <summary><span class="diary-date">${esc(date(entry.at))}</span><strong>${esc(entry.title)}</strong></summary>
@@ -52,11 +54,12 @@ function card(entry, index, course, selected) {
       <p class="small">È un’indicazione associata al quesito, non una causa accertata del tuo errore.</p>
       ${question?.id === 'C2-Q044' ? '<section class="c2-help" data-c2-diary-help></section>' : ''}
       <p class="diary-why">${esc(entry.next.reason)} ${entry.next.step === 'retry' ? familiar : ''}</p>${next}
+      ${showRetry ? `<p class="small">Quando sei pronto, prova senza indizi. La risposta precedente resta nel quaderno. ${familiar}</p>${retry}` : ''}
       ${submitted}<details class="diary-steps"><summary>Passaggi del recupero</summary>
         <ol>${resourceStep('prerequisite', 'Prerequisito')}${resourceStep('explanation', 'Spiegazione')}${resourceStep('representation', 'Rappresentazione')}
           <li><strong>Spiega il passaggio.</strong> A voce o su carta, indica quale grandezza controlli e perché.</li>
-          <li><strong>Verifica autonoma.</strong> ${retry || 'In questa edizione manca un’altra famiglia disponibile.'}
-          ${familiar}</li></ol>
+          <li><strong>Verifica autonoma.</strong> ${showRetry ? 'Usa «Prova un caso diverso» sopra.' : retry || 'In questa edizione manca un’altra famiglia disponibile.'}
+          ${showRetry ? '' : familiar}</li></ol>
       </details>
       <details class="diary-steps"><summary>Tentativi e aiuti</summary><ul>${history.map(t => '<li>' + esc(t) + '</li>').join('')}</ul></details>
       <p class="diary-review">${evidence.reviewedAt !== null ? 'Ripasso registrato il ' : 'Riprova dal '}${day.format((evidence.reviewedAt ?? evidence.due) * 1000)}</p>
@@ -76,7 +79,8 @@ export async function diaryPage(course, page = '1', minutes = '5') {
     return;
   }
   course ||= (owned.find(c => c.includes?.length) || owned[0]).id;
-  const base = '/v1/courses/' + encodeURIComponent(course) + '/error-diary';
+  const resourcePath = '/courses/' + encodeURIComponent(course) + '/error-diary';
+  const base = (studentShell ? '/v2' : '/v1') + resourcePath;
   const result = await api(base + '?' + new URLSearchParams({ page, minutes }));
   const saved = history.state?.diary;
   const reopened = saved?.session === state.draftSession && result.items.findIndex(a => a.run === saved.run && a.index === saved.index);
@@ -123,7 +127,7 @@ export async function diaryPage(course, page = '1', minutes = '5') {
       const index = Number(btn.dataset.diarioRetest), item = result.items[index];
       remember(index);
       if (!tokens.has(index)) tokens.set(index, globalThis.crypto?.randomUUID?.() || 'r' + Date.now().toString(36) + Math.random().toString(36).slice(2));
-      const attempt = await api(base + '/retest', { run:item.run, index:item.index, requestId:tokens.get(index) });
+      const attempt = await api('/v1' + resourcePath + '/retest', { run:item.run, index:item.index, requestId:tokens.get(index) });
       go('prova/' + encodeURIComponent(attempt.id));
     });
   }
