@@ -57,7 +57,7 @@ Per il manuale e le fonti bibliografiche rimane il [dossier canonico archiviato 
 
 ## Prove osservate
 
-Esecuzione locale finale: 11 dicembre 2026, 00:23 Europe/Rome. Il comando del campione è stato eseguito alle 00:22; le ricevute riportano l'istante esatto.
+Prima esecuzione locale: 11 dicembre 2026, 00:23 Europe/Rome. Il comando del campione è stato eseguito alle 00:22; le ricevute riportano l'istante esatto.
 
 | Prova | Esito | Portata |
 |---|---|---|
@@ -108,3 +108,23 @@ Su incarico del coordinatore, sono stati rigenerati i tre derivati con il comand
 Il diff di `inventario-record.csv` riguarda esattamente sei righe: versioni, consegne dove precisate, numero di blocchi/formule, provenienza editoriale e impronte. `inventario-copertura.csv` cambia una sola riga, aggiornando la consegna di C6-Q053. `inventario.md` aggiunge i sei ID all'elenco **«Riferimenti da ricontrollare»**. Il criterio scientifico è quindi conservato: le nuove versioni richiedono controllo, non ereditano automaticamente una certificazione.
 
 La #405 è stata riletta alla head `25965bf8da689883f7a1a4ac28bbf629ae65b52a`: i suoi quattro file modificati non includono i tre inventari né i sei JSON di questa candidata. Non è stato osservato un conflitto fra i diff; non è stato eseguito un merge. Se il collector cambia quei file in seguito, la versione combinata dovrà essere nuovamente rigenerata e verificata.
+
+## Produttori editoriali e CI · aggiornamento 11 dicembre 2026, 00:39 Europe/Rome
+
+Il successivo collaudo della head `1b6605f1943c51ad48df45b008d3605a62610506` ha superato validator, formule e controllo dei tre inventari, poi ha individuato una vera incoerenza: il produttore C1 riproponeva la vecchia spiegazione di C1-Q009. Il [log del job](https://github.com/AndreaMarro/ardesia/actions/runs/48673215613/job/149604574111) conserva l'assert fallito. L'assert di uguaglianza fra sorgente e scheda distribuita è rimasto invariato.
+
+Sono stati aggiornati i quattro punti editoriali effettivi: C1-Q009 in `tools/c12_meccanica.py`, C2-Q051 in `tools/c12_fluidi.py`, C3-Q051 in `tools/c34_qtermo.py`, C4-Q051 in `tools/c34_qelettro.py`. I testi sono scritti nelle chiamate di costruzione originali e la versione passa a 2. Nessun produttore legge il JSON distribuito per sovrascrivere a posteriori il risultato. Il generatore C2 ha inoltre ripristinato il formato decimale originale della tolleranza `0.00002`, che la prima serializzazione della candidata aveva scritto `2e-05`: il valore e il criterio di correzione sono identici.
+
+La ricevuta [producer-verification.json](producer-verification.json) documenta il confronto in due directory temporanee fra produttori della base e della candidata. Su **520 record generati C1–C4**, cambiano soltanto i quattro record indicati; ciascuno coincide esattamente con il corrispondente JSON candidato. Per C1 e C2 anche l'intero file serializzato coincide con l'output dell'assemblatore. C3 coincide ora su tutti i record. C4 conserva una divergenza preesistente nei blocchi di **C4-Q055**, presente già confrontando produttore e JSON della base: quel quesito estraneo alla modifica resta identico, e non si dichiara riproducibilità integrale di C4. Il sorgente C3 aveva già una spiegazione diversa dal JSON di C3-Q051; l'allineamento del record interessato elimina quella divergenza.
+
+C5 e C6 sono letti direttamente dai loro JSON dal controllo originale `tools/c56_audit.py`; questa candidata non introduce un secondo generatore per essi. Il confronto con i sei file della base è stato ripetuto e conferma che gli altri record, le risposte, le opzioni e le tolleranze sono invariati.
+
+| Comando o prova | Esito osservato alle 00:38 Europe/Rome | Portata |
+|---|---|---|
+| `python3 tools/c12_audit.py` | PASS; 103 chiavi numeriche, 60 risultati in 40 esempi | Confronto completo fra produttori e JSON C1/C2, anche nella serializzazione; audit originale senza modifiche. |
+| `python3 tools/c34_audit.py` | PASS; 94 risposte numeriche, 35 esempi quantitativi e 5 qualitativi | Ricalcoli e controlli originali. I due SVG delle curve p–V usati dal controllo hanno gli stessi blob Git della base. |
+| Confronto dei produttori prima/dopo | PASS sui quattro record interessati e sulla conservazione degli altri 516 record generati | La divergenza preesistente C4-Q055 è esplicitata nella ricevuta; non viene nascosta da un'eccezione nel generatore. |
+| `verify-samples.py` | PASS ripetuto | Le nuove impronte, incluso il formato canonico C2, sono in `verification.json`. |
+| `python3 tools/inventario.py` | PASS ripetuto; 991 record, 105 obiettivi, 38 punti MUR, 0 riferimenti assenti | Tutti e tre gli output hanno esattamente gli stessi blob della precedente rigenerazione. |
+
+Il controllo GitHub sulla nuova head va letto dopo il commit: gli esiti delle head precedenti restano storici. Nessun esito di ricalcolo automatico equivale a revisione scientifica completa dei 606 quesiti, ad approvazione umana o a distribuzione.
