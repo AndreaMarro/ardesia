@@ -1,0 +1,671 @@
+% Fisica per Medicina - Semestre filtro | Ardesia, edizione 2026/27. Sorgente autonomo per pdfLaTeX.
+\documentclass[11pt]{article}
+\usepackage[paperwidth=153mm,paperheight=224mm,left=15mm,right=15mm,top=11mm,bottom=11mm,noheadfoot]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo,helvet,microtype}
+\usepackage{tikz}
+\usetikzlibrary{calc,arrows.meta,decorations.pathmorphing,patterns,angles,quotes}
+\usepackage{graphicx,xcolor}
+\usepackage[unicode,pdfencoding=auto,hidelinks,bookmarksopen=false,pdfstartview=Fit,pdflang=it-IT]{hyperref}
+\usepackage{bookmark}
+\usepackage{ragged2e}
+\definecolor{ink}{HTML}{142936}
+\definecolor{accent}{HTML}{006761}
+\definecolor{muted}{HTML}{485F6A}
+\definecolor{warm}{HTML}{B04421}
+\definecolor{cream}{HTML}{F8F5EB}
+\definecolor{lime}{HTML}{D4F37B}
+\definecolor{paper}{HTML}{FFFFFC}
+\colorlet{pale}{accent!9!paper}
+\pagestyle{empty}\setlength{\parindent}{0pt}\setlength{\parskip}{0pt}
+\hyphenpenalty=10000\exhyphenpenalty=1500\emergencystretch=2em
+\pretolerance=1200\tolerance=2400
+\newcommand{\sans}[2]{\sffamily\fontsize{#1}{#2}\selectfont}
+\newcommand{\tagg}[1]{{\sans{8.2}{10}\bfseries\textls[95]{#1}}}
+\newcommand{\jump}[2]{\hyperlink{#1}{\textcolor{accent}{#2}}}
+\newcommand{\web}[2]{\href{#1}{\textcolor{accent}{#2\kern.12em\raisebox{.17em}{\scriptsize$\nearrow$}}}}
+\newcommand{\ruleline}{\par\nointerlineskip{\color{ink!21}\hrule height .45pt}\nointerlineskip}
+\newcommand{\change}[1]{\definecolor{accent}{HTML}{#1}\colorlet{pale}{accent!9!paper}}
+\newcommand{\head}[4]{\noindent\hbox to\linewidth{\jump{go5}{\tagg{CRIC}}\hspace{7pt}{\color{muted}\tagg{/}}\hspace{7pt}\jump{#1}{\tagg{#2}}\hfill\tagg{#3}\hspace{9pt}\jump{#4}{\tagg{INDICE}}}\par\vskip 6pt\ruleline\vskip 12pt}
+\newcommand{\titleline}[2]{\begingroup\sans{#1}{#1}\bfseries\setbox2=\hbox{#2}\ifdim\wd2>\linewidth\resizebox{\linewidth}{!}{\box2}\else\box2\fi\par\endgroup}
+\newcommand{\banner}[2]{{\color{accent}\tagg{#1}}\par\vskip7pt\titleline{21}{#2}\vskip 9pt}
+\newcommand{\sub}[1]{{\color{accent}\sffamily\bfseries #1}\hspace{.42em}\ignorespaces}
+\newcommand{\ex}[1]{{\color{warm}\sffamily\bfseries #1}\hspace{.42em}\ignorespaces}
+\newcommand{\fig}[1]{\par\begingroup\centering\vskip3pt\setbox2=\hbox{\begin{tikzpicture}[font=\sffamily\fontsize{9}{10}\selectfont,>=Stealth,draw=ink,text=ink,line cap=round,line join=round]#1\end{tikzpicture}}\hbox to \linewidth{\hfil\ifdim\wd2>\linewidth\resizebox{\linewidth}{!}{\box2}\else\box2\fi\hfil}\par\endgroup}
+\renewcommand{\check}[2]{\par\vskip 5pt\nointerlineskip\begingroup\setlength{\fboxsep}{8pt}\colorbox{pale}{\parbox{\dimexpr\linewidth-16pt\relax}{\raggedright\setlength{\parskip}{4pt}\textcolor{accent}{\tagg{PROVA}}\enspace #1\par{\color{muted}\textbf{Risposta}\enspace #2}}}\par\endgroup}
+\newcommand{\nav}[4]{\vfill\ruleline\vskip7pt\hbox to \linewidth{\sans{8.5}{10}\bfseries #1\hfill#2}\vskip5pt\hbox to \linewidth{\sans{8.5}{10}\bfseries #3\hfill#4\hspace{9pt}{\color{ink}\thepage}}\par}
+\newcommand{\plainfoot}[2]{\vfill\ruleline\vskip7pt\hbox to\linewidth{\sans{9}{11}\bfseries #1\hfill#2\hspace{10pt}\thepage}\par}
+\newcommand{\markpage}[3]{\clearpage\hypertarget{#1}{}\bookmark[level=#2,dest=#1]{#3}\vspace*{-\baselineskip}\par}
+\newcommand{\matter}[4]{\begingroup\fontsize{#1}{#2}\selectfont\setlength{\parskip}{#3pt}
+\abovedisplayskip=6pt\belowdisplayskip=4pt\abovedisplayshortskip=4pt\belowdisplayshortskip=3pt
+\setbox0=\vbox{\hsize=\linewidth\raggedright\rightskip=0pt plus 2.8em\parfillskip=0pt plus 1fil\relax #4\par}
+\typeout{BOXMAP: \thepage: \the\ht0+\the\dp0}\box0\endgroup}
+\newcommand{\indgap}{2.9pt}\newcommand{\idx}[3]{\par\hbox to\linewidth{\sans{10.2}{12}\jump{#1}{\makebox[24pt][l]{\bfseries #2}#3}\hfill\jump{#1}{$\rightarrow$}}\vskip\indgap}
+\newcommand{\bookrow}[4]{\par\noindent\hbox to\linewidth{\sans{10.6}{12}\bfseries\jump{#1}{#2}\hfill\textcolor{muted}{\sans{8.4}{10}#3}}\par\vskip2pt{\raggedright #4\par}\vskip 9pt}
+\newcommand{\minor}[1]{\par\vskip6pt{\color{warm}\tagg{#1}}\par\vskip5pt}
+\newcommand{\itemq}[2]{\par\textcolor{accent}{\sffamily\bfseries #1}\enspace #2\par}
+\newcommand{\opt}[2]{\textcolor{accent}{\sffamily\bfseries #1}\,#2\hspace{.55em plus .2em}}
+\newcommand{\ask}[2]{\par\noindent\hypertarget{q#1}{}\textcolor{accent}{\sffamily\bfseries #1}\enspace #2\par}
+\newcommand{\ans}[3]{\par\noindent\hypertarget{r#1}{}\jump{q#1}{\sffamily\bfseries #1\enspace #2}\enspace #3\par}
+\newcommand{\blank}{\rule{1.65cm}{.5pt}}
+\newcommand{\note}[1]{\par{\color{muted}\sans{9.6}{12.2}\raggedright#1\par}}
+\newcommand{\ways}[6]{\vfill\ruleline\vskip 6pt\hbox to\linewidth{\sans{8.5}{10}\bfseries #1\hfill #2}\vskip 5pt\hbox to\linewidth{\sans{8.5}{10}\bfseries #3\hfill #4}\vskip5pt\hbox to\linewidth{\sans{8.5}{10}\bfseries #5\hfill #6\hspace{10pt}\thepage}\par}
+\newcommand{\bookrowplain}[3]{\par\noindent\hbox to\linewidth{\sans{10.2}{12}\bfseries #1\hfill\textcolor{muted}{\sans{8.4}{10}#2}}\par\vskip2pt{\raggedright #3\par}\vskip 8pt}
+\hypersetup{pdftitle={Fisica per Medicina - Semestre filtro 2026/27 - C5 Onde, ottica e radiazioni},pdfsubject={Semestre filtro (semestre aperto) 2026/27, meccanica, fluidi, termodinamica, campi, onde e radiazioni}}
+\begin{document}
+\color{ink}
+\definecolor{lime}{HTML}{FFAECF}
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture,overlay,x=1mm,y=1mm]
+\begin{scope}[shift={(current page.south west)}]
+\clip (0,0) rectangle (153,224);
+\fill[ink] (0,0) rectangle (153,224);
+\node[anchor=west,inner sep=0pt,text=cream] at (13,212) {\tagg{ARDESIA\hspace{6pt}/\hspace{6pt}CRIC}};
+\node[anchor=east,inner sep=0pt,text=cream] at (140,212) {\tagg{A MENTE\hspace{6pt}/\hspace{6pt}2026/27}};
+\fill[lime] (13,182) rectangle (140,201);
+\node[anchor=west,inner sep=0pt,text=ink] at (17,191.5) {\sans{25}{26}\bfseries\textls[15]{SEMESTRE FILTRO}};
+\node[anchor=west,inner sep=0pt,text=cream] at (12,164) {\sans{68}{70}\bfseries\textls[-45]{Fisica}};
+\node[anchor=west,inner sep=0pt,text=cream] at (13,143) {\sans{37}{39}\bfseries\textls[-32]{per Medicina}};
+\draw[cream!35!ink,line width=.55pt] (13,130)--(140,130);
+\node[anchor=west,inner sep=0pt,text=lime] at (13,121) {\tagg{MICROCORSO C5\hspace{8pt}/\hspace{8pt}UNITÀ MUR 4 + 7}};
+\node[anchor=west,inner sep=0pt,text=cream] at (13,103) {\sans{29}{31}\bfseries\textls[-30]{Onde, ottica}};
+\node[anchor=west,inner sep=0pt,text=cream] at (13,89) {\sans{29}{31}\bfseries\textls[-30]{e radiazioni}};
+\node[anchor=west,inner sep=0pt,text=lime] at (13,69) {\sans{16}{18}\bfseries Capire. Ragionare. Risolvere.};
+\fill[cream] (0,0) rectangle (153,46);
+\node[anchor=west,inner sep=0pt,text=ink] at (13,35) {\tagg{PROGRAMMA MUR\hspace{8pt}/\hspace{8pt}2026/27}};
+\draw[ink!25!cream,line width=.5pt] (13,29)--(140,29);
+\node[anchor=west,inner sep=0pt,text=ink] at (13,20) {\sans{11.5}{14}\bfseries Teoria da zero. Esempi guidati. Calcoli a mente.};
+\node[anchor=west,inner sep=0pt,text=ink] at (13,10.5) {\sans{8.8}{11} Edizione per il semestre aperto 2026/27};
+\node[anchor=east,inner sep=0pt,text=ink] at (140,12) {\hyperlink{go5}{\sans{20}{22}$\longrightarrow$}};
+\end{scope}
+\end{tikzpicture}\null\clearpage
+\begingroup
+
+\endgroup
+\change{92506B}
+\begingroup
+
+\markpage{go5}{0}{C5 / Onde, ottica e radiazioni}\head{go5}{FISICA A MENTE}{C5}{idx5}\banner{QUATTRO INCONTRI DA 90 MINUTI}{Onde, ottica e radiazioni}
+\fontsize{11}{14.4}\selectfont\raggedright
+\sub{Quanto puoi sapere da un solo segnale?} Una traccia cambia significato se l’asse orizzontale mostra il tempo anziché la posizione. Leggi le unità prima di misurare la distanza fra i picchi. Per i raggi luminosi traccia sempre la normale.\par\vskip12pt
+\bookrow{u5t1}{1\quad Onde e suono}{01 -- 07}{Confronta i tempi di ritorno di due echi.\enspace \jump{u5l1}{Apri il laboratorio}.}
+\bookrow{u5t8}{2\quad Ottica geometrica}{08 -- 13}{Prevedi dove spostare una lente per rimettere a fuoco.\enspace \jump{u5l2}{Apri il laboratorio}.}
+\bookrow{u5t14}{3\quad Spettro e assorbimento}{14 -- 19}{Calcola l’effetto di una diluizione sull’assorbimento.\enspace \jump{u5l3}{Apri il laboratorio}.}
+\bookrow{u5t20}{4\quad Radioattività e ionizzazione}{20 -- 25}{Isola il contributo del decadimento radioattivo.\enspace \jump{u5l4}{Apri il laboratorio}.}
+\minor{PER CONTROLLARE IL METODO}
+Spessore di assorbimento ed emivita producono sequenze simili. Quale variabile cambia sui due assi orizzontali? \jump{u5t18}{Riprendi il passaggio}.\par\vskip9pt\note{I dati di laboratorio sono esempi didattici. Le applicazioni al corpo umano usano modelli semplificati. \jump{form5}{Formulario} \quad \jump{bib5}{Letture e simulazioni} \quad \jump{norme}{Programma MUR}}\plainfoot{\jump{idx5}{Indice del quaderno}}{\jump{u5t1}{Inizia la prima lezione}}
+
+\markpage{idx5}{1}{Indice 1 · Onde, ottica e radiazioni}\head{go5}{FISICA A MENTE}{C5}{go5}\banner{INDICE}{Onde, ottica e radiazioni}
+\renewcommand{\indgap}{.55pt}
+\vskip5pt\hbox to \linewidth{\color{warm}\tagg{1\quad ONDE E SUONO}\hfill \jump{u5l1}{\tagg{LAB 1}}}\vskip5pt
+\idx{u5t1}{01}{Da un'oscillazione a un segnale}
+\idx{u5t2}{02}{Una fotografia e un cronometro}
+\idx{u5t3}{03}{Due onde arrivano nello stesso punto}
+\idx{u5t4}{04}{L'energia che attraversa una superficie}
+\idx{u5t5}{05}{Il suono nei fluidi e il tempo di eco}
+\idx{u5t6}{06}{Ogni dieci decibel un fattore dieci}
+\idx{u5t7}{07}{Doppler, contare i fronti in arrivo}
+\vskip5pt\hbox to \linewidth{\color{warm}\tagg{2\quad OTTICA GEOMETRICA}\hfill \jump{u5l2}{\tagg{LAB 2}}}\vskip5pt
+\idx{u5t8}{08}{Una normale per tre raggi}
+\idx{u5t9}{09}{La luce cambia velocità e direzione}
+\idx{u5t10}{10}{Costruire l'immagine con due raggi}
+\idx{u5t11}{11}{L'oggetto a ventisette centimetri}
+\idx{u5t12}{12}{Il segno dell'ingrandimento}
+\idx{u5t13}{13}{Guardare attraverso una lente}
+\vskip5pt\hbox to \linewidth{\color{warm}\tagg{3\quad SPETTRO E ASSORBIMENTO}\hfill \jump{u5l3}{\tagg{LAB 3}}}\vskip5pt
+\idx{u5t14}{14}{Un'onda che viaggia anche nel vuoto}
+\idx{u5t15}{15}{Dal segnale radio ai raggi gamma}
+\idx{u5t16}{16}{L'energia di un singolo fotone}
+\idx{u5t17}{17}{Contare i fotoni in un impulso}
+\idx{u5t18}{18}{Attraversare strati assorbenti}
+\idx{u5t19}{19}{Dalla trasmittanza alla concentrazione}
+\vskip5pt\hbox to \linewidth{\color{warm}\tagg{4\quad RADIOATTIVITÀ E IONIZZAZIONE}\hfill \jump{u5l4}{\tagg{LAB 4}}}\vskip5pt
+\idx{u5t20}{20}{Contare protoni e neutroni}
+\idx{u5t21}{21}{Beta e gamma, cosa cambia nel nucleo}
+\idx{u5t22}{22}{Attività e nuclei ancora presenti}
+\idx{u5t23}{23}{L'orologio delle emivite}
+\idx{u5t24}{24}{Quando un fotone può ionizzare}
+\idx{u5t25}{25}{Verifica finale su onde e radiazioni}
+\plainfoot{\jump{go5}{Percorso}}{\jump{form5}{Formulario}}
+\endgroup
+
+% 5t1 / Da un'oscillazione a un segnale
+\markpage{u5t1}{2}{Da un'oscillazione a un segnale}
+\head{idx5}{C5~~ONDE E RADIAZIONI}{MUR~~U4}{idx5}
+\banner{C5.01\quad/\quad ONDE E SUONO}{Da un'oscillazione a un segnale}
+\typeout{UNIT=5t1}\matter{11.9}{16.2}{7.5}{
+Appoggia idealmente una punta su un foglio che scorre a velocità costante. Se la punta oscilla su e giù, sul foglio appare una traccia periodica. Il tratto fra due massimi consecutivi rappresenta il tempo necessario per compiere un ciclo completo.
+
+\sub{L'oscillatore armonico} Una massa $m$ appesa a una molla ideale oscilla intorno alla posizione di equilibrio. Misurando lo spostamento $y$ da quella posizione, la forza risultante di richiamo vale $-ky$, con $k$ in $\mathrm{N/m}$. Senza attrito la posizione nel tempo segue una sinusoide.
+\[ y(t)=A\cos(\omega t+\varphi),\qquad \omega=2\pi f=\frac{2\pi}{T}. \]
+L'ampiezza $A$ è lo spostamento massimo in modulo. La fase iniziale $\varphi$ indica da quale punto del ciclo parti. Il periodo $T$ si misura in secondi, la \jump{u5t2}{frequenza} $f$ in cicli al secondo, cioè hertz. La pulsazione $\omega$ indica radianti al secondo.
+
+\ex{Leggere la traccia} Fra il primo e il sesto massimo trascorrono $20\,\mathrm{ms}$. Conta cinque intervalli. Hai $T=4\,\mathrm{ms}$, $f=1/0{,}004=250\,\mathrm{Hz}$ e $\omega=500\pi\,\mathrm{rad/s}$.
+
+\check{La punta oscilla fra $-3$ e $+3\,\mathrm{mm}$. Quanto valgono l'ampiezza e il tempo fra un massimo e il minimo successivo?}{L'ampiezza è $3\,\mathrm{mm}$. Per passare da un estremo all'altro basta mezzo periodo, ossia $2\,\mathrm{ms}$.}
+}
+\ways{\jump{u5t2}{C5.02\enspace Una fotografia e un cronometro}}{\jump{u5l1}{Laboratorio 1}}{\jump{u5t6}{C5.06\enspace Ogni dieci decibel un fattore dieci}}{\jump{form5}{Formulario}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/10-4-simple-harmonic-motion-a-special-periodic-motion/}{Douglas 1107 · 10.4}}{\jump{idx5}{$\leftarrow$}\quad \jump{bib5}{Fonti}\quad \jump{u5t2}{$\rightarrow$}}
+
+% 5t2 / Una fotografia e un cronometro
+\markpage{u5t2}{2}{Una fotografia e un cronometro}
+\head{idx5}{C5~~ONDE E RADIAZIONI}{MUR~~U4}{idx5}
+\banner{C5.02\quad/\quad ONDE E SUONO}{Una fotografia e un cronometro}
+\typeout{UNIT=5t2}\matter{11.6}{15.6}{7}{
+Scuoti periodicamente l'estremità di una corda tesa. Una tacca sulla corda oscilla in verticale mentre la cresta viaggia in orizzontale. È un'onda trasversale. Il mezzo materiale trasmette la perturbazione e l'energia attraverso le interazioni fra punti vicini.
+
+\fig{\draw[ink,->] (-.3,0)--(8.1,0) node[right] {$x$};\draw[accent,very thick,domain=0:7.4,samples=100] plot (\x,{.64*sin(100*\x)});\draw[ink,<->] (.9,1.03)--(4.5,1.03) node[midway,above] {$\lambda$};\fill[warm] (5.4,0) circle (.06);\draw[warm,<->,thick] (5.4,-.75)--(5.4,.75);\draw[accent,thick,->] (6,.97)--(7.4,.97) node[midway,above] {$v$};}
+
+\sub{Seguire la fase} A tempo fissato la distanza fra creste consecutive è la lunghezza d'onda $\lambda$. A posizione fissata le vedi passare ogni periodo $T$. Una forma armonica diretta verso $x$ crescenti è
+\[ y(x,t)=A\cos(kx-\omega t+\varphi),\quad k=2\pi/\lambda. \]
+Il numero d'onda $k$ è in radianti al metro. Una cresta mantiene fase costante, quindi $v=\omega/k=\lambda f$. Cambiando il segno relativo fra $kx$ e $\omega t$ inverti la propagazione.
+
+\ex{Dalla foto al moto} Con $\lambda=30\,\mathrm{cm}$ e $f=20\,\mathrm{Hz}$ ottieni $v=0{,}30\cdot20=6\,\mathrm{m/s}$.
+
+\check{In $0{,}15\,\mathrm s$ quanti cicli compie la tacca e quanto avanza una cresta?}{La tacca compie $20\cdot0{,}15=3$ cicli. La cresta avanza di tre lunghezze d'onda, cioè $90\,\mathrm{cm}$.}
+}
+\ways{\jump{u5t1}{C5.01\enspace Da un'oscillazione a un segnale}}{\jump{u5l1}{Laboratorio 1}}{\jump{u5t5}{C5.05\enspace Il suono nei fluidi e il tempo di eco}}{\jump{form5}{Formulario}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/11-1-waves/}{Douglas 1107 · 11.1}}{\jump{u5t1}{$\leftarrow$}\quad \jump{bib5}{Fonti}\quad \jump{u5t3}{$\rightarrow$}}
+
+% 5t3 / Due onde arrivano nello stesso punto
+\markpage{u5t3}{2}{Due onde arrivano nello stesso punto}
+\head{idx5}{C5~~ONDE E RADIAZIONI}{MUR~~U4}{idx5}
+\banner{C5.03\quad/\quad ONDE E SUONO}{Due onde arrivano nello stesso punto}
+\typeout{UNIT=5t3}\matter{11.9}{16.2}{7.5}{
+Due impulsi si incontrano su una corda. Uno solleverebbe un punto di $4\,\mathrm{mm}$, l'altro lo abbasserebbe di $3\,\mathrm{mm}$. Nell'istante dell'incontro osservi $+1\,\mathrm{mm}$. Nel regime lineare si sommano gli spostamenti con il loro segno. Dopo l'incontro gli impulsi continuano a propagarsi.
+
+\sub{Interferenza} Due sorgenti coerenti emettono onde della stessa \jump{u5t2}{frequenza} con differenza di fase stabile. Se partono in fase e attraversano lo stesso mezzo omogeneo, la differenza fra i cammini percorsi $\Delta r$ determina lo sfasamento all'arrivo, in assenza di ulteriori cambiamenti di fase.
+\[ \Delta\varphi=2\pi\,\frac{\Delta r}{\lambda}. \]
+Un numero intero di lunghezze d'onda produce interferenza costruttiva. Aggiungendo mezza lunghezza d'onda ottieni interferenza distruttiva. La cancellazione completa richiede anche ampiezze uguali e oscillazioni lungo la stessa direzione.
+
+\ex{Due altoparlanti} Con $\lambda=40\,\mathrm{cm}$, percorsi di $180$ e $240\,\mathrm{cm}$ differiscono di $60\,\mathrm{cm}$, pari a $1{,}5\lambda$. I contributi di pressione arrivano in opposizione di fase. Il minimo locale è compatibile con massimi in altre posizioni.
+
+\check{Nel punto di minimo le ampiezze di pressione sono $5$ e $3\,\mathrm{Pa}$. Qual è l'ampiezza risultante? E in fase?}{In opposizione resta $|5-3|=2\,\mathrm{Pa}$. In fase le ampiezze si sommano e danno $8\,\mathrm{Pa}$.}
+}
+\ways{\jump{u5t2}{C5.02\enspace Una fotografia e un cronometro}}{\jump{u5l1}{Laboratorio 1}}{\jump{u5t4}{C5.04\enspace L'energia che attraversa una superficie}}{\jump{form5}{Formulario}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/11-2-superposition-and-interference/}{Douglas 1107 · 11.2}}{\jump{u5t2}{$\leftarrow$}\quad \jump{bib5}{Fonti}\quad \jump{u5t4}{$\rightarrow$}}
+
+% 5t4 / L'energia che attraversa una superficie
+\markpage{u5t4}{2}{L'energia che attraversa una superficie}
+\head{idx5}{C5~~ONDE E RADIAZIONI}{MUR~~U4}{idx5}
+\banner{C5.04\quad/\quad ONDE E SUONO}{L'energia che attraversa una superficie}
+\typeout{UNIT=5t4}\matter{12.15}{16.65}{8}{
+Un'onda su una corda mette in movimento piccoli tratti e li deforma. L'energia trasportata comprende una parte cinetica e una elastica. Per misurare quanta ne arriva a un ricevitore, considera sia la durata del segnale sia la superficie investita.
+
+\sub{Dalla potenza all'intensità} Se l'energia $\Delta E$ attraversa una superficie in $\Delta t$, la potenza media è $P=\Delta E/\Delta t$ in watt. Una distribuzione uniforme su un'area $S$ perpendicolare alla propagazione dà un'intensità media $I=P/S$ in $\mathrm{W/m^2}$.
+\[ I(r)=\frac{P_{\rm sorgente}}{4\pi r^2}. \]
+La formula vale per una sorgente puntiforme isotropa in un mezzo senza perdite. La stessa potenza attraversa sfere sempre più grandi. Un fascio focalizzato richiede di conoscere come varia la sua sezione.
+
+\ex{Un piccolo ricevitore} Una sorgente emette $8\pi\,\mathrm W$. A $2\,\mathrm m$ l'intensità vale $8\pi/(16\pi)=0{,}5\,\mathrm{W/m^2}$. Su $4\,\mathrm{cm^2}$ orientati frontalmente arrivano $0{,}5\cdot4\cdot10^{-4}=2\cdot10^{-4}\,\mathrm W$. In $5\,\mathrm s$ arrivano $10^{-3}\,\mathrm J$.
+
+\check{Porti il ricevitore da $2$ a $6\,\mathrm m$. Per raccogliere la stessa energia, per quanto tempo devi osservare?}{Triplicando la distanza l'intensità scende a un nono. Servono nove volte i $5\,\mathrm s$ iniziali, cioè $45\,\mathrm s$.}
+}
+\ways{\jump{u5t3}{C5.03\enspace Due onde arrivano nello stesso punto}}{\jump{u5l1}{Laboratorio 1}}{\jump{u5t6}{C5.06\enspace Ogni dieci decibel un fattore dieci}}{\jump{form5}{Formulario}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/11-3-energy-in-waves-intensity/}{Douglas 1107 · 11.3}}{\jump{u5t3}{$\leftarrow$}\quad \jump{bib5}{Fonti}\quad \jump{u5t5}{$\rightarrow$}}
+
+% 5t5 / Il suono nei fluidi e il tempo di eco
+\markpage{u5t5}{2}{Il suono nei fluidi e il tempo di eco}
+\head{idx5}{C5~~ONDE E RADIAZIONI}{MUR~~U4}{idx5}
+\banner{C5.05\quad/\quad ONDE E SUONO}{Il suono nei fluidi e il tempo di eco}
+\typeout{UNIT=5t5}\matter{11.9}{16.2}{7.5}{
+Quando una membrana vibra nell'aria, comprime e rarefà gli strati vicini. Le particelle oscillano lungo la direzione di propagazione. Il suono nei fluidi è quindi un'onda longitudinale. Nel vuoto manca il mezzo che trasmette queste variazioni di pressione.
+
+\sub{Una velocità per ogni mezzo} La velocità dipende dalla risposta elastica e dall'inerzia del materiale. Per i conti usa valori indicativi di $340\,\mathrm{m/s}$ nell'aria a temperatura ambiente e $1500\,\mathrm{m/s}$ in acqua. Nei solidi sono possibili anche onde trasversali. Attraversando un'interfaccia ferma, una sinusoide conserva la \jump{u5t2}{frequenza} imposta dalla sorgente e cambia lunghezza d'onda.
+
+\ex{Un impulso ultrasonoro} Per un modello omogeneo di tessuto molle assumi $v=1540\,\mathrm{m/s}$. Con una frequenza di $2\,\mathrm{MHz}$, $\lambda=v/f=0{,}77\,\mathrm{mm}$. Se la stessa sonda emette e riceve un'eco dopo $40\,\mu\mathrm s$, lungo la normale a una superficie riflettente, la profondità stimata è
+\[ d=\frac{v\Delta t}{2}=\frac{1540\cdot40\cdot10^{-6}}{2}\,\mathrm m=3{,}08\,\mathrm{cm}. \]
+\check{Se il suono viaggia in realtà a $1500\,\mathrm{m/s}$, quale profondità corrisponde allo stesso ritardo?}{Ottieni $1500\cdot20\cdot10^{-6}=0{,}030\,\mathrm m$. Il modello iniziale sovrastima la profondità di $0{,}08\,\mathrm{cm}$, ossia $0{,}8\,\mathrm{mm}$.}
+}
+\ways{\jump{u5t2}{C5.02\enspace Una fotografia e un cronometro}}{\jump{u5l1}{Laboratorio 1}}{\jump{u5t7}{C5.07\enspace Doppler, contare i fronti in arrivo}}{\jump{form5}{Formulario}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/12-2-speed-of-sound-frequency-and-wavelength/}{Douglas 1107 · 12.2}}{\jump{u5t4}{$\leftarrow$}\quad \jump{bib5}{Fonti}\quad \jump{u5t6}{$\rightarrow$}}
+
+% 5t6 / Ogni dieci decibel un fattore dieci
+\markpage{u5t6}{2}{Ogni dieci decibel un fattore dieci}
+\head{idx5}{C5~~ONDE E RADIAZIONI}{MUR~~U4}{idx5}
+\banner{C5.06\quad/\quad ONDE E SUONO}{Ogni dieci decibel un fattore dieci}
+\typeout{UNIT=5t6}\matter{11.9}{16.2}{7.5}{
+Due suoni con la stessa intensità fisica possono essere percepiti diversamente se hanno frequenze diverse. L'orecchio ha una sensibilità che varia con la \jump{u5t2}{frequenza}. Per confrontare intensità molto diverse si usa una scala logaritmica.
+\[ L=10\log_{10}\frac{I}{I_0}\ \mathrm{dB},\qquad I_0=10^{-12}\,\mathrm{W/m^2}. \]
+\fig{\draw[ink,->] (-.25,0)--(7.9,0);\foreach \x/\l/\i in {0/0/1,2/10/10,4/20/100,6/30/1000}{\draw[accent,thick] (\x,-.14)--(\x,.14) node[above,ink] {$\l$};\node[ink] at (\x,-.48){$\i$};}\node[ink] at (7.35,.46){dB};\node[ink] at (7.35,-.48){$I/I_0$};}
+
+\sub{Leggere la scala} Il livello d'intensità sonora in aria vale zero decibel al riferimento, dove l'intensità è positiva. Per due livelli la differenza numerica in decibel vale $10\log_{10}(I_2/I_1)$. Il riferimento si semplifica.
+
+\ex{Due sorgenti indipendenti} Con $I=10^{-7}\,\mathrm{W/m^2}$ il rapporto col riferimento vale $10^5$, quindi il livello è $50\,\mathrm{dB}$. Due sorgenti incoerenti di pari intensità raddoppiano l'intensità media. Poiché $\log_{10}2\simeq0{,}30$, il nuovo livello è circa $53\,\mathrm{dB}$.
+
+\check{Quanto cambia il livello se la distanza da una sorgente puntiforme isotropa decuplica, senza assorbimento?}{L'intensità scende di un fattore $100$. Il livello varia di $10\log_{10}(10^{-2})=-20$ decibel.}
+}
+\ways{\jump{u5t1}{C5.01\enspace Da un'oscillazione a un segnale}}{\jump{u5l1}{Laboratorio 1}}{\jump{u5t4}{C5.04\enspace L'energia che attraversa una superficie}}{\jump{form5}{Formulario}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/12-3-sound-intensity-and-sound-level-2/}{Douglas 1107 · 12.3}}{\jump{u5t5}{$\leftarrow$}\quad \jump{bib5}{Fonti}\quad \jump{u5t7}{$\rightarrow$}}
+
+% 5t7 / Doppler, contare i fronti in arrivo
+\markpage{u5t7}{2}{Doppler, contare i fronti in arrivo}
+\head{idx5}{C5~~ONDE E RADIAZIONI}{MUR~~U4}{idx5}
+\banner{C5.07\quad/\quad ONDE E SUONO}{Doppler, contare i fronti in arrivo}
+\typeout{UNIT=5t7}\matter{11.6}{15.6}{7}{
+Una sirena si avvicina lungo una strada rettilinea a un osservatore fermo. Emette un fronte di compressione ogni periodo. Tra due emissioni avanza, perciò davanti alla sorgente i fronti sono più vicini fra loro. Nell'aria ferma si propagano alla consueta velocità del suono.
+
+\sub{Chi si muove?} Se la sorgente si avvicina a velocità inferiore a quella del suono, arrivano più fronti al secondo e il tono è più acuto. In allontanamento accade il contrario. Se è l'osservatore a muoversi verso una sorgente ferma, incontra più fronti al secondo pur restando invariata la loro separazione nel mezzo.
+
+\ex{Un'eco dal sangue} Un globulo rosso che si avvicina alla sonda lungo il fascio incontra l'onda ultrasonora a \jump{u5t2}{frequenza} maggiore. Quando diffonde il suono verso la sonda agisce a sua volta come sorgente in avvicinamento. Entrambi i passaggi contribuiscono allo spostamento Doppler osservato. Conta la componente della velocità lungo il fascio.
+
+\check{Con una singola sonda, il flusso scorre perpendicolarmente al fascio. Uno spostamento Doppler nullo prova che il sangue è fermo?}{No. Nel modello ideale la proiezione della velocità lungo il fascio vale zero a $90^\circ$, anche con velocità di scorrimento elevata.}
+}
+\ways{\jump{u5t2}{C5.02\enspace Una fotografia e un cronometro}}{\jump{u5l1}{Laboratorio 1}}{\jump{u5t5}{C5.05\enspace Il suono nei fluidi e il tempo di eco}}{\jump{form5}{Formulario}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/12-4-doppler-effect-and-sonic-booms-2/}{Douglas 1107 · 12.4}}{\jump{u5t6}{$\leftarrow$}\quad \jump{bib5}{Fonti}\quad \jump{u5t8}{$\rightarrow$}}
+
+% 5l1 / Misurare uno strato con due echi
+\markpage{u5l1}{2}{Misurare uno strato con due echi}
+\head{idx5}{C5~~ONDE E RADIAZIONI}{MUR~~U4}{idx5}
+\banner{LAB 1\quad/\quad ONDE E SUONO}{Misurare uno strato con due echi}
+\typeout{UNIT=5l1}\matter{11.65}{15.6}{7}{
+Una sonda invia un breve impulso verso un campione costituito da strati piani. Il fascio è perpendicolare alle superfici. Nel tracciato simulato due echi provengono dalla faccia anteriore e da quella posteriore dello stesso strato. Stima lo spessore senza conoscere la distanza fra sonda e campione.
+
+\fig{\draw[ink,->] (-.2,0)--(8.05,0) node[right] {$t$ ($\mu$s)};\foreach \x/\h/\t/\l in {0/1.5/0/invio,3.6/1.1/20/eco A,6.48/.82/36/eco B}{\draw[accent,very thick] (\x-.09,0)--(\x,\h)--(\x+.09,0);\node[above] at (\x,\h){\l};\node[below] at (\x,0){$\t$};}\draw[ink,<->] (3.6,.4)--(6.48,.4) node[midway,above] {$\Delta t$};}
+
+\sub{Sottrai i tempi di ritorno} Il percorso dalla sonda alla prima faccia e ritorno è comune ai due segnali. La differenza di $36-20=16\,\mu\mathrm s$ corrisponde al tragitto di andata e ritorno nello strato. Assumi una velocità uniforme di $1500\,\mathrm{m/s}$ al suo interno.
+
+\ex{Dal tempo allo spessore} Per il solo tragitto di andata occorrono $8\,\mu\mathrm s$. Lo spessore vale $1500\cdot8\cdot10^{-6}\,\mathrm m=12\,\mathrm{mm}$. Un ritardo elettronico che agisce nello stesso modo su entrambi gli echi si cancella nella differenza.
+
+\check{Una misura indipendente indica una velocità di $1600\,\mathrm{m/s}$ nello strato. Quanto cambia la stima?}{Il nuovo prodotto vale $1600\cdot8\cdot10^{-6}\,\mathrm m=12{,}8\,\mathrm{mm}$. La stima aumenta di $0{,}8\,\mathrm{mm}$.}
+}
+\ways{\jump{u5t5}{C5.05\enspace Il suono nei fluidi e il tempo di eco}}{\jump{form5}{Formulario}}{\jump{u5t7}{C5.07\enspace Doppler, contare i fronti in arrivo}}{\jump{go5}{Percorso completo}}{\web{https://www.fda.gov/radiation-emitting-products/medical-imaging/ultrasound-imaging}{FDA · Ecografia}}{\jump{idx5}{$\leftarrow$}\quad \jump{bib5}{Fonti}\quad \jump{u5l2}{$\rightarrow$}}
+
+% 5t8 / Una normale per tre raggi
+\markpage{u5t8}{2}{Una normale per tre raggi}
+\head{idx5}{C5~~ONDE E RADIAZIONI}{MUR~~U7}{idx5}
+\banner{C5.08\quad/\quad OTTICA GEOMETRICA}{Una normale per tre raggi}
+\typeout{UNIT=5t8}\matter{11.9}{16.2}{7.5}{
+Un raggio di luce incontra una superficie piana fra aria e vetro. Una parte della luce torna in aria, un'altra passa nel vetro. Traccia la normale, cioè la perpendicolare alla superficie nel punto d'incidenza, prima di segnare gli angoli.
+
+\fig{\fill[pale] (-3.7,-1.18) rectangle (3.7,0);\draw[ink] (-3.7,0)--(3.7,0);\draw[ink,dashed] (0,-1.2)--(0,1.32);\draw[accent,very thick,->] (-1.95,1.13)--(0,0);\draw[accent,very thick,->] (0,0)--(1.95,1.13);\draw[warm,very thick,->] (0,0)--(.8,-1.13);\draw[ink] (30:.53) arc(30:150:.53);\draw[ink] (-90:.56) arc(-90:-55:.56);\node at (-.48,.8) {$i$};\node at (.48,.8) {$r$};\node at (.23,-.87) {$t$};\node at (-3,.65){aria};\node at (-3,-.65){vetro};\node at (2.78,.65){riflesso};\node at (2.7,-.65){rifratto};}
+
+\sub{Riflessione speculare} Raggio incidente, raggio riflesso e normale giacciono nello stesso piano. L'angolo riflesso uguaglia quello incidente, $r=i$. Anche il raggio rifratto appartiene a questo piano nei comuni mezzi isotropi. Il suo angolo $t$ dipende dai due materiali.
+
+\ex{Una misura rispetto al vetro} Un raggio forma $30^\circ$ con la superficie. Rispetto alla normale l'incidenza è $90^\circ-30^\circ=60^\circ$. Il raggio riflesso forma $60^\circ$ con la normale. I due segmenti in aria delimitano un angolo di $120^\circ$.
+
+\check{Un fascio incide lungo la normale su uno specchio piano. Quali sono gli angoli? Dove torna la luce?}{Sia $i$ sia $r$ valgono $0^\circ$. La luce riflessa ripercorre la stessa retta in verso opposto, tornando verso la sorgente.}
+}
+\ways{\jump{u5t9}{C5.09\enspace La luce cambia velocità e direzione}}{\jump{u5l2}{Laboratorio 2}}{\jump{u5t10}{C5.10\enspace Costruire l'immagine con due raggi}}{\jump{form5}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/25-2-the-law-of-reflection/}{Douglas 1207 · 10.2}}{\jump{u5t7}{$\leftarrow$}\quad \jump{bib5}{Fonti}\quad \jump{u5t9}{$\rightarrow$}}
+
+% 5t9 / La luce cambia velocità e direzione
+\markpage{u5t9}{2}{La luce cambia velocità e direzione}
+\head{idx5}{C5~~ONDE E RADIAZIONI}{MUR~~U7}{idx5}
+\banner{C5.09\quad/\quad OTTICA GEOMETRICA}{La luce cambia velocità e direzione}
+\typeout{UNIT=5t9}\matter{11.9}{16.2}{7.5}{
+Guardando una cannuccia immersa in acqua la vedi spezzata in corrispondenza della superficie. I raggi che arrivano all'occhio hanno cambiato direzione passando dall'acqua all'aria. Il loro prolungamento rettilineo colloca la porzione immersa in una posizione apparente.
+
+\sub{Indice di rifrazione} L'indice $n$ è il rapporto adimensionale fra velocità della luce nel vuoto $c\simeq3\cdot10^8\,\mathrm{m/s}$ e velocità di fase $v$ nel materiale. La legge di Snell lega l'angolo incidente $i$ e quello trasmesso $t$, misurati dalla normale.
+\[ n=\frac{c}{v},\qquad n_1\sin i=n_2\sin t. \]
+Se $n_2>n_1$, a incidenza obliqua il raggio si avvicina alla normale. La \jump{u5t2}{frequenza} rimane fissa all'interfaccia ferma, quindi diminuisce anche la lunghezza d'onda.
+
+\ex{Un vetro da laboratorio} Con $n_1=1$, $n_2=1{,}5$ e $\sin i=0{,}75$ ottieni $\sin t=0{,}75/1{,}5=0{,}50$, dunque $t=30^\circ$. La velocità nel vetro vale $2\cdot10^8\,\mathrm{m/s}$. Una lunghezza d'onda di $600\,\mathrm{nm}$ nell'aria diventa $400\,\mathrm{nm}$ nel vetro.
+
+\check{Se la luce arriva lungo la normale, cambia ancora la velocità?}{Sì. Snell dà $t=0^\circ$, dunque il raggio prosegue diritto. L'indice del vetro continua a determinare la velocità.}
+}
+\ways{\jump{u5t8}{C5.08\enspace Una normale per tre raggi}}{\jump{u5l2}{Laboratorio 2}}{\jump{u5t14}{C5.14\enspace Un'onda che viaggia anche nel vuoto}}{\jump{form5}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/25-3-the-law-of-refraction/}{Douglas 1207 · 10.3}}{\jump{u5t8}{$\leftarrow$}\quad \jump{bib5}{Fonti}\quad \jump{u5t10}{$\rightarrow$}}
+
+% 5t10 / Costruire l'immagine con due raggi
+\markpage{u5t10}{2}{Costruire l'immagine con due raggi}
+\head{idx5}{C5~~ONDE E RADIAZIONI}{MUR~~U7}{idx5}
+\banner{C5.10\quad/\quad OTTICA GEOMETRICA}{Costruire l'immagine con due raggi}
+\typeout{UNIT=5t10}\matter{11.9}{16.2}{7.5}{
+Una lente sottile convergente concentra raggi paralleli all'asse ottico nel fuoco posteriore $F'$. La distanza focale $f$ separa il centro ottico da questo fuoco. Nel modello usiamo raggi vicini all'asse, piccoli angoli e lo stesso mezzo sui due lati della lente.
+
+\fig{\draw[ink,->] (-4.85,0)--(3.4,0);\draw[ink,thick,<->] (0,-1.03)--(0,1.26);\fill[ink] (-1.5,0) circle (.045) node[below] {$F$};\fill[ink] (1.5,0) circle (.045) node[above right] {$F'$};\draw[ink,very thick,->] (-4.5,0)--(-4.5,.86);\draw[ink,very thick,->] (2.25,0)--(2.25,-.43);\draw[accent,thick,->] (-4.5,.86)--(0,.86)--(3,-.86);\draw[warm,thick,->] (-4.5,.86)--(3,-.573);\node[below] at (-4,0){oggetto};\node[below] at (2,-.80){immagine};}
+
+\sub{Parti dalla punta} Traccia un raggio parallelo all'asse. Dopo la lente attraversa $F'$. Traccia poi il raggio che passa per il centro ottico e prosegue diritto. Il loro incontro individua l'immagine della punta. Un terzo raggio diretto attraverso il fuoco anteriore $F$ emergerebbe parallelo all'asse.
+
+\ex{Leggere la figura} L'oggetto è a $3f$ dalla lente. I raggi emergenti si incontrano a $1{,}5f$ sul lato opposto, sotto l'asse. L'immagine è reale, capovolta e alta la metà. Puoi raccoglierla su uno schermo.
+
+\check{Quale tipo di fascio forma un punto esattamente in $F'$?}{Un fascio incidente parallelo all'asse, come quello proveniente da un punto sull'asse molto lontano nel limite di distanza infinita.}
+}
+\ways{\jump{u5t11}{C5.11\enspace L'oggetto a ventisette centimetri}}{\jump{u5l2}{Laboratorio 2}}{\jump{u5t12}{C5.12\enspace Il segno dell'ingrandimento}}{\jump{form5}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/25-6-image-formation-by-lenses/}{Douglas 1207 · 10.6}}{\jump{u5t9}{$\leftarrow$}\quad \jump{bib5}{Fonti}\quad \jump{u5t11}{$\rightarrow$}}
+
+% 5t11 / L'oggetto a ventisette centimetri
+\markpage{u5t11}{2}{L'oggetto a ventisette centimetri}
+\head{idx5}{C5~~ONDE E RADIAZIONI}{MUR~~U7}{idx5}
+\banner{C5.11\quad/\quad OTTICA GEOMETRICA}{L'oggetto a ventisette centimetri}
+\typeout{UNIT=5t11}\matter{11.9}{16.2}{7.5}{
+Su un banco ottico poni un oggetto illuminato a $27\,\mathrm{cm}$ da una \jump{u5t10}{lente} convergente di focale $10\,\mathrm{cm}$. A quale distanza devi collocare uno schermo per avere l'immagine nitida? Il fuoco dà una prima indicazione, ma l'oggetto è a distanza finita.
+
+\sub{Punti coniugati} Misura dalla lente la distanza $p>0$ dell'oggetto reale. Prendi $f>0$ per la lente convergente, $q>0$ per un'immagine reale sul lato opposto e $q<0$ per un'immagine virtuale sul lato dell'oggetto. Usa una sola unità di lunghezza.
+\[ \frac1f=\frac1p+\frac1q,\qquad q=\frac{fp}{p-f}. \]
+\ex{Prima la frazione} Sottrai i reciproci. Ottieni $1/q=(1/10-1/27)\,\mathrm{cm}^{-1}=(17/270)\,\mathrm{cm}^{-1}$. Inverti il risultato soltanto adesso.
+\[ q=\frac{270}{17}\,\mathrm{cm}\simeq15{,}9\,\mathrm{cm}. \]
+Per controllare a mente, $17\cdot16=272$, quindi il risultato è appena sotto $16$. È compreso tra $f$ e $2f$, come ci si aspetta per un oggetto oltre $2f$.
+
+\check{Spostando l'oggetto a $20\,\mathrm{cm}$ dalla stessa lente, devi avvicinare o allontanare lo schermo dalla lente?}{Devi allontanarlo. Con $p=2f$ ottieni $q=10\cdot20/(20-10)=20\,\mathrm{cm}$.}
+}
+\ways{\jump{u5t10}{C5.10\enspace Costruire l'immagine con due raggi}}{\jump{u5l2}{Laboratorio 2}}{\jump{u5t12}{C5.12\enspace Il segno dell'ingrandimento}}{\jump{form5}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/25-6-image-formation-by-lenses/}{Douglas 1207 · 10.6}}{\jump{u5t10}{$\leftarrow$}\quad \jump{bib5}{Fonti}\quad \jump{u5t12}{$\rightarrow$}}
+
+% 5t12 / Il segno dell'ingrandimento
+\markpage{u5t12}{2}{Il segno dell'ingrandimento}
+\head{idx5}{C5~~ONDE E RADIAZIONI}{MUR~~U7}{idx5}
+\banner{C5.12\quad/\quad OTTICA GEOMETRICA}{Il segno dell'ingrandimento}
+\typeout{UNIT=5t12}\matter{11.6}{15.6}{7}{
+Una scritta alta $17\,\mathrm{mm}$ viene proiettata da una \jump{u5t10}{lente}. Sullo schermo la scritta appare capovolta. Per descrivere insieme l'orientamento e le dimensioni usa altezze con segno rispetto all'asse ottico. Prendi come positive le altezze sopra l'asse.
+
+\sub{Triangoli simili} Il raggio che passa per il centro ottico forma con l'asse due triangoli simili. Indicando con $h$ l'altezza dell'oggetto e con $h'$ quella dell'immagine, l'ingrandimento trasversale vale
+\[ M=\frac{h'}h=-\frac qp. \]
+Il segno negativo indica un'immagine capovolta. Il modulo misura il rapporto fra le dimensioni. Per $p>2f$ l'immagine reale è ridotta, per $p=2f$ ha le stesse dimensioni dell'oggetto e per $f<p<2f$ è ingrandita.
+
+\ex{Riutilizzare il valore esatto} Con $p=27\,\mathrm{cm}$ e $f=10\,\mathrm{cm}$ hai $q=(270/17)\,\mathrm{cm}$. Quindi $M=-(270/17)/27=-10/17$. Moltiplicando per $17\,\mathrm{mm}$ trovi $h'=-10\,\mathrm{mm}$. Il rapporto fra lunghezze espresse nella stessa unità è adimensionale.
+
+\check{Con la stessa focale porta l'oggetto a $15\,\mathrm{cm}$. Quale immagine ottieni?}{La distanza vale $q=150/5=30\,\mathrm{cm}$. L'ingrandimento $M=-30/15=-2$ dà un'immagine reale capovolta, alta $34\,\mathrm{mm}$ in modulo.}
+}
+\ways{\jump{u5t10}{C5.10\enspace Costruire l'immagine con due raggi}}{\jump{u5l2}{Laboratorio 2}}{\jump{u5t11}{C5.11\enspace L'oggetto a ventisette centimetri}}{\jump{form5}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/25-6-image-formation-by-lenses/}{Douglas 1207 · 10.6}}{\jump{u5t11}{$\leftarrow$}\quad \jump{bib5}{Fonti}\quad \jump{u5t13}{$\rightarrow$}}
+
+% 5t13 / Guardare attraverso una lente
+\markpage{u5t13}{2}{Guardare attraverso una lente}
+\head{idx5}{C5~~ONDE E RADIAZIONI}{MUR~~U7}{idx5}
+\banner{C5.13\quad/\quad OTTICA GEOMETRICA}{Guardare attraverso una lente}
+\typeout{UNIT=5t13}\matter{12.15}{16.65}{8}{
+Una \jump{u5t10}{lente} d'ingrandimento ti permette di leggere lettere minuscole. Se avvicini il testo alla lente fino a portarlo fra il fuoco e il centro ottico, i raggi che emergono divergono. L'occhio li riceve come se provenissero da un oggetto più grande sul lato del testo.
+
+\fig{\draw[ink,->] (-4.65,0)--(2.45,0);\draw[ink,<->,thick] (0,-.73)--(0,1.37);\fill[ink] (-3,0) circle (.05) node[below] {$F$};\draw[ink,->,very thick] (-1.8,0)--(-1.8,.48);\draw[ink,dashed,->,thick] (-4.5,0)--(-4.5,1.2);\draw[accent,dashed] (-4.5,1.2)--(0,.48);\draw[warm,dashed] (-4.5,1.2)--(-1.8,.48);\draw[accent,thick,->] (-1.8,.48)--(0,.48)--(2.2,.128);\draw[warm,thick,->] (-1.8,.48)--(2.2,-.587);\node[below] at (-4.45,0){virtuale};\node[below] at (-1.6,0){testo};}
+
+\sub{Prolungare all'indietro} I tratti tratteggiati individuano l'immagine virtuale. Uno schermo nel punto indicato non raccoglie i raggi emergenti. Quando invece $p=f$, i raggi uscenti dallo stesso punto sono paralleli e l'immagine è all'infinito.
+
+\ex{Una lente da lettura} Con $f=10\,\mathrm{cm}$ e $p=6\,\mathrm{cm}$ ottieni $q=60/(6-10)=-15\,\mathrm{cm}$. L'ingrandimento trasversale $M=-q/p=+2{,}5$ indica un'immagine diritta e ingrandita.
+
+\check{Che cosa accade se porti il testo a $5\,\mathrm{cm}$?}{La distanza diventa $q=50/(-5)=-10\,\mathrm{cm}$. L'immagine rimane virtuale, con $M=+2$. Per valutare quanto grande appare all'occhio serve anche la posizione dell'osservatore.}
+}
+\ways{\jump{u5t10}{C5.10\enspace Costruire l'immagine con due raggi}}{\jump{u5l2}{Laboratorio 2}}{\jump{u5t12}{C5.12\enspace Il segno dell'ingrandimento}}{\jump{form5}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/26-1-physics-of-the-eye/}{Douglas 1207 · 11.1}}{\jump{u5t12}{$\leftarrow$}\quad \jump{bib5}{Fonti}\quad \jump{u5t14}{$\rightarrow$}}
+
+% 5l2 / Due posizioni per la stessa lente
+\markpage{u5l2}{2}{Due posizioni per la stessa lente}
+\head{idx5}{C5~~ONDE E RADIAZIONI}{MUR~~U7}{idx5}
+\banner{LAB 2\quad/\quad OTTICA GEOMETRICA}{Due posizioni per la stessa lente}
+\typeout{UNIT=5l2}\matter{11.65}{15.6}{7}{
+Su un banco ottico fissi un preparato retroilluminato alla tacca zero e uno schermo alla tacca $50\,\mathrm{cm}$. Fra i due fai scorrere una lente sottile convergente. L'immagine è nitida con la lente alla tacca $20\,\mathrm{cm}$. Spostandola verso lo schermo trovi un secondo punto di messa a fuoco.
+
+\sub{Usa il vincolo geometrico} Le distanze dell'oggetto e dell'immagine dalla lente soddisfano $p+q=50\,\mathrm{cm}$. Nella prima posizione $p=20\,\mathrm{cm}$ e $q=30\,\mathrm{cm}$. La legge dei punti coniugati consente di ricavare la focale direttamente dai due valori.
+\[ f=\frac{pq}{p+q}=\frac{20\cdot30}{50}\,\mathrm{cm}=12\,\mathrm{cm}. \]
+\ex{Prevedere la seconda posizione} Scambiando $p$ e $q$, somma e prodotto rimangono identici. Anche alla tacca $30\,\mathrm{cm}$ ottieni un'immagine nitida. La prima ha ingrandimento $-30/20=-1{,}5$, la seconda $-20/30=-2/3$. Entrambe sono reali e capovolte. Sul banco puoi verificare la previsione segnando con due tacche le posizioni della lente e misurando la loro distanza, attesa di $10\,\mathrm{cm}$.
+
+\check{Una struttura del preparato è alta $6\,\mathrm{mm}$. Quali altezze misuri sullo schermo e quanto vale il loro rapporto?}{Misuri $6\cdot1{,}5=9\,\mathrm{mm}$ e $6\cdot2/3=4\,\mathrm{mm}$. Il rapporto fra le altezze è $9/4=2{,}25$.}
+}
+\ways{\jump{u5t11}{C5.11\enspace L'oggetto a ventisette centimetri}}{\jump{form5}{Formulario}}{\jump{u5t12}{C5.12\enspace Il segno dell'ingrandimento}}{\jump{go5}{Percorso completo}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/26-1-physics-of-the-eye/}{Douglas 1207 · 11.1}}{\jump{u5l1}{$\leftarrow$}\quad \jump{bib5}{Fonti}\quad \jump{u5l3}{$\rightarrow$}}
+
+% 5t14 / Un'onda che viaggia anche nel vuoto
+\markpage{u5t14}{2}{Un'onda che viaggia anche nel vuoto}
+\head{idx5}{C5~~ONDE E RADIAZIONI}{MUR~~U7}{idx5}
+\banner{C5.14\quad/\quad SPETTRO E ASSORBIMENTO}{Un'onda che viaggia anche nel vuoto}
+\typeout{UNIT=5t14}\matter{11.9}{16.2}{7.5}{
+Nello spazio fra il Sole e la Terra la luce viaggia anche dove il mezzo materiale è praticamente assente. A oscillare sono il campo elettrico $\vec E$ e il campo magnetico $\vec B$. In un'onda elettromagnetica piana nel vuoto sono perpendicolari fra loro e alla direzione di propagazione.
+
+\sub{Tre direzioni} Immagina che l'onda avanzi verso destra. In un istante in cui il campo elettrico punta in alto, quello magnetico punta fuori dal foglio. Mezzo periodo dopo, nello stesso punto, entrambi i campi hanno verso opposto. Il prodotto vettoriale $\vec E\times\vec B$ continua a indicare la direzione di trasporto dell'energia.
+\[ c=\lambda_0 f,\qquad c\simeq3\cdot10^8\,\mathrm{m/s}. \]
+Il pedice zero indica la lunghezza d'onda nel vuoto. La \jump{u5t2}{frequenza} $f$ misura le oscillazioni al secondo. L'ampiezza del campo elettrico è il suo massimo modulo, in volt al metro.
+
+\ex{Un segnale radio} Una sorgente a $100\,\mathrm{MHz}$ compie $10^8$ oscillazioni al secondo. La lunghezza d'onda nel vuoto vale $3\cdot10^8/10^8=3\,\mathrm m$ e il periodo è $10^{-8}\,\mathrm s$.
+
+\check{Lo stesso segnale entra in un mezzo trasparente fermo con indice $1{,}5$. Quanto misura una lunghezza d'onda?}{La frequenza resta $10^8\,\mathrm{Hz}$. La velocità di fase diventa $c/1{,}5$, quindi $\lambda=3/1{,}5=2\,\mathrm m$.}
+}
+\ways{\jump{u5t2}{C5.02\enspace Una fotografia e un cronometro}}{\jump{u5l3}{Laboratorio 3}}{\jump{u5t15}{C5.15\enspace Dal segnale radio ai raggi gamma}}{\jump{form5}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/24-4-energy-in-electromagnetic-waves/}{Douglas 1207 · 9.9}}{\jump{u5t13}{$\leftarrow$}\quad \jump{bib5}{Fonti}\quad \jump{u5t15}{$\rightarrow$}}
+
+% 5t15 / Dal segnale radio ai raggi gamma
+\markpage{u5t15}{2}{Dal segnale radio ai raggi gamma}
+\head{idx5}{C5~~ONDE E RADIAZIONI}{MUR~~U7}{idx5}
+\banner{C5.15\quad/\quad SPETTRO E ASSORBIMENTO}{Dal segnale radio ai raggi gamma}
+\typeout{UNIT=5t15}\matter{11.9}{16.2}{7.5}{
+Ordina le regioni dello spettro elettromagnetico per \jump{u5t2}{frequenza} crescente. Leggendo nel verso della freccia, a ogni aumento di frequenza corrisponde una diminuzione della lunghezza d'onda nel vuoto. I nomi individuano intervalli convenzionali, con alcune sovrapposizioni.
+
+\fig{\draw[ink,->] (-.3,.65)--(8.5,.65) node[midway,above] {frequenza crescente};\foreach \x/\s in {0/radio,1.65/microonde,3/IR,4.2/visibile,5.6/UV,6.9/X,8.06/{\(\gamma\)}}{\node[ink] at (\x,0){\s};}\draw[accent,->] (8.5,-.65)--(-.3,-.65) node[midway,below] {lunghezza d'onda crescente};}
+
+\sub{Vicino al visibile} Infrarosso (IR) e ultravioletto (UV) si trovano rispettivamente oltre il rosso e oltre il violetto. Per orientarti, associa al visibile lunghezze d'onda nel vuoto fra circa $400$ e $700\,\mathrm{nm}$. Lo schema indica l'ordine tipico. Le energie di raggi X e gamma possono sovrapporsi e spesso li distinguiamo per origine.
+
+\ex{Due colori} Il rosso a $660\,\mathrm{nm}$ e il blu a $440\,\mathrm{nm}$ hanno rapporto di frequenze $f_{\rm blu}/f_{\rm rosso}=660/440=1{,}5$.
+
+\check{Una radiazione nel vuoto ha frequenza $3\cdot10^{12}\,\mathrm{Hz}$. Dove si colloca?}{La lunghezza d'onda è $10^{-4}\,\mathrm m$, cioè $100\,\mu\mathrm m$. Supera di molto quella della luce rossa e ricade nel lontano infrarosso.}
+}
+\ways{\jump{u5t14}{C5.14\enspace Un'onda che viaggia anche nel vuoto}}{\jump{u5l3}{Laboratorio 3}}{\jump{u5t16}{C5.16\enspace L'energia di un singolo fotone}}{\jump{form5}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/24-3-the-electromagnetic-spectrum/}{Douglas 1207 · 9.8}}{\jump{u5t14}{$\leftarrow$}\quad \jump{bib5}{Fonti}\quad \jump{u5t16}{$\rightarrow$}}
+
+% 5t16 / L'energia di un singolo fotone
+\markpage{u5t16}{2}{L'energia di un singolo fotone}
+\head{idx5}{C5~~ONDE E RADIAZIONI}{MUR~~U7}{idx5}
+\banner{C5.16\quad/\quad SPETTRO E ASSORBIMENTO}{L'energia di un singolo fotone}
+\typeout{UNIT=5t16}\matter{11.6}{15.6}{7}{
+Un rivelatore sensibile alla singola particella di luce registra eventi discreti. Per un fascio monocromatico ogni fotone incidente trasporta la stessa energia. Aumentando la \jump{u5t2}{frequenza} aumenta l'energia di ciascun fotone, secondo la relazione di Planck.
+\[ E_\gamma=hf=\frac{hc}{\lambda_0}. \]
+La costante $h\simeq6{,}63\cdot10^{-34}\,\mathrm{J\,s}$ moltiplicata per la frequenza in $\mathrm s^{-1}$ dà joule. Nella forma con la lunghezza d'onda usa il valore nel vuoto. La frequenza, e quindi l'energia per fotone, rimane invariata nella rifrazione ordinaria attraverso una superficie ferma.
+
+\sub{L'elettronvolt} L'energia acquistata da una carica di modulo $e$ accelerata da una differenza di potenziale di un volt vale $1\,\mathrm{eV}\simeq1{,}60\cdot10^{-19}\,\mathrm J$. Convertendo il prodotto $hc$ ottieni una scorciatoia utile.
+\[ E_\gamma\ (\mathrm{eV})\simeq\frac{1240}{\lambda_0\ (\mathrm{nm})}. \]
+\ex{Una sorgente rossa} Per $\lambda_0=620\,\mathrm{nm}$ ottieni $1240/620=2\,\mathrm{eV}$, equivalenti a circa $3{,}2\cdot10^{-19}\,\mathrm J$ per fotone.
+
+\check{Un fotone X ha lunghezza d'onda nel vuoto $0{,}062\,\mathrm{nm}$. Quanto vale la sua energia?}{La lunghezza d'onda è diecimila volte più piccola di $620\,\mathrm{nm}$. L'energia è diecimila volte maggiore, cioè $20\,000\,\mathrm{eV}=20\,\mathrm{keV}$.}
+}
+\ways{\jump{u5t15}{C5.15\enspace Dal segnale radio ai raggi gamma}}{\jump{u5l3}{Laboratorio 3}}{\jump{u5t17}{C5.17\enspace Contare i fotoni in un impulso}}{\jump{form5}{Formulario}}{\web{https://pressbooks.bccampus.ca/collegephysics/chapter/photon-energies-and-the-electromagnetic-spectrum/}{College Physics · 29.3}}{\jump{u5t15}{$\leftarrow$}\quad \jump{bib5}{Fonti}\quad \jump{u5t17}{$\rightarrow$}}
+
+% 5t17 / Contare i fotoni in un impulso
+\markpage{u5t17}{2}{Contare i fotoni in un impulso}
+\head{idx5}{C5~~ONDE E RADIAZIONI}{MUR~~U7}{idx5}
+\banner{C5.17\quad/\quad SPETTRO E ASSORBIMENTO}{Contare i fotoni in un impulso}
+\typeout{UNIT=5t17}\matter{11.6}{15.6}{7}{
+Un rivelatore riceve due impulsi di luce della stessa energia totale, uno rosso e uno blu. Quale contiene più fotoni? Il fotone rosso, a \jump{u5t2}{frequenza} inferiore, porta meno energia. Per raggiungere la stessa energia totale ne occorrono di più.
+
+\sub{Due descrizioni dell'intensità} Per un'onda piana sinusoidale nel vuoto l'intensità media è proporzionale al quadrato dell'ampiezza del campo elettrico. Raddoppiando l'ampiezza quadruplichi l'intensità. Per un fascio monocromatico uniforme, conta $N$ fotoni che attraversano perpendicolarmente l'area $S$ nel tempo $\Delta t$.
+\[ E_{\rm tot}=Nhf,\quad P=\frac{Nhf}{\Delta t},\quad I=\frac{Nhf}{S\Delta t}. \]
+A frequenza fissa puoi aumentare l'intensità aumentando il numero di fotoni incidenti ogni secondo per unità di superficie.
+
+\ex{Un ricevitore ideale} Un impulso di $3{,}2\,\mathrm{nJ}$ a $620\,\mathrm{nm}$ contiene circa $3{,}2\cdot10^{-9}/(3{,}2\cdot10^{-19})=10^{10}$ fotoni. Se dura $2\,\mathrm{ms}$ la potenza media è $1{,}6\,\mu\mathrm W$. Per prevedere gli eventi registrati serve anche l'efficienza del rivelatore.
+
+\check{Un secondo impulso ha la stessa energia totale e frequenza doppia. Il rivelatore registra il $20\%$ dei fotoni. Quanti eventi attendi?}{I fotoni incidenti diventano $5\cdot10^9$. Il numero medio di eventi è un quinto, cioè $10^9$.}
+}
+\ways{\jump{u5t4}{C5.04\enspace L'energia che attraversa una superficie}}{\jump{u5l3}{Laboratorio 3}}{\jump{u5t16}{C5.16\enspace L'energia di un singolo fotone}}{\jump{form5}{Formulario}}{\web{https://pressbooks.bccampus.ca/collegephysics/chapter/photon-energies-and-the-electromagnetic-spectrum/}{College Physics · 29.3}}{\jump{u5t16}{$\leftarrow$}\quad \jump{bib5}{Fonti}\quad \jump{u5t18}{$\rightarrow$}}
+
+% 5t18 / Attraversare strati assorbenti
+\markpage{u5t18}{2}{Attraversare strati assorbenti}
+\head{idx5}{C5~~ONDE E RADIAZIONI}{MUR~~U7}{idx5}
+\banner{C5.18\quad/\quad SPETTRO E ASSORBIMENTO}{Attraversare strati assorbenti}
+\typeout{UNIT=5t18}\matter{11.9}{16.2}{7.5}{
+Una lastrina trasmette metà della luce che riceve. La lastrina successiva trova già il fascio dimezzato. Se è identica alla prima, trattiene metà di quel che arriva e lascia passare un quarto della luce iniziale. Spessori uguali eliminano frazioni uguali dell'\jump{u5t4}{intensità} residua. Nel disegno lo spessore della linea colorata rappresenta l'intensità relativa.
+
+\fig{\foreach \x in {1.6,3.6,5.6}{\draw[ink,fill=pale] (\x,-.88) rectangle +(0.35,1.76);}\foreach \x/\w/\s in {0/8/{I_0},2/4/{I_0/2},4/2/{I_0/4},6/1/{I_0/8}}{\draw[accent,line width=\w pt] (\x,0)--(\x+1.54,0);\node[ink] at (\x+.77,.62){$\s$};}}
+
+\sub{Legge di Lambert--Beer} In un mezzo omogeneo, per un fascio monocromatico con coefficiente di assorbimento costante $\mu$, trascurando riflessioni e diffusione,
+\[ I(x)=I_0e^{-\mu x},\qquad T=\frac{I(x)}{I_0}. \]
+La trasmittanza $T$ è adimensionale. Se lo spessore $x$ è espresso in centimetri, $\mu$ deve essere in $\mathrm{cm}^{-1}$.
+
+\ex{Spessore di dimezzamento} Ponendo $T=1/2$ trovi $x_{1/2}=\ln2/\mu$. Con $\mu=0{,}35\,\mathrm{cm}^{-1}$ e $\ln2\simeq0{,}70$ ottieni circa $2\,\mathrm{cm}$.
+
+\check{Quanta intensità passa attraverso $6\,\mathrm{cm}$ dello stesso materiale?}{Sono circa tre spessori di dimezzamento. La trasmittanza è circa $(1/2)^3=1/8$, ossia il $12{,}5\%$.}
+}
+\ways{\jump{u5t19}{C5.19\enspace Dalla trasmittanza alla concentrazione}}{\jump{u5l3}{Laboratorio 3}}{\jump{u5t23}{C5.23\enspace L'orologio delle emivite}}{\jump{form5}{Formulario}}{\web{https://goldbook.iupac.org/terms/view/B00626}{IUPAC · Lambert--Beer}}{\jump{u5t17}{$\leftarrow$}\quad \jump{bib5}{Fonti}\quad \jump{u5t19}{$\rightarrow$}}
+
+% 5t19 / Dalla trasmittanza alla concentrazione
+\markpage{u5t19}{2}{Dalla trasmittanza alla concentrazione}
+\head{idx5}{C5~~ONDE E RADIAZIONI}{MUR~~U7}{idx5}
+\banner{C5.19\quad/\quad SPETTRO E ASSORBIMENTO}{Dalla trasmittanza alla concentrazione}
+\typeout{UNIT=5t19}\matter{11.9}{16.2}{7.5}{
+Uno spettrofotometro confronta la luce trasmessa da una soluzione con quella trasmessa da un bianco, che contiene il solvente in una cuvetta equivalente. Scelta la lunghezza d'onda, prendi come riferimento $I_0$ la lettura del bianco e chiama $I$ quella del campione.
+
+\sub{Assorbanza} La forma decimale di Lambert--Beer per una soluzione diluita e omogenea con un singolo assorbente, in assenza di diffusione significativa, è
+\[ \mathcal A=-\log_{10}(I/I_0)=\varepsilon\,\ell C. \]
+Se il cammino ottico $\ell$ è in centimetri e la concentrazione $C$ in $\mathrm{mol/L}$, il coefficiente di estinzione molare $\varepsilon$ si esprime in $\mathrm{L/(mol\,cm)}$. L'assorbanza è adimensionale. Dalla forma esponenziale trovi $\mathcal A=\mu\ell/\ln10$.
+
+\ex{Una diluizione} Con $I/I_0=0{,}01$ hai $\mathcal A=2$. Dimezzando $C$, a parità di cammino e coefficiente, ottieni $\mathcal A=1$ e $I/I_0=0{,}1$. La luce trasmessa aumenta di dieci volte. Per i raggi X anche la diffusione sottrae fotoni al fascio primario e il coefficiente di attenuazione dipende dall'energia.
+
+\check{Con $\varepsilon=5000\,\mathrm{L/(mol\,cm)}$, $\ell=1\,\mathrm{cm}$ e $\mathcal A=1$, quanto vale $C$?}{Dividi per $\varepsilon\ell$. Ottieni $1/5000=2\cdot10^{-4}\,\mathrm{mol/L}$, equivalenti a $0{,}2\,\mathrm{mmol/L}$.}
+}
+\ways{\jump{u5t16}{C5.16\enspace L'energia di un singolo fotone}}{\jump{u5l3}{Laboratorio 3}}{\jump{u5t18}{C5.18\enspace Attraversare strati assorbenti}}{\jump{form5}{Formulario}}{\web{https://goldbook.iupac.org/terms/view/B00626}{IUPAC · Lambert--Beer}}{\jump{u5t18}{$\leftarrow$}\quad \jump{bib5}{Fonti}\quad \jump{u5t20}{$\rightarrow$}}
+
+% 5l3 / Analizzare un campione diluito
+\markpage{u5l3}{2}{Analizzare un campione diluito}
+\head{idx5}{C5~~ONDE E RADIAZIONI}{MUR~~U7}{idx5}
+\banner{LAB 3\quad/\quad SPETTRO E ASSORBIMENTO}{Analizzare un campione diluito}
+\typeout{UNIT=5l3}\matter{11.65}{15.6}{7}{
+Un laboratorio vuole stimare la concentrazione di una sostanza colorata. Nella stessa cuvetta e alla stessa lunghezza d'onda il bianco dà una lettura di $500$ unità, uno standard da $20\,\mu\mathrm{mol/L}$ dà $50$ unità. Il segnale corretto per il fondo è proporzionale all'intensità trasmessa.
+
+\sub{Costruisci il riferimento} Dividi il segnale dello standard per quello del bianco. La trasmittanza è $50/500=0{,}10$ e l'assorbanza vale $1$. Supponi verificata la proporzionalità fra assorbanza e concentrazione nell'intervallo di misura, senza interferenze da altri assorbenti.
+
+\ex{Risali al campione} Mescoli $1\,\mathrm{mL}$ di campione con solvente fino a un volume finale di $5\,\mathrm{mL}$. La soluzione diluita dà una lettura di $5$ unità. Il rapporto $5/500=0{,}01$ corrisponde ad assorbanza $2$. La concentrazione della soluzione misurata è doppia rispetto allo standard, cioè $40\,\mu\mathrm{mol/L}$. Per ricostruire il valore originario moltiplica per il fattore di diluizione $5$. Ottieni $200\,\mu\mathrm{mol/L}$.
+
+\check{Prepari una nuova soluzione portando $1\,\mathrm{mL}$ del campione originario a $10\,\mathrm{mL}$. Quale lettura prevedi?}{La concentrazione diventa $200/10=20\,\mu\mathrm{mol/L}$. Coincide con lo standard, quindi il segnale atteso è di $50$ unità.}
+}
+\ways{\jump{u5t18}{C5.18\enspace Attraversare strati assorbenti}}{\jump{form5}{Formulario}}{\jump{u5t19}{C5.19\enspace Dalla trasmittanza alla concentrazione}}{\jump{go5}{Percorso completo}}{\web{https://goldbook.iupac.org/terms/view/B00626}{IUPAC · Lambert--Beer}}{\jump{u5l2}{$\leftarrow$}\quad \jump{bib5}{Fonti}\quad \jump{u5l4}{$\rightarrow$}}
+
+% 5t20 / Contare protoni e neutroni
+\markpage{u5t20}{2}{Contare protoni e neutroni}
+\head{idx5}{C5~~ONDE E RADIAZIONI}{MUR~~U7}{idx5}
+\banner{C5.20\quad/\quad RADIOATTIVITÀ E IONIZZAZIONE}{Contare protoni e neutroni}
+\typeout{UNIT=5t20}\matter{11.9}{16.2}{7.5}{
+Su due etichette leggi carbonio-12 e carbonio-14. Entrambi i nuclei contengono sei protoni, ma il primo contiene sei neutroni e il secondo otto. Sono isotopi dello stesso elemento. Il carbonio-14 è radioattivo, il carbonio-12 è stabile.
+
+\sub{La carta d'identità nucleare} In $^{A}_{Z}\mathrm X$ il numero atomico $Z$ conta i protoni e determina l'elemento. Il numero di massa $A$ conta protoni e neutroni, chiamati insieme nucleoni. I neutroni sono quindi $A-Z$. Un nucleo instabile può trasformarsi spontaneamente liberando energia sotto forma di radiazione.
+
+\sub{Decadimento alfa} La particella $\alpha$ è un nucleo di elio con due protoni e due neutroni. Quando esce dal nucleo padre, il nucleo figlio ha numero atomico minore di due e numero di massa minore di quattro.
+\[ {}^{226}_{88}\mathrm{Ra}\ \longrightarrow\ {}^{222}_{86}\mathrm{Rn}+{}^{4}_{2}\mathrm{He}. \]
+\ex{Due verifiche} Nell'esempio del radio, controlla separatamente il numero di nucleoni, $222+4=226$, e la carica elettrica in unità di $e$, $86+2=88$. Il figlio contiene $222-86=136$ neutroni.
+
+\check{Un nucleo con $A=210$ e $Z=84$ emette una particella alfa. Quanti protoni e quanti neutroni contiene il figlio?}{Il figlio ha $A=206$ e $Z=82$. Restano $82$ protoni e $206-82=124$ neutroni.}
+}
+\ways{\jump{u5t21}{C5.21\enspace Beta e gamma, cosa cambia nel nucleo}}{\jump{u5l4}{Laboratorio 4}}{\jump{u5t22}{C5.22\enspace Attività e nuclei ancora presenti}}{\jump{form5}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/31-1-nuclear-radioactivity/}{Douglas 1207 · 14.1}}{\jump{u5t19}{$\leftarrow$}\quad \jump{bib5}{Fonti}\quad \jump{u5t21}{$\rightarrow$}}
+
+% 5t21 / Beta e gamma, cosa cambia nel nucleo
+\markpage{u5t21}{2}{Beta e gamma, cosa cambia nel nucleo}
+\head{idx5}{C5~~ONDE E RADIAZIONI}{MUR~~U7}{idx5}
+\banner{C5.21\quad/\quad RADIOATTIVITÀ E IONIZZAZIONE}{Beta e gamma, cosa cambia nel nucleo}
+\typeout{UNIT=5t21}\matter{12.15}{16.65}{8}{
+Un nucleo può cambiare elemento pur conservando il numero totale di nucleoni. Nei decadimenti beta un nucleone si trasforma nell'altro tipo. Segui la carica delle particelle emesse per dedurre in quale verso cambia il numero atomico.
+
+\sub{Due decadimenti beta} Nel decadimento $\beta^-$ un neutrone diventa un protone, con emissione di un elettrone e di un antineutrino elettronico. Nel decadimento $\beta^+$ un protone del nucleo diventa un neutrone, con emissione di un positrone e di un neutrino elettronico.
+\[ \beta^-\!:\ Z'=Z+1,\qquad \beta^+\!:\ Z'=Z-1,\qquad A'=A. \]
+\ex{Dal fluoro all'ossigeno} Nel ramo $\beta^+$ del fluoro-18 si passa da $Z=9$ a $Z=8$. Il nucleo figlio è ossigeno-18, con dieci neutroni. L'unità di carica positiva mancante al nucleo è portata via dal positrone.
+
+\sub{Emissione gamma} Un nucleo eccitato può passare a un livello di energia inferiore emettendo un \jump{u5t16}{fotone} $\gamma$. I valori di $A$ e $Z$ restano invariati. Questo passaggio può seguire un decadimento alfa o beta.
+
+\check{Il carbonio-14, con $Z=6$, decade per emissione $\beta^-$. Identifica il figlio e verifica la carica.}{Il figlio ha $A=14$ e $Z=7$, quindi è azoto-14. Con l'elettrone emesso si ritrova $7-1=6$. L'antineutrino è neutro.}
+}
+\ways{\jump{u5t20}{C5.20\enspace Contare protoni e neutroni}}{\jump{u5l4}{Laboratorio 4}}{\jump{u5t24}{C5.24\enspace Quando un fotone può ionizzare}}{\jump{form5}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/31-4-nuclear-decay-and-conservation-laws/}{Douglas 1207 · 14.4}}{\jump{u5t20}{$\leftarrow$}\quad \jump{bib5}{Fonti}\quad \jump{u5t22}{$\rightarrow$}}
+
+% 5t22 / Attività e nuclei ancora presenti
+\markpage{u5t22}{2}{Attività e nuclei ancora presenti}
+\head{idx5}{C5~~ONDE E RADIAZIONI}{MUR~~U7}{idx5}
+\banner{C5.22\quad/\quad RADIOATTIVITÀ E IONIZZAZIONE}{Attività e nuclei ancora presenti}
+\typeout{UNIT=5t22}\matter{11.9}{16.2}{7.5}{
+In un campione di nuclei instabili identici è impossibile assegnare a ciascun nucleo un istante certo di decadimento. Per una popolazione numerosa, però, puoi prevedere con buona precisione l'andamento medio del numero di nuclei ancora presenti.
+
+\sub{Probabilità per unità di tempo} In un intervallo molto breve $\Delta t$, ogni nucleo sopravvissuto ha probabilità circa $\lambda\Delta t$ di decadere. La costante di decadimento $\lambda$ si misura in $\mathrm s^{-1}$ se usi i secondi. Per un solo radionuclide senza nuovi apporti o rimozioni,
+\[ N(t)=N_0e^{-\lambda t},\qquad \mathcal A(t)=-\frac{dN}{dt}=\lambda N(t). \]
+Qui $N$ è la popolazione attesa di nuclei padri. L'attività $\mathcal A$ misura il ritmo medio delle trasformazioni. Un becquerel ($\mathrm{Bq}$) corrisponde a una trasformazione al secondo.
+
+\ex{Una sorgente modello} Con $N_0=3\cdot10^8$ nuclei e $\lambda=2\cdot10^{-4}\,\mathrm s^{-1}$ hai $\mathcal A_0=6\cdot10^4\,\mathrm{Bq}=60\,\mathrm{kBq}$. Se un contatore registra in media un evento ogni dieci trasformazioni, inizialmente segna circa $6000$ eventi al secondo in assenza di fondo.
+
+\check{Quando restano $10^8$ nuclei padri, quanto vale la loro attività?}{La costante rimane invariata. Ottieni $2\cdot10^{-4}\cdot10^8=2\cdot10^4\,\mathrm{Bq}$, cioè $20\,\mathrm{kBq}$.}
+}
+\ways{\jump{u5t20}{C5.20\enspace Contare protoni e neutroni}}{\jump{u5l4}{Laboratorio 4}}{\jump{u5t23}{C5.23\enspace L'orologio delle emivite}}{\jump{form5}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/31-5-half-life-and-activity/}{Douglas 1207 · 14.5}}{\jump{u5t21}{$\leftarrow$}\quad \jump{bib5}{Fonti}\quad \jump{u5t23}{$\rightarrow$}}
+
+% 5t23 / L'orologio delle emivite
+\markpage{u5t23}{2}{L'orologio delle emivite}
+\head{idx5}{C5~~ONDE E RADIAZIONI}{MUR~~U7}{idx5}
+\banner{C5.23\quad/\quad RADIOATTIVITÀ E IONIZZAZIONE}{L'orologio delle emivite}
+\typeout{UNIT=5t23}\matter{11.9}{16.2}{7.5}{
+Un campione passa da $80$ a $40\,\mathrm{kBq}$ in due ore. Se contiene un unico radionuclide e la sua attività cambia per il solo decadimento fisico, dopo altre due ore restano $20\,\mathrm{kBq}$. Il secondo intervallo dimezza quello che trova.
+
+\fig{\draw[ink,->] (0,0)--(7.6,0) node[right] {$t$ (h)};\draw[ink,->] (0,0)--(0,2.03);\foreach \x/\y/\l in {0/1.76/80,2/.88/40,4/.44/20,6/.22/10}{\draw[ink!50,dotted] (0,\y)--(\x,\y)--(\x,0);\node[below] at (\x,0){$\x$};\fill[accent] (\x,\y) circle (.053) node[above right] {$\l$};}\draw[accent,thick,domain=0:7,samples=80] plot (\x,{1.76*exp(-.34657*\x)});\node at (5.35,1.67){attività in kBq};}
+
+\sub{Mezza popolazione} L'emivita $T_{1/2}$ è il tempo perché il numero atteso di nuclei padri si dimezzi. Imponendo $e^{-\lambda T_{1/2}}=1/2$ ricavi
+\[ T_{1/2}=\frac{\ln2}{\lambda},\qquad \mathcal A(t)=\mathcal A_0\,2^{-t/T_{1/2}}. \]
+\ex{Stimare la costante} Per il campione in figura $\lambda\simeq0{,}693/2=0{,}347\,\mathrm{h}^{-1}$. Per passare ai secondi inversi devi dividere il risultato per $3600$.
+
+\check{Quando l'attività del campione scende a $5\,\mathrm{kBq}$? Quale frazione dei nuclei iniziali è decaduta?}{Il rapporto $80/5=16=2^4$ indica quattro emivite, ossia otto ore. Resta $1/16$ dei nuclei iniziali. Ne è decaduta una frazione $15/16$.}
+}
+\ways{\jump{u5t18}{C5.18\enspace Attraversare strati assorbenti}}{\jump{u5l4}{Laboratorio 4}}{\jump{u5t22}{C5.22\enspace Attività e nuclei ancora presenti}}{\jump{form5}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/31-5-half-life-and-activity/}{Douglas 1207 · 14.5}}{\jump{u5t22}{$\leftarrow$}\quad \jump{bib5}{Fonti}\quad \jump{u5t24}{$\rightarrow$}}
+
+% 5t24 / Quando un fotone può ionizzare
+\markpage{u5t24}{2}{Quando un fotone può ionizzare}
+\head{idx5}{C5~~ONDE E RADIAZIONI}{MUR~~U7}{idx5}
+\banner{C5.24\quad/\quad RADIOATTIVITÀ E IONIZZAZIONE}{Quando un fotone può ionizzare}
+\typeout{UNIT=5t24}\matter{11.9}{16.2}{7.5}{
+Per strappare un elettrone legato a un atomo serve almeno l'energia di ionizzazione dello stato considerato. Nel modello di assorbimento di un singolo fotone confronta questa soglia con $hf$. Superarla rende il processo energeticamente possibile, senza garantire che l'interazione avvenga.
+
+\sub{Energia per evento} Onde radio, microonde, infrarosso e luce visibile sono normalmente classificati come radiazioni non ionizzanti. I raggi X e gamma sono ionizzanti. Nell'ultravioletto il confronto dipende dalla \jump{u5t2}{frequenza} e dal materiale. Anche una radiazione non ionizzante può trasferire energia, per esempio riscaldando un mezzo assorbente.
+
+\ex{Un atomo modello} Con soglia $10\,\mathrm{eV}$, la massima lunghezza d'onda nel vuoto compatibile con la ionizzazione per singolo fotone è
+\[ \lambda_{\rm soglia}=\frac{hc}{E_{\rm ion}}\simeq\frac{1240}{10}\,\mathrm{nm}=124\,\mathrm{nm}. \]
+Un fotone da $100\,\mathrm{nm}$ ha energia $12{,}4\,\mathrm{eV}$. Se ionizza l'atomo alla soglia indicata, restano circa $2{,}4\,\mathrm{eV}$ per l'energia cinetica dell'elettrone, trascurando il rinculo.
+
+\check{Raddoppi l'intensità di luce a $620\,\mathrm{nm}$. Superi la soglia nel modello a singolo fotone?}{No. Ogni fotone porta ancora circa $2\,\mathrm{eV}$. Aumenta il numero di fotoni incidenti per unità di tempo e area.}
+}
+\ways{\jump{u5t16}{C5.16\enspace L'energia di un singolo fotone}}{\jump{u5l4}{Laboratorio 4}}{\jump{u5t21}{C5.21\enspace Beta e gamma, cosa cambia nel nucleo}}{\jump{form5}{Formulario}}{\web{https://www.who.int/news-room/fact-sheets/detail/ionizing-radiation-and-health-effects}{OMS · Radiazioni}}{\jump{u5t23}{$\leftarrow$}\quad \jump{bib5}{Fonti}\quad \jump{u5t25}{$\rightarrow$}}
+
+% 5t25 / Verifica finale su onde e radiazioni
+\markpage{u5t25}{2}{Verifica finale su onde e radiazioni}
+\head{idx5}{C5~~ONDE E RADIAZIONI}{MUR~~U7}{idx5}
+\banner{C5.25\quad/\quad RADIOATTIVITÀ E IONIZZAZIONE}{Verifica finale su onde e radiazioni}
+\typeout{UNIT=5t25}\matter{11.6}{15.6}{7}{
+Tre strumenti producono segnali che diminuiscono. Un ricevitore acustico si allontana da una sorgente, uno spettrofotometro osserva un campione più spesso e un contatore segue un radionuclide nel tempo. In ciascun caso identifica la grandezza che cambia prima di scegliere una legge.
+
+\sub{Due previsioni} Una sorgente sonora puntiforme isotropa in aria produce $60\,\mathrm{dB}$ a un metro. Stima il livello a due metri senza assorbimento. In una prova indipendente uno strato di soluzione omogenea trasmette il $20\%$ della luce monocromatica. Calcola la trasmittanza per spessore doppio.
+
+\ex{Controlla i rapporti} L'\jump{u5t4}{intensità} sonora scende a un quarto. Poiché $10\log_{10}4\simeq6$, il livello scende a circa $54\,\mathrm{dB}$. Nella soluzione, a coefficiente di assorbimento costante e senza altre perdite, il secondo strato trasmette un quinto del primo quinto, cioè $1/25=4\%$ dell'intensità incidente.
+
+\check{Un contatore registra $810$ eventi al secondo all'inizio e $110$ dopo sei ore. Il fondo è costante a $10$ eventi al secondo. Stima l'emivita di un singolo radionuclide, con efficienza costante e senza altre perdite.}{Sottrai il fondo prima del rapporto. Da $800$ a $100$ eventi al secondo il segnale si riduce a $1/8$. Servono tre emivite in sei ore, quindi $T_{1/2}=2\,\mathrm h$.}
+}
+\ways{\jump{u5t5}{C5.05\enspace Il suono nei fluidi e il tempo di eco}}{\jump{u5l4}{Laboratorio 4}}{\jump{u5t23}{C5.23\enspace L'orologio delle emivite}}{\jump{form5}{Formulario}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/31-5-half-life-and-activity/}{Douglas 1207 · 14.5}}{\jump{u5t24}{$\leftarrow$}\quad \jump{bib5}{Fonti}\quad \jump{bib5}{$\rightarrow$}}
+
+% 5l4 / Seguire un tracciante nel tempo
+\markpage{u5l4}{2}{Seguire un tracciante nel tempo}
+\head{idx5}{C5~~ONDE E RADIAZIONI}{MUR~~U7}{idx5}
+\banner{LAB 4\quad/\quad RADIOATTIVITÀ E IONIZZAZIONE}{Seguire un tracciante nel tempo}
+\typeout{UNIT=5l4}\matter{11.65}{15.6}{7}{
+Un esercizio di medicina nucleare confronta due campioni simulati di un tracciante marcato con fluoro-18. Il campione A resta chiuso. Dal campione B una parte del tracciante può uscire. Entrambi partono con attività $8\,\mathrm{MBq}$. Usa un'emivita fisica arrotondata di $110$ minuti.
+
+\sub{Costruisci un controllo} Per il campione A considera soltanto il decadimento radioattivo. A $110$ minuti l'attività attesa è $4\,\mathrm{MBq}$. A $220$ minuti scende a $2\,\mathrm{MBq}$. Questo valore indica quanto rimarrebbe nel campione B se nessuna particella di tracciante lo avesse lasciato.
+
+\ex{Separare due effetti} A $220$ minuti nel campione B misuri $1{,}5\,\mathrm{MBq}$. Dividendo per il riferimento allo stesso istante trovi
+\[ \frac{\mathcal A_B}{\mathcal A_A}=\frac{1{,}5}{2}=0{,}75. \]
+Nel campione B resta il $75\%$ dell'attività prevista dal solo decadimento. Assumi che le misure siano corrette per il fondo, la geometria sia identica e non ci siano nuovi apporti.
+
+\check{Cosa misura invece il rapporto fra attività finale e iniziale di B?}{Il rapporto $1{,}5/8=0{,}1875$ indica che resta il $18{,}75\%$ dell'attività iniziale. Include insieme la perdita di tracciante e il decadimento fisico dei nuclei.}
+}
+\ways{\jump{u5t22}{C5.22\enspace Attività e nuclei ancora presenti}}{\jump{form5}{Formulario}}{\jump{u5t23}{C5.23\enspace L'orologio delle emivite}}{\jump{go5}{Percorso completo}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/31-5-half-life-and-activity/}{Douglas 1207 · 14.5}}{\jump{u5l3}{$\leftarrow$}\quad \jump{bib5}{Fonti}\quad \jump{bib5}{$\rightarrow$}}
+\begingroup
+\markpage{form5}{1}{Formulario}\head{go5}{FISICA A MENTE}{C5}{idx5}\banner{RIPASSO   /   ONDE E RADIAZIONI}{Formulario ragionato}
+\fontsize{10.85}{14.2}\selectfont\raggedright
+\jump{u5t2}{\sffamily\bfseries C5.02\enspace Onde}\par\vskip2pt $f=1/T$, $\omega=2\pi f$, $v=\lambda f$. La distanza fra creste a tempo fissato è $\lambda$. Il tempo fra due creste allo stesso punto è $T$.\par\vskip8pt
+\jump{u5t4}{\sffamily\bfseries C5.04\enspace Intensità}\par\vskip2pt $I=P/(4\pi r^2)$ per una sorgente puntiforme isotropa senza perdite. Un sensore piccolo perpendicolare riceve la potenza $IA$.\par\vskip8pt
+\jump{u5t6}{\sffamily\bfseries C5.06\enspace Livello sonoro}\par\vskip2pt $L=10\log_{10}(I/I_0)$ in decibel. Centuplicando l'intensità aggiungi 20 decibel al livello.\par\vskip8pt
+\jump{u5t9}{\sffamily\bfseries C5.09\enspace Luce fra due mezzi}\par\vskip2pt $n=c/v$ e $n_1\sin\theta_1=n_2\sin\theta_2$. Gli angoli partono dalla normale. La frequenza si conserva a un'interfaccia ferma.\par\vskip8pt
+\jump{u5t11}{\sffamily\bfseries C5.11\enspace Lente sottile}\par\vskip2pt $1/f=1/p+1/q$, $M=-q/p$. Per un oggetto reale e una lente convergente, $q>0$ indica un'immagine reale sul lato opposto.\par\vskip8pt
+\jump{u5t18}{\sffamily\bfseries C5.18\enspace Fotoni e assorbimento}\par\vskip2pt $E=hf$ per un singolo fotone. In un assorbitore uniforme $I=I_0e^{-\mu x}$ per fascio monocromatico, trascurando contributi diffusi.\par\vskip8pt
+\jump{u5t23}{\sffamily\bfseries C5.23\enspace Attività}\par\vskip2pt $\mathcal A=\lambda N$. Dopo $n$ emivite restano $N_0/2^n$ nuclei in media. Prima di calcolare i rapporti fra conteggi sottrai il fondo.\par\vskip8pt
+\plainfoot{\jump{idx5}{Indice}}{\jump{bib5}{Letture e attività}}
+
+\markpage{bib5}{1}{C5 / Bibliografia e attività}\head{go5}{FISICA A MENTE}{C5}{idx5}\banner{BIBLIOGRAFIA COMMENTATA}{Letture e attività}
+\fontsize{10.7}{13.6}\selectfont\raggedright
+\bookrowplain{\web{https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/resources/lecture-videos/}{MIT OpenCourseWare · 8.03SC}}{}{Nell’indice video confronta onde viaggianti, suono e interferenza. Disegna il profilo a due istanti.}
+\bookrowplain{\web{https://www.fda.gov/radiation-emitting-products/medical-imaging/ultrasound-imaging}{FDA · Ultrasound Imaging}}{}{Perché si usa un mezzo di accoppiamento? Segui il segnale fino alla superficie riflettente e ritorno.}
+\bookrowplain{\web{https://goldbook.iupac.org/terms/view/B00626}{IUPAC · Gold Book, voce B00626}}{}{Legge di Beer--Lambert. Controlla la base del logaritmo e quali condizioni servono per ricavare una concentrazione.}
+\bookrowplain{\web{https://www.who.int/news-room/fact-sheets/detail/ionizing-radiation-and-health-effects}{OMS · Ionizing radiation and health effects}}{}{Distingui la classificazione fisica di una radiazione dal rischio di esposizione. Per il fluoro-18 vedi \web{https://www-pub.iaea.org/MTCD/publications/PDF/trs465_web.pdf\#page=105}{IAEA, TRS 465}.}
+\minor{SIMULAZIONI PHET   /   UNIVERSITY OF COLORADO BOULDER}\web{https://phet.colorado.edu/it/simulations/wave-interference}{Interferenza}\enspace Individua due punti con ampiezze risultanti molto diverse.\par\vskip4pt
+\web{https://phet.colorado.edu/it/simulations/geometric-optics}{Ottica geometrica}\enspace Porta l’oggetto da oltre il doppio fuoco a dentro il fuoco.\par\vskip4pt
+\web{https://phet.colorado.edu/it/simulations/beers-law-lab}{Legge di Beer}\enspace Raddoppia la concentrazione a cammino ottico fisso.\par\vskip4pt
+\web{https://phet.colorado.edu/it/simulations/bending-light}{Rifrazione}\enspace Misura gli angoli rispetto alla normale.\par\vskip4pt
+\vskip3pt\note{Alcune attività richiedono un browser aggiornato. Se il link diretto cambia, cerca il titolo nel \web{https://phet.colorado.edu/it/simulations/browse}{catalogo PhET}. Le prove su carta hanno dati propri e si possono svolgere senza accedere ai siti.}\plainfoot{\jump{idx5}{Indice del quaderno}}{\jump{fonti}{Bibliografia generale}}
+\endgroup
+\begingroup\change{00695E}
+\markpage{norme}{0}{Le sette unità di Fisica}\head{go5}{FISICA A MENTE}{MUR}{go5}\banner{ANNO ACCADEMICO 2026/27}{Le sette unità di Fisica}
+\fontsize{10.9}{14}\selectfont\raggedright
+Il programma assegna sei crediti formativi universitari (CFU). La percentuale indica la quota minima di esercitazioni di ciascuna unità. La distribuzione dei quesiti nella prova può essere diversa.\par\vskip10pt
+\hbox to\linewidth{\sans{10.5}{13}\bfseries U1\quad Metodi e misure\hfill C1\qquad 0,2 CFU\quad 20\%}\vskip4pt{\color{accent!12}\hrule height 2pt}\vskip7pt
+\hbox to\linewidth{\sans{10.5}{13}\bfseries U2\quad Meccanica\hfill C1\qquad 1,4 CFU\quad 25\%}\vskip4pt{\color{accent!12}\hrule height 2pt}\vskip7pt
+\hbox to\linewidth{\sans{10.5}{13}\bfseries U3\quad Meccanica dei fluidi\hfill C2\qquad 1,2 CFU\quad 25\%}\vskip4pt{\color{accent!12}\hrule height 2pt}\vskip7pt
+\hbox to\linewidth{\sans{10.5}{13}\bfseries \jump{u5t1}{U4\quad Onde meccaniche}\hfill C5\qquad 0,4 CFU\quad 20\%}\vskip4pt{\color{accent!12}\hrule height 2pt}\vskip7pt
+\hbox to\linewidth{\sans{10.5}{13}\bfseries U5\quad Termodinamica\hfill C3\qquad 1,0 CFU\quad 30\%}\vskip4pt{\color{accent!12}\hrule height 2pt}\vskip7pt
+\hbox to\linewidth{\sans{10.5}{13}\bfseries U6\quad Elettricità e magnetismo\hfill C4\qquad 1,2 CFU\quad 30\%}\vskip4pt{\color{accent!12}\hrule height 2pt}\vskip7pt
+\hbox to\linewidth{\sans{10.5}{13}\bfseries \jump{u5t8}{U7\quad Radiazioni e ottica}\hfill C5\qquad 0,6 CFU\quad 20\%}\vskip4pt{\color{accent!12}\hrule height 2pt}\vskip7pt
+Il percorso C5 riunisce le onde meccaniche di U4 e la fisica delle radiazioni di U7. In C6 puoi esercitarti a riconoscere una legge quando il testo non anticipa il capitolo. Le schede M forniscono strumenti matematici utili in più unità.\par
+\minor{DOCUMENTI E RISCONTRI}
+\web{https://www.mur.gov.it/sites/default/files/2026-06/Syllabus_FISICA_\%20finale\%202026.pdf}{MUR · Syllabus di Fisica}\enspace Programma 2026/27, pp. 2--5. In alternativa apri la \web{https://www.mur.gov.it/it/news/venerdi-19062026/semestre-aperto-aa-2026-2027}{pagina di pubblicazione} del 19 giugno 2026.\par\vskip5pt
+\web{https://www.mur.gov.it/it/atti-e-normativa/decreto-ministeriale-n-941-del-10-7-2026}{MUR · D.M. 941 del 10 luglio 2026}\enspace Decreto e allegati del semestre filtro. Vedi anche la \web{https://www.mur.gov.it/it/news/lunedi-13072026/medicina-al-le-iscrizioni-al-semestre-aperto}{presentazione delle prove}.\par\vskip5pt
+\web{https://www.unibo.it/it/studiare/insegnamenti-competenze-trasversali-moocs/insegnamenti/insegnamento/2026/568098}{Università di Bologna · Fisica (A)}\enspace Programma D0119, Medicina e chirurgia, a.a. 2026/27. Confronto delle unità e delle attività richieste.\par\vskip5pt
+\plainfoot{\jump{go5}{Percorso}}{\jump{fonti}{Bibliografia generale}}
+
+\markpage{fonti}{0}{Bibliografia generale}\head{go5}{FISICA A MENTE}{FONTI}{go5}\banner{TESTI E CONVENZIONI}{Bibliografia generale}
+\fontsize{10.85}{13.95}\selectfont\raggedright
+\bookrowplain{\web{https://www.bipm.org/en/si-brochure-9}{BIPM · The International System of Units}}{9a ed.}{Riferimento per prefissi, unità di base e derivate, simboli e regole di scrittura delle misure.}
+\bookrowplain{\web{https://openstax.org/books/college-physics-2e/pages/preface}{OpenStax · College Physics 2e}}{2022}{P. P. Urone e R. Hinrichs. Testo di riferimento a base algebrica. I capitoli 11--15 trattano fluidi e calore, i capitoli 16--25 onde, elettricità e ottica.}
+\bookrowplain{\web{https://pressbooks.bccampus.ca/collegephysics/}{College Physics · OpenStax su BCcampus}}{EN}{Edizione aperta usata per i collegamenti alle sezioni su fluidi, gas, secondo principio e quanti di luce. La numerazione segue il testo collegato.}
+\bookrowplain{\web{https://pressbooks.bccampus.ca/douglasphys1107/}{Douglas College · Physics 1107}}{EN}{OpenStax e Department of Physics and Astronomy. Meccanica nei capitoli 1--8, oscillazioni, onde e acustica nei capitoli 10--12.}
+\bookrowplain{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/}{Douglas College · Physics 1207}}{EN}{Edizione per argomenti con esempi sulla materia, il calore, i campi, le onde e il nucleo. I numeri a piè di pagina rimandano alle sezioni del volume.}
+\bookrowplain{\web{https://opentextbc.ca/foundationsofphysics/}{T. Berg · Foundations of Physics}}{BCcampus}{Percorso di recupero per gli strumenti quantitativi, le unità e i primi problemi di meccanica.}
+\note{Le letture orientano lo studio. Figure, esempi e quesiti sono costruiti per questo manuale. I contenuti esterni si consultano sui siti degli autori. La selezione parte dalla Biblioteca Ardesia C1--C6 v0.1 e dalla ricerca integrativa CRIC del dicembre 2026. Le risorse web possono cambiare.}\plainfoot{\jump{norme}{Programma MUR}}{\jump{go5}{Percorso}}
+\endgroup
+\end{document}

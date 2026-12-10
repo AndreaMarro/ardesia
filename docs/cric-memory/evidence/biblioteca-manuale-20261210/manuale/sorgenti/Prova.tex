@@ -1,0 +1,271 @@
+% Fisica a mente | Ardesia, edizione 2026/27. Sorgente autonomo per pdfLaTeX.
+\documentclass[11pt]{article}
+\usepackage[paperwidth=153mm,paperheight=224mm,left=15mm,right=15mm,top=11mm,bottom=11mm,noheadfoot]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo,helvet,microtype}
+\usepackage{tikz}
+\usetikzlibrary{calc,arrows.meta,decorations.pathmorphing,patterns,angles,quotes}
+\usepackage{graphicx,xcolor}
+\usepackage[unicode,pdfencoding=auto,hidelinks,bookmarksopen=false,pdfstartview=Fit,pdflang=it-IT]{hyperref}
+\usepackage{bookmark}
+\usepackage{ragged2e}
+\definecolor{ink}{HTML}{142936}
+\definecolor{accent}{HTML}{006761}
+\definecolor{muted}{HTML}{485F6A}
+\definecolor{warm}{HTML}{B04421}
+\definecolor{cream}{HTML}{F8F5EB}
+\definecolor{lime}{HTML}{D4F37B}
+\definecolor{paper}{HTML}{FFFFFC}
+\colorlet{pale}{accent!9!paper}
+\pagestyle{empty}\setlength{\parindent}{0pt}\setlength{\parskip}{0pt}
+\hyphenpenalty=10000\exhyphenpenalty=1500\emergencystretch=2em
+\pretolerance=1200\tolerance=2400
+\newcommand{\sans}[2]{\sffamily\fontsize{#1}{#2}\selectfont}
+\newcommand{\tagg}[1]{{\sans{8.2}{10}\bfseries\textls[95]{#1}}}
+\newcommand{\jump}[2]{\hyperlink{#1}{\textcolor{accent}{#2}}}
+\newcommand{\web}[2]{\href{#1}{\textcolor{accent}{#2\kern.12em\raisebox{.17em}{\scriptsize$\nearrow$}}}}
+\newcommand{\ruleline}{\par\nointerlineskip{\color{ink!21}\hrule height .45pt}\nointerlineskip}
+\newcommand{\change}[1]{\definecolor{accent}{HTML}{#1}\colorlet{pale}{accent!9!paper}}
+\newcommand{\head}[4]{\noindent\hbox to\linewidth{\jump{start}{\tagg{CRIC}}\hspace{7pt}{\color{muted}\tagg{/}}\hspace{7pt}\jump{#1}{\tagg{#2}}\hfill\tagg{#3}\hspace{9pt}\jump{#4}{\tagg{INDICE}}}\par\vskip 6pt\ruleline\vskip 12pt}
+\newcommand{\titleline}[2]{\begingroup\sans{#1}{#1}\bfseries\setbox2=\hbox{#2}\ifdim\wd2>\linewidth\resizebox{\linewidth}{!}{\box2}\else\box2\fi\par\endgroup}
+\newcommand{\banner}[2]{{\color{accent}\tagg{#1}}\par\vskip7pt\titleline{21}{#2}\vskip 9pt}
+\newcommand{\sub}[1]{{\color{accent}\sffamily\bfseries #1}\hspace{.42em}\ignorespaces}
+\newcommand{\ex}[1]{{\color{warm}\sffamily\bfseries #1}\hspace{.42em}\ignorespaces}
+\newcommand{\fig}[1]{\par\begingroup\centering\vskip3pt\setbox2=\hbox{\begin{tikzpicture}[font=\sffamily\fontsize{9}{10}\selectfont,>=Stealth,draw=ink,text=ink,line cap=round,line join=round]#1\end{tikzpicture}}\hbox to \linewidth{\hfil\ifdim\wd2>\linewidth\resizebox{\linewidth}{!}{\box2}\else\box2\fi\hfil}\par\endgroup}
+\renewcommand{\check}[2]{\par\vskip 5pt\nointerlineskip\begingroup\setlength{\fboxsep}{8pt}\colorbox{pale}{\parbox{\dimexpr\linewidth-16pt\relax}{\raggedright\setlength{\parskip}{4pt}\textcolor{accent}{\tagg{PROVA}}\enspace #1\par{\color{muted}\textbf{Risposta}\enspace #2}}}\par\endgroup}
+\newcommand{\nav}[4]{\vfill\ruleline\vskip7pt\hbox to \linewidth{\sans{8.5}{10}\bfseries #1\hfill#2}\vskip5pt\hbox to \linewidth{\sans{8.5}{10}\bfseries #3\hfill#4\hspace{9pt}{\color{ink}\thepage}}\par}
+\newcommand{\plainfoot}[2]{\vfill\ruleline\vskip7pt\hbox to\linewidth{\sans{9}{11}\bfseries #1\hfill#2\hspace{10pt}\thepage}\par}
+\newcommand{\markpage}[3]{\clearpage\hypertarget{#1}{}\bookmark[level=#2,dest=#1]{#3}\vspace*{-\baselineskip}\par}
+\newcommand{\matter}[4]{\begingroup\fontsize{#1}{#2}\selectfont\setlength{\parskip}{#3pt}
+\abovedisplayskip=6pt\belowdisplayskip=4pt\abovedisplayshortskip=4pt\belowdisplayshortskip=3pt
+\setbox0=\vbox{\hsize=\linewidth\raggedright\rightskip=0pt plus 2.8em\parfillskip=0pt plus 1fil\relax #4\par}
+\typeout{BOXMAP: \thepage: \the\ht0+\the\dp0}\box0\endgroup}
+\newcommand{\indgap}{2.9pt}\newcommand{\idx}[3]{\par\hbox to\linewidth{\sans{10.2}{12}\jump{#1}{\makebox[24pt][l]{\bfseries #2}#3}\hfill\jump{#1}{$\rightarrow$}}\vskip\indgap}
+\newcommand{\bookrow}[4]{\par\noindent\hbox to\linewidth{\sans{10.6}{12}\bfseries\jump{#1}{#2}\hfill\textcolor{muted}{\sans{8.4}{10}#3}}\par\vskip2pt{\raggedright #4\par}\vskip 9pt}
+\newcommand{\minor}[1]{\par\vskip6pt{\color{warm}\tagg{#1}}\par\vskip5pt}
+\newcommand{\itemq}[2]{\par\textcolor{accent}{\sffamily\bfseries #1}\enspace #2\par}
+\newcommand{\opt}[2]{\textcolor{accent}{\sffamily\bfseries #1}\,#2\hspace{.55em plus .2em}}
+\newcommand{\ask}[2]{\par\noindent\hypertarget{q#1}{}\textcolor{accent}{\sffamily\bfseries #1}\enspace #2\par}
+\newcommand{\ans}[3]{\par\noindent\hypertarget{r#1}{}\jump{q#1}{\sffamily\bfseries #1\enspace #2}\enspace #3\par}
+\newcommand{\blank}{\rule{1.65cm}{.5pt}}
+\newcommand{\note}[1]{\par{\color{muted}\sans{9.6}{12.2}\raggedright#1\par}}
+\newcommand{\ways}[6]{\vfill\ruleline\vskip 6pt\hbox to\linewidth{\sans{8.5}{10}\bfseries #1\hfill #2}\vskip 5pt\hbox to\linewidth{\sans{8.5}{10}\bfseries #3\hfill #4}\vskip5pt\hbox to\linewidth{\sans{8.5}{10}\bfseries #5\hfill #6\hspace{10pt}\thepage}\par}
+\hypersetup{pdftitle={CRIC - Fisica, prova di allenamento}}\begin{document}
+\color{ink}
+\change{145D6D}
+\markpage{start}{0}{Foglio risposte}\head{start}{FISICA A MENTE}{C6}{start}
+\banner{MEDICINA 2026/27   /   ALLENAMENTO}{Foglio delle risposte}
+\raggedright
+Questa simulazione originale contiene 21 quesiti a scelta multipla e 10 a completamento. Hai 50 minuti per l'intera prova. Usa una sola lettera per le scelte e un numero o una parola per gli altri quesiti. Le unità sono già nel testo. Puoi stampare questo foglio o ricopiarlo sul quaderno.\par
+\minor{SCELTA MULTIPLA}
+\hbox to\linewidth{\jump{q1}{\textbf{01}}\quad {\sans{10.3}{13}A~~B~~C~~D~~E}\hfill \jump{q8}{\textbf{08}}\quad {\sans{10.3}{13}A~~B~~C~~D~~E}\hfill \jump{q15}{\textbf{15}}\quad {\sans{10.3}{13}A~~B~~C~~D~~E}}\vskip7pt
+\hbox to\linewidth{\jump{q2}{\textbf{02}}\quad {\sans{10.3}{13}A~~B~~C~~D~~E}\hfill \jump{q9}{\textbf{09}}\quad {\sans{10.3}{13}A~~B~~C~~D~~E}\hfill \jump{q16}{\textbf{16}}\quad {\sans{10.3}{13}A~~B~~C~~D~~E}}\vskip7pt
+\hbox to\linewidth{\jump{q3}{\textbf{03}}\quad {\sans{10.3}{13}A~~B~~C~~D~~E}\hfill \jump{q10}{\textbf{10}}\quad {\sans{10.3}{13}A~~B~~C~~D~~E}\hfill \jump{q17}{\textbf{17}}\quad {\sans{10.3}{13}A~~B~~C~~D~~E}}\vskip7pt
+\hbox to\linewidth{\jump{q4}{\textbf{04}}\quad {\sans{10.3}{13}A~~B~~C~~D~~E}\hfill \jump{q11}{\textbf{11}}\quad {\sans{10.3}{13}A~~B~~C~~D~~E}\hfill \jump{q18}{\textbf{18}}\quad {\sans{10.3}{13}A~~B~~C~~D~~E}}\vskip7pt
+\hbox to\linewidth{\jump{q5}{\textbf{05}}\quad {\sans{10.3}{13}A~~B~~C~~D~~E}\hfill \jump{q12}{\textbf{12}}\quad {\sans{10.3}{13}A~~B~~C~~D~~E}\hfill \jump{q19}{\textbf{19}}\quad {\sans{10.3}{13}A~~B~~C~~D~~E}}\vskip7pt
+\hbox to\linewidth{\jump{q6}{\textbf{06}}\quad {\sans{10.3}{13}A~~B~~C~~D~~E}\hfill \jump{q13}{\textbf{13}}\quad {\sans{10.3}{13}A~~B~~C~~D~~E}\hfill \jump{q20}{\textbf{20}}\quad {\sans{10.3}{13}A~~B~~C~~D~~E}}\vskip7pt
+\hbox to\linewidth{\jump{q7}{\textbf{07}}\quad {\sans{10.3}{13}A~~B~~C~~D~~E}\hfill \jump{q14}{\textbf{14}}\quad {\sans{10.3}{13}A~~B~~C~~D~~E}\hfill \jump{q21}{\textbf{21}}\quad {\sans{10.3}{13}A~~B~~C~~D~~E}}\vskip7pt
+\minor{COMPLETAMENTO}\hbox to\linewidth{\jump{q22}{\textbf{22}}\quad\rule{4.55cm}{.4pt}\hfill \jump{q27}{\textbf{27}}\quad\rule{4.55cm}{.4pt}}\vskip9pt
+\hbox to\linewidth{\jump{q23}{\textbf{23}}\quad\rule{4.55cm}{.4pt}\hfill \jump{q28}{\textbf{28}}\quad\rule{4.55cm}{.4pt}}\vskip9pt
+\hbox to\linewidth{\jump{q24}{\textbf{24}}\quad\rule{4.55cm}{.4pt}\hfill \jump{q29}{\textbf{29}}\quad\rule{4.55cm}{.4pt}}\vskip9pt
+\hbox to\linewidth{\jump{q25}{\textbf{25}}\quad\rule{4.55cm}{.4pt}\hfill \jump{q30}{\textbf{30}}\quad\rule{4.55cm}{.4pt}}\vskip9pt
+\hbox to\linewidth{\jump{q26}{\textbf{26}}\quad\rule{4.55cm}{.4pt}\hfill \jump{q31}{\textbf{31}}\quad\rule{4.55cm}{.4pt}}\vskip9pt
+\vskip8pt\note{Tocca un numero per tornare al testo. Annota a parte le risposte incerte. Al termine apri il quaderno C6 alla sezione delle soluzioni per verificare il ragionamento. Questa copia per lo studente contiene solo le domande.}
+\plainfoot{CRIC\quad Ardesia}{\jump{u6t13}{Comincia la prova}}
+
+% 6t13 / Scelta multipla  /  1--3
+\markpage{u6t13}{2}{Scelta multipla  /  1--3}
+\head{start}{C6~~RIPASSO}{PROVA}{start}
+\banner{C6.13\quad/\quad SIMULAZIONE E CORREZIONE}{Scelta multipla  /  1--3}
+\typeout{UNIT=6t13}\matter{12.15}{16.65}{8}{
+\note{Segna una sola risposta per domanda. Avvia ora i 50 minuti per tutti i 31 quesiti. Puoi segnare su carta il numero e la lettera.}
+
+\ask{1}{Un oggetto di massa $0{,}15\,\mathrm{kg}$ occupa $50\,\mathrm{cm^3}$. Quanto vale la densità media in $\mathrm{kg/m^3}$?}
+\opt{A}{\mbox{$0{,}003$}} \opt{B}{\mbox{$3$}} \opt{C}{\mbox{$30$}} \opt{D}{\mbox{$300$}} \opt{E}{\mbox{$3000$}}
+
+\ask{2}{Una pallina lanciata obliquamente verso l'alto si muove in aria con attrito trascurabile. Quale grandezza si annulla nel punto più alto della traiettoria, prima di ricadere?}
+\opt{A}{\mbox{La velocità orizzontale}}
+
+\opt{B}{\mbox{La componente verticale della velocità}}
+
+\opt{C}{\mbox{L'accelerazione verticale}}
+
+\opt{D}{\mbox{L'energia cinetica totale}}
+
+\opt{E}{\mbox{Il peso}}
+
+\ask{3}{Una lampada ferma da $2\,\mathrm{kg}$ è appesa a due fili verticali che si dividono il carico in parti uguali. Con $g=10\,\mathrm{m/s^2}$, quanto vale la tensione di ciascun filo?}
+\opt{A}{\mbox{$20\,\mathrm N$}} \opt{B}{\mbox{$40\,\mathrm N$}} \opt{C}{\mbox{$5\,\mathrm N$}} \opt{D}{\mbox{$10\,\mathrm N$}} \opt{E}{\mbox{$2\,\mathrm N$}}
+}
+\plainfoot{\jump{start}{Foglio risposte}}{\jump{u6t14}{Pagina successiva}}
+% 6t14 / Scelta multipla  /  4--6
+\markpage{u6t14}{2}{Scelta multipla  /  4--6}
+\head{start}{C6~~RIPASSO}{PROVA}{start}
+\banner{C6.14\quad/\quad SIMULAZIONE E CORREZIONE}{Scelta multipla  /  4--6}
+\typeout{UNIT=6t14}\matter{12.5}{17.5}{9}{
+\note{Segna una sola risposta per domanda. Se hai dubbi, marca il numero sul foglio e torna alla domanda prima di concludere la prova.}
+
+\ask{4}{Un disco di massa $m$ scivola a velocità $v$ su una pista orizzontale e in un urto frontale lungo la congiungente dei centri si attacca a un disco fermo di massa $3m$. Trascurando l'impulso esterno orizzontale, qual è la velocità comune?}
+\opt{A}{\mbox{$v/4$}} \opt{B}{\mbox{$v/3$}} \opt{C}{\mbox{$v/2$}} \opt{D}{\mbox{$3v/4$}} \opt{E}{\mbox{$v$}}
+
+\ask{5}{Un'asta leggera è in equilibrio. A sinistra del fulcro una forza verticale di $24\,\mathrm N$ agisce verso il basso a distanza perpendicolare $5\,\mathrm{cm}$. Quale forza verso il basso la equilibra a destra con braccio $20\,\mathrm{cm}$?}
+\opt{A}{\mbox{$96\,\mathrm N$}} \opt{B}{\mbox{$24\,\mathrm N$}} \opt{C}{\mbox{$6\,\mathrm N$}} \opt{D}{\mbox{$4\,\mathrm N$}} \opt{E}{\mbox{$12\,\mathrm N$}}
+
+\ask{6}{Due vasche aperte contengono acqua alla stessa temperatura. Il sensore A si trova a 30 cm di profondità, B a 10 cm. Con $\rho=1000\,\mathrm{kg/m^3}$ e $g=10\,\mathrm{m/s^2}$, quanto vale $p_A-p_B$ a pari pressione atmosferica?}
+\opt{A}{\mbox{$-2\,\mathrm{kPa}$}} \opt{B}{\mbox{$1\,\mathrm{kPa}$}} \opt{C}{\mbox{$3\,\mathrm{kPa}$}} \opt{D}{\mbox{$2\,\mathrm{kPa}$}} \opt{E}{\mbox{$4\,\mathrm{kPa}$}}
+}
+\plainfoot{\jump{start}{Foglio risposte}}{\jump{u6t15}{Pagina successiva}}
+% 6t15 / Scelta multipla  /  7--9
+\markpage{u6t15}{2}{Scelta multipla  /  7--9}
+\head{start}{C6~~RIPASSO}{PROVA}{start}
+\banner{C6.15\quad/\quad SIMULAZIONE E CORREZIONE}{Scelta multipla  /  7--9}
+\typeout{UNIT=6t15}\matter{11.2}{14.95}{6}{
+\note{Segna una sola risposta per domanda. Se hai dubbi, marca il numero sul foglio e torna alla domanda prima di concludere la prova.}
+
+\ask{7}{Un corpo rigido galleggia liberamente in acqua. Lo trasferisci in un liquido più denso dell'acqua in cui continua a galleggiare. Quale grandezza diminuisce, a gravità invariata e trascurando gli effetti di superficie?}
+\opt{A}{\mbox{Il peso}} \opt{B}{\mbox{La massa}} \opt{C}{\mbox{La spinta di Archimede}} \opt{D}{\mbox{Il volume totale}} \opt{E}{\mbox{Il volume immerso}}
+
+\ask{8}{In un tubo orizzontale senza rami scorre un liquido ideale incomprimibile in regime stazionario. Una sezione ha area doppia della precedente. Lungo una stessa linea di corrente come cambiano velocità, assunta uniforme in sezione, e pressione statica?}
+\opt{A}{\mbox{Velocità doppia e pressione minore}}
+
+\opt{B}{\mbox{Velocità dimezzata e pressione maggiore}}
+
+\opt{C}{\mbox{Entrambe dimezzate}}
+
+\opt{D}{\mbox{Entrambe uguali}}
+
+\opt{E}{\mbox{Velocità dimezzata e pressione minore}}
+
+\ask{9}{Un tubo cilindrico in regime di Poiseuille viene sostituito da uno lungo il doppio e con raggio doppio. Rimangono invariati il regime, la viscosità e la differenza di pressione. Qual è il rapporto fra nuova e vecchia portata?}
+\opt{A}{\mbox{$8$}} \opt{B}{\mbox{$16$}} \opt{C}{\mbox{$4$}} \opt{D}{\mbox{$2$}} \opt{E}{\mbox{$1/8$}}
+}
+\plainfoot{\jump{start}{Foglio risposte}}{\jump{u6t16}{Pagina successiva}}
+% 6t16 / Scelta multipla  /  10--12
+\markpage{u6t16}{2}{Scelta multipla  /  10--12}
+\head{start}{C6~~RIPASSO}{PROVA}{start}
+\banner{C6.16\quad/\quad SIMULAZIONE E CORREZIONE}{Scelta multipla  /  10--12}
+\typeout{UNIT=6t16}\matter{12.5}{17.5}{9}{
+\note{Segna una sola risposta per domanda. Se hai dubbi, marca il numero sul foglio e torna alla domanda prima di concludere la prova.}
+
+\ask{10}{Un campione di gas ideale in un recipiente rigido chiuso viene portato da $300\,\mathrm K$ a $450\,\mathrm K$. La pressione assoluta iniziale è $80\,\mathrm{kPa}$. Quanto vale quella finale?}
+\opt{A}{\mbox{$40\,\mathrm{kPa}$}} \opt{B}{\mbox{$80\,\mathrm{kPa}$}} \opt{C}{\mbox{$120\,\mathrm{kPa}$}} \opt{D}{\mbox{$160\,\mathrm{kPa}$}} \opt{E}{\mbox{$240\,\mathrm{kPa}$}}
+
+\ask{11}{Durante un'espansione il gas cede $20\,\mathrm J$ di calore e compie $30\,\mathrm J$ di lavoro. Quanto varia l'energia interna, se non ci sono altri scambi né variazioni di energia macroscopica?}
+\opt{A}{\mbox{$+50\,\mathrm J$}} \opt{B}{\mbox{$-10\,\mathrm J$}} \opt{C}{\mbox{$+10\,\mathrm J$}} \opt{D}{\mbox{$-50\,\mathrm J$}} \opt{E}{\mbox{$0\,\mathrm J$}}
+
+\ask{12}{Una macchina termica ciclica lavora tra sorgenti a 600 e 300 kelvin. Assorbe $240\,\mathrm J$ dalla sorgente calda per ciclo. Qual è il massimo lavoro teorico per ciclo?}
+\opt{A}{\mbox{$60\,\mathrm J$}} \opt{B}{\mbox{$120\,\mathrm J$}} \opt{C}{\mbox{$180\,\mathrm J$}} \opt{D}{\mbox{$240\,\mathrm J$}} \opt{E}{\mbox{$480\,\mathrm J$}}
+}
+\plainfoot{\jump{start}{Foglio risposte}}{\jump{u6t17}{Pagina successiva}}
+% 6t17 / Scelta multipla  /  13--15
+\markpage{u6t17}{2}{Scelta multipla  /  13--15}
+\head{start}{C6~~RIPASSO}{PROVA}{start}
+\banner{C6.17\quad/\quad SIMULAZIONE E CORREZIONE}{Scelta multipla  /  13--15}
+\typeout{UNIT=6t17}\matter{11.6}{15.6}{7}{
+\note{Segna una sola risposta per domanda. Se hai dubbi, marca il numero sul foglio e torna alla domanda prima di concludere la prova.}
+
+\ask{13}{Due cariche puntiformi positive uguali sono ferme a distanza finita. Scegli lo zero del potenziale all'infinito. Che cosa trovi esattamente a metà fra le due?}
+\opt{A}{\mbox{Campo nullo e potenziale positivo}}
+
+\opt{B}{\mbox{Campo e potenziale nulli}}
+
+\opt{C}{\mbox{Campo verso destra e potenziale nullo}}
+
+\opt{D}{\mbox{Campo nullo e potenziale negativo}}
+
+\opt{E}{\mbox{Campo non nullo e potenziale positivo}}
+
+\ask{14}{Un condensatore piano carico viene scollegato dalla batteria. Raddoppi la distanza fra le armature, senza perdite di carica e trascurando gli effetti di bordo. Che cosa accade alla tensione fra le armature?}
+\opt{A}{\mbox{Si dimezza}} \opt{B}{\mbox{Resta uguale}} \opt{C}{\mbox{Raddoppia}} \opt{D}{\mbox{Quadruplica}} \opt{E}{\mbox{Si annulla}}
+
+\ask{15}{Due resistenze da $12\,\Omega$ e $6\,\Omega$ sono in parallelo a una sorgente ideale da $12\,\mathrm V$. Quale potenza totale dissipano?}
+\opt{A}{\mbox{$8\,\mathrm W$}} \opt{B}{\mbox{$12\,\mathrm W$}} \opt{C}{\mbox{$18\,\mathrm W$}} \opt{D}{\mbox{$24\,\mathrm W$}} \opt{E}{\mbox{$36\,\mathrm W$}}
+}
+\plainfoot{\jump{start}{Foglio risposte}}{\jump{u6t18}{Pagina successiva}}
+% 6t18 / Scelta multipla  /  16--18
+\markpage{u6t18}{2}{Scelta multipla  /  16--18}
+\head{start}{C6~~RIPASSO}{PROVA}{start}
+\banner{C6.18\quad/\quad SIMULAZIONE E CORREZIONE}{Scelta multipla  /  16--18}
+\typeout{UNIT=6t18}\matter{12.5}{17.5}{9}{
+\note{Segna una sola risposta per domanda. Se hai dubbi, marca il numero sul foglio e torna alla domanda prima di concludere la prova.}
+
+\ask{16}{Uno ione entra con velocità perpendicolare a un campo magnetico uniforme. Quale grandezza rimane costante se agisce la sola forza magnetica?}
+\opt{A}{\mbox{La direzione della velocità}} \opt{B}{\mbox{L'energia cinetica}} \opt{C}{\mbox{Il vettore quantità di moto}} \opt{D}{\mbox{La direzione della forza}} \opt{E}{\mbox{La posizione}}
+
+\ask{17}{Un'onda sonora di frequenza $680\,\mathrm{Hz}$ si propaga a $340\,\mathrm{m/s}$. Quanto sono distanti due massimi di pressione consecutivi, osservati allo stesso istante lungo la direzione di propagazione?}
+\opt{A}{\mbox{$2\,\mathrm m$}} \opt{B}{\mbox{$1\,\mathrm m$}} \opt{C}{\mbox{$4\,\mathrm m$}} \opt{D}{\mbox{$0{,}5\,\mathrm m$}} \opt{E}{\mbox{$0{,}25\,\mathrm m$}}
+
+\ask{18}{Una sorgente puntiforme isotropa emette con potenza costante in un mezzo privo di assorbimento. Se triplichi la distanza dalla sorgente, quale frazione dell'intensità iniziale misuri?}
+\opt{A}{\mbox{$1/9$}} \opt{B}{\mbox{$1/3$}} \opt{C}{\mbox{$1/6$}} \opt{D}{\mbox{$1/27$}} \opt{E}{\mbox{$3$}}
+}
+\plainfoot{\jump{start}{Foglio risposte}}{\jump{u6t19}{Pagina successiva}}
+% 6t19 / Scelta multipla  /  19--21
+\markpage{u6t19}{2}{Scelta multipla  /  19--21}
+\head{start}{C6~~RIPASSO}{PROVA}{start}
+\banner{C6.19\quad/\quad SIMULAZIONE E CORREZIONE}{Scelta multipla  /  19--21}
+\typeout{UNIT=6t19}\matter{11.6}{15.6}{7}{
+\note{Segna una sola risposta per domanda. Se hai dubbi, marca il numero sul foglio e torna alla domanda prima di concludere la prova.}
+
+\ask{19}{Un oggetto reale è davanti a una lente sottile convergente a distanza doppia della focale positiva $f$. Dove si forma l'immagine e come appare?}
+\opt{A}{\mbox{A $f$, diritta}}
+
+\opt{B}{\mbox{A $3f$, ingrandita}}
+
+\opt{C}{A $2f$ dall'altro lato, capovolta e di pari altezza}
+
+\opt{D}{\mbox{A $2f$ dallo stesso lato, diritta}}
+
+\opt{E}{\mbox{All'infinito}}
+
+\ask{20}{Confronti due fasci monocromatici nel vuoto. Il secondo ha lunghezza d'onda tripla del primo. Quanto vale l'energia di un singolo fotone del secondo rispetto a quella di un fotone del primo?}
+\opt{A}{\mbox{Il triplo}} \opt{B}{\mbox{Il doppio}} \opt{C}{\mbox{La metà}} \opt{D}{\mbox{Un nono}} \opt{E}{\mbox{Un terzo}}
+
+\ask{21}{In un decadimento beta meno di un nucleo isolato, come cambiano numero di massa $A$ e numero atomico $Z$ del nucleo figlio rispetto al nucleo di partenza?}
+\opt{A}{\mbox{$A-4$, $Z-2$}} \opt{B}{\mbox{$A$ invariato, $Z-1$}} \opt{C}{\mbox{$A-1$, $Z$ invariato}} \opt{D}{\mbox{$A$ invariato, $Z+1$}} \opt{E}{\mbox{Entrambi invariati}}
+}
+\plainfoot{\jump{start}{Foglio risposte}}{\jump{u6t20}{Pagina successiva}}
+% 6t20 / Completamento  /  22--26
+\markpage{u6t20}{2}{Completamento  /  22--26}
+\head{start}{C6~~RIPASSO}{PROVA}{start}
+\banner{C6.20\quad/\quad SIMULAZIONE E CORREZIONE}{Completamento  /  22--26}
+\typeout{UNIT=6t20}\matter{12.5}{17.5}{9}{
+\note{Completa ogni frase con un solo numero o una parola. Le unità sono già indicate. Controlla gli eventuali campi lasciati vuoti.}
+
+\ask{22}{Una forza risultante orizzontale costante porta un carrello di $4\,\mathrm{kg}$ da fermo a $6\,\mathrm{m/s}$ in 3 secondi. La risultante orizzontale vale \blank~N.}
+
+
+\ask{23}{Una molla ideale di costante $200\,\mathrm{N/m}$ viene allungata di 10 centimetri dalla posizione di riposo. L'energia elastica accumulata vale \blank~J.}
+
+
+\ask{24}{Un tubo rigido ha sezione $3\,\mathrm{cm^2}$. La velocità media del fluido è $20\,\mathrm{cm/s}$. La portata è \blank~mL/s.}
+
+
+\ask{25}{Una goccia sferica con una sola interfaccia ha raggio $2\,\mathrm{mm}$. La tensione superficiale vale $0{,}06\,\mathrm{N/m}$. La sovrapressione interna è \blank~Pa.}
+
+
+\ask{26}{Una massa di $250\,\mathrm g$ riceve 2000 joule senza cambiare fase. Con $c=4000\,\mathrm{J/(kg\,K)}$ e dispersioni nulle, l'aumento di temperatura vale \blank~K.}
+}
+\plainfoot{\jump{start}{Foglio risposte}}{\jump{u6t21}{Pagina successiva}}
+% 6t21 / Completamento  /  27--31
+\markpage{u6t21}{2}{Completamento  /  27--31}
+\head{start}{C6~~RIPASSO}{PROVA}{start}
+\banner{C6.21\quad/\quad SIMULAZIONE E CORREZIONE}{Completamento  /  27--31}
+\typeout{UNIT=6t21}\matter{12.5}{17.5}{9}{
+\note{Completa ogni frase con un solo numero o una parola. Le unità sono già indicate. Controlla gli eventuali campi lasciati vuoti.}
+
+\ask{27}{Quando un sistema isolato passa spontaneamente da uno stato di equilibrio vincolato a un nuovo equilibrio attraverso un processo irreversibile, la sua entropia \blank.}
+
+
+\ask{28}{Una bobina con 20 spire identiche subisce una variazione uniforme del flusso magnetico per spira da $0{,}01$ a $0{,}04\,\mathrm{Wb}$ in $0{,}2\,\mathrm s$. Il modulo della forza elettromotrice media è \blank~V.}
+
+
+\ask{29}{Un condensatore da $8\,\mu\mathrm F$ e uno da $8\,\mu\mathrm F$ sono in serie. La capacità equivalente vale \blank~microfarad.}
+
+
+\ask{30}{In un mezzo uniforme la luce monocromatica perde metà intensità ogni 3 millimetri per assorbimento. Dopo 9 millimetri rimane una frazione $1/$\blank{} dell'intensità iniziale.}
+
+
+\ask{31}{Un campione ha attività iniziale di $960\,\mathrm{Bq}$ e un'emivita di 4 giorni. Trascurando l'attività dei prodotti, dopo 12 giorni la sua attività attesa vale \blank~Bq.}
+}
+\plainfoot{\jump{start}{Foglio risposte}}{\jump{start}{Concludi la prova}}\end{document}

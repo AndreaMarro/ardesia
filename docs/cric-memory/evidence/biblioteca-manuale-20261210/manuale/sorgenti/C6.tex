@@ -1,0 +1,823 @@
+% Fisica per Medicina - Semestre filtro | Ardesia, edizione 2026/27. Sorgente autonomo per pdfLaTeX.
+\documentclass[11pt]{article}
+\usepackage[paperwidth=153mm,paperheight=224mm,left=15mm,right=15mm,top=11mm,bottom=11mm,noheadfoot]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo,helvet,microtype}
+\usepackage{tikz}
+\usetikzlibrary{calc,arrows.meta,decorations.pathmorphing,patterns,angles,quotes}
+\usepackage{graphicx,xcolor}
+\usepackage[unicode,pdfencoding=auto,hidelinks,bookmarksopen=false,pdfstartview=Fit,pdflang=it-IT]{hyperref}
+\usepackage{bookmark}
+\usepackage{ragged2e}
+\definecolor{ink}{HTML}{142936}
+\definecolor{accent}{HTML}{006761}
+\definecolor{muted}{HTML}{485F6A}
+\definecolor{warm}{HTML}{B04421}
+\definecolor{cream}{HTML}{F8F5EB}
+\definecolor{lime}{HTML}{D4F37B}
+\definecolor{paper}{HTML}{FFFFFC}
+\colorlet{pale}{accent!9!paper}
+\pagestyle{empty}\setlength{\parindent}{0pt}\setlength{\parskip}{0pt}
+\hyphenpenalty=10000\exhyphenpenalty=1500\emergencystretch=2em
+\pretolerance=1200\tolerance=2400
+\newcommand{\sans}[2]{\sffamily\fontsize{#1}{#2}\selectfont}
+\newcommand{\tagg}[1]{{\sans{8.2}{10}\bfseries\textls[95]{#1}}}
+\newcommand{\jump}[2]{\hyperlink{#1}{\textcolor{accent}{#2}}}
+\newcommand{\web}[2]{\href{#1}{\textcolor{accent}{#2\kern.12em\raisebox{.17em}{\scriptsize$\nearrow$}}}}
+\newcommand{\ruleline}{\par\nointerlineskip{\color{ink!21}\hrule height .45pt}\nointerlineskip}
+\newcommand{\change}[1]{\definecolor{accent}{HTML}{#1}\colorlet{pale}{accent!9!paper}}
+\newcommand{\head}[4]{\noindent\hbox to\linewidth{\jump{go6}{\tagg{CRIC}}\hspace{7pt}{\color{muted}\tagg{/}}\hspace{7pt}\jump{#1}{\tagg{#2}}\hfill\tagg{#3}\hspace{9pt}\jump{#4}{\tagg{INDICE}}}\par\vskip 6pt\ruleline\vskip 12pt}
+\newcommand{\titleline}[2]{\begingroup\sans{#1}{#1}\bfseries\setbox2=\hbox{#2}\ifdim\wd2>\linewidth\resizebox{\linewidth}{!}{\box2}\else\box2\fi\par\endgroup}
+\newcommand{\banner}[2]{{\color{accent}\tagg{#1}}\par\vskip7pt\titleline{21}{#2}\vskip 9pt}
+\newcommand{\sub}[1]{{\color{accent}\sffamily\bfseries #1}\hspace{.42em}\ignorespaces}
+\newcommand{\ex}[1]{{\color{warm}\sffamily\bfseries #1}\hspace{.42em}\ignorespaces}
+\newcommand{\fig}[1]{\par\begingroup\centering\vskip3pt\setbox2=\hbox{\begin{tikzpicture}[font=\sffamily\fontsize{9}{10}\selectfont,>=Stealth,draw=ink,text=ink,line cap=round,line join=round]#1\end{tikzpicture}}\hbox to \linewidth{\hfil\ifdim\wd2>\linewidth\resizebox{\linewidth}{!}{\box2}\else\box2\fi\hfil}\par\endgroup}
+\renewcommand{\check}[2]{\par\vskip 5pt\nointerlineskip\begingroup\setlength{\fboxsep}{8pt}\colorbox{pale}{\parbox{\dimexpr\linewidth-16pt\relax}{\raggedright\setlength{\parskip}{4pt}\textcolor{accent}{\tagg{PROVA}}\enspace #1\par{\color{muted}\textbf{Risposta}\enspace #2}}}\par\endgroup}
+\newcommand{\nav}[4]{\vfill\ruleline\vskip7pt\hbox to \linewidth{\sans{8.5}{10}\bfseries #1\hfill#2}\vskip5pt\hbox to \linewidth{\sans{8.5}{10}\bfseries #3\hfill#4\hspace{9pt}{\color{ink}\thepage}}\par}
+\newcommand{\plainfoot}[2]{\vfill\ruleline\vskip7pt\hbox to\linewidth{\sans{9}{11}\bfseries #1\hfill#2\hspace{10pt}\thepage}\par}
+\newcommand{\markpage}[3]{\clearpage\hypertarget{#1}{}\bookmark[level=#2,dest=#1]{#3}\vspace*{-\baselineskip}\par}
+\newcommand{\matter}[4]{\begingroup\fontsize{#1}{#2}\selectfont\setlength{\parskip}{#3pt}
+\abovedisplayskip=6pt\belowdisplayskip=4pt\abovedisplayshortskip=4pt\belowdisplayshortskip=3pt
+\setbox0=\vbox{\hsize=\linewidth\raggedright\rightskip=0pt plus 2.8em\parfillskip=0pt plus 1fil\relax #4\par}
+\typeout{BOXMAP: \thepage: \the\ht0+\the\dp0}\box0\endgroup}
+\newcommand{\indgap}{2.9pt}\newcommand{\idx}[3]{\par\hbox to\linewidth{\sans{10.2}{12}\jump{#1}{\makebox[24pt][l]{\bfseries #2}#3}\hfill\jump{#1}{$\rightarrow$}}\vskip\indgap}
+\newcommand{\bookrow}[4]{\par\noindent\hbox to\linewidth{\sans{10.6}{12}\bfseries\jump{#1}{#2}\hfill\textcolor{muted}{\sans{8.4}{10}#3}}\par\vskip2pt{\raggedright #4\par}\vskip 9pt}
+\newcommand{\minor}[1]{\par\vskip6pt{\color{warm}\tagg{#1}}\par\vskip5pt}
+\newcommand{\itemq}[2]{\par\textcolor{accent}{\sffamily\bfseries #1}\enspace #2\par}
+\newcommand{\opt}[2]{\textcolor{accent}{\sffamily\bfseries #1}\,#2\hspace{.55em plus .2em}}
+\newcommand{\ask}[2]{\par\noindent\hypertarget{q#1}{}\textcolor{accent}{\sffamily\bfseries #1}\enspace #2\par}
+\newcommand{\ans}[3]{\par\noindent\hypertarget{r#1}{}\jump{q#1}{\sffamily\bfseries #1\enspace #2}\enspace #3\par}
+\newcommand{\blank}{\rule{1.65cm}{.5pt}}
+\newcommand{\note}[1]{\par{\color{muted}\sans{9.6}{12.2}\raggedright#1\par}}
+\newcommand{\ways}[6]{\vfill\ruleline\vskip 6pt\hbox to\linewidth{\sans{8.5}{10}\bfseries #1\hfill #2}\vskip 5pt\hbox to\linewidth{\sans{8.5}{10}\bfseries #3\hfill #4}\vskip5pt\hbox to\linewidth{\sans{8.5}{10}\bfseries #5\hfill #6\hspace{10pt}\thepage}\par}
+\newcommand{\bookrowplain}[3]{\par\noindent\hbox to\linewidth{\sans{10.2}{12}\bfseries #1\hfill\textcolor{muted}{\sans{8.4}{10}#2}}\par\vskip2pt{\raggedright #3\par}\vskip 8pt}
+\hypersetup{pdftitle={Fisica per Medicina - Semestre filtro 2026/27 - C6 Ripasso e simulazione},pdfsubject={Semestre filtro (semestre aperto) 2026/27, meccanica, fluidi, termodinamica, campi, onde e radiazioni}}
+\begin{document}
+\color{ink}
+\definecolor{lime}{HTML}{E3F385}
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture,overlay,x=1mm,y=1mm]
+\begin{scope}[shift={(current page.south west)}]
+\clip (0,0) rectangle (153,224);
+\fill[ink] (0,0) rectangle (153,224);
+\node[anchor=west,inner sep=0pt,text=cream] at (13,212) {\tagg{ARDESIA\hspace{6pt}/\hspace{6pt}CRIC}};
+\node[anchor=east,inner sep=0pt,text=cream] at (140,212) {\tagg{A MENTE\hspace{6pt}/\hspace{6pt}2026/27}};
+\fill[lime] (13,182) rectangle (140,201);
+\node[anchor=west,inner sep=0pt,text=ink] at (17,191.5) {\sans{25}{26}\bfseries\textls[15]{SEMESTRE FILTRO}};
+\node[anchor=west,inner sep=0pt,text=cream] at (12,164) {\sans{68}{70}\bfseries\textls[-45]{Fisica}};
+\node[anchor=west,inner sep=0pt,text=cream] at (13,143) {\sans{37}{39}\bfseries\textls[-32]{per Medicina}};
+\draw[cream!35!ink,line width=.55pt] (13,130)--(140,130);
+\node[anchor=west,inner sep=0pt,text=lime] at (13,121) {\tagg{MICROCORSO C6\hspace{8pt}/\hspace{8pt}TUTTE LE UNITÀ MUR}};
+\node[anchor=west,inner sep=0pt,text=cream] at (13,103) {\sans{29}{31}\bfseries\textls[-30]{Ripasso e}};
+\node[anchor=west,inner sep=0pt,text=cream] at (13,89) {\sans{29}{31}\bfseries\textls[-30]{simulazione}};
+\node[anchor=west,inner sep=0pt,text=lime] at (13,69) {\sans{16}{18}\bfseries Capire. Ragionare. Risolvere.};
+\fill[cream] (0,0) rectangle (153,46);
+\node[anchor=west,inner sep=0pt,text=ink] at (13,35) {\tagg{PROGRAMMA MUR\hspace{8pt}/\hspace{8pt}2026/27}};
+\draw[ink!25!cream,line width=.5pt] (13,29)--(140,29);
+\node[anchor=west,inner sep=0pt,text=ink] at (13,20) {\sans{11.5}{14}\bfseries Ripasso guidato. Quiz. Simulazione da 31 quesiti.};
+\node[anchor=west,inner sep=0pt,text=ink] at (13,10.5) {\sans{8.8}{11} Edizione per il semestre aperto 2026/27};
+\node[anchor=east,inner sep=0pt,text=ink] at (140,12) {\hyperlink{go6}{\sans{20}{22}$\longrightarrow$}};
+\end{scope}
+\end{tikzpicture}\null\clearpage
+\begingroup
+
+\endgroup
+\change{145D6D}
+\begingroup
+
+\markpage{go6}{0}{C6 / Ripasso e simulazione}\head{go6}{FISICA A MENTE}{C6}{idx6}\banner{SEI INCONTRI DA 90 MINUTI}{Ripasso e simulazione}
+\fontsize{11}{14.1}\selectfont\raggedright
+\bookrow{u6t1}{1\quad Diagnosi degli errori}{C6.01}{Raccogli una risposta sbagliata e una giusta per caso. Per entrambe cerca la prima riga che richiede una ragione.}
+\bookrow{u6t4}{2\quad Vincoli e reti}{C6.04}{Confronta rete idraulica ed elettrica. Indica a voce cosa entra, cosa esce e cosa può accumularsi.}
+\bookrow{u6t7}{3\quad Bilanci di energia}{C6.07}{Prova a usare la stessa unità, il joule, per descrivere un riscaldatore, un pistone e una carica.}
+\bookrow{u6t10}{4\quad Grafici e fattori di scala}{C6.10}{Interpreta aree, superfici e dimezzamenti. Disegna un asse e annota l’unità prima dei numeri.}
+\bookrow{u6t13}{5\quad Simulazione e correzione}{C6.13}{Usa un foglio numerato da 1 a 31. Nei primi 50 minuti risolvi 21 scelte multiple e 10 completamenti senza aprire le risposte. Dedica i 40 minuti successivi alla \jump{u6t22}{correzione} con la \jump{form6}{griglia}.}
+\bookrow{u6t30}{6\quad Nuovi problemi}{C6.30}{Modifica un vincolo e rifai il problema. Se cambia il risultato, indica la riga in cui il ragionamento si separa dal precedente.}
+\note{La simulazione è originale. Per il punteggio grezzo conta 1 punto per ogni risposta esatta, zero per le omissioni e sottrai un decimo per ogni errore. Con 24 esatte, 5 errate e 2 omesse ottieni 23,5 punti. Vedi \web{https://www.chirmed.unict.it/it/corsi/semestre-filtro/esami}{Università di Catania} e \web{https://www.mur.gov.it/it/atti-e-normativa/decreto-ministeriale-n-941-del-10-7-2026}{D.M. 941/2026}.}\plainfoot{\jump{idx6}{Indice del ripasso}}{\jump{u6t13}{Inizia la prova}}
+
+\markpage{idx6}{1}{Indice 1 · Ripasso e simulazione}\head{go6}{FISICA A MENTE}{C6}{go6}\banner{INDICE   /   1 DI 2}{Ripasso e simulazione}
+\vskip5pt\hbox to \linewidth{\color{warm}\tagg{1\quad DIAGNOSI DEGLI ERRORI}\hfill }\vskip5pt
+\idx{u6t1}{01}{Che cosa controllare per primo}
+\idx{u6t2}{02}{Un diario degli errori che si può usare}
+\idx{u6t3}{03}{Quando le unità danno ragione a tutti}
+\vskip5pt\hbox to \linewidth{\color{warm}\tagg{2\quad VINCOLI E RETI}\hfill }\vskip5pt
+\idx{u6t4}{04}{Lo stesso tubo, due esperimenti}
+\idx{u6t5}{05}{Una biforcazione fra sangue e fili}
+\idx{u6t6}{06}{Stessi componenti, reti opposte}
+\vskip5pt\hbox to \linewidth{\color{warm}\tagg{3\quad BILANCI DI ENERGIA}\hfill }\vskip5pt
+\idx{u6t7}{07}{Dal watt alla temperatura}
+\idx{u6t8}{08}{A chi appartengono i joule?}
+\idx{u6t9}{09}{Un salto di potenziale}
+\vskip5pt\hbox to \linewidth{\color{warm}\tagg{4\quad GRAFICI E FATTORI DI SCALA}\hfill }\vskip5pt
+\idx{u6t10}{10}{Quattro grafici, un rettangolo}
+\idx{u6t11}{11}{Che cosa misura il sensore?}
+\idx{u6t12}{12}{Metà luce e metà nuclei}
+\minor{PRIMA DI APRIRE LA PROVA}\note{Per la simulazione prepara un foglio con i numeri da 1 a 31 e scrivi una sola risposta per riga. Segna a lato gli esercizi su cui stai tirando a indovinare. Potrai distinguere subito i concetti da recuperare anche dopo una risposta fortunata.}\vskip10pt\bookrow{u6t13}{Vai alla simulazione}{50 MIN}{Usa le frecce in fondo alle pagine per avanzare. Apri i rimandi Q solo dopo aver completato la prova.}
+\plainfoot{\jump{go6}{Percorso}}{\jump{idx6b}{Seconda parte}}
+
+\markpage{idx6b}{1}{Indice 2 · Ripasso e simulazione}\head{go6}{FISICA A MENTE}{C6}{go6}\banner{INDICE   /   2 DI 2}{Ripasso e simulazione}
+\vskip5pt\hbox to \linewidth{\color{warm}\tagg{5\quad SIMULAZIONE E CORREZIONE}\hfill }\vskip5pt
+\idx{u6t13}{13}{Scelta multipla  /  1--3}
+\idx{u6t14}{14}{Scelta multipla  /  4--6}
+\idx{u6t15}{15}{Scelta multipla  /  7--9}
+\idx{u6t16}{16}{Scelta multipla  /  10--12}
+\idx{u6t17}{17}{Scelta multipla  /  13--15}
+\idx{u6t18}{18}{Scelta multipla  /  16--18}
+\idx{u6t19}{19}{Scelta multipla  /  19--21}
+\idx{u6t20}{20}{Completamento  /  22--26}
+\idx{u6t21}{21}{Completamento  /  27--31}
+\idx{u6t22}{22}{Soluzioni ragionate  /  1--4}
+\idx{u6t23}{23}{Soluzioni ragionate  /  5--8}
+\idx{u6t24}{24}{Soluzioni ragionate  /  9--12}
+\idx{u6t25}{25}{Soluzioni ragionate  /  13--16}
+\idx{u6t26}{26}{Soluzioni ragionate  /  17--20}
+\idx{u6t27}{27}{Soluzioni ragionate  /  21--24}
+\idx{u6t28}{28}{Soluzioni ragionate  /  25--28}
+\idx{u6t29}{29}{Soluzioni ragionate  /  29--31}
+\vskip5pt\hbox to \linewidth{\color{warm}\tagg{6\quad NUOVI PROBLEMI}\hfill }\vskip5pt
+\idx{u6t30}{30}{Dopo la prova, scegli un errore}
+\idx{u6t31}{31}{Inverti il vincolo del condensatore}
+\idx{u6t32}{32}{L'ultimo esercizio, senza traccia}
+\plainfoot{\jump{idx6}{Prima parte}}{\jump{form6}{Griglia risposte}}
+\endgroup
+
+% 6t1 / Che cosa controllare per primo
+\markpage{u6t1}{2}{Che cosa controllare per primo}
+\head{idx6}{C6~~RIPASSO}{RIPASSO}{idx6}
+\banner{C6.01\quad/\quad DIAGNOSI DEGLI ERRORI}{Che cosa controllare per primo}
+\typeout{UNIT=6t1}\matter{11.9}{16.2}{7.5}{
+Un carrello avanza a $2\,\mathrm{m/s}$ per tre secondi e torna a $1\,\mathrm{m/s}$ per due secondi. Un compagno scrive $8/5\,\mathrm{m/s}$. Prima di correggerlo, decidi a quale domanda ha risposto.
+
+\fig{\fill[pale](0,0)rectangle(3.6,1.2);\fill[warm!15](3.6,0)rectangle(6,-.6);\draw[->] (0,0)--(6.7,0)node[right]{$t$ (s)};\draw[->](0,-.9)--(0,1.6)node[left]{$v$ (m/s)};\draw[accent,thick](0,1.2)node[left]{$2$}--(3.6,1.2);\draw[warm,thick](3.6,-.6)--(6,-.6);\draw[dashed](0,-.6)node[left]{$-1$}--(3.6,-.6)--(3.6,1.2)node[above]{$3$};\node at (1.8,.6){$+6$ m};\node[above] at (6,0){$5$};\node at (4.8,-.32){$-2$ m};}
+
+Ogni rettangolo ha per base una durata e per altezza una velocità. Moltiplicandole restano metri. Nel primo tratto il carrello guadagna 6 metri verso destra, nel secondo ne perde 2. Lo spostamento vale $6-2=4$ metri. La velocità media lungo l'asse vale $4/5\,\mathrm{m/s}$.
+
+\sub{Una risposta da conservare} Sommando i metri percorsi in qualunque verso, ottieni $6+2=8$. Il compagno ha calcolato la rapidità media. Cambia una parola nella domanda e la sua risposta diventa corretta.
+
+\check{Se al ritorno la rapidità è $3\,\mathrm{m/s}$ per due secondi, che cosa si annulla?}{Il carrello torna alla partenza. Lo spostamento e la velocità media valgono zero, la \jump{u6t11}{distanza} vale $6+6=12\,\mathrm m$.}
+}
+\ways{\jump{u6t2}{C6.02\enspace Un diario degli errori che si può usare}}{\jump{u6t13}{Prova da 50 min}}{\jump{u6t3}{C6.03\enspace Quando le unità danno ragione a tutti}}{\jump{form6}{Griglia risposte}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/2-5-graphical-analysis-of-one-dimensional-motion/}{Douglas 1107 · 2.5}}{\jump{idx6}{$\leftarrow$}\quad \jump{bib6}{Fonti}\quad \jump{u6t2}{$\rightarrow$}}
+
+% 6t2 / Un diario degli errori che si può usare
+\markpage{u6t2}{2}{Un diario degli errori che si può usare}
+\head{idx6}{C6~~RIPASSO}{RIPASSO}{idx6}
+\banner{C6.02\quad/\quad DIAGNOSI DEGLI ERRORI}{Un diario degli errori che si può usare}
+\typeout{UNIT=6t2}\matter{12.5}{17.5}{9}{
+«Ho sbagliato fisica» non basta per scegliere il prossimo esercizio. Riprendi un tentativo e cerchia la prima riga che non sapresti difendere. Per esempio, da $3\,\mathrm{cm^2}$ uno studente passa a $0{,}03\,\mathrm{m^2}$. Tutta la divisione successiva può essere impeccabile.
+
+\sub{Scrivi la regola che hai usato} Qui la regola implicita è «centi significa dividi una volta per cento». È adatta a una lunghezza. Per una superficie scrivi i due lati del quadratino, $0{,}01\,\mathrm m$ ciascuno. L'area è $10^{-4}\,\mathrm{m^2}$. Tre quadratini fanno $3\cdot10^{-4}\,\mathrm{m^2}$.
+
+\ex{La riga del quaderno} Annota la data, il codice della pagina, il passaggio iniziale e la correzione. Aggiungi una domanda da provare domani senza guardare la spiegazione. Se hai letto un suggerimento, tienine traccia. Così puoi distinguere il primo successo assistito da quello autonomo.
+
+\check{Una forza di $6\,\mathrm N$ è distribuita perpendicolarmente su quei tre quadratini. Qual è la \jump{u6t4}{pressione}?}{Dividi $6$ per $3\cdot10^{-4}$ e ricava $2\cdot10^4\,\mathrm{Pa}$. Con la conversione iniziale avresti trovato cento volte meno.}
+}
+\ways{\jump{u6t1}{C6.01\enspace Che cosa controllare per primo}}{\jump{u6t13}{Prova da 50 min}}{\jump{u6t30}{C6.30\enspace Dopo la prova, scegli un errore}}{\jump{form6}{Griglia risposte}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/1-8/}{Douglas 1207 · 1.8}}{\jump{u6t1}{$\leftarrow$}\quad \jump{bib6}{Fonti}\quad \jump{u6t3}{$\rightarrow$}}
+
+% 6t3 / Quando le unità danno ragione a tutti
+\markpage{u6t3}{2}{Quando le unità danno ragione a tutti}
+\head{idx6}{C6~~RIPASSO}{RIPASSO}{idx6}
+\banner{C6.03\quad/\quad DIAGNOSI DEGLI ERRORI}{Quando le unità danno ragione a tutti}
+\typeout{UNIT=6t3}\matter{12.5}{17.5}{9}{
+Devi ricavare da una massa $m$ e da una velocità $v$ un'energia espressa in joule. Usa le definizioni $1\,\mathrm J=1\,\mathrm{N\,m}$ e $1\,\mathrm N=1\,\mathrm{kg\,m/s^2}$. Dunque l'unità cercata è $\mathrm{kg\,m^2/s^2}$.
+
+\sub{Un filtro parziale} La combinazione $mv$ ha unità $\mathrm{kg\,m/s}$. Serve $mv^2$ per ottenere le unità richieste. Ma anche $2mv^2$ e $mv^2/2$ passano lo stesso controllo.
+
+\ex{Da dove viene il mezzo?} Parti da fermo e accelera uniformemente fino a $v$. La velocità media vale $v/2$. In un tempo $t$ percorri $vt/2$. La forza risultante costante vale $mv/t$. Moltiplica forza e spazio lungo la stessa retta e semplifica $t$. Il lavoro che aumenta l'energia cinetica vale $mv^2/2$.
+
+\check{Con $m=2\,\mathrm{kg}$ e $v=3\,\mathrm{m/s}$, quali numeri distinguono le tre proposte?}{Il prodotto $mv^2$ dà 18, il doppio 36, la metà 9. Solo $9\,\mathrm J$ è l'energia cinetica del corpo.}
+}
+\ways{\jump{u6t2}{C6.02\enspace Un diario degli errori che si può usare}}{\jump{u6t13}{Prova da 50 min}}{\jump{u6t7}{C6.07\enspace Dal watt alla temperatura}}{\jump{form6}{Griglia risposte}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/6-2-kinetic-energy-and-the-work-energy-theorem/}{Douglas 1107 · 6.2}}{\jump{u6t2}{$\leftarrow$}\quad \jump{bib6}{Fonti}\quad \jump{u6t4}{$\rightarrow$}}
+
+% 6t4 / Lo stesso tubo, due esperimenti
+\markpage{u6t4}{2}{Lo stesso tubo, due esperimenti}
+\head{idx6}{C6~~RIPASSO}{RIPASSO}{idx6}
+\banner{C6.04\quad/\quad VINCOLI E RETI}{Lo stesso tubo, due esperimenti}
+\typeout{UNIT=6t4}\matter{12.15}{16.65}{8}{
+Un tubo di raggio $r$ viene sostituito da uno di raggio $2r$. La frase «il fluido rallenta» lascia fuori un dettaglio decisivo. Chi impone il flusso?
+
+\sub{La pompa sposta un volume fissato} In un secondo deve passare sempre un litro. La sezione circolare cresce da $\pi r^2$ a $4\pi r^2$. La portata $Q$ è quel volume per unità di tempo. Dividila per l'area e trovi una velocità media quattro volte più piccola.
+
+\ex{Due serbatoi mantengono il dislivello} Ripeti con la stessa differenza di pressione fra gli estremi. Considera un lungo tubo rigido orizzontale, fluido newtoniano in moto laminare completamente sviluppato e viscosità costante. A lunghezza invariata Poiseuille dà $Q\propto r^4$. Il simbolo indica proporzionalità. Passano $2^4=16$ volte più litri al secondo. Attraversano un'area quadruplicata e la velocità media diventa $16/4=4$ volte quella iniziale.
+
+\check{Nel secondo esperimento, quale ipotesi merita di essere ricontrollata quando cresce la velocità?}{Il moto potrebbe perdere il carattere laminare. In quel caso il fattore sedici non è più una previsione affidabile.}
+}
+\ways{\jump{u6t5}{C6.05\enspace Una biforcazione fra sangue e fili}}{\jump{u6t13}{Prova da 50 min}}{\jump{u6t10}{C6.10\enspace Quattro grafici, un rettangolo}}{\jump{form6}{Griglia risposte}}{\web{https://pressbooks.bccampus.ca/collegephysics/chapter/viscosity-and-laminar-flow-poiseuilles-law/}{College Physics · 12.4}}{\jump{u6t3}{$\leftarrow$}\quad \jump{bib6}{Fonti}\quad \jump{u6t5}{$\rightarrow$}}
+
+% 6t5 / Una biforcazione fra sangue e fili
+\markpage{u6t5}{2}{Una biforcazione fra sangue e fili}
+\head{idx6}{C6~~RIPASSO}{RIPASSO}{idx6}
+\banner{C6.05\quad/\quad VINCOLI E RETI}{Una biforcazione fra sangue e fili}
+\typeout{UNIT=6t5}\matter{11.9}{16.2}{7.5}{
+Una rete riceve $12\,\mathrm{mL/s}$. Un ramo porta via $8\,\mathrm{mL/s}$. Se la rete non accumula liquido incomprimibile e ha solo due uscite, ne restano 4 per l'altro ramo. Basta contare il volume entrato e uscito in un secondo.
+
+\fig{\draw[accent,very thick,->] (0,0)--(2,0)node[midway,above]{$12$};\draw[accent,very thick,->](2,0)--(3,.75)--(5,.75)node[midway,above]{$8$};\draw[accent,very thick,->](2,0)--(3,-.75)--(5,-.75)node[midway,below]{$4$};\fill[ink](2,0)circle(2pt);\node[right] at (5.3,0){mL/s};}
+
+\sub{Tradurre il disegno} In un nodo elettrico passa carica. Con correnti continue di 12 e 8 milliampere nelle stesse direzioni ritrovi 4 milliampere. La \jump{u6t4}{pressione} ha il ruolo del potenziale e la portata quello della corrente nel modello lineare resistivo.
+
+\ex{Il punto in cui fermarsi} Un tratto elastico può dilatarsi e trattenere liquido. Durante quel transitorio il flusso in entrata può superare quello in uscita. Basta aggiungere nel conto il volume che si sta accumulando.
+
+\check{Entrano 12 ed escono in totale $9\,\mathrm{mL/s}$ per due secondi. Quanto si accumula?}{Ogni secondo restano $12-9=3\,\mathrm{mL}$. Dopo due secondi sono $6\,\mathrm{mL}$.}
+}
+\ways{\jump{u6t4}{C6.04\enspace Lo stesso tubo, due esperimenti}}{\jump{u6t13}{Prova da 50 min}}{\jump{u6t6}{C6.06\enspace Stessi componenti, reti opposte}}{\jump{form6}{Griglia risposte}}{\web{https://openstax.org/books/anatomy-and-physiology-2e/pages/20-2-blood-flow-blood-pressure-and-resistance}{OpenStax · Circolazione}}{\jump{u6t4}{$\leftarrow$}\quad \jump{bib6}{Fonti}\quad \jump{u6t6}{$\rightarrow$}}
+
+% 6t6 / Stessi componenti, reti opposte
+\markpage{u6t6}{2}{Stessi componenti, reti opposte}
+\head{idx6}{C6~~RIPASSO}{RIPASSO}{idx6}
+\banner{C6.06\quad/\quad VINCOLI E RETI}{Stessi componenti, reti opposte}
+\typeout{UNIT=6t6}\matter{12.5}{17.5}{9}{
+Prepara due resistenze da 3 e 6 ohm e un generatore ideale da 12 volt. Se metti le resistenze in fila, ogni coulomb attraversa entrambe. Le cadute di potenziale si sommano. Dividendo 12 per la resistenza totale $3+6=9$ ricavi una corrente di $4/3$ ampere.
+
+\sub{Un controllo sulle cadute} Moltiplica la corrente per ciascuna resistenza. Ottieni $3\cdot4/3=4$ volt e $6\cdot4/3=8$ volt. La somma torna a 12.
+
+\ex{Apri una seconda strada} Collega ciascuna resistenza ai due poli del generatore. Ogni ramo dispone di 12 volt. Passano $12/3=4$ ampere e $12/6=2$ ampere. Il generatore ne fornisce 6, dunque la rete equivale a $12/6=2$ ohm. È meno della resistenza più piccola, come ti aspetti quando offri una via aggiuntiva alla corrente.
+
+\check{Due condensatori da 3 e 6 microfarad in parallelo danno ancora 2?}{No. A tensione uguale si sommano le cariche $Q=CV$. Dividendo la carica totale per la tensione comune trovi $3+6=9$ microfarad.}
+}
+\ways{\jump{u6t5}{C6.05\enspace Una biforcazione fra sangue e fili}}{\jump{u6t13}{Prova da 50 min}}{\jump{u6t31}{C6.31\enspace Inverti il vincolo del condensatore}}{\jump{form6}{Griglia risposte}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/21-1-resistors-in-series-and-parallel/}{Douglas 1207 · 4.8}}{\jump{u6t5}{$\leftarrow$}\quad \jump{bib6}{Fonti}\quad \jump{u6t7}{$\rightarrow$}}
+
+% 6t7 / Dal watt alla temperatura
+\markpage{u6t7}{2}{Dal watt alla temperatura}
+\head{idx6}{C6~~RIPASSO}{RIPASSO}{idx6}
+\banner{C6.07\quad/\quad BILANCI DI ENERGIA}{Dal watt alla temperatura}
+\typeout{UNIT=6t7}\matter{12.5}{17.5}{9}{
+Un riscaldatore da $20\,\mathrm W$ funziona per due minuti. Un watt equivale a un joule trasferito ogni secondo. Conta prima i secondi, $2\cdot60=120$. L'energia elettrica fornita è $20\cdot120=2400\,\mathrm J$.
+
+\sub{Perché dividere per la massa?} Scaldi $0{,}20\,\mathrm{kg}$ d'acqua senza cambi di fase. Usa il valore arrotondato $c=4000\,\mathrm{J/(kg\,K)}$. Se un chilogrammo richiede circa 4000 joule per aumentare la temperatura di un kelvin, un quinto di chilogrammo ne richiede $4000/5=800$. Senza dispersioni né assorbimento del recipiente guadagni $2400/800=3\,\mathrm K$.
+
+\ex{Il recipiente partecipa} Se anche il recipiente assorbe $400\,\mathrm J$ per kelvin e rimane alla stessa temperatura dell'acqua, ogni kelvin costa $800+400=1200\,\mathrm J$. La variazione si riduce a $2\,\mathrm K$.
+
+\check{Nel primo assetto soltanto tre quarti dell'energia arrivano all'acqua. Quanto sale la temperatura?}{Arrivano $2400\cdot3/4=1800\,\mathrm J$. Dividendo per 800 trovi $18/8=2{,}25\,\mathrm K$.}
+}
+\ways{\jump{u6t3}{C6.03\enspace Quando le unità danno ragione a tutti}}{\jump{u6t13}{Prova da 50 min}}{\jump{u6t8}{C6.08\enspace A chi appartengono i joule?}}{\jump{form6}{Griglia risposte}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/14-2-temperature-change-and-heat-capacity/}{Douglas 1207 · 5.4}}{\jump{u6t6}{$\leftarrow$}\quad \jump{bib6}{Fonti}\quad \jump{u6t8}{$\rightarrow$}}
+
+% 6t8 / A chi appartengono i joule?
+\markpage{u6t8}{2}{A chi appartengono i joule?}
+\head{idx6}{C6~~RIPASSO}{RIPASSO}{idx6}
+\banner{C6.08\quad/\quad BILANCI DI ENERGIA}{A chi appartengono i joule?}
+\typeout{UNIT=6t8}\matter{12.5}{17.5}{9}{
+Un gas assorbe $150\,\mathrm J$ di calore. Intanto il pistone si alza e il gas compie $40\,\mathrm J$ di lavoro. Segna il contorno del gas. Una freccia entra, l'altra esce.
+
+\fig{\fill[pale] (2,0)rectangle(5,1.3);\draw[ink,thick](2,1.9)--(2,0)--(5,0)--(5,1.9);\draw[ink,line width=3pt] (2,1.3)--(5,1.3);\draw[warm,very thick,->](0,.65)node[left]{$150$ J}--(2.65,.65);\draw[accent,very thick,->](3.5,1.4)--(3.5,2.2)node[right]{$40$ J};\node at(3.62,.62){gas};}
+
+Se non cambiano l'\jump{u6t3}{energia cinetica} complessiva e la quota del gas, rimangono $150-40=110\,\mathrm J$ in più di energia interna. Scriviamo $\Delta U=Q-W$ con $W$ positivo per lavoro compiuto dal sistema.
+
+\sub{Sposta il confine} Se descrivi insieme il gas e il peso sollevato, il lavoro che passa dall'uno all'altro è uno scambio interno. Nel modello senza attrito e con pistone leggero, se il peso è l'unico carico e sale a velocità costante, i suoi 40 joule si ritrovano come energia potenziale.
+
+\check{Comprimi il gas compiendo su di esso $40\,\mathrm J$ mentre cede $15\,\mathrm J$ di calore. Che segno ha la variazione?}{$Q=-15\,\mathrm J$ e $W=-40\,\mathrm J$. Sottrai il lavoro negativo e ottieni $+25\,\mathrm J$.}
+}
+\ways{\jump{u6t7}{C6.07\enspace Dal watt alla temperatura}}{\jump{u6t13}{Prova da 50 min}}{\jump{u6t9}{C6.09\enspace Un salto di potenziale}}{\jump{form6}{Griglia risposte}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/15-1-the-first-law-of-thermodynamics/}{Douglas 1207 · 5.13}}{\jump{u6t7}{$\leftarrow$}\quad \jump{bib6}{Fonti}\quad \jump{u6t9}{$\rightarrow$}}
+
+% 6t9 / Un salto di potenziale
+\markpage{u6t9}{2}{Un salto di potenziale}
+\head{idx6}{C6~~RIPASSO}{RIPASSO}{idx6}
+\banner{C6.09\quad/\quad BILANCI DI ENERGIA}{Un salto di potenziale}
+\typeout{UNIT=6t9}\matter{12.5}{17.5}{9}{
+Un oggetto di massa $2\,\mathrm{kg}$ scende di $3\,\mathrm m$. Usa $g\simeq10\,\mathrm{m/s^2}$. La sua energia potenziale gravitazionale cambia di $2\cdot10\cdot(-3)=-60\,\mathrm J$. In caduta senza resistenza guadagna altrettanta \jump{u6t3}{energia cinetica}.
+
+\sub{Il parallelo elettrico} Sostituisci la quota con il potenziale elettrico $V$. Il volt è un joule per coulomb. Una carica positiva da $2\,\mathrm{mC}$ attraversa una differenza $V_f-V_i=-30\,\mathrm V$. Il prodotto $q\Delta V$ vale $-60\,\mathrm{mJ}$. Se agisce solo la forza elettrostatica, la variazione di energia cinetica è l'opposto, $+60\,\mathrm{mJ}$.
+
+\ex{Un limite dell'analogia} Una carica può essere negativa. Per $q=-2\,\mathrm{mC}$ lungo lo stesso percorso l'energia potenziale cresce di $60\,\mathrm{mJ}$. Una particella ferma non può compiere quel viaggio sotto la sola azione del campo statico.
+
+\check{La particella negativa parte con $90\,\mathrm{mJ}$ di energia cinetica e arriva alla fine del percorso. Quanto resta?}{Deve cedere $60\,\mathrm{mJ}$. Resta $90-60=30\,\mathrm{mJ}$ di energia cinetica.}
+}
+\ways{\jump{u6t8}{C6.08\enspace A chi appartengono i joule?}}{\jump{u6t13}{Prova da 50 min}}{\jump{u6t11}{C6.11\enspace Che cosa misura il sensore?}}{\jump{form6}{Griglia risposte}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/19-1-electric-potential-energy-potential-difference/}{Douglas 1207 · 3.1}}{\jump{u6t8}{$\leftarrow$}\quad \jump{bib6}{Fonti}\quad \jump{u6t10}{$\rightarrow$}}
+
+% 6t10 / Quattro grafici, un rettangolo
+\markpage{u6t10}{2}{Quattro grafici, un rettangolo}
+\head{idx6}{C6~~RIPASSO}{RIPASSO}{idx6}
+\banner{C6.10\quad/\quad GRAFICI E FATTORI DI SCALA}{Quattro grafici, un rettangolo}
+\typeout{UNIT=6t10}\matter{12.5}{17.5}{9}{
+Disegna un rettangolo di base 3 e altezza 4. Moltiplicando ottieni 12. Prima di dire che cosa rappresenta quel dodici leggi entrambe le etichette degli assi.
+
+\sub{Quando la base è un tempo} Se la durata è 3 secondi e la velocità costante è $4\,\mathrm{m/s}$, l'area dà 12 metri di spostamento. Con una forza costante di 4 newton nella stessa direzione per 3 secondi, dà un impulso di 12 newton secondo. Con una potenza di 4 watt, dà 12 joule.
+
+\ex{Quando la base è un volume} Un gas si espande contro una \jump{u6t4}{pressione} esterna costante di $4\,\mathrm{kPa}$ aumentando il volume di 3 litri. Il lavoro vale 12 joule perché $1\,\mathrm{kPa}\cdot1\,\mathrm L=10^3\,\mathrm{Pa}\cdot10^{-3}\,\mathrm{m^3}$ e $1\,\mathrm{Pa}\cdot1\,\mathrm{m^3}=1\,\mathrm J$. Tornando indietro il lavoro cambia segno.
+
+\check{Una forza cresce linearmente da 0 a 4 newton in 3 secondi. L'impulso vale ancora 12?}{Il grafico è un triangolo. La forza media è 2 newton, quindi l'impulso è $2\cdot3=6\,\mathrm{N\,s}$.}
+}
+\ways{\jump{u6t1}{C6.01\enspace Che cosa controllare per primo}}{\jump{u6t13}{Prova da 50 min}}{\jump{u6t4}{C6.04\enspace Lo stesso tubo, due esperimenti}}{\jump{form6}{Griglia risposte}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/15-2-the-first-law-of-thermodynamics-and-some-simple-processes/}{Douglas 1207 · 5.14}}{\jump{u6t9}{$\leftarrow$}\quad \jump{bib6}{Fonti}\quad \jump{u6t11}{$\rightarrow$}}
+
+% 6t11 / Che cosa misura il sensore?
+\markpage{u6t11}{2}{Che cosa misura il sensore?}
+\head{idx6}{C6~~RIPASSO}{RIPASSO}{idx6}
+\banner{C6.11\quad/\quad GRAFICI E FATTORI DI SCALA}{Che cosa misura il sensore?}
+\typeout{UNIT=6t11}\matter{12.5}{17.5}{9}{
+Un piccolo emettitore irradia uniformemente in tutte le direzioni, senza assorbimento. A due metri un sensore riceve $8\,\mathrm{W/m^2}$. Se lo porti a quattro metri, la stessa potenza si distribuisce su una sfera di area quattro volte maggiore. L'intensità scende a $2\,\mathrm{W/m^2}$.
+
+\sub{Tre manopole diverse} Lascia ora il sensore a quattro metri. La sua superficie è $0{,}01\,\mathrm{m^2}$, perpendicolare ai raggi che la raggiungono. Intercetta circa $2\cdot0{,}01=0{,}02\,\mathrm W$. Ruotalo di $60^\circ$ rispetto alla posizione iniziale. La sua area vista dalla sorgente si dimezza, dato che $\cos60^\circ=1/2$. Intercetta circa $0{,}01\,\mathrm W$.
+
+\ex{Quanto tempo?} In 100 secondi a potenza costante raccoglie $0{,}01\cdot100=1\,\mathrm J$. Allungando l'esposizione cresce l'energia raccolta, mentre la potenza media rimane identica.
+
+\check{Quanto raccoglie in 50 secondi se lo rimetti perpendicolare ai raggi?}{La potenza raddoppia e il tempo dimezza. Il prodotto resta $1\,\mathrm J$.}
+}
+\ways{\jump{u6t9}{C6.09\enspace Un salto di potenziale}}{\jump{u6t13}{Prova da 50 min}}{\jump{u6t12}{C6.12\enspace Metà luce e metà nuclei}}{\jump{form6}{Griglia risposte}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/11-3-energy-in-waves-intensity/}{Douglas 1107 · 11.3}}{\jump{u6t10}{$\leftarrow$}\quad \jump{bib6}{Fonti}\quad \jump{u6t12}{$\rightarrow$}}
+
+% 6t12 / Metà luce e metà nuclei
+\markpage{u6t12}{2}{Metà luce e metà nuclei}
+\head{idx6}{C6~~RIPASSO}{RIPASSO}{idx6}
+\banner{C6.12\quad/\quad GRAFICI E FATTORI DI SCALA}{Metà luce e metà nuclei}
+\typeout{UNIT=6t12}\matter{12.5}{17.5}{9}{
+Una cuvetta è un piccolo recipiente trasparente usato per studiare la luce che attraversa un campione. A una data lunghezza d'onda, ogni centimetro di soluzione lascia passare metà dell'intensità incidente. Trascura riflessioni, emissione e luce diffusa verso il sensore.
+
+\sub{Leggi la sequenza} Partendo da 80 unità, dopo il primo centimetro ne trovi 40, dopo il secondo 20, dopo il terzo 10. Lo spessore aumenta a passi uguali. La quantità perduta a ciascun passo diminuisce perché arriva meno luce.
+
+\ex{Sostituisci lo spessore con il tempo} Un campione contiene inizialmente moltissimi nuclei radioattivi di un solo tipo. L'attività iniziale è 80 becquerel e l'emivita è due ore. Dopo sei ore sono trascorse $6/2=3$ emivite. L'attività attesa è $80/2^3=10$ becquerel. I conteggi effettivi oscillano, perché il singolo decadimento è casuale.
+
+\check{A che spessore e a quale istante resta un quarto dei valori iniziali?}{Servono due dimezzamenti. Nel primo problema bastano 2 centimetri. Nel secondo occorrono 4 ore.}
+}
+\ways{\jump{u6t11}{C6.11\enspace Che cosa misura il sensore?}}{\jump{u6t13}{Prova da 50 min}}{\jump{u6t32}{C6.32\enspace L'ultimo esercizio, senza traccia}}{\jump{form6}{Griglia risposte}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/31-5-half-life-and-activity/}{Douglas 1207 · 14.5}}{\jump{u6t11}{$\leftarrow$}\quad \jump{bib6}{Fonti}\quad \jump{u6t13}{$\rightarrow$}}
+
+% 6t13 / Scelta multipla  /  1--3
+\markpage{u6t13}{2}{Scelta multipla  /  1--3}
+\head{idx6}{C6~~RIPASSO}{PROVA}{idx6b}
+\banner{C6.13\quad/\quad SIMULAZIONE E CORREZIONE}{Scelta multipla  /  1--3}
+\typeout{UNIT=6t13}\matter{12.15}{16.65}{8}{
+\note{Segna una sola risposta per domanda. Avvia ora i 50 minuti per tutti i 31 quesiti. Puoi segnare su carta il numero e la lettera.}
+
+\ask{1}{Un oggetto di massa $0{,}15\,\mathrm{kg}$ occupa $50\,\mathrm{cm^3}$. Quanto vale la densità media in $\mathrm{kg/m^3}$?}
+\opt{A}{\mbox{$0{,}003$}} \opt{B}{\mbox{$3$}} \opt{C}{\mbox{$30$}} \opt{D}{\mbox{$300$}} \opt{E}{\mbox{$3000$}}
+
+\ask{2}{Una pallina lanciata obliquamente verso l'alto si muove in aria con attrito trascurabile. Quale grandezza si annulla nel punto più alto della traiettoria, prima di ricadere?}
+\opt{A}{\mbox{La velocità orizzontale}}
+
+\opt{B}{\mbox{La componente verticale della velocità}}
+
+\opt{C}{\mbox{L'accelerazione verticale}}
+
+\opt{D}{\mbox{L'energia cinetica totale}}
+
+\opt{E}{\mbox{Il peso}}
+
+\ask{3}{Una lampada ferma da $2\,\mathrm{kg}$ è appesa a due fili verticali che si dividono il carico in parti uguali. Con $g=10\,\mathrm{m/s^2}$, quanto vale la tensione di ciascun filo?}
+\opt{A}{\mbox{$20\,\mathrm N$}} \opt{B}{\mbox{$40\,\mathrm N$}} \opt{C}{\mbox{$5\,\mathrm N$}} \opt{D}{\mbox{$10\,\mathrm N$}} \opt{E}{\mbox{$2\,\mathrm N$}}
+
+\note{\textbf{Correzione}\quad \jump{r1}{Q1}\qquad \jump{r2}{Q2}\qquad \jump{r3}{Q3}}
+}
+\ways{\jump{u6t13}{Inizio della prova}}{\jump{u6t22}{Inizio soluzioni}}{\jump{u6t21}{Ultima pagina della prova}}{\jump{form6}{Griglia risposte}}{\web{https://www.mur.gov.it/it/news/lunedi-13072026/medicina-al-le-iscrizioni-al-semestre-aperto}{MUR · Formato 2026/27}}{\jump{u6t12}{$\leftarrow$}\quad \jump{bib6}{Fonti}\quad \jump{u6t14}{$\rightarrow$}}
+
+% 6t14 / Scelta multipla  /  4--6
+\markpage{u6t14}{2}{Scelta multipla  /  4--6}
+\head{idx6}{C6~~RIPASSO}{PROVA}{idx6b}
+\banner{C6.14\quad/\quad SIMULAZIONE E CORREZIONE}{Scelta multipla  /  4--6}
+\typeout{UNIT=6t14}\matter{12.5}{17.5}{9}{
+\note{Segna una sola risposta per domanda. Se hai dubbi, marca il numero sul foglio e torna alla domanda prima di concludere la prova.}
+
+\ask{4}{Un disco di massa $m$ scivola a velocità $v$ su una pista orizzontale e in un urto frontale lungo la congiungente dei centri si attacca a un disco fermo di massa $3m$. Trascurando l'impulso esterno orizzontale, qual è la velocità comune?}
+\opt{A}{\mbox{$v/4$}} \opt{B}{\mbox{$v/3$}} \opt{C}{\mbox{$v/2$}} \opt{D}{\mbox{$3v/4$}} \opt{E}{\mbox{$v$}}
+
+\ask{5}{Un'asta leggera è in equilibrio. A sinistra del fulcro una forza verticale di $24\,\mathrm N$ agisce verso il basso a distanza perpendicolare $5\,\mathrm{cm}$. Quale forza verso il basso la equilibra a destra con braccio $20\,\mathrm{cm}$?}
+\opt{A}{\mbox{$96\,\mathrm N$}} \opt{B}{\mbox{$24\,\mathrm N$}} \opt{C}{\mbox{$6\,\mathrm N$}} \opt{D}{\mbox{$4\,\mathrm N$}} \opt{E}{\mbox{$12\,\mathrm N$}}
+
+\ask{6}{Due vasche aperte contengono acqua alla stessa temperatura. Il sensore A si trova a 30 cm di profondità, B a 10 cm. Con $\rho=1000\,\mathrm{kg/m^3}$ e $g=10\,\mathrm{m/s^2}$, quanto vale $p_A-p_B$ a pari pressione atmosferica?}
+\opt{A}{\mbox{$-2\,\mathrm{kPa}$}} \opt{B}{\mbox{$1\,\mathrm{kPa}$}} \opt{C}{\mbox{$3\,\mathrm{kPa}$}} \opt{D}{\mbox{$2\,\mathrm{kPa}$}} \opt{E}{\mbox{$4\,\mathrm{kPa}$}}
+
+\note{\textbf{Correzione}\quad \jump{r4}{Q4}\qquad \jump{r5}{Q5}\qquad \jump{r6}{Q6}}
+}
+\ways{\jump{u6t13}{Inizio della prova}}{\jump{u6t22}{Inizio soluzioni}}{\jump{u6t21}{Ultima pagina della prova}}{\jump{form6}{Griglia risposte}}{\web{https://www.mur.gov.it/it/news/lunedi-13072026/medicina-al-le-iscrizioni-al-semestre-aperto}{MUR · Formato 2026/27}}{\jump{u6t13}{$\leftarrow$}\quad \jump{bib6}{Fonti}\quad \jump{u6t15}{$\rightarrow$}}
+
+% 6t15 / Scelta multipla  /  7--9
+\markpage{u6t15}{2}{Scelta multipla  /  7--9}
+\head{idx6}{C6~~RIPASSO}{PROVA}{idx6b}
+\banner{C6.15\quad/\quad SIMULAZIONE E CORREZIONE}{Scelta multipla  /  7--9}
+\typeout{UNIT=6t15}\matter{11.2}{14.95}{6}{
+\note{Segna una sola risposta per domanda. Se hai dubbi, marca il numero sul foglio e torna alla domanda prima di concludere la prova.}
+
+\ask{7}{Un corpo rigido galleggia liberamente in acqua. Lo trasferisci in un liquido più denso dell'acqua in cui continua a galleggiare. Quale grandezza diminuisce, a gravità invariata e trascurando gli effetti di superficie?}
+\opt{A}{\mbox{Il peso}} \opt{B}{\mbox{La massa}} \opt{C}{\mbox{La spinta di Archimede}} \opt{D}{\mbox{Il volume totale}} \opt{E}{\mbox{Il volume immerso}}
+
+\ask{8}{In un tubo orizzontale senza rami scorre un liquido ideale incomprimibile in regime stazionario. Una sezione ha area doppia della precedente. Lungo una stessa linea di corrente come cambiano velocità, assunta uniforme in sezione, e pressione statica?}
+\opt{A}{\mbox{Velocità doppia e pressione minore}}
+
+\opt{B}{\mbox{Velocità dimezzata e pressione maggiore}}
+
+\opt{C}{\mbox{Entrambe dimezzate}}
+
+\opt{D}{\mbox{Entrambe uguali}}
+
+\opt{E}{\mbox{Velocità dimezzata e pressione minore}}
+
+\ask{9}{Un tubo cilindrico in regime di Poiseuille viene sostituito da uno lungo il doppio e con raggio doppio. Rimangono invariati il regime, la viscosità e la differenza di pressione. Qual è il rapporto fra nuova e vecchia portata?}
+\opt{A}{\mbox{$8$}} \opt{B}{\mbox{$16$}} \opt{C}{\mbox{$4$}} \opt{D}{\mbox{$2$}} \opt{E}{\mbox{$1/8$}}
+
+\note{\textbf{Correzione}\quad \jump{r7}{Q7}\qquad \jump{r8}{Q8}\qquad \jump{r9}{Q9}}
+}
+\ways{\jump{u6t13}{Inizio della prova}}{\jump{u6t22}{Inizio soluzioni}}{\jump{u6t21}{Ultima pagina della prova}}{\jump{form6}{Griglia risposte}}{\web{https://www.mur.gov.it/it/news/lunedi-13072026/medicina-al-le-iscrizioni-al-semestre-aperto}{MUR · Formato 2026/27}}{\jump{u6t14}{$\leftarrow$}\quad \jump{bib6}{Fonti}\quad \jump{u6t16}{$\rightarrow$}}
+
+% 6t16 / Scelta multipla  /  10--12
+\markpage{u6t16}{2}{Scelta multipla  /  10--12}
+\head{idx6}{C6~~RIPASSO}{PROVA}{idx6b}
+\banner{C6.16\quad/\quad SIMULAZIONE E CORREZIONE}{Scelta multipla  /  10--12}
+\typeout{UNIT=6t16}\matter{12.5}{17.5}{9}{
+\note{Segna una sola risposta per domanda. Se hai dubbi, marca il numero sul foglio e torna alla domanda prima di concludere la prova.}
+
+\ask{10}{Un campione di gas ideale in un recipiente rigido chiuso viene portato da $300\,\mathrm K$ a $450\,\mathrm K$. La pressione assoluta iniziale è $80\,\mathrm{kPa}$. Quanto vale quella finale?}
+\opt{A}{\mbox{$40\,\mathrm{kPa}$}} \opt{B}{\mbox{$80\,\mathrm{kPa}$}} \opt{C}{\mbox{$120\,\mathrm{kPa}$}} \opt{D}{\mbox{$160\,\mathrm{kPa}$}} \opt{E}{\mbox{$240\,\mathrm{kPa}$}}
+
+\ask{11}{Durante un'espansione il gas cede $20\,\mathrm J$ di calore e compie $30\,\mathrm J$ di lavoro. Quanto varia l'energia interna, se non ci sono altri scambi né variazioni di energia macroscopica?}
+\opt{A}{\mbox{$+50\,\mathrm J$}} \opt{B}{\mbox{$-10\,\mathrm J$}} \opt{C}{\mbox{$+10\,\mathrm J$}} \opt{D}{\mbox{$-50\,\mathrm J$}} \opt{E}{\mbox{$0\,\mathrm J$}}
+
+\ask{12}{Una macchina termica ciclica lavora tra sorgenti a 600 e 300 kelvin. Assorbe $240\,\mathrm J$ dalla sorgente calda per ciclo. Qual è il massimo lavoro teorico per ciclo?}
+\opt{A}{\mbox{$60\,\mathrm J$}} \opt{B}{\mbox{$120\,\mathrm J$}} \opt{C}{\mbox{$180\,\mathrm J$}} \opt{D}{\mbox{$240\,\mathrm J$}} \opt{E}{\mbox{$480\,\mathrm J$}}
+
+\note{\textbf{Correzione}\quad \jump{r10}{Q10}\qquad \jump{r11}{Q11}\qquad \jump{r12}{Q12}}
+}
+\ways{\jump{u6t13}{Inizio della prova}}{\jump{u6t22}{Inizio soluzioni}}{\jump{u6t21}{Ultima pagina della prova}}{\jump{form6}{Griglia risposte}}{\web{https://www.mur.gov.it/it/news/lunedi-13072026/medicina-al-le-iscrizioni-al-semestre-aperto}{MUR · Formato 2026/27}}{\jump{u6t15}{$\leftarrow$}\quad \jump{bib6}{Fonti}\quad \jump{u6t17}{$\rightarrow$}}
+
+% 6t17 / Scelta multipla  /  13--15
+\markpage{u6t17}{2}{Scelta multipla  /  13--15}
+\head{idx6}{C6~~RIPASSO}{PROVA}{idx6b}
+\banner{C6.17\quad/\quad SIMULAZIONE E CORREZIONE}{Scelta multipla  /  13--15}
+\typeout{UNIT=6t17}\matter{11.6}{15.6}{7}{
+\note{Segna una sola risposta per domanda. Se hai dubbi, marca il numero sul foglio e torna alla domanda prima di concludere la prova.}
+
+\ask{13}{Due cariche puntiformi positive uguali sono ferme a distanza finita. Scegli lo zero del potenziale all'infinito. Che cosa trovi esattamente a metà fra le due?}
+\opt{A}{\mbox{Campo nullo e potenziale positivo}}
+
+\opt{B}{\mbox{Campo e potenziale nulli}}
+
+\opt{C}{\mbox{Campo verso destra e potenziale nullo}}
+
+\opt{D}{\mbox{Campo nullo e potenziale negativo}}
+
+\opt{E}{\mbox{Campo non nullo e potenziale positivo}}
+
+\ask{14}{Un condensatore piano carico viene scollegato dalla batteria. Raddoppi la distanza fra le armature, senza perdite di carica e trascurando gli effetti di bordo. Che cosa accade alla tensione fra le armature?}
+\opt{A}{\mbox{Si dimezza}} \opt{B}{\mbox{Resta uguale}} \opt{C}{\mbox{Raddoppia}} \opt{D}{\mbox{Quadruplica}} \opt{E}{\mbox{Si annulla}}
+
+\ask{15}{Due resistenze da $12\,\Omega$ e $6\,\Omega$ sono in parallelo a una sorgente ideale da $12\,\mathrm V$. Quale potenza totale dissipano?}
+\opt{A}{\mbox{$8\,\mathrm W$}} \opt{B}{\mbox{$12\,\mathrm W$}} \opt{C}{\mbox{$18\,\mathrm W$}} \opt{D}{\mbox{$24\,\mathrm W$}} \opt{E}{\mbox{$36\,\mathrm W$}}
+
+\note{\textbf{Correzione}\quad \jump{r13}{Q13}\qquad \jump{r14}{Q14}\qquad \jump{r15}{Q15}}
+}
+\ways{\jump{u6t13}{Inizio della prova}}{\jump{u6t22}{Inizio soluzioni}}{\jump{u6t21}{Ultima pagina della prova}}{\jump{form6}{Griglia risposte}}{\web{https://www.mur.gov.it/it/news/lunedi-13072026/medicina-al-le-iscrizioni-al-semestre-aperto}{MUR · Formato 2026/27}}{\jump{u6t16}{$\leftarrow$}\quad \jump{bib6}{Fonti}\quad \jump{u6t18}{$\rightarrow$}}
+
+% 6t18 / Scelta multipla  /  16--18
+\markpage{u6t18}{2}{Scelta multipla  /  16--18}
+\head{idx6}{C6~~RIPASSO}{PROVA}{idx6b}
+\banner{C6.18\quad/\quad SIMULAZIONE E CORREZIONE}{Scelta multipla  /  16--18}
+\typeout{UNIT=6t18}\matter{12.5}{17.5}{9}{
+\note{Segna una sola risposta per domanda. Se hai dubbi, marca il numero sul foglio e torna alla domanda prima di concludere la prova.}
+
+\ask{16}{Uno ione entra con velocità perpendicolare a un campo magnetico uniforme. Quale grandezza rimane costante se agisce la sola forza magnetica?}
+\opt{A}{\mbox{La direzione della velocità}} \opt{B}{\mbox{L'energia cinetica}} \opt{C}{\mbox{Il vettore quantità di moto}} \opt{D}{\mbox{La direzione della forza}} \opt{E}{\mbox{La posizione}}
+
+\ask{17}{Un'onda sonora di frequenza $680\,\mathrm{Hz}$ si propaga a $340\,\mathrm{m/s}$. Quanto sono distanti due massimi di pressione consecutivi, osservati allo stesso istante lungo la direzione di propagazione?}
+\opt{A}{\mbox{$2\,\mathrm m$}} \opt{B}{\mbox{$1\,\mathrm m$}} \opt{C}{\mbox{$4\,\mathrm m$}} \opt{D}{\mbox{$0{,}5\,\mathrm m$}} \opt{E}{\mbox{$0{,}25\,\mathrm m$}}
+
+\ask{18}{Una sorgente puntiforme isotropa emette con potenza costante in un mezzo privo di assorbimento. Se triplichi la distanza dalla sorgente, quale frazione dell'intensità iniziale misuri?}
+\opt{A}{\mbox{$1/9$}} \opt{B}{\mbox{$1/3$}} \opt{C}{\mbox{$1/6$}} \opt{D}{\mbox{$1/27$}} \opt{E}{\mbox{$3$}}
+
+\note{\textbf{Correzione}\quad \jump{r16}{Q16}\qquad \jump{r17}{Q17}\qquad \jump{r18}{Q18}}
+}
+\ways{\jump{u6t13}{Inizio della prova}}{\jump{u6t22}{Inizio soluzioni}}{\jump{u6t21}{Ultima pagina della prova}}{\jump{form6}{Griglia risposte}}{\web{https://www.mur.gov.it/it/news/lunedi-13072026/medicina-al-le-iscrizioni-al-semestre-aperto}{MUR · Formato 2026/27}}{\jump{u6t17}{$\leftarrow$}\quad \jump{bib6}{Fonti}\quad \jump{u6t19}{$\rightarrow$}}
+
+% 6t19 / Scelta multipla  /  19--21
+\markpage{u6t19}{2}{Scelta multipla  /  19--21}
+\head{idx6}{C6~~RIPASSO}{PROVA}{idx6b}
+\banner{C6.19\quad/\quad SIMULAZIONE E CORREZIONE}{Scelta multipla  /  19--21}
+\typeout{UNIT=6t19}\matter{11.6}{15.6}{7}{
+\note{Segna una sola risposta per domanda. Se hai dubbi, marca il numero sul foglio e torna alla domanda prima di concludere la prova.}
+
+\ask{19}{Un oggetto reale è davanti a una lente sottile convergente a distanza doppia della focale positiva $f$. Dove si forma l'immagine e come appare?}
+\opt{A}{\mbox{A $f$, diritta}}
+
+\opt{B}{\mbox{A $3f$, ingrandita}}
+
+\opt{C}{A $2f$ dall'altro lato, capovolta e di pari altezza}
+
+\opt{D}{\mbox{A $2f$ dallo stesso lato, diritta}}
+
+\opt{E}{\mbox{All'infinito}}
+
+\ask{20}{Confronti due fasci monocromatici nel vuoto. Il secondo ha lunghezza d'onda tripla del primo. Quanto vale l'energia di un singolo fotone del secondo rispetto a quella di un fotone del primo?}
+\opt{A}{\mbox{Il triplo}} \opt{B}{\mbox{Il doppio}} \opt{C}{\mbox{La metà}} \opt{D}{\mbox{Un nono}} \opt{E}{\mbox{Un terzo}}
+
+\ask{21}{In un decadimento beta meno di un nucleo isolato, come cambiano numero di massa $A$ e numero atomico $Z$ del nucleo figlio rispetto al nucleo di partenza?}
+\opt{A}{\mbox{$A-4$, $Z-2$}} \opt{B}{\mbox{$A$ invariato, $Z-1$}} \opt{C}{\mbox{$A-1$, $Z$ invariato}} \opt{D}{\mbox{$A$ invariato, $Z+1$}} \opt{E}{\mbox{Entrambi invariati}}
+
+\note{\textbf{Correzione}\quad \jump{r19}{Q19}\qquad \jump{r20}{Q20}\qquad \jump{r21}{Q21}}
+}
+\ways{\jump{u6t13}{Inizio della prova}}{\jump{u6t22}{Inizio soluzioni}}{\jump{u6t21}{Ultima pagina della prova}}{\jump{form6}{Griglia risposte}}{\web{https://www.mur.gov.it/it/news/lunedi-13072026/medicina-al-le-iscrizioni-al-semestre-aperto}{MUR · Formato 2026/27}}{\jump{u6t18}{$\leftarrow$}\quad \jump{bib6}{Fonti}\quad \jump{u6t20}{$\rightarrow$}}
+
+% 6t20 / Completamento  /  22--26
+\markpage{u6t20}{2}{Completamento  /  22--26}
+\head{idx6}{C6~~RIPASSO}{PROVA}{idx6b}
+\banner{C6.20\quad/\quad SIMULAZIONE E CORREZIONE}{Completamento  /  22--26}
+\typeout{UNIT=6t20}\matter{12.5}{17.5}{9}{
+\note{Completa ogni frase con un solo numero o una parola. Le unità sono già indicate. Controlla gli eventuali campi lasciati vuoti.}
+
+\ask{22}{Una forza risultante orizzontale costante porta un carrello di $4\,\mathrm{kg}$ da fermo a $6\,\mathrm{m/s}$ in 3 secondi. La risultante orizzontale vale \blank~N.}
+
+
+\ask{23}{Una molla ideale di costante $200\,\mathrm{N/m}$ viene allungata di 10 centimetri dalla posizione di riposo. L'energia elastica accumulata vale \blank~J.}
+
+
+\ask{24}{Un tubo rigido ha sezione $3\,\mathrm{cm^2}$. La velocità media del fluido è $20\,\mathrm{cm/s}$. La portata è \blank~mL/s.}
+
+
+\ask{25}{Una goccia sferica con una sola interfaccia ha raggio $2\,\mathrm{mm}$. La tensione superficiale vale $0{,}06\,\mathrm{N/m}$. La sovrapressione interna è \blank~Pa.}
+
+
+\ask{26}{Una massa di $250\,\mathrm g$ riceve 2000 joule senza cambiare fase. Con $c=4000\,\mathrm{J/(kg\,K)}$ e dispersioni nulle, l'aumento di temperatura vale \blank~K.}
+
+
+\note{\textbf{Correzione}\quad \jump{r22}{Q22}\qquad \jump{r23}{Q23}\qquad \jump{r24}{Q24}\qquad \jump{r25}{Q25}\qquad \jump{r26}{Q26}}
+}
+\ways{\jump{u6t13}{Inizio della prova}}{\jump{u6t22}{Inizio soluzioni}}{\jump{u6t21}{Ultima pagina della prova}}{\jump{form6}{Griglia risposte}}{\web{https://www.mur.gov.it/it/news/lunedi-13072026/medicina-al-le-iscrizioni-al-semestre-aperto}{MUR · Formato 2026/27}}{\jump{u6t19}{$\leftarrow$}\quad \jump{bib6}{Fonti}\quad \jump{u6t21}{$\rightarrow$}}
+
+% 6t21 / Completamento  /  27--31
+\markpage{u6t21}{2}{Completamento  /  27--31}
+\head{idx6}{C6~~RIPASSO}{PROVA}{idx6b}
+\banner{C6.21\quad/\quad SIMULAZIONE E CORREZIONE}{Completamento  /  27--31}
+\typeout{UNIT=6t21}\matter{12.5}{17.5}{9}{
+\note{Completa ogni frase con un solo numero o una parola. Le unità sono già indicate. Controlla gli eventuali campi lasciati vuoti.}
+
+\ask{27}{Quando un sistema isolato passa spontaneamente da uno stato di equilibrio vincolato a un nuovo equilibrio attraverso un processo irreversibile, la sua entropia \blank.}
+
+
+\ask{28}{Una bobina con 20 spire identiche subisce una variazione uniforme del flusso magnetico per spira da $0{,}01$ a $0{,}04\,\mathrm{Wb}$ in $0{,}2\,\mathrm s$. Il modulo della forza elettromotrice media è \blank~V.}
+
+
+\ask{29}{Un condensatore da $8\,\mu\mathrm F$ e uno da $8\,\mu\mathrm F$ sono in serie. La capacità equivalente vale \blank~microfarad.}
+
+
+\ask{30}{In un mezzo uniforme la luce monocromatica perde metà intensità ogni 3 millimetri per assorbimento. Dopo 9 millimetri rimane una frazione $1/$\blank{} dell'intensità iniziale.}
+
+
+\ask{31}{Un campione ha attività iniziale di $960\,\mathrm{Bq}$ e un'emivita di 4 giorni. Trascurando l'attività dei prodotti, dopo 12 giorni la sua attività attesa vale \blank~Bq.}
+
+
+\note{\textbf{Correzione}\quad \jump{r27}{Q27}\qquad \jump{r28}{Q28}\qquad \jump{r29}{Q29}\qquad \jump{r30}{Q30}\qquad \jump{r31}{Q31}}
+}
+\ways{\jump{u6t13}{Inizio della prova}}{\jump{u6t22}{Inizio soluzioni}}{\jump{u6t30}{Dopo la correzione}}{\jump{form6}{Griglia risposte}}{\web{https://www.mur.gov.it/it/news/lunedi-13072026/medicina-al-le-iscrizioni-al-semestre-aperto}{MUR · Formato 2026/27}}{\jump{u6t20}{$\leftarrow$}\quad \jump{bib6}{Fonti}\quad \jump{u6t22}{$\rightarrow$}}
+
+% 6t22 / Soluzioni ragionate  /  1--4
+\markpage{u6t22}{2}{Soluzioni ragionate  /  1--4}
+\head{idx6}{C6~~RIPASSO}{SOLUZIONI}{idx6b}
+\banner{C6.22\quad/\quad SIMULAZIONE E CORREZIONE}{Soluzioni ragionate  /  1--4}
+\typeout{UNIT=6t22}\matter{11.9}{16.1}{8}{
+\note{Tocca il numero della risposta per rivedere il testo. Prima di leggere il calcolo, ripeti il ragionamento a voce.}
+
+\ans{1}{E}{In metri cubi il volume vale $50\cdot10^{-6}=5\cdot10^{-5}$. La massa è $15\cdot10^{-2}$ kg. La divisione dà $3\cdot10^3\,\mathrm{kg/m^3}$. Il valore 3 sarebbe adatto a grammi per centimetro cubo.}
+
+\ans{2}{B}{La velocità verticale cambia verso e passa per zero. La componente orizzontale resta diversa da zero, quindi rimane energia cinetica. Il peso continua ad accelerare la pallina verso il basso.}
+
+\ans{3}{D}{Il peso è $2\cdot10=20\,\mathrm N$. Le due forze verticali concordi devono sommare 20 newton. La metà è 10. Con fili inclinati dovresti sommare le sole componenti verticali.}
+
+\ans{4}{A}{La quantità di moto orizzontale iniziale è $mv$. Dopo l'urto i due dischi hanno massa totale $4m$ e velocità comune $u$. Da $4mu=mv$ ricavi $u=v/4$. L'urto con aggancio dissipa energia cinetica.}
+
+\sub{Cambia un dato} Rifai il quesito 4 con due dischi della stessa massa. Il sistema finale ha massa doppia del primo disco e la velocità comune è ora metà di quella iniziale.
+}
+\ways{\jump{u6t13}{C6.13\enspace Scelta multipla  /  1--3}}{\jump{u6t13}{Prova da 50 min}}{\jump{u6t30}{C6.30\enspace Dopo la prova, scegli un errore}}{\jump{form6}{Griglia risposte}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/1-2-physical-quantities-and-units/}{Douglas 1107 · 1.2}}{\jump{u6t21}{$\leftarrow$}\quad \jump{bib6}{Fonti}\quad \jump{u6t23}{$\rightarrow$}}
+
+% 6t23 / Soluzioni ragionate  /  5--8
+\markpage{u6t23}{2}{Soluzioni ragionate  /  5--8}
+\head{idx6}{C6~~RIPASSO}{SOLUZIONI}{idx6b}
+\banner{C6.23\quad/\quad SIMULAZIONE E CORREZIONE}{Soluzioni ragionate  /  5--8}
+\typeout{UNIT=6t23}\matter{11.9}{16.1}{8}{
+\note{Tocca il numero della risposta per rivedere il testo. Prima di leggere il calcolo, ripeti il ragionamento a voce.}
+
+\ans{5}{C}{I momenti hanno versi opposti. Uguaglia i moduli $24\cdot5=F\cdot20$ in newton centimetro. Il braccio è quattro volte maggiore, quindi basta un quarto di 24.}
+
+\ans{6}{D}{La pressione atmosferica si cancella nella sottrazione. La differenza di profondità è $0{,}20\,\mathrm m$. Moltiplica $1000\cdot10\cdot0{,}20=2000\,\mathrm{Pa}$. Il valore è positivo perché A è più in profondità rispetto alla propria superficie libera.}
+
+\ans{7}{E}{In equilibrio la spinta eguaglia sempre il peso del corpo. Serve la stessa massa di liquido spostato. Se ogni unità di volume contiene più massa, occorre un volume inferiore.}
+
+\ans{8}{B}{La portata $Av$ si conserva. Se raddoppi $A$, dimezzi $v$. A quota costante il termine cinetico $\rho v^2/2$ scende e la pressione sale, per conservare la somma di Bernoulli.}
+
+\sub{Cambia un dato} Ridisegna il tubo del quesito 8 in salita. La velocità scende ancora se l'area raddoppia. Il segno del salto di pressione adesso dipende anche dal dislivello.
+}
+\ways{\jump{u6t14}{C6.14\enspace Scelta multipla  /  4--6}}{\jump{u6t13}{Prova da 50 min}}{\jump{u6t30}{C6.30\enspace Dopo la prova, scegli un errore}}{\jump{form6}{Griglia risposte}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/8-2-the-second-condition-for-equilibrium/}{Douglas 1107 · 8.2}}{\jump{u6t22}{$\leftarrow$}\quad \jump{bib6}{Fonti}\quad \jump{u6t24}{$\rightarrow$}}
+
+% 6t24 / Soluzioni ragionate  /  9--12
+\markpage{u6t24}{2}{Soluzioni ragionate  /  9--12}
+\head{idx6}{C6~~RIPASSO}{SOLUZIONI}{idx6b}
+\banner{C6.24\quad/\quad SIMULAZIONE E CORREZIONE}{Soluzioni ragionate  /  9--12}
+\typeout{UNIT=6t24}\matter{11.9}{16.1}{8}{
+\note{Tocca il numero della risposta per rivedere il testo. Prima di leggere il calcolo, ripeti il ragionamento a voce.}
+
+\ans{9}{A}{Nella portata il raggio compare alla quarta potenza al numeratore e la lunghezza alla prima al denominatore. Il rapporto è $2^4/2=8$. Il valore 16 ignorerebbe l'allungamento.}
+
+\ans{10}{C}{Numero di moli e volume sono costanti. Il rapporto delle temperature vale $450/300=3/2$. Prendi metà di 80 e aggiungila a 80. Ottieni $120\,\mathrm{kPa}$.}
+
+\ans{11}{D}{Entrambi gli scambi portano energia fuori dal gas. Con $Q$ positivo in ingresso e lavoro positivo in uscita hai $\Delta U=-20-30=-50\,\mathrm J$.}
+
+\ans{12}{B}{Il limite di Carnot è $1-300/600=1/2$. Solo una macchina reversibile raggiunge quel limite. La metà di 240 è 120 joule, il resto va alla sorgente fredda.}
+
+\sub{Cambia un dato} Se le due sorgenti del quesito 12 fossero a 450 e 300 kelvin, il rendimento limite scenderebbe a un terzo. Su 240 joule ne resterebbero al massimo 80 di lavoro.
+}
+\ways{\jump{u6t15}{C6.15\enspace Scelta multipla  /  7--9}}{\jump{u6t13}{Prova da 50 min}}{\jump{u6t30}{C6.30\enspace Dopo la prova, scegli un errore}}{\jump{form6}{Griglia risposte}}{\web{https://pressbooks.bccampus.ca/collegephysics/chapter/viscosity-and-laminar-flow-poiseuilles-law/}{College Physics · 12.4}}{\jump{u6t23}{$\leftarrow$}\quad \jump{bib6}{Fonti}\quad \jump{u6t25}{$\rightarrow$}}
+
+% 6t25 / Soluzioni ragionate  /  13--16
+\markpage{u6t25}{2}{Soluzioni ragionate  /  13--16}
+\head{idx6}{C6~~RIPASSO}{SOLUZIONI}{idx6b}
+\banner{C6.25\quad/\quad SIMULAZIONE E CORREZIONE}{Soluzioni ragionate  /  13--16}
+\typeout{UNIT=6t25}\matter{11.9}{16.1}{8}{
+\note{Tocca il numero della risposta per rivedere il testo. Prima di leggere il calcolo, ripeti il ragionamento a voce.}
+
+\ans{13}{A}{Le frecce dei due campi hanno uguale modulo e versi opposti. I due contributi al potenziale sono invece numeri positivi e si sommano. Lo zero del campo da solo non fissa il valore del potenziale.}
+
+\ans{14}{C}{Da $C=\varepsilon A/d$ la capacità dimezza. La carica rimane sulle armature isolate. La tensione $Q/C$ raddoppia. Se il generatore ideale fosse rimasto collegato avrebbe fissato la tensione.}
+
+\ans{15}{E}{Nei due rami scorrono rispettivamente $12/12=1$ e $12/6=2$ ampere. La corrente totale è 3 ampere. Il prodotto $VI$ vale $12\cdot3=36\,\mathrm W$.}
+
+\ans{16}{B}{La forza magnetica è continuamente perpendicolare al moto. Il suo lavoro è nullo. Il vettore velocità cambia direzione nel moto circolare, mentre il modulo e l'energia cinetica restano costanti.}
+
+\sub{Cambia un dato} Per il quesito 15 togli il ramo da 6 ohm. A tensione invariata resta solo un ampere. La potenza totale passa da 36 a 12 watt.
+}
+\ways{\jump{u6t17}{C6.17\enspace Scelta multipla  /  13--15}}{\jump{u6t13}{Prova da 50 min}}{\jump{u6t30}{C6.30\enspace Dopo la prova, scegli un errore}}{\jump{form6}{Griglia risposte}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/19-5-capacitors-and-dielectrics/}{Douglas 1207 · 3.5}}{\jump{u6t24}{$\leftarrow$}\quad \jump{bib6}{Fonti}\quad \jump{u6t26}{$\rightarrow$}}
+
+% 6t26 / Soluzioni ragionate  /  17--20
+\markpage{u6t26}{2}{Soluzioni ragionate  /  17--20}
+\head{idx6}{C6~~RIPASSO}{SOLUZIONI}{idx6b}
+\banner{C6.26\quad/\quad SIMULAZIONE E CORREZIONE}{Soluzioni ragionate  /  17--20}
+\typeout{UNIT=6t26}\matter{11.9}{16.1}{8}{
+\note{Tocca il numero della risposta per rivedere il testo. Prima di leggere il calcolo, ripeti il ragionamento a voce.}
+
+\ans{17}{D}{La distanza fra due massimi consecutivi è una lunghezza d'onda. Dividi velocità per frequenza, $340/680=1/2$ metro. Il rapporto inverso avrebbe unità di metri alla meno uno.}
+
+\ans{18}{A}{L'area della sfera su cui si ripartisce la potenza è $4\pi r^2$. Con raggio triplo l'area è nove volte maggiore. A ogni metro quadrato tocca un nono della potenza per area iniziale.}
+
+\ans{19}{C}{Da $1/q=1/f-1/(2f)$ segue $1/q=1/(2f)$. Dunque $q=2f$. L'ingrandimento $-q/p=-1$ indica orientamento invertito e modulo unitario.}
+
+\ans{20}{E}{Nel vuoto $f=c/\lambda$. Se $\lambda$ triplica, $f$ diventa un terzo. La relazione $E=hf$ trasferisce lo stesso fattore all'energia per fotone. Il numero di fotoni nel fascio è un altro dato.}
+
+\sub{Cambia un dato} Al quesito 18 sostituisci la sorgente puntiforme con un fascio ideale di sezione costante. Senza perdite, la potenza attraversa la stessa area a ogni distanza. La legge del quadrato qui non si applica.
+}
+\ways{\jump{u6t18}{C6.18\enspace Scelta multipla  /  16--18}}{\jump{u6t13}{Prova da 50 min}}{\jump{u6t30}{C6.30\enspace Dopo la prova, scegli un errore}}{\jump{form6}{Griglia risposte}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/12-3-sound-intensity-and-sound-level-2/}{Douglas 1107 · 12.3}}{\jump{u6t25}{$\leftarrow$}\quad \jump{bib6}{Fonti}\quad \jump{u6t27}{$\rightarrow$}}
+
+% 6t27 / Soluzioni ragionate  /  21--24
+\markpage{u6t27}{2}{Soluzioni ragionate  /  21--24}
+\head{idx6}{C6~~RIPASSO}{SOLUZIONI}{idx6b}
+\banner{C6.27\quad/\quad SIMULAZIONE E CORREZIONE}{Soluzioni ragionate  /  21--24}
+\typeout{UNIT=6t27}\matter{12.55}{17.3}{9}{
+\note{Tocca il numero della risposta per rivedere il testo. Prima di leggere il calcolo, ripeti il ragionamento a voce.}
+
+\ans{21}{D}{Un neutrone si trasforma in protone con emissione di un elettrone e di un antineutrino elettronico. Il numero totale dei nucleoni è invariato e i protoni aumentano di uno.}
+
+\ans{22}{8}{L'accelerazione vale $(6-0)/3=2\,\mathrm{m/s^2}$. Moltiplica la massa per l'accelerazione. Il risultato è $4\cdot2=8\,\mathrm N$.}
+
+\ans{23}{1}{Prima scrivi 10 cm come $0{,}1\,\mathrm m$. Calcola $kx^2/2=100\cdot0{,}01=1\,\mathrm J$. L'allungamento entra al quadrato.}
+
+\ans{24}{60}{Il prodotto $3\cdot20$ dà 60 centimetri cubi al secondo. Un centimetro cubo coincide con un millilitro. Convertire in metri e poi in litri è superfluo.}
+
+\sub{Cambia un dato} Somma alle forze del quesito 22 una forza perpendicolare al moto. Anche se rimane invariata la componente lungo la direzione iniziale, la traiettoria può curvare.
+}
+\ways{\jump{u6t19}{C6.19\enspace Scelta multipla  /  19--21}}{\jump{u6t13}{Prova da 50 min}}{\jump{u6t30}{C6.30\enspace Dopo la prova, scegli un errore}}{\jump{form6}{Griglia risposte}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/13-1-temperature/}{Douglas 1207 · 5.1}}{\jump{u6t26}{$\leftarrow$}\quad \jump{bib6}{Fonti}\quad \jump{u6t28}{$\rightarrow$}}
+
+% 6t28 / Soluzioni ragionate  /  25--28
+\markpage{u6t28}{2}{Soluzioni ragionate  /  25--28}
+\head{idx6}{C6~~RIPASSO}{SOLUZIONI}{idx6b}
+\banner{C6.28\quad/\quad SIMULAZIONE E CORREZIONE}{Soluzioni ragionate  /  25--28}
+\typeout{UNIT=6t28}\matter{12.55}{17.3}{9}{
+\note{Tocca il numero della risposta per rivedere il testo. Prima di leggere il calcolo, ripeti il ragionamento a voce.}
+
+\ans{25}{60}{Per una sola interfaccia $\Delta p=2\gamma/r$. Il rapporto fra $0{,}12$ e $0{,}002$ vale $120/2=60$. Il doppio fattore di una lamina di sapone sarebbe improprio.}
+
+\ans{26}{2}{Un quarto di chilogrammo richiede $4000/4=1000\,\mathrm J$ per kelvin. I 2000 joule disponibili coprono due di questi intervalli.}
+
+\ans{27}{aumenta}{Per un sistema isolato non c'è scambio di entropia con l'esterno. L'irreversibilità comporta produzione positiva di entropia. La costanza varrebbe per il limite reversibile.}
+
+\ans{28}{3}{La variazione per spira vale $0{,}03\,\mathrm{Wb}$. Moltiplica per 20 ottenendo $0{,}6\,\mathrm{Wb}$, poi dividi per $0{,}2\,\mathrm s$. Il modulo è $3\,\mathrm V$.}
+
+\sub{Cambia un dato} Dimezza il tempo nel quesito 28 mantenendo gli stessi flussi agli estremi. La variazione per unità di tempo raddoppia. Il nuovo modulo medio è 6 volt.
+}
+\ways{\jump{u6t20}{C6.20\enspace Completamento  /  22--26}}{\jump{u6t13}{Prova da 50 min}}{\jump{u6t30}{C6.30\enspace Dopo la prova, scegli un errore}}{\jump{form6}{Griglia risposte}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/23-2-faradays-law-of-induction-lenzs-law/}{Douglas 1207 · 8.2}}{\jump{u6t27}{$\leftarrow$}\quad \jump{bib6}{Fonti}\quad \jump{u6t29}{$\rightarrow$}}
+
+% 6t29 / Soluzioni ragionate  /  29--31
+\markpage{u6t29}{2}{Soluzioni ragionate  /  29--31}
+\head{idx6}{C6~~RIPASSO}{SOLUZIONI}{idx6b}
+\banner{C6.29\quad/\quad SIMULAZIONE E CORREZIONE}{Soluzioni ragionate  /  29--31}
+\typeout{UNIT=6t29}\matter{11.9}{16.1}{8}{
+\note{Tocca il numero della risposta per rivedere il testo. Prima di leggere il calcolo, ripeti il ragionamento a voce.}
+
+\ans{29}{4}{La somma dei reciproci vale $1/8+1/8=2/8=1/4$ in microfarad inversi. Capovolgi per tornare alla capacità. Ottieni 4 microfarad.}
+
+\ans{30}{8}{Il cammino contiene $9/3=3$ strati. La frazione trasmessa vale $(1/2)^3=1/8$. Nel campo va solo il denominatore.}
+
+\ans{31}{120}{In dodici giorni trascorrono tre emivite. Dimezza 960 e ottieni 480, poi 240, infine 120. La sequenza esprime un valore atteso.}
+
+\sub{Cambia un dato} Nel quesito 30, se il primo strato trasmette metà e il secondo un quarto, insieme trasmettono un ottavo. Nel 31, controlla il risultato a ritroso. Aggiungi successivamente un fattore due per risalire di quattro giorni alla volta e ritrovi 240, 480 e infine 960 becquerel.
+
+\ex{Segna il secondo tentativo} Conta a parte gli errori corretti senza aiuti. Riprova fra due giorni con numeri diversi. Se ricordi la risposta ma non sai spiegare il fattore due, riparti dalla sequenza dei dimezzamenti.
+}
+\ways{\jump{u6t21}{C6.21\enspace Completamento  /  27--31}}{\jump{u6t13}{Prova da 50 min}}{\jump{u6t30}{C6.30\enspace Dopo la prova, scegli un errore}}{\jump{form6}{Griglia risposte}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/31-5-half-life-and-activity/}{Douglas 1207 · 14.5}}{\jump{u6t28}{$\leftarrow$}\quad \jump{bib6}{Fonti}\quad \jump{u6t30}{$\rightarrow$}}
+
+% 6t30 / Dopo la prova, scegli un errore
+\markpage{u6t30}{2}{Dopo la prova, scegli un errore}
+\head{idx6}{C6~~RIPASSO}{RIPASSO}{idx6b}
+\banner{C6.30\quad/\quad NUOVI PROBLEMI}{Dopo la prova, scegli un errore}
+\typeout{UNIT=6t30}\matter{12.15}{16.65}{8}{
+Prendi una risposta sbagliata e una giusta su cui avevi dubbi. Per entrambe ricopia soltanto il vincolo che guida il ragionamento. Se leggi «recipiente rigido», per esempio, devi poter tradurre quelle parole con «volume costante». Ripeti poi il calcolo cambiando il vincolo.
+
+\ex{Una seconda prova sul gas} Un gas ideale passa da 300 a 450 kelvin, ma il volume ora può cambiare. Un pistone mobile senza attrito mantiene costante la \jump{u6t4}{pressione}. Da $pV=nRT$ segue $V/T=nR/p$. Il rapporto dei volumi vale $450/300=3/2$. Partendo da due litri arrivi a tre.
+
+\sub{La correzione che rimane} Un tentativo da ricordare potrebbe essere «Ho usato $p/T$ costante anche dopo aver liberato il pistone. Mi ero abituato ai problemi con il recipiente rigido». Domani prova prima a disegnare il recipiente descritto.
+
+\check{Il pistone ora consente al gas di raddoppiare il volume mentre la temperatura assoluta sale del $50\%$. Come cambia la pressione?}{A moli costanti $p$ segue $T/V$. Il fattore è $(3/2)/2=3/4$. La pressione scende di un quarto.}
+}
+\ways{\jump{u6t2}{C6.02\enspace Un diario degli errori che si può usare}}{\jump{u6t13}{Prova da 50 min}}{\jump{u6t4}{C6.04\enspace Lo stesso tubo, due esperimenti}}{\jump{form6}{Griglia risposte}}{\web{https://pressbooks.bccampus.ca/collegephysics/chapter/the-ideal-gas-law/}{College Physics · 13.3}}{\jump{u6t29}{$\leftarrow$}\quad \jump{bib6}{Fonti}\quad \jump{u6t31}{$\rightarrow$}}
+
+% 6t31 / Inverti il vincolo del condensatore
+\markpage{u6t31}{2}{Inverti il vincolo del condensatore}
+\head{idx6}{C6~~RIPASSO}{RIPASSO}{idx6b}
+\banner{C6.31\quad/\quad NUOVI PROBLEMI}{Inverti il vincolo del condensatore}
+\typeout{UNIT=6t31}\matter{12.5}{17.5}{9}{
+Prendi un condensatore piano che inizialmente vale $4\,\mu\mathrm F$ e portalo a $6\,\mathrm V$. Sulle armature compaiono cariche opposte di modulo $Q=CV=24\,\mu\mathrm C$. Raddoppia la \jump{u6t11}{distanza} fra le piastre. In entrambi gli esperimenti la capacità si riduce a $2\,\mu\mathrm F$ perché l'area e il materiale non cambiano.
+
+\sub{Prima lascia la batteria collegata} Il generatore mantiene 6 volt. Quindi resta una carica di modulo $2\cdot6=12$ microcoulomb. La carica mancante è transitata nel circuito.
+
+\ex{Ora riparti dallo stato iniziale} Scollega il generatore prima di muovere le piastre. Resta una carica di modulo 24 microcoulomb. La nuova tensione vale $24/2=12$ volt. Tirare le piastre che si attraggono richiede lavoro.
+
+\check{Nel secondo esperimento quanto aumenta l'energia elettrica immagazzinata?}{Con $U=QV/2$ ottieni all'inizio $24\cdot6/2=72$ microjoule. Alla fine hai $24\cdot12/2=144$ microjoule. L'aumento di 72 microjoule viene dal lavoro esterno nel modello ideale.}
+}
+\ways{\jump{u6t6}{C6.06\enspace Stessi componenti, reti opposte}}{\jump{u6t13}{Prova da 50 min}}{\jump{u6t9}{C6.09\enspace Un salto di potenziale}}{\jump{form6}{Griglia risposte}}{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/19-5-capacitors-and-dielectrics/}{Douglas 1207 · 3.5}}{\jump{u6t30}{$\leftarrow$}\quad \jump{bib6}{Fonti}\quad \jump{u6t32}{$\rightarrow$}}
+
+% 6t32 / L'ultimo esercizio, senza traccia
+\markpage{u6t32}{2}{L'ultimo esercizio, senza traccia}
+\head{idx6}{C6~~RIPASSO}{RIPASSO}{idx6b}
+\banner{C6.32\quad/\quad NUOVI PROBLEMI}{L'ultimo esercizio, senza traccia}
+\typeout{UNIT=6t32}\matter{12.15}{16.65}{8}{
+Un sensore riceve 320 impulsi luminosi al secondo da una sorgente puntiforme lontana. La sorgente è isotropa, il rivelatore è piccolo e conta ogni impulso che lo raggiunge. Prevedi separatamente l'effetto di allontanarlo al doppio della \jump{u6t11}{distanza} e quello di interporre una lastra che trasmette metà degli impulsi.
+
+\sub{Due operazioni indipendenti} Il raddoppio della distanza divide il tasso medio per quattro. La lastra lo divide per due, se la trasmissione non cambia con la distanza. Con entrambi gli interventi ottieni $320/(4\cdot2)=40$ impulsi al secondo. Invertire l'ordine non cambia il prodotto.
+
+\ex{Ricostruisci il problema} Copri il primo paragrafo. Scrivi una traccia diversa con risultato 40, usando un solo fenomeno. Per esempio, un campione di attività iniziale 320 becquerel raggiunge 40 becquerel dopo tre emivite. La stessa divisione per otto stavolta descrive un'evoluzione nel tempo.
+
+\check{Perché il sensore non basta a stabilire che la sorgente sia diventata più debole?}{Il conteggio dipende anche dalla distanza, dall'assorbimento e dall'efficienza del rivelatore. Per attribuire la differenza alla sorgente devi controllare le altre condizioni.}
+}
+\ways{\jump{u6t11}{C6.11\enspace Che cosa misura il sensore?}}{\jump{u6t13}{Prova da 50 min}}{\jump{u6t12}{C6.12\enspace Metà luce e metà nuclei}}{\jump{form6}{Griglia risposte}}{\web{https://pressbooks.bccampus.ca/douglasphys1107/chapter/11-3-energy-in-waves-intensity/}{Douglas 1107 · 11.3}}{\jump{u6t31}{$\leftarrow$}\quad \jump{bib6}{Fonti}\quad \jump{bib6}{$\rightarrow$}}
+\begingroup
+\markpage{form6}{1}{Griglia di correzione}\head{go6}{FISICA A MENTE}{C6}{idx6}\banner{SIMULAZIONE   /   GRIGLIA}{Controlla le risposte}
+\fontsize{10.85}{14.2}\selectfont\raggedright
+\note{Apri il numero per rileggere la domanda, la risposta per seguirne la dimostrazione. La terza colonna indica la lezione da cercare nel rispettivo quaderno.}\vskip7pt\hbox to\linewidth{\tagg{N.}\hspace{12pt}\tagg{ESITO}\hspace{14pt}\tagg{RIPASSO}\hfill\tagg{CHE COSA RICONTROLLARE}}\vskip5pt\baselineskip=12.35pt\relax \hbox to\linewidth{\sans{9.15}{11}\makebox[22pt][l]{\jump{q1}{01}}\makebox[47pt][l]{\jump{r1}{\bfseries E}}\makebox[34pt][l]{C1.03}\hfill Il prefisso va elevato al cubo}\vskip.4pt
+\hbox to\linewidth{\sans{9.15}{11}\makebox[22pt][l]{\jump{q2}{02}}\makebox[47pt][l]{\jump{r2}{\bfseries B}}\makebox[34pt][l]{C1.17}\hfill Due moti con lo stesso orologio}\vskip.4pt
+\hbox to\linewidth{\sans{9.15}{11}\makebox[22pt][l]{\jump{q3}{03}}\makebox[47pt][l]{\jump{r3}{\bfseries D}}\makebox[34pt][l]{C1.25}\hfill Tensione e trazione con due funi}\vskip.4pt
+\hbox to\linewidth{\sans{9.15}{11}\makebox[22pt][l]{\jump{q4}{04}}\makebox[47pt][l]{\jump{r4}{\bfseries A}}\makebox[34pt][l]{C1.37}\hfill Urti con e senza aggancio}\vskip.4pt
+\hbox to\linewidth{\sans{9.15}{11}\makebox[22pt][l]{\jump{q5}{05}}\makebox[47pt][l]{\jump{r5}{\bfseries C}}\makebox[34pt][l]{C1.27}\hfill Il braccio di una forza}\vskip.4pt
+\hbox to\linewidth{\sans{9.15}{11}\makebox[22pt][l]{\jump{q6}{06}}\makebox[47pt][l]{\jump{r6}{\bfseries D}}\makebox[34pt][l]{C2.02}\hfill Stevino e la scelta dello zero}\vskip.4pt
+\hbox to\linewidth{\sans{9.15}{11}\makebox[22pt][l]{\jump{q7}{07}}\makebox[47pt][l]{\jump{r7}{\bfseries E}}\makebox[34pt][l]{C2.06}\hfill Galleggia, affonda o resta sospeso?}\vskip.4pt
+\hbox to\linewidth{\sans{9.15}{11}\makebox[22pt][l]{\jump{q8}{08}}\makebox[47pt][l]{\jump{r8}{\bfseries B}}\makebox[34pt][l]{C2.09}\hfill Bernoulli come bilancio di energia}\vskip.4pt
+\hbox to\linewidth{\sans{9.15}{11}\makebox[22pt][l]{\jump{q9}{09}}\makebox[47pt][l]{\jump{r9}{\bfseries A}}\makebox[34pt][l]{C2.15}\hfill La legge di Poiseuille}\vskip.4pt
+\hbox to\linewidth{\sans{9.15}{11}\makebox[22pt][l]{\jump{q10}{10}}\makebox[47pt][l]{\jump{r10}{\bfseries C}}\makebox[34pt][l]{C3.04}\hfill Due recipienti, due pendenze}\vskip.4pt
+\hbox to\linewidth{\sans{9.15}{11}\makebox[22pt][l]{\jump{q11}{11}}\makebox[47pt][l]{\jump{r11}{\bfseries D}}\makebox[34pt][l]{C3.11}\hfill Primo principio e verso degli scambi}\vskip.4pt
+\hbox to\linewidth{\sans{9.15}{11}\makebox[22pt][l]{\jump{q12}{12}}\makebox[47pt][l]{\jump{r12}{\bfseries B}}\makebox[34pt][l]{C3.19}\hfill Il limite di Carnot}\vskip.4pt
+\hbox to\linewidth{\sans{9.15}{11}\makebox[22pt][l]{\jump{q13}{13}}\makebox[47pt][l]{\jump{r13}{\bfseries A}}\makebox[34pt][l]{C4.04}\hfill Quando due campi si cancellano}\vskip.4pt
+\hbox to\linewidth{\sans{9.15}{11}\makebox[22pt][l]{\jump{q14}{14}}\makebox[47pt][l]{\jump{r14}{\bfseries C}}\makebox[34pt][l]{C4.10}\hfill Inserire un isolante fra le piastre}\vskip.4pt
+\hbox to\linewidth{\sans{9.15}{11}\makebox[22pt][l]{\jump{q15}{15}}\makebox[47pt][l]{\jump{r15}{\bfseries E}}\makebox[34pt][l]{C4.18}\hfill Dove finisce l'energia elettrica}\vskip.4pt
+\hbox to\linewidth{\sans{9.15}{11}\makebox[22pt][l]{\jump{q16}{16}}\makebox[47pt][l]{\jump{r16}{\bfseries B}}\makebox[34pt][l]{C4.20}\hfill La forza di Lorentz}\vskip.4pt
+\hbox to\linewidth{\sans{9.15}{11}\makebox[22pt][l]{\jump{q17}{17}}\makebox[47pt][l]{\jump{r17}{\bfseries D}}\makebox[34pt][l]{C5.02}\hfill Una fotografia e un cronometro}\vskip.4pt
+\hbox to\linewidth{\sans{9.15}{11}\makebox[22pt][l]{\jump{q18}{18}}\makebox[47pt][l]{\jump{r18}{\bfseries A}}\makebox[34pt][l]{C5.04}\hfill L'energia che attraversa una superficie}\vskip.4pt
+\hbox to\linewidth{\sans{9.15}{11}\makebox[22pt][l]{\jump{q19}{19}}\makebox[47pt][l]{\jump{r19}{\bfseries C}}\makebox[34pt][l]{C5.11}\hfill L'oggetto a ventisette centimetri}\vskip.4pt
+\hbox to\linewidth{\sans{9.15}{11}\makebox[22pt][l]{\jump{q20}{20}}\makebox[47pt][l]{\jump{r20}{\bfseries E}}\makebox[34pt][l]{C5.16}\hfill L'energia di un singolo fotone}\vskip.4pt
+\hbox to\linewidth{\sans{9.15}{11}\makebox[22pt][l]{\jump{q21}{21}}\makebox[47pt][l]{\jump{r21}{\bfseries D}}\makebox[34pt][l]{C5.21}\hfill Beta e gamma, cosa cambia nel nucleo}\vskip.4pt
+\hbox to\linewidth{\sans{9.15}{11}\makebox[22pt][l]{\jump{q22}{22}}\makebox[47pt][l]{\jump{r22}{\bfseries 8}}\makebox[34pt][l]{C1.20}\hfill Che cosa cambia una forza?}\vskip.4pt
+\hbox to\linewidth{\sans{9.15}{11}\makebox[22pt][l]{\jump{q23}{23}}\makebox[47pt][l]{\jump{r23}{\bfseries 1}}\makebox[34pt][l]{C1.33}\hfill Energia di quota ed energia elastica}\vskip.4pt
+\hbox to\linewidth{\sans{9.15}{11}\makebox[22pt][l]{\jump{q24}{24}}\makebox[47pt][l]{\jump{r24}{\bfseries 60}}\makebox[34pt][l]{C2.07}\hfill Quanta acqua passa in un secondo?}\vskip.4pt
+\hbox to\linewidth{\sans{9.15}{11}\makebox[22pt][l]{\jump{q25}{25}}\makebox[47pt][l]{\jump{r25}{\bfseries 60}}\makebox[34pt][l]{C2.21}\hfill Laplace e la curvatura}\vskip.4pt
+\hbox to\linewidth{\sans{9.15}{11}\makebox[22pt][l]{\jump{q26}{26}}\makebox[47pt][l]{\jump{r26}{\bfseries 2}}\makebox[34pt][l]{C3.06}\hfill Quanto calore per un kelvin?}\vskip.4pt
+\hbox to\linewidth{\sans{9.15}{11}\makebox[22pt][l]{\jump{q27}{27}}\makebox[47pt][l]{\jump{r27}{\bfseries aumenta}}\makebox[34pt][l]{C3.20}\hfill L'entropia e il verso del calore}\vskip.4pt
+\hbox to\linewidth{\sans{9.15}{11}\makebox[22pt][l]{\jump{q28}{28}}\makebox[47pt][l]{\jump{r28}{\bfseries 3}}\makebox[34pt][l]{C4.24}\hfill Faraday e Lenz, dal flusso al verso}\vskip.4pt
+\hbox to\linewidth{\sans{9.15}{11}\makebox[22pt][l]{\jump{q29}{29}}\makebox[47pt][l]{\jump{r29}{\bfseries 4}}\makebox[34pt][l]{C4.12}\hfill Condensatori in rete}\vskip.4pt
+\hbox to\linewidth{\sans{9.15}{11}\makebox[22pt][l]{\jump{q30}{30}}\makebox[47pt][l]{\jump{r30}{\bfseries 8}}\makebox[34pt][l]{C5.18}\hfill Attraversare strati assorbenti}\vskip.4pt
+\hbox to\linewidth{\sans{9.15}{11}\makebox[22pt][l]{\jump{q31}{31}}\makebox[47pt][l]{\jump{r31}{\bfseries 120}}\makebox[34pt][l]{C5.23}\hfill L'orologio delle emivite}\vskip.4pt
+\plainfoot{\jump{u6t13}{Prova}}{\jump{u6t30}{Secondo tentativo}}
+
+\markpage{bib6}{1}{C6 / Bibliografia e attività}\head{go6}{FISICA A MENTE}{C6}{idx6}\banner{BIBLIOGRAFIA COMMENTATA}{Letture e attività}
+\fontsize{10.7}{13.6}\selectfont\raggedright
+\bookrowplain{\web{https://www.mur.gov.it/it/atti-e-normativa/decreto-ministeriale-n-941-del-10-7-2026}{MUR · Decreto ministeriale 941/2026}}{}{Testo del decreto del 10 luglio 2026 con i quattro allegati. Per la durata e il numero di quesiti vedi anche \web{https://www.mur.gov.it/it/news/lunedi-13072026/medicina-al-le-iscrizioni-al-semestre-aperto}{la comunicazione MUR}.}
+\bookrowplain{\web{https://www.semestreaperto-medodovet.it}{Semestre aperto · Esercitazioni istituzionali}}{}{Piattaforma di preparazione MUR, CRUI e CISIA. Da usare per una prova indipendente da quella già commentata in questo quaderno.}
+\bookrowplain{\web{https://pubmed.ncbi.nlm.nih.gov/26173288/}{J. Dunlosky e altri · Psychological Science in the Public Interest}}{}{2013, 14(1), 4--58. Rassegna sulle tecniche di studio. Il recupero a libro chiuso e la pratica distribuita motivano il diario degli errori.}
+\bookrowplain{\web{https://pubmed.ncbi.nlm.nih.gov/24821756/}{S. Freeman e altri · PNAS}}{}{2014, 111(23), 8410--8415. Ricerca sull’apprendimento attivo nelle discipline scientifiche. Utile per impostare una discussione di gruppo prima di leggere la soluzione.}
+\minor{UNA SECONDA PROVA}Imposta il cronometro per dieci minuti e scegli sei domande nuove. Al termine riprendi quella che ha richiesto più tempo. Scrivi in quale passaggio ti sei fermato e modifica un dato per controllare se ora lo riconosci. Per un confronto in italiano trovi anche un \web{https://www.youtube.com/watch?v=-K7DSKNRyRk}{ripasso video con quesiti}.\par\vskip8pt\note{La prova C6 segue il formato 2026/27. La selezione degli argomenti è didattica. I quesiti sono indipendenti dalle esercitazioni istituzionali.}\plainfoot{\jump{idx6}{Indice del quaderno}}{\jump{fonti}{Bibliografia generale}}
+\endgroup
+\begingroup\change{00695E}
+\markpage{norme}{0}{Le sette unità di Fisica}\head{go6}{FISICA A MENTE}{MUR}{go6}\banner{ANNO ACCADEMICO 2026/27}{Le sette unità di Fisica}
+\fontsize{10.9}{14}\selectfont\raggedright
+Il programma assegna sei crediti formativi universitari (CFU). La percentuale indica la quota minima di esercitazioni di ciascuna unità. La distribuzione dei quesiti nella prova può essere diversa.\par\vskip10pt
+\hbox to\linewidth{\sans{10.5}{13}\bfseries U1\quad Metodi e misure\hfill C1\qquad 0,2 CFU\quad 20\%}\vskip4pt{\color{accent!12}\hrule height 2pt}\vskip7pt
+\hbox to\linewidth{\sans{10.5}{13}\bfseries U2\quad Meccanica\hfill C1\qquad 1,4 CFU\quad 25\%}\vskip4pt{\color{accent!12}\hrule height 2pt}\vskip7pt
+\hbox to\linewidth{\sans{10.5}{13}\bfseries U3\quad Meccanica dei fluidi\hfill C2\qquad 1,2 CFU\quad 25\%}\vskip4pt{\color{accent!12}\hrule height 2pt}\vskip7pt
+\hbox to\linewidth{\sans{10.5}{13}\bfseries U4\quad Onde meccaniche\hfill C5\qquad 0,4 CFU\quad 20\%}\vskip4pt{\color{accent!12}\hrule height 2pt}\vskip7pt
+\hbox to\linewidth{\sans{10.5}{13}\bfseries U5\quad Termodinamica\hfill C3\qquad 1,0 CFU\quad 30\%}\vskip4pt{\color{accent!12}\hrule height 2pt}\vskip7pt
+\hbox to\linewidth{\sans{10.5}{13}\bfseries U6\quad Elettricità e magnetismo\hfill C4\qquad 1,2 CFU\quad 30\%}\vskip4pt{\color{accent!12}\hrule height 2pt}\vskip7pt
+\hbox to\linewidth{\sans{10.5}{13}\bfseries U7\quad Radiazioni e ottica\hfill C5\qquad 0,6 CFU\quad 20\%}\vskip4pt{\color{accent!12}\hrule height 2pt}\vskip7pt
+Il percorso C5 riunisce le onde meccaniche di U4 e la fisica delle radiazioni di U7. In C6 puoi esercitarti a riconoscere una legge quando il testo non anticipa il capitolo. Le schede M forniscono strumenti matematici utili in più unità.\par
+\minor{DOCUMENTI E RISCONTRI}
+\web{https://www.mur.gov.it/sites/default/files/2026-06/Syllabus_FISICA_\%20finale\%202026.pdf}{MUR · Syllabus di Fisica}\enspace Programma 2026/27, pp. 2--5. In alternativa apri la \web{https://www.mur.gov.it/it/news/venerdi-19062026/semestre-aperto-aa-2026-2027}{pagina di pubblicazione} del 19 giugno 2026.\par\vskip5pt
+\web{https://www.mur.gov.it/it/atti-e-normativa/decreto-ministeriale-n-941-del-10-7-2026}{MUR · D.M. 941 del 10 luglio 2026}\enspace Decreto e allegati del semestre filtro. Vedi anche la \web{https://www.mur.gov.it/it/news/lunedi-13072026/medicina-al-le-iscrizioni-al-semestre-aperto}{presentazione delle prove}.\par\vskip5pt
+\web{https://www.unibo.it/it/studiare/insegnamenti-competenze-trasversali-moocs/insegnamenti/insegnamento/2026/568098}{Università di Bologna · Fisica (A)}\enspace Programma D0119, Medicina e chirurgia, a.a. 2026/27. Confronto delle unità e delle attività richieste.\par\vskip5pt
+\plainfoot{\jump{go6}{Percorso}}{\jump{fonti}{Bibliografia generale}}
+
+\markpage{fonti}{0}{Bibliografia generale}\head{go6}{FISICA A MENTE}{FONTI}{go6}\banner{TESTI E CONVENZIONI}{Bibliografia generale}
+\fontsize{10.85}{13.95}\selectfont\raggedright
+\bookrowplain{\web{https://www.bipm.org/en/si-brochure-9}{BIPM · The International System of Units}}{9a ed.}{Riferimento per prefissi, unità di base e derivate, simboli e regole di scrittura delle misure.}
+\bookrowplain{\web{https://openstax.org/books/college-physics-2e/pages/preface}{OpenStax · College Physics 2e}}{2022}{P. P. Urone e R. Hinrichs. Testo di riferimento a base algebrica. I capitoli 11--15 trattano fluidi e calore, i capitoli 16--25 onde, elettricità e ottica.}
+\bookrowplain{\web{https://pressbooks.bccampus.ca/collegephysics/}{College Physics · OpenStax su BCcampus}}{EN}{Edizione aperta usata per i collegamenti alle sezioni su fluidi, gas, secondo principio e quanti di luce. La numerazione segue il testo collegato.}
+\bookrowplain{\web{https://pressbooks.bccampus.ca/douglasphys1107/}{Douglas College · Physics 1107}}{EN}{OpenStax e Department of Physics and Astronomy. Meccanica nei capitoli 1--8, oscillazioni, onde e acustica nei capitoli 10--12.}
+\bookrowplain{\web{https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/}{Douglas College · Physics 1207}}{EN}{Edizione per argomenti con esempi sulla materia, il calore, i campi, le onde e il nucleo. I numeri a piè di pagina rimandano alle sezioni del volume.}
+\bookrowplain{\web{https://opentextbc.ca/foundationsofphysics/}{T. Berg · Foundations of Physics}}{BCcampus}{Percorso di recupero per gli strumenti quantitativi, le unità e i primi problemi di meccanica.}
+\note{Le letture orientano lo studio. Figure, esempi e quesiti sono costruiti per questo manuale. I contenuti esterni si consultano sui siti degli autori. La selezione parte dalla Biblioteca Ardesia C1--C6 v0.1 e dalla ricerca integrativa CRIC del dicembre 2026. Le risorse web possono cambiare.}\plainfoot{\jump{norme}{Programma MUR}}{\jump{go6}{Percorso}}
+\endgroup
+\end{document}
