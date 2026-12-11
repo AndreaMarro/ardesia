@@ -1,0 +1,30 @@
+{
+  "schema": "cric.native-https-verification-scope/v1",
+  "recordedAt": "2026-12-11T05:40:51.419291+01:00",
+  "rootAuthorization": "After identifying normal expired-session cleanup, root explicitly included it in the authorized native verification, conditional on actual current time and a session-only table.",
+  "verification": "The normal existing workflow_dispatch, release mode, expected_commit=194d0710532b583b89c3da008639741953efa427; unchanged assertions and test code at reviewed current branch 010fb4a12284b849f28da57fc3ef9e0ea4084539.",
+  "sourceReadOnlyChecks": {
+    "sourceCommit": "194d0710532b583b89c3da008639741953efa427",
+    "clock": "server/store.py: NOW = lambda: int(time.time())",
+    "schema": "migrations/001_initial.sql: sessions(token TEXT PRIMARY KEY, user TEXT REFERENCES users(id), expires INTEGER NOT NULL)",
+    "migrationReferences": "Only this sessions definition; no migration trigger or further sessions schema alteration found.",
+    "cleanup": "Handler.login: DELETE FROM sessions WHERE expires<? with NOW() as its sole bound argument.",
+    "classification": "Deletes expired authentication sessions only. Does not target valid sessions, users, educational history, grants, content, version heads or PDF blobs."
+  },
+  "authorizedWrites": [
+    "Up to one randomly identified synthetic lettore account with @prova.invalid email per each of the five matrix jobs. These accounts remain; the journey does not delete user records.",
+    "A session for each synthetic account, followed by deletion of that same session token in finally/logout.",
+    "Normal global cleanup of already expired authentication sessions during login.",
+    "A deliberate POST /api/runs for the synthetic reader must be denied 403 before creating curriculum work."
+  ],
+  "excluded": [
+    "real credentials or real-user login",
+    "payments or provider-page visits",
+    "author/editorial operations",
+    "runtime/test code changes",
+    "release metadata changes",
+    "deployment or promotion"
+  ],
+  "originalFailureRecords": "Five push-run FAIL reports remain unchanged; a new run tests the actual release and does not change their historical status.",
+  "dispatchAtReceipt": "NOT_YET_REQUESTED"
+}
