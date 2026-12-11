@@ -82,7 +82,7 @@ class Disciplines(unittest.TestCase):
         store.initialize()
         self.assertEqual(before, legacy())
         # The additive discipline installation must leave the current schema and legacy rows intact.
-        self.assertEqual(before[-1], 5)
+        self.assertEqual(before[-1], 6)
         self.assertEqual(self.call(["misure","me"], user=self.reader)["resume"]["unitId"], "tessere")
         course = self.catalog.parent / "courses" / "rettangoli.json"
         old = course.read_text()

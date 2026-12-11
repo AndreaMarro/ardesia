@@ -1,0 +1,11 @@
+{
+  "at": "2026-12-11T14:24:35.674442+00:00",
+  "source_of_finding": "Convergenza existing table sequence103, prior CI48792101491/job150007586970",
+  "before_head": "882361b5e216dcc5f6a7b74132207d713efebb4d",
+  "change": "Existing additive-discipline test expects current initialized schema6; complete before/after legacy comparison remains unchanged",
+  "red_reproduced": "AssertionError:6 !=5",
+  "targeted_green": 1,
+  "migration_upgrade_rollback_retry_green": 1,
+  "runtime_code_changed": false,
+  "production_migration_performed_by_this_check": false
+}
