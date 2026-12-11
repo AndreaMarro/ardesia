@@ -3861,6 +3861,34 @@
       "type": "related_to"
     },
     {
+      "from": "PRINCIPLE-ARDESIA-UNIFICATORE-20261211",
+      "id": "EDGE-HANDOFF-V4-20261211-01",
+      "reason": "Relazione registrata 2026-12-11T03:03:27+01:00: beneficio verificabile e limite operativo distinti; nessuna approvazione prodotto dedotta.",
+      "to": "EVIDENCE-HANDOFF-V4-20261211",
+      "type": "related_to"
+    },
+    {
+      "from": "WORK-PAPERCLIP-LOCAL-BOOTSTRAP",
+      "id": "EDGE-HANDOFF-V4-20261211-02",
+      "reason": "Relazione registrata 2026-12-11T03:03:27+01:00: beneficio verificabile e limite operativo distinti; nessuna approvazione prodotto dedotta.",
+      "to": "EVIDENCE-HANDOFF-V4-20261211",
+      "type": "supported_by"
+    },
+    {
+      "from": "EVIDENCE-CONVERGENZA-20261211",
+      "id": "EDGE-HANDOFF-V4-20261211-03",
+      "reason": "Relazione registrata 2026-12-11T03:03:27+01:00: beneficio verificabile e limite operativo distinti; nessuna approvazione prodotto dedotta.",
+      "to": "EVIDENCE-HANDOFF-V4-20261211",
+      "type": "documents"
+    },
+    {
+      "from": "WORK-MEMORY-MAINTENANCE",
+      "id": "EDGE-HANDOFF-V4-20261211-04",
+      "reason": "Relazione registrata 2026-12-11T03:03:27+01:00: beneficio verificabile e limite operativo distinti; nessuna approvazione prodotto dedotta.",
+      "to": "EVIDENCE-HANDOFF-V4-20261211",
+      "type": "supported_by"
+    },
+    {
       "from": "WORK-LEARNING-OBSERVATION",
       "id": "EDGE-OBSERVATION-1",
       "to": "AREA-WORK",
@@ -6096,10 +6124,10 @@
   "entry_id": "PROJECT-CRIC",
   "manifest": {
     "counts": {
-      "edges": 918,
-      "nodes": 249,
-      "record_files": 17,
-      "sources": 734
+      "edges": 922,
+      "nodes": 250,
+      "record_files": 18,
+      "sources": 743
     },
     "generator": "bin/cric_memory.py",
     "inputs": [
@@ -6173,18 +6201,22 @@
       },
       {
         "path": "docs/cric-memory/records/95-convergenza-20261211.json",
-        "sha256": "44c99ae33542a4083bc5ab6995e1d0d7a9f529f67bbee93f43c9d05a7775413f"
+        "sha256": "8392d0f8cc082c9b13b0bd0254c8f0d7d03fbff87d3b0e6070633e2066ae51ec"
       },
       {
         "path": "docs/cric-memory/records/96-principio-unificatore-20261211.json",
         "sha256": "ad27907b7df3e0a10307f3e46efc435e9dabe59be9ca97c423a08fd078399b88"
       },
       {
+        "path": "docs/cric-memory/records/97-handoff-v4-20261211.json",
+        "sha256": "d09f494993163ae573e3653ac8b745c4453c543cf83ebe9416bfb03ffa06d391"
+      },
+      {
         "path": "docs/cric-memory/viewer.template.html",
         "sha256": "537f28ebe91737c97df35edb3279dc06f556f841581fd2d0d1de7feee10db944"
       }
     ],
-    "source_hash": "b91c7f3ea142ab6597c3c86476ee72dd9304025e500b47583cefd894d243fec4"
+    "source_hash": "5026c69cedb72052407077aba6f20b1a79d22a4a4aee69143ca369eaade20f69"
   },
   "nodes": [
     {
@@ -10712,7 +10744,7 @@
       "acceptance_status": "pending",
       "evidence_status": "observed",
       "id": "EVIDENCE-CONVERGENZA-20261211",
-      "observed_at": "2026-12-11T02:23:06.411022+01:00",
+      "observed_at": "2026-12-11T03:03:27+01:00",
       "recorded_at": "2026-12-11T00:22:00+01:00",
       "scope": {
         "event_window": "10–11 dicembre 2026 Europe/Rome",
@@ -10729,6 +10761,11 @@
             "observed_at": "2026-12-11T02:04:26+01:00",
             "summary": "11 dicembre: vetrina #409 pubblicata con prezzi confermati, sei prove contestuali e27 file verificati;45 controlli locali,27 hash pubblici,8 esclusioni404 e7 smoke hosted. Nove rapporti reali dello sciame, recovery e spesa a listino distinti. C4 su telefono corretto in #407, nuove CI e rinnovo delle prove corpus da leggere sulle versioni esatte. Principio unificatore adottato; integrazione documentale e Pages separate dalla pubblicazione del prodotto.",
             "superseded_at": "2026-12-11T02:23:06.411022+01:00"
+          },
+          {
+            "observed_at": "2026-12-11T02:23:06.411022+01:00",
+            "summary": "11 dicembre: #410 integrata e pubblicata alle 02:17 CET, 27 hash HTTPS e 8 esclusioni verificate, 5 controlli hosted sul libro. Astra AND-287 consegnata senza nuova inferenza. Principio, Pages e automazione riallineati. #407 mobile corretto nella CI originale; #411 accessi e raccolta corpus integrata ancora in corso, nessuna accettazione globale.",
+            "superseded_at": "2026-12-11T03:03:27+01:00"
           }
         ]
       },
@@ -10823,9 +10860,49 @@
           "method": "Observed receipt, historical event times retained; no broader acceptance implied",
           "observed_at": "2026-12-11T02:23:06.411022+01:00",
           "path": "docs/cric-memory/evidence/convergenza-20261211/source-representation-20261211.json"
+        },
+        {
+          "method": "Receipt or source read by root; original event timestamps and limits retained",
+          "observed_at": "2026-12-11T03:03:46+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/release-413/release-receipt.json"
+        },
+        {
+          "method": "Receipt or source read by root; original event timestamps and limits retained",
+          "observed_at": "2026-12-11T03:03:27+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/handoff-v4/OBSERVED-NATIVE.md"
+        },
+        {
+          "method": "Receipt or source read by root; original event timestamps and limits retained",
+          "observed_at": "2026-12-11T03:03:27+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/state-space-four-docs-20261211.json"
+        },
+        {
+          "method": "Receipt or source read by root; original event timestamps and limits retained",
+          "observed_at": "2026-12-11T03:03:27+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/budget-observed-0255.json"
+        },
+        {
+          "method": "Receipt or source read by root; original event timestamps and limits retained",
+          "observed_at": "2026-12-11T03:03:27+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/automation-observed-0301.json"
+        },
+        {
+          "method": "Receipt or source read by root; original event timestamps and limits retained",
+          "observed_at": "2026-12-11T03:03:27+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/diary-counterproof/README.md"
+        },
+        {
+          "method": "Receipt or source read by root; original event timestamps and limits retained",
+          "observed_at": "2026-12-11T03:03:27+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/marketing/consegna-presidio-0259/acquisition.json"
+        },
+        {
+          "method": "Receipt or source read by root; original event timestamps and limits retained",
+          "observed_at": "2026-12-11T03:03:27+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/repository-visibility-0233.json"
         }
       ],
-      "summary": "11 dicembre: #410 integrata e pubblicata alle 02:17 CET, 27 hash HTTPS e 8 esclusioni verificate, 5 controlli hosted sul libro. Astra AND-287 consegnata senza nuova inferenza. Principio, Pages e automazione riallineati. #407 mobile corretto nella CI originale; #411 accessi e raccolta corpus integrata ancora in corso, nessuna accettazione globale.",
+      "summary": "11 dicembre: principio unificatore integrato in #408; #413 pubblicata con ingrandimento contestuale del libro proposto da Dot. AND-289 dimostra consegna nativa v4 senza provider e senza chiudere il gate. Raccolti 1.112 casi sul runtime integrato, prove depositate ma accettazione corpus ancora aperta. Marketing AND-278 acquisito; limiti del diario, Quaderni e Git pubblico dichiarati.",
       "tags": [
         "Paperclip",
         "Luna",
@@ -11187,6 +11264,37 @@
       "title": "Recuperate sei Pages e undici artefatti Dots",
       "type": "evidence",
       "work_status": "completed"
+    },
+    {
+      "acceptance_status": "pending",
+      "evidence_status": "observed",
+      "id": "EVIDENCE-HANDOFF-V4-20261211",
+      "observed_at": "2026-12-11T02:49:55.175705+01:00",
+      "recorded_at": "2026-12-11T03:03:27+01:00",
+      "scope": {
+        "bounded_delivery": "verified",
+        "continuous_controller": "not_installed",
+        "human_product_acceptance": "not_run",
+        "model_requests": 0
+      },
+      "sources": [
+        {
+          "method": "Root native API execution and exact readback, preserved failure and restoration receipts",
+          "observed_at": "2026-12-11T03:03:27+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/handoff-v4/OBSERVED-NATIVE.md"
+        }
+      ],
+      "summary": "AND-289 conclude realmente un rapporto deterministico su Paperclip; run succeeded, documento identico, ticket done e gate invariato. AND-288 e retry falliti restano nella storia. Zero richieste provider; nessuna prova di ciclo continuo o accettazione prodotto.",
+      "tags": [
+        "Paperclip",
+        "handoff",
+        "esperimento",
+        "controprova",
+        "principio-unificatore"
+      ],
+      "title": "11 dicembre: consegna nativa circoscritta v4",
+      "type": "evidence",
+      "work_status": "in_progress"
     },
     {
       "acceptance_status": "not_applicable",

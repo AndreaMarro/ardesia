@@ -1,0 +1,114 @@
+{
+  "startedAt": "2026-12-11T01:58:38.289Z",
+  "timezone": "Europe/Rome",
+  "origin": "https://cric.studio",
+  "mode": "PUBLIC_HOSTED_SMOKE",
+  "manifestSHA256": "7e0f557f8f9c2113c03bab8cda28fc0c176ce06abaf5897f27db766df29559fc",
+  "excerptSHA256": "b14b5c8d264206a90342dc997aefc40776f870532ea057e3928e0efc260a28a9",
+  "scope": "Native per-page enlargement links, reader keyboard focus and flow layout. Fresh isolated Chromium, no account or contact. PDF request and bytes are checked; the PDF reader opening at a fragment is not visually certified.",
+  "zoomScope": "The 720x500 CSS viewport with scale factor 2 emulates the reflow area of a 1440x1000 display at 200%; it is not an operating-system browser-zoom test.",
+  "checks": [
+    {
+      "label": "Three native page links, layout and focus at 390",
+      "status": "PASS",
+      "evidence": [
+        {
+          "printedPage": 72,
+          "href": "/estratto-fluidi.pdf#page=1",
+          "geometry": {
+            "documentWidth": 390,
+            "viewport": 390,
+            "imageLeft": 45,
+            "imageRight": 345,
+            "imageBottom": 664.59375,
+            "captionTop": 664.59375,
+            "captionBottom": 815.15625,
+            "linkLeft": 91.015625,
+            "linkRight": 298.96875,
+            "linkTop": 744.46875,
+            "linkBottom": 788.46875,
+            "linkHeight": 44,
+            "summaryBottom": 734.46875,
+            "noteTop": 798.46875,
+            "controlsTop": 837.15625
+          }
+        },
+        {
+          "printedPage": 73,
+          "href": "/estratto-fluidi.pdf#page=2",
+          "geometry": {
+            "documentWidth": 390,
+            "viewport": 390,
+            "imageLeft": 45,
+            "imageRight": 345,
+            "imageBottom": 664.59375,
+            "captionTop": 664.59375,
+            "captionBottom": 815.15625,
+            "linkLeft": 91.03125,
+            "linkRight": 298.953125,
+            "linkTop": 744.46875,
+            "linkBottom": 788.46875,
+            "linkHeight": 44,
+            "summaryBottom": 734.46875,
+            "noteTop": 798.46875,
+            "controlsTop": 837.15625
+          }
+        },
+        {
+          "printedPage": 74,
+          "href": "/estratto-fluidi.pdf#page=3",
+          "geometry": {
+            "documentWidth": 390,
+            "viewport": 390,
+            "imageLeft": 45,
+            "imageRight": 345,
+            "imageBottom": 637.59375,
+            "captionTop": 637.59375,
+            "captionBottom": 788.15625,
+            "linkLeft": 91.265625,
+            "linkRight": 298.734375,
+            "linkTop": 717.46875,
+            "linkBottom": 761.46875,
+            "linkHeight": 44,
+            "summaryBottom": 707.46875,
+            "noteTop": 771.46875,
+            "controlsTop": 810.15625
+          }
+        }
+      ]
+    },
+    {
+      "label": "Native Enter follows the selected PDF link and returns the three-page excerpt",
+      "status": "PASS",
+      "evidence": {
+        "file": "estratto-fluidi.pdf",
+        "status": 200,
+        "sha256": "b14b5c8d264206a90342dc997aefc40776f870532ea057e3928e0efc260a28a9",
+        "requestedByKeyboard": true,
+        "selectedHref": "/estratto-fluidi.pdf#page=2",
+        "pdfViewerFragmentVisuallyVerified": false
+      }
+    },
+    {
+      "label": "No page errors or outside requests",
+      "status": "PASS",
+      "evidence": {
+        "errors": 0,
+        "externalRequests": 0
+      }
+    }
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "screenshots": [
+    {
+      "name": "reader-390-page-73.png",
+      "sha256": "d20f98c0e659da1c79da7867dde57a0a43d3fdeaff613eb80252e1e2153f4c58",
+      "visuallyReviewed": false
+    }
+  ],
+  "browserVersion": "148.0.7778.96",
+  "finishedAt": "2026-12-11T01:58:43.100Z",
+  "passed": 3,
+  "failed": 0
+}

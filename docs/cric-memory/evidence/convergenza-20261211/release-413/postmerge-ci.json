@@ -1,0 +1,107 @@
+{
+  "recordedAt": "2026-12-11T03:03:46.738691+01:00",
+  "headSHA": "317d8df88b241ba1c406bfbc69b5c82cd4a74fe3",
+  "status": "PASS",
+  "workflowCount": 2,
+  "passedJobCount": 8,
+  "runs": [
+    {
+      "id": 48694314326,
+      "name": "ci",
+      "event": "push",
+      "head_sha": "317d8df88b241ba1c406bfbc69b5c82cd4a74fe3",
+      "status": "completed",
+      "conclusion": "success",
+      "run_started_at": "2026-12-11T01:57:32Z",
+      "updated_at": "2026-12-11T02:02:50Z",
+      "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/48694314326",
+      "jobs": [
+        {
+          "id": 149677427616,
+          "name": "hygiene (NUL + secrets + boundary + whitespace)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-11T01:57:35Z",
+          "completed_at": "2026-12-11T01:58:34Z",
+          "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/48694314326/job/149677427616"
+        },
+        {
+          "id": 149677427734,
+          "name": "web (typecheck + test + build)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-11T01:57:35Z",
+          "completed_at": "2026-12-11T02:02:50Z",
+          "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/48694314326/job/149677427734"
+        },
+        {
+          "id": 149677427754,
+          "name": "e2e golden path (advisory)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-11T01:57:35Z",
+          "completed_at": "2026-12-11T01:58:59Z",
+          "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/48694314326/job/149677427754"
+        },
+        {
+          "id": 149677427775,
+          "name": "studio (typecheck + test + build)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-11T01:57:35Z",
+          "completed_at": "2026-12-11T02:01:16Z",
+          "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/48694314326/job/149677427775"
+        },
+        {
+          "id": 149677427807,
+          "name": "engine (pytest)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-11T01:57:35Z",
+          "completed_at": "2026-12-11T01:59:57Z",
+          "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/48694314326/job/149677427807"
+        },
+        {
+          "id": 149677427848,
+          "name": "study-mcp (official SDK stdio + HTTP)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-11T01:57:35Z",
+          "completed_at": "2026-12-11T01:58:09Z",
+          "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/48694314326/job/149677427848"
+        },
+        {
+          "id": 149677427893,
+          "name": "study-api (HTTP + shared Core)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-11T01:57:35Z",
+          "completed_at": "2026-12-11T02:00:42Z",
+          "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/48694314326/job/149677427893"
+        }
+      ]
+    },
+    {
+      "id": 48694314414,
+      "name": "CRIC memory",
+      "event": "push",
+      "head_sha": "317d8df88b241ba1c406bfbc69b5c82cd4a74fe3",
+      "status": "completed",
+      "conclusion": "success",
+      "run_started_at": "2026-12-11T01:57:32Z",
+      "updated_at": "2026-12-11T01:57:51Z",
+      "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/48694314414",
+      "jobs": [
+        {
+          "id": 149677427711,
+          "name": "CRIC memory (schema + links + generated views)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-11T01:57:35Z",
+          "completed_at": "2026-12-11T01:57:50Z",
+          "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/48694314414/job/149677427711"
+        }
+      ]
+    }
+  ]
+}

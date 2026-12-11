@@ -1,0 +1,128 @@
+{
+  "recordedAt": "2026-12-11T02:04:09.000Z",
+  "timezone": "Europe/Rome",
+  "status": "PUBLISHED_VERIFIED_POSTMERGE_CI_PASS",
+  "publicOrigin": "https://cric.studio",
+  "consumerPath": "https://cric.studio/#libro",
+  "repository": "AndreaMarro/ardesia",
+  "pullRequest": 413,
+  "sourceCommit": "69be4e121b7a8a22ffe94f070b8de2229d4db4d5",
+  "reviewedHead": "e2744b76c003b4aa0e54184ea3d1b8b1588573bf",
+  "merge": {
+    "sha": "317d8df88b241ba1c406bfbc69b5c82cd4a74fe3",
+    "merged": true,
+    "message": "Pull Request successfully merged"
+  },
+  "mergedAt": "2026-12-11T01:57:30Z",
+  "manifestSHA256": "7e0f557f8f9c2113c03bab8cda28fc0c176ce06abaf5897f27db766df29559fc",
+  "publicFileCount": 27,
+  "changedFiles": [
+    "index.html",
+    "assets/edizione.css",
+    "assets/anteprima.js"
+  ],
+  "unchangedFiles": 24,
+  "excerptSHA256": "b14b5c8d264206a90342dc997aefc40776f870532ea057e3928e0efc260a28a9",
+  "alias": {
+    "checkedAt": "2026-12-11T01:58:34.740Z",
+    "alias": "cric.studio",
+    "deploymentId": "dpl_BUHPhZUYFXtim1cpntUqiGdTxyXN",
+    "projectId": "prj_23ISOa4Bc636NBPK1IXwiGSUzl3o",
+    "deploymentURL": "ardesia-cric-medicina-35vep00nj-andreas-projects-6d4e9791.vercel.app",
+    "updatedAt": 1796954288434
+  },
+  "deployment": {
+    "checkedAt": "2026-12-11T01:58:34.740Z",
+    "id": "dpl_BUHPhZUYFXtim1cpntUqiGdTxyXN",
+    "url": "ardesia-cric-medicina-35vep00nj-andreas-projects-6d4e9791.vercel.app",
+    "readyState": "READY",
+    "target": "production",
+    "createdAt": 1796954284933,
+    "meta": {}
+  },
+  "deploymentFinishedAt": "2026-12-11T02:58:10.311761+01:00",
+  "rollback": {
+    "checkedAt": "2026-12-11T01:57:59.926Z",
+    "alias": "cric.studio",
+    "deploymentId": "dpl_8EYs8xyZSSVGbQWq82pCoAr4h4NE",
+    "projectId": "prj_23ISOa4Bc636NBPK1IXwiGSUzl3o",
+    "deploymentURL": "ardesia-cric-medicina-qcy38yo28-andreas-projects-6d4e9791.vercel.app",
+    "updatedAt": 1796951825294
+  },
+  "protections": {
+    "before": {
+      "checkedAt": "2026-12-11T01:48:15.074Z",
+      "id": "prj_23ISOa4Bc636NBPK1IXwiGSUzl3o",
+      "name": "ardesia-cric-medicina",
+      "ssoProtection": {
+        "enabled": true,
+        "deploymentType": "all_except_custom_domains"
+      },
+      "passwordProtectionEnabled": false
+    },
+    "after": {
+      "checkedAt": "2026-12-11T01:58:34.740Z",
+      "id": "prj_23ISOa4Bc636NBPK1IXwiGSUzl3o",
+      "name": "ardesia-cric-medicina",
+      "ssoProtection": {
+        "enabled": true,
+        "deploymentType": "all_except_custom_domains"
+      },
+      "passwordProtectionEnabled": false
+    },
+    "globalSettingsChanged": false
+  },
+  "verification": {
+    "premergeSuccess": 10,
+    "premergeSkipped": [
+      "CodeRabbit"
+    ],
+    "formalGitHubReviews": 0,
+    "openReviewThreads": 0,
+    "localBrowser": {
+      "passed": 8,
+      "failed": 0,
+      "report": "browser/report.json"
+    },
+    "hostedHTTP": {
+      "finishedAt": "2026-12-11T02:58:37.883671+01:00",
+      "matchedFiles": 27,
+      "excludedRoutes404": 8,
+      "report": "hosted-http.json"
+    },
+    "hostedBrowser": {
+      "finishedAt": "2026-12-11T01:58:43.100Z",
+      "passed": 3,
+      "failed": 0,
+      "report": "hosted/report.json"
+    },
+    "deploymentInventory": {
+      "fileCount": 27,
+      "extra": 0,
+      "missing": 0,
+      "mismatches": 0,
+      "report": "deployment-inventory.json"
+    },
+    "postmergeCI": {
+      "status": "PASS",
+      "observedAt": "2026-12-11T03:03:46.738691+01:00",
+      "headSHA": "317d8df88b241ba1c406bfbc69b5c82cd4a74fe3",
+      "workflowCount": 2,
+      "passedJobCount": 8,
+      "report": "postmerge-ci.json"
+    }
+  },
+  "attribution": {
+    "finding": "Dot",
+    "descriptionsReview": "content_audit",
+    "sourceAndVisualReview": "root / technical coordinator"
+  },
+  "limits": [
+    "Three-page preview only; PDF and cover unchanged.",
+    "PDF #page fragment behavior is reader-dependent and not visually certified across mobile viewers.",
+    "The 200% layout was emulated with CSS viewport 720x500 and scale 2, not native OS zoom.",
+    "No whole-book, screen-reader or WCAG certification.",
+    "Post-merge CI status is stated separately from pre-merge and hosted checks."
+  ],
+  "previousCheckpoint": "public-release-checkpoint.json"
+}

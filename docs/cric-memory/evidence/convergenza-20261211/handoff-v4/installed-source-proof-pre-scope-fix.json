@@ -1,0 +1,63 @@
+{
+  "observedAt": "2026-12-11T01:33:52.944Z",
+  "timezone": "Europe/Rome",
+  "status": "PASS_OFFLINE_INSTALLED_SOURCE",
+  "package": "@paperclipai/server",
+  "version": "2026.1207.0",
+  "source": {
+    "path": "/Users/andreamarro/.npm/_npx/43414d9b790239bb/node_modules/@paperclipai/server/dist/routes/issues.js",
+    "sha256": "bbbfd0f1ac76b9c71bc64e381173a75f46e4867b233cab434eb97c48799d1927",
+    "guardSHA256": "4ae6f1fbb2e08b51acd297b5c96b93e738531db26a3644a3e83b6efaec016d3d",
+    "startLine": 3235,
+    "endLine": 3326
+  },
+  "fixtureSHA256": "3243f3c4c6126cae2a588f38521886ac873043a6a026dd8df22b1678dc52829f",
+  "checks": [
+    {
+      "name": "v3 status and comment without a real path are rejected",
+      "status": "PASS",
+      "observedHttpEquivalent": 422,
+      "code": "invalid_issue_disposition",
+      "missing": "review_path"
+    },
+    {
+      "name": "A named or self-designated reviewer in prose adds no native path",
+      "status": "PASS",
+      "observedHttpEquivalent": 422,
+      "code": "invalid_issue_disposition",
+      "missing": "review_path"
+    },
+    {
+      "name": "Report-only done does not enter the in_review guard",
+      "status": "PASS",
+      "scope": "This guard only; no full endpoint or native write tested"
+    },
+    {
+      "name": "Narrow report PATCH parses in the installed updateIssueSchema",
+      "status": "PASS"
+    },
+    {
+      "name": "Initial report document payload parses in the installed schema",
+      "status": "PASS",
+      "scope": "Parsing only; not a proof of create-only transaction semantics"
+    },
+    {
+      "name": "Invalid comment correlation remains rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "General completion does not misuse expectedStatusVersion",
+      "status": "PASS"
+    }
+  ],
+  "passed": 7,
+  "failed": 0,
+  "nativeAPIRequests": 0,
+  "providerRequests": 0,
+  "dbOperations": 0,
+  "limitations": [
+    "Native function with controlled data dependencies; not a full HTTP endpoint test.",
+    "No real issue, reviewer, approval or review path created.",
+    "Original 422 response body was not retained: the causal diagnosis remains an inference consistent with this source."
+  ]
+}

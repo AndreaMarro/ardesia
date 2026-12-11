@@ -1,0 +1,49 @@
+{
+  "recorded_at": "2026-12-11T03:06:28.871328+01:00",
+  "results": [
+    {
+      "command": [
+        "bin/cric_memory.py",
+        "validate"
+      ],
+      "exit_code": 0,
+      "output": "OK validate: 250 nodi, 922 relazioni.\nControlli locali; fonti remote e verità delle affermazioni non certificate.\n"
+    },
+    {
+      "command": [
+        "bin/cric_memory.py",
+        "build"
+      ],
+      "exit_code": 0,
+      "output": "OK build: 250 nodi, 922 relazioni.\nGenerati: INDEX.md, graph.json, index.html\nControlli locali; fonti remote e verità delle affermazioni non certificate.\n"
+    },
+    {
+      "command": [
+        "bin/cric_memory.py",
+        "check"
+      ],
+      "exit_code": 0,
+      "output": "OK check: 250 nodi, 922 relazioni.\nControlli locali; fonti remote e verità delle affermazioni non certificate.\n"
+    },
+    {
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_cric_memory*.py"
+      ],
+      "exit_code": 0,
+      "output": ".................................\n----------------------------------------------------------------------\nRan 33 tests in 3.069s\n\nOK\n"
+    },
+    {
+      "command": [
+        "bin/cric_memory_links.py"
+      ],
+      "exit_code": 0,
+      "output": "CRIC links: 1191 destinations, 789 verified, 0 known errors, 402 unverified; 0 HTTP requests.\n"
+    }
+  ]
+}

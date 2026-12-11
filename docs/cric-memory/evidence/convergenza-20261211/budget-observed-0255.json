@@ -1,0 +1,49 @@
+{
+  "observedAt": "2026-12-11T02:55:13.914014+01:00",
+  "source": "GET /api/companies/f481b77b-34ab-40a9-8e1d-5d7456b74dbd/budgets/overview",
+  "activeIncidents": [],
+  "policies": [
+    {
+      "scopeType": "company",
+      "scopeId": "f481b77b-34ab-40a9-8e1d-5d7456b74dbd",
+      "status": "ok",
+      "hardStopEnabled": true,
+      "unpricedUsagePolicy": "block",
+      "unpricedEventCount": 0,
+      "pendingRunCount": 3,
+      "remainingAmount": 811.6778019999999,
+      "observedAmount": 388.322198,
+      "metric": "billed_cents",
+      "isActive": true
+    },
+    {
+      "scopeType": "project",
+      "scopeId": "090d98eb-333b-4bba-8c95-236e8fd27dae",
+      "status": "ok",
+      "hardStopEnabled": true,
+      "unpricedUsagePolicy": "block",
+      "unpricedEventCount": 0,
+      "pendingRunCount": 3,
+      "remainingAmount": 611.6778019999999,
+      "observedAmount": 388.322198,
+      "metric": "billed_cents",
+      "isActive": true
+    },
+    {
+      "scopeType": "agent",
+      "scopeId": "cd239dc3-848b-4cb7-98ee-57bb96c695cb",
+      "status": "ok",
+      "hardStopEnabled": true,
+      "unpricedUsagePolicy": "block",
+      "unpricedEventCount": 0,
+      "pendingRunCount": 0,
+      "remainingAmount": 24.71541,
+      "observedAmount": 0.28459,
+      "metric": "billed_cents",
+      "isActive": true
+    }
+  ],
+  "scope": "Native recorded charges and effective budget decisions, not a provider invoice or current balance. Raw historical unpriced records not recounted.",
+  "providerBalance": "NOT_VERIFIED",
+  "historicUncertaintyBufferUSD": "1.133"
+}

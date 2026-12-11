@@ -1,0 +1,150 @@
+{
+  "notice": "OFFLINE FIXTURE ONLY. UUIDs and timestamps are test data, not native issue observations. This file authorizes no operation.",
+  "contract": {
+    "schema": "cric.report-delivery.v4",
+    "mode": "report_only",
+    "workMode": "delivery_probe",
+    "dispatchMode": "single_explicit",
+    "deliverable": "bounded_report",
+    "issueScope": "board",
+    "id": "00000000-0000-0000-0000-000000000006",
+    "issuedAt": "2026-12-11T03:02:00+01:00",
+    "expiresAt": "2026-12-11T03:30:00+01:00",
+    "newIssueNotBefore": "2026-12-11T03:00:00+01:00",
+    "companyId": "00000000-0000-0000-0000-000000000001",
+    "projectId": "00000000-0000-0000-0000-000000000002",
+    "producerAgentId": "00000000-0000-0000-0000-000000000003",
+    "reportIssueId": "00000000-0000-0000-0000-000000000004",
+    "finalGateIssueId": "00000000-0000-0000-0000-000000000005",
+    "inputManifestSHA256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "entrypointSHA256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "reportTitle": "Rapporto · verifica indipendente della memoria",
+    "reportDescriptionSHA256": "6f9ab980ad32a44a16a6a513b66184aa7d97f5fb264ca7c23314253ca4dc472f",
+    "finalGateFingerprint": "f0dfe67401f2371caa0c98ad783c2c7dd0deaf28e28f75f3caff3fb861c411ae"
+  },
+  "expectedContractSHA256": "f5b0449b457a32fb2f9b5018e5f604c45bfa39b70eccb0b600242fa4194597b2",
+  "snapshot": {
+    "observedAt": "2026-12-11T03:03:00+01:00",
+    "reportIssue": {
+      "id": "00000000-0000-0000-0000-000000000004",
+      "companyId": "00000000-0000-0000-0000-000000000001",
+      "projectId": "00000000-0000-0000-0000-000000000002",
+      "scope": "board",
+      "status": "in_progress",
+      "statusVersion": 1,
+      "assigneeAgentId": "00000000-0000-0000-0000-000000000003",
+      "assigneeUserId": null,
+      "createdAt": "2026-12-11T03:01:00+01:00",
+      "title": "Rapporto · verifica indipendente della memoria",
+      "description": "Incarico limitato a produrre e registrare il rapporto. Il prodotto resta al gate distinto. cric-delivery-v4:00000000-0000-0000-0000-000000000006",
+      "parentId": null,
+      "blockedBy": [],
+      "blocks": [],
+      "executionPolicy": null,
+      "executionState": null,
+      "reviewPolicy": null
+    },
+    "finalGate": {
+      "id": "00000000-0000-0000-0000-000000000005",
+      "companyId": "00000000-0000-0000-0000-000000000001",
+      "projectId": "00000000-0000-0000-0000-000000000002",
+      "status": "blocked",
+      "statusVersion": 7,
+      "assigneeAgentId": null,
+      "assigneeUserId": "fixture-real-board-owner",
+      "reviewPolicy": "human_only",
+      "executionPolicy": {
+        "requiredQualityReview": {
+          "version": 1,
+          "deliverables": [
+            {
+              "key": "final",
+              "label": "Prodotto"
+            }
+          ]
+        }
+      },
+      "executionState": null
+    },
+    "run": {
+      "id": "00000000-0000-0000-0000-000000000007",
+      "status": "running",
+      "runtimeMode": "legacy",
+      "companyId": "00000000-0000-0000-0000-000000000001",
+      "agentId": "00000000-0000-0000-0000-000000000003",
+      "issueId": "00000000-0000-0000-0000-000000000004",
+      "contextSnapshot": {
+        "projectId": "00000000-0000-0000-0000-000000000002"
+      }
+    },
+    "launcher": {
+      "kind": "cric-report-delivery-v4",
+      "issueId": "00000000-0000-0000-0000-000000000004",
+      "agentId": "00000000-0000-0000-0000-000000000003",
+      "contractSHA256": "f5b0449b457a32fb2f9b5018e5f604c45bfa39b70eccb0b600242fa4194597b2",
+      "entrypointSHA256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "timerEnabled": false,
+      "wakeOnDemand": true,
+      "maxConcurrentRuns": 1,
+      "lease": {
+        "contractSHA256": "f5b0449b457a32fb2f9b5018e5f604c45bfa39b70eccb0b600242fa4194597b2",
+        "runId": "00000000-0000-0000-0000-000000000007"
+      }
+    },
+    "reportDocumentState": {
+      "path": "/api/issues/00000000-0000-0000-0000-000000000004/documents/report",
+      "status": 404,
+      "observedAt": "2026-12-11T03:03:00+01:00"
+    }
+  },
+  "artifact": {
+    "modelState": "not_requested",
+    "usageReconciled": true,
+    "runId": "00000000-0000-0000-0000-000000000007",
+    "issueId": "00000000-0000-0000-0000-000000000004",
+    "inputManifestSHA256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "reportSHA256": "39f419e61ccfc5f0c793c6dfa7c5dea7f0e84604a76892ea118d7a2f0670e26f",
+    "document": {
+      "id": "00000000-0000-0000-0000-000000000008",
+      "issueId": "00000000-0000-0000-0000-000000000004",
+      "companyId": "00000000-0000-0000-0000-000000000001",
+      "key": "report",
+      "format": "markdown",
+      "latestRevisionId": "00000000-0000-0000-0000-000000000009",
+      "body": "# Rapporto di prova offline\n\nQuesto testo è una fixture, non una revisione eseguita da un modello.\nQuesto testo è una fixture, non una revisione eseguita da un modello.\nQuesto testo è una fixture, non una revisione eseguita da un modello.\nQuesto testo è una fixture, non una revisione eseguita da un modello.\nQuesto testo è una fixture, non una revisione eseguita da un modello.\nQuesto testo è una fixture, non una revisione eseguita da un modello.\nQuesto testo è una fixture, non una revisione eseguita da un modello.\nQuesto testo è una fixture, non una revisione eseguita da un modello.\n"
+    },
+    "providerRequests": 0
+  },
+  "reportBody": "# Rapporto di prova offline\n\nQuesto testo è una fixture, non una revisione eseguita da un modello.\nQuesto testo è una fixture, non una revisione eseguita da un modello.\nQuesto testo è una fixture, non una revisione eseguita da un modello.\nQuesto testo è una fixture, non una revisione eseguita da un modello.\nQuesto testo è una fixture, non una revisione eseguita da un modello.\nQuesto testo è una fixture, non una revisione eseguita da un modello.\nQuesto testo è una fixture, non una revisione eseguita da un modello.\nQuesto testo è una fixture, non una revisione eseguita da un modello.\n",
+  "registrationPlan": {
+    "method": "PUT",
+    "path": "/api/issues/00000000-0000-0000-0000-000000000004/documents/report",
+    "body": {
+      "title": "Rapporto · verifica indipendente della memoria",
+      "format": "markdown",
+      "body": "# Rapporto di prova offline\n\nQuesto testo è una fixture, non una revisione eseguita da un modello.\nQuesto testo è una fixture, non una revisione eseguita da un modello.\nQuesto testo è una fixture, non una revisione eseguita da un modello.\nQuesto testo è una fixture, non una revisione eseguita da un modello.\nQuesto testo è una fixture, non una revisione eseguita da un modello.\nQuesto testo è una fixture, non una revisione eseguita da un modello.\nQuesto testo è una fixture, non una revisione eseguita da un modello.\nQuesto testo è una fixture, non una revisione eseguita da un modello.\n",
+      "changeSummary": "Consegna circoscritta del rapporto; il gate finale resta separato.",
+      "baseRevisionId": null
+    }
+  },
+  "deliveryPlan": {
+    "method": "PATCH",
+    "path": "/api/issues/00000000-0000-0000-0000-000000000004",
+    "body": {
+      "status": "done",
+      "comment": "Consegna del solo rapporto, 2026-12-11T03:03:00+01:00.\n\nArtefatto registrato: /api/issues/00000000-0000-0000-0000-000000000004/documents/report/revisions/00000000-0000-0000-0000-000000000009\nSHA-256: 39f419e61ccfc5f0c793c6dfa7c5dea7f0e84604a76892ea118d7a2f0670e26f\n\nQuesto rapporto è una prova deterministica della consegna; nessun modello è stato richiesto. Questa chiusura riguarda soltanto l’incarico di produrre il rapporto. Il gate finale 00000000-0000-0000-0000-000000000005 resta invariato; la consegna non approva il prodotto e non autorizza un rilascio.",
+      "commentClientRequestId": "5367f96c-afd3-5b1d-8614-58f523c854b7"
+    },
+    "reportSHA256": "39f419e61ccfc5f0c793c6dfa7c5dea7f0e84604a76892ea118d7a2f0670e26f",
+    "runId": "00000000-0000-0000-0000-000000000007",
+    "documentRevisionId": "00000000-0000-0000-0000-000000000009",
+    "finalGateId": "00000000-0000-0000-0000-000000000005",
+    "finalGateFingerprint": "f0dfe67401f2371caa0c98ad783c2c7dd0deaf28e28f75f3caff3fb861c411ae",
+    "outcomes": {
+      "model": "not_requested",
+      "artifact": "REGISTERED_BYTES_VERIFIED",
+      "nativeDelivery": "NOT_EXECUTED",
+      "finalGate": "UNCHANGED"
+    }
+  }
+}

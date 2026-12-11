@@ -1,0 +1,329 @@
+{
+  "recordedAt": "2026-12-11T02:37:07.000+01:00",
+  "timezone": "Europe/Rome",
+  "owner": "Astra coordinator / root",
+  "kind": "state-space-primary-documents-and-release-readback",
+  "principleMerged": {
+    "sha": "4cc39cd3269afba9a8383e699d0d8113e1e0927f",
+    "merged": true,
+    "message": "Pull Request successfully merged"
+  },
+  "principleMergeEvent": "2026-12-11T01:33:05Z",
+  "mergeHead": "f95d9cca46a82ad19a28f9356fe6b85fa5856f40",
+  "checks": [
+    {
+      "name": "PR contract (owner + acceptance + evidence)",
+      "status": "completed",
+      "conclusion": "success",
+      "id": 149662763981,
+      "head_sha": "f95d9cca46a82ad19a28f9356fe6b85fa5856f40"
+    },
+    {
+      "name": "CodeRabbit",
+      "status": "completed",
+      "conclusion": "skipped",
+      "id": 149662601045,
+      "head_sha": "f95d9cca46a82ad19a28f9356fe6b85fa5856f40"
+    },
+    {
+      "name": "PR contract (owner + acceptance + evidence)",
+      "status": "completed",
+      "conclusion": "success",
+      "id": 149662557169,
+      "head_sha": "f95d9cca46a82ad19a28f9356fe6b85fa5856f40"
+    },
+    {
+      "name": "web (typecheck + test + build)",
+      "status": "completed",
+      "conclusion": "success",
+      "id": 149662185809,
+      "head_sha": "f95d9cca46a82ad19a28f9356fe6b85fa5856f40"
+    },
+    {
+      "name": "engine (pytest)",
+      "status": "completed",
+      "conclusion": "success",
+      "id": 149662185549,
+      "head_sha": "f95d9cca46a82ad19a28f9356fe6b85fa5856f40"
+    },
+    {
+      "name": "hygiene (NUL + secrets + boundary + whitespace)",
+      "status": "completed",
+      "conclusion": "success",
+      "id": 149662185466,
+      "head_sha": "f95d9cca46a82ad19a28f9356fe6b85fa5856f40"
+    },
+    {
+      "name": "study-mcp (official SDK stdio + HTTP)",
+      "status": "completed",
+      "conclusion": "success",
+      "id": 149662185376,
+      "head_sha": "f95d9cca46a82ad19a28f9356fe6b85fa5856f40"
+    },
+    {
+      "name": "study-api (HTTP + shared Core)",
+      "status": "completed",
+      "conclusion": "success",
+      "id": 149662185345,
+      "head_sha": "f95d9cca46a82ad19a28f9356fe6b85fa5856f40"
+    },
+    {
+      "name": "studio (typecheck + test + build)",
+      "status": "completed",
+      "conclusion": "success",
+      "id": 149662185196,
+      "head_sha": "f95d9cca46a82ad19a28f9356fe6b85fa5856f40"
+    },
+    {
+      "name": "CRIC memory (schema + links + generated views)",
+      "status": "completed",
+      "conclusion": "success",
+      "id": 149662185063,
+      "head_sha": "f95d9cca46a82ad19a28f9356fe6b85fa5856f40"
+    },
+    {
+      "name": "e2e golden path (advisory)",
+      "status": "completed",
+      "conclusion": "success",
+      "id": 149662185025,
+      "head_sha": "f95d9cca46a82ad19a28f9356fe6b85fa5856f40"
+    },
+    {
+      "name": "PR contract (owner + acceptance + evidence)",
+      "status": "completed",
+      "conclusion": "success",
+      "id": 149662184940,
+      "head_sha": "f95d9cca46a82ad19a28f9356fe6b85fa5856f40"
+    },
+    {
+      "name": "marketing",
+      "status": "completed",
+      "conclusion": "success",
+      "id": 149662184713,
+      "head_sha": "f95d9cca46a82ad19a28f9356fe6b85fa5856f40"
+    }
+  ],
+  "fourDocuments": [
+    {
+      "page_id": "page_6bc21ec3547c8191b5f109cf64959fed",
+      "before_sequence": 34,
+      "after_sequence": 35,
+      "before_blocks": 86,
+      "after_blocks": 95,
+      "changed_existing": [
+        "71917321-b84f-4001-a8db-daeabce5241c"
+      ],
+      "expected_changes": [
+        "71917321-b84f-4001-a8db-daeabce5241c"
+      ],
+      "added": [
+        {
+          "id": "5cafe1ab-acb1-450d-8804-680a336edc46",
+          "markdown": "## Ricalibrazione sul principio unificatore — 2026-12-11T02:29:30.000+01:00"
+        },
+        {
+          "id": "0c0eb1ee-b373-44d8-9bbd-6da552c8eaad",
+          "markdown": "**Direttiva primaria di Andrea, 11 dicembre 2026.** Il [principio unificatore completo](https://github.com/AndreaMarro/ardesia/blob/docs/cric-convergenza-20261211/docs/cric-memory/sources/PRINCIPIO-UNIFICATORE-20261211.md) orienta questo Piano V4 insieme alla Summa, al dossier di ricerca e all’allegato dei piloti. La strategia resta in questa Page; il [dettaglio esecutivo versionato](https://github.com/AndreaMarro/ardesia/blob/docs/cric-convergenza-20261211/docs/cric-memory/evidence/convergenza-20261211/PIANO-OPERATIVO-PRINCIPIO-20261211.md) è un allegato operativo della stessa pianificazione, con incarichi, dipendenze e criteri di uscita. [Convergenza e incarichi](https://chatgpt.com/space/page_d508e072e97c8191adc5e8ce4573dd8a) governa l’ownership corrente; [checkpoint e ricevute Git](https://github.com/AndreaMarro/ardesia/blob/docs/cric-convergenza-20261211/docs/cric-memory/evidence/convergenza-20261211/checkpoint.json) attestano l’esecuzione. Non nasce un secondo piano strategico."
+        },
+        {
+          "id": "12b9b2a1-d8ef-497a-8ba7-6cf545c0a19e",
+          "markdown": "**Criterio di scelta.** Complessità governata all’interno, semplicità percepibile all’esterno, profondità accessibile in ogni momento. Prima di aggiungere funzionalità, strumenti o agenti: esplicitare il problema, il beneficio atteso, l’alternativa semplice, il costo, la reversibilità e la prova. Separare ricerca libera e produzione. Concludere incrementi verificati, conservando la possibilità di perfezionarli. Il consenso fra modelli non certifica un contenuto; l’automazione conserva controllo e comprensibilità."
+        },
+        {
+          "id": "16e41b2d-5726-4df5-baff-c5ad02217585",
+          "markdown": "**Stato che ricalibra le priorità, registrato 2026-12-11T02:29:30.000+01:00.** La vetrina commerciale #409 e l’estratto #410 sono pubblicati su [cric.studio](https://cric.studio/): sei prove, prezzi confermati 39 €/55 € e tre pagine con le fonti spiegate anche nel PDF. #410 è stata pubblicata alle 02:17 CET, con 27 hash HTTPS esatti e cinque controlli browser pubblici. I sei microcorsi completi non sono per questo dichiarati interamente revisionati o accettati. Notebook, libro integrale, corpus, adattività e accessi della piattaforma conservano gate distinti. La scadenza del 10 dicembre nelle tabelle storiche non trasforma attività aperte in risultati ottenuti."
+        },
+        {
+          "id": "d8e34578-5019-4486-ae46-3d7978f09dd7",
+          "markdown": "| Ordine corrente al 2026-12-11T02:29:30.000+01:00 | Risultato da ottenere | Responsabile e prova |\n| --- | --- | --- |\n| 1 · Accesso e percorso | Solo prove pubbliche; corsi e libro integrale aperti da diritti espliciti | science_quality, #411: ospite/registrazione/revoca, clic reale sul login e promozione Quaderni dopo gate |\n| 2 · Qualità delle spiegazioni | Sei soluzioni migliorate, PDF coerenti e prove sul runtime integrabile | content_audit, #407 più raccolta con #411: produttori originali, fonti e fingerprint verificati; nessuna eredità fittizia di vecchi PASS |\n| 3 · Libro e landing | Conservare il rilascio #410, estendere solo modifiche verificate | Estratto consegnato; #412 conserva la fonte, #405 rimane al suo titolare per il libro completo |\n| 4 · Diario e adattività | Informazioni osservate comprensibili, dati ignoti distinti e possibilità di scelta | science_quality: casi true/false/null/assente, date e accessi; correzioni soltanto dopo controprova |\n| 5 · Notebook e marketing | Fonti accessibili, citazioni pertinenti, offerta e messaggi utilizzabili | Dot, presa in carico da attestare: sei notebook esistenti, tre verifiche citate per corso, testi/locandina/QR; coordinatore integra |\n| 6 · Continuità del lavoro | Consegna reale, una sola proprietà per file e una memoria affidabile | Coordinatore e v4 isolato: preflight prima del costo, rapporto separato dal gate finale, nessun lancio duplicato |"
+        },
+        {
+          "id": "4eb376ac-bd66-4a25-931a-7e30b044fd83",
+          "markdown": "**Risorse e autorizzazioni.** Il mandato corrente mette a disposizione 50 € per lavoro utile; non dimostra saldo provider né impone di consumarli. Gli scenari storici 100/250/300 € sottostanti restano proposte e non autorizzano nuovi acquisti. Conservati tetti nativi e hard stop; la contabilità distingue riserva, stima e fattura. Normali integrazioni e rilasci degli incrementi di questa campagna sono autorizzati nella conversazione, subordinati ai rispettivi gate. Nessun invio commerciale, acquisto di annunci/crediti o nuova esposizione del server locale deriva automaticamente da questo mandato."
+        },
+        {
+          "id": "1afa0978-800e-4a3b-ab6b-901bacdacc80",
+          "markdown": "**Continuità osservata.** Sei rapporti Luna, due Sol e una sintesi Astra sono disponibili; la sola consegna AND-287 è stata recuperata senza nuova inferenza, mantenendo il run storico fallito e i gate finali aperti. Il numero degli agenti configurati non dimostra lavoro continuo. L’automazione esistente «Completa la candidata CRIC» è stata ricalibrata e mantiene la cadenza al minuto 45; le finestre Dot descritte sotto sono mandati storici finché non se ne osservano esecuzione e ricevute. Gli incarichi non devono competere con i writer già attivi."
+        },
+        {
+          "id": "bd75fe3d-6407-4f42-8a02-6a6df7e26255",
+          "markdown": "**Aggiornamento della ricerca usata per coordinare.** La [versione 3 di Towards a Science of Scaling Agent Systems](https://arxiv.org/abs/2512.08296v3), dell’8 aprile 2026, riporta 260 configurazioni e sei benchmark; la tabella storica sotto deriva dalla precedente fonte con 180 configurazioni. Il criterio applicato è verificare la compatibilità fra struttura del compito e coordinamento, senza trasferire a CRIC i risultati numerici dei benchmark. Lettura corrente limitata all’abstract; la ricerca orienta il metodo, non certifica questo harness."
+        },
+        {
+          "id": "fe77e2ff-8996-4236-ad91-56b6f6b5241c",
+          "markdown": "### Testo consolidato e cronologia precedente"
+        }
+      ]
+    },
+    {
+      "page_id": "page_92c3f9b591248191a53aef8e18803759",
+      "before_sequence": 3,
+      "after_sequence": 4,
+      "before_blocks": 44,
+      "after_blocks": 45,
+      "changed_existing": [],
+      "expected_changes": [],
+      "added": [
+        {
+          "id": "d73ad7fc-a85b-46b8-b3d0-88faab62ea31",
+          "markdown": "**Criterio trasversale e stato corrente — 2026-12-11T02:29:30.000+01:00.** Leggere questa ricerca storica attraverso il [principio unificatore di Andrea](https://github.com/AndreaMarro/ardesia/blob/docs/cric-convergenza-20261211/docs/cric-memory/sources/PRINCIPIO-UNIFICATORE-20261211.md) e la ricalibrazione dell’11 dicembre nel [Piano V4](https://chatgpt.com/space/page_6bc21ec3547c8191b5f109cf64959fed). Le proposte economiche e i dati di disponibilità qui sotto conservano la data della loro fonte; non sono un mandato di acquisto. L’[allegato esecutivo corrente](https://github.com/AndreaMarro/ardesia/blob/docs/cric-convergenza-20261211/docs/cric-memory/evidence/convergenza-20261211/PIANO-OPERATIVO-PRINCIPIO-20261211.md) e le [ricevute](https://github.com/AndreaMarro/ardesia/blob/docs/cric-convergenza-20261211/docs/cric-memory/evidence/convergenza-20261211/checkpoint.json) distinguono lavoro realizzato, limiti e prossimi passi. La versione 3 della ricerca sul coordinamento, citata nel Piano V4, va distinta dalla precedente sintesi con 180 configurazioni."
+        }
+      ]
+    },
+    {
+      "page_id": "page_1dc67378b45881919ab50b5b3e568270",
+      "before_sequence": 4,
+      "after_sequence": 5,
+      "before_blocks": 24,
+      "after_blocks": 25,
+      "changed_existing": [],
+      "expected_changes": [],
+      "added": [
+        {
+          "id": "5777a7fe-33e1-4af5-a87e-019753114c47",
+          "markdown": "**Raccordo operativo — 2026-12-11T02:29:30.000+01:00.** Il [principio unificatore di Andrea](https://github.com/AndreaMarro/ardesia/blob/docs/cric-convergenza-20261211/docs/cric-memory/sources/PRINCIPIO-UNIFICATORE-20261211.md) orienta anche questi piloti: esecuzione circoscritta, benefici verificabili, autonomia e memoria cumulativa. La configurazione è avanzata rispetto alla fotografia del 6 dicembre: il Mac è collegato, nove rapporti sono stati prodotti e una consegna Astra è stata recuperata; le [ricevute correnti](https://github.com/AndreaMarro/ardesia/blob/docs/cric-convergenza-20261211/docs/cric-memory/evidence/convergenza-20261211/checkpoint.json) mantengono errori e limiti. Non dedurre continuità automatica da questi risultati. Questo resta un allegato del [Piano V4](https://chatgpt.com/space/page_6bc21ec3547c8191b5f109cf64959fed); l’[ordine esecutivo dell’11 dicembre](https://github.com/AndreaMarro/ardesia/blob/docs/cric-convergenza-20261211/docs/cric-memory/evidence/convergenza-20261211/PIANO-OPERATIVO-PRINCIPIO-20261211.md) e Convergenza determinano i titolari, evitando duplicazioni dei vecchi EXT."
+        }
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "pageId": "page_fd335b009744819183a6b600bcdde880",
+      "beforeSequence": 12,
+      "afterSequence": 13,
+      "recordedChangeAt": "2026-12-11T02:34:28.000+01:00",
+      "changedBlocks": [
+        {
+          "id": "877e2ee3-57e2-475c-bc79-d644020a885d",
+          "kind": "markdown",
+          "markdown": "**CRIC · mandato, patrimonio e continuità · aggiornamento 2026-12-11T02:34:28.000+01:00**",
+          "hash": "e17843774c46fa6e8951382120627bc3ecab636d44ae2364db9c58f30f92aa44",
+          "metadata": {}
+        },
+        {
+          "id": "56f34875-18cb-4323-8fe6-af6b1b50d61a",
+          "kind": "markdown",
+          "markdown": "**Registrato 2026-12-11T02:34:28.000+01:00, responsabile: Astra coordinatore.** Il [principio unificatore completo di Andrea](https://github.com/AndreaMarro/ardesia/blob/main/docs/cric-memory/sources/PRINCIPIO-UNIFICATORE-20261211.md) è conservato come fonte primaria e nodo `PRINCIPLE-ARDESIA-UNIFICATORE-20261211`, con 22 relazioni ai principi, ai quattro documenti strategici, alla progettazione e al lavoro. Il [dettaglio esecutivo](https://github.com/AndreaMarro/ardesia/blob/main/docs/cric-memory/evidence/convergenza-20261211/PIANO-OPERATIVO-PRINCIPIO-20261211.md) è allegato operativo del [Piano V4](https://chatgpt.com/space/page_6bc21ec3547c8191b5f109cf64959fed), unico riferimento strategico: responsabile, dipendenze, consegna e controprova per ciascun incarico. La [PR #408](https://github.com/AndreaMarro/ardesia/pull/408) è integrata dal **11 dicembre 2026, 02:33:05 CET**, merge `4cc39cd326`: 249 nodi, 918 relazioni; validazione/generazione e 33 test locali PASS; 12 check CI riusciti e CodeRabbit saltato sulla head finale `f95d9cca46`. I test non costituiscono accettazione umana del prodotto.",
+          "hash": "52a6a465407ce5255e8e06f466283add8be119735711744cf59d1d3a33a95536",
+          "metadata": {}
+        },
+        {
+          "id": "f2bcb247-e5aa-4252-8543-3badd48be3b9",
+          "kind": "markdown",
+          "markdown": "**Stato osservato e limiti, registrati 2026-12-11T02:34:28.000+01:00.** [cric.studio](https://cric.studio/) pubblica la landing #409 e l’[estratto #410](https://cric.studio/estratto-fluidi.pdf), aggiornato alle **02:17:06 CET**: tre pagine reali, con destinazione, utilità e lingua dei rimandi spiegate anche nel PDF. Rilascio #410: 27 file corrispondenti agli hash, otto percorsi esclusi con 404, 5/5 controlli hosted; quattro asset cambiati, 23 invariati. [Ricevuta](https://github.com/AndreaMarro/ardesia/blob/main/docs/cric-memory/evidence/convergenza-20261211/release-410/release-receipt.json). Sei spiegazioni #407 e il gate accessi #411 attendono le prove finali sul tree integrabile; il dominio Quaderni pubblico espone ancora materiali completi. Il repository GitHub è **pubblico**: il gate dell’app non può rendere riservati i byte presenti nella storia Git. Le versioni immutabili Quaderni verificate sono già protette; non sono state eliminate. Nove rapporti dello sciame sono disponibili; la sola consegna Astra AND-287 è stata recuperata senza nuova inferenza, mantenendo il run storico fallito e i gate finali aperti. [Checkpoint e ricevute](https://github.com/AndreaMarro/ardesia/blob/main/docs/cric-memory/evidence/convergenza-20261211/checkpoint.json).",
+          "hash": "d18bf1c1961aabe6dbfadb2da9ee5c3544c4c18a3a028ef80db875d7aa081f6a",
+          "metadata": {}
+        },
+        {
+          "id": "a4ed8624-9203-4154-baaa-8b6d11f9fa73",
+          "kind": "markdown",
+          "markdown": "**Coordinamento osservabile, 2026-12-11T02:34:28.000+01:00.** Tre collaboratori di questa sessione lavorano in parallelo su accessi/diario, spiegazioni/prove del corpus e landing/consegna dei rapporti; il coordinatore integra e mantiene la memoria. Dot ha registrato alle **02:27–02:29 CET** una prova dal vivo della navigazione da tastiera del libro desktop e un prototipo per ingrandire la pagina attiva. Quel miglioramento è assegnato al titolare della landing. La prova Dot non copre telefono o zoom 200%. Il raccordo disponibile è la [Page Convergenza](https://chatgpt.com/space/page_d508e072e97c8191adc5e8ce4573dd8a), insieme ai ticket e a Git; un canale diretto al runtime Dot non è verificato. Notebook/fonti e messaggi commerciali restano incarichi in attesa di presa in carico specifica.",
+          "hash": "5672d2f0ace998d15f76c3c62974b0effff3c2116a631124d5af5f1efae3a37b",
+          "metadata": {}
+        }
+      ],
+      "preservedBlocks": 100
+    },
+    {
+      "pageId": "page_d508e072e97c8191adc5e8ce4573dd8a",
+      "beforeSequence": 48,
+      "afterSequence": 49,
+      "recordedChangeAt": "2026-12-11T02:34:28.000+01:00",
+      "changedBlocks": [
+        {
+          "id": "a412e9a3-2d84-4d8d-ab9e-c9ab50f7343b",
+          "kind": "markdown",
+          "markdown": "**Metodo operativo e cantiere CRIC · aggiornamento 2026-12-11T02:34:28.000+01:00**",
+          "hash": "82af5dee9e4ad748356c576621a3effc8fbe84258141baba63c0113b50a74fe2",
+          "metadata": {}
+        },
+        {
+          "id": "ca54b181-c184-4ef4-9843-9f4a86c751c9",
+          "kind": "markdown",
+          "markdown": "**Registrato 2026-12-11T02:34:28.000+01:00, responsabile: Astra coordinatore.** [cric.studio](https://cric.studio/) pubblica la landing #409 e l’[aggiornamento #410](https://github.com/AndreaMarro/ardesia/pull/410), merge `f8a475d8d6`, dalle **02:17:06 CET**. Il libro sfogliabile conserva tre pagine autentiche; l’[estratto PDF](https://cric.studio/estratto-fluidi.pdf) descrive i tre rimandi e segnala le fonti in inglese. Quattro asset cambiati, 23 invariati. Verifica HTTPS: 27/27 hash esatti, otto percorsi esclusi con 404; collaudo hosted 5/5 dopo 9/9 controlli locali. [Ricevuta di rilascio](https://github.com/AndreaMarro/ardesia/blob/main/docs/cric-memory/evidence/convergenza-20261211/release-410/release-receipt.json) e [controlli pubblici](https://github.com/AndreaMarro/ardesia/blob/main/docs/cric-memory/evidence/convergenza-20261211/release-410/hosted-http.json). Il coordinatore ha visto direttamente tre schermate a 320/390/1440 px; non è una revisione delle 233 pagine del libro.",
+          "hash": "839463baa6e1642506f9f82f0ce6bd21e9086fb0d1de4c6b8b137125350b9208",
+          "metadata": {}
+        },
+        {
+          "id": "d11a53d9-822d-4ddd-bf91-73775f6e7d3f",
+          "kind": "markdown",
+          "markdown": "**Responsabilità e memoria, 2026-12-11T02:34:28.000+01:00.** Tre collaboratori lavorano in parallelo: landing_implementation ha rilasciato #410, prepara il collegamento per ingrandire la pagina proposto da Dot e un nuovo protocollo di consegna dei soli rapporti; content_audit possiede #407 e le prove originali del corpus; science_quality possiede #411 e le controprove del diario. Il coordinatore possiede memoria, Pages, attività programmata e recupero dei workflow. La [#408](https://github.com/AndreaMarro/ardesia/pull/408) è integrata in main dal **02:33:05 CET**, merge `4cc39cd326`: 249 nodi, 918 relazioni; validazione/generazione e 33 test PASS. Controllo dei link: 758 destinazioni verificate, zero errori noti, 397 non verificate, zero richieste HTTP in quella esecuzione. Sulla head finale `f95d9cca46`: 12 check CI riusciti, CodeRabbit saltato; nessun gate aggirato.",
+          "hash": "b45e3f5f2eac4a7ce7e70397decf1b051aa1a133e828decd4a6b395d70ddd89a",
+          "metadata": {}
+        },
+        {
+          "id": "10f50fdf-4f5c-4d4e-8ebe-0948d5bcc620",
+          "kind": "markdown",
+          "markdown": "**Priorità ancora aperte, 2026-12-11T02:34:28.000+01:00.** Il dominio Quaderni pubblico espone PDF e dati completi. La [#411](https://github.com/AndreaMarro/ardesia/pull/411) separa identità e diritti, protegge PDF/capitoli e pulisce l’output statico. Il collegamento al login è stato corretto dopo una controprova reale; 18 percorsi browser studente sono riusciti. CI finale, integrazione e prova hosted restano necessari. L’inventario ha verificato 13 host e 39 richieste anonime: l’alias pubblico espone contenuti, gli altri 12 host rinviano già alla protezione. **GitHub è pubblico:** i materiali completi già tracciati restano un limite distinto dal gate dell’app; nessuna modifica a visibilità o storia è stata eseguita. La #407 ha corretto il difetto C4 a 320 px; la raccolta sul runtime integrato `37f764f1…` ha completato il produttore scientifico originale (129 attività, 2004 stati), mentre i protocolli browser stanno rinnovando le proprie prove. Non è accettazione dell’intero corpus. Sul diario le controprove backend non hanno riprodotto perdita dell’aiuto; dati frontend fuori schema mostrano fragilità da trattare in un delta successivo. Notebook da un secondo lettore, spiegazioni dell’intero corpus, libro integrale e capacità sotto carico non sono dichiarati completati.",
+          "hash": "bf43c669392b594846d61d692655d84ea982ff94a31fcd9d52b3f8e508895949",
+          "metadata": {}
+        },
+        {
+          "id": "a47556d9-7a33-49bc-9df5-dc543ba7b9db",
+          "kind": "markdown",
+          "markdown": "Il [principio unificatore completo](https://github.com/AndreaMarro/ardesia/blob/main/docs/cric-memory/sources/PRINCIPIO-UNIFICATORE-20261211.md) orienta il [Piano V4](https://chatgpt.com/space/page_6bc21ec3547c8191b5f109cf64959fed), unico piano strategico. La [programmazione esecutiva](https://github.com/AndreaMarro/ardesia/blob/main/docs/cric-memory/evidence/convergenza-20261211/PIANO-OPERATIVO-PRINCIPIO-20261211.md) ne è un allegato: beneficio umano esplicito, complessità giustificata, un solo writer, input versionati, artefatto e controprova. Le scelte restano rivedibili alla luce dei risultati. Le righe seguenti distinguono incarichi e consegne osservate.",
+          "hash": "25552ebc5d63cd6c4057d62eb71ab591336276db04c6fb2ff7c6119da75de1a0",
+          "metadata": {}
+        },
+        {
+          "id": "2667ea55-9244-4f33-b750-ee947dfcc64c",
+          "kind": "markdown",
+          "markdown": "| Incarico e stato al 2026-12-11T02:34:28.000+01:00 | Responsabile | Consegna e criterio di uscita |\n| --- | --- | --- |\n| Accesso ai materiali #411 — CI e integrazione | science_quality | Ospite e registrazione autonoma vedono campioni nell’app; grant espliciti aprono i contenuti pertinenti. Revoca, alias e output statici verificati; chiudere prova hosted. Git pubblico è un limite separato. |\n| Sei spiegazioni #407 — raccolta integrata | content_audit | Soluzioni complete, figure/PDF coerenti, test telefono e prove originali sul runtime integrabile. Nessun aggiornamento arbitrario di fingerprint storici. |\n| Tre pagine del libro #410 — pubblicate | landing_implementation | 27 hash corrispondenti e 5/5 controlli hosted; quattro asset cambiati. |\n| Ingrandimento della pagina attiva — assegnato | landing_implementation, rilievo di Dot | Link PDF vicino al facsimile; tastiera, 320/390 px e zoom 200%; preservare focus e copertina. |\n| Diario — controprove completate, robustezza da trattare | science_quality | Backend preserva l’aiuto e rifiuta i diritti revocati; dati mancanti/null fuori schema richiedono un delta isolato successivo, senza invalidare le prove del runtime corrente. |\n| Notebook e fonti — presa in carico richiesta | Dot | Matrice C1–C6: link, identità lettore e accesso osservato; tre risposte con citazioni puntuali per corso; licenze e limiti. Nessun duplicato creato. |\n| Marketing — presa in carico richiesta | Dot; coordinatore integra | Messaggi per studenti/famiglie e locandina con offerta reale, CTA pertinente, QR decodificato. Ricerca e testi da verificare; nessun invio commerciale implicito. |\n| Libro completo #405 / AND-219 — gate aperti | Titolare già assegnato | Preservare copertina richiesta e fonte editoriale; compilazione e prove sul ramo pertinente. Dossier #412 in bozza, distribuzione integrale da distinguere dalla preview. |\n| Consegna nativa v4 dei rapporti — validazione offline | landing_implementation; coordinatore revisore | Ticket di rapporto distinto dal gate finale, un solo dispatch vincolato, ripresa senza nuova inferenza. Nessuna prova HTTP completa o chiamata pagata ancora dichiarata. |\n| Memoria, workflow e attività programmata | Coordinatore | Ricevute datate, sincronizzazione Git/Pages e un incremento utile per ciclo, senza duplicare i titolari. |",
+          "hash": "3fb7c58bc319f0b95911d6e411f4d8545ca42b4b2092ee9dcf9c9e037e40d94c",
+          "metadata": {
+            "layout": "flexible",
+            "tableWidths": [
+              [
+                427,
+                203,
+                1184
+              ]
+            ],
+            "__page_initial_table_v1": [
+              603770652,
+              8372,
+              603770652,
+              8373
+            ]
+          }
+        },
+        {
+          "id": "2f57dccf-d28a-48b5-8ee8-690ccd29d1dd",
+          "kind": "markdown",
+          "markdown": "**Raccordo con Dot, 2026-12-11T02:34:28.000+01:00.** Le note delle **02:27–02:29 CET** sotto sono contributi osservati: percorso tastiera sul libro live e prototipo di miglioramento, con limiti dichiarati su telefono e zoom. Superano i rilievi storici su prezzi/canonical. Il titolare della landing ha ricevuto il miglioramento per integrazione. Notebook e marketing richiedono ancora presa in carico specifica: questa assegnazione non equivale a un avvio. Il canale utilizzabile è questa Page e la [#367](https://github.com/AndreaMarro/ardesia/issues/367); non è verificato un collegamento diretto al runtime Dot.",
+          "hash": "67c0ff281d5e9500b1f956cdbd773b241bbf29c2f518347101c8241bde625635",
+          "metadata": {}
+        },
+        {
+          "id": "ccfd568f-60a7-4824-ab98-4746e29767a7",
+          "kind": "markdown",
+          "markdown": "**Attività programmata esistente, 2026-12-11T02:34:28.000+01:00.** «Completa la candidata CRIC» resta l’unica automazione attiva individuata per queste scritture, al minuto 45 di ogni ora, Europe/Rome. Il prompt è stato aggiornato alle **02:15:43 CET** per leggere principio, Piano V4, Pages e ricevute correnti, scegliere una consegna indipendente, produrla e verificarla. Calendario invariato. Ultima esecuzione osservata: 01:43:52–01:47:03 CET, conclusa; prossima occorrenza 02:45 CET. Durante questa sessione non duplicare i tre titolari indicati sopra; scegliere un incarico libero dopo aver verificato una presa in carico corrente. Una finestra programmata non garantisce il completamento di un gate.",
+          "hash": "0dc1960bcffbdf1e8243d600991cbe1dcb34af1abc420e580b0729bd26f6591a",
+          "metadata": {}
+        }
+      ],
+      "preservedBlocks": 83
+    }
+  ],
+  "dotObservedNotes": [
+    {
+      "id": "6e734949-c429-4f43-88db-68f13db33112",
+      "kind": "markdown",
+      "markdown": "**11 dicembre 2026, 02:27–02:29 CET · libro sfogliabile, AND-275.** Su [cric.studio/#libro](https://cric.studio/#libro), Chromium desktop anonimo a 1363 CSS px: Invio sulla copertina apre p. 72 e porta il focus a «Pagina successiva»; due frecce a destra aprono p. 74 e trasferiscono il focus a «Pagina precedente»; due a sinistra tornano a p. 72; Invio su «Torna alla copertina» restituisce il focus al comando iniziale. Questa è una prova interattiva live, non un giudizio WCAG. Lo stylesheet pubblico disattiva animazioni e transizioni con `prefers-reduced-motion`; il browser di questo giro dichiarava movimento normale e non ha consentito una misura a viewport mobile o zoom 200%. Non attribuire a Dot una prova su tali configurazioni. [#410](https://github.com/AndreaMarro/ardesia/pull/410) è integrata a `f8a475d8`; la home osservata ha SHA-256 `9d56183a767a0211bf2c1c7e81788ebfb5f8209b10fa7337e32b6df682191760`. Prezzi visibili e canonical verso cric.studio, che superano il rilievo delle 01:30.",
+      "hash": "621535dc0cfd4def2cb2b767baf61ac5b1f6b4d42b502a6419f3206488cfa035",
+      "metadata": {}
+    },
+    {
+      "id": "22544b27-ec4a-48bd-9df3-febc5fc00f38",
+      "kind": "markdown",
+      "markdown": "**11 dicembre 2026, 02:29 CET · correzione di fruibilità proposta.** Le pagine 72–74 hanno già link PDF puntuali nella sezione «I collegamenti, spiegati», ma nessuno è vicino alla pagina attiva nel lettore. Non rifare la copertina: riusare i tre link accanto alla rispettiva figura. Per p. 74: «Ingrandisci pagina 74 (PDF)» → [pagina esatta](https://cric.studio/estratto-fluidi.pdf#page=3), accanto a una breve descrizione della figura: «Lo stesso incremento di pressione nel fluido agisce su due pistoni di area diversa». Prototipo HTML senza JS preparato in copia isolata; verificati HTML e le tre destinazioni (facsimile PNG, estratto PDF, prova C2), tutte HTTP 200 con tipo atteso. Il fragment va ancora provato in un lettore PDF su telefono. Accettazione: collegamento immediatamente dopo il facsimile; a 320/390 px e zoom 200% resta leggibile senza spostare orizzontalmente la pagina; Tab e Invio riconoscibili, nessuna dipendenza da transizione e nessuna perdita del focus. Concetto da integrare secondo il principio di Andrea: la forma aiuta ad agire senza dover capire il funzionamento del contenitore. Nessuna modifica al sito da Dot.",
+      "hash": "ea12bc6f9d25c7bf00db059ec76d9507ecb3fc39809ed012c54a935500121f9e",
+      "metadata": {}
+    }
+  ],
+  "limitations": [
+    "Dot notes report their own browser scope; direct runtime control and notebook/marketing acknowledgement are not established.",
+    "Application access protection does not remove existing complete materials from public Git history.",
+    "No philosophy wording changed; execution annex remains subordinate to strategic Piano V4."
+  ]
+}

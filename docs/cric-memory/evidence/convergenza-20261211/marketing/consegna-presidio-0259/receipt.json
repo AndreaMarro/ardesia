@@ -1,0 +1,253 @@
+{
+  "observed_at": "2026-12-11T02:58:31+01:00",
+  "owner": "presidio AND-278, proposta da verificare dal coordinatore",
+  "status": "CANDIDATE_ARTIFACTS_VERIFIED_QR_AND_LINKS_HANDOFF_PENDING_REVIEW",
+  "release_source": "f8a475d8d6817bb07bff50072421488d0378b1e8",
+  "page_asset": "assets/estratto-2.png",
+  "page_sha256": "42c2aec4b4566111019272cefc886d1d06c64bc5d7437f5b0538ee1fbe0ad0a7",
+  "page_live_match": true,
+  "public_destination": "https://cric.studio/",
+  "palette": {
+    "ink": "#172838",
+    "navy": "#102d57",
+    "blue": "#1749ae",
+    "paper": "#f8f6ee",
+    "sun": "#f6d54b",
+    "muted": "#4b606c",
+    "line": "#c5c9c4"
+  },
+  "print_font_substitutions": [
+    "Georgia",
+    "Arial"
+  ],
+  "print": {
+    "page_pt": [
+      595.2756,
+      841.8898
+    ],
+    "qr_bbox_pt": [
+      453.27560000000005,
+      45,
+      100,
+      100
+    ],
+    "render_px": [
+      1241,
+      1754
+    ]
+  },
+  "social": {
+    "page_pt": [
+      540,
+      675
+    ],
+    "qr_bbox_pt": [
+      422,
+      34,
+      84,
+      84
+    ],
+    "render_px": [
+      1080,
+      1350
+    ]
+  },
+  "artifacts": {
+    "CRIC-locandina-A4-qr-check.png": "d38feb11b91c7a316b8e67f758b09c8a1cb460950c63ef6244086dcc1d6e8a0c",
+    "build.py": "ed0046537636edb8aff1d9e401596214690490d92aa4f99527aef5a722107156",
+    "CRIC-locandina-A4.pdf": "c02049090eae2d34f144b8980260010ec160e7cbc37b95ed7336782289e6c8e0",
+    "CRIC-social-4x5.png": "46b4f9debb7e543f27f98b8781add0a4ab091b8777d4d15d9fa0ba1cca86c9ba",
+    "CRIC-locandina-A4.png": "52e8eeeb860aa974a12e30a569d20cd328c263f4c0df3a2a82b674bd2db3c471",
+    "CRIC-social-4x5-qr-check.png": "3ac526ea03a200740ceeb534c1146cf57302e5349bc1a4dce473151f2e6ad0d7",
+    "copy.md": "217b83875a417f8051a55fd3326c69c9482b5a0a4b109c56b1e707ba082bbdff"
+  },
+  "new_model_calls": 0,
+  "external_messages_sent": 0,
+  "limits": [
+    "no human aesthetic acceptance",
+    "chosen page avoids the visual discrepancy between the archived cover (anthropomorphic wrench) and the non-anthropomorphic brief; no cover modification or product deployment",
+    "QR physical-device test not yet performed",
+    "no changes to repo, product, or native ticket status"
+  ],
+  "recorded_at": "2026-12-11T02:59:42+01:00",
+  "qr": {
+    "CRIC-locandina-A4-qr-check.png": {
+      "sha256": "d38feb11b91c7a316b8e67f758b09c8a1cb460950c63ef6244086dcc1d6e8a0c",
+      "payload": "https://cric.studio/",
+      "decoder": "OpenCV QRCodeDetector (cloud; exact bytes from rendered crops; hashes compared again on Mac)",
+      "result": "PASS",
+      "event_time": "within this run, precise decoder timestamp not captured"
+    },
+    "CRIC-social-4x5-qr-check.png": {
+      "sha256": "3ac526ea03a200740ceeb534c1146cf57302e5349bc1a4dce473151f2e6ad0d7",
+      "payload": "https://cric.studio/",
+      "decoder": "OpenCV QRCodeDetector (cloud; exact bytes from rendered crops; hashes compared again on Mac)",
+      "result": "PASS",
+      "event_time": "within this run, precise decoder timestamp not captured"
+    }
+  },
+  "live_http_and_cta": [
+    {
+      "path": "/",
+      "http": "2xx verified TLS by curl",
+      "sha256": "860762b173077c34a62ee4bcb49e5a29ae852a1ca7a12a6e565269da718cfa3a",
+      "bytes": 26739,
+      "observed_at": "2026-12-11T02:59:42+01:00",
+      "canonical": [
+        "https://cric.studio/"
+      ],
+      "contact_queries": [
+        {
+          "label": "Chiedi le prossime date ↗",
+          "message": "Ciao Andrea, vorrei conoscere le prossime date di C1 — Strumenti e meccanica: 4 incontri da 90 minuti (6 ore), 39 €, materiali inclusi."
+        },
+        {
+          "label": "Chiedi le prossime date ↗",
+          "message": "Ciao Andrea, vorrei conoscere le prossime date di C2 — Fluidi: 4 incontri da 90 minuti (6 ore), 39 €, materiali inclusi."
+        },
+        {
+          "label": "Chiedi le prossime date ↗",
+          "message": "Ciao Andrea, vorrei conoscere le prossime date di C3 — Termodinamica: 4 incontri da 90 minuti (6 ore), 39 €, materiali inclusi."
+        },
+        {
+          "label": "Chiedi le prossime date ↗",
+          "message": "Ciao Andrea, vorrei conoscere le prossime date di C4 — Elettricità e magnetismo: 4 incontri da 90 minuti (6 ore), 39 €, materiali inclusi."
+        },
+        {
+          "label": "Chiedi le prossime date ↗",
+          "message": "Ciao Andrea, vorrei conoscere le prossime date di C5 — Onde, ottica e radiazioni: 4 incontri da 90 minuti (6 ore), 39 €, materiali inclusi."
+        },
+        {
+          "label": "Chiedi le prossime date ↗",
+          "message": "Ciao Andrea, vorrei conoscere le prossime date di C6 — Ripasso complessivo: 6 incontri da 90 minuti (9 ore), 55 €, materiali inclusi."
+        },
+        {
+          "label": "Ho una domanda sul percorso ↗",
+          "message": "Ciao Andrea, vorrei conoscere le prossime date dei microcorsi di Fisica per Medicina."
+        }
+      ]
+    },
+    {
+      "path": "/diario/",
+      "http": "2xx verified TLS by curl",
+      "sha256": "03703c721fb2e6326f30774ed8fdd59607d29601bb853103281627b437599d3a",
+      "bytes": 5549,
+      "observed_at": "2026-12-11T02:59:42+01:00",
+      "canonical": [
+        "https://cric.studio/diario/"
+      ],
+      "contact_queries": []
+    },
+    {
+      "path": "/estratto-fluidi.pdf",
+      "http": "2xx verified TLS by curl",
+      "sha256": "b14b5c8d264206a90342dc997aefc40776f870532ea057e3928e0efc260a28a9",
+      "bytes": 130180,
+      "observed_at": "2026-12-11T02:59:42+01:00",
+      "pdf_signature": true
+    },
+    {
+      "path": "/prove/c1/",
+      "http": "2xx verified TLS by curl",
+      "sha256": "8d14d4f877abc699665e40182ae575b5e120b77f76fbed0e8440f5bb77e700a0",
+      "bytes": 5045,
+      "observed_at": "2026-12-11T02:59:42+01:00",
+      "canonical": [
+        "https://cric.studio/prove/c1/"
+      ],
+      "contact_queries": [
+        {
+          "label": "Chiedi le prossime date ↗",
+          "message": "Ciao Andrea, vorrei conoscere le prossime date di C1 — Strumenti e meccanica: 4 incontri da 90 minuti (6 ore), 39 €, materiali inclusi."
+        }
+      ]
+    },
+    {
+      "path": "/prove/c2/",
+      "http": "2xx verified TLS by curl",
+      "sha256": "71aab1f013f8482882758e651bd6fd298123e747daad9b8666d13a037af054b4",
+      "bytes": 4988,
+      "observed_at": "2026-12-11T02:59:42+01:00",
+      "canonical": [
+        "https://cric.studio/prove/c2/"
+      ],
+      "contact_queries": [
+        {
+          "label": "Chiedi le prossime date ↗",
+          "message": "Ciao Andrea, vorrei conoscere le prossime date di C2 — Fluidi: 4 incontri da 90 minuti (6 ore), 39 €, materiali inclusi."
+        }
+      ]
+    },
+    {
+      "path": "/prove/c3/",
+      "http": "2xx verified TLS by curl",
+      "sha256": "f9d7f4b9a697f329b8b870b26a2ce3337b124cf42b26344c18f9c63a4bd38dad",
+      "bytes": 5292,
+      "observed_at": "2026-12-11T02:59:42+01:00",
+      "canonical": [
+        "https://cric.studio/prove/c3/"
+      ],
+      "contact_queries": [
+        {
+          "label": "Chiedi le prossime date ↗",
+          "message": "Ciao Andrea, vorrei conoscere le prossime date di C3 — Termodinamica: 4 incontri da 90 minuti (6 ore), 39 €, materiali inclusi."
+        }
+      ]
+    },
+    {
+      "path": "/prove/c4/",
+      "http": "2xx verified TLS by curl",
+      "sha256": "662fd1a988c7af0072a960e3a046ea349ec178d01f23d71bc6affd2e77ff931f",
+      "bytes": 5089,
+      "observed_at": "2026-12-11T02:59:42+01:00",
+      "canonical": [
+        "https://cric.studio/prove/c4/"
+      ],
+      "contact_queries": [
+        {
+          "label": "Chiedi le prossime date ↗",
+          "message": "Ciao Andrea, vorrei conoscere le prossime date di C4 — Elettricità e magnetismo: 4 incontri da 90 minuti (6 ore), 39 €, materiali inclusi."
+        }
+      ]
+    },
+    {
+      "path": "/prove/c5/",
+      "http": "2xx verified TLS by curl",
+      "sha256": "d0cde0802e5c421dda97f5f76e56aa246f42a64961adc2697cf38e3e0701973f",
+      "bytes": 4969,
+      "observed_at": "2026-12-11T02:59:42+01:00",
+      "canonical": [
+        "https://cric.studio/prove/c5/"
+      ],
+      "contact_queries": [
+        {
+          "label": "Chiedi le prossime date ↗",
+          "message": "Ciao Andrea, vorrei conoscere le prossime date di C5 — Onde, ottica e radiazioni: 4 incontri da 90 minuti (6 ore), 39 €, materiali inclusi."
+        }
+      ]
+    },
+    {
+      "path": "/prove/c6/",
+      "http": "2xx verified TLS by curl",
+      "sha256": "7e580b4bcb4a14086df6da11953ec47e0417484084201c8e5c61caea93f04d47",
+      "bytes": 5043,
+      "observed_at": "2026-12-11T02:59:42+01:00",
+      "canonical": [
+        "https://cric.studio/prove/c6/"
+      ],
+      "contact_queries": [
+        {
+          "label": "Chiedi le prossime date ↗",
+          "message": "Ciao Andrea, vorrei conoscere le prossime date di C6 — Ripasso complessivo: 6 incontri da 90 minuti (9 ore), 55 €, materiali inclusi."
+        }
+      ]
+    }
+  ],
+  "review": {
+    "visual": "inspected both final renderings; no visible clipping/overlap; miniature page is visual proof, not intended for reading in the flyer",
+    "pdf_text": "pdftotext -layout verified offer, six course names, prices, hours and CTA",
+    "variant": "reference cover is an anthropomorphic wrench, conflicting with non-anthropomorphic brief; preserved first render separately; final proposed flyer uses authenticated page 73, no product cover changed",
+    "not_tested": "physical QR scan, actual WhatsApp app/device delivery, human aesthetic approval, commercial distribution"
+  },
+  "handoff": "existing AND-278 via canonical #367/Page; no native state or gate changes, memory writer active; source files isolated outside its worktree"
+}

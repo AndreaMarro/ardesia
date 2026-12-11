@@ -1,0 +1,127 @@
+{
+  "recordedAt": "2026-12-11T01:57:24.251Z",
+  "timezone": "Europe/Rome",
+  "pullRequest": 413,
+  "baseRefOid": "4cc39cd3269afba9a8383e699d0d8113e1e0927f",
+  "headRefOid": "e2744b76c003b4aa0e54184ea3d1b8b1588573bf",
+  "mergeStateStatus": "CLEAN",
+  "statusCheckRollup": [
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-11T01:51:09Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/AndreaMarro/ardesia/actions/runs/48693428986/job/149674393908",
+      "name": "CRIC memory (schema + links + generated views)",
+      "startedAt": "2026-12-11T01:50:48Z",
+      "status": "COMPLETED",
+      "workflowName": "CRIC memory"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-11T01:56:52Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/AndreaMarro/ardesia/actions/runs/48693429227/job/149674456027",
+      "name": "web (typecheck + test + build)",
+      "startedAt": "2026-12-11T01:50:56Z",
+      "status": "COMPLETED",
+      "workflowName": "ci"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-11T01:53:20Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/AndreaMarro/ardesia/actions/runs/48693429144/job/149674394955",
+      "name": "marketing",
+      "startedAt": "2026-12-11T01:50:48Z",
+      "status": "COMPLETED",
+      "workflowName": "marketing-static"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-11T01:50:56Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/AndreaMarro/ardesia/actions/runs/48693428998/job/149674394780",
+      "name": "PR contract (owner + acceptance + evidence)",
+      "startedAt": "2026-12-11T01:50:47Z",
+      "status": "COMPLETED",
+      "workflowName": "pr-contract"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-11T01:54:26Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/AndreaMarro/ardesia/actions/runs/48693429227/job/149674456300",
+      "name": "study-api (HTTP + shared Core)",
+      "startedAt": "2026-12-11T01:50:56Z",
+      "status": "COMPLETED",
+      "workflowName": "ci"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-11T01:51:31Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/AndreaMarro/ardesia/actions/runs/48693429227/job/149674456256",
+      "name": "study-mcp (official SDK stdio + HTTP)",
+      "startedAt": "2026-12-11T01:50:56Z",
+      "status": "COMPLETED",
+      "workflowName": "ci"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-11T01:53:59Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/AndreaMarro/ardesia/actions/runs/48693429227/job/149674456258",
+      "name": "studio (typecheck + test + build)",
+      "startedAt": "2026-12-11T01:50:55Z",
+      "status": "COMPLETED",
+      "workflowName": "ci"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-11T01:53:26Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/AndreaMarro/ardesia/actions/runs/48693429227/job/149674456138",
+      "name": "engine (pytest)",
+      "startedAt": "2026-12-11T01:50:56Z",
+      "status": "COMPLETED",
+      "workflowName": "ci"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-11T01:52:09Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/AndreaMarro/ardesia/actions/runs/48693429227/job/149674456094",
+      "name": "e2e golden path (advisory)",
+      "startedAt": "2026-12-11T01:50:56Z",
+      "status": "COMPLETED",
+      "workflowName": "ci"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-11T01:52:12Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/AndreaMarro/ardesia/actions/runs/48693429227/job/149674456269",
+      "name": "hygiene (NUL + secrets + boundary + whitespace)",
+      "startedAt": "2026-12-11T01:50:55Z",
+      "status": "COMPLETED",
+      "workflowName": "ci"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-11T01:53:24Z",
+      "conclusion": "SKIPPED",
+      "detailsUrl": "https://app.coderabbit.ai/change-stack/AndreaMarro/ardesia/pull/413",
+      "name": "CodeRabbit",
+      "startedAt": "2026-12-11T01:53:24Z",
+      "status": "COMPLETED",
+      "workflowName": ""
+    }
+  ],
+  "reviewThreads": {
+    "review_threads": []
+  },
+  "formalGitHubReviews": {
+    "reviews": []
+  },
+  "sourceReview": "source-review-coordinator.json"
+}
