@@ -1,0 +1,63 @@
+{
+  "started_at": "2026-12-11T11:56:53.569172+01:00",
+  "scope": "Required memory validation after materializing three missing sparse source paths; original failure preserved separately.",
+  "commands": [
+    {
+      "command": [
+        "python3",
+        "bin/cric_memory.py",
+        "validate"
+      ],
+      "exit_code": 0,
+      "log": "1-command.log",
+      "log_sha256": "ba84b36d42a731fbf5957331a73bc5336d5f0f131b58bb62d43cac05931cbdca"
+    },
+    {
+      "command": [
+        "python3",
+        "bin/cric_memory.py",
+        "build"
+      ],
+      "exit_code": 0,
+      "log": "2-command.log",
+      "log_sha256": "9bb0b00803424f5200f4d6d154de6cc366e061e2f2409bec3de4bf0845b56a55"
+    },
+    {
+      "command": [
+        "python3",
+        "bin/cric_memory.py",
+        "check",
+        "--generated"
+      ],
+      "exit_code": 0,
+      "log": "3-command.log",
+      "log_sha256": "36b1282c80d0a51505a16fdecff2b0e37f5ca13d2b1fa4cc216fe5a7daec25d5"
+    },
+    {
+      "command": [
+        "python3",
+        "bin/cric_memory_links.py"
+      ],
+      "exit_code": 0,
+      "log": "4-command.log",
+      "log_sha256": "bb9059e6020a2ff4b94139944d685897d95130e21050c4a9508cb3dd43e7370d"
+    },
+    {
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_cric_memory*.py"
+      ],
+      "exit_code": 0,
+      "log": "5-command.log",
+      "log_sha256": "a05b6b09a3774592cd17a9638072db7d455d6d9e32674e513182e2ab72887169"
+    }
+  ],
+  "status": "PASS",
+  "finished_at": "2026-12-11T11:57:09.720012+01:00"
+}

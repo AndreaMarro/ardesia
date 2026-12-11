@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "mutation": "Replace the exact public-example URL with the generic student-app URL",
+  "rejectedBySpecificPolicy": [
+    {
+      "code": "student-app-reference-disallowed",
+      "detail": [
+        "index.html",
+        "a",
+        "href",
+        "https://quaderni-ardesia-cric.vercel.app/studente.html"
+      ]
+    }
+  ],
+  "allObservedErrors": [
+    {
+      "code": "manifest-bytes-differ",
+      "detail": []
+    },
+    {
+      "code": "unrelated-reference-changed",
+      "detail": [
+        "index.html"
+      ]
+    },
+    {
+      "code": "student-app-reference-disallowed",
+      "detail": [
+        "index.html",
+        "a",
+        "href",
+        "https://quaderni-ardesia-cric.vercel.app/studente.html"
+      ]
+    },
+    {
+      "code": "expected-one-diary-entry-and-note",
+      "detail": [
+        "index.html"
+      ]
+    }
+  ],
+  "observedAt": "2026-12-11T11:49:47.079360+01:00",
+  "scope": "Temporary local copy; no network or runtime execution"
+}

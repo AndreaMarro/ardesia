@@ -4,7 +4,7 @@ Generato da `python3 bin/cric_memory.py build`; modificare i record, non questo 
 
 Situazione dichiarata: **2026-12-11**. La validazione tecnica non attesta la verità delle affermazioni.
 
-Impronta degli input: `9f135ae91f8df5e9bb31f8664754a87042d022be42e68a81fe7b9630c4ad9ec6`.
+Impronta degli input: `37772d465391449198ba44d2a15edf510f9a70e7444699095519ba5e1acc2b9c`.
 
 | Nodo | Tipo | Lavoro | Prove | Accettazione |
 | --- | --- | --- | --- | --- |
@@ -3245,7 +3245,7 @@ Collegamenti e rimandi inversi:
 
 ## EVIDENCE-CONVERGENZA-20261211 — 11 dicembre: rettifica Paperclip, landing e audit di qualità
 
-Sessione consolidata con le prove già canoniche e la chiusura della #426: merge 69d5089 e CI: tutti gli 8 job riusciti. 425 pubblicata, archivio ancora sei v1, recupero C2 e primo pilot Notebook conclusi nei rispettivi perimetri. DiagnosiPaperclip: servizio acceso ma nessun lavoro attivo nel campione; ripresa non avviata. OrariaChatGPT in pausa su richiesta, rapporto delle 10 completato; takeover richiesto ma login non osservato. Ricerche mirate sui quattro fili: estratti parziali, attribuzione completa per titolo non certificata; limiti e priorità conservati.
+Consolidamento #427 integrato su fef2104e, CI post-merge 8/8 SUCCESS. La #425 resta pubblicata; archivio con sei v1, caso C2 e primo pilot Notebook conclusi nei propri perimetri. Diario a due pagine ritrovato e riconosciuto da Andrea: regressione di accesso localizzata nelle #409/#419, candidata di due collegamenti separata dal runtime. Paperclip acceso ma inattivo nel campione; ripresa non avviata. Oraria ChatGPT in pausa su richiesta; login studente non osservato. Ricerche mirate sui quattro fili con estratti parziali e attribuzione completa per titolo non certificata.
 
 Fonti:
 
@@ -3338,6 +3338,9 @@ Fonti:
 - [docs/cric-memory/evidence/convergenza-20261211/session-closure-20261211/chat-directives.json](../../docs/cric-memory/evidence/convergenza-20261211/session-closure-20261211/chat-directives.json)
 - [docs/cric-memory/evidence/convergenza-20261211/session-closure-20261211/auth-handoff.json](../../docs/cric-memory/evidence/convergenza-20261211/session-closure-20261211/auth-handoff.json)
 - [docs/cric-memory/evidence/convergenza-20261211/session-closure-20261211/diary-user-report.json](../../docs/cric-memory/evidence/convergenza-20261211/session-closure-20261211/diary-user-report.json)
+- [docs/cric-memory/evidence/convergenza-20261211/release-427/README.md](../../docs/cric-memory/evidence/convergenza-20261211/release-427/README.md)
+- [docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/accesso-diario-20261211/README.md](../../docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/accesso-diario-20261211/README.md)
+- [docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/accesso-diario-20261211/evidence/diagnosis.json](../../docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/accesso-diario-20261211/evidence/diagnosis.json)
 
 Collegamenti e rimandi inversi:
 

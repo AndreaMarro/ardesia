@@ -1,0 +1,1860 @@
+{
+  "schema_version": 1,
+  "reviewer": "/root/subscriber_content_audit",
+  "scope": "Native read-only observation of post-merge CI/memory for PR427. No rerun, merge, Git mutation or product test.",
+  "pr": 427,
+  "reviewed_head": "08d3b6216062ef8c7cf5db3d10c0edc79b5d008c",
+  "expected_merge": "fef2104e9a3dfef3ef192777d3e720fdf36c0d46",
+  "timezone": "Europe/Rome",
+  "observer_started_at": "2026-12-11T11:37:58.436366+01:00",
+  "observed_until": "2026-12-11T11:42:48.700059+01:00",
+  "poll_interval_seconds": 35,
+  "polls": 9,
+  "status": "SUCCESS",
+  "exact_head_verified": true,
+  "integration_receipt": {
+    "path": "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/state-space-pr427-integration.json",
+    "sha256": "8e8695226a591a1a360bb1afaabc6b73757643d1e3e51b111c7b8ada4df4a8af"
+  },
+  "native_runs": {
+    "ci": {
+      "name": "ci",
+      "observed_from": "2026-12-11T11:42:47.507590+01:00",
+      "observed_until": "2026-12-11T11:42:48.699260+01:00",
+      "commands": [
+        [
+          "gh",
+          "api",
+          "repos/{owner}/{repo}/actions/runs/48765260109",
+          "--jq",
+          "{id,name,event,head_sha,status,conclusion,run_attempt,created_at,updated_at,html_url}"
+        ],
+        [
+          "gh",
+          "api",
+          "repos/{owner}/{repo}/actions/runs/48765260109/jobs?filter=latest&per_page=100"
+        ]
+      ],
+      "run": {
+        "conclusion": "success",
+        "created_at": "2026-12-11T10:36:30Z",
+        "event": "push",
+        "head_sha": "fef2104e9a3dfef3ef192777d3e720fdf36c0d46",
+        "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/48765260109",
+        "id": 48765260109,
+        "name": "ci",
+        "run_attempt": 1,
+        "status": "completed",
+        "updated_at": "2026-12-11T10:42:39Z"
+      },
+      "jobs_response": {
+        "total_count": 7,
+        "jobs": [
+          {
+            "id": 149915213984,
+            "run_id": 48765260109,
+            "workflow_name": "ci",
+            "head_branch": "main",
+            "run_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/48765260109",
+            "run_attempt": 1,
+            "node_id": "CR_kwDOS9Y9lc8AAAAi56SgoA",
+            "head_sha": "fef2104e9a3dfef3ef192777d3e720fdf36c0d46",
+            "url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/jobs/149915213984",
+            "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/48765260109/job/149915213984",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-11T10:36:30Z",
+            "started_at": "2026-12-11T10:36:32Z",
+            "completed_at": "2026-12-11T10:38:47Z",
+            "name": "engine (pytest)",
+            "steps": [
+              {
+                "name": "Set up job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 1,
+                "started_at": "2026-12-11T10:36:33Z",
+                "completed_at": "2026-12-11T10:36:34Z"
+              },
+              {
+                "name": "Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 2,
+                "started_at": "2026-12-11T10:36:34Z",
+                "completed_at": "2026-12-11T10:36:41Z"
+              },
+              {
+                "name": "Run astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 3,
+                "started_at": "2026-12-11T10:36:41Z",
+                "completed_at": "2026-12-11T10:36:44Z"
+              },
+              {
+                "name": "pytest (live models require explicit opt-in)",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 4,
+                "started_at": "2026-12-11T10:36:44Z",
+                "completed_at": "2026-12-11T10:38:45Z"
+              },
+              {
+                "name": "Post Run astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 7,
+                "started_at": "2026-12-11T10:38:45Z",
+                "completed_at": "2026-12-11T10:38:45Z"
+              },
+              {
+                "name": "Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 8,
+                "started_at": "2026-12-11T10:38:45Z",
+                "completed_at": "2026-12-11T10:38:45Z"
+              },
+              {
+                "name": "Complete job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 9,
+                "started_at": "2026-12-11T10:38:45Z",
+                "completed_at": "2026-12-11T10:38:45Z"
+              }
+            ],
+            "check_run_url": "https://api.github.com/repos/AndreaMarro/ardesia/check-runs/149915213984",
+            "labels": [
+              "ubuntu-latest"
+            ],
+            "runner_id": 1000026197,
+            "runner_name": "GitHub Actions 1000026197",
+            "runner_group_id": 0,
+            "runner_group_name": "GitHub Actions"
+          },
+          {
+            "id": 149915214294,
+            "run_id": 48765260109,
+            "workflow_name": "ci",
+            "head_branch": "main",
+            "run_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/48765260109",
+            "run_attempt": 1,
+            "node_id": "CR_kwDOS9Y9lc8AAAAi56Sh1g",
+            "head_sha": "fef2104e9a3dfef3ef192777d3e720fdf36c0d46",
+            "url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/jobs/149915214294",
+            "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/48765260109/job/149915214294",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-11T10:36:30Z",
+            "started_at": "2026-12-11T10:36:33Z",
+            "completed_at": "2026-12-11T10:42:38Z",
+            "name": "web (typecheck + test + build)",
+            "steps": [
+              {
+                "name": "Set up job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 1,
+                "started_at": "2026-12-11T10:36:34Z",
+                "completed_at": "2026-12-11T10:36:35Z"
+              },
+              {
+                "name": "Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 2,
+                "started_at": "2026-12-11T10:36:35Z",
+                "completed_at": "2026-12-11T10:36:44Z"
+              },
+              {
+                "name": "E2E runner safety self-test (sentinel containers)",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 3,
+                "started_at": "2026-12-11T10:36:44Z",
+                "completed_at": "2026-12-11T10:36:44Z"
+              },
+              {
+                "name": "Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 4,
+                "started_at": "2026-12-11T10:36:44Z",
+                "completed_at": "2026-12-11T10:36:52Z"
+              },
+              {
+                "name": "Run npm ci --no-audit --no-fund",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 5,
+                "started_at": "2026-12-11T10:36:52Z",
+                "completed_at": "2026-12-11T10:36:56Z"
+              },
+              {
+                "name": "Run npm run typecheck:web",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 6,
+                "started_at": "2026-12-11T10:36:56Z",
+                "completed_at": "2026-12-11T10:37:09Z"
+              },
+              {
+                "name": "Run npm run test:web",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 7,
+                "started_at": "2026-12-11T10:37:09Z",
+                "completed_at": "2026-12-11T10:38:28Z"
+              },
+              {
+                "name": "Run npm run build:web",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 8,
+                "started_at": "2026-12-11T10:38:28Z",
+                "completed_at": "2026-12-11T10:38:42Z"
+              },
+              {
+                "name": "Public static build (all cases must match Core)",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 9,
+                "started_at": "2026-12-11T10:38:42Z",
+                "completed_at": "2026-12-11T10:38:56Z"
+              },
+              {
+                "name": "Install browser for the backend-free public preview",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 10,
+                "started_at": "2026-12-11T10:38:56Z",
+                "completed_at": "2026-12-11T10:39:21Z"
+              },
+              {
+                "name": "Public preview in a real browser, with no API",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 11,
+                "started_at": "2026-12-11T10:39:21Z",
+                "completed_at": "2026-12-11T10:39:35Z"
+              },
+              {
+                "name": "Run astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 12,
+                "started_at": "2026-12-11T10:39:35Z",
+                "completed_at": "2026-12-11T10:39:38Z"
+              },
+              {
+                "name": "Install the disposable Study API environment",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 13,
+                "started_at": "2026-12-11T10:39:38Z",
+                "completed_at": "2026-12-11T10:39:40Z"
+              },
+              {
+                "name": "Exact lesson, sources and student journey on the compiled merge tree",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 14,
+                "started_at": "2026-12-11T10:39:40Z",
+                "completed_at": "2026-12-11T10:40:43Z"
+              },
+              {
+                "name": "Build the ordinary Studio paired with Aula for the unified G0",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 15,
+                "started_at": "2026-12-11T10:40:43Z",
+                "completed_at": "2026-12-11T10:41:07Z"
+              },
+              {
+                "name": "Unified teacher and student G0, followed by PDF composition geometry",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 16,
+                "started_at": "2026-12-11T10:41:07Z",
+                "completed_at": "2026-12-11T10:41:52Z"
+              },
+              {
+                "name": "Integrated journey evidence",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 17,
+                "started_at": "2026-12-11T10:41:52Z",
+                "completed_at": "2026-12-11T10:41:54Z"
+              },
+              {
+                "name": "Teacher physics pathways in a real browser, on disposable SQLite",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 18,
+                "started_at": "2026-12-11T10:41:54Z",
+                "completed_at": "2026-12-11T10:42:10Z"
+              },
+              {
+                "name": "Teacher-path evidence on failure",
+                "status": "completed",
+                "conclusion": "skipped",
+                "number": 19,
+                "started_at": "2026-12-11T10:42:10Z",
+                "completed_at": "2026-12-11T10:42:10Z"
+              },
+              {
+                "name": "Independent study and science library on the current merge tree",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 20,
+                "started_at": "2026-12-11T10:42:10Z",
+                "completed_at": "2026-12-11T10:42:32Z"
+              },
+              {
+                "name": "Integrated consumer browser evidence",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 21,
+                "started_at": "2026-12-11T10:42:32Z",
+                "completed_at": "2026-12-11T10:42:34Z"
+              },
+              {
+                "name": "Post Run astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 40,
+                "started_at": "2026-12-11T10:42:34Z",
+                "completed_at": "2026-12-11T10:42:34Z"
+              },
+              {
+                "name": "Post Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 41,
+                "started_at": "2026-12-11T10:42:34Z",
+                "completed_at": "2026-12-11T10:42:35Z"
+              },
+              {
+                "name": "Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 42,
+                "started_at": "2026-12-11T10:42:35Z",
+                "completed_at": "2026-12-11T10:42:35Z"
+              },
+              {
+                "name": "Complete job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 43,
+                "started_at": "2026-12-11T10:42:35Z",
+                "completed_at": "2026-12-11T10:42:35Z"
+              }
+            ],
+            "check_run_url": "https://api.github.com/repos/AndreaMarro/ardesia/check-runs/149915214294",
+            "labels": [
+              "ubuntu-24.04"
+            ],
+            "runner_id": 1000026201,
+            "runner_name": "GitHub Actions 1000026201",
+            "runner_group_id": 0,
+            "runner_group_name": "GitHub Actions"
+          },
+          {
+            "id": 149915214309,
+            "run_id": 48765260109,
+            "workflow_name": "ci",
+            "head_branch": "main",
+            "run_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/48765260109",
+            "run_attempt": 1,
+            "node_id": "CR_kwDOS9Y9lc8AAAAi56Sh5Q",
+            "head_sha": "fef2104e9a3dfef3ef192777d3e720fdf36c0d46",
+            "url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/jobs/149915214309",
+            "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/48765260109/job/149915214309",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-11T10:36:30Z",
+            "started_at": "2026-12-11T10:36:32Z",
+            "completed_at": "2026-12-11T10:37:07Z",
+            "name": "study-mcp (official SDK stdio + HTTP)",
+            "steps": [
+              {
+                "name": "Set up job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 1,
+                "started_at": "2026-12-11T10:36:33Z",
+                "completed_at": "2026-12-11T10:36:33Z"
+              },
+              {
+                "name": "Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 2,
+                "started_at": "2026-12-11T10:36:33Z",
+                "completed_at": "2026-12-11T10:36:41Z"
+              },
+              {
+                "name": "Run astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 3,
+                "started_at": "2026-12-11T10:36:41Z",
+                "completed_at": "2026-12-11T10:36:43Z"
+              },
+              {
+                "name": "Install separate API and MCP environments",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 4,
+                "started_at": "2026-12-11T10:36:43Z",
+                "completed_at": "2026-12-11T10:36:45Z"
+              },
+              {
+                "name": "Read-only boundaries and actual official stdio to disposable Core",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 5,
+                "started_at": "2026-12-11T10:36:45Z",
+                "completed_at": "2026-12-11T10:37:06Z"
+              },
+              {
+                "name": "Post Run astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 9,
+                "started_at": "2026-12-11T10:37:06Z",
+                "completed_at": "2026-12-11T10:37:06Z"
+              },
+              {
+                "name": "Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 10,
+                "started_at": "2026-12-11T10:37:06Z",
+                "completed_at": "2026-12-11T10:37:06Z"
+              },
+              {
+                "name": "Complete job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 11,
+                "started_at": "2026-12-11T10:37:06Z",
+                "completed_at": "2026-12-11T10:37:06Z"
+              }
+            ],
+            "check_run_url": "https://api.github.com/repos/AndreaMarro/ardesia/check-runs/149915214309",
+            "labels": [
+              "ubuntu-latest"
+            ],
+            "runner_id": 1000026200,
+            "runner_name": "GitHub Actions 1000026200",
+            "runner_group_id": 0,
+            "runner_group_name": "GitHub Actions"
+          },
+          {
+            "id": 149915214327,
+            "run_id": 48765260109,
+            "workflow_name": "ci",
+            "head_branch": "main",
+            "run_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/48765260109",
+            "run_attempt": 1,
+            "node_id": "CR_kwDOS9Y9lc8AAAAi56Sh9w",
+            "head_sha": "fef2104e9a3dfef3ef192777d3e720fdf36c0d46",
+            "url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/jobs/149915214327",
+            "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/48765260109/job/149915214327",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-11T10:36:30Z",
+            "started_at": "2026-12-11T10:36:32Z",
+            "completed_at": "2026-12-11T10:37:33Z",
+            "name": "hygiene (NUL + secrets + boundary + whitespace)",
+            "steps": [
+              {
+                "name": "Set up job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 1,
+                "started_at": "2026-12-11T10:36:33Z",
+                "completed_at": "2026-12-11T10:36:33Z"
+              },
+              {
+                "name": "Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 2,
+                "started_at": "2026-12-11T10:36:33Z",
+                "completed_at": "2026-12-11T10:37:17Z"
+              },
+              {
+                "name": "NUL scan (tracked text files)",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 3,
+                "started_at": "2026-12-11T10:37:17Z",
+                "completed_at": "2026-12-11T10:37:17Z"
+              },
+              {
+                "name": "secret scan (high-confidence patterns)",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 4,
+                "started_at": "2026-12-11T10:37:17Z",
+                "completed_at": "2026-12-11T10:37:25Z"
+              },
+              {
+                "name": "secret scan tests",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 5,
+                "started_at": "2026-12-11T10:37:25Z",
+                "completed_at": "2026-12-11T10:37:25Z"
+              },
+              {
+                "name": "Removed plugin boundary (zero tolerance)",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 6,
+                "started_at": "2026-12-11T10:37:25Z",
+                "completed_at": "2026-12-11T10:37:26Z"
+              },
+              {
+                "name": "workflow trigger gate (copertura indipendente dalla base)",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 7,
+                "started_at": "2026-12-11T10:37:26Z",
+                "completed_at": "2026-12-11T10:37:26Z"
+              },
+              {
+                "name": "workflow trigger gate tests",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 8,
+                "started_at": "2026-12-11T10:37:26Z",
+                "completed_at": "2026-12-11T10:37:26Z"
+              },
+              {
+                "name": "doc claims gate (un documento non afferma cio' che il repo smentisce)",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 9,
+                "started_at": "2026-12-11T10:37:26Z",
+                "completed_at": "2026-12-11T10:37:27Z"
+              },
+              {
+                "name": "doc claims gate tests",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 10,
+                "started_at": "2026-12-11T10:37:27Z",
+                "completed_at": "2026-12-11T10:37:27Z"
+              },
+              {
+                "name": "Adopted source and artifact inventory contracts",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 11,
+                "started_at": "2026-12-11T10:37:27Z",
+                "completed_at": "2026-12-11T10:37:28Z"
+              },
+              {
+                "name": "Immutable question inbox QA contracts",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 12,
+                "started_at": "2026-12-11T10:37:28Z",
+                "completed_at": "2026-12-11T10:37:28Z"
+              },
+              {
+                "name": "Public candidate integrity and static upload contracts",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 13,
+                "started_at": "2026-12-11T10:37:28Z",
+                "completed_at": "2026-12-11T10:37:29Z"
+              },
+              {
+                "name": "project state — funzioni pure",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 14,
+                "started_at": "2026-12-11T10:37:29Z",
+                "completed_at": "2026-12-11T10:37:29Z"
+              },
+              {
+                "name": "project state — test",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 15,
+                "started_at": "2026-12-11T10:37:29Z",
+                "completed_at": "2026-12-11T10:37:29Z"
+              },
+              {
+                "name": "project state — legge il repo reale (offline)",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 16,
+                "started_at": "2026-12-11T10:37:29Z",
+                "completed_at": "2026-12-11T10:37:30Z"
+              },
+              {
+                "name": "project state — genera lo stato di QUESTO SHA",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 17,
+                "started_at": "2026-12-11T10:37:30Z",
+                "completed_at": "2026-12-11T10:37:30Z"
+              },
+              {
+                "name": "project state — pubblica l'artifact",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 18,
+                "started_at": "2026-12-11T10:37:30Z",
+                "completed_at": "2026-12-11T10:37:31Z"
+              },
+              {
+                "name": "whitespace errors (git diff --check)",
+                "status": "completed",
+                "conclusion": "skipped",
+                "number": 19,
+                "started_at": "2026-12-11T10:37:31Z",
+                "completed_at": "2026-12-11T10:37:31Z"
+              },
+              {
+                "name": "Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 38,
+                "started_at": "2026-12-11T10:37:31Z",
+                "completed_at": "2026-12-11T10:37:31Z"
+              },
+              {
+                "name": "Complete job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 39,
+                "started_at": "2026-12-11T10:37:31Z",
+                "completed_at": "2026-12-11T10:37:31Z"
+              }
+            ],
+            "check_run_url": "https://api.github.com/repos/AndreaMarro/ardesia/check-runs/149915214327",
+            "labels": [
+              "ubuntu-latest"
+            ],
+            "runner_id": 1000026198,
+            "runner_name": "GitHub Actions 1000026198",
+            "runner_group_id": 0,
+            "runner_group_name": "GitHub Actions"
+          },
+          {
+            "id": 149915214430,
+            "run_id": 48765260109,
+            "workflow_name": "ci",
+            "head_branch": "main",
+            "run_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/48765260109",
+            "run_attempt": 1,
+            "node_id": "CR_kwDOS9Y9lc8AAAAi56SiXg",
+            "head_sha": "fef2104e9a3dfef3ef192777d3e720fdf36c0d46",
+            "url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/jobs/149915214430",
+            "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/48765260109/job/149915214430",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-11T10:36:30Z",
+            "started_at": "2026-12-11T10:36:32Z",
+            "completed_at": "2026-12-11T10:39:35Z",
+            "name": "study-api (HTTP + shared Core)",
+            "steps": [
+              {
+                "name": "Set up job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 1,
+                "started_at": "2026-12-11T10:36:33Z",
+                "completed_at": "2026-12-11T10:36:34Z"
+              },
+              {
+                "name": "Initialize containers",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 2,
+                "started_at": "2026-12-11T10:36:34Z",
+                "completed_at": "2026-12-11T10:36:49Z"
+              },
+              {
+                "name": "Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 3,
+                "started_at": "2026-12-11T10:36:49Z",
+                "completed_at": "2026-12-11T10:36:54Z"
+              },
+              {
+                "name": "Run astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 4,
+                "started_at": "2026-12-11T10:36:54Z",
+                "completed_at": "2026-12-11T10:36:57Z"
+              },
+              {
+                "name": "HTTP and domain contracts (live Supabase skip explicit)",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 5,
+                "started_at": "2026-12-11T10:36:57Z",
+                "completed_at": "2026-12-11T10:39:29Z"
+              },
+              {
+                "name": "Local teaching artifact routes and data isolation",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 6,
+                "started_at": "2026-12-11T10:39:29Z",
+                "completed_at": "2026-12-11T10:39:31Z"
+              },
+              {
+                "name": "Post Run astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 10,
+                "started_at": "2026-12-11T10:39:31Z",
+                "completed_at": "2026-12-11T10:39:31Z"
+              },
+              {
+                "name": "Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 11,
+                "started_at": "2026-12-11T10:39:31Z",
+                "completed_at": "2026-12-11T10:39:31Z"
+              },
+              {
+                "name": "Stop containers",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 12,
+                "started_at": "2026-12-11T10:39:31Z",
+                "completed_at": "2026-12-11T10:39:31Z"
+              },
+              {
+                "name": "Complete job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 13,
+                "started_at": "2026-12-11T10:39:31Z",
+                "completed_at": "2026-12-11T10:39:32Z"
+              }
+            ],
+            "check_run_url": "https://api.github.com/repos/AndreaMarro/ardesia/check-runs/149915214430",
+            "labels": [
+              "ubuntu-latest"
+            ],
+            "runner_id": 1000026199,
+            "runner_name": "GitHub Actions 1000026199",
+            "runner_group_id": 0,
+            "runner_group_name": "GitHub Actions"
+          },
+          {
+            "id": 149915214431,
+            "run_id": 48765260109,
+            "workflow_name": "ci",
+            "head_branch": "main",
+            "run_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/48765260109",
+            "run_attempt": 1,
+            "node_id": "CR_kwDOS9Y9lc8AAAAi56SiXw",
+            "head_sha": "fef2104e9a3dfef3ef192777d3e720fdf36c0d46",
+            "url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/jobs/149915214431",
+            "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/48765260109/job/149915214431",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-11T10:36:30Z",
+            "started_at": "2026-12-11T10:36:32Z",
+            "completed_at": "2026-12-11T10:40:11Z",
+            "name": "studio (typecheck + test + build)",
+            "steps": [
+              {
+                "name": "Set up job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 1,
+                "started_at": "2026-12-11T10:36:33Z",
+                "completed_at": "2026-12-11T10:36:34Z"
+              },
+              {
+                "name": "Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 2,
+                "started_at": "2026-12-11T10:36:34Z",
+                "completed_at": "2026-12-11T10:36:41Z"
+              },
+              {
+                "name": "Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 3,
+                "started_at": "2026-12-11T10:36:41Z",
+                "completed_at": "2026-12-11T10:36:43Z"
+              },
+              {
+                "name": "Run npm ci --no-audit --no-fund",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 4,
+                "started_at": "2026-12-11T10:36:43Z",
+                "completed_at": "2026-12-11T10:36:52Z"
+              },
+              {
+                "name": "Run npm run typecheck",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 5,
+                "started_at": "2026-12-11T10:36:52Z",
+                "completed_at": "2026-12-11T10:37:05Z"
+              },
+              {
+                "name": "vitest (deterministic profile)",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 6,
+                "started_at": "2026-12-11T10:37:05Z",
+                "completed_at": "2026-12-11T10:39:30Z"
+              },
+              {
+                "name": "Install Chromium for real cross-tab audio revocation",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 7,
+                "started_at": "2026-12-11T10:39:30Z",
+                "completed_at": "2026-12-11T10:39:53Z"
+              },
+              {
+                "name": "Synthetic native audio — MediaRecorder, Web Locks and BroadcastChannel",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 8,
+                "started_at": "2026-12-11T10:39:53Z",
+                "completed_at": "2026-12-11T10:39:54Z"
+              },
+              {
+                "name": "Run npm run build",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 9,
+                "started_at": "2026-12-11T10:39:54Z",
+                "completed_at": "2026-12-11T10:40:09Z"
+              },
+              {
+                "name": "Post Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 17,
+                "started_at": "2026-12-11T10:40:09Z",
+                "completed_at": "2026-12-11T10:40:09Z"
+              },
+              {
+                "name": "Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 18,
+                "started_at": "2026-12-11T10:40:09Z",
+                "completed_at": "2026-12-11T10:40:09Z"
+              },
+              {
+                "name": "Complete job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 19,
+                "started_at": "2026-12-11T10:40:09Z",
+                "completed_at": "2026-12-11T10:40:09Z"
+              }
+            ],
+            "check_run_url": "https://api.github.com/repos/AndreaMarro/ardesia/check-runs/149915214431",
+            "labels": [
+              "ubuntu-24.04"
+            ],
+            "runner_id": 1000026202,
+            "runner_name": "GitHub Actions 1000026202",
+            "runner_group_id": 0,
+            "runner_group_name": "GitHub Actions"
+          },
+          {
+            "id": 149915214645,
+            "run_id": 48765260109,
+            "workflow_name": "ci",
+            "head_branch": "main",
+            "run_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/48765260109",
+            "run_attempt": 1,
+            "node_id": "CR_kwDOS9Y9lc8AAAAi56SjNQ",
+            "head_sha": "fef2104e9a3dfef3ef192777d3e720fdf36c0d46",
+            "url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/jobs/149915214645",
+            "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/48765260109/job/149915214645",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-11T10:36:30Z",
+            "started_at": "2026-12-11T10:36:32Z",
+            "completed_at": "2026-12-11T10:37:21Z",
+            "name": "e2e golden path (advisory)",
+            "steps": [
+              {
+                "name": "Set up job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 1,
+                "started_at": "2026-12-11T10:36:32Z",
+                "completed_at": "2026-12-11T10:36:33Z"
+              },
+              {
+                "name": "Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 2,
+                "started_at": "2026-12-11T10:36:33Z",
+                "completed_at": "2026-12-11T10:36:40Z"
+              },
+              {
+                "name": "Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 3,
+                "started_at": "2026-12-11T10:36:40Z",
+                "completed_at": "2026-12-11T10:36:41Z"
+              },
+              {
+                "name": "Run npm ci --no-audit --no-fund",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 4,
+                "started_at": "2026-12-11T10:36:41Z",
+                "completed_at": "2026-12-11T10:36:47Z"
+              },
+              {
+                "name": "Run npx playwright install --with-deps chromium",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 5,
+                "started_at": "2026-12-11T10:36:47Z",
+                "completed_at": "2026-12-11T10:37:07Z"
+              },
+              {
+                "name": "golden path (l'obiettivo, come exit code)",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 6,
+                "started_at": "2026-12-11T10:37:07Z",
+                "completed_at": "2026-12-11T10:37:19Z"
+              },
+              {
+                "name": "Run actions/upload-artifact@v4",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 7,
+                "started_at": "2026-12-11T10:37:19Z",
+                "completed_at": "2026-12-11T10:37:19Z"
+              },
+              {
+                "name": "Post Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 13,
+                "started_at": "2026-12-11T10:37:19Z",
+                "completed_at": "2026-12-11T10:37:19Z"
+              },
+              {
+                "name": "Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 14,
+                "started_at": "2026-12-11T10:37:19Z",
+                "completed_at": "2026-12-11T10:37:19Z"
+              },
+              {
+                "name": "Complete job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 15,
+                "started_at": "2026-12-11T10:37:19Z",
+                "completed_at": "2026-12-11T10:37:19Z"
+              }
+            ],
+            "check_run_url": "https://api.github.com/repos/AndreaMarro/ardesia/check-runs/149915214645",
+            "labels": [
+              "ubuntu-24.04"
+            ],
+            "runner_id": 1000026203,
+            "runner_name": "GitHub Actions 1000026203",
+            "runner_group_id": 0,
+            "runner_group_name": "GitHub Actions"
+          }
+        ]
+      }
+    },
+    "memory": {
+      "name": "memory",
+      "observed_from": "2026-12-11T11:37:58.436812+01:00",
+      "observed_until": "2026-12-11T11:37:59.288751+01:00",
+      "commands": [
+        [
+          "gh",
+          "api",
+          "repos/{owner}/{repo}/actions/runs/48765260079",
+          "--jq",
+          "{id,name,event,head_sha,status,conclusion,run_attempt,created_at,updated_at,html_url}"
+        ],
+        [
+          "gh",
+          "api",
+          "repos/{owner}/{repo}/actions/runs/48765260079/jobs?filter=latest&per_page=100"
+        ]
+      ],
+      "run": {
+        "conclusion": "success",
+        "created_at": "2026-12-11T10:36:30Z",
+        "event": "push",
+        "head_sha": "fef2104e9a3dfef3ef192777d3e720fdf36c0d46",
+        "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/48765260079",
+        "id": 48765260079,
+        "name": "CRIC memory",
+        "run_attempt": 1,
+        "status": "completed",
+        "updated_at": "2026-12-11T10:36:48Z"
+      },
+      "jobs_response": {
+        "total_count": 1,
+        "jobs": [
+          {
+            "id": 149915213533,
+            "run_id": 48765260079,
+            "workflow_name": "CRIC memory",
+            "head_branch": "main",
+            "run_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/48765260079",
+            "run_attempt": 1,
+            "node_id": "CR_kwDOS9Y9lc8AAAAi56Se3Q",
+            "head_sha": "fef2104e9a3dfef3ef192777d3e720fdf36c0d46",
+            "url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/jobs/149915213533",
+            "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/48765260079/job/149915213533",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-11T10:36:30Z",
+            "started_at": "2026-12-11T10:36:32Z",
+            "completed_at": "2026-12-11T10:36:46Z",
+            "name": "CRIC memory (schema + links + generated views)",
+            "steps": [
+              {
+                "name": "Set up job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 1,
+                "started_at": "2026-12-11T10:36:33Z",
+                "completed_at": "2026-12-11T10:36:33Z"
+              },
+              {
+                "name": "Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 2,
+                "started_at": "2026-12-11T10:36:33Z",
+                "completed_at": "2026-12-11T10:36:40Z"
+              },
+              {
+                "name": "Validate memory and deterministic projections",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 3,
+                "started_at": "2026-12-11T10:36:40Z",
+                "completed_at": "2026-12-11T10:36:40Z"
+              },
+              {
+                "name": "Check local links and anchors",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 4,
+                "started_at": "2026-12-11T10:36:40Z",
+                "completed_at": "2026-12-11T10:36:43Z"
+              },
+              {
+                "name": "Test failure cases and retrieval",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 5,
+                "started_at": "2026-12-11T10:36:43Z",
+                "completed_at": "2026-12-11T10:36:44Z"
+              },
+              {
+                "name": "Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 10,
+                "started_at": "2026-12-11T10:36:44Z",
+                "completed_at": "2026-12-11T10:36:44Z"
+              },
+              {
+                "name": "Complete job",
+                "status": "completed",
+                "conclusion": "success",
+                "number": 11,
+                "started_at": "2026-12-11T10:36:44Z",
+                "completed_at": "2026-12-11T10:36:44Z"
+              }
+            ],
+            "check_run_url": "https://api.github.com/repos/AndreaMarro/ardesia/check-runs/149915213533",
+            "labels": [
+              "ubuntu-24.04"
+            ],
+            "runner_id": 1000026196,
+            "runner_name": "GitHub Actions 1000026196",
+            "runner_group_id": 0,
+            "runner_group_name": "GitHub Actions"
+          }
+        ]
+      }
+    }
+  },
+  "observations": [
+    {
+      "observed_at": "2026-12-11T11:37:59.451540+01:00",
+      "poll": 1,
+      "runs": [
+        {
+          "name": "ci",
+          "id": 48765260109,
+          "head_sha": "fef2104e9a3dfef3ef192777d3e720fdf36c0d46",
+          "status": "in_progress",
+          "conclusion": null,
+          "run_attempt": 1,
+          "jobs": [
+            {
+              "id": 149915213984,
+              "name": "engine (pytest)",
+              "status": "in_progress",
+              "conclusion": null,
+              "completed_at": null
+            },
+            {
+              "id": 149915214294,
+              "name": "web (typecheck + test + build)",
+              "status": "in_progress",
+              "conclusion": null,
+              "completed_at": null
+            },
+            {
+              "id": 149915214309,
+              "name": "study-mcp (official SDK stdio + HTTP)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:37:07Z"
+            },
+            {
+              "id": 149915214327,
+              "name": "hygiene (NUL + secrets + boundary + whitespace)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:37:33Z"
+            },
+            {
+              "id": 149915214430,
+              "name": "study-api (HTTP + shared Core)",
+              "status": "in_progress",
+              "conclusion": null,
+              "completed_at": null
+            },
+            {
+              "id": 149915214431,
+              "name": "studio (typecheck + test + build)",
+              "status": "in_progress",
+              "conclusion": null,
+              "completed_at": null
+            },
+            {
+              "id": 149915214645,
+              "name": "e2e golden path (advisory)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:37:21Z"
+            }
+          ]
+        },
+        {
+          "name": "memory",
+          "id": 48765260079,
+          "head_sha": "fef2104e9a3dfef3ef192777d3e720fdf36c0d46",
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1,
+          "jobs": [
+            {
+              "id": 149915213533,
+              "name": "CRIC memory (schema + links + generated views)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:36:46Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "observed_at": "2026-12-11T11:38:35.443524+01:00",
+      "poll": 2,
+      "runs": [
+        {
+          "name": "ci",
+          "id": 48765260109,
+          "head_sha": "fef2104e9a3dfef3ef192777d3e720fdf36c0d46",
+          "status": "in_progress",
+          "conclusion": null,
+          "run_attempt": 1,
+          "jobs": [
+            {
+              "id": 149915213984,
+              "name": "engine (pytest)",
+              "status": "in_progress",
+              "conclusion": null,
+              "completed_at": null
+            },
+            {
+              "id": 149915214294,
+              "name": "web (typecheck + test + build)",
+              "status": "in_progress",
+              "conclusion": null,
+              "completed_at": null
+            },
+            {
+              "id": 149915214309,
+              "name": "study-mcp (official SDK stdio + HTTP)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:37:07Z"
+            },
+            {
+              "id": 149915214327,
+              "name": "hygiene (NUL + secrets + boundary + whitespace)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:37:33Z"
+            },
+            {
+              "id": 149915214430,
+              "name": "study-api (HTTP + shared Core)",
+              "status": "in_progress",
+              "conclusion": null,
+              "completed_at": null
+            },
+            {
+              "id": 149915214431,
+              "name": "studio (typecheck + test + build)",
+              "status": "in_progress",
+              "conclusion": null,
+              "completed_at": null
+            },
+            {
+              "id": 149915214645,
+              "name": "e2e golden path (advisory)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:37:21Z"
+            }
+          ]
+        },
+        {
+          "name": "memory",
+          "id": 48765260079,
+          "head_sha": "fef2104e9a3dfef3ef192777d3e720fdf36c0d46",
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1,
+          "jobs": [
+            {
+              "id": 149915213533,
+              "name": "CRIC memory (schema + links + generated views)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:36:46Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "observed_at": "2026-12-11T11:39:11.399788+01:00",
+      "poll": 3,
+      "runs": [
+        {
+          "name": "ci",
+          "id": 48765260109,
+          "head_sha": "fef2104e9a3dfef3ef192777d3e720fdf36c0d46",
+          "status": "in_progress",
+          "conclusion": null,
+          "run_attempt": 1,
+          "jobs": [
+            {
+              "id": 149915213984,
+              "name": "engine (pytest)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:38:47Z"
+            },
+            {
+              "id": 149915214294,
+              "name": "web (typecheck + test + build)",
+              "status": "in_progress",
+              "conclusion": null,
+              "completed_at": null
+            },
+            {
+              "id": 149915214309,
+              "name": "study-mcp (official SDK stdio + HTTP)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:37:07Z"
+            },
+            {
+              "id": 149915214327,
+              "name": "hygiene (NUL + secrets + boundary + whitespace)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:37:33Z"
+            },
+            {
+              "id": 149915214430,
+              "name": "study-api (HTTP + shared Core)",
+              "status": "in_progress",
+              "conclusion": null,
+              "completed_at": null
+            },
+            {
+              "id": 149915214431,
+              "name": "studio (typecheck + test + build)",
+              "status": "in_progress",
+              "conclusion": null,
+              "completed_at": null
+            },
+            {
+              "id": 149915214645,
+              "name": "e2e golden path (advisory)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:37:21Z"
+            }
+          ]
+        },
+        {
+          "name": "memory",
+          "id": 48765260079,
+          "head_sha": "fef2104e9a3dfef3ef192777d3e720fdf36c0d46",
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1,
+          "jobs": [
+            {
+              "id": 149915213533,
+              "name": "CRIC memory (schema + links + generated views)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:36:46Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "observed_at": "2026-12-11T11:39:48.490905+01:00",
+      "poll": 4,
+      "runs": [
+        {
+          "name": "ci",
+          "id": 48765260109,
+          "head_sha": "fef2104e9a3dfef3ef192777d3e720fdf36c0d46",
+          "status": "in_progress",
+          "conclusion": null,
+          "run_attempt": 1,
+          "jobs": [
+            {
+              "id": 149915213984,
+              "name": "engine (pytest)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:38:47Z"
+            },
+            {
+              "id": 149915214294,
+              "name": "web (typecheck + test + build)",
+              "status": "in_progress",
+              "conclusion": null,
+              "completed_at": null
+            },
+            {
+              "id": 149915214309,
+              "name": "study-mcp (official SDK stdio + HTTP)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:37:07Z"
+            },
+            {
+              "id": 149915214327,
+              "name": "hygiene (NUL + secrets + boundary + whitespace)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:37:33Z"
+            },
+            {
+              "id": 149915214430,
+              "name": "study-api (HTTP + shared Core)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:39:35Z"
+            },
+            {
+              "id": 149915214431,
+              "name": "studio (typecheck + test + build)",
+              "status": "in_progress",
+              "conclusion": null,
+              "completed_at": null
+            },
+            {
+              "id": 149915214645,
+              "name": "e2e golden path (advisory)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:37:21Z"
+            }
+          ]
+        },
+        {
+          "name": "memory",
+          "id": 48765260079,
+          "head_sha": "fef2104e9a3dfef3ef192777d3e720fdf36c0d46",
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1,
+          "jobs": [
+            {
+              "id": 149915213533,
+              "name": "CRIC memory (schema + links + generated views)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:36:46Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "observed_at": "2026-12-11T11:40:24.525251+01:00",
+      "poll": 5,
+      "runs": [
+        {
+          "name": "ci",
+          "id": 48765260109,
+          "head_sha": "fef2104e9a3dfef3ef192777d3e720fdf36c0d46",
+          "status": "in_progress",
+          "conclusion": null,
+          "run_attempt": 1,
+          "jobs": [
+            {
+              "id": 149915213984,
+              "name": "engine (pytest)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:38:47Z"
+            },
+            {
+              "id": 149915214294,
+              "name": "web (typecheck + test + build)",
+              "status": "in_progress",
+              "conclusion": null,
+              "completed_at": null
+            },
+            {
+              "id": 149915214309,
+              "name": "study-mcp (official SDK stdio + HTTP)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:37:07Z"
+            },
+            {
+              "id": 149915214327,
+              "name": "hygiene (NUL + secrets + boundary + whitespace)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:37:33Z"
+            },
+            {
+              "id": 149915214430,
+              "name": "study-api (HTTP + shared Core)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:39:35Z"
+            },
+            {
+              "id": 149915214431,
+              "name": "studio (typecheck + test + build)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:40:11Z"
+            },
+            {
+              "id": 149915214645,
+              "name": "e2e golden path (advisory)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:37:21Z"
+            }
+          ]
+        },
+        {
+          "name": "memory",
+          "id": 48765260079,
+          "head_sha": "fef2104e9a3dfef3ef192777d3e720fdf36c0d46",
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1,
+          "jobs": [
+            {
+              "id": 149915213533,
+              "name": "CRIC memory (schema + links + generated views)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:36:46Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "observed_at": "2026-12-11T11:41:00.563434+01:00",
+      "poll": 6,
+      "runs": [
+        {
+          "name": "ci",
+          "id": 48765260109,
+          "head_sha": "fef2104e9a3dfef3ef192777d3e720fdf36c0d46",
+          "status": "in_progress",
+          "conclusion": null,
+          "run_attempt": 1,
+          "jobs": [
+            {
+              "id": 149915213984,
+              "name": "engine (pytest)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:38:47Z"
+            },
+            {
+              "id": 149915214294,
+              "name": "web (typecheck + test + build)",
+              "status": "in_progress",
+              "conclusion": null,
+              "completed_at": null
+            },
+            {
+              "id": 149915214309,
+              "name": "study-mcp (official SDK stdio + HTTP)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:37:07Z"
+            },
+            {
+              "id": 149915214327,
+              "name": "hygiene (NUL + secrets + boundary + whitespace)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:37:33Z"
+            },
+            {
+              "id": 149915214430,
+              "name": "study-api (HTTP + shared Core)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:39:35Z"
+            },
+            {
+              "id": 149915214431,
+              "name": "studio (typecheck + test + build)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:40:11Z"
+            },
+            {
+              "id": 149915214645,
+              "name": "e2e golden path (advisory)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:37:21Z"
+            }
+          ]
+        },
+        {
+          "name": "memory",
+          "id": 48765260079,
+          "head_sha": "fef2104e9a3dfef3ef192777d3e720fdf36c0d46",
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1,
+          "jobs": [
+            {
+              "id": 149915213533,
+              "name": "CRIC memory (schema + links + generated views)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:36:46Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "observed_at": "2026-12-11T11:41:36.529294+01:00",
+      "poll": 7,
+      "runs": [
+        {
+          "name": "ci",
+          "id": 48765260109,
+          "head_sha": "fef2104e9a3dfef3ef192777d3e720fdf36c0d46",
+          "status": "in_progress",
+          "conclusion": null,
+          "run_attempt": 1,
+          "jobs": [
+            {
+              "id": 149915213984,
+              "name": "engine (pytest)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:38:47Z"
+            },
+            {
+              "id": 149915214294,
+              "name": "web (typecheck + test + build)",
+              "status": "in_progress",
+              "conclusion": null,
+              "completed_at": null
+            },
+            {
+              "id": 149915214309,
+              "name": "study-mcp (official SDK stdio + HTTP)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:37:07Z"
+            },
+            {
+              "id": 149915214327,
+              "name": "hygiene (NUL + secrets + boundary + whitespace)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:37:33Z"
+            },
+            {
+              "id": 149915214430,
+              "name": "study-api (HTTP + shared Core)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:39:35Z"
+            },
+            {
+              "id": 149915214431,
+              "name": "studio (typecheck + test + build)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:40:11Z"
+            },
+            {
+              "id": 149915214645,
+              "name": "e2e golden path (advisory)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:37:21Z"
+            }
+          ]
+        },
+        {
+          "name": "memory",
+          "id": 48765260079,
+          "head_sha": "fef2104e9a3dfef3ef192777d3e720fdf36c0d46",
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1,
+          "jobs": [
+            {
+              "id": 149915213533,
+              "name": "CRIC memory (schema + links + generated views)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:36:46Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "observed_at": "2026-12-11T11:42:12.497367+01:00",
+      "poll": 8,
+      "runs": [
+        {
+          "name": "ci",
+          "id": 48765260109,
+          "head_sha": "fef2104e9a3dfef3ef192777d3e720fdf36c0d46",
+          "status": "in_progress",
+          "conclusion": null,
+          "run_attempt": 1,
+          "jobs": [
+            {
+              "id": 149915213984,
+              "name": "engine (pytest)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:38:47Z"
+            },
+            {
+              "id": 149915214294,
+              "name": "web (typecheck + test + build)",
+              "status": "in_progress",
+              "conclusion": null,
+              "completed_at": null
+            },
+            {
+              "id": 149915214309,
+              "name": "study-mcp (official SDK stdio + HTTP)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:37:07Z"
+            },
+            {
+              "id": 149915214327,
+              "name": "hygiene (NUL + secrets + boundary + whitespace)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:37:33Z"
+            },
+            {
+              "id": 149915214430,
+              "name": "study-api (HTTP + shared Core)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:39:35Z"
+            },
+            {
+              "id": 149915214431,
+              "name": "studio (typecheck + test + build)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:40:11Z"
+            },
+            {
+              "id": 149915214645,
+              "name": "e2e golden path (advisory)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:37:21Z"
+            }
+          ]
+        },
+        {
+          "name": "memory",
+          "id": 48765260079,
+          "head_sha": "fef2104e9a3dfef3ef192777d3e720fdf36c0d46",
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1,
+          "jobs": [
+            {
+              "id": 149915213533,
+              "name": "CRIC memory (schema + links + generated views)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:36:46Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "observed_at": "2026-12-11T11:42:48.699888+01:00",
+      "poll": 9,
+      "runs": [
+        {
+          "name": "ci",
+          "id": 48765260109,
+          "head_sha": "fef2104e9a3dfef3ef192777d3e720fdf36c0d46",
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1,
+          "jobs": [
+            {
+              "id": 149915213984,
+              "name": "engine (pytest)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:38:47Z"
+            },
+            {
+              "id": 149915214294,
+              "name": "web (typecheck + test + build)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:42:38Z"
+            },
+            {
+              "id": 149915214309,
+              "name": "study-mcp (official SDK stdio + HTTP)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:37:07Z"
+            },
+            {
+              "id": 149915214327,
+              "name": "hygiene (NUL + secrets + boundary + whitespace)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:37:33Z"
+            },
+            {
+              "id": 149915214430,
+              "name": "study-api (HTTP + shared Core)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:39:35Z"
+            },
+            {
+              "id": 149915214431,
+              "name": "studio (typecheck + test + build)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:40:11Z"
+            },
+            {
+              "id": 149915214645,
+              "name": "e2e golden path (advisory)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:37:21Z"
+            }
+          ]
+        },
+        {
+          "name": "memory",
+          "id": 48765260079,
+          "head_sha": "fef2104e9a3dfef3ef192777d3e720fdf36c0d46",
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1,
+          "jobs": [
+            {
+              "id": 149915213533,
+              "name": "CRIC memory (schema + links + generated views)",
+              "status": "completed",
+              "conclusion": "success",
+              "completed_at": "2026-12-11T10:36:46Z"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "read_errors": [],
+  "mutations_performed": false,
+  "product_tests_executed_by_observer": false
+}

@@ -1,0 +1,20 @@
+{
+  "target": "https://quaderni-ardesia-cric.vercel.app/studente.html#quaderno/esempio",
+  "allowedMethods": [
+    "GET",
+    "HEAD"
+  ],
+  "allowedOrigins": [
+    "https://quaderni-ardesia-cric.vercel.app"
+  ],
+  "steps": [
+    "Open exact public sample route in a new empty browser context",
+    "Wait for diary heading and time arrow",
+    "Read date/topic controls and capture open book",
+    "Advance one date with the day arrow",
+    "Open guest Today and follow the existing diary-sample link",
+    "Close isolated browser"
+  ],
+  "sourceRuntime": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+  "nonGetRequests": "aborted before transmission"
+}

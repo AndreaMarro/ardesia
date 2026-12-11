@@ -1,0 +1,1129 @@
+{
+  "observedAt": "2026-12-11T11:48:25.132933+01:00",
+  "status": "PASS",
+  "scope": "Static candidate validation; not authenticated use or public deployment",
+  "files": 27,
+  "htmlPages": 9,
+  "changedFiles": [
+    "diario/index.html",
+    "index.html"
+  ],
+  "unchangedFiles": 25,
+  "entries": {
+    "index.html": 1,
+    "diario/index.html": 1
+  },
+  "existingTextPreserved": true,
+  "legacy409PolicyReplay": {
+    "source": "../offerta-20261211/verify_static.py",
+    "sourceSHA256": "40dd7f59751d92e6b47c79859bdccd858e535e15045628c21aad944a741f258e",
+    "scope": "Exact original host predicate; full historical 39-file verification not reexecuted",
+    "statusOnCandidate": "FAIL",
+    "failures": [
+      {
+        "from": "index.html",
+        "to": "https://quaderni-ardesia-cric.vercel.app/studente.html#quaderno/esempio",
+        "reason": "full student-app link"
+      },
+      {
+        "from": "diario/index.html",
+        "to": "https://quaderni-ardesia-cric.vercel.app/studente.html#quaderno/esempio",
+        "reason": "full student-app link"
+      }
+    ],
+    "requirementChange": "The confirmed two-page synthetic diary is now explicitly reachable only through the exact public example URL in two existing pages."
+  },
+  "localReferences": [
+    {
+      "from": "index.html",
+      "to": "/assets/segno.svg"
+    },
+    {
+      "from": "index.html",
+      "to": "/assets/edizione.css"
+    },
+    {
+      "from": "index.html",
+      "to": "/assets/offerta.css"
+    },
+    {
+      "from": "index.html",
+      "to": "#contenuto"
+    },
+    {
+      "from": "index.html",
+      "to": "/"
+    },
+    {
+      "from": "index.html",
+      "to": "/assets/segno.svg"
+    },
+    {
+      "from": "index.html",
+      "to": "/#programma"
+    },
+    {
+      "from": "index.html",
+      "to": "/#libro"
+    },
+    {
+      "from": "index.html",
+      "to": "/diario/"
+    },
+    {
+      "from": "index.html",
+      "to": "/#recensioni"
+    },
+    {
+      "from": "index.html",
+      "to": "/assets/andrea-marro.webp"
+    },
+    {
+      "from": "index.html",
+      "to": "#programma"
+    },
+    {
+      "from": "index.html",
+      "to": "#libro"
+    },
+    {
+      "from": "index.html",
+      "to": "#libro"
+    },
+    {
+      "from": "index.html",
+      "to": "/assets/estratto-pagina-73.webp"
+    },
+    {
+      "from": "index.html",
+      "to": "/assets/copertina.webp"
+    },
+    {
+      "from": "index.html",
+      "to": "/prove/c1/"
+    },
+    {
+      "from": "index.html",
+      "to": "/prove/c2/"
+    },
+    {
+      "from": "index.html",
+      "to": "/prove/c3/"
+    },
+    {
+      "from": "index.html",
+      "to": "/prove/c4/"
+    },
+    {
+      "from": "index.html",
+      "to": "/prove/c5/"
+    },
+    {
+      "from": "index.html",
+      "to": "/prove/c6/"
+    },
+    {
+      "from": "index.html",
+      "to": "/prove/c1/"
+    },
+    {
+      "from": "index.html",
+      "to": "/prove/c4/"
+    },
+    {
+      "from": "index.html",
+      "to": "/diario/"
+    },
+    {
+      "from": "index.html",
+      "to": "/assets/estratto-1.png"
+    },
+    {
+      "from": "index.html",
+      "to": "/estratto-fluidi.pdf#page=1"
+    },
+    {
+      "from": "index.html",
+      "to": "/assets/estratto-2.png"
+    },
+    {
+      "from": "index.html",
+      "to": "/estratto-fluidi.pdf#page=2"
+    },
+    {
+      "from": "index.html",
+      "to": "/assets/estratto-3.png"
+    },
+    {
+      "from": "index.html",
+      "to": "/estratto-fluidi.pdf#page=3"
+    },
+    {
+      "from": "index.html",
+      "to": "/assets/copertina.webp"
+    },
+    {
+      "from": "index.html",
+      "to": "/estratto-fluidi.pdf"
+    },
+    {
+      "from": "index.html",
+      "to": "/prove/c2/"
+    },
+    {
+      "from": "index.html",
+      "to": "/materiali/#fonti"
+    },
+    {
+      "from": "index.html",
+      "to": "/estratto-fluidi.pdf#page=1"
+    },
+    {
+      "from": "index.html",
+      "to": "/estratto-fluidi.pdf#page=2"
+    },
+    {
+      "from": "index.html",
+      "to": "/estratto-fluidi.pdf#page=3"
+    },
+    {
+      "from": "index.html",
+      "to": "/diario/"
+    },
+    {
+      "from": "index.html",
+      "to": "/media/diario-mobile.webp"
+    },
+    {
+      "from": "index.html",
+      "to": "/media/diario-desktop.webp"
+    },
+    {
+      "from": "index.html",
+      "to": "/materiali/"
+    },
+    {
+      "from": "index.html",
+      "to": "/assets/andrea-marro.webp"
+    },
+    {
+      "from": "index.html",
+      "to": "#programma"
+    },
+    {
+      "from": "index.html",
+      "to": "/#programma"
+    },
+    {
+      "from": "index.html",
+      "to": "/materiali/"
+    },
+    {
+      "from": "index.html",
+      "to": "#contenuto"
+    },
+    {
+      "from": "index.html",
+      "to": "/assets/anteprima.js"
+    },
+    {
+      "from": "index.html",
+      "to": "/assets/offerta.js"
+    },
+    {
+      "from": "materiali/index.html",
+      "to": "/assets/segno.svg"
+    },
+    {
+      "from": "materiali/index.html",
+      "to": "/assets/edizione.css"
+    },
+    {
+      "from": "materiali/index.html",
+      "to": "/assets/offerta.css"
+    },
+    {
+      "from": "materiali/index.html",
+      "to": "#contenuto"
+    },
+    {
+      "from": "materiali/index.html",
+      "to": "/"
+    },
+    {
+      "from": "materiali/index.html",
+      "to": "/assets/segno.svg"
+    },
+    {
+      "from": "materiali/index.html",
+      "to": "/#programma"
+    },
+    {
+      "from": "materiali/index.html",
+      "to": "/#libro"
+    },
+    {
+      "from": "materiali/index.html",
+      "to": "/diario/"
+    },
+    {
+      "from": "materiali/index.html",
+      "to": "/#recensioni"
+    },
+    {
+      "from": "materiali/index.html",
+      "to": "/#notebook"
+    },
+    {
+      "from": "materiali/index.html",
+      "to": "/estratto-fluidi.pdf"
+    },
+    {
+      "from": "materiali/index.html",
+      "to": "/#libro"
+    },
+    {
+      "from": "materiali/index.html",
+      "to": "/#programma"
+    },
+    {
+      "from": "materiali/index.html",
+      "to": "#fonti"
+    },
+    {
+      "from": "materiali/index.html",
+      "to": "/diario/"
+    },
+    {
+      "from": "materiali/index.html",
+      "to": "/#programma"
+    },
+    {
+      "from": "materiali/index.html",
+      "to": "/materiali/"
+    },
+    {
+      "from": "materiali/index.html",
+      "to": "#contenuto"
+    },
+    {
+      "from": "materiali/index.html",
+      "to": "/assets/anteprima.js"
+    },
+    {
+      "from": "materiali/index.html",
+      "to": "/assets/offerta.js"
+    },
+    {
+      "from": "diario/index.html",
+      "to": "/assets/segno.svg"
+    },
+    {
+      "from": "diario/index.html",
+      "to": "/assets/edizione.css"
+    },
+    {
+      "from": "diario/index.html",
+      "to": "/assets/offerta.css"
+    },
+    {
+      "from": "diario/index.html",
+      "to": "#contenuto"
+    },
+    {
+      "from": "diario/index.html",
+      "to": "/"
+    },
+    {
+      "from": "diario/index.html",
+      "to": "/assets/segno.svg"
+    },
+    {
+      "from": "diario/index.html",
+      "to": "/#programma"
+    },
+    {
+      "from": "diario/index.html",
+      "to": "/#libro"
+    },
+    {
+      "from": "diario/index.html",
+      "to": "/diario/"
+    },
+    {
+      "from": "diario/index.html",
+      "to": "/#recensioni"
+    },
+    {
+      "from": "diario/index.html",
+      "to": "/#programma"
+    },
+    {
+      "from": "diario/index.html",
+      "to": "#esempio"
+    },
+    {
+      "from": "diario/index.html",
+      "to": "/prove/c2/"
+    },
+    {
+      "from": "diario/index.html",
+      "to": "/#c2"
+    },
+    {
+      "from": "diario/index.html",
+      "to": "/#programma"
+    },
+    {
+      "from": "diario/index.html",
+      "to": "/materiali/"
+    },
+    {
+      "from": "diario/index.html",
+      "to": "#contenuto"
+    },
+    {
+      "from": "diario/index.html",
+      "to": "/assets/anteprima.js"
+    },
+    {
+      "from": "diario/index.html",
+      "to": "/assets/offerta.js"
+    },
+    {
+      "from": "prove/c1/index.html",
+      "to": "/assets/segno.svg"
+    },
+    {
+      "from": "prove/c1/index.html",
+      "to": "/assets/edizione.css"
+    },
+    {
+      "from": "prove/c1/index.html",
+      "to": "/assets/offerta.css"
+    },
+    {
+      "from": "prove/c1/index.html",
+      "to": "#contenuto"
+    },
+    {
+      "from": "prove/c1/index.html",
+      "to": "/"
+    },
+    {
+      "from": "prove/c1/index.html",
+      "to": "/assets/segno.svg"
+    },
+    {
+      "from": "prove/c1/index.html",
+      "to": "/#programma"
+    },
+    {
+      "from": "prove/c1/index.html",
+      "to": "/#libro"
+    },
+    {
+      "from": "prove/c1/index.html",
+      "to": "/diario/"
+    },
+    {
+      "from": "prove/c1/index.html",
+      "to": "/#recensioni"
+    },
+    {
+      "from": "prove/c1/index.html",
+      "to": "/#c1"
+    },
+    {
+      "from": "prove/c1/index.html",
+      "to": "/#programma"
+    },
+    {
+      "from": "prove/c1/index.html",
+      "to": "/prove/c2/"
+    },
+    {
+      "from": "prove/c1/index.html",
+      "to": "/#libro"
+    },
+    {
+      "from": "prove/c1/index.html",
+      "to": "/#programma"
+    },
+    {
+      "from": "prove/c1/index.html",
+      "to": "/materiali/"
+    },
+    {
+      "from": "prove/c1/index.html",
+      "to": "#contenuto"
+    },
+    {
+      "from": "prove/c1/index.html",
+      "to": "/assets/anteprima.js"
+    },
+    {
+      "from": "prove/c1/index.html",
+      "to": "/assets/offerta.js"
+    },
+    {
+      "from": "prove/c6/index.html",
+      "to": "/assets/segno.svg"
+    },
+    {
+      "from": "prove/c6/index.html",
+      "to": "/assets/edizione.css"
+    },
+    {
+      "from": "prove/c6/index.html",
+      "to": "/assets/offerta.css"
+    },
+    {
+      "from": "prove/c6/index.html",
+      "to": "#contenuto"
+    },
+    {
+      "from": "prove/c6/index.html",
+      "to": "/"
+    },
+    {
+      "from": "prove/c6/index.html",
+      "to": "/assets/segno.svg"
+    },
+    {
+      "from": "prove/c6/index.html",
+      "to": "/#programma"
+    },
+    {
+      "from": "prove/c6/index.html",
+      "to": "/#libro"
+    },
+    {
+      "from": "prove/c6/index.html",
+      "to": "/diario/"
+    },
+    {
+      "from": "prove/c6/index.html",
+      "to": "/#recensioni"
+    },
+    {
+      "from": "prove/c6/index.html",
+      "to": "/#c6"
+    },
+    {
+      "from": "prove/c6/index.html",
+      "to": "/#programma"
+    },
+    {
+      "from": "prove/c6/index.html",
+      "to": "/prove/c1/"
+    },
+    {
+      "from": "prove/c6/index.html",
+      "to": "/#libro"
+    },
+    {
+      "from": "prove/c6/index.html",
+      "to": "/#programma"
+    },
+    {
+      "from": "prove/c6/index.html",
+      "to": "/materiali/"
+    },
+    {
+      "from": "prove/c6/index.html",
+      "to": "#contenuto"
+    },
+    {
+      "from": "prove/c6/index.html",
+      "to": "/assets/anteprima.js"
+    },
+    {
+      "from": "prove/c6/index.html",
+      "to": "/assets/offerta.js"
+    },
+    {
+      "from": "prove/c3/index.html",
+      "to": "/assets/segno.svg"
+    },
+    {
+      "from": "prove/c3/index.html",
+      "to": "/assets/edizione.css"
+    },
+    {
+      "from": "prove/c3/index.html",
+      "to": "/assets/offerta.css"
+    },
+    {
+      "from": "prove/c3/index.html",
+      "to": "#contenuto"
+    },
+    {
+      "from": "prove/c3/index.html",
+      "to": "/"
+    },
+    {
+      "from": "prove/c3/index.html",
+      "to": "/assets/segno.svg"
+    },
+    {
+      "from": "prove/c3/index.html",
+      "to": "/#programma"
+    },
+    {
+      "from": "prove/c3/index.html",
+      "to": "/#libro"
+    },
+    {
+      "from": "prove/c3/index.html",
+      "to": "/diario/"
+    },
+    {
+      "from": "prove/c3/index.html",
+      "to": "/#recensioni"
+    },
+    {
+      "from": "prove/c3/index.html",
+      "to": "/#c3"
+    },
+    {
+      "from": "prove/c3/index.html",
+      "to": "/#programma"
+    },
+    {
+      "from": "prove/c3/index.html",
+      "to": "/prove/c4/"
+    },
+    {
+      "from": "prove/c3/index.html",
+      "to": "/#libro"
+    },
+    {
+      "from": "prove/c3/index.html",
+      "to": "/#programma"
+    },
+    {
+      "from": "prove/c3/index.html",
+      "to": "/materiali/"
+    },
+    {
+      "from": "prove/c3/index.html",
+      "to": "#contenuto"
+    },
+    {
+      "from": "prove/c3/index.html",
+      "to": "/assets/anteprima.js"
+    },
+    {
+      "from": "prove/c3/index.html",
+      "to": "/assets/offerta.js"
+    },
+    {
+      "from": "prove/c4/index.html",
+      "to": "/assets/segno.svg"
+    },
+    {
+      "from": "prove/c4/index.html",
+      "to": "/assets/edizione.css"
+    },
+    {
+      "from": "prove/c4/index.html",
+      "to": "/assets/offerta.css"
+    },
+    {
+      "from": "prove/c4/index.html",
+      "to": "#contenuto"
+    },
+    {
+      "from": "prove/c4/index.html",
+      "to": "/"
+    },
+    {
+      "from": "prove/c4/index.html",
+      "to": "/assets/segno.svg"
+    },
+    {
+      "from": "prove/c4/index.html",
+      "to": "/#programma"
+    },
+    {
+      "from": "prove/c4/index.html",
+      "to": "/#libro"
+    },
+    {
+      "from": "prove/c4/index.html",
+      "to": "/diario/"
+    },
+    {
+      "from": "prove/c4/index.html",
+      "to": "/#recensioni"
+    },
+    {
+      "from": "prove/c4/index.html",
+      "to": "/#c4"
+    },
+    {
+      "from": "prove/c4/index.html",
+      "to": "/#programma"
+    },
+    {
+      "from": "prove/c4/index.html",
+      "to": "/prove/c5/"
+    },
+    {
+      "from": "prove/c4/index.html",
+      "to": "/#libro"
+    },
+    {
+      "from": "prove/c4/index.html",
+      "to": "/#programma"
+    },
+    {
+      "from": "prove/c4/index.html",
+      "to": "/materiali/"
+    },
+    {
+      "from": "prove/c4/index.html",
+      "to": "#contenuto"
+    },
+    {
+      "from": "prove/c4/index.html",
+      "to": "/assets/anteprima.js"
+    },
+    {
+      "from": "prove/c4/index.html",
+      "to": "/assets/offerta.js"
+    },
+    {
+      "from": "prove/c5/index.html",
+      "to": "/assets/segno.svg"
+    },
+    {
+      "from": "prove/c5/index.html",
+      "to": "/assets/edizione.css"
+    },
+    {
+      "from": "prove/c5/index.html",
+      "to": "/assets/offerta.css"
+    },
+    {
+      "from": "prove/c5/index.html",
+      "to": "#contenuto"
+    },
+    {
+      "from": "prove/c5/index.html",
+      "to": "/"
+    },
+    {
+      "from": "prove/c5/index.html",
+      "to": "/assets/segno.svg"
+    },
+    {
+      "from": "prove/c5/index.html",
+      "to": "/#programma"
+    },
+    {
+      "from": "prove/c5/index.html",
+      "to": "/#libro"
+    },
+    {
+      "from": "prove/c5/index.html",
+      "to": "/diario/"
+    },
+    {
+      "from": "prove/c5/index.html",
+      "to": "/#recensioni"
+    },
+    {
+      "from": "prove/c5/index.html",
+      "to": "/#c5"
+    },
+    {
+      "from": "prove/c5/index.html",
+      "to": "/#programma"
+    },
+    {
+      "from": "prove/c5/index.html",
+      "to": "/prove/c6/"
+    },
+    {
+      "from": "prove/c5/index.html",
+      "to": "/#libro"
+    },
+    {
+      "from": "prove/c5/index.html",
+      "to": "/#programma"
+    },
+    {
+      "from": "prove/c5/index.html",
+      "to": "/materiali/"
+    },
+    {
+      "from": "prove/c5/index.html",
+      "to": "#contenuto"
+    },
+    {
+      "from": "prove/c5/index.html",
+      "to": "/assets/anteprima.js"
+    },
+    {
+      "from": "prove/c5/index.html",
+      "to": "/assets/offerta.js"
+    },
+    {
+      "from": "prove/c2/index.html",
+      "to": "/assets/segno.svg"
+    },
+    {
+      "from": "prove/c2/index.html",
+      "to": "/assets/edizione.css"
+    },
+    {
+      "from": "prove/c2/index.html",
+      "to": "/assets/offerta.css"
+    },
+    {
+      "from": "prove/c2/index.html",
+      "to": "#contenuto"
+    },
+    {
+      "from": "prove/c2/index.html",
+      "to": "/"
+    },
+    {
+      "from": "prove/c2/index.html",
+      "to": "/assets/segno.svg"
+    },
+    {
+      "from": "prove/c2/index.html",
+      "to": "/#programma"
+    },
+    {
+      "from": "prove/c2/index.html",
+      "to": "/#libro"
+    },
+    {
+      "from": "prove/c2/index.html",
+      "to": "/diario/"
+    },
+    {
+      "from": "prove/c2/index.html",
+      "to": "/#recensioni"
+    },
+    {
+      "from": "prove/c2/index.html",
+      "to": "/#c2"
+    },
+    {
+      "from": "prove/c2/index.html",
+      "to": "/#programma"
+    },
+    {
+      "from": "prove/c2/index.html",
+      "to": "/prove/c3/"
+    },
+    {
+      "from": "prove/c2/index.html",
+      "to": "/#libro"
+    },
+    {
+      "from": "prove/c2/index.html",
+      "to": "/#programma"
+    },
+    {
+      "from": "prove/c2/index.html",
+      "to": "/materiali/"
+    },
+    {
+      "from": "prove/c2/index.html",
+      "to": "#contenuto"
+    },
+    {
+      "from": "prove/c2/index.html",
+      "to": "/assets/anteprima.js"
+    },
+    {
+      "from": "prove/c2/index.html",
+      "to": "/assets/offerta.js"
+    }
+  ],
+  "externalReferences": [
+    {
+      "from": "index.html",
+      "tag": "link",
+      "key": "href",
+      "to": "https://cric.studio/"
+    },
+    {
+      "from": "index.html",
+      "tag": "a",
+      "key": "href",
+      "to": "https://wa.me/393461653930?text=Ciao%20Andrea%2C%20vorrei%20conoscere%20le%20prossime%20date%20di%20C1%20%E2%80%94%20Strumenti%20e%20meccanica%3A%204%20incontri%20da%2090%20minuti%20%286%20ore%29%2C%2039%20%E2%82%AC%2C%20materiali%20inclusi."
+    },
+    {
+      "from": "index.html",
+      "tag": "a",
+      "key": "href",
+      "to": "https://wa.me/393461653930?text=Ciao%20Andrea%2C%20vorrei%20conoscere%20le%20prossime%20date%20di%20C2%20%E2%80%94%20Fluidi%3A%204%20incontri%20da%2090%20minuti%20%286%20ore%29%2C%2039%20%E2%82%AC%2C%20materiali%20inclusi."
+    },
+    {
+      "from": "index.html",
+      "tag": "a",
+      "key": "href",
+      "to": "https://wa.me/393461653930?text=Ciao%20Andrea%2C%20vorrei%20conoscere%20le%20prossime%20date%20di%20C3%20%E2%80%94%20Termodinamica%3A%204%20incontri%20da%2090%20minuti%20%286%20ore%29%2C%2039%20%E2%82%AC%2C%20materiali%20inclusi."
+    },
+    {
+      "from": "index.html",
+      "tag": "a",
+      "key": "href",
+      "to": "https://wa.me/393461653930?text=Ciao%20Andrea%2C%20vorrei%20conoscere%20le%20prossime%20date%20di%20C4%20%E2%80%94%20Elettricit%C3%A0%20e%20magnetismo%3A%204%20incontri%20da%2090%20minuti%20%286%20ore%29%2C%2039%20%E2%82%AC%2C%20materiali%20inclusi."
+    },
+    {
+      "from": "index.html",
+      "tag": "a",
+      "key": "href",
+      "to": "https://wa.me/393461653930?text=Ciao%20Andrea%2C%20vorrei%20conoscere%20le%20prossime%20date%20di%20C5%20%E2%80%94%20Onde%2C%20ottica%20e%20radiazioni%3A%204%20incontri%20da%2090%20minuti%20%286%20ore%29%2C%2039%20%E2%82%AC%2C%20materiali%20inclusi."
+    },
+    {
+      "from": "index.html",
+      "tag": "a",
+      "key": "href",
+      "to": "https://wa.me/393461653930?text=Ciao%20Andrea%2C%20vorrei%20conoscere%20le%20prossime%20date%20di%20C6%20%E2%80%94%20Ripasso%20complessivo%3A%206%20incontri%20da%2090%20minuti%20%289%20ore%29%2C%2055%20%E2%82%AC%2C%20materiali%20inclusi."
+    },
+    {
+      "from": "index.html",
+      "tag": "a",
+      "key": "href",
+      "to": "https://pressbooks.bccampus.ca/collegephysics/chapter/variation-of-pressure-with-depth-in-a-fluid/"
+    },
+    {
+      "from": "index.html",
+      "tag": "a",
+      "key": "href",
+      "to": "https://pressbooks.bccampus.ca/collegephysics/chapter/gauge-pressure-absolute-pressure-and-pressure-measurement/"
+    },
+    {
+      "from": "index.html",
+      "tag": "a",
+      "key": "href",
+      "to": "https://pressbooks.bccampus.ca/collegephysics/chapter/pascals-principle/"
+    },
+    {
+      "from": "index.html",
+      "tag": "a",
+      "key": "href",
+      "to": "https://quaderni-ardesia-cric.vercel.app/studente.html#quaderno/esempio"
+    },
+    {
+      "from": "index.html",
+      "tag": "a",
+      "key": "href",
+      "to": "https://www.superprof.it/problemi-con-circuiti-riuscite-superare-esame-elettrotecnica-contattatemi-pentirete.html"
+    },
+    {
+      "from": "index.html",
+      "tag": "a",
+      "key": "href",
+      "to": "https://www.andreamarro.it/lezioni/fisica/semestre-filtro"
+    },
+    {
+      "from": "index.html",
+      "tag": "a",
+      "key": "href",
+      "to": "https://www.superprof.it/esperienza-metodo-fisica-per-semestre-filtro-medicina-esami-universitari-difficili.html#:~:text=finale%20del%20semestre%20filtro"
+    },
+    {
+      "from": "index.html",
+      "tag": "a",
+      "key": "href",
+      "to": "https://www.superprof.it/problemi-con-circuiti-riuscite-superare-esame-elettrotecnica-contattatemi-pentirete.html#:~:text=materiale%20aggiuntivo"
+    },
+    {
+      "from": "index.html",
+      "tag": "a",
+      "key": "href",
+      "to": "https://www.superprof.it/esperienza-metodo-fisica-per-semestre-filtro-medicina-esami-universitari-difficili.html#:~:text=risolvere%20gli%20esercizi%20con%20sicurezza"
+    },
+    {
+      "from": "index.html",
+      "tag": "a",
+      "key": "href",
+      "to": "https://www.superprof.it/problemi-con-circuiti-riuscite-superare-esame-elettrotecnica-contattatemi-pentirete.html#:~:text=preparazione%20dell%E2%80%99esame%20di%20Circuiti"
+    },
+    {
+      "from": "index.html",
+      "tag": "a",
+      "key": "href",
+      "to": "https://www.superprof.it/esperienza-metodo-fisica-per-semestre-filtro-medicina-esami-universitari-difficili.html#:~:text=Ottime%20spiegazioni%20e%20coinvolgimento"
+    },
+    {
+      "from": "index.html",
+      "tag": "a",
+      "key": "href",
+      "to": "https://www.superprof.it/esperienza-metodo-fisica-per-semestre-filtro-medicina-esami-universitari-difficili.html#:~:text=designati%20e%20molto%20comprensivo"
+    },
+    {
+      "from": "index.html",
+      "tag": "a",
+      "key": "href",
+      "to": "https://www.superprof.it/problemi-con-circuiti-riuscite-superare-esame-elettrotecnica-contattatemi-pentirete.html#:~:text=nella%20preparazione%20di%20Elettrotecnica"
+    },
+    {
+      "from": "index.html",
+      "tag": "a",
+      "key": "href",
+      "to": "https://www.superprof.it/problemi-con-circuiti-riuscite-superare-esame-elettrotecnica-contattatemi-pentirete.html#:~:text=anche%20le%20cose%20pi%C3%B9%20difficili"
+    },
+    {
+      "from": "index.html",
+      "tag": "a",
+      "key": "href",
+      "to": "https://www.superprof.it/esperienza-metodo-fisica-per-semestre-filtro-medicina-esami-universitari-difficili.html#:~:text=ripete%20pi%C3%B9%20volte%20se%20necessario"
+    },
+    {
+      "from": "index.html",
+      "tag": "a",
+      "key": "href",
+      "to": "https://www.superprof.it/esperienza-metodo-fisica-per-semestre-filtro-medicina-esami-universitari-difficili.html#:~:text=campo%20della%20fisica%202"
+    },
+    {
+      "from": "index.html",
+      "tag": "a",
+      "key": "href",
+      "to": "https://www.superprof.it/problemi-con-circuiti-riuscite-superare-esame-elettrotecnica-contattatemi-pentirete.html#:~:text=passione%20che%20ci%20mette"
+    },
+    {
+      "from": "index.html",
+      "tag": "a",
+      "key": "href",
+      "to": "https://wa.me/393461653930?text=Ciao%20Andrea%2C%20vorrei%20conoscere%20le%20prossime%20date%20dei%20microcorsi%20di%20Fisica%20per%20Medicina."
+    },
+    {
+      "from": "materiali/index.html",
+      "tag": "link",
+      "key": "href",
+      "to": "https://cric.studio/materiali/"
+    },
+    {
+      "from": "materiali/index.html",
+      "tag": "a",
+      "key": "href",
+      "to": "https://pressbooks.bccampus.ca/collegephysics/chapter/variation-of-pressure-with-depth-in-a-fluid/"
+    },
+    {
+      "from": "materiali/index.html",
+      "tag": "a",
+      "key": "href",
+      "to": "https://openstax.org/books/college-physics-2e/pages/11-4-variation-of-pressure-with-depth-in-a-fluid"
+    },
+    {
+      "from": "materiali/index.html",
+      "tag": "a",
+      "key": "href",
+      "to": "https://pressbooks.bccampus.ca/collegephysics/chapter/gauge-pressure-absolute-pressure-and-pressure-measurement/"
+    },
+    {
+      "from": "materiali/index.html",
+      "tag": "a",
+      "key": "href",
+      "to": "https://openstax.org/books/college-physics-2e/pages/11-6-gauge-pressure-absolute-pressure-and-pressure-measurement"
+    },
+    {
+      "from": "materiali/index.html",
+      "tag": "a",
+      "key": "href",
+      "to": "https://pressbooks.bccampus.ca/collegephysics/chapter/pascals-principle/"
+    },
+    {
+      "from": "materiali/index.html",
+      "tag": "a",
+      "key": "href",
+      "to": "https://openstax.org/books/college-physics-2e/pages/11-5-pascals-principle"
+    },
+    {
+      "from": "diario/index.html",
+      "tag": "link",
+      "key": "href",
+      "to": "https://cric.studio/diario/"
+    },
+    {
+      "from": "diario/index.html",
+      "tag": "a",
+      "key": "href",
+      "to": "https://quaderni-ardesia-cric.vercel.app/studente.html#quaderno/esempio"
+    },
+    {
+      "from": "prove/c1/index.html",
+      "tag": "link",
+      "key": "href",
+      "to": "https://cric.studio/prove/c1/"
+    },
+    {
+      "from": "prove/c1/index.html",
+      "tag": "a",
+      "key": "href",
+      "to": "https://wa.me/393461653930?text=Ciao%20Andrea%2C%20vorrei%20conoscere%20le%20prossime%20date%20di%20C1%20%E2%80%94%20Strumenti%20e%20meccanica%3A%204%20incontri%20da%2090%20minuti%20%286%20ore%29%2C%2039%20%E2%82%AC%2C%20materiali%20inclusi."
+    },
+    {
+      "from": "prove/c6/index.html",
+      "tag": "link",
+      "key": "href",
+      "to": "https://cric.studio/prove/c6/"
+    },
+    {
+      "from": "prove/c6/index.html",
+      "tag": "a",
+      "key": "href",
+      "to": "https://wa.me/393461653930?text=Ciao%20Andrea%2C%20vorrei%20conoscere%20le%20prossime%20date%20di%20C6%20%E2%80%94%20Ripasso%20complessivo%3A%206%20incontri%20da%2090%20minuti%20%289%20ore%29%2C%2055%20%E2%82%AC%2C%20materiali%20inclusi."
+    },
+    {
+      "from": "prove/c3/index.html",
+      "tag": "link",
+      "key": "href",
+      "to": "https://cric.studio/prove/c3/"
+    },
+    {
+      "from": "prove/c3/index.html",
+      "tag": "a",
+      "key": "href",
+      "to": "https://wa.me/393461653930?text=Ciao%20Andrea%2C%20vorrei%20conoscere%20le%20prossime%20date%20di%20C3%20%E2%80%94%20Termodinamica%3A%204%20incontri%20da%2090%20minuti%20%286%20ore%29%2C%2039%20%E2%82%AC%2C%20materiali%20inclusi."
+    },
+    {
+      "from": "prove/c4/index.html",
+      "tag": "link",
+      "key": "href",
+      "to": "https://cric.studio/prove/c4/"
+    },
+    {
+      "from": "prove/c4/index.html",
+      "tag": "a",
+      "key": "href",
+      "to": "https://wa.me/393461653930?text=Ciao%20Andrea%2C%20vorrei%20conoscere%20le%20prossime%20date%20di%20C4%20%E2%80%94%20Elettricit%C3%A0%20e%20magnetismo%3A%204%20incontri%20da%2090%20minuti%20%286%20ore%29%2C%2039%20%E2%82%AC%2C%20materiali%20inclusi."
+    },
+    {
+      "from": "prove/c5/index.html",
+      "tag": "link",
+      "key": "href",
+      "to": "https://cric.studio/prove/c5/"
+    },
+    {
+      "from": "prove/c5/index.html",
+      "tag": "a",
+      "key": "href",
+      "to": "https://wa.me/393461653930?text=Ciao%20Andrea%2C%20vorrei%20conoscere%20le%20prossime%20date%20di%20C5%20%E2%80%94%20Onde%2C%20ottica%20e%20radiazioni%3A%204%20incontri%20da%2090%20minuti%20%286%20ore%29%2C%2039%20%E2%82%AC%2C%20materiali%20inclusi."
+    },
+    {
+      "from": "prove/c2/index.html",
+      "tag": "link",
+      "key": "href",
+      "to": "https://cric.studio/prove/c2/"
+    },
+    {
+      "from": "prove/c2/index.html",
+      "tag": "a",
+      "key": "href",
+      "to": "https://wa.me/393461653930?text=Ciao%20Andrea%2C%20vorrei%20conoscere%20le%20prossime%20date%20di%20C2%20%E2%80%94%20Fluidi%3A%204%20incontri%20da%2090%20minuti%20%286%20ore%29%2C%2039%20%E2%82%AC%2C%20materiali%20inclusi."
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,82 @@
+{
+  "status": "PASS",
+  "out": "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/diary-entry-current/repo/docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/accesso-diario-20261211/evidence/browser",
+  "results": [
+    {
+      "name": "desktop-chromium",
+      "status": "PASS",
+      "blocked": [],
+      "pageErrors": [],
+      "consoleErrors": [],
+      "steps": [
+        {
+          "entry": "home",
+          "at": "2026-12-11T10:49:49.186Z",
+          "from": "http://127.0.0.1:64152/#diario",
+          "linkLabel": "Sfoglia il diario a due pagine\n→",
+          "description": "Esempio interattivo con dati inventati, senza account. Scegli una data lungo la freccia del tempo.",
+          "screenshot": "desktop-chromium-home-entry.png",
+          "localOverflow": false,
+          "destination": "https://quaderni-ardesia-cric.vercel.app/studente.html#quaderno/esempio",
+          "publicSyntheticLabel": "ESEMPIO INTERATTIVO · DATI INVENTATI",
+          "dateBefore": "2026-12-02",
+          "bookOverflow": false,
+          "dateAfter": "2026-12-03",
+          "backTo": "http://127.0.0.1:64152/#diario"
+        },
+        {
+          "entry": "diary",
+          "at": "2026-12-11T10:49:52.240Z",
+          "from": "http://127.0.0.1:64152/diario/",
+          "linkLabel": "Sfoglia il diario a due pagine\n→",
+          "description": "Esempio interattivo con dati inventati, senza account. Scegli una data lungo la freccia del tempo.",
+          "screenshot": "desktop-chromium-diary-entry.png",
+          "localOverflow": false,
+          "destination": "https://quaderni-ardesia-cric.vercel.app/studente.html#quaderno/esempio",
+          "publicSyntheticLabel": "ESEMPIO INTERATTIVO · DATI INVENTATI",
+          "dateBefore": "2026-12-02",
+          "bookOverflow": false,
+          "backTo": "http://127.0.0.1:64152/diario/"
+        }
+      ]
+    },
+    {
+      "name": "mobile-webkit",
+      "status": "PASS",
+      "blocked": [],
+      "pageErrors": [],
+      "consoleErrors": [],
+      "steps": [
+        {
+          "entry": "home",
+          "at": "2026-12-11T10:49:59.987Z",
+          "from": "http://127.0.0.1:64152/#diario",
+          "linkLabel": "Sfoglia il diario a due pagine\n→",
+          "description": "Esempio interattivo con dati inventati, senza account. Scegli una data lungo la freccia del tempo.",
+          "screenshot": "mobile-webkit-home-entry.png",
+          "localOverflow": false,
+          "destination": "https://quaderni-ardesia-cric.vercel.app/studente.html#quaderno/esempio",
+          "publicSyntheticLabel": "ESEMPIO INTERATTIVO · DATI INVENTATI",
+          "dateBefore": "2026-12-02",
+          "bookOverflow": false,
+          "dateAfter": "2026-12-03",
+          "backTo": "http://127.0.0.1:64152/#diario"
+        },
+        {
+          "entry": "diary",
+          "at": "2026-12-11T10:50:05.723Z",
+          "from": "http://127.0.0.1:64152/diario/",
+          "linkLabel": "Sfoglia il diario a due pagine\n→",
+          "description": "Esempio interattivo con dati inventati, senza account. Scegli una data lungo la freccia del tempo.",
+          "screenshot": "mobile-webkit-diary-entry.png",
+          "localOverflow": false,
+          "destination": "https://quaderni-ardesia-cric.vercel.app/studente.html#quaderno/esempio",
+          "publicSyntheticLabel": "ESEMPIO INTERATTIVO · DATI INVENTATI",
+          "dateBefore": "2026-12-02",
+          "bookOverflow": false,
+          "backTo": "http://127.0.0.1:64152/diario/"
+        }
+      ]
+    }
+  ]
+}
