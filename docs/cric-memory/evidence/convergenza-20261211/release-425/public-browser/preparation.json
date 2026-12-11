@@ -1,0 +1,32 @@
+{
+  "preparedAt": "2026-12-11T09:12:00.085599+01:00",
+  "status": "PREPARED_NOT_EXECUTED",
+  "productionRequestsDuringPreparation": 0,
+  "syntaxCheck": "node --check exit0",
+  "inputs": [
+    {
+      "path": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/ripresa-libro-20261211/audit.cjs",
+      "head": "35356d8c3074e18f081c13b43b0a3d35a2469d83",
+      "bytes": 10047,
+      "sha256": "a9b165537728dd993c401c5049fef7973c41ee9814327595bdd91506fa52141e"
+    },
+    {
+      "path": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/ripresa-libro-20261211/manifest.json",
+      "head": "35356d8c3074e18f081c13b43b0a3d35a2469d83",
+      "bytes": 3041,
+      "sha256": "f2e0ff80f6589b897e8183fb9a7e67f2420df37a6b865ef960953ff7dff82e6d"
+    },
+    {
+      "path": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/ripresa-libro-20261211/overlay/assets/anteprima.js",
+      "head": "35356d8c3074e18f081c13b43b0a3d35a2469d83",
+      "bytes": 4466,
+      "sha256": "d9375b6c1c8a7297b3af3f419cdb4857716cfcf58a637264b5721b0ff28005bc"
+    }
+  ],
+  "preparedProtocol": {
+    "path": "public-journey.cjs",
+    "bytes": 6770,
+    "sha256": "cfdc38d67300e76ce4028b71483d569168be8a1c71c941b2d45d5b78cd5b6b3d"
+  },
+  "awaits": "Root publication message with deploymentId, expected assetSHA256 and merged sourceCommit"
+}

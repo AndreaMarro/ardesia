@@ -1,0 +1,13 @@
+{
+  "recordedAt": "2026-12-11T09:20:31.714842+01:00",
+  "status": "HARNESS_FAILURE_NO_COMPLETED_PROFILE",
+  "failure": "response.body called for redirect response; unhandled promise rejection",
+  "observedExitCode": 1,
+  "observedRuntimeSeconds": 10.98,
+  "initialProtocolSHA256": "cfdc38d67300e76ce4028b71483d569168be8a1c71c941b2d45d5b78cd5b6b3d",
+  "redirectExactStatusAndLocation": "NOT_CAPTURED_BY_ORIGINAL_COLLECTOR",
+  "conditionalURL": "https://cric.studio/assets/anteprima.js",
+  "productFailureClaim": false,
+  "rootHttpAudit": "GET exact asset200, expected hash at09:18:43; distinct observation",
+  "next": "Capture redirect URL/status/Location without reading body, then run only two incomplete profiles."
+}

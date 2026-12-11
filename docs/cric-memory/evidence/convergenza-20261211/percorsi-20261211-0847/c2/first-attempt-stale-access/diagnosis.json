@@ -1,0 +1,6 @@
+{
+  "scope": "harness",
+  "cause": "Il grant sintetico aggiorna SQLite fuori dal frontend. La SPA conserva owned=false finché lo stato non viene riletto. La rotta materiale ha aperto correttamente l’anteprima. Correzione del protocollo: ricarica dopo il grant temporaneo esplicito, poi percorso utente.",
+  "productionBugClaim": false,
+  "originalsPreserved": true
+}

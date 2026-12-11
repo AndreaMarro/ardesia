@@ -1,0 +1,28 @@
+{
+  "observedAt": "2026-12-11T07:50:22.195Z",
+  "sourceCommit": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+  "syntheticFixture": true,
+  "productionWrites": false,
+  "profiles": [
+    {
+      "engine": "chromium",
+      "browserVersion": "148.0.7778.96",
+      "width": 320,
+      "height": 740,
+      "steps": [],
+      "screenshots": [
+        "chromium-320-failed.png"
+      ],
+      "status": "FAIL",
+      "error": "locator.click: Timeout 12000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#single')\u001b[22m\n\n    at journey (/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/current-three-checks-0849/c2/behavior-test.mjs:39:33)\n    at async file:///Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/current-three-checks-0849/c2/behavior-test.mjs:107:82",
+      "pageUrl": "http://127.0.0.1:57812/studente.html#materiale/C2-Q044/C2",
+      "mainText": "Fluidi\n›\nAnteprima\nEsercizio di anteprima\nDa un raccordo escono due rami. In ingresso transitano 36 mL/s, nel primo ramo si misurano 840 mL/min. Quanto scorre in mL/s nel secondo ramo, in stato stazionario?\nRisposta numerica in mL/s\n\nTolleranza assoluta ±0,05 mL/s. Puoi usare la virgola o il punto come separatore decimale.\n\nVerifica risposta",
+      "pageErrors": []
+    }
+  ],
+  "limits": [
+    "Browser isolato su localhost; non un accesso di abbonato reale.",
+    "Contenuto dal backup storico delle 04:50, non una lettura live attuale."
+  ],
+  "finishedAt": "2026-12-11T07:50:35.082Z"
+}

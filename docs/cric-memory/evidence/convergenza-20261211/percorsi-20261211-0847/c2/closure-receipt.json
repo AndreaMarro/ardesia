@@ -1,0 +1,52 @@
+{
+  "observedAt": "2026-12-11T08:52:20.460411+01:00",
+  "sourceCommit": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+  "codeChanged": false,
+  "productionWrites": false,
+  "initializeCalled": false,
+  "provisionCalled": false,
+  "sourceArchiveBeforeSha256": "1ea749038b218494425fd1747cc88aa3562cf748cc43ea21930a40bd48f10c4e",
+  "sourceArchiveAfterSha256": "1ea749038b218494425fd1747cc88aa3562cf748cc43ea21930a40bd48f10c4e",
+  "sourceAndFixtureContentEqual": true,
+  "contentAfter": {
+    "heads": 991,
+    "versions": 991,
+    "contentSha256": "e414fe006322eb36fe1543a71c0c81c2ab23e426d21ae0d92f934f1784d24e24"
+  },
+  "profiles": [
+    {
+      "engine": "chromium",
+      "width": 320,
+      "status": "PASS",
+      "explicitSkipControl": 0,
+      "noHorizontalOverflow": true,
+      "pageErrors": [],
+      "externalRequests": [],
+      "defaultRecommendation": {
+        "reason": "Per la sessione breve, ricostruisci il passaggio indicato e scegli quando provare il nuovo caso.",
+        "step": "explanation"
+      },
+      "retryRecommendation": "Hai scelto 15 minuti. Applica lo stesso principio a un problema diverso. Il livello è lo stesso del primo quesito (2 su 3)."
+    },
+    {
+      "engine": "webkit",
+      "width": 390,
+      "status": "PASS",
+      "explicitSkipControl": 0,
+      "noHorizontalOverflow": true,
+      "pageErrors": [],
+      "externalRequests": [],
+      "defaultRecommendation": {
+        "reason": "Per la sessione breve, ricostruisci il passaggio indicato e scegli quando provare il nuovo caso.",
+        "step": "explanation"
+      },
+      "retryRecommendation": "Hai scelto 15 minuti. Applica lo stesso principio a un problema diverso. Il livello è lo stesso del primo quesito (2 su 3)."
+    }
+  ],
+  "limits": [
+    "La scelta di non seguire il consiglio è stata provata tramite Torna al quaderno; un controllo esplicito Salta per ora non esiste.",
+    "Gli account e i tentativi sono sintetici in archivio isolato, i due payload corrispondono alla snapshot produzione08:49.",
+    "Non è una prova con una persona reale né una misura di apprendimento o trasferimento generale."
+  ],
+  "initialFailure": "first-attempt-stale-access/diagnosis.json"
+}

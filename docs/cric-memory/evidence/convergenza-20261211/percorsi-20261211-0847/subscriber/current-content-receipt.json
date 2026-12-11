@@ -1,0 +1,750 @@
+{
+  "schema_version": 1,
+  "started_at": "2026-12-11T08:48:59.669148+01:00",
+  "archive_observed_at": "2026-12-11T08:49:07.883091+01:00",
+  "recorded_at": "2026-12-11T08:49:11.456617+01:00",
+  "owner": "root/subscriber_content_audit",
+  "status": "READ_ONLY_CURRENT_CONTENT_VERIFIED",
+  "source_commit": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+  "source_inputs_verified": [
+    {
+      "path": "server/adapters/neon_archive.py",
+      "bytes": 13491,
+      "sha256": "50c2a63317c5294d96785dc11d98c6d0c124e31668b11f1f6558646c0f8db178",
+      "matches_git_blob": true
+    },
+    {
+      "path": "server/adapters/hosted.py",
+      "bytes": 7679,
+      "sha256": "6beb87a5719ff0c9c7f129d175c8687f76de2297b25a061267fcfe3f75e4fdb0",
+      "matches_git_blob": true
+    },
+    {
+      "path": "server/store.py",
+      "bytes": 8762,
+      "sha256": "6b276d1f395eec9bae893727b9a96da244f531fd6fcd9a4d1ef73973fb1d9b47",
+      "matches_git_blob": true
+    },
+    {
+      "path": "server/printing.py",
+      "bytes": 29757,
+      "sha256": "39a13eab4b5c692b2d96ac0bf75e783704129138f5bf05dc7fe3978ed3606605",
+      "matches_git_blob": true
+    },
+    {
+      "path": "server/web.py",
+      "bytes": 41970,
+      "sha256": "5112d9b2f82590fb0f1112d6a1383d06a1e7a54ea7dad5bf1305033fa2e01e16",
+      "matches_git_blob": true
+    },
+    {
+      "path": "server/domain/identity.py",
+      "bytes": 636,
+      "sha256": "49b2da3c41ea173d5c472b12de359003f07c7b367a6a1bc39125b52c48b8e5f2",
+      "matches_git_blob": true
+    },
+    {
+      "path": "server/domain/catalog.py",
+      "bytes": 1202,
+      "sha256": "a469d450ebeb90b184a1962d0ff5cc526df41e1d2b3ec9e351b2134ad93f6bbb",
+      "matches_git_blob": true
+    },
+    {
+      "path": "migrations/edizioni-iniziali.json",
+      "bytes": 7293,
+      "sha256": "08131823807590cd2197caa2c2318f127bc90705e01c23801b84c58709877be8",
+      "matches_git_blob": true
+    },
+    {
+      "path": "api/index.py",
+      "bytes": 1040,
+      "sha256": "3e4e1c52ccdd16ec565987e21c1cf1895e984bd2fe6b3d1a9a5b8da614d65fbe",
+      "matches_git_blob": true
+    },
+    {
+      "path": "content/C1.json",
+      "bytes": 203434,
+      "sha256": "7d4d07e1c535d6e38eed41295db2efb88e4943effd01be664454ff9b04fe0363",
+      "matches_git_blob": true
+    },
+    {
+      "path": "content/C2.json",
+      "bytes": 194566,
+      "sha256": "f6d45850205e33cf050133fd4b84d56f94b7fec34d35769fd137f52ebd2b7bac",
+      "matches_git_blob": true
+    },
+    {
+      "path": "content/C3.json",
+      "bytes": 193627,
+      "sha256": "d61ed2abbad1e291283a14ca116791d747baaeea117bd27c03880e5f85cc79de",
+      "matches_git_blob": true
+    },
+    {
+      "path": "content/C4.json",
+      "bytes": 210377,
+      "sha256": "c019579d5cbef69f747550c8b852ea44e5fef72a2d1a3b01d5f19b0914cefe7e",
+      "matches_git_blob": true
+    },
+    {
+      "path": "content/C5.json",
+      "bytes": 189851,
+      "sha256": "5768291c224a5fee487a61d976cb99d8e01c737969aecec5a63ee89d3944c8ed",
+      "matches_git_blob": true
+    },
+    {
+      "path": "content/C6.json",
+      "bytes": 152370,
+      "sha256": "a1f057b347bc34afc7e51c23cbf7bdec534c373b51c715f79d6dc2bd811d6eaa",
+      "matches_git_blob": true
+    },
+    {
+      "path": "content/banchi.json",
+      "bytes": 37443,
+      "sha256": "c0494a9091cca33b7631b68df1cb7b472c63d0e5481e7dbd391ae1b46e326bdf",
+      "matches_git_blob": true
+    },
+    {
+      "path": "content/catalog.json",
+      "bytes": 1244,
+      "sha256": "d748fc64cf4e8eec21791fc92009d73f7831da795116c74d82522f26827f1050",
+      "matches_git_blob": true
+    },
+    {
+      "path": "content/esempi-di-copertura.json",
+      "bytes": 21236,
+      "sha256": "a2db79961bac47ce346d482990d1fb47105151d0650de9c4e05c5b7a5e311d82",
+      "matches_git_blob": true
+    },
+    {
+      "path": "content/esperienze-C1.json",
+      "bytes": 51788,
+      "sha256": "84d13bd2658be3b0ce2a55bf7dc698d64ceae151b09deafeabd71507a41d70e3",
+      "matches_git_blob": true
+    },
+    {
+      "path": "content/esperienze-C2.json",
+      "bytes": 51464,
+      "sha256": "33a38d74b953889eccce3281c4413060aa6af14f6a7c022d5049b927137656c1",
+      "matches_git_blob": true
+    },
+    {
+      "path": "content/esperienze-C3.json",
+      "bytes": 45385,
+      "sha256": "2738799d5195ca5eda77c4dce1cdc79f708237e5660bb9cabcc7fac4f80ea3ff",
+      "matches_git_blob": true
+    },
+    {
+      "path": "content/esperienze-C4.json",
+      "bytes": 36805,
+      "sha256": "b56b6df61c44009e1508cf0e2cb7992b936db985e37f8c21fc9afd51b811e58d",
+      "matches_git_blob": true
+    },
+    {
+      "path": "content/esperienze-C5.json",
+      "bytes": 36269,
+      "sha256": "7fff6e6703886003c45695e95b3361f8e09875da4b080ae17e6aa26d33f9bd84",
+      "matches_git_blob": true
+    },
+    {
+      "path": "content/esperienze-C6.json",
+      "bytes": 8109,
+      "sha256": "6e6877e96bd91712fbcc15e530486c31a4c8087227e1292b9093876b465c292c",
+      "matches_git_blob": true
+    },
+    {
+      "path": "content/labs.json",
+      "bytes": 6308,
+      "sha256": "b8f94d6ee2b4794bea54b51f53e339da53ee635d4074d546a6afb15e732e61ab",
+      "matches_git_blob": true
+    },
+    {
+      "path": "content/lotto-001.json",
+      "bytes": 4769,
+      "sha256": "71c563d3ea98f92602f04d1956df968bf125b85fad72521bd6742d8070e53e2a",
+      "matches_git_blob": true
+    },
+    {
+      "path": "content/metodo.json",
+      "bytes": 22975,
+      "sha256": "dae8291fb86b18ca1324a3c926b1bfaf5b618ab01d3ce44e9fcd5218bf93842a",
+      "matches_git_blob": true
+    }
+  ],
+  "backend": {
+    "project": "sparkling-art-12825689",
+    "branch": "br-muddy-night-bhgbnxnr",
+    "database": "cric",
+    "archive": "production"
+  },
+  "native_transaction": "REPEATABLE READ READ ONLY; connection default_transaction_read_only=on",
+  "connection_policy": "verify-full with bundled CA certificate store",
+  "snapshot": {
+    "private": true,
+    "bytes": 15355904,
+    "sha256": "29c0435537f49850bd61eb9272d77d69bae34c0dacf1c61fa4a3ad99eb10ab28",
+    "integrity_check": "ok"
+  },
+  "heads_count": 991,
+  "versions_count": 991,
+  "published_records": 991,
+  "heads_sha256": "3c3b63bd5e746880bbd0f15cc2495c70c3a2e4e62508175b7a06de8e6df94eb7",
+  "versions_sha256": "aa806f2afedae6f3250216186ddd41e9fd79bda6045689e158a2a0f9c9087861",
+  "heads_unchanged_vs_0450": true,
+  "versions_unchanged_vs_0450": true,
+  "historical_receipt_at": "2026-12-11T04:50:43.523963+01:00",
+  "targets": [
+    {
+      "id": "C1-Q009",
+      "course": "C1",
+      "title": "Velocità annotata in reparto",
+      "kind": "question",
+      "exam": false,
+      "live": 1,
+      "draft": null,
+      "all_stored_versions": [
+        1
+      ],
+      "max_stored_version": 1,
+      "seed_version": 2,
+      "live_payload_sha256": "4c9e91758d150f0068f8348cab338c112a641f81ab0da274d7e19ec751195724",
+      "live_canonical_sha256": "4c9e91758d150f0068f8348cab338c112a641f81ab0da274d7e19ec751195724",
+      "seed_canonical_sha256": "3ef035b2aacc8de98218330cb3a2777b857f6eac3660e477e18ceef69d73b13e",
+      "live_solution_sha256": "0fb738b205e35930870c5e4f3632d071b32006e8c597b9d67bd16f4e801e8243",
+      "seed_solution_sha256": "b5fae7b15203fc29ff87e3afa02d69be81990dc1da49c20047c6bc3b0c946b92",
+      "same_solution": false,
+      "changed_top_level_fields": [
+        "blocks",
+        "review",
+        "version"
+      ],
+      "live_solution_blocks": 2,
+      "seed_solution_blocks": 6,
+      "live_solution_characters": 279,
+      "seed_solution_characters": 1119,
+      "published_current": true,
+      "automatic_v1_upgrade_allowlisted": false,
+      "anonymous_can_read": false,
+      "existing_non_author_profiles_entitled_to_course": 1,
+      "all_entitled_profiles_can_read": true,
+      "entitled_profile_test_nonempty": true
+    },
+    {
+      "id": "C2-Q051",
+      "course": "C2",
+      "title": "Una stenosi idealizzata",
+      "kind": "question",
+      "exam": false,
+      "live": 1,
+      "draft": null,
+      "all_stored_versions": [
+        1
+      ],
+      "max_stored_version": 1,
+      "seed_version": 2,
+      "live_payload_sha256": "2404085fc1b82afb8a7e75fe6ce7cb18993e8202c19d53fd8c63599b9b13186f",
+      "live_canonical_sha256": "2404085fc1b82afb8a7e75fe6ce7cb18993e8202c19d53fd8c63599b9b13186f",
+      "seed_canonical_sha256": "b9791a855df40bc9fedcf012a7b9e4851edf3d08fc117f8c6b92ac7d455eb9ec",
+      "live_solution_sha256": "d200c2a669390ca71cd60d0cd32c4af9aa11630f6971b00d8f28e608cda50631",
+      "seed_solution_sha256": "ee68c5b0abe57792e512048e77b9563027f0ff528d65d43c368a76e19dee5a75",
+      "same_solution": false,
+      "changed_top_level_fields": [
+        "blocks",
+        "prompt",
+        "review",
+        "version"
+      ],
+      "live_solution_blocks": 1,
+      "seed_solution_blocks": 10,
+      "live_solution_characters": 187,
+      "seed_solution_characters": 1934,
+      "published_current": true,
+      "automatic_v1_upgrade_allowlisted": false,
+      "anonymous_can_read": false,
+      "existing_non_author_profiles_entitled_to_course": 1,
+      "all_entitled_profiles_can_read": true,
+      "entitled_profile_test_nonempty": true
+    },
+    {
+      "id": "C3-Q051",
+      "course": "C3",
+      "title": "Espansione con apporto limitato",
+      "kind": "question",
+      "exam": false,
+      "live": 1,
+      "draft": null,
+      "all_stored_versions": [
+        1
+      ],
+      "max_stored_version": 1,
+      "seed_version": 2,
+      "live_payload_sha256": "46f204fad9579d9ce5d2e7da00ab7999b98002353c46485fe691b8d051b035a9",
+      "live_canonical_sha256": "46f204fad9579d9ce5d2e7da00ab7999b98002353c46485fe691b8d051b035a9",
+      "seed_canonical_sha256": "1b49239fd2192bb2b2c5015f1f2a4e0d5a6875e4d5607f0f066bd94d8a8b1af2",
+      "live_solution_sha256": "e080b96aa4eb54c8720a7c88aea310e81cb9002f0dec763ddd19c5531b58f6e0",
+      "seed_solution_sha256": "15b1c11435ee0611eb37187f6c47c7c2f3b070d66ba25039749fa06fd43e200a",
+      "same_solution": false,
+      "changed_top_level_fields": [
+        "blocks",
+        "version"
+      ],
+      "live_solution_blocks": 15,
+      "seed_solution_blocks": 15,
+      "live_solution_characters": 2536,
+      "seed_solution_characters": 2578,
+      "published_current": true,
+      "automatic_v1_upgrade_allowlisted": false,
+      "anonymous_can_read": false,
+      "existing_non_author_profiles_entitled_to_course": 1,
+      "all_entitled_profiles_can_read": true,
+      "entitled_profile_test_nonempty": true
+    },
+    {
+      "id": "C4-Q051",
+      "course": "C4",
+      "title": "Un parallelo dentro una serie",
+      "kind": "question",
+      "exam": false,
+      "live": 1,
+      "draft": null,
+      "all_stored_versions": [
+        1
+      ],
+      "max_stored_version": 1,
+      "seed_version": 2,
+      "live_payload_sha256": "33c93b00f33d875bea4b129cb676e72313679f27ffe1055b9dd72c30f8084598",
+      "live_canonical_sha256": "33c93b00f33d875bea4b129cb676e72313679f27ffe1055b9dd72c30f8084598",
+      "seed_canonical_sha256": "9cc33ee19603c7728ad0456bad4a9fba4e7ebb536f24d1171109d38f59db26d9",
+      "live_solution_sha256": "c05dadf5c9d5caaf82e16ffd0a6bba8ad57393bb665c5d5d4c0622f3714997a4",
+      "seed_solution_sha256": "fcbb69fd788cd04f2da9f8f95885200b7b4a6cca6bd2723a4f192b876fe506b7",
+      "same_solution": false,
+      "changed_top_level_fields": [
+        "blocks",
+        "prompt",
+        "version"
+      ],
+      "live_solution_blocks": 2,
+      "seed_solution_blocks": 9,
+      "live_solution_characters": 274,
+      "seed_solution_characters": 1845,
+      "published_current": true,
+      "automatic_v1_upgrade_allowlisted": false,
+      "anonymous_can_read": false,
+      "existing_non_author_profiles_entitled_to_course": 1,
+      "all_entitled_profiles_can_read": true,
+      "entitled_profile_test_nonempty": true
+    },
+    {
+      "id": "C5-Q051",
+      "course": "C5",
+      "title": "Il mezzo mancante",
+      "kind": "question",
+      "exam": false,
+      "live": 1,
+      "draft": null,
+      "all_stored_versions": [
+        1
+      ],
+      "max_stored_version": 1,
+      "seed_version": 2,
+      "live_payload_sha256": "60a9958561e72cb37b73f6e99ea227a29ed92340a2c537edef07be5dd1911f40",
+      "live_canonical_sha256": "60a9958561e72cb37b73f6e99ea227a29ed92340a2c537edef07be5dd1911f40",
+      "seed_canonical_sha256": "0a92a949cd167a493cf11b400f9d6d69826b8d69d64be100c51dc98060245aca",
+      "live_solution_sha256": "2ff704f8093fd3df41539ba230f962e19dbd2f17bfc16911c741cf6c8818a1e4",
+      "seed_solution_sha256": "ff1ab36d54666be7fe771f72ae2bac2af3a8880d3471c752866aefba08adc6d0",
+      "same_solution": false,
+      "changed_top_level_fields": [
+        "blocks",
+        "review",
+        "version"
+      ],
+      "live_solution_blocks": 1,
+      "seed_solution_blocks": 4,
+      "live_solution_characters": 199,
+      "seed_solution_characters": 1024,
+      "published_current": true,
+      "automatic_v1_upgrade_allowlisted": false,
+      "anonymous_can_read": false,
+      "existing_non_author_profiles_entitled_to_course": 1,
+      "all_entitled_profiles_can_read": true,
+      "entitled_profile_test_nonempty": true
+    },
+    {
+      "id": "C6-Q053",
+      "course": "C6",
+      "title": "Una focale da due distanze uguali",
+      "kind": "question",
+      "exam": true,
+      "live": 1,
+      "draft": null,
+      "all_stored_versions": [
+        1
+      ],
+      "max_stored_version": 1,
+      "seed_version": 2,
+      "live_payload_sha256": "29b23babb6420326c6fc6efc502da472e08869de9e6f52d8406c6a2db14eb2aa",
+      "live_canonical_sha256": "29b23babb6420326c6fc6efc502da472e08869de9e6f52d8406c6a2db14eb2aa",
+      "seed_canonical_sha256": "21d13444060d7171e5cd55d27e4920d75ffe90012706bc70ece55ef1bf93a89f",
+      "live_solution_sha256": "311df45654dc753ea3eae9d3cbab8bbdca8efb9fd850ddda9590bb4faa347741",
+      "seed_solution_sha256": "5a2ab710e3389b1060f1dccec2956cb1b9feec8a15563fc9014d966c5597667a",
+      "same_solution": false,
+      "changed_top_level_fields": [
+        "blocks",
+        "prompt",
+        "review",
+        "version"
+      ],
+      "live_solution_blocks": 1,
+      "seed_solution_blocks": 10,
+      "live_solution_characters": 144,
+      "seed_solution_characters": 1616,
+      "published_current": true,
+      "automatic_v1_upgrade_allowlisted": false,
+      "anonymous_can_read": false,
+      "existing_non_author_profiles_entitled_to_course": 1,
+      "all_entitled_profiles_can_read": true,
+      "entitled_profile_test_nonempty": true
+    }
+  ],
+  "pdfs": [
+    {
+      "course": "C1",
+      "book": "dispensa",
+      "current_live_stamp": "22af3020c9d693f904a5aac5",
+      "durable_present": true,
+      "durable_sha256": "9092c23f880f24bdaaeafe747ce68bfd46c87bfeb892f4b2ae27d5ccf1de6ed0",
+      "durable_bytes": 701297,
+      "unchanged_vs_0450": true,
+      "bundled_stamp": "22af3020c9d693f904a5aac5",
+      "bundled_stamp_matches_live": true,
+      "bundled_sha256": "9092c23f880f24bdaaeafe747ce68bfd46c87bfeb892f4b2ae27d5ccf1de6ed0",
+      "bundled_bytes": 701297
+    },
+    {
+      "course": "C1",
+      "book": "esercizi",
+      "current_live_stamp": "7adb52fe15e130252a633c89",
+      "durable_present": true,
+      "durable_sha256": "f367069f5750e387a678a722e325329e2d88e479fccd654e63d730f4f3204e53",
+      "durable_bytes": 1475997,
+      "unchanged_vs_0450": true,
+      "bundled_stamp": "1df8f043f866872f52db1ed5",
+      "bundled_stamp_matches_live": false,
+      "bundled_sha256": "85ccd1e2ba51824479d4c287e597a25e92156d4bba1a5bd648edd25fc59aec38",
+      "bundled_bytes": 1477657
+    },
+    {
+      "course": "C2",
+      "book": "dispensa",
+      "current_live_stamp": "2d631eb1d734df8b04a2641e",
+      "durable_present": true,
+      "durable_sha256": "6b44ac38324f4e9104e2d465443e673ec7b7ccb0190f933977e66d839715efd0",
+      "durable_bytes": 679006,
+      "unchanged_vs_0450": true,
+      "bundled_stamp": "2d631eb1d734df8b04a2641e",
+      "bundled_stamp_matches_live": true,
+      "bundled_sha256": "6b44ac38324f4e9104e2d465443e673ec7b7ccb0190f933977e66d839715efd0",
+      "bundled_bytes": 679006
+    },
+    {
+      "course": "C2",
+      "book": "esercizi",
+      "current_live_stamp": "47e37741b557c8153e76773d",
+      "durable_present": true,
+      "durable_sha256": "3bbd0a2ba7f2e5a3e775d1479ff76d4f3102f49b9b49da3b660e441782cf6aae",
+      "durable_bytes": 1302944,
+      "unchanged_vs_0450": true,
+      "bundled_stamp": "fea2c4c456ba1c52a7bee0a2",
+      "bundled_stamp_matches_live": false,
+      "bundled_sha256": "0144a7df95563ddbac85cffe726ca4b5351bbaf545829cdb870a17bd1d45c46b",
+      "bundled_bytes": 1318467
+    },
+    {
+      "course": "C3",
+      "book": "dispensa",
+      "current_live_stamp": "3c3fc876f2be14e356187715",
+      "durable_present": true,
+      "durable_sha256": "94db3ca17f3f42e2f53892885f33ec2849fbc015ca3b4dbb91d69dcb32291032",
+      "durable_bytes": 850864,
+      "unchanged_vs_0450": true,
+      "bundled_stamp": "3c3fc876f2be14e356187715",
+      "bundled_stamp_matches_live": true,
+      "bundled_sha256": "94db3ca17f3f42e2f53892885f33ec2849fbc015ca3b4dbb91d69dcb32291032",
+      "bundled_bytes": 850864
+    },
+    {
+      "course": "C3",
+      "book": "esercizi",
+      "current_live_stamp": "973e2ec73f6d25642db698e4",
+      "durable_present": true,
+      "durable_sha256": "2906f01167c63345ca4003e31688a5b7fb48c5a91faf58dbe41be109c9cef690",
+      "durable_bytes": 1460086,
+      "unchanged_vs_0450": true,
+      "bundled_stamp": "72de7dd09f1c24d58dd875ca",
+      "bundled_stamp_matches_live": false,
+      "bundled_sha256": "0316c274e106c140ce012c285d33a759675c40770eebadd592faff91c582acbe",
+      "bundled_bytes": 1460721
+    },
+    {
+      "course": "C4",
+      "book": "dispensa",
+      "current_live_stamp": "3f86166c769230ef7c2f5945",
+      "durable_present": true,
+      "durable_sha256": "7a9d3cd77c45db9d6c97aaf4b58ac48338708fb9bdb5f2f97e57f6e3ccea6901",
+      "durable_bytes": 870170,
+      "unchanged_vs_0450": true,
+      "bundled_stamp": "3f86166c769230ef7c2f5945",
+      "bundled_stamp_matches_live": true,
+      "bundled_sha256": "7a9d3cd77c45db9d6c97aaf4b58ac48338708fb9bdb5f2f97e57f6e3ccea6901",
+      "bundled_bytes": 870170
+    },
+    {
+      "course": "C4",
+      "book": "esercizi",
+      "current_live_stamp": "1aded8d2649329e949a860cd",
+      "durable_present": true,
+      "durable_sha256": "45d3899e4e8536aa6206022a5fd4713ca54c3a4d3a8e65cac270a45320ad89f5",
+      "durable_bytes": 1621928,
+      "unchanged_vs_0450": true,
+      "bundled_stamp": "99ff257eaac4535e78074cda",
+      "bundled_stamp_matches_live": false,
+      "bundled_sha256": "51fd0d232dad2435d868bb029b0a56f2a7f10ad75d4e8aafdd885220df46e2dd",
+      "bundled_bytes": 1627862
+    },
+    {
+      "course": "C5",
+      "book": "dispensa",
+      "current_live_stamp": "1e46595674a885e9c20ea5c1",
+      "durable_present": true,
+      "durable_sha256": "ee1cecef25f3abc84ba384cc10af2e1d1bdefc703abe14a4fc4277a603599b5e",
+      "durable_bytes": 948988,
+      "unchanged_vs_0450": true,
+      "bundled_stamp": "1e46595674a885e9c20ea5c1",
+      "bundled_stamp_matches_live": true,
+      "bundled_sha256": "ee1cecef25f3abc84ba384cc10af2e1d1bdefc703abe14a4fc4277a603599b5e",
+      "bundled_bytes": 948988
+    },
+    {
+      "course": "C5",
+      "book": "esercizi",
+      "current_live_stamp": "42a70e9b017a3b4aaa5a8185",
+      "durable_present": true,
+      "durable_sha256": "046e711d3701b93467c17bc3421bc2ad51bb2998edece52941a9b6bc65f5124b",
+      "durable_bytes": 1367224,
+      "unchanged_vs_0450": true,
+      "bundled_stamp": "ee0f5902131f3134d91ce36a",
+      "bundled_stamp_matches_live": false,
+      "bundled_sha256": "8cdc76b14c48044ba592cf72409429006691f87486afe55b777816c593ed69e3",
+      "bundled_bytes": 1369620
+    },
+    {
+      "course": "C6",
+      "book": "dispensa",
+      "current_live_stamp": "360feee5fd7d469881aae437",
+      "durable_present": true,
+      "durable_sha256": "0abb08b41e1669cd4e7fb8a4a94b9b53e0164ca6b453f36ba03344f8d49afaed",
+      "durable_bytes": 547449,
+      "unchanged_vs_0450": true,
+      "bundled_stamp": "360feee5fd7d469881aae437",
+      "bundled_stamp_matches_live": true,
+      "bundled_sha256": "0abb08b41e1669cd4e7fb8a4a94b9b53e0164ca6b453f36ba03344f8d49afaed",
+      "bundled_bytes": 547449
+    },
+    {
+      "course": "C6",
+      "book": "esercizi",
+      "current_live_stamp": "6e43a7dbee93316a4d4caa6b",
+      "durable_present": true,
+      "durable_sha256": "87e7ecfa2dd465c85fef04b7c5f33b40f87f876c4a177950d9dafc5ff5151368",
+      "durable_bytes": 552021,
+      "unchanged_vs_0450": true,
+      "bundled_stamp": "6e43a7dbee93316a4d4caa6b",
+      "bundled_stamp_matches_live": true,
+      "bundled_sha256": "87e7ecfa2dd465c85fef04b7c5f33b40f87f876c4a177950d9dafc5ff5151368",
+      "bundled_bytes": 552021
+    },
+    {
+      "course": "C6",
+      "book": "simulazioni",
+      "current_live_stamp": "23433d493a568a24ed76a08a",
+      "durable_present": true,
+      "durable_sha256": "ab0de78eeb3374dfc65c0bc286d00ef03eb39613f2f9bcd20d0c7c34c0edde13",
+      "durable_bytes": 1127863,
+      "unchanged_vs_0450": true,
+      "bundled_stamp": "8a9474cfc6d8f31d4fe400ef",
+      "bundled_stamp_matches_live": false,
+      "bundled_sha256": "674ee269f3ac1fea9754d969ffe488121336268a9d925e6ade299762c4d669f7",
+      "bundled_bytes": 1136792
+    }
+  ],
+  "profiles": {
+    "non_author_profiles": 78,
+    "entitlement_checks_performed_offline": true,
+    "credential_columns_read": false,
+    "identifiers_in_public_receipt": false,
+    "authenticated_http_or_browser": false
+  },
+  "public_http": [
+    {
+      "observed_at": "2026-12-11T08:49:08.641539+01:00",
+      "path": "/api/health",
+      "status": 200,
+      "body_sha256": "b4283cd33d46bbdc00209b5d7ffc634d297130a0678f81b3e7f119ceea49db6f",
+      "bytes": 102,
+      "method": "GET",
+      "authenticated": false,
+      "commit": "bbcac2884df669871c2f19eaed1df1f004d672d0"
+    },
+    {
+      "observed_at": "2026-12-11T08:49:09.092386+01:00",
+      "path": "/api/course/C1",
+      "status": 200,
+      "body_sha256": "6f6b8717e46f7abdb413bb979203f3ba7329dc60eaa9fc89e7066fb463927941",
+      "bytes": 39004,
+      "method": "GET",
+      "authenticated": false,
+      "owned": false,
+      "item_count": 180,
+      "targets": [
+        {
+          "id": "C1-Q009",
+          "version": 1,
+          "title": "Velocità annotata in reparto",
+          "kind": "question"
+        }
+      ]
+    },
+    {
+      "observed_at": "2026-12-11T08:49:09.544407+01:00",
+      "path": "/api/course/C2",
+      "status": 200,
+      "body_sha256": "33e29f705812dd6c786f97752eac4cda32d012d019d3d41bd65ea1c873d4aa7e",
+      "bytes": 38530,
+      "method": "GET",
+      "authenticated": false,
+      "owned": false,
+      "item_count": 177,
+      "targets": [
+        {
+          "id": "C2-Q051",
+          "version": 1,
+          "title": "Una stenosi idealizzata",
+          "kind": "question"
+        }
+      ]
+    },
+    {
+      "observed_at": "2026-12-11T08:49:09.979406+01:00",
+      "path": "/api/course/C3",
+      "status": 200,
+      "body_sha256": "1590cfe19f34f93571973da015d72f43f5f133dd74cbd5c7e9b895aa039129b2",
+      "bytes": 39631,
+      "method": "GET",
+      "authenticated": false,
+      "owned": false,
+      "item_count": 174,
+      "targets": [
+        {
+          "id": "C3-Q051",
+          "version": 1,
+          "title": "Espansione con apporto limitato",
+          "kind": "question"
+        }
+      ]
+    },
+    {
+      "observed_at": "2026-12-11T08:49:10.468314+01:00",
+      "path": "/api/course/C4",
+      "status": 200,
+      "body_sha256": "93f1cdf23ccd1dd8e5d18a2e35068b0fade52de789df6989617afa8b08fc052e",
+      "bytes": 37969,
+      "method": "GET",
+      "authenticated": false,
+      "owned": false,
+      "item_count": 165,
+      "targets": [
+        {
+          "id": "C4-Q051",
+          "version": 1,
+          "title": "Un parallelo dentro una serie",
+          "kind": "question"
+        }
+      ]
+    },
+    {
+      "observed_at": "2026-12-11T08:49:10.891472+01:00",
+      "path": "/api/course/C5",
+      "status": 200,
+      "body_sha256": "6476fc9eafd421a77ee42e4d30d0d142365722762ac02b0b5db960b7f8975d35",
+      "bytes": 36650,
+      "method": "GET",
+      "authenticated": false,
+      "owned": false,
+      "item_count": 164,
+      "targets": [
+        {
+          "id": "C5-Q051",
+          "version": 1,
+          "title": "Il mezzo mancante",
+          "kind": "question"
+        }
+      ]
+    },
+    {
+      "observed_at": "2026-12-11T08:49:11.455662+01:00",
+      "path": "/api/course/C6",
+      "status": 200,
+      "body_sha256": "7ece16880bc890729e578b398feb8f8308f7ab5a1d0f5d44c8c252d08ca20abf",
+      "bytes": 178722,
+      "method": "GET",
+      "authenticated": false,
+      "owned": false,
+      "item_count": 892,
+      "targets": [
+        {
+          "id": "C1-Q009",
+          "version": 1,
+          "title": "Velocità annotata in reparto",
+          "kind": "question"
+        },
+        {
+          "id": "C2-Q051",
+          "version": 1,
+          "title": "Una stenosi idealizzata",
+          "kind": "question"
+        },
+        {
+          "id": "C3-Q051",
+          "version": 1,
+          "title": "Espansione con apporto limitato",
+          "kind": "question"
+        },
+        {
+          "id": "C4-Q051",
+          "version": 1,
+          "title": "Un parallelo dentro una serie",
+          "kind": "question"
+        },
+        {
+          "id": "C5-Q051",
+          "version": 1,
+          "title": "Il mezzo mancante",
+          "kind": "question"
+        }
+      ]
+    }
+  ],
+  "initialize_called": false,
+  "provision_called": false,
+  "live_database_writes_requested": false,
+  "adoption_performed": false,
+  "new_accounts_created": false,
+  "sessions_created_or_modified": false,
+  "limitations": [
+    "This observes the configured production Neon archive via its authorized existing operator; it does not decrypt the deployment configuration.",
+    "Existing non-author entitlements were evaluated on the immutable current snapshot without credentials, sessions or authentication.",
+    "Public HTTP metadata confirms five non-exam v1 rows; C6-Q053 is an exam row omitted from public course metadata.",
+    "No authenticated live browser or live subscriber HTTP response is claimed.",
+    "Current archive and current source show v1 solutions are selected for entitled profiles; this is a store and code-path result, not a human usability test.",
+    "User history and personal records are kept only in the private snapshot; only editorial hashes and aggregate access counts are published."
+  ]
+}

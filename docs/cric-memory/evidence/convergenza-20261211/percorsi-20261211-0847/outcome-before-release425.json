@@ -1,0 +1,148 @@
+{
+  "recorded_at": "2026-12-11T09:04:19.588931+01:00",
+  "observed_at": "2026-12-11T09:04:19.588931+01:00",
+  "timezone": "Europe/Rome",
+  "owner": "root",
+  "status": "THREE_SCOPED_CHECKS_AND_ONE_MOBILE_FIX",
+  "source": "Current user message: existing subscribers, optional C2 recovery, mobile book/exercise/return and one fresh NotebookLM question.",
+  "product_commit": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+  "subscriber": {
+    "receipt": "percorsi-20261211-0847/subscriber/current-content-receipt.json",
+    "archive_observed_at": "2026-12-11T08:49:07.883091+01:00",
+    "targets": [
+      {
+        "id": "C1-Q009",
+        "live": 1,
+        "seed": 2,
+        "stored_versions": [
+          1
+        ]
+      },
+      {
+        "id": "C2-Q051",
+        "live": 1,
+        "seed": 2,
+        "stored_versions": [
+          1
+        ]
+      },
+      {
+        "id": "C3-Q051",
+        "live": 1,
+        "seed": 2,
+        "stored_versions": [
+          1
+        ]
+      },
+      {
+        "id": "C4-Q051",
+        "live": 1,
+        "seed": 2,
+        "stored_versions": [
+          1
+        ]
+      },
+      {
+        "id": "C5-Q051",
+        "live": 1,
+        "seed": 2,
+        "stored_versions": [
+          1
+        ]
+      },
+      {
+        "id": "C6-Q053",
+        "live": 1,
+        "seed": 2,
+        "stored_versions": [
+          1
+        ]
+      }
+    ],
+    "heads": 991,
+    "versions": 991,
+    "heads_unchanged": true,
+    "versions_unchanged": true,
+    "authenticated_student_browser": "NOT_RUN; root cloud browser shows guest landing",
+    "entitled_profile_limit": "May be historical synthetic profile, not proof of a paying customer",
+    "adoption_performed": false
+  },
+  "c2_recovery": {
+    "receipt": "percorsi-20261211-0847/c2/closure-receipt.json",
+    "observed_at": "2026-12-11T08:52:20.460411+01:00",
+    "profiles": [
+      "Chromium320",
+      "WebKit390"
+    ],
+    "environment": "localhost, synthetic accounts, real consumer/API/persistence, no HTTP mocks",
+    "original": "C2-Q044v1",
+    "next": "C2-Q041v1",
+    "skip": "Torna al quaderno; no explicit Salta per ora or stored deferral",
+    "persistence": "Original run/attempt unchanged through exit/reload/retest; unanswered retest also persists",
+    "reasoning_difference": "Steady branch flow versus volume accumulation over time",
+    "payload_binding": "percorsi-20261211-0847/c2/c2-content-binding.json",
+    "not_a_general_learning_transfer_claim": true,
+    "overflow_scope": "Final answered screen only"
+  },
+  "notebook": {
+    "receipt": "percorsi-20261211-0847/notebook/live-pilot-receipt.json",
+    "observed_at": "2026-12-11T08:52:01+01:00",
+    "status": "REAL_RESPONSE_AND_CITATION_OBSERVED",
+    "course": "C2",
+    "selected_sources": 9,
+    "new_queries": 1,
+    "access_context": "Authorized Andrea profile with editing controls; second reader NOT_RUN",
+    "new_citation_opened": "6:C2-dispensa.pdf, supports series/parallel reasoning",
+    "prepared18question_batch": "NOT_RUN; this is one fresh out-of-batch question",
+    "raw_export": false,
+    "imports_or_sharing_changes": false
+  },
+  "mobile": {
+    "recorded_at": "2026-12-11T09:04:19.588931+01:00",
+    "status": "CANDIDATE_REVIEWED_NOT_PUBLISHED",
+    "baseline_release": "4e1102b246f793ec2f5bfe6250ffebd2dedb9335",
+    "finding": "Public book to C2 exercise return resets to the cover in Chromium and WebKit390.",
+    "change": "Only assets/anteprima.js: preserve book opening and page within the same tab, storage failure handled.",
+    "integration": "NOT_RUN",
+    "publication": "NOT_RUN",
+    "pr": "https://github.com/AndreaMarro/ardesia/pull/425",
+    "reviewed_head": "35356d8c3074e18f081c13b43b0a3d35a2469d83",
+    "public_manifest_sha256": "f2e0ff80f6589b897e8183fb9a7e67f2420df37a6b865ef960953ff7dff82e6d",
+    "controller_sha256": "d9375b6c1c8a7297b3af3f419cdb4857716cfcf58a637264b5721b0ff28005bc",
+    "review_sha256": "5bc2d517c64057570b1a81725080d2a38de6b3e65e5268112fe0c1a9fbf05f46"
+  },
+  "pr424": {
+    "observed_at": "2026-12-11T09:11:00.865735+01:00",
+    "head": "1f01837dbbc94c64321bec93fa5c347ac1b66441",
+    "draft": true,
+    "state": "OPEN",
+    "check_failures": [
+      {
+        "name": "evidence",
+        "workflow": "Cric corpus engineering",
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/48733147032/job/149807041538"
+      },
+      {
+        "name": "collaudo",
+        "workflow": "Officina di Fisica",
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/48733146998/job/149807041429"
+      }
+    ],
+    "scope": "Only two server strings, no new recovery algorithm; not published",
+    "acquisition_started_at": "2026-12-11T09:11:00.091811+01:00",
+    "receipt": "percorsi-20261211-0847/pr424-readonly-current.json",
+    "prior_timestamp_note": "The initial 09:04 timestamp represented synthesis and was not independently timestamped acquisition; initial raw evidence remains preserved."
+  },
+  "review": "percorsi-20261211-0847/c2-notebook-independent-review.json",
+  "automation": {
+    "hourly_observed_paused": true,
+    "hourly_source_updated_at": "2026-12-11T08:43:44.735755+01:00",
+    "report10_observed_active": true,
+    "report10_observed_at": "2026-12-11T09:00:47+01:00",
+    "observation_precision": "Root acquisition sequence; hourly status retains source update time, no exact event time inferred",
+    "modified_in_this_session": false
+  },
+  "evidence_base": "docs/cric-memory/evidence/convergenza-20261211",
+  "revised_at": "2026-12-11T09:11:00.867240+01:00",
+  "observation_precision": "Top-level observed_at is synthesis time; event observations retain their own per-source timestamps."
+}

@@ -1,0 +1,45 @@
+{"fixture":"temporary explicit course access","observedAt":"2026-12-11T07:51:00.629Z","before":403,"after":200,"grantedCourses":["C2"],"grantedRows":1}
+{"fixture":"temporary explicit course access","observedAt":"2026-12-11T07:51:07.098Z","before":403,"after":200,"grantedCourses":["C2"],"grantedRows":1}
+{
+  "profiles": [
+    {
+      "engine": "chromium",
+      "width": 320,
+      "status": "PASS",
+      "skip": {
+        "action": "Torna al quaderno senza scegliere un aiuto o aprire il retest; poi ricarica",
+        "originalUnchanged": true,
+        "beforeSha256": "4e7f17e223c4d79d00984fe5b1c4173bd6b83de15b64c98b18c21c196df45b54",
+        "afterSha256": "4e7f17e223c4d79d00984fe5b1c4173bd6b83de15b64c98b18c21c196df45b54",
+        "attemptCount": 1
+      },
+      "next": {
+        "id": "C2-Q041",
+        "version": 1,
+        "prompt": "In una vasca entrano 9 L/min e ne escono 5 L/min. Quanto volume si accumula in 45 s a portate costanti?",
+        "run": "Ne-1s4M0qsJ1ta2T2xny",
+        "reasoning": "Dal bilancio stazionario di un raccordo, Q₂ = Q_ingresso − Q₁, al bilancio con accumulo: ΔV = (Q_in − Q_out) Δt. Cambiano incognita, ruolo del tempo e ipotesi di assenza/presenza di accumulo."
+      }
+    },
+    {
+      "engine": "webkit",
+      "width": 390,
+      "status": "PASS",
+      "skip": {
+        "action": "Torna al quaderno senza scegliere un aiuto o aprire il retest; poi ricarica",
+        "originalUnchanged": true,
+        "beforeSha256": "53c09304d3636b770d3a4d1a09b1dcf31a3709dab90df53d23b94488b3fcea43",
+        "afterSha256": "53c09304d3636b770d3a4d1a09b1dcf31a3709dab90df53d23b94488b3fcea43",
+        "attemptCount": 1
+      },
+      "next": {
+        "id": "C2-Q041",
+        "version": 1,
+        "prompt": "In una vasca entrano 9 L/min e ne escono 5 L/min. Quanto volume si accumula in 45 s a portate costanti?",
+        "run": "MBZFkyhjKyMsqmWTGg3O",
+        "reasoning": "Dal bilancio stazionario di un raccordo, Q₂ = Q_ingresso − Q₁, al bilancio con accumulo: ΔV = (Q_in − Q_out) Δt. Cambiano incognita, ruolo del tempo e ipotesi di assenza/presenza di accumulo."
+      }
+    }
+  ],
+  "out": "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/current-three-checks-0849/c2"
+}

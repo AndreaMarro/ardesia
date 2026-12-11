@@ -6155,7 +6155,7 @@
       "edges": 926,
       "nodes": 251,
       "record_files": 19,
-      "sources": 807
+      "sources": 810
     },
     "generator": "bin/cric_memory.py",
     "inputs": [
@@ -6229,7 +6229,7 @@
       },
       {
         "path": "docs/cric-memory/records/95-convergenza-20261211.json",
-        "sha256": "51b35f6b4dab81ae4268239ae000b8878118fa96fac69b2faff42af66538f016"
+        "sha256": "ece968713c14d50690e5188610051a0ff2b991e6cc79d57cfb4bb0906d72feb4"
       },
       {
         "path": "docs/cric-memory/records/96-principio-unificatore-20261211.json",
@@ -6241,14 +6241,14 @@
       },
       {
         "path": "docs/cric-memory/records/98-notebook-sources-20261211.json",
-        "sha256": "751f5853f08aa5156cfcef9c38606f4d57f17ff44cab614f1a308df30d1059d2"
+        "sha256": "d13969c93f73362b41bdfc00cbf564a95a92bd32593ae6f96d52c4e7618e8a17"
       },
       {
         "path": "docs/cric-memory/viewer.template.html",
         "sha256": "537f28ebe91737c97df35edb3279dc06f556f841581fd2d0d1de7feee10db944"
       }
     ],
-    "source_hash": "c89a90130369891f0829daa29a45b040365110eb2fd24527327dfdcfcd597625"
+    "source_hash": "8795cb9b0e96cb168019c0c21e55d9df52b606de9c11eb245f7fec75de765439"
   },
   "nodes": [
     {
@@ -10776,10 +10776,222 @@
       "acceptance_status": "pending",
       "evidence_status": "observed",
       "id": "EVIDENCE-CONVERGENZA-20261211",
-      "observed_at": "2026-12-11T07:33:49.046381+01:00",
-      "recorded_at": "2026-12-11T07:33:49.046381+01:00",
+      "observed_at": "2026-12-11T09:26:42.169472+01:00",
+      "recorded_at": "2026-12-11T09:26:42.169472+01:00",
       "scope": {
+        "current_three_checks": {
+          "automation": {
+            "hourly_observed_paused": true,
+            "hourly_source_updated_at": "2026-12-11T08:43:44.735755+01:00",
+            "modified_in_this_session": false,
+            "observation_precision": "Root acquisition sequence; hourly status retains source update time, no exact event time inferred",
+            "report10_observed_active": true,
+            "report10_observed_at": "2026-12-11T09:00:47+01:00"
+          },
+          "c2_recovery": {
+            "environment": "localhost, synthetic accounts, real consumer/API/persistence, no HTTP mocks",
+            "next": "C2-Q041v1",
+            "not_a_general_learning_transfer_claim": true,
+            "observed_at": "2026-12-11T08:52:20.460411+01:00",
+            "original": "C2-Q044v1",
+            "overflow_scope": "Final answered screen only",
+            "payload_binding": "percorsi-20261211-0847/c2/c2-content-binding.json",
+            "persistence": "Original run/attempt unchanged through exit/reload/retest; unanswered retest also persists",
+            "profiles": [
+              "Chromium320",
+              "WebKit390"
+            ],
+            "reasoning_difference": "Steady branch flow versus volume accumulation over time",
+            "receipt": "percorsi-20261211-0847/c2/closure-receipt.json",
+            "skip": "Torna al quaderno; no explicit Salta per ora or stored deferral"
+          },
+          "evidence_base": "docs/cric-memory/evidence/convergenza-20261211",
+          "mobile": {
+            "baseline_release": "4e1102b246f793ec2f5bfe6250ffebd2dedb9335",
+            "change": "Only assets/anteprima.js: preserve book opening and page within the same tab, storage failure handled.",
+            "controller_sha256": "d9375b6c1c8a7297b3af3f419cdb4857716cfcf58a637264b5721b0ff28005bc",
+            "deployment_id": "dpl_3jNrSjzLC7qw7UxoXkxJrztxaYTR",
+            "excluded_paths_404": 8,
+            "finding": "Public book to C2 exercise return resets to the cover in Chromium and WebKit390.",
+            "integration": "MERGED",
+            "integration_sha": "b8dd41d8d1c19555565e5803d464a38cc6ccb47f",
+            "physical_phone": false,
+            "pr": "https://github.com/AndreaMarro/ardesia/pull/425",
+            "public_browser_observed_at": "2026-12-11T09:20:49.705000+01:00",
+            "public_browser_profiles_pass": 2,
+            "public_hash_matches": 27,
+            "public_manifest_sha256": "f2e0ff80f6589b897e8183fb9a7e67f2420df37a6b865ef960953ff7dff82e6d",
+            "publication": "PUBLISHED_VERIFIED",
+            "receipt": "release-425/release-receipt.json",
+            "recorded_at": "2026-12-11T09:26:42.169472+01:00",
+            "review_sha256": "5bc2d517c64057570b1a81725080d2a38de6b3e65e5268112fe0c1a9fbf05f46",
+            "reviewed_head": "35356d8c3074e18f081c13b43b0a3d35a2469d83",
+            "status": "PUBLISHED_VERIFIED"
+          },
+          "notebook": {
+            "access_context": "Authorized Andrea profile with editing controls; second reader NOT_RUN",
+            "course": "C2",
+            "imports_or_sharing_changes": false,
+            "new_citation_opened": "6:C2-dispensa.pdf, supports series/parallel reasoning",
+            "new_queries": 1,
+            "observed_at": "2026-12-11T08:52:01+01:00",
+            "prepared18question_batch": "NOT_RUN; this is one fresh out-of-batch question",
+            "raw_export": false,
+            "receipt": "percorsi-20261211-0847/notebook/live-pilot-receipt.json",
+            "requested_first_real_pilot": "COMPLETED in authorized Andrea context; a second reader is additional coverage, not a prerequisite for this first pilot.",
+            "selected_sources": 9,
+            "status": "REAL_RESPONSE_AND_CITATION_OBSERVED"
+          },
+          "observation_precision": "Top-level timestamp records this synthesis. Every event retains its own source observation; no exact authentication UI timestamp was captured.",
+          "observed_at": "2026-12-11T09:26:42.169472+01:00",
+          "owner": "root",
+          "pr424": {
+            "acquisition_started_at": "2026-12-11T09:11:00.091811+01:00",
+            "check_failures": [
+              {
+                "name": "evidence",
+                "url": "https://github.com/AndreaMarro/ardesia/actions/runs/48733147032/job/149807041538",
+                "workflow": "Cric corpus engineering"
+              },
+              {
+                "name": "collaudo",
+                "url": "https://github.com/AndreaMarro/ardesia/actions/runs/48733146998/job/149807041429",
+                "workflow": "Officina di Fisica"
+              }
+            ],
+            "draft": true,
+            "head": "1f01837dbbc94c64321bec93fa5c347ac1b66441",
+            "observed_at": "2026-12-11T09:11:00.865735+01:00",
+            "prior_timestamp_note": "The initial 09:04 timestamp represented synthesis and was not independently timestamped acquisition; initial raw evidence remains preserved.",
+            "receipt": "percorsi-20261211-0847/pr424-readonly-current.json",
+            "scope": "Only two server strings, no new recovery algorithm; not published",
+            "state": "OPEN"
+          },
+          "product_commit": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+          "recorded_at": "2026-12-11T09:26:42.169472+01:00",
+          "review": "percorsi-20261211-0847/c2-notebook-independent-review.json",
+          "revised_at": "2026-12-11T09:26:42.169472+01:00",
+          "source": "Current user message: existing subscribers, optional C2 recovery, mobile book/exercise/return and one fresh NotebookLM question.",
+          "status": "THREE_SCOPED_CHECKS_AND_ONE_MOBILE_FIX",
+          "subscriber": {
+            "adoption_performed": false,
+            "archive_observed_at": "2026-12-11T08:49:07.883091+01:00",
+            "authenticated_student_browser": "NOT_RUN; root cloud browser shows guest landing",
+            "entitled_profile_limit": "May be historical synthetic profile, not proof of a paying customer",
+            "heads": 991,
+            "heads_unchanged": true,
+            "login_form_observed": "Email and password; guest demo explicitly does not enable full courses. No credentials entered and no new account created.",
+            "readonly_navigation": {
+              "limit": "PDFs expose the six solutions but do not print version numbers. Avoid exercise start, recovery, expired run reopening and mark-as-read controls. Static route audit only; authenticated visit remains pending.",
+              "path": "Microcorsi → Apri i materiali → Fascicoli PDF; C1–C5 Esercizi con soluzioni, C6 Simulazioni",
+              "receipt": "percorsi-20261211-0847/subscriber-readonly-navigation.json"
+            },
+            "receipt": "percorsi-20261211-0847/subscriber/current-content-receipt.json",
+            "targets": [
+              {
+                "id": "C1-Q009",
+                "live": 1,
+                "seed": 2,
+                "stored_versions": [
+                  1
+                ]
+              },
+              {
+                "id": "C2-Q051",
+                "live": 1,
+                "seed": 2,
+                "stored_versions": [
+                  1
+                ]
+              },
+              {
+                "id": "C3-Q051",
+                "live": 1,
+                "seed": 2,
+                "stored_versions": [
+                  1
+                ]
+              },
+              {
+                "id": "C4-Q051",
+                "live": 1,
+                "seed": 2,
+                "stored_versions": [
+                  1
+                ]
+              },
+              {
+                "id": "C5-Q051",
+                "live": 1,
+                "seed": 2,
+                "stored_versions": [
+                  1
+                ]
+              },
+              {
+                "id": "C6-Q053",
+                "live": 1,
+                "seed": 2,
+                "stored_versions": [
+                  1
+                ]
+              }
+            ],
+            "versions": 991,
+            "versions_unchanged": true
+          },
+          "timezone": "Europe/Rome"
+        },
         "event_window": "10–11 dicembre 2026 Europe/Rome",
+        "latest_landing_release": {
+          "alias_observed_at_utc": "2026-12-11 08:18:40 UTC",
+          "changed_public_files": [
+            "assets/anteprima.js"
+          ],
+          "controller_sha256": "d9375b6c1c8a7297b3af3f419cdb4857716cfcf58a637264b5721b0ff28005bc",
+          "deployment_id": "dpl_3jNrSjzLC7qw7UxoXkxJrztxaYTR",
+          "excluded_paths_404": 8,
+          "independent_review": "independent-review/review.json",
+          "independent_review_sha256": "5bc2d517c64057570b1a81725080d2a38de6b3e65e5268112fe0c1a9fbf05f46",
+          "limits": [
+            "Only book position/opening persisted within the tab; C2 explanation disclosure remains closed after Back.",
+            "The first public collector attempt was incomplete. Its error text mentioned redirects; later observed304 responses are cache responses, not redirects. Original evidence and clarification preserved.",
+            "No authenticated learner visit, scientific adoption or human acceptance inferred."
+          ],
+          "manifest_sha256": "f2e0ff80f6589b897e8183fb9a7e67f2420df37a6b865ef960953ff7dff82e6d",
+          "merged_at": "2026-12-11T09:11:55+01:00",
+          "owner": "root",
+          "postmerge_runs": [
+            48742696312,
+            48742696457
+          ],
+          "postmerge_workflows_success": 2,
+          "pr": 425,
+          "premerge_check_skipped": [
+            "CodeRabbit"
+          ],
+          "premerge_check_success": 10,
+          "private_materials_uploaded": false,
+          "promotion_request_count": 1,
+          "promotion_requested_at_utc": "2026-12-11 08:18:04 UTC",
+          "provider_files_match": 27,
+          "public_browser_observed_at": "2026-12-11T09:20:49.705000+01:00",
+          "public_browser_profiles_pass": 2,
+          "public_browser_report": "public-browser/public-report.json",
+          "public_browser_report_sha256": "49b2202fc8b82049c0c8c072cc17363b4df9da7a872bbaa4df4a7e6b25267092",
+          "public_browser_scope": "WebKit and Chromium,390x844: page73, C2 explanation, link return, Back to C2, Back to page73. Emulation, not physical phone or human study.",
+          "public_hashes_match": 27,
+          "public_http_observed_at": "2026-12-11T09:18:44.828593+01:00",
+          "recorded_at": "2026-12-11T09:26:42.169472+01:00",
+          "reviewed_head": "35356d8c3074e18f081c13b43b0a3d35a2469d83",
+          "rollback_deployment": "dpl_AVjqyFX7BozcpDL3eYVgR3mWsJbS",
+          "source_dossier": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/ripresa-libro-20261211",
+          "source_merge": "b8dd41d8d1c19555565e5803d464a38cc6ccb47f",
+          "status": "PUBLISHED_VERIFIED",
+          "student_history_mutated": false,
+          "unchanged_public_files": 26,
+          "url": "https://cric.studio/"
+        },
         "limitation": "Le prove simulate, il deploy READY e il campione scientifico hanno ambiti distinti; consultare le singole ricevute.",
         "receipt": "docs/cric-memory/evidence/convergenza-20261211/checkpoint.json",
         "repository": "AndreaMarro/ardesia",
@@ -10818,6 +11030,16 @@
             "observed_at": "2026-12-11T06:15:53.040042+01:00",
             "summary": "Ripresa degli allegati e dei dossier: diario pubblico419 e fonti alternative420 pubblicati e verificati. C3.12 TeX/PDF privati completati, sola pagina115 del manuale modificata. Cache-write: candidata offline50Python+17JS, build/adozione da verificare. Diario personale416 nei gate nativi finali; hosting421 verificato in staging e ancora da promuovere. NotebookLM e accettazione editoriale restano distinti.",
             "superseded_at": "2026-12-11T06:45:02.005085+01:00"
+          },
+          {
+            "observed_at": "2026-12-11T07:33:49.046381+01:00",
+            "summary": "Diario personale416 integrato e pubblicato dal merge esatto:5HTTPS PINNED_RELEASE e2CIpush SUCCESS; home423 pubblica con27hash+8esclusioni404 e percorsoTab/Enter320/1440. Demo419, fonti420 e hosting421 conservati nei successori. C3.12 TeX/PDF privata completata; adozione libro e sei spiegazioni distinte. NotebookLM bloccato dal contesto Browser assente; cache-write offline verificato, build/adozione non eseguiti. Seguito di due frasi server conservato, non adottato. Nessuna accettazione editoriale implicita.",
+            "superseded_at": "2026-12-11T09:04:19.588931+01:00"
+          },
+          {
+            "observed_at": "2026-12-11T09:04:19.588931+01:00",
+            "summary": "Lettura live delle 08:49: sei target ancora v1, v2 solo nei sorgenti; 991 heads/versioni e 13 fascicoli invariati. Caso C2 Q044 → Q041: scelta tramite Torna al quaderno e persistenza provate in due browser isolati, ragionamento da portata senza accumulo a volume accumulato; nessun rinvio persistito. Notebook C2: nove fonti selezionate, una nuova risposta reale e citazione 6 aperta nel profilo Andrea, non secondo lettore. Mobile: difetto di ritorno alla copertina riprodotto e correzione separata; leggere ricevuta corrente per integrazione e pubblicazione. #424 draft distinta con 2 check falliti. Sessione browser di studente non provata; nessuna adozione v2 o modifica allo storico.",
+            "superseded_at": "2026-12-11T09:26:42.169472+01:00"
           }
         ]
       },
@@ -11232,9 +11454,19 @@
           "method": "Dated receipt acquired exactly; review input snapshot and later writer corrections/validation are distinct.",
           "observed_at": "2026-12-11T07:38:08.218598+01:00",
           "path": "docs/cric-memory/evidence/convergenza-20261211/resume-20261211/final-indexed-manifest-verification.json"
+        },
+        {
+          "method": "Dated root synthesis of native read-only archive, isolated real-browser C2 scenario, public mobile journey, and one live Notebook UI response; scopes separated.",
+          "observed_at": "2026-12-11T09:04:19.588931+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/percorsi-20261211-0847/outcome.json"
+        },
+        {
+          "method": "Root acquired native merge and CI receipts, verified all provider/public hashes and independent public browser journey; no learner history writes.",
+          "observed_at": "2026-12-11T09:26:42.169472+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/release-425/release-receipt.json"
         }
       ],
-      "summary": "Diario personale416 integrato e pubblicato dal merge esatto:5HTTPS PINNED_RELEASE e2CIpush SUCCESS; home423 pubblica con27hash+8esclusioni404 e percorsoTab/Enter320/1440. Demo419, fonti420 e hosting421 conservati nei successori. C3.12 TeX/PDF privata completata; adozione libro e sei spiegazioni distinte. NotebookLM bloccato dal contesto Browser assente; cache-write offline verificato, build/adozione non eseguiti. Seguito di due frasi server conservato, non adottato. Nessuna accettazione editoriale implicita.",
+      "summary": "Tre verifiche: archivio corrente alle 08:49 con sei v1 e 991 versioni/13 PDF invariati; recupero C2 Q044→Q041 provato in browser isolati con scelta e persistenza; prima domanda reale Notebook C2 con citazione aperta nel profilo autorizzato Andrea. Ritorno mobile corretto nella #425, integrata e pubblicata: 27 hash, 8 esclusioni e 2 percorsi pubblici riusciti. La vista di uno studente autenticato e l’adozione delle sei v2 restano distinte; nessuna modifica allo storico o accettazione editoriale implicita.",
       "tags": [
         "Paperclip",
         "Luna",
@@ -11681,13 +11913,27 @@
       "acceptance_status": "pending",
       "evidence_status": "observed",
       "id": "EVIDENCE-NOTEBOOK-SOURCES-20261211",
-      "observed_at": "2026-12-11T06:20:10.639768+01:00",
-      "recorded_at": "2026-12-11T04:03:15.026952+01:00",
+      "observed_at": "2026-12-11T09:04:19.588931+01:00",
+      "recorded_at": "2026-12-11T09:04:19.588931+01:00",
       "scope": {
         "addendum_original_at": "2026-12-11T04:16:33.450890+01:00",
         "addendum_receipt": "followup-0451/and279/r2-receipt.json",
         "addendum_review_at": "2026-12-11T04:27:45.339203+01:00",
         "conceptual_oracles": 12,
+        "current_three_checks": {
+          "access_context": "Authorized Andrea profile with editing controls; second reader NOT_RUN",
+          "course": "C2",
+          "imports_or_sharing_changes": false,
+          "new_citation_opened": "6:C2-dispensa.pdf, supports series/parallel reasoning",
+          "new_queries": 1,
+          "observed_at": "2026-12-11T08:52:01+01:00",
+          "prepared18question_batch": "NOT_RUN; this is one fresh out-of-batch question",
+          "raw_export": false,
+          "receipt": "percorsi-20261211-0847/notebook/live-pilot-receipt.json",
+          "requested_first_real_pilot": "COMPLETED in authorized Andrea context; a second reader is additional coverage, not a prerequisite for this first pilot.",
+          "selected_sources": 9,
+          "status": "REAL_RESPONSE_AND_CITATION_OBSERVED"
+        },
         "four_gap_editorial_status": "RESOLVED_IN_PRIVATE_R2_WITH_SCOPE_CLARIFICATIONS_NOT_IMPORTED",
         "historical_partial_citations": [
           "C2-03",
@@ -11695,35 +11941,51 @@
           "C4-01",
           "C3-01"
         ],
-        "imported_source_inventory": "OWNER_REPORT_AND_STATIC_REGISTRY_ONLY_NOT_LIVE_VERIFIED",
+        "imported_source_inventory": "C2 nine selected entries observed; five others untested",
         "inputs_and_separate_oracles": 18,
         "internal_locators": 22,
         "latest_live_attempt": {
-          "current_source_counts": null,
-          "live_tabs_read": 0,
-          "queries_sent": 0,
-          "reason": "Connected Browser requires the originating browser context; no session was established.",
-          "receipt": "resume-20261211/notebook-inventory-readonly/redacted-access-receipt.json",
-          "recorded_at": "2026-12-11T06:18:49.603761+01:00",
-          "registered_notebooks": 6,
-          "registered_source_count_per_notebook": 1,
-          "registry_event_date": "2026-12-09",
-          "registry_recorded_at": "2026-12-11T03:28:59+01:00",
-          "status": "BLOCKED_BROWSER_CONTEXT_UNAVAILABLE"
+          "access_context": "Authorized Andrea profile with editing controls; second reader NOT_RUN",
+          "course": "C2",
+          "imports_or_sharing_changes": false,
+          "new_citation_opened": "6:C2-dispensa.pdf, supports series/parallel reasoning",
+          "new_queries": 1,
+          "observed_at": "2026-12-11T08:52:01+01:00",
+          "prepared18question_batch": "NOT_RUN; this is one fresh out-of-batch question",
+          "raw_export": false,
+          "receipt": "percorsi-20261211-0847/notebook/live-pilot-receipt.json",
+          "requested_first_real_pilot": "COMPLETED in authorized Andrea context; a second reader is additional coverage, not a prerequisite for this first pilot.",
+          "selected_sources": 9,
+          "status": "REAL_RESPONSE_AND_CITATION_OBSERVED"
         },
-        "notebook_responses": "NOT_RUN",
+        "notebook_responses": "One new C2 question, prepared18question batch NOT_RUN",
         "notebooks_identified": 6,
         "numeric_checks": 6,
+        "prior_live_attempts": [
+          {
+            "current_source_counts": null,
+            "live_tabs_read": 0,
+            "queries_sent": 0,
+            "reason": "Connected Browser requires the originating browser context; no session was established.",
+            "receipt": "resume-20261211/notebook-inventory-readonly/redacted-access-receipt.json",
+            "recorded_at": "2026-12-11T06:18:49.603761+01:00",
+            "registered_notebooks": 6,
+            "registered_source_count_per_notebook": 1,
+            "registry_event_date": "2026-12-09",
+            "registry_recorded_at": "2026-12-11T03:28:59+01:00",
+            "status": "BLOCKED_BROWSER_CONTEXT_UNAVAILABLE"
+          }
+        ],
         "private_notebook_urls": "RETAINED_ONLY_IN_RESTRICTED_OPERATIONAL_DOSSIER",
         "private_r2_readback_at": "2026-12-11T04:31:05.558103+01:00",
         "private_r2_sha256": "98627afdcb4598f5ce71ffe30921f52d1096e02f501a818eb6c261a4d754e9e4",
         "public_dossier_files": 20,
-        "reader_access": "NOT_VERIFIED",
+        "reader_access": "Authorized Andrea context; second reader NOT_RUN",
         "receipt": "notebook-audit/README.md",
-        "recorded_at": "2026-12-11T05:39:08.479858+01:00",
+        "recorded_at": "2026-12-11T09:04:19.588931+01:00",
         "review": "notebook-audit/review.md",
         "scheduled_followup": "Four-gap addendum completed; next gate is actual inventory, permissions and reader responses, not another rewrite.",
-        "status": "18_ORACLES_AND_FOUR_ADDENDA_REVIEWED_REAL_READER_NOT_RUN",
+        "status": "ONE_REAL_C2_RESPONSE_SECOND_READER_PENDING",
         "summary_history": [
           {
             "observed_at": "2026-12-11T03:41:19+01:00",
@@ -11734,6 +11996,11 @@
             "observed_at": "2026-12-11T05:39:08.479858+01:00",
             "summary": "18 input e oracoli separati già revisionati; quattro addenda completano le citazioni entro le ipotesi dichiarate. Edizione privata r2 depositata e riletta alle 04:31:05. Inventario importato, accessi e risposte NotebookLM reali non verificati; originali e URL privati conservati fuori dal dossier pubblico.",
             "superseded_at": "2026-12-11T06:20:10.639768+01:00"
+          },
+          {
+            "observed_at": "2026-12-11T06:20:10.639768+01:00",
+            "summary": "18 input e oracoli separati revisionati; quattro addenda completano le citazioni entro le ipotesi dichiarate, r2 privata riletta alle04:31:05. Registro di sei notebook recuperato. Tentativo live06:18 bloccato: Browser richiede il contesto originario; zero sessioni, risposte o import. Inventario corrente e accessi lettore restano non verificati.",
+            "superseded_at": "2026-12-11T09:04:19.588931+01:00"
           }
         ]
       },
@@ -11772,9 +12039,14 @@
           "method": "Read operational registry in private scope; browser context unavailable before session/navigation, redacted receipt acquired with exactSHA256.",
           "observed_at": "2026-12-11T06:18:49.603761+01:00",
           "path": "docs/cric-memory/evidence/convergenza-20261211/resume-20261211/notebook-inventory-readonly/redacted-access-receipt.json"
+        },
+        {
+          "method": "Dated root synthesis of native read-only archive, isolated real-browser C2 scenario, public mobile journey, and one live Notebook UI response; scopes separated.",
+          "observed_at": "2026-12-11T09:04:19.588931+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/percorsi-20261211-0847/outcome.json"
         }
       ],
-      "summary": "18 input e oracoli separati revisionati; quattro addenda completano le citazioni entro le ipotesi dichiarate, r2 privata riletta alle04:31:05. Registro di sei notebook recuperato. Tentativo live06:18 bloccato: Browser richiede il contesto originario; zero sessioni, risposte o import. Inventario corrente e accessi lettore restano non verificati.",
+      "summary": "Pilot C2 reale nel profilo autorizzato Andrea: nove fonti selezionate, una nuova domanda serie/parallelo completata e citazione 6 aperta pertinente. Rapporti 4/2/2 verificati. Non secondo lettore, non 18 risposte preparate né inventario degli altri cinque notebook. Il blocco storico delle 06:18 dell’estensione resta conservato; nessun import o permesso cambiato.",
       "tags": [
         "notebook",
         "fonti",
