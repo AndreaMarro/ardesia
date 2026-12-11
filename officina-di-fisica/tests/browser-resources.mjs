@@ -1,3 +1,4 @@
+import {grantTestAccess} from './grant-test-access.mjs';
 // Real teacher/resource/student journey on a disposable copy of the existing app.
 // ASTRA_CHROME=/usr/bin/chromium node tests/browser-resources.mjs
 import assert from 'node:assert/strict';
@@ -98,6 +99,7 @@ try {
   for (const context of [owner,student]) {
     await context.route('**/__qa__/axe.min.js', route => route.fulfill({contentType:'text/javascript',body:axe}));
     await api(context,'/api/demo',{});
+    await grantTestAccess(context.request, url, storage);
   }
   const before = ledger();
   const page = await track(owner);

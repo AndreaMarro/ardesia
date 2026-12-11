@@ -1,3 +1,4 @@
+import {grantTestAccess} from './grant-test-access.mjs';
 // An isolated installation of the actual application, with the same HTTP and DOM entry points as a learner.
 import assert from 'node:assert/strict';
 import { spawn, spawnSync } from 'node:child_process';
@@ -128,6 +129,7 @@ async function journey(browser, base, { name, width, height, noGL = false }) {
       headers: { 'X-Astra-Request': '1' },
     });
     assert.ok(fix.ok());
+    await grantTestAccess(context.request, base, data);
     await page.goto(base + '/#corso/C1');
     await page.getByRole('link', { name: 'Vai agli esercizi prioritari' }).click();
     await page.getByRole('link', { name: 'Aree di segno opposto' }).click();

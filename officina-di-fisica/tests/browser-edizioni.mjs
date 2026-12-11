@@ -1,3 +1,4 @@
+import {grantTestAccess} from './grant-test-access.mjs';
 import assert from 'node:assert/strict';
 import { spawn, execFileSync } from 'node:child_process';
 import { once } from 'node:events';
@@ -234,6 +235,7 @@ try {
         HTMLCanvasElement.prototype.getContext=function(kind,...args){return kind.includes('webgl') ? null : original.call(this,kind,...args);};
       });
       assert.ok((await context.request.post(base+'/api/demo',{headers:{'X-Astra-Request':'1'},data:{}})).ok());
+      await grantTestAccess(context.request, base, data);
       const page=await context.newPage();
       const errors=[];
       page.on('pageerror',error => errors.push(error.message));

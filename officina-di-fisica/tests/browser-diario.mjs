@@ -1,3 +1,4 @@
+import {grantTestAccess} from './grant-test-access.mjs';
 // Follow two attempts through the learner interface on a disposable installation.
 import assert from 'node:assert/strict';
 import { execFileSync, spawn } from 'node:child_process';
@@ -72,6 +73,8 @@ async function journey(engine, base, width, height, scale = 1) {
     page.on('pageerror', error => errors.push(error.message));
     await page.goto(base + '/#studio');
     await page.getByRole('button', { name: 'Apri un quaderno di prova' }).click();
+    await page.getByRole('button', { name: 'Esci', exact:true }).waitFor();
+    await grantTestAccess(context.request, base, data);
     await page.getByRole('link', { name: 'Diario degli errori', exact: true }).click();
     await page.getByRole('heading', { name: 'Nessun errore registrato' }).waitFor();
     assert.ok(await page.locator('.diary-filter select, .diary-filter button').evaluateAll(nodes =>

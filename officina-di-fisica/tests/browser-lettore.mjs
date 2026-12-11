@@ -1,3 +1,4 @@
+import {grantTestAccess} from './grant-test-access.mjs';
 import assert from 'node:assert/strict';
 import { execFileSync, spawn } from 'node:child_process';
 import { once } from 'node:events';
@@ -87,6 +88,7 @@ async function fallbackAndSession(browser, base) {
     await p.locator('.mast nav').getByRole('link',{name:'Il mio studio'}).click();
     await p.getByRole('button',{name:'Apri un quaderno di prova'}).click();
     await p.getByRole('button',{name:'Esci'}).waitFor();
+    await grantTestAccess(ctx.request, base, data);
     assert.equal(await p.evaluate(()=>readerProbe.calls.stopped),2);
     await p.goto(base+'/#materiale/C6-L02/C6');
     await p.getByText('Testo e ascolto',{exact:true}).click();
@@ -113,6 +115,7 @@ async function fallbackAndSession(browser, base) {
     assert.equal(await p.getByLabel('Spaziatura').inputValue(),'standard');
     const demo = await ctx.request.post(base+'/api/demo',{data:{},headers});
     assert.ok(demo.ok());
+    await grantTestAccess(ctx.request, base, data);
     const exam = await ctx.request.post(base+'/api/runs',{data:{course:'C6',mode:'exam',exam:1,requestId:'lettore-esame-sigillato'},headers});
     assert.ok(exam.ok());
     await p.goto(base+'/#prova/'+(await exam.json()).id);
@@ -151,6 +154,7 @@ async function fallbackAndSession(browser, base) {
     await leave();
     await ctx.request.post(base+'/api/logout',{data:{},headers});
     await ctx.request.post(base+'/api/demo',{data:{},headers});
+    await grantTestAccess(ctx.request, base, data);
     await back();
     await p.locator('#retry').waitFor();
     assert.equal(await p.locator('#response input').count(),0);
@@ -167,6 +171,7 @@ async function journey(engine, base, width, height, scale) {
       isMobile:width<500,hasTouch:width<500,reducedMotion:'reduce'});
     await ctx.addInitScript({path:path.join(root,'node_modules/axe-core/axe.min.js')});
     assert.ok((await ctx.request.post(base+'/api/demo',{data:{},headers})).ok());
+    await grantTestAccess(ctx.request, base, data);
     page = await ctx.newPage();
     const errors = [], requests = [], audits = {};
     page.on('pageerror', e => errors.push(e.message));
@@ -247,6 +252,7 @@ async function journey(engine, base, width, height, scale) {
     assert.ok(!phrases[0].includes('Laboratori 3D'));
     const separate = await browser.newContext();
     assert.ok((await separate.request.post(base+'/api/demo',{data:{},headers})).ok());
+    await grantTestAccess(separate.request, base, data);
     const secondPage = await separate.newPage();
     secondPage.on('request', r => requests.push(r.url()));
     await secondPage.goto(base+'/#materiale/C6-L02/C6');

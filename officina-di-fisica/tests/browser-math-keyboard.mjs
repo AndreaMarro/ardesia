@@ -1,3 +1,4 @@
+import {grantTestAccess} from './grant-test-access.mjs';
 // The composed client exposes horizontal formula scroll regions to keyboard users.
 import assert from 'node:assert/strict';
 import {spawn} from 'node:child_process';
@@ -96,6 +97,7 @@ try {
 
   const demo = await context.request.post(origin+'/api/demo',{headers:{'X-Astra-Request':'1'},data:{}});
   assert.equal(demo.status(),200);
+  await grantTestAccess(context.request, origin, storage);
   await page.setViewportSize({width:320,height:850});
   await page.goto('about:blank');
   await page.goto(origin+'/#materiale/C2-Q056/C6');

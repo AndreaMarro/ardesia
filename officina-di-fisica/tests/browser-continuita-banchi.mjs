@@ -1,3 +1,4 @@
+import {grantTestAccess} from './grant-test-access.mjs';
 import assert from 'node:assert/strict';
 import { execFileSync, spawn } from 'node:child_process';
 import { once } from 'node:events';
@@ -41,6 +42,7 @@ async function firstBenchLayout(browser, base) {
   const states = [];
   try {
     await context.request.post(base+'/api/demo',{headers:{'X-Astra-Request':'1'},data:{}});
+    await grantTestAccess(context.request, base, data);
     for (const outcome of ['pronto','errore','uscita']) {
       const page = await context.newPage();
       let release;
@@ -365,6 +367,7 @@ async function interruptFirstLoad(browser, base) {
   const ctx = await browser.newContext({reducedMotion:'reduce'});
   try {
     await ctx.request.post(base+'/api/demo',{headers:{'X-Astra-Request':'1'},data:{}});
+    await grantTestAccess(ctx.request, base, data);
     const page = await ctx.newPage();
     let unblock;
     const delay = new Promise(done => {unblock=done;});
@@ -398,6 +401,7 @@ async function withoutGPU(browser, base) {
       };
     });
     await ctx.request.post(base+'/api/demo',{headers:{'X-Astra-Request':'1'},data:{}});
+    await grantTestAccess(ctx.request, base, data);
     const page = await ctx.newPage();
     await predict(page,base,'SIM-C5-L06-02');
     await selected(page,'diagram');
@@ -436,6 +440,7 @@ try {
             };
           });
           await ctx.request.post(base+'/api/demo',{headers:{'X-Astra-Request':'1'},data:{}});
+          await grantTestAccess(ctx.request, base, data);
           const page = await ctx.newPage();
           page.setDefaultTimeout(10000);
           const errors = [];

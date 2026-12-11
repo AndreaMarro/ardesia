@@ -1,5 +1,6 @@
 // Exercise the ordinary native run and reader through the composed CRIC server.
 import assert from 'node:assert/strict';
+import {grantTestAccess} from './grant-test-access.mjs';
 import { spawn, spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { once } from 'node:events';
@@ -363,6 +364,8 @@ with store.connect() as db:
   const otherAccountReload = page.waitForEvent('load');
   await switcher.evaluate(async () => (await import('/js/ui.js')).api('/demo', {}));
   await otherAccountReload;
+  await grantTestAccess(context.request, url, storage);
+  await page.reload();
   await recoveredReader().waitFor();
   assert.equal(await returnLink().count(),0);
   assert.notEqual((await api(context,'/api/state')).user.id,account.user.id);
