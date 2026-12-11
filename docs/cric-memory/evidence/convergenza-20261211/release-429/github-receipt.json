@@ -1,0 +1,88 @@
+{
+  "source": "GitHub native API",
+  "head": "39088e063dfd903c751bf842f499225f9e9a3d29",
+  "merge": {
+    "sha": "d694dbfebbe35ef33f123f86c8ebc80d22fc3e83",
+    "merged": true,
+    "message": "Pull Request successfully merged"
+  },
+  "tree": "6d13ba68d8d60057baf4dd33c5102f95836f7b58",
+  "workflows": [
+    {
+      "id": 48791311480,
+      "name": "ci",
+      "status": "completed",
+      "conclusion": "success",
+      "run_number": 1103,
+      "jobs_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/48791311480/jobs",
+      "logs_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/48791311480/logs",
+      "workflow_id": 307271034
+    },
+    {
+      "id": 48791311536,
+      "name": "CRIC memory",
+      "status": "completed",
+      "conclusion": "success",
+      "run_number": 90,
+      "jobs_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/48791311536/jobs",
+      "logs_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/48791311536/logs",
+      "workflow_id": 441639113
+    }
+  ],
+  "jobs": [
+    {
+      "id": 150004813730,
+      "name": "study-mcp (official SDK stdio + HTTP)",
+      "status": "completed",
+      "conclusion": "success",
+      "run_id": 48791311480
+    },
+    {
+      "id": 150004814161,
+      "name": "e2e golden path (advisory)",
+      "status": "completed",
+      "conclusion": "success",
+      "run_id": 48791311480
+    },
+    {
+      "id": 150004814243,
+      "name": "studio (typecheck + test + build)",
+      "status": "completed",
+      "conclusion": "success",
+      "run_id": 48791311480
+    },
+    {
+      "id": 150004814272,
+      "name": "study-api (HTTP + shared Core)",
+      "status": "completed",
+      "conclusion": "success",
+      "run_id": 48791311480
+    },
+    {
+      "id": 150004814342,
+      "name": "web (typecheck + test + build)",
+      "status": "completed",
+      "conclusion": "success",
+      "run_id": 48791311480
+    },
+    {
+      "id": 150004814398,
+      "name": "engine (pytest)",
+      "status": "completed",
+      "conclusion": "success",
+      "run_id": 48791311480
+    },
+    {
+      "id": 150004814444,
+      "name": "hygiene (NUL + secrets + boundary + whitespace)",
+      "status": "completed",
+      "conclusion": "success",
+      "run_id": 48791311480
+    }
+  ],
+  "recorded_at": "2026-12-11T14:38:08+01:00",
+  "observation_window": {
+    "from": "2026-12-11T14:36:32+01:00",
+    "through": "2026-12-11T14:38:08+01:00"
+  }
+}

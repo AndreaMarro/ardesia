@@ -1,0 +1,19 @@
+{
+  "recorded_at": "2026-12-11T17:02:15+01:00",
+  "timezone": "Europe/Rome",
+  "before": {
+    "full_suite": "PASS_NATIVE_CI_B168_958_TESTS_655.070_SECONDS",
+    "suite_receipt": "missione-pomeriggio-20261211/recovery-final-review/86a4-package-and-suite.json"
+  },
+  "after": {
+    "full_suite": "PASS_NATIVE_EXACT_MERGE_958_TESTS_898.829_SECONDS",
+    "suite_receipt": "release-430/postmerge-corpus-receipt.json"
+  },
+  "prior_86a4_receipt": "Retained in suite_history",
+  "prior_b168_receipt": "release-430/integration-receipt.json in suite_history",
+  "corrected_locations": [
+    "checkpoint.current_mission.recovery",
+    "record95.scope.current_mission.recovery"
+  ],
+  "live_release_or_adoption_claimed": false
+}

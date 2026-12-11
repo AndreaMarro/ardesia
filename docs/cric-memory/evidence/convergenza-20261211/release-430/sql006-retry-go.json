@@ -1,0 +1,24 @@
+{
+  "recordedAt": "2026-12-11T16:04:34Z",
+  "status": "GO_SCOPED_SQL006_RETRY",
+  "owner": "root",
+  "releaseSHA": "1c590f56c4977ca36c82d6da89afbb5a7c1e362d",
+  "liveReconciled": {
+    "revision": 292,
+    "schema": 5,
+    "sha256": "29c0435537f49850bd61eb9272d77d69bae34c0dacf1c61fa4a3ad99eb10ab28",
+    "firstAttemptRolledBack": true
+  },
+  "helperSHA256": "a0f6ef2a7064d2db6e8c05f4328412a4ce6ab3ce4bb86facef3a961a0b76c728",
+  "operatorSHA256": "814f067adce07c457b25571d5448f244c2141e7b106d86cb723f6ad7f5b0a2f1",
+  "adapterSHA256": "50c2a63317c5294d96785dc11d98c6d0c124e31668b11f1f6558646c0f8db178",
+  "review": "Root read helper, complete operator transaction semantics and runtime reconciliation proof; independent verification issued scoped technical GO.",
+  "proof": "runtime-mission/diary-migration/production-006-row-normalization-proof.json",
+  "conditions": [
+    "New purpose-specific output directory and private verified backup",
+    "Fresh source/archive fence under canonical lock",
+    "Only SQL006 and schema marker; no initialization",
+    "Preserve old rows and require live readback before later release stages"
+  ],
+  "limits": "Normalizes every integrity result row without weakening exact result or FK requirements. Runtime performed live readonly reconciliation. Writer rollback test used the real adapter with substituted transport, not a production write. First failure and its original files remain preserved."
+}

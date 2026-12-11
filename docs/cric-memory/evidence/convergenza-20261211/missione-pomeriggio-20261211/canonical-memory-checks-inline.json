@@ -1,0 +1,70 @@
+{
+  "recorded_at": "2026-12-11T15:57:40+01:00",
+  "timezone": "Europe/Rome",
+  "mode": "OFFLINE_MEMORY_ONLY",
+  "checks": [
+    {
+      "command": [
+        "python3",
+        "bin/cric_memory.py",
+        "validate"
+      ],
+      "exit_code": 0,
+      "log": "memory-inline-gate-1.txt"
+    },
+    {
+      "command": [
+        "python3",
+        "bin/cric_memory.py",
+        "build"
+      ],
+      "exit_code": 0,
+      "log": "memory-inline-gate-2.txt"
+    },
+    {
+      "command": [
+        "python3",
+        "bin/cric_memory.py",
+        "check",
+        "--generated"
+      ],
+      "exit_code": 0,
+      "log": "memory-inline-gate-3.txt"
+    },
+    {
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_cric_memory*.py"
+      ],
+      "exit_code": 0,
+      "log": "memory-inline-gate-4.txt"
+    },
+    {
+      "command": [
+        "python3",
+        "bin/cric_memory_links.py",
+        "--output",
+        "/workspace/scratch/9b9e7a9605c3/mission-report/docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/offline-link-check-inline.json"
+      ],
+      "exit_code": 0,
+      "log": "memory-inline-gate-5.txt"
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exit_code": 0,
+      "log": "memory-inline-gate-6.txt"
+    }
+  ],
+  "scope": "251 nodes and926edges preserved; schema/generated parity/33memory tests/offline links, no live publication inferred",
+  "prior_execution_note": "An initial validate invocation used workspace cwd and did not find bin/cric_memory.py; corrected to mission-report cwd before these checks"
+}

@@ -1,0 +1,44 @@
+{
+  "recorded_at": "2026-12-11T16:04:37+01:00",
+  "timezone": "Europe/Rome",
+  "result": "GO_SCOPED_OFFLINE_CANDIDATE_AND_ISOLATED_INSTANCE_VALIDATION",
+  "blocking_findings": [],
+  "patch_sha256": "26128277e1356354e6970ae4132b8bdd9329a4de857f915a5c3f77976a2ad78d",
+  "native_build": "2026.1207.0",
+  "source_reconstruction": {
+    "patch_identical": true,
+    "slices_identical": true,
+    "pins_identical": true,
+    "patch_sha256": "26128277e1356354e6970ae4132b8bdd9329a4de857f915a5c3f77976a2ad78d"
+  },
+  "tests": {
+    "author_node": {
+      "passed": 6,
+      "failed": 0
+    },
+    "independent_node": {
+      "passed": 7,
+      "failed": 0
+    },
+    "complete_candidate_syntax_checks": 2
+  },
+  "input_sha256": {
+    "runtime-mission/process-preflight/dispatch-repair/paperclip-native-board-only.patch": "26128277e1356354e6970ae4132b8bdd9329a4de857f915a5c3f77976a2ad78d",
+    "runtime-mission/process-preflight/dispatch-repair/build-native-candidate.py": "ffe012f9309d3a2de2ce89d78418969d39a1cb7584fedaaf8993226704914108",
+    "runtime-mission/process-preflight/dispatch-repair/test-native-candidate.mjs": "e6cebb1141b5eec434506f0b3bce17811ef0e8b9f4fa2dc2999fb76f1b373ddd",
+    "runtime-mission/process-preflight/dispatch-repair/native-slices.private.json": "d6fa9614fa53cd72319f17f64629d115592f9ebd2db12fe4c12b9034ee086fb8",
+    "runtime-mission/process-preflight/dispatch-repair/native-source-pins.json": "4e98d9716d11fd2a89b39239a3514cade4c121e1e18fc25c30280a5fcc9b54e8",
+    "runtime-mission/process-preflight/dispatch-repair/NATIVE-CANDIDATE.md": "78f7bab79b5ca4d2564c1a0992358b023cb06f68a9fb290df18b8891c672a165",
+    "runtime-mission/process-preflight/worker_v2.py": "bb099f2784eab31fd8aae1a093373418794b16a0704796b9089774038762bc36",
+    "runtime-mission/process-preflight/dispatch-repair/independent-review-native/test-focused-boundaries.mjs": "d58921916e864faa00f7dce6366a3603e5608f2dd7260ffdd610feb0744080d7"
+  },
+  "limits": [
+    "No native installation,pilot,restart or external calls",
+    "Complete graph isolation enforced separately by preflight/worker; helper only checks no parent",
+    "Crash before direct enqueue loses liveness and remains closed",
+    "No general idempotency, durable intent or post-terminal uniqueness proved"
+  ],
+  "worker_guard_unchanged": true,
+  "mission_report_modified": false,
+  "review_sha256": "51125bb29ee8235106e921ab05bce15d19792c6b2f5830ce17dbd7282db483df"
+}

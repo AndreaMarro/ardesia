@@ -1,0 +1,40 @@
+{
+  "observedAt": "2026-12-11T17:06:57.547078+01:00",
+  "sourceSHA": "1c590f56c4977ca36c82d6da89afbb5a7c1e362d",
+  "archive": "production",
+  "backup": {
+    "revision": 292,
+    "bytes": 15355904,
+    "sha256": "29c0435537f49850bd61eb9272d77d69bae34c0dacf1c61fa4a3ad99eb10ab28",
+    "databaseMatches": true,
+    "operatorRoleOwnsArchiveTable": true
+  },
+  "sql006SHA256": "709461693c8b8f534b13cefc2a04e2d0fc939f95fcdd8c412f9cff73a8a08939",
+  "schemaBefore": 5,
+  "schemaAfterOnClone": 6,
+  "legacyTables": 22,
+  "legacyRows": 2293,
+  "heads": 991,
+  "versions": 991,
+  "attempts": 45,
+  "durableFileParts": 74,
+  "oldRowsUnchanged": true,
+  "hostedSeedUnchanged": true,
+  "backedUpBeforeWrite": true,
+  "initializeOrProvisionCalled": false,
+  "appliedToProduction": true,
+  "releaseCandidate": "dpl_8GEfgGT3XdBm8opB2FaFb2LY7KPY",
+  "after": {
+    "revision": 293,
+    "bytes": 15364096,
+    "sha256": "1261ade26f48b8d978d3d60808b7a564d0b3960286f507834f0d5192b871c8d8",
+    "databaseMatches": true,
+    "operatorRoleOwnsArchiveTable": true
+  },
+  "schemaAfterInProduction": 6,
+  "sameLegacyRowsOnReadback": true,
+  "retryAuthorizationAt": "2026-12-11T17:04:34+01:00",
+  "normalizedHelperSHA256": "a0f6ef2a7064d2db6e8c05f4328412a4ce6ab3ce4bb86facef3a961a0b76c728",
+  "operatorSHA256": "814f067adce07c457b25571d5448f244c2141e7b106d86cb723f6ad7f5b0a2f1",
+  "firstAttemptEvidence": "production-006-row-normalization-proof.json"
+}

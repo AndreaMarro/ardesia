@@ -1,0 +1,10 @@
+Independent local executions on native-slices.private.json
+
+Author harness: node test-native-candidate.mjs native-slices.private.json
+6 tests,6 passed,0 failed; exit0.
+
+Independent harness: node independent-review-native/test-focused-boundaries.mjs native-slices.private.json
+7 tests,7 passed,0 failed; exit0.
+Cases: lost direct enqueue remains closed after repeated recovery; ordinary process still recovers; budget block before opt-in lookup; queued wake before budget/agent lookup; onboarding exemption before queue/budget; non-board scope/false or string opt-in/assignee mismatch preserve normal recovery; no-run-only guard not reached with latestRun; helper does not enforce full graph isolation by itself.
+
+These are extracted real branch executions with mocked enqueue/getAgent/guards, not whole scheduler, DB transactions or native worker runs.

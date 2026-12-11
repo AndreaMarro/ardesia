@@ -1,0 +1,18 @@
+{
+  "recorded_at": "2026-12-11T17:05:18+01:00",
+  "timezone": "Europe/Rome",
+  "status": "RECONCILED_ROLLBACK_AND_SCOPED_RETRY_GO_PENDING_LIVE_READBACK",
+  "predecessor": "sql006-first-attempt-held-event.json",
+  "proof": "sql006-row-normalization-proof.json",
+  "retry_go": "sql006-retry-go.json",
+  "first_attempt_result": "ROLLED_BACK",
+  "live_reconciled_revision": 292,
+  "live_reconciled_schema": 5,
+  "live_reconciled_sha256": "29c0435537f49850bd61eb9272d77d69bae34c0dacf1c61fa4a3ad99eb10ab28",
+  "classification": "Integrity result representation mismatch, not data corruption",
+  "fix": "Normalize every result row to tuple; require exactly[(ok,)] and preserve separate FK violation rejection",
+  "writer_proof_scope": "Real ArchiveConnection adapter with substituted transport, not a Neon write",
+  "new_go_at": "2026-12-11T17:04:34+01:00",
+  "retry_live_outcome": "NOT_YET_OBSERVED",
+  "promotion_or_adoption": "NOT_PERFORMED"
+}

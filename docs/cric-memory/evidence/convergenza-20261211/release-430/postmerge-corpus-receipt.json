@@ -1,0 +1,37 @@
+{
+  "recordedAt": "2026-12-11T17:00:48+01:00",
+  "sourceSHA": "1c590f56c4977ca36c82d6da89afbb5a7c1e362d",
+  "workflowRun": 48815141503,
+  "job": 150088706287,
+  "runURL": "https://github.com/AndreaMarro/ardesia/actions/runs/48815141503",
+  "status": "SUCCESS",
+  "suite": {
+    "tests": 958,
+    "seconds": 898.829,
+    "finishedAt": "2026-12-11T15:51:03.4268353Z",
+    "result": "OK"
+  },
+  "resumeCounterprobes": {
+    "passed": 36,
+    "failed": 0,
+    "finishedAt": "2026-12-11T15:58:57.8745547Z"
+  },
+  "previews": {
+    "batches": 219,
+    "workers": 4,
+    "reused": 219,
+    "rendered": 0,
+    "failed": 0,
+    "registrySHA256": "2e27918fa7bb1f9aec27b4c59748169f4ce0f765921e714844a9bd849f1929e4"
+  },
+  "proofLines": [
+    "2026-12-11T15:51:03.4268353Z Ran 958 tests in 898.829s",
+    "2026-12-11T15:51:03.4268698Z OK",
+    "2026-12-11T15:54:18.5960978Z {\"batches\":206,\"browserCases\":9936,\"humanApproval\":\"NOT_RUN\",\"newlyPublished\":0,\"revisedDrafts\":3312}",
+    "2026-12-11T15:58:57.8745547Z # pass 36",
+    "2026-12-11T15:58:57.8745884Z # fail 0",
+    "2026-12-11T15:58:59.2195315Z {\"batches\":219,\"workers\":4,\"reused\":219,\"rendered\":0,\"failed\":0,\"registrySha256\":\"2e27918fa7bb1f9aec27b4c59748169f4ce0f765921e714844a9bd849f1929e4\"}"
+  ],
+  "limits": "Distinct exact-merge execution. The 219 previews were reused with terminal provenance; they were not newly rendered. Technical CI does not approve the whole scientific corpus. Earlier b168 and86a4 executions retain their own elapsed times and evidence.",
+  "nativeLogCharacters": 260520
+}

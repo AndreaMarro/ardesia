@@ -1,0 +1,2049 @@
+{
+  "recorded_at": "2026-12-11T17:09:14+01:00",
+  "observed_at": "2026-12-11T17:09:14+01:00",
+  "timezone": "Europe/Rome",
+  "owner": "root / ripresa della conversazione",
+  "status": "LANDING432_PUBLIC_SQL006_COMPLETE_PROMOTION_AND_ADOPTION_PENDING",
+  "mandate_source": "MANDATO-20261211.md",
+  "memory_base": "69d5089faa2e7e99f036762aa01fe871623e1bf5",
+  "product_base": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+  "native_budget": {
+    "observed_at": "2026-12-11T03:53:54.089178+01:00",
+    "company_recorded_usd": "3.88542348",
+    "company_cap_usd": "12",
+    "project_cap_usd": "10",
+    "company_remaining_usd": "8.11457652",
+    "project_remaining_usd": "6.11457652",
+    "effective_unpriced_event_count": 0,
+    "pending_runs": 3,
+    "hard_stop_enabled": true,
+    "unpriced_policy": "block",
+    "historic_uncertainty_buffer_usd": "1.133",
+    "provider_current_balance": "NOT_OBSERVED",
+    "source": "GET /api/companies/f481b77b-34ab-40a9-8e1d-5d7456b74dbd/budgets/overview",
+    "latest_receipt": "model-report-v4/receipts/native-observation.json",
+    "active_incidents": 0,
+    "cost_scope": "Native rate-card ledger, not provider invoice. Latest model report exposes cache-write tokens that this native aggregate does not separately price.",
+    "historical_raw_unpriced_event_count": {
+      "value": 34,
+      "observed_at": "2026-12-11T01:41:00+01:00",
+      "current_recount": "NOT_RUN"
+    },
+    "cache_write_limitation_receipt": "native-cache-write/diagnosis.md",
+    "latest_diagnosis": {
+      "observed_at": "2026-12-11T04:16:59+01:00",
+      "status": "READ_ONLY_DIAGNOSIS_NOT_IMPLEMENTED",
+      "core_supports_cacheWriteTokens": true,
+      "lost_in": "codex_local runner/filter/parser",
+      "no_accounting_rewrite": true,
+      "no_new_provider_call": true
+    },
+    "latest_cache_write_candidate": {
+      "recorded_at": "2026-12-11T06:15:53.040042+01:00",
+      "producer_observed_at": "2026-12-11T06:03:22.220771+01:00",
+      "status": "OFFLINE_CANDIDATE_VERIFIED_NOT_INSTALLED",
+      "python_tests": 50,
+      "javascript_groups": 17,
+      "receipt": "native-cache-write/offline-candidate-20261211/receipt.json",
+      "independent_review": "native-cache-write/offline-candidate-20261211/independent-runtime-review.json",
+      "adoption_review": "native-cache-write/offline-candidate-20261211/adoption-review.md",
+      "native_installed": false,
+      "normal_targeted_build": "NOT_RUN",
+      "note": "Minimal build is affected workspace closure, not necessarily every monorepo package. Read corrected adoption review. No provider, budget, policy or ledger mutation.",
+      "build_readiness": {
+        "status": "BLOCKED_LOCAL_BUILD_CLOSURE_INCOMPLETE",
+        "observed_at": "2026-12-11T06:21:02.151669+01:00",
+        "receipt": "native-cache-write/offline-candidate-20261211/runtime-build-readiness.json",
+        "missing": "Complete pinned source/workspace graph, TypeScript7.0.2, types and package-manager9.15.4 not available in inspected locations/caches",
+        "installed_launcher": "paperclipai2026.1207.0 from npm lockv3, dist-only",
+        "package_scope_limit": "Two changed TS/dist files match; installed codex-acp dependency1.13.1 differs from pinned upstream graph1.6.2. Do not infer whole-installation equivalence or replace dependencies blindly.",
+        "source_acquisition": "NOT_RUN",
+        "normal_targeted_build": "NOT_RUN",
+        "native_install": "NOT_RUN"
+      }
+    },
+    "credit_history_not_current_balance": {
+      "historical_chat_credit_usd": 50,
+      "available_as_reported_on": "2026-12-10",
+      "expiry_date": "2026-12-12",
+      "current_balance": "NOT_OBSERVED",
+      "paperclip_ledger_usd": "3.88542348",
+      "ledger_is_balance": false,
+      "new_paid_inferences": 0
+    }
+  },
+  "pilot": {
+    "model": "gpt-6-luna",
+    "agent_id": "4e50d6a2-8400-4864-b675-69428bfbf0fa",
+    "issue": "AND-275",
+    "status": "SUCCEEDED_REAL_TOOL_REPORT_USAGE_AND_HANDOFF",
+    "first_invoke": "SKIPPED_WAKE_ON_DEMAND_FALSE_NO_RUN",
+    "wake_on_demand_enabled_at": "2026-12-11T00:19:48+01:00",
+    "timer_enabled": false,
+    "failed_run_ids": [
+      "964c3816-e308-4a42-9844-0d939e853ce2",
+      "e240eb1f-14e2-495e-9d90-80339d7a172c",
+      "f67772dc-7c2e-46af-b059-df95adbd739e"
+    ],
+    "cause": "PermissionError [Errno1] opening approved ZIP in Documents before broker/spool/HTTP; native retry attempted twice",
+    "provider_requests_on_these_runs": 0,
+    "native_accounting_status": "unpriced; costUsd null; do not rewrite as billed zero",
+    "recorded_cost_delta_usd": "0",
+    "input_provisioning_fix": "VERIFIED_PINNED_SNAPSHOT_IN_PAPERCLIP_WORKSPACE",
+    "runtime_proof": "PASS_SCOPED_BASELINE35",
+    "simulated_tests": 45,
+    "independent_review": "harness/INDEPENDENT-REVIEW-20261211.md",
+    "runner_sha256": "fb3f5a4b0e91e247bd2a1c818178c7b037cb54881f8121cf523a27b1a1b54fdc",
+    "baseline_files": 35,
+    "archive_sha256": "57809ca9f2e57a570ade09f8ad4ec7aa342d1b643dc8615cc37d446bcd46675c",
+    "native_auth_probe": {
+      "run_id": "1a32fb19-eafc-4d3e-8b95-38251dad24ec",
+      "status": "SUCCEEDED_GET_ONLY_NOT_INFERENCE",
+      "observed_at": "2026-12-11T00:28:10+01:00",
+      "anonymous_run_get": 404,
+      "anonymous_budget_get": 401,
+      "managed_auth_run_get": 200,
+      "managed_auth_budget_get": 200,
+      "credential_values_logged": false
+    },
+    "auth_fix": "Managed PAPERCLIP_API_KEY and X-Paperclip-Run-Id only to fixed loopback native endpoints; provider key separate",
+    "known_native_repair": "issue.deliberate_wait_disposition_repair after GET-only probe; not a model retry",
+    "real_truncated_run": "8be1cb8a-7202-4278-acc9-99c0512a84f3",
+    "real_truncated_run_at": "2026-12-11T00:34:51+01:00",
+    "real_request_count": 3,
+    "real_tool_reads": 2,
+    "real_tool_scope": "index.html offset0/4800 length5000 of old35file baseline",
+    "first_real_usage": {
+      "input_tokens": 6554,
+      "output_tokens": 2222,
+      "estimated_cost_usd": "0.001766400",
+      "provider_invoice": "NOT_OBSERVED",
+      "cache_write_tokens_reported": 3748,
+      "cache_write_pricing": "native estimate does not separately price cache writes; conservative reserve preserved"
+    },
+    "first_real_failure": "max_output_tokens in final response; not a completed review",
+    "runner_version": "1.0.3",
+    "max_output_tokens_per_request": 8192,
+    "max_requests": 3,
+    "reserved_upper_usd": "0.049788",
+    "cap_usd": "0.05",
+    "current_run": "835c956d-5653-4555-95d4-baf72712fa87",
+    "current_run_started_at": "2026-12-11T00:37:17+01:00",
+    "finished_at": "2026-12-10T23:37:40.167Z",
+    "report_receipt": "harness/pilot-success.json",
+    "estimated_success_cost_usd": "0.001389780",
+    "provider_input_includes_cached": 5290,
+    "provider_output_tokens": 2110,
+    "native_input_excludes_cached": 3132,
+    "cached_input_tokens": 2158,
+    "handoff": "AND275 in_review, lead owns next review; not done",
+    "next_work": "Superseded by four real parallel reviews on the 39-file snapshot; see swarm. Original35 pilot remains historical."
+  },
+  "landing": {
+    "observed_at": "2026-12-11T15:46:36.179Z",
+    "code_sha": "b17cc83f3c5b38b1725b1edd41b1fa8d8bae43c1",
+    "pr": 432,
+    "integration_sha": "3a45a48ee57d0e0fe486394565c4126c7cb57520",
+    "integration_status": "MERGED",
+    "files": 33,
+    "html_pages": 9,
+    "manifest_sha256": "cb1b99d56be2abe50e8c0b8f4608ff2465cd1107cc87e7e4cc368bf37838077b",
+    "deployment_id": "dpl_5nFqdWV6YD3whx67ULBAZn63x4Zm",
+    "target": "production",
+    "published_at": "2026-12-11T16:44:46.128+01:00",
+    "status": "PUBLISHED_VERIFIED",
+    "url": "https://cric.studio/",
+    "production_receipt": "release-432/release-receipt.json",
+    "public_http": {
+      "exact_hash_matches": 33,
+      "excluded_paths_404": 8,
+      "receipt": "release-432/release-receipt.json",
+      "observed_at": "2026-12-11T15:46:36.179Z"
+    },
+    "local_browser": {
+      "scope": "Candidate protocol and separate malformed JSON/foreign-storage counterexample; original failures retained",
+      "receipt": "release-425/independent-review/review.json"
+    },
+    "hosted_smoke": {
+      "status": "PASS_COPY_DELTA_AND_PUBLIC_BOUNDARY",
+      "widths": [
+        320
+      ],
+      "both_local_choices": true,
+      "overflow": false,
+      "external_requests": 0,
+      "page_errors": 0,
+      "receipt": "release-432/release-receipt.json",
+      "full_feature_evidence": "release-431/public-report.json",
+      "scope": "One paragraph changed;32files identical;full functional matrix remains431"
+    },
+    "full_manual_in_bundle": false,
+    "full_manual_other_origin": "Anonymous application access denied by deployed #417; public Git history remains separate",
+    "prices": "CONFIRMED_AND_PUBLISHED",
+    "samples": [
+      "/prove/c1/",
+      "/prove/c2/",
+      "/prove/c3/",
+      "/prove/c4/",
+      "/prove/c5/",
+      "/prove/c6/"
+    ],
+    "owner": "root",
+    "next_increment": "Select one unowned need after checking current ownership; do not repeat completed releases.",
+    "source_content_sha": "69be4e121b7a8a22ffe94f070b8de2229d4db4d5",
+    "book_excerpt": {
+      "pages": 3,
+      "printed_pages": [
+        72,
+        73,
+        74
+      ],
+      "external_links_described": 3,
+      "internal_links": 6,
+      "sha256": "b14b5c8d264206a90342dc997aefc40776f870532ea057e3928e0efc260a28a9",
+      "source_dossier_pr": 412,
+      "source_dossier_head": "98efc05f39a503c9769d08cb6286b4ff7cfa1383",
+      "cover_changed": false,
+      "full_book_published": false,
+      "source_dossier_status": "DRAFT_REDUCED_TO_PATCH_RECIPE_HASHES_AND_SCOPED_EVIDENCE; complete sources remain in older public Git history"
+    },
+    "attribution": {
+      "finding": "Dot",
+      "description_review": "content_audit",
+      "implementation": "landing_implementation",
+      "source_and_visual_review": "root"
+    },
+    "postmerge_ci": {
+      "status": "SUCCESS",
+      "workflow_success": 3,
+      "runs": [
+        48815783730,
+        48815783785,
+        48815783661
+      ],
+      "receipt": "release-432/release-receipt.json"
+    },
+    "last_completed_increment": {
+      "pr": 432,
+      "head": "b17cc83f3c5b38b1725b1edd41b1fa8d8bae43c1",
+      "integration_sha": "3a45a48ee57d0e0fe486394565c4126c7cb57520",
+      "status": "PUBLISHED_VERIFIED",
+      "receipt": "release-432/release-receipt.json"
+    },
+    "public_diary_increment": {
+      "recorded_at": "2026-12-11T05:39:08.479858+01:00",
+      "pr": 419,
+      "head": "85f58533fc835a3d8583409aeac116781f94f7ef",
+      "branch": "fix/cric-diario-demo-20261211",
+      "manifest_sha256": "c65f59162bb16ae746432ce779b457831201fb7e6c6a5107a8f11352630ce81f",
+      "file_count": 27,
+      "changed_files": [
+        "index.html",
+        "diario/index.html",
+        "media/diario-desktop.webp",
+        "media/diario-mobile.webp"
+      ],
+      "browser": {
+        "pass": 19,
+        "fail": 0,
+        "not_run": 0,
+        "engines": [
+          "Chromium",
+          "WebKit",
+          "Firefox"
+        ],
+        "no_javascript": true
+      },
+      "independent_review": "REVIEWED_NO_BLOCKING_FINDINGS",
+      "limits": "Synthetic public demo, not personal diary or evidence of learner autonomy; initial 8 navigation-race failures retained.",
+      "integration_status": "MERGED",
+      "integration_sha": "dd440e0016c9de87be4947444d513a4e856f6558",
+      "merged_at": "2026-12-11T05:40:28+01:00",
+      "premerge_success": 10,
+      "staging_deployment": "dpl_CGbvoEwYGduMFE2rzJnnfxsZ7BPA",
+      "promotion": "COMPLETED",
+      "postmerge_workflows_success": 2,
+      "postmerge_jobs_success": 8,
+      "promotion_requested_at": "2026-12-11T05:48:31+01:00",
+      "production_alias_resolved_to_candidate_at": "2026-12-11T05:48:42+01:00",
+      "production_alias": "cric.studio",
+      "public_verification": "35HTTP_AND6BROWSER_PASS"
+    },
+    "published_observed_at": "2026-12-11T15:46:36.179Z",
+    "completed_increment_420": {
+      "recorded_at": "2026-12-11T06:15:53.040042+01:00",
+      "pr": 420,
+      "head": "5ce7938bad594a38abb2c6f49ebfb2e9b107ff5c",
+      "integration_sha": "8f51c8ec3e029f6947c2b43ec51c1e7bbc09da60",
+      "merged_at": "2026-12-11T05:57:12+01:00",
+      "changed_files": [
+        "materiali/index.html"
+      ],
+      "sources_original": 3,
+      "sources_alternative": 3,
+      "premerge_success": 10,
+      "postmerge_workflows_success": 2,
+      "status": "PUBLISHED_VERIFIED",
+      "receipt": "release-420/release-receipt.json",
+      "event_time_note": "Exact promotion completion time not captured; public observation retained separately."
+    },
+    "previous_release_snapshot": "missione-pomeriggio-20261211/checkpoint-before-landing432-public.json#landing",
+    "completed_increment_423": {
+      "recorded_at": "2026-12-11T07:33:49.046381+01:00",
+      "pr": 423,
+      "head": "bbf86119203acd0496905cddaa4e70385f2391b4",
+      "integration_sha": "4e1102b246f793ec2f5bfe6250ffebd2dedb9335",
+      "merged_at": "2026-12-11T07:17:11+01:00",
+      "changed_files": [
+        "index.html"
+      ],
+      "premerge_success": 10,
+      "postmerge_workflows_success": 2,
+      "status": "PUBLISHED_VERIFIED",
+      "receipt": "release-423/release-receipt.json"
+    },
+    "aliases": [
+      "cric.studio",
+      "ardesia-cric-medicina.vercel.app"
+    ],
+    "source_merge_tree": "d3da63245309e783bbf6047bbc7142cfe11c66d1",
+    "rollback_deployment": "dpl_3qmdfoD6Unm8FqpyJHkkGM4wtDod"
+  },
+  "content": {
+    "questions": 605,
+    "examples": 106,
+    "lessons": 56,
+    "one_block_solutions": 273,
+    "unique_family_ids": 605,
+    "full_scientific_review": "NOT_RUN",
+    "six_proposals": {
+      "status": "TECHNICALLY_MERGED_IN_417_NOT_ADOPTED_IN_EXISTING_LIVE_VERSIONS",
+      "pr": 417,
+      "head": "194d0710532b583b89c3da008639741953efa427",
+      "question_count": 6,
+      "other_questions_unchanged": 599,
+      "adoption_to_initialized_copies": "EXISTING_AUTHOR_GATE_REQUIRED",
+      "human_acceptance": "NOT_RUN",
+      "ci_status": "Original final H37 completion and premerge CI succeeded; postmerge HTTPS mismatch diagnosed separately; no global scientific acceptance.",
+      "derivatives": "Original producers regenerated six PDFs: C1–C5 exercises and C6 simulations; stamps updated",
+      "browser_original": "Chrome+WebKit original suite exit0,335.25seconds,isolated temporary DB/accounts, reported by content_audit",
+      "owner": "root release; original content_audit producer",
+      "corpus_gate": "Original H37 completion48702499577 SUCCESS:946 tests,36 counterproofs,219 reused previews,0 new renders.",
+      "adoption": "Seed and exported PDFs do not automatically migrate existing initialized databases",
+      "integrated_collection": {
+        "recorded_at": "2026-12-11T05:39:08.479858+01:00",
+        "reporter": "content_audit",
+        "branch": "fix/cric-runtime-evidence-20261211",
+        "head_reported": "ffd9097b409ef3131e3378b2eafaa5be2d49038d",
+        "candidate_tree_reported": "fd6fd624c3f3f3a3e1dc260573c76207c8c083f6",
+        "expected_runtime": "37f764f190399e4e1ce814528a948b1d164cad3d9f378d5850363a5c736e2aad",
+        "runtime_files": 536,
+        "status": "FINAL_H37_COMPLETION_SUCCEEDED_AND_MERGED",
+        "scope": "Original producers with explicit synthetic grants; no ledger or historical verifier change",
+        "original_protocol_cases": 632,
+        "additional_layout_cases": 480,
+        "case_count_is_question_count": false,
+        "producer_runs": [
+          48690725360,
+          48693076503
+        ],
+        "deposit_run": 48694742937,
+        "deposit_files": 1639,
+        "deposit_stored_bytes": 87300952,
+        "remaining_gate": "Editor adoption of six v2 candidates remains distinct; new diary H2b requires its own producers and checks.",
+        "preview_packages": 219,
+        "preview_cases": 9987,
+        "preview_viewports": [
+          1440,
+          768,
+          320
+        ],
+        "preview_run": 48695112830,
+        "current_verifier_run": 48700152807,
+        "current_verifier_head": "1f7bb16b4406826bd703363081a6630320d760a6",
+        "current_counterproofs": 86,
+        "current_closures": 6,
+        "temporary_imports": 219,
+        "coexistence": "PASS_IN_PRODUCER_RUN",
+        "final_completion_run": 48702499577,
+        "final_completion_head": "3e80a78b2b4a78f9fe7c90a3b0a737d4d17a5bb8",
+        "final_completion_status": "SUCCESS_OBSERVED_2026-12-11T04:23:28+01:00",
+        "deposit_correction": {
+          "recorded_at": "2026-12-11T04:03:15.026952+01:00",
+          "initial_prepared_files": 1639,
+          "initial_tracked_files": 1624,
+          "missing_log_files": 15,
+          "missing_bytes": 28096,
+          "repair_commit": "4fcfe54d89be75e5b5294ebbbba83fb2e0e3dba1",
+          "restored_original_hashes": true,
+          "receipt_sha256": "dee553204841a5ac257bd790b13cc3ee5c7702113ec90fd7f10b35a5a9a0c045",
+          "scope": "The earlier 1639-file deposit claim was incomplete; original record and checkpoint retained."
+        },
+        "completion_summary": {
+          "tests": 946,
+          "counterproofs": 36,
+          "reused_previews": 219,
+          "new_renders": 0
+        }
+      },
+      "current_archive_readback": {
+        "receipt": "percorsi-20261211-0847/subscriber/current-content-receipt.json",
+        "archive_observed_at": "2026-12-11T08:49:07.883091+01:00",
+        "targets": [
+          {
+            "id": "C1-Q009",
+            "live": 1,
+            "seed": 2,
+            "stored_versions": [
+              1
+            ]
+          },
+          {
+            "id": "C2-Q051",
+            "live": 1,
+            "seed": 2,
+            "stored_versions": [
+              1
+            ]
+          },
+          {
+            "id": "C3-Q051",
+            "live": 1,
+            "seed": 2,
+            "stored_versions": [
+              1
+            ]
+          },
+          {
+            "id": "C4-Q051",
+            "live": 1,
+            "seed": 2,
+            "stored_versions": [
+              1
+            ]
+          },
+          {
+            "id": "C5-Q051",
+            "live": 1,
+            "seed": 2,
+            "stored_versions": [
+              1
+            ]
+          },
+          {
+            "id": "C6-Q053",
+            "live": 1,
+            "seed": 2,
+            "stored_versions": [
+              1
+            ]
+          }
+        ],
+        "heads": 991,
+        "versions": 991,
+        "heads_unchanged": true,
+        "versions_unchanged": true,
+        "authenticated_student_browser": "NOT_RUN; root cloud browser shows guest landing",
+        "entitled_profile_limit": "May be historical synthetic profile, not proof of a paying customer",
+        "adoption_performed": false
+      }
+    },
+    "adaptivity_counterexample": "C4-Q003/Q007/Q009 yields stable lesson status without Coulomb calculation",
+    "notebook_reader_access": "NOT_RUN_SECOND_ACCOUNT",
+    "coordinator_reproduction": {
+      "observed_at": "2026-12-11T00:23:25+01:00",
+      "result": "PASS_COUNTS_AND_REAL_ASSESSMENT_COUNTEREXAMPLE",
+      "receipt": "content/coordinator-rerun.json"
+    },
+    "count_scope": "605 quesiti e 767 record nei 6 JSON principali; catalogo attuale 991 record / 606 quesiti (513 studio + 93 simulazione), aggiunta C6-AQ01. Legacy 4606 DRAFT è un ambito storico distinto.",
+    "diary_counterproof": {
+      "observed_at": "2026-12-11T02:32:46+01:00",
+      "receipt": "diary-counterproof/counterproof.json",
+      "summary": "Native support/date/retest/access rules preserved in observed cases. UI 'autonoma' overstates no registered help. Missing/invalid field UI defects reproduced only with out-of-schema injected responses.",
+      "native_observations": 18,
+      "schema_checks": 10,
+      "browser_observations": 6,
+      "product_patch": {
+        "recorded_at": "2026-12-11T07:33:49.046381+01:00",
+        "owner": "state_and_ci completed implementation; root completed integration/release",
+        "branch": "fix/diary-evidence-20261211",
+        "head_reported": "42c9ffa0fcbf14a6c14cc8c233ee8157a9c85d87",
+        "status": "PUBLISHED_VERIFIED_NATIVE_PINNED_RELEASE",
+        "root_diff_read": true,
+        "change": "Recorded-help wording, unknown help flags, missing/invalid dates handled per entry; server and recommendation algorithm unchanged.",
+        "integration": "MERGED",
+        "pr": 416,
+        "runtime": "2b0a5b1a2693d60846174d8c99eb2f65fa01a7be5aa3ac9bc49248ce4a491462",
+        "runtime_files": 536,
+        "only_runtime_delta": "static/js/diario.js",
+        "capture_run": 48713463112,
+        "scope": "Missing/invalid dates and unknown help flags; no evidence transfer from H37.",
+        "head_scope": "Final head includes original H2b deposit and ordinary merge of421; producer f47 proof remains attributed to its own head. New ordinary CI/review observed separately.",
+        "completion_run": 48717483014,
+        "capture_status": "SUCCESS",
+        "native_deposit_run": 48714613860,
+        "preflight_run": 48716182493,
+        "preflight_status": "SUCCESS_SCOPED_EXTENDED_GATES_SKIPPED",
+        "preflight_tests": 92,
+        "preview_packages": 219,
+        "preview_cases": 9987,
+        "producer_head": "f47a75a80f52707ee6a19e73b2e73d0d2e425522",
+        "completion_status": "SUCCESS",
+        "completion_python_tests": 952,
+        "completion_node_counterproofs": 36,
+        "completion_reused_previews": 219,
+        "completion_new_renders": 0,
+        "completion_deposited_files": 1409,
+        "completion_deposited_bytes": 70115253,
+        "deposited_git_blobs_exact": true,
+        "hosting421_included": true,
+        "hosting421_runtime_change": false,
+        "final_head_ci_runs": [
+          48721824953,
+          48721824965,
+          48721824914,
+          48721824920
+        ],
+        "dossier": "https://github.com/AndreaMarro/ardesia/blob/42c9ffa0fcbf14a6c14cc8c233ee8157a9c85d87/officina-di-fisica/docs/evidence/diary-presentation-20261211/RIPRESA-EPOCH-H2B.md",
+        "domain_copy_followup": {
+          "recorded_at": "2026-12-11T06:45:02.005085+01:00",
+          "status": "SEPARATE_OFFLINE_CANDIDATE_NOT_ADOPTED",
+          "scope": "Two server reason strings only; no algorithm change. weak_prerequisite is derived from trace; repeatedErrors is not a real key.",
+          "baseline": {
+            "passed": 3,
+            "expected_failed": 2
+          },
+          "candidate_passed": 5,
+          "patch_sha256": "f8f2c067328c6ef61fc3c7c9b51d4528364aa832b2cac51a2fb297bb28764cee",
+          "originals_archive": "resume-20261211/domain-copy-followup-originals.json",
+          "current_owner": "Unassigned successor; reconcile current ownership before adoption; source README assignment is historical"
+        },
+        "integration_sha": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+        "merged_at": "2026-12-11T07:04:55+01:00",
+        "final_head_ci_status": "SUCCESS_26_CHECKS_PLUS_CODERABBIT_SKIPPED",
+        "final_ci_receipt": "release-416/pr416-final-ci-receipt.json",
+        "merge_receipt": "release-416/merge-receipt.json",
+        "staging_deployment": "dpl_3RpeH6bMJ6s5CYXkGMsdkYa9nzRS",
+        "staging_source_sha": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+        "promoted": true,
+        "public_observed_at": "2026-12-11T07:10:38.605947+01:00",
+        "public_http_checks": 8,
+        "release_receipt": "release-416/release-receipt.json",
+        "native_https_run": 48726346226,
+        "native_https_status": "SUCCESS",
+        "native_https_profiles": 5,
+        "native_https_mode": "release",
+        "native_https_verification": "PINNED_RELEASE",
+        "native_https_candidateBoundaryVerified": true,
+        "native_https_private_boundary_responses_403": 30,
+        "native_https_receipt": "release-416/publication/https-release-attempt1/receipt.json",
+        "postmerge_push_ci": "SUCCESS",
+        "postmerge_push_runs": [
+          48725501918,
+          48725501887
+        ],
+        "postmerge_push_manifest": "release-416/publication-addendum/manifest.json"
+      },
+      "separate_pedagogical_contribution": {
+        "recorded_at": "2026-12-11T06:51:16.212112+01:00",
+        "source_event_at": "2026-12-11T06:30:00+01:00",
+        "source": "resume-20261211/latest-contributions-receipt.json",
+        "status": "DATED_SOURCE_STATEMENT_NOT_RUNTIME_EVIDENCE",
+        "claimed_oracle_cases": "12/12",
+        "independent_executable_receipt": "NOT_LINKED_IN_PAGE",
+        "proposal": "Separate pedagogical signature from item ID; preserve event and version",
+        "runtime_change": false,
+        "adoption": false
+      }
+    },
+    "notebook_audit": {
+      "recorded_at": "2026-12-11T09:04:19.588931+01:00",
+      "status": "ONE_REAL_C2_RESPONSE_AND_CITATION_OWNER_CONTEXT_SECOND_READER_PENDING",
+      "receipt": "notebook-audit/README.md",
+      "review": "notebook-audit/review.md",
+      "notebooks_identified": 6,
+      "inputs_and_separate_oracles": 18,
+      "numeric_checks": 6,
+      "conceptual_oracles": 12,
+      "internal_locators": 22,
+      "public_dossier_files": 20,
+      "imported_source_inventory": "C2 nine selected source entries observed live; five other notebooks NOT_RUN",
+      "private_notebook_urls": "RETAINED_ONLY_IN_RESTRICTED_OPERATIONAL_DOSSIER",
+      "reader_access": "Authorized Andrea context observed; second learner account NOT_RUN",
+      "notebook_responses": "One new C2 question observed; prepared18question batch NOT_RUN",
+      "scheduled_followup": "Verify an existing authorized student/second reader; preserve current pilot and avoid duplicating its query.",
+      "historical_partial_citations": [
+        "C2-03",
+        "C3-03",
+        "C4-01",
+        "C3-01"
+      ],
+      "addendum_receipt": "followup-0451/and279/r2-receipt.json",
+      "addendum_original_at": "2026-12-11T04:16:33.450890+01:00",
+      "addendum_review_at": "2026-12-11T04:27:45.339203+01:00",
+      "private_r2_readback_at": "2026-12-11T04:31:05.558103+01:00",
+      "private_r2_sha256": "98627afdcb4598f5ce71ffe30921f52d1096e02f501a818eb6c261a4d754e9e4",
+      "four_gap_editorial_status": "RESOLVED_IN_PRIVATE_R2_WITH_SCOPE_CLARIFICATIONS_NOT_IMPORTED",
+      "latest_live_attempt": {
+        "receipt": "percorsi-20261211-0847/notebook/live-pilot-receipt.json",
+        "observed_at": "2026-12-11T08:52:01+01:00",
+        "status": "REAL_RESPONSE_AND_CITATION_OBSERVED",
+        "course": "C2",
+        "selected_sources": 9,
+        "new_queries": 1,
+        "access_context": "Authorized Andrea profile with editing controls; second reader NOT_RUN",
+        "new_citation_opened": "6:C2-dispensa.pdf, supports series/parallel reasoning",
+        "prepared18question_batch": "NOT_RUN; this is one fresh out-of-batch question",
+        "raw_export": false,
+        "imports_or_sharing_changes": false
+      },
+      "prior_live_attempts": [
+        {
+          "recorded_at": "2026-12-11T06:18:49.603761+01:00",
+          "status": "BLOCKED_BROWSER_CONTEXT_UNAVAILABLE",
+          "receipt": "resume-20261211/notebook-inventory-readonly/redacted-access-receipt.json",
+          "registered_notebooks": 6,
+          "registry_recorded_at": "2026-12-11T03:28:59+01:00",
+          "registry_event_date": "2026-12-09",
+          "registered_source_count_per_notebook": 1,
+          "current_source_counts": null,
+          "live_tabs_read": 0,
+          "queries_sent": 0,
+          "reason": "Connected Browser requires the originating browser context; no session was established."
+        }
+      ]
+    },
+    "book_resume_owner_observation": {
+      "recorded_at": "2026-12-11T07:08:04.429025+01:00",
+      "receipt": "resume-20261211/and219-readonly-availability.json",
+      "native_owner": "NOT_OBSERVED",
+      "native_status": "NOT_OBSERVED",
+      "reason": "Verified native authenticated helper locator and prior GET form unavailable in reviewer context; no API denial or service outage inferred"
+    },
+    "c2_recovery_current": {
+      "receipt": "percorsi-20261211-0847/c2/closure-receipt.json",
+      "observed_at": "2026-12-11T08:52:20.460411+01:00",
+      "profiles": [
+        "Chromium320",
+        "WebKit390"
+      ],
+      "environment": "localhost, synthetic accounts, real consumer/API/persistence, no HTTP mocks",
+      "original": "C2-Q044v1",
+      "next": "C2-Q041v1",
+      "skip": "Torna al quaderno; no explicit Salta per ora or stored deferral",
+      "persistence": "Original run/attempt unchanged through exit/reload/retest; unanswered retest also persists",
+      "reasoning_difference": "Steady branch flow versus volume accumulation over time",
+      "payload_binding": "percorsi-20261211-0847/c2/c2-content-binding.json",
+      "not_a_general_learning_transfer_claim": true,
+      "overflow_scope": "Final answered screen only"
+    },
+    "editorial_current": {
+      "total": 18,
+      "private": true,
+      "base": "Live archive revision 292 records; only solution blocks replaced",
+      "adopted": false,
+      "live_v1": 18,
+      "proposed_version": 2,
+      "adoption_manifest_sha256": "da841e947ad62483c198dbe3c0aec8dacaebdb3d7bc49a72f0fb875201e98c06",
+      "human_approval": "APPROVED_ALL_18",
+      "approval_receipt": "missione-pomeriggio-20261211/editorial-metadata/human-approval.json",
+      "artifact_receipt": "missione-pomeriggio-20261211/editorial-metadata/final-artifact-metadata.json",
+      "html_zip_final_hashes": "RECORDED",
+      "portable_review": "PASS_18_QUESTIONS_111_FORMULAS_320_390_1440_ZERO_EXTERNAL_REQUESTS",
+      "adoption_clone": "PASS_NO_REAL_ADOPTION",
+      "historic_revision_counts_scope": "Prior 14 content +2 formatting +2 unchanged counts describe an earlier seed comparison, not this live adoption overlay.",
+      "pdf_consumption_gate": "SEVEN_PRIVATE_CANONICAL_PDFS_CLONE_PASS_NO_PRODUCTION",
+      "pdf_receipt": "missione-pomeriggio-20261211/editorial-metadata/editorial-pdf-rehearsal-86a4a79.json",
+      "atomic_operator_clone": "18_PLUS7_PASS_ROLLBACK_BYTE_IDENTICAL_ROOT_REPORTED",
+      "independent_pdf_audit": "PASS_85_PROSE_CAPTION_BLOCKS_AND111_FORMULA_FINGERPRINTS",
+      "independent_pdf_receipt": "missione-pomeriggio-20261211/editorial-metadata/approved-pdf-independent-review.json",
+      "visual_audit": {
+        "scope": "28actual pages across7PDFs plus2zooms; no defect reported; not all323pages",
+        "receipt": "missione-pomeriggio-20261211/editorial-metadata/pdf-visual-metadata.json",
+        "private_source_receipt_sha256": "3b8f7bae94bd10fe1c8fba0a74e7fb0b2b80790787c51865b29a812ff30a49c9",
+        "production_adoption": "NOT_PERFORMED"
+      },
+      "production_adoption": "GO_GRANTED_NOT_YET_OBSERVED"
+    }
+  },
+  "book_visual_review": {
+    "observed_at": "2026-12-11T00:22:14+01:00",
+    "status": "PASS_SCOPED_NO_BLOCKING_LAYOUT_DEFECT",
+    "pages_observed": 16,
+    "pages_total": 233,
+    "pages_not_observed": 217,
+    "source_pr": 405,
+    "source_sha": "25965bf8da689883f7a1a4ac28bbf629ae65b52a",
+    "source_pdf_sha256": "a22be7e263fd68876513b7741323f7a20e56ceb65f77f39bcb2b20dde424da41",
+    "internal_pages_pixel_equal_to_archive": 15,
+    "tag_structure_present": false,
+    "mobile_browser": "NOT_RUN",
+    "scope": "copertina;72–74;38–39;87–88;114–115;146–147;182–183;206–207",
+    "receipt": "book/evidence.json"
+  },
+  "state_space": {
+    "recorded_at": "2026-12-11T07:33:49.046381+01:00",
+    "map_page": "https://chatgpt.com/space/page_fd335b009744819183a6b600bcdde880",
+    "convergence_page": "https://chatgpt.com/space/page_d508e072e97c8191adc5e8ce4573dd8a",
+    "strategic_plan": "V4 sole strategic plan; Git operational document is an execution annex",
+    "coordination": "Guarded current-state and ownership updates applied; detailed private book links withheld after automatic approval review. Hash-only C3 summary saved in shared Page.",
+    "automation_id": "Automation_079c5a0f91c08191a68bdd37eb92b505",
+    "automation_updated_at": "2026-12-11T06:29:43.016950+00:00",
+    "cadence": "Hourly existing schedule at minute45 Europe/Rome",
+    "next_scheduled_at_update": "2026-12-11T07:45:00+01:00",
+    "one_time_report_id": "Automation_eb7a20d5efa081919e328b1ebe15e6f1",
+    "one_time_report_at": "2026-12-11T10:00:00+01:00",
+    "one_time_report_reason": "Previous explicit user request, no duplicate active report existed",
+    "liveness_limit": "Scheduled time is not proof of continuous activity or future completion.",
+    "one_time_report_saved_at": "2026-12-11T05:35:46.540633+01:00",
+    "automation_receipt": "resume-20261211/automation-update-final.json",
+    "map_sequence": 25,
+    "convergence_sequence": 78,
+    "page_status_recorded_at": "2026-12-11T06:42:00+01:00",
+    "page_receipt_note": "Only selected current state/owner blocks updated; older blocks keep their observations.",
+    "page_receipt": "resume-20261211/state-space-update-final.json",
+    "page_status_recorded_at_utc": "2026-12-11 06:28:41 UTC",
+    "latest_observed_run": {
+      "id": "ba7b7eb1-8c1c-8327-99a2-371aaa57c55e",
+      "recorded_status": "completed",
+      "scheduled_for": "2026-12-11T05:45:00Z",
+      "started_at": "2026-12-11T05:49:31.951640Z",
+      "completed_at": "2026-12-11T06:00:52.158770Z",
+      "chat_ref": {
+        "type": "chatgpt",
+        "id": "6b1b2b0f-2b04-83eb-840c-6da24422d787"
+      }
+    },
+    "latest_documentary_registration": {
+      "recorded_at": "2026-12-11T11:16:33.143198+01:00",
+      "current_page_sequences_before_this_consolidation": {
+        "map": 30,
+        "convergence": 92
+      },
+      "source": "Root full Page reads retained; proposed reorganization preserves historical blocks. Final saved sequences are recorded in Page/PR handoff.",
+      "hourly_status": "paused on owner request",
+      "hourly_owner_request_at": "2026-12-11T08:42:35+01:00",
+      "hourly_native_updated_at": "2026-12-11T08:43:44.735755+01:00",
+      "automation_observed_at": "2026-12-11T10:30:44+01:00",
+      "report10_status": "completed",
+      "report10_delivery": "UNKNOWN",
+      "automations_modified": false
+    }
+  },
+  "human_acceptance": "NOT_RUN",
+  "new_documentation_integration": {
+    "pr": 426,
+    "url": "https://github.com/AndreaMarro/ardesia/pull/426",
+    "status": "MERGED_AND_POSTMERGE_CI_SUCCESS",
+    "reviewed_head": "0763b961211861e5a3e3a8019f5d722a9a34e3b1",
+    "merge": "69d5089faa2e7e99f036762aa01fe871623e1bf5",
+    "merged_at": "2026-12-11T10:29:38+01:00",
+    "observed_at": "2026-12-11T10:36:17.638296+01:00",
+    "postmerge_runs": [
+      48754586992,
+      48754586932
+    ],
+    "postmerge_jobs_success": 8,
+    "receipt": "session-closure-20261211/memory-426/postmerge-ci-terminal.json",
+    "handoff": "https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7616310731",
+    "application_deployment": false
+  },
+  "new_marketing_messages_sent": false,
+  "marketing": {
+    "observed_at": "2026-12-11T00:27:52+01:00",
+    "calendar_source": "https://www.mur.gov.it/it/news/lunedi-13072026/medicina-al-le-iscrizioni-al-semestre-aperto",
+    "first_exam": "2026-12-10",
+    "second_exam": "2027-01-11",
+    "positioning": "preparazione del secondo appello",
+    "drafts": "MARKETING-20261211.md",
+    "sent": false,
+    "ad_spend": false,
+    "latest_contribution": {
+      "producer": "presidio AND-278",
+      "recorded_at": "2026-12-11T02:59:42+01:00",
+      "acquired_at": "2026-12-11T03:02:33.125604+01:00",
+      "path": "marketing/consegna-presidio-0259/README.md",
+      "artifacts": [
+        "A4 PDF",
+        "A4 PNG",
+        "social1080x1350",
+        "student/family/short copy",
+        "reproducible source"
+      ],
+      "root_review": "Exact hash comparison, full copy read, both images viewed",
+      "qr": "Producer OpenCV decoded both rendered crops to https://cric.studio/; physical phone not tested",
+      "sent": false,
+      "ad_spend": false,
+      "human_acceptance": "NOT_RUN"
+    }
+  },
+  "documentation_checks": {
+    "status": "PASS_OFFLINE_PREPARATION",
+    "observed_at": "2026-12-11T16:18:59+01:00",
+    "nodes": 251,
+    "edges": 926,
+    "memory_tests": 33,
+    "validation_receipt": "missione-pomeriggio-20261211/closure-preparation-checks.json",
+    "links_receipt": "missione-pomeriggio-20261211/closure-preparation-links.json",
+    "scope": "Preparation; final live states pending; no remote requests"
+  },
+  "exam_format": {
+    "observed_at": "2026-12-11T00:27:00+01:00",
+    "status": "NO_CURRENT_DISCREPANCY_FOUND_SCOPED",
+    "files_verified_against_git": 14,
+    "papers": 3,
+    "questions_per_paper": 31,
+    "multiple_choice": 21,
+    "completion": 10,
+    "minutes": 50,
+    "wrong_penalty": 0.1,
+    "receipt": "exam-format/evidence.json"
+  },
+  "documentation_review": {
+    "observed_at": "2026-12-11T05:50:43.978690+01:00",
+    "status": "REVIEWED_SCOPED_NO_RESIDUAL_BLOCKER",
+    "reviewer": "history_and_directives",
+    "receipt": "resume-20261211/checkpoint-independent-review.json",
+    "snapshot_sha256": "9ff8c9a513b32da1f48a711caef563fed280c1036983535ccc8236bba8639c3b",
+    "limits": "Only identified snapshot reviewed; root subsequent release/status updates require scoped followup review."
+  },
+  "prior_checkpoint": "percorsi-20261211-0847/checkpoint-before.json",
+  "commercial_decision": {
+    "recorded_at": "2026-12-11T01:10:22+01:00",
+    "event_time": "NOT_EXPOSED_BY_CHAT",
+    "source": "explicit owner confirmation in current chat, repeated in newest user message",
+    "status": "OWNER_CONFIRMED",
+    "currency": "EUR",
+    "C1_C5": {
+      "price_each": 39,
+      "meetings": 4,
+      "minutes_each": 90,
+      "hours_total": 6,
+      "materials_included": true
+    },
+    "C6": {
+      "price": 55,
+      "meetings": 6,
+      "minutes_each": 90,
+      "hours_total": 9,
+      "materials_included": true
+    },
+    "cohort_dates": "NOT_DEFINED",
+    "seat_availability": "NOT_DEFINED",
+    "contact_action": "Chiedi le prossime date",
+    "book_links": "Describe destination, subject and access level; publish only verified public samples"
+  },
+  "swarm": {
+    "observed_at": "2026-12-11T10:44:39.746396+01:00",
+    "status": "HISTORICAL_REPORTS_AND_V4_PILOTS_COMPLETE; CURRENT_DIAGNOSIS_NO_ACTIVE_WORK_IN_OBSERVED_SAMPLE",
+    "baseline_source": "08227b5b959fa33e3adceae7f7d6e151e0d5991f",
+    "first_wave": [
+      {
+        "role": "luna-links",
+        "run_id": "8ae579fc-ce93-420f-b42e-a966e6e5f83e",
+        "issue": "AND274",
+        "native_estimated_usd": "0.0021565"
+      },
+      {
+        "role": "luna-index",
+        "run_id": "811c3373-9cea-424d-8bd2-c8c6e6a973b0",
+        "issue": "AND279",
+        "native_estimated_usd": "0.0022732"
+      },
+      {
+        "role": "luna-negatives",
+        "run_id": "8d1949ba-f282-4086-bdd9-af5a298104d2",
+        "issue": "AND277",
+        "native_estimated_usd": "0.0028279"
+      },
+      {
+        "role": "luna-claims",
+        "run_id": "056ab8ec-78b1-4a2f-a425-26f1aa664f45",
+        "issue": "AND278",
+        "native_estimated_usd": "0.0027244"
+      }
+    ],
+    "overlap_observed": "2026-12-11 00:55:09–00:55:39 Europe/Rome",
+    "first_four_reports_read_by_root": true,
+    "first_four_disposition": "in_review, lead assigned after success; wake and timer disabled",
+    "first_four_cost_sum_usd": "0.0099820",
+    "cost_is_provider_invoice": false,
+    "remaining_roles": [
+      "luna-coverage/AND275",
+      "luna-memory/AND284",
+      "sol-oracle/AND285",
+      "sol-adversary/AND286"
+    ],
+    "astra_synthesis": {
+      "issue": "AND-287",
+      "run": "2a8ea1bc-981b-4173-b93c-924fef9da143",
+      "model": "gpt-6.2-astra",
+      "report_completed_at": "2026-12-11T01:31:36+01:00",
+      "report_sha256": "e347a8db4ae313b1bef11f38f21485a53d3936712cf491ed140955943eb08659",
+      "native_status": "failed",
+      "failure_stage": "handoff HTTP422 after complete model result",
+      "selected_input_characters": 10647,
+      "full_original_reports_read_by_model": false,
+      "provider_requests": 2,
+      "tool_reads": 1,
+      "input_tokens": 6441,
+      "output_tokens": 3571,
+      "cost_adjustment_id": "0f96ce38-58d3-467c-a4cb-0fb80889720c",
+      "no_repeat_inference": true,
+      "issue_status": "done",
+      "delivery_recovery_status": "ROOT_ACCEPTED_BOUNDED_REPORT_ONLY",
+      "recovered_at": "2026-12-11T02:12:11.302359+01:00",
+      "recovery_receipt": "swarm/join-20261211/astra-handoff-recovery-20261211.json",
+      "new_model_calls_for_recovery": 0,
+      "lead_adapter": "Previous bounded job restored; not a generic controller; automatic wake remains disabled"
+    },
+    "v2_hook_review": "Own-issue in_review before exit; transfer after success; rejects native mode; no policy/dependency edits",
+    "offline_tests": "42 distinct PASS, root unittest invocation70 includes repeated imported tests",
+    "final_gates": "AND-280–282 not closed; AND-283 assigned to existing Astra owner through normal API, remains backlog. No product approval.",
+    "next_increment_requires_new_review": true,
+    "receipt": "swarm/prepared-four-workers-v2.json",
+    "owner": "coordinator; implementation owners listed separately",
+    "followup_reported": {
+      "recorded_at": "2026-12-11T01:12:00+01:00",
+      "reporter": "science_quality",
+      "model_reports_complete": 8,
+      "native_succeeded": 4,
+      "native_failed_after_model_report": 4,
+      "cause": "commentClientRequestId required UUID; v2 sent prefixed string, native PATCH400",
+      "recovery": "Coordinator handoff in progress; no repeated model inference",
+      "root_remaining_report_read": "PENDING_EXPORT"
+    },
+    "original_reports": 8,
+    "original_models": {
+      "gpt-6-luna": 6,
+      "gpt-6.1-sol": 2
+    },
+    "original_reports_read_by_root": true,
+    "first_four_native_status": "succeeded",
+    "second_four_native_status": "failed; report recovered without new inference",
+    "original_eight_native_estimated_usd": "0.1170834",
+    "astra_rate_card_usd": "0.205368",
+    "v4_harness": {
+      "owner": "coordinator; independent review science_quality/landing_implementation",
+      "status": "DETERMINISTIC_AND_MODEL_REPORT_NATIVE_DELIVERIES_CONFIRMED",
+      "receipt": "handoff-v4/OBSERVED-NATIVE.md",
+      "current_planner_sha256": "a785224869c1fe6bfa7d3197a6c33ea07d195d344f1eb8ff1709c0d71140621f",
+      "offline_tests": 37,
+      "installed_source_checks": 11,
+      "failed_probe": {
+        "issue": "AND-288",
+        "run": "75d0f71d-289a-4de4-82a8-5dc0cba60a81",
+        "status": "failed",
+        "cause": "expectedExecutionPolicy permitted only in policy-only update",
+        "automatic_retry": "lease rejected before HTTP",
+        "issue_final": "cancelled as failed/superseded"
+      },
+      "successful_probe": {
+        "issue": "AND-289",
+        "run": "6a127fd3-9ecb-47d2-9644-a9baaf8fe3ac",
+        "finished_at": "2026-12-11T02:49:16.231+01:00",
+        "status": "succeeded",
+        "ticket_status": "done",
+        "provider_requests": 0,
+        "model_state": "not_requested",
+        "native_http_calls": 16,
+        "report_sha256": "cc66fe6c015e29d322427a30e04f2e28341afd6074868d79bf88adb712943895",
+        "final_gate_unchanged": true
+      },
+      "adapter_restored": true,
+      "runtime_restored": true,
+      "wake_on_demand": false,
+      "timer": false,
+      "continuous_model_controller": "NOT_INSTALLED",
+      "model_report_v4_pilot": {
+        "recorded_at": "2026-12-11T04:03:15.026952+01:00",
+        "observed_at": "2026-12-11T03:53:54.089178+01:00",
+        "issue": "AND-290",
+        "issue_id": "3ce6856f-0024-4ad9-9227-6b1aa52fd1d9",
+        "run": "c8a9af1b-28c3-4bf4-bb09-8265057cab2c",
+        "status": "succeeded",
+        "finished_at": "2026-12-11T02:52:35.129Z",
+        "ticket_status": "done",
+        "report_sha256": "eed38a340458ef9e586873c859a02bef2d0c7e391717c1d40f193a9a58d78d56",
+        "provider_requests": 3,
+        "mandatory_reads": 2,
+        "input_tokens": 7205,
+        "output_tokens": 2962,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 5962,
+        "native_estimated_usd": "0.002201500",
+        "conservative_observed_usage_upper_usd": "0.00328225",
+        "final_gate_unchanged": true,
+        "restored_at": "2026-12-11T03:53:26.872921+01:00",
+        "receipt": "model-report-v4/README.md",
+        "scientific_scope": "Three public examples reread by root; coherent within stated ideal models. No whole-book acceptance.",
+        "native_pricing_limitation": "Cache writes separately observed but not separately priced by native aggregate; no invoice claim."
+      },
+      "historical_v3_unchanged": true
+    },
+    "historical_runtime_snapshot": {
+      "idle": 27,
+      "paused": 3,
+      "active_runs": 0,
+      "scope": "previous checkpoint observation, not current liveness"
+    },
+    "latest_model_report_increment": {
+      "recorded_at": "2026-12-11T04:03:15.026952+01:00",
+      "observed_at": "2026-12-11T03:53:54.089178+01:00",
+      "issue": "AND-290",
+      "issue_id": "3ce6856f-0024-4ad9-9227-6b1aa52fd1d9",
+      "run": "c8a9af1b-28c3-4bf4-bb09-8265057cab2c",
+      "status": "succeeded",
+      "finished_at": "2026-12-11T02:52:35.129Z",
+      "ticket_status": "done",
+      "report_sha256": "eed38a340458ef9e586873c859a02bef2d0c7e391717c1d40f193a9a58d78d56",
+      "provider_requests": 3,
+      "mandatory_reads": 2,
+      "input_tokens": 7205,
+      "output_tokens": 2962,
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 5962,
+      "native_estimated_usd": "0.002201500",
+      "conservative_observed_usage_upper_usd": "0.00328225",
+      "final_gate_unchanged": true,
+      "restored_at": "2026-12-11T03:53:26.872921+01:00",
+      "receipt": "model-report-v4/README.md",
+      "scientific_scope": "Three public examples reread by root; coherent within stated ideal models. No whole-book acceptance.",
+      "native_pricing_limitation": "Cache writes separately observed but not separately priced by native aggregate; no invoice claim."
+    },
+    "current_session": {
+      "recorded_at": "2026-12-11T11:16:33.143198+01:00",
+      "coordinator": "root",
+      "workers": [
+        "subscriber_content_audit",
+        "c2_choice_test",
+        "mobile_journey_test"
+      ],
+      "scope": "Native ChatGPT collaboration for coverage/privacy, Pages organization and chat/prose review; not Paperclip execution",
+      "provider_jobs_repeated": 0
+    },
+    "prior_status_before_current_diagnosis": "NINE_MODEL_REPORTS_DELIVERED; BOUNDED_NATIVE_DELIVERY_V4_PROVED; THREE_SESSION_WORKERS_COORDINATED",
+    "current_diagnosis": {
+      "recorded_at": "2026-12-11T11:16:33.143198+01:00",
+      "observed_from": "2026-12-11T10:40:32.803211+01:00",
+      "observed_to": "2026-12-11T10:44:39.746396+01:00",
+      "status": "DIAGNOSIS_COMPLETE_RESTART_NOT_STARTED",
+      "receipt": "session-closure-20261211/paperclip/receipt.json",
+      "manifest": "session-closure-20261211/paperclip/manifest.json",
+      "agents": {
+        "total": 30,
+        "idle": 27,
+        "paused": 3,
+        "running": 0,
+        "heartbeat_timer_enabled": 0
+      },
+      "runs_scope": {
+        "last_runs_returned": 100,
+        "active_or_queued": 0,
+        "last_success": "AND-290",
+        "last_success_at": "2026-12-11T03:52:35+01:00"
+      },
+      "issues_scope": {
+        "returned": 289,
+        "in_progress": 0,
+        "only_todo": "AND-282",
+        "assignee": null
+      },
+      "campaign_contracts": "Expired at2026-12-10T23:00:00+01:00",
+      "model_contract_expires_at": "2026-12-11T04:16:49.282077+01:00",
+      "cost": {
+        "native_ledger_usd": "3.88542348",
+        "runtime_project_cap_usd": 10,
+        "company_monthly_cap_usd": 12,
+        "provider_invoice_or_balance": false,
+        "quality_first_page_missing_price": 25,
+        "has_more_events": true,
+        "pending_receipt_runs": 3,
+        "pending_receipt_runs_all_terminal": true,
+        "reconciled": false
+      },
+      "and282_draft": "session-closure-20261211/paperclip/AND-282-reconciliation-draft.md",
+      "and282_applied": false,
+      "restart_owner": null,
+      "coordinator": "root",
+      "restarted": false,
+      "configuration_changed": false,
+      "limitation": "Observed API/process snapshot, not an exhaustive historic run census or a future liveness guarantee. Native ChatGPT collaborators are distinct from Paperclip agents."
+    },
+    "prior_observed_at_before_current_diagnosis": "2026-12-11T04:03:15.026952+01:00",
+    "recorded_at": "2026-12-11T11:21:21.345353+01:00"
+  },
+  "ui_ux": {
+    "observed_at": "2026-12-11T00:53:40+01:00",
+    "document": "ui-ux/README.md",
+    "source_receipt": "ui-ux/source-receipt.json",
+    "decision": "Quaderno essenziale chosen9Dec",
+    "references": "Recovered historical design atlas/radar/standard; not all external products freshly tested",
+    "review": "6/6 relative links and two source hashes independently matched",
+    "scalability": "Contracts and separation specified; load capacity not measured"
+  },
+  "unifying_principle": {
+    "node_id": "PRINCIPLE-ARDESIA-UNIFICATORE-20261211",
+    "source": "docs/cric-memory/sources/PRINCIPIO-UNIFICATORE-20261211.md",
+    "source_sha256": "76811fa873d0bce84762108025be48373594f95401407a9144493f5327d0e090",
+    "author": "Andrea Marro",
+    "event_date": "2026-12-11",
+    "event_time": "NOT_EXPOSED_BY_CHAT",
+    "observed_at": "2026-12-11T02:04:26+01:00",
+    "recorded_at": "2026-12-11T02:04:26+01:00",
+    "status": "OWNER_DIRECTIVE_ADOPTED",
+    "classification": "normative philosophy and project criteria; not an empirical finding",
+    "implementation_rule": "verifiable benefit, one writer per area, independent review, progressive disclosure, reversible increments, evidence before status",
+    "source_representation_receipt": "source-representation-20261211.json",
+    "integration": {
+      "pr": 408,
+      "head": "f95d9cca46a82ad19a28f9356fe6b85fa5856f40",
+      "merge": "4cc39cd3269afba9a8383e699d0d8113e1e0927f",
+      "merged_at": "2026-12-11T02:33:05+01:00",
+      "premerge_success": 12,
+      "skipped": [
+        "CodeRabbit"
+      ],
+      "postmerge_workflows": "2success"
+    }
+  },
+  "current_owners": {
+    "root": "Canonical integrator/release owner; Sol6.1 temporarily owns mission-report consolidation",
+    "subscriber_content_audit": "427 post-merge CI observation complete, 8/8 SUCCESS. Earlier archive and documentation reviews complete.",
+    "c2_choice_test": "Independent diary entry review concluded at 11:52:24 CET; no blocking findings, no duplicate browser or product test.",
+    "mobile_journey_test": "Two-entry implementation, local gate and browser proof complete; no product writer active.",
+    "book_405_owner": "Previous ownership preserved; adoption still distinct",
+    "scheduled_presidio": "Hourly ChatGPT automation paused on owner request; no reactivation",
+    "paperclip_restart": "Runtime owner prepares real dispatch repair; no installation/retry yet"
+  },
+  "legacy_access": {
+    "recorded_at": "2026-12-11T05:39:08.479858+01:00",
+    "owner": "root",
+    "pr": 417,
+    "code_head_reviewed": "194d0710532b583b89c3da008639741953efa427",
+    "merge": "010fb4a12284b849f28da57fc3ef9e0ea4084539",
+    "merged_at": "2026-12-11T05:16:07+01:00",
+    "status": "DEPLOYED_ANONYMOUS_BOUNDARY_OBSERVED_PASS",
+    "deployment_id": "dpl_G6TYhPmyUVWYhWQ363UC58qWqZUL",
+    "public_exposure": "Complete manual routes and sampled native downloads403 for anonymous HTML/JSON requests. Git history remains public.",
+    "runtime_receipt": "resume-20261211/readonly-runtime/README.md",
+    "http_provenance_observations": 282,
+    "readonly_browser_observations": 18,
+    "pdf_preservation_receipt": "release-417/pdf-preservation-receipt.json",
+    "pdf_preservation_observed_at": "2026-12-11T04:50:43.523963+01:00",
+    "pdf_count": 13,
+    "pdf_bytes": 13505837,
+    "editorial_heads_versions_at_preservation": [
+      991,
+      991
+    ],
+    "new_live_database_readback": {
+      "observed_at": "2026-12-11T08:49:07.883091+01:00",
+      "receipt": "percorsi-20261211-0847/subscriber/current-content-receipt.json",
+      "status": "READ_ONLY_991_HEADS_991_VERSIONS_13_PDFS_UNCHANGED"
+    },
+    "content_adoption_performed": false,
+    "full_product_review": "NOT_RUN",
+    "postmerge_https": {
+      "run": 48711950924,
+      "status": "FAILURE",
+      "cause": "Release guard expected merge010fb, livehealth declares reviewed deployment194d; journey not entered",
+      "resolution": "Historical failure preserved. Current416 exact-merge release48726346226 passes all5 original profiles; see release-416/release-receipt.json.",
+      "followup_run": {
+        "id": 48715069569,
+        "expected_commit": "194d0710532b583b89c3da008639741953efa427",
+        "test_commit": "010fb4a12284b849f28da57fc3ef9e0ea4084539",
+        "status": "FAILURE",
+        "new_finding": "Public cover delivered with application/octet-stream instead of image/webp; all5jobs stop at MIME assert before POST/api/demo. An anonymous finally/logout attempt remains possible.",
+        "fix_owner": "runtime_reconstruction; isolated hosting config only, not416runtime",
+        "not_a_database_readback": true
+      }
+    },
+    "hosting_increment": {
+      "recorded_at": "2026-12-11T06:45:02.005085+01:00",
+      "pr": 421,
+      "head": "8bfb7fe9df12a187ac548dea64f90789030dcabf",
+      "status": "MERGED_PUBLISHED_SCOPED_PASS_RELEASE_GUARD_MISMATCH_PRESERVED",
+      "deployment_id": "dpl_ESMAc6iNtqSeKXnqfoxtbmG8nYa4",
+      "source_delta": [
+        "vercel.json"
+      ],
+      "runtime536_unchanged": true,
+      "public232_unchanged": true,
+      "stage_http_checks": 7,
+      "stage_http_receipt": "release-421/stage-http-8bfb7fe9d-v2.json",
+      "returned_provider_sources_compared": 440,
+      "provider_sources_not_returned": 399,
+      "provider_comparison": "release-421/provider-file-comparison-8bfb7fe9d-v2.json",
+      "initial_collector_failures": "Retained: Vercel curl passed --scope to curl; then provider output lambda initially classified as source. Corrected collectors keep original assertions and explicit scopes.",
+      "ci_failure": "Original attempts retained. PR rerun attempt2 passed after public promotion; postmerge release guard mismatch remains a distinct FAIL.",
+      "integration_sha": "e0e6c46727cc6caace40589841fd6cc545215620",
+      "merged_at": "2026-12-11T06:29:34+01:00",
+      "promotion_requested_at": "2026-12-11T06:25:01+01:00",
+      "public_observed_at": "2026-12-11T06:25:32+01:00",
+      "public_http_checks": 7,
+      "public_http_receipt": "release-421/public-http-8bfb7fe9d.json",
+      "premerge_checks_success": 28,
+      "premerge_checks_skipped": [
+        "CodeRabbit"
+      ],
+      "source_merge_equivalence": {
+        "source_files": 607,
+        "differences": 0,
+        "receipt": "release-421/release8bfb-mergee0e6-equivalence.json"
+      },
+      "https_pr_smoke": {
+        "run": 48718096634,
+        "attempt1": "FAILURE_OLD194D_MIME",
+        "attempt2": "SUCCESS_5_JOBS",
+        "mode": "smoke",
+        "candidateBoundaryVerified": false
+      },
+      "postmerge_https": {
+        "run": 48721063622,
+        "status": "FAILURE_5_JOBS",
+        "stage": "release",
+        "mode": "release",
+        "expected": "e0e6c46727cc6caace40589841fd6cc545215620",
+        "observed_before_path": "8bfb7fe9df12a187ac548dea64f90789030dcabf",
+        "observed_after_path": null,
+        "journey_started": false,
+        "next_action": "Completed in successor416 exact-merge publication; historical421 failure remains unchanged."
+      },
+      "postmerge_local_corpus": {
+        "observed_at": "2026-12-11T06:48:31+01:00",
+        "officina": {
+          "run": 48721063688,
+          "status": "SUCCESS"
+        },
+        "corpus": {
+          "run": 48721063670,
+          "status": "SUCCESS"
+        },
+        "receipt": "release-421/postmerge-final-observation.json",
+        "https": "Separate preserved identity mismatch FAILURE"
+      }
+    },
+    "current_release416": {
+      "recorded_at": "2026-12-11T07:33:49.046381+01:00",
+      "status": "PUBLISHED_VERIFIED_NATIVE_PINNED_RELEASE",
+      "source": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+      "deployment": "dpl_3RpeH6bMJ6s5CYXkGMsdkYa9nzRS",
+      "receipt": "release-416/release-receipt.json",
+      "hosted_authorized_curriculum": "NOT_RUN",
+      "new_live_database_readback": false
+    }
+  },
+  "repository_visibility": {
+    "observed_at": "2026-12-11T02:33:00+01:00",
+    "status": "PUBLIC",
+    "receipt": "repository-visibility-0233.json",
+    "full_content_already_in_history": true,
+    "gate_scope": "Application and deployment routes, not GitHub history",
+    "new_dossier_412": "Reduced current tree to patches/recipe/hashes/scoped evidence; earlier public full source commit remains reachable",
+    "visibility_or_history_mutations": "NONE"
+  },
+  "last_updated_at": "2026-12-11T17:09:14+01:00",
+  "reconstruction": {
+    "recorded_at": "2026-12-11T05:39:08.479858+01:00",
+    "inputs": [
+      "Current attached continuation excerpt",
+      "Previous attachments (3), (4), (5) and unifying principle",
+      "Retained previous workspace and Mac operational receipts",
+      "Current Git, State Space, deployments and native observations"
+    ],
+    "full_chat_transcript_access": "UNAVAILABLE; reconstruction uses actual recovered attachments, retained workspaces, primary receipts and current state, not a claim of full transcript access.",
+    "takeover_comment": "https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7609753582",
+    "interrupted_work": [
+      "public diary demo packaging and tests",
+      "native TeX/PDF composition of existing C3 proposal",
+      "uncommitted checkpoint evidence"
+    ],
+    "artifact_reuse": "No repeated provider inference; reused existing original dossiers and sources.",
+    "completed_interrupted_deliverables": [
+      "Public diary demo419 packaged, integrated and published",
+      "NativeC3.12 TeX/PDF candidate completed privately",
+      "Personal diary416 integrated and published with original native release gate",
+      "Source orientation423 integrated and published",
+      "Previously uncommitted checkpoint evidence acquired into422"
+    ]
+  },
+  "book_c3_completion": {
+    "recorded_at": "2026-12-11T05:39:08.479858+01:00",
+    "status": "PRIVATE_EDITORIAL_CANDIDATE_VERIFIED_NOT_ADOPTED",
+    "page_id": "u3t12",
+    "manual_pages": 233,
+    "only_changed_manual_page": 115,
+    "standalone_C3_pages": 33,
+    "only_changed_standalone_page": 17,
+    "receipt": "resume-20261211/book-resume-receipt.json",
+    "three_new_private_deliverables": true,
+    "root_visual_review": {
+      "observed_at": "2026-12-11T05:39:08.479858+01:00",
+      "image_sha256": "96db3559ca81ae918e39b16f03033edaadf71251c71b62f4a12c4731d39f026f",
+      "result": "Figure, complete calculations, sign conventions, reverse check, footer and links visible without clipping."
+    },
+    "adoption_in_405": "NOT_RUN",
+    "illustrated_405_cover_combined": false,
+    "full_manual_scientific_review": "NOT_RUN",
+    "pr412_history": "DO_NOT_RETARGET_OR_MERGE_INTO_MAIN; verified31finalblobs retained privately",
+    "pr412_audit": "resume-20261211/pr412-integration-audit.json"
+  },
+  "open_gates": [
+    {
+      "owner": "root/recovery reviewer",
+      "task": "Acquire exact deployment promotion,health and anonymous-boundary receipts after verified SQL006",
+      "depends_on": "SQL006live293/schema6readback reviewed17:07:29CET; both postmergeCI success",
+      "acceptance": "Exact alias/deployment/health readback; migration already verified, adoption remains separate",
+      "recorded_at": "2026-12-11T15:56:43+01:00"
+    },
+    {
+      "owner": "runtime owner/reviewer",
+      "task": "Build/review real native dispatch repair",
+      "depends_on": "AND292 provenance race; offline model4PASS; agentpaused",
+      "acceptance": "Review before any installation/retry",
+      "recorded_at": "2026-12-11T15:56:43+01:00"
+    },
+    {
+      "owner": "runtime/editorial owner; root",
+      "task": "Review atomic18+7 clone receipts, then perform authorized production adoption only after software release",
+      "depends_on": "Seven private canonicalPDFs323pages/8986742bytes,13clone downloads200,13oldPDFs intact; rollbackbyteidentical",
+      "acceptance": "Actual adoption18v2 and7PDFs plus post-operation consumer/history readback; clone not adoption",
+      "recorded_at": "2026-12-11T15:56:43+01:00"
+    },
+    {
+      "owner": "Notebook owner",
+      "task": "Extend live NotebookLM coverage only with authorized access",
+      "depends_on": "Automatic authorization review currently blocked",
+      "acceptance": "New actual queries/citations, distinct from15public cases and priorC2",
+      "recorded_at": "2026-12-11T15:56:43+01:00"
+    }
+  ],
+  "memory_review": {
+    "recorded_at": "2026-12-11T06:45:02.005085+01:00",
+    "receipt": "resume-20261211/independent-review.json",
+    "correction": "resume-20261211/sparse-checkout-link-correction.json",
+    "limits": "Original review is a fixed prior snapshot. Its three absent-worktree links exist in Git and false missing-link finding is withdrawn. Later releases and entrypoint updates require their own evidence.",
+    "latest_current_summary_review": {
+      "recorded_at": "2026-12-11T07:38:08.218598+01:00",
+      "receipt": "resume-20261211/targeted-final-review.json",
+      "status": "NO_REMAINING_BLOCKING_FINDINGS",
+      "input_scope": "Twelve pinned inputs from07:33:49; writer later clarification and validation distinguished",
+      "writer_clarification": "resume-20261211/final-review-clarification.json"
+    },
+    "current_three_checks_review": {
+      "recorded_at": "2026-12-11T09:26:42.169472+01:00",
+      "initial": "percorsi-20261211-0847/independent-memory-review/memory-review-initial.json",
+      "corrections": "percorsi-20261211-0847/independent-memory-review/memory-review-corrections.json",
+      "status": "M1_M4_CLOSED",
+      "scope": "Archive,C2,Notebook and initial mobile candidate snapshot; subsequent release has its own native receipts."
+    }
+  },
+  "current_three_checks": {
+    "recorded_at": "2026-12-11T09:26:42.169472+01:00",
+    "observed_at": "2026-12-11T09:26:42.169472+01:00",
+    "timezone": "Europe/Rome",
+    "owner": "root",
+    "status": "THREE_SCOPED_CHECKS_AND_ONE_MOBILE_FIX",
+    "source": "Current user message: existing subscribers, optional C2 recovery, mobile book/exercise/return and one fresh NotebookLM question.",
+    "product_commit": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+    "subscriber": {
+      "receipt": "percorsi-20261211-0847/subscriber/current-content-receipt.json",
+      "archive_observed_at": "2026-12-11T08:49:07.883091+01:00",
+      "targets": [
+        {
+          "id": "C1-Q009",
+          "live": 1,
+          "seed": 2,
+          "stored_versions": [
+            1
+          ]
+        },
+        {
+          "id": "C2-Q051",
+          "live": 1,
+          "seed": 2,
+          "stored_versions": [
+            1
+          ]
+        },
+        {
+          "id": "C3-Q051",
+          "live": 1,
+          "seed": 2,
+          "stored_versions": [
+            1
+          ]
+        },
+        {
+          "id": "C4-Q051",
+          "live": 1,
+          "seed": 2,
+          "stored_versions": [
+            1
+          ]
+        },
+        {
+          "id": "C5-Q051",
+          "live": 1,
+          "seed": 2,
+          "stored_versions": [
+            1
+          ]
+        },
+        {
+          "id": "C6-Q053",
+          "live": 1,
+          "seed": 2,
+          "stored_versions": [
+            1
+          ]
+        }
+      ],
+      "heads": 991,
+      "versions": 991,
+      "heads_unchanged": true,
+      "versions_unchanged": true,
+      "authenticated_student_browser": "NOT_RUN_AUTHENTICATED; manual authentication takeover requested, successful login not observed",
+      "entitled_profile_limit": "May be historical synthetic profile, not proof of a paying customer",
+      "adoption_performed": false,
+      "login_form_observed": "Email and password; guest demo explicitly does not enable full courses. No credentials entered and no new account created.",
+      "readonly_navigation": {
+        "receipt": "percorsi-20261211-0847/subscriber-readonly-navigation.json",
+        "path": "Microcorsi → Apri i materiali → Fascicoli PDF; C1–C5 Esercizi con soluzioni, C6 Simulazioni",
+        "limit": "PDFs expose the six solutions but do not print version numbers. Avoid exercise start, recovery, expired run reopening and mark-as-read controls. Static route audit only; authenticated visit remains pending."
+      },
+      "manual_handoff_receipt": "session-closure-20261211/auth-handoff.json"
+    },
+    "c2_recovery": {
+      "receipt": "percorsi-20261211-0847/c2/closure-receipt.json",
+      "observed_at": "2026-12-11T08:52:20.460411+01:00",
+      "profiles": [
+        "Chromium320",
+        "WebKit390"
+      ],
+      "environment": "localhost, synthetic accounts, real consumer/API/persistence, no HTTP mocks",
+      "original": "C2-Q044v1",
+      "next": "C2-Q041v1",
+      "skip": "Torna al quaderno; no explicit Salta per ora or stored deferral",
+      "persistence": "Original run/attempt unchanged through exit/reload/retest; unanswered retest also persists",
+      "reasoning_difference": "Steady branch flow versus volume accumulation over time",
+      "payload_binding": "percorsi-20261211-0847/c2/c2-content-binding.json",
+      "not_a_general_learning_transfer_claim": true,
+      "overflow_scope": "Final answered screen only"
+    },
+    "notebook": {
+      "receipt": "percorsi-20261211-0847/notebook/live-pilot-receipt.json",
+      "observed_at": "2026-12-11T08:52:01+01:00",
+      "status": "REAL_RESPONSE_AND_CITATION_OBSERVED",
+      "course": "C2",
+      "selected_sources": 9,
+      "new_queries": 1,
+      "access_context": "Authorized Andrea profile with editing controls; second reader NOT_RUN",
+      "new_citation_opened": "6:C2-dispensa.pdf, supports series/parallel reasoning",
+      "prepared18question_batch": "NOT_RUN; this is one fresh out-of-batch question",
+      "raw_export": false,
+      "imports_or_sharing_changes": false,
+      "requested_first_real_pilot": "COMPLETED in authorized Andrea context; a second reader is additional coverage, not a prerequisite for this first pilot."
+    },
+    "mobile": {
+      "recorded_at": "2026-12-11T09:26:42.169472+01:00",
+      "status": "PUBLISHED_VERIFIED",
+      "baseline_release": "4e1102b246f793ec2f5bfe6250ffebd2dedb9335",
+      "finding": "Public book to C2 exercise return resets to the cover in Chromium and WebKit390.",
+      "change": "Only assets/anteprima.js: preserve book opening and page within the same tab, storage failure handled.",
+      "integration": "MERGED",
+      "publication": "PUBLISHED_VERIFIED",
+      "pr": "https://github.com/AndreaMarro/ardesia/pull/425",
+      "reviewed_head": "35356d8c3074e18f081c13b43b0a3d35a2469d83",
+      "public_manifest_sha256": "f2e0ff80f6589b897e8183fb9a7e67f2420df37a6b865ef960953ff7dff82e6d",
+      "controller_sha256": "d9375b6c1c8a7297b3af3f419cdb4857716cfcf58a637264b5721b0ff28005bc",
+      "review_sha256": "5bc2d517c64057570b1a81725080d2a38de6b3e65e5268112fe0c1a9fbf05f46",
+      "integration_sha": "b8dd41d8d1c19555565e5803d464a38cc6ccb47f",
+      "deployment_id": "dpl_3jNrSjzLC7qw7UxoXkxJrztxaYTR",
+      "receipt": "release-425/release-receipt.json",
+      "public_hash_matches": 27,
+      "excluded_paths_404": 8,
+      "public_browser_profiles_pass": 2,
+      "public_browser_observed_at": "2026-12-11T09:20:49.705000+01:00",
+      "physical_phone": false
+    },
+    "pr424": {
+      "observed_at": "2026-12-11T09:11:00.865735+01:00",
+      "head": "1f01837dbbc94c64321bec93fa5c347ac1b66441",
+      "draft": true,
+      "state": "OPEN",
+      "check_failures": [
+        {
+          "name": "evidence",
+          "workflow": "Cric corpus engineering",
+          "url": "https://github.com/AndreaMarro/ardesia/actions/runs/48733147032/job/149807041538"
+        },
+        {
+          "name": "collaudo",
+          "workflow": "Officina di Fisica",
+          "url": "https://github.com/AndreaMarro/ardesia/actions/runs/48733146998/job/149807041429"
+        }
+      ],
+      "scope": "Only two server strings, no new recovery algorithm; not published",
+      "acquisition_started_at": "2026-12-11T09:11:00.091811+01:00",
+      "receipt": "percorsi-20261211-0847/pr424-readonly-current.json",
+      "prior_timestamp_note": "The initial 09:04 timestamp represented synthesis and was not independently timestamped acquisition; initial raw evidence remains preserved."
+    },
+    "review": "percorsi-20261211-0847/c2-notebook-independent-review.json",
+    "automation": {
+      "recorded_at": "2026-12-11T11:16:33.143198+01:00",
+      "observed_at": "2026-12-11T10:30:44+01:00",
+      "hourly_observed_paused": true,
+      "owner_stop_request_at": "2026-12-11T08:42:35+01:00",
+      "hourly_source_updated_at": "2026-12-11T08:43:44.735755+01:00",
+      "report10_observed_active": false,
+      "report10_status": "completed",
+      "report10_started_at": "2026-12-11T10:03:32.215286+01:00",
+      "report10_completed_at": "2026-12-11T10:06:30.911419+01:00",
+      "delivery": "UNKNOWN",
+      "receipt": "session-closure-20261211/memory-426/auth-and-automation-closure.json",
+      "modified_in_this_session": false
+    },
+    "evidence_base": "docs/cric-memory/evidence/convergenza-20261211",
+    "revised_at": "2026-12-11T09:26:42.169472+01:00",
+    "observation_precision": "Top-level timestamp records this synthesis. Every event retains its own source observation; no exact authentication UI timestamp was captured."
+  },
+  "current_verification_owners": {
+    "recorded_at": "2026-12-11T11:25:01.563291+01:00",
+    "root": "Only documentation writer/integrator;426 and425 closure complete; authenticated learner visit remains unobserved.",
+    "subscriber_content_audit": "Live archive/readonly route and documentation coverage/privacy reviews delivered.",
+    "c2_choice_test": "C2 test, mobile independent review and Pages organization review delivered.",
+    "mobile_journey_test": "Earlier scoped deliveries complete; now read-only investigation of user-reported missing diary. No patch/deploy.",
+    "paperclip_restart": "Unassigned; AND-282 draft not applied; no runtime restart in this documentation increment."
+  },
+  "previous_checkpoint_revision": "missione-pomeriggio-20261211/checkpoint-before-app430-postmerge-go.json",
+  "observation_precision": "Top-level time is documentary synthesis. Native events retain the timestamps in their own receipts; no new product/runtime observation is implied.",
+  "documentation_integration_history": [
+    {
+      "pr": 422,
+      "url": "https://github.com/AndreaMarro/ardesia/pull/422",
+      "status": "MERGED_AND_POSTMERGE_CI_SUCCESS",
+      "preparation_base_merge": "620293960dd266467ccd5cddc239a5359e5f9e73",
+      "scope": "Successor memory to merged415, includes completed416/423. Resolve final head, merge and disposition from the PR and dated Page/issue handoff; no self-referential future commit asserted.",
+      "previous_status": "FINAL_EVIDENCE_PREPARED_PENDING_ORDINARY_PR_CI",
+      "merge": "b15805900b869be44abea4a886c00eddae567343",
+      "merged_at": "2026-12-11T07:45:46+01:00",
+      "observed_at": "2026-12-11T07:54:09+01:00",
+      "postmerge_runs": [
+        48730864509,
+        48730864501
+      ],
+      "handoff": "https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7612690239"
+    }
+  ],
+  "paperclip_current": {
+    "recorded_at": "2026-12-11T15:43:11.477060+01:00",
+    "source": "missione-pomeriggio-20261211/process-preflight-current/native-pilot-and292.json",
+    "event_finished_at": "2026-12-11T14:37:13.105Z",
+    "status": "NATIVE_PILOT_FAILED_CLOSED_NO_RETRY",
+    "issue": "AND-292",
+    "single_assignment": true,
+    "native_run_count": 1,
+    "native_wake_count": 2,
+    "reason": "Recovery liveness dispatch raced the direct assignment path; guarded worker rejected unexpected source before claim.",
+    "delivery": false,
+    "claim_created": false,
+    "provider_inference_requests_observed": 0,
+    "paid_admission_usd": 0,
+    "dedicated_agent_status": "paused",
+    "issue_status": "blocked",
+    "live_runs": 0,
+    "new_other_agent_runs": 0,
+    "timers_enabled": 0,
+    "native_ledger_usd": "3.88542348",
+    "unpriced_before": 40,
+    "unpriced_after": 41,
+    "provider_balance": "NOT_OBSERVED",
+    "limit": "Native ChatGPT collaborators continue separately. Offline GO did not establish a successful native worker run. No price assigned to the unpriced event.",
+    "dispatch_repair": {
+      "status": "OFFLINE_MODEL_4_TESTS_PASS_REPORTED_BY_ROOT",
+      "native_candidate": "REQUESTED_NOT_INSTALLED",
+      "source_sha256": "fe3c1c967cef2cb34e54965069cd37a1e2a8109e7ca7e4a927f0a34ebe7a76ae",
+      "proof_scope": "Model only; no native success inferred"
+    },
+    "concrete_candidate_review": {
+      "status": "GO_SCOPED_OFFLINE_AND_ISOLATED_INSTANCE_VALIDATION",
+      "receipt": "missione-pomeriggio-20261211/process-preflight-current/independent-native-review/receipt.json",
+      "tests": 13,
+      "installed": false,
+      "native_pilot": "AND292_FAILED_CLOSED_NOT_REPEATED"
+    }
+  },
+  "session_consolidation": {
+    "recorded_at": "2026-12-11T11:16:33.143198+01:00",
+    "status": "MERGED_CI_SUCCESS",
+    "source_base": "69d5089faa2e7e99f036762aa01fe871623e1bf5",
+    "dossier": "session-closure-20261211/README.md",
+    "source_manifest": "session-closure-20261211/source-manifest.json",
+    "chat_directives": "session-closure-20261211/chat-directives.json",
+    "human_product_acceptance": "Not inferred",
+    "new_runtime_calls": 0,
+    "new_model_calls": 0,
+    "new_app_deployments": 0,
+    "disposition": "Merged normally. No application deployment for427.",
+    "pr": 427,
+    "head": "08d3b6216062ef8c7cf5db3d10c0edc79b5d008c",
+    "merge_commit": "fef2104e9a3dfef3ef192777d3e720fdf36c0d46",
+    "merged_at": "2026-12-11T11:36:27+01:00",
+    "post_merge_ci_observed_at": "2026-12-11T11:42:48.700059+01:00",
+    "post_merge_ci": "8/8 SUCCESS",
+    "integration_receipt": "release-427/integration.json",
+    "post_merge_ci_receipt": "release-427/post-merge-ci.json"
+  },
+  "reported_regressions": [
+    {
+      "recorded_at": "2026-12-11T11:25:01.563291+01:00",
+      "receipt": "session-closure-20261211/diary-user-report.json",
+      "status": "LOCALIZED_ORIGINAL_DIARY_FOUND_ENTRY_CORRECTION_PREPARED",
+      "owner": "root",
+      "read_only_investigator": "mobile_journey_test",
+      "last_updated_at": "2026-12-11T11:54:48.474049+01:00",
+      "investigation_status": "COMPLETED",
+      "resolution": {
+        "owner_confirmation": "Sì, era quel diario a due pagine.",
+        "original_user_message_timestamp": null,
+        "confirmation_receipt": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/accesso-diario-20261211/evidence/diagnosis.json",
+        "diary_url": "https://quaderni-ardesia-cric.vercel.app/studente.html#quaderno/esempio",
+        "artifact": "Existing synthetic two-page diary, with ruled paper and date arrow; mobile pages stack vertically.",
+        "cause": "409 removed direct app/demo links;419 replaced public book preview with four semantic cards. Existing diary runtime stayed available.",
+        "candidate_dossier": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/accesso-diario-20261211/README.md",
+        "candidate_scope": [
+          "index.html",
+          "diario/index.html"
+        ],
+        "candidate_status": "LOCAL_GATE_BROWSER_AND_REVIEW_PASS_AWAITING_PR_CI_AND_PUBLIC_RELEASE",
+        "runtime_changed": false,
+        "personal_student_session_tested": false
+      }
+    }
+  ],
+  "current_mission": {
+    "recorded_at": "2026-12-11T17:09:14+01:00",
+    "receipt": "missione-pomeriggio-20261211/receipt.json",
+    "scope": "Canonical current fields updated from local receipts; no live service calls",
+    "recovery": {
+      "pr": 430,
+      "status": "MERGED_POSTMERGE_CI_SUCCESS_LIVE_GO_NOT_YET_OBSERVED",
+      "head": "b168cdba0670be3435900d2635703e81b3ff2bd9",
+      "remote_head_verified": true,
+      "hosted_collaudo": "PASS_86A4",
+      "receipt": "missione-pomeriggio-20261211/diary-migration/hosted-proof/HOSTED-PR430.md",
+      "production": {
+        "commit": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+        "schema": 6,
+        "revision": 293,
+        "archive_sha256": "1261ade26f48b8d978d3d60808b7a564d0b3960286f507834f0d5192b871c8d8",
+        "readback_receipt": "release-430/sql006-live-receipt.json",
+        "exact_readback_time": "NOT_SEPARATELY_RECORDED",
+        "root_receipt_acquired_at": "2026-12-11T17:07:29+01:00",
+        "code_observation": "Previous code observation bbcac; exact deployment promotion still pending receipt"
+      },
+      "epoch_fd7a": "FROZEN_REVIEWED_538_INPUTS",
+      "full_suite": "PASS_NATIVE_EXACT_MERGE_958_TESTS_898.829_SECONDS",
+      "new_ci": "POSTMERGE_OFFICINA_AND_CORPUS_SUCCESS",
+      "release": "SQL006_COMPLETE_PROMOTION_AND_ADOPTION_PENDING_OBSERVATION",
+      "editorial_adoption": "APPROVED_PENDING_SOFTWARE_RELEASE",
+      "package_sha256": "cfd9a607dd444bceb9830835b491380b22828cecd2ab9c2f3ac501063a20ee1d",
+      "suite_receipt": "release-430/postmerge-corpus-receipt.json",
+      "ci_finding": "Prior ambiguous locator corrected in two test files;5browser profiles/15axe scans/24fixturesPASS, runtime fd7a538inputs unchanged",
+      "package_bytes": 57961081,
+      "package_reproduced": 2,
+      "suite_scope": "Distinct native exact-merge1c execution, not b168 or86a4 elapsed time",
+      "package_receipt": "missione-pomeriggio-20261211/recovery-final-review/release-b168-receipt.json",
+      "browser_receipt": "missione-pomeriggio-20261211/recovery-final-review/browser-diario-harness-review.json",
+      "suite_history": [
+        {
+          "scope": "958PASS on86a4; b168 changes only two tests; no new958 replay claimed",
+          "full_suite": "PASS_958_OF_958_782.906_SECONDS_ON_86A4",
+          "superseded_at": "2026-12-11T16:37:39+01:00"
+        },
+        {
+          "source_sha": "86a4a798a5bdc8d04d4c5bc2269a6669a523e0bf",
+          "tests": 958,
+          "seconds": 782.906,
+          "receipt": "missione-pomeriggio-20261211/recovery-final-review/86a4-package-and-suite.json",
+          "scope": "Earlier local exact-head replay"
+        },
+        {
+          "source_sha": "b168cdba0670be3435900d2635703e81b3ff2bd9",
+          "tests": 958,
+          "seconds": 655.07,
+          "job": 150074737664,
+          "run": 48811205036,
+          "receipt": "release-430/integration-receipt.json",
+          "scope": "Native PR-head execution"
+        }
+      ],
+      "merge": "1c590f56c4977ca36c82d6da89afbb5a7c1e362d",
+      "merged_at": "2026-12-11T16:34:45+01:00",
+      "merge_head_tree": "6647709af017446f4be046cb61f35886dc8be262",
+      "pr_executions_success": 7,
+      "pr_distinct_workflows_success": 6,
+      "native_corpus": {
+        "source_sha": "1c590f56c4977ca36c82d6da89afbb5a7c1e362d",
+        "job": 150088706287,
+        "run": 48815141503,
+        "tests": 958,
+        "seconds": 898.829,
+        "counterproofs": 36,
+        "previews_reused": 219,
+        "new_renders": 0,
+        "failed": 0
+      },
+      "postmerge_runs": {
+        "officina": 48815141543,
+        "corpus": 48815141503
+      },
+      "integration_receipt": "release-430/integration-receipt.json",
+      "absorbed_pr424": {
+        "status": "CLOSED_ABSORBED_NOT_MERGED",
+        "receipt": "release-430/pr424-disposition.json",
+        "successor": 430,
+        "historical_h2b_evidence": "UNCHANGED"
+      },
+      "postmerge_observation": {
+        "source": "release-430/postmerge-ci-go.json",
+        "observed_at": "2026-12-11T17:00:35+01:00",
+        "officina48815141543": "SUCCESS",
+        "corpus48815141503": "SUCCESS"
+      },
+      "release_go": "release-430/postmerge-ci-go.json",
+      "sql006_attempt_chain": [
+        "release-430/sql006-first-attempt-held-event.json",
+        "release-430/sql006-reconciled-retry-event.json",
+        "release-430/sql006-live-outcome-event.json"
+      ],
+      "sql006_retry_go": "release-430/sql006-retry-go.json",
+      "migration_status": "APPLIED_TO_PRODUCTION_STOP_CLOSED",
+      "migration_receipt": "release-430/sql006-live-receipt.json",
+      "migration_review": "release-430/migration-readback-review.json",
+      "migration_timing": {
+        "intent_at": "2026-12-11T17:06:57.547078+01:00",
+        "exact_readback_completed_at": "NOT_SEPARATELY_RECORDED",
+        "root_receipt_acquired_at": "2026-12-11T17:07:29+01:00"
+      }
+    },
+    "credit": {
+      "historical_chat_credit_usd": 50,
+      "available_as_reported_on": "2026-12-10",
+      "expiry_date": "2026-12-12",
+      "current_balance": "NOT_OBSERVED",
+      "paperclip_ledger_usd": "3.88542348",
+      "ledger_is_balance": false,
+      "new_paid_inferences": 0
+    },
+    "process_preflight": {
+      "recorded_at": "2026-12-11T15:43:11.477060+01:00",
+      "source": "missione-pomeriggio-20261211/process-preflight-current/native-pilot-and292.json",
+      "event_finished_at": "2026-12-11T14:37:13.105Z",
+      "status": "NATIVE_PILOT_FAILED_CLOSED_NO_RETRY",
+      "issue": "AND-292",
+      "single_assignment": true,
+      "native_run_count": 1,
+      "native_wake_count": 2,
+      "reason": "Recovery liveness dispatch raced the direct assignment path; guarded worker rejected unexpected source before claim.",
+      "delivery": false,
+      "claim_created": false,
+      "provider_inference_requests_observed": 0,
+      "paid_admission_usd": 0,
+      "dedicated_agent_status": "paused",
+      "issue_status": "blocked",
+      "live_runs": 0,
+      "new_other_agent_runs": 0,
+      "timers_enabled": 0,
+      "native_ledger_usd": "3.88542348",
+      "unpriced_before": 40,
+      "unpriced_after": 41,
+      "provider_balance": "NOT_OBSERVED",
+      "limit": "Native ChatGPT collaborators continue separately. Offline GO did not establish a successful native worker run. No price assigned to the unpriced event.",
+      "dispatch_repair": {
+        "status": "OFFLINE_MODEL_4_TESTS_PASS_REPORTED_BY_ROOT",
+        "native_candidate": "REQUESTED_NOT_INSTALLED",
+        "source_sha256": "fe3c1c967cef2cb34e54965069cd37a1e2a8109e7ca7e4a927f0a34ebe7a76ae",
+        "proof_scope": "Model only; no native success inferred"
+      },
+      "concrete_candidate_review": {
+        "status": "GO_SCOPED_OFFLINE_AND_ISOLATED_INSTANCE_VALIDATION",
+        "receipt": "missione-pomeriggio-20261211/process-preflight-current/independent-native-review/receipt.json",
+        "tests": 13,
+        "installed": false,
+        "native_pilot": "AND292_FAILED_CLOSED_NOT_REPEATED"
+      }
+    },
+    "editorial": {
+      "total": 18,
+      "private": true,
+      "base": "Live archive revision 292 records; only solution blocks replaced",
+      "adopted": false,
+      "live_v1": 18,
+      "proposed_version": 2,
+      "adoption_manifest_sha256": "da841e947ad62483c198dbe3c0aec8dacaebdb3d7bc49a72f0fb875201e98c06",
+      "human_approval": "APPROVED_ALL_18",
+      "approval_receipt": "missione-pomeriggio-20261211/editorial-metadata/human-approval.json",
+      "artifact_receipt": "missione-pomeriggio-20261211/editorial-metadata/final-artifact-metadata.json",
+      "html_zip_final_hashes": "RECORDED",
+      "portable_review": "PASS_18_QUESTIONS_111_FORMULAS_320_390_1440_ZERO_EXTERNAL_REQUESTS",
+      "adoption_clone": "PASS_NO_REAL_ADOPTION",
+      "historic_revision_counts_scope": "Prior 14 content +2 formatting +2 unchanged counts describe an earlier seed comparison, not this live adoption overlay.",
+      "pdf_consumption_gate": "SEVEN_PRIVATE_CANONICAL_PDFS_CLONE_PASS_NO_PRODUCTION",
+      "pdf_receipt": "missione-pomeriggio-20261211/editorial-metadata/editorial-pdf-rehearsal-86a4a79.json",
+      "atomic_operator_clone": "18_PLUS7_PASS_ROLLBACK_BYTE_IDENTICAL_ROOT_REPORTED",
+      "independent_pdf_audit": "PASS_85_PROSE_CAPTION_BLOCKS_AND111_FORMULA_FINGERPRINTS",
+      "independent_pdf_receipt": "missione-pomeriggio-20261211/editorial-metadata/approved-pdf-independent-review.json",
+      "visual_audit": {
+        "scope": "28actual pages across7PDFs plus2zooms; no defect reported; not all323pages",
+        "receipt": "missione-pomeriggio-20261211/editorial-metadata/pdf-visual-metadata.json",
+        "private_source_receipt_sha256": "3b8f7bae94bd10fe1c8fba0a74e7fb0b2b80790787c51865b29a812ff30a49c9",
+        "production_adoption": "NOT_PERFORMED"
+      },
+      "production_adoption": "GO_GRANTED_NOT_YET_OBSERVED"
+    },
+    "notebook": {
+      "public_source_cases": 15,
+      "new_notebooklm_queries": 0,
+      "reason": "Automatic approval review blocked private account access",
+      "previous_c2_pilot": "PRESERVED",
+      "receipt": "notebook-audit/controprova-1411/README.md"
+    },
+    "landing_increment": {
+      "recorded_at": "2026-12-11T16:52:27+01:00",
+      "pr": 432,
+      "head": "b17cc83f3c5b38b1725b1edd41b1fa8d8bae43c1",
+      "merge": "3a45a48ee57d0e0fe486394565c4126c7cb57520",
+      "source_merge_tree": "d3da63245309e783bbf6047bbc7142cfe11c66d1",
+      "status": "PUBLISHED_PUBLIC_HTTPS_VERIFIED",
+      "files": 33,
+      "pdf_files": 1,
+      "manifest_sha256": "cb1b99d56be2abe50e8c0b8f4608ff2465cd1107cc87e7e4cc368bf37838077b",
+      "preview": "dpl_Anh5y37ryX2oppsDCaPKDFjGgM6C",
+      "production": "dpl_5nFqdWV6YD3whx67ULBAZn63x4Zm",
+      "aliases": [
+        "cric.studio",
+        "ardesia-cric-medicina.vercel.app"
+      ],
+      "pr_workflows_success": 5,
+      "postmerge_workflows_success": 3,
+      "public_qa": {
+        "report": "landing-copy/production/report.json",
+        "finishedAt": "2026-12-11T15:46:36.179Z",
+        "filesMatched": 33,
+        "privateAndAppPathsExcluded": 8,
+        "width": 320,
+        "bothLocalChoices": true,
+        "overflow": false,
+        "pageErrors": 0,
+        "externalRequests": 0,
+        "auth": "Anonymous fresh context; no bypass token"
+      },
+      "public_finished_at": "2026-12-11T15:46:36.179Z",
+      "rollback": "dpl_3qmdfoD6Unm8FqpyJHkkGM4wtDod",
+      "functional_evidence_release": 431,
+      "delta": "Only one paragraph in index.html changed; 32 files byte-identical to431. Reverting paragraph recovers431 home hash."
+    },
+    "user_directives": {
+      "recorded_at": "2026-12-11T15:56:43+01:00",
+      "acquired_at": "2026-12-11T15:56:43+01:00",
+      "timezone": "Europe/Rome",
+      "event_at": null,
+      "event_time_status": "NOT_KNOWN",
+      "source": "Current user directives relayed by root in native ChatGPT collaboration",
+      "directives": [
+        "All functions clear inline in landing without entering app",
+        "Make the swarm work extensively",
+        "Remember scalability"
+      ],
+      "interpretation": "Existing coordinated workers, distinct ownership and verifiable output; scalability is a requirement, not a measured capacity claim",
+      "new_page_or_graph_created": false,
+      "canonical_page_sequence_reported_by_root": 105
+    },
+    "scalability": {
+      "review": "missione-pomeriggio-20261211/recovery-final-review/RECOVERY-SCALABILITY.md",
+      "plans": "missione-pomeriggio-20261211/recovery-final-review/recovery-scalability-plans.json",
+      "scope": "Static review and EXPLAIN on empty SQLite; no capacity or hosted concurrency benchmark",
+      "findings": [
+        "Point writes/user reads indexed",
+        "Whole user history processed for each page",
+        "deferredRuns complete and unbounded per course",
+        "Hosted image/cache/lock capacity not measured"
+      ],
+      "release_blocker_from_this_review": false,
+      "synthetic_probe": {
+        "sizes": [
+          100,
+          1000,
+          10000
+        ],
+        "returned_page_items": 12,
+        "deferred_runs": [
+          100,
+          1000,
+          10000
+        ],
+        "payload_bytes": [
+          14860,
+          29297,
+          173334
+        ],
+        "local_snapshot_ms": [
+          4.048,
+          17.653,
+          177.129
+        ],
+        "other_user_runs_leaked": 0,
+        "receipt": "missione-pomeriggio-20261211/recovery-final-review/scalability-probe/observations.json",
+        "limits": "One local observation per size, warm SQLite; no hosted capacity/latency/concurrency claim"
+      },
+      "storage_review": {
+        "receipt": "missione-pomeriggio-20261211/recovery-final-review/storage-scalability-review.json",
+        "cold": "Remote full-image load on cold cache",
+        "hot_same_revision": "Metadata read; no remote page transfer when cached revision/length/digest match",
+        "new_revision": "Delta changed-page refresh; full-image fallback on invalid sequence/digest",
+        "local_cost": "Complete local image copy/compare remains",
+        "next": "Measure archivebytes/pagecount/changedpages,cold-delta-hot/cache/PDFbytes before storage redesign",
+        "hosted_capacity": "NOT_MEASURED"
+      }
+    },
+    "page_receipt": "missione-pomeriggio-20261211/space-update-106.json",
+    "visual_preference": {
+      "recorded_at": "2026-12-11T16:37:39+01:00",
+      "acquired_at": "2026-12-11T16:37:39+01:00",
+      "timezone": "Europe/Rome",
+      "event_at": null,
+      "event_time_status": "NOT_KNOWN",
+      "source": "Explicit current user reply relayed by root",
+      "url": "https://quaderni-ardesia-cric.vercel.app/studente.html#quaderno/esempio",
+      "quote": "bello questo",
+      "scope": "Visual preference confirmed for original diary,pages,timeline and exercise history",
+      "component_decision": "Landing already reuses original renderer; prefer shared component to reduce divergence and maintenance cost as usage grows",
+      "not_implied": [
+        "Whole corpus editorial acceptance",
+        "Global product approval",
+        "Authenticated student proof"
+      ],
+      "new_page_or_graph_created": false
+    },
+    "landing_copy_increment": {
+      "recorded_at": "2026-12-11T16:52:27+01:00",
+      "pr": 432,
+      "head": "b17cc83f3c5b38b1725b1edd41b1fa8d8bae43c1",
+      "merge": "3a45a48ee57d0e0fe486394565c4126c7cb57520",
+      "source_merge_tree": "d3da63245309e783bbf6047bbc7142cfe11c66d1",
+      "status": "PUBLISHED_PUBLIC_HTTPS_VERIFIED",
+      "files": 33,
+      "pdf_files": 1,
+      "manifest_sha256": "cb1b99d56be2abe50e8c0b8f4608ff2465cd1107cc87e7e4cc368bf37838077b",
+      "preview": "dpl_Anh5y37ryX2oppsDCaPKDFjGgM6C",
+      "production": "dpl_5nFqdWV6YD3whx67ULBAZn63x4Zm",
+      "aliases": [
+        "cric.studio",
+        "ardesia-cric-medicina.vercel.app"
+      ],
+      "pr_workflows_success": 5,
+      "postmerge_workflows_success": 3,
+      "public_qa": {
+        "report": "landing-copy/production/report.json",
+        "finishedAt": "2026-12-11T15:46:36.179Z",
+        "filesMatched": 33,
+        "privateAndAppPathsExcluded": 8,
+        "width": 320,
+        "bothLocalChoices": true,
+        "overflow": false,
+        "pageErrors": 0,
+        "externalRequests": 0,
+        "auth": "Anonymous fresh context; no bypass token"
+      },
+      "public_finished_at": "2026-12-11T15:46:36.179Z",
+      "rollback": "dpl_3qmdfoD6Unm8FqpyJHkkGM4wtDod",
+      "functional_evidence_release": 431,
+      "delta": "Only one paragraph in index.html changed; 32 files byte-identical to431. Reverting paragraph recovers431 home hash."
+    },
+    "page_latest_observation": {
+      "sequence": 107,
+      "source": "Root readback reported in native handoff",
+      "receipt": "NOT_YET_ACQUIRED",
+      "scope": "Concurrent recovery-row update adds b168 gates and merge1c; other blocks unchanged"
+    }
+  },
+  "editorial_current_history": [
+    {
+      "superseded_at": "2026-12-11T15:43:11.477060+01:00",
+      "value": {
+        "total": 18,
+        "content_revisions": 14,
+        "formula_recompositions": 2,
+        "unchanged": 2,
+        "private": true,
+        "adopted": false,
+        "live_v1": 18,
+        "receipt": "missione-pomeriggio-20261211/editorial-metadata/receipt.json",
+        "html_zip_final_hashes": "PENDING_REBUILD"
+      }
+    }
+  ],
+  "paperclip_current_history": [
+    {
+      "superseded_at": "2026-12-11T15:43:11.477060+01:00",
+      "value": {
+        "recorded_at": "2026-12-11T11:16:33.143198+01:00",
+        "observed_from": "2026-12-11T10:40:32.803211+01:00",
+        "observed_to": "2026-12-11T10:44:39.746396+01:00",
+        "status": "DIAGNOSIS_COMPLETE_RESTART_NOT_STARTED",
+        "receipt": "session-closure-20261211/paperclip/receipt.json",
+        "manifest": "session-closure-20261211/paperclip/manifest.json",
+        "agents": {
+          "total": 30,
+          "idle": 27,
+          "paused": 3,
+          "running": 0,
+          "heartbeat_timer_enabled": 0
+        },
+        "runs_scope": {
+          "last_runs_returned": 100,
+          "active_or_queued": 0,
+          "last_success": "AND-290",
+          "last_success_at": "2026-12-11T03:52:35+01:00"
+        },
+        "issues_scope": {
+          "returned": 289,
+          "in_progress": 0,
+          "only_todo": "AND-282",
+          "assignee": null
+        },
+        "campaign_contracts": "Expired at2026-12-10T23:00:00+01:00",
+        "model_contract_expires_at": "2026-12-11T04:16:49.282077+01:00",
+        "cost": {
+          "native_ledger_usd": "3.88542348",
+          "runtime_project_cap_usd": 10,
+          "company_monthly_cap_usd": 12,
+          "provider_invoice_or_balance": false,
+          "quality_first_page_missing_price": 25,
+          "has_more_events": true,
+          "pending_receipt_runs": 3,
+          "pending_receipt_runs_all_terminal": true,
+          "reconciled": false
+        },
+        "and282_draft": "session-closure-20261211/paperclip/AND-282-reconciliation-draft.md",
+        "and282_applied": false,
+        "restart_owner": null,
+        "coordinator": "root",
+        "restarted": false,
+        "configuration_changed": false,
+        "limitation": "Observed API/process snapshot, not an exhaustive historic run census or a future liveness guarantee. Native ChatGPT collaborators are distinct from Paperclip agents.",
+        "historical_snapshot_preserved_in": "missione-pomeriggio-20261211/checkpoint-before-canonical-update.json",
+        "current_preflight": {
+          "status": "OFFLINE_V2_IN_CORRECTION",
+          "first_review": "NO_GO",
+          "receipt": "missione-pomeriggio-20261211/process-preflight-historical/README.md",
+          "worker_installed": false,
+          "wake_started": false
+        }
+      }
+    }
+  ]
+}

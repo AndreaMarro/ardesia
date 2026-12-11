@@ -1,6 +1,64 @@
 # Situazione osservata e prossimi incarichi
 
-## Stato corrente — 2026-12-11T14:10:10+01:00
+## Stato corrente — 2026-12-11T17:16:42+01:00
+
+La landing **#432 è pubblicata** su `cric.studio`, deployment `dpl_5nFqdWV6YD3whx67ULBAZn63x4Zm`. Cinque workflow della PR e tre sul merge sono riusciti. La verifica anonima delle 16:46:36 CET conferma 33 hash, otto destinazioni private o applicative escluse con HTTP 404 ed entrambe le scelte della demo a 320 px, senza overflow, errori o richieste esterne. Cambia una frase; gli altri 32 file coincidono con la #431. Le prove funzionali complete restano attribuite alla #431, conservata anche come rollback.
+
+L’app **#430 è pubblicata** sul deployment `dpl_8GEfgGT3XdBm8opB2FaFb2LY7KPY`, codice del merge esatto `1c590f56c4977ca36c82d6da89afbb5a7c1e362d`. HTTPS e health sono verificati alle **17:09:10.744398 CET**; root ha riletto indipendentemente l’alias alle **17:09:37 CET**. Il contratto v3 coincide con il sorgente. Senza autenticazione non risultano sessione o diritti sui corsi e il diario C2 restituisce HTTP 401. Entrambe le CI post merge sono riuscite: sul merge esatto sono attestati 958 test in 898,829 secondi, 36 controprove e 219 anteprime riusate, senza nuovi render o fallimenti. Le esecuzioni `b168` e `86a4` conservano i propri tempi e ricevute.
+
+**SQL006 e l’adozione reale delle 18 soluzioni approvate e dei sette PDF sono concluse.** L’archivio è ora alla revisione **294**, schema **6**, con **24.440.832 byte**, 991 head e 1.009 versioni. Sono preservate tutte le 991 versioni precedenti, 45 tentativi, 13 PDF e 74 parti PDF; i 13 download correnti risultano pronti. I 18 target sono esattamente le versioni 2 del manifest approvato `da841e…`; nessuna inizializzazione. L’intent di adozione delle **17:10:05.812257 CET** è distinto dalla registrazione successiva al readback, alle **17:10:17.018809 CET**. Il primo tentativo SQL006 annullato, il rollback e la correzione del confronto delle righe restano nella storia. Per la migrazione, il tempo dell’intent non è stato confuso con quello della rilettura. Il confine anonimo è verificato; **non è ancora osservato un percorso autenticato reale da studente**.
+
+I sette PDF nuovi comprendono 323 pagine. L’audit controlla 85 blocchi di prosa o didascalia e lega 111 formule alle impronte sorgenti. La review visiva non rileva difetti nelle 28 pagine viste e nei due dettagli ingranditi; non copre tutte le 323 pagine. Nel dossier sono conservati soltanto metadati e hash.
+
+Il probe SQLite sintetico su 100, 1.000 e 10.000 tentativi mantiene 12 elementi per pagina, ma mostra la crescita della storia e di `deferredRuns`. Non misura la capacità hosted. La review dell’archivio distingue caricamento completo a cache fredda, sola verifica dei metadati a revisione invariata e aggiornamento delle pagine cambiate a revisione nuova. Restano copie e confronti locali dell’immagine completa. Misurare dimensione, pagine cambiate, cold/delta/hot e cache PDF prima di progettare una separazione dei PDF; non si sostiene che ogni connessione trasferisca da remoto l’intero database.
+
+La candidata Paperclip concreta ha una review offline favorevole entro un perimetro ristretto e 13 test riusciti; non è installata e non è stato ripetuto il pilot. AND-292 resta fallito in sicurezza. Il ledger di 3,88542348 USD non è il saldo del provider, tuttora non osservato. Per NotebookLM restano 15 controprove con fonti pubbliche, zero nuove interrogazioni per il blocco autorizzativo automatico e il precedente pilot C2 riuscito.
+
+Andrea ha indicato il diario originale e scritto «bello questo»: preferenza visiva per pagine, linea del tempo e storia dell’esercizio, registrata con data di acquisizione Europe/Rome e ora dell’evento sconosciuta. La landing riusa il renderer originale; il componente condiviso riduce divergenze e manutenzione durante la crescita. Questa preferenza non estende l’approvazione alle altre parti del prodotto o del corpus e non costituisce una prova autenticata. Restano le direttive di far lavorare molto lo sciame con responsabilità distinte e di considerare la scalabilità. Metadati finali acquisiti; la Page è aggiornata alla sequenza 108.
+
+**Ricevute:** [Landing 432](evidence/convergenza-20261211/release-432/release-receipt.json) · [Promozione app](evidence/convergenza-20261211/release-430/production-promotion.json) · [Adozione live](evidence/convergenza-20261211/release-430/production-adoption-18-plus-7.json).
+
+
+
+La verifica del consumer usa il gestore canonico su una **copia in memoria del readback live**, con rete disabilitata e identità sintetica locale: 18 soluzioni corrispondenti all’approvazione, 13 download pronti, 20 oggetti PDF e 122 parti. Non aggiunge tentativi in produzione e non è un percorso autenticato reale. I file privati finali sono salvati; i 18 contenuti, le 111 formule e i sette PDF restano byte-identici. Nel repository sono presenti soltanto i metadati redatti, senza payload o identificativi di consegna.
+
+La **Page canonica è aggiornata alla sequenza 108**, sugli stessi blocchi e senza cambiare istruzioni. Questa chiusura documentale è una preparazione locale per review e normale PR: il commit locale è autorizzato dopo i gate; push e integrazione Git non sono ancora avvenuti.
+
+## Cronologia conservata
+
+## Stato storico — 2026-12-11T15:56:43+01:00
+
+La landing #429 resta pubblica sui due alias verificati. La candidata inline `ecf5f6889fec7801146e04b34065c06eb149d2be` comprende 33 file, un PDF e 12 funzioni: QA root con cinque profili e 64 controlli, più sei profili JavaScript Firefox/WebKit e due fallback PASS. Audio reale indisponibile. Trasporto del ramo aggiornato in corso; PR, CI e rilascio restano da root, la candidata non è già pubblicata.
+
+Recupero #430 ancora DRAFT sulla head `86a4a798a5bdc8d04d4c5bc2269a6669a523e0bf`: 958/958 test PASS in 782,906 secondi, package SHA-256 `f4be56575b251eac0d4b6862685ba501e8ae43484662fdade7f50cdff0098950`, preview 86a4 PASS; release HOLD per il locator ambiguo nella CI browser. Quaderni di produzione resta al commit bbcac, schema 5, revisione 292; nessuna release di recupero è dedotta.
+
+Tutte le 18 soluzioni sono approvate esplicitamente sul manifest da841e; pacchetto privato finale e clone 18 v2 PASS, adozione reale non ancora eseguita. Pubblicare le nuove edizioni invalida i download PDF correnti: rigenerazione privata canonica sul clone PASS con sette nuovi PDF e i 13 precedenti conservati. I vecchi conteggi 14 contenuto/2 formule/2 invariati descrivono il confronto storico del dossier, non le 18 adozioni live.
+
+AND-292 si è fermato in sicurezza alle 15:37:13 CET: due wake e un run, race recovery/assegnazione sulla provenienza, agente paused, coda vuota e nessuna richiesta provider osservata. Ledger 3,88542348 USD invariato, eventi senza tariffa 40→41 senza attribuire loro un prezzo. Modello dispatch offline: quattro test PASS; vera candidata richiesta ancora non installata. Credito storico 50 USD del 10 dicembre, scadenza 12 dicembre; saldo corrente non osservato.
+
+Direttive acquisite ora, con ora dell’evento utente non nota: tutte le funzioni chiare inline nella landing senza ingresso nell’app; fare lavorare molto lo sciame con ownership distinta e consegne verificabili; ricordare la scalabilità. La Page Convergenza esistente è riportata da root alla seq105; nessuna Page o nuovo nodo creato. Scalabilità è un requisito da considerare e verificare, non una capacità misurata già attestata. Notebook: 15 casi con fonti pubbliche, zero nuove interrogazioni NotebookLM per blocco autorizzativo automatico; pilot C2 precedente conservato.
+
+
+
+Ultimo raccordo: la nuova head `f30bee712cd3c67ef72cbb6bc65885141f217030` aggiunge sopra ecf5 soltanto workflow CI dedicato e README; manifest del build identico. Trasporto in corso, nessuna PR ancora. Per il recupero la suite 958 PASS resta valida, ma la release è HOLD: la CI Officina ha trovato un locator browser ambiguo fra due CTA; il reviewer lo riproduce e corregge solo l’harness.
+
+Sette PDF canonici sul clone PASS: 323 pagine, 8.986.742 byte, manifest `6072c393b48325c186d81ad0f62c2bf123aa768b4bacaaa38a28349073dfae4f`; 13 download correnti HTTP200 e 13 PDF precedenti intatti. Operatore atomico 18 edizioni più sette PDF provato sul clone con rollback byte-identico secondo root. Nessuna adozione o scrittura di produzione.
+
+La review mirata di scalabilità trova accesso puntuale e lettura per utente indicizzati; ogni pagina elabora comunque la storia completa e `deferredRuns` cresce senza limite proprio. Nessuna misura di capacità, latenza o concorrenza hosted: questi sono limiti concreti da osservare, non un blocco funzionale dimostrato. La ricevuta della Page Convergenza seq105 è acquisita senza creare un’altra Page.
+
+## Cronologia conservata
+
+## Stato storico — 2026-12-11T15:14:19+01:00
+
+La landing #429 è pubblicata sui due alias cric.studio e ardesia-cric-medicina.vercel.app: 28 hash, otto esclusioni e due percorsi pubblici PASS; CI post merge 48791311480 e memoria 48791311536 SUCCESS. Il recupero #430 resta DRAFT sulla head `04043e590496cd072a81ea57d34317e1be5b9c31`: preview di collaudo PASS, epoch fd7a congelata in verifica, full suite/nuova CI/rilascio in attesa. Quaderni di produzione resta al commit `bbcac2884df669871c2f19eaed1df1f004d672d0`, schema 5, revisione 292.
+
+Credito storico: 50 USD disponibili nella chat del 10 dicembre, scadenza 12 dicembre; saldo attuale non osservato. Il ledger Paperclip di 3,88542348 USD non è un saldo. Nessuna nuova inferenza pagata. Preflight process offline: prima review NO-GO, v2 in correzione, nessun worker o wake installato. Notebook: 15 casi con fonti pubbliche, zero nuove interrogazioni NotebookLM per blocco della revisione automatica dell’autorizzazione; pilot C2 precedente conservato. Editoriale: 18 proposte private, 14 revisioni di contenuto, due ricomposizioni formule e due invariati; tutti i 18 target di produzione ancora v1, nessuna adozione. HTML/ZIP definitivi aggiornati, hash registrati nei metadati editoriali; prova root dell’HTML offline PASS a 320/390/1440 px con 18 quesiti e 111 formule, zero richieste esterne. Clone di adozione in corso; nessuna adozione reale.
+
+[Release #429](evidence/convergenza-20261211/release-429/README.md) · [Collaudo #430](evidence/convergenza-20261211/missione-pomeriggio-20261211/diary-migration/hosted-proof/HOSTED-PR430.md) · [Metadati editoriali](evidence/convergenza-20261211/missione-pomeriggio-20261211/editorial-metadata/README.md) · [Preflight storico NO-GO](evidence/convergenza-20261211/missione-pomeriggio-20261211/process-preflight-historical/README.md) · [Controprova notebook](evidence/convergenza-20261211/notebook-audit/controprova-1411/README.md).
+
+## Cronologia conservata
+
+## Stato storico — 2026-12-11T14:10:10+01:00
 
 [Missione del pomeriggio](evidence/convergenza-20261211/missione-pomeriggio-20261211/README.md) · [ricevuta](evidence/convergenza-20261211/missione-pomeriggio-20261211/receipt.json). Responsabile root; incarichi nella Convergenza esistente.
 
@@ -15,7 +73,7 @@
 
 ## Fotografie precedenti conservate
 
-## Stato corrente — 2026-12-11T11:47:14.422890+01:00
+## Stato storico — 2026-12-11T11:47:14.422890+01:00
 
 **Responsabile del raccordo: root.** [Indice completo della sessione](evidence/convergenza-20261211/session-closure-20261211/README.md) · [checkpoint](evidence/convergenza-20261211/checkpoint.json) · [incarichi nello State Space](https://chatgpt.com/space/page_d508e072e97c8191adc5e8ce4573dd8a). Ogni riga conserva la data dell’ultima prova.
 
@@ -37,7 +95,7 @@
 ## Cronologia conservata
 
 Gli aggiornamenti seguenti restano fotografie datate; il loro testo originario non viene trasformato retroattivamente in stato corrente.
-## Esito corrente delle tre verifiche — 2026-12-11T09:26:42.169472+01:00
+## Esito storico delle tre verifiche — 2026-12-11T09:26:42.169472+01:00
 
 La [correzione mobile #425](evidence/convergenza-20261211/release-425/README.md) è pubblicata su cric.studio: ritornando dalla prova C2 si ritrova la pagina 73 del libro. Dieci check della PR e due workflow sul merge riusciti; 27 hash pubblici, otto esclusioni 404 e due percorsi reali WebKit/Chromium a 390 × 844 px conformi. È emulazione mobile, non prova su telefono fisico.
 
@@ -151,7 +209,7 @@ Sulla candidata c3b6a47ca con il richiamo scaduto corretto, le sei schede AND-11
 
 [Consegne e prove della candidata integrata](evidence/paperclip-20261210/rilascio-integrato/README.md). Il manuale è percorribile sul web e le guide coprono C1–C6. Il kit commerciale è stato confezionato alle 12:01. Build Vercel completata. Validazione del corpus e disponibilità dei quaderni remoti ancora aperte.
 
-## 10 dicembre 2026 · AND-219, stato corrente
+## 10 dicembre 2026 · AND-219, stato storico
 
 [Dossier con ricevute e osservazioni](evidence/paperclip-20261210/session-6/README.md). Draft #399 a 2752bd802 con wrapper 035 rettificato, 9 test locali e due riesami statici favorevoli; CI completa pendente. CI diagnostica isolata verde: 129 record C2–C6, 2004 stati e 2615 campioni; 16 ID negativi, zero nuovi. AND-268–272 circoscrivono i residui. Nessuna approvazione o pubblicazione. Gli snapshot successivi sono storici.
 
@@ -245,7 +303,7 @@ Il registro canonico contiene **3.312 quesiti e 246 attività**. I **1.294 quesi
 
 Le cinque fasi F1–F5 sono quelle del [piano precedente](sources/PIANO-7-FASI-20261203.md). La nuova direttiva riapre la qualità dell'esperienza complessiva; non annulla le prove tecniche nei loro perimetri. **Incassi e F6 commerciale restano sospesi. La progettazione dei sei microcorsi è autorizzata; adozione dello standard nel prodotto, integrazione e pubblicazione restano separate.**
 
-## Perimetro operativo corrente: sei microcorsi
+## Perimetro operativo storico: sei microcorsi
 
 La [direttiva successiva di Andrea](sources/USER-DIRECTIVES-20261205.md#mandato-operativo-su-tutti-i-sei-microcorsi) estende il lavoro didattico parallelo a C1–C6. Il vincolo precedente della sola lezione vale come test storico, non come limite di progettazione. R1.1 resta una prova di C2 non approvata. C6 Ripasso completo non è la F6 commerciale.
 

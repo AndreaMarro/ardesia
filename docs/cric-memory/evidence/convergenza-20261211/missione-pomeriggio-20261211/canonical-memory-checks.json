@@ -1,0 +1,76 @@
+{
+  "recorded_at": "2026-12-11T15:15:23+01:00",
+  "timezone": "Europe/Rome",
+  "mode": "OFFLINE_MEMORY_ONLY",
+  "checks": [
+    {
+      "command": [
+        "python3",
+        "bin/cric_memory.py",
+        "validate"
+      ],
+      "exit_code": 0,
+      "log": "memory-gate-1.txt"
+    },
+    {
+      "command": [
+        "python3",
+        "bin/cric_memory.py",
+        "build"
+      ],
+      "exit_code": 0,
+      "log": "memory-gate-2.txt"
+    },
+    {
+      "command": [
+        "python3",
+        "bin/cric_memory.py",
+        "check",
+        "--generated"
+      ],
+      "exit_code": 0,
+      "log": "memory-gate-3.txt"
+    },
+    {
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_cric_memory*.py"
+      ],
+      "exit_code": 0,
+      "log": "memory-gate-4.txt"
+    },
+    {
+      "command": [
+        "python3",
+        "bin/cric_memory_links.py",
+        "--output",
+        "/workspace/scratch/9b9e7a9605c3/mission-report/docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/offline-link-check.json"
+      ],
+      "exit_code": 0,
+      "log": "memory-gate-5.txt"
+    }
+  ],
+  "scope": "Schema, deterministic generated views, memory unit tests and offline links; no truth, service availability, human or whole-corpus acceptance certification",
+  "final_generated_recheck": {
+    "observed_at": "2026-12-11T15:16:09+01:00",
+    "commands": [
+      "python bin/cric_memory.py build",
+      "python bin/cric_memory.py check --generated",
+      "python bin/cric_memory.py validate",
+      "git diff --check"
+    ],
+    "exit_codes": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "reason": "Checkpoint gate outcome and compact current record synchronized after first gate run; no implementation or test changes"
+  }
+}

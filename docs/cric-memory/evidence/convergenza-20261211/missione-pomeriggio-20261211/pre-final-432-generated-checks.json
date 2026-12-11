@@ -1,0 +1,44 @@
+{
+  "recorded_at": "2026-12-11T16:53:03+01:00",
+  "timezone": "Europe/Rome",
+  "scope": "Targeted structural update after432 publication; no full suite repeated; final live states pending",
+  "checks": [
+    {
+      "command": [
+        "python3",
+        "bin/cric_memory.py",
+        "validate"
+      ],
+      "exit_code": 0,
+      "output": "OK validate: 251 nodi, 926 relazioni.\nControlli locali; fonti remote e verità delle affermazioni non certificate.\n"
+    },
+    {
+      "command": [
+        "python3",
+        "bin/cric_memory.py",
+        "build"
+      ],
+      "exit_code": 0,
+      "output": "OK build: 251 nodi, 926 relazioni.\nGenerati: INDEX.md, graph.json, index.html\nControlli locali; fonti remote e verità delle affermazioni non certificate.\n"
+    },
+    {
+      "command": [
+        "python3",
+        "bin/cric_memory.py",
+        "check",
+        "--generated"
+      ],
+      "exit_code": 0,
+      "output": "OK check: 251 nodi, 926 relazioni.\nGenerati: INDEX.md, graph.json, index.html\nControlli locali; fonti remote e verità delle affermazioni non certificate.\n"
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exit_code": 0,
+      "output": ""
+    }
+  ]
+}

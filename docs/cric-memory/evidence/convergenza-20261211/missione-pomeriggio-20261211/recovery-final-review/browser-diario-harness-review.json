@@ -1,0 +1,85 @@
+{
+  "status": "PASS",
+  "parent": "86a4a798a5bdc8d04d4c5bc2269a6669a523e0bf",
+  "runtimeSHA256": "fd7a3e6aee0ccf14e8e2ce4c67a913473be9bd1a9fdf86b83b696fb408c86639",
+  "runtimeInputs": 538,
+  "completeRuntimeManifestIdentical": true,
+  "redLog": "browser-diario-red.log",
+  "greenLog": "browser-diario-five-profiles-final.log",
+  "browserReport": "browser-diario-five-profiles-final/diario.json",
+  "testedSourceHashes": {
+    "tests/browser-diario.mjs": "a01bf327387d75fed15359b32d41c763fd235216151f63f6a6d01fe3ac847bf8",
+    "tests/diary-evidence-fixtures.mjs": "397b58b08c8e872ffb2cf6455e46ef75320d5106dff7d3dcc7379eed97f8f06e"
+  },
+  "profiles": [
+    {
+      "name": "chromium-1440",
+      "browser": "131.0.6778.0",
+      "width": 1440,
+      "height": 900,
+      "scale": 1,
+      "axeScans": 3
+    },
+    {
+      "name": "webkit-1440",
+      "browser": "26.4",
+      "width": 1440,
+      "height": 900,
+      "scale": 1,
+      "axeScans": 3
+    },
+    {
+      "name": "chromium-320",
+      "browser": "131.0.6778.0",
+      "width": 320,
+      "height": 740,
+      "scale": 1,
+      "axeScans": 3
+    },
+    {
+      "name": "webkit-390",
+      "browser": "26.4",
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "axeScans": 3
+    },
+    {
+      "name": "chromium-640-zoom2",
+      "browser": "131.0.6778.0",
+      "width": 640,
+      "height": 450,
+      "scale": 2,
+      "axeScans": 3
+    }
+  ],
+  "axeScans": 15,
+  "automaticAxeViolations": 0,
+  "fixtureCases": 24,
+  "fixtureVersions": {
+    "v3": 12,
+    "v1": 12
+  },
+  "eachFixtureActuallyInterceptedOnce": true,
+  "locatorProof": "one direct primary action and one historical list action, both match item/run/index; no first() selection",
+  "environment": {
+    "playwright": "1.60.0 pinned project dependency",
+    "chromium": "official standalone131.0.6778.0",
+    "webkit": "official revision2287, native26.4",
+    "woffDependency": "official Ubuntu libwoff1_1.0.2-2build1_amd64.deb, isolated browser sys/lib only",
+    "woffDebSHA256": "e23a6287ff611ff60a5a598de21f8f60f6236b6ad9443376318e6cc7914219c1",
+    "PLAYWRIGHT_SKIP_VALIDATE_HOST_REQUIREMENTS": "1: skip generic headed GTK preflight; actual headless WPE launched and exercised fully",
+    "preservedEnvironmentFailures": [
+      "browser-diario-after.log",
+      "browser-diario-five-profiles.log"
+    ]
+  },
+  "limits": "Synthetic disposable DB and device emulation, automated axe only; not full WCAG/physical device/field claim. Distinct from the958 corpus tests.",
+  "productionActions": "NONE",
+  "commit": "b168cdba0670be3435900d2635703e81b3ff2bd9",
+  "tree": "6647709af017446f4be046cb61f35886dc8be262",
+  "committedSourceHashesMatchTestedBytes": true,
+  "worktreeClean": true,
+  "pushedByReviewer": false,
+  "browserReportCommitNote": "Native report records parent86a4 because the run preceded the commit; the two exact tested file hashes now belong to this commit. No source edits occurred between run and commit."
+}

@@ -1,0 +1,81 @@
+{
+  "scope": "Synthetic local SQLite-only diary probe; one user at 100/1000/10000 trials, one isolated control user.",
+  "observed_at": "2026-12-11T16:15:20+01:00",
+  "source_ref": "86a4a798a5bdc8d04d4c5bc2269a6669a523e0bf",
+  "sizes_requested": [
+    100,
+    1000,
+    10000
+  ],
+  "elapsed_ceiling_seconds": 60,
+  "scenarios": [
+    {
+      "user": "probe-student-A",
+      "course": "C1",
+      "synthetic_incorrect_attempts": 100,
+      "synthetic_deferred_choices": 100,
+      "returned_total_errors": 100,
+      "returned_page_items": 12,
+      "returned_deferred_runs": 100,
+      "other_user_deferred_runs_leaked": 0,
+      "payload_utf8_bytes_compact_json": 14860,
+      "deferredRuns_utf8_bytes_compact_json": 1601,
+      "diary_snapshot_build_ms_local": 4.048,
+      "page_with_choices_and_12_entries_ms_local": 3.205,
+      "synthetic_fixture_add_ms_local": 0.875,
+      "tracemalloc_current_python_bytes_after_page": 136963,
+      "tracemalloc_peak_python_bytes_during_diary_and_page": 162955,
+      "control_user_deferred_runs": 3,
+      "control_user_page_items": 7,
+      "control_user_build_and_page_ms_local_first_profile_only": 1.586,
+      "interpretation": "single local observation; not hosted latency, capacity, or requests-per-second"
+    },
+    {
+      "user": "probe-student-A",
+      "course": "C1",
+      "synthetic_incorrect_attempts": 1000,
+      "synthetic_deferred_choices": 1000,
+      "returned_total_errors": 1000,
+      "returned_page_items": 12,
+      "returned_deferred_runs": 1000,
+      "other_user_deferred_runs_leaked": 0,
+      "payload_utf8_bytes_compact_json": 29297,
+      "deferredRuns_utf8_bytes_compact_json": 16001,
+      "diary_snapshot_build_ms_local": 17.653,
+      "page_with_choices_and_12_entries_ms_local": 16.401,
+      "synthetic_fixture_add_ms_local": 10.112,
+      "tracemalloc_current_python_bytes_after_page": 674891,
+      "tracemalloc_peak_python_bytes_during_diary_and_page": 1042175,
+      "control_user_deferred_runs": 3,
+      "control_user_page_items": 7,
+      "control_user_build_and_page_ms_local_first_profile_only": null,
+      "interpretation": "single local observation; not hosted latency, capacity, or requests-per-second"
+    },
+    {
+      "user": "probe-student-A",
+      "course": "C1",
+      "synthetic_incorrect_attempts": 10000,
+      "synthetic_deferred_choices": 10000,
+      "returned_total_errors": 10000,
+      "returned_page_items": 12,
+      "returned_deferred_runs": 10000,
+      "other_user_deferred_runs_leaked": 0,
+      "payload_utf8_bytes_compact_json": 173334,
+      "deferredRuns_utf8_bytes_compact_json": 160001,
+      "diary_snapshot_build_ms_local": 177.129,
+      "page_with_choices_and_12_entries_ms_local": 177.583,
+      "synthetic_fixture_add_ms_local": 103.325,
+      "tracemalloc_current_python_bytes_after_page": 5875995,
+      "tracemalloc_peak_python_bytes_during_diary_and_page": 10358975,
+      "control_user_deferred_runs": 3,
+      "control_user_page_items": 7,
+      "control_user_build_and_page_ms_local_first_profile_only": null,
+      "interpretation": "single local observation; not hosted latency, capacity, or requests-per-second"
+    }
+  ],
+  "interpretation": {
+    "observed_growth": "Returned page items stay at 12 while total errors, deferredRuns count, deferredRuns bytes, diary snapshot time and traced Python peak memory rise with the synthetic history size.",
+    "limits": "One local observation per size, one SQLite process and warm local archive. Not a hosted benchmark, production limit, capacity estimate, or per-second rate.",
+    "next_concrete_intervention": "Keep the full deferred-run set (no arbitrary LIMIT). Prototype a canonical repository query that returns all distinct deferred run IDs with the same authenticated-user, authorized-course, run-user, and current item/version scope; compare it byte-for-byte with the existing set on synthetic histories. Separately profile the full ErrorDiary attempt-history reconstruction, since this probe shows that snapshot time also grows with all retained attempts. Any pagination of the deferred list must preserve complete traversal and ensure Oggi excludes every deferred run."
+  }
+}

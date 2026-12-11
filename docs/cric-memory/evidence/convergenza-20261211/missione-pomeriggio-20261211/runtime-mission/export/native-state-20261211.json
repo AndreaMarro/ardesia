@@ -1,0 +1,79 @@
+{
+  "observedAt": "2026-12-11T14:12:04+0100",
+  "source": "Paperclip loopback native APIs, redacted projection",
+  "agentSummary": {
+    "counts": [
+      {
+        "status": "error",
+        "n": 1
+      },
+      {
+        "status": "idle",
+        "n": 26
+      },
+      {
+        "status": "paused",
+        "n": 3
+      }
+    ],
+    "timersActive": 0
+  },
+  "runSummary": {
+    "recentRows": 100,
+    "live": [],
+    "latest": {
+      "id": "5793ff89-ba19-4379-b885-185bc2d5e3d9",
+      "status": "failed",
+      "issueId": "cc1bc8b6-8cc4-4e4f-85f1-b40d1a5de1eb",
+      "finishedAt": "2026-12-11T13:04:20.215Z"
+    }
+  },
+  "accountingHealth": {
+    "unpricedEventCount": 40,
+    "pendingRunCount": 3,
+    "heldReservationCents": "0.0000000"
+  },
+  "nativePolicies": {
+    "policies": [
+      {
+        "scopeType": "project",
+        "hardStopEnabled": true,
+        "unpricedEventCount": 0,
+        "amount": 1000,
+        "observedAmount": 388.542348,
+        "remainingAmount": 611.457652,
+        "reservationCents": "0.0000000"
+      },
+      {
+        "scopeType": "company",
+        "hardStopEnabled": true,
+        "unpricedEventCount": 0,
+        "amount": 1200,
+        "observedAmount": 388.542348,
+        "remainingAmount": 811.457652,
+        "reservationCents": "0.0000000"
+      }
+    ],
+    "activeIncidents": [],
+    "pendingApprovalCount": 0
+  },
+  "tickets": [
+    {
+      "identifier": "AND-282",
+      "id": "175a5335-13dd-4e1d-931e-073c32d0c317",
+      "status": "todo",
+      "assigneeAgentId": null,
+      "executionRunId": null,
+      "checkoutRunId": null
+    },
+    {
+      "identifier": "AND-291",
+      "id": "cc1bc8b6-8cc4-4e4f-85f1-b40d1a5de1eb",
+      "status": "done",
+      "assigneeAgentId": "cd239dc3-848b-4cb7-98ee-57bb96c695cb",
+      "executionRunId": null,
+      "checkoutRunId": null
+    }
+  ],
+  "providerBalanceVerified": false
+}

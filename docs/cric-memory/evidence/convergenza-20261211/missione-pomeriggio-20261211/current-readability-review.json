@@ -1,0 +1,85 @@
+{
+  "recorded_at": "2026-12-11T16:57:34+01:00",
+  "timezone": "Europe/Rome",
+  "scope": "Current entry blocks only; historical snapshots unchanged",
+  "files": [
+    {
+      "path": "docs/cric-memory/STATUS.md",
+      "historical_tail_sha256_before": "1ea210606bfdc3d0c4d3d51e80c3aecaa3f0aaeda54f440a9424d1a89ce1b532",
+      "historical_tail_sha256_after": "1ea210606bfdc3d0c4d3d51e80c3aecaa3f0aaeda54f440a9424d1a89ce1b532",
+      "history_unchanged": true
+    },
+    {
+      "path": "docs/cric-memory/README.md",
+      "historical_tail_sha256_before": "257db16a87e85476d2edcc9206c03773f0cabf4e90e0340beb28247812c1823b",
+      "historical_tail_sha256_after": "257db16a87e85476d2edcc9206c03773f0cabf4e90e0340beb28247812c1823b",
+      "history_unchanged": true
+    },
+    {
+      "path": "docs/ops/NEXT-SESSION-PROMPT.md",
+      "historical_tail_sha256_before": "6c7cfebe993ae48ca338b2a424b98473bd7c53f067ddff5a870a048c4bf07ce3",
+      "historical_tail_sha256_after": "6c7cfebe993ae48ca338b2a424b98473bd7c53f067ddff5a870a048c4bf07ce3",
+      "history_unchanged": true
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/README.md",
+      "historical_tail_sha256_before": "bfde6d01db0bce39ba1bd1215c00224bd7d18d9b1fb3f8fe4d2f3411acccd221",
+      "historical_tail_sha256_after": "bfde6d01db0bce39ba1bd1215c00224bd7d18d9b1fb3f8fe4d2f3411acccd221",
+      "history_unchanged": true
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/README.md",
+      "historical_tail_sha256_before": "63c27981f43afd8a47e2a10bffe8e69285b7b1ec9e914dba8b998dc1fce01a62",
+      "historical_tail_sha256_after": "63c27981f43afd8a47e2a10bffe8e69285b7b1ec9e914dba8b998dc1fce01a62",
+      "history_unchanged": true
+    },
+    {
+      "path": "README.md",
+      "historical_tail_sha256_before": "260de3ca8ab60b16bf439bf39bd8515ec0c35cc3f66d00df21b15b62fa140eae",
+      "historical_tail_sha256_after": "260de3ca8ab60b16bf439bf39bd8515ec0c35cc3f66d00df21b15b62fa140eae",
+      "history_unchanged": true
+    }
+  ],
+  "open_next_actions": 5,
+  "production_or_adoption_inferred": false,
+  "commit_or_push": false,
+  "targeted_checks": [
+    {
+      "command": [
+        "python3",
+        "bin/cric_memory.py",
+        "validate"
+      ],
+      "exit_code": 0,
+      "output": "OK validate: 251 nodi, 926 relazioni.\nControlli locali; fonti remote e verità delle affermazioni non certificate.\n"
+    },
+    {
+      "command": [
+        "python3",
+        "bin/cric_memory.py",
+        "build"
+      ],
+      "exit_code": 0,
+      "output": "OK build: 251 nodi, 926 relazioni.\nGenerati: INDEX.md, graph.json, index.html\nControlli locali; fonti remote e verità delle affermazioni non certificate.\n"
+    },
+    {
+      "command": [
+        "python3",
+        "bin/cric_memory.py",
+        "check",
+        "--generated"
+      ],
+      "exit_code": 0,
+      "output": "OK check: 251 nodi, 926 relazioni.\nGenerati: INDEX.md, graph.json, index.html\nControlli locali; fonti remote e verità delle affermazioni non certificate.\n"
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exit_code": 0,
+      "output": ""
+    }
+  ]
+}

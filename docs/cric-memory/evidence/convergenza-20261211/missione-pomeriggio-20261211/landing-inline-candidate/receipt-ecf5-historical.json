@@ -1,0 +1,39 @@
+{
+  "recorded_at": "2026-12-11T15:56:43+01:00",
+  "timezone": "Europe/Rome",
+  "source_sha": "ecf5f6889fec7801146e04b34065c06eb149d2be",
+  "status": "CANDIDATE_NOT_RELEASED",
+  "files": 33,
+  "pdf_files": 1,
+  "manifest_sha256": "240b6893542ca8990a229c05f6d3c11c514ef584e480768dd67249f19c581191",
+  "functions": 12,
+  "root_qa": {
+    "observed_at": "2026-12-11T15:48:48.532653+01:00",
+    "status": "PASS",
+    "profiles": 5,
+    "checks": 64,
+    "limits": [
+      "Installed Italian voice unavailable in observed browser; fallback tested, actual spoken output not claimed.",
+      "Production deployment not yet verified by this receipt."
+    ]
+  },
+  "independent_qa": {
+    "observed_at": "2026-12-11T14:47:24.655Z",
+    "js_profiles": 6,
+    "fallback_profiles": 2,
+    "distinct_profiles_passed": 8,
+    "original_primary_passed": 7,
+    "original_primary_failed": 1,
+    "fallback_keyboard_retest": "PASS",
+    "remaining_product_defects_established": 0
+  },
+  "source_sha256": {
+    "verification/vetrina-inline-root/REVIEW.json": "a2ed670d108a5d8c34872c549bbc4c1c21779b153d5ad669f5534eb7d9602d6d",
+    "verification/inline-tools/report.json": "2077e2789ad0a517407a4e630445f563a51c9a4a3c9efe53e4e3a9c1c1e29ff4",
+    "verification/inline-tools-webkit-fallback-keyboard/report.json": "1004152379dcbf1360f80a580cce1eb5ca316743709ed3c7f5f14b881e030961"
+  },
+  "audio": "Actual spoken output unavailable; fallback verified only",
+  "release_owner": "root",
+  "pr_ci_release": "PENDING_ROOT",
+  "latest_public_pr": 429
+}

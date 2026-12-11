@@ -1,0 +1,16 @@
+{
+  "recorded_at": "2026-12-11T17:02:57+01:00",
+  "timezone": "Europe/Rome",
+  "event_at": null,
+  "event_time_status": "NOT_YET_REPORTED",
+  "source": "Root native handoff during authorized live sequence",
+  "status": "SQL006_FIRST_ATTEMPT_STOPPED_RECONCILIATION_PENDING",
+  "error": "integrity_check failed",
+  "root_action": "Sequence paused; live reconciliation required before retry",
+  "promotion_performed": false,
+  "editorial_adoption_performed": false,
+  "live_archive_state": "AWAITING_RUNTIME_RECONCILIATION_RECEIPT",
+  "rollback_state": "AWAITING_RUNTIME_RECONCILIATION_RECEIPT",
+  "code_diagnosis_reported_by_root": "Hosted writer returns sqlite3.Row; integrity result compared against tuple. Diagnosis does not certify live state or successful migration.",
+  "ci_go_status": "Still a distinct successful exact-merge technical gate; not proof of migration success"
+}

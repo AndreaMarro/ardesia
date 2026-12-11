@@ -4,12 +4,12 @@
       "id": "EVIDENCE-HANDOFF-V4-20261211",
       "type": "evidence",
       "title": "11 dicembre: consegna nativa circoscritta v4",
-      "summary": "AND-289 e AND-290 conservano le prove di consegna nativa e il ripristino. La diagnosi 10:40–10:44 trova servizio acceso, 27 agenti idle/3 paused e nessun run attivo nel campione; timer disattivati e contratti scaduti. Non è installato un controller continuo. AND-282 senza owner ha una bozza non applicata; ripresa non avviata e contabilità non completamente riconciliata.",
+      "summary": "Paperclip: candidata board-only verificata offline su due JS pinned, patch e slice ricostruite identiche,6testautore più7controprove PASS e guardworker invariato. GO circoscritto alla candidata e alla verifica in istanza isolata; nessuna installazione o nuovo pilot. Il primo enqueue perso rimane fail-closed con perdita di liveness, senza garanzia generale di idempotenza; isolamento completo al preflight/worker. AND292 resta fallito in sicurezza, senza nuove richieste provider osservate.",
       "work_status": "in_progress",
       "evidence_status": "observed",
       "acceptance_status": "pending",
-      "recorded_at": "2026-12-11T11:16:33.143198+01:00",
-      "observed_at": "2026-12-11T10:44:39.746396+01:00",
+      "recorded_at": "2026-12-11T16:18:05+01:00",
+      "observed_at": "2026-12-11T16:18:05+01:00",
       "scope": {
         "bounded_delivery": "verified",
         "continuous_controller": "not_installed",
@@ -25,57 +25,108 @@
             "summary": "AND-289 prova la consegna deterministica; AND-290 prova modello, letture e consegna v4 nel run nativo succeeded. Report identico, solo ticket di rapporto done, gate invariato, configurazioni ripristinate. 3 richieste Luna; cache-write e stima nativa distinti. Nessun controller continuo generico o accettazione prodotto.",
             "observed_at": "2026-12-11T03:53:54.089178+01:00",
             "superseded_at": "2026-12-11T11:16:33.143198+01:00"
+          },
+          {
+            "summary": "AND-289 e AND-290 conservano le prove di consegna nativa e il ripristino. La diagnosi 10:40–10:44 trova servizio acceso, 27 agenti idle/3 paused e nessun run attivo nel campione; timer disattivati e contratti scaduti. Non è installato un controller continuo. AND-282 senza owner ha una bozza non applicata; ripresa non avviata e contabilità non completamente riconciliata.",
+            "observed_at": "2026-12-11T10:44:39.746396+01:00",
+            "superseded_at": "2026-12-11T15:14:19+01:00"
+          },
+          {
+            "summary": "Preflight dedicato process soltanto offline: prima candidata NO-GO con dieci test autore e dieci controprove, v2 in correzione. Nessun worker o wake installato, nessun nuovo consumo inferenziale pagato. Le precedenti consegne native AND-289/290 restano prove storiche circoscritte; saldo provider corrente non osservato, ledger Paperclip distinto dal credito storico.",
+            "observed_at": "2026-12-11T15:14:19+01:00",
+            "superseded_at": "2026-12-11T15:56:43+01:00"
+          },
+          {
+            "summary": "AND-292 si è fermato in sicurezza alle 15:37:13 CET: due wake e un run per la race di provenienza fra recovery e assegnazione. Il worker respinge prima del claim; agente paused, nessuna consegna o richiesta provider osservata. Ledger 3,88542348 USD invariato; eventi senza tariffa da 40 a 41, senza prezzo dedotto. Modello dispatch offline: quattro test PASS; vera candidata richiesta ancora non installata. I precedenti GO/NO-GO e AND-289/290 restano prove storiche, non successo del pilot corrente.",
+            "observed_at": "2026-12-11T15:56:43+01:00",
+            "superseded_at": "2026-12-11T16:18:05+01:00"
           }
         ],
         "deterministic_probe_model_requests": 0,
         "model_report": "verified_single_bounded_run",
         "model_report_receipt": "docs/cric-memory/evidence/convergenza-20261211/model-report-v4/README.md",
         "current_runtime_diagnosis": {
-          "recorded_at": "2026-12-11T11:16:33.143198+01:00",
-          "observed_from": "2026-12-11T10:40:32.803211+01:00",
-          "observed_to": "2026-12-11T10:44:39.746396+01:00",
-          "status": "DIAGNOSIS_COMPLETE_RESTART_NOT_STARTED",
-          "receipt": "session-closure-20261211/paperclip/receipt.json",
-          "manifest": "session-closure-20261211/paperclip/manifest.json",
-          "agents": {
-            "total": 30,
-            "idle": 27,
-            "paused": 3,
-            "running": 0,
-            "heartbeat_timer_enabled": 0
+          "recorded_at": "2026-12-11T15:43:11.477060+01:00",
+          "source": "missione-pomeriggio-20261211/process-preflight-current/native-pilot-and292.json",
+          "event_finished_at": "2026-12-11T14:37:13.105Z",
+          "status": "NATIVE_PILOT_FAILED_CLOSED_NO_RETRY",
+          "issue": "AND-292",
+          "single_assignment": true,
+          "native_run_count": 1,
+          "native_wake_count": 2,
+          "reason": "Recovery liveness dispatch raced the direct assignment path; guarded worker rejected unexpected source before claim.",
+          "delivery": false,
+          "claim_created": false,
+          "provider_inference_requests_observed": 0,
+          "paid_admission_usd": 0,
+          "dedicated_agent_status": "paused",
+          "issue_status": "blocked",
+          "live_runs": 0,
+          "new_other_agent_runs": 0,
+          "timers_enabled": 0,
+          "native_ledger_usd": "3.88542348",
+          "unpriced_before": 40,
+          "unpriced_after": 41,
+          "provider_balance": "NOT_OBSERVED",
+          "limit": "Native ChatGPT collaborators continue separately. Offline GO did not establish a successful native worker run. No price assigned to the unpriced event.",
+          "dispatch_repair": {
+            "status": "OFFLINE_MODEL_4_TESTS_PASS_REPORTED_BY_ROOT",
+            "native_candidate": "REQUESTED_NOT_INSTALLED",
+            "source_sha256": "fe3c1c967cef2cb34e54965069cd37a1e2a8109e7ca7e4a927f0a34ebe7a76ae",
+            "proof_scope": "Model only; no native success inferred"
+          }
+        },
+        "current_consolidation": {
+          "recorded_at": "2026-12-11T15:57:18+01:00",
+          "method": "Local metadata consolidation; awaiting final release states from root",
+          "checkpoint": "docs/cric-memory/evidence/convergenza-20261211/checkpoint.json"
+        },
+        "current_preflight": {
+          "recorded_at": "2026-12-11T15:43:11.477060+01:00",
+          "source": "missione-pomeriggio-20261211/process-preflight-current/native-pilot-and292.json",
+          "event_finished_at": "2026-12-11T14:37:13.105Z",
+          "status": "NATIVE_PILOT_FAILED_CLOSED_NO_RETRY",
+          "issue": "AND-292",
+          "single_assignment": true,
+          "native_run_count": 1,
+          "native_wake_count": 2,
+          "reason": "Recovery liveness dispatch raced the direct assignment path; guarded worker rejected unexpected source before claim.",
+          "delivery": false,
+          "claim_created": false,
+          "provider_inference_requests_observed": 0,
+          "paid_admission_usd": 0,
+          "dedicated_agent_status": "paused",
+          "issue_status": "blocked",
+          "live_runs": 0,
+          "new_other_agent_runs": 0,
+          "timers_enabled": 0,
+          "native_ledger_usd": "3.88542348",
+          "unpriced_before": 40,
+          "unpriced_after": 41,
+          "provider_balance": "NOT_OBSERVED",
+          "limit": "Native ChatGPT collaborators continue separately. Offline GO did not establish a successful native worker run. No price assigned to the unpriced event.",
+          "dispatch_repair": {
+            "status": "OFFLINE_MODEL_4_TESTS_PASS_REPORTED_BY_ROOT",
+            "native_candidate": "REQUESTED_NOT_INSTALLED",
+            "source_sha256": "fe3c1c967cef2cb34e54965069cd37a1e2a8109e7ca7e4a927f0a34ebe7a76ae",
+            "proof_scope": "Model only; no native success inferred"
           },
-          "runs_scope": {
-            "last_runs_returned": 100,
-            "active_or_queued": 0,
-            "last_success": "AND-290",
-            "last_success_at": "2026-12-11T03:52:35+01:00"
-          },
-          "issues_scope": {
-            "returned": 289,
-            "in_progress": 0,
-            "only_todo": "AND-282",
-            "assignee": null
-          },
-          "campaign_contracts": "Expired at2026-12-10T23:00:00+01:00",
-          "model_contract_expires_at": "2026-12-11T04:16:49.282077+01:00",
-          "cost": {
-            "native_ledger_usd": "3.88542348",
-            "runtime_project_cap_usd": 10,
-            "company_monthly_cap_usd": 12,
-            "provider_invoice_or_balance": false,
-            "quality_first_page_missing_price": 25,
-            "has_more_events": true,
-            "pending_receipt_runs": 3,
-            "pending_receipt_runs_all_terminal": true,
-            "reconciled": false
-          },
-          "and282_draft": "session-closure-20261211/paperclip/AND-282-reconciliation-draft.md",
-          "and282_applied": false,
-          "restart_owner": null,
-          "coordinator": "root",
-          "restarted": false,
-          "configuration_changed": false,
-          "limitation": "Observed API/process snapshot, not an exhaustive historic run census or a future liveness guarantee. Native ChatGPT collaborators are distinct from Paperclip agents."
+          "concrete_candidate_review": {
+            "status": "GO_SCOPED_OFFLINE_AND_ISOLATED_INSTANCE_VALIDATION",
+            "receipt": "missione-pomeriggio-20261211/process-preflight-current/independent-native-review/receipt.json",
+            "tests": 13,
+            "installed": false,
+            "native_pilot": "AND292_FAILED_CLOSED_NOT_REPEATED"
+          }
+        },
+        "current_credit": {
+          "historical_chat_credit_usd": 50,
+          "available_as_reported_on": "2026-12-10",
+          "expiry_date": "2026-12-12",
+          "current_balance": "NOT_OBSERVED",
+          "paperclip_ledger_usd": "3.88542348",
+          "ledger_is_balance": false,
+          "new_paid_inferences": 0
         }
       },
       "sources": [
@@ -103,6 +154,26 @@
           "path": "docs/cric-memory/evidence/convergenza-20261211/session-closure-20261211/paperclip/AND-282-reconciliation-draft.md",
           "observed_at": "2026-12-11T11:16:33.143198+01:00",
           "method": "Prepared reconciliation draft; not applied"
+        },
+        {
+          "path": "docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/process-preflight-historical/README.md",
+          "observed_at": "2026-12-11T15:14:19+01:00",
+          "method": "Local receipt read; scope and original observation times preserved"
+        },
+        {
+          "path": "docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/process-preflight-historical/independent-review/README.md",
+          "observed_at": "2026-12-11T15:14:19+01:00",
+          "method": "Local receipt read; scope and original observation times preserved"
+        },
+        {
+          "path": "docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/process-preflight-current/native-pilot-and292.json",
+          "observed_at": "2026-12-11T15:56:43+01:00",
+          "method": "Local metadata acquisition, event time separate; no external service calls"
+        },
+        {
+          "path": "docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/process-preflight-current/independent-native-review/README.md",
+          "observed_at": "2026-12-11T16:18:05+01:00",
+          "method": "Local acquisition of redacted receipts; original observation scope retained"
         }
       ],
       "tags": [

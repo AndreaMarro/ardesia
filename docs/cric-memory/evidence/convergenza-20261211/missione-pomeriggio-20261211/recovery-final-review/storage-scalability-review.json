@@ -1,0 +1,76 @@
+{
+  "observed_at": "2026-12-11T16:39:47+01:00",
+  "source_commit": "b168cdba0670be3435900d2635703e81b3ff2bd9",
+  "comparison_commit": "86a4a798a5bdc8d04d4c5bc2269a6669a523e0bf",
+  "runtime_sha256": "fd7a3e6aee0ccf14e8e2ce4c67a913473be9bd1a9fdf86b83b696fb408c86639",
+  "source_comparison": "Reviewed files below match the corresponding files at comparison_commit; no hosted DB queries or PDF reads were performed.",
+  "files": {
+    "officina-di-fisica/server/adapters/neon_archive.py": "50c2a63317c5294d96785dc11d98c6d0c124e31668b11f1f6558646c0f8db178",
+    "officina-di-fisica/server/adapters/hosted.py": "6beb87a5719ff0c9c7f129d175c8687f76de2297b25a061267fcfe3f75e4fdb0",
+    "officina-di-fisica/server/printing.py": "39a13eab4b5c692b2d96ac0bf75e783704129138f5bf05dc7fe3978ed3606605",
+    "officina-di-fisica/server/store.py": "6b276d1f395eec9bae893727b9a96da244f531fd6fcd9a4d1ef73973fb1d9b47",
+    "officina-di-fisica/server/web.py": "f77b7767d3443bb5f4c761417bf9b837d81855d13a4a167f66f5336bc299ad7b",
+    "officina-di-fisica/server/adapters/study_repository.py": "8e6449cb102a8c427cb229170f7c350984e44b7a164de4681975685ccb6c8128",
+    "officina-di-fisica/server/application/error_diary.py": "bf5abc9bc94403615925577677d512b89d26aa3dfa227be374dd9262746d3468"
+  },
+  "functions": {
+    "neon_archive": [
+      "_load",
+      "_full_image",
+      "_refresh_image",
+      "_write_pages",
+      "ArchiveConnection._begin",
+      "ArchiveConnection.commit",
+      "export_archive"
+    ],
+    "hosted": [
+      "reader",
+      "Primary.execute",
+      "Primary.commit",
+      "save_bytes",
+      "load_bytes"
+    ],
+    "printing": [
+      "fingerprint",
+      "locate",
+      "generate",
+      "queue",
+      "status"
+    ],
+    "diary": [
+      "web.api choice route",
+      "ErrorDiary.choose",
+      "SQLiteStudy.save_recovery_choice"
+    ],
+    "request_dispatch": "web.Handler request dispatch selects connect(readonly=not mutable, request_snapshot=mutable), so GET download uses read-only transaction while diary-choice POST is a serialized write in Neon."
+  },
+  "reported_pdf_context_not_remeasured": {
+    "retained_pdf_count": 13,
+    "new_pdf_count": 7,
+    "new_pdf_bytes": 8986742,
+    "source": "Coordinator-provided measured rehearsal metadata: runtime-mission/diary-migration/editorial-pdf-rehearsal-86a4a79.json; not remeasured by this source-only review"
+  },
+  "facts": {
+    "neon_cache_scope": "process-local dictionary stores complete SQLite image; no eviction observed in reviewed module",
+    "neon_cold_load": "reads every cric_sqlite_pages row and reconstructs/verifies full image",
+    "neon_same_revision_hot_load": "still opens PG and reads archive metadata; skips page rows if revision, length, digest match cache",
+    "neon_new_revision_hot_load": "reads rows with changed_revision after cached revision and patches a full bytearray; full-image fallback on invalid digest/page sequence",
+    "neon_choice_write": "one logical upsert; same-state choice does not modify row; Neon commits page-diffs after full local image read/compare",
+    "libsql_read": "process-local replica file initialized once and sync() called per reader invocation; bytes transferred unknown from wrapper code",
+    "pdf_store": "content-fingerprint name; hosted_file_parts uses 192 KiB parts; save_bytes returns without overwrite if the name exists",
+    "pdf_download": "locate cache or load only requested PDF parts, cache locally, then GET reads PDF bytes; does not call generate/queue/export_archive",
+    "pdf_status": "iterates published course/book entries and locates each, so cold local PDF caches may populate multiple ready PDFs",
+    "diary_choice_before_write": "ErrorDiary is constructed and scans the user attempt history before choose; this is read/derived work. The stored mutation is still one recovery-choice upsert and does not erase attempts."
+  },
+  "unknown_without_hosted_access_or_measurement": [
+    "SQLite archive byte size and page count",
+    "effective SQLite page size",
+    "number of pages changed by one diary choice",
+    "cache cold/hot frequencies and resident image bytes across workers",
+    "actual stored PDF part counts and sizes",
+    "Neon/libSQL network bytes or hosted latency"
+  ],
+  "next_action": "Add redacted archive/PDF cache and page-delta accounting; if PDF volume dominates, move immutable fingerprinted PDF objects out of the SQLite snapshot while preserving all old keys and testing old/current download equivalence.",
+  "network_or_database_access": false,
+  "code_or_data_mutation": false
+}

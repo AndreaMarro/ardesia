@@ -1,0 +1,55 @@
+{
+  "recordedAt": "2026-12-11T16:00:35Z",
+  "observedAt": "2026-12-11T16:00:35Z",
+  "status": "GO_EXACT_MERGED_RELEASE_AND_APPROVED_EDITORIAL_ADOPTION",
+  "owner": "root",
+  "pr": 430,
+  "releaseSHA": "1c590f56c4977ca36c82d6da89afbb5a7c1e362d",
+  "reviewedHead": "b168cdba0670be3435900d2635703e81b3ff2bd9",
+  "sourceAndMergeTree": "6647709af017446f4be046cb61f35886dc8be262",
+  "postMergeRuns": [
+    {
+      "id": 48815141543,
+      "name": "Officina di Fisica",
+      "status": "completed",
+      "conclusion": "success",
+      "run_number": 207,
+      "jobs_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/48815141543/jobs",
+      "logs_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/48815141543/logs",
+      "workflow_id": 425978743
+    },
+    {
+      "id": 48815141503,
+      "name": "Cric corpus engineering",
+      "status": "completed",
+      "conclusion": "success",
+      "run_number": 167,
+      "jobs_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/48815141503/jobs",
+      "logs_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/48815141503/logs",
+      "workflow_id": 429351701
+    }
+  ],
+  "readyDeployment": "dpl_8GEfgGT3XdBm8opB2FaFb2LY7KPY",
+  "editorialManifest": "da841e947ad62483c198dbe3c0aec8dacaebdb3d7bc49a72f0fb875201e98c06",
+  "pdfManifest": "6072c393b48325c186d81ad0f62c2bf123aa768b4bacaaa38a28349073dfae4f",
+  "approval": "Andrea explicitly approved adoption of all 18 solutions; retained without a repeat request",
+  "releaseOrder": [
+    "Fresh archive snapshot, private backup and comparison under canonical lock",
+    "Only SQL006 schema migration; never initialize()",
+    "Promote exact READY deployment and verify health/anonymous boundaries",
+    "Canonical atomic adoption of 18 v2 editions and 7 pre-rendered PDFs",
+    "Readback current editions, all preserved prior versions/attempts/PDFs and 13 current download readiness"
+  ],
+  "stopConditions": [
+    "Unexpected archive/source/owner change: reconcile, never overwrite concurrent work",
+    "Any migration, health, role, content, PDF or preservation mismatch"
+  ],
+  "proofs": [
+    "b168-root-review.json",
+    "release-b168-receipt.json",
+    "approved-pdf-independent-review.json",
+    "pdf-visual/visual-review-receipt.json",
+    "runtime-mission/diary-migration/editorial-pdf-binding-b168cdb.json"
+  ],
+  "limits": "This is a release GO after exact-merge CI, not a claim that live migration, promotion or adoption already happened. No authenticated production student journey is claimed."
+}
