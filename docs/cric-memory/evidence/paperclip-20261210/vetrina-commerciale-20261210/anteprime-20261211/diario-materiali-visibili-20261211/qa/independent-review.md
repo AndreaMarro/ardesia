@@ -83,3 +83,24 @@ Il quaderno conserva la carta a righe/punti, la rilegatura, il segnalibro, il ve
 - Review circoscritta a sorgente, confini e immagini elencate: nessuna nuova certificazione scientifica complessiva, WCAG completa, dispositivo fisico, field performance/INP, capacità hosted o prova di carico.
 - Nessuna verifica HTTPS/live o journey studente reale. Prima di dichiarare pubblicazione occorrono commit esatto, CI pertinente, deployment e readback pubblico con la stessa identità dei file.
 - Nessun file del prodotto, gate, workflow o altra prova è stato modificato dal revisore. Unico file scritto: `qa/independent-review.md`.
+
+
+## Addendum — root canonica del verifier, 2026-12-11T19:32:26.596844+01:00
+
+**Disposizione: GO per il solo delta del harness; nessun blocker.** La review del prodotto e tutti i suoi limiti sopra restano invariati. Base Git osservata: `a0afaa4f299430101e7fdc5c2adfb6a543354e7c`. Non sono stati verificati nuovi esiti CI o un rilascio live in questo addendum.
+
+Il confronto diretto con `HEAD` conferma una sola riga aggiunta all’ingresso di `verify(site, manifest=None)`: `site = Path(site).resolve()`. Il problema macOS documentato nasceva dal confronto tra una risorsa risolta sotto `/private/var` e la root ancora indicata attraverso l’alias `/var`. Canonicalizzare una volta la root allinea entrambi i lati di `is_relative_to` e non cambia i file ammessi.
+
+Il divieto esistente di symlink interni, `require(not any(p.is_symlink() for p in site.rglob('*')), 'Symlink')`, rimane invariato. Anche i target vengono ancora risolti e devono appartenere alla root canonica, oltre a esistere. Restano invariati inventario, pin, manifest, destinazioni e controlli degli script/CSS. Una root raggiunta attraverso un alias legittimo viene normalizzata; un asset o una directory symlink dentro il pacchetto resta soggetto al rifiuto.
+
+Ho letto `qa/canonical-path-check.json`, osservata `2026-12-11T19:31:06.988691+01:00`: root alias accettata, asset symlink interno respinto con `Symlink`, dodici controprove con hash ricalcolati respinte e manifest pubblico immutato. Sono prove eseguite dal coordinatore e qui riesaminate, senza riesecuzione indipendente. La nota macOS di runtime conferma l’alias temporaneo e il fatto che il precedente passaggio con TMPDIR canonico non aveva cambiato codice o byte pubblicati; non riporto il percorso personale della directory temporanea.
+
+| Fonte | SHA-256 |
+|---|---|
+| `verify.py` prima di questo delta, in base `a0afaa4` | `d0d0a9513334516c0f3feb8e79588c8f08475495ba9c48aae4b834f8ad3f23aa` |
+| `verify.py` con la sola normalizzazione della root | `ea553e490f9b0d2df66dd1ffaa0cab8903bd563ab8000f41cd817882a11b7c3b` |
+| `qa/canonical-path-check.json` | `e0e38332be26449dcca077d8f189786a5be18e3cb7724ba6d7701a333a7e1e43` |
+| `verification/cric-diario-materiali-mac-counterproof-temp-path-note.json` | `eb9a706d1ad4291bc28423ea8c866e291dc4062ee51a7e4889d06a45ef353868` |
+| Manifest pubblico, invariato | `a93c880a1f30252d23245ef6ecce91040386a01a8c97d6e05508256e0903eef6` |
+
+Nessun UI retest, Browser, lettura di protezioni, rete o modifica di altri file. Questo addendum corregge il falso negativo ambientale del gate e non assegna nuovi PASS a prodotto, CI o produzione. I 10.009 byte della review precedente sono conservati come prefisso byte-identico, SHA-256 `3202ce69916da836a72d431ab7e31994c6356b6f3b8f9ccbb44753b5c332e3a0`.

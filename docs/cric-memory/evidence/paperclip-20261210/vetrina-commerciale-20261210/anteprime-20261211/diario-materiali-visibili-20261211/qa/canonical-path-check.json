@@ -1,0 +1,59 @@
+{
+  "observedAt": "2026-12-11T19:31:06.988691+01:00",
+  "sourceBase": "a0afaa4f299430101e7fdc5c2adfb6a543354e7c",
+  "change": "Canonicalize verification root once; existing child symlink prohibition preserved",
+  "rootAliasAccepted": true,
+  "innerAssetSymlinkRejected": "Symlink",
+  "counterproof": [
+    {
+      "case": "unexpected_pdf",
+      "rejected": "Unexpected public file"
+    },
+    {
+      "case": "unapproved_crop",
+      "rejected": "Approved scene crops differ"
+    },
+    {
+      "case": "private_route",
+      "rejected": "External origin or scheme is not permitted"
+    },
+    {
+      "case": "second_script",
+      "rejected": "Script inventory"
+    },
+    {
+      "case": "remote_voice",
+      "rejected": "Missing local-only voice constraint"
+    },
+    {
+      "case": "private_resource",
+      "rejected": "Missing or out-of-scope target"
+    },
+    {
+      "case": "changed_renderer",
+      "rejected": "Original renderer, stylesheet or italic font differs"
+    },
+    {
+      "case": "changed_font",
+      "rejected": "Original renderer, stylesheet or italic font differs"
+    },
+    {
+      "case": "private_import",
+      "rejected": "Unexpected JS import"
+    },
+    {
+      "case": "external_css",
+      "rejected": "Unexpected CSS import"
+    },
+    {
+      "case": "hidden_primary_example",
+      "rejected": "Primary demonstration must remain a visible article"
+    },
+    {
+      "case": "truncated_diary",
+      "rejected": "Approved demo adapter differs: complete example rows and local controls are pinned"
+    }
+  ],
+  "publicManifestUnchanged": true,
+  "publicManifestSHA256": "a93c880a1f30252d23245ef6ecce91040386a01a8c97d6e05508256e0903eef6"
+}

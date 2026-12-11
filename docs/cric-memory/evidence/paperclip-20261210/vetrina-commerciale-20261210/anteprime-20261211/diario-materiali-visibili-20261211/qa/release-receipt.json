@@ -1,0 +1,114 @@
+{
+  "recordedAt": "2026-12-11T19:40:58.064677+01:00",
+  "status": "RELEASED_AND_PUBLICLY_VERIFIED",
+  "repository": "AndreaMarro/ardesia",
+  "pullRequest": 434,
+  "sourceHead": "2b09b788ad28d7139d91733a3f3e4de9de4baa28",
+  "mergedHead": "a0afaa4f299430101e7fdc5c2adfb6a543354e7c",
+  "sourceAndMergeTree": "5eb47d3c3dadf0dce84e970ba1831490971885e5",
+  "mergedAt": "2026-12-11T19:28:07+01:00",
+  "pullRequestChecks": {
+    "conclusion": "success",
+    "runIds": [
+      48846509153,
+      48846509062,
+      48846509098,
+      48846509109,
+      48846509084,
+      48846554848
+    ]
+  },
+  "postMergeChecks": {
+    "conclusion": "success",
+    "runIds": [
+      48847593325,
+      48847593251,
+      48847593262
+    ]
+  },
+  "manifest": {
+    "sha256": "a93c880a1f30252d23245ef6ecce91040386a01a8c97d6e05508256e0903eef6",
+    "files": 34,
+    "bytes": 1185108
+  },
+  "preview": {
+    "deploymentId": "dpl_6ckgvT8A3K4gR9aEDccP1aZcuStX",
+    "status": "READY",
+    "readback": "Exact source prefix plus Vercel feedback toolbar; not raw-byte-identical",
+    "receipt": "preview-readback.json"
+  },
+  "production": {
+    "deploymentId": "dpl_A2jnmyZrLDQehUquVk9kb5FzLr6x",
+    "status": "READY",
+    "target": "production",
+    "projectId": "prj_23ISOa4Bc636NBPK1IXwiGSUzl3o",
+    "aliases": [
+      "cric.studio",
+      "ardesia-cric-medicina.vercel.app"
+    ],
+    "aliasesObservedAt": "2026-12-11T19:35:31+01:00",
+    "deploymentMethod": "Clone exact preview, withLatestCommit false, after post-merge CI success"
+  },
+  "publicReadback": {
+    "receipt": "public-readback.json",
+    "sha256": "d9d016c481d9a05081b5b6a1cd6fabf96fb3b144d3d84dce216c0204f2f71e53",
+    "finishedAt": "2026-12-11T19:35:46.058372+01:00",
+    "matchedPublicFiles": 34,
+    "privatePaths404": 8,
+    "authentication": "none",
+    "normalization": "none",
+    "redirects": false
+  },
+  "liveBrowser": {
+    "verifiedUrls": [
+      "https://cric.studio/#diario",
+      "https://cric.studio/#onde-3d",
+      "https://cric.studio/#prova-esame"
+    ],
+    "observations": [
+      "Diary: four topics, ten days, original two-page notebook and controls",
+      "3D preview: top and section views selectable",
+      "Quiz: 20 W selects and reveals 60 J / 3 s explanation",
+      "Navigation names, visible feature families and 39/55 EUR offer confirmed"
+    ],
+    "automationNote": "A checked-state action immediately after anchor navigation did not select the quiz radio. Fresh state and screenshot were inspected; clicking the visible label selected it, then the explanation was verified. No product mutation.",
+    "screenshots": [
+      {
+        "file": "live-diario.jpg",
+        "bytes": 109804,
+        "sha256": "9258894bfd0b25d5338024402c5918be336d713373d4cf1764eb9f96200b6d68"
+      },
+      {
+        "file": "live-materiali.jpg",
+        "bytes": 111726,
+        "sha256": "5e57d4f16fc436eaadc2b26a52e8ea362fe7832725c69587797c4ec580fb71be"
+      },
+      {
+        "file": "live-quiz.jpg",
+        "bytes": 130768,
+        "sha256": "69c8f9207dc82d6a3e6b1981346a7e58e39b565b9b269f6e1f99e5a5ad80d444"
+      }
+    ]
+  },
+  "closureDelta": {
+    "scope": "Evidence, existing memory, and verification harness portability only",
+    "change": "Canonicalize the supplied site root with Path(site).resolve() before existing checks",
+    "proof": "canonical-path-check.json",
+    "independentReview": "independent-review.md",
+    "publicPayloadChanged": false
+  },
+  "rollback": "dpl_5nFqdWV6YD3whx67ULBAZn63x4Zm",
+  "limitations": [
+    "No authenticated real-student production journey",
+    "3D public preview uses two approved still views; not free scene rotation",
+    "No capacity/load test of the private app",
+    "Italian local voice unavailable in tested browsers; fallback verified"
+  ],
+  "documentationReview": {
+    "status": "GO",
+    "observedAt": "2026-12-11T19:42:58+01:00",
+    "reviewer": "independent_verification",
+    "scope": "Read-only consistency of README, release receipt, raw public readback and screenshot hashes; no new browser or functional test",
+    "materialFindings": 0
+  }
+}
