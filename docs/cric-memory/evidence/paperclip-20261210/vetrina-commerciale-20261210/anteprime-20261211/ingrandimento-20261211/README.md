@@ -4,7 +4,7 @@ Ricevuta dell’11 dicembre 2026, ore 02:44 CET. Stato di questo documento: cand
 
 ## Il problema e il cambiamento
 
-Sul telefono il facsimile del libro serve a riconoscere una pagina, ma il testo è piccolo. Il collegamento al PDF era distante dal punto in cui si sfogliava. Dot ha rilevato questa difficoltà durante la verifica da tastiera dell’origine pubblica alle 02:27–02:29 CET; il coordinatore ha trasmesso il rilievo dalla Page Convergenza, sequenza 48, blocchi con prefissi `6e734949` ed `e22544b27`. Questa attribuzione riporta la fonte del coordinatore; l’autore di questo incremento non ha ripetuto quella sessione di Dot.
+Sul telefono il facsimile del libro serve a riconoscere una pagina, ma il testo è piccolo. Il collegamento al PDF era distante dal punto in cui si sfogliava. Dot ha rilevato questa difficoltà durante la verifica da tastiera dell’origine pubblica alle 02:27–02:29 CET; il coordinatore ha trasmesso il rilievo dalla Page Convergenza, sequenza 48. I blocchi esatti sono `6e734949-c429-4f43-88db-68f13db33112` (prova) e `22544b27-ec4a-48bd-9df3-febc5fc00f38` (proposta), conservati anche nella sequenza 49. [dot-source-receipt.json](dot-source-receipt.json) registra la fonte e la correzione di un prefisso trascritto male. Questa attribuzione riporta la fonte del coordinatore; l’autore di questo incremento non ha ripetuto quella sessione di Dot.
 
 Ogni pagina ha ora un collegamento HTML nativo immediatamente sotto la descrizione. La destinazione è indicata anche come numero di pagina dell’estratto, distinto dal numero stampato sul manuale.
 
