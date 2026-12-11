@@ -36,4 +36,3 @@ print(json.dumps({"course": "C6", "mode": "verifica", "existingRights": 0, "gran
     publicBeforeStatus: before.status(), explicitGrantAfterStatus: after.status(), ...proof};
   await (await import('node:fs/promises')).appendFile(receiptPath, JSON.stringify(receipt) + '\n');
 }
-

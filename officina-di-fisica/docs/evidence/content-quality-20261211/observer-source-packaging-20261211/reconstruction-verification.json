@@ -1,0 +1,177 @@
+{
+  "observedAt": "2026-12-11T04:44:32.194644+01:00",
+  "baseCommit": "84490a00d48f6049c19b680ac4299332cfe127aa",
+  "runtimeSha256": "37f764f190399e4e1ce814528a948b1d164cad3d9f378d5850363a5c736e2aad",
+  "status": "PASS",
+  "originalRequestSha256": "a3722c7dc073d22ada9ef29987cf7b7855f01f12794c0477b6737299420d8cf5",
+  "originalLayoutRequestSha256": "4f02a4261a5c593a75b916a4a37bd1f02e5d39add74e3574bea6d05d06534f7e",
+  "protocolsReconstructed": 15,
+  "protocols": [
+    {
+      "family": "runtime",
+      "id": "035",
+      "sha256": "a7e6f95a34dd54315cd1edd2729416f560036b8a530e8ec1181aa38bad03d2f5",
+      "bytes": 7488,
+      "exactObservedBytes": true
+    },
+    {
+      "family": "runtime",
+      "id": "036",
+      "sha256": "e09d2a3d6b7291c830f0f9c0f847e321b56d3b06226865010437df3e6dadd50f",
+      "bytes": 14018,
+      "exactObservedBytes": true
+    },
+    {
+      "family": "runtime",
+      "id": "039",
+      "sha256": "b9aaf25146670223a09e76bfe2ae3e70cf259da6786a3cec999ef865b6da5772",
+      "bytes": 14091,
+      "exactObservedBytes": true
+    },
+    {
+      "family": "runtime",
+      "id": "040",
+      "sha256": "f1c85c967e0097a3b6785e1a0764ac489d1c44308d9fbd967f6ef92f6725bc36",
+      "bytes": 14098,
+      "exactObservedBytes": true
+    },
+    {
+      "family": "runtime",
+      "id": "048",
+      "sha256": "a37cad5c07be48ec56412d3c24e7d6d95f60e3021339bfe75420a896acffdda1",
+      "bytes": 15300,
+      "exactObservedBytes": true
+    },
+    {
+      "family": "runtime",
+      "id": "049",
+      "sha256": "9bdd6c32795f74e6f285148c3240f8f1029246ba89c40ee33aa933fb97837c11",
+      "bytes": 17426,
+      "exactObservedBytes": true
+    },
+    {
+      "family": "runtime",
+      "id": "049-clock",
+      "sha256": "30e17257ee55fa0a7e97cb70cc34bb71b52ec24afe1a895eef2e79d9de3f8d83",
+      "bytes": 17551,
+      "exactObservedBytes": true
+    },
+    {
+      "family": "runtime",
+      "id": "revisions",
+      "sha256": "ba2ac9e8661af363767a2bbbed3d8955823d70eaef3967c32265b274b38e9f0f",
+      "bytes": 20703,
+      "exactObservedBytes": true
+    },
+    {
+      "family": "runtime",
+      "id": "047",
+      "sha256": "297cba461820ed4d1a75b3354fdf76dabd8db6e429688c9e91718d63b6d95829",
+      "bytes": 11945,
+      "exactObservedBytes": true
+    },
+    {
+      "family": "layout",
+      "id": "grouped/browser-canary.mjs",
+      "sha256": "e2fb14b6550a9684f86f4421dfd7387cd8edd0b111a7705b71e11c28b39879b6",
+      "bytes": 10314,
+      "exactObservedBytes": true
+    },
+    {
+      "family": "layout",
+      "id": "grouped/census.mjs",
+      "sha256": "3ed4f0ed8c812d00319a72e82b17d770e5f59224e864e7d77a289b1fc7e835ba",
+      "bytes": 6190,
+      "exactObservedBytes": true
+    },
+    {
+      "family": "layout",
+      "id": "grouped/check-label-projection.mjs",
+      "sha256": "0a81531fdb130a0a1be68e19ce9a38339c5c3740348b0edf27eda568da6341c3",
+      "bytes": 2949,
+      "exactObservedBytes": true
+    },
+    {
+      "family": "layout",
+      "id": "grouped/check-viewport.mjs",
+      "sha256": "5baf420190e1355a55af11cc1da27e961d1e36650a37b137f06e782bcdd7715d",
+      "bytes": 2117,
+      "exactObservedBytes": true
+    },
+    {
+      "family": "layout",
+      "id": "normal/browser-normal-visibility.mjs",
+      "sha256": "11bd40dd1df8ec7db5555c8f3fc0a2c8ed7f2ae45fd3b782f423b794bef73704",
+      "bytes": 12616,
+      "exactObservedBytes": true
+    },
+    {
+      "family": "layout",
+      "id": "normal/check-complete-glyphs.mjs",
+      "sha256": "620bcaf7dcad73b1d449783a995ee43f6f34f86fba271a7fe45c00358f22c621",
+      "bytes": 5988,
+      "exactObservedBytes": true
+    }
+  ],
+  "counterprobes": [
+    {
+      "case": "extra final LF",
+      "rejected": true,
+      "boundary": "source representation"
+    },
+    {
+      "case": "missing remaining final LF",
+      "rejected": true,
+      "boundary": "source representation"
+    },
+    {
+      "case": "nonterminal byte changed",
+      "rejected": true,
+      "boundary": "source representation"
+    },
+    {
+      "case": "CRLF conversion",
+      "rejected": true,
+      "boundary": "source representation"
+    },
+    {
+      "case": "archive alone changed",
+      "rejected": true,
+      "boundary": "source representation"
+    },
+    {
+      "case": "noncanonical base64 newline",
+      "rejected": true,
+      "boundary": "source representation"
+    },
+    {
+      "case": "archive and source coherently changed",
+      "rejected": true,
+      "boundary": "caller SHA pin"
+    },
+    {
+      "case": "unlisted path",
+      "rejected": true,
+      "boundary": "allowlist"
+    }
+  ],
+  "adapterAstIdentical": true,
+  "modulesActuallyImported": {
+    "collector": {
+      "path": "hygiene-overlay/officina-di-fisica/tools/corpus_engineering/collect_current_20261211.py",
+      "sha256": "b50bbcc05757ab3e4fd857a357c3f8e0020cd304cb393727875fe9a3248009b5"
+    },
+    "layout": {
+      "path": "hygiene-overlay/officina-di-fisica/tools/corpus_engineering/collect_layout_20261211.py",
+      "sha256": "1e733bb3b2e8a2ed1f06f20afd490f2f046a3e13d8adf04b40c5772051f9c349"
+    },
+    "adapter": {
+      "path": "hygiene-overlay/officina-di-fisica/tools/corpus_engineering/observation_protocol_20261211.py",
+      "sha256": "1c22f2cc79e482dab61064a0210ea3f43b5430308353e33fcd8495d1c29c2858"
+    }
+  },
+  "browserRuns": 0,
+  "runtimeFilesChanged": 0,
+  "requestPinsChanged": 0,
+  "limits": "Source packaging and exact reconstruction only; no new scientific, browser or approval claim. The coherent archive/source mutation is rejected by the existing caller SHA check, not by the one-LF comparison alone."
+}

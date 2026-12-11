@@ -20,7 +20,7 @@ from io import BytesIO
 from tempfile import TemporaryDirectory
 
 from .runtime_fingerprint import runtime_fingerprint
-from .observation_protocol_20261211 import adapt_protocol
+from .observed_epoch_20261211 import observed_bytes
 
 APP = Path(__file__).resolve().parents[2]
 INPUT = APP / "docs/evidence/content-quality-20261211/runtime-observations/request.json"
@@ -41,6 +41,23 @@ def checked_inside(name):
     if not path.resolve().is_relative_to(APP) or path.is_symlink():
         raise ValueError("Observation input must be a regular bundled file: "+name)
     return path
+
+
+def reviewed_observer_bytes(name):
+    """Recover only two pinned originals; the executable source loses one final LF."""
+    archives = {
+        "tools/corpus_engineering/explicit_course_fixture_20261211.mjs":
+            "docs/evidence/content-quality-20261211/observer-source-packaging-20261211/explicit_course_fixture_20261211.mjs.b64",
+        "tools/corpus_engineering/observation_protocol_20261211.py":
+            "docs/evidence/content-quality-20261211/observer-source-packaging-20261211/observation_protocol_20261211.py.b64",
+    }
+    if name not in archives:
+        raise ValueError("Unlisted observer source representation")
+    original = observed_bytes(checked_inside(archives[name]))
+    current = checked_inside(name).read_bytes()
+    if not original.endswith(b"\n\n") or current != original[:-1]:
+        raise ValueError("Observer source differs beyond the single final LF")
+    return original
 
 
 def checked_run(command, log, env, timeout):
@@ -99,12 +116,15 @@ def main():
     expected = json.loads(checked_inside(request["runtimeManifestPath"]).read_bytes())
     if expected["sha256"] != request["expectedRuntimeSha256"]:
         raise ValueError("Runtime request and full manifest differ")
-    helper = checked_inside(request["fixtureHelperPath"]).read_bytes()
+    helper = reviewed_observer_bytes(request["fixtureHelperPath"])
     if sha(helper) != request["fixtureHelperSha256"]:
         raise ValueError("Disposable fixture helper differs from reviewed bytes")
-    adapter_file = APP / "tools/corpus_engineering/observation_protocol_20261211.py"
-    if sha(adapter_file.read_bytes()) != request["adapterSha256"]:
+    adapter_name = "tools/corpus_engineering/observation_protocol_20261211.py"
+    adapter_original = reviewed_observer_bytes(adapter_name)
+    if sha(adapter_original) != request["adapterSha256"]:
         raise ValueError("Observation adapter differs from reviewed bytes")
+    # Import the stored module only after its exact one-LF relation is verified.
+    from .observation_protocol_20261211 import adapt_protocol
     before = runtime_fingerprint(APP)
     if before != expected:
         raise ValueError("Actual checkout differs from the exact reviewed runtime manifest")
@@ -116,6 +136,12 @@ def main():
     result = {"observedAt": datetime.now(timezone.utc).isoformat(), "checkoutCommit": head,
         "sourceBaseCommit": request["sourceBaseCommit"], "runtimeSha256": before["sha256"],
         "requestSha256": sha(INPUT.read_bytes()), "protocols": [],
+        "observerSourcePackaging": {
+            "transform": "one final LF removed; exact original fixture used in generated protocols",
+            "fixtureOriginalSha256": sha(helper),
+            "fixtureStoredSha256": sha(checked_inside(request["fixtureHelperPath"]).read_bytes()),
+            "adapterOriginalSha256": sha(adapter_original),
+            "adapterExecutedSourceSha256": sha(checked_inside(adapter_name).read_bytes())},
         "historicalVerifiersModified": False, "acceptanceModified": False,
         "scientificApproval": False, "humanApproval": "NOT_RUN", "publicationAction": "NONE"}
     try:
