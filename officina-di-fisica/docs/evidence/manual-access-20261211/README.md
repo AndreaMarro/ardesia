@@ -1,0 +1,53 @@
+# Accesso al manuale completo e profili di prova
+
+Data: 11 dicembre 2026, Europe/Rome. Autore: Astra, agente `science_quality`. Stato: correzione candidata verificata localmente; la pubblicazione e le verifiche sull'hosting richiedono la revisione del coordinatore.
+
+## Problema riprodotto
+
+Sulla sorgente distribuita `b9e34a00a3c29579478288dffd38ece37608d207`, il percorso statico restituiva il PDF completo, i sei capitoli JSON, le sezioni comuni e le tavole senza verificare l'accesso. Il publisher copiava questi file nel risultato pubblico e non eliminava residui di precedenti build. La controprova conservata in `baseline-static.txt` esegue tre test: gli undici percorsi privati risultavano HTTP 200 sia da ospite sia da account registrato senza diritti; fallivano anche i controlli del confine di build e di routing. Sono 24 assertion fallite, non 24 test distinti.
+
+La prima correzione dei percorsi ha poi reso visibile un secondo problema: `/api/demo` e `/api/v1/review/join` consentivano a un ospite di creare il ruolo `lettore`, dal quale la modalità `verifica` derivava automaticamente l'accesso completo a tutti i corsi. Il codice di rientro della revisione è creato dallo stesso ospite: dimostra il controllo del suo profilo, non un invito del titolare. `baseline-demo.txt` conserva tre controprove fallite prima della correzione di questa autorità.
+
+## Regola applicata
+
+L'account, il quaderno e il diritto di leggere un corso rimangono concetti distinti. L'autore conserva il suo accesso. Per gli altri ruoli la sorgente dei diritti è la tabella esistente `access(user, course, mode)`, con le inclusioni dei corsi già previste da `entitled`; non viene creato un registro alternativo.
+
+| Risorsa | Regola |
+| --- | --- |
+| Copertina, indice, CSS e pagina di orientamento del manuale | Pubblici; i tre asset di presentazione non richiedono il database. |
+| Capitolo C1–C6 e relativa tavola | Accesso esplicito al corso, incluse le inclusioni esistenti. |
+| Matematica di base, apertura e bibliografia | Almeno un corso abilitato. |
+| PDF completo | Tutti e sei i corsi abilitati; C6 comprende già gli altri corsi nel catalogo corrente. |
+| Profilo di prova o revisione senza accessi | Anteprime e quaderno personale; il ruolo e il codice personale non assegnano diritti integrali. |
+| Revisore autorizzato mediante accessi espliciti | Conserva l'accesso ai corsi assegnati. Revocare un accesso si applica alla richiesta successiva. |
+
+Le sessioni, i profili, i codici di rientro, gli appunti e i riscontri preesistenti non vengono cancellati né riscritti. Un vecchio `lettore` senza righe di accesso non conserva il precedente privilegio implicito. I dati esistenti non distinguono un lettore invitato informalmente da uno autocreato: non è possibile dedurne un'autorizzazione legittima. Un revisore da abilitare deve avere accessi espliciti, attraverso l'autorità amministrativa esistente; questa modifica non ne assegna automaticamente a nessuno.
+
+## Cambiamenti e esperienza d'uso
+
+Il server normalizza i percorsi prima di autorizzarli e protegge anche gli alias di maiuscole, encoding e filesystem. Le tavole sono associate al capitolo dichiarato nell'indice. I file non previsti non diventano pubblici per il solo fatto di trovarsi nella cartella. Le risposte private usano `Cache-Control: no-store`.
+
+La route Vercel manda `/manuale/…` alla funzione prima del fallback statico. Il publisher elimina dal solo output generato le cartelle private `manuale` e `figures`, comprese varianti del nome e residui precedenti, poi copia esclusivamente copertina, indice e CSS. I sorgenti del libro restano disponibili alla funzione per le letture autorizzate.
+
+Un 403 nel lettore offre accesso all'account, anteprime e ritorno all'indice, con focus sulla spiegazione. Una navigazione diretta al PDF restituisce una pagina HTML comprensibile. Il footer non usa più `download`, che avrebbe potuto scaricare anche l'HTML del 403. La pagina di orientamento dichiara il confine dei diritti. La prova pubblica guidata rimane visibile; il passaggio a una nuova esercitazione salvata richiede C2 e non promette più un'autorizzazione derivante dalla creazione del quaderno.
+
+## Verifica
+
+Il backend è quello composto reale (`multidiscipline.web.Handler`) su loopback, con SQLite e account sintetici eliminati al termine. Non sono stati usati account di studenti, pagamenti, database live o chiamate modello.
+
+- Suite finale Python: **60 eseguiti, 59 PASS, 1 skip**. Lo skip è il controllo dei font Linux perché Fontconfig non è disponibile sul Mac; non è riportato come PASS. Comprende 13 nuovi test sul confine, la regressione degli alias delle figure, account/acquisti, isolamento del diario, risorse multidisciplina, edizioni, confezionamento hosted e distribuzione dei PDF autorizzati.
+- Contratto HTTP/consenso/biblioteca MCP della disciplina installata: **1 PASS**, con il protocollo esistente invariato.
+- Chromium mobile 390×844: **9 controlli PASS**, nessun errore pagina. Copre spiegazione/focus del 403, link, indice pubblico, PDF diretto, tavola C1 realmente decodificata con accesso esplicito, C2 negato e CTA pubblica coerente.
+- `git diff --check` e controlli sintattici Node dei tre file JS modificati: PASS.
+
+Il primo controllo browser si fermava perché verificava la decodifica dell'immagine immediatamente dopo la comparsa del contenitore. Il rapporto fallito resta conservato; il test attuale attende `img.decode()` e fallisce se l'immagine non si carica. Non è stato modificato il codice della tavola per ottenere il risultato.
+
+Quattro fixture pregresse usavano il ruolo `lettore` come scorciatoia per abilitare corsi interi. Ora creano accessi espliciti nel database temporaneo; gli assert su punteggi, edizioni, privacy, revoca e isolamento restano invariati. Il primo passaggio d'impatto e l'errore successivo di dipendenza AJV mancante sono conservati come limiti della preparazione. Le dipendenze già installate sono state riutilizzate senza seconda copia, verificando le versioni AJV 8.20.0 e MCP SDK 1.32.2 contro il lockfile.
+
+## Limiti e seguito
+
+Queste prove non equivalgono a una verifica del deployment live. Prima di dichiarare chiuso il problema servono la promozione della versione revisionata e richieste anonime effettive a PDF/capitoli/tavole/alias, oltre a copertina e indice. Le vecchie URL immutabili di deployment e gli eventuali contenuti già scaricati non vengono rimossi da questa patch: vanno considerati separatamente nella chiusura dell'esposizione. Non sono state modificate le impostazioni SSO globali.
+
+La modifica cambia il fingerprint del runtime. Le prove corpus storiche non vengono rietichettate: il coordinatore e l'agente contenuti preparano una raccolta sul tree integrato con i sei esempi corretti. Questo lavoro non rinnova approvazioni scientifiche del libro, non modifica i contenuti dei sei corsi e non attribuisce risultati al futuro runtime prima della verifica.
+
+Per il disco quasi pieno è stato alleggerito soltanto il worktree di questa correzione, inizialmente clean: `editorial/` e `distribuzione/` esclusi tramite sparse-checkout locale. Nessun dato utente rimosso; spazio libero verificato da circa 393 MiB a 1,4 GiB. La build negativa usa un piccolo albero sintetico e controlla che i sorgenti restino identici.

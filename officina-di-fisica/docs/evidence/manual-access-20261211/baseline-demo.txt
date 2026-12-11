@@ -1,0 +1,35 @@
+test_public_demo_keeps_notebook_and_samples_without_complete_access (tests.test_manual_access.ManualAccess.test_public_demo_keeps_notebook_and_samples_without_complete_access) ... FAIL
+test_review_join_resume_and_existing_sessions_are_identity_not_entitlement (tests.test_manual_access.ManualAccess.test_review_join_resume_and_existing_sessions_are_identity_not_entitlement) ... FAIL
+test_published_discipline_uses_explicit_grants_for_public_readers (tests.test_manual_access.ManualAccess.test_published_discipline_uses_explicit_grants_for_public_readers) ... FAIL
+
+======================================================================
+FAIL: test_public_demo_keeps_notebook_and_samples_without_complete_access (tests.test_manual_access.ManualAccess.test_public_demo_keeps_notebook_and_samples_without_complete_access)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/backend-access-20261211/officina-di-fisica/tests/test_manual_access.py", line 146, in test_public_demo_keeps_notebook_and_samples_without_complete_access
+    self.assertFalse(any(c["owned"] for c in state["courses"]))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: True is not false
+
+======================================================================
+FAIL: test_review_join_resume_and_existing_sessions_are_identity_not_entitlement (tests.test_manual_access.ManualAccess.test_review_join_resume_and_existing_sessions_are_identity_not_entitlement)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/backend-access-20261211/officina-di-fisica/tests/test_manual_access.py", line 158, in test_review_join_resume_and_existing_sessions_are_identity_not_entitlement
+    self.assertEqual(self.raw("/manuale/fisica-per-medicina.pdf", reviewer)[0], 403)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 200 != 403
+
+======================================================================
+FAIL: test_published_discipline_uses_explicit_grants_for_public_readers (tests.test_manual_access.ManualAccess.test_published_discipline_uses_explicit_grants_for_public_readers)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/backend-access-20261211/officina-di-fisica/tests/test_manual_access.py", line 191, in test_published_discipline_uses_explicit_grants_for_public_readers
+    self.assertFalse(can_study(pack, "C1", reader, "verifica", set(), False))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: True is not false
+
+----------------------------------------------------------------------
+Ran 3 tests in 2.093s
+
+FAILED (failures=3)

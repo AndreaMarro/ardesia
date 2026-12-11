@@ -1,0 +1,48 @@
+{
+  "observed_at": "2026-12-11T01:11:40.529Z",
+  "environment": "local composed backend with disposable SQLite and synthetic explicit C1 grant",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "checks": [
+    {
+      "name": "Guest reader shows access explanation and three useful links",
+      "passed": true
+    },
+    {
+      "name": "Guest explanation receives keyboard focus",
+      "passed": true
+    },
+    {
+      "name": "Guest reader has no full-PDF fallback in its error content",
+      "passed": true
+    },
+    {
+      "name": "Guest can return to the real public index",
+      "passed": true
+    },
+    {
+      "name": "Direct PDF navigation receives useful HTML403",
+      "passed": true
+    },
+    {
+      "name": "An explicitly authorized C1 reader opens the real C1 plate",
+      "passed": true
+    },
+    {
+      "name": "C1 authorization does not open C2",
+      "passed": true
+    },
+    {
+      "name": "Public continuation explains that new saved practice requires C2",
+      "passed": true
+    },
+    {
+      "name": "No uncaught page errors",
+      "passed": true
+    }
+  ],
+  "pageErrors": [],
+  "status": "PASS"
+}
