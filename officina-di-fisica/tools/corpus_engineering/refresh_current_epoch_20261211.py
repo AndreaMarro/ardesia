@@ -165,7 +165,16 @@ def regenerate_science_and_closures():
             report = module.report(sources, package, binding_rows)
         else:
             report = module.report(sources)
-        assert_activity_identity(report['records'], set(spec['activityIds']), sources, candidates, bindings)
+        try:
+            assert_activity_identity(report['records'], set(spec['activityIds']), sources, candidates, bindings)
+        except ValueError:
+            # Keep the refused report as a failed diagnostic, never as its
+            # canonical scientific report or a reason to close a withdrawal.
+            save(CURRENT + '/failed-diagnostics/' + spec['id'] + '.json', encoded(report))
+            print(canonical({'refusedBatch': spec['id'], 'records': [
+                {'id': r['id'], 'ok': r.get('ok'), 'errors': r.get('errors')}
+                for r in report['records']]}), flush=True)
+            raise
         if any(r['ok'] is not True for r in report['records']):
             raise ValueError('A current independent scientific report is not positive: ' + spec['id'])
         if report['verifierSha256'] != sha(Path(module.__file__).read_bytes()) or require_runtime() != before:
@@ -223,10 +232,12 @@ def regenerate_integrations(registry):
     for index, name in enumerate(names, 1):
         # Published content digests changed with the six explanations; replay
         # the original disposable import rather than substituting those digests.
+        preserve('editorial/reviews/' + name + '-integration.json', name + '-integration.json')
         result = exercise(name)
         save('editorial/reviews/' + name + '-integration.json', encoded(result))
         if index % 20 == 0:
             print('Original disposable integrations:', index, '/', len(names), flush=True)
+    preserve('editorial/reviews/registry-coexistence.json', 'registry-coexistence.json')
     save('editorial/reviews/registry-coexistence.json', encoded(exercise_registry()))
 
 
