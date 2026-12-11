@@ -1,0 +1,37 @@
+{
+  "recordedAt": "2026-12-11T04:37:06.563424+00:00",
+  "preparedParent": "db80c8bc8423b295b6a2e90ac8f525633040713f",
+  "runtimeSha256": "2b0a5b1a2693d60846174d8c99eb2f65fa01a7be5aa3ac9bc49248ce4a491462",
+  "destination": "editorial/reviews/current/2b0a5b1a2693d60846174d8c99eb2f65fa01a7be5aa3ac9bc49248ce4a491462/observations",
+  "approvedCodeSha256": {
+    ".github/workflows/cric-diary-deposit-observations-20261211.yml": "c7dd1577bd05261bcbc6add0c044b774844ce2ba7f02a6af923873ed84e990e0",
+    "officina-di-fisica/tools/corpus_engineering/deposit_diary_observations_20261211.py": "6cfc9d00387ca3908ba85f0a6b1a49e5efbe54c2fe7ecf2f2b8a5f8b32e01829"
+  },
+  "artifacts": [
+    {
+      "kind": "protocols",
+      "artifactId": 16487820424,
+      "runId": 48713463112,
+      "producerCommit": "51814019429f034dde54538a27ac2465396ad586",
+      "producerWorkflow": ".github/workflows/cric-diary-observations-20261211.yml",
+      "archiveBytes": 54256305,
+      "archiveSha256": "b54209a6617790412198949bfdc2485a97092e97a25ce5173435cad069171a33",
+      "collectionSha256": "ddc3ac6f5e316c1c9ccba0d986b100cabe4e5dff7d9459db94132d3a38936984"
+    },
+    {
+      "kind": "layout",
+      "artifactId": 16486961451,
+      "runId": 48713463112,
+      "producerCommit": "51814019429f034dde54538a27ac2465396ad586",
+      "producerWorkflow": ".github/workflows/cric-diary-observations-20261211.yml",
+      "archiveBytes": 15335490,
+      "archiveSha256": "062ec024f2d405f825254cb210f9cb7fec584f844479bcda9dd45cb362163f82",
+      "collectionSha256": "15e137106c0f15dfd775315ddb9a99c1c845636e422dd4b5f4d7c39fa6365410"
+    }
+  ],
+  "authorization": "Continuation of existing PR416 by its designated sole writer. Deposit only completed genuinely captured H2b observation bytes. Ordinary non-force push to the same PR; no merge or deployment.",
+  "independentInspection": "Both ZIPs downloaded independently, SHA256 and all original file pins checked, all members inspected through unchanged size/path/account-data bounds before this activation.",
+  "scientificApproval": false,
+  "humanApproval": "NOT_RUN",
+  "publicationAction": "NONE"
+}
