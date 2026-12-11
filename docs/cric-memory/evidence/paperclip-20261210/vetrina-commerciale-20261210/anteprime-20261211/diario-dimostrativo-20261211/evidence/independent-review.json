@@ -1,0 +1,100 @@
+{
+  "schema": "cric.diary-demo-independent-review/v1",
+  "recordedAt": "2026-12-11T05:32:44.436624+01:00",
+  "reviewer": "/root/runtime_reconstruction",
+  "status": "REVIEWED_NO_BLOCKING_FINDINGS",
+  "scope": "Read-only review of final HTML, retained baseline, two actual browser screenshots, browser report and verification script; no product edit and no repeated browser run.",
+  "artifact": {
+    "baselineDiarySHA256": "03703c721fb2e6326f30774ed8fdd59607d29601bb853103281627b437599d3a",
+    "finalDiarySHA256": "534a9ccc5239847bd2372d1d2d166f285f855d975b7d379a3aa105969389c450",
+    "finalHomeSHA256": "8a558d3697ea225a236a2ca6319a56708b59a343007df5d2f7683ce4a7511763",
+    "manifestSHA256": "c65f59162bb16ae746432ce779b457831201fb7e6c6a5107a8f11352630ce81f",
+    "manifestStatusAtReview": "LOCAL_VERIFIED_NOT_DEPLOYED",
+    "manifestFileCount": 27,
+    "manifestChangedFiles": [
+      "diario/index.html",
+      "index.html",
+      "media/diario-desktop.webp",
+      "media/diario-mobile.webp"
+    ],
+    "dossier": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-dimostrativo-20261211"
+  },
+  "directSourceObservations": {
+    "assumptionsByteIdenticalToBaseline": true,
+    "preservedAssumptions": [
+      "incompressible liquid",
+      "steady flow",
+      "junction without leaks"
+    ],
+    "workedSolutionByteIdenticalToBaseline": true,
+    "fourDatesPreserved": [
+      "2026-12-02",
+      "2026-12-04",
+      "2026-12-06",
+      "2026-12-09"
+    ],
+    "newCardConversion": "840 mL/min = 14 mL/s.",
+    "newCardBalance": "36 mL/s − 14 mL/s = 22 mL/s.",
+    "homeCaption": "Il diario dimostrativo, con quattro tentativi inventati.",
+    "noForms": true,
+    "uniqueIds": true,
+    "helpLimit": "No registered help is an observation in the demo; external help is explicitly not excluded.",
+    "sameProblemLimit": "The fourth attempt repeats the same problem after three days, and no success is inferred from that date alone.",
+    "transferLimit": "The page explicitly says repetition of the same problem alone does not demonstrate solving a different problem.",
+    "otherProblemDestination": "The pressure example is described as a different problem; its outcome is not recorded on the diary page.",
+    "inventedData": "Explicit in metadata, introductory text, figure label and note after the figure."
+  },
+  "directVisualObservations": [
+    {
+      "file": "browser-final/figure-320.png",
+      "sha256": "bae8b23f7bfac1937b3ed4d150317c1b0be93e1fc4a935f9b1b88334b9d65f89",
+      "displayedAndRead": true,
+      "observation": "Single-column chronological reading. All four dates, headings, explanations, units and final help boundary are readable; no text is visibly clipped or overlaps. The invented-data label is visible."
+    },
+    {
+      "file": "browser-final/figure-1440.png",
+      "sha256": "1ae6acd381cf1d68c618be8714db22456515fb4e2ca86ce57f43ab1c4508d9d2",
+      "displayedAndRead": true,
+      "observation": "Two-column, row-major chronology: 2 and 4 December above 6 and 9 December. All four complete cards and the final help boundary are readable. The date and text labels communicate state without relying on the border colors."
+    }
+  ],
+  "reviewedExistingBrowserEvidence": {
+    "report": "browser-final/report.json",
+    "sha256": "2914ffb75a72403494ec2f0690af9342d9d5808dd79832c56f73340b6bad85d2",
+    "sourceSHA256MatchesReviewedHTML": true,
+    "startedAt": "2026-12-11T04:28:17.925Z",
+    "finishedAt": "2026-12-11T04:28:34.073Z",
+    "summary": {
+      "passed": 19,
+      "failed": 0,
+      "notRun": 0
+    },
+    "coverage": "Chromium widths 1440/768/390/320; WebKit and Firefox widths 1440/320; no-JavaScript Chromium widths 320/1440; physical assumptions and arithmetic.",
+    "keyboardScope": "The inspected script programmatically focuses the pressure-example anchor and activates it with Enter in all eight browser/width combinations. This is not a full Tab-order or assistive-technology audit.",
+    "noJavascriptScope": "The existing report verifies four timeline items, visible boundary and worked calculation with JavaScript disabled.",
+    "initialFailureRetained": {
+      "summary": {
+        "passed": 11,
+        "failed": 8,
+        "notRun": 0
+      },
+      "observedFailure": "All eight failures asserted the new destination while the current URL was still /diario/.",
+      "currentScript": "Uses waitForURL alongside keyboard/click navigation and retains the exact destination assertions.",
+      "inference": "The failure messages are consistent with the reported navigation race; no assertion was removed in the inspected final script."
+    },
+    "independence": "The reviewer inspected this report and its script but did not execute a second browser suite."
+  },
+  "resolvedFindings": [
+    "UNITS-1",
+    "UNITS-2",
+    "PROVENANCE-1"
+  ],
+  "openFindings": [],
+  "limits": [
+    "The two directly reviewed images are cropped figure screenshots, not full-page screenshots.",
+    "No physical devices, human assistive-technology use or complete sequential keyboard traversal were reviewed.",
+    "The figures are public HTML demonstrations, not authenticated personal-notebook records.",
+    "This review establishes no learner autonomy, retention, transfer, learning gain or adaptive effectiveness.",
+    "No production deployment, authenticated account, live database or private learner record was accessed in this review."
+  ]
+}
