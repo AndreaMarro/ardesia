@@ -1,0 +1,77 @@
+{
+  "recordedAt": "2026-12-11T03:03:49.870695+01:00",
+  "runtimeSha256": "37f764f190399e4e1ce814528a948b1d164cad3d9f378d5850363a5c736e2aad",
+  "independentReview": {
+    "reviewer": "Astra / landing_implementation",
+    "receivedAt": "2026-12-11T02:56:33.247921+01:00",
+    "scope": "Six existing screenshots at 320px; no new browser execution; no corpus-wide claim",
+    "images": [
+      {
+        "path": "048/SIM-C1-L006-02-narrow-false-1.png",
+        "sha256": "c2bb0104aa33203a321ddb476a7fe41baf4ed91de77853adc3bc4ddba98b9ac6",
+        "finding": "No collisions observed"
+      },
+      {
+        "path": "048/SIM-C1-L007-02-narrow-true-0.png",
+        "sha256": "2772525086031770ae3828f226984a913bb1c554afed519f3a531916db5be83c",
+        "finding": "Readability issue: intervallo wraps as intervall / o at 320px"
+      },
+      {
+        "path": "049/SIM-C1-L010-02-narrow-false-90.png",
+        "sha256": "cc306b1f56d7de1514c38454b639bad2b1ec66b95250c84195fa38a766c96855",
+        "finding": "No collisions observed"
+      },
+      {
+        "path": "049/SIM-C1-L010-05-narrow-true-4.png",
+        "sha256": "f193f9f0ee960a99c8cd0c1fb55c53ea3e872408ed5049ac579ab4cf08b9a488",
+        "finding": "No collisions observed"
+      },
+      {
+        "path": "revisions/SIM-C1-L002-04-320-native-reading.png",
+        "sha256": "f354f294726e38297dc4fdd1c8d6c569049f382c8616bf1f76192ba86aacbcf1",
+        "finding": "No clipped formula; small three-panel illustration has adjacent explanatory text"
+      },
+      {
+        "path": "revisions/SIM-C1-L005-05-320-fallback-bench.png",
+        "sha256": "eb4f572ccd401c32e3052a7b28baa6ed2dfcd9e12bc30eac06e9320263f4e3c3",
+        "finding": "Readability issue: focus outline of Legenda e gesti meets first legend line"
+      }
+    ]
+  },
+  "directReview": {
+    "reviewer": "Astra / content_audit",
+    "observedAt": "2026-12-11T02:56:33.247921+01:00",
+    "scope": "Four existing screenshots only; numerical and geometric assertions are separately recorded by the producer",
+    "images": [
+      {
+        "path": "grouped/SIM-C1-L008-01-320-native-x5-tnull.png",
+        "sha256": "7e036e37899708dd08c52357fcecd6eb056f011491e752b6f9a6fe5de0f714bd",
+        "finding": "The scene remains within the image. Native text Due estremi alla stessa quota overlaps the first endpoint/path start; this was also disclosed in the previous visual review. The arrow-tip oracle does not cover path endpoints."
+      },
+      {
+        "path": "grouped/SIM-C1-L007-01-320-native-x120-tnull.png",
+        "sha256": "abdf584c557a4e3db12b3460d0adea59068d1b149e19e1692de935236dc0c98d",
+        "finding": "Scene and x/y labels remain within image"
+      },
+      {
+        "path": "normal/draft-140-v2-320-native-75-stage.png",
+        "sha256": "dfb22d402796d6a50760c189598714fa116293fe7b8308d569e10eaac14375f9",
+        "finding": "Steep plane, mass and force arrows visible inside scene"
+      },
+      {
+        "path": "normal/draft-140-v2-320-fallback-75-instrument.png",
+        "sha256": "41b2b40901029d490a7cefabe207be476a58ec398555602a6621fcbb549fbd7d",
+        "finding": "Controls, explanation, legend and numerical readings fit at 320px; no clipped text seen"
+      }
+    ]
+  },
+  "status": "SCOPED_REVIEW_WITH_TWO_READABILITY_FOLLOWUPS",
+  "followup": "Do not change the frozen runtime during acceptance reproduction. Fix and recapture the two narrow-layout issues in a subsequent scoped change. No numerical defect observed in this visual sample.",
+  "scientificApproval": false,
+  "acceptanceRenewed": false,
+  "knownLimitations": [
+    "320px undefined-average wording wraps intervallo across lines",
+    "320px focus outline meets the first legend line",
+    "Native L008-01 x=5 text overlaps the initial path endpoint; outside the bounded arrow-tip oracle"
+  ]
+}

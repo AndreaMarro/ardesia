@@ -1,0 +1,68 @@
+{
+  "observedAt": "2026-12-11T03:33:58.333776+01:00",
+  "runId": 48698791185,
+  "head": "4fcfe54d89be75e5b5294ebbbba83fb2e0e3dba1",
+  "artifactId": 16480146227,
+  "artifactSha256": "c01fa89476f236ab4b88179cca050ae76d697c7a43ed8e7e47775e1944e56465",
+  "status": "NINE_FRESH_REPORTS_POSITIVE_LEDGER_SERIALIZATION_REFUSED",
+  "freshReports": [
+    {
+      "batch": "bench-fields-optics-036",
+      "acceptedCount": 5,
+      "fileSha256": "fa2139ab51e01f900f58e259a5acc5613c3d23d8234bfc4f98f56f11cd77a66b"
+    },
+    {
+      "batch": "bench-mechanics-fluids-035",
+      "acceptedCount": 5,
+      "fileSha256": "bd6e040d3bb69a59a0fea07065e654571c76a40e09744751860cb787f0e39d96"
+    },
+    {
+      "batch": "experiments-accelerated-040",
+      "acceptedCount": 4,
+      "fileSha256": "01b93482e7fcb890e53c35a106b8b95c68db98629ebd62a56784e527242f6ad2"
+    },
+    {
+      "batch": "experiments-energy-momentum-corrected-049",
+      "acceptedCount": 10,
+      "fileSha256": "123c44579883889d97e9ed2c437a95fd8d3b1b859c3573cc5f09d4c222a285ea"
+    },
+    {
+      "batch": "experiments-force-work-corrected-048",
+      "acceptedCount": 6,
+      "fileSha256": "1cdd68cc37198d7d20a17dc42a78076210398d9d5085e17aea43ee88d5808498"
+    },
+    {
+      "batch": "experiments-forces-revision-140",
+      "acceptedCount": 6,
+      "fileSha256": "2dc1409be9b8b9f621756ffa4d9d6fd08637e50c9b381eaa67e80a7845f5fd59"
+    },
+    {
+      "batch": "experiments-foundations-revision-118",
+      "acceptedCount": 6,
+      "fileSha256": "2d57764fdae02ef99bc30ada61b0a83c27854f0e5a698d2e000f6461cfdf67cd"
+    },
+    {
+      "batch": "experiments-kinematics-039",
+      "acceptedCount": 6,
+      "fileSha256": "9180b7e92b72224f5d34f934d5075cb0109e5458ff2a478ca22efa923be58ac3"
+    },
+    {
+      "batch": "experiments-vectors-revision-119",
+      "acceptedCount": 4,
+      "fileSha256": "10df7cc666cc5f5f8cd63be1999b05ab25d0f670df5416e381ddbb845864b54f"
+    }
+  ],
+  "acceptedRecords": 52,
+  "nativeFailure": "'2026-12-11T02:32:30.484344+00:00' does not match 'Z$'",
+  "minimalFix": "Serialize the identical UTC instant with the required Z suffix. No schema/identity/physics assertion changed.",
+  "localSchemaCounterprobe": {
+    "before": "FAIL",
+    "afterZRepresentation": "PASS",
+    "closureCount": 6,
+    "UTCInstantsUnchanged": true
+  },
+  "currentRemoteLedgerChanged": false,
+  "acceptanceComplete": false,
+  "humanApproval": "NOT_RUN",
+  "publicationAction": "NONE"
+}

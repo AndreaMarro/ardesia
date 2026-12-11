@@ -74,6 +74,8 @@ jobs:
           xvfb-run -a node tests/browser-diario.mjs
           ASTRA_SHOTS=var/arch/browser/studente xvfb-run -a node tests/browser-studente.mjs
           ASTRA_SHOTS=var/arch/browser/external-reports xvfb-run -a node tests/browser-external-reports.mjs
+          ASTRA_EVIDENCE=var/arch/browser/authorized-publication/chromium xvfb-run -a node tests/browser-private-publication.mjs chromium --webgl
+          ASTRA_EVIDENCE=var/arch/browser/authorized-publication/webkit xvfb-run -a node tests/browser-private-publication.mjs webkit --senza-webgl
           xvfb-run -a node tests/browser-ritmo.mjs
           xvfb-run -a node tests/browser-lettore.mjs
           xvfb-run -a node tests/browser-edizione-c4.mjs

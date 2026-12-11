@@ -1,0 +1,36 @@
+name: Cric explicit evidence deposit 2026-12-11
+
+on:
+  push:
+    branches: ['fix/cric-runtime-evidence-20261211']
+    paths:
+      - 'officina-di-fisica/docs/evidence/content-quality-20261211/deposit-activation.json'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cric-evidence-deposit-20261211
+  cancel-in-progress: false
+
+jobs:
+  deposit:
+    if: github.repository == 'AndreaMarro/ardesia' && github.ref == 'refs/heads/fix/cric-runtime-evidence-20261211'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+          sparse-checkout: |
+            officina-di-fisica
+            .github
+      - name: Deposit only the explicitly pinned producer data
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ACTIVATION_PARENT: ${{ github.event.before }}
+        run: python3 officina-di-fisica/tools/corpus_engineering/deposit_observations_20261211.py

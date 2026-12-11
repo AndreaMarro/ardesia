@@ -1,0 +1,109 @@
+name: Cric current epoch candidate 2026-12-11
+
+on:
+  push:
+    branches: ['fix/cric-runtime-evidence-20261211']
+    paths:
+      - 'officina-di-fisica/docs/evidence/content-quality-20261211/epoch-generation-request.json'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cric-current-epoch-candidate-20261211
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    if: github.repository == 'AndreaMarro/ardesia'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    permissions:
+      contents: read
+      actions: read
+    defaults:
+      run:
+        working-directory: officina-di-fisica
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+          sparse-checkout: |
+            officina-di-fisica
+            .github
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: '22'
+      - name: Fetch immutable inputs and install existing test dependencies
+        run: |
+          git fetch --depth=1 --filter=blob:none origin b9e34a00a3c29579478288dffd38ece37608d207
+          git fetch --depth=1 --filter=blob:none origin d5963c823bc063d060b67feb3fd9c380a35e6d83
+          git fetch --depth=1 --filter=blob:none origin 1351da1aab8c2a557db37dcc406c89f52f7bf475
+          git fetch --depth=1 --filter=blob:none origin 5cfbdcb055ba3ba136f97fb56e997f06e6cf3605
+          git fetch --depth=1 --filter=blob:none origin 5d1dc8dc7b601aef959d10d564c75462be74708d
+          git fetch --depth=1 --filter=blob:none origin 493df796527bdb31b71f223343384656258e8e3a
+          git fetch --depth=1 --filter=blob:none origin da2d1ad10542c0d5054650aa8a8e6c46d9ca4f1b
+          python3 -m venv var/corpus-venv
+          var/corpus-venv/bin/pip install -r tools/corpus_engineering/requirements.txt
+          npm ci --no-audit --no-fund
+          var/corpus-venv/bin/python -m tools.corpus_engineering.git_provenance --fetch-missing
+          printf '%s\n' "$PWD/var/corpus-venv/bin" >> "$GITHUB_PATH"
+      - name: Verify the exact candidate inputs
+        run: |
+          python3 - <<'PYCODE'
+          import hashlib, json, subprocess, os
+          from pathlib import Path
+          from tools.corpus_engineering.runtime_fingerprint import runtime_fingerprint
+          request = json.loads(Path('docs/evidence/content-quality-20261211/epoch-generation-request.json').read_bytes())
+          if subprocess.check_output(['git', 'rev-parse', 'HEAD^'], text=True).strip() != request['preparedParent']:
+              raise ValueError('Candidate parent changed')
+          for name, pin in request['files'].items():
+              if hashlib.sha256(Path('../' + name).read_bytes()).hexdigest() != pin:
+                  raise ValueError('Explicit candidate input changed: ' + name)
+          if runtime_fingerprint(Path('.'))['sha256'] != request['runtimeSha256']:
+              raise ValueError('Candidate runtime differs from actual observations')
+          with open(os.environ['GITHUB_ENV'], 'a') as output:
+              output.write('CRIC_COMPLETE_EPOCH=' + ('1' if request.get('completion') else '0') + '\n')
+          PYCODE
+      - name: Run original scientific comparators and disposable integrations
+        run: python3 -m tools.corpus_engineering.refresh_current_epoch_20261211
+      - name: Run current counterprobes and actual historical fixture tests
+        if: env.CRIC_COMPLETE_EPOCH != '1'
+        run: |
+          python3 -m tools.corpus_engineering.run_tests \
+            test_current_epoch_20261211 \
+            test_bench_mechanics_fluids_review \
+            test_bench_mechanics_fluids_current_replay \
+            test_bench_fields_optics_review \
+            test_experiments_kinematics_review \
+            test_experiments_accelerated_review \
+            test_experiments_c1_corrected_048_049_review \
+            test_experiments_revisions_review \
+            test_examples_cross_domain_review \
+            test_normal_visibility_140_review \
+            test_release_science.InstalledPressureVisibility \
+            test_release_science.ReleaseAcceptance
+      - name: Complete original preview reuse, checkpoint and full native gates
+        if: env.CRIC_COMPLETE_EPOCH == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -m tools.corpus_engineering.complete_current_epoch_20261211
+      - name: Retain the validated candidate release separately
+        if: success() && env.CRIC_COMPLETE_EPOCH == '1'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: cric-integrated-release-candidate-${{ github.sha }}
+          path: |
+            officina-di-fisica/var/current-epoch-release.zip
+            officina-di-fisica/var/current-epoch-release-receipt.json
+          retention-days: 14
+      - name: Retain the candidate for independent inspection
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: cric-current-epoch-candidate-${{ github.sha }}
+          include-hidden-files: true
+          path: officina-di-fisica/var/current-epoch-output/
+          if-no-files-found: warn
+          retention-days: 14

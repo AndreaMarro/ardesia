@@ -1,3 +1,4 @@
+import {grantTestAccess} from './grant-test-access.mjs';
 // Import a discipline, publish it, then use the same student interface as the physics courses.
 import assert from 'node:assert/strict';
 import {spawn, spawnSync} from 'node:child_process';
@@ -125,6 +126,7 @@ async function learner(browser, profile) {
   const anonymous=await page.request.get(url+'api/v1/courses/GEO/learning-path');
   assert.equal(anonymous.status(),401);
   await post(page,'demo',{});
+  await grantTestAccess(page.request, url, storage, ['C6', 'GEO']);
   const denied=await page.request.post(url+'api/author/scaffold',{headers:auth,data:{commit:false}});
   assert.equal(denied.status(),403);
   const contract=await (await page.request.get(url+'api/v1/schemas/pathway-v1.schema.json')).json();
@@ -136,7 +138,7 @@ async function learner(browser, profile) {
   const toggle=page.locator('[data-learning-path] summary');
   await toggle.focus();await page.keyboard.press('Enter');
   await page.getByRole('link',{name:'Apri la lezione',exact:true}).waitFor();
-  assert.ok(await page.getByText(/Famiglie di problemi tentate senza aiuto/).isVisible());
+  assert.ok(await page.getByText(/Casi considerati nelle prove recenti senza aiuti/).isVisible());
   await audit(page,profile+'-prerequisiti');
   if(!mobile) await shot(page,'percorso-desktop');
   await page.getByRole('link',{name:'Apri la lezione',exact:true}).click();
@@ -238,6 +240,7 @@ try {
   await audit(smoke,'desktop-riepilogo-ordine');
   await post(smoke,'logout',{});
   await post(smoke,'demo',{});
+  await grantTestAccess(smoke.request, url, storage);
   await smoke.reload();
   await go(smoke,'corso/C1','main .c1-paths');
   await audit(smoke,'desktop-orientamento-C1');

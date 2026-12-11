@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "results": [
+    {
+      "name": "Six real notebook links are visibly marked as pilot drafts; provider pages are not opened",
+      "status": "PASS"
+    },
+    {
+      "name": "Voluntary form preserves unknown aids, escapes note, strips URL secrets and gives no native credit",
+      "status": "PASS"
+    },
+    {
+      "name": "Declaration reopens after reload in the same authenticated notebook",
+      "status": "PASS"
+    },
+    {
+      "name": "Withdrawal disappears immediately and an idempotent replay cannot reactivate it",
+      "status": "PASS"
+    },
+    {
+      "name": "Logout removes the private report view and denies the endpoint",
+      "status": "PASS"
+    }
+  ],
+  "pageErrors": [],
+  "browser": "158.0.8127.108",
+  "viewports": [
+    390,
+    320
+  ],
+  "synthetic": true,
+  "limitations": [
+    "Only the added voluntary-report flow",
+    "No provider login or provider data imported",
+    "No human acceptance",
+    "No real student outcome"
+  ]
+}

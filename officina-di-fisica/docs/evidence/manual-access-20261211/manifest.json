@@ -1,0 +1,133 @@
+{
+  "observedAt": "2026-12-11T02:13:27+01:00",
+  "baseCommit": "b9e34a00a3c29579478288dffd38ece37608d207",
+  "codeCommit": "10ae7ac87f1d654e25e9249f94b823b4dbd2d670",
+  "branch": "fix/manual-access-20261211",
+  "files": [
+    {
+      "path": "officina-di-fisica/multidiscipline/editions.py",
+      "sha256": "1c32ceb28546c5fd6a34f3782491f9bee91ff0b8ac11324b4b30475f887c8a01"
+    },
+    {
+      "path": "officina-di-fisica/server/manual_assets.py",
+      "sha256": "9dae4a48c1ddb38b14321c51eece719d4550d06c53cba4636b924b5de359ea2e"
+    },
+    {
+      "path": "officina-di-fisica/server/store.py",
+      "sha256": "6b276d1f395eec9bae893727b9a96da244f531fd6fcd9a4d1ef73973fb1d9b47"
+    },
+    {
+      "path": "officina-di-fisica/server/web.py",
+      "sha256": "5112d9b2f82590fb0f1112d6a1383d06a1e7a54ea7dad5bf1305033fa2e01e16"
+    },
+    {
+      "path": "officina-di-fisica/static/js/account.js",
+      "sha256": "f48e21ef44498964fb1f59c4b240ba4f40e5577eeff881712bac29cbbae255fa"
+    },
+    {
+      "path": "officina-di-fisica/static/js/manuale.js",
+      "sha256": "abdc3ae427fecaa9311c55f1747124eec1b61c475748afc104f4d64829490cdf"
+    },
+    {
+      "path": "officina-di-fisica/static/js/studente.js",
+      "sha256": "1c4a0e5ae7ba79952400bb082676e3cd643552d94112f161cb4534c877eee808"
+    },
+    {
+      "path": "officina-di-fisica/static/manuale.html",
+      "sha256": "3084bdcc9a1ed07ca0c0acdd4e62a439fad4cf3aa8398fb45b9b3ae77ed1229e"
+    },
+    {
+      "path": "officina-di-fisica/tests/test_c4_editions.py",
+      "sha256": "193e10d4695c13aa877e63965e0c17b057efab732c1155dddc8ec69bf6e5875f"
+    },
+    {
+      "path": "officina-di-fisica/tests/test_edizioni_catalogo.py",
+      "sha256": "58926b2c733c9b7b2475cce4d0c4f817dc2b081f11a4d0476b23fc19ffd577e2"
+    },
+    {
+      "path": "officina-di-fisica/tests/test_manual_access.py",
+      "sha256": "508edafb509488caa59f42c930c8c2f9e77d17f4f8b533fc096c24fc4b2bfe92"
+    },
+    {
+      "path": "officina-di-fisica/tests/test_resource_cases.py",
+      "sha256": "dfd4fc69f0c0a78013b6a7a27839d3cd175948bc517091a09a74971856f13bdd"
+    },
+    {
+      "path": "officina-di-fisica/tests/test_workflows.py",
+      "sha256": "4cd3809c57ec5216ea4812c7abdbedbd44fba38eb8bf6dd313e5cbbcbf5119c4"
+    },
+    {
+      "path": "officina-di-fisica/tools/pubblica_statici.py",
+      "sha256": "717b99ea786141ad4042c03aa29bc295ac0db931b9590e3668a1f3958ab704c4"
+    },
+    {
+      "path": "officina-di-fisica/vercel.json",
+      "sha256": "71eba84d897c65f9ee32dba7a272a19cfd24a259120e1b74650e039d81578e87"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "baseline-static.txt",
+      "sha256": "6a212f19859c723a79fee372582af84cdb2ecd2b95bd146b21b6db87fc4073f0"
+    },
+    {
+      "path": "baseline-demo.txt",
+      "sha256": "d4556f22ab2c68c7bb2de394e007750053f8973d76a7e96cdbd8a4e1aeb84135"
+    },
+    {
+      "path": "python-final.txt",
+      "sha256": "cb682f3e8a83067be1d38855c480d34132807c72a617d08a6b360128ac6eba62"
+    },
+    {
+      "path": "discipline-http.txt",
+      "sha256": "5fd0e81d0e7b8cc9c4541e4ebcf1b75c5a9a996c849a4817d0393417ab41c2d4"
+    },
+    {
+      "path": "browser-first.json",
+      "sha256": "11880d1715adb18e964cf05459e69414b1e57717f204d8f64f9070ce37910e76"
+    },
+    {
+      "path": "browser-result.json",
+      "sha256": "18460d8844cb7875724e91a6f7efa0b063a360d8b5b84e2bf77d2bcd03566dff"
+    },
+    {
+      "path": "guest-reader.png",
+      "sha256": "1e1d459e3db7a99c1e3d460046d8229d260a57ff726746757d1182238b34b3ef"
+    },
+    {
+      "path": "browser_manual_access.mjs",
+      "sha256": "2485d7b4f8f55b124f015ddb194de248c5074496a5b058f721c8f7c21ba56452"
+    },
+    {
+      "path": "run_browser_manual_access.py",
+      "sha256": "98fb7540fea7568a2a711691a5b2d9f9096d38e16cf7fa0a4fc5b15b8f1b8636"
+    }
+  ],
+  "python": {
+    "executed": 60,
+    "passed": 59,
+    "skipped": 1,
+    "skipReason": "Linux font selection requires Fontconfig, unavailable on this Mac",
+    "scope": "Backend/runtime before final orientation/footer text-only HTML change; final HTML subsequently covered by browser protocol"
+  },
+  "browser": {
+    "checks": 9,
+    "passed": 9,
+    "viewport": "390x844",
+    "pageErrors": 0
+  },
+  "disciplineHttp": {
+    "tests": 1,
+    "passed": 1
+  },
+  "productionDeployed": false,
+  "scientificCorpusAcceptanceRenewed": false,
+  "providerCalls": 0,
+  "liveAccountsOrDbUsed": false,
+  "diskMitigation": {
+    "scope": "own clean sparse worktree only, editorial and distribuzione excluded",
+    "freeBeforeApprox": "393 MiB",
+    "freeAfterApprox": "1.4 GiB"
+  },
+  "historicalReaderBoundary": "Existing reader sessions remain valid identities and retain data; course access now requires explicit access rows. No inferred legitimate review permission."
+}

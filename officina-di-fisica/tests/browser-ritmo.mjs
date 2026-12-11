@@ -1,3 +1,4 @@
+import {grantTestAccess} from './grant-test-access.mjs';
 // A delayed genuine receipt must not change the first view of the same edition in C6.
 import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
@@ -29,6 +30,7 @@ async function check(browser, base, shell, chooseStep) {
   const release = Promise.withResolvers();
   try {
     assert.ok((await ctx.request.post(base + '/api/demo', {headers:{'X-Astra-Request':'1'}, data:{}})).ok());
+    await grantTestAccess(ctx.request, base, data);
     const page = await ctx.newPage();
     await page.goto(base + shell + '#materiale/C1-E018/C1');
     const status = page.locator('.reader [data-message]');

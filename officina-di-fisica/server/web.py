@@ -27,6 +27,7 @@ from .adapters.external_report_sources import normalize_source_url
 from .adapters import reading_preferences
 from .application.pathways import learning_path
 from .application.formative import attach_formative_variant
+from .manual_assets import PUBLIC_MANUAL_FILES, access_notice, read_manual
 from .editorial.service import editorial_library
 from .adapters.engines import checkpoints, installed
 from .adapters.exam_policies import exam_policy
@@ -233,14 +234,18 @@ class Handler(BaseHTTPRequestHandler):
             # through the public presentation-file branch.
             path = "/" + posixpath.normpath(path).lstrip("/")
             parts = path.split("/")
-            if len(parts)>1 and parts[1].casefold() in {"api", "asset", "figures", "download"}:
+            if len(parts)>1 and parts[1].casefold() in {"api", "asset", "figures", "download", "manuale"}:
                 parts[1] = parts[1].casefold()
                 path = "/".join(parts)
+            if not write and path.removeprefix("/manuale/") in PUBLIC_MANUAL_FILES and path.startswith("/manuale/"):
+                body, mime, headers = read_manual(ROOT, None, None, (), parts[2:])
+                return self.response(body, mime=mime, headers=headers)
             if not write and not (
                 path.startswith("/api/")
                 or path.startswith("/asset/")
                 or path.startswith("/figures/")
                 or path.startswith("/download/")
+                or path.startswith("/manuale/")
             ):
                 require("\0" not in path, "Percorso non valido.")
                 path = path.lstrip("/") or "index.html"
@@ -252,12 +257,13 @@ class Handler(BaseHTTPRequestHandler):
                 )
                 # Filesystem aliases can differ from URL spelling on APFS/Win32
                 # (case, trailing dots/spaces). This public port must never serve
-                # a file inside the private figures tree, regardless of spelling.
-                private_figures = ROOT / "static" / "figures"
-                parent = f.parent
-                while private_figures.is_dir() and parent.is_relative_to(ROOT / "static"):
-                    require(not parent.samefile(private_figures), "Accesso al file richiesto.", 403)
-                    parent = parent.parent
+                # a file inside a protected tree, regardless of URL spelling.
+                for directory in ("figures", "manuale"):
+                    private_root = ROOT / "static" / directory
+                    parent = f.parent
+                    while private_root.is_dir() and parent.is_relative_to(ROOT / "static"):
+                        require(not parent.samefile(private_root), "Accesso al file richiesto.", 403)
+                        parent = parent.parent
                 return self.response(
                     f.read_bytes(),
                     mime=mimetypes.guess_type(f.name)[0] or "application/octet-stream",
@@ -300,6 +306,8 @@ class Handler(BaseHTTPRequestHandler):
             else:
                 self.response(result)
         except Problem as e:
+            if e.status == 403 and path.startswith("/manuale/") and "text/html" in self.headers.get("Accept", ""):
+                return self.response(access_notice(), 403, mime="text/html; charset=utf-8")
             self.response({"error": str(e)}, e.status)
         except (ValueError, TypeError, KeyError, OverflowError) as e:
             self.response({"error": "Dati non validi. " + str(e)[:140]}, 400)
@@ -528,6 +536,8 @@ class Handler(BaseHTTPRequestHandler):
                 return diary.retry(d)
             raise Problem("Metodo non disponibile.", 405)
         rows = published(db)
+        if not post and p[0] == "manuale":
+            return read_manual(ROOT, db, u, rows, p[1:])
         if not post and p[:3] == ["api", "v1", "courses"] and len(p) == 5 and p[4] == "learning-path":
             need_user(u)
             return learning_path(SQLiteLearningRepository(db, u, rows), p[3])

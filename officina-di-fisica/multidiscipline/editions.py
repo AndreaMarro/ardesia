@@ -173,8 +173,8 @@ def can_study(pack, course, user, mode, grants, review_local):
         return True
     if pack["status"] == "preview":
         return review_local and mode == "verifica"
-    return ((user["role"] == "lettore" and mode == "verifica")
-            or order_key(pack["id"], course) in grants)
+    # A public trial/review profile is an identity, not a course grant.
+    return order_key(pack["id"], course) in grants
 
 
 def physics(db):

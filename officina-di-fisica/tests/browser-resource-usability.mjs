@@ -1,3 +1,4 @@
+import {grantTestAccess} from './grant-test-access.mjs';
 // Real mobile free-bench regression. No scientific model, account or ledger fixture is changed.
 // ASTRA_CHROME=/path/to/chromium ASTRA_RESULTS=/tmp/usability node tests/browser-resource-usability.mjs
 import assert from 'node:assert/strict';
@@ -117,6 +118,7 @@ try {
   const context = await browser.newContext({viewport:{width:390,height:844},reducedMotion:'reduce'});
   const demo=await context.request.post(url+'/api/demo',{headers:{'X-Astra-Request':'1'},data:{}});
   assert.equal(demo.status(),200,'temporary demo account initializes');
+  await grantTestAccess(context.request, url, storage);
   const page=await context.newPage();
   page.setDefaultTimeout(15000);
   page.on('pageerror',error=>report.errors.push(error.message));

@@ -1,0 +1,209 @@
+{
+  "schema": "cric.independent-observer-source-packaging-review/v1",
+  "recordedAt": "2026-12-11T03:46:24.729Z",
+  "timezone": "Europe/Rome",
+  "reviewer": "/root/science_quality",
+  "decision": "NO_CONCRETE_BLOCKER_WITHIN_EXACT_REVIEWED_DELTA",
+  "sourceCommit": "84490a00d48f6049c19b680ac4299332cfe127aa",
+  "sourceGitHubReads": [
+    {
+      "file": "explicit_course_fixture_20261211.mjs",
+      "commit": "84490a00d48f6049c19b680ac4299332cfe127aa",
+      "sameAsLocalPreservedSource": true,
+      "gitBlob": "a3cecea93a6355a428c9a66443105992f408330e",
+      "source": "https://github.com/AndreaMarro/ardesia/blob/84490a00d48f6049c19b680ac4299332cfe127aa/officina-di-fisica/tools/corpus_engineering/explicit_course_fixture_20261211.mjs"
+    },
+    {
+      "file": "observation_protocol_20261211.py",
+      "commit": "84490a00d48f6049c19b680ac4299332cfe127aa",
+      "sameAsLocalPreservedSource": true,
+      "gitBlob": "643204171e4c5d6f502d559bdb8162fba7eb9f35",
+      "source": "https://github.com/AndreaMarro/ardesia/blob/84490a00d48f6049c19b680ac4299332cfe127aa/officina-di-fisica/tools/corpus_engineering/observation_protocol_20261211.py"
+    }
+  ],
+  "reviewedFiles": [
+    {
+      "path": "work/corpus-refresh-20261211/hygiene-source-packaging.patch",
+      "sha256": "68f7cbc9a094efc54a26d719439d15c34ab1d2f13c9797e9ef50b1a9139e4ed4",
+      "bytes": 6451
+    },
+    {
+      "path": "work/corpus-refresh-20261211/hygiene-overlay/officina-di-fisica/tools/corpus_engineering/collect_current_20261211.py",
+      "sha256": "b50bbcc05757ab3e4fd857a357c3f8e0020cd304cb393727875fe9a3248009b5",
+      "bytes": 12967
+    },
+    {
+      "path": "work/corpus-refresh-20261211/hygiene-overlay/officina-di-fisica/tools/corpus_engineering/collect_layout_20261211.py",
+      "sha256": "1e733bb3b2e8a2ed1f06f20afd490f2f046a3e13d8adf04b40c5772051f9c349",
+      "bytes": 9209
+    },
+    {
+      "path": "work/corpus-refresh-20261211/hygiene-overlay/officina-di-fisica/tools/corpus_engineering/observation_protocol_20261211.py",
+      "sha256": "1c22f2cc79e482dab61064a0210ea3f43b5430308353e33fcd8495d1c29c2858",
+      "bytes": 631
+    },
+    {
+      "path": "work/corpus-refresh-20261211/hygiene-overlay/officina-di-fisica/tools/corpus_engineering/explicit_course_fixture_20261211.mjs",
+      "sha256": "4e42819daf9af534968d151ea24d9d1dbe2dfb6e9bbff281cf5e0d811746d0a4",
+      "bytes": 2645
+    },
+    {
+      "path": "work/corpus-refresh-20261211/hygiene-overlay/officina-di-fisica/docs/evidence/content-quality-20261211/observer-source-packaging-20261211/explicit_course_fixture_20261211.mjs.b64",
+      "sha256": "5e78ef5635528541478178ae0771977beda59aea9ca4eac4c93cfc468b2c3353",
+      "bytes": 3529
+    },
+    {
+      "path": "work/corpus-refresh-20261211/hygiene-overlay/officina-di-fisica/docs/evidence/content-quality-20261211/observer-source-packaging-20261211/observation_protocol_20261211.py.b64",
+      "sha256": "047e4406abb5476a3c7a62c2ea823b826dad6879fd90d03462a7456b5fcfbb8c",
+      "bytes": 845
+    },
+    {
+      "path": "work/corpus-hygiene-review-20261211/verify_packaging.py",
+      "sha256": "631efb2bff370961fdb6af967cb361f3926ae54771d9ff529139efa00cb758b0",
+      "bytes": 7428
+    }
+  ],
+  "observations": {
+    "sourcePairs": [
+      {
+        "name": "explicit_course_fixture_20261211.mjs",
+        "oldSHA256": "4149e2f82ce9ecfa10035f42671d85f3065ff36106a37e095f10ec460997a979",
+        "newSHA256": "4e42819daf9af534968d151ea24d9d1dbe2dfb6e9bbff281cf5e0d811746d0a4",
+        "oldBytes": 2646,
+        "newBytes": 2645,
+        "onlySingleFinalLFRemoved": true,
+        "archiveExact": true
+      },
+      {
+        "name": "observation_protocol_20261211.py",
+        "oldSHA256": "65d81c4fb2b149d716729d5d7c130d812b4041168474bdb04fdaaf25d83153dc",
+        "newSHA256": "1c22f2cc79e482dab61064a0210ea3f43b5430308353e33fcd8495d1c29c2858",
+        "oldBytes": 632,
+        "newBytes": 631,
+        "onlySingleFinalLFRemoved": true,
+        "archiveExact": true
+      }
+    ],
+    "negatives": [
+      "explicit_course_fixture_20261211.mjs: prefix",
+      "explicit_course_fixture_20261211.mjs: missing extra LF",
+      "explicit_course_fixture_20261211.mjs: restore second LF",
+      "explicit_course_fixture_20261211.mjs: one interior byte",
+      "explicit_course_fixture_20261211.mjs: malformed base64",
+      "explicit_course_fixture_20261211.mjs: coherent pair refused by actual caller pin",
+      "observation_protocol_20261211.py: prefix",
+      "observation_protocol_20261211.py: missing extra LF",
+      "observation_protocol_20261211.py: restore second LF",
+      "observation_protocol_20261211.py: one interior byte",
+      "observation_protocol_20261211.py: malformed base64",
+      "observation_protocol_20261211.py: coherent pair refused by actual caller pin",
+      "unlisted ../other.py",
+      "unlisted tools/corpus_engineering/other.py",
+      "unlisted /etc/passwd"
+    ],
+    "negativeCount": 15,
+    "ordinaryProtocols": [
+      {
+        "id": "035",
+        "sha256": "a7e6f95a34dd54315cd1edd2729416f560036b8a530e8ec1181aa38bad03d2f5",
+        "exactObservedBytes": true
+      },
+      {
+        "id": "036",
+        "sha256": "e09d2a3d6b7291c830f0f9c0f847e321b56d3b06226865010437df3e6dadd50f",
+        "exactObservedBytes": true
+      },
+      {
+        "id": "039",
+        "sha256": "b9aaf25146670223a09e76bfe2ae3e70cf259da6786a3cec999ef865b6da5772",
+        "exactObservedBytes": true
+      },
+      {
+        "id": "040",
+        "sha256": "f1c85c967e0097a3b6785e1a0764ac489d1c44308d9fbd967f6ef92f6725bc36",
+        "exactObservedBytes": true
+      },
+      {
+        "id": "048",
+        "sha256": "a37cad5c07be48ec56412d3c24e7d6d95f60e3021339bfe75420a896acffdda1",
+        "exactObservedBytes": true
+      },
+      {
+        "id": "049",
+        "sha256": "9bdd6c32795f74e6f285148c3240f8f1029246ba89c40ee33aa933fb97837c11",
+        "exactObservedBytes": true
+      },
+      {
+        "id": "049-clock",
+        "sha256": "30e17257ee55fa0a7e97cb70cc34bb71b52ec24afe1a895eef2e79d9de3f8d83",
+        "exactObservedBytes": true
+      },
+      {
+        "id": "revisions",
+        "sha256": "ba2ac9e8661af363767a2bbbed3d8955823d70eaef3967c32265b274b38e9f0f",
+        "exactObservedBytes": true
+      },
+      {
+        "id": "047",
+        "sha256": "297cba461820ed4d1a75b3354fdf76dabd8db6e429688c9e91718d63b6d95829",
+        "exactObservedBytes": true
+      }
+    ],
+    "layoutProtocols": [
+      {
+        "group": "grouped",
+        "name": "browser-canary.mjs",
+        "sha256": "e2fb14b6550a9684f86f4421dfd7387cd8edd0b111a7705b71e11c28b39879b6",
+        "exactObservedBytes": true
+      },
+      {
+        "group": "grouped",
+        "name": "census.mjs",
+        "sha256": "3ed4f0ed8c812d00319a72e82b17d770e5f59224e864e7d77a289b1fc7e835ba",
+        "exactObservedBytes": true
+      },
+      {
+        "group": "grouped",
+        "name": "check-label-projection.mjs",
+        "sha256": "0a81531fdb130a0a1be68e19ce9a38339c5c3740348b0edf27eda568da6341c3",
+        "exactObservedBytes": true
+      },
+      {
+        "group": "grouped",
+        "name": "check-viewport.mjs",
+        "sha256": "5baf420190e1355a55af11cc1da27e961d1e36650a37b137f06e782bcdd7715d",
+        "exactObservedBytes": true
+      },
+      {
+        "group": "normal",
+        "name": "browser-normal-visibility.mjs",
+        "sha256": "11bd40dd1df8ec7db5555c8f3fc0a2c8ed7f2ae45fd3b782f423b794bef73704",
+        "exactObservedBytes": true
+      },
+      {
+        "group": "normal",
+        "name": "check-complete-glyphs.mjs",
+        "sha256": "620bcaf7dcad73b1d449783a995ee43f6f34f86fba271a7fe45c00358f22c621",
+        "exactObservedBytes": true
+      }
+    ],
+    "calls": {
+      "provider": 0,
+      "browser": 0,
+      "collectorMainPositive": 0
+    },
+    "scope": "Actual imported modules without stubs; only temporary copies mutated. Two actual main() caller-pin rejections precede runtime check and subprocess. Pure reconstruction of stored 9+6 protocols."
+  },
+  "executionDistinction": {
+    "python": "Normalized stored module executes after actual caller verifies exact one-LF relation and historical SHA. Its AST is identical; it is not described as executing the old file bytes.",
+    "javascript": "Exact archived fixture bytes are appended to reconstructed observer protocols. All 15 protocols equal the stored observed bytes.",
+    "inertArchives": "Canonical base64 is decoded as data, never imported or eval/exec'd.",
+    "callerPin": "Coherent mutations of archive and stored source can pass the relation check; the unchanged SHA pin in the actual main rejects both tested cases before runtime/subprocess."
+  },
+  "scopeLimits": [
+    "No new browser observation, scientific acceptance, efficacy claim, API/provider request or deployment.",
+    "Current PR CI must verify hygiene and complete the normal gates; this offline review does not declare CI success.",
+    "Temporary test copies only were mutated; candidate and historical evidence files were not modified.",
+    "The saved script reruns the same finite review cases to persist its output; 15 negatives and 15 reconstructed protocols are not counted twice."
+  ]
+}

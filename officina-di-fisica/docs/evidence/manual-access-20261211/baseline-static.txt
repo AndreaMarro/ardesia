@@ -1,0 +1,251 @@
+test_guest_and_registered_unentitled_cannot_read_complete_material (tests.test_manual_access.ManualAccess.test_guest_and_registered_unentitled_cannot_read_complete_material) ...
+  test_guest_and_registered_unentitled_cannot_read_complete_material (tests.test_manual_access.ManualAccess.test_guest_and_registered_unentitled_cannot_read_complete_material) (path='/manuale/fisica-per-medicina.pdf', registered=False) ... FAIL
+  test_guest_and_registered_unentitled_cannot_read_complete_material (tests.test_manual_access.ManualAccess.test_guest_and_registered_unentitled_cannot_read_complete_material) (path='/manuale/base.json', registered=False) ... FAIL
+  test_guest_and_registered_unentitled_cannot_read_complete_material (tests.test_manual_access.ManualAccess.test_guest_and_registered_unentitled_cannot_read_complete_material) (path='/manuale/apertura.json', registered=False) ... FAIL
+  test_guest_and_registered_unentitled_cannot_read_complete_material (tests.test_manual_access.ManualAccess.test_guest_and_registered_unentitled_cannot_read_complete_material) (path='/manuale/bibliografia.json', registered=False) ... FAIL
+  test_guest_and_registered_unentitled_cannot_read_complete_material (tests.test_manual_access.ManualAccess.test_guest_and_registered_unentitled_cannot_read_complete_material) (path='/manuale/C1.json', registered=False) ... FAIL
+  test_guest_and_registered_unentitled_cannot_read_complete_material (tests.test_manual_access.ManualAccess.test_guest_and_registered_unentitled_cannot_read_complete_material) (path='/manuale/C2.json', registered=False) ... FAIL
+  test_guest_and_registered_unentitled_cannot_read_complete_material (tests.test_manual_access.ManualAccess.test_guest_and_registered_unentitled_cannot_read_complete_material) (path='/manuale/C3.json', registered=False) ... FAIL
+  test_guest_and_registered_unentitled_cannot_read_complete_material (tests.test_manual_access.ManualAccess.test_guest_and_registered_unentitled_cannot_read_complete_material) (path='/manuale/C4.json', registered=False) ... FAIL
+  test_guest_and_registered_unentitled_cannot_read_complete_material (tests.test_manual_access.ManualAccess.test_guest_and_registered_unentitled_cannot_read_complete_material) (path='/manuale/C5.json', registered=False) ... FAIL
+  test_guest_and_registered_unentitled_cannot_read_complete_material (tests.test_manual_access.ManualAccess.test_guest_and_registered_unentitled_cannot_read_complete_material) (path='/manuale/C6.json', registered=False) ... FAIL
+  test_guest_and_registered_unentitled_cannot_read_complete_material (tests.test_manual_access.ManualAccess.test_guest_and_registered_unentitled_cannot_read_complete_material) (path='/manuale/tavole/u1t3.svg', registered=False) ... FAIL
+  test_guest_and_registered_unentitled_cannot_read_complete_material (tests.test_manual_access.ManualAccess.test_guest_and_registered_unentitled_cannot_read_complete_material) (path='/manuale/fisica-per-medicina.pdf', registered=True) ... FAIL
+  test_guest_and_registered_unentitled_cannot_read_complete_material (tests.test_manual_access.ManualAccess.test_guest_and_registered_unentitled_cannot_read_complete_material) (path='/manuale/base.json', registered=True) ... FAIL
+  test_guest_and_registered_unentitled_cannot_read_complete_material (tests.test_manual_access.ManualAccess.test_guest_and_registered_unentitled_cannot_read_complete_material) (path='/manuale/apertura.json', registered=True) ... FAIL
+  test_guest_and_registered_unentitled_cannot_read_complete_material (tests.test_manual_access.ManualAccess.test_guest_and_registered_unentitled_cannot_read_complete_material) (path='/manuale/bibliografia.json', registered=True) ... FAIL
+  test_guest_and_registered_unentitled_cannot_read_complete_material (tests.test_manual_access.ManualAccess.test_guest_and_registered_unentitled_cannot_read_complete_material) (path='/manuale/C1.json', registered=True) ... FAIL
+  test_guest_and_registered_unentitled_cannot_read_complete_material (tests.test_manual_access.ManualAccess.test_guest_and_registered_unentitled_cannot_read_complete_material) (path='/manuale/C2.json', registered=True) ... FAIL
+  test_guest_and_registered_unentitled_cannot_read_complete_material (tests.test_manual_access.ManualAccess.test_guest_and_registered_unentitled_cannot_read_complete_material) (path='/manuale/C3.json', registered=True) ... FAIL
+  test_guest_and_registered_unentitled_cannot_read_complete_material (tests.test_manual_access.ManualAccess.test_guest_and_registered_unentitled_cannot_read_complete_material) (path='/manuale/C4.json', registered=True) ... FAIL
+  test_guest_and_registered_unentitled_cannot_read_complete_material (tests.test_manual_access.ManualAccess.test_guest_and_registered_unentitled_cannot_read_complete_material) (path='/manuale/C5.json', registered=True) ... FAIL
+  test_guest_and_registered_unentitled_cannot_read_complete_material (tests.test_manual_access.ManualAccess.test_guest_and_registered_unentitled_cannot_read_complete_material) (path='/manuale/C6.json', registered=True) ... FAIL
+  test_guest_and_registered_unentitled_cannot_read_complete_material (tests.test_manual_access.ManualAccess.test_guest_and_registered_unentitled_cannot_read_complete_material) (path='/manuale/tavole/u1t3.svg', registered=True) ... FAIL
+test_manual_requests_reach_the_function_before_static_fallback (tests.test_manual_access.PublicationBoundary.test_manual_requests_reach_the_function_before_static_fallback) ... FAIL
+test_stale_private_output_is_removed_and_only_presentation_is_copied (tests.test_manual_access.PublicationBoundary.test_stale_private_output_is_removed_and_only_presentation_is_copied) ... FAIL
+
+======================================================================
+FAIL: test_guest_and_registered_unentitled_cannot_read_complete_material (tests.test_manual_access.ManualAccess.test_guest_and_registered_unentitled_cannot_read_complete_material) (path='/manuale/fisica-per-medicina.pdf', registered=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/backend-access-20261211/officina-di-fisica/tests/test_manual_access.py", line 76, in test_guest_and_registered_unentitled_cannot_read_complete_material
+    self.assertEqual(status, 403)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+AssertionError: 200 != 403
+
+======================================================================
+FAIL: test_guest_and_registered_unentitled_cannot_read_complete_material (tests.test_manual_access.ManualAccess.test_guest_and_registered_unentitled_cannot_read_complete_material) (path='/manuale/base.json', registered=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/backend-access-20261211/officina-di-fisica/tests/test_manual_access.py", line 76, in test_guest_and_registered_unentitled_cannot_read_complete_material
+    self.assertEqual(status, 403)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+AssertionError: 200 != 403
+
+======================================================================
+FAIL: test_guest_and_registered_unentitled_cannot_read_complete_material (tests.test_manual_access.ManualAccess.test_guest_and_registered_unentitled_cannot_read_complete_material) (path='/manuale/apertura.json', registered=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/backend-access-20261211/officina-di-fisica/tests/test_manual_access.py", line 76, in test_guest_and_registered_unentitled_cannot_read_complete_material
+    self.assertEqual(status, 403)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+AssertionError: 200 != 403
+
+======================================================================
+FAIL: test_guest_and_registered_unentitled_cannot_read_complete_material (tests.test_manual_access.ManualAccess.test_guest_and_registered_unentitled_cannot_read_complete_material) (path='/manuale/bibliografia.json', registered=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/backend-access-20261211/officina-di-fisica/tests/test_manual_access.py", line 76, in test_guest_and_registered_unentitled_cannot_read_complete_material
+    self.assertEqual(status, 403)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+AssertionError: 200 != 403
+
+======================================================================
+FAIL: test_guest_and_registered_unentitled_cannot_read_complete_material (tests.test_manual_access.ManualAccess.test_guest_and_registered_unentitled_cannot_read_complete_material) (path='/manuale/C1.json', registered=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/backend-access-20261211/officina-di-fisica/tests/test_manual_access.py", line 76, in test_guest_and_registered_unentitled_cannot_read_complete_material
+    self.assertEqual(status, 403)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+AssertionError: 200 != 403
+
+======================================================================
+FAIL: test_guest_and_registered_unentitled_cannot_read_complete_material (tests.test_manual_access.ManualAccess.test_guest_and_registered_unentitled_cannot_read_complete_material) (path='/manuale/C2.json', registered=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/backend-access-20261211/officina-di-fisica/tests/test_manual_access.py", line 76, in test_guest_and_registered_unentitled_cannot_read_complete_material
+    self.assertEqual(status, 403)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+AssertionError: 200 != 403
+
+======================================================================
+FAIL: test_guest_and_registered_unentitled_cannot_read_complete_material (tests.test_manual_access.ManualAccess.test_guest_and_registered_unentitled_cannot_read_complete_material) (path='/manuale/C3.json', registered=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/backend-access-20261211/officina-di-fisica/tests/test_manual_access.py", line 76, in test_guest_and_registered_unentitled_cannot_read_complete_material
+    self.assertEqual(status, 403)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+AssertionError: 200 != 403
+
+======================================================================
+FAIL: test_guest_and_registered_unentitled_cannot_read_complete_material (tests.test_manual_access.ManualAccess.test_guest_and_registered_unentitled_cannot_read_complete_material) (path='/manuale/C4.json', registered=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/backend-access-20261211/officina-di-fisica/tests/test_manual_access.py", line 76, in test_guest_and_registered_unentitled_cannot_read_complete_material
+    self.assertEqual(status, 403)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+AssertionError: 200 != 403
+
+======================================================================
+FAIL: test_guest_and_registered_unentitled_cannot_read_complete_material (tests.test_manual_access.ManualAccess.test_guest_and_registered_unentitled_cannot_read_complete_material) (path='/manuale/C5.json', registered=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/backend-access-20261211/officina-di-fisica/tests/test_manual_access.py", line 76, in test_guest_and_registered_unentitled_cannot_read_complete_material
+    self.assertEqual(status, 403)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+AssertionError: 200 != 403
+
+======================================================================
+FAIL: test_guest_and_registered_unentitled_cannot_read_complete_material (tests.test_manual_access.ManualAccess.test_guest_and_registered_unentitled_cannot_read_complete_material) (path='/manuale/C6.json', registered=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/backend-access-20261211/officina-di-fisica/tests/test_manual_access.py", line 76, in test_guest_and_registered_unentitled_cannot_read_complete_material
+    self.assertEqual(status, 403)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+AssertionError: 200 != 403
+
+======================================================================
+FAIL: test_guest_and_registered_unentitled_cannot_read_complete_material (tests.test_manual_access.ManualAccess.test_guest_and_registered_unentitled_cannot_read_complete_material) (path='/manuale/tavole/u1t3.svg', registered=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/backend-access-20261211/officina-di-fisica/tests/test_manual_access.py", line 76, in test_guest_and_registered_unentitled_cannot_read_complete_material
+    self.assertEqual(status, 403)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+AssertionError: 200 != 403
+
+======================================================================
+FAIL: test_guest_and_registered_unentitled_cannot_read_complete_material (tests.test_manual_access.ManualAccess.test_guest_and_registered_unentitled_cannot_read_complete_material) (path='/manuale/fisica-per-medicina.pdf', registered=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/backend-access-20261211/officina-di-fisica/tests/test_manual_access.py", line 76, in test_guest_and_registered_unentitled_cannot_read_complete_material
+    self.assertEqual(status, 403)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+AssertionError: 200 != 403
+
+======================================================================
+FAIL: test_guest_and_registered_unentitled_cannot_read_complete_material (tests.test_manual_access.ManualAccess.test_guest_and_registered_unentitled_cannot_read_complete_material) (path='/manuale/base.json', registered=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/backend-access-20261211/officina-di-fisica/tests/test_manual_access.py", line 76, in test_guest_and_registered_unentitled_cannot_read_complete_material
+    self.assertEqual(status, 403)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+AssertionError: 200 != 403
+
+======================================================================
+FAIL: test_guest_and_registered_unentitled_cannot_read_complete_material (tests.test_manual_access.ManualAccess.test_guest_and_registered_unentitled_cannot_read_complete_material) (path='/manuale/apertura.json', registered=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/backend-access-20261211/officina-di-fisica/tests/test_manual_access.py", line 76, in test_guest_and_registered_unentitled_cannot_read_complete_material
+    self.assertEqual(status, 403)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+AssertionError: 200 != 403
+
+======================================================================
+FAIL: test_guest_and_registered_unentitled_cannot_read_complete_material (tests.test_manual_access.ManualAccess.test_guest_and_registered_unentitled_cannot_read_complete_material) (path='/manuale/bibliografia.json', registered=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/backend-access-20261211/officina-di-fisica/tests/test_manual_access.py", line 76, in test_guest_and_registered_unentitled_cannot_read_complete_material
+    self.assertEqual(status, 403)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+AssertionError: 200 != 403
+
+======================================================================
+FAIL: test_guest_and_registered_unentitled_cannot_read_complete_material (tests.test_manual_access.ManualAccess.test_guest_and_registered_unentitled_cannot_read_complete_material) (path='/manuale/C1.json', registered=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/backend-access-20261211/officina-di-fisica/tests/test_manual_access.py", line 76, in test_guest_and_registered_unentitled_cannot_read_complete_material
+    self.assertEqual(status, 403)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+AssertionError: 200 != 403
+
+======================================================================
+FAIL: test_guest_and_registered_unentitled_cannot_read_complete_material (tests.test_manual_access.ManualAccess.test_guest_and_registered_unentitled_cannot_read_complete_material) (path='/manuale/C2.json', registered=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/backend-access-20261211/officina-di-fisica/tests/test_manual_access.py", line 76, in test_guest_and_registered_unentitled_cannot_read_complete_material
+    self.assertEqual(status, 403)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+AssertionError: 200 != 403
+
+======================================================================
+FAIL: test_guest_and_registered_unentitled_cannot_read_complete_material (tests.test_manual_access.ManualAccess.test_guest_and_registered_unentitled_cannot_read_complete_material) (path='/manuale/C3.json', registered=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/backend-access-20261211/officina-di-fisica/tests/test_manual_access.py", line 76, in test_guest_and_registered_unentitled_cannot_read_complete_material
+    self.assertEqual(status, 403)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+AssertionError: 200 != 403
+
+======================================================================
+FAIL: test_guest_and_registered_unentitled_cannot_read_complete_material (tests.test_manual_access.ManualAccess.test_guest_and_registered_unentitled_cannot_read_complete_material) (path='/manuale/C4.json', registered=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/backend-access-20261211/officina-di-fisica/tests/test_manual_access.py", line 76, in test_guest_and_registered_unentitled_cannot_read_complete_material
+    self.assertEqual(status, 403)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+AssertionError: 200 != 403
+
+======================================================================
+FAIL: test_guest_and_registered_unentitled_cannot_read_complete_material (tests.test_manual_access.ManualAccess.test_guest_and_registered_unentitled_cannot_read_complete_material) (path='/manuale/C5.json', registered=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/backend-access-20261211/officina-di-fisica/tests/test_manual_access.py", line 76, in test_guest_and_registered_unentitled_cannot_read_complete_material
+    self.assertEqual(status, 403)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+AssertionError: 200 != 403
+
+======================================================================
+FAIL: test_guest_and_registered_unentitled_cannot_read_complete_material (tests.test_manual_access.ManualAccess.test_guest_and_registered_unentitled_cannot_read_complete_material) (path='/manuale/C6.json', registered=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/backend-access-20261211/officina-di-fisica/tests/test_manual_access.py", line 76, in test_guest_and_registered_unentitled_cannot_read_complete_material
+    self.assertEqual(status, 403)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+AssertionError: 200 != 403
+
+======================================================================
+FAIL: test_guest_and_registered_unentitled_cannot_read_complete_material (tests.test_manual_access.ManualAccess.test_guest_and_registered_unentitled_cannot_read_complete_material) (path='/manuale/tavole/u1t3.svg', registered=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/backend-access-20261211/officina-di-fisica/tests/test_manual_access.py", line 76, in test_guest_and_registered_unentitled_cannot_read_complete_material
+    self.assertEqual(status, 403)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+AssertionError: 200 != 403
+
+======================================================================
+FAIL: test_manual_requests_reach_the_function_before_static_fallback (tests.test_manual_access.PublicationBoundary.test_manual_requests_reach_the_function_before_static_fallback)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/backend-access-20261211/officina-di-fisica/tests/test_manual_access.py", line 194, in test_manual_requests_reach_the_function_before_static_fallback
+    self.assertIsNotNone(re.fullmatch(routes[gate]["src"], path), path)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: unexpectedly None : /manuale/C1.json
+
+======================================================================
+FAIL: test_stale_private_output_is_removed_and_only_presentation_is_copied (tests.test_manual_access.PublicationBoundary.test_stale_private_output_is_removed_and_only_presentation_is_copied)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/backend-access-20261211/officina-di-fisica/tests/test_manual_access.py", line 182, in test_stale_private_output_is_removed_and_only_presentation_is_copied
+    self.assertEqual(output, {"index.html", "js/app.js", "manuale/copertina.webp", "manuale/indice.json", "manuale/lettura.css", "multidiscipline/index.html", "unrelated.txt"})
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Items in the first set but not the second:
+'manuale/C1.json'
+'manuale/tavole/u1t1.svg'
+'manuale/stale-secret.json'
+'manuale/fisica-per-medicina.pdf'
+'figures/stale.svg'
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.931s
+
+FAILED (failures=24)

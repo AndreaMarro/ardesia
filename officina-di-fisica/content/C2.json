@@ -3034,15 +3034,51 @@
     "prerequisites": [
       "C2-L006"
     ],
-    "version": 1,
+    "version": 2,
     "blocks": [
       {
         "type": "text",
-        "text": "La stessa Q richiede v maggiore nella sezione piccola. A quota uguale, p + ρv²/2 resta costante lungo la linea di corrente; il termine di pressione diminuisce."
+        "text": "Confrontiamo una sezione larga, indicata con 1, e una sezione più stretta, indicata con 2. Il testo impone fluido incomprimibile, moto stazionario e assenza di diramazioni: il volume che attraversa una sezione ogni secondo deve attraversare anche l’altra."
+      },
+      {
+        "type": "formula",
+        "text": "Q_1=Q_2,\\qquad A_1v_1=A_2v_2"
+      },
+      {
+        "type": "text",
+        "text": "La portata Q è il volume che passa nell’unità di tempo; A è l’area della sezione e v la velocità, considerata uniforme su ciascuna sezione. Poiché A₂ è minore di A₁, la stessa portata deve attraversare uno spazio più piccolo. Ricavando v₂ si vede perché la velocità aumenta."
+      },
+      {
+        "type": "formula",
+        "text": "v_2=\\frac{A_1}{A_2}\\,v_1>v_1"
+      },
+      {
+        "type": "text",
+        "text": "Ora confrontiamo le pressioni. Nel modello ideale, senza perdite dissipative, Bernoulli esprime un bilancio di energia lungo una linea di corrente. Il tubo è orizzontale, quindi il termine di quota è uguale nelle due sezioni e si elimina dal confronto."
+      },
+      {
+        "type": "formula",
+        "text": "p_1+\\frac12\\rho v_1^2=p_2+\\frac12\\rho v_2^2"
+      },
+      {
+        "type": "text",
+        "text": "Portiamo i termini di pressione a sinistra e quelli di velocità a destra. La densità ρ è positiva; inoltre v₂ è maggiore di v₁, perciò la differenza dei quadrati è positiva."
+      },
+      {
+        "type": "formula",
+        "text": "p_1-p_2=\\frac12\\rho\\left(v_2^2-v_1^2\\right)>0"
+      },
+      {
+        "type": "text",
+        "text": "Dunque p₂ è minore di p₁: aumenta la velocità e diminuisce la pressione statica. La portata resta costante. Le risposte che fanno aumentare la portata violano la continuità; quelle che fanno aumentare la pressione insieme alla velocità non rispettano il bilancio di Bernoulli nelle condizioni del testo."
+      },
+      {
+        "type": "text",
+        "text": "La conclusione riguarda il condotto ideale descritto. Per un vaso reale occorre considerare anche perdite viscose, pulsazioni e deformabilità della parete; la sola analogia con una stenosi non basta a prevedere la pressione reale."
       }
     ],
     "difficulty": 2,
-    "prompt": "Un fluido ideale incomprimibile scorre stazionario in un tubo orizzontale senza rami. Che cosa avviene entrando in un restringimento?",
+    "prompt": "Un fluido ideale incomprimibile scorre in regime stazionario in un tubo orizzontale senza diramazioni. Considera la velocità uniforme in ciascuna sezione trasversale. Che cosa avviene entrando in un restringimento?",
     "family": "una-stenosi-idealizzata",
     "answer": {
       "type": "choice",

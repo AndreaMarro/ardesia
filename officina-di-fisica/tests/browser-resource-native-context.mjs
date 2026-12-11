@@ -1,3 +1,4 @@
+import {grantTestAccess} from './grant-test-access.mjs';
 // Native physics journeys through the composed Cric client, with disposable data.
 // ASTRA_CHROME=/usr/bin/chromium ASTRA_RESULTS=/tmp/cric-native-context node tests/browser-resource-native-context.mjs
 import assert from 'node:assert/strict';
@@ -92,7 +93,9 @@ try {
   const stranger = await browser.newContext({viewport:{width:1280,height:900},locale:'it-IT',reducedMotion:'reduce'});
   const guest = await browser.newContext({viewport:{width:1280,height:900},locale:'it-IT',reducedMotion:'reduce'});
   await api(student,'/api/demo',{});
+  await grantTestAccess(student.request, url, storage);
   await api(stranger,'/api/demo',{});
+  await grantTestAccess(stranger.request, url, storage);
   // Public model state comes from the real server, including current edition/hash.
   // It is navigation metadata; neither course access nor run ownership comes from it.
   const spec = await api(guest,'/api/v1/resource-cases/spec/LAB3D-04');

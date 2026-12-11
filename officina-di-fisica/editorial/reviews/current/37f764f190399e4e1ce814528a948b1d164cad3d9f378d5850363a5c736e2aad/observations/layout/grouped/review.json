@@ -1,0 +1,30 @@
+{
+  "observedAt": "2026-12-11T03:03:49.870695+01:00",
+  "runtimeProfileSha256": "37f764f190399e4e1ce814528a948b1d164cad3d9f378d5850363a5c736e2aad",
+  "captureCommit": "b30df43ee7c7f8001ad1c54abea9ce96e3f0b259",
+  "reviewer": "Astra / content_audit; independent six-image review by landing_implementation is separately linked",
+  "scientificApproval": false,
+  "humanApproval": "NOT_RUN",
+  "publicationAction": "NONE",
+  "selectedVisualInspection": [
+    {
+      "path": "grouped/SIM-C1-L008-01-320-native-x5-tnull.png",
+      "sha256": "7e036e37899708dd08c52357fcecd6eb056f011491e752b6f9a6fe5de0f714bd",
+      "finding": "The scene remains within the image. Native text Due estremi alla stessa quota overlaps the first endpoint/path start; this was also disclosed in the previous visual review. The arrow-tip oracle does not cover path endpoints."
+    },
+    {
+      "path": "grouped/SIM-C1-L007-01-320-native-x120-tnull.png",
+      "sha256": "abdf584c557a4e3db12b3460d0adea59068d1b149e19e1692de935236dc0c98d",
+      "finding": "Scene and x/y labels remain within image"
+    }
+  ],
+  "visualReviewReceipt": "docs/evidence/content-quality-20261211/visual-observations.json",
+  "visualReviewReceiptSha256": "74731bd5998f62bd58b06a3e0c49ca91ecfa7dd6b6d49d186228f87aa1bbb23f",
+  "limits": "Only the fixed matrices, default camera and stated viewports/renderers. A scoped visual sample does not certify every image or every user camera. Known endpoint-label overlap and two narrow-text/focus issues remain documented.",
+  "terminalReview": "PASS_AI_BOUNDED_LAYOUT",
+  "browser": {
+    "realCases": 352
+  },
+  "geometryControlStates": 1245,
+  "knownVisualLimitation": "L008-01 x=5 native text covers the first path endpoint; endpoint is not a force-arrow tip and was outside the original bounded geometric claim."
+}

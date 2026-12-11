@@ -1,0 +1,85 @@
+name: Cric required private preview observations 2026-12-11
+
+on:
+  push:
+    branches: ['fix/cric-runtime-evidence-20261211']
+    paths:
+      - 'officina-di-fisica/docs/evidence/content-quality-20261211/preview-observations/request.json'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cric-current-preview-observations-20261211
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    if: github.repository == 'AndreaMarro/ardesia'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    defaults:
+      run:
+        working-directory: officina-di-fisica
+    env:
+      ASTRA_CHROME: /usr/bin/google-chrome
+      ASTRA_RESULTS: var/current-preview-37f
+      ASTRA_BROWSER_WORKERS: '4'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            officina-di-fisica
+            .github
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: '22'
+      - name: Install existing editorial dependencies
+        run: |
+          python3 -m venv var/corpus-venv
+          var/corpus-venv/bin/pip install -r tools/corpus_engineering/requirements.txt
+          npm ci --no-audit --no-fund
+          printf '%s\n' "$PWD/var/corpus-venv/bin" >> "$GITHUB_PATH"
+      - name: Require exact current runtime and unchanged canonical runner
+        run: |
+          var/corpus-venv/bin/python - <<'PYCODE'
+          import hashlib, json
+          from pathlib import Path
+          from tools.corpus_engineering.runtime_fingerprint import runtime_fingerprint
+          request = json.loads(Path('docs/evidence/content-quality-20261211/preview-observations/request.json').read_text())
+          digest = lambda path: hashlib.sha256(Path(path).read_bytes()).hexdigest()
+          if digest('editorial/batches/registry.json') != request['registrySha256']:
+              raise ValueError('The explicit registry snapshot changed')
+          for name, pin in request['protocolFiles'].items():
+              if digest(name) != pin:
+                  raise ValueError('Canonical preview code changed: ' + name)
+          actual = runtime_fingerprint(Path('.'))
+          if actual['sha256'] != request['runtimeSha256']:
+              raise ValueError('The fixed current runtime changed')
+          target = Path('var/current-preview-37f')
+          target.mkdir(parents=True, exist_ok=True)
+          (target/'runtime-before.json').write_text(json.dumps(actual, indent=2)+'\n')
+          (target/'request.json').write_text(json.dumps(request, indent=2)+'\n')
+          PYCODE
+      - name: Run the original required private preview producer
+        run: node tests/corpus/browser-batches.mjs
+      - name: Recheck fixed runtime
+        run: |
+          python3 - <<'PYCODE'
+          import json
+          from pathlib import Path
+          from tools.corpus_engineering.runtime_fingerprint import runtime_fingerprint
+          actual = runtime_fingerprint(Path('.'))
+          target = Path('var/current-preview-37f')
+          assert actual == json.loads((target/'runtime-before.json').read_bytes())
+          (target/'runtime-after.json').write_text(json.dumps(actual, indent=2)+'\n')
+          PYCODE
+      - name: Preserve producer reports, completion markers and images
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: cric-current-private-preview-${{ github.sha }}
+          path: officina-di-fisica/var/current-preview-37f/
+          if-no-files-found: warn
+          retention-days: 14

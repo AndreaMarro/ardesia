@@ -1,0 +1,199 @@
+{
+  "observed_at": "2026-12-11T01:26:11.759938+01:00",
+  "base_commit": "b9e34a00a3c29579478288dffd38ece37608d207",
+  "status": "PASS_LOCAL_SAMPLE",
+  "scope": "Six edited questions; unchanged unrelated fields and records",
+  "denominators": {
+    "primary_six_json_records": 767,
+    "primary_six_json_questions": 605,
+    "full_current_catalog_records": 991,
+    "full_current_catalog_questions": 606,
+    "full_current_study_questions": 513,
+    "full_current_exam_questions": 93,
+    "additional_question": {
+      "id": "C6-AQ01",
+      "source": "content/lotto-001.json"
+    },
+    "legacy_draft_scope": "Separate historical corpus, not audited here"
+  },
+  "files": [
+    {
+      "path": "officina-di-fisica/content/C1.json",
+      "base_git_blob": "15da80a2f3a45e8b997f5b37aff97a04515f4cfe",
+      "candidate_git_blob": "b83361ce5227d3f78aee3f4cae1b198310c2aeaa",
+      "candidate_sha256": "7d4d07e1c535d6e38eed41295db2efb88e4943effd01be664454ff9b04fe0363",
+      "modified": [
+        {
+          "id": "C1-Q009",
+          "fields": [
+            "blocks",
+            "version"
+          ],
+          "old_version": 1,
+          "new_version": 2
+        }
+      ]
+    },
+    {
+      "path": "officina-di-fisica/content/C2.json",
+      "base_git_blob": "e9221db5dabf744a20d457fb9ee13249ec999565",
+      "candidate_git_blob": "0af3f951bc9610b73be80ba6834aaf8f58398b4b",
+      "candidate_sha256": "f6d45850205e33cf050133fd4b84d56f94b7fec34d35769fd137f52ebd2b7bac",
+      "modified": [
+        {
+          "id": "C2-Q051",
+          "fields": [
+            "blocks",
+            "prompt",
+            "version"
+          ],
+          "old_version": 1,
+          "new_version": 2
+        }
+      ]
+    },
+    {
+      "path": "officina-di-fisica/content/C3.json",
+      "base_git_blob": "22d6b819c0329d35f5d42699e98287acee378432",
+      "candidate_git_blob": "ca26e80fd556ec7260673ec9828ecadc9f859515",
+      "candidate_sha256": "d61ed2abbad1e291283a14ca116791d747baaeea117bd27c03880e5f85cc79de",
+      "modified": [
+        {
+          "id": "C3-Q051",
+          "fields": [
+            "blocks",
+            "version"
+          ],
+          "old_version": 1,
+          "new_version": 2
+        }
+      ]
+    },
+    {
+      "path": "officina-di-fisica/content/C4.json",
+      "base_git_blob": "37a74b46479fc9d6d596ff7a9aa497dea1304efe",
+      "candidate_git_blob": "9a425d8ffb3fe0b7c7bc8efcf8adbc367021a696",
+      "candidate_sha256": "c019579d5cbef69f747550c8b852ea44e5fef72a2d1a3b01d5f19b0914cefe7e",
+      "modified": [
+        {
+          "id": "C4-Q051",
+          "fields": [
+            "blocks",
+            "prompt",
+            "version"
+          ],
+          "old_version": 1,
+          "new_version": 2
+        }
+      ]
+    },
+    {
+      "path": "officina-di-fisica/content/C5.json",
+      "base_git_blob": "b08c67dfc1758ae9eebf8167b341bdde1a9721ad",
+      "candidate_git_blob": "52e962df72178a8607016331027ea07c5fc901db",
+      "candidate_sha256": "5768291c224a5fee487a61d976cb99d8e01c737969aecec5a63ee89d3944c8ed",
+      "modified": [
+        {
+          "id": "C5-Q051",
+          "fields": [
+            "blocks",
+            "version"
+          ],
+          "old_version": 1,
+          "new_version": 2
+        }
+      ]
+    },
+    {
+      "path": "officina-di-fisica/content/C6.json",
+      "base_git_blob": "b5b44c1c2619f0a09e13d8e24d9203621778c5ba",
+      "candidate_git_blob": "83cea727f6b17471a0fcaa29b6b25b0c7241e0b8",
+      "candidate_sha256": "a1f057b347bc34afc7e51c23cbf7bdec534c373b51c715f79d6dc2bd811d6eaa",
+      "modified": [
+        {
+          "id": "C6-Q053",
+          "fields": [
+            "blocks",
+            "prompt",
+            "version"
+          ],
+          "old_version": 1,
+          "new_version": 2
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "author_validator": 6,
+    "numerical_answers_and_wrong_results": 3,
+    "choice_keys": 3,
+    "venturi_countercheck": true,
+    "unchanged_ids_answers_families_skills": true
+  },
+  "adaptivity_counterexample": {
+    "questions": [
+      "C4-Q003",
+      "C4-Q007",
+      "C4-Q009"
+    ],
+    "evidence": {
+      "state": "risultati stabili",
+      "families": 3,
+      "good": 3,
+      "wrong": 0,
+      "due": 607800,
+      "last": 3000,
+      "aided": 0
+    },
+    "pathway_response": {
+      "lessons": [
+        {
+          "id": "C4-L01",
+          "title": "Cariche che si attraggono e si respingono",
+          "version": 1,
+          "competencies": [
+            "6.1 Carica elettrica, segno, unità e conservazione",
+            "6.1 Interazione fra cariche puntiformi e legge di Coulomb"
+          ],
+          "prerequisites": [],
+          "mastery": "risultati stabili",
+          "independentFamilies": 3,
+          "resources": {
+            "example": [
+              "C4-E001",
+              "C4-E002"
+            ],
+            "question": [
+              "C4-Q001",
+              "C4-Q002",
+              "C4-Q003",
+              "C4-Q004",
+              "C4-Q005",
+              "C4-Q006",
+              "C4-Q007",
+              "C4-Q008",
+              "C4-Q009",
+              "C4-Q010",
+              "C6-Q050"
+            ],
+            "experiment": [
+              "SIM-C4-L01-01",
+              "SIM-C4-L01-02"
+            ]
+          },
+          "next": {
+            "kind": "practice",
+            "id": "C4-L01",
+            "reason": "Controlla il trasferimento su un problema della stessa competenza."
+          }
+        }
+      ]
+    }
+  },
+  "limits": [
+    "No empirical validation of mastery thresholds",
+    "No scientific review of the remaining 599 questions in C1-C6 or the additional C6-AQ01",
+    "No human editorial approval or publication",
+    "The full database import and live HTTP workflow are separate checks"
+  ]
+}

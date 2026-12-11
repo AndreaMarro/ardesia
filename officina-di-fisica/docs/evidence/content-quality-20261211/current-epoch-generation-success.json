@@ -1,0 +1,45 @@
+{
+  "observedAt": "2026-12-11T03:56:00.143383+01:00",
+  "runId": 48700152807,
+  "head": "1f7bb16b4406826bd703363081a6630320d760a6",
+  "artifactId": 16480562839,
+  "archiveBytes": 937279,
+  "archiveSha256": "c7e01234cd644e94db523d022c4e7673bd9de283a114aac312912b823150385f",
+  "status": "GENERATION_AND_TARGETED_COUNTERPROBES_PASS",
+  "generatedManifestFiles": 473,
+  "targetedTests": 86,
+  "testsSeconds": 264.597,
+  "scientificFamilies": 9,
+  "positiveActivityRecords": 52,
+  "closureCount": 6,
+  "individualDisposableImports": 219,
+  "coexistence": {
+    "reportSha256": "28213495e006a1365a261e8da201c0c5771e17c099ee3c88aa5b50c5cf39b2d5",
+    "packages": 219,
+    "candidateCount": 3329,
+    "firstImportSaved": 3329,
+    "repeatedImportSaved": 0,
+    "repeatedImportUnchanged": 3329,
+    "publishedBefore": 991,
+    "publishedAfter": 991,
+    "publishedShaBefore": "0d266579e4c6778330d95a562aec1c6c1af8477b8f1d8a15ee7d1077d0c58cbd",
+    "publishedShaAfter": "0d266579e4c6778330d95a562aec1c6c1af8477b8f1d8a15ee7d1077d0c58cbd",
+    "newPublications": 0,
+    "runtimeSha256": "37f764f190399e4e1ce814528a948b1d164cad3d9f378d5850363a5c736e2aad"
+  },
+  "artifactCompleteness": {
+    "manifestFiles": 473,
+    "storedDataFiles": 472,
+    "receiptFiles": 1,
+    "omittedByDefaultHiddenFilter": [
+      ".github/cric-preview-request.json"
+    ],
+    "reconstructedMissingSha256": "fcd9885dbf6adb9eac8c34bf631f59be2373793b3343191a6be0ace85c271f73",
+    "reconstructionMatchedActualManifest": true,
+    "reconstructionRecipe": "Original archived request JSON + actual generated registry SHA + same H37/runtime protocol pins; native canonical JSON encoding. Original artifact extraction is preserved separately.",
+    "nextUploadFix": "include-hidden-files=true on var/current-epoch-output only; supported by pinned action.yml blob7cb4d1e81db55320b41217e1a78a1a46e3d2baef."
+  },
+  "limits": "473 outputs are local generated candidates. They have not yet been committed as current canonical evidence. Complete corpus suite/checkpoint/native browser reuse and ordinary combined PR CI remain required.",
+  "humanApproval": "NOT_RUN",
+  "publicationAction": "NONE"
+}

@@ -36,6 +36,8 @@ class ResourceCases(unittest.TestCase):
         with store.connect() as db:
             for user in (self.alice, self.bob):
                 db.execute("INSERT INTO users VALUES(?,?, '!', ?,1)", (user["id"], user["id"]+"@example.test", user["role"]))
+                # This fixture reviews full C2 resources, not the public trial.
+                db.execute("INSERT INTO access VALUES(?, 'C2', 'verifica')", (user["id"],))
         self.case = self.call(["spec", "LAB3D-04"])["initialCase"]
 
     def call(self, tail, data=None, user=None, readonly=False):

@@ -250,6 +250,11 @@ class Workflows(unittest.TestCase):
         self.assertEqual(before,[list(db.execute("SELECT * FROM "+t+" ORDER BY rowid")) for t in ("runs","attempts","exposed","reads","lab_events")])
         other = self.client()
         other.fetch("/api/demo",{})
+        # Ownership isolation is tested between two explicitly authorized users.
+        # A public trial profile no longer grants every course implicitly.
+        with self.db() as access_db:
+            access_db.execute("INSERT INTO access VALUES(?, 'C6', 'verifica')",
+                              (other.fetch("/api/state")["user"]["id"],))
         self.assertEqual(other.fetch(url())["total"], 0)
         question,rid = cases["C1"]
         data = {"run":rid,"index":0,"requestId":"ripresa-idempotente"}

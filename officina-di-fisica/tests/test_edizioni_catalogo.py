@@ -45,6 +45,8 @@ class CatalogoEditoriale(unittest.TestCase):
             with patch.object(store,"catalog_seed",return_value=initial):
                 store.initialize()
             with store.connect() as db:
+                db.execute("INSERT INTO users VALUES(?, 'catalog-test@example.test', '!', 'lettore', 1)", (student["id"],))
+                db.execute("INSERT INTO access VALUES(?, 'C5', 'verifica')", (student["id"],))
                 run = start(db,"sensore-prima")
                 view(db,run,{"action":"answer","idx":0,"value":"10"})
                 before = view(db,run,{"action":"finish"})

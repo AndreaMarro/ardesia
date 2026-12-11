@@ -1,0 +1,133 @@
+{
+  "observed_at": "2026-12-11T00:38:21.174013+01:00",
+  "base_commit": "b9e34a00a3c29579478288dffd38ece37608d207",
+  "changed_generated_records": [
+    {
+      "id": "C1-Q009",
+      "fields": [
+        "blocks",
+        "version"
+      ]
+    },
+    {
+      "id": "C2-Q051",
+      "fields": [
+        "blocks",
+        "prompt",
+        "version"
+      ]
+    },
+    {
+      "id": "C3-Q051",
+      "fields": [
+        "blocks",
+        "version"
+      ]
+    },
+    {
+      "id": "C4-Q051",
+      "fields": [
+        "blocks",
+        "prompt",
+        "version"
+      ]
+    }
+  ],
+  "source_vs_json": {
+    "C1": {
+      "generated_records": 130,
+      "target_updated": [
+        "C1-Q009"
+      ],
+      "baseline_producer_vs_baseline_json_mismatches": [],
+      "candidate_producer_vs_candidate_json_mismatches": []
+    },
+    "C2": {
+      "generated_records": 130,
+      "target_updated": [
+        "C2-Q051"
+      ],
+      "baseline_producer_vs_baseline_json_mismatches": [],
+      "candidate_producer_vs_candidate_json_mismatches": []
+    },
+    "C3": {
+      "generated_records": 130,
+      "target_updated": [
+        "C3-Q051"
+      ],
+      "baseline_producer_vs_baseline_json_mismatches": [
+        "C3-Q051"
+      ],
+      "candidate_producer_vs_candidate_json_mismatches": []
+    },
+    "C4": {
+      "generated_records": 130,
+      "target_updated": [
+        "C4-Q051"
+      ],
+      "baseline_producer_vs_baseline_json_mismatches": [
+        "C4-Q055"
+      ],
+      "candidate_producer_vs_candidate_json_mismatches": [
+        "C4-Q055"
+      ]
+    }
+  },
+  "assertions": "All other generated records unchanged; each targeted generated object equals its JSON object exactly; existing audit assertions unmodified",
+  "source_hashes": {
+    "c12_meccanica.py": {
+      "base_git_blob": "bbd163288e430fe14da47bc140ca0f6706089260",
+      "candidate_git_blob": "96097af529c2c908c40063b1a2afe1ed140b3727",
+      "candidate_sha256": "99af6bdaee2390169e77d611ec9a895e1496ae1a70ab2ac0f5191468f13f8733"
+    },
+    "c12_fluidi.py": {
+      "base_git_blob": "42645a4fe5fa1bbfe75294ffe485e3bb24e8820b",
+      "candidate_git_blob": "98fa4f662f27d70697725ea8620ff9c31b162c7b",
+      "candidate_sha256": "785552718079b9c853bd0eeccf3072b2a4cf4cb7df32bb0b4f32d3531e877bdf"
+    },
+    "c34_qtermo.py": {
+      "base_git_blob": "399263253dfcd6513c8ef3d4c1237fbc3ee515de",
+      "candidate_git_blob": "2fe2b410f82d5299fbcc5f29d01e3f51e57584fc",
+      "candidate_sha256": "6742e49275af3f4b6308716f18843642eb878f0e57719db7ab6eba606d63bd4d"
+    },
+    "c34_qelettro.py": {
+      "base_git_blob": "a88d7f049321a6efbbb0db5bde2a7e166b1ddb8b",
+      "candidate_git_blob": "3d50242340d63cdde292432c08c05da4e457ad1e",
+      "candidate_sha256": "04c95118e8cef5b53ab366fa0a605723a2f92266a3f6b08a164b8c21936e30e2"
+    }
+  },
+  "limits": [
+    "C4-Q055 baseline source/JSON blocks divergence retained without modifying that unrelated item",
+    "C5/C6 authored JSON used directly by existing c56_audit; no C5/C6 producer introduced"
+  ],
+  "checks": {
+    "c12_audit": {
+      "exit_code": 0,
+      "numeric_keys": 103,
+      "example_results": 60,
+      "examples": 40,
+      "full_source_to_json_equality": true
+    },
+    "c34_audit": {
+      "exit_code": 0,
+      "numeric_answers": 94,
+      "quantitative_examples": 35,
+      "qualitative_examples": 5
+    },
+    "targeted_sample_validator": "PASS",
+    "inventories_regenerated_after_producer_fix": true
+  },
+  "method": "Execute baseline and candidate editorial modules in separate temporary directories; run original builders and enrich/attach; compare all 520 generated records by ordered ID; compare generated objects with exact baseline and candidate JSON. All non-target generated objects and all non-target catalog objects are identical. No source reads released JSON to construct a record.",
+  "verified_figure_git_blobs": {
+    "C3-isoterma.svg": "0be72f08b51ef51de1bbe890d288a83d899b94ae",
+    "C3-percorsi.svg": "1baf4a683845bfc0dd7e7735a055108d8188c356"
+  },
+  "numeric_format_restore": {
+    "file": "content/C2.json",
+    "from": "2e-05",
+    "to": "0.00002",
+    "numeric_value_changed": false,
+    "reason": "Original edition_json serialization required by unchanged c12_audit; the original base representation is restored."
+  },
+  "source_literal_format_finalized_at": "2026-12-11T00:39:27.955520+01:00"
+}

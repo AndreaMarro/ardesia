@@ -21,6 +21,13 @@ export function attachPathway(node, course) {
         function show() {
           const row = lessons[select.selectedIndex];
           const action = row.next;
+          const stableRecent = row.mastery === 'risultati stabili';
+          const masteryText = stableRecent
+            ? 'Almeno tre risposte corrette senza aiuti nelle prove recenti'
+            : row.mastery;
+          const evidenceScope = stableRecent
+            ? '<p>Il riepilogo riguarda i quesiti già tentati. Prova anche altri tipi di problema e torna sull’argomento a distanza di tempo.</p>'
+            : '';
           const button = action.kind === 'practice'
             ? '<button type="button" data-transfer>Prova un problema</button>'
             : link({lesson: 'Apri la lezione', example: 'Segui l’esempio', experiment: 'Apri il laboratorio'}[action.kind],
@@ -28,8 +35,8 @@ export function attachPathway(node, course) {
           decision.innerHTML = '<p><strong>' + esc(row.competencies.join(' · ') || row.title) + '</strong></p>' +
             (row.prerequisites.length ? '<p>Prima di questa lezione</p><ul>' + row.prerequisites.map((id) =>
               '<li>' + link(byId.get(id), 'materiale/' + id + '/' + course) + '</li>').join('') + '</ul>' : '') +
-            '<p>' + esc(row.mastery) + ' · Famiglie di problemi tentate senza aiuto · ' +
-            row.independentFamilies + '</p><p>' + esc(action.reason) + '</p>' + button;
+            '<p>' + esc(masteryText) + ' · Casi considerati nelle prove recenti senza aiuti · ' +
+            row.independentFamilies + '</p>' + evidenceScope + '<p>' + esc(action.reason) + '</p>' + button;
           const transfer = decision.querySelector('[data-transfer]');
           transfer?.addEventListener('click', () => runAction(transfer, () => startRun({course, skill: row.id, mode: 'practice'})));
         }

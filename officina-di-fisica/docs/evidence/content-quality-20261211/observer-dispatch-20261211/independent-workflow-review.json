@@ -1,0 +1,85 @@
+{
+  "schema": "cric.independent-explicit-observer-workflow-review/v1",
+  "recordedAt": "2026-12-11T03:53:54.849Z",
+  "timezone": "Europe/Rome",
+  "reviewer": "/root/science_quality",
+  "decision": "NO_CONCRETE_BLOCKER_WITHIN_THE_TWO_WORKFLOW_DELTA",
+  "baseCommit": "50fd3221838023bdd9116b226a622e270666aef7",
+  "sources": [
+    {
+      "path": ".github/workflows/cric-current-observations-20261211.yml",
+      "gitBlob": "8e8bc185387f351b5eb486b27004313c779deadb",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/50fd3221838023bdd9116b226a622e270666aef7/.github/workflows/cric-current-observations-20261211.yml",
+      "localOriginalMatchesAPI": true
+    },
+    {
+      "path": ".github/workflows/cric-layout-observations-20261211.yml",
+      "gitBlob": "113df72cb586f60d140a0c4ce9f2ede3495027bd",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/50fd3221838023bdd9116b226a622e270666aef7/.github/workflows/cric-layout-observations-20261211.yml",
+      "localOriginalMatchesAPI": true
+    }
+  ],
+  "observations": {
+    "workflows": [
+      {
+        "path": ".github/workflows/cric-current-observations-20261211.yml",
+        "beforeSHA256": "070a117f5cc103b8a3fe12ef7269a8d811bb251c11167aa8aa153461c06f47ac",
+        "afterSHA256": "e38de1fedff5121ba1158ac2c2d8a1c836a0cfc88cf9bb961e9a89a079140068",
+        "onlyExpectedSemanticChanges": true,
+        "triggers": [
+          "workflow_dispatch"
+        ],
+        "collectionCommand": "var/corpus-venv/bin/python -m tools.corpus_engineering.collect_current_20261211",
+        "unconditionalCollectorStep": true
+      },
+      {
+        "path": ".github/workflows/cric-layout-observations-20261211.yml",
+        "beforeSHA256": "1cf08939594c11d0831a2889c105773ef5e4a9f924e54150565be43657258806",
+        "afterSHA256": "dea90827faf9f0c8a55092d0f145a5b8f1a72e1188e968aba3e2617b6f0d9db6",
+        "onlyExpectedSemanticChanges": true,
+        "triggers": [
+          "workflow_dispatch"
+        ],
+        "collectionCommand": "var/corpus-venv/bin/python -m tools.corpus_engineering.collect_layout_20261211",
+        "unconditionalCollectorStep": true
+      }
+    ],
+    "ordinaryCorpusSHA256": "4e898dc25df0cf4dd190e70a0ef039ce3dfab21d1036b472d71286770c5c53be",
+    "ordinaryCorpusTriggers": [
+      "pull_request",
+      "push",
+      "workflow_dispatch"
+    ],
+    "dispatches": 0,
+    "browserRuns": 0
+  },
+  "ordinaryCorpus": {
+    "gitBlob": "15fb5469236515ee921e081c906504cf3a51c60b",
+    "localMatchesGitHubAPI": true,
+    "normalPRGateUnchanged": true
+  },
+  "findingsResolved": [
+    "One-time collectors no longer restart from producer or documentation pushes.",
+    "Checkout requests full history and subsequent fetches no longer request a shallow boundary.",
+    "A native is-shallow=false check fails before installing dependencies or calling the collector if the history is unexpectedly incomplete."
+  ],
+  "unchanged": [
+    "Original collector commands and immutable commit IDs",
+    "Native ancestry checks, runtime/pin checks and scientific assertions",
+    "Read-only GitHub permissions, timeouts and concurrency policy",
+    "Ordinary corpus pull-request gate, native rendering step and release boundary",
+    "Reports, terminal markers, closure ledger and previous observations"
+  ],
+  "limits": [
+    "Static source/YAML review only; no hosted dispatch or rendering performed.",
+    "This review does not relabel either interrupted/failed historical run as successful.",
+    "The observed Mac ancestry test was reported by the coordinator, not repeated here; a globally shallow Mac repository is not evidence that the hosted full-history workflow has run."
+  ],
+  "actions": {
+    "workflowDispatch": 0,
+    "providerRequests": 0,
+    "browserRuns": 0,
+    "remoteMutation": 0,
+    "sourceEdits": 0
+  }
+}

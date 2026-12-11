@@ -160,8 +160,16 @@ $[k]=\frac{\mathrm m}{\mathrm s\cdot\mathrm s}=\mathrm{m/s^2}
         0.01,
         1.25 * 3600 / 1000,
         "In un’ora trascorrono 3600 secondi.",
-        r"$1{,}25\,\frac{\mathrm m}{\mathrm s}\,\frac{1\,\mathrm{km}}{1000\,\mathrm m}\,\frac{3600\,\mathrm s}{1\,\mathrm h}=4{,}50\,\mathrm{km/h}~In un’ora si coprono 4500 m; il risultato in chilometri è coerente.",
+        r"""
+Cerchiamo la stessa velocità espressa in chilometri all’ora. Il carrello continua a muoversi nello stesso modo: cambiano soltanto le unità con cui descriviamo il moto.
+Un chilometro equivale a 1000 metri e un’ora a 3600 secondi. Moltiplichiamo per due rapporti che valgono uno, scegliendone il verso in modo da eliminare metri e secondi.
+$v=1{,}25\,\frac{\mathrm m}{\mathrm s}\cdot\frac{1\,\mathrm{km}}{1000\,\mathrm m}\cdot\frac{3600\,\mathrm s}{1\,\mathrm h}
+I metri al numeratore si semplificano con i metri al denominatore. Lo stesso accade ai secondi. Restano chilometri divisi per ore.
+$v=1{,}25\cdot\frac{3600}{1000}\,\mathrm{km/h}=1{,}25\cdot3{,}6\,\mathrm{km/h}=4{,}5\,\mathrm{km/h}
+Controllo inverso: 4,5 diviso 3,6 restituisce 1,25 m/s. La velocità non è aumentata: il valore numerico è diverso perché stiamo usando unità diverse. Per passare da m/s a km/h si moltiplica per 3,6; nel verso opposto si divide per 3,6.
+        """,
         "unità|Tratta indipendentemente il numeratore e il denominatore.",
+        version=2,
     )
     M(
         "Controllare una pesata media",

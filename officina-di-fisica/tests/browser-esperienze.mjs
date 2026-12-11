@@ -1,3 +1,4 @@
+import {grantTestAccess} from './grant-test-access.mjs';
 import assert from 'node:assert/strict';
 import { chromium, webkit } from 'playwright';
 import { spawn } from 'node:child_process';
@@ -295,6 +296,7 @@ try {
       };
     }, { noGL, exerciseClocks });
     await ctx.request.post(url + 'api/demo', { headers: { 'X-Astra-Request': '1' }, data: {} });
+    await grantTestAccess(ctx.request, url, tmp);
     if (format === 'mobile' || format === 'tablet') await checkLessonLayout(ctx, format);
     const p = await ctx.newPage();
     p.setDefaultTimeout(30000);

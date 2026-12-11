@@ -1,0 +1,88 @@
+{
+  "observedAt": "2026-12-11T04:30:21.089777+01:00",
+  "run": {
+    "id": 48702499577,
+    "jobId": 149705332261,
+    "conclusion": "success",
+    "producerCommit": "3e80a78b2b4a78f9fe7c90a3b0a737d4d17a5bb8",
+    "workflow": ".github/workflows/cric-current-epoch-candidate-20261211.yml",
+    "startedAt": "2026-12-11T03:00:19Z",
+    "completedBy": "2026-12-11T03:23:28Z"
+  },
+  "dataArtifact": {
+    "id": 16483585823,
+    "archiveBytes": 18899706,
+    "archiveSha256": "35d3927aab4880f8492327ebd159c9548c33db1fc97887aefc4458daa005f5bd",
+    "totalExtractedFiles": 1421,
+    "totalExtractedBytes": 70610959,
+    "payloadCount": 1409,
+    "payloadBytes": 70111941,
+    "expiresAt": "2026-12-25T03:23:20Z"
+  },
+  "runtimeSha256": "37f764f190399e4e1ce814528a948b1d164cad3d9f378d5850363a5c736e2aad",
+  "nativePreview": {
+    "batches": 219,
+    "failed": 0,
+    "registrySha256": "425a4432da93efbea63e70c67369d2fbdce8d3c0075fe82d76be198b235c8a3d",
+    "rendered": 0,
+    "reused": 219,
+    "workers": 4
+  },
+  "nativeTests": {
+    "corpus": 946,
+    "corpusSeconds": 622.941,
+    "resumeCounterprobes": 36,
+    "failed": 0
+  },
+  "nativeQuestions": {
+    "packages": 206,
+    "draftRecords": 3312,
+    "browserCases": 9936
+  },
+  "activityRevisionPreview": {
+    "packages": 13,
+    "records": 17,
+    "browserCases": 51
+  },
+  "checkpoint": {
+    "activities": 385,
+    "bytes": 9081758,
+    "freshIncrementalIdentical": true,
+    "newFiles": 56,
+    "newPointer": {
+      "generation": "generations/6a4fc2749cc186b36eb3350f998b565a951cd5ac04da6714d191afcc5712c1c8",
+      "manifestSha256": "bad8cd6881af14a3c2354cb54b84a6777f8897fdce185a7816f52c5a902a1899",
+      "questionCount": 4606,
+      "schemaVersion": "1.0.0"
+    },
+    "questions": 4606,
+    "reviewedActivities": 246,
+    "revisedQuestionDrafts": 3312,
+    "scope": "Historical4606 source inventory, distinct from605 principal current questions and606 current catalog questions. Human approval/publication states are unchanged."
+  },
+  "coexistence": {
+    "draftRecords": 3329,
+    "publishedEditionRecordsBefore": 991,
+    "publishedEditionRecordsAfter": 991,
+    "newPublications": 0,
+    "learnerAttempts": 0
+  },
+  "offlineRelease": {
+    "bytes": 52192139,
+    "scope": "Build of this checkout and generated editorial candidate; final Git tree and ordinary PR CI still require review.",
+    "sha256": "27cc960502015f346fd3d20002ff5e3f0f2c00534dcdbca6e5e7304e42f890d4",
+    "artifactId": 16483585819,
+    "containerBytes": 36438770,
+    "containerSha256": "3053cbc779203d6ce5327fcbad75f5ad5180528e9ab394e3cde93f691b36cc5b",
+    "artifactScope": "Offline installation, not Vercel source; exact committed source is the producer SHA, not uncommitted generated editorial data."
+  },
+  "humanApproval": "NOT_RUN",
+  "publicationAction": "NONE",
+  "limits": [
+    "The final Git tree and ordinary PR checks are a subsequent step.",
+    "No new observation was rendered during the219-package reuse.",
+    "Historical corpus4606, current principal questions605 and current catalog questions606 are distinct denominators.",
+    "Checkpoint humanApprovedCount is0; numerical arithmetic reports519PASS and4087NOT_RUN, not a blanket mathematical or human certification.",
+    "Screenshots of the219-package capture remain in the original artifact; no claim of human inspection of all1270 images."
+  ]
+}

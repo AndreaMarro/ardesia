@@ -1,3 +1,4 @@
+import {grantTestAccess} from './grant-test-access.mjs';
 // Real composed reader: responsive index, deliberate choices and retained DOM.
 // ASTRA_CHROME=/path/to/chromium node tests/browser-reader-index.mjs
 import assert from 'node:assert/strict';
@@ -81,6 +82,7 @@ try {
   const context=await browser.newContext({viewport:{width:1280,height:844},locale:'it-IT',reducedMotion:'reduce'});
   const demo=await context.request.post(url+'/api/demo',{headers:{'X-Astra-Request':'1'},data:{}});
   assert.equal(demo.status(),200);
+  await grantTestAccess(context.request, url, storage);
   const spec=await (await context.request.get(url+'/api/v1/resource-cases/spec/LAB3D-04')).json();
   const value=structuredClone(spec.initialCase); value.parameters.r=2.2; value.view='diagram';
   token=encodeCase(value);

@@ -1,0 +1,128 @@
+{
+  "observed_at": "2026-12-11T00:30:51.910439+01:00",
+  "source_base_commit": "b9e34a00a3c29579478288dffd38ece37608d207",
+  "source_candidate_commit": "790be4d7f155b2bb017d8b1216115b403bac5d3a",
+  "command": "python3 tools/inventario.py",
+  "generator_git_blob": "4a4fcdde5e10e0c4bd9cec5bf600757e7b8bdac3",
+  "status": "PASS_GENERATION_AND_DIFF",
+  "idempotent": true,
+  "catalog": {
+    "records": 991,
+    "objectives": 105,
+    "mur_points": 38,
+    "missing_references": 0,
+    "questions": 606,
+    "study_questions": 513,
+    "exam_questions": 93
+  },
+  "changes": {
+    "inventario-record.csv": {
+      "rows": 991,
+      "changes": [
+        {
+          "id": "C1-Q009",
+          "row": 0,
+          "fields": [
+            "versione",
+            "blocchi_spiegazione",
+            "formule_nello_svolgimento",
+            "provenienza_editoriale",
+            "sha256_record"
+          ]
+        },
+        {
+          "id": "C2-Q051",
+          "row": 1,
+          "fields": [
+            "versione",
+            "consegna",
+            "blocchi_spiegazione",
+            "formule_nello_svolgimento",
+            "provenienza_editoriale",
+            "sha256_record"
+          ]
+        },
+        {
+          "id": "C3-Q051",
+          "row": 2,
+          "fields": [
+            "versione",
+            "provenienza_editoriale",
+            "sha256_record"
+          ]
+        },
+        {
+          "id": "C4-Q051",
+          "row": 3,
+          "fields": [
+            "versione",
+            "consegna",
+            "blocchi_spiegazione",
+            "formule_nello_svolgimento",
+            "provenienza_editoriale",
+            "sha256_record"
+          ]
+        },
+        {
+          "id": "C5-Q051",
+          "row": 4,
+          "fields": [
+            "versione",
+            "blocchi_spiegazione",
+            "provenienza_editoriale",
+            "sha256_record"
+          ]
+        },
+        {
+          "id": "C6-Q053",
+          "row": 5,
+          "fields": [
+            "versione",
+            "consegna",
+            "blocchi_spiegazione",
+            "formule_nello_svolgimento",
+            "provenienza_editoriale",
+            "sha256_record"
+          ]
+        }
+      ],
+      "git_blob": "304627bc58c26de1516fa18a362ea9b611ad0cc7",
+      "sha256": "0826eb9667a270ae28379fb7ade9a99382f0cda58a379e5dc5475a472585f3fd"
+    },
+    "inventario-copertura.csv": {
+      "rows": 105,
+      "changes": [
+        {
+          "id": null,
+          "row": 0,
+          "fields": [
+            "quesiti_specifici_delle_simulazioni"
+          ]
+        }
+      ],
+      "git_blob": "d02f2fc78e845548188fe9c7015676715dc19004",
+      "sha256": "d99d26172173a95840e9a499dda63bc3d6bae10910a0a48009efc34457846e9f"
+    },
+    "inventario.md": {
+      "git_blob": "19e962c02adf515482c3c44cbc4887c75f4d5dbd",
+      "sha256": "8509fa6dbec0fd5f78eaf996117266961847c1adf4eec6b6af87c47dce859c26",
+      "diff": "--- \n+++ \n@@ -64,4 +64,4 @@\n \n ## Riferimenti da ricontrollare\n \n-- Versione successiva al manoscritto mappato · C1-E005, C1-E014, C1-E017, C1-L001, C1-L004, C1-L006, C1-Q002, C1-Q006, C1-Q007, C1-Q008, C1-Q013, C1-Q023, C1-Q027, C1-Q034, C1-Q039, C1-Q044, C1-Q051, C1-Q056, C1-Q064, C1-Q067, C1-Q077, C1-Q078, C1-Q080, C1-Q083, C1-Q085, C1-Q094, C1-Q095, C2-E013, C2-E016, C2-Q002, C2-Q011, C2-Q014, C2-Q037, C2-Q049, C2-Q062, C2-Q076, C2-Q089, C2-Q092, C4-E017, C4-E019, C4-Q001, C4-Q003, C4-Q004, C4-Q010, C4-Q011, C4-Q014, C4-Q016, C4-Q024, C4-Q026, C4-Q028, C4-Q029, C4-Q031, C4-Q035, C4-Q039, C4-Q044, C4-Q049, C4-Q052, C4-Q061, C4-Q064, C4-Q065, C4-Q074, C4-Q081, C4-Q091, C4-Q099, C5-E007, C5-L04, C5-Q003, C5-Q038, C5-Q039, C5-Q041, C5-Q052, C5-Q084, C5-Q096\n+- Versione successiva al manoscritto mappato · C1-E005, C1-E014, C1-E017, C1-L001, C1-L004, C1-L006, C1-Q002, C1-Q006, C1-Q007, C1-Q008, C1-Q009, C1-Q013, C1-Q023, C1-Q027, C1-Q034, C1-Q039, C1-Q044, C1-Q051, C1-Q056, C1-Q064, C1-Q067, C1-Q077, C1-Q078, C1-Q080, C1-Q083, C1-Q085, C1-Q094, C1-Q095, C2-E013, C2-E016, C2-Q002, C2-Q011, C2-Q014, C2-Q037, C2-Q049, C2-Q051, C2-Q062, C2-Q076, C2-Q089, C2-Q092, C3-Q051, C4-E017, C4-E019, C4-Q001, C4-Q003, C4-Q004, C4-Q010, C4-Q011, C4-Q014, C4-Q016, C4-Q024, C4-Q026, C4-Q028, C4-Q029, C4-Q031, C4-Q035, C4-Q039, C4-Q044, C4-Q049, C4-Q051, C4-Q052, C4-Q061, C4-Q064, C4-Q065, C4-Q074, C4-Q081, C4-Q091, C4-Q099, C5-E007, C5-L04, C5-Q003, C5-Q038, C5-Q039, C5-Q041, C5-Q051, C5-Q052, C5-Q084, C5-Q096, C6-Q053\n"
+    }
+  },
+  "scientific_approval": "NOT_GRANTED",
+  "existing_review_required_state": "PRESERVED",
+  "related_pr405": {
+    "head": "25965bf8da689883f7a1a4ac28bbf629ae65b52a",
+    "changed_files": 4,
+    "overlap_with_this_change": false,
+    "merge_test": "NOT_RUN"
+  },
+  "revalidated_after_producer_fix": {
+    "observed_at": "2026-12-11T00:39:04.095166+01:00",
+    "parent_commit": "1b6605f1943c51ad48df45b008d3605a62610506",
+    "command": "python3 tools/inventario.py",
+    "all_three_output_blobs_unchanged": true,
+    "c2_git_blob": "0af3f951bc9610b73be80ba6834aaf8f58398b4b",
+    "status": "PASS"
+  }
+}

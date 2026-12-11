@@ -2,7 +2,7 @@
 
 > **Ripresa agenti / lancio 10 dicembre 2026:** [START HERE](docs/START-HERE-20261202.md) · [direttiva, scadenza e criteri](docs/LAUNCH-20261202.md). Questi documenti integrano il dossier precedente, non certificano la pubblicazione.
 
-Apri [Officina di Fisica sul web](https://officina-di-fisica.vercel.app) dal browser. **Apri un quaderno di prova** dà accesso ai sei percorsi. Nella navigazione principale, **Simulazioni 3D** raccoglie i banchi ed è consultabile per argomento. Ogni lezione presenta i collegamenti ai propri esperimenti. [Distribuzione e gestione degli archivi](docs/verifica-prodotto/pubblicazione-vercel.md)
+Apri [Officina di Fisica sul web](https://officina-di-fisica.vercel.app) dal browser. **Apri un quaderno di prova** crea un profilo personale nel browser per consultare le anteprime e salvare le letture. I percorsi completi richiedono un accesso abilitato. Nella navigazione principale, **Simulazioni 3D** raccoglie i banchi ed è consultabile per argomento. Ogni lezione presenta i collegamenti ai propri esperimenti. [Distribuzione e gestione degli archivi](docs/verifica-prodotto/pubblicazione-vercel.md)
 
 Dalla testata, **Cerca** apre i materiali per argomento o codice, per esempio `C1-Q027`. Puoi filtrare per percorso e tipo e tornare al risultato dopo aver consultato l’attività. [Ricerca e criteri di verifica](docs/verifica-prodotto/ricerca.md)
 
@@ -51,13 +51,13 @@ L’indirizzo predefinito è [127.0.0.1:8843](http://127.0.0.1:8843/). Il server
 
 ## Tre modi per entrare
 
-- **Studiare subito.** In *Il mio studio* scegli *Apri un quaderno di prova*. Si aprono tutti i materiali con un profilo riservato alla sessione di quel browser. Questo ingresso è disponibile in modalità di verifica.
+- **Provare il quaderno.** In *Il mio studio* scegli *Apri un quaderno di prova*. Puoi consultare le anteprime e salvare le letture con un profilo personale in quel browser. Il profilo di prova non abilita i corsi completi. Questo ingresso è disponibile in modalità di verifica.
 - **Ritrovare lo studio su un altro dispositivo.** Crea un account personale con email e password. Scegli il percorso, crea l’ordine di verifica e confermalo dal banco autore. Accedendo allo stesso server con le stesse credenziali ritroverai prove, note, letture e accessi.
 - **Lavorare come autore.** Apri il comando dedicato sul computer del server. Il banco permette di modificare una spiegazione, legare un errore a un laboratorio, pubblicare una bozza, ripristinare una versione o rigenerare un fascicolo. [Guida alle operazioni editoriali e agli incassi](docs/guida-autore.md)
 
 ## Materiali
 
-L’edizione comprende **56 lezioni, 117 esempi guidati e 606 quesiti con svolgimento**. In ogni esempio puoi leggere tutto lo svolgimento oppure scegliere **Un passaggio alla volta**, avanzare fra formule e figure e tornare al testo completo. I 13 fascicoli A4 raccolgono 411 pagine con indici cliccabili. C6 include le tre simulazioni da 31 quesiti.
+L’edizione comprende **56 lezioni, 117 esempi guidati e 606 quesiti con svolgimento**. In ogni esempio puoi leggere tutto lo svolgimento oppure scegliere **Un passaggio alla volta**, avanzare fra formule e figure e tornare al testo completo. I 13 fascicoli A4 hanno indici cliccabili e raccolgono dispense, esercizi e simulazioni. C6 include le tre simulazioni da 31 quesiti.
 
 Ognuna delle **181 voci delle lezioni** apre una simulazione 3D con una previsione, misure, calcolo guidato e due verifiche. La biblioteca comprende anche dieci banchi di approfondimento e cinque laboratori guidati. [Indice per lezione](docs/laboratori-3d/voci.md) · [Scene e prove su desktop, tablet e smartphone](docs/laboratori-3d/esperienze.md)
 

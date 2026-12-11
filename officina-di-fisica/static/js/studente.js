@@ -158,18 +158,16 @@ async function notebook(parts = []) {
 function nativePractice() {
   const owned = state.courses.find(c => c.id === 'C2')?.owned;
   const action = owned ? '<button type="button" class="solid" data-native-practice>Prova una situazione nuova</button>' :
-    !state.user && state.mode === 'verifica' ? '<button type="button" class="solid" data-native-practice>Apri un quaderno di prova e continua</button>' :
     link(state.user ? 'Controlla l’accesso a C2' : 'Accedi e continua', state.user ? 'corso/C2' : 'accedi/entra/metodo/continua', true);
   return `<section class="student-divider" id="native-practice"><h2>Ora prova con dati diversi.</h2><p>La tua risposta e gli aiuti consultati restano nel quaderno. Puoi ritrovare l’attività dopo aver chiuso la pagina.</p>
     <div class="actions">${action}${link('Vai al mio quaderno', 'quaderno')}</div><p id="action-status" role="status"></p>
-    ${!state.user && state.mode === 'verifica' ? '<p class="student-note">Il quaderno di prova appartiene alla sessione di questo browser. Non richiede email. Per ritrovarlo su un altro dispositivo serve un account personale.</p>' : ''}</section>`;
+    ${!owned ? '<p class="student-note">L’esempio guidato resta pubblico. Per salvare una nuova esercitazione serve l’accesso a C2.</p>' : ''}</section>`;
 }
 
 function bindNativePractice() {
   const button = main.querySelector('[data-native-practice]');
   if (!button) return;
   button.onclick = () => runAction(button, async () => {
-    if (!state.user) { await api('/demo', {}); await refresh(); }
     await startRun({ course:'C2', mode:'retest', item:'C2-Q049' });
   });
 }
