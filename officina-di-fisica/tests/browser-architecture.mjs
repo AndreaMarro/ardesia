@@ -136,7 +136,7 @@ async function learner(browser, profile) {
   const toggle=page.locator('[data-learning-path] summary');
   await toggle.focus();await page.keyboard.press('Enter');
   await page.getByRole('link',{name:'Apri la lezione',exact:true}).waitFor();
-  assert.ok(await page.getByText(/Famiglie di problemi tentate senza aiuto/).isVisible());
+  assert.ok(await page.getByText(/Casi considerati nelle prove recenti senza aiuti/).isVisible());
   await audit(page,profile+'-prerequisiti');
   if(!mobile) await shot(page,'percorso-desktop');
   await page.getByRole('link',{name:'Apri la lezione',exact:true}).click();

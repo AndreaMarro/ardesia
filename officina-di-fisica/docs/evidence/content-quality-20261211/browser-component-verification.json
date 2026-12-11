@@ -1,0 +1,87 @@
+{
+  "observed_at": "2026-12-10T23:56:53.797Z",
+  "timezone": "Europe/Rome",
+  "head": "94dac340cedd177448dc77b1ff023fdf729b3ba5",
+  "consumer_sha256": "6969628344010a9c6da3714e1fcfdf19f1b4323982216dabe4f04c280a7676e7",
+  "browser": "158.0.8127.108",
+  "status": "PASS_COMPONENT_FIXTURE",
+  "scope": "Real percorso.js, ui.js and product CSS in fresh browser contexts. GET learning path and POST runs are simulated; no real user, production API, HTTPS, persistence or full app claim.",
+  "results": [
+    {
+      "viewport": {
+        "width": 320,
+        "height": 900
+      },
+      "stableText": "Distinguere carica, interazione e forza elettrica\n\nAlmeno tre risposte corrette senza aiuti nelle prove recenti · Casi considerati nelle prove recenti senza aiuti · 3\n\nIl riepilogo riguarda i quesiti già tentati. Prova anche altri tipi di problema e torna sull’argomento a distanza di tempo.\n\nProva una situazione diversa con la stessa competenza.\n\nProva un problema",
+      "freshText": "Descrivere il campo elettrico\n\nPrima di questa lezione\n\nCarica elettrica e forza di Coulomb\n\nnessuna evidenza · Casi considerati nelle prove recenti senza aiuti · 0\n\nInizia dalla lezione.\n\nApri la lezione",
+      "bounds": {
+        "width": 320,
+        "client": 320,
+        "scroll": 320,
+        "panel": {
+          "x": 12,
+          "y": 213.625,
+          "width": 296,
+          "height": 337.625,
+          "top": 213.625,
+          "right": 308,
+          "bottom": 551.25,
+          "left": 12
+        }
+      },
+      "practiceRequest": {
+        "course": "C4",
+        "skill": "C4-L01",
+        "mode": "practice",
+        "hasRequestId": true
+      },
+      "keyboardOpening": "PASS",
+      "screenshot": "recent-320.png"
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "stableText": "Distinguere carica, interazione e forza elettrica\n\nAlmeno tre risposte corrette senza aiuti nelle prove recenti · Casi considerati nelle prove recenti senza aiuti · 3\n\nIl riepilogo riguarda i quesiti già tentati. Prova anche altri tipi di problema e torna sull’argomento a distanza di tempo.\n\nProva una situazione diversa con la stessa competenza.\n\nProva un problema",
+      "freshText": "Descrivere il campo elettrico\n\nPrima di questa lezione\n\nCarica elettrica e forza di Coulomb\n\nnessuna evidenza · Casi considerati nelle prove recenti senza aiuti · 0\n\nInizia dalla lezione.\n\nApri la lezione",
+      "bounds": {
+        "width": 1440,
+        "client": 1440,
+        "scroll": 1440,
+        "panel": {
+          "x": 40.3125,
+          "y": 217.578125,
+          "width": 1359.375,
+          "height": 141.875,
+          "top": 217.578125,
+          "right": 1399.6875,
+          "bottom": 359.453125,
+          "left": 40.3125
+        }
+      },
+      "practiceRequest": {
+        "course": "C4",
+        "skill": "C4-L01",
+        "mode": "practice",
+        "hasRequestId": true
+      },
+      "keyboardOpening": "PASS",
+      "screenshot": "recent-1440.png"
+    }
+  ],
+  "errors": [],
+  "failedRequests": [],
+  "observed_at_local": "2026-12-11T00:56:53.797000+01:00",
+  "script_sha256": "ad88a03f8374cdadc1de0d71862e7b541bb1fed1e5d888ab99296656212afc3b",
+  "visual_review": {
+    "observed_at": "2026-12-11T00:57:40.233697+01:00",
+    "reviewer": "ChatGPT content_audit",
+    "status": "PASS_WITHIN_COMPONENT_FIXTURE_SCOPE",
+    "findings": "The new text wraps within the 320 px viewport and is readable at 1440 px. The native select abbreviates a long title at 320 px; the option remains available in the control. No document overflow or clipped decision text observed. The isolated fixture uses original product CSS and actual consumer code, not the entire application layout.",
+    "screenshots": {
+      "recent-320.png": "18add039a77227c0cb457c0a71b5877efe5666a0d1a4d3529ef643b0744f63c3",
+      "recent-1440.png": "275b81fc4d3106d904f422369011da94adffa9a19f167121dc6729b39c047354"
+    }
+  }
+}
