@@ -1,10 +1,8 @@
 # CRIC — memoria del progetto e grafo delle prove
 
-## Ingresso corrente — 2026-12-11T11:47:14.422890+01:00
+## Ingresso corrente — 2026-12-11T14:10:10+01:00
 
-[Stato e prossimi incarichi](STATUS.md) · [indice dell’intera sessione](evidence/convergenza-20261211/session-closure-20261211/README.md) · [checkpoint](evidence/convergenza-20261211/checkpoint.json) · [Convergenza](https://chatgpt.com/space/page_d508e072e97c8191adc5e8ce4573dd8a).
-
-La #425 è pubblicata; il consolidamento [#427 e la sua CI sono conclusi](evidence/convergenza-20261211/release-427/README.md). Il [diario a due pagine riconosciuto da Andrea](evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/accesso-diario-20261211/README.md) esiste ancora: la candidata ripristina due accessi pubblici all’esempio, con gate e rilascio distinti. La diagnosi Paperclip è acquisita e la ripresa resta da assegnare; l’oraria ChatGPT è in pausa su richiesta. Visita da iscritto e adozione delle sei v2 mantengono i propri limiti. Questa è una proiezione delle prove datate.
+[Stato](STATUS.md) · [missione e ricevute](evidence/convergenza-20261211/missione-pomeriggio-20261211/README.md) · [Convergenza](https://chatgpt.com/space/page_d508e072e97c8191adc5e8ce4573dd8a). La #428 è pubblicata. L’apertura editoriale successiva è verificata localmente; il rinvio persistente del diario è implementato in un ramo prodotto separato e richiede nuova epoch. Paperclip ha eseguito il catalogo con zero token e conserva i fallimenti del scheduler; nessun nuovo consumo inferenziale. Credito storico e saldo attuale sono distinti. Le ricevute della PR e del provider attestano ogni eventuale rilascio successivo.
 
 Il [principio unificatore](sources/PRINCIPIO-UNIFICATORE-20261211.md) accompagna i quattro documenti esistenti; il Piano V4 resta l’unico piano strategico. Per aggiornare: cambiare la riga corrente pertinente, collegare la ricevuta e appendere un evento breve al RUNLOG. Le versioni storiche si conservano, senza moltiplicare ingressi correnti.
 

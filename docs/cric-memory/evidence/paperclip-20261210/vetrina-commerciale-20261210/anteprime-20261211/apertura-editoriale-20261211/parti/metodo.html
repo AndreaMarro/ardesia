@@ -1,0 +1,34 @@
+<section class="wrap method-section pressure-lesson" id="metodo" data-reveal aria-labelledby="titolo-metodo">
+  <div class="section-heading">
+    <div><p class="label">Il metodo · Un esempio dal corso sui fluidi</p><h2 id="titolo-metodo">Venti centimetri<br><em>sott’acqua.</em></h2></div>
+    <p>Due sonde sono immerse nello stesso recipiente d’acqua in quiete. La sonda B è 20 cm più in basso della sonda A. Quale delle due misura la pressione maggiore? Di quanto?</p>
+  </div>
+  <div class="pressure-spread">
+    <figure class="pressure-figure">
+      <svg viewBox="0 0 400 225" role="img" aria-labelledby="sonde-titolo sonde-desc">
+        <title id="sonde-titolo">Due sonde a profondità diverse</title>
+        <desc id="sonde-desc">Lo schema mostra la sonda A vicina alla superficie e la sonda B venti centimetri più in basso.</desc>
+        <path class="vessel" d="M56 34v152q0 7 7 7h228q7 0 7-7V34"/>
+        <path class="water" d="M58 56h238v129q0 6-6 6H64q-6 0-6-6Z"/>
+        <path class="surface" d="M58 56h238"/>
+        <g class="guide"><path d="M130 87h182m-182 72h182"/></g>
+        <g class="probe"><circle cx="130" cy="87" r="6"/><circle cx="130" cy="159" r="6"/></g>
+        <g class="probe-label"><text x="109" y="92">A</text><text x="109" y="165">B</text></g>
+        <g class="dimension"><path d="M310 87v72m-5-67 5-5 5 5m-10 62 5 5 5-5"/></g>
+        <text class="depth" x="319" y="128">20 cm</text>
+      </svg>
+      <figcaption>La distanza che conta è il dislivello verticale fra A e B.</figcaption>
+    </figure>
+    <div class="pressure-work">
+      <h3>Dal disegno al calcolo</h3>
+      <p>Considera la colonna d’acqua fra le due sonde. Usa una densità di 1 000 kg/m³ e approssima l’accelerazione di gravità a 10 m/s².</p>
+      <details class="pressure-answer">
+        <summary>Controlla il tuo ragionamento</summary>
+        <p>Scendendo, la pressione aumenta. La legge di Stevino lega l’aumento di pressione al dislivello, che in metri è 0,20 m.</p>
+        <p class="pressure-eq"><var>p</var><sub>B</sub> − <var>p</var><sub>A</sub> = <var>ρ g</var> Δ<var>h</var><br>= 1 000 × 10 × 0,20 = <strong>2 000 Pa</strong></p>
+        <p>La sonda B misura quindi 2 kPa in più. A parità di profondità il dislivello sarebbe zero, e le due pressioni sarebbero uguali.</p>
+      </details>
+      <a class="line" href="/prove/c2/#esercizio">Apri la spiegazione completa <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>

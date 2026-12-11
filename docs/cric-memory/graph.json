@@ -6155,7 +6155,7 @@
       "edges": 926,
       "nodes": 251,
       "record_files": 19,
-      "sources": 821
+      "sources": 823
     },
     "generator": "bin/cric_memory.py",
     "inputs": [
@@ -6229,7 +6229,7 @@
       },
       {
         "path": "docs/cric-memory/records/95-convergenza-20261211.json",
-        "sha256": "a5c0167e4c73a556103f9cf419aed002c2fc5623617f7dd23f8efbfe8df6c073"
+        "sha256": "33271876cd8aeda3438bab7fd625f825e784a2fb7acd66501ced79b0cfdaba85"
       },
       {
         "path": "docs/cric-memory/records/96-principio-unificatore-20261211.json",
@@ -6248,7 +6248,7 @@
         "sha256": "537f28ebe91737c97df35edb3279dc06f556f841581fd2d0d1de7feee10db944"
       }
     ],
-    "source_hash": "37772d465391449198ba44d2a15edf510f9a70e7444699095519ba5e1acc2b9c"
+    "source_hash": "e2635cdb8e56572c96e82e7129a6651c90d9afe122ea3e0e98f6a671190e4654"
   },
   "nodes": [
     {
@@ -10776,9 +10776,16 @@
       "acceptance_status": "pending",
       "evidence_status": "observed",
       "id": "EVIDENCE-CONVERGENZA-20261211",
-      "observed_at": "2026-12-11T11:47:14.422890+01:00",
+      "observed_at": "2026-12-11T14:10:10+01:00",
       "recorded_at": "2026-12-11T11:16:33.143198+01:00",
       "scope": {
+        "current_mission": {
+          "landing_status": "LOCAL_VERIFIED_PENDING_INTEGRATION",
+          "receipt": "docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/receipt.json",
+          "recorded_at": "2026-12-11T14:10:10+01:00",
+          "recovery_status": "ISOLATED_VERIFIED_PENDING_NEW_RUNTIME_GATES",
+          "source_pr": 428
+        },
         "current_three_checks": {
           "automation": {
             "delivery": "UNKNOWN",
@@ -11136,6 +11143,11 @@
             "observed_at": "2026-12-11T09:26:42.169472+01:00",
             "summary": "Tre verifiche: archivio corrente alle 08:49 con sei v1 e 991 versioni/13 PDF invariati; recupero C2 Q044→Q041 provato in browser isolati con scelta e persistenza; prima domanda reale Notebook C2 con citazione aperta nel profilo autorizzato Andrea. Ritorno mobile corretto nella #425, integrata e pubblicata: 27 hash, 8 esclusioni e 2 percorsi pubblici riusciti. La vista di uno studente autenticato e l’adozione delle sei v2 restano distinte; nessuna modifica allo storico o accettazione editoriale implicita.",
             "superseded_at": "2026-12-11T11:16:33.143198+01:00"
+          },
+          {
+            "observed_at": "2026-12-11T11:47:14.422890+01:00",
+            "summary": "Consolidamento #427 integrato su fef2104e, CI post-merge 8/8 SUCCESS. La #425 resta pubblicata; archivio con sei v1, caso C2 e primo pilot Notebook conclusi nei propri perimetri. Diario a due pagine ritrovato e riconosciuto da Andrea: regressione di accesso localizzata nelle #409/#419, candidata di due collegamenti separata dal runtime. Paperclip acceso ma inattivo nel campione; ripresa non avviata. Oraria ChatGPT in pausa su richiesta; login studente non osservato. Ricerche mirate sui quattro fili con estratti parziali e attribuzione completa per titolo non certificata.",
+            "superseded_at": "2026-12-11T14:10:10+01:00"
           }
         ]
       },
@@ -11600,9 +11612,19 @@
           "method": "User confirmed the identified two-page diary; original message time unknown, relay receipt dated.",
           "observed_at": "2026-12-11T11:47:14.422890+01:00",
           "path": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/accesso-diario-20261211/evidence/diagnosis.json"
+        },
+        {
+          "method": "Dated root synthesis; exact proofs and limits separate",
+          "observed_at": "2026-12-11T14:10:10+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/receipt.json"
+        },
+        {
+          "method": "Design implementation with pinned manifest, independent browser matrix and preserved historical baseline",
+          "observed_at": "2026-12-11T14:10:10+01:00",
+          "path": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/apertura-editoriale-20261211/README.md"
         }
       ],
-      "summary": "Consolidamento #427 integrato su fef2104e, CI post-merge 8/8 SUCCESS. La #425 resta pubblicata; archivio con sei v1, caso C2 e primo pilot Notebook conclusi nei propri perimetri. Diario a due pagine ritrovato e riconosciuto da Andrea: regressione di accesso localizzata nelle #409/#419, candidata di due collegamenti separata dal runtime. Paperclip acceso ma inattivo nel campione; ripresa non avviata. Oraria ChatGPT in pausa su richiesta; login studente non osservato. Ricerche mirate sui quattro fili con estratti parziali e attribuzione completa per titolo non certificata.",
+      "summary": "Missione pomeridiana: baseline #428 pubblicata verificata; nuova apertura commerciale con prova diretta e diario originale, 28file e matrice3browser×9larghezze locale PASS. Rinvio/ripresa persistente implementato e provato nel ramo prodotto, nuova epoch/CI/rilascio ancora distinti. Paperclip: catalogo reale zero-token riuscito, race scheduler documentata prima del provider. Credito storico50USD recuperato dalle chat, saldo corrente non osservato; nessun nuovo consumo inferenziale o aumento cap. Sei v2 rilette, due microcorrezioni residue e adozione editoriale distinta.",
       "tags": [
         "Paperclip",
         "Luna",

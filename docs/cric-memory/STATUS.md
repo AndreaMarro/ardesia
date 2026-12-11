@@ -1,5 +1,20 @@
 # Situazione osservata e prossimi incarichi
 
+## Stato corrente — 2026-12-11T14:10:10+01:00
+
+[Missione del pomeriggio](evidence/convergenza-20261211/missione-pomeriggio-20261211/README.md) · [ricevuta](evidence/convergenza-20261211/missione-pomeriggio-20261211/receipt.json). Responsabile root; incarichi nella Convergenza esistente.
+
+| Ambito | Riscontro corrente | Passo necessario |
+| --- | --- | --- |
+| Landing | #428 pubblicata,27hash pubblici verificati; nuova apertura28file,3browser×9larghezze e percorsi PASS in laboratorio. | PR, CI esatta, preview e rilascio con hash pubblici. |
+| Recupero | Rinvio/ripresa persistenti, storico invariato e Oggi coerente dopo correzione della prima controprova. | Nuova epoch corpus e gate runtime; nessuna migrazione di produzione eseguita. |
+| Paperclip | Catalogo4modelli interrogato realmente,zero token; race riapertura/assegnazione/manuale individuata; tentativi duplicati fermati prima del provider. | Correzione isolata e saldo provider corrente; cap10/12USD conservati. |
+| Credito | Chat precedenti:50USD promozionali,scadenza12dicembre,ricarica disattivata; ledger nativo3,88542348USD. | Saldo attuale e orario esatto non osservati; nessun acquisto o aumento cap. |
+| Materiali | Sei v2 rilette; due correzioni note da rendere versionate. C3.12 privata pronta, #405/AND219 conserva ownership. | Gate editoriali e adozione separati. |
+| Notebook e marketing | Pilot C2 precedente conservato; assetAND278 recuperati; clip autentica in preparazione. | Estensione notebook distinta; nessun invio commerciale. |
+
+## Fotografie precedenti conservate
+
 ## Stato corrente — 2026-12-11T11:47:14.422890+01:00
 
 **Responsabile del raccordo: root.** [Indice completo della sessione](evidence/convergenza-20261211/session-closure-20261211/README.md) · [checkpoint](evidence/convergenza-20261211/checkpoint.json) · [incarichi nello State Space](https://chatgpt.com/space/page_d508e072e97c8191adc5e8ce4573dd8a). Ogni riga conserva la data dell’ultima prova.

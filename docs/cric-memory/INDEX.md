@@ -4,7 +4,7 @@ Generato da `python3 bin/cric_memory.py build`; modificare i record, non questo 
 
 Situazione dichiarata: **2026-12-11**. La validazione tecnica non attesta la verità delle affermazioni.
 
-Impronta degli input: `37772d465391449198ba44d2a15edf510f9a70e7444699095519ba5e1acc2b9c`.
+Impronta degli input: `e2635cdb8e56572c96e82e7129a6651c90d9afe122ea3e0e98f6a671190e4654`.
 
 | Nodo | Tipo | Lavoro | Prove | Accettazione |
 | --- | --- | --- | --- | --- |
@@ -3245,7 +3245,7 @@ Collegamenti e rimandi inversi:
 
 ## EVIDENCE-CONVERGENZA-20261211 — 11 dicembre: rettifica Paperclip, landing e audit di qualità
 
-Consolidamento #427 integrato su fef2104e, CI post-merge 8/8 SUCCESS. La #425 resta pubblicata; archivio con sei v1, caso C2 e primo pilot Notebook conclusi nei propri perimetri. Diario a due pagine ritrovato e riconosciuto da Andrea: regressione di accesso localizzata nelle #409/#419, candidata di due collegamenti separata dal runtime. Paperclip acceso ma inattivo nel campione; ripresa non avviata. Oraria ChatGPT in pausa su richiesta; login studente non osservato. Ricerche mirate sui quattro fili con estratti parziali e attribuzione completa per titolo non certificata.
+Missione pomeridiana: baseline #428 pubblicata verificata; nuova apertura commerciale con prova diretta e diario originale, 28file e matrice3browser×9larghezze locale PASS. Rinvio/ripresa persistente implementato e provato nel ramo prodotto, nuova epoch/CI/rilascio ancora distinti. Paperclip: catalogo reale zero-token riuscito, race scheduler documentata prima del provider. Credito storico50USD recuperato dalle chat, saldo corrente non osservato; nessun nuovo consumo inferenziale o aumento cap. Sei v2 rilette, due microcorrezioni residue e adozione editoriale distinta.
 
 Fonti:
 
@@ -3341,6 +3341,8 @@ Fonti:
 - [docs/cric-memory/evidence/convergenza-20261211/release-427/README.md](../../docs/cric-memory/evidence/convergenza-20261211/release-427/README.md)
 - [docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/accesso-diario-20261211/README.md](../../docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/accesso-diario-20261211/README.md)
 - [docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/accesso-diario-20261211/evidence/diagnosis.json](../../docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/accesso-diario-20261211/evidence/diagnosis.json)
+- [docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/receipt.json](../../docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/receipt.json)
+- [docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/apertura-editoriale-20261211/README.md](../../docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/apertura-editoriale-20261211/README.md)
 
 Collegamenti e rimandi inversi:
 
