@@ -21,13 +21,14 @@ jobs:
     timeout-minutes: 5
     env:
       CRIC_VETRINA_SOURCE: docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/strumenti-in-vetrina-20261211
+      CRIC_VETRINA_RELEASE: docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/scelta-ripasso-20261211
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
       - name: Ricostruisci i 33 file dalla cronologia verificata
-        run: python3 "$CRIC_VETRINA_SOURCE/build.py" "$RUNNER_TEMP/cric-vetrina"
+        run: python3 "$CRIC_VETRINA_RELEASE/build.py" "$RUNNER_TEMP/cric-vetrina"
       - name: Verifica manifest, destinazioni e confine pubblico
-        run: python3 "$CRIC_VETRINA_SOURCE/verify.py" "$RUNNER_TEMP/cric-vetrina"
+        run: python3 "$CRIC_VETRINA_RELEASE/build.py" --verify "$RUNNER_TEMP/cric-vetrina"
       - name: Rifiuta materiali e richieste fuori perimetro
         run: python3 "$CRIC_VETRINA_SOURCE/counterproof.py" "$RUNNER_TEMP/cric-vetrina"
