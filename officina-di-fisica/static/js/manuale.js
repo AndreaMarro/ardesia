@@ -23,7 +23,11 @@ const pdfLink = p => `<a href="${pdf}#page=${p.page}">Pagina ${p.page} nel PDF</
 
 async function json(name) {
   const response = await fetch('/manuale/' + name + '.json');
-  if (!response.ok) throw Error('Manuale indisponibile');
+  if (!response.ok) {
+    const error = Error('Manuale indisponibile');
+    error.status = response.status;
+    throw error;
+  }
   return response.json();
 }
 
@@ -185,11 +189,22 @@ async function route() {
     title.tabIndex = -1;
     if (ticket > 1 || location.hash) title.focus({preventScroll:true});
     window.scrollTo(0,0);
-  } catch {
+  } catch (error) {
     if (ticket !== generation) return;
-    root.innerHTML = `<h1>Il lettore non si è aperto</h1><p>Puoi consultare lo stesso materiale nel PDF integrale.</p>
-      <a class="button solid" href="${pdf}">Apri il manuale in PDF</a> <button type="button">Riprova</button>`;
-    root.querySelector('button').onclick = route;
+    if (error.status === 401 || error.status === 403) {
+      root.innerHTML = `<h1>Questo capitolo richiede l’accesso al percorso</h1>
+        <p>Accedi con l’account abilitato al corso. Puoi continuare a consultare l’indice e le anteprime pubbliche.</p>
+        <a class="button solid" href="/studente.html#entra">Accedi al tuo account</a>
+        <a class="button" href="https://cric.studio/materiali/">Esplora le anteprime</a>
+        <a class="button" href="#indice">Torna all’indice</a>`;
+    } else {
+      root.innerHTML = `<h1>Il lettore non si è aperto</h1><p>Riprova tra poco oppure torna all’indice per scegliere un’altra pagina.</p>
+        <button type="button">Riprova</button> <a class="button" href="#indice">Torna all’indice</a>`;
+      root.querySelector('button').onclick = route;
+    }
+    document.title = root.querySelector('h1').textContent + ' · Manuale Ardesia–CRIC';
+    root.querySelector('h1').tabIndex = -1;
+    root.querySelector('h1').focus({preventScroll:true});
   }
 }
 window.addEventListener('pagehide', () => segnaleLettori(root, 'lettura:sospendi'));

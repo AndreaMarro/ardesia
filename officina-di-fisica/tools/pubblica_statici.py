@@ -1,15 +1,36 @@
-"""Publish the public frontend only. Figures and downloads pass through server.web."""
+"""Publish presentation files; protected figures and book assets use server.web."""
 from pathlib import Path
 import shutil
 import sys
 
 root = Path(__file__).resolve().parents[1]
-shutil.copytree(root / "static", root / "public", dirs_exist_ok=True,
-                ignore=lambda directory, names: {"figures"} if Path(directory) == root / "static" else set())
+sys.path.insert(0, str(root))
+from server.manual_assets import PUBLIC_MANUAL_FILES
+
+public = root / "public"
+if public.is_symlink():
+    raise ValueError("The generated public directory must not be a symlink")
+public.mkdir(exist_ok=True)
+private_names = {"figures", "manuale"}
+# Ignoring a source directory does not remove a copy left by an older build.
+# Remove only the two protected trees from this generated output, including
+# spelling aliases on case-sensitive build hosts. Never delete their sources.
+for entry in public.iterdir():
+    if entry.name.rstrip(" .").casefold() in private_names:
+        if entry.is_symlink() or not entry.is_dir():
+            entry.unlink()
+        else:
+            shutil.rmtree(entry)
+shutil.copytree(root / "static", public, dirs_exist_ok=True,
+                ignore=lambda directory, names: {name for name in names if name.rstrip(" .").casefold() in private_names}
+                if Path(directory) == root / "static" else set())
+manual_public = public / "manuale"
+manual_public.mkdir(exist_ok=True)
+for name in PUBLIC_MANUAL_FILES:
+    shutil.copyfile(root / "static" / "manuale" / name, manual_public / name)
 
 
 # Preserve the signed Physics entry at /index.html and mount the Cric shell separately.
-sys.path.insert(0, str(root))
 from multidiscipline.frontend import PUBLIC_ASSETS, PHYSICS_HOST_ASSETS, physics_host_asset, public_asset
 
 for name in PUBLIC_ASSETS:

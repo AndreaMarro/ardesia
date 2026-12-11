@@ -176,9 +176,9 @@ def record(db, key, version=None):
 def grants(db, user, rows=None):
     if not user:
         return set()
-    if user["role"] == "autore" or (
-        user["role"] == "lettore" and config(db).get("mode", "verifica") == "verifica"
-    ):
+    # A reader account and a review resume code can be created publicly.
+    # They identify a notebook; only explicit access rows authorize courses.
+    if user["role"] == "autore":
         return {
             r["id"]
             for r in (rows if rows is not None else published(db))
