@@ -1,4 +1,5 @@
 import {grantTestAccess} from './grant-test-access.mjs';
+import {verifyDiaryPresentation} from './diary-evidence-fixtures.mjs';
 // Follow two attempts through the learner interface on a disposable installation.
 import assert from 'node:assert/strict';
 import { execFileSync, spawn } from 'node:child_process';
@@ -70,6 +71,7 @@ async function journey(engine, base, width, height, scale = 1) {
     page = await context.newPage();
     page.setDefaultTimeout(10000);
     const errors = [], audits = {};
+    let presentation = [];
     page.on('pageerror', error => errors.push(error.message));
     await page.goto(base + '/#studio');
     await page.getByRole('button', { name: 'Apri un quaderno di prova' }).click();
@@ -117,8 +119,12 @@ async function journey(engine, base, width, height, scale = 1) {
     assert.match(await card.innerText(), /Hai scelto 15 minuti/);
     assert.match(await card.innerText(), /livello è lo stesso del primo quesito \(2 su 3\)/);
     await card.getByText('Tentativi e aiuti', { exact: true }).press('Enter');
-    assert.match(await card.innerText(), /Risposta iniziale autonoma/);
+    assert.match(await card.innerText(), /Nessun aiuto registrato per la risposta iniziale/);
     audits.errore = await inspect(page, name, 'errore');
+    if (engine === chromium && width === 1440) {
+      const payload = await (await context.request.get(base + '/api/v1/courses/C1/error-diary?minutes=15&page=1')).json();
+      presentation = await verifyDiaryPresentation(page, { base, payload, originRun: await card.getAttribute('data-run'), minutes: '15' });
+    }
 
     await retry.press('Enter');
     await page.locator('.exercise-prompt').waitFor();
@@ -127,8 +133,8 @@ async function journey(engine, base, width, height, scale = 1) {
     await readDiary(page);
     await page.reload();
     await card.getByText('Tentativi e aiuti', { exact: true }).press('Enter');
-    assert.match(await card.innerText(), /Risposta autonoma su una famiglia diversa/);
-    assert.doesNotMatch(await card.innerText(), /Un’ulteriore famiglia risolta autonomamente a distanza/);
+    assert.match(await card.innerText(), /Risposta senza aiuti registrati su una famiglia diversa/);
+    assert.doesNotMatch(await card.innerText(), /Un’ulteriore famiglia risolta senza aiuti registrati a distanza/);
     audits.trasferimento = await inspect(page, name, 'trasferimento');
     if (engine === chromium && width === 1440) {
       await page.goto(base + '/#materiale/C1-Q027/C1');
@@ -152,7 +158,7 @@ async function journey(engine, base, width, height, scale = 1) {
     await page.locator('#auth').waitFor();
     assert.equal(await page.locator('.diary-entry').count(), 0);
     assert.deepEqual(errors, []);
-    return { name, width, height, scale, browser: browser.version(), fallback: mobile, audits, errors };
+    return { name, width, height, scale, browser: browser.version(), fallback: mobile, audits, presentation, errors };
   } catch (error) {
     console.error(name, page?.url(), await page?.locator('main').innerText().catch(() => ''));
     throw error;

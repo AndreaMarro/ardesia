@@ -4,6 +4,16 @@ import { login } from './account.js';
 const route = (course, page, minutes) => 'studio/diario/' + encodeURIComponent(course) + '/' + page + '/' + minutes;
 const day = new Intl.DateTimeFormat('it-IT', { day: 'numeric', month: 'long', year: 'numeric' });
 
+// The API uses nonnegative integer seconds; JavaScript Date has a finite range.
+const validStamp = value => Number.isInteger(value) && value >= 0 && value <= 8640000000000;
+
+function reviewSummary(evidence) {
+  if (validStamp(evidence.reviewedAt)) return 'Ripasso registrato il ' + day.format(evidence.reviewedAt * 1000);
+  if (evidence.reviewedAt !== null) return 'Informazioni sul ripasso non disponibili.';
+  return validStamp(evidence.due) ? 'Riprova dal ' + day.format(evidence.due * 1000)
+    : 'Data del prossimo ripasso non disponibile.';
+}
+
 function resource(item, course) {
   if (item.kind === 'lab') return 'lab/' + encodeURIComponent(item.id) + '/' + encodeURIComponent(course);
   if (['bench', 'experiment'].includes(item.kind))
@@ -24,7 +34,7 @@ function action(entry, step, index, course, primary = false) {
 }
 
 function card(entry, index, course, selected) {
-  const evidence = entry.observed;
+  const evidence = entry.observed ?? {};
   const resourceStep = (step, heading) => '<li><strong>' + heading + '</strong> ' +
     (action(entry, step, index, course) || '<span>Risorsa attualmente indisponibile.</span>') + '</li>';
   const question = entry.question;
@@ -35,23 +45,27 @@ function card(entry, index, course, selected) {
     esc(question.prompt) + '</p><p>Hai risposto <strong>' + esc(question.response) +
     (question.unit && question.unit !== '1' ? ' ' + esc(question.unit) : '') + '</strong>.</p></details>' : '';
   const history = [
-    entry.assisted ? 'Risposta iniziale con supporto.' : 'Risposta iniziale autonoma.',
+    entry.assisted === true ? 'Risposta iniziale con supporto.'
+      : entry.assisted === false ? 'Nessun aiuto registrato per la risposta iniziale.'
+        : 'Aiuti nella risposta iniziale: informazione non disponibile.',
     entry.hints ? 'Indizi aperti in quel tentativo: ' + entry.hints + '.' : '',
     entry.solutionAvailable ? 'Svolgimento disponibile per questa edizione.' : '',
     evidence.assistedAfter ? 'Risposte successive con supporto: ' + evidence.assistedAfter + '.' : '',
-    evidence.transferAt !== null ? 'Risposta autonoma su una famiglia diversa il ' + date(evidence.transferAt) + '.' : '',
-    evidence.reviewedAt !== null ? 'Ripasso con risposta corretta il ' + date(evidence.reviewedAt) + '.' : '',
-    evidence.delayedAt !== null ? 'Un’ulteriore famiglia risolta autonomamente a distanza il ' + date(evidence.delayedAt) + '.' : '',
+    validStamp(evidence.transferAt) ? 'Risposta senza aiuti registrati su una famiglia diversa il ' + date(evidence.transferAt) + '.' : '',
+    validStamp(evidence.reviewedAt) ? 'Ripasso con risposta corretta il ' + date(evidence.reviewedAt) + '.' : '',
+    validStamp(evidence.delayedAt) ? 'Un’ulteriore famiglia risolta senza aiuti registrati a distanza il ' + date(evidence.delayedAt) + '.' : '',
+    ['transferAt', 'reviewedAt', 'delayedAt'].some(key => evidence[key] !== null && !validStamp(evidence[key]))
+      ? 'Alcune date del percorso non sono disponibili.' : '',
   ].filter(Boolean);
   const retry = action(entry, 'retry', index, course);
   const next = action(entry, entry.next.step, index, course, true);
   const showRetry = retry && entry.next.step !== 'retry' &&
-    !Number.isFinite(evidence.delayedAt) &&
-    (Number.isFinite(evidence.reviewedAt) ||
-      (Number.isFinite(evidence.assistedCorrectAt) && !Number.isFinite(evidence.transferAt)));
+    evidence.delayedAt === null &&
+    (validStamp(evidence.reviewedAt) ||
+      (validStamp(evidence.assistedCorrectAt) && evidence.transferAt === null));
   const familiar = entry.retryAvailable && !entry.retryFresh ? 'Hai già incontrato questo esercizio nel quaderno.' : '';
   return `<details class="diary-entry" name="diary-cases" data-diario-item="${index}" data-run="${esc(entry.run)}" data-index="${entry.index}"${selected ? ' open' : ''}>
-    <summary><span class="diary-date">${esc(date(entry.at))}</span><strong>${esc(entry.title)}</strong></summary>
+    <summary><span class="diary-date">${esc(validStamp(entry.at) ? date(entry.at) : 'Data non disponibile')}</span><strong>${esc(entry.title)}</strong></summary>
     <div class="diary-body">${original}<h3>Passaggio da verificare · ${esc(entry.category)}</h3><p>${esc(entry.diagnosis)}</p>
       <p class="small">È un’indicazione associata al quesito, non una causa accertata del tuo errore.</p>
       ${question?.id === 'C2-Q044' ? '<section class="c2-help" data-c2-diary-help></section>' : ''}
@@ -64,7 +78,7 @@ function card(entry, index, course, selected) {
           ${showRetry ? '' : familiar}</li></ol>
       </details>
       <details class="diary-steps"><summary>Tentativi e aiuti</summary><ul>${history.map(t => '<li>' + esc(t) + '</li>').join('')}</ul></details>
-      <p class="diary-review">${evidence.reviewedAt !== null ? 'Ripasso registrato il ' : 'Riprova dal '}${day.format((evidence.reviewedAt ?? evidence.due) * 1000)}</p>
+      <p class="diary-review">${esc(reviewSummary(evidence))}</p>
     </div></details>`;
 }
 
