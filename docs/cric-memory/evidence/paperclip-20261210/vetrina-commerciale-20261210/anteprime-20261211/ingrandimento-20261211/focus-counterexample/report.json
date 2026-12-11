@@ -1,0 +1,30 @@
+{
+  "startedAt": "2026-12-11T01:42:13.343Z",
+  "timezone": "Europe/Rome",
+  "origin": "http://127.0.0.1:56132",
+  "mode": "INITIAL_FOCUS_COUNTEREXAMPLE",
+  "manifestSHA256": "b9e1077761216d9328e27c4e246cabbfc5145220a326aaa0d41252e6efa89197",
+  "excerptSHA256": "b14b5c8d264206a90342dc997aefc40776f870532ea057e3928e0efc260a28a9",
+  "scope": "Native per-page enlargement links, reader keyboard focus and flow layout. Fresh isolated Chromium, no account or contact. PDF request and bytes are checked; the PDF reader opening at a fragment is not visually certified.",
+  "zoomScope": "The 720x500 CSS viewport with scale factor 2 emulates the reflow area of a 1440x1000 display at 200%; it is not an operating-system browser-zoom test.",
+  "checks": [
+    {
+      "label": "New-link focus survives page change in the initial candidate",
+      "status": "FAIL",
+      "message": "{\"activeTag\":\"BODY\",\"activeHref\":null,\"focusedVisibleLink\":false,\"status\":\"Pagina 73 · 2 di 3\"}\n\nfalse !== true\n"
+    }
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "screenshots": [],
+  "browserVersion": "148.0.7778.96",
+  "observation": {
+    "activeTag": "BODY",
+    "activeHref": null,
+    "focusedVisibleLink": false,
+    "status": "Pagina 73 · 2 di 3"
+  },
+  "finishedAt": "2026-12-11T01:42:15.792Z",
+  "passed": 0,
+  "failed": 1
+}

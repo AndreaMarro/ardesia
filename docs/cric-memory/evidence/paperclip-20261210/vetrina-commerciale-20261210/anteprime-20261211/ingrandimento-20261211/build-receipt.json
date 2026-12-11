@@ -1,0 +1,15 @@
+{
+  "recordedAt": "2026-12-11T02:45:26.314465+01:00",
+  "status": "PASS",
+  "fileCount": 27,
+  "manifestSHA256": "7e0f557f8f9c2113c03bab8cda28fc0c176ce06abaf5897f27db766df29559fc",
+  "changedFiles": [
+    "assets/anteprima.js",
+    "assets/edizione.css",
+    "index.html"
+  ],
+  "unchangedFileCount": 24,
+  "exactOutputHashMatch": true,
+  "command": "python3 build.py <new-destination>, from sibling dossier fixture",
+  "stdout": "PASS: 27 preview files; six sample pages; no full manual or spoken video\nPASS: 27 preview files; only PDF excerpt and three original page images updated\nPASS: 27 preview files; per-page native PDF links; book assets unchanged"
+}
