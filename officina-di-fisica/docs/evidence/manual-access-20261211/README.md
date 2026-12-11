@@ -69,3 +69,21 @@ Alle **02:15:57 CET** sono stati confrontati l'inventario nativo Vercel e 39 ric
 - Non emerge la necessità di cancellare deployment precedenti. L'intervento richiesto è promuovere sul solo alias corrente la versione corretta dopo review e gate, quindi ripetere le richieste anonime. La protezione SSO e gli altri progetti rimangono invariati.
 
 `deployment-inventory-native-20261211.json`, `deployment-anonymous-20261211.json` e il relativo script conservano inventario, impronte, status, date e metadati non sensibili. Questi risultati descrivono i percorsi effettivamente richiesti, non attestano una scansione di tutti gli asset o la revoca di copie già scaricate.
+
+## Confezionamento della ricevuta — 11 dicembre 2026
+
+La CI ha rilevato uno spazio finale nella prima riga del log originale. `baseline-static.txt` è ora la copia leggibile senza spazi finali; i byte acquisiti restano integralmente ricostruibili da `baseline-static.original.b64`, con SHA-256 `6a212f19859c723a79fee372582af84cdb2ecd2b95bd146b21b6db87fc4073f0`. `manifest.json` conserva il pin della cattura originale. `log-packaging-receipt.json` collega originale, rappresentazione codificata e copia leggibile; nessun esito del test è stato modificato.
+
+## CI, confine pubblico e curriculum autorizzato — 11 dicembre 2026
+
+La CI della head f7629793 aveva completato le dodici matrici Chromium/WebKit, ma il collaudo si fermava su una fixture di segnalazioni esterne che usava ancora il diritto implicito della demo. Il nuovo test assegna esclusivamente C2 al lettore sintetico nel SQLite temporaneo e conserva tutti gli assert su aiuti sconosciuti, testo, sanitizzazione URL, assenza di credito didattico, ritiro e logout: cinque controlli riusciti. I rimanenti protocolli del collaudo sono stati letti; i casi privati hanno già grant espliciti, i negativi ospite/demo e revoca non ricevono diritti.
+
+Il controllo HTTPS precedente mescolava una demo creata sul servizio pubblico con attività del curriculum integrale. Gli assert privati sono ora in `tests/published-private-journey.mjs`: 3.763 byte trasferiti senza modifiche, SHA-256 `64899d5a59aaeff6d4ef22fd2d338b249ba92fadd995e277d242102e7dedd6be`. Il nuovo launcher locale verifica prima il confine pubblico rigoroso, poi concede C6 al solo utente sintetico. La CI esegue il percorso in Chromium/WebGL e WebKit/2D. La prova locale qui acquisita è Chromium, non una prova WebKit o una pubblicazione.
+
+Il test hosted controlla indice, copertina, sei anteprime, riscontro pubblico, collegamento dal 403 al modulo email/password e assenza di diritti completi per ospite/demo. Non invia credenziali, non concede diritti su produzione, non apre i provider e non esegue il curriculum privato. La prova locale ha osservato sei GET403 e un POST di pratica rifiutato, poi l'intero percorso privato originale con grant esplicito, zero errori pagina e movimento WebGL misurato.
+
+Unica compatibilità osservativa: uno smoke PR sull'esatta vecchia release b9e34, già inventariata pubblica, può registrare `LEGACY_EXPOSURE_OBSERVED`. Questo risultato non è un PASS del confine e non verifica la candidata. Ogni esecuzione `release`, anche se attende la vecchia SHA, e ogni altra SHA osservata devono soddisfare i nuovi403. Quattro test di policy impediscono di allargare questa distinzione; i19 test del contratto HTTPS continuano a rifiutare SHA mancanti, downgrade di push/dispatch e cambi di release. Totale23 controlli riusciti.
+
+Le prime prove del nuovo protocollo hanno rilevato errori del test: nome della ricevuta aggiornato, richiesta HTML non esplicita e selettore ambiguo fra due titoli. Le ricevute e i log prima/dopo sono conservati; non si tratta di difetti di prodotto mascherati. `ci-followup-manifest.json` fissa i nuovi sorgenti e le prove. Il commit riportato dal browser è la base del checkout; i file candidati del test sono identificati separatamente dai loro hash. Nessun byte del runtime è cambiato dopo f7629793 e queste modifiche non invalidano la raccolta corpus integrata.
+
+La verifica del confine sul dominio pubblicato resta da eseguire dopo la promozione autorizzata. I materiali già pubblici nella storia GitHub non diventano riservati per effetto di questi controlli.

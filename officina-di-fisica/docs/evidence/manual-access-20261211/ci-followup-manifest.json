@@ -1,0 +1,84 @@
+{
+  "recordedAt": "2026-12-11T02:56:29.620346+01:00",
+  "baseCommit": "f7629793f417707272de58e77a8653552690fcda",
+  "runtimeChangesSinceBase": [],
+  "testSourceHashes": {
+    ".github/workflows/officina-di-fisica.yml": "90378ad4a0c7cec23aa2eb7cefbc489c315d1b7ea7579ff255b226217f464e1c",
+    ".github/workflows/officina-https.yml": "1d4abded16e9417a5fb403a3db010447d858bfc9f30c162e82b3cc7ea4e7c93f",
+    "officina-di-fisica/tests/browser-external-reports.mjs": "c14617291fbb6ea5d5568fd7d48324397dbc9fca5bfc44f25fc1d04c223f45e4",
+    "officina-di-fisica/tests/browser-pubblicazione.mjs": "092e3b8d49a8b9152643b049c856888460b29fce655a732974dc2a801a3c949a",
+    "officina-di-fisica/tests/https-release.test.js": "5c11aacb4c9f6e074874c06e8850ae6dfb4db50009b68575d80e58c1f7793e67",
+    "officina-di-fisica/tests/public-access-journey.mjs": "d27bf433df9e920393d1c709452adf4176f94ee148acc07c5d5e8bb33e03c9a7",
+    "officina-di-fisica/tests/public-access-policy.test.js": "da881ac30c067efc218c506f76c20ab6312657f44d89398c5a92dc7a754eb137",
+    "officina-di-fisica/tests/published-private-journey.mjs": "77ef41e02ab9f0b03e299c5a4fcc3f403b2c83671fff9b35051f0164d80d88a4",
+    "officina-di-fisica/tests/browser-private-publication.mjs": "3a58f439ea410c999f83651ba8260b57d6fe27c9723b4b5668aa65366c2b640b"
+  },
+  "evidenceHashes": {
+    "external-reports-followup.json": "110cdf2fbf50e552cb7ee683440f78a0bbbe50b0ef08f14cc4ca50486da1c838",
+    "public-private-assertion-move.json": "19a8d357d95958e52039b49b7ec3c496b419b730b82d3401f4d441ed9b762feb",
+    "public-private-chromium.json": "2bc04c693b9baf1eaa8f7503c80d4a8e5d66f30b1cbb066ea9eca5d992f369f7",
+    "public-private-before-accept-header.json": "8d41d950eedf05eea768318d03dfddc2807bc229ad84fa22f867e22be68d578f",
+    "public-private-before-heading-fix.json": "cecbbaefb49c6f5682986500ce3f8c1bed9c3fcfbd833ebdc14e6c062f5a5860",
+    "public-private-chromium-accesso.png": "8a3a6c72a7d90f6209ad913410ef8157226a567ea8f05bdcff018171cf2aece3",
+    "public-private-chromium-pista.png": "b34e9ddb84e2dcf239edf9e9d35d4869c9574b22d4141f309355525cf88f7257",
+    "ci-followup-logs.json": "8b41993e86254366ca1fad4aed8dd231c3069ce2fd6ccdc4e4f67867ee6f3b75",
+    "log-packaging-receipt.json": "08a2e446074d96aa7c09729678e53cd9cc0c24df69ac2f0d029639312fe72591",
+    "baseline-static.original.b64": "eea9db0292abf5ff2a7cecb27fd9f8dae0f5b98371f6613cdc10a9ef10b0d8d8"
+  },
+  "unitTests": {
+    "executed": 23,
+    "passed": 23,
+    "failed": 0
+  },
+  "externalReport": {
+    "checks": 5,
+    "passed": 5,
+    "courseGrant": "C2",
+    "scope": "temporary SQLite only"
+  },
+  "publicAndAuthorizedBrowser": {
+    "browser": "Chromium",
+    "publicBoundaryEnforced": true,
+    "privateGetDenials": 6,
+    "privateRunDenial": 403,
+    "preservedPrivateAssertions": true,
+    "render": "WebGL2",
+    "pageErrors": 0,
+    "webKit": "PENDING_CI"
+  },
+  "priorCandidateCorrections": [
+    {
+      "case": "receipt filename renamed banco to public-access",
+      "initialUnitFailures": 9,
+      "productFailure": false
+    },
+    {
+      "case": "HTML access-page check now requests Accept text/html",
+      "productFailure": false
+    },
+    {
+      "case": "feedback locator distinguishes the primary heading from the follow-on practice heading",
+      "productFailure": false
+    }
+  ],
+  "remainingCollaudoInspected": {
+    "browser-ritmo": "explicit temporary grant present",
+    "browser-lettore": "explicit temporary grants on each new learner identity; guest/access negatives unchanged",
+    "browser-edizione-c4": "explicit temporary grant present",
+    "browser-edizioni": "explicit temporary grant present",
+    "browser-banchi": "explicit temporary grant present",
+    "browser-continuita-banchi": "explicit temporary grants present",
+    "browser-buoyancy-lesson": "already creates named synthetic accounts with explicit C2 grants and revocation tests",
+    "misura_catalogo": "public catalog, no identity grant needed",
+    "package_release": "health/OpenAPI/HTML checks only, no implicit learner grant"
+  },
+  "hostedPolicy": {
+    "legacyObservationOnlyCommit": "b9e34a00a3c29579478288dffd38ece37608d207",
+    "legacyObservationOnlyMode": "smoke",
+    "legacyBoundaryResult": "LEGACY_EXPOSURE_OBSERVED, never candidate approval",
+    "allReleaseAndOtherCommitChecks": "403 required",
+    "liveGrants": 0,
+    "providerRequests": 0,
+    "actualHostedBoundaryAfterDeploy": "PENDING"
+  }
+}
