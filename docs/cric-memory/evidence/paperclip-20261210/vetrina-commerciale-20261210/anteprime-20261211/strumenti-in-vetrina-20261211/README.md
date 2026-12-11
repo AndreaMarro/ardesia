@@ -46,6 +46,8 @@ Le sei controprove in `evidence/controprove.json` ricalcolano gli hash dopo aver
 
 ## Scalabilità
 
+Il workflow `CRIC vetrina pubblica` ricostruisce e controlla questo pacchetto sulle PR pertinenti e sui relativi merge in `main`. Esegue il manifest e le sei controprove sui materiali e sulle destinazioni, senza credenziali o pubblicazione automatica. È separato dalle prove browser documentate sotto e dal workflow del precedente progetto marketing.
+
 L’esplorazione è una distribuzione statica. I dati sintetici e il renderer del diario sono lo stesso modulo pubblico originale, verificato byte per byte. La selezione delle due giornate appartiene al piccolo adattatore della vetrina. I sei esempi vengono costruiti dalle loro pagine pubbliche e non vengono copiati dalla banca degli esercizi. Aggiungere una dimostrazione significa scegliere un caso pubblico, inserirlo nella sua categoria e aggiornare manifest e controlli degli indirizzi. Il sito distribuisce due soli ritagli per le viste dell’onda, caricati quando servono. Al visitatore non occorrono un backend, un account, connessioni alla piattaforma o chiamate a modelli. Un eventuale nuovo corso può riutilizzare gli stessi componenti grafici e le normali pagine di prova. Il gate attuale fissa intenzionalmente i sei corsi approvati: un ampliamento richiederà prezzi, campioni e aspettative di verifica aggiornati.
 
 ## Risultati sul congelamento finale
