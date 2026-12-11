@@ -1,0 +1,507 @@
+{
+  "startedAt": "2026-12-11T07:56:24.356Z",
+  "baselineRuntimeSHA256": "1c195678b7f3368262bc773243673c02fabc4e09639fff98de5fbdea02a27340",
+  "candidateRuntimeSHA256": "d9375b6c1c8a7297b3af3f419cdb4857716cfcf58a637264b5721b0ff28005bc",
+  "profile": {
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 3,
+    "isPhysicalPhone": false
+  },
+  "scope": "Isolated static sites built from pinned manifests; public baseline independently observed.",
+  "noPersonalData": true,
+  "results": [
+    {
+      "engine": "webkit",
+      "name": "baseline-counterexample",
+      "startedAt": "2026-12-11T07:56:25.918Z",
+      "observations": [
+        {
+          "label": "before",
+          "at": "2026-12-11T07:56:29.800Z",
+          "url": "/#libro",
+          "bookOpen": "true",
+          "status": "Pagina 73 · 2 di 3",
+          "pageTitles": [
+            "Pagina 73 · Due colonne per misurare la pressione"
+          ],
+          "overflow": false
+        },
+        {
+          "label": "after",
+          "at": "2026-12-11T07:56:30.424Z",
+          "url": "/#libro",
+          "bookOpen": "false",
+          "status": "Tre pagine da esplorare",
+          "pageTitles": [],
+          "overflow": false,
+          "screenshot": "webkit-baseline-counterexample-after.png"
+        }
+      ],
+      "errors": [],
+      "httpErrors": [],
+      "externalRequests": [],
+      "nonGetRequests": [],
+      "status": "PASS",
+      "finishedAt": "2026-12-11T07:56:31.650Z"
+    },
+    {
+      "engine": "webkit",
+      "name": "candidate-return",
+      "startedAt": "2026-12-11T07:56:31.656Z",
+      "observations": [
+        {
+          "label": "before72",
+          "at": "2026-12-11T07:56:33.945Z",
+          "url": "/#libro",
+          "bookOpen": "true",
+          "status": "Pagina 72 · 1 di 3",
+          "pageTitles": [
+            "Pagina 72 · Stevino e la scelta dello zero"
+          ],
+          "overflow": false
+        },
+        {
+          "label": "return72",
+          "at": "2026-12-11T07:56:34.442Z",
+          "url": "/#libro",
+          "bookOpen": "true",
+          "status": "Pagina 72 · 1 di 3",
+          "pageTitles": [
+            "Pagina 72 · Stevino e la scelta dello zero"
+          ],
+          "overflow": false,
+          "screenshot": "webkit-candidate-return-return72.png"
+        },
+        {
+          "label": "before73",
+          "at": "2026-12-11T07:56:35.737Z",
+          "url": "/#libro",
+          "bookOpen": "true",
+          "status": "Pagina 73 · 2 di 3",
+          "pageTitles": [
+            "Pagina 73 · Due colonne per misurare la pressione"
+          ],
+          "overflow": false
+        },
+        {
+          "label": "return73",
+          "at": "2026-12-11T07:56:36.077Z",
+          "url": "/#libro",
+          "bookOpen": "true",
+          "status": "Pagina 73 · 2 di 3",
+          "pageTitles": [
+            "Pagina 73 · Due colonne per misurare la pressione"
+          ],
+          "overflow": false,
+          "screenshot": "webkit-candidate-return-return73.png"
+        },
+        {
+          "label": "back-exercise",
+          "at": "2026-12-11T07:56:37.813Z",
+          "url": "/prove/c2/",
+          "pageTitles": [],
+          "solutionOpen": false,
+          "overflow": false
+        },
+        {
+          "label": "back-book",
+          "at": "2026-12-11T07:56:38.380Z",
+          "url": "/#libro",
+          "bookOpen": "true",
+          "status": "Pagina 73 · 2 di 3",
+          "pageTitles": [
+            "Pagina 73 · Due colonne per misurare la pressione"
+          ],
+          "overflow": false
+        },
+        {
+          "label": "reload",
+          "at": "2026-12-11T07:56:38.980Z",
+          "url": "/#libro",
+          "bookOpen": "true",
+          "status": "Pagina 73 · 2 di 3",
+          "pageTitles": [
+            "Pagina 73 · Due colonne per misurare la pressione"
+          ],
+          "overflow": false
+        },
+        {
+          "label": "intentional-close",
+          "at": "2026-12-11T07:56:39.407Z",
+          "url": "/#libro",
+          "bookOpen": "false",
+          "status": "Tre pagine da esplorare",
+          "pageTitles": [],
+          "overflow": false
+        }
+      ],
+      "errors": [],
+      "httpErrors": [],
+      "externalRequests": [],
+      "nonGetRequests": [],
+      "status": "PASS",
+      "finishedAt": "2026-12-11T07:56:39.409Z"
+    },
+    {
+      "engine": "webkit",
+      "name": "fresh-tab",
+      "startedAt": "2026-12-11T07:56:39.420Z",
+      "observations": [
+        {
+          "label": "fresh",
+          "at": "2026-12-11T07:56:40.733Z",
+          "url": "/#libro",
+          "bookOpen": "false",
+          "status": "Tre pagine da esplorare",
+          "pageTitles": [],
+          "overflow": false
+        }
+      ],
+      "errors": [],
+      "httpErrors": [],
+      "externalRequests": [],
+      "nonGetRequests": [],
+      "status": "PASS",
+      "finishedAt": "2026-12-11T07:56:40.734Z"
+    },
+    {
+      "engine": "webkit",
+      "name": "invalid-position",
+      "startedAt": "2026-12-11T07:56:40.738Z",
+      "observations": [
+        {
+          "label": "ignored",
+          "at": "2026-12-11T07:56:41.788Z",
+          "url": "/#libro",
+          "bookOpen": "false",
+          "status": "Tre pagine da esplorare",
+          "pageTitles": [],
+          "overflow": false
+        },
+        {
+          "label": "usable",
+          "at": "2026-12-11T07:56:42.028Z",
+          "url": "/#libro",
+          "bookOpen": "true",
+          "status": "Pagina 72 · 1 di 3",
+          "pageTitles": [
+            "Pagina 72 · Stevino e la scelta dello zero"
+          ],
+          "overflow": false
+        }
+      ],
+      "errors": [],
+      "httpErrors": [],
+      "externalRequests": [],
+      "nonGetRequests": [],
+      "status": "PASS",
+      "finishedAt": "2026-12-11T07:56:42.029Z"
+    },
+    {
+      "engine": "webkit",
+      "name": "storage-unavailable",
+      "startedAt": "2026-12-11T07:56:42.032Z",
+      "observations": [
+        {
+          "label": "usable",
+          "at": "2026-12-11T07:56:44.869Z",
+          "url": "/#libro",
+          "bookOpen": "true",
+          "status": "Pagina 73 · 2 di 3",
+          "pageTitles": [
+            "Pagina 73 · Due colonne per misurare la pressione"
+          ],
+          "overflow": false
+        },
+        {
+          "label": "fallback",
+          "at": "2026-12-11T07:56:45.195Z",
+          "url": "/#libro",
+          "bookOpen": "false",
+          "status": "Tre pagine da esplorare",
+          "pageTitles": [],
+          "overflow": false
+        }
+      ],
+      "errors": [],
+      "httpErrors": [],
+      "externalRequests": [],
+      "nonGetRequests": [],
+      "status": "PASS",
+      "finishedAt": "2026-12-11T07:56:45.195Z"
+    },
+    {
+      "engine": "webkit",
+      "name": "no-javascript",
+      "startedAt": "2026-12-11T07:56:45.203Z",
+      "observations": [
+        {
+          "label": "native-pages",
+          "at": "2026-12-11T07:56:46.410Z",
+          "url": "/#libro",
+          "bookOpen": "false",
+          "status": "Tre pagine da esplorare",
+          "pageTitles": [
+            "Pagina 72 · Stevino e la scelta dello zero",
+            "Pagina 73 · Due colonne per misurare la pressione",
+            "Pagina 74 · Pascal e il guadagno di forza"
+          ],
+          "overflow": false
+        },
+        {
+          "label": "native-return",
+          "at": "2026-12-11T07:56:46.903Z",
+          "url": "/#libro",
+          "bookOpen": "false",
+          "status": "Tre pagine da esplorare",
+          "pageTitles": [
+            "Pagina 72 · Stevino e la scelta dello zero",
+            "Pagina 73 · Due colonne per misurare la pressione",
+            "Pagina 74 · Pascal e il guadagno di forza"
+          ],
+          "overflow": false
+        }
+      ],
+      "errors": [],
+      "httpErrors": [],
+      "externalRequests": [],
+      "nonGetRequests": [],
+      "status": "PASS",
+      "finishedAt": "2026-12-11T07:56:46.903Z"
+    },
+    {
+      "engine": "chromium",
+      "name": "baseline-counterexample",
+      "startedAt": "2026-12-11T07:56:47.192Z",
+      "observations": [
+        {
+          "label": "before",
+          "at": "2026-12-11T07:56:50.083Z",
+          "url": "/#libro",
+          "bookOpen": "true",
+          "status": "Pagina 73 · 2 di 3",
+          "pageTitles": [
+            "Pagina 73 · Due colonne per misurare la pressione"
+          ],
+          "overflow": false
+        },
+        {
+          "label": "after",
+          "at": "2026-12-11T07:56:50.340Z",
+          "url": "/#libro",
+          "bookOpen": "false",
+          "status": "Tre pagine da esplorare",
+          "pageTitles": [],
+          "overflow": false,
+          "screenshot": "chromium-baseline-counterexample-after.png"
+        }
+      ],
+      "errors": [],
+      "httpErrors": [],
+      "externalRequests": [],
+      "nonGetRequests": [],
+      "status": "PASS",
+      "finishedAt": "2026-12-11T07:56:52.043Z"
+    },
+    {
+      "engine": "chromium",
+      "name": "candidate-return",
+      "startedAt": "2026-12-11T07:56:52.049Z",
+      "observations": [
+        {
+          "label": "before72",
+          "at": "2026-12-11T07:56:54.429Z",
+          "url": "/#libro",
+          "bookOpen": "true",
+          "status": "Pagina 72 · 1 di 3",
+          "pageTitles": [
+            "Pagina 72 · Stevino e la scelta dello zero"
+          ],
+          "overflow": false
+        },
+        {
+          "label": "return72",
+          "at": "2026-12-11T07:56:55.400Z",
+          "url": "/#libro",
+          "bookOpen": "true",
+          "status": "Pagina 72 · 1 di 3",
+          "pageTitles": [
+            "Pagina 72 · Stevino e la scelta dello zero"
+          ],
+          "overflow": false,
+          "screenshot": "chromium-candidate-return-return72.png"
+        },
+        {
+          "label": "before73",
+          "at": "2026-12-11T07:56:57.115Z",
+          "url": "/#libro",
+          "bookOpen": "true",
+          "status": "Pagina 73 · 2 di 3",
+          "pageTitles": [
+            "Pagina 73 · Due colonne per misurare la pressione"
+          ],
+          "overflow": false
+        },
+        {
+          "label": "return73",
+          "at": "2026-12-11T07:56:57.713Z",
+          "url": "/#libro",
+          "bookOpen": "true",
+          "status": "Pagina 73 · 2 di 3",
+          "pageTitles": [
+            "Pagina 73 · Due colonne per misurare la pressione"
+          ],
+          "overflow": false,
+          "screenshot": "chromium-candidate-return-return73.png"
+        },
+        {
+          "label": "back-exercise",
+          "at": "2026-12-11T07:57:00.266Z",
+          "url": "/prove/c2/",
+          "pageTitles": [],
+          "solutionOpen": false,
+          "overflow": false
+        },
+        {
+          "label": "back-book",
+          "at": "2026-12-11T07:57:00.907Z",
+          "url": "/#libro",
+          "bookOpen": "true",
+          "status": "Pagina 73 · 2 di 3",
+          "pageTitles": [
+            "Pagina 73 · Due colonne per misurare la pressione"
+          ],
+          "overflow": false
+        },
+        {
+          "label": "reload",
+          "at": "2026-12-11T07:57:01.568Z",
+          "url": "/#libro",
+          "bookOpen": "true",
+          "status": "Pagina 73 · 2 di 3",
+          "pageTitles": [
+            "Pagina 73 · Due colonne per misurare la pressione"
+          ],
+          "overflow": false
+        },
+        {
+          "label": "intentional-close",
+          "at": "2026-12-11T07:57:01.974Z",
+          "url": "/#libro",
+          "bookOpen": "false",
+          "status": "Tre pagine da esplorare",
+          "pageTitles": [],
+          "overflow": false
+        }
+      ],
+      "errors": [],
+      "httpErrors": [],
+      "externalRequests": [],
+      "nonGetRequests": [],
+      "status": "PASS",
+      "finishedAt": "2026-12-11T07:57:01.979Z"
+    },
+    {
+      "engine": "chromium",
+      "name": "fresh-tab",
+      "startedAt": "2026-12-11T07:57:02.003Z",
+      "observations": [
+        {
+          "label": "fresh",
+          "at": "2026-12-11T07:57:02.968Z",
+          "url": "/#libro",
+          "bookOpen": "false",
+          "status": "Tre pagine da esplorare",
+          "pageTitles": [],
+          "overflow": false
+        }
+      ],
+      "errors": [],
+      "httpErrors": [],
+      "externalRequests": [],
+      "nonGetRequests": [],
+      "status": "PASS",
+      "finishedAt": "2026-12-11T07:57:02.968Z"
+    },
+    {
+      "engine": "chromium",
+      "name": "invalid-position",
+      "startedAt": "2026-12-11T07:57:02.972Z",
+      "observations": [
+        {
+          "label": "ignored",
+          "at": "2026-12-11T07:57:03.616Z",
+          "url": "/#libro",
+          "bookOpen": "false",
+          "status": "Tre pagine da esplorare",
+          "pageTitles": [],
+          "overflow": false
+        },
+        {
+          "label": "usable",
+          "at": "2026-12-11T07:57:04.581Z",
+          "url": "/#libro",
+          "bookOpen": "true",
+          "status": "Pagina 72 · 1 di 3",
+          "pageTitles": [
+            "Pagina 72 · Stevino e la scelta dello zero"
+          ],
+          "overflow": false
+        }
+      ],
+      "errors": [],
+      "httpErrors": [],
+      "externalRequests": [],
+      "nonGetRequests": [],
+      "status": "PASS",
+      "finishedAt": "2026-12-11T07:57:04.581Z"
+    },
+    {
+      "engine": "chromium",
+      "name": "storage-unavailable",
+      "startedAt": "2026-12-11T07:57:04.584Z",
+      "observations": [
+        {
+          "label": "usable",
+          "at": "2026-12-11T07:57:07.198Z",
+          "url": "/#libro",
+          "bookOpen": "true",
+          "status": "Pagina 73 · 2 di 3",
+          "pageTitles": [
+            "Pagina 73 · Due colonne per misurare la pressione"
+          ],
+          "overflow": false
+        },
+        {
+          "label": "fallback",
+          "at": "2026-12-11T07:57:07.453Z",
+          "url": "/#libro",
+          "bookOpen": "false",
+          "status": "Tre pagine da esplorare",
+          "pageTitles": [],
+          "overflow": false
+        }
+      ],
+      "errors": [],
+      "httpErrors": [],
+      "externalRequests": [],
+      "nonGetRequests": [],
+      "status": "PASS",
+      "finishedAt": "2026-12-11T07:57:07.453Z"
+    },
+    {
+      "engine": "chromium",
+      "name": "no-javascript",
+      "startedAt": "2026-12-11T07:57:07.456Z",
+      "observations": [],
+      "errors": [],
+      "httpErrors": [],
+      "externalRequests": [],
+      "nonGetRequests": [],
+      "status": "FAIL",
+      "error": "TimeoutError: locator.scrollIntoViewIfNeeded: Timeout 9994.205999999998ms exceeded.\nCall log:\n\u001b[2m  - attempting scroll into view action\u001b[22m\n\u001b[2m    2 × waiting for element to be stable\u001b[22m\n\u001b[2m      - element is not stable\u001b[22m\n\u001b[2m    - retrying scroll into view action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n",
+      "finishedAt": "2026-12-11T07:57:18.122Z"
+    }
+  ]
+}
