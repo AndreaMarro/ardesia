@@ -6155,7 +6155,7 @@
       "edges": 926,
       "nodes": 251,
       "record_files": 19,
-      "sources": 875
+      "sources": 879
     },
     "generator": "bin/cric_memory.py",
     "inputs": [
@@ -6229,7 +6229,7 @@
       },
       {
         "path": "docs/cric-memory/records/95-convergenza-20261211.json",
-        "sha256": "cfe3ea5f2c96c8cd59731558fa15648b0c6ef8b95e8f58915c5d82f6326f36b6"
+        "sha256": "f2674bde1a30bdf9dbf01efeef4104e5e33d76273bad1c1a518eccccd8d5dc94"
       },
       {
         "path": "docs/cric-memory/records/96-principio-unificatore-20261211.json",
@@ -6248,7 +6248,7 @@
         "sha256": "537f28ebe91737c97df35edb3279dc06f556f841581fd2d0d1de7feee10db944"
       }
     ],
-    "source_hash": "03f27d5cedb7873fa7b5f71ca8a759afedfd9a6a578e40936e3069af3ad34915"
+    "source_hash": "8206fa09f9b53ecf6a4bcf150f6b2a3171d2409c3025e168437ecd51839a3002"
   },
   "nodes": [
     {
@@ -10776,13 +10776,14 @@
       "acceptance_status": "pending",
       "evidence_status": "observed",
       "id": "EVIDENCE-CONVERGENZA-20261211",
-      "observed_at": "2026-12-11T19:17:48+01:00",
-      "recorded_at": "2026-12-11T19:17:48+01:00",
+      "observed_at": "2026-12-11T19:42:31+01:00",
+      "recorded_at": "2026-12-11T19:42:31+01:00",
       "scope": {
         "current_consolidation": {
-          "receipt": "docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/closure-final.json",
-          "recorded_at": "2026-12-11T17:16:42+01:00",
-          "status": "LOCAL_GATES_PASS_COMMIT_AUTHORIZED_NORMAL_PR_PENDING"
+          "product_pr": 434,
+          "recorded_at": "2026-12-11T19:42:31+01:00",
+          "source": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-materiali-visibili-20261211/qa/release-receipt.json",
+          "status": "UNCOMMITTED_DOCUMENTATION_CLOSURE_NEW_PR_NOT_CREATED"
         },
         "current_mission": {
           "credit": {
@@ -10895,6 +10896,7 @@
             },
             "recorded_at": "2026-12-11T16:52:27+01:00",
             "rollback": "dpl_3qmdfoD6Unm8FqpyJHkkGM4wtDod",
+            "scope_note": "Historical432copyincrement; current publicrelease434",
             "source_merge_tree": "d3da63245309e783bbf6047bbc7142cfe11c66d1",
             "status": "PUBLISHED_PUBLIC_HTTPS_VERIFIED"
           },
@@ -10903,42 +10905,46 @@
               "cric.studio",
               "ardesia-cric-medicina.vercel.app"
             ],
-            "delta": "Only one paragraph in index.html changed; 32 files byte-identical to431. Reverting paragraph recovers431 home hash.",
-            "files": 33,
-            "functional_evidence_release": 431,
-            "head": "b17cc83f3c5b38b1725b1edd41b1fa8d8bae43c1",
-            "manifest_sha256": "cb1b99d56be2abe50e8c0b8f4608ff2465cd1107cc87e7e4cc368bf37838077b",
-            "merge": "3a45a48ee57d0e0fe486394565c4126c7cb57520",
-            "pdf_files": 1,
-            "postmerge_workflows_success": 3,
-            "pr": 432,
-            "pr_workflows_success": 5,
-            "preview": "dpl_Anh5y37ryX2oppsDCaPKDFjGgM6C",
-            "production": "dpl_5nFqdWV6YD3whx67ULBAZn63x4Zm",
-            "public_finished_at": "2026-12-11T15:46:36.179Z",
-            "public_qa": {
-              "auth": "Anonymous fresh context; no bypass token",
-              "bothLocalChoices": true,
-              "externalRequests": 0,
-              "filesMatched": 33,
-              "finishedAt": "2026-12-11T15:46:36.179Z",
-              "overflow": false,
-              "pageErrors": 0,
-              "privateAndAppPathsExcluded": 8,
-              "report": "landing-copy/production/report.json",
-              "width": 320
+            "aliases_observed_at": "2026-12-11T19:35:31+01:00",
+            "bytes": 1185108,
+            "code_sha": "2b09b788ad28d7139d91733a3f3e4de9de4baa28",
+            "deployment_id": "dpl_A2jnmyZrLDQehUquVk9kb5FzLr6x",
+            "files": 34,
+            "integration_sha": "a0afaa4f299430101e7fdc5c2adfb6a543354e7c",
+            "integration_status": "MERGED",
+            "manifest_sha256": "a93c880a1f30252d23245ef6ecce91040386a01a8c97d6e05508256e0903eef6",
+            "observed_at": "2026-12-11T19:35:46.058372+01:00",
+            "postmerge_ci": {
+              "runs": [
+                48847593325,
+                48847593251,
+                48847593262
+              ],
+              "status": "SUCCESS"
             },
-            "recorded_at": "2026-12-11T16:52:27+01:00",
-            "rollback": "dpl_3qmdfoD6Unm8FqpyJHkkGM4wtDod",
-            "source_merge_tree": "d3da63245309e783bbf6047bbc7142cfe11c66d1",
-            "status": "PUBLISHED_PUBLIC_HTTPS_VERIFIED"
+            "pr": 434,
+            "preview_scope": "Exact source prefix plus Vercel feedback toolbar; not raw-byte-identical",
+            "production_receipt": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-materiali-visibili-20261211/qa/release-receipt.json",
+            "public_http": {
+              "authentication": "none",
+              "exact_raw_hash_matches": 34,
+              "excluded_paths_404": 8,
+              "normalization": "none",
+              "receipt": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-materiali-visibili-20261211/qa/public-readback.json"
+            },
+            "rollback_deployment": "dpl_5nFqdWV6YD3whx67ULBAZn63x4Zm",
+            "source_merge_tree": "5eb47d3c3dadf0dce84e970ba1831490971885e5",
+            "status": "PUBLISHED_VERIFIED",
+            "target": "production"
           },
           "memory_integration": {
-            "git_integration": "NOT_CLAIMED",
-            "normal_pr": "NOT_CREATED",
-            "push": "NOT_PERFORMED",
-            "receipt": "missione-pomeriggio-20261211/closure-final.json",
-            "status": "LOCAL_GATES_PASS_COMMIT_AUTHORIZED_NORMAL_PR_PENDING"
+            "base": "a0afaa4f299430101e7fdc5c2adfb6a543354e7c",
+            "branch": "docs/diario-materiali-rilascio-20261211",
+            "pr": "NOT_CREATED",
+            "product_release_complete": true,
+            "recorded_at": "2026-12-11T19:42:31+01:00",
+            "scope": "Existing memory,evidence and harness-path portability only; public34file payload unchanged",
+            "status": "434RELEASE_DOCUMENTATION_UNCOMMITTED_NEW_PR_NOT_CREATED"
           },
           "notebook": {
             "new_notebooklm_queries": 0,
@@ -11196,11 +11202,16 @@
           }
         },
         "current_public_diary_visibility_work": {
-          "action_in_progress": "Locally verified full sample and visible public materials; complete independent final review and normal release path",
+          "action_in_progress": "Product434released; document evidence and harness-only closure through a new normal PR",
           "added_font": 1,
+          "aliases": [
+            "cric.studio",
+            "ardesia-cric-medicina.vercel.app"
+          ],
+          "aliases_observed_at": "2026-12-11T19:35:31+01:00",
           "base": "a3ff6d4d03fee015881963a632b9f07220f0a7bf",
           "branch": "fix/diario-materiali-visibili-20261211",
-          "browser_errors": 0,
+          "browser_measurement_scope": "Five JS profiles record zeroerrors/egress/overflow; sixth no-JS profile retains only actually observed fields",
           "browser_profiles": [
             {
               "engine": "chromium",
@@ -11240,8 +11251,13 @@
             }
           ],
           "changed_files": 4,
+          "closure_payload_changed": false,
           "course_answers_initially_closed": true,
           "course_questions_visible": 6,
+          "deployment": "dpl_A2jnmyZrLDQehUquVk9kb5FzLr6x",
+          "documentation_base": "a0afaa4f299430101e7fdc5c2adfb6a543354e7c",
+          "documentation_branch": "docs/diario-materiali-rilascio-20261211",
+          "documentation_pr": "NOT_CREATED",
           "dossier": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-materiali-visibili-20261211",
           "egress_requests": 0,
           "existing_published_release_observations": "Retained with their original dates; not proof of this new increment",
@@ -11256,6 +11272,7 @@
             "renderer_css_italic_byte_identical_to_app": "1c590f56c4977ca36c82d6da89afbb5a7c1e362d",
             "topics": 4
           },
+          "harness_closure": "site=Path(site).resolve(); existing checks retained",
           "history": [
             {
               "action_in_progress": "Restore full original sample and visible public materials,3D views and quiz",
@@ -11281,31 +11298,157 @@
                 "metti il diario bello!!",
                 "spiega meglio"
               ]
+            },
+            {
+              "action_in_progress": "Locally verified full sample and visible public materials; complete independent final review and normal release path",
+              "added_font": 1,
+              "base": "a3ff6d4d03fee015881963a632b9f07220f0a7bf",
+              "branch": "fix/diario-materiali-visibili-20261211",
+              "browser_errors": 0,
+              "browser_profiles": [
+                {
+                  "engine": "chromium",
+                  "js": true,
+                  "status": "PASS",
+                  "width": 1440
+                },
+                {
+                  "engine": "chromium",
+                  "js": true,
+                  "status": "PASS",
+                  "width": 390
+                },
+                {
+                  "engine": "chromium",
+                  "js": true,
+                  "status": "PASS",
+                  "width": 320
+                },
+                {
+                  "engine": "chromium",
+                  "js": false,
+                  "status": "PASS",
+                  "width": 390
+                },
+                {
+                  "engine": "firefox",
+                  "js": true,
+                  "status": "PASS",
+                  "width": 390
+                },
+                {
+                  "engine": "webkit",
+                  "js": true,
+                  "status": "PASS",
+                  "width": 390
+                }
+              ],
+              "changed_files": 4,
+              "course_answers_initially_closed": true,
+              "course_questions_visible": 6,
+              "dossier": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-materiali-visibili-20261211",
+              "egress_requests": 0,
+              "existing_published_release_observations": "Retained with their original dates; not proof of this new increment",
+              "findings_reported_by_root": [
+                "Diary restricted to two dates",
+                "Diary controls hidden",
+                "Italic font absent",
+                "Other examples closed"
+              ],
+              "full_sample": {
+                "days": 10,
+                "renderer_css_italic_byte_identical_to_app": "1c590f56c4977ca36c82d6da89afbb5a7c1e362d",
+                "topics": 4
+              },
+              "independent_final_review": "IN_PROGRESS",
+              "lazy_image_test_correction": "Wait for decode(); no product defect inferred from original wait issue",
+              "limits": "Anonymous synthetic browser with emulated viewports; not physical-device,field-load or learner-autonomy certification",
+              "manifest_sha256": "a93c880a1f30252d23245ef6ecce91040386a01a8c97d6e05508256e0903eef6",
+              "memory_writer": "documentation_review",
+              "negative_rehashed_cases": 12,
+              "next_evidence": "Independent final review, exact PR/CI/preview/merge/postmerge receipts, then public readback if released",
+              "next_steps": [
+                "PR",
+                "CI",
+                "preview",
+                "merge",
+                "postmergeCI",
+                "publication"
+              ],
+              "overflow_cases": 0,
+              "product_owner": "root",
+              "public_bytes": 1185108,
+              "public_files": 34,
+              "recorded_at": "2026-12-11T19:17:48+01:00",
+              "release_status": "NOT_RELEASED",
+              "source": "Current user feedback relayed by root and root actual discovery, acquired in native collaboration",
+              "status": "CANDIDATE_LOCAL_VERIFIED_NOT_LIVE",
+              "timezone": "Europe/Rome",
+              "unchanged_files": 29,
+              "user_event_at": null,
+              "user_feedback": [
+                "metti il diario bello!!",
+                "spiega meglio"
+              ],
+              "verification_finished_at": "2026-12-11T19:15:50.311+01:00",
+              "visible_tools": 9
             }
           ],
-          "independent_final_review": "IN_PROGRESS",
+          "independent_final_review": "GO; harness-path closure addendum reviewed19:32:26CET, no new productQA attributed to addendum",
+          "javascript_page_errors": 0,
           "lazy_image_test_correction": "Wait for decode(); no product defect inferred from original wait issue",
-          "limits": "Anonymous synthetic browser with emulated viewports; not physical-device,field-load or learner-autonomy certification",
+          "limits": "Public original sample uses invented data; two approved3Dstill views, not free rotation; localvoice unavailable; no physical-device,real-student or hosted-capacity certification",
+          "live_browser_observations": [
+            "Diary: four topics, ten days, original two-page notebook and controls",
+            "3D preview: top and section views selectable",
+            "Quiz: 20 W selects and reveals 60 J / 3 s explanation",
+            "Navigation names, visible feature families and 39/55 EUR offer confirmed"
+          ],
+          "live_quiz_automation_note": "A checked-state action immediately after anchor navigation did not select the quiz radio. Fresh state and screenshot were inspected; clicking the visible label selected it, then the explanation was verified. No product mutation.",
           "manifest_sha256": "a93c880a1f30252d23245ef6ecce91040386a01a8c97d6e05508256e0903eef6",
           "memory_writer": "documentation_review",
+          "merge": "a0afaa4f299430101e7fdc5c2adfb6a543354e7c",
+          "merged_at": "2026-12-11T19:28:07+01:00",
           "negative_rehashed_cases": 12,
-          "next_evidence": "Independent final review, exact PR/CI/preview/merge/postmerge receipts, then public readback if released",
+          "next_evidence": "Normal documentation PR and its CI; do not repeat or predeclare the completed product release",
           "next_steps": [
-            "PR",
-            "CI",
-            "preview",
-            "merge",
-            "postmergeCI",
-            "publication"
+            "DocumentationPR",
+            "DocumentationCI",
+            "DocumentationReviewAndIntegration"
           ],
           "overflow_cases": 0,
+          "postmerge_runs": [
+            48847593325,
+            48847593251,
+            48847593262
+          ],
           "product_owner": "root",
           "public_bytes": 1185108,
           "public_files": 34,
-          "recorded_at": "2026-12-11T19:17:48+01:00",
-          "release_status": "NOT_RELEASED",
+          "public_raw_readback": {
+            "authentication": "none",
+            "files": 34,
+            "finished_at": "2026-12-11T19:35:46.058372+01:00",
+            "normalization": "none",
+            "receipt": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-materiali-visibili-20261211/qa/public-readback.json",
+            "reserved_paths_404": 8
+          },
+          "pull_request_runs": [
+            48846509153,
+            48846509062,
+            48846509098,
+            48846509109,
+            48846509084,
+            48846554848
+          ],
+          "recorded_at": "2026-12-11T19:42:31+01:00",
+          "release_pr": 434,
+          "release_receipt": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-materiali-visibili-20261211/qa/release-receipt.json",
+          "release_status": "RELEASED_AND_PUBLICLY_VERIFIED",
           "source": "Current user feedback relayed by root and root actual discovery, acquired in native collaboration",
-          "status": "CANDIDATE_LOCAL_VERIFIED_NOT_LIVE",
+          "source_head": "2b09b788ad28d7139d91733a3f3e4de9de4baa28",
+          "source_merge_tree": "5eb47d3c3dadf0dce84e970ba1831490971885e5",
+          "status": "PUBLISHED_VERIFIED_434_DOCUMENTATION_PR_NOT_CREATED",
           "timezone": "Europe/Rome",
           "unchanged_files": 29,
           "user_event_at": null,
@@ -11823,48 +11966,35 @@
             "cric.studio",
             "ardesia-cric-medicina.vercel.app"
           ],
-          "code_sha": "b17cc83f3c5b38b1725b1edd41b1fa8d8bae43c1",
-          "deployment_id": "dpl_5nFqdWV6YD3whx67ULBAZn63x4Zm",
-          "files": 33,
-          "hosted_smoke": {
-            "both_local_choices": true,
-            "external_requests": 0,
-            "full_feature_evidence": "release-431/public-report.json",
-            "overflow": false,
-            "page_errors": 0,
-            "receipt": "release-432/release-receipt.json",
-            "scope": "One paragraph changed;32files identical;full functional matrix remains431",
-            "status": "PASS_COPY_DELTA_AND_PUBLIC_BOUNDARY",
-            "widths": [
-              320
-            ]
-          },
-          "integration_sha": "3a45a48ee57d0e0fe486394565c4126c7cb57520",
+          "aliases_observed_at": "2026-12-11T19:35:31+01:00",
+          "bytes": 1185108,
+          "code_sha": "2b09b788ad28d7139d91733a3f3e4de9de4baa28",
+          "deployment_id": "dpl_A2jnmyZrLDQehUquVk9kb5FzLr6x",
+          "files": 34,
+          "integration_sha": "a0afaa4f299430101e7fdc5c2adfb6a543354e7c",
           "integration_status": "MERGED",
-          "manifest_sha256": "cb1b99d56be2abe50e8c0b8f4608ff2465cd1107cc87e7e4cc368bf37838077b",
-          "observed_at": "2026-12-11T15:46:36.179Z",
+          "manifest_sha256": "a93c880a1f30252d23245ef6ecce91040386a01a8c97d6e05508256e0903eef6",
+          "observed_at": "2026-12-11T19:35:46.058372+01:00",
           "postmerge_ci": {
-            "receipt": "release-432/release-receipt.json",
             "runs": [
-              48815783730,
-              48815783785,
-              48815783661
+              48847593325,
+              48847593251,
+              48847593262
             ],
-            "status": "SUCCESS",
-            "workflow_success": 3
+            "status": "SUCCESS"
           },
-          "pr": 432,
-          "production_receipt": "release-432/release-receipt.json",
+          "pr": 434,
+          "preview_scope": "Exact source prefix plus Vercel feedback toolbar; not raw-byte-identical",
+          "production_receipt": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-materiali-visibili-20261211/qa/release-receipt.json",
           "public_http": {
-            "exact_hash_matches": 33,
+            "authentication": "none",
+            "exact_raw_hash_matches": 34,
             "excluded_paths_404": 8,
-            "observed_at": "2026-12-11T15:46:36.179Z",
-            "receipt": "release-432/release-receipt.json"
+            "normalization": "none",
+            "receipt": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-materiali-visibili-20261211/qa/public-readback.json"
           },
-          "published_at": "2026-12-11T16:44:46.128+01:00",
-          "published_observed_at": "2026-12-11T15:46:36.179Z",
-          "rollback_deployment": "dpl_3qmdfoD6Unm8FqpyJHkkGM4wtDod",
-          "source_merge_tree": "d3da63245309e783bbf6047bbc7142cfe11c66d1",
+          "rollback_deployment": "dpl_5nFqdWV6YD3whx67ULBAZn63x4Zm",
+          "source_merge_tree": "5eb47d3c3dadf0dce84e970ba1831490971885e5",
           "status": "PUBLISHED_VERIFIED",
           "target": "production"
         },
@@ -11873,48 +12003,35 @@
             "cric.studio",
             "ardesia-cric-medicina.vercel.app"
           ],
-          "code_sha": "b17cc83f3c5b38b1725b1edd41b1fa8d8bae43c1",
-          "deployment_id": "dpl_5nFqdWV6YD3whx67ULBAZn63x4Zm",
-          "files": 33,
-          "hosted_smoke": {
-            "both_local_choices": true,
-            "external_requests": 0,
-            "full_feature_evidence": "release-431/public-report.json",
-            "overflow": false,
-            "page_errors": 0,
-            "receipt": "release-432/release-receipt.json",
-            "scope": "One paragraph changed;32files identical;full functional matrix remains431",
-            "status": "PASS_COPY_DELTA_AND_PUBLIC_BOUNDARY",
-            "widths": [
-              320
-            ]
-          },
-          "integration_sha": "3a45a48ee57d0e0fe486394565c4126c7cb57520",
+          "aliases_observed_at": "2026-12-11T19:35:31+01:00",
+          "bytes": 1185108,
+          "code_sha": "2b09b788ad28d7139d91733a3f3e4de9de4baa28",
+          "deployment_id": "dpl_A2jnmyZrLDQehUquVk9kb5FzLr6x",
+          "files": 34,
+          "integration_sha": "a0afaa4f299430101e7fdc5c2adfb6a543354e7c",
           "integration_status": "MERGED",
-          "manifest_sha256": "cb1b99d56be2abe50e8c0b8f4608ff2465cd1107cc87e7e4cc368bf37838077b",
-          "observed_at": "2026-12-11T15:46:36.179Z",
+          "manifest_sha256": "a93c880a1f30252d23245ef6ecce91040386a01a8c97d6e05508256e0903eef6",
+          "observed_at": "2026-12-11T19:35:46.058372+01:00",
           "postmerge_ci": {
-            "receipt": "release-432/release-receipt.json",
             "runs": [
-              48815783730,
-              48815783785,
-              48815783661
+              48847593325,
+              48847593251,
+              48847593262
             ],
-            "status": "SUCCESS",
-            "workflow_success": 3
+            "status": "SUCCESS"
           },
-          "pr": 432,
-          "production_receipt": "release-432/release-receipt.json",
+          "pr": 434,
+          "preview_scope": "Exact source prefix plus Vercel feedback toolbar; not raw-byte-identical",
+          "production_receipt": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-materiali-visibili-20261211/qa/release-receipt.json",
           "public_http": {
-            "exact_hash_matches": 33,
+            "authentication": "none",
+            "exact_raw_hash_matches": 34,
             "excluded_paths_404": 8,
-            "observed_at": "2026-12-11T15:46:36.179Z",
-            "receipt": "release-432/release-receipt.json"
+            "normalization": "none",
+            "receipt": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-materiali-visibili-20261211/qa/public-readback.json"
           },
-          "published_at": "2026-12-11T16:44:46.128+01:00",
-          "published_observed_at": "2026-12-11T15:46:36.179Z",
-          "rollback_deployment": "dpl_3qmdfoD6Unm8FqpyJHkkGM4wtDod",
-          "source_merge_tree": "d3da63245309e783bbf6047bbc7142cfe11c66d1",
+          "rollback_deployment": "dpl_5nFqdWV6YD3whx67ULBAZn63x4Zm",
+          "source_merge_tree": "5eb47d3c3dadf0dce84e970ba1831490971885e5",
           "status": "PUBLISHED_VERIFIED",
           "target": "production"
         },
@@ -12065,6 +12182,59 @@
               "published_observed_at": "2026-12-11T15:21:17.101Z",
               "rollback_deployment": "dpl_HRHg6APehRdi5oWrCRoubGiDRtdn",
               "source_merge_tree": "4209dbaffc297f99b77623416e1312569935991b",
+              "status": "PUBLISHED_VERIFIED",
+              "target": "production"
+            }
+          },
+          {
+            "superseded_at": "2026-12-11T19:42:31+01:00",
+            "value": {
+              "aliases": [
+                "cric.studio",
+                "ardesia-cric-medicina.vercel.app"
+              ],
+              "code_sha": "b17cc83f3c5b38b1725b1edd41b1fa8d8bae43c1",
+              "deployment_id": "dpl_5nFqdWV6YD3whx67ULBAZn63x4Zm",
+              "files": 33,
+              "hosted_smoke": {
+                "both_local_choices": true,
+                "external_requests": 0,
+                "full_feature_evidence": "release-431/public-report.json",
+                "overflow": false,
+                "page_errors": 0,
+                "receipt": "release-432/release-receipt.json",
+                "scope": "One paragraph changed;32files identical;full functional matrix remains431",
+                "status": "PASS_COPY_DELTA_AND_PUBLIC_BOUNDARY",
+                "widths": [
+                  320
+                ]
+              },
+              "integration_sha": "3a45a48ee57d0e0fe486394565c4126c7cb57520",
+              "integration_status": "MERGED",
+              "manifest_sha256": "cb1b99d56be2abe50e8c0b8f4608ff2465cd1107cc87e7e4cc368bf37838077b",
+              "observed_at": "2026-12-11T15:46:36.179Z",
+              "postmerge_ci": {
+                "receipt": "release-432/release-receipt.json",
+                "runs": [
+                  48815783730,
+                  48815783785,
+                  48815783661
+                ],
+                "status": "SUCCESS",
+                "workflow_success": 3
+              },
+              "pr": 432,
+              "production_receipt": "release-432/release-receipt.json",
+              "public_http": {
+                "exact_hash_matches": 33,
+                "excluded_paths_404": 8,
+                "observed_at": "2026-12-11T15:46:36.179Z",
+                "receipt": "release-432/release-receipt.json"
+              },
+              "published_at": "2026-12-11T16:44:46.128+01:00",
+              "published_observed_at": "2026-12-11T15:46:36.179Z",
+              "rollback_deployment": "dpl_3qmdfoD6Unm8FqpyJHkkGM4wtDod",
+              "source_merge_tree": "d3da63245309e783bbf6047bbc7142cfe11c66d1",
               "status": "PUBLISHED_VERIFIED",
               "target": "production"
             }
@@ -12333,6 +12503,11 @@
             "observed_at": "2026-12-11T19:09:58+01:00",
             "summary": "La landing #432 e l’app #430 sono pubblicate. Health HTTPS del merge esatto `1c590f…` verificato alle 17:09:10 CET e alias `dpl_8GE…` riletto indipendentemente alle 17:09:37 CET. SQL006 e adozione canonica delle 18 versioni 2 più sette PDF sono concluse: archivio revisione 294/schema 6, 991 head e 1.009 versioni. Sono preservate 991 versioni precedenti, 45 tentativi, 13 PDF e 74 parti; 13 download correnti pronti. Intent e registrazione dopo readback sono distinti. Confine anonimo HTTP 401; nessun percorso autenticato reale ancora osservato. Negativo SQL006, rollback e correzione conservati. Restano misure di crescita, Paperclip isolato, Notebook autorizzato, percorso studente e libro. Nuovo seguito: diario originale completo e materiali, viste 3D e quiz visibili; ricognizione della presentazione limitata e intervento in corso, senza nuove verifiche o rilascio attestati.",
             "superseded_at": "2026-12-11T19:17:48+01:00"
+          },
+          {
+            "observed_at": "2026-12-11T19:17:48+01:00",
+            "summary": "La landing #432 e l’app #430 sono pubblicate. Health HTTPS del merge esatto `1c590f…` verificato alle 17:09:10 CET e alias `dpl_8GE…` riletto indipendentemente alle 17:09:37 CET. SQL006 e adozione canonica delle 18 versioni 2 più sette PDF sono concluse: archivio revisione 294/schema 6, 991 head e 1.009 versioni. Sono preservate 991 versioni precedenti, 45 tentativi, 13 PDF e 74 parti; 13 download correnti pronti. Intent e registrazione dopo readback sono distinti. Confine anonimo HTTP 401; nessun percorso autenticato reale ancora osservato. Negativo SQL006, rollback e correzione conservati. Restano misure di crescita, Paperclip isolato, Notebook autorizzato, percorso studente e libro. Il nuovo seguito del diario e dei materiali è una candidata verificata localmente: campione completo, nove strumenti visibili, sei profili browser e dodici controprove riusciti. Review indipendente finale e percorso di pubblicazione ancora da completare; nessun nuovo rilascio attestato.",
+            "superseded_at": "2026-12-11T19:42:31+01:00"
           }
         ],
         "user_directives": {
@@ -13053,9 +13228,29 @@
           "method": "Read local candidate evidence completed19:15:50CET; not live publication; independent final review still pending",
           "observed_at": "2026-12-11T19:17:48+01:00",
           "path": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-materiali-visibili-20261211/qa/counterproof.json"
+        },
+        {
+          "method": "Read local final release/anonymous byte evidence and scoped harness review; no new native/browser retest by memory writer",
+          "observed_at": "2026-12-11T19:42:31+01:00",
+          "path": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-materiali-visibili-20261211/qa/release-receipt.json"
+        },
+        {
+          "method": "Read local final release/anonymous byte evidence and scoped harness review; no new native/browser retest by memory writer",
+          "observed_at": "2026-12-11T19:42:31+01:00",
+          "path": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-materiali-visibili-20261211/qa/public-readback.json"
+        },
+        {
+          "method": "Read local final release/anonymous byte evidence and scoped harness review; no new native/browser retest by memory writer",
+          "observed_at": "2026-12-11T19:42:31+01:00",
+          "path": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-materiali-visibili-20261211/qa/independent-review.md"
+        },
+        {
+          "method": "Read local final release/anonymous byte evidence and scoped harness review; no new native/browser retest by memory writer",
+          "observed_at": "2026-12-11T19:42:31+01:00",
+          "path": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-materiali-visibili-20261211/qa/canonical-path-check.json"
         }
       ],
-      "summary": "La landing #432 e l’app #430 sono pubblicate. Health HTTPS del merge esatto `1c590f…` verificato alle 17:09:10 CET e alias `dpl_8GE…` riletto indipendentemente alle 17:09:37 CET. SQL006 e adozione canonica delle 18 versioni 2 più sette PDF sono concluse: archivio revisione 294/schema 6, 991 head e 1.009 versioni. Sono preservate 991 versioni precedenti, 45 tentativi, 13 PDF e 74 parti; 13 download correnti pronti. Intent e registrazione dopo readback sono distinti. Confine anonimo HTTP 401; nessun percorso autenticato reale ancora osservato. Negativo SQL006, rollback e correzione conservati. Restano misure di crescita, Paperclip isolato, Notebook autorizzato, percorso studente e libro. Il nuovo seguito del diario e dei materiali è una candidata verificata localmente: campione completo, nove strumenti visibili, sei profili browser e dodici controprove riusciti. Review indipendente finale e percorso di pubblicazione ancora da completare; nessun nuovo rilascio attestato.",
+      "summary": "La landing #434 è pubblicata con quaderno originale completo, quattro argomenti e dieci giorni, nove strumenti visibili e domande dei sei corsi aperte con risposte chiuse. Tutte le CI PR e post merge sono riuscite. Produzione `dpl_A2jnmyZrLDQehUquVk9kb5FzLr6x`; alle 19:35:46 CET il controllo anonimo conferma 34 file identici nei byte e negli hash e otto percorsi riservati HTTP404. La prova live conferma quaderno, viste 3D e quiz. Un problema di selezione del radio nell’automazione è risolto cliccando l’etichetta, senza cambiare l’app. Chiusura documentale e correzione del solo harness ancora non committate, nuova PR senza ID. Restano valide le distinte prove e limitazioni dell’app430, dell’adozione18+7 e della scalabilità.",
       "tags": [
         "Paperclip",
         "Luna",

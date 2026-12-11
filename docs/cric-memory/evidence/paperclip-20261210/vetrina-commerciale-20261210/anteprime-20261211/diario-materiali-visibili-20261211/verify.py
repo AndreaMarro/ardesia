@@ -50,6 +50,7 @@ class Page(base.Page):
 
 
 def verify(site, manifest=None):
+    site = Path(site).resolve()
     original = json.loads((BASE / 'manifest.json').read_text())['files']
     actual = hashes(site)
     require(set(actual) == set(original) | ADDED, 'Unexpected public file')

@@ -4,7 +4,7 @@ Generato da `python3 bin/cric_memory.py build`; modificare i record, non questo 
 
 Situazione dichiarata: **2026-12-11**. La validazione tecnica non attesta la verità delle affermazioni.
 
-Impronta degli input: `03f27d5cedb7873fa7b5f71ca8a759afedfd9a6a578e40936e3069af3ad34915`.
+Impronta degli input: `8206fa09f9b53ecf6a4bcf150f6b2a3171d2409c3025e168437ecd51839a3002`.
 
 | Nodo | Tipo | Lavoro | Prove | Accettazione |
 | --- | --- | --- | --- | --- |
@@ -3245,7 +3245,7 @@ Collegamenti e rimandi inversi:
 
 ## EVIDENCE-CONVERGENZA-20261211 — 11 dicembre: rettifica Paperclip, landing e audit di qualità
 
-La landing #432 e l’app #430 sono pubblicate. Health HTTPS del merge esatto \`1c590f…\` verificato alle 17:09:10 CET e alias \`dpl\_8GE…\` riletto indipendentemente alle 17:09:37 CET. SQL006 e adozione canonica delle 18 versioni 2 più sette PDF sono concluse: archivio revisione 294/schema 6, 991 head e 1.009 versioni. Sono preservate 991 versioni precedenti, 45 tentativi, 13 PDF e 74 parti; 13 download correnti pronti. Intent e registrazione dopo readback sono distinti. Confine anonimo HTTP 401; nessun percorso autenticato reale ancora osservato. Negativo SQL006, rollback e correzione conservati. Restano misure di crescita, Paperclip isolato, Notebook autorizzato, percorso studente e libro. Il nuovo seguito del diario e dei materiali è una candidata verificata localmente: campione completo, nove strumenti visibili, sei profili browser e dodici controprove riusciti. Review indipendente finale e percorso di pubblicazione ancora da completare; nessun nuovo rilascio attestato.
+La landing #434 è pubblicata con quaderno originale completo, quattro argomenti e dieci giorni, nove strumenti visibili e domande dei sei corsi aperte con risposte chiuse. Tutte le CI PR e post merge sono riuscite. Produzione \`dpl\_A2jnmyZrLDQehUquVk9kb5FzLr6x\`; alle 19:35:46 CET il controllo anonimo conferma 34 file identici nei byte e negli hash e otto percorsi riservati HTTP404. La prova live conferma quaderno, viste 3D e quiz. Un problema di selezione del radio nell’automazione è risolto cliccando l’etichetta, senza cambiare l’app. Chiusura documentale e correzione del solo harness ancora non committate, nuova PR senza ID. Restano valide le distinte prove e limitazioni dell’app430, dell’adozione18+7 e della scalabilità.
 
 Fonti:
 
@@ -3389,6 +3389,10 @@ Fonti:
 - [docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-materiali-visibili-20261211/manifest.json](../../docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-materiali-visibili-20261211/manifest.json)
 - [docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-materiali-visibili-20261211/qa/browser-report.json](../../docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-materiali-visibili-20261211/qa/browser-report.json)
 - [docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-materiali-visibili-20261211/qa/counterproof.json](../../docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-materiali-visibili-20261211/qa/counterproof.json)
+- [docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-materiali-visibili-20261211/qa/release-receipt.json](../../docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-materiali-visibili-20261211/qa/release-receipt.json)
+- [docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-materiali-visibili-20261211/qa/public-readback.json](../../docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-materiali-visibili-20261211/qa/public-readback.json)
+- [docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-materiali-visibili-20261211/qa/independent-review.md](../../docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-materiali-visibili-20261211/qa/independent-review.md)
+- [docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-materiali-visibili-20261211/qa/canonical-path-check.json](../../docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-materiali-visibili-20261211/qa/canonical-path-check.json)
 
 Collegamenti e rimandi inversi:
 
