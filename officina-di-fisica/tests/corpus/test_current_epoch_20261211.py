@@ -21,7 +21,7 @@ class CurrentEpoch20261211(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         registry = json.loads((APP / 'editorial/batches/registry.json').read_bytes())
-        cls.specs = [x for x in registry['activityBatches'] if x['verifier'].endswith('_20261211')]
+        cls.specs = [x for x in registry['activityBatches'] if x['verifier'].endswith('_20261211_verifier')]
 
     def inputs(self, spec):
         module = importlib.import_module('tools.corpus_engineering.' + spec['verifier'])
@@ -87,8 +87,9 @@ class CurrentEpoch20261211(unittest.TestCase):
         for spec in self.specs:
             module, args, _, _ = self.inputs(spec)
             with self.subTest(batch=spec['id']):
-                if hasattr(module, 'runtime_fingerprint'):
-                    with patch.object(module, 'runtime_fingerprint', return_value={'sha256': '0' * 64}):
+                boundary = contract if spec.get('revisionPackage') else module
+                if hasattr(boundary, 'runtime_fingerprint'):
+                    with patch.object(boundary, 'runtime_fingerprint', return_value={'sha256': '0' * 64}):
                         if 'mechanics_fluids' in spec['verifier']:
                             with self.assertRaises(ValueError):
                                 module.report(*args)
@@ -102,7 +103,7 @@ class CurrentEpoch20261211(unittest.TestCase):
                         self.assertFalse(module.consumer_evidence()['ok'])
 
     def test_035_changed_report_bytes_are_rejected_before_claiming_observation(self):
-        from tools.corpus_engineering import bench_mechanics_fluids_activity_verifier_20261211 as science
+        from tools.corpus_engineering import bench_mechanics_fluids_activity_20261211_verifier as science
         relative = 'editorial/reviews/current/' + epoch.RUNTIME + '/observations/protocols/035/report.json'
         report = json.loads((APP / relative).read_bytes())
         report['records'][0]['independentlySolvedAssessments'][0] += 1

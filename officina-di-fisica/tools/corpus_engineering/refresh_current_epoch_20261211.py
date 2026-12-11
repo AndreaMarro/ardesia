@@ -20,7 +20,7 @@ from tempfile import TemporaryDirectory
 
 from .pipeline import canonical, digest, sha
 from .runtime_fingerprint import runtime_fingerprint
-from .batches import assert_activity_identity
+from .batches import assert_activity_identity, load_registry
 from .acceptance_withdrawals import acceptance_audit, load_ledger
 
 APP = Path(__file__).resolve().parents[2]
@@ -150,7 +150,7 @@ def regenerate_science_and_closures():
         raise ValueError('Expected the nine explicitly reviewed activity families')
     reports = {}
     for spec in selected:
-        name = spec['verifier'] + '_20261211'
+        name = spec['verifier'].removesuffix('_verifier') + '_20261211_verifier'
         module = importlib.import_module('.' + name, __package__)
         raw = subprocess.check_output(['git', 'show', module.SOURCE_REF + ':' + module.SOURCE_PATH], cwd=REPO)
         rows = {r['id']: r for r in json.loads(raw)}
@@ -206,6 +206,7 @@ def regenerate_science_and_closures():
     save('editorial/acceptance/withdrawals-v1.json', encoded(ledger))
     registry['acceptanceWithdrawals'] = {'path': 'editorial/acceptance/withdrawals-v1.json', 'sha256': sha((APP / 'editorial/acceptance/withdrawals-v1.json').read_bytes())}
     save(registry_path, encoded(registry))
+    load_registry(APP / registry_path)
     loaded = load_ledger(APP)
     for row in ledger['withdrawals']:
         acceptance_audit({'id': row['batchId']}, {row['recordId']}, APP)

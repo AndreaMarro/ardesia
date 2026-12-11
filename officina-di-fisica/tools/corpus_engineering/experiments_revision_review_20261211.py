@@ -57,7 +57,7 @@ def consumer_evidence(app):
         or len(p.get('accessChecks',[]))!=3):errors.append('Canonical import/publication/access isolation evidence missing')
     for row in imports.get('imports',[]):
         if row.get('first',{}).get('saved')!=1 or row.get('second',{}).get('saved')!=0 or row.get('second',{}).get('unchanged')!=1:errors.append('Draft import was not idempotent')
-    from .experiments_forces_revision_verifier_20261211 import normal_visibility_evidence
+    from .experiments_forces_revision_20261211_verifier import normal_visibility_evidence
     normal=normal_visibility_evidence()
     if not normal['ok']:errors.extend(normal['errors'])
     return {'normalVisibilityEvidence':normal,'ok':not errors,'errors':errors,'proofSha256':sha(raw),'protocolSha256':protocol,'runtimeProfileSha256':REVIEWED_RUNTIME,'observedCaseCount':len(cases),

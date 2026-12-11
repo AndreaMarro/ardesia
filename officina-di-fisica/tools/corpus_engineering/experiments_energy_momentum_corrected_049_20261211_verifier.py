@@ -231,7 +231,7 @@ def report(sources):
 
 
 def consumer_evidence():
-    from .experiments_force_work_corrected_048_verifier_20261211 import current_layout_evidence
+    from .experiments_force_work_corrected_048_20261211_verifier import current_layout_evidence
     file=APP/'editorial/reviews/current/37f764f190399e4e1ce814528a948b1d164cad3d9f378d5850363a5c736e2aad/observations/protocols/049/consumer.json';tool=APP/'editorial/reviews/current/37f764f190399e4e1ce814528a948b1d164cad3d9f378d5850363a5c736e2aad/observations/protocols/049/protocol-observed.mjs.b64'
     if not file.is_file() or not tool.is_file():return {'ok':False,'error':'Current corrected-consumer proof missing'}
     raw=file.read_bytes();data=json.loads(raw);protocol=sha(observed_bytes(tool));rows=data.get('cases',[])
