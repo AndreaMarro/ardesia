@@ -1,0 +1,35 @@
+{
+  "observed_at": "2026-12-11T01:06:39.305263+01:00",
+  "source_base": "b9e34a00a3c29579478288dffd38ece37608d207",
+  "candidate_head": "1dedaa2066c8cee253699797c3b63813dee109ad",
+  "command": "node tests/browser-architecture.mjs",
+  "runtime": "Node 24; Chrome 158.0.8127.108 and installed Playwright WebKit",
+  "exit_code_observed_via_RDC": 0,
+  "runtime_seconds_observed_via_RDC": 335.25,
+  "input_sha256": {
+    "content/C1.json": "7d4d07e1c535d6e38eed41295db2efb88e4943effd01be664454ff9b04fe0363",
+    "content/C2.json": "f6d45850205e33cf050133fd4b84d56f94b7fec34d35769fd137f52ebd2b7bac",
+    "content/C3.json": "d61ed2abbad1e291283a14ca116791d747baaeea117bd27c03880e5f85cc79de",
+    "content/C4.json": "dea617627b3f7497ccb5ab6197372119c404f3a5c1fe783b74a781c507b12ab3",
+    "content/C5.json": "5768291c224a5fee487a61d976cb99d8e01c737969aecec5a63ee89d3944c8ed",
+    "content/C6.json": "a1f057b347bc34afc7e51c23cbf7bdec534c373b51c715f79d6dc2bd811d6eaa",
+    "static/js/percorso.js": "6969628344010a9c6da3714e1fcfdf19f1b4323982216dabe4f04c280a7676e7",
+    "tests/browser-architecture.mjs": "1c75e63e1491ff40b13851ddf807302ed6539ab021706fc2bb492ce5f6f96d31"
+  },
+  "log_sha256": "282d9aba1d1b57d296ec63fea1fc525c5cd52921aa77bc44ffc518a8e44a41ec",
+  "first_suite": {
+    "audits": 31,
+    "violations": 0,
+    "errors": [],
+    "measures": {
+      "LCP": 456,
+      "CLS": 0.044849966046028325,
+      "INP": 104
+    },
+    "rendering": {
+      "desktop": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)",
+      "mobile-webgl": "Apple GPU"
+    }
+  },
+  "scope": "Isolated archive of base with six candidate JSON files, six generated PDFs/stamps, actual candidate consumer and the one-literal browser test correction. Existing test starts disposable app servers and temporary accounts/databases. Other producer/docs changes are not executed by this browser test; exact-head GitHub CI remains a separate gate. No production account, deployed endpoint or payment provider was used."
+}

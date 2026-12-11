@@ -1,0 +1,594 @@
+{
+  "observed_at": "2026-12-11T01:55:48.268402+01:00",
+  "status": "PASS_LOCAL_TARGETED_CHECKS_CI_SEPARATE",
+  "candidate_parent_head": "1dedaa2066c8cee253699797c3b63813dee109ad",
+  "trigger": {
+    "run_id": 48679545503,
+    "job_id": 149626450107,
+    "failure": "Two C4-Q051 equation chains overflowed at 320 CSS px in the unchanged browser-edizione-c4.mjs."
+  },
+  "change": {
+    "observed_at": "2026-12-11T01:25:55.215644+01:00",
+    "trigger": "Original browser-edizione-c4.mjs: C4-Q051 equations overflow at 320 CSS px, GitHub job 149626450107 on head 1dedaa2066c8cee253699797c3b63813dee109ad",
+    "changed_record": "C4-Q051",
+    "changed_formula_blocks": 2,
+    "all_mathematical_terms_preserved": true,
+    "other_records_and_all_non_block_fields_identical": true,
+    "version": 2,
+    "unpublished_candidate": true,
+    "C4_before_sha256": "dea617627b3f7497ccb5ab6197372119c404f3a5c1fe783b74a781c507b12ab3",
+    "C4_after_sha256": "c019579d5cbef69f747550c8b852ea44e5fef72a2d1a3b01d5f19b0914cefe7e",
+    "producer_before_sha256": "04c95118e8cef5b53ab366fa0a605723a2f92266a3f6b08a164b8c21936e30e2",
+    "producer_after_sha256": "7c6e7e7c355e4d6831da59cab05258d640fd717b08126eca3280a9f26a759b35",
+    "replacements": {
+      "\\frac{1}{R_p}=\\frac{1}{R_1}+\\frac{1}{R_2}=\\frac{1}{30\\,\\Omega}+\\frac{1}{60\\,\\Omega}=\\frac{2+1}{60\\,\\Omega}=\\frac{1}{20\\,\\Omega}": "\\begin{aligned}\\frac{1}{R_p}&=\\frac{1}{R_1}+\\frac{1}{R_2}\\\\&=\\frac{1}{30\\,\\Omega}+\\frac{1}{60\\,\\Omega}\\\\&=\\frac{2+1}{60\\,\\Omega}\\\\&=\\frac{1}{20\\,\\Omega}\\end{aligned}",
+      "R_{\\mathrm{eq}}=10\\,\\Omega+R_p=10\\,\\Omega+20\\,\\Omega=30\\,\\Omega": "\\begin{aligned}R_{\\mathrm{eq}}&=10\\,\\Omega+R_p\\\\&=10\\,\\Omega+20\\,\\Omega\\\\&=30\\,\\Omega\\end{aligned}"
+    },
+    "tests_changed": false
+  },
+  "producer_check": {
+    "observed_at": "2026-12-11T01:33:14.346199+01:00",
+    "status": "PASS",
+    "formula_chains_equal_after_removing_only_aligned_wrapper_alignment_and_line_breaks": true,
+    "generated_records_compared": 260,
+    "changed_generated_records": [
+      "C4-Q051"
+    ],
+    "changed_non_block_fields": [],
+    "generated_target_equals_candidate_json": true,
+    "candidate_producer_vs_candidate_json_preexisting_mismatches": [
+      "C4-Q055"
+    ],
+    "original_builder_changed": false,
+    "producer_sha256": "7c6e7e7c355e4d6831da59cab05258d640fd717b08126eca3280a9f26a759b35",
+    "candidate_C4_sha256": "c019579d5cbef69f747550c8b852ea44e5fef72a2d1a3b01d5f19b0914cefe7e",
+    "scope": "Two formula layout changes in C4-Q051 relative to parent 1dedaa; unrelated C4-Q055 divergence retained. No change to numerical data or response fields."
+  },
+  "derived_check": {
+    "observed_at": "2026-12-11T01:33:42.567771+01:00",
+    "parent_commit": "1dedaa2066c8cee253699797c3b63813dee109ad",
+    "command": "python3 tools/inventario.py",
+    "status": "PASS",
+    "changes": {
+      "inventario-record.csv": {
+        "same_bytes": false,
+        "old_sha256": "0826eb9667a270ae28379fb7ade9a99382f0cda58a379e5dc5475a472585f3fd",
+        "new_sha256": "9cf9b8a56e5ec2792d680496ca303dcc9b563f95e9a7121c1bf9c27eec8fe7af",
+        "changes": [
+          {
+            "id": "C4-Q051",
+            "fields": [
+              "sha256_record"
+            ]
+          }
+        ]
+      },
+      "inventario-copertura.csv": {
+        "same_bytes": true,
+        "old_sha256": "d99d26172173a95840e9a499dda63bc3d6bae10910a0a48009efc34457846e9f",
+        "new_sha256": "d99d26172173a95840e9a499dda63bc3d6bae10910a0a48009efc34457846e9f"
+      },
+      "inventario.md": {
+        "same_bytes": true,
+        "old_sha256": "8509fa6dbec0fd5f78eaf996117266961847c1adf4eec6b6af87c47dce859c26",
+        "new_sha256": "8509fa6dbec0fd5f78eaf996117266961847c1adf4eec6b6af87c47dce859c26"
+      }
+    }
+  },
+  "original_browser_result": {
+    "observed_at": "2026-12-11T01:31:01.092093+01:00",
+    "fixture_base": "b9e34a00a3c29579478288dffd38ece37608d207",
+    "candidate_parent_head": "1dedaa2066c8cee253699797c3b63813dee109ad",
+    "candidate_C4_sha256": "c019579d5cbef69f747550c8b852ea44e5fef72a2d1a3b01d5f19b0914cefe7e",
+    "original_test_git_blob": "ada32c9431550ea84497987197fb8a434007963f",
+    "original_test_sha256": "495474311cce1674cc564e89ce93f2ca5ffc783459362943ee13a2a988b52c1b",
+    "browser_command": [
+      "/opt/homebrew/opt/node@24/bin/node",
+      "tests/browser-edizione-c4.mjs"
+    ],
+    "browser_exit_code": 0,
+    "browser_log_sha256": "41ca066434007d1898e02d05e25b59e7c0161fa2c224003508db6b4e2166241e",
+    "git_report_stamp_scope": "Base of the git archive only; overlaid candidate is identified by its input hashes.",
+    "production_used": false,
+    "tests_modified": false,
+    "source_clone_written": false,
+    "plan": [
+      {
+        "course": "C1",
+        "book": "dispensa",
+        "old_stamp": "22af3020c9d693f904a5aac5",
+        "new_stamp": "22af3020c9d693f904a5aac5",
+        "changed": false,
+        "old_pdf_sha256": "9092c23f880f24bdaaeafe747ce68bfd46c87bfeb892f4b2ae27d5ccf1de6ed0"
+      },
+      {
+        "course": "C1",
+        "book": "esercizi",
+        "old_stamp": "1df8f043f866872f52db1ed5",
+        "new_stamp": "1df8f043f866872f52db1ed5",
+        "changed": false,
+        "old_pdf_sha256": "85ccd1e2ba51824479d4c287e597a25e92156d4bba1a5bd648edd25fc59aec38"
+      },
+      {
+        "course": "C2",
+        "book": "dispensa",
+        "old_stamp": "2d631eb1d734df8b04a2641e",
+        "new_stamp": "2d631eb1d734df8b04a2641e",
+        "changed": false,
+        "old_pdf_sha256": "6b44ac38324f4e9104e2d465443e673ec7b7ccb0190f933977e66d839715efd0"
+      },
+      {
+        "course": "C2",
+        "book": "esercizi",
+        "old_stamp": "fea2c4c456ba1c52a7bee0a2",
+        "new_stamp": "fea2c4c456ba1c52a7bee0a2",
+        "changed": false,
+        "old_pdf_sha256": "0144a7df95563ddbac85cffe726ca4b5351bbaf545829cdb870a17bd1d45c46b"
+      },
+      {
+        "course": "C3",
+        "book": "dispensa",
+        "old_stamp": "3c3fc876f2be14e356187715",
+        "new_stamp": "3c3fc876f2be14e356187715",
+        "changed": false,
+        "old_pdf_sha256": "94db3ca17f3f42e2f53892885f33ec2849fbc015ca3b4dbb91d69dcb32291032"
+      },
+      {
+        "course": "C3",
+        "book": "esercizi",
+        "old_stamp": "72de7dd09f1c24d58dd875ca",
+        "new_stamp": "72de7dd09f1c24d58dd875ca",
+        "changed": false,
+        "old_pdf_sha256": "0316c274e106c140ce012c285d33a759675c40770eebadd592faff91c582acbe"
+      },
+      {
+        "course": "C4",
+        "book": "dispensa",
+        "old_stamp": "3f86166c769230ef7c2f5945",
+        "new_stamp": "3f86166c769230ef7c2f5945",
+        "changed": false,
+        "old_pdf_sha256": "7a9d3cd77c45db9d6c97aaf4b58ac48338708fb9bdb5f2f97e57f6e3ccea6901"
+      },
+      {
+        "course": "C4",
+        "book": "esercizi",
+        "old_stamp": "b26822397c473dd3ff21e881",
+        "new_stamp": "99ff257eaac4535e78074cda",
+        "changed": true,
+        "old_pdf_sha256": "f538a62b3f40a8f89f1fe65dc4ca16873e2734010e1504b7238b42849b1e65f4"
+      },
+      {
+        "course": "C5",
+        "book": "dispensa",
+        "old_stamp": "1e46595674a885e9c20ea5c1",
+        "new_stamp": "1e46595674a885e9c20ea5c1",
+        "changed": false,
+        "old_pdf_sha256": "ee1cecef25f3abc84ba384cc10af2e1d1bdefc703abe14a4fc4277a603599b5e"
+      },
+      {
+        "course": "C5",
+        "book": "esercizi",
+        "old_stamp": "ee0f5902131f3134d91ce36a",
+        "new_stamp": "ee0f5902131f3134d91ce36a",
+        "changed": false,
+        "old_pdf_sha256": "8cdc76b14c48044ba592cf72409429006691f87486afe55b777816c593ed69e3"
+      },
+      {
+        "course": "C6",
+        "book": "dispensa",
+        "old_stamp": "360feee5fd7d469881aae437",
+        "new_stamp": "360feee5fd7d469881aae437",
+        "changed": false,
+        "old_pdf_sha256": "0abb08b41e1669cd4e7fb8a4a94b9b53e0164ca6b453f36ba03344f8d49afaed"
+      },
+      {
+        "course": "C6",
+        "book": "esercizi",
+        "old_stamp": "6e43a7dbee93316a4d4caa6b",
+        "new_stamp": "6e43a7dbee93316a4d4caa6b",
+        "changed": false,
+        "old_pdf_sha256": "87e7ecfa2dd465c85fef04b7c5f33b40f87f876c4a177950d9dafc5ff5151368"
+      },
+      {
+        "course": "C6",
+        "book": "simulazioni",
+        "old_stamp": "8a9474cfc6d8f31d4fe400ef",
+        "new_stamp": "8a9474cfc6d8f31d4fe400ef",
+        "changed": false,
+        "old_pdf_sha256": "674ee269f3ac1fea9754d969ffe488121336268a9d925e6ade299762c4d669f7"
+      }
+    ],
+    "rendered_pdf_sha256": "51fd0d232dad2435d868bb029b0a56f2a7f10ad75d4e8aafdd885220df46e2dd",
+    "rendered_pdf_bytes": 1627862,
+    "new_stamp": "99ff257eaac4535e78074cda",
+    "hosted_pdf_exit_code": 1,
+    "hosted_pdf_log_sha256": "6a83d518777e288308f73f1a2c353218b9cf597702ee98eb004817f13b9b7110",
+    "completed_at": "2026-12-11T01:31:07.643969+01:00"
+  },
+  "original_browser_report": {
+    "sha": "b9e34a00a3c29579478288dffd38ece37608d207",
+    "reports": [
+      {
+        "name": "chromium-1440",
+        "questions": {
+          "C4-Q011": {
+            "width": 1440,
+            "scroll": 1440,
+            "violations": [],
+            "incomplete": [
+              "color-contrast"
+            ],
+            "widths": [
+              {
+                "space": 894,
+                "formula": 873.21875,
+                "scroll": 894
+              }
+            ],
+            "steps": [
+              "Passaggio 1 di 2",
+              "Passaggio 2 di 2"
+            ]
+          },
+          "C4-Q091": {
+            "width": 1440,
+            "scroll": 1440,
+            "violations": [],
+            "incomplete": [
+              "color-contrast"
+            ],
+            "widths": [
+              {
+                "space": 894,
+                "formula": 873.21875,
+                "scroll": 894
+              },
+              {
+                "space": 894,
+                "formula": 873.21875,
+                "scroll": 894
+              },
+              {
+                "space": 894,
+                "formula": 873.21875,
+                "scroll": 894
+              },
+              {
+                "space": 894,
+                "formula": 873.21875,
+                "scroll": 894
+              }
+            ],
+            "steps": [
+              "Passaggio 1 di 4",
+              "Passaggio 2 di 4",
+              "Passaggio 3 di 4",
+              "Passaggio 4 di 4"
+            ]
+          }
+        },
+        "noWebGL": false,
+        "bench": {
+          "width": 1440,
+          "scroll": 1440,
+          "violations": [],
+          "incomplete": [],
+          "worked": "Corretto. La carica sorgente è +1 nC, cioè +1 × 10⁻⁹ C. Nel vuoto il modulo del campo vale E = k |Q| / r². A 1 m il quadrato della distanza vale 1 m². Moltiplica 9 × 10⁹ per 10⁻⁹ e dividi per 1. Si ottiene 9 N/C, verso l’esterno dalla carica positiva. Raddoppiando la distanza a 2 m il campo scende a un quarto, 2,25 N/C."
+        }
+      },
+      {
+        "name": "chromium-320",
+        "questions": {
+          "C4-Q011": {
+            "width": 320,
+            "scroll": 320,
+            "violations": [],
+            "incomplete": [
+              "color-contrast"
+            ],
+            "widths": [
+              {
+                "space": 294,
+                "formula": 284.40625,
+                "scroll": 294
+              }
+            ],
+            "steps": [
+              "Passaggio 1 di 2",
+              "Passaggio 2 di 2"
+            ]
+          },
+          "C4-Q091": {
+            "width": 320,
+            "scroll": 320,
+            "violations": [],
+            "incomplete": [
+              "color-contrast"
+            ],
+            "widths": [
+              {
+                "space": 294,
+                "formula": 284.40625,
+                "scroll": 294
+              },
+              {
+                "space": 294,
+                "formula": 284.40625,
+                "scroll": 294
+              },
+              {
+                "space": 294,
+                "formula": 284.40625,
+                "scroll": 294
+              },
+              {
+                "space": 294,
+                "formula": 284.40625,
+                "scroll": 294
+              }
+            ],
+            "steps": [
+              "Passaggio 1 di 4",
+              "Passaggio 2 di 4",
+              "Passaggio 3 di 4",
+              "Passaggio 4 di 4"
+            ]
+          }
+        },
+        "noWebGL": true,
+        "bench": {
+          "width": 320,
+          "scroll": 320,
+          "violations": [],
+          "incomplete": [
+            "color-contrast"
+          ],
+          "worked": "Corretto. La carica sorgente è +1 nC, cioè +1 × 10⁻⁹ C. Nel vuoto il modulo del campo vale E = k |Q| / r². A 1 m il quadrato della distanza vale 1 m². Moltiplica 9 × 10⁹ per 10⁻⁹ e dividi per 1. Si ottiene 9 N/C, verso l’esterno dalla carica positiva. Raddoppiando la distanza a 2 m il campo scende a un quarto, 2,25 N/C."
+        },
+        "examples": [
+          "C4-E017",
+          "C4-E019"
+        ],
+        "reviewedQuestions": [
+          "C4-Q001",
+          "C4-Q003",
+          "C4-Q004",
+          "C4-Q010",
+          "C4-Q011",
+          "C4-Q014",
+          "C4-Q016",
+          "C4-Q024",
+          "C4-Q026",
+          "C4-Q028",
+          "C4-Q029",
+          "C4-Q031",
+          "C4-Q035",
+          "C4-Q039",
+          "C4-Q044",
+          "C4-Q049",
+          "C4-Q051",
+          "C4-Q052",
+          "C4-Q061",
+          "C4-Q064",
+          "C4-Q065",
+          "C4-Q074",
+          "C4-Q081",
+          "C4-Q091",
+          "C4-Q099"
+        ]
+      },
+      {
+        "name": "webkit-1440",
+        "questions": {
+          "C4-Q011": {
+            "width": 1440,
+            "scroll": 1440,
+            "violations": [],
+            "incomplete": [
+              "color-contrast"
+            ],
+            "widths": [
+              {
+                "space": 894,
+                "formula": 873.21875,
+                "scroll": 894
+              }
+            ],
+            "steps": [
+              "Passaggio 1 di 2",
+              "Passaggio 2 di 2"
+            ]
+          },
+          "C4-Q091": {
+            "width": 1440,
+            "scroll": 1440,
+            "violations": [],
+            "incomplete": [
+              "color-contrast"
+            ],
+            "widths": [
+              {
+                "space": 894,
+                "formula": 873.21875,
+                "scroll": 894
+              },
+              {
+                "space": 894,
+                "formula": 873.21875,
+                "scroll": 894
+              },
+              {
+                "space": 894,
+                "formula": 873.21875,
+                "scroll": 894
+              },
+              {
+                "space": 894,
+                "formula": 873.21875,
+                "scroll": 894
+              }
+            ],
+            "steps": [
+              "Passaggio 1 di 4",
+              "Passaggio 2 di 4",
+              "Passaggio 3 di 4",
+              "Passaggio 4 di 4"
+            ]
+          }
+        },
+        "noWebGL": false,
+        "bench": {
+          "width": 1440,
+          "scroll": 1440,
+          "violations": [],
+          "incomplete": [],
+          "worked": "Corretto. La carica sorgente è +1 nC, cioè +1 × 10⁻⁹ C. Nel vuoto il modulo del campo vale E = k |Q| / r². A 1 m il quadrato della distanza vale 1 m². Moltiplica 9 × 10⁹ per 10⁻⁹ e dividi per 1. Si ottiene 9 N/C, verso l’esterno dalla carica positiva. Raddoppiando la distanza a 2 m il campo scende a un quarto, 2,25 N/C."
+        }
+      },
+      {
+        "name": "webkit-390",
+        "questions": {
+          "C4-Q011": {
+            "width": 390,
+            "scroll": 390,
+            "violations": [],
+            "incomplete": [
+              "color-contrast"
+            ],
+            "widths": [
+              {
+                "space": 360,
+                "formula": 350.34375,
+                "scroll": 360
+              }
+            ],
+            "steps": [
+              "Passaggio 1 di 2",
+              "Passaggio 2 di 2"
+            ]
+          },
+          "C4-Q091": {
+            "width": 390,
+            "scroll": 390,
+            "violations": [],
+            "incomplete": [
+              "color-contrast"
+            ],
+            "widths": [
+              {
+                "space": 360,
+                "formula": 350.34375,
+                "scroll": 360
+              },
+              {
+                "space": 360,
+                "formula": 350.34375,
+                "scroll": 360
+              },
+              {
+                "space": 360,
+                "formula": 350.34375,
+                "scroll": 360
+              },
+              {
+                "space": 360,
+                "formula": 350.34375,
+                "scroll": 360
+              }
+            ],
+            "steps": [
+              "Passaggio 1 di 4",
+              "Passaggio 2 di 4",
+              "Passaggio 3 di 4",
+              "Passaggio 4 di 4"
+            ]
+          }
+        },
+        "noWebGL": true,
+        "bench": {
+          "width": 390,
+          "scroll": 390,
+          "violations": [],
+          "incomplete": [
+            "color-contrast"
+          ],
+          "worked": "Corretto. La carica sorgente è +1 nC, cioè +1 × 10⁻⁹ C. Nel vuoto il modulo del campo vale E = k |Q| / r². A 1 m il quadrato della distanza vale 1 m². Moltiplica 9 × 10⁹ per 10⁻⁹ e dividi per 1. Si ottiene 9 N/C, verso l’esterno dalla carica positiva. Raddoppiando la distanza a 2 m il campo scende a un quarto, 2,25 N/C."
+        }
+      }
+    ]
+  },
+  "hosted_delivery_recheck": {
+    "observed_at": "2026-12-11T01:31:38.828373+01:00",
+    "python": "3.13.2 (v3.13.2:4f8bb3947cf, Feb  4 2025, 11:51:10) [Clang 15.0.0 (clang-1500.3.9.4)]",
+    "command": [
+      "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+      "-m",
+      "unittest",
+      "tests.test_hosted_pdf_delivery.HostedPdfDelivery.test_all_thirteen_packaged_books_return_release_bytes",
+      "-v"
+    ],
+    "exit_code": 0,
+    "log_sha256": "0bf7702c4606dab018db6161ea4019bdf0e344de29cb16f9376f53b05092dd20",
+    "previous_runner_error": "Apple /usr/bin/python3 3.9 could not resolve the tests namespace; that failed run is retained in receipt.json and hosted-pdf.log. Original test is unchanged.",
+    "test_sha256": "833f3615cc46d5d50a09d5268febce85352c54d770d261edbe0e8914ea0c4a2f"
+  },
+  "local_checks": {
+    "tools/c34_audit.py": {
+      "exit_code": 0,
+      "numeric_answers": 94,
+      "quantitative_examples": 35,
+      "qualitative_examples": 5
+    },
+    "tools/check-formulas.cjs": {
+      "exit_code": 0,
+      "formulas": 894,
+      "errors": 0
+    },
+    "verify-samples.py": {
+      "exit_code": 0,
+      "receipt": "verification.json",
+      "sha256": "cb59492d52fd37626af587deb9da5388a6cbe3a64b0a3642f5cbe2ed4ece2d4f"
+    }
+  },
+  "pdf_visual_inspection": {
+    "reviewer": "/root/content_audit",
+    "observed_before": "2026-12-11T01:55:48.268402+01:00",
+    "pdf_sha256": "51fd0d232dad2435d868bb029b0a56f2a7f10ad75d4e8aafdd885220df46e2dd",
+    "total_pages": 62,
+    "previous_total_pages": 61,
+    "inspected_pages": [
+      42,
+      43
+    ],
+    "result": "Aligned chains, following Ohm calculation and independent current check are legible, with no clipping or overlap found in these two pages. Additional line height repaginates the booklet to 62 pages. This is not a review of every page.",
+    "images": [
+      {
+        "path": "C4-mobile-pdf-page42.png",
+        "sha256": "9875603d0af4f32807c805ce64e1f01b4dcc1808c1b5219147e4dc6c2d3d57a9"
+      },
+      {
+        "path": "C4-mobile-pdf-page43.png",
+        "sha256": "1d1be86f8353272558cc72b35cb15ae4f791422a6c53fc49cdbae954c98df047"
+      }
+    ]
+  },
+  "separate_corpus_gate": {
+    "head": "1dedaa2066c8cee253699797c3b63813dee109ad",
+    "run_id": 48679545969,
+    "job_id": 149626451366,
+    "status": "FAILURE",
+    "tests": 940,
+    "failures": 29,
+    "errors": 23,
+    "observed_reason": "Historical reviews pin full C6.json and the runtime; current changed bytes invalidate their evidence. Examples include Bench UI evidence instrument/runtime stale and test_pins_match_source_and_asset_actual_git_bytes.",
+    "log_sha256": "7b7583b9d20966e501453ea87d715f1f587601d84dc73c1dad5fc2d292181c2d",
+    "resolution": "Pending rerun of original evidence producers. No old evidence has been rebound to new bytes and no assertion has been weakened."
+  },
+  "limits": [
+    "Only the six selected questions are scientifically reviewed; the mobile delta changes only two formula layouts in C4-Q051.",
+    "The browser report SHA identifies the base git archive; the overlaid inputs are bound by SHA-256 in the receipt.",
+    "Axe reports incomplete color-contrast checks; the passing original test is not a claim of exhaustive WCAG validation.",
+    "Existing C4-Q055 source/JSON divergence is retained and documented.",
+    "No production account, deployment, merge or existing-student content migration is performed."
+  ]
+}
