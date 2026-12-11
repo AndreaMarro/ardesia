@@ -7,8 +7,8 @@ const weekday = fmt({weekday:'long'});
 const iso = new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Rome',year:'numeric',month:'2-digit',day:'2-digit'});
 export const dayId = t => iso.format(t*1000);
 const e = x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const words={activity:'Attività',attempt:'Primo tentativo',assisted:'Con aiuto',independent:'In autonomia',delayed:'Riuscito a distanza',review:'Ripasso registrato',due:'Richiamo previsto'};
-const copy={activity:'Puoi tornare al punto in cui hai lasciato l’esercizio.',attempt:'C’è un passaggio da chiarire.',assisted:'Hai trovato il risultato dopo un aiuto. Prova un caso diverso senza suggerimenti.',independent:'Hai risolto da solo un esercizio di un’altra famiglia.',delayed:'A distanza di almeno tre giorni hai risolto anche un’altra famiglia di esercizi senza aiuti.',review:'Hai ripreso l’argomento. La lettura da sola non dimostra che tu sappia applicarlo in autonomia.',due:'Questa è una data proposta per riprovare. La prova rimane da svolgere.'};
+const words={activity:'Attività',attempt:'Primo tentativo',assisted:'Con aiuto',independent:'Senza aiuti registrati',delayed:'Riuscito a distanza',review:'Ripasso registrato',due:'Richiamo previsto'};
+const copy={activity:'Puoi tornare al punto in cui hai lasciato l’esercizio.',attempt:'C’è un passaggio da chiarire.',assisted:'Hai trovato il risultato dopo un aiuto. Prova un caso diverso senza suggerimenti.',independent:'Risulta una risposta corretta su un esercizio di un’altra famiglia, senza aiuti registrati.',delayed:'A distanza di almeno tre giorni risulta una risposta corretta su un’ulteriore famiglia di esercizi, senza aiuti registrati.',review:'Hai ripreso l’argomento. La lettura da sola non dimostra che tu sappia applicarlo in autonomia.',due:'Questa è una data proposta per riprovare. La prova rimane da svolgere.'};
 export function story(rows, now) {
   const seen=new Set(), timeline=[];
   for (const row of rows) {

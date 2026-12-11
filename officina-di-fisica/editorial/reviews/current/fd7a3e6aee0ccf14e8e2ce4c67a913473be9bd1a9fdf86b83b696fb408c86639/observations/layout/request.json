@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "1.0.0",
+  "preparedAt": "2026-12-11T14:12:29.656155+01:00",
+  "sourceCommit": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+  "runtimeSha256": "fd7a3e6aee0ccf14e8e2ce4c67a913473be9bd1a9fdf86b83b696fb408c86639",
+  "priorRuntimeSha256": "f7a1de4d30197d184f0ea4cd1efd1266f7c02cdc1eb565d5edc6e4337eae9744",
+  "runtimeManifestPath": "docs/evidence/diary-choice-20261211/current-observations/expected-runtime-manifest.json",
+  "helperPath": "tools/corpus_engineering/explicit_course_fixture_20261211.mjs",
+  "helperSha256": "4149e2f82ce9ecfa10035f42671d85f3065ff36106a37e095f10ec460997a979",
+  "groups": [
+    {
+      "id": "grouped",
+      "outputPath": "editorial/reviews/recovery-fd7a3e6aee0c-grouped-20261211",
+      "protocols": [
+        {
+          "sourcePath": "editorial/reviews/c1-grouped-visibility-independent-f7a1-20261210/browser-canary.mjs",
+          "sourceSha256": "3056c0c7ba21d2efbf60908e98ad387dfdb2c493290c3a7909b141bed3cd4e55",
+          "sourceGitBlob": "67ceef18fb08efd5291ae488d7b359e2bbd03aca",
+          "runtimeLiteralChanges": 1,
+          "timeoutSeconds": 900,
+          "fixture": {
+            "after": "assert.ok((await context.request.post(base+'/api/demo',{headers:{'X-Astra-Request':'1'},data:{}})).ok());",
+            "call": "await grantSyntheticCourse(context,base,app,db);"
+          },
+          "observedSha256": "d9ce54a692ed6b312ef8158186915438bdbf2d8e8b69b745fa281082cb4b0168"
+        },
+        {
+          "sourcePath": "editorial/reviews/c1-grouped-visibility-independent-f7a1-20261210/census.mjs",
+          "sourceSha256": "db37d0bcfc47542095176f7a75fd44369d7a1caf2cd1023f0f8ae5dda63270a2",
+          "sourceGitBlob": "95ac13e29c3e9bc5728aee707212bc2da3c1074d",
+          "runtimeLiteralChanges": 1,
+          "timeoutSeconds": 900,
+          "observedSha256": "8c2d104ff64c400b28eb9242b8d454579bae921302a23f02bef9efaafb637373"
+        },
+        {
+          "sourcePath": "editorial/reviews/c1-grouped-visibility-independent-f7a1-20261210/check-label-projection.mjs",
+          "sourceSha256": "0a81531fdb130a0a1be68e19ce9a38339c5c3740348b0edf27eda568da6341c3",
+          "sourceGitBlob": "98963dc0c49f73a167747a20f6c89adb1b93f02a",
+          "runtimeLiteralChanges": 0,
+          "timeoutSeconds": 900,
+          "observedSha256": "0a81531fdb130a0a1be68e19ce9a38339c5c3740348b0edf27eda568da6341c3"
+        },
+        {
+          "sourcePath": "editorial/reviews/c1-grouped-visibility-independent-f7a1-20261210/check-viewport.mjs",
+          "sourceSha256": "5baf420190e1355a55af11cc1da27e961d1e36650a37b137f06e782bcdd7715d",
+          "sourceGitBlob": "714f28f16446cf96406053cc1632ef430a2e8e3c",
+          "runtimeLiteralChanges": 0,
+          "timeoutSeconds": 900,
+          "observedSha256": "5baf420190e1355a55af11cc1da27e961d1e36650a37b137f06e782bcdd7715d"
+        }
+      ]
+    },
+    {
+      "id": "normal",
+      "outputPath": "editorial/reviews/recovery-fd7a3e6aee0c-normal-20261211",
+      "protocols": [
+        {
+          "sourcePath": "editorial/reviews/normal-visibility-independent-f7a1-20261210/browser-normal-visibility.mjs",
+          "sourceSha256": "68c696c2ccc887191ea30c66d4c57aacc441c2e956b68ba1f23d789785c84b5a",
+          "sourceGitBlob": "e63c60ec5102905c1cc83ad6f0918f8b10e1cb00",
+          "runtimeLiteralChanges": 1,
+          "timeoutSeconds": 900,
+          "observedSha256": "d663c79f5e7a4f77e6b7f4693d8b039ff46c5c1c3ede555b1b99d704033b9eb9"
+        },
+        {
+          "sourcePath": "editorial/reviews/normal-visibility-independent-f7a1-20261210/check-complete-glyphs.mjs",
+          "sourceSha256": "620bcaf7dcad73b1d449783a995ee43f6f34f86fba271a7fe45c00358f22c621",
+          "sourceGitBlob": "91fbc874d47d23074c497d58dd50477cca0d7b84",
+          "runtimeLiteralChanges": 0,
+          "timeoutSeconds": 900,
+          "observedSha256": "620bcaf7dcad73b1d449783a995ee43f6f34f86fba271a7fe45c00358f22c621"
+        }
+      ]
+    }
+  ],
+  "scope": "Only the two additional matrices required by current layout/normal gates; no repetition of nine protocols, acceptance, oracle or publication change."
+}

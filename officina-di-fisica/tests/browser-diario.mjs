@@ -114,16 +114,34 @@ async function journey(engine, base, width, height, scale = 1) {
     await details.press('Enter');
     await page.getByLabel('Tempo disponibile').selectOption('15');
     await page.getByRole('button', { name: 'Aggiorna diario' }).click();
-    const retry = card.locator('.diary-body > [data-diario-retest]');
+    const retry = card.locator('[data-recovery-actions] > button[data-diario-retest]');
     await retry.waitFor();
+    const listedRetry = card.locator('.diary-steps ol [data-diario-retest]');
+    assert.equal(await retry.count(), 1, 'one primary retry outside the recovery steps');
+    assert.equal(await listedRetry.count(), 1, 'the same retry remains in the recovery steps');
+    assert.equal(await card.locator('[data-diario-retest]').count(), 2);
+    assert.match(await retry.getAttribute('class'), /\bsolid\b/, 'primary recovery action');
+    const target = { item: await card.getAttribute('data-diario-item'), run: await card.getAttribute('data-run'),
+      index: await card.getAttribute('data-index') };
+    for (const action of [retry, listedRetry]) {
+      assert.equal(await action.getAttribute('data-diario-retest'), target.item);
+      assert.deepEqual(await action.evaluate(button => {
+        const entry = button.closest('[data-diario-item]');
+        return { item: entry.dataset.diarioItem, run: entry.dataset.run, index: entry.dataset.index };
+      }), target, 'both recovery actions address the same retained attempt');
+    }
     assert.match(await card.innerText(), /Hai scelto 15 minuti/);
     assert.match(await card.innerText(), /livello è lo stesso del primo quesito \(2 su 3\)/);
     await card.getByText('Tentativi e aiuti', { exact: true }).press('Enter');
     assert.match(await card.innerText(), /Nessun aiuto registrato per la risposta iniziale/);
     audits.errore = await inspect(page, name, 'errore');
     if (engine === chromium && width === 1440) {
-      const payload = await (await context.request.get(base + '/api/v1/courses/C1/error-diary?minutes=15&page=1')).json();
-      presentation = await verifyDiaryPresentation(page, { base, payload, originRun: await card.getAttribute('data-run'), minutes: '15' });
+      // Exercise the current student consumer and the retained legacy consumer.
+      // Legacy runs last so its native route is restored for the remaining journey.
+      for (const [shell, version] of [['/studente.html', 'v3'], ['', 'v1']]) {
+        const payload = await (await context.request.get(base + '/api/' + version + '/courses/C1/error-diary?minutes=15&page=1')).json();
+        presentation.push(...await verifyDiaryPresentation(page, { base, payload, originRun: target.run, shell, minutes: '15' }));
+      }
     }
 
     await retry.press('Enter');

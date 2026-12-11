@@ -35,6 +35,22 @@ class SQLiteStudy:
     def exposures(self, uid):
         return {(r[0], r[1]) for r in self.db.execute("SELECT id,v FROM exposed WHERE user=?", (uid,))}
 
+    def recovery_choices(self, uid):
+        return self.db.execute(
+            "SELECT run,idx,status,updated FROM diary_recovery_choices WHERE user=?", (uid,))
+
+    def save_recovery_choice(self, uid, run, index, status, stamp):
+        # A preference does not rewrite, score, or erase the retained attempt.
+        # Repeated delivery of the same choice also preserves its original date.
+        self.db.execute(
+            "INSERT INTO diary_recovery_choices(user,run,idx,status,updated) VALUES(?,?,?,?,?) "
+            "ON CONFLICT(user,run,idx) DO UPDATE SET status=excluded.status,updated=excluded.updated "
+            "WHERE diary_recovery_choices.status<>excluded.status", (uid, run, index, status, stamp))
+        row = self.db.execute(
+            "SELECT status,updated FROM diary_recovery_choices WHERE user=? AND run=? AND idx=?",
+            (uid, run, index)).fetchone()
+        return {"status": row["status"], "updatedAt": row["updated"]}
+
     def seen(self, uid):
         return {r[0] for r in self.db.execute("SELECT DISTINCT id FROM attempts WHERE user=?", (uid,))}
 

@@ -284,6 +284,78 @@ class Workflows(unittest.TestCase):
         self.student.fetch("/api/logout",{})
         self.student.fetch(url("C1"),expected=401)
 
+    def test_diary_recovery_choice_survives_reload_without_changing_attempts(self):
+        from server.adapters.contracts import schema, validate
+        self.grant("C6")
+        rid = self.start_run(course="C2", item="C2-Q044")
+        self.view(rid, {"action": "answer", "idx": 0, "value": "1"})
+        endpoint = "/api/v1/courses/C2/error-diary/choice"
+        page = "/api/v3/courses/C2/error-diary"
+        payload = {"run": rid, "index": 0, "status": "deferred"}
+        def headers(client):
+            return {"X-Officina-Session": client.fetch("/api/state")["draftSession"]}
+        def ledger():
+            with closing(sqlite3.connect(self.data / "officina.sqlite3")) as db:
+                return {name: db.execute("SELECT * FROM " + name + " ORDER BY rowid").fetchall()
+                        for name in ("runs", "attempts", "exposed", "reads", "lab_events", "versions", "heads")}
+        before = ledger()
+        baseline = {version: self.student.fetch(f"/api/{version}/courses/C2/error-diary")["items"]
+                    for version in ("v1", "v2")}
+        first = self.student.fetch(page)
+        validate(first, schema("error-diary-v3"))
+        self.assertEqual(first["items"][0]["recoveryChoice"], {"status": "active", "updatedAt": None})
+        self.client().fetch(page, expected=401)
+        self.student.fetch(endpoint, payload, expected=409)
+        header = headers(self.student)
+        saved = self.student.fetch(endpoint, payload, headers=header)
+        self.assertEqual(saved["status"], "deferred")
+        self.assertIsInstance(saved["updatedAt"], int)
+        self.assertEqual(self.student.fetch(endpoint, payload, headers=header), saved)
+        # A new authenticated session sees the same preference, including through C6.
+        other_device = self.client().login()
+        for course in ("C2", "C6"):
+            reopened = other_device.fetch(f"/api/v3/courses/{course}/error-diary")
+            self.assertEqual(reopened["items"][0]["recoveryChoice"], saved)
+        for version in ("v1", "v2"):
+            self.assertEqual(self.student.fetch(f"/api/{version}/courses/C2/error-diary")["items"], baseline[version])
+        self.assertEqual(ledger(), before)
+        resumed = other_device.fetch(endpoint, {**payload, "status": "active"}, headers=headers(other_device))
+        self.assertEqual(resumed["status"], "active")
+        self.stop_server()
+        self.open_server()
+        reopened = self.client().login()
+        self.assertEqual(reopened.fetch(page)["items"][0]["recoveryChoice"], resumed)
+        self.assertEqual(ledger(), before)
+
+    def test_diary_choice_rejects_foreign_stale_and_unavailable_attempts(self):
+        self.grant("C6")
+        rid = self.start_run(course="C2", item="C2-Q044")
+        self.view(rid, {"action": "answer", "idx": 0, "value": "1"})
+        endpoint = "/api/v1/courses/C2/error-diary/choice"
+        payload = {"run": rid, "index": 0, "status": "deferred"}
+        header = {"X-Officina-Session": self.student.fetch("/api/state")["draftSession"]}
+        other = self.client().register("altra-persona@example.test")
+        self.grant("C6", other)
+        other_header = {"X-Officina-Session": other.fetch("/api/state")["draftSession"]}
+        other.fetch(endpoint, payload, expected=409, headers=header)
+        other.fetch(endpoint, payload, expected=404, headers=other_header)
+        self.student.fetch(endpoint.replace("C2", "C1"), payload, expected=404, headers=header)
+        self.student.fetch(endpoint, expected=405)
+        for invalid in ({**payload, "status": "done"}, {**payload, "status": []},
+                        {**payload, "index": True}, {**payload, "user": "owner"}):
+            self.student.fetch(endpoint, invalid, expected=400, headers=header)
+        exam = self.start_run(course="C6", mode="exam", exam=1)
+        question = self.view(exam)["items"][0]
+        self.view(exam, {"action": "answer", "idx": 0, "value": question["options"][0]})
+        self.student.fetch(endpoint.replace("C2", "C6"), {**payload, "run": exam},
+                           expected=404, headers=header)
+        with self.db() as db:
+            self.assertEqual(db.execute("SELECT count(*) FROM diary_recovery_choices").fetchone()[0], 0)
+            db.execute("DELETE FROM access WHERE user=?", (self.student.fetch("/api/state")["user"]["id"],))
+        self.student.fetch(endpoint, payload, expected=403, headers=header)
+        self.student.fetch("/api/logout", {})
+        self.student.fetch(endpoint, payload, expected=401, headers=header)
+
     def test_error_diary_excludes_sealed_exam_until_delivery(self):
         from server.store import catalog_seed
         self.grant("C6")
