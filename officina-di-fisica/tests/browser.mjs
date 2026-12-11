@@ -1,3 +1,4 @@
+import {grantTestAccess} from './grant-test-access.mjs';
 // Reproducible browser acceptance test. It only writes into a new temporary database.
 import { chromium } from 'playwright';
 import { revisedLearning } from './browser-metodo.mjs';
@@ -321,6 +322,7 @@ async function runAcceptance() {
   await visit(tablet, 'studio', '#demo');
   await tablet.locator('#demo').click();
   await tablet.locator('#logout').waitFor();
+  await grantTestAccess(tablet.request, url, scratch);
   const studyEvidence = async () => {
     const s = await (await tablet.request.get(url + 'api/studio')).json();
     return [s.reads, s.skills, s.lastRuns, s.labCount];

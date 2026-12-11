@@ -1,3 +1,4 @@
+import {grantTestAccess} from './grant-test-access.mjs';
 import assert from 'node:assert/strict';
 import { chromium } from 'playwright';
 import { spawn } from 'node:child_process';
@@ -104,6 +105,7 @@ async function context(width, height, touch = false, disable = false) {
   page.setDefaultTimeout(10000);
   page.on('pageerror', (e) => errors.push(String(e)));
   await ctx.request.post(url + 'api/demo', { headers: { 'X-Astra-Request': '1' }, data: {} });
+  await grantTestAccess(ctx.request, url, db);
   await page.goto(url + '#materiale/C1-L004/C1');
   await assertShown(page.locator('.reader'));
   assert.equal(

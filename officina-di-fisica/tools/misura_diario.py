@@ -11,7 +11,7 @@ import time
 from http.client import HTTPConnection
 from pathlib import Path
 
-from misura_percorso import BOOT, ROOT, request
+from misura_percorso import BOOT, ROOT, request, authorize_fixture
 
 sys.path.insert(0, str(ROOT))
 from server.adapters.study_repository import SQLiteStudy
@@ -100,6 +100,7 @@ def run():
                 _, cookie = request(port, "POST", "/api/demo")
                 state, _ = request(port, "GET", "/api/state", cookie)
                 archive = Path(temp) / "officina.sqlite3"
+                authorize_fixture(archive, state["user"]["id"])
                 seed(archive, state["user"]["id"], questions[:200], 0)
                 result = measure(port, cookie)
                 seed(archive, state["user"]["id"], questions[200:], 200)

@@ -1,4 +1,5 @@
 // Candidate student journey. A fresh local database and synthetic browser context only.
+import {grantTestAccess} from './grant-test-access.mjs';
 import assert from 'node:assert/strict';
 import { createRequire } from 'node:module';
 import { spawn } from 'node:child_process';
@@ -212,7 +213,19 @@ try {
   assert.equal((await api('/state')).user,null); await noOverflow();
   await captureViewports('method');
   record('Public method and chosen support do not create an account or diagnose a number');
-  await page.getByRole('button',{name:'Apri un quaderno di prova e continua'}).click();
+  assert.equal(await page.locator('[data-native-practice]').count(),0);
+  await page.getByRole('link',{name:'Accedi e continua',exact:true}).click();
+  await page.locator('#auth input[name=email]').waitFor();
+  await page.getByRole('button',{name:'Apri un quaderno di prova',exact:true}).click();
+  await page.getByRole('link',{name:'Controlla l’accesso a C2',exact:true}).waitFor();
+  assert.equal(await page.locator('[data-native-practice]').count(),0);
+  const deniedPractice=await context.request.post(origin+'/api/runs',{
+    headers:{Origin:origin,'X-Astra-Request':'1'},data:{course:'C2',mode:'retest',item:'C2-Q049',requestId:'student-browser-denied'}});
+  assert.equal(deniedPractice.status(),403);
+  record('Public trial keeps the notebook but cannot start complete-course practice');
+  await grantTestAccess(context.request, origin, path.join(scratch,'data'));
+  await page.reload();
+  await page.getByRole('button',{name:'Prova una situazione nuova',exact:true}).click();
   await page.locator('#response').waitFor();
   assert.match(page.url(), /#prova\//);
   const nativeId = new URL(page.url()).hash.split('/')[1];
@@ -270,7 +283,7 @@ try {
   assert.equal(await resume.getAttribute('href'),'#prova/'+nativeId);
   await resume.click();
   await page.getByText('Questa attività è registrata come assistita.').waitFor();
-  record('Public demo enters a real native attempt and assistance survives reload');
+  record('Explicit course access enters a real native attempt and assistance survives reload');
   record('Native feedback returns to the notebook and Today resumes the same saved activity');
   const original = await api('/runs',{course:'C2',mode:'retest',item:'C2-Q044',requestId:'student-browser-origin'});
   await visit('prova/'+original.id);
@@ -340,7 +353,9 @@ try {
   await visit('quaderno');
   await page.locator('#auth').waitFor();
   assert.equal(await page.locator('.student-diary-entry').count(),0);
-  await api('/demo',{}); await visit('quaderno');
+  await api('/demo',{});
+  await grantTestAccess(context.request, origin, path.join(scratch,'data'));
+  await visit('quaderno');
   assert.equal(await page.locator('.student-diary-entry').count(),0);
   const old=await context.request.get(origin+'/api/run/'+original.id);
   assert.ok([403,404].includes(old.status()));
@@ -379,12 +394,18 @@ try {
   assert.equal(await offlineBook.evaluate(() => localStorage.getItem('officina.lettura.ospite.v1')), oldGuestSettings);
   assert.deepEqual(bookRequests, [['GET', '/api/state']]);
   await offlineBook.close();
-  record('Public book keeps temporary contrast and its math transcript during an archive outage');
+  record('Authorized book keeps temporary contrast and its math transcript while the state endpoint is unavailable');
 
   const bookContext = await browser.newContext({viewport:{width:390,height:844},reducedMotion:'reduce'});
   const book = await bookContext.newPage();
   book.on('pageerror', e => errors.push(e.message));
   await book.goto(origin + '/manuale.html#u5t11');
+  await book.getByRole('heading',{name:'Questo capitolo richiede l’accesso al percorso'}).waitFor();
+  assert.equal(await book.locator('.book-prose').count(),0);
+  assert.equal((await bookContext.request.post(origin+'/api/demo',{
+    headers:{Origin:origin,'X-Astra-Request':'1'},data:{}})).status(),200);
+  await grantTestAccess(bookContext.request, origin, path.join(scratch,'data'), ['C5']);
+  await book.reload();
   await book.getByText('Testo e ascolto', {exact:true}).click();
   await book.getByRole('button', {name:'Leggi la trascrizione'}).click();
   const paragraph = book.locator('[data-transcript] p').first();
@@ -400,8 +421,7 @@ try {
   assert.equal(await book.locator('.book-prose .copy > :visible').count(),1);
   await book.getByRole('button', {name:'Mostra tutto'}).click();
   await book.getByRole('link', {name:'Simulazione · Banco ottico'}).click();
-  await book.getByRole('link', {name:'Accedi al banco'}).click();
-  await book.getByRole('button', {name:'Apri un quaderno di prova'}).click();
+  await book.locator('[data-predict] input').first().waitFor();
   await book.locator('[data-predict] input').first().check();
   await book.locator('[data-predict] button').click();
   await book.locator('[data-phase="2"]').click();
