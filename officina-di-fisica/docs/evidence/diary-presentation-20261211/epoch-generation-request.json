@@ -1,6 +1,6 @@
 {
-  "preparedAt": "2026-12-11T04:50:07.508338+00:00",
-  "preparedParent": "afc85edc78a38cadbe2b777ca014d4252236814d",
+  "preparedAt": "2026-12-11T05:00:47.349928+00:00",
+  "preparedParent": "12fa0ac7bd712c1facbf9effd2d5916bb29cd201",
   "runtimeSha256": "2b0a5b1a2693d60846174d8c99eb2f65fa01a7be5aa3ac9bc49248ce4a491462",
   "files": {
     ".github/workflows/cric-diary-epoch-candidate-20261211.yml": "f46220b98903c8062efaf70c0bd38c122446d04a7bd497050f271967ad84874b",
@@ -42,8 +42,30 @@
     "officina-di-fisica/editorial/reviews/current/2b0a5b1a2693d60846174d8c99eb2f65fa01a7be5aa3ac9bc49248ce4a491462/observations/deposit.json": "c29d4ede5abf26edd31ba77b05eb5f922e166a6efc547cdbc5263c2388d10897",
     "officina-di-fisica/editorial/reviews/current/2b0a5b1a2693d60846174d8c99eb2f65fa01a7be5aa3ac9bc49248ce4a491462/observations/protocols/collection.json": "ddc3ac6f5e316c1c9ccba0d986b100cabe4e5dff7d9459db94132d3a38936984",
     "officina-di-fisica/editorial/reviews/current/2b0a5b1a2693d60846174d8c99eb2f65fa01a7be5aa3ac9bc49248ce4a491462/observations/layout/collection.json": "15e137106c0f15dfd775315ddb9a99c1c845636e422dd4b5f4d7c39fa6365410",
-    "officina-di-fisica/editorial/reviews/current/2b0a5b1a2693d60846174d8c99eb2f65fa01a7be5aa3ac9bc49248ce4a491462/observations/protocols/release-physics.json": "f762e39a7fe871faf7db4e604187ecf388fa7d96cfc2ef25e4d7acb0c3d60e7f"
+    "officina-di-fisica/editorial/reviews/current/2b0a5b1a2693d60846174d8c99eb2f65fa01a7be5aa3ac9bc49248ce4a491462/observations/protocols/release-physics.json": "f762e39a7fe871faf7db4e604187ecf388fa7d96cfc2ef25e4d7acb0c3d60e7f",
+    "officina-di-fisica/docs/evidence/diary-presentation-20261211/epoch-generation-preflight-request.json": "ad521ea5c6d521ce685bb10024be3acafc69d21bd46737e14d2e623b324eb5b8",
+    "officina-di-fisica/docs/evidence/diary-presentation-20261211/epoch-preflight-receipt.json": "f280d285105949b8a16efbf61c72ba14121fe6b2ddec87b62b096c7ed4aff677",
+    "officina-di-fisica/docs/evidence/diary-presentation-20261211/preview-acceptance-inspection.json": "b43fd3e914f3c7d450460341c9788368ec84b1ad7477efeab5bda65fbf04ace2",
+    "officina-di-fisica/docs/evidence/diary-presentation-20261211/epoch-preflight-job.log.b64": "04e961a5702a15a42af5e0dcf0dbbfb6566f50e2d2e287d8de0bcb32d6224fc8"
   },
-  "scope": "Read-only Actions preflight of the new H2b scientific reports, exact six closures,219 disposable integrations/coexistence and separate original H37/new H2b counterprobes. No push, merge, deployment or human approval.",
-  "followup": "The actual219-package private preview producer is still running. This preflight does not attribute preview credit or certify the final corpus. Complete native preview validation, checkpoint, full corpus and release gates after the exact successful preview artifact is independently inspected."
+  "scope": "Read-only native completion on the actual H2b diary observations: original scientific comparators,219 private preview reuse, fresh/incremental checkpoint, full corpus, native batches, coexistence,36 resume counterprobes and release/boundary gates. No push, merge, deployment or human approval.",
+  "completion": {
+    "runtimeSha256": "2b0a5b1a2693d60846174d8c99eb2f65fa01a7be5aa3ac9bc49248ce4a491462",
+    "previewArtifact": {
+      "runId": 48713463112,
+      "producerCommit": "51814019429f034dde54538a27ac2465396ad586",
+      "producerWorkflow": ".github/workflows/cric-diary-observations-20261211.yml",
+      "artifactId": 16487684305,
+      "archiveBytes": 100490208,
+      "archiveSha256": "78cb76dedd2da22cb29af740eb3e6970dd07f3c52f5aa337720a7ca47120ee0d"
+    },
+    "expectedNativeResume": {
+      "batches": 219,
+      "reused": 219,
+      "rendered": 0,
+      "failed": 0
+    },
+    "preflightRunId": 48716182493,
+    "scope": "Per-package preview observations were independently inspected. Native persistence and the original global registry runner must validate their reuse against the newly generated registry; no prior global PASS is transferred."
+  }
 }
