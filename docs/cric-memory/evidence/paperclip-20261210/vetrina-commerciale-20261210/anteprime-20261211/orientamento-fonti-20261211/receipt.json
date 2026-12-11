@@ -1,0 +1,73 @@
+{
+  "recordedAt": "2026-12-11T06:57:49.185057+01:00",
+  "owner": "presidio AND-279; root review/merge/deploy",
+  "base": "8f51c8ec3e029f6947c2b43ec51c1e7bbc09da60",
+  "publishedHomeSHA256": "8a558d3697ea225a236a2ca6319a56708b59a343007df5d2f7683ce4a7511763",
+  "candidateHomeSHA256": "4e4824b4348eb7745d7919c3e2c866bd8ff4d067cf6ec4fe5a1d335cb81ea3d1",
+  "changedFiles": [
+    "index.html"
+  ],
+  "candidateFiles": 27,
+  "exclusions": [
+    {
+      "path": "/manuale.pdf",
+      "candidate_absent": true,
+      "published_http": 404
+    },
+    {
+      "path": "/fisica-per-medicina.pdf",
+      "candidate_absent": true,
+      "published_http": 404
+    },
+    {
+      "path": "/manuale/fisica-per-medicina.pdf",
+      "candidate_absent": true,
+      "published_http": 404
+    },
+    {
+      "path": "/manuale/C1.json",
+      "candidate_absent": true,
+      "published_http": 404
+    },
+    {
+      "path": "/manuale/C6.json",
+      "candidate_absent": true,
+      "published_http": 404
+    },
+    {
+      "path": "/studente.html",
+      "candidate_absent": true,
+      "published_http": 404
+    },
+    {
+      "path": "/api/health",
+      "candidate_absent": true,
+      "published_http": 404
+    },
+    {
+      "path": "/api/state",
+      "candidate_absent": true,
+      "published_http": 404
+    }
+  ],
+  "externalAlternatives": [
+    {
+      "url": "https://openstax.org/books/college-physics-2e/pages/11-4-variation-of-pressure-with-depth-in-a-fluid",
+      "http": 200
+    },
+    {
+      "url": "https://openstax.org/books/college-physics-2e/pages/11-6-gauge-pressure-absolute-pressure-and-pressure-measurement",
+      "http": 200
+    },
+    {
+      "url": "https://openstax.org/books/college-physics-2e/pages/11-5-pascals-principle",
+      "http": 200
+    }
+  ],
+  "limitations": [
+    "Published exclusions observed on base, candidate checked by build manifest and path absence, not deployed.",
+    "403 source challenge scoped to isolated browser; not universal.",
+    "No notebook access, no user study, no messages sent.",
+    "First Python TLS validation failed; system curl verified TLS, no bypass."
+  ]
+}
