@@ -1,0 +1,82 @@
+{
+  "started_at": "2026-12-10T23:52:57.224Z",
+  "timezone": "Europe/Rome",
+  "source_commit": "08227b5b959fa33e3adceae7f7d6e151e0d5991f",
+  "origin": "https://ardesia-cric-medicina.vercel.app",
+  "scope": "Targeted hosted smoke after explicit coordinator instruction; fresh Chromium/context, no account/profile, no contact actions, only public origin permitted",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "checks": [
+    {
+      "name": "Public landing returns exact HTML without authentication",
+      "status": "PASS",
+      "evidence": {
+        "http": 200,
+        "sha256": "482590fb02b45807eaa30df97fb65f833290931b5f858a6433a7cb6363bae125",
+        "url": "https://ardesia-cric-medicina.vercel.app/"
+      }
+    },
+    {
+      "name": "Hosted book opens, changes pages and keeps keyboard focus",
+      "status": "PASS",
+      "evidence": {
+        "pages": [
+          72,
+          73,
+          74
+        ],
+        "arrows": "left/right",
+        "boundaryFocus": "previous",
+        "closeFocus": "cover"
+      }
+    },
+    {
+      "name": "Hosted diary navigation returns its demonstration",
+      "status": "PASS",
+      "evidence": {
+        "http": 200,
+        "sha256": "6bfe257a3fd4d59c43aac276cc921938cca8435a180543b59c9e7c99dea288ff",
+        "url": "https://ardesia-cric-medicina.vercel.app/diario/",
+        "heading": "Riesci a rifarlo\nda solo?"
+      }
+    },
+    {
+      "name": "Hosted excerpt is the exact three-page PDF",
+      "status": "PASS",
+      "evidence": {
+        "http": 200,
+        "bytes": 132342,
+        "sha256": "fad2978f55bdc5cf5951689511c70929e0046cdd874503a5b9fcefda4874a890"
+      }
+    },
+    {
+      "name": "No runtime failures or authentication requests",
+      "status": "PASS",
+      "evidence": {
+        "pageErrors": [],
+        "failedRequests": [],
+        "externalRequests": []
+      }
+    }
+  ],
+  "blocked_external": [],
+  "page_errors": [],
+  "failed_requests": [],
+  "screenshots": [
+    "hosted-book.png",
+    "hosted-diary.png"
+  ],
+  "browser": "148.0.7778.96",
+  "finished_at": "2026-12-10T23:53:00.885Z",
+  "summary": {
+    "checks": 5,
+    "failed": 0
+  },
+  "limitations": [
+    "One Chromium viewport; targeted hosting/routing smoke, not a repeat of all local checks",
+    "No screen-reader, Safari or Firefox verification",
+    "External notebook, contacts and authentication paths not opened"
+  ]
+}
