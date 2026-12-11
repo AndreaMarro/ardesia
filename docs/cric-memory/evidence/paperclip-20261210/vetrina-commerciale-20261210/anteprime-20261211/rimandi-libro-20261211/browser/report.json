@@ -1,0 +1,232 @@
+{
+  "startedAt": "2026-12-11T01:05:49.383Z",
+  "timezone": "Europe/Rome",
+  "origin": "http://127.0.0.1:52109",
+  "mode": "LOCAL_ISOLATED_BROWSER",
+  "manifestSHA256": "02fff4da5253279bf6a87258a975b81873637778fd1694722de1500c664eedba",
+  "sourcePDFSHA256": "daaaf53051429530eb7849e30d63f98748efb21478922c43fc60e2a0b4b063fe",
+  "excerptSHA256": "b14b5c8d264206a90342dc997aefc40776f870532ea057e3928e0efc260a28a9",
+  "scope": "Three updated excerpt images, reader navigation/focus, download bytes and responsive layout. No account, contact, external link or PDF-reader click is exercised.",
+  "checks": [
+    {
+      "label": "Four changed assets match the reviewed manifest",
+      "status": "PASS",
+      "evidence": [
+        {
+          "file": "assets/estratto-1.png",
+          "status": 200,
+          "sha256": "a621c8f33db752730e0b19218b32914afe98e339c08f22ab248f109ccc374cb6"
+        },
+        {
+          "file": "assets/estratto-2.png",
+          "status": 200,
+          "sha256": "42c2aec4b4566111019272cefc886d1d06c64bc5d7437f5b0538ee1fbe0ad0a7"
+        },
+        {
+          "file": "assets/estratto-3.png",
+          "status": 200,
+          "sha256": "26ccafb9df953ffb93b16604b9ec358ce9014942a659b4c650d72d99c8705f3e"
+        },
+        {
+          "file": "estratto-fluidi.pdf",
+          "status": 200,
+          "sha256": "b14b5c8d264206a90342dc997aefc40776f870532ea057e3928e0efc260a28a9"
+        }
+      ]
+    },
+    {
+      "label": "Reader opens all three updated pages at 1440px",
+      "status": "PASS",
+      "evidence": [
+        {
+          "printedPage": 72,
+          "image": "a621c8f33db752730e0b19218b32914afe98e339c08f22ab248f109ccc374cb6",
+          "geometry": {
+            "documentWidth": 1440,
+            "viewport": 1440,
+            "imageLeft": 205.5,
+            "imageRight": 635.5,
+            "imageWidth": 430
+          }
+        },
+        {
+          "printedPage": 73,
+          "image": "42c2aec4b4566111019272cefc886d1d06c64bc5d7437f5b0538ee1fbe0ad0a7",
+          "geometry": {
+            "documentWidth": 1440,
+            "viewport": 1440,
+            "imageLeft": 205.5,
+            "imageRight": 635.5,
+            "imageWidth": 430
+          }
+        },
+        {
+          "printedPage": 74,
+          "image": "26ccafb9df953ffb93b16604b9ec358ce9014942a659b4c650d72d99c8705f3e",
+          "geometry": {
+            "documentWidth": 1440,
+            "viewport": 1440,
+            "imageLeft": 205.5,
+            "imageRight": 635.5,
+            "imageWidth": 430
+          }
+        }
+      ]
+    },
+    {
+      "label": "Boundary focus and close remain usable at 1440px",
+      "status": "PASS",
+      "evidence": {
+        "boundaryFocus": true,
+        "previousPage": true,
+        "closeFocus": true
+      }
+    },
+    {
+      "label": "Reader opens all three updated pages at 390px",
+      "status": "PASS",
+      "evidence": [
+        {
+          "printedPage": 72,
+          "image": "a621c8f33db752730e0b19218b32914afe98e339c08f22ab248f109ccc374cb6",
+          "geometry": {
+            "documentWidth": 390,
+            "viewport": 390,
+            "imageLeft": 45,
+            "imageRight": 345,
+            "imageWidth": 300
+          }
+        },
+        {
+          "printedPage": 73,
+          "image": "42c2aec4b4566111019272cefc886d1d06c64bc5d7437f5b0538ee1fbe0ad0a7",
+          "geometry": {
+            "documentWidth": 390,
+            "viewport": 390,
+            "imageLeft": 45,
+            "imageRight": 345,
+            "imageWidth": 300
+          }
+        },
+        {
+          "printedPage": 74,
+          "image": "26ccafb9df953ffb93b16604b9ec358ce9014942a659b4c650d72d99c8705f3e",
+          "geometry": {
+            "documentWidth": 390,
+            "viewport": 390,
+            "imageLeft": 45,
+            "imageRight": 345,
+            "imageWidth": 300
+          }
+        }
+      ]
+    },
+    {
+      "label": "Boundary focus and close remain usable at 390px",
+      "status": "PASS",
+      "evidence": {
+        "boundaryFocus": true,
+        "previousPage": true,
+        "closeFocus": true
+      }
+    },
+    {
+      "label": "Reader opens all three updated pages at 320px",
+      "status": "PASS",
+      "evidence": [
+        {
+          "printedPage": 72,
+          "image": "a621c8f33db752730e0b19218b32914afe98e339c08f22ab248f109ccc374cb6",
+          "geometry": {
+            "documentWidth": 320,
+            "viewport": 320,
+            "imageLeft": 20,
+            "imageRight": 300,
+            "imageWidth": 280
+          }
+        },
+        {
+          "printedPage": 73,
+          "image": "42c2aec4b4566111019272cefc886d1d06c64bc5d7437f5b0538ee1fbe0ad0a7",
+          "geometry": {
+            "documentWidth": 320,
+            "viewport": 320,
+            "imageLeft": 20,
+            "imageRight": 300,
+            "imageWidth": 280
+          }
+        },
+        {
+          "printedPage": 74,
+          "image": "26ccafb9df953ffb93b16604b9ec358ce9014942a659b4c650d72d99c8705f3e",
+          "geometry": {
+            "documentWidth": 320,
+            "viewport": 320,
+            "imageLeft": 20,
+            "imageRight": 300,
+            "imageWidth": 280
+          }
+        }
+      ]
+    },
+    {
+      "label": "Boundary focus and close remain usable at 320px",
+      "status": "PASS",
+      "evidence": {
+        "boundaryFocus": true,
+        "previousPage": true,
+        "closeFocus": true
+      }
+    },
+    {
+      "label": "Book download and source descriptions remain reachable",
+      "status": "PASS",
+      "evidence": {
+        "file": "estratto-fluidi.pdf",
+        "status": 200,
+        "sha256": "b14b5c8d264206a90342dc997aefc40776f870532ea057e3928e0efc260a28a9"
+      }
+    },
+    {
+      "label": "No page errors or outside requests",
+      "status": "PASS",
+      "evidence": {
+        "errors": 0,
+        "externalRequests": 0
+      }
+    }
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "screenshots": [
+    {
+      "name": "book-1440-page-72.png",
+      "sha256": "6c4d32d27fab6589d788aa1bfe01fab32a24d64e7ce734f092e82bcc78f7b271",
+      "visuallyReviewed": false
+    },
+    {
+      "name": "book-1440-page-73.png",
+      "sha256": "dd387241b66b736f838a2eb53a3d787ea2ed1b8e611279837fb46539de82f86d",
+      "visuallyReviewed": false
+    },
+    {
+      "name": "book-1440-page-74.png",
+      "sha256": "1fa8152bdccfbafafe55be25a0e0be0ff32789dd3802805c2c13e19aafd8732c",
+      "visuallyReviewed": false
+    },
+    {
+      "name": "book-390-page-73.png",
+      "sha256": "735267220d6c75719c54822c88cf9e1b32a48daf0088079ac97815398c3f064e",
+      "visuallyReviewed": false
+    },
+    {
+      "name": "book-320-page-73.png",
+      "sha256": "7640cd5074d322079f0ef77fe4d4e139e03656470b9cb724290cc85d39da7bbe",
+      "visuallyReviewed": false
+    }
+  ],
+  "browserVersion": "148.0.7778.96",
+  "finishedAt": "2026-12-11T01:05:57.100Z",
+  "passed": 9,
+  "failed": 0
+}
