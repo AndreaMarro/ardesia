@@ -1,0 +1,66 @@
+{
+  "recordedAt": "2026-12-11T04:55:12.217194+01:00",
+  "sourceCommit": "50fd3221838023bdd9116b226a622e270666aef7",
+  "unexpectedPushRuns": [
+    {
+      "id": 48708483988,
+      "jobId": 149725562805,
+      "workflow": ".github/workflows/cric-current-observations-20261211.yml",
+      "status": "FAILURE",
+      "failureAtUtc": "2026-12-11T03:49:10Z",
+      "failure": "git merge-base --is-ancestor sourceBaseCommit HEAD returned 1 in shallow checkout",
+      "sourceBaseCommit": "fd6fd624c3f3f3a3e1dc260573c76207c8c083f6",
+      "checkoutDepth": 16,
+      "sourceFetchDepth": 1,
+      "stage": "before OUT.mkdir and browser",
+      "newBrowserCases": 0,
+      "artifactProduced": false
+    },
+    {
+      "id": 48708483932,
+      "jobId": 149725562701,
+      "workflow": ".github/workflows/cric-layout-observations-20261211.yml",
+      "status": "CANCELLED",
+      "startedCollectionAtUtc": "2026-12-11T03:48:49.801357+00:00",
+      "cancelRequestedByRootAtCET": "2026-12-11T04:51:31+01:00",
+      "cancelledStepAtUtc": "2026-12-11T03:51:43Z",
+      "artifactId": 16485345677,
+      "artifactBytes": 5770263,
+      "artifactSha256": "5ca8bd87057cc66e48564f475045b412178f99a50cb286422c3610abbe954274",
+      "artifactEntries": 549,
+      "expiresAtUtc": "2026-12-25T03:51:44Z",
+      "partialGroupedCases": 352,
+      "partialGeometryStates": 1245,
+      "terminalCollectionStatus": null,
+      "runtimeAfterPresent": false,
+      "newAcceptedCases": 0,
+      "fullCapturePASS": false
+    }
+  ],
+  "causalGitControl": {
+    "reportedBy": "root",
+    "observedAtCET": "2026-12-11T04:52:51+01:00",
+    "source": "CAMPAIGN/ancestry-50fd-observed.json on Mac",
+    "command": "git merge-base --is-ancestor fd6fd624c3f3f3a3e1dc260573c76207c8c083f6 50fd3221838023bdd9116b226a622e270666aef7",
+    "exitCode": 0,
+    "repositoryGloballyShallow": true,
+    "scope": "The required ancestor chain is present; this is not an assertion that the entire local repository is complete."
+  },
+  "correction": {
+    "triggers": [
+      "workflow_dispatch only"
+    ],
+    "checkoutFetchDepth": 0,
+    "subsequentDepthOptions": 0,
+    "nonShallowAssertBeforeCollector": true,
+    "collectorCodeChanged": false,
+    "scientificAssertionsChanged": false,
+    "ordinaryCorpusPRGateChanged": false,
+    "permissionsChanged": false
+  },
+  "sourceOrRuntimeChanges": 0,
+  "newDispatchPerformed": false,
+  "historicalEvidenceRelabelled": false,
+  "independentReview": "independent-workflow-review.json",
+  "scope": "Preserve actual failure and cancelled partial capture; prevent implicit repeat captures. Ordinary PR gates remain required."
+}

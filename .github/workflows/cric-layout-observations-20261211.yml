@@ -1,12 +1,9 @@
 name: Cric missing visibility observations 2026-12-11
 
+# One-time captures require an explicit operator dispatch.
+# The normal pull-request corpus gate remains in cric-corpus.yml.
 on:
-  push:
-    branches: ['fix/cric-runtime-evidence-20261211']
-    paths:
-      - '.github/workflows/cric-layout-observations-20261211.yml'
-      - 'officina-di-fisica/tools/corpus_engineering/collect_layout_20261211.py'
-      - 'officina-di-fisica/docs/evidence/content-quality-20261211/layout-observations/**'
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -30,7 +27,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
-          fetch-depth: 16
+          fetch-depth: 0
           sparse-checkout: |
             officina-di-fisica
             .github
@@ -39,7 +36,8 @@ jobs:
           node-version: '22'
       - name: Prepare existing dependencies and original source
         run: |
-          git fetch --depth=1 --filter=blob:none origin 5d1dc8dc7b601aef959d10d564c75462be74708d
+          git fetch --filter=blob:none origin 5d1dc8dc7b601aef959d10d564c75462be74708d
+          test "$(git rev-parse --is-shallow-repository)" = false
           python3 -m venv var/corpus-venv
           var/corpus-venv/bin/pip install -r tools/corpus_engineering/requirements.txt
           npm ci --no-audit --no-fund
