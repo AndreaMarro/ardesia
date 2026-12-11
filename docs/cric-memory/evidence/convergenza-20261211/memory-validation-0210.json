@@ -1,0 +1,43 @@
+{
+  "recorded_at": "2026-12-11T02:10:33.773107+01:00",
+  "status": "PASS_WITH_PRESERVED_SOURCE_HARD_BREAKS",
+  "graph": {
+    "nodes": 249,
+    "edges": 918,
+    "validate": "PASS",
+    "build": "PASS",
+    "check": "PASS"
+  },
+  "unit_tests": 33,
+  "unit_tests_status": "PASS",
+  "links": {
+    "unique": 1140,
+    "verified": 744,
+    "known_errors": 0,
+    "unverified": 396,
+    "http_requests": 0
+  },
+  "whitespace": {
+    "ordinary_errors": 0,
+    "intentional_two_space_line_breaks": [
+      {
+        "path": "docs/cric-memory/evidence/convergenza-20261211/swarm/join-20261211/inputs-join/astra-join.txt",
+        "line": 50
+      },
+      {
+        "path": "docs/cric-memory/evidence/convergenza-20261211/swarm/join-20261211/inputs-join/astra-join.txt",
+        "line": 51
+      },
+      {
+        "path": "docs/cric-memory/sources/PRINCIPIO-UNIFICATORE-20261211.md",
+        "line": 3
+      }
+    ],
+    "reason": "Preserve original selected model excerpts and source Markdown. No scientific evidence or source fingerprint rewritten."
+  },
+  "secret_pattern_scan": {
+    "files": 69,
+    "matches": 0,
+    "scope": "private-key headers, common API token and bearer patterns; not a security certification"
+  }
+}

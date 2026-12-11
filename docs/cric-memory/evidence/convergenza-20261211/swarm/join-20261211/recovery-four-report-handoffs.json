@@ -1,0 +1,315 @@
+{
+  "observed_at": "2026-12-11T01:12:09+01:00",
+  "status": "FOUR_MODEL_REPORTS_RECOVERED_WITH_NATIVE_FAILURES_PRESERVED",
+  "records": [
+    {
+      "observed_at": "2026-12-11T01:12:07+01:00",
+      "status": "COORDINATOR_HANDOFF_RECOVERED_NATIVE_FAILURE_RETAINED",
+      "role": "luna-coverage",
+      "ticket": "AND-275",
+      "run_id": "38a58c6a-2400-4673-a477-ee23ace85bec",
+      "issue_id": "c94bfa64-0e44-4b1e-9733-fc470f6594d6",
+      "agent_id": "c4397427-5065-45a2-84cc-827ab8921412",
+      "model": "gpt-6-luna",
+      "model_report_status": "MODEL_REPORT_READY_REVIEW_REQUIRED",
+      "native_run_status": "failed",
+      "failure_stage": "native_handoff_only",
+      "failure_http_status": 400,
+      "failure_cause": "commentClientRequestId was not UUID; installed schema requires z.string().uuid()",
+      "source_commit": "08227b5b959fa33e3adceae7f7d6e151e0d5991f",
+      "report_sha256": "e7a9c10969c23a3b576e6eaedb1fc25b2ef5355594bd7e31c938c7c56a23e399",
+      "report_path": "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/harness-v2/swarm-v2/luna-coverage/live-spool/38a58c6a-2400-4673-a477-ee23ace85bec/report.md",
+      "provider_response_ids": [
+        "resp_0159384c47d9237d016b1b3eeb94cc87d28e5a9daf956cca7f",
+        "resp_0159384c47d9237d016b1b3eed0c0887d2bb869abd255e359e",
+        "resp_0159384c47d9237d016b1b3eeed25887d29e0fa37b384011ed"
+      ],
+      "request_count_original": 3,
+      "new_provider_requests": 0,
+      "readEvidence": [
+        {
+          "characters": 5000,
+          "name": "review/luna-coverage-1.txt",
+          "offset": 0,
+          "provenance": {
+            "character_end": 5000,
+            "character_start": 0,
+            "kind": "review_derivative",
+            "observed_at": "2026-12-11T00:52:36.627533+01:00",
+            "source": "_sources/landing-visible-text.txt",
+            "source_sha256": "9a8dedd5439cd798b65fd993556e07379f06d24639a6f5aaabf32cbf2dbfaa57",
+            "transform": "exact_unicode_slice"
+          },
+          "sha256": "c4b16db68c93a0097e2925584ad0c14088debcaee20be1fea181c006504d2a34"
+        },
+        {
+          "characters": 5000,
+          "name": "review/luna-coverage-2.txt",
+          "offset": 0,
+          "provenance": {
+            "character_end": 10000,
+            "character_start": 5000,
+            "kind": "review_derivative",
+            "observed_at": "2026-12-11T00:52:36.627533+01:00",
+            "source": "_sources/landing-visible-text.txt",
+            "source_sha256": "9a8dedd5439cd798b65fd993556e07379f06d24639a6f5aaabf32cbf2dbfaa57",
+            "transform": "exact_unicode_slice"
+          },
+          "sha256": "a17937086ca4d614dae4d11a5638a60302b4907e30e8fa2a65ced39604cc7a10"
+        }
+      ],
+      "native_cost_usd_exact": "0.003149500",
+      "native_cost_status": "estimated",
+      "native_accounting_receipt_id": "d2da0a5d-339b-49cf-b2aa-d00edf696a1f",
+      "cost_is_invoice": false,
+      "cost_counting": "original run exactly once; recovery has no provider calls",
+      "issue_status": "in_review",
+      "review_owner_agent_id": "74efe95f-3bea-40c2-b62e-eaf4a204bbe1",
+      "actual_review_owner": "Astra in ChatGPT; independent review pending",
+      "heartbeat": {
+        "enabled": false,
+        "cooldownSec": 10,
+        "intervalSec": 300,
+        "wakeOnDemand": false,
+        "maxConcurrentRuns": 1,
+        "skipTimerWhenNoActionableWork": true
+      },
+      "retry_cancellations": [],
+      "native_original_failure_preserved": true,
+      "gate_changes": false,
+      "product_mutation": false
+    },
+    {
+      "observed_at": "2026-12-11T01:12:07+01:00",
+      "status": "COORDINATOR_HANDOFF_RECOVERED_NATIVE_FAILURE_RETAINED",
+      "role": "luna-memory",
+      "ticket": "AND-284",
+      "run_id": "e2bd49fe-c70f-4f26-b06f-af886cf18400",
+      "issue_id": "eeef4000-6333-4abd-9633-87fa3811fc0e",
+      "agent_id": "cd239dc3-848b-4cb7-98ee-57bb96c695cb",
+      "model": "gpt-6-luna",
+      "model_report_status": "MODEL_REPORT_READY_REVIEW_REQUIRED",
+      "native_run_status": "failed",
+      "failure_stage": "native_handoff_only",
+      "failure_http_status": 400,
+      "failure_cause": "commentClientRequestId was not UUID; installed schema requires z.string().uuid()",
+      "source_commit": "08227b5b959fa33e3adceae7f7d6e151e0d5991f",
+      "report_sha256": "b7b0d9ce70c09e2f1ec199e0ab23272def25c2b6d4c3fc97e89dea6127c2527b",
+      "report_path": "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/harness-v2/swarm-v2/luna-memory/live-spool/e2bd49fe-c70f-4f26-b06f-af886cf18400/report.md",
+      "provider_response_ids": [
+        "resp_0bce44a3a3fbfe6d016b1b3eebaccc87d289f68205b5c10741",
+        "resp_0bce44a3a3fbfe6d016b1b3eed522c87d282bf956bcf5d3ac7",
+        "resp_0bce44a3a3fbfe6d016b1b3eeee30487d2b03e45a9dfbd5501"
+      ],
+      "request_count_original": 3,
+      "new_provider_requests": 0,
+      "readEvidence": [
+        {
+          "characters": 4899,
+          "name": "review/luna-memory-1.txt",
+          "offset": 0,
+          "provenance": {
+            "character_end": 4899,
+            "character_start": 0,
+            "kind": "review_derivative",
+            "observed_at": "2026-12-11T00:52:36.627533+01:00",
+            "source": "_sources/state-record.json",
+            "source_sha256": "33e94cb0864b63aafc2fb97cec923ff3266b8f6eea51ea3963a679aa4d6df282",
+            "transform": "exact_unicode_slice"
+          },
+          "sha256": "33e94cb0864b63aafc2fb97cec923ff3266b8f6eea51ea3963a679aa4d6df282"
+        },
+        {
+          "characters": 690,
+          "name": "review/luna-memory-2.txt",
+          "offset": 0,
+          "provenance": {
+            "character_end": 690,
+            "character_start": 0,
+            "kind": "review_derivative",
+            "observed_at": "2026-12-11T00:52:36.627533+01:00",
+            "source": "_sources/swarm-state.json",
+            "source_sha256": "0b879cb338a5cf333b59d60a556f5d234fdc32fc3383086e751d31b2292f8c0a",
+            "transform": "exact_unicode_slice"
+          },
+          "sha256": "0b879cb338a5cf333b59d60a556f5d234fdc32fc3383086e751d31b2292f8c0a"
+        }
+      ],
+      "native_cost_usd_exact": "0.002845900",
+      "native_cost_status": "estimated",
+      "native_accounting_receipt_id": "96b60304-c8c5-4e25-aa5e-5680daf92035",
+      "cost_is_invoice": false,
+      "cost_counting": "original run exactly once; recovery has no provider calls",
+      "issue_status": "in_review",
+      "review_owner_agent_id": "74efe95f-3bea-40c2-b62e-eaf4a204bbe1",
+      "actual_review_owner": "Astra in ChatGPT; independent review pending",
+      "heartbeat": {
+        "enabled": false,
+        "cooldownSec": 10,
+        "intervalSec": 300,
+        "wakeOnDemand": false,
+        "maxConcurrentRuns": 1,
+        "skipTimerWhenNoActionableWork": true
+      },
+      "retry_cancellations": [],
+      "native_original_failure_preserved": true,
+      "gate_changes": false,
+      "product_mutation": false
+    },
+    {
+      "observed_at": "2026-12-11T01:12:08+01:00",
+      "status": "COORDINATOR_HANDOFF_RECOVERED_NATIVE_FAILURE_RETAINED",
+      "role": "sol-oracle",
+      "ticket": "AND-285",
+      "run_id": "7271af6a-a3a9-4051-9b27-10440a332c30",
+      "issue_id": "3ad51250-cbf2-4e62-95b6-56116988eff4",
+      "agent_id": "9d03bc83-a89b-465d-9234-c60c3ea31417",
+      "model": "gpt-6.1-sol",
+      "model_report_status": "MODEL_REPORT_READY_REVIEW_REQUIRED",
+      "native_run_status": "failed",
+      "failure_stage": "native_handoff_only",
+      "failure_http_status": 400,
+      "failure_cause": "commentClientRequestId was not UUID; installed schema requires z.string().uuid()",
+      "source_commit": "08227b5b959fa33e3adceae7f7d6e151e0d5991f",
+      "report_sha256": "13c9be18beed4272123d6547e4ff8cba3c8bc212217456be52fda56353429702",
+      "report_path": "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/harness-v2/swarm-v2/sol-oracle/live-spool/7271af6a-a3a9-4051-9b27-10440a332c30/report.md",
+      "provider_response_ids": [
+        "resp_0ec99dad561b05fb016b1b3eeafd4c87d28bff9f8429d65e3f",
+        "resp_0ec99dad561b05fb016b1b3eed6d0487d29fe5e342702137e8",
+        "resp_0ec99dad561b05fb016b1b3eef59e487d28527f255d429c7e1"
+      ],
+      "request_count_original": 3,
+      "new_provider_requests": 0,
+      "readEvidence": [
+        {
+          "characters": 5000,
+          "name": "review/sol-oracle-1.txt",
+          "offset": 0,
+          "provenance": {
+            "character_end": 11268,
+            "character_start": 6268,
+            "kind": "review_derivative",
+            "observed_at": "2026-12-11T00:52:36.627533+01:00",
+            "source": "_sources/index.html",
+            "source_sha256": "482590fb02b45807eaa30df97fb65f833290931b5f858a6433a7cb6363bae125",
+            "transform": "exact_unicode_slice"
+          },
+          "sha256": "938353c656e02b6d97009f13fafbe435686c393d32870c47eee522b6f2630dc4"
+        },
+        {
+          "characters": 4646,
+          "name": "review/sol-oracle-2.txt",
+          "offset": 0,
+          "provenance": {
+            "character_end": 15914,
+            "character_start": 11268,
+            "kind": "review_derivative",
+            "observed_at": "2026-12-11T00:52:36.627533+01:00",
+            "source": "_sources/index.html",
+            "source_sha256": "482590fb02b45807eaa30df97fb65f833290931b5f858a6433a7cb6363bae125",
+            "transform": "exact_unicode_slice"
+          },
+          "sha256": "ee56330a7767285a4ee28e669abd73f67507b465fca58bb96e3df49f039f4771"
+        }
+      ],
+      "native_cost_usd_exact": "0.059682000",
+      "native_cost_status": "estimated",
+      "native_accounting_receipt_id": "8aba2637-0134-4969-b09e-793adae61b6d",
+      "cost_is_invoice": false,
+      "cost_counting": "original run exactly once; recovery has no provider calls",
+      "issue_status": "in_review",
+      "review_owner_agent_id": "74efe95f-3bea-40c2-b62e-eaf4a204bbe1",
+      "actual_review_owner": "Astra in ChatGPT; independent review pending",
+      "heartbeat": {
+        "enabled": false,
+        "cooldownSec": 10,
+        "intervalSec": 300,
+        "wakeOnDemand": false,
+        "maxConcurrentRuns": 1,
+        "skipTimerWhenNoActionableWork": true
+      },
+      "retry_cancellations": [],
+      "native_original_failure_preserved": true,
+      "gate_changes": false,
+      "product_mutation": false
+    },
+    {
+      "observed_at": "2026-12-11T01:12:09+01:00",
+      "status": "COORDINATOR_HANDOFF_RECOVERED_NATIVE_FAILURE_RETAINED",
+      "role": "sol-adversary",
+      "ticket": "AND-286",
+      "run_id": "838f915e-86bc-44d0-9f1f-52917a97bf87",
+      "issue_id": "a358a01a-2aa6-44c1-8cc4-72aa19f1b105",
+      "agent_id": "f574dfd3-921b-4af4-9a79-240076aec2da",
+      "model": "gpt-6.1-sol",
+      "model_report_status": "MODEL_REPORT_READY_REVIEW_REQUIRED",
+      "native_run_status": "failed",
+      "failure_stage": "native_handoff_only",
+      "failure_http_status": 400,
+      "failure_cause": "commentClientRequestId was not UUID; installed schema requires z.string().uuid()",
+      "source_commit": "08227b5b959fa33e3adceae7f7d6e151e0d5991f",
+      "report_sha256": "c388aacb7ab7cf54d4f4276563aef3f8fcb3d4f3e6f2f098bd1889c81320fe7d",
+      "report_path": "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/harness-v2/swarm-v2/sol-adversary/live-spool/838f915e-86bc-44d0-9f1f-52917a97bf87/report.md",
+      "provider_response_ids": [
+        "resp_0f6c7663ffac1846016b1b3eeb6a9487d293420e78aa60e1de",
+        "resp_0f6c7663ffac1846016b1b3eedce6087d2a7cb941ac0456fcd",
+        "resp_0f6c7663ffac1846016b1b3eefaa3487d296cf7ce4bdd4303c"
+      ],
+      "request_count_original": 3,
+      "new_provider_requests": 0,
+      "readEvidence": [
+        {
+          "characters": 4900,
+          "name": "review/sol-adversary-1.txt",
+          "offset": 0,
+          "provenance": {
+            "character_end": 4900,
+            "character_start": 0,
+            "kind": "review_derivative",
+            "observed_at": "2026-12-11T00:52:36.627533+01:00",
+            "source": "_sources/diario.js",
+            "source_sha256": "ab0dfc7935eaa9fddd66bc99241ea58a9fd10952c41d63305e381e58b17115f3",
+            "transform": "exact_unicode_slice"
+          },
+          "sha256": "9927e37c9bd95c7756bb9f82c14f5ba97a10c6b845783d5d70444f8efcc643bf"
+        },
+        {
+          "characters": 4446,
+          "name": "review/sol-adversary-2.txt",
+          "offset": 0,
+          "provenance": {
+            "character_end": 5816,
+            "character_start": 1370,
+            "kind": "review_derivative",
+            "observed_at": "2026-12-11T00:52:36.627533+01:00",
+            "source": "_sources/diario.html",
+            "source_sha256": "6bfe257a3fd4d59c43aac276cc921938cca8435a180543b59c9e7c99dea288ff",
+            "transform": "exact_unicode_slice"
+          },
+          "sha256": "cb01d5ba7d8232ec4dd36793006c3530c3998992f7c027b534054629b685e2e8"
+        }
+      ],
+      "native_cost_usd_exact": "0.041424000",
+      "native_cost_status": "estimated",
+      "native_accounting_receipt_id": "bbcbdc84-5448-41e4-9cc9-78804b6ede77",
+      "cost_is_invoice": false,
+      "cost_counting": "original run exactly once; recovery has no provider calls",
+      "issue_status": "in_review",
+      "review_owner_agent_id": "74efe95f-3bea-40c2-b62e-eaf4a204bbe1",
+      "actual_review_owner": "Astra in ChatGPT; independent review pending",
+      "heartbeat": {
+        "enabled": false,
+        "cooldownSec": 10,
+        "intervalSec": 300,
+        "wakeOnDemand": false,
+        "maxConcurrentRuns": 1,
+        "skipTimerWhenNoActionableWork": true
+      },
+      "retry_cancellations": [],
+      "native_original_failure_preserved": true,
+      "gate_changes": false,
+      "product_mutation": false
+    }
+  ],
+  "new_provider_requests": 0
+}

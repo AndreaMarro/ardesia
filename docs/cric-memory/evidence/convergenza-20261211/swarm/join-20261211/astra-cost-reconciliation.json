@@ -1,0 +1,95 @@
+{
+  "at": "2026-12-11T01:37:17.853756+01:00",
+  "event": "e6437874-78e8-42fe-b5f6-b8aa2c663cc6",
+  "run": "2a8ea1bc-981b-4173-b93c-924fef9da143",
+  "model": "gpt-6.2-astra",
+  "source": "https://developers.openai.com/api/docs/models/gpt-6.2-astra",
+  "cacheSource": "https://developers.openai.com/api/docs/guides/prompt-caching",
+  "counts": {
+    "input": 941,
+    "cached": 0,
+    "write30": 5500,
+    "write12": 0,
+    "output": 3571
+  },
+  "requestCostsUsd": [
+    "0.00648",
+    "0.198888"
+  ],
+  "totalUsd": "0.205368",
+  "receiptHashes": {
+    "01-request.json": "7cd4df59c29dcf28644bc1272f843acd514705a05fe796f4034566aa0856cc6f",
+    "01-dispatch.json": "0b7d5ac3cab5048cc8ca74d21f41625050501fd6af9cd5cd0e3e876b92489d95",
+    "01-provider.json": "653263b96dd8c8da4ed846f6695192457f31f68e3e2dc3cefdb28ee7da843e12",
+    "01-usage.json": "958f7c90ca010adf202365a6b14ecb4066f2883cdf553dc092bc42771ec1e9c1",
+    "02-request.json": "b3fad2b3e20933866782dcdfd4374bf86fb1ddf21d573217ea532aeed4a2a244",
+    "02-dispatch.json": "fb40342f9413198da86142e14553d9fa30d9b6591007234d09ef4cd82adf4877",
+    "02-provider.json": "7c691238aa1006dfeadaf9efccce595c519f4b57cd4693ca325c50ada60441cb",
+    "02-usage.json": "40287ee82a816c9cc5baf4c79f9057a101f6f97b4ec1e0829c42b8981bb78794"
+  },
+  "adjustmentRequest": {
+    "idempotencyKey": "cric-astra-receipt-20261211-e6437874-78e8-42fe-b5f6-b8aa2c663cc6",
+    "expectedCents": "0",
+    "correctedCents": "20.536800",
+    "reason": "Rettifica a tariffa pubblica Standard short: due Responses HTTP 200 completate, ricevute immutabili con uso effettivo e suddivisione cache. Calcolo 941 input ordinari, 5500 cache write 30m, 3571 output; non fattura e non nuova inferenza. Il run rimane failed per handoff HTTP422.",
+    "pricing": {
+      "source": "rate_card",
+      "version": "openai-gpt-6.2-astra-standard-20261211",
+      "evidence": "https://developers.openai.com/api/docs/models/gpt-6.2-astra ; https://developers.openai.com/api/docs/guides/prompt-caching ; run 2a8ea1bc-981b-4173-b93c-924fef9da143 ; provider receipt SHA256 653263b96dd8c8da4ed846f6695192457f31f68e3e2dc3cefdb28ee7da843e12 / 7c691238aa1006dfeadaf9efccce595c519f4b57cd4693ca325c50ada60441cb",
+      "inputCentsPerMillion": "800",
+      "cachedInputCentsPerMillion": "40",
+      "outputCentsPerMillion": "4000",
+      "cacheWriteCentsPerMillion": "1000",
+      "serviceTier": "default",
+      "contextTier": "short"
+    }
+  },
+  "invoice": "NOT_OBSERVED",
+  "newProviderCalls": 0,
+  "adjustment": {
+    "id": "0f96ce38-58d3-467c-a4cb-0fb80889720c",
+    "correctedCents": "20.5368000",
+    "createdAt": "2026-12-11T00:37:17.942Z"
+  },
+  "policiesAfter": [
+    {
+      "scopeType": "company",
+      "scopeName": "Andrea Marro",
+      "amount": 1200,
+      "remainingAmount": 811.6778019999999,
+      "status": "ok",
+      "unpricedEventCount": 0,
+      "hardStopEnabled": true,
+      "unpricedUsagePolicy": "block",
+      "paused": true
+    },
+    {
+      "scopeType": "agent",
+      "scopeName": "orchestrator",
+      "amount": 300,
+      "remainingAmount": 254.776,
+      "status": "ok",
+      "unpricedEventCount": 0,
+      "hardStopEnabled": true,
+      "unpricedUsagePolicy": "block",
+      "paused": true
+    },
+    {
+      "scopeType": "project",
+      "scopeName": "CRIC — verifica runtime Paperclip",
+      "amount": 1000,
+      "remainingAmount": 611.6778019999999,
+      "status": "ok",
+      "unpricedEventCount": 0,
+      "hardStopEnabled": true,
+      "unpricedUsagePolicy": "block",
+      "paused": true
+    }
+  ],
+  "accountingAfter": {
+    "pendingRunCount": 3,
+    "unpricedEventCount": 34,
+    "heldReservationCents": "0.0000000"
+  },
+  "activeIncidents": 3
+}

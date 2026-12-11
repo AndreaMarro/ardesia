@@ -1,5 +1,7 @@
 # CRIC — memoria del progetto e grafo delle prove
 
+**Registrazione 2026-12-11T02:04:26+01:00.** [Principio unificatore di Andrea](sources/PRINCIPIO-UNIFICATORE-20261211.md) · [piano operativo ricalibrato](evidence/convergenza-20261211/PIANO-OPERATIVO-PRINCIPIO-20261211.md) · [checkpoint](evidence/convergenza-20261211/checkpoint.json). La vetrina #409 è pubblicata; nove rapporti dello sciame sono disponibili. Rileggere i gate delle candidate prodotto e le ricevute prima di agire.
+
 **Aggiornamento dell'11 dicembre 2026.** [Convergenza, audit e rettifiche](evidence/convergenza-20261211/README.md) · [ricevuta corrente](evidence/convergenza-20261211/checkpoint.json) · [mandato primario](evidence/convergenza-20261211/MANDATO-20261211.md). Landing, Paperclip, libro, notebook e adattività hanno stati e prove distinti; le sezioni precedenti restano cronologia.
 
 **10 dicembre — Biblioteca scientifica, manuale e copertine C1–C6:** [dossier documentale, PDF, LaTeX/TikZ, due copertine blu/giallo e risultati delle ricerche](evidence/biblioteca-manuale-20261210/README.md) · [archivio integrale nello Space](https://chatgpt.com/space/page_b7dad1da3e748191aacb8c35f755c412). Manuale di 233 pagine e sei quaderni; bozza editoriale, non rilascio. Materiale riservato e collegamenti privati restano nello Space. La nuova copertina non è ancora incorporata nel PDF. La [correzione tecnica della PR #401](evidence/biblioteca-manuale-20261210/NORMALIZZAZIONE.json) conserva i 13 originali e aggiorna gli hash delle sole copie leggibili; nuova CI e integrazione da osservare.

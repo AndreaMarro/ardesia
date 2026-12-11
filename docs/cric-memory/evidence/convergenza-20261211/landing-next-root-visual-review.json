@@ -1,0 +1,47 @@
+{
+  "observed_at": "2026-12-11T01:28:45+01:00",
+  "reviewer": "Astra / root",
+  "decision": "APPROVED_FOR_NORMAL_CI_INTEGRATION_AND_DEPLOYMENT",
+  "manifest_sha256": "e206aea92e313d810e71cd8d6b9e9840b7a68411b3830c51209546c95c5625b5",
+  "files": 27,
+  "automated_checks": 45,
+  "actual_visual_review": [
+    {
+      "file": "hero-1440.png",
+      "sha256": "b90c2b79f75070d8eda872b569d7fbf468d1568e11cf8f4018c5135c01538d98"
+    },
+    {
+      "file": "hero-768.png",
+      "sha256": "f3ced12cb809d10d6d4b7513d64d345d1ec0583a09f63527805b9df45ce0984a"
+    },
+    {
+      "file": "hero-390.png",
+      "sha256": "2d138ec8b3f22c44606eac618fbe49ee8598f61f240081ff6a44a8f688677751"
+    },
+    {
+      "file": "hero-320.png",
+      "sha256": "58e0cbe006ad0e513b4290c35b722e910ccb401a765e20508eb43bf12792f675"
+    },
+    {
+      "file": "courses-desktop.png",
+      "sha256": "3daf4005a81e56ad16b6b72452fd655f1aa6484cf5a14283879c2700cf290a1e"
+    },
+    {
+      "file": "sample-c4-mobile.png",
+      "sha256": "892dd0f648b9c7948c76b5a2516ac2c9bf6df341f43cbfc6331ab121eaa68e6e"
+    },
+    {
+      "file": "book-390-verified.png",
+      "sha256": "a80b10a8736c24485a178d07bca2b1c8333a1b7cc4193ebc2e42d146c1b49feb"
+    }
+  ],
+  "findings": "Prezzi e incontri corretti e visibili, gerarchia e destinazioni chiare. Nessun blocco visivo rilevato nelle schermate elencate. Rimane necessaria verifica hosted sulla stessa versione. Non certifica accessibilità completa, utenti reali o tutti i contenuti.",
+  "unchanged_public_excerpt": true,
+  "not_covered": [
+    "full book link candidate",
+    "old product full manual exposure",
+    "PR407 content changes",
+    "conversion",
+    "all devices and assistive technology"
+  ]
+}

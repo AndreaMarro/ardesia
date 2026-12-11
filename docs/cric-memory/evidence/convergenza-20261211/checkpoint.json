@@ -1,6 +1,6 @@
 {
-  "recorded_at": "2026-12-11T01:12:00+01:00",
-  "observed_at": "2026-12-11T01:10:22+01:00",
+  "recorded_at": "2026-12-11T02:04:26+01:00",
+  "observed_at": "2026-12-11T02:04:26+01:00",
   "timezone": "Europe/Rome",
   "owner": "Astra coordinatore",
   "status": "IN_PROGRESS",
@@ -8,20 +8,23 @@
   "memory_base": "45a781a20b51fde3dad9990b24815975cbe2ce18",
   "product_base": "b9e34a00a3c29579478288dffd38ece37608d207",
   "native_budget": {
-    "observed_at": "2026-12-11T00:22:28+01:00",
-    "company_recorded_usd": "3.5576144",
+    "observed_at": "2026-12-11T01:41:00+01:00",
+    "company_recorded_usd": "3.88322198",
     "company_cap_usd": "12",
     "project_cap_usd": "10",
-    "company_remaining_usd": "8.4423856",
-    "project_remaining_usd": "6.4423856",
+    "company_remaining_usd": "8.11677802",
+    "project_remaining_usd": "6.11677802",
     "effective_unpriced_event_count": 0,
-    "pending_runs": 2,
+    "pending_runs": 3,
     "hard_stop_enabled": true,
     "unpriced_policy": "block",
     "historic_uncertainty_buffer_usd": "1.133",
     "provider_current_balance": "UNAVAILABLE",
     "source": "GET /api/companies/f481b77b-34ab-40a9-8e1d-5d7456b74dbd/budgets/overview",
-    "latest_receipt": "harness/budget-after-pilot.json"
+    "latest_receipt": "swarm/join-20261211/astra-cost-reconciliation.json",
+    "raw_unpriced_event_count": 34,
+    "active_incidents": 0,
+    "cost_scope": "native ledger and explicit rate-card adjustment; not provider invoice or current credit balance"
   },
   "pilot": {
     "model": "gpt-6-luna",
@@ -91,43 +94,57 @@
     "next_work": "Superseded by four real parallel reviews on the 39-file snapshot; see swarm. Original35 pilot remains historical."
   },
   "landing": {
-    "observed_at": "2026-12-11T01:10:22+01:00",
-    "code_sha": "08227b5b959fa33e3adceae7f7d6e151e0d5991f",
-    "pr": 406,
-    "integration_head_last_reported": "67407685030f0e446e89c1ba5989643cf85c680b",
-    "integration_status": "OPEN_REQUIRED_CI_NOT_OBSERVED_ON_CURRENT_HEAD",
-    "files": 39,
-    "manifest_sha256": "1761137f3aab155975162c1a7d8e095f5a40f02e7b9a2c2ab3d0bbc22c973374",
-    "deployment_id": "dpl_2ixn7Uxp7xUAXMtjtAiqJLSorPJ1",
+    "observed_at": "2026-12-11T01:40:50+01:00",
+    "code_sha": "b97e5846b6f4bdb44d9d7a1f38c97a5cf3e6686f",
+    "pr": 409,
+    "integration_sha": "10e90f9747cf2f1ccf36495e4ffd600138f07dec",
+    "integration_status": "MERGED",
+    "files": 27,
+    "html_pages": 9,
+    "manifest_sha256": "e206aea92e313d810e71cd8d6b9e9840b7a68411b3830c51209546c95c5625b5",
+    "deployment_id": "dpl_85BegzfDAedjdbs9oyLfxnvTCPPP",
     "target": "production",
-    "published_at": "2026-12-11T00:50:09+01:00",
+    "published_at": "2026-12-11T01:40:22.180874+01:00",
     "status": "PUBLIC_HTTP200_HASH_MATCH",
     "url": "https://cric.studio/",
-    "previous_public_url": "https://ardesia-cric-medicina.vercel.app/",
-    "production_receipt": "landing-production.json",
-    "domain_receipt": "domain-cric-studio.json",
+    "production_receipt": "release-409/production.json",
+    "public_http": {
+      "exact_hash_matches": 27,
+      "excluded_paths_404": 8,
+      "receipt": "release-409/hosted-http.json"
+    },
     "local_browser": {
-      "result": "60/60 PASS plus 2 no-JS checks",
+      "result": "45/45 PASS",
       "viewports": [
         "1440x1000",
         "768x1024",
         "390x844",
         "320x720"
       ],
-      "fixed_defect": "focus lost when last-page navigation disabled the focused button",
       "limitations": [
-        "no screen-reader certification",
-        "no physical-device test"
+        "isolated Chromium",
+        "no physical-device test",
+        "no WCAG certification"
       ]
     },
     "hosted_smoke": {
-      "observed_at": "2026-12-11T00:53:58+01:00",
-      "checks": "5/5 PASS"
+      "observed_at": "2026-12-11T01:40:50+01:00",
+      "checks": "7/7 PASS",
+      "receipt": "release-409/hosted-browser.json"
     },
     "full_manual_in_bundle": false,
-    "full_manual_other_origin": "HISTORIC_QUADERNI_ORIGIN_STILL_EXPOSED_NOT_SOLVED_GLOBALLY",
-    "next_increment": "Confirmed prices, six contextual samples, described book links, no narrated videos, restrained scroll motion; implementation in progress, not yet deployed",
-    "owner": "landing_implementation"
+    "full_manual_other_origin": "OPEN_SEPARATE_ACCESS_PATCH_IN_PROGRESS",
+    "prices": "CONFIRMED_AND_PUBLISHED",
+    "samples": [
+      "/prove/c1/",
+      "/prove/c2/",
+      "/prove/c3/",
+      "/prove/c4/",
+      "/prove/c5/",
+      "/prove/c6/"
+    ],
+    "owner": "landing_implementation",
+    "next_increment": "Three-page excerpt with descriptions inside PDF; source validated, publication separately gated"
   },
   "content": {
     "questions": 605,
@@ -137,17 +154,19 @@
     "unique_family_ids": 605,
     "full_scientific_review": "NOT_RUN",
     "six_proposals": {
-      "status": "PATCH_AND_GENERATED_DERIVATIVES_PUSHED_CI_PENDING",
+      "status": "C4_MOBILE_FIX_PUSHED_NEW_CI_RUNNING",
       "pr": 407,
-      "head": "1dedaa2066c8cee253699797c3b63813dee109ad",
+      "head": "38294f8ae6666ac5d5f82bfd1d3d1596ca5d5423",
       "question_count": 6,
       "other_questions_unchanged": 599,
       "adoption_to_initialized_copies": "EXISTING_AUTHOR_GATE_REQUIRED",
       "human_acceptance": "NOT_RUN",
-      "ci_status": "No Actions run observed on this head; no transfer of old PASS",
+      "ci_status": "Previous 1dedaa: C4 overflow and stale corpus evidence. C4 fixed and original local Chromium/WebKit check passed; new workflows started on 38294f8, observe current result.",
       "derivatives": "Original producers regenerated six PDFs: C1–C5 exercises and C6 simulations; stamps updated",
       "browser_original": "Chrome+WebKit original suite exit0,335.25seconds,isolated temporary DB/accounts, reported by content_audit",
-      "owner": "content_audit"
+      "owner": "content_audit",
+      "corpus_gate": "Original evidence producers and historical snapshots under investigation; no blind fingerprint changes",
+      "adoption": "Seed and exported PDFs do not automatically migrate existing initialized databases"
     },
     "adaptivity_counterexample": "C4-Q003/Q007/Q009 yields stable lesson status without Coulomb calculation",
     "notebook_reader_access": "NOT_RUN_SECOND_ACCOUNT",
@@ -184,7 +203,7 @@
     "subsequent_automatic_run_observed": false,
     "ticket_updates_receipt": "ticket-handoff.json",
     "convergence_sequence_last_read": 43,
-    "current_page_update": "PENDING_THIS_CHECKPOINT_SYNC"
+    "current_page_update": "PENDING_THIS_NEW_CHECKPOINT_SYNC"
   },
   "human_acceptance": "NOT_RUN",
   "new_documentation_integration": "PENDING_PR_CI",
@@ -214,7 +233,7 @@
       "http_requests": 18,
       "scope": "stato del grafo e Markdown prima delle ultime ricevute libro/marketing"
     },
-    "scope": "All new owned files staged; memory test suite and generated graph checked"
+    "scope": "Requires fresh validation after principle and evidence reconciliation"
   },
   "exam_format": {
     "observed_at": "2026-12-11T00:27:00+01:00",
@@ -239,7 +258,7 @@
     "history_preserved": "4 prior checkpoints compared exactly by reviewer",
     "limits": "No rerun of memory tests by reviewer; runtime outcome still pending"
   },
-  "prior_checkpoint": "history/checkpoint-004036.json",
+  "prior_checkpoint": "history/checkpoint-011200.json",
   "commercial_decision": {
     "recorded_at": "2026-12-11T01:10:22+01:00",
     "event_time": "NOT_EXPOSED_BY_CHAT",
@@ -266,8 +285,8 @@
     "book_links": "Describe destination, subject and access level; publish only verified public samples"
   },
   "swarm": {
-    "observed_at": "2026-12-11T01:10:22+01:00",
-    "status": "FIRST_FOUR_SUCCEEDED_REMAINING_FOUR_DISPATCH_DELEGATED",
+    "observed_at": "2026-12-11T01:41:00+01:00",
+    "status": "NINE_MODEL_REPORTS_DELIVERED_NATIVE_HANDOFF_RECOVERY_PENDING",
     "baseline_source": "08227b5b959fa33e3adceae7f7d6e151e0d5991f",
     "first_wave": [
       {
@@ -306,13 +325,29 @@
       "sol-oracle/AND285",
       "sol-adversary/AND286"
     ],
-    "astra_synthesis": "AND287; pending eight verified reports and selected verbatim excerpts",
+    "astra_synthesis": {
+      "issue": "AND-287",
+      "run": "2a8ea1bc-981b-4173-b93c-924fef9da143",
+      "model": "gpt-6.2-astra",
+      "report_completed_at": "2026-12-11T01:31:36+01:00",
+      "report_sha256": "e347a8db4ae313b1bef11f38f21485a53d3936712cf491ed140955943eb08659",
+      "native_status": "failed",
+      "failure_stage": "handoff HTTP422 after complete model result",
+      "selected_input_characters": 10647,
+      "full_original_reports_read_by_model": false,
+      "provider_requests": 2,
+      "tool_reads": 1,
+      "input_tokens": 6441,
+      "output_tokens": 3571,
+      "cost_adjustment_id": "0f96ce38-58d3-467c-a4cb-0fb80889720c",
+      "no_repeat_inference": true
+    },
     "v2_hook_review": "Own-issue in_review before exit; transfer after success; rejects native mode; no policy/dependency edits",
     "offline_tests": "42 distinct PASS, root unittest invocation70 includes repeated imported tests",
-    "final_gates": "AND280–283 unchanged; pre-review tasks do not pass final acceptance",
+    "final_gates": "AND-280–283 unchanged; review reports do not approve full product",
     "next_increment_requires_new_review": true,
     "receipt": "swarm/prepared-four-workers-v2.json",
-    "owner": "science_quality",
+    "owner": "coordinator; implementation owners listed separately",
     "followup_reported": {
       "recorded_at": "2026-12-11T01:12:00+01:00",
       "reporter": "science_quality",
@@ -322,6 +357,21 @@
       "cause": "commentClientRequestId required UUID; v2 sent prefixed string, native PATCH400",
       "recovery": "Coordinator handoff in progress; no repeated model inference",
       "root_remaining_report_read": "PENDING_EXPORT"
+    },
+    "original_reports": 8,
+    "original_models": {
+      "gpt-6-luna": 6,
+      "gpt-6.1-sol": 2
+    },
+    "original_reports_read_by_root": true,
+    "first_four_native_status": "succeeded",
+    "second_four_native_status": "failed; report recovered without new inference",
+    "original_eight_native_estimated_usd": "0.1170834",
+    "astra_rate_card_usd": "0.205368",
+    "runtime_snapshot": {
+      "idle": 27,
+      "paused": 3,
+      "active_runs": 0
     }
   },
   "ui_ux": {
@@ -332,5 +382,25 @@
     "references": "Recovered historical design atlas/radar/standard; not all external products freshly tested",
     "review": "6/6 relative links and two source hashes independently matched",
     "scalability": "Contracts and separation specified; load capacity not measured"
+  },
+  "unifying_principle": {
+    "node_id": "PRINCIPLE-ARDESIA-UNIFICATORE-20261211",
+    "source": "docs/cric-memory/sources/PRINCIPIO-UNIFICATORE-20261211.md",
+    "source_sha256": "65da29fea5361387b8f1692436411542d07a3d8daa81df6c26c004d948c49591",
+    "author": "Andrea Marro",
+    "event_date": "2026-12-11",
+    "event_time": "NOT_EXPOSED_BY_CHAT",
+    "observed_at": "2026-12-11T02:04:26+01:00",
+    "recorded_at": "2026-12-11T02:04:26+01:00",
+    "status": "OWNER_DIRECTIVE_ADOPTED",
+    "classification": "normative philosophy and project criteria; not an empirical finding",
+    "implementation_rule": "verifiable benefit, one writer per area, independent review, progressive disclosure, reversible increments, evidence before status"
+  },
+  "current_owners": {
+    "coordinator": "philosophy, canonical memory, automation, native handoff diagnosis and integration",
+    "landing_implementation": "new described three-page excerpt and derived landing assets",
+    "content_audit": "PR407 six solutions and original corpus evidence refresh",
+    "science_quality": "legacy manual access gate and diary counterexamples",
+    "dot": "read-only source/notebook review and marketing deliverables through canonical Page; direct IPC not available"
   }
 }

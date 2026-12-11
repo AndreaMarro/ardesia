@@ -1,5 +1,15 @@
 # Ripresa CRIC · 10 dicembre 2026
 
+## Ripresa ricalibrata 2026-12-11T02:04:26+01:00
+
+Leggere [principio](../cric-memory/sources/PRINCIPIO-UNIFICATORE-20261211.md), [piano operativo](../cric-memory/evidence/convergenza-20261211/PIANO-OPERATIVO-PRINCIPIO-20261211.md), [checkpoint](../cric-memory/evidence/convergenza-20261211/checkpoint.json) e Pages correnti. #409 è già pubblicata: nessun redeploy duplicato. Lo sciame ha nove rapporti; Astra non va reinvocata per riparare la consegna.
+
+1. **Confine pubblico/riservato, science_quality:** verificare branch fix/manual-access-20261211, diritti reali e output statici obsoleti; provare ospite/corso/C6/alias prima del rilascio.
+2. **Quiz e prove, content_audit:** seguire CI #407 head 38294f8 e rinnovo dai produttori originali, preservando prove storiche. Nessun aggiornamento arbitrario dei fingerprint.
+3. **Libro, landing_implementation:** nuovo estratto di 3 pagine con link descritti dal PDF candidato; copertina #405 e manuale completo non si sostituiscono implicitamente. Verifica visiva, link, hash e normale PR.
+4. **Paperclip, coordinatore:** ricostruire il 422 e ripristinare un percorso di review reale; originali e contabilità conservati. Budget/stop/policy invariati, mai duplicare risultati già disponibili.
+5. **Dot e marketing:** fonti e accesso come secondo lettore dei sei notebook, testi/QR col dominio e prezzi confermati. Consegnare evidenza datata nella Page e in #367; nessun invio commerciale o nuovo notebook duplicato. L’attività programmata va aggiornata sullo stato fresco con un risultato concreto per ciclo.
+
 **Aggiornamento 2026-12-11T01:10:22+01:00:** partire dal [checkpoint corrente](../cric-memory/evidence/convergenza-20261211/checkpoint.json). cric.studio serve 08227b5. Prezzi confermati39 € per C1–C5(4×90minuti),55 € C6(6×90minuti),materiali inclusi. Landing_implementation possiede incremento 2 con 6 prove, link contestuali, prezzi, descrizioni estratto, rimozione video parlati e animazioni sobrie. Content_audit possiede #407, audit dei link del libro e ricerca primaria. Science_quality possiede avvio dei 4 restanti e Astra AND287; non ripetere run esistenti. Gate finali 280–283 invariati. Root possiede memoria/StateSpace/automazione. Verificare nuove head CI e ricevute datate, non trasferire PASS da commit precedenti. Resta esposto il vecchio manuale su Quaderni: non dichiarare globalmente completato «solo prove».
 
 ## Priorità dell'11 dicembre 2026

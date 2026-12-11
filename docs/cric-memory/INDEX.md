@@ -4,7 +4,7 @@ Generato da `python3 bin/cric_memory.py build`; modificare i record, non questo 
 
 Situazione dichiarata: **2026-12-11**. La validazione tecnica non attesta la verità delle affermazioni.
 
-Impronta degli input: `ce44633a419b075cbb8a063960c6b2fe1e902e45612148cec2c0557db93c62a9`.
+Impronta degli input: `16f4e7ef204f96f72f61cfca7e5d6d1795b9b87253a5ee832737340c59db73da`.
 
 | Nodo | Tipo | Lavoro | Prove | Accettazione |
 | --- | --- | --- | --- | --- |
@@ -171,6 +171,7 @@ Impronta degli input: `ce44633a419b075cbb8a063960c6b2fe1e902e45612148cec2c0557db
 | [PHASE-F3 — F3 — Qualità degli esempi e verifica dell’adattività](#node-PHASE-F3) | milestone | integrated | claimed | pending |
 | [PHASE-F4 — F4 — Continuità del lettore, dettaglio e identità](#node-PHASE-F4) | milestone | integrated | claimed | pending |
 | [PHASE-F5 — F5 — Caso del tutor, consegna nominativa e interoperabilità](#node-PHASE-F5) | milestone | integrated | claimed | pending |
+| [PRINCIPLE-ARDESIA-UNIFICATORE-20261211 — Complessità, conoscenza, bellezza e autonomia](#node-PRINCIPLE-ARDESIA-UNIFICATORE-20261211) | principle | active | observed | accepted |
 | [PROJECT-CRIC — CRIC: progetto, principi e prove](#node-PROJECT-CRIC) | project | active | observed | not_applicable |
 | [SESSION-20261205-06-SUMMA — Serata 5–6 dicembre: visione unificata e stato reale dell’avvio](#node-SESSION-20261205-06-SUMMA) | session | completed | observed | not_applicable |
 | [SESSION-20261207-DAIANA — 7 dicembre: continuità recuperata e candidata Daiana pubblicata in preview](#node-SESSION-20261207-DAIANA) | session | in_progress | observed | not_applicable |
@@ -373,6 +374,7 @@ Collegamenti e rimandi inversi:
 - ← `part_of` [CRIC-PR-007](#node-CRIC-PR-007)
 - ← `part_of` [CRIC-PR-032](#node-CRIC-PR-032)
 - ← `part_of` [CRIC-PR-050](#node-CRIC-PR-050)
+- ← `related_to` [PRINCIPLE-ARDESIA-UNIFICATORE-20261211](#node-PRINCIPLE-ARDESIA-UNIFICATORE-20261211) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
 - ← `part_of` [CRIC-PR-008](#node-CRIC-PR-008)
 - ← `part_of` [CRIC-PR-055](#node-CRIC-PR-055)
 - ← `part_of` [CRIC-PR-027](#node-CRIC-PR-027)
@@ -854,6 +856,7 @@ Collegamenti e rimandi inversi:
 - ← `documents` [DOC-PRINCIPLES](#node-DOC-PRINCIPLES)
 - ← `related_to` [CRIC-PR-002](#node-CRIC-PR-002) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `related_to` [CRIC-PR-057](#node-CRIC-PR-057) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
+- ← `related_to` [PRINCIPLE-ARDESIA-UNIFICATORE-20261211](#node-PRINCIPLE-ARDESIA-UNIFICATORE-20261211) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
 
 <a id="node-CRIC-PR-004"></a>
 
@@ -900,6 +903,7 @@ Collegamenti e rimandi inversi:
 - ← `motivated_by` [WORK-MANDATE-07](#node-WORK-MANDATE-07) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
 - ← `motivated_by` [WORK-R11-EXPLANATION](#node-WORK-R11-EXPLANATION)
 - ← `motivated_by` [WORK-MANDATE-06](#node-WORK-MANDATE-06) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
+- ← `related_to` [PRINCIPLE-ARDESIA-UNIFICATORE-20261211](#node-PRINCIPLE-ARDESIA-UNIFICATORE-20261211) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
 - ← `related_to` [CRIC-PR-007](#node-CRIC-PR-007) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `motivated_by` [WORK-DAIANA-REVIEW-CANDIDATE](#node-WORK-DAIANA-REVIEW-CANDIDATE)
 - ← `related_to` [CRIC-PR-006](#node-CRIC-PR-006) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
@@ -1027,6 +1031,7 @@ Collegamenti e rimandi inversi:
 - ← `motivated_by` [WORK-MANDATE-09](#node-WORK-MANDATE-09) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
 - ← `related_to` [CRIC-PR-008](#node-CRIC-PR-008) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `related_to` [EVIDENCE-CONVERGENZA-20261211](#node-EVIDENCE-CONVERGENZA-20261211) — Relazione registrata 2026-12-11T00:22:00+01:00: fonte e perimetro nel dossier; nessuna data storica inferita.
+- ← `related_to` [PRINCIPLE-ARDESIA-UNIFICATORE-20261211](#node-PRINCIPLE-ARDESIA-UNIFICATORE-20261211) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
 - ← `related_to` [CRIC-PR-032](#node-CRIC-PR-032) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `motivated_by` [WORK-DAIANA-REVIEW-CANDIDATE](#node-WORK-DAIANA-REVIEW-CANDIDATE)
 - ← `motivated_by` [WORK-MANDATE-22](#node-WORK-MANDATE-22) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
@@ -1372,6 +1377,7 @@ Collegamenti e rimandi inversi:
 - ← `documents` [DOC-PRINCIPLES](#node-DOC-PRINCIPLES)
 - ← `motivated_by` [WORK-MANDATE-26](#node-WORK-MANDATE-26) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
 - ← `motivated_by` [DECISION-ARDESIA-UNIFIED-DIRECTION](#node-DECISION-ARDESIA-UNIFIED-DIRECTION) — Riusa il principio esistente senza duplicarne identità e storia.
+- ← `related_to` [PRINCIPLE-ARDESIA-UNIFICATORE-20261211](#node-PRINCIPLE-ARDESIA-UNIFICATORE-20261211) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
 - ← `related_to` [CRIC-PR-051](#node-CRIC-PR-051) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `related_to` [CRIC-PR-025](#node-CRIC-PR-025) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `related_to` [CRIC-PR-021](#node-CRIC-PR-021) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
@@ -1938,6 +1944,7 @@ Collegamenti e rimandi inversi:
 - ← `related_to` [CRIC-PR-046](#node-CRIC-PR-046) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `motivated_by` [WORK-MANDATE-34](#node-WORK-MANDATE-34) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
 - ← `motivated_by` [DECISION-ARDESIA-UNIFIED-DIRECTION](#node-DECISION-ARDESIA-UNIFIED-DIRECTION) — Riusa il principio esistente senza duplicarne identità e storia.
+- ← `related_to` [PRINCIPLE-ARDESIA-UNIFICATORE-20261211](#node-PRINCIPLE-ARDESIA-UNIFICATORE-20261211) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
 - ← `related_to` [CRIC-PR-042](#node-CRIC-PR-042) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `motivated_by` [WORK-MANDATE-28](#node-WORK-MANDATE-28) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
 - ← `implements` [DECISION-MEMORY-GIT](#node-DECISION-MEMORY-GIT)
@@ -1971,6 +1978,7 @@ Collegamenti e rimandi inversi:
 - ← `motivated_by` [WORK-MANDATE-36](#node-WORK-MANDATE-36) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
 - ← `motivated_by` [EVIDENCE-CONVERGENZA-20261211](#node-EVIDENCE-CONVERGENZA-20261211) — Relazione registrata 2026-12-11T00:22:00+01:00: fonte e perimetro nel dossier; nessuna data storica inferita.
 - ← `motivated_by` [DECISION-ARDESIA-UNIFIED-DIRECTION](#node-DECISION-ARDESIA-UNIFIED-DIRECTION) — Riusa il principio esistente senza duplicarne identità e storia.
+- ← `related_to` [PRINCIPLE-ARDESIA-UNIFICATORE-20261211](#node-PRINCIPLE-ARDESIA-UNIFICATORE-20261211) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
 - ← `related_to` [CRIC-PR-043](#node-CRIC-PR-043) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `related_to` [CRIC-PR-045](#node-CRIC-PR-045) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 
@@ -2282,6 +2290,7 @@ Collegamenti e rimandi inversi:
 - ← `related_to` [CRIC-PR-011](#node-CRIC-PR-011) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `related_to` [EVIDENCE-CONVERGENZA-20261211](#node-EVIDENCE-CONVERGENZA-20261211) — Relazione registrata 2026-12-11T00:22:00+01:00: fonte e perimetro nel dossier; nessuna data storica inferita.
 - ← `motivated_by` [WORK-LEARNING-OBSERVATION](#node-WORK-LEARNING-OBSERVATION)
+- ← `related_to` [PRINCIPLE-ARDESIA-UNIFICATORE-20261211](#node-PRINCIPLE-ARDESIA-UNIFICATORE-20261211) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
 - ← `related_to` [CRIC-PR-037](#node-CRIC-PR-037) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `documents` [DOC-PRINCIPLES](#node-DOC-PRINCIPLES)
 - ← `implements` [EVIDENCE-R11-AUDIT](#node-EVIDENCE-R11-AUDIT)
@@ -2338,6 +2347,7 @@ Collegamenti e rimandi inversi:
 - → `motivated_by` [CRIC-PR-048](#node-CRIC-PR-048) — Riusa il principio esistente senza duplicarne identità e storia.
 - ← `part_of` [DECISION-FABBRICA-RETIRED](#node-DECISION-FABBRICA-RETIRED) — Ritiro strategico circoscritto, non cancellazione del patrimonio.
 - ← `related_to` [DECISION-AGENTS-GRADUAL-250](#node-DECISION-AGENTS-GRADUAL-250) — Capacità al servizio del prodotto e della sostenibilità.
+- ← `related_to` [PRINCIPLE-ARDESIA-UNIFICATORE-20261211](#node-PRINCIPLE-ARDESIA-UNIFICATORE-20261211) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
 
 <a id="node-DECISION-ARDESIA-VISUAL-DIRECTION"></a>
 
@@ -2356,6 +2366,7 @@ Collegamenti e rimandi inversi:
 - → `depends_on` [WORK-HUMAN-ACCEPTANCE](#node-WORK-HUMAN-ACCEPTANCE) — Criteri e accettazione sulla versione concreta rimangono distinti.
 - ← `documents` [DOC-STUDENT-DESIGN-20261208](#node-DOC-STUDENT-DESIGN-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
 - ← `documents` [DOC-ARDESIA-UNIFIED-PLAN](#node-DOC-ARDESIA-UNIFIED-PLAN) — La summa espone linguaggio visivo e criteri d’uso comuni.
+- ← `related_to` [PRINCIPLE-ARDESIA-UNIFICATORE-20261211](#node-PRINCIPLE-ARDESIA-UNIFICATORE-20261211) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
 
 <a id="node-DECISION-C1-C6-PARALLEL"></a>
 
@@ -2505,6 +2516,7 @@ Fonti:
 Collegamenti e rimandi inversi:
 
 - → `part_of` [DOC-ARDESIA-UNIFIED-PLAN](#node-DOC-ARDESIA-UNIFIED-PLAN) — Dossier datato, non nuova autorità operativa.
+- ← `related_to` [PRINCIPLE-ARDESIA-UNIFICATORE-20261211](#node-PRINCIPLE-ARDESIA-UNIFICATORE-20261211) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
 
 <a id="node-DOC-ARDESIA-UNIFIED-PLAN"></a>
 
@@ -2527,6 +2539,7 @@ Collegamenti e rimandi inversi:
 - ← `part_of` [DOC-CRIC-EXTERNAL-PILOTS](#node-DOC-CRIC-EXTERNAL-PILOTS) — Allegato esecutivo, non piano autonomo.
 - ← `part_of` [DOC-ARDESIA-RESEARCH-20261205](#node-DOC-ARDESIA-RESEARCH-20261205) — Dossier datato, non nuova autorità operativa.
 - ← `supported_by` [DECISION-ARDESIA-UNIFIED-DIRECTION](#node-DECISION-ARDESIA-UNIFIED-DIRECTION) — Mandato e sintesi distinguono preferenze dell’utente e proposte dell’assistente.
+- ← `related_to` [PRINCIPLE-ARDESIA-UNIFICATORE-20261211](#node-PRINCIPLE-ARDESIA-UNIFICATORE-20261211) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
 - ← `documents` [EVIDENCE-DOTS-RECOVERY-20261207](#node-EVIDENCE-DOTS-RECOVERY-20261207)
 
 <a id="node-DOC-COVERAGE"></a>
@@ -2557,6 +2570,7 @@ Fonti:
 Collegamenti e rimandi inversi:
 
 - → `part_of` [DOC-ARDESIA-UNIFIED-PLAN](#node-DOC-ARDESIA-UNIFIED-PLAN) — Allegato esecutivo, non piano autonomo.
+- ← `related_to` [PRINCIPLE-ARDESIA-UNIFICATORE-20261211](#node-PRINCIPLE-ARDESIA-UNIFICATORE-20261211) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
 - ← `documents` [EVIDENCE-DOTS-RECOVERY-20261207](#node-EVIDENCE-DOTS-RECOVERY-20261207)
 
 <a id="node-DOC-HISTORY"></a>
@@ -2759,6 +2773,7 @@ Collegamenti e rimandi inversi:
 - → `documents` [CRIC-PR-026](#node-CRIC-PR-026)
 - → `documents` [CRIC-PR-012](#node-CRIC-PR-012)
 - → `documents` [CRIC-PR-035](#node-CRIC-PR-035)
+- ← `related_to` [PRINCIPLE-ARDESIA-UNIFICATORE-20261211](#node-PRINCIPLE-ARDESIA-UNIFICATORE-20261211) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
 
 <a id="node-DOC-PROMPT1"></a>
 
@@ -2787,6 +2802,7 @@ Fonti:
 Collegamenti e rimandi inversi:
 
 - → `part_of` [AREA-MEMORY](#node-AREA-MEMORY)
+- ← `related_to` [PRINCIPLE-ARDESIA-UNIFICATORE-20261211](#node-PRINCIPLE-ARDESIA-UNIFICATORE-20261211) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
 - ← `located_at` [DECISION-MEMORY-GIT](#node-DECISION-MEMORY-GIT)
 
 <a id="node-DOC-RUNLOG"></a>
@@ -3227,7 +3243,7 @@ Collegamenti e rimandi inversi:
 
 ## EVIDENCE-CONVERGENZA-20261211 — 11 dicembre: rettifica Paperclip, landing e audit di qualità
 
-11 dicembre: landing di 39 file pubblica e collaudata, dominio cric.studio verificato; prezzi39 €/55 € confermati dal proprietario, nuovo incremento in lavorazione. Quattro revisioni Luna reali in parallelo, hook e ulteriori review Sol/Luna preparati; sintesi Astra subordinata agli otto rapporti. Sei quesiti riscritti con derivati rigenerati; CI delle head correnti distinta dalle prove locali. Recuperati riferimenti UI/UX e standard Quaderno essenziale. Limiti su libro, fonti, accesso completo e adattività esplicitamente registrati.
+11 dicembre: vetrina #409 pubblicata con prezzi confermati, sei prove contestuali e27 file verificati;45 controlli locali,27 hash pubblici,8 esclusioni404 e7 smoke hosted. Nove rapporti reali dello sciame, recovery e spesa a listino distinti. C4 su telefono corretto in #407, nuove CI e rinnovo delle prove corpus da leggere sulle versioni esatte. Principio unificatore adottato; integrazione documentale e Pages separate dalla pubblicazione del prodotto.
 
 Fonti:
 
@@ -3239,6 +3255,11 @@ Fonti:
 - [docs/cric-memory/evidence/convergenza-20261211/ui-ux/README.md](../../docs/cric-memory/evidence/convergenza-20261211/ui-ux/README.md)
 - [docs/cric-memory/evidence/convergenza-20261211/domain-cric-studio.json](../../docs/cric-memory/evidence/convergenza-20261211/domain-cric-studio.json)
 - [docs/cric-memory/evidence/convergenza-20261211/swarm/prepared-four-workers-v2.json](../../docs/cric-memory/evidence/convergenza-20261211/swarm/prepared-four-workers-v2.json)
+- [Testo primario di Andrea, 11 dicembre 2026](../../docs/cric-memory/sources/PRINCIPIO-UNIFICATORE-20261211.md)
+- [docs/cric-memory/evidence/convergenza-20261211/release-409/checkpoint-0141.json](../../docs/cric-memory/evidence/convergenza-20261211/release-409/checkpoint-0141.json)
+- [docs/cric-memory/evidence/convergenza-20261211/swarm/join-20261211/astra-result/report.md](../../docs/cric-memory/evidence/convergenza-20261211/swarm/join-20261211/astra-result/report.md)
+- [docs/cric-memory/evidence/convergenza-20261211/swarm/join-20261211/astra-cost-reconciliation.json](../../docs/cric-memory/evidence/convergenza-20261211/swarm/join-20261211/astra-cost-reconciliation.json)
+- [docs/cric-memory/evidence/convergenza-20261211/PIANO-OPERATIVO-PRINCIPIO-20261211.md](../../docs/cric-memory/evidence/convergenza-20261211/PIANO-OPERATIVO-PRINCIPIO-20261211.md)
 
 Collegamenti e rimandi inversi:
 
@@ -3250,6 +3271,7 @@ Collegamenti e rimandi inversi:
 - ← `supported_by` [WORK-MEMORY-MAINTENANCE](#node-WORK-MEMORY-MAINTENANCE) — Relazione registrata 2026-12-11T00:22:00+01:00: fonte e perimetro nel dossier; nessuna data storica inferita.
 - ← `supported_by` [WORK-C1-C6-QUADERNI](#node-WORK-C1-C6-QUADERNI) — Relazione registrata 2026-12-11T00:22:00+01:00: fonte e perimetro nel dossier; nessuna data storica inferita.
 - ← `supported_by` [WORK-CORPUS-RECONCILE](#node-WORK-CORPUS-RECONCILE) — Relazione registrata 2026-12-11T00:22:00+01:00: fonte e perimetro nel dossier; nessuna data storica inferita.
+- ← `related_to` [PRINCIPLE-ARDESIA-UNIFICATORE-20261211](#node-PRINCIPLE-ARDESIA-UNIFICATORE-20261211) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
 
 <a id="node-EVIDENCE-CORPUS-FAILURE"></a>
 
@@ -3968,11 +3990,46 @@ Collegamenti e rimandi inversi:
 - ← `related_to` [WORK-MANDATE-17](#node-WORK-MANDATE-17) — Fase indicata nella riga o nel dossier di prova citato. Collegamento al perimetro storico, non trasferimento di PASS o nuova accettazione.
 - ← `related_to` [WORK-MANDATE-25](#node-WORK-MANDATE-25) — Fase indicata nella riga o nel dossier di prova citato. Collegamento al perimetro storico, non trasferimento di PASS o nuova accettazione.
 
+<a id="node-PRINCIPLE-ARDESIA-UNIFICATORE-20261211"></a>
+
+## PRINCIPLE-ARDESIA-UNIFICATORE-20261211 — Complessità, conoscenza, bellezza e autonomia
+
+Principio trasversale di Andrea: trasformare complessità in conoscenza comprensibile, forme significative e autonomia. Complessità governata all’interno, semplicità percepibile all’esterno, profondità sempre accessibile. La sofisticazione richiede benefici verificabili proporzionati alle risorse. Bellezza intenzionale, metodo fallibile, interoperabilità, ricerca distinta dalla produzione, incrementi conclusi e memoria epistemica con storia e fonti.
+
+Fonti:
+
+- [Testo primario di Andrea, 11 dicembre 2026](../../docs/cric-memory/sources/PRINCIPIO-UNIFICATORE-20261211.md)
+
+Collegamenti e rimandi inversi:
+
+- → `related_to` [PROJECT-CRIC](#node-PROJECT-CRIC) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
+- → `related_to` [AREA-PRINCIPLES](#node-AREA-PRINCIPLES) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
+- → `related_to` [DOC-PRINCIPLES](#node-DOC-PRINCIPLES) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
+- → `related_to` [DOC-PROTOCOL](#node-DOC-PROTOCOL) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
+- → `related_to` [DOC-ARDESIA-UNIFIED-PLAN](#node-DOC-ARDESIA-UNIFIED-PLAN) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
+- → `related_to` [DOC-ARDESIA-RESEARCH-20261205](#node-DOC-ARDESIA-RESEARCH-20261205) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
+- → `related_to` [SESSION-20261205-06-SUMMA](#node-SESSION-20261205-06-SUMMA) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
+- → `related_to` [DECISION-ARDESIA-UNIFIED-DIRECTION](#node-DECISION-ARDESIA-UNIFIED-DIRECTION) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
+- → `related_to` [DECISION-ARDESIA-VISUAL-DIRECTION](#node-DECISION-ARDESIA-VISUAL-DIRECTION) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
+- → `related_to` [WORK-MEMORY-MAINTENANCE](#node-WORK-MEMORY-MAINTENANCE) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
+- → `related_to` [WORK-PAPERCLIP-LOCAL-BOOTSTRAP](#node-WORK-PAPERCLIP-LOCAL-BOOTSTRAP) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
+- → `related_to` [WORK-CORPUS-RECONCILE](#node-WORK-CORPUS-RECONCILE) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
+- → `related_to` [WORK-C1-C6-QUADERNI](#node-WORK-C1-C6-QUADERNI) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
+- → `related_to` [CRIC-PR-003](#node-CRIC-PR-003) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
+- → `related_to` [CRIC-PR-005](#node-CRIC-PR-005) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
+- → `related_to` [CRIC-PR-010](#node-CRIC-PR-010) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
+- → `related_to` [CRIC-PR-023](#node-CRIC-PR-023) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
+- → `related_to` [CRIC-PR-043](#node-CRIC-PR-043) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
+- → `related_to` [CRIC-PR-044](#node-CRIC-PR-044) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
+- → `related_to` [CRIC-PR-057](#node-CRIC-PR-057) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
+- → `related_to` [EVIDENCE-CONVERGENZA-20261211](#node-EVIDENCE-CONVERGENZA-20261211) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
+- → `related_to` [DOC-CRIC-EXTERNAL-PILOTS](#node-DOC-CRIC-EXTERNAL-PILOTS) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
+
 <a id="node-PROJECT-CRIC"></a>
 
 ## PROJECT-CRIC — CRIC: progetto, principi e prove
 
-Memoria versionata dei sei microcorsi C1–C6, con obiettivo di prontezza al 10 dicembre 2026 e visione comune Ardesia–Kirchhoff–Numeria. Priorità alla qualità didattica, estetica, continuità e sostenibilità; preparazione commerciale distinta da accettazione, pubblicazione e incassi. La summa del 6 dicembre collega i piani e lo stato reale degli agenti. Il mandato integrale del 7 dicembre autorizza la candidata Vercel per Daiana: 76072e79 è pubblicata in preview protetta, con collaudo sintetico hosted PASS. Revisione umana e completezza scientifico-editoriale restano aperte; incassi e nuove spese non sono autorizzati. CI candidata terminale riuscita; memoria integrata con PR392 su main 8a2f. Il failure web post-merge è conservato e riprodotto; la correzione della sola fixture di test passa le prove locali, mentre la sua CI remota resta da osservare.
+11 dicembre: CRIC serve sei anteprime commerciali su cric.studio, prezzi 39 €/55 € confermati e pubblicati con #409. Libro, quiz, adattività e accesso alla piattaforma restano cantieri con prove e gate distinti. Il principio unificatore di Andrea collega conoscenza, bellezza, autonomia e sostenibilità: interoperabilità, consegne verificate e memoria epistemica. Non si presume certificazione globale del contenuto né efficacia commerciale.
 
 Fonti:
 
@@ -3982,6 +4039,7 @@ Fonti:
 - [docs/cric-memory/sources/MANDATO-DAIANA-20261207.md](../../docs/cric-memory/sources/MANDATO-DAIANA-20261207.md)
 - [docs/cric-memory/evidence/daiana-review-20261207/ci/README.md](../../docs/cric-memory/evidence/daiana-review-20261207/ci/README.md)
 - [docs/cric-memory/evidence/daiana-review-20261207/ci/course-exit-fix.json](../../docs/cric-memory/evidence/daiana-review-20261207/ci/course-exit-fix.json)
+- [Testo primario di Andrea, 11 dicembre 2026](../../docs/cric-memory/sources/PRINCIPIO-UNIFICATORE-20261211.md)
 
 Collegamenti e rimandi inversi:
 
@@ -3990,6 +4048,7 @@ Collegamenti e rimandi inversi:
 - ← `part_of` [AREA-PRINCIPLES](#node-AREA-PRINCIPLES)
 - ← `part_of` [AREA-HISTORY](#node-AREA-HISTORY)
 - ← `part_of` [AREA-SOURCES](#node-AREA-SOURCES)
+- ← `related_to` [PRINCIPLE-ARDESIA-UNIFICATORE-20261211](#node-PRINCIPLE-ARDESIA-UNIFICATORE-20261211) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
 - ← `part_of` [AREA-WORK](#node-AREA-WORK)
 - ← `part_of` [AREA-MEMORY](#node-AREA-MEMORY)
 
@@ -4010,6 +4069,7 @@ Collegamenti e rimandi inversi:
 - → `documents` [DOC-ARDESIA-UNIFIED-PLAN](#node-DOC-ARDESIA-UNIFIED-PLAN) — La sessione documenta la riconciliazione dei piani e la sua portata.
 - ← `part_of` [EVIDENCE-LOCAL-AGENTS-NOT-STARTED](#node-EVIDENCE-LOCAL-AGENTS-NOT-STARTED) — Conserva la parte finale operativa, inclusi tentativi non riusciti.
 - ← `part_of` [EVIDENCE-C1-BLIND-PILOT-20261205](#node-EVIDENCE-C1-BLIND-PILOT-20261205) — Conserva lavoro prodotto e limiti senza trasferirgli accettazioni.
+- ← `related_to` [PRINCIPLE-ARDESIA-UNIFICATORE-20261211](#node-PRINCIPLE-ARDESIA-UNIFICATORE-20261211) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
 
 <a id="node-SESSION-20261207-DAIANA"></a>
 
@@ -4578,6 +4638,7 @@ Collegamenti e rimandi inversi:
 - → `part_of` [MILESTONE-C1-C6-DEC10](#node-MILESTONE-C1-C6-DEC10) — I quaderni sono parte della prontezza dei sei corsi.
 - ← `documents` [DOC-STUDENT-PHASES-20261208](#node-DOC-STUDENT-PHASES-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
 - ← `related_to` [DOC-ARDESIA-UNIFIED-PLAN](#node-DOC-ARDESIA-UNIFIED-PLAN) — Il piano ricongiunge gli artefatti Dots e le priorità già identificate.
+- ← `related_to` [PRINCIPLE-ARDESIA-UNIFICATORE-20261211](#node-PRINCIPLE-ARDESIA-UNIFICATORE-20261211) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
 - ← `depends_on` [WORK-DAIANA-REVIEW-CANDIDATE](#node-WORK-DAIANA-REVIEW-CANDIDATE)
 
 <a id="node-WORK-CORPUS-RECONCILE"></a>
@@ -4614,6 +4675,7 @@ Collegamenti e rimandi inversi:
 - → `motivated_by` [CRIC-PR-028](#node-CRIC-PR-028)
 - ← `documents` [DOC-STUDENT-REUSE-20261208](#node-DOC-STUDENT-REUSE-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
 - ← `depends_on` [WORK-DAIANA-REVIEW-CANDIDATE](#node-WORK-DAIANA-REVIEW-CANDIDATE)
+- ← `related_to` [PRINCIPLE-ARDESIA-UNIFICATORE-20261211](#node-PRINCIPLE-ARDESIA-UNIFICATORE-20261211) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
 - ← `related_to` [WORK-C1-C6-QUADERNI](#node-WORK-C1-C6-QUADERNI) — Il manifest non sostituisce il registro del corpus.
 
 <a id="node-WORK-DAIANA-REVIEW-CANDIDATE"></a>
@@ -5563,7 +5625,7 @@ Collegamenti e rimandi inversi:
 
 ## WORK-MEMORY-MAINTENANCE — Ogni agente mantiene memoria e collegamenti
 
-11 dicembre: archivio#401 integrato; dossier di convergenza con prove di pubblicazione landing, dominio cric.studio, prezzi confermati, quattro rapporti native e matrice UI/UX. Ogni aggiornamento ha data di registrazione e osservazione, senza ricostruire timestamp ignoti. Il checkpoint corrente distingue consegna, test, integrazione e pubblicazione. Nuova candidata documentale in preparazione per GitHub.
+11 dicembre: principio unificatore primario inserito come nodo trasversale con fonte e relazioni ai piani, ai principi e ai lavori esistenti. Riconciliate prove #409, nove rapporti e contabilità Astra; mantenuti snapshot precedenti, errori e limiti. Un solo writer per area, Page come sintesi corrente e Git come memoria versionata; aggiornamento della programmazione da verificare nella ricevuta.
 
 Fonti:
 
@@ -5577,6 +5639,7 @@ Fonti:
 - [docs/ops/ARDESIA-RUNLOG.md#sessione-20261210-biblioteca-pr401](../../docs/ops/ARDESIA-RUNLOG.md#sessione-20261210-biblioteca-pr401)
 - [https://github.com/AndreaMarro/ardesia/pull/405](https://github.com/AndreaMarro/ardesia/pull/405)
 - [docs/cric-memory/evidence/convergenza-20261211/README.md](../../docs/cric-memory/evidence/convergenza-20261211/README.md)
+- [Testo primario di Andrea, 11 dicembre 2026](../../docs/cric-memory/sources/PRINCIPIO-UNIFICATORE-20261211.md)
 
 Collegamenti e rimandi inversi:
 
@@ -5594,6 +5657,7 @@ Collegamenti e rimandi inversi:
 - ← `related_to` [WORK-MANDATE-32](#node-WORK-MANDATE-32) — L’obbligo corrente di mantenere memoria, fonti e collegamenti prosegue questo requisito documentale; nessuna chiusura totale è inferita.
 - ← `related_to` [WORK-MANDATE-36](#node-WORK-MANDATE-36) — L’obbligo corrente di mantenere memoria, fonti e collegamenti prosegue questo requisito documentale; nessuna chiusura totale è inferita.
 - ← `related_to` [WORK-PAPERCLIP-LOCAL-BOOTSTRAP](#node-WORK-PAPERCLIP-LOCAL-BOOTSTRAP) — Ogni worker deve leggere contesto limitato e produrre una consegna tracciata.
+- ← `related_to` [PRINCIPLE-ARDESIA-UNIFICATORE-20261211](#node-PRINCIPLE-ARDESIA-UNIFICATORE-20261211) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
 - ← `related_to` [WORK-MANDATE-31](#node-WORK-MANDATE-31) — L’obbligo corrente di mantenere memoria, fonti e collegamenti prosegue questo requisito documentale; nessuna chiusura totale è inferita.
 - ← `related_to` [WORK-MANDATE-37](#node-WORK-MANDATE-37) — L’obbligo corrente di mantenere memoria, fonti e collegamenti prosegue questo requisito documentale; nessuna chiusura totale è inferita.
 - ← `related_to` [WORK-MANDATE-34](#node-WORK-MANDATE-34) — L’obbligo corrente di mantenere memoria, fonti e collegamenti prosegue questo requisito documentale; nessuna chiusura totale è inferita.
@@ -5602,7 +5666,7 @@ Collegamenti e rimandi inversi:
 
 ## WORK-PAPERCLIP-LOCAL-BOOTSTRAP — Rendere osservabile un primo worker locale e il suo costo
 
-11 dicembre: Mac e Paperclip accessibili; falso blocco del preflight corretto senza indebolire le policy native. Pilot di 35 file distinto dalla landing di 39 file. Quattro Luna hanno realmente revisionato in parallelo lo snapshot 08227b5 e prodotto rapporti con strumenti, hash e costi nativi stimati. Altri due Luna e due Sol 6.1 preparati; stato di dispatch e successiva sintesi Astra 6.2 da leggere nella ricevuta corrente. Nessun saldo provider dedotto dalla contabilità locale.
+11 dicembre: nove rapporti reali, sei Luna, due Sol 6.1 e sintesi Astra 6.2. Quattro run nativi succeeded; quattro recovery di consegna senza inferenza; Astra rapporto completo ma handoff HTTP422. Costo Astra riconciliato a listino0,205368 USD, nessun incidente budget efficace al checkpoint 01:41. Rimane il difetto del percorso di review e il ripristino del coordinatore; nessuna autonomia continua dedotta dal numero degli agenti.
 
 Fonti:
 
@@ -5611,6 +5675,7 @@ Fonti:
 - [docs/cric-memory/evidence/paperclip-optics-20261209/checkpoint.json](../../docs/cric-memory/evidence/paperclip-optics-20261209/checkpoint.json)
 - [docs/cric-memory/evidence/paperclip-optics-20261209/closure-receipt.json](../../docs/cric-memory/evidence/paperclip-optics-20261209/closure-receipt.json)
 - [docs/cric-memory/evidence/convergenza-20261211/README.md](../../docs/cric-memory/evidence/convergenza-20261211/README.md)
+- [Testo primario di Andrea, 11 dicembre 2026](../../docs/cric-memory/sources/PRINCIPIO-UNIFICATORE-20261211.md)
 
 Collegamenti e rimandi inversi:
 
@@ -5621,6 +5686,7 @@ Collegamenti e rimandi inversi:
 - → `related_to` [WORK-MEMORY-MAINTENANCE](#node-WORK-MEMORY-MAINTENANCE) — Ogni worker deve leggere contesto limitato e produrre una consegna tracciata.
 - ← `documents` [DOC-STUDENT-PAPERCLIP-20261208](#node-DOC-STUDENT-PAPERCLIP-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
 - ← `depends_on` [DECISION-AGENTS-GRADUAL-250](#node-DECISION-AGENTS-GRADUAL-250) — La scalata non può precedere una prima esecuzione osservabile e misurata.
+- ← `related_to` [PRINCIPLE-ARDESIA-UNIFICATORE-20261211](#node-PRINCIPLE-ARDESIA-UNIFICATORE-20261211) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
 
 <a id="node-WORK-QUADERNO-ESSENZIALE-20261209"></a>
 

@@ -1,0 +1,226 @@
+{
+  "observed_at": "2026-12-11T01:21:16+01:00",
+  "status": "ASTRA_JOIN_CANDIDATE_PREPARED_ROOT_REVIEW_REQUIRED",
+  "model": "gpt-6.2-astra",
+  "agent_id": "74efe95f-3bea-40c2-b62e-eaf4a204bbe1",
+  "issue_id": "1c0aebc4-a362-4ced-80fd-594d3f5c9571",
+  "ticket": "AND-287",
+  "source_commit": "08227b5b959fa33e3adceae7f7d6e151e0d5991f",
+  "command": "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/harness-v2/swarm-v2/astra-synthesis/worker",
+  "cwd": "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/harness-v2/swarm-v2/astra-synthesis",
+  "config_sha256": "087c60e5d2b3a6d8285fd1e13815208c9d71ba13eac9d7dd7c7e6b42ab6a4493",
+  "records": [
+    {
+      "role": "luna-links",
+      "source": "_sources/luna-links.md",
+      "sha256": "6bab86ca501e8dd5966e4ea73564bedab01c1b1c774c3e5a1e658148a5b97454",
+      "run_id": "8ae579fc-ce93-420f-b42e-a966e6e5f83e",
+      "model": "gpt-6-luna",
+      "report_observed_at": "2026-12-11T00:55:39+01:00",
+      "character_ranges": [
+        [
+          2845,
+          3153
+        ],
+        [
+          3865,
+          4062
+        ]
+      ],
+      "native_status": "succeeded",
+      "coordinator_recovery_sha256": null,
+      "generation": "swarm-v1",
+      "native_cost_usd_exact": "0.002156500",
+      "native_cost_status": "estimated",
+      "cost_is_invoice": false
+    },
+    {
+      "role": "luna-index",
+      "source": "_sources/luna-index.md",
+      "sha256": "e4d984c0a1dc859f64ad3f1d56a72836a92b0ed4fc6725980b5fff061644e167",
+      "run_id": "811c3373-9cea-424d-8bd2-c8c6e6a973b0",
+      "model": "gpt-6-luna",
+      "report_observed_at": "2026-12-11T00:55:41+01:00",
+      "character_ranges": [
+        [
+          1975,
+          2376
+        ],
+        [
+          3250,
+          3491
+        ]
+      ],
+      "native_status": "succeeded",
+      "coordinator_recovery_sha256": null,
+      "generation": "swarm-v1",
+      "native_cost_usd_exact": "0.002273200",
+      "native_cost_status": "estimated",
+      "cost_is_invoice": false
+    },
+    {
+      "role": "luna-coverage",
+      "source": "_sources/luna-coverage.md",
+      "sha256": "e7a9c10969c23a3b576e6eaedb1fc25b2ef5355594bd7e31c938c7c56a23e399",
+      "run_id": "38a58c6a-2400-4673-a477-ee23ace85bec",
+      "model": "gpt-6-luna",
+      "report_observed_at": "2026-12-11T01:08:44+01:00",
+      "character_ranges": [
+        [
+          5249,
+          5905
+        ],
+        [
+          644,
+          858
+        ]
+      ],
+      "native_status": "failed",
+      "coordinator_recovery_sha256": "aaec070f6ae8ec01e613de80181026fda73272fb8851ba20c91d05ea9c2832ec",
+      "generation": "swarm-v2",
+      "native_cost_usd_exact": "0.003149500",
+      "native_cost_status": "estimated",
+      "cost_is_invoice": false
+    },
+    {
+      "role": "luna-negatives",
+      "source": "_sources/luna-negatives.md",
+      "sha256": "1311ddaeb06cf89891eb106238776367e1b4e6acd5968caeb02d1f0bf287351a",
+      "run_id": "8d1949ba-f282-4086-bdd9-af5a298104d2",
+      "model": "gpt-6-luna",
+      "report_observed_at": "2026-12-11T00:55:48+01:00",
+      "character_ranges": [
+        [
+          9619,
+          10178
+        ],
+        [
+          10569,
+          10782
+        ]
+      ],
+      "native_status": "succeeded",
+      "coordinator_recovery_sha256": null,
+      "generation": "swarm-v1",
+      "native_cost_usd_exact": "0.002827900",
+      "native_cost_status": "estimated",
+      "cost_is_invoice": false
+    },
+    {
+      "role": "luna-claims",
+      "source": "_sources/luna-claims.md",
+      "sha256": "2abde2d3b6058cf6c98d9db62582da042b8750b70db5be9d0eb1735596560080",
+      "run_id": "056ab8ec-78b1-4a2f-a425-26f1aa664f45",
+      "model": "gpt-6-luna",
+      "report_observed_at": "2026-12-11T00:55:48+01:00",
+      "character_ranges": [
+        [
+          6055,
+          6314
+        ],
+        [
+          5014,
+          5333
+        ]
+      ],
+      "native_status": "succeeded",
+      "coordinator_recovery_sha256": null,
+      "generation": "swarm-v1",
+      "native_cost_usd_exact": "0.002724400",
+      "native_cost_status": "estimated",
+      "cost_is_invoice": false
+    },
+    {
+      "role": "luna-memory",
+      "source": "_sources/luna-memory.md",
+      "sha256": "b7b0d9ce70c09e2f1ec199e0ab23272def25c2b6d4c3fc97e89dea6127c2527b",
+      "run_id": "e2bd49fe-c70f-4f26-b06f-af886cf18400",
+      "model": "gpt-6-luna",
+      "report_observed_at": "2026-12-11T01:08:41+01:00",
+      "character_ranges": [
+        [
+          292,
+          678
+        ],
+        [
+          5012,
+          5407
+        ]
+      ],
+      "native_status": "failed",
+      "coordinator_recovery_sha256": "10e21eed0e51a2a9c9589df5232cd5553667519bab6c927401031b1497cbb721",
+      "generation": "swarm-v2",
+      "native_cost_usd_exact": "0.002845900",
+      "native_cost_status": "estimated",
+      "cost_is_invoice": false
+    },
+    {
+      "role": "sol-oracle",
+      "source": "_sources/sol-oracle.md",
+      "sha256": "13c9be18beed4272123d6547e4ff8cba3c8bc212217456be52fda56353429702",
+      "run_id": "7271af6a-a3a9-4051-9b27-10440a332c30",
+      "model": "gpt-6.1-sol",
+      "report_observed_at": "2026-12-11T01:09:24+01:00",
+      "character_ranges": [
+        [
+          717,
+          969
+        ],
+        [
+          13747,
+          14542
+        ]
+      ],
+      "native_status": "failed",
+      "coordinator_recovery_sha256": "666f1a4ef65d2c302b33e826fffb1b8d0e82dd08f5042a70818b1d6db362dfa5",
+      "generation": "swarm-v2",
+      "native_cost_usd_exact": "0.059682000",
+      "native_cost_status": "estimated",
+      "cost_is_invoice": false
+    },
+    {
+      "role": "sol-adversary",
+      "source": "_sources/sol-adversary.md",
+      "sha256": "c388aacb7ab7cf54d4f4276563aef3f8fcb3d4f3e6f2f098bd1889c81320fe7d",
+      "run_id": "838f915e-86bc-44d0-9f1f-52917a97bf87",
+      "model": "gpt-6.1-sol",
+      "report_observed_at": "2026-12-11T01:09:02+01:00",
+      "character_ranges": [
+        [
+          4836,
+          5075
+        ],
+        [
+          8255,
+          8461
+        ],
+        [
+          2855,
+          3193
+        ],
+        [
+          3635,
+          3899
+        ]
+      ],
+      "native_status": "failed",
+      "coordinator_recovery_sha256": "ae063fa766eb00a6586364c667b4a1f589372c1296d22ac522550870e2d9a628",
+      "generation": "swarm-v2",
+      "native_cost_usd_exact": "0.041424000",
+      "native_cost_status": "estimated",
+      "cost_is_invoice": false
+    }
+  ],
+  "readCharacters": 10647,
+  "coverage": "coordinator-selected exact excerpts, not eight reports read in full by Astra",
+  "reservedUpperUsd": "2.40960",
+  "capUsd": "2.50",
+  "providerRequestsDispatched": 0,
+  "nativeAdapterChanged": false,
+  "rootReviewGate": "root-join-review.json must match candidate manifest and selection; approval not supplied by this preparer",
+  "modelAvailability": "GET_MODELS_REQUIRED_AT_RUNTIME",
+  "selection_sha256": "7d5d91326841c6f47c008f8e8d34df098b9bd4f0369372f544a5f9267dee2400",
+  "manifest_sha256": "97d751bd758d83c71d1c0830aa0398f93433c2adb23d4d4fce57621e04a7b8db",
+  "entrypoint_sha256": "71b67077bd3400bc8ecece2a19995b47fccb9af637baf7b6a8e82c8bed784601",
+  "handoff_sha256": "b1c30e42e1fa0a7ed4dfa876e0b3c2af24c55f1b3f686d008a38fefe6293eeef"
+}

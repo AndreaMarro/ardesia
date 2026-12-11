@@ -1,0 +1,89 @@
+{
+  "startedAt": "2026-12-11T00:40:44.587Z",
+  "timezone": "Europe/Rome",
+  "origin": "https://cric.studio",
+  "manifestSHA256": "e206aea92e313d810e71cd8d6b9e9840b7a68411b3830c51209546c95c5625b5",
+  "scope": "Fresh anonymous Chromium smoke on the public domain. No account, contact or external resource opened.",
+  "checks": [
+    {
+      "label": "home exact bytes and confirmed offer",
+      "status": "PASS",
+      "evidence": {
+        "status": 200,
+        "file": "index.html",
+        "sha256": "9d56183a767a0211bf2c1c7e81788ebfb5f8209b10fa7337e32b6df682191760"
+      }
+    },
+    {
+      "label": "C1 button opens its own sample and complete explanation",
+      "status": "PASS",
+      "evidence": {
+        "status": 200,
+        "file": "prove/c1/index.html",
+        "sha256": "8d14d4f877abc699665e40182ae575b5e120b77f76fbed0e8440f5bb77e700a0"
+      }
+    },
+    {
+      "label": "C6 route and offer remain distinct",
+      "status": "PASS",
+      "evidence": {
+        "status": 200,
+        "file": "prove/c6/index.html",
+        "sha256": "7e580b4bcb4a14086df6da11953ec47e0417484084201c8e5c61caea93f04d47"
+      }
+    },
+    {
+      "label": "book original page loads and keyboard focus survives boundary",
+      "status": "PASS",
+      "evidence": {
+        "imageDecoded": true,
+        "boundaryFocus": true
+      }
+    },
+    {
+      "label": "diary navigation and demonstration scope",
+      "status": "PASS",
+      "evidence": {
+        "status": 200,
+        "file": "diario/index.html",
+        "sha256": "03703c721fb2e6326f30774ed8fdd59607d29601bb853103281627b437599d3a"
+      }
+    },
+    {
+      "label": "materials destination and original excerpt PDF",
+      "status": "PASS",
+      "evidence": {
+        "status": 200,
+        "file": "materiali/index.html",
+        "sha256": "f512dfe2af80246709a44c2efa7c301a8ffed90b9c2a1bcad1dfeb9712ba0538",
+        "pdfSHA256": "fad2978f55bdc5cf5951689511c70929e0046cdd874503a5b9fcefda4874a890"
+      }
+    },
+    {
+      "label": "no page errors or external account/contact requests",
+      "status": "PASS",
+      "evidence": {
+        "errors": 0,
+        "externalRequests": 0
+      }
+    }
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "screenshots": [
+    {
+      "name": "home.png",
+      "sha256": "b90c2b79f75070d8eda872b569d7fbf468d1568e11cf8f4018c5135c01538d98",
+      "visuallyReviewed": false
+    },
+    {
+      "name": "book.png",
+      "sha256": "1858f862a6bb6a3e6c7d7cb7c5dbef70e1ccca5a080e458ed3eea9d713a84e57",
+      "visuallyReviewed": false
+    }
+  ],
+  "browserVersion": "148.0.7778.96",
+  "finishedAt": "2026-12-11T00:40:50.285Z",
+  "passed": 7,
+  "failed": 0
+}

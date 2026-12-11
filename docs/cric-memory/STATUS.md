@@ -1,5 +1,13 @@
 # Situazione osservata e prossimi incarichi
 
+## Stato riconciliato 2026-12-11T02:04:26+01:00
+
+La vetrina [cric.studio](https://cric.studio/) è pubblicata da #409: prezzi 39 €/55 €, sei prove, libro sfogliabile e diario dimostrativo;27 file confrontati byte per byte. [Ricevute](evidence/convergenza-20261211/release-409/checkpoint-0141.json). La candidata #407 ora include la correzione C4 a 320px sulla head 38294f8; il gate delle prove corpus richiede rinnovo con i produttori originali. Il vecchio manuale completo su Quaderni resta oggetto di una correzione separata degli accessi.
+
+Nove rapporti reali sono prodotti. Il blocco contabile Astra è risolto a listino; il suo handoff422 e il coordinamento nativo restano in diagnosi, senza ripetere l’inferenza. Dot ha registrato verifiche fino alle 01:30 nella Page; la pianificazione visibile ha completato un controllo alle 01:47. Questi sono contributi osservati, non una conferma di comunicazione diretta o lavoro continuo.
+
+Il [Principio unificatore di Andrea](sources/PRINCIPIO-UNIFICATORE-20261211.md) è il criterio trasversale. [Responsabili, dipendenze e criteri di uscita](evidence/convergenza-20261211/PIANO-OPERATIVO-PRINCIPIO-20261211.md). Gli stati sottostanti conservano le proprie date.
+
 ## 11 dicembre 2026 · Fruibilità, qualità e rettifica Paperclip
 
 **Aggiornamento dell'11 dicembre 2026.** [Convergenza, audit e rettifiche](evidence/convergenza-20261211/README.md) · [ricevuta corrente](evidence/convergenza-20261211/checkpoint.json) · [mandato primario](evidence/convergenza-20261211/MANDATO-20261211.md). Landing, Paperclip, libro, notebook e adattività hanno stati e prove distinti; le sezioni precedenti restano cronologia.

@@ -1,0 +1,143 @@
+# Pacchetto di estratti per la sintesi Astra
+Data: 2026-12-11T01:21:14+01:00
+
+COPERTURA: questo pacchetto contiene estratti testuali scelti dal coordinatore dopo lettura degli otto rapporti. Non equivale alla lettura integrale degli otto originali da parte di Astra. La scelta può omettere dettagli; gli originali, gli ID e gli hash restano verificabili. Nessuna approvazione umana o autorizzazione di pubblicazione deriva dal rapporto del modello.
+
+ESECUZIONE: otto rapporti modello con ricevute complete. 4 run nativi succeeded; 4 failed alla sola consegna HTTP400, recuperati dal coordinatore senza nuova inferenza e senza cambiare lo stato originale. La revisione indipendente del coordinatore root precede ogni avvio Astra.
+
+Selezione: Astra / science_quality — eight originals read; preliminary selection for root review; osservata 2026-12-11T01:17:59+01:00.
+
+
+Contesto riferito dal coordinatore, distinto dagli estratti dei worker:
+Root ha letto integralmente gli otto rapporti e accettato il recupero dei quattro handoff (messaggio di coordinamento dell’11 dicembre 2026). I loro native run restano failed; sono completi i rapporti modello, non la prima consegna. Secondo il root, altre ricevute già verificate provano le 233 pagine del libro, i sei corsi, le immagini, i POST reali del pilot35 e la pubblicazione: non erano incluse nelle letture ristrette di Luna claims/memory. L’assenza di verifica nel loro campione non rende falsi questi fatti; conservare la distinzione tra dato riferito dal coordinatore e fonte letta dal worker. Le parole unite in Luna italiano possono dipendere dal br HTML omesso nell’estrazione, non da refusi visibili. Tutte le review riguardano solo lo snapshot08227b5; il prossimo incremento prezzi/copy/prove di cric.studio non è stato letto. Le note SOLID/backend sono ipotesi e limiti del campione; una contraprova mirata precede modifiche al diario.
+
+
+## luna-links / AND-274
+Run 8ae579fc-ce93-420f-b42e-a966e6e5f83e; rapporto 2026-12-11T00:55:39+01:00; modello gpt-6-luna
+SHA256 rapporto 6bab86ca501e8dd5966e4ea73564bedab01c1b1c774c3e5a1e658148a5b97454
+Stato run nativo: succeeded
+
+
+Estratto 1:
+**Gravità: media — possibile confusione nel percorso.** La landing presenta più link con l’etichetta “Esplora il diario” diretti a `/diario/`, ma nella stessa sezione propone “Prova l’esempio” verso un URL esterno. La distinzione è deducibile dagli URL nel markup, non necessariamente dall’etichetta da sola.
+
+
+Estratto 2:
+**Gravità: media — aspettativa d’accesso potenzialmente disattesa.** L’affermazione è chiara, ma queste letture non consentono di verificare se l’esempio si apra senza login o senza altri passaggi.
+
+
+## luna-index / AND-279
+Run 811c3373-9cea-424d-8bd2-c8c6e6a973b0; rapporto 2026-12-11T00:55:41+01:00; modello gpt-6-luna
+SHA256 rapporto e4d984c0a1dc859f64ad3f1d56a72836a92b0ed4fc6725980b5fff061644e167
+Stato run nativo: succeeded
+
+
+Estratto 1:
+**Difetto:** l’invito suggerisce una scelta libera per argomento, mentre il nome e la descrizione di C6 possono far pensare che sia previsto dopo gli altri corsi. La pagina non chiarisce se esista un ordine consigliato o obbligatorio. Uno studente che cerca un percorso progressivo potrebbe non sapere da dove cominciare; chi vuole ripassare un singolo tema, invece, riceve un’indicazione più diretta.
+
+
+Estratto 2:
+**Difetto:** uno studente non può capire dalla sezione se servano conoscenze precedenti, né se i quesiti siano accessibili senza aver seguito altri corsi. L’avviso che gli esempi sono introduttivi non definisce i prerequisiti del microcorso.
+
+
+## luna-coverage / AND-275
+Run 38a58c6a-2400-4673-a477-ee23ace85bec; rapporto 2026-12-11T01:08:44+01:00; modello gpt-6-luna
+SHA256 rapporto e7a9c10969c23a3b576e6eaedb1fc25b2ef5355594bd7e31c938c7c56a23e399
+Stato run nativo: failed; modello completato, sola consegna HTTP400 recuperata dal coordinatore; nessuna nuova inferenza
+
+
+Estratto 1:
+**Originale:** «In regime stazionario, per un liquido incomprimibile senza perdite, dall’altro ramo escono 22 mL/s.»  
+  **Proposta linguistica, subordinata a conferma:** «In regime stazionario, per un liquido incomprimibile e senza perdite di fluido, dall’altro ramo escono 22 mL/s.»  
+  **Motivo:** «senza perdite» è ambiguo: può indicare assenza di perdite di fluido dal sistema oppure richiamare le perdite di carico. La seconda lettura non è la stessa ipotesi della prima. Per dedurre la portata in uscita con un bilancio di continuità occorre chiarire le condizioni pertinenti, come regime stazionario, incomprimibilità e assenza di fughe o accumulo.
+
+
+Estratto 2:
+Poiché l’estrazione può aver rimosso spazi tra elementi HTML, le parole unite sono segnalate come problemi certi del testo estratto, ma la loro presenza nella pagina visualizzata va verificata prima di intervenire.
+
+
+## luna-negatives / AND-277
+Run 8d1949ba-f282-4086-bdd9-af5a298104d2; rapporto 2026-12-11T00:55:48+01:00; modello gpt-6-luna
+SHA256 rapporto 1311ddaeb06cf89891eb106238776367e1b4e6acd5968caeb02d1f0bf287351a
+Stato run nativo: succeeded
+
+
+Estratto 1:
+3. **Decidere come trattare un corso fornito ma non posseduto.** La condizione per la schermata «Vai ai percorsi» richiede sia assenza di percorsi posseduti sia assenza di `course`. Se `course` è presente, il codice prosegue verso `api` anche quando `owned` è vuoto. Se questa situazione non deve interrogare la risorsa, aggiungere una validazione esplicita e mostrare un messaggio coerente, per esempio: «Non hai accesso a questo percorso. Vai ai percorsi disponibili.» Verificare il comportamento con un corso posseduto, uno non posseduto e uno inesistente.
+
+
+Estratto 2:
+5. **Riconciliare la versione degli endpoint.** Confermare se il retest debba sempre usare `/v1` oppure debba seguire la versione scelta da `studentShell`; testare entrambi gli shell prima di modificare il codice.
+
+
+## luna-claims / AND-278
+Run 056ab8ec-78b1-4a2f-a425-26f1aa664f45; rapporto 2026-12-11T00:55:48+01:00; modello gpt-6-luna
+SHA256 rapporto 2abde2d3b6058cf6c98d9db62582da042b8750b70db5be9d0eb1735596560080
+Stato run nativo: succeeded
+
+
+Estratto 1:
+**Intervento preciso:** finché non sono verificati, rimuovere o qualificare il totale di pagine, il numero di corsi e le promesse sul diario e sull’accesso. Evitare che una preview di tre pagine sia presentata come prova del manuale o della raccolta completi.
+
+
+Estratto 2:
+**Lettura dell’estratto:** il testo mostra contenuti didattici su pressione idrostatica, manometro e principio di Pascal, con formule, esempi e risposte alle prove. Sono evidenze delle tre pagine lette, non una verifica della correttezza completa del manuale, della qualità dell’intero corso o di tutte le fonti citate.
+
+
+## luna-memory / AND-284
+Run e2bd49fe-c70f-4f26-b06f-af886cf18400; rapporto 2026-12-11T01:08:41+01:00; modello gpt-6-luna
+SHA256 rapporto b7b0d9ce70c09e2f1ec199e0ab23272def25c2b6d4c3fc97e89dea6127c2527b
+Stato run nativo: failed; modello completato, sola consegna HTTP400 recuperata dal coordinatore; nessuna nuova inferenza
+
+
+Estratto 1:
+Le porzioni lette non dimostrano una contraddizione cronologica, ma richiedono di tenere separati **l’ora di osservazione della memoria**, **la finestra degli eventi dichiarata** e **l’ora dello snapshot dello sciame**. Mostrano inoltre due insiemi distinti — il pilot precedente da 35 file e la preview da 39 — e dicono esplicitamente che il nuovo sciame era preparato ma non eseguito.
+
+
+Estratto 2:
+`status: succeeded` attesta, nel testo disponibile, l’esito registrato del pilot; `scope: partial review` ne delimita l’ambito. Questi campi non bastano a stabilire se l’esecuzione abbia usato inferenza reale o simulata. La frase “pilot reale” è quindi più specifica di quanto confermi lo snapshot qui letto. La limitazione sulle prove simulate non identifica quali prove o run fossero simulati.
+
+
+## sol-oracle / AND-285
+Run 7271af6a-a3a9-4051-9b27-10440a332c30; rapporto 2026-12-11T01:09:24+01:00; modello gpt-6.1-sol
+SHA256 rapporto 13c9be18beed4272123d6547e4ff8cba3c8bc212217456be52fda56353429702
+Stato run nativo: failed; modello completato, sola consegna HTTP400 recuperata dal coordinatore; nessuna nuova inferenza
+
+
+Estratto 1:
+**Esito complessivo del campione:** i sei risultati sono corretti nei rispettivi modelli introduttivi. Non emergono errori fisici o aritmetici da correggere obbligatoriamente. Di seguito distinguo le verifiche dalle integrazioni didattiche facoltative.
+
+
+Estratto 2:
+| Esempio | Risultato verificato | Verdetto |
+|---|---:|---|
+| C1 | \(+2\ \mathrm{m/s^2}\) | Corretto; segno riferito all’asse, non costanza dell’accelerazione |
+| C2 | \(+2\ \mathrm{kPa}\) scendendo | Corretto; conta il dislivello verticale |
+| C3 | \(40\,^\circ\mathrm C\) | Corretto nelle ipotesi termiche dichiarate |
+| C4 | \(2\ \mathrm A\) e \(4\ \mathrm A\) | Corretto; stessa tensione sui rami |
+| C5 | \(2\ \mathrm{Hz}\) | Corretto per due estremi fissi |
+| C6 | \(20\ \mathrm W\) utili medi | Corretto; assorbimento non determinabile senza rendimento |
+
+**Interventi obbligatori rilevati: nessuno.** Le aggiunte proposte sono precisazioni didattiche a bassa priorità, non rimedi a risultati errati. La conclusione vale esclusivamente per i sei esempi letti nelle due porzioni indicate.
+
+
+## sol-adversary / AND-286
+Run 838f915e-86bc-44d0-9f1f-52917a97bf87; rapporto 2026-12-11T01:09:02+01:00; modello gpt-6.1-sol
+SHA256 rapporto c388aacb7ab7cf54d4f4276563aef3f8fcb3d4f3e6f2f098bd1889c81320fe7d
+Stato run nativo: failed; modello completato, sola consegna HTTP400 recuperata dal coordinatore; nessuna nuova inferenza
+
+
+Estratto 1:
+**Difetto:** nel rendering, qualsiasi valore falso o mancante di `assisted` conduce alla dichiarazione di autonomia. Anche un dato valido di “nessun suggerimento aperto” non esclude consultazioni precedenti della soluzione o aiuti esterni.
+
+
+Estratto 2:
+**Difetto potenziale:** un timestamp assente o non numerico può superare `!== null` ma fallire `Number.isFinite`, producendo rami incoerenti. Il contratto dei dati e la funzione `date` non sono stati letti.
+
+
+Estratto 3:
+L’adattività osservabile è dunque **adattamento della presentazione e delle azioni disponibili a campi ricevuti**. Non è possibile attribuire le decisioni a un backend specifico: potrebbero essere prodotte da codice non letto, dati dimostrativi o altro. Non sono dimostrati pianificazione automatica, persistenza o efficacia sperimentale.
+
+
+Estratto 4:
+**Difetto:** la landing descrive una ripetizione dello stesso problema. Questo può documentare una prestazione su un esercizio già visto, non il trasferimento a un’altra famiglia. Non è dimostrato che l’esempio e gli stati del prodotto abbiano la stessa semantica.

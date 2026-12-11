@@ -1468,3 +1468,13 @@ Riutilizzati WORK-PAPERCLIP-LOCAL-BOOTSTRAP, WORK-MEMORY-MAINTENANCE, WORK-CORPU
 ## Sessione 2026-12-11T01:10:22+01:00 — dominio, prezzi e primi rapporti dello sciame
 
 [Checkpoint](../cric-memory/evidence/convergenza-20261211/checkpoint.json) e [dossier](../cric-memory/evidence/convergenza-20261211/README.md). Pubblicazione landing 08227b5 verificata, cric.studio collegato e200 con hash; offerta39 €/55 € approvata. Quattro rapporti reali dello sciame letti, hook v2 revisionato e42 test distinti PASS; avvio successivo delegato senza rimuovere gate. Incremento landing e link libro in corso; #406/#407 nuove CI non ancora osservate. Nessun invio commerciale.
+
+## Sessione 2026-12-11T02:04:26+01:00 — principio unificatore, sciame e rilascio riconciliati
+
+Andrea fornisce lo statuto trasversale in dieci sezioni. Conservato il [testo primario](../cric-memory/sources/PRINCIPIO-UNIFICATORE-20261211.md), aggiunto il nodo `PRINCIPLE-ARDESIA-UNIFICATORE-20261211` e collegati piani, progettazione e lavori esistenti senza cambiare schema. I nuovi criteri privilegiano benefici verificabili, autonomia, estetica intenzionale e consegne concluse.
+
+Recuperate le ricevute #409: merge 10e90f9, pubblicazione01:40:22 CET,27 hash esatti,8percorsi404,7 smoke hosted. Conservati nove rapporti reali; la contabilizzazione Astra0,205368 USD è una stima a listino su ricevute, non una fattura. Il native run resta failed per handoff422; il report completo non si rigenera. #407 riceve la correzione C4 su telefono in 38294f8; nuova CI e corpus rimangono distinti. Gli snapshot 01:12/01:41 e i fallimenti originali sono conservati.
+
+L’ultimo ciclo programmato01:45 è concluso 01:47; ha verificato CI postmerge e disco 402 MiB. Alla ripresa root il disco 393 MiB impone lavoro cloud e riduzione delle copie nel solo worktree nuovo. Non sono stati cancellati dati personali. Le competenze Convex sono state consultate: non esiste necessità dimostrata di migrare il backend. HuggingFace paper_search ha restituito UNAVAILABLE; ricerca ripresa su fonti primarie arXiv/NeurIPS.
+
+Le prossime cinque azioni, dipendenze e prove sono nel NEXT e nel piano operativo. La sincronizzazione Pages/automazione e la CI di questa nuova memoria richiedono proprie ricevute successive.

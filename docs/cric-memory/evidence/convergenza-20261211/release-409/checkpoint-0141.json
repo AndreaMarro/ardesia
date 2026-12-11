@@ -1,0 +1,52 @@
+{
+  "recorded_at": "2026-12-11T01:43:00+01:00",
+  "owner": "coordinator",
+  "release": {
+    "pr": 409,
+    "head": "b97e5846b6f4bdb44d9d7a1f38c97a5cf3e6686f",
+    "merge": "10e90f9747cf2f1ccf36495e4ffd600138f07dec",
+    "deployment": "dpl_85BegzfDAedjdbs9oyLfxnvTCPPP",
+    "origin": "https://cric.studio/",
+    "manifest": "e206aea92e313d810e71cd8d6b9e9840b7a68411b3830c51209546c95c5625b5",
+    "http": 27,
+    "excluded": 8,
+    "browser": 7,
+    "localBrowser": 45,
+    "ci": 10,
+    "humanAcceptance": "NOT_RUN",
+    "otherOriginAccess": "OPEN"
+  },
+  "astra": {
+    "run": "2a8ea1bc-981b-4173-b93c-924fef9da143",
+    "nativeStatus": "failed",
+    "cause": "native handoff HTTP422 after complete model report",
+    "reportSha256": "e347a8db4ae313b1bef11f38f21485a53d3936712cf491ed140955943eb08659",
+    "costUsdRateCard": "0.205368",
+    "invoice": "NOT_OBSERVED",
+    "adjustmentId": "0f96ce38-58d3-467c-a4cb-0fb80889720c",
+    "noRepeatInference": true
+  },
+  "accounting": {
+    "effectiveUnpriced": 0,
+    "activeIncidents": 0,
+    "rawUnpriced": 34,
+    "pendingReceipts": 3,
+    "companyRemainingUsd": "8.11677802",
+    "projectRemainingUsd": "6.11677802",
+    "reserveUsd": "1.133",
+    "providerBalance": "UNAVAILABLE"
+  },
+  "open": {
+    "405": "evidence FAILURE owner AND-219",
+    "407": "evidence 29 failures 23 errors on 940 tests; collaudo C4-Q051 equations at 320px fails",
+    "swarm": "27 idle, 3 paused, no active runs; board recovery actions remain",
+    "notebooks": "second reader pending"
+  },
+  "evidenceHashes": {
+    "offer-409-integration.json": "e0e66c8ccdc46bfe97ad88f6d6168930d8f46b7cb6389c67ce6d5053ad36a01c",
+    "offer-409-production-cli.json": "53b6b1e3757371f32bd8f8719f2b5d16399c6d06a890e6042799c8af8cfec769",
+    "offer-409-hosted-http.json": "da23cc0a58a135ec9e2f4c328d6d12fe7f436ffb9ffc1db4476a7e0bd5b86e4e",
+    "offer-20261211/hosted/browser.json": "7abab04ef4839d6d1b3c82ef4e6fb552dbfe12dbe8a189dcd2127940a4c4e7d4",
+    "astra-cost-reconciliation-2a8ea1bc-981b-4173-b93c-924fef9da143.json": "b55d5410d1823dc6be2044596eebc2bba374f0ff1b8d84edc0a1a29812289942"
+  }
+}
