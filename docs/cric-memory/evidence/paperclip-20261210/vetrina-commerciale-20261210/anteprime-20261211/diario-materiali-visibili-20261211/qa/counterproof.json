@@ -1,0 +1,50 @@
+[
+  {
+    "case": "unexpected_pdf",
+    "rejected": "Unexpected public file"
+  },
+  {
+    "case": "unapproved_crop",
+    "rejected": "Approved scene crops differ"
+  },
+  {
+    "case": "private_route",
+    "rejected": "External origin or scheme is not permitted"
+  },
+  {
+    "case": "second_script",
+    "rejected": "Script inventory"
+  },
+  {
+    "case": "remote_voice",
+    "rejected": "Missing local-only voice constraint"
+  },
+  {
+    "case": "private_resource",
+    "rejected": "Missing or out-of-scope target"
+  },
+  {
+    "case": "changed_renderer",
+    "rejected": "Original renderer, stylesheet or italic font differs"
+  },
+  {
+    "case": "changed_font",
+    "rejected": "Original renderer, stylesheet or italic font differs"
+  },
+  {
+    "case": "private_import",
+    "rejected": "Unexpected JS import"
+  },
+  {
+    "case": "external_css",
+    "rejected": "Unexpected CSS import"
+  },
+  {
+    "case": "hidden_primary_example",
+    "rejected": "Primary demonstration must remain a visible article"
+  },
+  {
+    "case": "truncated_diary",
+    "rejected": "Approved demo adapter differs: complete example rows and local controls are pinned"
+  }
+]

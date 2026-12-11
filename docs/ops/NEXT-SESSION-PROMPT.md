@@ -1,6 +1,12 @@
 # Ripresa CRIC · 11 dicembre 2026
 
-## Ripresa corrente — 2026-12-11T17:16:42+01:00
+## Ripresa corrente — 2026-12-11T19:17:48+01:00
+
+**Candidata verificata, non ancora pubblicata — 11 dicembre 2026, acquisizione 2026-12-11T19:17:48+01:00.** Il seguito del feedback «metti il diario bello!!» e «spiega meglio» è ora una candidata con il campione originale completo: quattro argomenti e dieci giorni, renderer, CSS e font corsivo byte-identici al sorgente dell’app `1c590f56`. Nove strumenti sono sempre visibili; le sei domande dei corsi sono aperte, con le risposte chiuse. Il pacchetto contiene 34 file e 1.185.108 byte: 29 file invariati, quattro modificati e un font aggiunto. Manifest `a93c880a1f30252d23245ef6ecce91040386a01a8c97d6e05508256e0903eef6`.
+
+La prova browser della candidata è terminata alle **19:15:50 CET**: sei profili PASS (Chromium a 1440, 390 e 320 px; Firefox e WebKit a 390 px; fallback senza JavaScript a 390 px), senza richieste esterne, errori o overflow. Dodici controprove con impronte ricalcolate sono riuscite nel rifiutare i casi alterati. Il test delle immagini caricate su richiesta è stato corretto aspettando `decode()`; da quel problema dell’attesa non è dedotto un difetto del prodotto. La review indipendente finale è ancora in corso. Il prossimo passaggio resta **PR → CI → preview → merge → CI post merge → pubblicazione**: questi esiti non sono ancora attestati e la verifica locale non è un rilascio né una prova su telefoni fisici.
+
+[Manifest della candidata](../cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-materiali-visibili-20261211/manifest.json) · [Prova browser](../cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-materiali-visibili-20261211/qa/browser-report.json) · [Controprove](../cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-materiali-visibili-20261211/qa/counterproof.json).
 
 La landing **#432 è pubblicata** su `cric.studio`, deployment `dpl_5nFqdWV6YD3whx67ULBAZn63x4Zm`. Cinque workflow della PR e tre sul merge sono riusciti. La verifica anonima delle 16:46:36 CET conferma 33 hash, otto destinazioni private o applicative escluse con HTTP 404 ed entrambe le scelte della demo a 320 px, senza overflow, errori o richieste esterne. Cambia una frase; gli altri 32 file coincidono con la #431. Le prove funzionali complete restano attribuite alla #431, conservata anche come rollback.
 
