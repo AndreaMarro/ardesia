@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "1.0.0",
+  "kind": "POST_PROMOTION_PUBLIC_REVIEW_RECEIPT",
+  "recordedAtUTC": "2026-12-11T06:27:29.540815+00:00",
+  "authorAgent": "/root/state_and_ci",
+  "status": "PASS",
+  "repository": "AndreaMarro/ardesia",
+  "pullRequest": 423,
+  "reviewedHead": "bbf86119203acd0496905cddaa4e70385f2391b4",
+  "merge": "4e1102b246f793ec2f5bfe6250ffebd2dedb9335",
+  "publicURL": "https://cric.studio",
+  "promotionNotification": {
+    "source": "Root message confirming the public alias before this single run; deployment metadata not re-queried by this agent.",
+    "deployment": "dpl_AVjqyFX7BozcpDL3eYVgR3mWsJbS",
+    "project": "prj_23ISOa4Bc636NBPK1IXwiGSUzl3o"
+  },
+  "execution": {
+    "startedAt": "2026-12-11T06:26:09.800Z",
+    "finishedAt": "2026-12-11T06:26:17.481Z",
+    "executionCount": 1,
+    "reruns": 0,
+    "browser": "Chromium 148.0.7778.96",
+    "widths": [
+      320,
+      1440
+    ],
+    "reducedMotion": "no-preference",
+    "resultFile": "public-keyboard-visual-gap.json",
+    "resultSHA256": "e36442da2548a3e8502ee330ab0a6abe71902227073670b40e017f1a1106b9d8",
+    "resultBytes": 7080,
+    "script": "../public-keyboard-visual-gap.cjs",
+    "scriptSHA256": "cdb3f3376d6cf35f99df5e2990f992e3a2af30ee7b912906748595d978b82bce"
+  },
+  "findings": {
+    "homeAndMaterialsBytePinsMatchedInBothViewports": true,
+    "nativeTabPressesToNewLinkPerViewport": [
+      4,
+      4
+    ],
+    "focusedLinkInsideViewportBeforeCapture": true,
+    "nativeEnterToUniqueFontiAnchor": true,
+    "nextTabEntersSourceList": true,
+    "openStaxAlternatives": 3,
+    "horizontalOverflow": false,
+    "pageErrors": [],
+    "externalRequests": [],
+    "blockingFindings": []
+  },
+  "expected": {
+    "home": "4e4824b4348eb7745d7919c3e2c866bd8ff4d067cf6ec4fe5a1d335cb81ea3d1",
+    "materials": "303da2161beb264f014a03ddbf46ce91f2432e8ef9ffbf49ee7efb8b8545f6ca"
+  },
+  "screenshots": [
+    {
+      "name": "public-home-link-320.png",
+      "sha256": "83663ee3d5c2628c35246518a6c69ff00d8d8b96ecacc054086dae62f39f1240",
+      "bytes": 90608,
+      "byteIdenticalToPreviouslyViewedLocalCapture": "home-link-320.png"
+    },
+    {
+      "name": "public-source-destination-320.png",
+      "sha256": "8eb4ef6d1dbab7bba9c862b13818d33709f76ad273a606c3e0298b07524a417f",
+      "bytes": 87442,
+      "byteIdenticalToPreviouslyViewedLocalCapture": "source-destination-320.png"
+    },
+    {
+      "name": "public-home-link-1440.png",
+      "sha256": "ed3ebddf4447412920b44307095016bc65c228e42eaf9a133804839fb84d3176",
+      "bytes": 109883,
+      "byteIdenticalToPreviouslyViewedLocalCapture": "home-link-1440.png"
+    },
+    {
+      "name": "public-source-destination-1440.png",
+      "sha256": "4a78eeaf581437da97d0f1f026978cb263ed9850adf642b2d1873d6aaf04e8b6",
+      "bytes": 117374,
+      "byteIdenticalToPreviouslyViewedLocalCapture": "source-destination-1440.png"
+    }
+  ],
+  "visualReadback": "All four public captures are byte-identical to the four local captures actually read in the independent review. No extra browser run or duplicate image inspection is asserted.",
+  "priorIndependentReview": {
+    "path": "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/pr423-independent-review-20261211/independent-pr423-review.json",
+    "sha256": "97e40fddf32c3cf68e766b083767bf68675710afa1d266b7597188da1ccbef1f"
+  },
+  "postMergeCISnapshot": {
+    "path": "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/pr423-integration-20261211/readonly-ci/postmerge-ci-20261211T062449Z.json",
+    "sha256": "826a5cf54ee9b3b53511e59e8601e188d27aaddb7038a958f5bf91ecb5f62e24",
+    "allChecksSuccessful": 8,
+    "allWorkflowsSuccessful": 2
+  },
+  "limits": [
+    "This public check covers the link, keyboard journey and target at 320/1440 only.",
+    "Root owns the distinct 35-HTTP publication/boundary check and deployment receipts.",
+    "No fresh external-source availability, no-JavaScript, screen-reader, Firefox or WebKit checks were run.",
+    "No form submission, protected endpoint, personal notebook or production data readback.",
+    "No build, suite, merge, deployment, branch or memory changes by this agent."
+  ]
+}

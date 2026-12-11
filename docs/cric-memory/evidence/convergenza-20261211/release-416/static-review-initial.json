@@ -1,0 +1,110 @@
+{
+  "schema": "cric.release416-static-script-review/v1",
+  "reviewer": "/root/runtime_reconstruction",
+  "status": "PREPARATION_V2_REVIEWED_HTTP_REVISIONS_REQUESTED",
+  "method": "Read-only inspection of script bytes and pinned Git source; neither reviewed script was executed or modified.",
+  "scriptDirectory": "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211",
+  "scripts": [
+    {
+      "name": "prepare_stage_release_416.py",
+      "bytes": 4636,
+      "sha256": "30071dfbeff857fb7492195795cba69ef2ebdd7d41749d2c4b1ca68ff73a02d5",
+      "disposition": "Original preserved; unexecuted; missing sparse-checkout producer path identified."
+    },
+    {
+      "name": "prepare_stage_release_416_v2.py",
+      "bytes": 5008,
+      "sha256": "3833f22269c5a9d74dda2abfd375cdada255a38a3947e339a26a0ebef67ecfb6",
+      "disposition": "Reviewed in full; producer-path blocker resolved by immutable Git extraction and head equality."
+    },
+    {
+      "name": "verify_release_416_http.py",
+      "bytes": 4049,
+      "sha256": "9770ebe63626cf1efe11daf6969153517639f2d10f1a398472e7bdf98292ace3",
+      "disposition": "Reviewed in full; bounded preservation and provenance improvements requested before use."
+    }
+  ],
+  "readEvidence": {
+    "worktree": "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/diary-next-20261211",
+    "worktreeHead": "42c9ffa0fcbf14a6c14cc8c233ee8157a9c85d87",
+    "producerPath": "officina-di-fisica/docs/evidence/public-cover-mime-20261211/prepare_quaderni_source.py",
+    "producerPresentInSparseWorktree": false,
+    "producerPresentInPinnedGitTree": true,
+    "producerGitSHA256": "3530083b59b46f0c417e99db221af2f26eb438cf607b3394624f5eb25115216e",
+    "previousReceipt": "public-cover-mime-review-20261211/source-preparation-8bfb7fe9d.json",
+    "previousReceiptSHA256": "f5fd1f802cf8ae8390f92ef159a1bf1aaba4df6464cff9173130ba078dd9aec4",
+    "previousReceiptSource": "8bfb7fe9df12a187ac548dea64f90789030dcabf",
+    "previousReceiptResult": "PASS",
+    "previousReceiptSourceCount": 607,
+    "previousReceiptPublicCount": 232,
+    "newlineConstantsCheckedStatically": "Both original scripts use a true LF in JSON writes, not a literal backslash-n."
+  },
+  "supportedStaticConclusions": [
+    "Preparation checks PR416 is merged into officina-di-fisica with exactly the reviewed head and requested merge, verifies commit resolution and head ancestry before deployment.",
+    "Preparation v2 extracts the producer from the exact merge, requires byte equality with reviewed head42c9 and records its SHA256 before subsequent deployment.",
+    "The reviewed producer accepts only regular selected Git blobs, verifies all source bytes against Git, executes the existing static publisher with a minimal environment, and validates public manual allowlist and absence of protected figures.",
+    "Preparation requires 607 selected source files and 232 public files; every selected source byte must equal reviewed head42c9; source/public sets must equal release8bfb and the only expected deltas are static/js/diario.js and js/diario.js respectively.",
+    "Hosting config must retain SHA256 9ed4b984e7c1bd4b807b74318f6cfe973e81024d7776ab97da6465b2017cb34b.",
+    "Deployment targets the known project/team with --prod --skip-domain; both OFFICINA_COMMIT and githubCommitSha are the exact merge. No alias promotion is invoked.",
+    "Preparation refuses an existing staging root or receipt directory, preserving preceding complete attempts.",
+    "The HTTP collector requests only GET/HEAD for the eight declared checks, compares cover and diary bytes to the producer receipt, and requires health.commit equal the merge in the stage receipt.",
+    "No database command, initialization, provisioning, demo login, account write, or POST is present in either reviewed wrapper. Existing application/server bytes are included in the exact source comparison.",
+    "The intended credential use is Vercel CLI account access to the staged deployment. The wrappers do not put explicit secret values into command arguments, output receipts, or arbitrary external URLs; HTTP receipts select only non-sensitive response-header fields."
+  ],
+  "findings": [
+    {
+      "id": "R416-01",
+      "status": "RESOLVED_IN_PREPARATION_V2",
+      "finding": "The original preparation script executes a producer path absent from the sparse checkout. The producer does exist in the immutable Git tree with the reviewed SHA256.",
+      "resolution": "V2 extracts from the merge and compares to the reviewed head before saving the executable in the external dossier. No checkout expansion or worktree mutation is needed."
+    },
+    {
+      "id": "R416-02",
+      "status": "OPEN_IN_ORIGINAL_HTTP_COLLECTOR",
+      "finding": "The output-path existence guard occurs after all eight requests. A repeated invocation can perform requests and then fail without saving that attempt.",
+      "recommendation": "Determine and reject an existing output path before any network request; retain unique, reviewed successor names for retries."
+    },
+    {
+      "id": "R416-03",
+      "status": "OPEN_IN_ORIGINAL_HTTP_COLLECTOR",
+      "finding": "subprocess.TimeoutExpired or a malformed HTTP200 health JSON aborts the collector before the report is written; earlier request observations are then lost from the receipt.",
+      "recommendation": "Capture per-request operational/parse failures as redacted FAIL records and preserve completed/partial observations. Do not copy raw authentication headers, cookies, or provider stderr into public evidence."
+    },
+    {
+      "id": "R416-04",
+      "status": "OPEN_IN_ORIGINAL_HTTP_COLLECTOR",
+      "finding": "Without --path-as-is, curl normally removes dot segments from /manuale/../manuale/fisica-per-medicina.pdf. The check therefore does not establish that the literal path was sent.",
+      "recommendation": "Use --path-as-is for the intended literal-path probe or label the existing observation as a normalized URL check."
+    },
+    {
+      "id": "R416-05",
+      "status": "OPEN_IN_ORIGINAL_HTTP_COLLECTOR",
+      "finding": "The direct public curl command does not disable default curl configuration. Static code alone therefore does not guarantee that the request is free of user-configured headers/cookies or other options.",
+      "recommendation": "For direct public curl, place -q as the first argument. This is isolation advice, not a claim that credentials were actually present or sent; no personal curl configuration was read."
+    },
+    {
+      "id": "R416-06",
+      "status": "OPEN_IN_ORIGINAL_HTTP_COLLECTOR",
+      "finding": "Input validation checks URL count and source SHA equality, but not a successful stage exit, producer PASS, or the producer-receipt hash recorded in source-binding.json.",
+      "recommendation": "Before requests, require stage exitCode zero, producer PASS, exact source receipt hash matching the binding, and consistent merge pins. Provider READY remains a separate observed release gate."
+    }
+  ],
+  "limits": [
+    "This review does not certify a deployment or HTTP response: no reviewed script, producer, test suite, workflow, provider action or HTTP request was started by the reviewer.",
+    "The runtime2b0a value in the binding is a declared reviewed pin supported by source provenance. The wrapper does not independently reconstruct or hash all536 runtime entries.",
+    "No database state, PDF inventory, valid sessions, real users, credentials, private notebook IDs or user configuration were read.",
+    "Provider build/start behavior and runtime health must still be observed by the release owner. Existing421 attempts and artifacts were not rewritten or rerun."
+  ],
+  "reviewerActions": {
+    "reviewedScriptExecutions": 0,
+    "reviewedScriptEdits": 0,
+    "testRuns": 0,
+    "deployments": 0,
+    "promotions": 0,
+    "httpRequests": 0,
+    "databaseAccesses": 0,
+    "remoteMutations": 0,
+    "newArtifact": "Isolated static-review-initial.json and successor static-review-final.json only."
+  },
+  "recordedAt": "2026-12-11T07:03:05.429979+01:00"
+}

@@ -1,12 +1,12 @@
 {
-  "recorded_at": "2026-12-11T06:45:02.005085+01:00",
-  "observed_at": "2026-12-11T06:45:02.005085+01:00",
+  "recorded_at": "2026-12-11T07:33:49.046381+01:00",
+  "observed_at": "2026-12-11T07:33:49.046381+01:00",
   "timezone": "Europe/Rome",
   "owner": "root / ripresa della conversazione",
-  "status": "IN_PROGRESS_WITH_COMPLETED_DELIVERABLES",
+  "status": "RELEASES_COMPLETED_WITH_EDITORIAL_AND_TOOLING_FOLLOWUPS",
   "mandate_source": "MANDATO-20261211.md",
-  "memory_base": "8f51c8ec3e029f6947c2b43ec51c1e7bbc09da60",
-  "product_base": "e0e6c46727cc6caace40589841fd6cc545215620",
+  "memory_base": "4e1102b246f793ec2f5bfe6250ffebd2dedb9335",
+  "product_base": "bbcac2884df669871c2f19eaed1df1f004d672d0",
   "native_budget": {
     "observed_at": "2026-12-11T03:53:54.089178+01:00",
     "company_recorded_usd": "3.88542348",
@@ -131,35 +131,39 @@
     "next_work": "Superseded by four real parallel reviews on the 39-file snapshot; see swarm. Original35 pilot remains historical."
   },
   "landing": {
-    "observed_at": "2026-12-11T06:05:45.509547+01:00",
-    "code_sha": "5ce7938bad594a38abb2c6f49ebfb2e9b107ff5c",
-    "pr": 420,
-    "integration_sha": "8f51c8ec3e029f6947c2b43ec51c1e7bbc09da60",
+    "observed_at": "2026-12-11T07:25:48.135880+01:00",
+    "code_sha": "bbf86119203acd0496905cddaa4e70385f2391b4",
+    "pr": 423,
+    "integration_sha": "4e1102b246f793ec2f5bfe6250ffebd2dedb9335",
     "integration_status": "MERGED",
     "files": 27,
     "html_pages": 9,
-    "manifest_sha256": "1aefc0ff4c89bc2a9ac133934ded15a212ad9ccddfe1281579f2f7cec8745c58",
-    "deployment_id": "dpl_91R7EcqsKVUedpARkeeW4eBJX9NH",
+    "manifest_sha256": "7df07f1af4715e0c8474683fa56297f7c4eba2b695ae9d16db247e2dd9d98e9c",
+    "deployment_id": "dpl_AVjqyFX7BozcpDL3eYVgR3mWsJbS",
     "target": "production",
     "published_at": null,
-    "status": "PUBLIC_HTTP200_HASH_MATCH",
+    "status": "PUBLISHED_VERIFIED",
     "url": "https://cric.studio/",
-    "production_receipt": "release-420/release-receipt.json",
+    "production_receipt": "release-423/release-receipt.json",
     "public_http": {
       "exact_hash_matches": 27,
       "excluded_paths_404": 8,
-      "receipt": "release-420/public-byte-audit.json",
-      "observed_at": "2026-12-11T06:05:45.509547+01:00"
+      "receipt": "release-423/public-byte-audit.json",
+      "observed_at": "2026-12-11T07:25:48.135880+01:00"
     },
     "local_browser": {
-      "scope": "#418 historical local review; #419 successor independently reviewed with 19 observations",
-      "receipt_419": "../paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-dimostrativo-20261211/evidence/browser.json"
+      "scope": "Original producer10checks plus one independent real-Tab/visual check320/1440; source and scope distinguished in review",
+      "receipt": "release-423/independent-review/independent-pr423-review.json"
     },
     "hosted_smoke": {
-      "checks": "9/9 PASS",
-      "scope": "Public materials page, six source links, keyboard order,1440/320Chromium and320withoutJS; no service writes",
-      "receipt": "release-420/public-browser-audit.json",
-      "observed_at": "2026-12-11T05:06:16.658Z"
+      "status": "PASS",
+      "viewports": [
+        320,
+        1440
+      ],
+      "scope": "One run after promotion; home/materials byte identity, four actual Tab steps, Enter, visible unique anchor and next Tab into sources; normal motion; no external source navigation",
+      "receipt": "release-423/public-browser/public-review-receipt.json",
+      "observed_at_utc": "2026-12-11T06:26:17.481Z"
     },
     "full_manual_in_bundle": false,
     "full_manual_other_origin": "Anonymous application access denied by deployed #417; public Git history remains separate",
@@ -173,7 +177,7 @@
       "/prove/c6/"
     ],
     "owner": "root",
-    "next_increment": "No duplicate deployment. Next unowned usability change must be justified by current live evidence.",
+    "next_increment": "Select one unowned need after checking current ownership; do not repeat completed releases.",
     "source_content_sha": "69be4e121b7a8a22ffe94f070b8de2229d4db4d5",
     "book_excerpt": {
       "pages": 3,
@@ -201,27 +205,24 @@
       "status": "SUCCESS",
       "workflow_success": 2,
       "runs": [
-        48717047738,
-        48717047711
+        48727112397,
+        48727112554
       ],
-      "receipt": "release-420/stage-verification.json"
+      "receipt": "release-423/postmerge-ci.json"
     },
     "last_completed_increment": {
-      "recorded_at": "2026-12-11T06:15:53.040042+01:00",
-      "pr": 420,
-      "head": "5ce7938bad594a38abb2c6f49ebfb2e9b107ff5c",
-      "integration_sha": "8f51c8ec3e029f6947c2b43ec51c1e7bbc09da60",
-      "merged_at": "2026-12-11T05:57:12+01:00",
+      "recorded_at": "2026-12-11T07:33:49.046381+01:00",
+      "pr": 423,
+      "head": "bbf86119203acd0496905cddaa4e70385f2391b4",
+      "integration_sha": "4e1102b246f793ec2f5bfe6250ffebd2dedb9335",
+      "merged_at": "2026-12-11T07:17:11+01:00",
       "changed_files": [
-        "materiali/index.html"
+        "index.html"
       ],
-      "sources_original": 3,
-      "sources_alternative": 3,
       "premerge_success": 10,
       "postmerge_workflows_success": 2,
       "status": "PUBLISHED_VERIFIED",
-      "receipt": "release-420/release-receipt.json",
-      "event_time_note": "Exact promotion completion time not captured; public observation retained separately."
+      "receipt": "release-423/release-receipt.json"
     },
     "public_diary_increment": {
       "recorded_at": "2026-12-11T05:39:08.479858+01:00",
@@ -262,7 +263,24 @@
       "production_alias": "cric.studio",
       "public_verification": "35HTTP_AND6BROWSER_PASS"
     },
-    "published_observed_at": "2026-12-11T06:05:45.509547+01:00"
+    "published_observed_at": "2026-12-11T07:25:48.135880+01:00",
+    "completed_increment_420": {
+      "recorded_at": "2026-12-11T06:15:53.040042+01:00",
+      "pr": 420,
+      "head": "5ce7938bad594a38abb2c6f49ebfb2e9b107ff5c",
+      "integration_sha": "8f51c8ec3e029f6947c2b43ec51c1e7bbc09da60",
+      "merged_at": "2026-12-11T05:57:12+01:00",
+      "changed_files": [
+        "materiali/index.html"
+      ],
+      "sources_original": 3,
+      "sources_alternative": 3,
+      "premerge_success": 10,
+      "postmerge_workflows_success": 2,
+      "status": "PUBLISHED_VERIFIED",
+      "receipt": "release-420/release-receipt.json",
+      "event_time_note": "Exact promotion completion time not captured; public observation retained separately."
+    }
   },
   "content": {
     "questions": 605,
@@ -358,14 +376,14 @@
       "schema_checks": 10,
       "browser_observations": 6,
       "product_patch": {
-        "recorded_at": "2026-12-11T06:45:02.005085+01:00",
-        "owner": "state_and_ci",
+        "recorded_at": "2026-12-11T07:33:49.046381+01:00",
+        "owner": "state_and_ci completed implementation; root completed integration/release",
         "branch": "fix/diary-evidence-20261211",
         "head_reported": "42c9ffa0fcbf14a6c14cc8c233ee8157a9c85d87",
-        "status": "NATIVE_COMPLETION_DEPOSIT_PASS_FINAL_HEAD_CI_AND_REVIEW_IN_PROGRESS",
+        "status": "PUBLISHED_VERIFIED_NATIVE_PINNED_RELEASE",
         "root_diff_read": true,
         "change": "Recorded-help wording, unknown help flags, missing/invalid dates handled per entry; server and recommendation algorithm unchanged.",
-        "integration": "NOT_RUN",
+        "integration": "MERGED",
         "pr": 416,
         "runtime": "2b0a5b1a2693d60846174d8c99eb2f65fa01a7be5aa3ac9bc49248ce4a491462",
         "runtime_files": 536,
@@ -408,8 +426,46 @@
             "expected_failed": 2
           },
           "candidate_passed": 5,
-          "patch_sha256": "f8f2c067328c6ef61fc3c7c9b51d4528364aa832b2cac51a2fb297bb28764cee"
-        }
+          "patch_sha256": "f8f2c067328c6ef61fc3c7c9b51d4528364aa832b2cac51a2fb297bb28764cee",
+          "originals_archive": "resume-20261211/domain-copy-followup-originals.json",
+          "current_owner": "Unassigned successor; reconcile current ownership before adoption; source README assignment is historical"
+        },
+        "integration_sha": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+        "merged_at": "2026-12-11T07:04:55+01:00",
+        "final_head_ci_status": "SUCCESS_26_CHECKS_PLUS_CODERABBIT_SKIPPED",
+        "final_ci_receipt": "release-416/pr416-final-ci-receipt.json",
+        "merge_receipt": "release-416/merge-receipt.json",
+        "staging_deployment": "dpl_3RpeH6bMJ6s5CYXkGMsdkYa9nzRS",
+        "staging_source_sha": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+        "promoted": true,
+        "public_observed_at": "2026-12-11T07:10:38.605947+01:00",
+        "public_http_checks": 8,
+        "release_receipt": "release-416/release-receipt.json",
+        "native_https_run": 48726346226,
+        "native_https_status": "SUCCESS",
+        "native_https_profiles": 5,
+        "native_https_mode": "release",
+        "native_https_verification": "PINNED_RELEASE",
+        "native_https_candidateBoundaryVerified": true,
+        "native_https_private_boundary_responses_403": 30,
+        "native_https_receipt": "release-416/publication/https-release-attempt1/receipt.json",
+        "postmerge_push_ci": "SUCCESS",
+        "postmerge_push_runs": [
+          48725501918,
+          48725501887
+        ],
+        "postmerge_push_manifest": "release-416/publication-addendum/manifest.json"
+      },
+      "separate_pedagogical_contribution": {
+        "recorded_at": "2026-12-11T06:51:16.212112+01:00",
+        "source_event_at": "2026-12-11T06:30:00+01:00",
+        "source": "resume-20261211/latest-contributions-receipt.json",
+        "status": "DATED_SOURCE_STATEMENT_NOT_RUNTIME_EVIDENCE",
+        "claimed_oracle_cases": "12/12",
+        "independent_executable_receipt": "NOT_LINKED_IN_PAGE",
+        "proposal": "Separate pedagogical signature from item ID; preserve event and version",
+        "runtime_change": false,
+        "adoption": false
       }
     },
     "notebook_audit": {
@@ -453,6 +509,13 @@
         "queries_sent": 0,
         "reason": "Connected Browser requires the originating browser context; no session was established."
       }
+    },
+    "book_resume_owner_observation": {
+      "recorded_at": "2026-12-11T07:08:04.429025+01:00",
+      "receipt": "resume-20261211/and219-readonly-availability.json",
+      "native_owner": "NOT_OBSERVED",
+      "native_status": "NOT_OBSERVED",
+      "reason": "Verified native authenticated helper locator and prior GET form unavailable in reviewer context; no API denial or service outage inferred"
     }
   },
   "book_visual_review": {
@@ -471,29 +534,47 @@
     "receipt": "book/evidence.json"
   },
   "state_space": {
-    "recorded_at": "2026-12-11T06:45:02.005085+01:00",
+    "recorded_at": "2026-12-11T07:33:49.046381+01:00",
     "map_page": "https://chatgpt.com/space/page_fd335b009744819183a6b600bcdde880",
     "convergence_page": "https://chatgpt.com/space/page_d508e072e97c8191adc5e8ce4573dd8a",
     "strategic_plan": "V4 sole strategic plan; Git operational document is an execution annex",
     "coordination": "Guarded current-state and ownership updates applied; detailed private book links withheld after automatic approval review. Hash-only C3 summary saved in shared Page.",
     "automation_id": "Automation_079c5a0f91c08191a68bdd37eb92b505",
-    "automation_updated_at": "2026-12-11T06:42:05.693802+01:00",
+    "automation_updated_at": "2026-12-11T06:29:43.016950+00:00",
     "cadence": "Hourly existing schedule at minute45 Europe/Rome",
-    "next_scheduled_at_update": "2026-12-11T06:45:00+01:00",
+    "next_scheduled_at_update": "2026-12-11T07:45:00+01:00",
     "one_time_report_id": "Automation_eb7a20d5efa081919e328b1ebe15e6f1",
     "one_time_report_at": "2026-12-11T10:00:00+01:00",
     "one_time_report_reason": "Previous explicit user request, no duplicate active report existed",
     "liveness_limit": "Scheduled time is not proof of continuous activity or future completion.",
     "one_time_report_saved_at": "2026-12-11T05:35:46.540633+01:00",
-    "automation_receipt": "resume-20261211/automation-update-0642.json",
-    "map_sequence": 23,
-    "convergence_sequence": 75,
+    "automation_receipt": "resume-20261211/automation-update-final.json",
+    "map_sequence": 25,
+    "convergence_sequence": 78,
     "page_status_recorded_at": "2026-12-11T06:42:00+01:00",
     "page_receipt_note": "Only selected current state/owner blocks updated; older blocks keep their observations.",
-    "page_receipt": "resume-20261211/state-space-update-0642.json"
+    "page_receipt": "resume-20261211/state-space-update-final.json",
+    "page_status_recorded_at_utc": "2026-12-11 06:28:41 UTC",
+    "latest_observed_run": {
+      "id": "ba7b7eb1-8c1c-8327-99a2-371aaa57c55e",
+      "recorded_status": "completed",
+      "scheduled_for": "2026-12-11T05:45:00Z",
+      "started_at": "2026-12-11T05:49:31.951640Z",
+      "completed_at": "2026-12-11T06:00:52.158770Z",
+      "chat_ref": {
+        "type": "chatgpt",
+        "id": "6b1b2b0f-2b04-83eb-840c-6da24422d787"
+      }
+    }
   },
   "human_acceptance": "NOT_RUN",
-  "new_documentation_integration": "#415 already merged; this successor is being prepared on docs/cric-release-checkpoint-20261211-0430.",
+  "new_documentation_integration": {
+    "pr": 422,
+    "url": "https://github.com/AndreaMarro/ardesia/pull/422",
+    "status": "FINAL_EVIDENCE_PREPARED_PENDING_ORDINARY_PR_CI",
+    "preparation_base_merge": "620293960dd266467ccd5cddc239a5359e5f9e73",
+    "scope": "Successor memory to merged415, includes completed416/423. Resolve final head, merge and disposition from the PR and dated Page/issue handoff; no self-referential future commit asserted."
+  },
   "new_marketing_messages_sent": false,
   "marketing": {
     "observed_at": "2026-12-11T00:27:52+01:00",
@@ -524,21 +605,21 @@
     }
   },
   "documentation_checks": {
-    "status": "PASS_LOCAL_SCHEMA_BUILD_GENERATED_AND33UNIT_TESTS",
-    "observed_at": "2026-12-11T05:50:43.978690+01:00",
+    "status": "PASS_LOCAL_SCHEMA_BUILD_GENERATED_33UNIT_AND_LINKS",
+    "observed_at": "2026-12-11T07:34:53.251162+01:00",
     "nodes": 251,
     "edges": 926,
     "memory_tests": 33,
     "links_summary": {
-      "destinations": 1261,
-      "verified": 849,
+      "destinations": 1325,
+      "verified": 900,
       "known_errors": 0,
-      "unverified": 412,
+      "unverified": 425,
       "http_requests": 0,
-      "receipt": "memory-links.json"
+      "receipt": "resume-20261211/memory-links-final.json"
     },
-    "validation_receipt": "resume-20261211/memory-validation.json",
-    "latest_validation": "251nodes926edges,33tests,0knownlinkerrors; no HTTP requests"
+    "validation_receipt": "resume-20261211/memory-validation-final.json",
+    "scope": "Required documentation gates; no new product suite or scientific acceptance."
   },
   "exam_format": {
     "observed_at": "2026-12-11T00:27:00+01:00",
@@ -811,12 +892,12 @@
     }
   },
   "current_owners": {
-    "root": "Only writer memory and integrator/deployer;419/420/421 published; final416 release next",
-    "state_and_ci": "Only writer416, final head42c9 ordinaryCI observation; no merge/deploy",
-    "runtime_reconstruction": "Read-only postmerge421 observation and redacted receipt package; no reruns",
-    "history_and_directives": "Final head416 independent read-only review; cache build investigation complete",
-    "book_405_owner": "Unchanged #405/AND-219, candidate adoption and complete book",
-    "scheduled_presidio": "420 completed; next cycle selects unowned work from current Page ownership"
+    "root": "Only writer/integrator of memory422 until final disposition recorded in Pages; product416/423 releases completed",
+    "state_and_ci": "Assigned416/423 verification completed; no active product write",
+    "runtime_reconstruction": "All416 observation/acquisition processes finished; no pending release gate",
+    "history_and_directives": "One targeted final summary/evidence review of memory422, read-only",
+    "book_405_owner": "Previous405/AND-219 ownership retained; native current activity not observed. Reconcile before adoption.",
+    "scheduled_presidio": "Existing hourly schedule retained; delivered423. Select a single unowned successor after fresh Page/PR reads."
   },
   "legacy_access": {
     "recorded_at": "2026-12-11T05:39:08.479858+01:00",
@@ -846,7 +927,7 @@
       "run": 48711950924,
       "status": "FAILURE",
       "cause": "Release guard expected merge010fb, livehealth declares reviewed deployment194d; journey not entered",
-      "resolution": "Original failures retained; MIME fixed and published in421. Next416 deployment uses exact merge SHA and original release guard.",
+      "resolution": "Historical failure preserved. Current416 exact-merge release48726346226 passes all5 original profiles; see release-416/release-receipt.json.",
       "followup_run": {
         "id": 48715069569,
         "expected_commit": "194d0710532b583b89c3da008639741953efa427",
@@ -906,8 +987,30 @@
         "observed_before_path": "8bfb7fe9df12a187ac548dea64f90789030dcabf",
         "observed_after_path": null,
         "journey_started": false,
-        "next_action": "Publish416 from exact merge SHA, then original release verification; no weakening of guard"
+        "next_action": "Completed in successor416 exact-merge publication; historical421 failure remains unchanged."
+      },
+      "postmerge_local_corpus": {
+        "observed_at": "2026-12-11T06:48:31+01:00",
+        "officina": {
+          "run": 48721063688,
+          "status": "SUCCESS"
+        },
+        "corpus": {
+          "run": 48721063670,
+          "status": "SUCCESS"
+        },
+        "receipt": "release-421/postmerge-final-observation.json",
+        "https": "Separate preserved identity mismatch FAILURE"
       }
+    },
+    "current_release416": {
+      "recorded_at": "2026-12-11T07:33:49.046381+01:00",
+      "status": "PUBLISHED_VERIFIED_NATIVE_PINNED_RELEASE",
+      "source": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+      "deployment": "dpl_3RpeH6bMJ6s5CYXkGMsdkYa9nzRS",
+      "receipt": "release-416/release-receipt.json",
+      "hosted_authorized_curriculum": "NOT_RUN",
+      "new_live_database_readback": false
     }
   },
   "repository_visibility": {
@@ -919,7 +1022,7 @@
     "new_dossier_412": "Reduced current tree to patches/recipe/hashes/scoped evidence; earlier public full source commit remains reachable",
     "visibility_or_history_mutations": "NONE"
   },
-  "last_updated_at": "2026-12-11T06:45:02.005085+01:00",
+  "last_updated_at": "2026-12-11T07:33:49.046381+01:00",
   "reconstruction": {
     "recorded_at": "2026-12-11T05:39:08.479858+01:00",
     "inputs": [
@@ -928,14 +1031,21 @@
       "Retained previous workspace and Mac operational receipts",
       "Current Git, State Space, deployments and native observations"
     ],
-    "full_chat_transcript_access": "UNAVAILABLE; no claim of a complete transcript read",
+    "full_chat_transcript_access": "UNAVAILABLE; reconstruction uses actual recovered attachments, retained workspaces, primary receipts and current state, not a claim of full transcript access.",
     "takeover_comment": "https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7609753582",
     "interrupted_work": [
       "public diary demo packaging and tests",
       "native TeX/PDF composition of existing C3 proposal",
       "uncommitted checkpoint evidence"
     ],
-    "artifact_reuse": "No repeated provider inference; reused existing original dossiers and sources."
+    "artifact_reuse": "No repeated provider inference; reused existing original dossiers and sources.",
+    "completed_interrupted_deliverables": [
+      "Public diary demo419 packaged, integrated and published",
+      "NativeC3.12 TeX/PDF candidate completed privately",
+      "Personal diary416 integrated and published with original native release gate",
+      "Source orientation423 integrated and published",
+      "Previously uncommitted checkpoint evidence acquired into422"
+    ]
   },
   "book_c3_completion": {
     "recorded_at": "2026-12-11T05:39:08.479858+01:00",
@@ -960,34 +1070,37 @@
   },
   "open_gates": [
     {
-      "owner": "state_and_ci/root",
-      "task": "Observe final42c9 ordinaryCI and independent review, then ordinary416 merge, exact-merge deployment and native HTTPS release gate"
+      "owner": "next diary copy owner",
+      "task": "Reconcile actual merge and ownership, then adopt the separate two-string server candidate with ordinary per-head gates; no autonomy claims from unregistered help."
     },
     {
       "owner": "book405",
-      "task": "Adopt scoped C3/source-link candidates on current book source, retaining chosen cover and aligning web/PDF"
+      "task": "Reconcile owner/current source, then adopt scoped C3/source-link candidates preserving chosen cover and aligning web/PDF; no retarget of divergent412 history."
     },
     {
       "owner": "next authorized notebook reviewer",
-      "task": "Resume from originating Browser context with access; verify actual inventory/reader permissions and18responses. Prior attempt blocked, no inferred execution"
+      "task": "Resume from connected originating Browser context; verify inventory/reader access and18real responses. Prior attempt blocked with zero execution."
     },
     {
       "owner": "next cache-write build owner",
-      "task": "Launcher/cache investigation complete. Acquire pinned compatible source/dependency closure; isolated targeted build/typecheck, versioned packaging, new runner/spool before native adoption"
-    },
-    {
-      "owner": "next diary copy owner",
-      "task": "Review separate two-string domain copy candidate; not part of416; no autonomy claims from unregistered help"
+      "task": "Acquire pinned compatible source/dependency closure; isolated targeted build/typecheck, versioned packaging, new runner/spool before native adoption."
     },
     {
       "owner": "Andrea",
-      "task": "Dates and availability when set; human editorial/scientific acceptance distinct"
+      "task": "Dates and availability when set; human editorial/scientific acceptance distinct from tests and publication."
     }
   ],
   "memory_review": {
     "recorded_at": "2026-12-11T06:45:02.005085+01:00",
     "receipt": "resume-20261211/independent-review.json",
     "correction": "resume-20261211/sparse-checkout-link-correction.json",
-    "limits": "Original review is a fixed prior snapshot. Its three absent-worktree links exist in Git and false missing-link finding is withdrawn. Later releases and entrypoint updates require their own evidence."
+    "limits": "Original review is a fixed prior snapshot. Its three absent-worktree links exist in Git and false missing-link finding is withdrawn. Later releases and entrypoint updates require their own evidence.",
+    "latest_current_summary_review": {
+      "recorded_at": "2026-12-11T07:38:08.218598+01:00",
+      "receipt": "resume-20261211/targeted-final-review.json",
+      "status": "NO_REMAINING_BLOCKING_FINDINGS",
+      "input_scope": "Twelve pinned inputs from07:33:49; writer later clarification and validation distinguished",
+      "writer_clarification": "resume-20261211/final-review-clarification.json"
+    }
   }
 }

@@ -1,0 +1,605 @@
+{
+  "schema": "cric.release416-native-artifacts/v1",
+  "acquisitionStartedAt": "2026-12-11T07:14:11.094268+01:00",
+  "acquisitionFinishedAt": "2026-12-11T07:14:20.898251+01:00",
+  "run": {
+    "id": 48726346226,
+    "run_attempt": 1,
+    "head_sha": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/48726346226",
+    "created_at": "2026-12-11T06:11:23Z",
+    "updated_at": "2026-12-11T06:13:24Z",
+    "workflow_id": 428351104
+  },
+  "sourceSHA": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+  "attempt": 1,
+  "summary": {
+    "profiles": 5,
+    "allProfileStatusPASS": true,
+    "allModeRelease": true,
+    "allExpectedCommitMatches": true,
+    "allTestCommitMatches": true,
+    "allReleaseMatches": true,
+    "allCandidateBoundaryVerified": true,
+    "boundaryResponses": 30,
+    "boundary403Responses": 30,
+    "allAccessBoundaryPASS": true,
+    "allArchiveDigestsMatch": true
+  },
+  "artifacts": [
+    {
+      "artifactId": 16491644589,
+      "artifactName": "https-macos-15-webkit",
+      "originalZIP": "https-macos-15-webkit.zip",
+      "bytes": 297053,
+      "sha256": "84d292f67f6b1a460f964cd9fea083476e7569a3e6c1249913551185f09242a3",
+      "providerDigest": "sha256:84d292f67f6b1a460f964cd9fea083476e7569a3e6c1249913551185f09242a3",
+      "providerDigestMatches": true,
+      "jsonMember": "darwin-webkit-1440-public-access.json",
+      "originalJSON": "darwin-webkit-1440-public-access.json",
+      "jsonSHA256": "b10b627397cd620a78b351c25fc4f871e8cd179af25d83ee7eb66591815bf39d",
+      "zipMemberCount": 4
+    },
+    {
+      "artifactId": 16493045704,
+      "artifactName": "https-ubuntu-24.04-chromium",
+      "originalZIP": "https-ubuntu-24.04-chromium.zip",
+      "bytes": 176447,
+      "sha256": "747080cafdc298545f5e44b87c38d9a7659665c64e6bf865e7d17ea651744184",
+      "providerDigest": "sha256:747080cafdc298545f5e44b87c38d9a7659665c64e6bf865e7d17ea651744184",
+      "providerDigestMatches": true,
+      "jsonMember": "linux-chromium-1440-public-access.json",
+      "originalJSON": "linux-chromium-1440-public-access.json",
+      "jsonSHA256": "c4149de5e4aa2890a937bdc17653bc033ab001d2ef49824ba2d80c17d6dd2113",
+      "zipMemberCount": 4
+    },
+    {
+      "artifactId": 16492449282,
+      "artifactName": "https-ubuntu-24.04-firefox",
+      "originalZIP": "https-ubuntu-24.04-firefox.zip",
+      "bytes": 308113,
+      "sha256": "900a81bfcd9532463dc963fc52c581e74b18f5c0ba2aa5c3738e5dbd2b42993b",
+      "providerDigest": "sha256:900a81bfcd9532463dc963fc52c581e74b18f5c0ba2aa5c3738e5dbd2b42993b",
+      "providerDigestMatches": true,
+      "jsonMember": "linux-firefox-1440-public-access.json",
+      "originalJSON": "linux-firefox-1440-public-access.json",
+      "jsonSHA256": "71b5cc819768f1074a883d87953258249dbd7cb9450b3ebb49eb795e7a862379",
+      "zipMemberCount": 4
+    },
+    {
+      "artifactId": 16492303402,
+      "artifactName": "https-windows-2025-edge",
+      "originalZIP": "https-windows-2025-edge.zip",
+      "bytes": 224556,
+      "sha256": "2d3e3442f58eba787c4e97761f2b5644fe5fbf5d54933d6f0cb813491322d5c8",
+      "providerDigest": "sha256:2d3e3442f58eba787c4e97761f2b5644fe5fbf5d54933d6f0cb813491322d5c8",
+      "providerDigestMatches": true,
+      "jsonMember": "win32-edge-1440-public-access.json",
+      "originalJSON": "win32-edge-1440-public-access.json",
+      "jsonSHA256": "8a219e29930249fec4aebe6c158849bb1dd3ce9f01f0a94636ec76692c37fa70",
+      "zipMemberCount": 4
+    },
+    {
+      "artifactId": 16491294207,
+      "artifactName": "https-windows-2025-firefox",
+      "originalZIP": "https-windows-2025-firefox.zip",
+      "bytes": 214413,
+      "sha256": "010b7afc2fbe36ed794887314bee99be671cfa4e204a69c62a2fdac9d927e223",
+      "providerDigest": "sha256:010b7afc2fbe36ed794887314bee99be671cfa4e204a69c62a2fdac9d927e223",
+      "providerDigestMatches": true,
+      "jsonMember": "win32-firefox-1440-public-access.json",
+      "originalJSON": "win32-firefox-1440-public-access.json",
+      "jsonSHA256": "fe3a1fd0cdaabe42b7cbf327f37dbc0825311f6e1ad269d43999cd40880a63e2",
+      "zipMemberCount": 4
+    }
+  ],
+  "profiles": [
+    {
+      "profile": "darwin-webkit-1440-public-access",
+      "url": "https://quaderni-ardesia-cric.vercel.app",
+      "status": "PASS",
+      "stage": "complete",
+      "startedAt": "2026-12-11T06:12:32.633Z",
+      "trigger": "workflow_dispatch",
+      "mode": "release",
+      "expectedCommit": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+      "testCommit": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+      "testSourcesSha256": {
+        "browser-pubblicazione.mjs": "092e3b8d49a8b9152643b049c856888460b29fce655a732974dc2a801a3c949a",
+        "https-release-contract.mjs": "5376d45f290cc793ae517b27e4d0b41e95a56d6592ff38cd0310c8b1c426eced",
+        "public-access-journey.mjs": "d27bf433df9e920393d1c709452adf4176f94ee148acc07c5d5e8bb33e03c9a7"
+      },
+      "observedCommits": {
+        "first": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+        "beforePath": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+        "afterPath": "bbcac2884df669871c2f19eaed1df1f004d672d0"
+      },
+      "verification": "PINNED_RELEASE",
+      "release": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+      "boundaryPolicy": {
+        "enforceBoundary": true,
+        "observationOnly": false,
+        "scope": "PUBLIC_ACCESS_BOUNDARY"
+      },
+      "candidateBoundaryVerified": true,
+      "pageErrors": [],
+      "recordedAt": "2026-12-11T06:12:46.953Z",
+      "publicContract": {
+        "checks": [
+          "Public cover and index are available; complete-file responses are recorded separately",
+          "Account entry reaches the actual email/password form; no credentials are submitted",
+          "All six public sample exercises open without following provider links",
+          "The public worked sample gives feedback without creating an account",
+          "A synthetic demo retains identity but cannot start complete-course practice"
+        ],
+        "boundaries": [
+          {
+            "actor": "guest",
+            "path": "/manuale/fisica-per-medicina.pdf",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "guest",
+            "path": "/manuale/C1.json",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "guest",
+            "path": "/manuale/C6.json",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "synthetic_demo",
+            "path": "/manuale/fisica-per-medicina.pdf",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "synthetic_demo",
+            "path": "/manuale/C1.json",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "synthetic_demo",
+            "path": "/manuale/C6.json",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          }
+        ],
+        "accessBoundary": "PASS",
+        "enforced": true,
+        "syntheticDemo": true,
+        "authorizedCurriculum": "NOT_RUN_ON_HOSTED",
+        "credentialsSubmitted": false,
+        "providerPagesOpened": false
+      },
+      "originalJSON": "darwin-webkit-1440-public-access.json",
+      "originalJSONSHA256": "b10b627397cd620a78b351c25fc4f871e8cd179af25d83ee7eb66591815bf39d"
+    },
+    {
+      "profile": "linux-chromium-1440-public-access",
+      "url": "https://quaderni-ardesia-cric.vercel.app",
+      "status": "PASS",
+      "stage": "complete",
+      "startedAt": "2026-12-11T06:12:43.235Z",
+      "trigger": "workflow_dispatch",
+      "mode": "release",
+      "expectedCommit": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+      "testCommit": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+      "testSourcesSha256": {
+        "browser-pubblicazione.mjs": "092e3b8d49a8b9152643b049c856888460b29fce655a732974dc2a801a3c949a",
+        "https-release-contract.mjs": "5376d45f290cc793ae517b27e4d0b41e95a56d6592ff38cd0310c8b1c426eced",
+        "public-access-journey.mjs": "d27bf433df9e920393d1c709452adf4176f94ee148acc07c5d5e8bb33e03c9a7"
+      },
+      "observedCommits": {
+        "first": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+        "beforePath": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+        "afterPath": "bbcac2884df669871c2f19eaed1df1f004d672d0"
+      },
+      "verification": "PINNED_RELEASE",
+      "release": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+      "boundaryPolicy": {
+        "enforceBoundary": true,
+        "observationOnly": false,
+        "scope": "PUBLIC_ACCESS_BOUNDARY"
+      },
+      "candidateBoundaryVerified": true,
+      "pageErrors": [],
+      "recordedAt": "2026-12-11T06:12:56.712Z",
+      "publicContract": {
+        "checks": [
+          "Public cover and index are available; complete-file responses are recorded separately",
+          "Account entry reaches the actual email/password form; no credentials are submitted",
+          "All six public sample exercises open without following provider links",
+          "The public worked sample gives feedback without creating an account",
+          "A synthetic demo retains identity but cannot start complete-course practice"
+        ],
+        "boundaries": [
+          {
+            "actor": "guest",
+            "path": "/manuale/fisica-per-medicina.pdf",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "guest",
+            "path": "/manuale/C1.json",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "guest",
+            "path": "/manuale/C6.json",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "synthetic_demo",
+            "path": "/manuale/fisica-per-medicina.pdf",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "synthetic_demo",
+            "path": "/manuale/C1.json",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "synthetic_demo",
+            "path": "/manuale/C6.json",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          }
+        ],
+        "accessBoundary": "PASS",
+        "enforced": true,
+        "syntheticDemo": true,
+        "authorizedCurriculum": "NOT_RUN_ON_HOSTED",
+        "credentialsSubmitted": false,
+        "providerPagesOpened": false
+      },
+      "originalJSON": "linux-chromium-1440-public-access.json",
+      "originalJSONSHA256": "c4149de5e4aa2890a937bdc17653bc033ab001d2ef49824ba2d80c17d6dd2113"
+    },
+    {
+      "profile": "linux-firefox-1440-public-access",
+      "url": "https://quaderni-ardesia-cric.vercel.app",
+      "status": "PASS",
+      "stage": "complete",
+      "startedAt": "2026-12-11T06:12:47.825Z",
+      "trigger": "workflow_dispatch",
+      "mode": "release",
+      "expectedCommit": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+      "testCommit": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+      "testSourcesSha256": {
+        "browser-pubblicazione.mjs": "092e3b8d49a8b9152643b049c856888460b29fce655a732974dc2a801a3c949a",
+        "https-release-contract.mjs": "5376d45f290cc793ae517b27e4d0b41e95a56d6592ff38cd0310c8b1c426eced",
+        "public-access-journey.mjs": "d27bf433df9e920393d1c709452adf4176f94ee148acc07c5d5e8bb33e03c9a7"
+      },
+      "observedCommits": {
+        "first": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+        "beforePath": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+        "afterPath": "bbcac2884df669871c2f19eaed1df1f004d672d0"
+      },
+      "verification": "PINNED_RELEASE",
+      "release": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+      "boundaryPolicy": {
+        "enforceBoundary": true,
+        "observationOnly": false,
+        "scope": "PUBLIC_ACCESS_BOUNDARY"
+      },
+      "candidateBoundaryVerified": true,
+      "pageErrors": [],
+      "recordedAt": "2026-12-11T06:12:56.797Z",
+      "publicContract": {
+        "checks": [
+          "Public cover and index are available; complete-file responses are recorded separately",
+          "Account entry reaches the actual email/password form; no credentials are submitted",
+          "All six public sample exercises open without following provider links",
+          "The public worked sample gives feedback without creating an account",
+          "A synthetic demo retains identity but cannot start complete-course practice"
+        ],
+        "boundaries": [
+          {
+            "actor": "guest",
+            "path": "/manuale/fisica-per-medicina.pdf",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "guest",
+            "path": "/manuale/C1.json",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "guest",
+            "path": "/manuale/C6.json",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "synthetic_demo",
+            "path": "/manuale/fisica-per-medicina.pdf",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "synthetic_demo",
+            "path": "/manuale/C1.json",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "synthetic_demo",
+            "path": "/manuale/C6.json",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          }
+        ],
+        "accessBoundary": "PASS",
+        "enforced": true,
+        "syntheticDemo": true,
+        "authorizedCurriculum": "NOT_RUN_ON_HOSTED",
+        "credentialsSubmitted": false,
+        "providerPagesOpened": false
+      },
+      "originalJSON": "linux-firefox-1440-public-access.json",
+      "originalJSONSHA256": "71b5cc819768f1074a883d87953258249dbd7cb9450b3ebb49eb795e7a862379"
+    },
+    {
+      "profile": "win32-edge-1440-public-access",
+      "url": "https://quaderni-ardesia-cric.vercel.app",
+      "status": "PASS",
+      "stage": "complete",
+      "startedAt": "2026-12-11T06:13:07.156Z",
+      "trigger": "workflow_dispatch",
+      "mode": "release",
+      "expectedCommit": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+      "testCommit": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+      "testSourcesSha256": {
+        "browser-pubblicazione.mjs": "092e3b8d49a8b9152643b049c856888460b29fce655a732974dc2a801a3c949a",
+        "https-release-contract.mjs": "5376d45f290cc793ae517b27e4d0b41e95a56d6592ff38cd0310c8b1c426eced",
+        "public-access-journey.mjs": "d27bf433df9e920393d1c709452adf4176f94ee148acc07c5d5e8bb33e03c9a7"
+      },
+      "observedCommits": {
+        "first": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+        "beforePath": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+        "afterPath": "bbcac2884df669871c2f19eaed1df1f004d672d0"
+      },
+      "verification": "PINNED_RELEASE",
+      "release": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+      "boundaryPolicy": {
+        "enforceBoundary": true,
+        "observationOnly": false,
+        "scope": "PUBLIC_ACCESS_BOUNDARY"
+      },
+      "candidateBoundaryVerified": true,
+      "pageErrors": [],
+      "recordedAt": "2026-12-11T06:13:19.933Z",
+      "publicContract": {
+        "checks": [
+          "Public cover and index are available; complete-file responses are recorded separately",
+          "Account entry reaches the actual email/password form; no credentials are submitted",
+          "All six public sample exercises open without following provider links",
+          "The public worked sample gives feedback without creating an account",
+          "A synthetic demo retains identity but cannot start complete-course practice"
+        ],
+        "boundaries": [
+          {
+            "actor": "guest",
+            "path": "/manuale/fisica-per-medicina.pdf",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "guest",
+            "path": "/manuale/C1.json",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "guest",
+            "path": "/manuale/C6.json",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "synthetic_demo",
+            "path": "/manuale/fisica-per-medicina.pdf",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "synthetic_demo",
+            "path": "/manuale/C1.json",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "synthetic_demo",
+            "path": "/manuale/C6.json",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          }
+        ],
+        "accessBoundary": "PASS",
+        "enforced": true,
+        "syntheticDemo": true,
+        "authorizedCurriculum": "NOT_RUN_ON_HOSTED",
+        "credentialsSubmitted": false,
+        "providerPagesOpened": false
+      },
+      "originalJSON": "win32-edge-1440-public-access.json",
+      "originalJSONSHA256": "8a219e29930249fec4aebe6c158849bb1dd3ce9f01f0a94636ec76692c37fa70"
+    },
+    {
+      "profile": "win32-firefox-1440-public-access",
+      "url": "https://quaderni-ardesia-cric.vercel.app",
+      "status": "PASS",
+      "stage": "complete",
+      "startedAt": "2026-12-11T06:11:52.998Z",
+      "trigger": "workflow_dispatch",
+      "mode": "release",
+      "expectedCommit": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+      "testCommit": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+      "testSourcesSha256": {
+        "browser-pubblicazione.mjs": "092e3b8d49a8b9152643b049c856888460b29fce655a732974dc2a801a3c949a",
+        "https-release-contract.mjs": "5376d45f290cc793ae517b27e4d0b41e95a56d6592ff38cd0310c8b1c426eced",
+        "public-access-journey.mjs": "d27bf433df9e920393d1c709452adf4176f94ee148acc07c5d5e8bb33e03c9a7"
+      },
+      "observedCommits": {
+        "first": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+        "beforePath": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+        "afterPath": "bbcac2884df669871c2f19eaed1df1f004d672d0"
+      },
+      "verification": "PINNED_RELEASE",
+      "release": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+      "boundaryPolicy": {
+        "enforceBoundary": true,
+        "observationOnly": false,
+        "scope": "PUBLIC_ACCESS_BOUNDARY"
+      },
+      "candidateBoundaryVerified": true,
+      "pageErrors": [],
+      "recordedAt": "2026-12-11T06:12:04.648Z",
+      "publicContract": {
+        "checks": [
+          "Public cover and index are available; complete-file responses are recorded separately",
+          "Account entry reaches the actual email/password form; no credentials are submitted",
+          "All six public sample exercises open without following provider links",
+          "The public worked sample gives feedback without creating an account",
+          "A synthetic demo retains identity but cannot start complete-course practice"
+        ],
+        "boundaries": [
+          {
+            "actor": "guest",
+            "path": "/manuale/fisica-per-medicina.pdf",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "guest",
+            "path": "/manuale/C1.json",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "guest",
+            "path": "/manuale/C6.json",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "synthetic_demo",
+            "path": "/manuale/fisica-per-medicina.pdf",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "synthetic_demo",
+            "path": "/manuale/C1.json",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "synthetic_demo",
+            "path": "/manuale/C6.json",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          }
+        ],
+        "accessBoundary": "PASS",
+        "enforced": true,
+        "syntheticDemo": true,
+        "authorizedCurriculum": "NOT_RUN_ON_HOSTED",
+        "credentialsSubmitted": false,
+        "providerPagesOpened": false
+      },
+      "originalJSON": "win32-firefox-1440-public-access.json",
+      "originalJSONSHA256": "fe3a1fd0cdaabe42b7cbf327f37dbc0825311f6e1ad269d43999cd40880a63e2"
+    }
+  ],
+  "observerActions": {
+    "readOnlyGitHubRequests": true,
+    "workflowDispatches": 0,
+    "reruns": 0,
+    "applicationRequests": 0,
+    "providerMutations": 0,
+    "databaseReads": 0,
+    "databaseWrites": 0
+  },
+  "limits": [
+    "The existing workflow itself exercises its authorized synthetic demo through the application; this collector only downloads resulting artifacts.",
+    "Old421 attempts and failures remain separate and unchanged.",
+    "No scientific or human approval is inferred from native public-access test success."
+  ]
+}

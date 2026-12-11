@@ -1,6 +1,18 @@
 # Ripresa CRIC · 11 dicembre 2026
 
-## Ripresa corrente — 2026-12-11T06:45:02.005085+01:00
+## Ripresa corrente — 2026-12-11T07:33:49.046381+01:00
+
+Leggere [checkpoint](../cric-memory/evidence/convergenza-20261211/checkpoint.json), [Convergenza](https://chatgpt.com/space/page_d508e072e97c8191adc5e8ce4573dd8a), principio e Piano V4, poi head e ricevute successive. #416 è pubblicata dal merge bbcac288: HTTPS release e CI push concluse con successo. La home #423 è pubblica dal merge 4e1102b2, con 35 controlli HTTP e prova Tab/Enter a 320/1440 px. Non riaprire i rilasci conclusi, rigenerare rapporti AND-289/290 o ripetere l’addendum fonti r2. Verificare la disposizione della memoria nella PR #422 corrente.
+
+1. **Precisione delle motivazioni del diario.** Primo passo: riconciliare merge e proprietà, poi leggere i [dieci originali della candidata separata](../cric-memory/evidence/convergenza-20261211/resume-20261211/domain-copy-followup-originals.json). Patch f8f2c067: due frasi e due contratti; baseline 3 PASS/2 FAIL attesi, candidata 5 PASS, nessuna adozione in #416. Accettazione: motivazioni coerenti con gli aiuti registrati, comportamento invariato e gate pertinenti alla nuova head. Valutare il nuovo fingerprint prima delle raccolte: un runtime cambiato non eredita PASS H2b. weak_prerequisite deriva da trace; repeatedErrors non è una chiave reale.
+2. **Libro C3.12 e rimandi.** Primo passo: riconciliare in sola lettura titolare #405/AND-219 e sorgenti correnti. Dipendenza: candidata privata completata e dossier #412, senza retarget della sua storia divergente. Accettazione: inserimento circoscritto, copertina scelta conservata, web/PDF coerenti, paginazione e link verificati, gate editoriali espliciti. L’assenza del locator nel contesto del revisore non prova inattività del titolare.
+3. **Notebook da lettore autorizzato.** Primo passo: contesto Browser originario connesso, inventario/accesso dei sei notebook, poi 18 domande con fonti. Dipendenza: accesso reale, non i sei ID storici. Accettazione: risposte osservate, citazioni pertinenti, limiti e secondo lettore documentati. Il tentativo delle 06:18 ha zero sessioni/domande/import; non ripeterlo nell’identico ambiente privo del contesto.
+4. **Cache-write, build supportato.** La [ricognizione è conclusa](../cric-memory/evidence/convergenza-20261211/native-cache-write/offline-candidate-20261211/runtime-build-readiness.json). Primo passo: sorgenti e dipendenze coerenti con il pin, poi build isolato minimo shared → adapter-utils → codex-local. Accettazione: typecheck/build normali, pacchetto versionato e nuovo runner/spool prima dell’adozione. Nessuna hotpatch dist o riscrittura del ledger; riconciliare dipendenze installate e lock.
+5. **Fruibilità e continuità.** Il presidio mantiene la pianificazione esistente e sceglie un incremento libero dopo lettura delle Page; l’aggiornamento delle 10 è già programmato. Primo passo: esito #422 e ownership corrente. Accettazione: consegna collegata a un bisogno osservato, prove proporzionate, italiano riletto e ricevuta datata. Calendario corsi, disponibilità e accettazione editoriale restano decisioni distinte.
+
+Inizializzazione generale e migrazione automatica dei sei target non sono state eseguite. Conservare storia, errori e date. I tre riferimenti storici del 28 ottobre esistono nel tree Git anche se assenti dal checkout sparse.
+
+## Snapshot storico — 2026-12-11T06:45:02.005085+01:00
 
 Leggere il [checkpoint](../cric-memory/evidence/convergenza-20261211/checkpoint.json), la [Convergenza](https://chatgpt.com/space/page_d508e072e97c8191adc5e8ce4573dd8a), il principio e il Piano V4, poi head e ricevute successive. #419, #420 e #421 sono pubblicate. Non ripetere PDF, AND-289/290, addendum r2 o distribuzioni concluse.
 

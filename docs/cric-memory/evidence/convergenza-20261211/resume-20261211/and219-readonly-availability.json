@@ -1,0 +1,51 @@
+{
+  "schema": "cric.and219-native-readonly-availability/v1",
+  "recordedAt": "2026-12-11T06:04:57.928Z",
+  "reviewer": "/root/history_and_directives",
+  "requestedIssueIdentifier": "AND-219",
+  "status": "NOT_RUN_AUTHENTICATED_HELPER_LOCATOR_NOT_IMMEDIATELY_AVAILABLE",
+  "requestedRead": [
+    "assignment/owner",
+    "ticket status",
+    "last recorded activity"
+  ],
+  "availablePriorEvidence": {
+    "instance": "Existing local Paperclip instance default on127.0.0.1:3100, previously inspected through the runtime-build-readiness reconnaissance.",
+    "sourceReceipt": "work/cache-write-resume-20261211/runtime-build-readiness.json",
+    "sourceSHA256": "f886d49333c799bdbac1d36e6f721c64babbdaedbbc37b05e320fbeb3613e180",
+    "limitation": "Launcher and instance metadata do not identify a verified authenticated ticket-read helper or the already-used native GET invocation."
+  },
+  "helperAvailability": {
+    "verifiedHelperPath": null,
+    "verifiedNativeGetInvocation": null,
+    "checkedWithExistingRuntimeReviewer": true,
+    "response": "The runtime reviewer did not have an exact verified helper locator or previously used GET invocation in the current context.",
+    "secretSearchPerformed": false,
+    "newAccessFlowAttempted": false
+  },
+  "nativeObservation": {
+    "ticketReadPerformed": false,
+    "getRequestsSent": 0,
+    "owner": null,
+    "status": null,
+    "lastActivity": null,
+    "currentOwnershipEvidence": "NOT_OBSERVED",
+    "workActivityEvidence": "NOT_OBSERVED"
+  },
+  "scopeDecision": "The assigned task explicitly allows a concrete limit when the established authenticated access path is not immediately available. No wider credential, filesystem or API discovery was attempted.",
+  "distinction": "A historical association with AND-219 or the known #405 draft does not demonstrate a current assignment, active work or inactivity in the native ticket.",
+  "operations": {
+    "ticketMutations": 0,
+    "heartbeats": 0,
+    "providerCalls": 0,
+    "databaseQueries": 0,
+    "credentialReads": 0,
+    "externalMessages": 0,
+    "pageEdits": 0
+  },
+  "publicationAction": "NONE",
+  "limits": [
+    "This receipt records unavailable verified access instructions, not a failed API request, authorization denial, service outage or inactive owner.",
+    "Native ticket assignment/status/activity remain unknown to this review."
+  ]
+}

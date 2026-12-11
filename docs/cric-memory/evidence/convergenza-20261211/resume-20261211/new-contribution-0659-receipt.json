@@ -1,0 +1,94 @@
+{
+  "schema": "cric.convergenza-single-contribution-readonly/v1",
+  "recordedAt": "2026-12-11T06:10:39.659Z",
+  "reviewer": "/root/history_and_directives",
+  "status": "NEW_DATED_CONTRIBUTION_CAPTURED_WITH_SCOPE_LIMITS",
+  "page": {
+    "url": "https://chatgpt.com/space/page_d508e072e97c8191adc5e8ce4573dd8a",
+    "title": "Convergenza e incarichi",
+    "currentSequence": 77,
+    "projectionThroughSequence": 77,
+    "updatedAt": "2026-12-11T06:00:07.032240Z",
+    "blockCount": 110
+  },
+  "history": {
+    "requestedAfterSequence": 75,
+    "historyReturnedThroughSequence": 76,
+    "resyncRequired": true,
+    "reason": "checkpoint_compacted",
+    "exactEditActorAndSequenceAttribution": "NOT_VERIFIED"
+  },
+  "comparison": {
+    "baselineSequence": 75,
+    "currentSequence": 77,
+    "currentBlockCount": 110,
+    "nonRootChangedBlocks": 1,
+    "rootChangedBlocksExcluded": 3,
+    "removedBlocks": 0,
+    "titleChanged": false,
+    "method": "Compared current block IDs/hashes with the complete earlier sequence75 snapshot retained in this session. The three root-owned status/ownership blocks were excluded.",
+    "newContribution": {
+      "id": "3716219b-0247-47f3-88a0-d4c1293bf722",
+      "priorHash": "d0b64fef2235d38564b85a0adc733887fec240e61cf32a4e3390f33d57a873e5",
+      "currentHash": "08b85412192920dd291146819a4e5a1243e7697469053b903683a2ce608a3299",
+      "oldChars": 2637,
+      "newChars": 3689,
+      "pureAppend": true,
+      "commonPrefixChars": 2637,
+      "addedText": " **Delta 2026-12-11T06:59:23+01:00 · presidio AND-279:** [PR #423](https://github.com/AndreaMarro/ardesia/pull/423), head `bbf86119203acd0496905cddaa4e70385f2391b4`, base pubblica #420 `8f51c8ec`. Il percorso dalla home non conduceva direttamente alle alternative: tre riferimenti BCcampus osservati HTTP 403 in Chromium isolato. Un solo rimando descrittivo a `/materiali/#fonti`; 10 verifiche positive del percorso, tre alternative HTTP 200, tastiera/reflow 1440/390/320 px e senza JS; build 27 file, solo home modificata, otto esclusioni 404 sulla base e assenti nella candidata. [Ricevuta #367](https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7611620797); manifest `7df07f1af4715e0c8474683fa56297f7c4eba2b695ae9d16db247e2dd9d98e9c`. Candidata verificata localmente; CI tre SUCCESS, sette in corso, uno SKIPPED alle 06:59. Root unico integratore/deployer e writer della memoria; pubblicazione non eseguita. Nessuna inferenza, spesa, accesso NotebookLM o messaggio inviato. 403 non universale; prove non equivalgono a studio su persone.",
+      "removedText": ""
+    }
+  },
+  "contribution": {
+    "statedEventTime": "2026-12-11T06:59:23+01:00",
+    "statedProducer": "presidio AND-279",
+    "pullRequest": 423,
+    "pullRequestUrl": "https://github.com/AndreaMarro/ardesia/pull/423",
+    "statedHead": "bbf86119203acd0496905cddaa4e70385f2391b4",
+    "statedBase": "8f51c8ec / published420",
+    "statedChange": "One descriptive link from the home page to /materiali/#fonti; only the home page changed in a27-file build.",
+    "statedEvidence": {
+      "positiveLocalJourneyChecks": 10,
+      "alternativeDestinationsHTTP200": 3,
+      "widths": [
+        1440,
+        390,
+        320
+      ],
+      "keyboard": true,
+      "withoutJavaScript": true,
+      "baselineExclusions404": 8,
+      "excludedPathsAbsentInCandidate": true
+    },
+    "statedManifestSHA256": "7df07f1af4715e0c8474683fa56297f7c4eba2b695ae9d16db247e2dd9d98e9c",
+    "receiptLinkObserved": "https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7611620797",
+    "statedCIAt0659": {
+      "success": 3,
+      "inProgress": 7,
+      "skipped": 1
+    },
+    "statedPublication": "NOT_PERFORMED",
+    "statedOwnership": "root remains sole integrator/deployer and memory writer",
+    "verificationByThisReview": "The current Page text and its exact append relative to sequence75 were read. The PR, linked issue comment, manifest, local tests and currentCI were not opened or independently reverified in this task.",
+    "conclusionForClosure": "This is a newly reported candidate delivery, separate from completed releases. Its local/CI claims must not be presented as a verified new production release or human study."
+  },
+  "actions": {
+    "pageWrites": 0,
+    "githubWrites": 0,
+    "externalMessages": 0,
+    "testsRun": 0,
+    "runtimeRequests": 0,
+    "providerCalls": 0,
+    "notebookAccess": 0,
+    "newPlans": 0
+  },
+  "scientificApproval": false,
+  "humanApproval": "NOT_RUN",
+  "publicationAction": "NONE",
+  "limits": [
+    "The compacted history cannot attest the exact actor or event sequence76. The content comparison establishes one non-root pure append between retained75 and current77.",
+    "The three root-owned blocks changed while the Page was read; their already-coordinated updates were excluded.",
+    "The reportedBCcampus403 observations remain scoped, not universal availability claims.",
+    "No private file or NotebookLM URL/ID is retained. No related workstream or PR follow-up was opened."
+  ]
+}

@@ -1,0 +1,377 @@
+{
+  "schemaVersion": "1.0.0",
+  "kind": "INDEPENDENT_TARGETED_PR_REVIEW",
+  "authorAgent": "/root/state_and_ci",
+  "reviewedAtUTC": "2026-12-11T06:16:29Z",
+  "reviewedAtEuropeRome": "2026-12-11T07:16:29+01:00",
+  "status": "NO_BLOCKING_FINDINGS",
+  "repository": "AndreaMarro/ardesia",
+  "pullRequest": 423,
+  "url": "https://github.com/AndreaMarro/ardesia/pull/423",
+  "reviewedHead": "bbf86119203acd0496905cddaa4e70385f2391b4",
+  "reviewedBase": "8f51c8ec3e029f6947c2b43ec51c1e7bbc09da60",
+  "sourceComment": "https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7611620797",
+  "ownership": "Read-only review of the branch and memory. Root alone owns integration and deployment.",
+  "sourceFiles": [
+    {
+      "path": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/orientamento-fonti-20261211/README.md",
+      "gitBlob": "a6119243c99dbdac6399493324746bcc483178f5",
+      "sha256": "0774c1e4e7762b698bd83e111a1e16b19d2ba5fc679034605de56f090cf5cc54"
+    },
+    {
+      "path": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/orientamento-fonti-20261211/audit.cjs",
+      "gitBlob": "5bace6fb0fa52fb289c6b98fcdb85176cb4a290e",
+      "sha256": "6d341ed1ae6cadccd27222d80d14abb0c76ec98c1fc2e07a98b2aa36140d5000"
+    },
+    {
+      "path": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/orientamento-fonti-20261211/build.log",
+      "gitBlob": "7e94f5ae7727d8637bddda2fc5923444a80aa7af",
+      "sha256": "5dcebf217c85369b89cbaa716f23ddde09a805bf52bb239f075ac36984808543"
+    },
+    {
+      "path": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/orientamento-fonti-20261211/build.py",
+      "gitBlob": "c79b4ff0b34e4903a033d406b842f3680b199d35",
+      "sha256": "9e326344b77305a64b68a4854eae48c3658fe650078b8ed411f32518e99d093a"
+    },
+    {
+      "path": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/orientamento-fonti-20261211/first-attempt.txt",
+      "gitBlob": "99267d96ef6fe09c3fcb260ff42c5db0c51c9801",
+      "sha256": "30c98ee5d9d956c0da077c0128f78972c34c2149078cbe22199fd09a424c5237"
+    },
+    {
+      "path": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/orientamento-fonti-20261211/manifest.json",
+      "gitBlob": "56b8667e7eeff9b2e0b6bbb2a34f727f67b13df1",
+      "sha256": "7df07f1af4715e0c8474683fa56297f7c4eba2b695ae9d16db247e2dd9d98e9c"
+    },
+    {
+      "path": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/orientamento-fonti-20261211/overlay/index.html",
+      "gitBlob": "e4e63d9b45b8f1e24e4009665c2ecb933fed2c76",
+      "sha256": "4e4824b4348eb7745d7919c3e2c866bd8ff4d067cf6ec4fe5a1d335cb81ea3d1"
+    },
+    {
+      "path": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/orientamento-fonti-20261211/receipt.json",
+      "gitBlob": "c7955db08a6fbba224cbebe28d06f19606235e66",
+      "sha256": "4021e15ab85788ebb74937bbe0719cd8295c1fa43e5ff2e9d9ceddc9c9ffd34b"
+    },
+    {
+      "path": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/orientamento-fonti-20261211/report.json",
+      "gitBlob": "6893658354f02d289cbef91b72fe1b2538483767",
+      "sha256": "bafda3d9e8cbf5a843029f51cf0e2a4195f64e7bbffcfd6fc14ae0c7ca4424a5"
+    }
+  ],
+  "sourceVerification": {
+    "allNineAddedFilesReconstructedFromGitPatchAndMatchedGitBlob": true,
+    "allNineCandidateDossierFilesMatchedGitByteSHA256": true,
+    "baseManifest": {
+      "path": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/fonti-pubbliche-20261211/manifest.json",
+      "ref": "8f51c8ec3e029f6947c2b43ec51c1e7bbc09da60",
+      "gitBlob": "39cd6d91c2e2bfe443596ffccd874b0ac7b7ae6a",
+      "sha256": "1aefc0ff4c89bc2a9ac133934ded15a212ad9ccddfe1281579f2f7cec8745c58",
+      "actualGitContentMatchesLocal": true
+    },
+    "candidateManifest": {
+      "path": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/orientamento-fonti-20261211/manifest.json",
+      "sha256": "7df07f1af4715e0c8474683fa56297f7c4eba2b695ae9d16db247e2dd9d98e9c"
+    },
+    "producer": {
+      "path": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/orientamento-fonti-20261211/build.py",
+      "sha256": "9e326344b77305a64b68a4854eae48c3658fe650078b8ed411f32518e99d093a",
+      "mode": "Original producer read and reviewed; not rerun by this review.",
+      "dependency": "../fonti-pubbliche-20261211/build.py"
+    },
+    "publicCandidateDirectory": "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/home-fonti-presidio-0654/site",
+    "publicFiles": 27,
+    "actualPublicFileSetMatchesManifest": true,
+    "changedPublicFiles": [
+      "index.html"
+    ],
+    "baselineHomeSHA256": "8a558d3697ea225a236a2ca6319a56708b59a343007df5d2f7683ce4a7511763",
+    "candidateHomeSHA256": "4e4824b4348eb7745d7919c3e2c866bd8ff4d067cf6ec4fe5a1d335cb81ea3d1",
+    "exactHomeDelta": [
+      {
+        "tag": "insert",
+        "before": "",
+        "after": " Se un riferimento non si apre, consulta le <a href=\"/materiali/#fonti\">fonti alternative gratuite in inglese</a>.",
+        "leftContext": "spiegati</p><h3>Dove portano i rimandi del libro?</h3><p>Nel PDF puoi passare fra le tre pagine e aprire le fonti pubbliche. Qui trovi gli stessi riferimenti con il loro argomento.",
+        "rightContext": "</p><ol class=\"book-link-list\"><li><div><h4>Stevino e la pressione in profondità</h4><p>Teoria, esempio svolto e domanda · prova pubblica</p></div><div><a href=\"/estratto-fluidi.pd"
+      }
+    ],
+    "otherTwentySixPublicFilesUnchanged": true,
+    "publicExcerptSHA256": "b14b5c8d264206a90342dc997aefc40776f870532ea057e3928e0efc260a28a9",
+    "materialsSHA256": "303da2161beb264f014a03ddbf46ce91f2432e8ef9ffbf49ee7efb8b8545f6ca",
+    "diarySHA256": "534a9ccc5239847bd2372d1d2d166f285f855d975b7d379a3aa105969389c450"
+  },
+  "review": {
+    "language": {
+      "result": "PASS",
+      "sentence": "Se un riferimento non si apre, consulta le fonti alternative gratuite in inglese.",
+      "assessment": "Clear Italian, descriptive destination, conditional statement rather than a universal claim that BCcampus is unavailable. The destination explains that the alternatives are external English OpenStax resources."
+    },
+    "link": {
+      "result": "PASS",
+      "href": "/materiali/#fonti",
+      "nativeAnchor": true,
+      "negativeTabindex": false,
+      "scriptDependency": false,
+      "uniqueDestination": true,
+      "preservedOriginalReferences": 3,
+      "visibleOpenStaxAlternatives": 3
+    },
+    "publicBoundary": {
+      "result": "PASS",
+      "basis": "Exact 27-file candidate manifest equality and single insertion against the pinned previous home. No file was added to the public distribution; protected routes, personal notebook, original references, PDF bytes, prices, and diary remain unchanged.",
+      "publishedNegativePaths": "Eight 404 observations belong to the author's base-publication receipt; this independent review does not relabel them as newly observed candidate-hosted results.",
+      "hostedCandidateCheck": "NOT_RUN"
+    },
+    "existingEvidence": {
+      "candidatePathChecks": 10,
+      "baselineObservation": 1,
+      "bcCampusObservations": 3,
+      "bcCampusHTTP": [
+        403,
+        403,
+        403
+      ],
+      "bcCampusMeaning": "Observed challenge in the author's isolated browser, not a PASS of access or universal availability result.",
+      "openStaxHTTP": "Three HTTP 200 responses recorded by author; not re-requested in this independent review.",
+      "viewports": [
+        1440,
+        390,
+        320
+      ],
+      "reducedMotion": true,
+      "noJavaScriptPath": "PASS in existing author report; not rerun.",
+      "limitations": [
+        "Original keyboard checks call locator.focus() rather than pressing Tab.",
+        "Original report has no new-link screenshots."
+      ]
+    },
+    "focusedGapClosure": {
+      "result": "PASS",
+      "startedAt": "2026-12-11T06:13:59.177Z",
+      "finishedAt": "2026-12-11T06:14:04.998Z",
+      "browser": "Chromium 148.0.7778.96",
+      "widths": [
+        320,
+        1440
+      ],
+      "motion": "no-preference",
+      "buildReused": true,
+      "newFullSuite": false,
+      "nativeKeyboard": "From /#libro, four actual Tab presses reach the new link in both viewports. No programmatic focus() is used. Enter reaches /materiali/#fonti and the next Tab enters the source list.",
+      "focusStyle": "Native focus outline rgb(35,98,210) solid 3px with 5px offset; blue underlined link, tabIndex 0.",
+      "destination": "Unique #fonti, opacity 1, top visible in viewport, exactly three OpenStax alternatives, no horizontal overflow.",
+      "screenshotsActuallyRead": [
+        "home-link-320.png",
+        "source-destination-320.png",
+        "home-link-1440.png",
+        "source-destination-1440.png"
+      ],
+      "visualAssessment": "Text, source choices and focus indicator are readable at both widths. The inline link wraps across two lines and its focus outline follows both fragments. No blocking crop, overlap or hidden destination was observed.",
+      "capturesMethod": "Element screenshots include the complete book-links/source sections and may scroll the target into view. They are not claims of a whole-page or screen-reader audit.",
+      "externalRequests": 0,
+      "pageErrors": 0,
+      "artifact": "keyboard-visual-gap.json"
+    }
+  },
+  "ci": {
+    "observedAtUTC": "2026-12-11T06:11:08Z",
+    "state": "OPEN",
+    "isDraft": false,
+    "mergeable": "MERGEABLE",
+    "mergeStateStatus": "CLEAN",
+    "head": "bbf86119203acd0496905cddaa4e70385f2391b4",
+    "base": "8f51c8ec3e029f6947c2b43ec51c1e7bbc09da60",
+    "totalChecks": 11,
+    "success": 10,
+    "skipped": 1,
+    "pending": 0,
+    "checks": [
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-11T05:59:01Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/AndreaMarro/ardesia/actions/runs/48724703946/job/149779302523",
+        "name": "CRIC memory (schema + links + generated views)",
+        "startedAt": "2026-12-11T05:58:46Z",
+        "status": "COMPLETED",
+        "workflowName": "CRIC memory"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-11T06:04:00Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/AndreaMarro/ardesia/actions/runs/48724703966/job/149779303355",
+        "name": "web (typecheck + test + build)",
+        "startedAt": "2026-12-11T05:58:45Z",
+        "status": "COMPLETED",
+        "workflowName": "ci"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-11T06:01:48Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/AndreaMarro/ardesia/actions/runs/48724703795/job/149779301845",
+        "name": "marketing",
+        "startedAt": "2026-12-11T05:58:46Z",
+        "status": "COMPLETED",
+        "workflowName": "marketing-static"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-11T05:58:57Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/AndreaMarro/ardesia/actions/runs/48724703820/job/149779302815",
+        "name": "PR contract (owner + acceptance + evidence)",
+        "startedAt": "2026-12-11T05:58:46Z",
+        "status": "COMPLETED",
+        "workflowName": "pr-contract"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-11T06:01:33Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/AndreaMarro/ardesia/actions/runs/48724703966/job/149779303180",
+        "name": "study-api (HTTP + shared Core)",
+        "startedAt": "2026-12-11T05:58:45Z",
+        "status": "COMPLETED",
+        "workflowName": "ci"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-11T05:59:20Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/AndreaMarro/ardesia/actions/runs/48724703966/job/149779303450",
+        "name": "study-mcp (official SDK stdio + HTTP)",
+        "startedAt": "2026-12-11T05:58:45Z",
+        "status": "COMPLETED",
+        "workflowName": "ci"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-11T06:01:54Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/AndreaMarro/ardesia/actions/runs/48724703966/job/149779302839",
+        "name": "studio (typecheck + test + build)",
+        "startedAt": "2026-12-11T05:58:46Z",
+        "status": "COMPLETED",
+        "workflowName": "ci"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-11T06:00:32Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/AndreaMarro/ardesia/actions/runs/48724703966/job/149779303236",
+        "name": "engine (pytest)",
+        "startedAt": "2026-12-11T05:58:45Z",
+        "status": "COMPLETED",
+        "workflowName": "ci"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-11T06:00:02Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/AndreaMarro/ardesia/actions/runs/48724703966/job/149779303270",
+        "name": "e2e golden path (advisory)",
+        "startedAt": "2026-12-11T05:58:45Z",
+        "status": "COMPLETED",
+        "workflowName": "ci"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-11T06:00:04Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/AndreaMarro/ardesia/actions/runs/48724703966/job/149779303280",
+        "name": "hygiene (NUL + secrets + boundary + whitespace)",
+        "startedAt": "2026-12-11T05:58:46Z",
+        "status": "COMPLETED",
+        "workflowName": "ci"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-11T05:58:46Z",
+        "conclusion": "SKIPPED",
+        "detailsUrl": "https://app.coderabbit.ai/change-stack/AndreaMarro/ardesia/pull/423",
+        "name": "CodeRabbit",
+        "startedAt": "2026-12-11T05:58:47Z",
+        "status": "COMPLETED",
+        "workflowName": ""
+      }
+    ],
+    "marketingRun": {
+      "attempt": 1,
+      "conclusion": "success",
+      "createdAt": "2026-12-11T05:58:43Z",
+      "event": "pull_request",
+      "headSha": "bbf86119203acd0496905cddaa4e70385f2391b4",
+      "startedAt": "2026-12-11T05:58:43Z",
+      "status": "completed",
+      "updatedAt": "2026-12-11T06:01:49Z",
+      "url": "https://github.com/AndreaMarro/ardesia/actions/runs/48724703795"
+    },
+    "marketingActualSyntheticMerge": "d8a2b87f5876a5b110f572a0d38609516fb01816",
+    "scope": "The successful marketing CI builds/tests apps/marketing-01, as confirmed in the original job log. It does not by itself establish the specific orientamento-fonti overlay. Evidence for that isolated public candidate is its original dossier plus this limited independent keyboard/visual gap check.",
+    "newWorkflowRuns": 0,
+    "reruns": 0
+  },
+  "retainedLimits": [
+    "No deployment, hosted candidate probe, contact submission, notebook access, or production data readback.",
+    "No new screen-reader, Firefox or WebKit run on this overlay; existing author evidence remains attributed to its own scope.",
+    "External availability observations were read from the original author receipt, not re-observed.",
+    "The initial remote write was refused because the new review-artifact directory did not yet exist; no source or test was executed by that refused write. The directory was then created outside the repository and the same script ran once successfully.",
+    "This is an engineering and presentation review; no user study or efficacy claim is made."
+  ],
+  "actions": {
+    "branchModified": false,
+    "memoryModified": false,
+    "gitCommit": false,
+    "prComment": false,
+    "merge": false,
+    "deploy": false,
+    "productTestsRerun": false,
+    "targetedGapRun": 1
+  },
+  "nextStep": "Root may review this evidence and integrate the exact head normally, then build from the actual merge using the original pinned producer and perform the hosted check.",
+  "reviewArtifacts": [
+    {
+      "name": "keyboard-visual-gap.cjs",
+      "sha256": "f3098e6cb0ce7ccaa12d975cb08ec30683dc5a050fc4835355ccc0363f17b20f",
+      "bytes": 5203
+    },
+    {
+      "name": "keyboard-visual-gap.json",
+      "sha256": "bd396c6b4a8ecebed7ff694b39740698da945b6cb2fa054bf06ce3ce103479a1",
+      "bytes": 6400
+    },
+    {
+      "name": "source-byte-review.json",
+      "sha256": "93ff6cb6b712295a48f6accf8dacbe530ad019953842523a1693f736077ea363",
+      "bytes": 3384
+    },
+    {
+      "name": "screenshots-manifest.json",
+      "sha256": "83c38e3e8d2d638035dc0a74017c228f9cdbb5a88b9dead93b4e8dec52406774",
+      "bytes": 1065
+    },
+    {
+      "name": "home-link-320.png",
+      "sha256": "83663ee3d5c2628c35246518a6c69ff00d8d8b96ecacc054086dae62f39f1240",
+      "bytes": 90608
+    },
+    {
+      "name": "source-destination-320.png",
+      "sha256": "8eb4ef6d1dbab7bba9c862b13818d33709f76ad273a606c3e0298b07524a417f",
+      "bytes": 87442
+    },
+    {
+      "name": "home-link-1440.png",
+      "sha256": "ed3ebddf4447412920b44307095016bc65c228e42eaf9a133804839fb84d3176",
+      "bytes": 109883
+    },
+    {
+      "name": "source-destination-1440.png",
+      "sha256": "4a78eeaf581437da97d0f1f026978cb263ed9850adf642b2d1873d6aaf04e8b6",
+      "bytes": 117374
+    }
+  ]
+}

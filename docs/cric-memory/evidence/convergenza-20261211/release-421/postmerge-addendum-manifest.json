@@ -1,0 +1,42 @@
+{
+  "schema": "cric.pr421-publicable-receipts-addendum/v1",
+  "recordedAt": "2026-12-11T06:49:54.743676+01:00",
+  "previousManifestSHA256": "c166559bcd85411e05af2d5c1bf7e89c638267db42f6d66af0c31479af488ce8",
+  "previousManifestChanged": false,
+  "files": {
+    "postmerge-final-observation.json": {
+      "bytes": 1663,
+      "sha256": "c6f669cbe8b90e17db4464ee8e4789e98761a01f17257cb379461bebf4c52e29",
+      "origin": "postmerge-final-observation.json",
+      "copy": "byte_exact"
+    }
+  },
+  "fileCount": 1,
+  "mergeCommit": "e0e6c46727cc6caace40589841fd6cc545215620",
+  "conclusions": [
+    {
+      "runId": 48721063622,
+      "name": "Officina HTTPS multipiattaforma",
+      "conclusion": "failure"
+    },
+    {
+      "runId": 48721063688,
+      "name": "Officina di Fisica",
+      "conclusion": "success"
+    },
+    {
+      "runId": 48721063670,
+      "name": "Cric corpus engineering",
+      "conclusion": "success"
+    }
+  ],
+  "limits": [
+    "The Officina and corpus post-merge runs are SUCCESS.",
+    "The automatic HTTPS post-merge run remains FAIL at the exact identity guard: expected e0e6, observed8bfb. Its five original artifacts are already preserved in the previous manifest.",
+    "No guard was weakened, no release metadata was changed and no post-merge job was rerun.",
+    "The green PR smoke remains a separate observation of8bfb. A pinned-release verification is reserved for the actual416 deployment."
+  ],
+  "observationProcessTerminated": true,
+  "workflowRerunsByObserverForThisAddendum": 0,
+  "databaseAccessByObserver": false
+}

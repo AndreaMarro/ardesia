@@ -1,0 +1,35 @@
+{
+  "recorded_at": "2026-12-11T07:37:07.174270+01:00",
+  "status": "PASS",
+  "manifests": [
+    {
+      "manifest": "release-421/publication-manifest.json",
+      "sha256": "c166559bcd85411e05af2d5c1bf7e89c638267db42f6d66af0c31479af488ce8",
+      "indexed_files_verified": 49
+    },
+    {
+      "manifest": "release-416/publication/manifest.json",
+      "sha256": "1190cb6965849f0cf487fb155fce3bb5bcdb7c789ed984be6c2b87b562ca5cf5",
+      "indexed_files_verified": 19
+    },
+    {
+      "manifest": "release-416/publication-addendum/manifest.json",
+      "sha256": "4a1a7fedc1b676de09feefda761d581123646bfc5e90603ceabb41d6e9b79d5d",
+      "indexed_files_verified": 3
+    },
+    {
+      "manifest": "release-423/publication-manifest.json",
+      "sha256": "0817e39372b1452ab183cd38c8cea86bad52ab74b9b179024b893b94d06de48e",
+      "indexed_files_verified": 32
+    }
+  ],
+  "diff_check": {
+    "code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "initial_collector_attempt": {
+    "status": "ERROR_BEFORE_HASH_COMPARISON",
+    "cause": "Verifier expected list but421 uses a path-keyed files dictionary. Accepted actual dictionary schema, keeping byte/hash assertions unchanged. No producer or artifact modified."
+  }
+}
