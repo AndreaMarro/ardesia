@@ -1,0 +1,24 @@
+{
+  "recorded_at": "2026-12-11T02:19:47.959942+01:00",
+  "reason": "The existing CI whitespace rule rejects Markdown hard breaks. Preserve exact model input through lossless JSON serialization and normalize only display-copy line endings; no CI rule changed.",
+  "model_input": {
+    "original_sha256": "583fe1f523008688efc49c5f7eb7d88d31fa0bc05ae61cc3d05d517a5d6b53e9",
+    "lossless_file": "docs/cric-memory/evidence/convergenza-20261211/swarm/join-20261211/inputs-join/astra-join-original.json",
+    "lossless_roundtrip": "PASS_BYTE_IDENTICAL",
+    "display_file": "docs/cric-memory/evidence/convergenza-20261211/swarm/join-20261211/inputs-join/astra-join.txt",
+    "display_sha256": "e651a71260abac18a6a80329fa687c91d7af200b19c41263ca98034c2ae603f3",
+    "removed_trailing_spaces": 4,
+    "runtime_archive_and_historical_receipts": "UNCHANGED"
+  },
+  "owner_principle": {
+    "path": "docs/cric-memory/sources/PRINCIPIO-UNIFICATORE-20261211.md",
+    "previous_export_sha256": "65da29fea5361387b8f1692436411542d07a3d8daa81df6c26c004d948c49591",
+    "current_export_sha256": "76811fa873d0bce84762108025be48373594f95401407a9144493f5327d0e090",
+    "removed_trailing_spaces": 2,
+    "wording": "UNCHANGED"
+  },
+  "ci_failure_preserved": {
+    "job": 149655635969,
+    "head": "5d6e0cf466d7060366f855b7768e5b17834de6ae"
+  }
+}

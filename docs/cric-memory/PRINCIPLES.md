@@ -1,5 +1,15 @@
 # Principi, idee e decisioni da rispettare
 
+## Principio trasversale adottato l’11 dicembre 2026
+
+**Registrato 2026-12-11T02:04:26+01:00.** Il [Principio unificatore di Andrea](sources/PRINCIPIO-UNIFICATORE-20261211.md) orienta tutti i progetti: complessità governata all’interno, semplicità percepibile all’esterno e profondità accessibile in ogni momento. È il nodo `PRINCIPLE-ARDESIA-UNIFICATORE-20261211`. La sua adozione è una direttiva del proprietario, distinta dalla prova dell’efficacia delle singole scelte. Ricerca e produzione hanno tempi e criteri separati; una consegna verificata può essere perfezionata senza riaprire indefinitamente il lavoro. [Applicazione e responsabilità](evidence/convergenza-20261211/PIANO-OPERATIVO-PRINCIPIO-20261211.md).
+
+Ogni modifica alla filosofia deve essere datata, motivata e collegata alle osservazioni che l’hanno determinata. I riferimenti intellettuali rimangono strumenti interpretativi scelti dall’autore; non sono attribuzioni di equivalenza o appartenenza ideologica.
+
+## Precisazione dell'11 dicembre 2026
+
+Il [mandato primario](evidence/convergenza-20261211/MANDATO-20261211.md) rafforza qualità delle spiegazioni, armonia visiva, semplicità, fonti e adattività, con priorità alla landing di anteprime. Ogni fatto, incarico e prova nello State Space deve avere una data. Evento, osservazione e registrazione sono distinti; le date ignote si dichiarano tali. La crescita dello sciame deve produrre risultati verificabili, con owner unico e verifica indipendente; il numero di agenti configurati non misura la qualità.
+
 ## Precisazioni dell’8 dicembre 2026
 
 La [fonte della conversazione](projects/2026-12-08-studente/01_evoluzione_idee_e_mandato.md) precisa principi già esistenti: `CRIC-PR-010` (adattività con evidenze e ipotesi correggibili), `CRIC-PR-017` (una domanda iniziale e tre dopo gli esercizi, senza interrompere il parlato), `CRIC-PR-023` (integrazioni prioritarie, compatibilità provata), `CRIC-PR-030` (docente su aggregati, condivisione individuale volontaria). La semplicità e il riuso selettivo confermano `CRIC-PR-002/040`; nessuna scelta visiva dell’assistente diventa una preferenza già approvata di Andrea.

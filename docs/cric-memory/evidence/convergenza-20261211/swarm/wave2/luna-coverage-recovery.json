@@ -1,0 +1,77 @@
+{
+  "observed_at": "2026-12-11T01:12:07+01:00",
+  "status": "COORDINATOR_HANDOFF_RECOVERED_NATIVE_FAILURE_RETAINED",
+  "role": "luna-coverage",
+  "ticket": "AND-275",
+  "run_id": "38a58c6a-2400-4673-a477-ee23ace85bec",
+  "issue_id": "c94bfa64-0e44-4b1e-9733-fc470f6594d6",
+  "agent_id": "c4397427-5065-45a2-84cc-827ab8921412",
+  "model": "gpt-6-luna",
+  "model_report_status": "MODEL_REPORT_READY_REVIEW_REQUIRED",
+  "native_run_status": "failed",
+  "failure_stage": "native_handoff_only",
+  "failure_http_status": 400,
+  "failure_cause": "commentClientRequestId was not UUID; installed schema requires z.string().uuid()",
+  "source_commit": "08227b5b959fa33e3adceae7f7d6e151e0d5991f",
+  "report_sha256": "e7a9c10969c23a3b576e6eaedb1fc25b2ef5355594bd7e31c938c7c56a23e399",
+  "report_path": "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/harness-v2/swarm-v2/luna-coverage/live-spool/38a58c6a-2400-4673-a477-ee23ace85bec/report.md",
+  "provider_response_ids": [
+    "resp_0159384c47d9237d016b1b3eeb94cc87d28e5a9daf956cca7f",
+    "resp_0159384c47d9237d016b1b3eed0c0887d2bb869abd255e359e",
+    "resp_0159384c47d9237d016b1b3eeed25887d29e0fa37b384011ed"
+  ],
+  "request_count_original": 3,
+  "new_provider_requests": 0,
+  "readEvidence": [
+    {
+      "characters": 5000,
+      "name": "review/luna-coverage-1.txt",
+      "offset": 0,
+      "provenance": {
+        "character_end": 5000,
+        "character_start": 0,
+        "kind": "review_derivative",
+        "observed_at": "2026-12-11T00:52:36.627533+01:00",
+        "source": "_sources/landing-visible-text.txt",
+        "source_sha256": "9a8dedd5439cd798b65fd993556e07379f06d24639a6f5aaabf32cbf2dbfaa57",
+        "transform": "exact_unicode_slice"
+      },
+      "sha256": "c4b16db68c93a0097e2925584ad0c14088debcaee20be1fea181c006504d2a34"
+    },
+    {
+      "characters": 5000,
+      "name": "review/luna-coverage-2.txt",
+      "offset": 0,
+      "provenance": {
+        "character_end": 10000,
+        "character_start": 5000,
+        "kind": "review_derivative",
+        "observed_at": "2026-12-11T00:52:36.627533+01:00",
+        "source": "_sources/landing-visible-text.txt",
+        "source_sha256": "9a8dedd5439cd798b65fd993556e07379f06d24639a6f5aaabf32cbf2dbfaa57",
+        "transform": "exact_unicode_slice"
+      },
+      "sha256": "a17937086ca4d614dae4d11a5638a60302b4907e30e8fa2a65ced39604cc7a10"
+    }
+  ],
+  "native_cost_usd_exact": "0.003149500",
+  "native_cost_status": "estimated",
+  "native_accounting_receipt_id": "d2da0a5d-339b-49cf-b2aa-d00edf696a1f",
+  "cost_is_invoice": false,
+  "cost_counting": "original run exactly once; recovery has no provider calls",
+  "issue_status": "in_review",
+  "review_owner_agent_id": "74efe95f-3bea-40c2-b62e-eaf4a204bbe1",
+  "actual_review_owner": "Astra in ChatGPT; independent review pending",
+  "heartbeat": {
+    "enabled": false,
+    "cooldownSec": 10,
+    "intervalSec": 300,
+    "wakeOnDemand": false,
+    "maxConcurrentRuns": 1,
+    "skipTimerWhenNoActionableWork": true
+  },
+  "retry_cancellations": [],
+  "native_original_failure_preserved": true,
+  "gate_changes": false,
+  "product_mutation": false
+}

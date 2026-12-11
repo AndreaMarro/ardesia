@@ -1,0 +1,105 @@
+# Ardesia–CRIC: convergenza, qualità e lavoro verificabile
+
+## Stato corrente registrato 2026-12-11T01:10:22+01:00
+
+- **Pubblico:** [cric.studio](https://cric.studio/) serve la landing già collaudata, SHA `08227b5`, 39 file. Il dominio è verificato; tre risposte HTTPS sono state confrontate per hash alle 01:07:43 CET. [Ricevuta dominio](domain-cric-studio.json), [rilascio](landing-production.json).
+- **Collaudo:** 60/60 controlli locali su quattro larghezze e due prove senza JavaScript; 5/5 controlli hosted. Corretto un difetto reale di focus all'ultima pagina del libro. Non è una certificazione globale di accessibilità.
+- **Offerta approvata dall'utente:** C1–C5 a **39 € ciascuno**, quattro incontri di 90 minuti; C6 a **55 €**, sei incontri di 90 minuti. Materiali inclusi. Calendario e disponibilità non ancora definiti. Prezzi e nuovi percorsi pubblici sono nell'incremento successivo in lavorazione, non nella vecchia SHA per implicazione.
+- **Sciame:** quattro rapporti Luna realmente prodotti in parallelo e letti dal coordinatore; consegnati in_review. Altri due Luna e due Sol 6.1 preparati e avvio delegato al responsabile dopo revisione del nuovo hook. Astra 6.2 produrrà la sintesi solo su otto risultati verificati. [Stato preciso](checkpoint.json), [input e preparazione](swarm/prepared-four-workers-v2.json).
+- **Giudizio avversario:** accolta la necessità di separare demo e diario personale, descrivere le destinazioni e verificare la coerenza degli endpoint. Non si eliminano fatti già provati (233 pagine, sei corsi, immagini) solo perché assenti dal campione letto da un reviewer. Un obiettivo didattico non equivale automaticamente a una garanzia di risultato.
+- **Contenuti:** #407 conserva sei riscritture complete e i derivati originali rigenerati; suite browser originale Chrome/WebKit completata sul Mac isolato. Nuova CI GitHub e integrazione restano da osservare sulla head effettiva.
+- **Riferimenti recuperati:** [matrice UI/UX e architettura](ui-ux/README.md), con provenienza, decisione Quaderno essenziale e limiti delle verifiche. La massima scalabilità richiesta è un obiettivo, non un risultato misurato.
+- **Nuovo mandato:** descrizioni chiare dei link anche nel libro, prove pubbliche specifiche per corso, comunicazione dei bisogni di studenti e famiglie, animazioni sobrie, nessun video parlato. Audit dei rimandi del libro e incremento landing hanno owner distinti e coordinati.
+- **Limite di accesso ancora aperto:** il bundle landing non contiene il manuale completo, ma il vecchio URL del manuale sul dominio Quaderni resta esposto. Non si dichiara completato globalmente il requisito «solo prove».
+
+Le sezioni successive conservano le osservazioni precedenti con le rispettive date. Il [checkpoint corrente](checkpoint.json) e le ricevute datate successive prevalgono sui loro riepiloghi di stato.
+
+**Registrazione iniziale:** 11 dicembre 2026, 00:17 CET (Europe/Rome). **Responsabile:** coordinatore Astra. **Perimetro:** mandato della conversazione del 10–11 dicembre, GitHub, State Space, Paperclip, landing, contenuti, fonti e adattività. Questo dossier conserva fatti, correzioni e limiti; la ricevuta `checkpoint.json` identifica l'ultimo aggiornamento effettivo.
+
+## Direzione e priorità
+
+Andrea richiede una landing curata e comprensibile che presenti tutte le categorie attraverso anteprime, un libro sfogliabile con pagine autentiche, spiegazioni senza salti logici, italiano naturale, notebook fondati su fonti recuperabili e un diario con adattività comprensibile. Vuole più lavoro coordinato fra Luna, Sol, assistente e dot, con strumenti realmente utilizzati e un passaggio di consegne datato. Il lancio marketing è richiesto per l'11 dicembre 2026. Aumentare il numero di agenti configurati non soddisfa da solo il mandato.
+
+La priorità di consegna è: percorso di ingresso e anteprime affidabili; qualità delle spiegazioni viste dal pubblico; continuità del diario; verifica dei notebook dal ruolo lettore; revisione estesa del corpus e del manuale. Le bozze commerciali possono descrivere ciò che è dimostrabile. Un'approvazione umana o scientifica non viene dedotta dai test.
+
+## Rettifica sul blocco di Paperclip
+
+**Osservazione diretta del coordinatore e riesame indipendente, 10 dicembre sera / 11 dicembre 00:07 CET.** Il preflight aggiunto dall'assistente imponeva un blocco globale quando il contatore grezzo mostrava dieci ricevute non prezzate e due pendenti. Il codice nativo di Paperclip e `budgets/overview` applicano invece regole di esposizione più precise. Le policy osservate per società e progetto risultavano `ok`, non in pausa, con `hardStopEnabled: true`, `unpricedUsagePolicy: block` e **zero eventi effettivamente bloccanti**.
+
+È stata corretta la logica del preflight, preservando la contabilità grezza e tutte le protezioni native. Otto prove discriminanti sono passate in locale e sul Mac: contatori grezzi, evento effettivamente bloccante, policy mancante, hard stop mancante, denaro non finito, riserve e margine insufficiente. La correzione non effettua dispatch e non attesta che un worker abbia lavorato.
+
+**Importi osservati:** 3,5576144 USD registrati; cap società 12 USD e progetto 10 USD; rimanenze rispettivamente 8,4423856 e 6,4423856 USD. Conservato un margine prudenziale storico di 1,133 USD. Sono limiti/contatori del coordinatore, non il saldo del provider. Il precedente riferimento a 50 USD di credito promozionale non è una lettura del saldo attuale; il mandato espresso in euro non viene convertito implicitamente. Nessun acquisto di credito o piano.
+
+Il worker nuovo deve ottenere ammissione nativa, leggere realmente un artefatto, produrre un rapporto e lasciare consumo riconciliabile. Sono mantenuti ricevute immutabili, limite di richieste e output, nessun retry su esito incerto e identificazione del run. I test simulati non diventano una prova di inferenza reale. Il primo pilot usa il precedente pacchetto di 35 file per verificare il circuito di esecuzione: il suo rapporto non certifica la nuova candidata di 39 file.
+
+Fonti locali: [riesame del budget](science/BUDGET-PREFLIGHT-REVIEW.md), [correzione](ops/budget_readiness.py), [prove](ops/test_budget_readiness.py), [runner e limiti](harness/README.md), [review indipendente](harness/INDEPENDENT-REVIEW-20261211.md). L'esito reale del pilot è nel checkpoint e nelle ricevute successive, quando disponibili.
+
+## Landing e pubblicazione
+
+**Consegna osservata l'11 dicembre 00:08 CET:** [commit e847732](https://github.com/AndreaMarro/ardesia/commit/e847732ee5e87dfd5f3c134f9fe3a8bd0b1ac3dd), nella [PR #406](https://github.com/AndreaMarro/ardesia/pull/406). Il builder produce 39 file a partire dai 35 precedenti, applicando sette delta verificati. La nuova versione include apertura della copertina, tre pagine reali del libro, navigazione con tasti, gestione del movimento ridotto, sei esempi con 24 passaggi, FAQ e orientamento fra libro, esercizi, dimostrazioni, diario, notebook e incontri. Il PDF completo non è nel pacchetto.
+
+I sei esempi sono stati letti da un revisore indipendente. C3 è stato precisato usando masse in kg e calore specifico in J/(kg·K), con risultato di 40 °C. La SHA-256 dell'HTML riesaminato è `482590fb02b45807eaa30df97fb65f833290931b5f858a6433a7cb6363bae125`. Sono stati corretti i riferimenti alle immagini Open Graph mancanti, usando asset già presenti. La recensione delle lezioni di Andrea non è presentata come validazione dei microcorsi.
+
+**Deployment osservato l'11 dicembre 00:12–00:14 CET:** Vercel `dpl_GuBjT1DwLEUzuVt3PdQpWyZfHrN2`, target preview, READY; tutti i 39 identificativi dei file del provider corrispondono alle impronte locali. L'[alias dedicato](https://cric-anteprima-11-dicembre.vercel.app/) è assegnato alla candidata ma rimane protetto da SSO. Il browser cloud ha ricevuto un rifiuto automatico per l'origine generale privata Vercel. Nessuna protezione globale è stata rimossa; nessun bypass o accesso al pannello è stato eseguito. La [ricevuta nella stessa PR](https://github.com/AndreaMarro/ardesia/blob/fcacfba50705a876dce36fcc59cf48233c8f35aa/docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/fruibilita-20261211/preview-deployment.json) distingue READY da accesso anonimo e collaudo visivo.
+
+Alla registrazione di questo paragrafo, i quattro viewport e l'interazione della candidata nel browser sono **NOT_RUN**. I controlli statici non provano resa visiva o accessibilità assistiva. La produzione precedente è ancora distinta dalla nuova preview. I vecchi ZIP, manifest e test browser restano snapshot storici, senza trasferire esiti a byte diversi.
+
+## Qualità dei contenuti: problemi riprodotti
+
+L'[audit indipendente](content/AUDIT-QUALITA-20261211.md) riguarda la struttura dei sei JSON alla SHA prodotto `b9e34a00a3c29579478288dffd38ece37608d207`, un campione di spiegazioni, sei unità del LaTeX e la funzione reale di adattività. Il totale osservato è **605 quesiti, 106 esempi e 56 lezioni**. Sono 273 le soluzioni in un solo blocco; in C6 sono 100 su 105. La brevità non è da sola un errore: nelle definizioni può essere appropriata, nei problemi articolati deve essere verificata la presenza dei passaggi necessari.
+
+Il campione numerico letto non ha mostrato risultati errati. Ha invece mostrato spiegazioni disomogenee: il parallelo dentro serie di C4 salta passaggi; la lente di C6 non rende esplicito perché i due tratti siano uguali; C2 comprime continuità e Bernoulli. Sei riscritture conservano risposte, ID, competenze e famiglie, incrementando la versione degli elementi modificati. La loro integrazione è una consegna separata, non già implicita in questo audit.
+
+Il caso avversario riprodotto tramite `assessment.trace` usa C4-Q003, Q007 e Q009, tutte di difficoltà 1. Tre risposte autonome corrette producono «risultati stabili» per C4-L01 e richiamo a sette giorni, pur senza provare il calcolo di Coulomb. Inoltre esistono 605 `family` distinti su 605 quesiti: la diversità dell'ID non dimostra diversità concettuale o trasferimento. La prima correzione è circoscrivere il messaggio all'evidenza realmente raccolta; la tassonomia delle sottocompetenze richiede un lavoro editoriale ulteriore.
+
+Il diario distingue aiuto, successo autonomo e richiamo differito: questa separazione è utile e va conservata. Nessuna soglia viene presentata come validazione scientifica della padronanza. L'utente deve comprendere il motivo del suggerimento e poter scegliere un'altra attività.
+
+## Libro, notebook e fonti
+
+Il manuale archiviato in #401 ha 233 pagine; i sei campioni letti motivano meglio i modelli rispetto a molte risposte brevi della banca. Non sono stati verificati scientificamente tutti i capitoli. La #405 rimane una candidata diversa per copertina e altri interventi; il coordinatore AND-219 conserva la responsabilità della raccolta e dei fingerprint. Nuove prove non si sostituiscono aggiornando soltanto i pin.
+
+Il catalogo bibliografico v0.1 contiene 79 voci con data di consultazione, ma 30 senza localizzatore puntuale; 26 risorse video, di cui cinque con collegamento diretto. Questi sono numeri dello snapshot documentale, non una lettura corrente dell'account Google. La ricevuta successiva [#404](https://github.com/AndreaMarro/ardesia/pull/404#issuecomment-7596829030) riporta nove fonti per C1–C5 e 50 per C6 nell'account proprietario. Il test con un secondo account lettore resta aperto. Non duplicare i sei notebook o confondere link bibliografici e documenti realmente acquisiti.
+
+Per ciascun notebook occorrono manifesto degli input, tre domande discriminanti, citazioni aperte e confrontate con il passaggio originale, gestione dell'informazione mancante e accesso dal ruolo previsto. I sette allegati della seconda ricerca non recuperati restano una lacuna esplicita. Una ricevuta di caricamento non certifica la qualità delle risposte.
+
+## Scienza e metodo dello sciame
+
+La [ricerca con fonti primarie](science/EVIDENCE-MEMO.md), svolta attraverso SciSpace, Consensus, Exa e consultazione diretta, conserva nove riferimenti e i relativi limiti. I preprint recenti sono identificati come tali. Il registro precedente viene rettificato: i due articoli di ottobre 2026 e la fonte Anthropic esistono, ma le loro evidenze non dimostrano l'efficacia di CRIC.
+
+La configurazione segue quattro criteri: incarichi separabili e proprietario unico delle scritture; produzione e verifica indipendenti; dissensi conservati fino alla risoluzione; prova positiva di strumenti, risultato e consumo. Il numero di agenti è subordinato al lavoro effettivamente separabile. Misure da raccogliere: risultati accettati, difetti riaperti, tempo e costo per risultato verificato. Il nome Luna o Sol non è una prova di adeguatezza al compito.
+
+I 29 [criteri di accettazione](science/acceptance-criteria.json) sono una specifica proposta. Il loro stato iniziale è `PROPOSED_NOT_EXECUTED`: questo dossier non li converte in prove superate.
+
+## Memoria e coordinazione
+
+Sono stati riletti la [Mappa operativa](https://chatgpt.com/space/page_fd335b009744819183a6b600bcdde880) e [Convergenza e incarichi](https://chatgpt.com/space/page_d508e072e97c8191adc5e8ce4573dd8a). Le due pagine distinguono gli snapshot storici dal presente e contengono la regola datata: evento, osservazione e registrazione non sono intercambiabili. L'automazione «Completa la candidata CRIC» è stata aggiornata l'11 dicembre alle 00:12 CET, conservando la frequenza oraria e correggendo il falso blocco. Un'automazione attiva non prova che dot o Paperclip abbiano eseguito un incarico successivo.
+
+La scansione del grafo canonico prima delle modifiche trova **247 nodi, tutti con `recorded_at` e `observed_at`**. I documenti e le relazioni storiche restano nel loro contesto datato. Si aggiornano gli ID esistenti, con una nuova evidenza comune per questa rettifica e audit; nessuna duplicazione del piano o seconda coda. La situazione corrente deve sempre rinviare alla ricevuta più recente.
+
+Ogni consegna deve indicare obiettivo, owner, input e SHA, dipendenze, perimetro di scrittura, budget, scadenza, stato, artefatti, prove, costo noto/ignoto e prossimo passo. Un fatto senza data non è un aggiornamento completo. Una data storica ignota si scrive come ignota, conservando la data di acquisizione senza inventare quella dell'evento.
+
+## Prossime azioni e prove richieste
+
+1. Completare il pilot Paperclip: risultato con lettura reale, consumo nativo e rapporto revisionato. Solo dopo ampliare i lavori Luna e Sol con incarichi distinti.
+2. Rendere verificabile la candidata landing dal percorso destinato al lettore, controllando libro, telefono, tastiera e diario; mantenere distinti deploy, accesso e collaudo.
+3. Integrare le sei spiegazioni e l'etichetta adattiva dopo review e gate della revisione precisa; poi affrontare per lotti semantici soprattutto C6 e i problemi C2/C4.
+4. Verificare le sei unità del libro anche visivamente e i sei notebook dal ruolo lettore, recuperando localizzatori e allegati mancanti senza riempire i vuoti con supposizioni.
+5. Pubblicare memoria, ricevute e handoff attraverso il flusso PR/check; predisporre messaggi commerciali coerenti con le anteprime e gli esiti realmente disponibili.
+
+
+## Consegne successive nella stessa sessione
+
+**11 dicembre 2026, 00:22 CET.** [Audit visivo del libro](book/AUDIT-VISIVO-20261211.md): 16 pagine aperte, nessun difetto bloccante di impaginazione nel campione; 217 non esaminate. Le 15 pagine interne confrontate sono identiche all’archivio. Rimangono leggibilità della pagina intera su telefono e struttura dei tag del PDF.
+
+**11 dicembre 2026, 00:23 CET.** Il coordinatore ha rieseguito i conteggi e il caso avversario con i sette input verificati per hash: [ricevuta](content/coordinator-rerun.json). Lo script richiede ora input espliciti e non sovrascrive il rapporto storico; [istruzioni](content/REPRODUCIBILITY.md).
+
+**11 dicembre 2026, consegna della candidata.** La [PR #407](https://github.com/AndreaMarro/ardesia/pull/407), head 790be4d7, modifica sei spiegazioni e l’etichetta del percorso; gli altri 599 quesiti e le risposte rimangono invariati. È una bozza, con revisione indipendente e verifiche mirate; non è ancora adottata nelle copie già inizializzate. Usare la filiera autore/gate esistente.
+
+**11 dicembre 2026, 00:27 CET.** Verificato il calendario MUR: la campagna viene orientata al secondo appello. [Posizionamento e bozze](MARKETING-20261211.md). Non sono stati inviati messaggi o acquistate inserzioni.
+
+
+**11 dicembre 2026, 00:27 CET.** Il [controllo del formato d’esame](exam-format/AUDIT-FORMATO-ESAME-20261211.md) non trova discrepanze nei percorsi attuali: tre fascicoli di 31 quesiti, 21+10, durata ordinaria 50 minuti e penalità 0,1. Libro, policy e calcolo server sono coerenti nel perimetro letto.
+
+**Precisazione del denominatore, 11 dicembre 2026.** L’audit di 605 quesiti riguarda i sei JSON principali, pari a 767 record complessivi. Il generatore del catalogo attuale conta 991 record e 606 quesiti (513 di studio e 93 di simulazione), includendo C6-AQ01 nel lotto aggiuntivo. Il patrimonio legacy di 4.606 quesiti DRAFT è un altro perimetro storico. Questi numeri non devono essere presentati come sinonimi né come prova di perdita o approvazione dei contenuti. La ricevuta strutturale originale non viene riscritta per nascondere la differenza di ambito.
+
+**Seguito registrato 2026-12-11T01:12:00+01:00:** il responsabile ha riferito otto rapporti modello completi. I quattro run della seconda ondata risultano nativamente failed per un errore del nostro hook: il campo di correlazione richiede un UUID, mentre il codice inviava una stringa prefissata (HTTP400). Recupero della consegna in corso, senza ripetere inferenze. I test offline precedenti non coprivano questo contratto reale; non vengono presentati come prova di riuscita del handoff. Stato completo e revisione dei quattro nuovi originali seguiranno nelle ricevute.

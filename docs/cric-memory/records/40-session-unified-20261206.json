@@ -288,8 +288,8 @@
       "id": "WORK-PAPERCLIP-LOCAL-BOOTSTRAP",
       "type": "work",
       "title": "Rendere osservabile un primo worker locale e il suo costo",
-      "summary": "Paperclip/Codex ha eseguito AND-2 e AND-3. AND-2: 19/20 impronte e 38 input invariati; rettifica a due inferenze riuscite, 71.672 input non in cache, 597.632 in cache, 6.186 output. AND-3: run 0c6e3cc0 riuscito, test indipendente e patch candidata; 22 input/23 file tracciati invariati. Nove osservazioni candidate nel browser sono conformi. Ricevuta riuscita inclusa nell’abbonamento, ma il consumo del tentativo interrotto 43ac è unavailable: gli zeri non sono una misura. Bootstrap circoscritto completato; AND-1 resta bloccato/openai2 in pausa. Nessuna autonomia generale o rivalidazione globale dedotta. AND-3 è done; worker idle, nessun run attivo e heartbeat disattivato al controllo finale.",
-      "work_status": "completed",
+      "summary": "11 dicembre: nove rapporti reali disponibili. La consegna circoscritta Astra AND-287 è recuperata senza nuova inferenza; run failed e gate finali conservati. Il precedente adapter delimitato è ripristinato con avvio automatico spento; un contratto v4 con preflight e destinatario reale è in preparazione offline. Nessuna dichiarazione di autonomia continua.",
+      "work_status": "in_progress",
       "evidence_status": "observed",
       "acceptance_status": "pending",
       "sources": [
@@ -311,9 +311,20 @@
         {
           "path": "docs/cric-memory/evidence/paperclip-optics-20261209/closure-receipt.json",
           "observed_at": "2026-12-09"
+        },
+        {
+          "path": "docs/cric-memory/evidence/convergenza-20261211/README.md",
+          "observed_at": "2026-12-11T00:22:00+01:00",
+          "method": "Raccordo del coordinatore: API/code letti direttamente, rapporti indipendenti letti con scope e limiti distinti."
+        },
+        {
+          "path": "docs/cric-memory/sources/PRINCIPIO-UNIFICATORE-20261211.md",
+          "label": "Testo primario di Andrea, 11 dicembre 2026",
+          "observed_at": "2026-12-11T02:04:26+01:00",
+          "method": "Transcription of the complete owner-provided ten sections; whitespace normalized, substantive wording preserved"
         }
       ],
-      "observed_at": "2026-12-09",
+      "observed_at": "2026-12-11T02:23:06.411022+01:00",
       "recorded_at": "2026-12-06",
       "tags": [
         "Paperclip",
@@ -323,38 +334,66 @@
         "Mac mini"
       ],
       "scope": {
-        "historical_checkpoint_20261208": {
-          "summary": "Prima ottenere un accesso realmente funzionante o una diagnosi locale leggibile, verificare versione/adapter/API e condizioni del credito, quindi un solo compito delimitato con risultato e costo. Due ruoli distinti non richiedono due processi persistenti. Il MacBook può essere il punto di partenza; la migrazione al Mini è successiva. Non assumere raggiungibile da un runner cloud il localhost del Mac. Paperclip non è un prerequisito: un harness diretto verificato può chiudere il primo compito mentre la sua integrazione resta circoscritta. Aggiornamento 8 dicembre: i log forniti riportano server2026.1207.0 ready e Andrea conferma Safari. Il controllo Remote Desktop Commander non trova dispositivi collegati. Primo worker, credenziale, budget e costo non verificati; ticket ristretto sui tre stati del diario già esistente, senza nuovo inventario o reinstallazione. Schermate successive: quattro agenti esistenti, zero task in corso, spesa registrata0USD e budget dashboard Unlimited. Invito guidato ad aprire More per osservare impostazioni; nessuna attivazione eseguita, saldo provider non deducibile.",
-          "work_status": "in_progress",
-          "evidence_status": "observed"
+        "repository": "AndreaMarro/ardesia",
+        "subject": "Rendere osservabile un primo worker locale e il suo costo",
+        "checkpoint_before_20261211": {
+          "summary": "Paperclip/Codex ha eseguito AND-2 e AND-3. AND-2: 19/20 impronte e 38 input invariati; rettifica a due inferenze riuscite, 71.672 input non in cache, 597.632 in cache, 6.186 output. AND-3: run 0c6e3cc0 riuscito, test indipendente e patch candidata; 22 input/23 file tracciati invariati. Nove osservazioni candidate nel browser sono conformi. Ricevuta riuscita inclusa nell’abbonamento, ma il consumo del tentativo interrotto 43ac è unavailable: gli zeri non sono una misura. Bootstrap circoscritto completato; AND-1 resta bloccato/openai2 in pausa. Nessuna autonomia generale o rivalidazione globale dedotta. AND-3 è done; worker idle, nessun run attivo e heartbeat disattivato al controllo finale.",
+          "observed_at": "2026-12-09",
+          "work_status": "completed",
+          "scope": {
+            "historical_checkpoint_20261208": {
+              "summary": "Prima ottenere un accesso realmente funzionante o una diagnosi locale leggibile, verificare versione/adapter/API e condizioni del credito, quindi un solo compito delimitato con risultato e costo. Due ruoli distinti non richiedono due processi persistenti. Il MacBook può essere il punto di partenza; la migrazione al Mini è successiva. Non assumere raggiungibile da un runner cloud il localhost del Mac. Paperclip non è un prerequisito: un harness diretto verificato può chiudere il primo compito mentre la sua integrazione resta circoscritta. Aggiornamento 8 dicembre: i log forniti riportano server2026.1207.0 ready e Andrea conferma Safari. Il controllo Remote Desktop Commander non trova dispositivi collegati. Primo worker, credenziale, budget e costo non verificati; ticket ristretto sui tre stati del diario già esistente, senza nuovo inventario o reinstallazione. Schermate successive: quattro agenti esistenti, zero task in corso, spesa registrata0USD e budget dashboard Unlimited. Invito guidato ad aprire More per osservare impostazioni; nessuna attivazione eseguita, saldo provider non deducibile.",
+              "work_status": "in_progress",
+              "evidence_status": "observed"
+            },
+            "current_checkpoint": "2026-12-09",
+            "successful_bounded_job": "AND-2",
+            "and2_inference_runs": 2,
+            "and2_total_usage": {
+              "inputTokens": 71672,
+              "cachedInputTokens": 597632,
+              "outputTokens": 6186
+            },
+            "billing": "subscription_included",
+            "followup": "AND-3 succeeded; nove osservazioni browser candidate PASS, distinte dal protocollo globale",
+            "excluded": [
+              "Autonomia generale",
+              "Risoluzione AND-1",
+              "Rivalidazione scientifica globale",
+              "Approvazione umana"
+            ],
+            "and3_success_usage": {
+              "inputTokens": 31047,
+              "cachedInputTokens": 809856,
+              "outputTokens": 13862
+            },
+            "and3_all_attempt_usage_known": false,
+            "and3_issue_status": "done",
+            "worker_status": "idle",
+            "live_runs": [],
+            "heartbeat_enabled": false,
+            "wake_on_demand": false
+          }
         },
-        "current_checkpoint": "2026-12-09",
-        "successful_bounded_job": "AND-2",
-        "and2_inference_runs": 2,
-        "and2_total_usage": {
-          "inputTokens": 71672,
-          "cachedInputTokens": 597632,
-          "outputTokens": 6186
+        "current_checkpoint": {
+          "observed_at": "2026-12-11T01:10:22+01:00",
+          "receipt": "docs/cric-memory/evidence/convergenza-20261211/checkpoint.json",
+          "authority": "La ricevuta datata prevale sul riepilogo quando registra una consegna successiva.",
+          "human_acceptance": "NOT_RUN"
         },
-        "billing": "subscription_included",
-        "followup": "AND-3 succeeded; nove osservazioni browser candidate PASS, distinte dal protocollo globale",
-        "excluded": [
-          "Autonomia generale",
-          "Risoluzione AND-1",
-          "Rivalidazione scientifica globale",
-          "Approvazione umana"
-        ],
-        "and3_success_usage": {
-          "inputTokens": 31047,
-          "cachedInputTokens": 809856,
-          "outputTokens": 13862
-        },
-        "and3_all_attempt_usage_known": false,
-        "and3_issue_status": "done",
-        "worker_status": "idle",
-        "live_runs": [],
-        "heartbeat_enabled": false,
-        "wake_on_demand": false
+        "state_authority": "Solo current_checkpoint e la sua ricevuta descrivono lo stato attuale; i campi del checkpoint precedente sono storici.",
+        "summary_history": [
+          {
+            "summary": "11 dicembre: Mac e Paperclip accessibili; falso blocco del preflight corretto senza indebolire le policy native. Pilot di 35 file distinto dalla landing di 39 file. Quattro Luna hanno realmente revisionato in parallelo lo snapshot 08227b5 e prodotto rapporti con strumenti, hash e costi nativi stimati. Altri due Luna e due Sol 6.1 preparati; stato di dispatch e successiva sintesi Astra 6.2 da leggere nella ricevuta corrente. Nessun saldo provider dedotto dalla contabilità locale.",
+            "observed_at": "2026-12-11T01:10:22+01:00",
+            "superseded_at": "2026-12-11T02:04:26+01:00"
+          },
+          {
+            "summary": "11 dicembre: nove rapporti reali, sei Luna, due Sol 6.1 e sintesi Astra 6.2. Quattro run nativi succeeded; quattro recovery di consegna senza inferenza; Astra rapporto completo ma handoff HTTP422. Costo Astra riconciliato a listino0,205368 USD, nessun incidente budget efficace al checkpoint 01:41. Rimane il difetto del percorso di review e il ripristino del coordinatore; nessuna autonomia continua dedotta dal numero degli agenti.",
+            "observed_at": "2026-12-11T02:04:26+01:00",
+            "superseded_at": "2026-12-11T02:23:06.411022+01:00"
+          }
+        ]
       }
     },
     {

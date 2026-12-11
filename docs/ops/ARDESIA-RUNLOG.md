@@ -1453,3 +1453,40 @@ Alle 17:20 il collaudo HTTPS sul dominio pubblico è riuscito sui cinque profili
 **Raccordo della stessa sessione.** La [PR #405](https://github.com/AndreaMarro/ardesia/pull/405) è aperta in bozza sulla head `25965bf8da689883f7a1a4ac28bbf629ae65b52a`, base `officina-di-fisica` a `b9e34a00a3c29579478288dffd38ece37608d207`: cartiglio C1 e nuova copertina nel PDF integrale, con gate ancora da osservare. La #401 conserva l'edizione originale e la sua provenienza, senza sostituirla con la candidata prodotto. Il coordinatore ha aggiornato la [Page Convergenza e incarichi](https://chatgpt.com/space/page_d508e072e97c8191adc5e8ce4573dd8a), sequenza osservata 31, e il presidio dot ogni ora senza scadenza. Il MacBook Air risulta ancora offline nel controllo della sessione: nessun riavvio Paperclip è attestato da questa ripresa.
 
 **Prossimi quattro passi.** (1) Leggere head/body e CI effettivi della #401; (2) rieseguire la verifica dei byte prima dell'integrazione, insieme ai gate sul merge tree; (3) recuperare dal Mac gli ultimi asset marketing/copertina e registrare versione e hash; (4) raccordare lavoro e ricevute con la Page canonica/dot/Paperclip, senza duplicare file o avvii. Primi passi, dipendenze e criteri sono nel NEXT. I sette allegati della seconda ricerca restano da recuperare; il materiale conserva lo stato editoriale candidato.
+
+
+## Sessione 20261211 convergenza e qualità
+
+**Registrazione: 2026-12-11T00:22:00+01:00.** Il nuovo mandato di Andrea richiede landing di anteprime, libro/notebook, italiano, spiegazioni complete, adattività e più lavoro realmente coordinato; ogni fatto deve essere datato. Il [dossier](../cric-memory/evidence/convergenza-20261211/README.md) e il [checkpoint](../cric-memory/evidence/convergenza-20261211/checkpoint.json) conservano fonti, ownership, prove e limiti.
+
+Rettificata una diagnosi dell'assistente: il preflight bloccava sul contatore grezzo 10+2 benché le policy native fossero OK con zero eventi effettivamente bloccanti. Otto prove locali/Mac passate, hard stop e contabilità ignota conservati. Il runner con strumenti supera 36 prove simulate e review indipendente; il primo invoke non crea run perché wakeOnDemand è falso. Corretto soltanto quel campo per Luna link, timer ancora disattivato; esito dell'avvio successivo nella ricevuta. Nessun consumo simulato è conteggiato come reale.
+
+La nuova landing #406 conta 39 file, sei esempi e tre pagine autentiche; deployment READY protetto, collaudo visivo non attestato. Audit di 605 quesiti: 273 soluzioni monoblocco e caso C4 che circoscrive la validità dell'etichetta adattiva. Sei patch e controlli libro sono lavori distinti; nessuna certificazione dell'intero corpus. Fonti scientifiche primarie, 79 voci bibliografiche storiche, ricevute Google e secondo lettore sono separati.
+
+Riutilizzati WORK-PAPERCLIP-LOCAL-BOOTSTRAP, WORK-MEMORY-MAINTENANCE, WORK-CORPUS-RECONCILE e WORK-C1-C6-QUADERNI; precisati CRIC-PR-043/044. Aggiunta EVIDENCE-CONVERGENZA-20261211 e otto relazioni motivate. Prima dell'incremento tutti i 247 nodi hanno recorded_at e observed_at. La Page Convergenza e la Mappa operativa sono aggiornate con date e regola; l'automazione oraria è rettificata senza duplicarla. Nuova CI/integrazione e attività successive devono essere rilette dal checkpoint.
+
+## Sessione 2026-12-11T01:10:22+01:00 — dominio, prezzi e primi rapporti dello sciame
+
+[Checkpoint](../cric-memory/evidence/convergenza-20261211/checkpoint.json) e [dossier](../cric-memory/evidence/convergenza-20261211/README.md). Pubblicazione landing 08227b5 verificata, cric.studio collegato e200 con hash; offerta39 €/55 € approvata. Quattro rapporti reali dello sciame letti, hook v2 revisionato e42 test distinti PASS; avvio successivo delegato senza rimuovere gate. Incremento landing e link libro in corso; #406/#407 nuove CI non ancora osservate. Nessun invio commerciale.
+
+## Sessione 2026-12-11T02:04:26+01:00 — principio unificatore, sciame e rilascio riconciliati
+
+Andrea fornisce lo statuto trasversale in dieci sezioni. Conservato il [testo primario](../cric-memory/sources/PRINCIPIO-UNIFICATORE-20261211.md), aggiunto il nodo `PRINCIPLE-ARDESIA-UNIFICATORE-20261211` e collegati piani, progettazione e lavori esistenti senza cambiare schema. I nuovi criteri privilegiano benefici verificabili, autonomia, estetica intenzionale e consegne concluse.
+
+Recuperate le ricevute #409: merge 10e90f9, pubblicazione01:40:22 CET,27 hash esatti,8percorsi404,7 smoke hosted. Conservati nove rapporti reali; la contabilizzazione Astra0,205368 USD è una stima a listino su ricevute, non una fattura. Il native run resta failed per handoff422; il report completo non si rigenera. #407 riceve la correzione C4 su telefono in 38294f8; nuova CI e corpus rimangono distinti. Gli snapshot 01:12/01:41 e i fallimenti originali sono conservati.
+
+L’ultimo ciclo programmato01:45 è concluso 01:47; ha verificato CI postmerge e disco 402 MiB. Alla ripresa root il disco 393 MiB impone lavoro cloud e riduzione delle copie nel solo worktree nuovo. Non sono stati cancellati dati personali. Le competenze Convex sono state consultate: non esiste necessità dimostrata di migrare il backend. HuggingFace paper_search ha restituito UNAVAILABLE; ricerca ripresa su fonti primarie arXiv/NeurIPS.
+
+Le prossime cinque azioni, dipendenze e prove sono nel NEXT e nel piano operativo. La sincronizzazione Pages/automazione e la CI di questa nuova memoria richiedono proprie ricevute successive.
+
+## Sessione 2026-12-11T02:23:06.411022+01:00 — consegne e programmazione sul principio
+
+Pubblicata #410 alle 02:17 CET: descrizioni delle tre fonti dentro le pagine del libro, soli quattro asset cambiati, 27 hash HTTPS corrispondenti e cinque verifiche browser pubbliche. Il root ha visto tre screenshot locali; lo screenshot pubblico ha lo stesso hash del campione mobile. Sorgente completa conservata nella #412, senza sovrascrivere copertina o lavoro #405.
+
+Recuperata con API nativa la sola consegna AND-287: rapporto già completo, revisione del coordinatore, ticket done e run failed originale conservato; nessun nuovo POST al modello. Ripristinato il precedente adapter delimitato con heartbeat e wake-on-demand disabilitati. Preparazione v4 isolata assegnata al collaboratore dopo il rilascio, per evitare una nuova inferenza senza contratto di consegna valido.
+
+Mappa e Convergenza aggiornate e rilette, sequenze 12 e 47: 172 blocchi precedenti controllati senza variazioni inattese. Aggiornato il prompt dell’automazione esistente, mantenendo calendario e modello: prossima occorrenza 02:45 CET. Tre writer di prodotto separati; a Dot restano fonti/notebook e marketing con presa in carico da osservare.
+
+Revisione avversaria degli accessi #411: il clic #entra non apriva il login, correzione richiesta e poi verificata dall’autore; account e diritti separati, vecchie fixture da adeguare a grant sintetici senza cambiare assert. Inventario anonimo del titolare: 13 host, 39 richieste limitate, 12 host protetti e solo alias Quaderni pubblico. Nessuna cancellazione o modifica SSO.
+
+La prima CI della nuova memoria ha rifiutato tre hard break Markdown. Gli input originali del modello sono ora conservati in una serializzazione JSON reversibile verificata, con copia di consultazione senza spazi finali; il testo del principio perde soltanto due spazi. Nessuna regola CI, prova modello o hash storico è alterato. Ricevute e limiti nel dossier.

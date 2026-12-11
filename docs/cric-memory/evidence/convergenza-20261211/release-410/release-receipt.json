@@ -1,0 +1,128 @@
+{
+  "recordedAt": "2026-12-11T01:18:59.011Z",
+  "timezone": "Europe/Rome",
+  "status": "RELEASED_AND_VERIFIED",
+  "publicURL": "https://cric.studio/",
+  "previewURL": "https://cric.studio/estratto-fluidi.pdf",
+  "pr": {
+    "number": 410,
+    "url": "https://github.com/AndreaMarro/ardesia/pull/410",
+    "sourceCommit": "ead93b50094295f247811a4022d49885151e9111",
+    "reviewedHead": "2341c840ab507f1c4593d1e44c03c0d06bc29482",
+    "mergeCommit": "f8a475d8d6817bb07bff50072421488d0378b1e8",
+    "mergedAt": "2026-12-11T01:16:27Z",
+    "normalMerge": true
+  },
+  "premergeGate": {
+    "allRelevantChecksPass": true,
+    "checkedAt": "2026-12-11T02:16:20.248148+01:00",
+    "checkCount": 10,
+    "codeRabbit": "SKIPPED",
+    "githubReviewThreads": 0,
+    "githubFormalReviews": 0,
+    "scopedAssistantReview": "coordinator-review.json"
+  },
+  "deployment": {
+    "id": "dpl_8EYs8xyZSSVGbQWq82pCoAr4h4NE",
+    "url": "ardesia-cric-medicina-qcy38yo28-andreas-projects-6d4e9791.vercel.app",
+    "state": "READY",
+    "readyState": "READY",
+    "target": "production",
+    "createdAt": 1796951822126,
+    "ready": 1796951825147,
+    "alias": [
+      "cric.studio",
+      "ardesia-cric-medicina.vercel.app",
+      "ardesia-cric-medicina-andreas-projects-6d4e9791.vercel.app"
+    ],
+    "publishedAt": "2026-12-11T02:17:06.112022+01:00",
+    "rollbackDeployment": "dpl_85BegzfDAedjdbs9oyLfxnvTCPPP",
+    "protectionUnchanged": true,
+    "ssoProtection": {
+      "enabled": true,
+      "deploymentType": "all_except_custom_domains"
+    }
+  },
+  "candidate": {
+    "manifestSHA256": "02fff4da5253279bf6a87258a975b81873637778fd1694722de1500c664eedba",
+    "fileCount": 27,
+    "changedFiles": [
+      "assets/estratto-1.png",
+      "assets/estratto-2.png",
+      "assets/estratto-3.png",
+      "estratto-fluidi.pdf"
+    ],
+    "unchangedFiles": 23,
+    "excerptSHA256": "b14b5c8d264206a90342dc997aefc40776f870532ea057e3928e0efc260a28a9",
+    "excerptPages": 3,
+    "fullBookIncludedInDeployment": false,
+    "coverChanged": false
+  },
+  "sourceBook": {
+    "pr": 412,
+    "status": "DRAFT_SOURCE_DOSSIER_NOT_PRODUCT_REPLACEMENT",
+    "commit": "0e861bc7ab391e20e94c1dbd97ddda004f57673f",
+    "pdfPath": "officina-di-fisica/docs/evidence/book-links-20261211/build/manuale-link-descritti.pdf",
+    "pdfSHA256": "daaaf53051429530eb7849e30d63f98748efb21478922c43fc60e2a0b4b063fe",
+    "texPath": "officina-di-fisica/docs/evidence/book-links-20261211/sources/manuale-link-descritti.tex",
+    "texSHA256": "915ee1c6c695b2c9d0e698e3b97eebae6915c8880bffd7fea68b3daf3e88db27",
+    "pr405Modified": false
+  },
+  "verification": {
+    "sourcePixelAndTextComparison": "PASS: printed pages72–74",
+    "independentExcerptReview": "PASS: 6 GOTO, 3 URI, 3 bookmarks, 0 attachments",
+    "localBrowser": {
+      "passed": 9,
+      "failed": 0,
+      "viewports": [
+        1440,
+        390,
+        320
+      ],
+      "screenshotsViewed": 5
+    },
+    "https": {
+      "status": "PASS",
+      "matchedFiles": 27,
+      "excludedRoutes404": 8,
+      "finishedAt": "2026-12-11T02:17:25.923714+01:00",
+      "tlsVerified": true,
+      "authentication": "none"
+    },
+    "deploymentInventory": {
+      "exactFiles": 27,
+      "missing": 0,
+      "extra": 0
+    },
+    "hostedBrowser": {
+      "passed": 5,
+      "failed": 0,
+      "viewport": 390,
+      "browserVersion": "148.0.7778.96",
+      "finishedAt": "2026-12-11T01:17:31.231Z",
+      "source": "hosted/report.json"
+    },
+    "hostedScreenshot": {
+      "name": "hosted/book-390-page-73.png",
+      "sha256": "735267220d6c75719c54822c88cf9e1b32a48daf0088079ac97815398c3f064e",
+      "visuallyReviewed": true,
+      "clippingObserved": false,
+      "overlapObserved": false
+    }
+  },
+  "limits": [
+    "Not a review of the complete233-page manual.",
+    "No PDF-reader annotation click test; annotations checked structurally.",
+    "Not a WCAG or whole-site certification.",
+    "Post-merge push CI was still running when this receipt was prepared; required pre-merge gates had all passed."
+  ],
+  "receipts": [
+    "premerge-checks.json",
+    "rollback-baseline.json",
+    "production-cli.json",
+    "hosted-http.json",
+    "hosted/report.json",
+    "deployment-inventory.json",
+    "independent-excerpt-check.json"
+  ]
+}

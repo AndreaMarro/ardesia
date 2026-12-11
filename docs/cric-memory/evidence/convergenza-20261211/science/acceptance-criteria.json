@@ -1,0 +1,425 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-12-11T00:02:15+01:00",
+  "timezone": "Europe/Rome",
+  "author": "science_quality",
+  "purpose": "Reviewable acceptance criteria for Ardesia–CRIC; no product checks executed by this task",
+  "scope": "Public launch previews first; full corpus requires item-level coverage reporting",
+  "criteria": [
+    {
+      "id": "SW-01",
+      "domain": "swarm",
+      "priority": "P0",
+      "recorded_at": "2026-12-11T00:02:15+01:00",
+      "status": "PROPOSED_NOT_EXECUTED",
+      "requirement": "Un solo proprietario per ciascun perimetro di scrittura; lease e conflitti sono verificati prima dell’assegnazione.",
+      "acceptance_evidence": "Due lavori concorrenti sullo stesso file non possono entrambi ottenere il permesso di scrittura.",
+      "source_ids": [
+        "S1",
+        "S4"
+      ],
+      "application": "project engineering proposal; not a claim that the source directly prescribes this exact test",
+      "result": null
+    },
+    {
+      "id": "SW-02",
+      "domain": "swarm",
+      "priority": "P0",
+      "recorded_at": "2026-12-11T00:02:15+01:00",
+      "status": "PROPOSED_NOT_EXECUTED",
+      "requirement": "Il lavoro effettivo è osservabile dall’incarico alla ricevuta, con artefatto e costo separati.",
+      "acceptance_evidence": "Una prova positiva esercita realmente modello e strumento; uno stub o un’uscita anticipata non viene contato come lavoro completato.",
+      "source_ids": [
+        "S3"
+      ],
+      "application": "project engineering proposal; not a claim that the source directly prescribes this exact test",
+      "result": null
+    },
+    {
+      "id": "SW-03",
+      "domain": "swarm",
+      "priority": "P0",
+      "recorded_at": "2026-12-11T00:02:15+01:00",
+      "status": "PROPOSED_NOT_EXECUTED",
+      "requirement": "Verificatore e produttore svolgono una prima valutazione indipendente.",
+      "acceptance_evidence": "La controprova è conservata con input e versione prima di confrontare le conclusioni; i disaccordi sono registrati.",
+      "source_ids": [
+        "S2",
+        "S5"
+      ],
+      "application": "project engineering proposal; not a claim that the source directly prescribes this exact test",
+      "result": null
+    },
+    {
+      "id": "SW-04",
+      "domain": "swarm",
+      "priority": "P0",
+      "recorded_at": "2026-12-11T00:02:15+01:00",
+      "status": "PROPOSED_NOT_EXECUTED",
+      "requirement": "Ogni azione ripetibile ha identificativo e stato persistente.",
+      "acceptance_evidence": "Dopo timeout si riconcilia la ricevuta prima di una ripetizione; nessuna duplicazione silenziosa di scritture o chiamate.",
+      "source_ids": [
+        "S1",
+        "S3"
+      ],
+      "application": "project engineering proposal; not a claim that the source directly prescribes this exact test",
+      "result": null
+    },
+    {
+      "id": "SW-05",
+      "domain": "swarm",
+      "priority": "P0",
+      "recorded_at": "2026-12-11T00:02:15+01:00",
+      "status": "PROPOSED_NOT_EXECUTED",
+      "requirement": "Il revisore verifica prove pertinenti al compito.",
+      "acceptance_evidence": "Non basta il voto della maggioranza o la fiducia dichiarata: aritmetica, fonti, comportamento o resa visiva devono essere controllati direttamente.",
+      "source_ids": [
+        "S2"
+      ],
+      "application": "project engineering proposal; not a claim that the source directly prescribes this exact test",
+      "result": null
+    },
+    {
+      "id": "SW-06",
+      "domain": "swarm",
+      "priority": "P1",
+      "recorded_at": "2026-12-11T00:02:15+01:00",
+      "status": "PROPOSED_NOT_EXECUTED",
+      "requirement": "L’aumento della concorrenza è valutato sul prodotto.",
+      "acceptance_evidence": "Registrare tempo e costo per risultato accettato, difetti riaperti e compiti bloccati, con una configurazione semplice di confronto.",
+      "source_ids": [
+        "S4",
+        "S5"
+      ],
+      "application": "project engineering proposal; not a claim that the source directly prescribes this exact test",
+      "result": null
+    },
+    {
+      "id": "QZ-01",
+      "domain": "quiz",
+      "priority": "P0",
+      "recorded_at": "2026-12-11T00:02:15+01:00",
+      "status": "PROPOSED_NOT_EXECUTED",
+      "requirement": "Testo, ipotesi e domanda sono univoci e versionati.",
+      "acceptance_evidence": "Il revisore identifica dati, incognita e condizioni senza usare la soluzione dell’autore.",
+      "source_ids": [
+        "L1"
+      ],
+      "application": "project engineering proposal; not a claim that the source directly prescribes this exact test",
+      "result": null
+    },
+    {
+      "id": "QZ-02",
+      "domain": "quiz",
+      "priority": "P0",
+      "recorded_at": "2026-12-11T00:02:15+01:00",
+      "status": "PROPOSED_NOT_EXECUTED",
+      "requirement": "Ogni risultato ha una verifica indipendente pertinente.",
+      "acceptance_evidence": "Confrontare con derivazione alternativa, sostituzione inversa, controllo dimensionale o caso limite; documentare ciò che ciascuna prova dimostra.",
+      "source_ids": [
+        "S2"
+      ],
+      "application": "project engineering proposal; not a claim that the source directly prescribes this exact test",
+      "result": null
+    },
+    {
+      "id": "QZ-03",
+      "domain": "quiz",
+      "priority": "P0",
+      "recorded_at": "2026-12-11T00:02:15+01:00",
+      "status": "PROPOSED_NOT_EXECUTED",
+      "requirement": "Ogni quiz a scelta singola ha esattamente una risposta corretta.",
+      "acceptance_evidence": "Controllare tutte le opzioni e la derivazione dei distrattori, incluse ambiguità di arrotondamento o di unità.",
+      "source_ids": [
+        "S2"
+      ],
+      "application": "project engineering proposal; not a claim that the source directly prescribes this exact test",
+      "result": null
+    },
+    {
+      "id": "QZ-04",
+      "domain": "explanations",
+      "priority": "P0",
+      "recorded_at": "2026-12-11T00:02:15+01:00",
+      "status": "PROPOSED_NOT_EXECUTED",
+      "requirement": "La soluzione spiega i passaggi necessari al livello del destinatario.",
+      "acceptance_evidence": "Sono presenti significato dei simboli, motivazione della relazione fisica, algebra, unità e interpretazione; nessun passaggio non evidente è omesso.",
+      "source_ids": [
+        "L1"
+      ],
+      "application": "project engineering proposal; not a claim that the source directly prescribes this exact test",
+      "result": null
+    },
+    {
+      "id": "QZ-05",
+      "domain": "explanations",
+      "priority": "P0",
+      "recorded_at": "2026-12-11T00:02:15+01:00",
+      "status": "PROPOSED_NOT_EXECUTED",
+      "requirement": "Testo, figura e formule usano le stesse convenzioni.",
+      "acceptance_evidence": "Verificare versi, segni, vettori, dati e unità in tutte le rappresentazioni.",
+      "source_ids": [
+        "S2"
+      ],
+      "application": "project engineering proposal; not a claim that the source directly prescribes this exact test",
+      "result": null
+    },
+    {
+      "id": "QZ-06",
+      "domain": "explanations",
+      "priority": "P1",
+      "recorded_at": "2026-12-11T00:02:15+01:00",
+      "status": "PROPOSED_NOT_EXECUTED",
+      "requirement": "L’italiano è stato letto da un revisore distinto.",
+      "acceptance_evidence": "Controllare ortografia, accenti, concordanze, antecedenti, terminologia coerente e frasi ambigue; non limitarsi al correttore automatico.",
+      "source_ids": [
+        "S5"
+      ],
+      "application": "project engineering proposal; not a claim that the source directly prescribes this exact test",
+      "result": null
+    },
+    {
+      "id": "BK-01",
+      "domain": "book",
+      "priority": "P0",
+      "recorded_at": "2026-12-11T00:02:15+01:00",
+      "status": "PROPOSED_NOT_EXECUTED",
+      "requirement": "Il corpus ha una matrice di copertura verificabile.",
+      "acceptance_evidence": "Ogni obiettivo rimanda a pagine, esempi e attività realmente presenti; assenze e bozze sono esplicite.",
+      "source_ids": [
+        "L1"
+      ],
+      "application": "project engineering proposal; not a claim that the source directly prescribes this exact test",
+      "result": null
+    },
+    {
+      "id": "BK-02",
+      "domain": "book",
+      "priority": "P0",
+      "recorded_at": "2026-12-11T00:02:15+01:00",
+      "status": "PROPOSED_NOT_EXECUTED",
+      "requirement": "La resa delle pagine è controllata sull’edizione destinata all’utente.",
+      "acceptance_evidence": "Verificare formule tagliate, sovrapposizioni, didascalie, figure, rimandi e gerarchia di lettura su PDF e anteprima mobile.",
+      "source_ids": [
+        "S5"
+      ],
+      "application": "project engineering proposal; not a claim that the source directly prescribes this exact test",
+      "result": null
+    },
+    {
+      "id": "NB-01",
+      "domain": "notebooks",
+      "priority": "P0",
+      "recorded_at": "2026-12-11T00:02:15+01:00",
+      "status": "PROPOSED_NOT_EXECUTED",
+      "requirement": "Ogni fonte ha identità e posizione verificabili.",
+      "acceptance_evidence": "Conservare autore, titolo, edizione/versione, data del documento e della consultazione, URL/percorso e pagina o sezione.",
+      "source_ids": [
+        "S1"
+      ],
+      "application": "project engineering proposal; not a claim that the source directly prescribes this exact test",
+      "result": null
+    },
+    {
+      "id": "NB-02",
+      "domain": "notebooks",
+      "priority": "P0",
+      "recorded_at": "2026-12-11T00:02:15+01:00",
+      "status": "PROPOSED_NOT_EXECUTED",
+      "requirement": "Le risposte del notebook sono riscontrabili nelle fonti.",
+      "acceptance_evidence": "Provare domande con risposta, senza risposta e con fonti discordanti; verificare citazione pertinente, ipotesi e ammissione dell’incertezza.",
+      "source_ids": [
+        "S2"
+      ],
+      "application": "project engineering proposal; not a claim that the source directly prescribes this exact test",
+      "result": null
+    },
+    {
+      "id": "NB-03",
+      "domain": "notebooks",
+      "priority": "P0",
+      "recorded_at": "2026-12-11T00:02:15+01:00",
+      "status": "PROPOSED_NOT_EXECUTED",
+      "requirement": "Lo studente riesce ad aprire i contenuti promessi.",
+      "acceptance_evidence": "Verifica con il profilo e il dispositivo destinatari, distinta dalla verifica dell’autore.",
+      "source_ids": [
+        "S3"
+      ],
+      "application": "project engineering proposal; not a claim that the source directly prescribes this exact test",
+      "result": null
+    },
+    {
+      "id": "AD-01",
+      "domain": "adaptivity",
+      "priority": "P0",
+      "recorded_at": "2026-12-11T00:02:15+01:00",
+      "status": "PROPOSED_NOT_EXECUTED",
+      "requirement": "Gli stati distinguono aiuto, ripetizione e prova nuova.",
+      "acceptance_evidence": "Le tracce sintetiche non trasformano un successo assistito o su una domanda già vista in trasferimento autonomo.",
+      "source_ids": [
+        "L1",
+        "L2"
+      ],
+      "application": "project engineering proposal; not a claim that the source directly prescribes this exact test",
+      "result": null
+    },
+    {
+      "id": "AD-02",
+      "domain": "adaptivity",
+      "priority": "P0",
+      "recorded_at": "2026-12-11T00:02:15+01:00",
+      "status": "PROPOSED_NOT_EXECUTED",
+      "requirement": "Un tentativo produce al massimo un aggiornamento valido.",
+      "acceptance_evidence": "Riavvio, duplicazione e ripetizione dell’evento non avanzano lo stato più volte.",
+      "source_ids": [
+        "S3"
+      ],
+      "application": "project engineering proposal; not a claim that the source directly prescribes this exact test",
+      "result": null
+    },
+    {
+      "id": "AD-03",
+      "domain": "adaptivity",
+      "priority": "P0",
+      "recorded_at": "2026-12-11T00:02:15+01:00",
+      "status": "PROPOSED_NOT_EXECUTED",
+      "requirement": "Il suggerimento è spiegabile e mantiene la scelta dello studente.",
+      "acceptance_evidence": "Mostrare il motivo pertinente e permettere un’altra attività senza perdita del diario.",
+      "source_ids": [
+        "L1"
+      ],
+      "application": "project engineering proposal; not a claim that the source directly prescribes this exact test",
+      "result": null
+    },
+    {
+      "id": "AD-04",
+      "domain": "adaptivity",
+      "priority": "P0",
+      "recorded_at": "2026-12-11T00:02:15+01:00",
+      "status": "PROPOSED_NOT_EXECUTED",
+      "requirement": "Il corpus esaurito è trattato esplicitamente.",
+      "acceptance_evidence": "Nessun esercizio ripetuto viene dichiarato nuovo; il ripiego è visibile e tracciato.",
+      "source_ids": [
+        "L2"
+      ],
+      "application": "project engineering proposal; not a claim that the source directly prescribes this exact test",
+      "result": null
+    },
+    {
+      "id": "AD-05",
+      "domain": "adaptivity",
+      "priority": "P1",
+      "recorded_at": "2026-12-11T00:02:15+01:00",
+      "status": "PROPOSED_NOT_EXECUTED",
+      "requirement": "Le verifiche differite e di trasferimento sono separate.",
+      "acceptance_evidence": "Valutare problemi nuovi, intervallo trascorso, aiuti e ripetizioni; non inferire efficacia dai soli punteggi dei quiz già visti.",
+      "source_ids": [
+        "L2",
+        "L3",
+        "L4"
+      ],
+      "application": "project engineering proposal; not a claim that the source directly prescribes this exact test",
+      "result": null
+    },
+    {
+      "id": "AD-06",
+      "domain": "adaptivity",
+      "priority": "P1",
+      "recorded_at": "2026-12-11T00:02:15+01:00",
+      "status": "PROPOSED_NOT_EXECUTED",
+      "requirement": "Gli intervalli sono descritti come politica implementativa.",
+      "acceptance_evidence": "Registrare soglie e motivazione; nessuna promessa di personalizzazione ottimale o di aumento dei voti senza confronto empirico.",
+      "source_ids": [
+        "L1",
+        "L3",
+        "L4"
+      ],
+      "application": "project engineering proposal; not a claim that the source directly prescribes this exact test",
+      "result": null
+    },
+    {
+      "id": "LD-01",
+      "domain": "landing",
+      "priority": "P0",
+      "recorded_at": "2026-12-11T00:02:15+01:00",
+      "status": "PROPOSED_NOT_EXECUTED",
+      "requirement": "Ogni promessa commerciale corrisponde a un comportamento verificato.",
+      "acceptance_evidence": "Per ogni funzione mostrata conservare URL, versione e dimostrazione; separare disponibile, anteprima e previsto.",
+      "source_ids": [
+        "S5"
+      ],
+      "application": "project engineering proposal; not a claim that the source directly prescribes this exact test",
+      "result": null
+    },
+    {
+      "id": "LD-02",
+      "domain": "landing",
+      "priority": "P0",
+      "recorded_at": "2026-12-11T00:02:15+01:00",
+      "status": "PROPOSED_NOT_EXECUTED",
+      "requirement": "Le anteprime rimangono utilizzabili con tastiera, telefono e movimento ridotto.",
+      "acceptance_evidence": "La transizione non nasconde informazioni necessarie; esiste una presentazione statica comprensibile e un percorso di uscita chiaro.",
+      "source_ids": [
+        "S5"
+      ],
+      "application": "project engineering proposal; not a claim that the source directly prescribes this exact test",
+      "result": null
+    },
+    {
+      "id": "LD-03",
+      "domain": "landing",
+      "priority": "P0",
+      "recorded_at": "2026-12-11T00:02:15+01:00",
+      "status": "PROPOSED_NOT_EXECUTED",
+      "requirement": "Il perimetro della revisione è pubblico e preciso.",
+      "acceptance_evidence": "Tutte le anteprime pubblicate sono revisionate; conteggi separati per contenuti presenti, revisionati e approvati.",
+      "source_ids": [
+        "S3"
+      ],
+      "application": "project engineering proposal; not a claim that the source directly prescribes this exact test",
+      "result": null
+    },
+    {
+      "id": "SS-01",
+      "domain": "state_space",
+      "priority": "P0",
+      "recorded_at": "2026-12-11T00:02:15+01:00",
+      "status": "PROPOSED_NOT_EXECUTED",
+      "requirement": "Ogni nuovo fatto ha data, fonte, responsabile e stato.",
+      "acceptance_evidence": "Distinguere recorded_at e observed_at con offset; per fatti storici senza data certa usare null e conservare la fonte.",
+      "source_ids": [
+        "S1"
+      ],
+      "application": "project engineering proposal; not a claim that the source directly prescribes this exact test",
+      "result": null
+    },
+    {
+      "id": "SS-02",
+      "domain": "state_space",
+      "priority": "P0",
+      "recorded_at": "2026-12-11T00:02:15+01:00",
+      "status": "PROPOSED_NOT_EXECUTED",
+      "requirement": "Versioni e decisioni superate restano rintracciabili.",
+      "acceptance_evidence": "La vista corrente indica il record valido; supersedes collega la storia e non inventa un’approvazione retroattiva.",
+      "source_ids": [
+        "S1"
+      ],
+      "application": "project engineering proposal; not a claim that the source directly prescribes this exact test",
+      "result": null
+    },
+    {
+      "id": "SS-03",
+      "domain": "state_space",
+      "priority": "P0",
+      "recorded_at": "2026-12-11T00:02:15+01:00",
+      "status": "PROPOSED_NOT_EXECUTED",
+      "requirement": "Le fonti scientifiche riportano la versione consultata.",
+      "acceptance_evidence": "La scheda distingue preprint, articolo e resoconto del fornitore; un risultato di indice obsoleto non sostituisce la versione primaria.",
+      "source_ids": [
+        "S4"
+      ],
+      "application": "project engineering proposal; not a claim that the source directly prescribes this exact test",
+      "result": null
+    }
+  ]
+}

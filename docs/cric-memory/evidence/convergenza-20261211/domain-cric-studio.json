@@ -1,0 +1,33 @@
+{
+  "observed_at": "2026-12-11T01:07:43+01:00",
+  "checks": [
+    {
+      "url": "https://cric.studio/",
+      "status": 200,
+      "bytes": 29837,
+      "sha256": "482590fb02b45807eaa30df97fb65f833290931b5f858a6433a7cb6363bae125",
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://cric.studio/diario/",
+      "status": 200,
+      "bytes": 5858,
+      "sha256": "6bfe257a3fd4d59c43aac276cc921938cca8435a180543b59c9e7c99dea288ff",
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://cric.studio/assets/anteprima.js",
+      "status": 200,
+      "bytes": 3293,
+      "sha256": "676e1da56b2e42b52effed6888e38c3f65f201889f0f3730a78c50232796ca0c",
+      "content_type": "application/javascript; charset=utf-8"
+    }
+  ],
+  "domain": "cric.studio",
+  "tls_verification": true,
+  "ca_bundle": "installed certifi",
+  "project_id": "prj_23ISOa4Bc636NBPK1IXwiGSUzl3o",
+  "verified_project_domain": true,
+  "sso_policy": "all_except_custom_domains unchanged",
+  "prior_attempt": "01:07:26 Python missing CA bundle; certificate verification never disabled"
+}

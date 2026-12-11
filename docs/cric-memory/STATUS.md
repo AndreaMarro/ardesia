@@ -1,5 +1,27 @@
 # Situazione osservata e prossimi incarichi
 
+## Stato verificato 2026-12-11T02:23:06.411022+01:00
+
+La [#410](https://github.com/AndreaMarro/ardesia/pull/410) è integrata e pubblica su cric.studio: le tre pagine del libro spiegano le fonti anche nel PDF. [Ricevuta](evidence/convergenza-20261211/release-410/release-receipt.json): 27 hash HTTPS esatti, otto esclusioni 404, cinque controlli browser hosted. La #409 resta la base commerciale; non ridistribuirla.
+
+AND-287 è concluso limitatamente alla consegna del rapporto Astra, senza nuova inferenza. Il run fallito resta tale; i gate finali restano aperti. Il contratto v4 viene preparato offline prima di nuovi job. Pages 12/47 e automazione esistente aggiornate; prossima occorrenza 02:45 CET.
+
+La #407 ha superato la CI originale sul difetto mobile C4; corpus ed accessi #411 richiedono ancora un tree e prove coerenti. La promozione Quaderni non è ancora avvenuta. Le osservazioni sottostanti mantengono le proprie date.
+
+## Stato riconciliato 2026-12-11T02:04:26+01:00
+
+La vetrina [cric.studio](https://cric.studio/) è pubblicata da #409: prezzi 39 €/55 €, sei prove, libro sfogliabile e diario dimostrativo;27 file confrontati byte per byte. [Ricevute](evidence/convergenza-20261211/release-409/checkpoint-0141.json). La candidata #407 ora include la correzione C4 a 320px sulla head 38294f8; il gate delle prove corpus richiede rinnovo con i produttori originali. Il vecchio manuale completo su Quaderni resta oggetto di una correzione separata degli accessi.
+
+Nove rapporti reali sono prodotti. Il blocco contabile Astra è risolto a listino; il suo handoff422 e il coordinamento nativo restano in diagnosi, senza ripetere l’inferenza. Dot ha registrato verifiche fino alle 01:30 nella Page; la pianificazione visibile ha completato un controllo alle 01:47. Questi sono contributi osservati, non una conferma di comunicazione diretta o lavoro continuo.
+
+Il [Principio unificatore di Andrea](sources/PRINCIPIO-UNIFICATORE-20261211.md) è il criterio trasversale. [Responsabili, dipendenze e criteri di uscita](evidence/convergenza-20261211/PIANO-OPERATIVO-PRINCIPIO-20261211.md). Gli stati sottostanti conservano le proprie date.
+
+## 11 dicembre 2026 · Fruibilità, qualità e rettifica Paperclip
+
+**Aggiornamento dell'11 dicembre 2026.** [Convergenza, audit e rettifiche](evidence/convergenza-20261211/README.md) · [ricevuta corrente](evidence/convergenza-20261211/checkpoint.json) · [mandato primario](evidence/convergenza-20261211/MANDATO-20261211.md). Landing, Paperclip, libro, notebook e adattività hanno stati e prove distinti; le sezioni precedenti restano cronologia.
+
+**Registrazione 2026-12-11T01:10:22+01:00.** Landing di 39 file pubblicata e collaudata (60/60 locali,2 senza JavaScript,5/5 hosted); cric.studio verificato conHTTPS e hash. Prezzi39 €/55 € confermati; nuovo incremento commerciale e descrizioni dei link del libro in lavorazione. Quattro rapporti Luna reali prodotti in parallelo; altri due Luna e due Sol preparati, stato preciso e Astra nella ricevuta. #407 rigenera i derivati e supera la suite browser originale isolata; CI nuova e integrazione ancora da osservare. Restano aperti audit completo del libro/corpus, lettore notebook, accesso al vecchio manuale completo e controprove dell’adattività.
+
 ## Biblioteca, manuale e copertine — 10 dicembre 2026
 
 [Dossier e manifest](evidence/biblioteca-manuale-20261210/README.md). Archiviazione documentale richiesta: manuale PDF 233 pagine, sorgenti integrali e separati, sei quaderni, due copertine e ricerche C1–C6. Il manuale mantiene la precedente copertina; la versione ARDESIA-CRIC blu/giallo è il riferimento grafico successivo. Archivio privato completo nello Space; il secondo report non dispone dei sette allegati strutturati originari. Non è un'accettazione editoriale o una modifica prodotto.

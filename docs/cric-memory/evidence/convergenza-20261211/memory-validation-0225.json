@@ -1,0 +1,52 @@
+{
+  "recorded_at": "2026-12-11T02:24:15.738291+01:00",
+  "owner": "Astra coordinatore",
+  "status": "PASS",
+  "commands": [
+    {
+      "command": [
+        "bin/cric_memory.py",
+        "validate"
+      ],
+      "exit_code": 0,
+      "output": "OK validate: 249 nodi, 918 relazioni.\nControlli locali; fonti remote e verità delle affermazioni non certificate."
+    },
+    {
+      "command": [
+        "bin/cric_memory.py",
+        "build"
+      ],
+      "exit_code": 0,
+      "output": "OK build: 249 nodi, 918 relazioni.\nGenerati: INDEX.md, graph.json, index.html\nControlli locali; fonti remote e verità delle affermazioni non certificate."
+    },
+    {
+      "command": [
+        "bin/cric_memory.py",
+        "check"
+      ],
+      "exit_code": 0,
+      "output": "OK check: 249 nodi, 918 relazioni.\nControlli locali; fonti remote e verità delle affermazioni non certificate."
+    },
+    {
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_cric_memory*.py"
+      ],
+      "exit_code": 0,
+      "output": ".................................\n----------------------------------------------------------------------\nRan 33 tests in 3.018s\n\nOK"
+    },
+    {
+      "command": [
+        "bin/cric_memory_links.py"
+      ],
+      "exit_code": 0,
+      "output": "CRIC links: 1155 destinations, 758 verified, 0 known errors, 397 unverified; 0 HTTP requests."
+    }
+  ],
+  "scope": "Memory schema, generated views, local references and 33 unit tests; not product or full external-link certification"
+}

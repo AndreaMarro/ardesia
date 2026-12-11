@@ -1,0 +1,18 @@
+{
+  "observed_at": "2026-12-11T01:29:20+01:00",
+  "issue_id": "89cf2e2e-a201-4284-b01f-d29d07802837",
+  "identifier": "AND-276",
+  "before": {
+    "status": "in_progress",
+    "assigneeAgentId": "74efe95f-3bea-40c2-b62e-eaf4a204bbe1",
+    "updatedAt": "2026-12-11T00:26:01.537Z"
+  },
+  "after": {
+    "status": "in_review",
+    "assigneeAgentId": "74efe95f-3bea-40c2-b62e-eaf4a204bbe1",
+    "updatedAt": "2026-12-11T00:29:20.664Z"
+  },
+  "comment": "Aggiornamento coordinatore 2026-12-11T01:29:20+01:00. La pre-revisione dei sei esempi pubblici dello snapshot 08227b5 è stata svolta: rapporto Sol oracle run 7271af6a-a3a9-4051-9b27-10440a332c30, SHA256 13c9be18beed4272123d6547e4ff8cba3c8bc212217456be52fda56353429702, letto indipendentemente da Astra/root. Sei risultati corretti nel campione; limiti e dettagli facoltativi conservati. Il rapporto modello completo ha subito un errore di handoff HTTP400: native failed preservato, recovery del coordinatore verificata. Passaggio a in_review per rappresentare la consegna effettiva; nessun gate finale eliminato, nessuna dichiarazione done o approvazione dell'intero corpus. La review riguarda questi sei esempi pubblici, distinti dai sei quesiti modificati nella PR407. La candidata landing e206aea92e31 mantiene gli esempi identici ed è in integrazione; i gate di rilascio restano separati. Owner di revisione: Astra/root; nessun nuovo run modello richiesto su AND-276.",
+  "gate_changes": false,
+  "provider_requests": 0
+}

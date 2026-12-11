@@ -1,5 +1,13 @@
 # Contratto di continuità per ogni agente e chat
 
+## Criterio trasversale e incarichi — 2026-12-11T02:04:26+01:00
+
+Leggere il [principio unificatore](sources/PRINCIPIO-UNIFICATORE-20261211.md) e il [piano operativo corrente](evidence/convergenza-20261211/PIANO-OPERATIVO-PRINCIPIO-20261211.md). Ogni incarico deve indicare problema, beneficio atteso, input/versione, responsabile, area di scrittura, consegna e controprova pertinente. Una sola autorità per stato e assegnazioni; le comunicazioni portano un artefatto o una decisione nuova. Prima di aumentare agenti o strumenti verificare duplicazioni, capacità del verificatore, costo e beneficio marginale. La ricerca libera resta consentita in esperimenti circoscritti; non aggiungerla automaticamente ai requisiti di rilascio.
+
+## Obbligo di data · mandato dell'11 dicembre 2026
+
+Per ogni nuovo fatto, incarico, decisione o prova indicare data e ora con fuso Europe/Rome, fonte/versione, owner, stato e limiti. Separare data dell'evento, osservazione e registrazione quando differiscono. Una data storica ignota resta ignota; non ricavarla dalla data di importazione. Conservare le correzioni e gli snapshot. I record del grafo devono avere `recorded_at` e `observed_at`; per osservazioni non ancora effettuate usare uno stato non verificato e precisare nella fonte che la data riguarda soltanto la registrazione della proposta. [Fonte primaria](evidence/convergenza-20261211/MANDATO-20261211.md).
+
 [Ingresso](README.md) · [Schema](SCHEMA.md) · [Protocollo storico già vigente](../ops/AGENTMEMORY-SEMANTIC-PROTOCOL.md)
 
 ## Obbligo e ambito

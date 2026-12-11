@@ -1,0 +1,25 @@
+{
+  "observed_at": "2026-12-11T00:24:19.423Z",
+  "scope": "Installed updateIssueSchema, local parse only; no HTTP or provider request",
+  "source_path": "@paperclipai/shared/dist/validators/issue.js",
+  "results": [
+    {
+      "name": "old-prefixed",
+      "success": false,
+      "issues": [
+        {
+          "path": [
+            "commentClientRequestId"
+          ],
+          "code": "invalid_format",
+          "message": "Invalid UUID"
+        }
+      ]
+    },
+    {
+      "name": "uuid",
+      "success": true,
+      "issues": []
+    }
+  ]
+}
