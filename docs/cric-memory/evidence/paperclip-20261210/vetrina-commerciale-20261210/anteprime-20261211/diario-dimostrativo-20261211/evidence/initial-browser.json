@@ -1,0 +1,265 @@
+{
+  "startedAt": "2026-12-11T04:27:13.853Z",
+  "timezone": "Europe/Rome",
+  "sourceSHA256": "534a9ccc5239847bd2372d1d2d166f285f855d975b7d379a3aa105969389c450",
+  "checks": [
+    {
+      "label": "chromium 1440 readable chronological evidence",
+      "status": "PASS",
+      "evidence": {
+        "dates": [
+          "2026-12-02",
+          "2026-12-04",
+          "2026-12-06",
+          "2026-12-09"
+        ],
+        "dimensions": {
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        "paragraphs": 14
+      }
+    },
+    {
+      "label": "chromium 1440 relevant destination and return",
+      "status": "FAIL",
+      "message": "Expected values to be strictly equal:\n+ actual - expected\n\n+ '/diario/'\n- '/prove/c2/'\n"
+    },
+    {
+      "label": "chromium 768 readable chronological evidence",
+      "status": "PASS",
+      "evidence": {
+        "dates": [
+          "2026-12-02",
+          "2026-12-04",
+          "2026-12-06",
+          "2026-12-09"
+        ],
+        "dimensions": {
+          "viewport": 768,
+          "document": 768,
+          "body": 768
+        },
+        "paragraphs": 14
+      }
+    },
+    {
+      "label": "chromium 768 relevant destination and return",
+      "status": "FAIL",
+      "message": "Expected values to be strictly equal:\n+ actual - expected\n\n+ '/diario/'\n- '/prove/c2/'\n"
+    },
+    {
+      "label": "chromium 390 readable chronological evidence",
+      "status": "PASS",
+      "evidence": {
+        "dates": [
+          "2026-12-02",
+          "2026-12-04",
+          "2026-12-06",
+          "2026-12-09"
+        ],
+        "dimensions": {
+          "viewport": 390,
+          "document": 390,
+          "body": 390
+        },
+        "paragraphs": 14
+      }
+    },
+    {
+      "label": "chromium 390 relevant destination and return",
+      "status": "FAIL",
+      "message": "Expected values to be strictly equal:\n+ actual - expected\n\n+ '/diario/'\n- '/prove/c2/'\n"
+    },
+    {
+      "label": "chromium 320 readable chronological evidence",
+      "status": "PASS",
+      "evidence": {
+        "dates": [
+          "2026-12-02",
+          "2026-12-04",
+          "2026-12-06",
+          "2026-12-09"
+        ],
+        "dimensions": {
+          "viewport": 320,
+          "document": 320,
+          "body": 320
+        },
+        "paragraphs": 14
+      }
+    },
+    {
+      "label": "chromium 320 relevant destination and return",
+      "status": "FAIL",
+      "message": "Expected values to be strictly equal:\n+ actual - expected\n\n+ '/diario/'\n- '/prove/c2/'\n"
+    },
+    {
+      "label": "no JavaScript 320",
+      "status": "PASS",
+      "evidence": {
+        "visible": true,
+        "calculation": 22
+      }
+    },
+    {
+      "label": "no JavaScript 1440",
+      "status": "PASS",
+      "evidence": {
+        "visible": true,
+        "calculation": 22
+      }
+    },
+    {
+      "label": "webkit 1440 readable chronological evidence",
+      "status": "PASS",
+      "evidence": {
+        "dates": [
+          "2026-12-02",
+          "2026-12-04",
+          "2026-12-06",
+          "2026-12-09"
+        ],
+        "dimensions": {
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        "paragraphs": 14
+      }
+    },
+    {
+      "label": "webkit 1440 relevant destination and return",
+      "status": "FAIL",
+      "message": "Expected values to be strictly equal:\n+ actual - expected\n\n+ '/diario/'\n- '/prove/c2/'\n"
+    },
+    {
+      "label": "webkit 320 readable chronological evidence",
+      "status": "PASS",
+      "evidence": {
+        "dates": [
+          "2026-12-02",
+          "2026-12-04",
+          "2026-12-06",
+          "2026-12-09"
+        ],
+        "dimensions": {
+          "viewport": 320,
+          "document": 320,
+          "body": 320
+        },
+        "paragraphs": 14
+      }
+    },
+    {
+      "label": "webkit 320 relevant destination and return",
+      "status": "FAIL",
+      "message": "Expected values to be strictly equal:\n+ actual - expected\n\n+ '/diario/'\n- '/prove/c2/'\n"
+    },
+    {
+      "label": "firefox 1440 readable chronological evidence",
+      "status": "PASS",
+      "evidence": {
+        "dates": [
+          "2026-12-02",
+          "2026-12-04",
+          "2026-12-06",
+          "2026-12-09"
+        ],
+        "dimensions": {
+          "viewport": 1440,
+          "document": 1440,
+          "body": 1440
+        },
+        "paragraphs": 14
+      }
+    },
+    {
+      "label": "firefox 1440 relevant destination and return",
+      "status": "FAIL",
+      "message": "Expected values to be strictly equal:\n+ actual - expected\n\n+ '/diario/'\n- '/prove/c2/'\n"
+    },
+    {
+      "label": "firefox 320 readable chronological evidence",
+      "status": "PASS",
+      "evidence": {
+        "dates": [
+          "2026-12-02",
+          "2026-12-04",
+          "2026-12-06",
+          "2026-12-09"
+        ],
+        "dimensions": {
+          "viewport": 320,
+          "document": 320,
+          "body": 320
+        },
+        "paragraphs": 14
+      }
+    },
+    {
+      "label": "firefox 320 relevant destination and return",
+      "status": "FAIL",
+      "message": "Expected values to be strictly equal:\n+ actual - expected\n\n+ '/diario/'\n- '/prove/c2/'\n"
+    },
+    {
+      "label": "physical assumptions and independent arithmetic",
+      "status": "PASS",
+      "evidence": {
+        "inlet_ml_s": 36,
+        "outlet1_ml_s": 14,
+        "outlet2_ml_s": 22
+      }
+    }
+  ],
+  "errors": [],
+  "screenshots": [
+    {
+      "file": "figure-1440.png",
+      "sha256": "1ae6acd381cf1d68c618be8714db22456515fb4e2ca86ce57f43ab1c4508d9d2",
+      "box": {
+        "x": 166,
+        "y": 229.9375,
+        "width": 1108,
+        "height": 559.671875
+      }
+    },
+    {
+      "file": "figure-390.png",
+      "sha256": "e3a623e283ed503cc0ac9af4cdce30e6632eba900a2081403ed1f33edfe23c31",
+      "box": {
+        "x": 20,
+        "y": 125.515625,
+        "width": 350,
+        "height": 874.015625
+      }
+    },
+    {
+      "file": "figure-320.png",
+      "sha256": "bae8b23f7bfac1937b3ed4d150317c1b0be93e1fc4a935f9b1b88334b9d65f89",
+      "box": {
+        "x": 20,
+        "y": 76.125,
+        "width": 280,
+        "height": 868.4375
+      }
+    }
+  ],
+  "notChecked": [
+    "Physical devices",
+    "Assistive technologies used by a person",
+    "Learning outcomes",
+    "Personal notebook persistence"
+  ],
+  "scope": "Local static public demonstration; synthetic examples; no account or external request.",
+  "chromiumVersion": "148.0.7778.96",
+  "webkitVersion": "26.4",
+  "firefoxVersion": "150.0.2",
+  "finishedAt": "2026-12-11T04:27:29.180Z",
+  "summary": {
+    "passed": 11,
+    "failed": 8,
+    "notRun": 0
+  }
+}
