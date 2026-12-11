@@ -1,0 +1,43 @@
+{
+  "recordedAt": "2026-12-11T02:45:26.314465+01:00",
+  "reviewer": "landing_implementation",
+  "manifestSHA256": "7e0f557f8f9c2113c03bab8cda28fc0c176ce06abaf5897f27db766df29559fc",
+  "mode": "DIRECT_SCREENSHOT_REVIEW",
+  "images": [
+    {
+      "path": "browser/reader-1440-page-73.png",
+      "sha256": "bc521179b462dac164b0c923d45bb135a560b3d05136a1715cd09958ac6d307d",
+      "observed": "No overlap or clipping in the displayed reader, including the focused enlargement link."
+    },
+    {
+      "path": "browser/reader-1440-page-74.png",
+      "sha256": "dfad0ffd73ff85f019cb352da755fdb3db3312b9444d20ee192de55cc73a9fc9",
+      "observed": "No overlap or clipping in the displayed reader, including the focused enlargement link."
+    },
+    {
+      "path": "browser/reader-390-page-73.png",
+      "sha256": "d20f98c0e659da1c79da7867dde57a0a43d3fdeaff613eb80252e1e2153f4c58",
+      "observed": "No overlap or clipping in the displayed reader, including the focused enlargement link."
+    },
+    {
+      "path": "browser/reader-320-page-73.png",
+      "sha256": "bc79f0f1852a21e5942899ae715c752f6ca874936c68f1c21e63a67fbf4db8bd",
+      "observed": "No overlap or clipping in the displayed reader, including the focused enlargement link."
+    },
+    {
+      "path": "browser/reader-200-percent-reflow-page-73.png",
+      "sha256": "abd18885d6acdfea7beed9440bdf3547521f115faf772d19db1ad85fb9bb56ab",
+      "observed": "No overlap or clipping in the displayed reader, including the focused enlargement link."
+    }
+  ],
+  "previousCandidateFinding": {
+    "manifestSHA256": "6d819053379b340e66885ab0061797fc3a5c28aaca635089fb96b05189c5c70d",
+    "finding": "Focus ring touched the summary and PDF note despite initial functional checks passing.",
+    "correction": "10px vertical margin; geometric guard for the 3px outline with 5px offset."
+  },
+  "limitations": [
+    "Only five displayed screenshots were reviewed.",
+    "The 200% case is CSS reflow emulation, not OS browser zoom.",
+    "No PDF-reader fragment behavior visually certified."
+  ]
+}
