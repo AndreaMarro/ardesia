@@ -1,0 +1,103 @@
+{
+  "recorded_at": "2026-12-11T04:31:05.558103+01:00",
+  "prepared_at": "2026-12-11T04:30:01.274760+01:00",
+  "owner": "Astra / notebook_sources",
+  "contributor_original": "presidio",
+  "status": "PRIVATE_R2_DEPOSITED_AND_READBACK_VERIFIED",
+  "authorization": "Root instructed the two scoped clarifications after reviewing the independent scientific review.",
+  "private_edition": {
+    "filename": "addendum-r2.md",
+    "bytes": 11944,
+    "sha256": "98627afdcb4598f5ce71ffe30921f52d1096e02f501a818eb6c261a4d754e9e4",
+    "publication": "PRIVATE_ONLY_NOT_FOR_PUBLIC_GIT"
+  },
+  "previous_review_sha256": "a33638275328f0687148f625c2db26748ce45c7777ad1017602156de3255efa6",
+  "originals_sha256_preserved": {
+    "addendum.md": "f1874e6a2cb238863d186eb71540fb5243140479d7e133325af681040bfcbd66",
+    "verify.py": "e8d2cec4d1f02278a24b3c51cb872bb7283d33f74a60253b15fc0efe00a46761",
+    "receipt.json": "052c5a5fc23b82726386e3251d52ad40bf620e452291abf63e5b6e936ec7a5ee"
+  },
+  "changes": [
+    {
+      "scope": "C4 model",
+      "original_lines": [
+        68,
+        72
+      ],
+      "new_lines": [
+        70,
+        74
+      ],
+      "description": "Restricted the example to vacuum and removed the unnecessary reference to changing the medium."
+    },
+    {
+      "scope": "S6 locator",
+      "original_line": 94,
+      "new_line": 96,
+      "description": "Added the Coulomb’s Law paragraph and Figure 2 caption for force direction and reciprocal forces."
+    },
+    {
+      "scope": "Revision metadata",
+      "description": "Marked private DRAFT r2 and added a dated note of revision; original authorship and provenance retained."
+    }
+  ],
+  "verification": {
+    "recorded_at": "2026-12-11T04:30:01.274760+01:00",
+    "source_sha256": "f1874e6a2cb238863d186eb71540fb5243140479d7e133325af681040bfcbd66",
+    "edition_sha256": "98627afdcb4598f5ce71ffe30921f52d1096e02f501a818eb6c261a4d754e9e4",
+    "edition_bytes": 11944,
+    "diff_sha256": "b186cad9da20d191bc516d0d3e8eb9745fc478496d9a74a0a2900880eb31388d",
+    "authorized_replacements": 4,
+    "revision_note_added": true,
+    "reverse_diff_restores_original_exactly": true,
+    "formula_lines_identical": 11,
+    "control_paragraphs_identical": 4,
+    "same_four_arithmetic_results": {
+      "NB-C2-03": {
+        "flow_ratio": "16",
+        "resistance_ratio": "1/16"
+      },
+      "NB-C3-01": {
+        "heat_path_J": 120,
+        "work_path_J": 120
+      },
+      "NB-C3-03": {
+        "delta_T_K": "5",
+        "return_energy_J": 200
+      },
+      "NB-C4-01": {
+        "modulus_after_N": "2",
+        "return_modulus_N": "8"
+      }
+    },
+    "no_dielectric_extension_remaining": true,
+    "source_S6_reused_from_completed_review": "Coulomb’s Law paragraph, Figure 2 caption, electron/proton example and summary; already read directly at review 2026-12-11T04:27:45.339203+01:00",
+    "scope": "New private edition; original files unchanged; no NotebookLM, provider or product changes"
+  },
+  "native_checks": {
+    "originals_match_before": true,
+    "originals_match_before_final_deposit": true,
+    "edition_readback_sha256": "98627afdcb4598f5ce71ffe30921f52d1096e02f501a818eb6c261a4d754e9e4",
+    "private_directory_mode": "0700",
+    "private_file_modes": "0600",
+    "atomic_directory_deposit": true
+  },
+  "source_reused": {
+    "url": "https://pressbooks.bccampus.ca/introductorygeneralphysics2phys1207/chapter/18-3-coulombs-law/",
+    "locator": "Coulomb’s Law paragraph and Figure 2 caption; reader lines 326–340, electron/proton example and Section Summary lines 350–382",
+    "observed_in_completed_review_at": "2026-12-11T04:27:45.339203+01:00",
+    "new_web_read_in_r2": false,
+    "permission_for_import_or_redistribution": "NOT_ASSESSED"
+  },
+  "Italian_review": "Changed passages reread: no grammatical or terminological error identified; unchanged prose not rewritten.",
+  "notebook_answers_status": "NOT_RUN",
+  "second_reader_status": "NOT_VERIFIED",
+  "actual_notebook_source_inventory": "NOT_VERIFIED",
+  "limits": [
+    "No NotebookLM import, access, response or permission change.",
+    "No provider inference or product mutation.",
+    "The scientific review was not restarted: the approved delta and unchanged calculations were checked.",
+    "No human peer review or student usability test claimed."
+  ],
+  "public_distribution": "Only this receipt, a brief description and hashes may be published. The complete r2 text and private diff remain excluded."
+}

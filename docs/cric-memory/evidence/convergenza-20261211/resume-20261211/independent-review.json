@@ -1,0 +1,592 @@
+{
+  "schema": "cric.memory-independent-scoped-review/v1",
+  "recordedAt": "2026-12-11T05:33:19.423Z",
+  "reviewer": "/root/history_and_directives",
+  "status": "COMPLETED_NO_NEW_BLOCKER_IN_READ_SCOPE",
+  "observationWindow": {
+    "startedAt": "2026-12-11T06:26:18.372494+01:00",
+    "integritySnapshotAt": "2026-12-11T06:30:45.410644+01:00",
+    "finalTargetedReadAt": "2026-12-11T06:32:05.928612+01:00",
+    "timezone": "Europe/Rome",
+    "atomicSnapshot": false
+  },
+  "repository": {
+    "name": "AndreaMarro/ardesia",
+    "branch": "docs/cric-release-checkpoint-20261211-0430",
+    "headRead": "8f51c8ec3e029f6947c2b43ec51c1e7bbc09da60",
+    "writer": "root",
+    "reviewerWritesToRepository": false
+  },
+  "scope": {
+    "areas": [
+      "release-419",
+      "release-420",
+      "release-421",
+      "native-cache-write/offline-candidate-20261211",
+      "resume-20261211/notebook-inventory-readonly",
+      "checkpoint.json",
+      "records/95-convergenza-20261211.json",
+      "records/98-notebook-sources-20261211.json",
+      "docs/cric-memory/README.md",
+      "docs/cric-memory/STATUS.md",
+      "docs/cric-memory/evidence/convergenza-20261211/README.md",
+      "docs/ops/NEXT-SESSION-PROMPT.md"
+    ],
+    "filesInInventory": 68,
+    "textFilesReadForPatternScan": 66,
+    "firstCoreSnapshot": {
+      "checkpointSHA256": "92379e6a630d311a98a722930f01a2085a10a92cf3d10139b2981f2aed32a4d9",
+      "record95SHA256": "a69d7028075ea8013b5cafeb5fa6fce422f6ade55fa36a248a43852d5340dd41"
+    },
+    "finalTargetedRead": {
+      "checkpointSHA256": "0fbfcc473cd3d7fc8d6d732bb2e18d55977d64c2f489dcc382c8d99bb9610b70",
+      "checkpointUpdatedAt": "2026-12-11T06:28:51.317075+01:00",
+      "record95SHA256": "72009589339cbb107c31515cb4dd70c20d1333b0efa54bbde5e3e83c7d8fc88a",
+      "runtimeBuildReadinessSHA256": "f886d49333c799bdbac1d36e6f721c64babbdaedbbc37b05e320fbeb3613e180"
+    }
+  },
+  "checks": {
+    "manifestBlobs": {
+      "status": "PASS",
+      "entriesCompared": 50,
+      "manifests": [
+        {
+          "path": "docs/cric-memory/evidence/convergenza-20261211/release-419/manifest.json",
+          "sha256": "31292cca56019e35043783987453eac752425c8cef4bb488a8ea810e9887f044",
+          "entries": 9,
+          "issues": []
+        },
+        {
+          "path": "docs/cric-memory/evidence/convergenza-20261211/release-420/manifest.json",
+          "sha256": "a2e65bc86992d28d9788423dc192c9e591bdbbfefa814b81e86d5ba97a1f41b5",
+          "entries": 10,
+          "issues": []
+        },
+        {
+          "path": "docs/cric-memory/evidence/convergenza-20261211/release-421/manifest.json",
+          "sha256": "858817234d4c45f653fa094cfeb5c8cdf65c431ecb06ba996f108a343a443387",
+          "entries": 12,
+          "issues": []
+        },
+        {
+          "path": "docs/cric-memory/evidence/convergenza-20261211/native-cache-write/offline-candidate-20261211/manifest.json",
+          "sha256": "2f2bf3e52f949d57017c606513600878af48d8f3d021e7f314a3042bf5347c1a",
+          "entries": 19,
+          "issues": []
+        }
+      ]
+    },
+    "patchRepresentation": {
+      "status": "PASS",
+      "originalPatchSHA256": "fa57c3c449dc5d9637790400132fee05cb280afd857d860a55e03e0ccb12bcda",
+      "normalizedPatchSHA256": "6923664b66f1778e103fadf3b9f799eadf88df9605416f21405784ced9638908",
+      "changedContextLines": 9,
+      "normalizationExact": true,
+      "originalBase64Lossless": true,
+      "originalManifestSHA256": "9cd8feec2958841319390e74f2e392c41628e52bd70e99ee8a5fdff63fb6c4c3",
+      "otherOriginalManifestEntriesUnchanged": true,
+      "addedManifestEntries": [
+        "harness-cache-write.patch.original.base64",
+        "manifest-original.json",
+        "patch-representation.json"
+      ],
+      "candidateHashesEqualOriginalFilePins": true,
+      "candidateFiles": [
+        {
+          "file": "harness/bounded_runner.py",
+          "sha256": "2a444f5080975e96b33b1061b12cd1e25f828808a9e6aa3d6dd57360fc74a830",
+          "matchesOriginalCandidate": true
+        },
+        {
+          "file": "harness/model_entrypoint.py",
+          "sha256": "402bf166d3f5c028367059b5ffd4990a254e14d99648aa04271c5f2f2cb5eb8a",
+          "matchesOriginalCandidate": true
+        }
+      ],
+      "producerApplyEvidenceRead": true,
+      "reviewerRepeatedApplication": false,
+      "reviewerRepeatedOriginalTests": false
+    },
+    "releaseFacts": {
+      "status": "COHERENT_WITH_RETAINED_RECEIPTS",
+      "release419": {
+        "publicFileHashes": 27,
+        "exclusions404": 8,
+        "publicBrowserObservations": 6,
+        "localBrowserObservations": 19,
+        "mergeAt": "2026-12-11T05:40:28+01:00",
+        "publicObservedAt": "2026-12-11T05:51:10.596402+01:00"
+      },
+      "release420": {
+        "publicFileHashes": 27,
+        "exclusions404": 8,
+        "publicBrowserObservations": 9,
+        "sourceLinks": 6,
+        "originalLinks": 3,
+        "alternativeOpenStaxLinks": 3,
+        "mergeAt": "2026-12-11T05:57:12+01:00",
+        "publicObservedAt": "2026-12-11T06:05:45.509547+01:00",
+        "browserFinishedAtUTC": "2026-12-11T05:06:16.658Z",
+        "promotionInstantNotCaptured": true
+      },
+      "release421": {
+        "stageHTTPChecks": 7,
+        "returnedSourceChecks": 440,
+        "returnedSourceMatches": 440,
+        "compiledOutputs": 1,
+        "providerTotal": 840,
+        "notReturnedDerived": 399,
+        "sourceFiles": 607,
+        "preparedPublicFiles": 232,
+        "runtimeFingerprintFiles": 536,
+        "wholeProviderTreeCoverage": false,
+        "initialCollectorFailuresRetained": true,
+        "finalPromotionAndCINotReviewed": true
+      }
+    },
+    "notebookReceipt": {
+      "status": "COHERENT",
+      "registeredNotebooks": 6,
+      "registeredSourceCountPerNotebook": 1,
+      "registryRecordedAt": "2026-12-11T03:28:59+01:00",
+      "registryEventDate": "2026-12-09",
+      "liveAttemptAt": "2026-12-11T06:18:49.603761+01:00",
+      "liveAttempt": "BLOCKED_BROWSER_CONTEXT_UNAVAILABLE",
+      "currentSourceCounts": null,
+      "liveTabsRead": 0,
+      "queriesSent": 0,
+      "readerAccessVerified": false,
+      "receiptSHA256": "151827e698f5e3f091acdfef92e0a039a02766e9067d74548c0019a8e9131630"
+    },
+    "cacheCandidate": {
+      "status": "CANDIDATE_NOT_INSTALLED",
+      "pythonTestsReported": 50,
+      "javascriptGroupsReported": 17,
+      "reviewerRepeatedTests": 0,
+      "normalBuild": "NOT_RUN",
+      "readiness": "BLOCKED_LOCAL_BUILD_CLOSURE_INCOMPLETE",
+      "readinessReceiptExactAcquisition": true,
+      "tsDistEquivalenceScope": "Two changed upstream modules only; not whole installed dependency graph"
+    },
+    "references": {
+      "checked": 332,
+      "newMissing": 0,
+      "historicalMissing": 3,
+      "scope": "JSON receipt/source paths and local Markdown links in the seven core documents; no online link requests"
+    },
+    "privacy": {
+      "status": "NO_MATCHES_IN_SCOPED_TEXT_SCAN",
+      "patterns": [
+        "private NotebookLM notebook URL",
+        "Library URL or libfile identifier",
+        "recognizable API/GitHub/Bearer token"
+      ],
+      "matches": [],
+      "pdfFilesOrMagic": [],
+      "limits": "Pattern scan and scoped textual review, not a universal secret detector; screenshots were not visually re-reviewed in this task."
+    },
+    "worktreeIndex": {
+      "indexedTextFiles": 65,
+      "differences": [
+        "docs/cric-memory/evidence/convergenza-20261211/checkpoint.json",
+        "docs/cric-memory/records/95-convergenza-20261211.json"
+      ],
+      "interpretation": "Root was the active writer. Final targeted read includes updated checkpoint and record95; this review does not certify their later staged bytes."
+    }
+  },
+  "findings": [
+    {
+      "id": "HISTORICAL_NEXT_LINKS",
+      "severity": "low",
+      "newRegression": false,
+      "status": "OPEN_AT_READ_TIME",
+      "location": "docs/ops/NEXT-SESSION-PROMPT.md / addendum 28 ottobre 2026 PR338",
+      "links": [
+        {
+          "label": "specifica integrale datata",
+          "target": "../product/ARDESIA_specifiche_integrali_ricostruite_2026-10-28.md"
+        },
+        {
+          "label": "atlante HTML dei 36 mockup",
+          "target": "../design/visual-reference-library/ARDESIA_atlante_visivo_36_modelli_2026-10-28.html"
+        },
+        {
+          "label": "indice visuale/accettazione W0",
+          "target": "../design/visual-reference-library/README.md"
+        }
+      ],
+      "presentInHeadText": true,
+      "verifiedSuccessor": null,
+      "recommendation": "Keep historical provenance and explicitly mark unavailable until a successor is verified."
+    },
+    {
+      "id": "ENTRYPOINT_DATE",
+      "severity": "low",
+      "status": "REPORTED_WRITER_PLANS_UPDATE_NOT_YET_REVIEWED",
+      "location": "docs/cric-memory/README.md",
+      "observation": "The entry begins with the 02:04 registration and still describes an 8 December photograph. Current checkpoint links resolve.",
+      "recommendation": "Add a dated current entry without rewriting historical text."
+    },
+    {
+      "id": "CACHE_NEXT_ACTION",
+      "severity": "low",
+      "status": "REPORTED_FOR_FINAL_UPDATE",
+      "location": "checkpoint.json open_gates; NEXT current entry",
+      "observation": "Launcher/cache reconnaissance remains assigned as in progress, while the subsequently acquired readiness receipt records its completed bounded search and concrete missing closure.",
+      "recommendation": "Next action should address missing pinned source/build dependencies, then an isolated targeted build; do not repeat completed reconnaissance by default."
+    }
+  ],
+  "limits": [
+    "Read-only Mac/Git inspection; local cloud scratch contains read snapshots and this review.",
+    "No memory suite, scientific suite, build, browser journey, network request to the product, provider call, native run, database access, installation, or policy/ledger mutation.",
+    "Patch apply/check results are producer evidence read and compared with original file pins, not new executions by this reviewer.",
+    "Review covers observations up to the stated final targeted read. Later README/NEXT corrections, release421 promotion/smoke/merge, release416 completion and final staging are outside this review.",
+    "The 399 provider files not returned remain unverified in that provider-source comparison.",
+    "No scientific, human, editorial or deployment approval is implied."
+  ],
+  "scientificApproval": false,
+  "humanApproval": "NOT_RUN",
+  "publicationAction": "NONE",
+  "scopeInventory": [
+    {
+      "path": "docs/cric-memory/README.md",
+      "sha256": "e52f925269d667452abb5fb8ee1adce8e921adab90ae06e845826e7448ce3131",
+      "bytes": 12688
+    },
+    {
+      "path": "docs/cric-memory/STATUS.md",
+      "sha256": "084a37767c935ac542ef9e4356dad7d671d9685484808bd44833c60458b60a52",
+      "bytes": 34475
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/README.md",
+      "sha256": "627c2d2419d9d9584627b9be35747093557e87db7c8c8ed336755fe61742280d",
+      "bytes": 22738
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/checkpoint.json",
+      "sha256": "0fbfcc473cd3d7fc8d6d732bb2e18d55977d64c2f489dcc382c8d99bb9610b70",
+      "bytes": 42867
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/native-cache-write/offline-candidate-20261211/README.md",
+      "sha256": "ef432be37e75aa8855cc40ce9188fb8eaa9f38103fa9dc0415293a8c5ec597fe",
+      "bytes": 8924
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/native-cache-write/offline-candidate-20261211/adapter-dist-offline.patch",
+      "sha256": "0e8b04d4ab05d9427a7580d568db29b14fc950cb1b16594a1954ee0235fe07c4",
+      "bytes": 3476
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/native-cache-write/offline-candidate-20261211/adoption-build-prerequisites.json",
+      "sha256": "0a7810c2d1fa269056cbcd2c650a25ae60bb882d85baa94c1cbf83687dbab521",
+      "bytes": 3226
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/native-cache-write/offline-candidate-20261211/adoption-review.md",
+      "sha256": "03afde242d28d9dad48bca30153bc26a9f293a2afdd7bdb14b021960a5f54aeb",
+      "bytes": 8174
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/native-cache-write/offline-candidate-20261211/evidence/javascript-results.json",
+      "sha256": "8f38fc6aa8b8502591922b010bb3d3f52c6409e6fb26f0a6a538200e6ae89b0c",
+      "bytes": 2570
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/native-cache-write/offline-candidate-20261211/evidence/live-harness-pins.json",
+      "sha256": "00a6b2e716f2c42caf734a574e37146917255ce44dfb0570b47bb601c2b8ef31",
+      "bytes": 656
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/native-cache-write/offline-candidate-20261211/evidence/pricing-observation.json",
+      "sha256": "8bae109e91f852323d7e810b3c718f5d19cb3b38ec2fb64f3615a6e370074b4d",
+      "bytes": 407
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/native-cache-write/offline-candidate-20261211/evidence/python-results.json",
+      "sha256": "dd0d816eb156e033ae409610c3117621c86ff0e8ac59aa52d9369b073b85cc3b",
+      "bytes": 300
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/native-cache-write/offline-candidate-20261211/evidence/source-correspondence.json",
+      "sha256": "2251d0fae8180d867e2ec6f5b18417558abf05d5ea0e70cf1228a0f58ddc69b3",
+      "bytes": 1573
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/native-cache-write/offline-candidate-20261211/file-pins.json",
+      "sha256": "74cfbd75e01778c74bc4856311a1bdc0fcaba33e2e98f2d68141582e5608925d",
+      "bytes": 3926
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/native-cache-write/offline-candidate-20261211/fixtures/provider-usage-redacted.json",
+      "sha256": "c1261d1e4abb0999f9f12b0ec5101a9290e30339e298b8468370d15536a26c44",
+      "bytes": 1591
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/native-cache-write/offline-candidate-20261211/fixtures/replayed-terminal.json",
+      "sha256": "865aa5583665dd60dc7b20087cb4ce43b20c6097a8cef886041355ea04ff10f8",
+      "bytes": 137
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/native-cache-write/offline-candidate-20261211/harness-cache-write.patch",
+      "sha256": "6923664b66f1778e103fadf3b9f799eadf88df9605416f21405784ced9638908",
+      "bytes": 11505
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/native-cache-write/offline-candidate-20261211/harness-cache-write.patch.original.base64",
+      "sha256": "a972a6e164c613521b3b0c1494392ec63a4eb7e6979847a36e2428b55d74d3c3",
+      "bytes": 15353
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/native-cache-write/offline-candidate-20261211/independent-runtime-review.json",
+      "sha256": "fac0cd6d1b830caed97758473389ab7fee95cf185ccf601af5df2ab63b49068e",
+      "bytes": 2513
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/native-cache-write/offline-candidate-20261211/manifest-original.json",
+      "sha256": "9cd8feec2958841319390e74f2e392c41628e52bd70e99ee8a5fdff63fb6c4c3",
+      "bytes": 1592
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/native-cache-write/offline-candidate-20261211/manifest.json",
+      "sha256": "2f2bf3e52f949d57017c606513600878af48d8f3d021e7f314a3042bf5347c1a",
+      "bytes": 1902
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/native-cache-write/offline-candidate-20261211/paperclip-upstream.patch",
+      "sha256": "2d707b6024cca41a80a699e5a5ef8ef01542f724a72b89ca412d7bb4d178cab0",
+      "bytes": 3074
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/native-cache-write/offline-candidate-20261211/patch-representation.json",
+      "sha256": "1d219e71bc84f99f56ad6ce108d9d481b1ed2a098ff44e5e73c63ba999d07eeb",
+      "bytes": 1168
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/native-cache-write/offline-candidate-20261211/prepare_candidate.py",
+      "sha256": "7507d26439cc267e19b73927802a71274b0953c549aace59be787ec496a657d7",
+      "bytes": 10880
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/native-cache-write/offline-candidate-20261211/receipt.json",
+      "sha256": "99612da37c9c86afb4b0adaed08374db59c091d0f1a0a9a811ee10bac8e1f1f0",
+      "bytes": 3384
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/native-cache-write/offline-candidate-20261211/runtime-build-readiness.json",
+      "sha256": "f886d49333c799bdbac1d36e6f721c64babbdaedbbc37b05e320fbeb3613e180",
+      "bytes": 9732
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/native-cache-write/offline-candidate-20261211/tests/check_modules.cjs",
+      "sha256": "46a3283cb9b4dc0e3d73ac126d5583a7dc2df98279efeebf1da5014151f36abb",
+      "bytes": 15524
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/native-cache-write/offline-candidate-20261211/tests/test_cache_write.py",
+      "sha256": "5c7c3a033b09979df1497f70d852a1156d518c816e5cb11e95c229abf7855d1a",
+      "bytes": 9253
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/release-419/manifest.json",
+      "sha256": "31292cca56019e35043783987453eac752425c8cef4bb488a8ea810e9887f044",
+      "bytes": 1431
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/release-419/postmerge-419.json",
+      "sha256": "27ae52524706f3c5ad33d2b02f14d0d941b0be4441ed0dc5a0998804030839a7",
+      "bytes": 391
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/release-419/premerge-419.json",
+      "sha256": "0366ca1a63dc00983f5245900cba3a4ae8d41c7360d62d457beda39ef9f31901",
+      "bytes": 4341
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/release-419/preparation-receipt.json",
+      "sha256": "1ff0252aad4428ed3b534d1fdfa7007f5ef5ca78e8810b906eea25e19b757024",
+      "bytes": 3087
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/release-419/provider-files.json",
+      "sha256": "3a60f4b5ab12ee9ccf8323f052000b6e908c7fac71d3ceb1d780eaa76a2ce774",
+      "bytes": 3121
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/release-419/public-browser-audit.json",
+      "sha256": "2d29a9048379d5dc741e3ccd121027d4a98aa7bb7f749790c36ef597190178d3",
+      "bytes": 2252
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/release-419/public-byte-audit.json",
+      "sha256": "a757d5429020498fb74dcde12813ba5a23a21e131e4936b52784605decf4b1e3",
+      "bytes": 14258
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/release-419/read-only-anonymous-staging.json",
+      "sha256": "b98148de4653220608f512c562c9e03deb27f917396ec2ef5074e76a86ed7ddc",
+      "bytes": 1206
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/release-419/release-receipt.json",
+      "sha256": "3bd37e947b5de422a4687e6a64b2c520cbb5cf23e66c9e3e7744fd2b102c616c",
+      "bytes": 1261
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/release-419/stage-receipt.json",
+      "sha256": "23253f9b232dd4c628996cb0cd7d1d5aac8af9936bd7109c14657920eb940595",
+      "bytes": 454
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/release-419/stage-verification.json",
+      "sha256": "cf54b6e00771f5d0b4447156170fdd3bb2caa8c15e4f9a12089d7c03bb58e157",
+      "bytes": 799
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/release-420/audit_public_browser.mjs",
+      "sha256": "2874aae34520abb667106c65833bdbe04c25088d308d4c61169183cda314c318",
+      "bytes": 3601
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/release-420/audit_public_landing.py",
+      "sha256": "760cb330a8c8ab569734c4c25bfc13596f99f00de3476fdb0cc60715d61f3392",
+      "bytes": 3427
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/release-420/manifest.json",
+      "sha256": "a2e65bc86992d28d9788423dc192c9e591bdbbfefa814b81e86d5ba97a1f41b5",
+      "bytes": 1556
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/release-420/preparation-receipt.json",
+      "sha256": "c5a3be97645944e66cc04d756a5e5c54623a28357c2157cc61b47095fe103695",
+      "bytes": 3087
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/release-420/provider-files.json",
+      "sha256": "2c4d91b17adb9e2fe244717d7edd9bb0e31cbb4ab9f6b32776cf05a26ae76df6",
+      "bytes": 3121
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/release-420/public-browser-audit.json",
+      "sha256": "36747bbf1ab2e8f2c24ca970894e5b0e1eb695f984509429eba044b38b898f86",
+      "bytes": 4203
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/release-420/public-byte-audit.json",
+      "sha256": "c425153acf1a7e9db3549d616330372507505a75e77b5ee5121fcb5fcdb0a031",
+      "bytes": 14258
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/release-420/public-materiali-1440.png",
+      "sha256": "635cfe7fd6b8849e2c487367cedf5f3d643a07a30c5612021df8e399277dad9c",
+      "bytes": 325982
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/release-420/public-materiali-320.png",
+      "sha256": "3456e4e36177f9fb593935a2ca4bd7a8dc5757afa8fd7558402ededa20f244c6",
+      "bytes": 253108
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/release-420/release-receipt.json",
+      "sha256": "c13b416e955f1686ae58446f604b010ebd71cc60687e4a03f34759ad65ccf2a4",
+      "bytes": 1084
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/release-420/stage-receipt.json",
+      "sha256": "fc5d3cc2da35ab5d61bc397e9028b5cf534eef667a0e0c6a811bfe215329f6c9",
+      "bytes": 542
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/release-420/stage-verification.json",
+      "sha256": "c51072ceb858bd76541d64e5d4e70f0b75e987158c53aed8fb140fbad6f2d934",
+      "bytes": 905
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/release-421/manifest.json",
+      "sha256": "858817234d4c45f653fa094cfeb5c8cdf65c431ecb06ba996f108a343a443387",
+      "bytes": 1889
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/release-421/prepared-comparison-8bfb7fe9d.json",
+      "sha256": "e47ea67fc815b8c0dc7b2f09a338e163c972bff9eb4457e56a911948073a0687",
+      "bytes": 2377
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/release-421/provider-file-comparison-8bfb7fe9d-v2.json",
+      "sha256": "e359315cf1d8dd67789dc0534d5d1aad89f0a21f26a38d246283a7c07b22e458",
+      "bytes": 45565
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/release-421/provider-file-comparison-8bfb7fe9d.json",
+      "sha256": "926014b8af5435ec56c4e4e5c2d550230f1c6ef3886e2bb64bd1894964fd661d",
+      "bytes": 55784
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/release-421/provider-files-8bfb7fe9d.json",
+      "sha256": "8d9055adc4089bf32c91204ba80144a34bba9a33642e8f3c3400439310f4b503",
+      "bytes": 63324
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/release-421/source-preparation-8bfb7fe9d.json",
+      "sha256": "f5fd1f802cf8ae8390f92ef159a1bf1aaba4df6464cff9173130ba078dd9aec4",
+      "bytes": 166184
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/release-421/stage-cli-8bfb7fe9d.log",
+      "sha256": "29cdfd7b864b457f8fa9c686c97624b981f8780da2c03c0c4343d4cedc623a48",
+      "bytes": 1427
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/release-421/stage-http-8bfb7fe9d-v2.json",
+      "sha256": "46df6cd0c6a6697f8c9359fa7266aa82860cbdb26d175fa06ba132857daad17a",
+      "bytes": 2864
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/release-421/stage-http-8bfb7fe9d.json",
+      "sha256": "e79ecb6edc8eabe70717913a5763ad9c36ad73ddd566a5753a99588f25f4ad54",
+      "bytes": 2469
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/release-421/stage-receipt-8bfb7fe9d.json",
+      "sha256": "e4ebf3eb9d1db19036f62f0efa6072b0b02762e536aac8a14abb7908edcd1548",
+      "bytes": 521
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/release-421/stage_quaderni_421.py",
+      "sha256": "41f1b3fd5d40c4544b60dfa0cbddba333a760f5c0a4178302c36a0229bad2c10",
+      "bytes": 2107
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/release-421/verify_quaderni_stage_421.py",
+      "sha256": "a7166d4487865ce0acfeac0fe2dd6c12395c7600bcbd9e0227ea9d5d8376811f",
+      "bytes": 3370
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/release-421/verify_quaderni_stage_421_v2.py",
+      "sha256": "28aa54d6a7589f34168972ea9a18eb5f3ebad78867c7fc06ef859f223012fba3",
+      "bytes": 3331
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/resume-20261211/notebook-inventory-readonly/redacted-access-receipt.json",
+      "sha256": "151827e698f5e3f091acdfef92e0a039a02766e9067d74548c0019a8e9131630",
+      "bytes": 2786
+    },
+    {
+      "path": "docs/cric-memory/records/95-convergenza-20261211.json",
+      "sha256": "72009589339cbb107c31515cb4dd70c20d1333b0efa54bbde5e3e83c7d8fc88a",
+      "bytes": 21953
+    },
+    {
+      "path": "docs/cric-memory/records/98-notebook-sources-20261211.json",
+      "sha256": "751f5853f08aa5156cfcef9c38606f4d57f17ff44cab614f1a308df30d1059d2",
+      "bytes": 7544
+    },
+    {
+      "path": "docs/ops/NEXT-SESSION-PROMPT.md",
+      "sha256": "c88df8f4d66f8deef03444dc97bc3bd6c0bf37cea5e3c5576e50f0130c5163ed",
+      "bytes": 48590
+    }
+  ]
+}

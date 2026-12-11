@@ -1,0 +1,1778 @@
+{
+  "recordedAt": "2026-12-11T06:13:56.566266+01:00",
+  "status": "PASS",
+  "providerListedSourceFiles": 440,
+  "providerListedCompiledOutputs": [
+    {
+      "path": "out/api/index",
+      "uid": "team_23uD0RgdInaTaOPEL0EGltup-da1de8c331a5e62ee70f88346418691211",
+      "type": "lambda"
+    }
+  ],
+  "providerTotalFiles": 840,
+  "scope": "440 returned src/ files match local input. The listed out/api/index is provider-compiled function output, not a local input; actual function is exercised by stage HTTP health and403 checks.399 files not returned, so this is not full provider-source coverage.",
+  "previousCheck": "provider-file-comparison-8bfb7fe9d.json incorrectly classified out/api/index as a source input; retained.",
+  "checks": [
+    {
+      "path": "src/officina-di-fisica/.python-version",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/.vercelignore",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/api/index.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/app.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/content/C1.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/content/C2.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/content/C3.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/content/C4.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/content/C5.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/content/C6.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/content/banchi.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/content/catalog.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/content/esempi-di-copertura.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/content/esperienze-C1.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/content/esperienze-C2.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/content/esperienze-C3.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/content/esperienze-C4.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/content/esperienze-C5.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/content/esperienze-C6.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/content/labs.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/content/lotto-001.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/content/metodo.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/contracts/catalog-search-v1.schema.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/contracts/corpus-acceptance-withdrawals-v1.schema.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/contracts/corpus-batches-v1.schema.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/contracts/corpus-entry-v1.schema.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/contracts/corpus-ownership-v1.schema.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/contracts/engine-ref-v1.schema.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/contracts/engine-v1.schema.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/contracts/engine.d.ts",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/contracts/error-diary-v1.schema.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/contracts/error-diary-v2.schema.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/contracts/exam-v1.schema.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/contracts/experiment-assessment-v1.schema.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/contracts/external-reports-v1.schema.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/contracts/library-v1.schema.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/contracts/openapi.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/contracts/pathway-v1.schema.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/contracts/proposal-v1.schema.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/contracts/reading-preferences-v1.schema.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/contracts/tsconfig.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/materials/C1-dispensa.pdf",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/materials/C1-dispensa.stamp",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/materials/C1-esercizi.pdf",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/materials/C1-esercizi.stamp",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/materials/C2-dispensa.pdf",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/materials/C2-dispensa.stamp",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/materials/C2-esercizi.pdf",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/materials/C2-esercizi.stamp",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/materials/C3-dispensa.pdf",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/materials/C3-dispensa.stamp",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/materials/C3-esercizi.pdf",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/materials/C3-esercizi.stamp",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/materials/C4-dispensa.pdf",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/materials/C4-dispensa.stamp",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/materials/C4-esercizi.pdf",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/materials/C4-esercizi.stamp",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/materials/C5-dispensa.pdf",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/materials/C5-dispensa.stamp",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/materials/C5-esercizi.pdf",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/materials/C5-esercizi.stamp",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/materials/C6-dispensa.pdf",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/materials/C6-dispensa.stamp",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/materials/C6-esercizi.pdf",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/materials/C6-esercizi.stamp",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/materials/C6-simulazioni.pdf",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/materials/C6-simulazioni.stamp",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/migrations/001_initial.sql",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/migrations/002_run_policies.sql",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/migrations/003_engine_releases.sql",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/migrations/004_reading_preferences.sql",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/migrations/005_external_reports.sql",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/migrations/edizioni-iniziali.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/multidiscipline/contracts/disciplines-v1.schema.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/multidiscipline/contracts/paths.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/multidiscipline/contracts/resource-case-paths.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/multidiscipline/contracts/resource-cases-v1.schema.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/multidiscipline/editions.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/multidiscipline/fonts.conf",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/multidiscipline/frontend.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/multidiscipline/pack.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/multidiscipline/print-fonts/DejaVu-LICENSE.txt",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/multidiscipline/print-fonts/DejaVuSans.ttf",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/multidiscipline/rational.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/multidiscipline/resource_cases.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/multidiscipline/resource_frontend.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/multidiscipline/static/discipline.css",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/multidiscipline/static/impaginazione-lettore.css",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/multidiscipline/static/risorse.css",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/multidiscipline/study.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/multidiscipline/web.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/multidiscipline/discipline.css",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/multidiscipline/risorse.css",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/multidiscipline/index.html",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/banchi.css",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/giornale.css",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/guida-docente.css",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/identita/copertina-attiva.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/identita/copertina.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/identita/cric-al-banco.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/identita/cric-in-cammino.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/identita/esperienza.css",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/identita/gesti.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/identita/segno.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/scopri/estratto-fluidi.pdf",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/scopri/index.html",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/scopri/presentazione.pdf",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/index.html",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/js/account.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/js/anteprima.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/js/app.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/js/ascolto.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/js/attivita-metodo.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/js/c2-aiuti.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/js/diario.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/js/editor.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/js/espressioni.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/js/external-reports.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/js/giornale.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/js/grafico-metodo.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/js/guida-docente.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/js/labs.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/js/lettura.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/js/manuale.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/js/metodo.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/js/models.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/js/notebook-pilots.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/js/percorso.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/js/practice.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/js/preferenze-lettura.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/js/primo-passo.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/js/primopasso.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/js/ricerca.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/js/studente-model.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/js/studente.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/js/trasferimento.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/js/ui.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/lab-models.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/manuale.html",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/manuale/copertina.webp",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/manuale/indice.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/manuale/lettura.css",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/materie.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/metodo.css",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/primo-passo.css",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/recupero-campo.css",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/type/baskervville1.woff2",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/type/worksans2.woff2",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/type/baskervville-OFL.txt",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/type/baskervville0.woff2",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/type/type.css",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/type/worksans-OFL.txt",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/studente.css",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/studente.html",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/style.css",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/vendor/KaTeX-LICENSE",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/vendor/katex.min.css",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/public/vendor/katex.min.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/package-lock.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/package.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/policies/exams.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/banchi.css",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/giornale.css",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/guida-docente.css",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/identita/copertina-attiva.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/identita/copertina.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/identita/cric-al-banco.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/identita/cric-in-cammino.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/identita/esperienza.css",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/identita/gesti.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/identita/segno.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/scopri/estratto-fluidi.pdf",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/scopri/index.html",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/scopri/presentazione.pdf",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/index.html",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/js/account.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/js/anteprima.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/js/ascolto.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/js/attivita-metodo.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/js/c2-aiuti.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/js/diario.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/js/editor.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/js/espressioni.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/js/external-reports.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/js/giornale.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/js/grafico-metodo.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/js/guida-docente.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/js/labs.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/js/manuale.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/js/metodo.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/js/models.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/js/notebook-pilots.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/js/percorso.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/js/practice.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/js/primo-passo.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/js/primopasso.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/js/ricerca.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/js/studente-model.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/js/studente.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/js/trasferimento.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/js/app.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/js/lettura.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/js/preferenze-lettura.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/js/ui.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/lab-models.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/manuale.html",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/manuale/copertina.webp",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/manuale/indice.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/manuale/lettura.css",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/manuale/C1.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/manuale/C2.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/manuale/C3.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/manuale/C4.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/manuale/C5.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/manuale/C6.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/manuale/apertura.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/manuale/base.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/manuale/bibliografia.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/manuale/fisica-per-medicina.pdf",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/materie.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/metodo.css",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/primo-passo.css",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/recupero-campo.css",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/type/baskervville1.woff2",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/type/worksans2.woff2",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/type/baskervville-OFL.txt",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/type/baskervville0.woff2",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/type/type.css",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/type/worksans-OFL.txt",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/studente.css",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/studente.html",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/vendor/KaTeX-LICENSE",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/vendor/katex.min.css",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/vendor/katex.min.js",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-Q008-1.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-Q008-2.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-Q013-1.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-Q013-2.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-Q022-sequenza.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-Q023-2.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-Q027-andata.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-Q027-ritorno.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-Q027-somma.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-Q034-1.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-Q034-2.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-Q037-centripeta.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-Q044-1.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-Q044-2.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-Q056-1.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-Q056-2.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-Q064-2.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-Q077-1.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-Q077-2.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-Q078-attrito.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-Q083-1.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-Q083-2.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-Q095-1.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-Q095-2.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-aggancio.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-aree.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-ascensore.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-bordo.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-cdm.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-circolo.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-corsie.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-energia.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-fermi.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-forze.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-hooke.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-impulso.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-leva.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-molla.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-p-tempo.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-parabola.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-pattinatori.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-pattino-inerziale.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-porzioni.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-posizione.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-scala.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-tiro30.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-trapezio.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-velocita.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-vettore.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C1-vneg.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C2-Q007-superficie.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C2-Q062-sezione.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C2-bernoulli.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C2-capillare.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C2-colonna.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C2-condotto.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C2-dirama.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C2-dpq.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C2-efflusso.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C2-gocce.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C2-manometro.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C2-membrana.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C2-mv.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C2-nodi.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C2-ph.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C2-piastre.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C2-pressa.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C2-profilo.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C2-raggio.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C2-reti.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C2-rettangolo.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C2-spinta.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C2-strati.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C2-traccianti.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C3-Q051-bilancio.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C3-bilancio.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C3-ciclo.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C3-compressione.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C3-confine.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C3-convezione.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C3-due-cilindri.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C3-entropia.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C3-espansione-libera.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C3-fasi.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C3-isoterma.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C3-macchina.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C3-parete.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C3-percorsi.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C3-prova-cammini.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C3-prova-ciclo.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C3-prova-fusione.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C3-prova-orizzontale.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C3-prova-pT.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C3-prova-plateau.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C3-prova-rette.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C3-prova-scambi.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C3-prova-trapezio.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C3-prova-triangolo.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C3-prova-verticale.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C3-rigido.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C3-scambi.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C3-scambio-radiante.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C4-Q055-parallelo.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C4-Q091-flusso-v2.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C4-bussola-nord.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C4-campo.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C4-condensatore.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C4-coulomb.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C4-dipolo-indotto.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C4-dipolo.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C4-filo-b.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C4-flusso.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C4-induzione-terra.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C4-lenz-decrescente.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C4-lenz.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C4-materiali.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C4-ohm.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C4-orbita.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C4-potenziale.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C4-prova-Bneg.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C4-prova-Cmista.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C4-prova-Ctre.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C4-prova-IV.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C4-prova-Rmista.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C4-prova-Rpar.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C4-prova-campo-nullo.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C4-prova-campo.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C4-prova-componenti.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C4-prova-crono.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C4-prova-dipolo.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C4-prova-equipot.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C4-prova-flussot.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C4-prova-obliquo.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C4-prova-proiettile.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C4-prova-serie.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C4-prova-switch.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C4-reti-c.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C4-reti.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C5-Q045-eco.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C5-attenuazione.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C5-campi.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C5-doppler.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C5-due-fronti.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C5-emivita.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C5-istantanea.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C5-lente-reale.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C5-lente-virtuale.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C5-orologio.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C5-rifrazione.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/figures/C5-sei-massimi.svg",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/static/style.css",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/requirements.txt",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/adapters/cloud_chrome.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/adapters/contracts.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/adapters/editorial_mcp.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/adapters/editorial_sandbox.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/adapters/engines.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/adapters/exam_policies.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/adapters/external_report_sources.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/adapters/external_reports.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/adapters/hosted.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/adapters/hosted_transfer.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/adapters/learning_repository.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/adapters/migrations.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/adapters/neon_archive.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/adapters/orders.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/adapters/providers.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/adapters/publication.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/adapters/reading_preferences.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/adapters/review_repository.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/adapters/study_repository.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/application/error_diary.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/application/external_reports.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/application/formative.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/application/orders.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/application/pathways.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/application/publication.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/application/review.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/application/study.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/application/study_port.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/commerce.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/domain/assessment.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/domain/authoring.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/domain/catalog.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/domain/catalog_search.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/domain/error_diary.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/domain/errors.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/domain/experiment_assessment.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/domain/external_reports.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/domain/identity.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/domain/method.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/domain/orders.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/domain/pathway.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/domain/science.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/domain/teaching-notes.json",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/editor.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/editorial/service.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/learning.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/manual_assets.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/method.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/printing.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/store.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/server/web.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/tools/inventario.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/tools/pubblica_statici.py",
+      "match": true
+    },
+    {
+      "path": "src/officina-di-fisica/vercel.json",
+      "match": true
+    }
+  ],
+  "deploymentId": "dpl_ESMAc6iNtqSeKXnqfoxtbmG8nYa4"
+}

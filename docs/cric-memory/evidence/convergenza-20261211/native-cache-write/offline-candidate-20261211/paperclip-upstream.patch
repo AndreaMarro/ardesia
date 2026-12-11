@@ -1,0 +1,50 @@
+diff --git a/packages/adapter-utils/src/usage-checkpoint.ts b/packages/adapter-utils/src/usage-checkpoint.ts
+index 274dfcc..09661d5 100644
+--- a/packages/adapter-utils/src/usage-checkpoint.ts
++++ b/packages/adapter-utils/src/usage-checkpoint.ts
+@@ -6,7 +6,7 @@ const fields = new Set([
+   "type", "subtype", "role", "id", "session_id", "sessionID", "thread_id", "model", "modelID", "providerID",
+   "usage", "usageMetadata", "modelUsage", "message", "part", "info", "stats", "tokens", "cost", "total",
+   "input", "output", "cache", "read", "write", "input_tokens", "output_tokens", "cached_input_tokens",
+-  "cache_read_input_tokens", "cache_creation_input_tokens", "inputTokens", "outputTokens", "cacheReadInputTokens",
++  "cache_write_tokens", "cache_read_input_tokens", "cache_creation_input_tokens", "inputTokens", "outputTokens", "cacheReadInputTokens",
+   "cacheCreationInputTokens", "cachedInputTokens", "promptTokenCount", "candidatesTokenCount", "cachedContentTokenCount",
+   "reasoning", "cacheRead", "cacheWrite", "prompt", "candidates", "totalTokenCount", "total_tokens", "toolUsePromptTokenCount", "messages",
+   "thoughtsTokenCount", "inputTokens", "totalTokens", "cached", "thoughts", "total_cost_usd", "cost_usd", "costUSD", "costUsd",
+diff --git a/packages/adapters/codex-local/src/server/parse.ts b/packages/adapters/codex-local/src/server/parse.ts
+index 7db887d..78c5864 100644
+--- a/packages/adapters/codex-local/src/server/parse.ts
++++ b/packages/adapters/codex-local/src/server/parse.ts
+@@ -39,7 +39,12 @@ export function createCodexJsonlParser() {
+   let sawProtocolTerminalEvent = false;
+   let usageReported = false;
+   let usageComplete = false;
+-  const usage = {
++  const usage: {
++    inputTokens: number;
++    cachedInputTokens: number;
++    outputTokens: number;
++    cacheWriteTokens?: number;
++  } = {
+     inputTokens: 0,
+     cachedInputTokens: 0,
+     outputTokens: 0,
+@@ -60,12 +65,17 @@ export function createCodexJsonlParser() {
+         const reported = parseObject(event.usage);
+         const validCount = (value: unknown): value is number => typeof value === "number" && Number.isSafeInteger(value) && value >= 0;
+         const cached = reported.cached_input_tokens ?? 0;
++        const hasWrites = Object.hasOwn(reported, "cache_write_tokens");
++        delete usage.cacheWriteTokens;
+         usageComplete = validCount(reported.input_tokens) && validCount(reported.output_tokens)
+-          && validCount(cached) && cached <= reported.input_tokens;
++          && validCount(cached) && cached <= reported.input_tokens
++          && (!hasWrites || (validCount(reported.cache_write_tokens)
++            && reported.cache_write_tokens <= reported.input_tokens - cached));
+         if (usageComplete) {
+           usage.inputTokens = reported.input_tokens as number;
+           usage.cachedInputTokens = cached as number;
+           usage.outputTokens = reported.output_tokens as number;
++          if (hasWrites) usage.cacheWriteTokens = reported.cache_write_tokens as number;
+           usageReported = true;
+         }
+       }

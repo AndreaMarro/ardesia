@@ -1,0 +1,89 @@
+{
+  "schema": "cric.independent-pdf-preservation-wrapper-review/v1",
+  "recordedAt": "2026-12-11T04:51:00+01:00",
+  "timezone": "Europe/Rome",
+  "reviewer": "/root/science_quality",
+  "mode": "READ_ONLY_SOURCE_REVIEW_NO_EXECUTION",
+  "decision": "NO_CONCRETE_BLOCKER_FOR_SCOPED_NATIVE_PRESERVATION",
+  "wrapper": {
+    "path": "preserve_current_pdfs.py",
+    "recordedAt": "2026-12-11T04:51:00+01:00",
+    "sha256": "4e57273a2282f3f3654e7ec5a585410537ad77dcecd80fea49d15cd49c1a113b",
+    "bytes": 10191
+  },
+  "sources": [
+    {
+      "path": "tools/conserva_fascicoli.py",
+      "commit": "b9e34a00a3c29579478288dffd38ece37608d207",
+      "gitBlob": "5035571c32ca7fe5933f2ad232cfd49a4b09f9fb",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/b9e34a00a3c29579478288dffd38ece37608d207/officina-di-fisica/tools/conserva_fascicoli.py"
+    },
+    {
+      "path": "server/store.py",
+      "commit": "b9e34a00a3c29579478288dffd38ece37608d207",
+      "gitBlob": "530d92a7072b8515d6a87b35b2d03860abcccad9",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/b9e34a00a3c29579478288dffd38ece37608d207/officina-di-fisica/server/store.py"
+    },
+    {
+      "path": "server/adapters/hosted.py",
+      "commit": "b9e34a00a3c29579478288dffd38ece37608d207",
+      "gitBlob": "1b6846ff4091a61adafed4fe58006726f6e56cfa",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/b9e34a00a3c29579478288dffd38ece37608d207/officina-di-fisica/server/adapters/hosted.py"
+    },
+    {
+      "path": "server/adapters/neon_archive.py",
+      "commit": "b9e34a00a3c29579478288dffd38ece37608d207",
+      "gitBlob": "9b139db3fbc0b685155eb70e97241b4e7c027f5b",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/b9e34a00a3c29579478288dffd38ece37608d207/officina-di-fisica/server/adapters/neon_archive.py"
+    }
+  ],
+  "firstFinding": {
+    "priorWrapperSHA256": "29af1e2aec9abfbacb1174e5ecfc348d2e716a5471cd8e7e8a5d7e6919b12c59",
+    "finding": "Only receipt source_commit and a directory name identified b9; native source hash was recorded after execution.",
+    "resolution": "Current wrapper compares all 598 selected regular source blobs against the exact Git tree b9 before product imports; rejects unexpected files; writes source manifest and records its hash. Uses a new pycache prefix and disables bytecode writes."
+  },
+  "staticChecks": {
+    "freshPrivateOutputDirectory": true,
+    "existingBackupSHAAndIntegrityReceiptRequired": true,
+    "thirteenOriginalPDFHashesAndStampsRequired": true,
+    "liveHeadsAndVersionsDigestBeforeWrites": true,
+    "onlyNativeConservaCalledForSixCourses": true,
+    "nativeWritesOnlyImmutableHostedFileParts": true,
+    "noInitializeProvisionEditorialAdoptionCalls": true,
+    "readOnlyExportAfterPreservation": true,
+    "offlineIntegrityAndHeadsVersionsEqualityAfter": true,
+    "thirteenDurablePDFHeadersAndHashesReadBack": true,
+    "partialProgressAndFailureReceiptWithoutBlindRetry": true,
+    "publicOutputExcludesConnectionURIAndStudentPayload": true
+  },
+  "nativeDetails": {
+    "conserva": "Original operator opens six native writer transactions, writes missing immutable PDF chunks, then rereads their hashes. Existing durable bytes are not overwritten.",
+    "exportArchive": "Original export explicitly requests PostgreSQL REPEATABLE READ READ ONLY and returns a SHA-verified coherent SQLite image.",
+    "connectReadonly": "Original readonly connection uses a read-only PostgreSQL transaction and SQLite mode=ro.",
+    "published": "The published() call reads heads and versions; its name is not an editorial publish operation."
+  },
+  "inputsNotIndependentlyRead": [
+    "Private connection configuration",
+    "Private backup database",
+    "Live database or student data",
+    "Actual source tree on the Mac during execution"
+  ],
+  "rootReportedPreconditions": [
+    "Previous backup confirmed; thirteen old PDF stamps and hashes valid; no durable PDF blobs at that observation."
+  ],
+  "limits": [
+    "This is a static review, not a receipt that preservation has run or succeeded.",
+    "The source preflight, connection identity, thirteen durable readbacks and unchanged heads/versions must succeed in the actual execution.",
+    "Six separate course transactions may partially complete; the wrapper preserves progress and requires inspection before continuation.",
+    "No claim about unrelated concurrent user activity or content adoption."
+  ],
+  "reviewActions": {
+    "providerCalls": 0,
+    "browserRuns": 0,
+    "wrapperExecutions": 0,
+    "databaseRequests": 0,
+    "credentialReads": 0,
+    "productOrWrapperEdits": 0
+  },
+  "diaryOwnership": "/root/science_quality remains owner of draft PR416 after H37 integration."
+}

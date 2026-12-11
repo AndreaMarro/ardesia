@@ -1,0 +1,99 @@
+{
+  "schema": "cric.cache-write-candidate-file-pins/v1",
+  "changedFiles": [
+    {
+      "patch": "harness-cache-write.patch",
+      "file": "harness/bounded_runner.py",
+      "baselineSHA256": "a998b67e1cd1c623eb88d48b534fbcad3c251190c0c4df37d26d96f0dd97f56f",
+      "candidateSHA256": "2a444f5080975e96b33b1061b12cd1e25f828808a9e6aa3d6dd57360fc74a830",
+      "baselineBytes": 28146,
+      "candidateBytes": 32133
+    },
+    {
+      "patch": "harness-cache-write.patch",
+      "file": "harness/model_entrypoint.py",
+      "baselineSHA256": "701c6b3ae592108fd20b84c13304c62326af68639fde2e5421e1558ad68e1a32",
+      "candidateSHA256": "402bf166d3f5c028367059b5ffd4990a254e14d99648aa04271c5f2f2cb5eb8a",
+      "baselineBytes": 21304,
+      "candidateBytes": 21061
+    },
+    {
+      "patch": "adapter-dist-offline.patch",
+      "file": "adapter-utils/dist/usage-checkpoint.js",
+      "baselineSHA256": "cb23a68f0a2f7616e9489951fa42884d02cd60ea1f6be457dc077e2191226e3a",
+      "candidateSHA256": "158be505e054ac47f991690d85e0d0c38ff5b70998c22a74938859deef1c1598",
+      "baselineBytes": 7200,
+      "candidateBytes": 7222
+    },
+    {
+      "patch": "adapter-dist-offline.patch",
+      "file": "adapter-codex-local/dist/server/parse.js",
+      "baselineSHA256": "223b32e411d925637e00c674bac2a6f15c8c003a4b22442f5c8a1c64d832f510",
+      "candidateSHA256": "351cdd45ffe57e23ea74e65645aaf9fef9893b35ea3dc9c193384499d26067b2",
+      "baselineBytes": 12101,
+      "candidateBytes": 12482
+    },
+    {
+      "patch": "adapter-dist-offline.patch",
+      "file": "adapter-codex-local/dist/server/parse.d.ts",
+      "baselineSHA256": "7cf813964298d0f5ba55be56ecf6b15e8290910559a118040d2546e75f4d8db6",
+      "candidateSHA256": "3c4188e87c5d0cc4ee7678d5dacc757259fa2407b80178354c829e32d0412c0d",
+      "baselineBytes": 2662,
+      "candidateBytes": 2732
+    },
+    {
+      "patch": "paperclip-upstream.patch",
+      "file": "packages/adapter-utils/src/usage-checkpoint.ts",
+      "baselineSHA256": "eb80eafd853a7bac69be81b62f6eb0188c5cc5df685cb9506027da033a516971",
+      "candidateSHA256": "687148b36b3b2146f0cecf1481dc544bdde57e5cda5574d42edb72dfef47eeda",
+      "baselineBytes": 6467,
+      "candidateBytes": 6489
+    },
+    {
+      "patch": "paperclip-upstream.patch",
+      "file": "packages/adapters/codex-local/src/server/parse.ts",
+      "baselineSHA256": "331943a4538faeaed09133d55db74438b506604a12935e4180846391afec65a3",
+      "candidateSHA256": "d16152f961090a06f8d59b9d3f28cfb467f0694547d3af7b6d9bd11bf4bd1f04",
+      "baselineBytes": 12242,
+      "candidateBytes": 12711
+    }
+  ],
+  "unchangedDependencies": [
+    {
+      "file": "adapter-utils/dist/types.d.ts",
+      "sha256": "6969ffe613c48796bb1d58f76f9b8b7a9a70e42e9e0fcb3bf7eff2cef87590a0",
+      "bytes": 32874
+    },
+    {
+      "file": "adapter-utils/dist/server-utils.js",
+      "sha256": "62fe9818225c27a9b0452b56eb647d2dc11c3b94bac423e092c45dc25ac12a17",
+      "bytes": 176532
+    },
+    {
+      "file": "adapter-codex-local/dist/server/execute.js",
+      "sha256": "221e101c0ec4a0b8c1580751a17cc0ab2132c967fff7034a8f9e793599cefc5b",
+      "bytes": 88116
+    },
+    {
+      "file": "server/dist/services/codex-pricing.js",
+      "sha256": "3d423162c115460a2303e38ae64e0a697d5e354e058271f56e55ad8fc368b72f",
+      "bytes": 3880
+    },
+    {
+      "file": "server/dist/services/usage-receipts.js",
+      "sha256": "e7c5fd80e37366aec06ceb72ed7b51e8cf0b6970176f6faebfe3bf474af76eec",
+      "bytes": 57451
+    },
+    {
+      "file": "shared/dist/money.js",
+      "sha256": "d7eb7cd59d3fe69b7f21a9ba0209755605e1ea6054cf3963c2a5dff32e11c3c7",
+      "bytes": 3318
+    },
+    {
+      "file": "harness/pilot_profile.py",
+      "sha256": "cf53e79a360d373674fa480b60b782d2c44f0ad00bec1dca9c6c32c1deac349d",
+      "bytes": 1774
+    }
+  ],
+  "patchVerification": "git apply --check, apply to temporary exact baselines, candidate SHA256 equality for all seven changed files"
+}

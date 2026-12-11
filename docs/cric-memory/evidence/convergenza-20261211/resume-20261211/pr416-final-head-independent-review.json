@@ -1,0 +1,241 @@
+{
+  "schema": "cric.pr416-final-head-independent-review/v1",
+  "recordedAt": "2026-12-11T05:44:49.903Z",
+  "reviewer": "/root/history_and_directives",
+  "status": "NO_BLOCKING_FINDINGS_IN_SCOPED_FINAL_HEAD_REVIEW",
+  "repository": "AndreaMarro/ardesia",
+  "pullRequest": 416,
+  "reviewedHead": "42c9ffa0fcbf14a6c14cc8c233ee8157a9c85d87",
+  "baseRef": "origin/officina-di-fisica",
+  "baseCommit": "e0e6c46727cc6caace40589841fd6cc545215620",
+  "observations": {
+    "treeAt": "2026-12-11T05:41:42.987966+00:00",
+    "identityAndDepositAt": "2026-12-11T05:43:44.744485+00:00",
+    "timezone": "Europe/Rome",
+    "worktreeCleanAtTreeRead": true
+  },
+  "scope": {
+    "purpose": "Read-only final-head review of runtime boundaries, hosting inclusion, native-data preservation and factual limits in RIPRESA-EPOCH-H2B.md.",
+    "method": "Read pinned Git objects and official GitHub run/PR metadata. Worktree file absence was not treated as Git absence.",
+    "changedPathsAgainstBase": 2974,
+    "directoryCounts": {
+      ".github/cric-preview-request.json": 1,
+      ".github/workflows/cric-corpus.yml": 1,
+      ".github/workflows/cric-diary-deposit-observations-20261211.yml": 1,
+      ".github/workflows/cric-diary-epoch-candidate-20261211.yml": 1,
+      ".github/workflows/cric-diary-observations-20261211.yml": 1,
+      ".github/workflows/cric-preintegration-evidence.yml": 1,
+      "officina-di-fisica/docs/evidence": 110,
+      "officina-di-fisica/editorial/acceptance": 1,
+      "officina-di-fisica/editorial/batches": 1,
+      "officina-di-fisica/editorial/corpus": 56,
+      "officina-di-fisica/editorial/reviews": 2779,
+      "officina-di-fisica/static/js": 1,
+      "officina-di-fisica/tests/browser-diario.mjs": 1,
+      "officina-di-fisica/tests/corpus": 2,
+      "officina-di-fisica/tests/diary-evidence-fixtures.mjs": 1,
+      "officina-di-fisica/tools/corpus_engineering": 16
+    },
+    "applicationRuntimeDelta": [
+      "officina-di-fisica/static/js/diario.js"
+    ],
+    "lastCommitPaths": [
+      "officina-di-fisica/docs/evidence/diary-presentation-20261211/RIPRESA-EPOCH-H2B.md",
+      "officina-di-fisica/docs/evidence/diary-presentation-20261211/hosting-alignment-e0e6.json"
+    ],
+    "notRepeated": [
+      "scientific suite",
+      "memory suite",
+      "native browser capture",
+      "full fingerprint producer",
+      "preview render",
+      "provider inference",
+      "native deployment"
+    ]
+  },
+  "checks": {
+    "runtimeDelta": {
+      "status": "PASS",
+      "applicationPathsExcludingEvidenceToolsTests": [
+        "M\tofficina-di-fisica/static/js/diario.js"
+      ],
+      "manifestEntries": 536,
+      "gitRuntimePathsComparedToNativeProducer": 533,
+      "changedFromNativeProducer": [],
+      "changedFromPRBase": [
+        "static/js/diario.js"
+      ],
+      "expectedManifestUnchangedFromProducer": true,
+      "runtimeSHA256": "2b0a5b1a2693d60846174d8c99eb2f65fa01a7be5aa3ac9bc49248ce4a491462",
+      "expectedManifestSHA256": "c0ae2e1f0244e0f937ae6ca85b193253087ca4443801d3d1a65fdd7ce2d1e5dd",
+      "originalFingerprintProtocolSHA256": "c23abf00cb3665ac9d5b90c1f8256852045a7582fa5e8bae5acf31462b619ab8",
+      "externalDependencyFilesNotReread": [
+        "node_modules/axe-core/axe.min.js",
+        "node_modules/axe-core/package.json",
+        "node_modules/playwright/package.json"
+      ],
+      "externalDependencyScope": "The three dependency pins are recorded in hosting-alignment-e0e6.json. This review compares 533 Git runtime paths; it does not rerun or replace the producer's 536-file measurement."
+    },
+    "hosting421": {
+      "status": "PASS",
+      "githubMergeCommit": "e0e6c46727cc6caace40589841fd6cc545215620",
+      "githubMergedAt": "2026-12-11T05:29:34Z",
+      "baseIsAncestor": true,
+      "ordinaryMergeCommit": "ee2a5049e5e51b3630eb94d6e1e4889b8e438ffc",
+      "ordinaryMergeParents": [
+        "3bf7104440d658467975bba5cddfe30ada84d943",
+        "e0e6c46727cc6caace40589841fd6cc545215620"
+      ],
+      "vercelConfigSameAsBase": true,
+      "vercelConfigSHA256": "9ed4b984e7c1bd4b807b74318f6cfe973e81024d7776ab97da6465b2017cb34b",
+      "hostingDoesNotChangeMeasuredGitRuntimePaths": true,
+      "lastCommitOnlyDossierAndHostingReceipt": true
+    },
+    "nativeCompletion": {
+      "status": "SOURCE_RUN_SUCCESS_AND_DEPOSIT_PRESERVED",
+      "githubRunId": 48717483014,
+      "githubRunStatus": "completed",
+      "githubRunConclusion": "success",
+      "producerCommit": "f47a75a80f52707ee6a19e73b2e73d0d2e425522",
+      "runAttempt": 1,
+      "runtimeSHA256": "2b0a5b1a2693d60846174d8c99eb2f65fa01a7be5aa3ac9bc49248ce4a491462",
+      "inspectionSHA256": "bd39c19cc9a25d80be07bb3baf0d70e0c232d1b84a937aa827acc5f29daff6d3",
+      "generatedFilesComparedToFinalGitBlobs": 1409,
+      "generatedBytes": 70115253,
+      "mismatches": [],
+      "historicalH37FilesComparedTo010fb": 451,
+      "historicalMismatches": [],
+      "nativeSuiteReported": {
+        "tests": 952,
+        "seconds": 633.22,
+        "conclusion": "PASS"
+      },
+      "nativeResumeCounterprobesReported": {
+        "tests": 36,
+        "passed": 36,
+        "failed": 0
+      },
+      "previewReported": {
+        "packages": 219,
+        "reused": 219,
+        "rendered": 0,
+        "failed": 0,
+        "cases": 9987
+      },
+      "batchCLIReported": {
+        "questionBatches": 206,
+        "browserCases": 9936
+      },
+      "coexistenceReported": {
+        "packages": 219,
+        "beforePublishedCount": 991,
+        "afterPublishedCount": 991,
+        "newPublications": 0,
+        "publishedHashesIdentical": true
+      },
+      "coexistenceScope": "Native controlled integration/coexistence evidence. No fresh production database readback was performed by this review."
+    },
+    "depositMap": {
+      "status": "PASS",
+      "selectedFilesBeforeDepositReceipt": 1423,
+      "selectedGitBlobMapSHA256": "4dcdc7cf95368cdcb8983bd5b28fc8dbe7993171c0bc1868b298fe9e4ba590fd",
+      "matchesOriginalDepositReceipt": true,
+      "decodedNativeLogsCompared": 10,
+      "controlReceiptsCompared": 2,
+      "decodedLogsAndControlsMatch": true,
+      "depositToolSHA256": "c1dc724ef7bd220d5d0eb44bd0a7af824ba75e0450df9d2ef587c08c2a9a4c20",
+      "matchesPreviouslyIndependentlyReviewedTool": true,
+      "downloadedCodeExecuted": false,
+      "depositToolExecutedByThisReview": false
+    },
+    "domainCopyFollowup": {
+      "status": "CORRECTLY_SEPARATE",
+      "sourcePath": "officina-di-fisica/server/domain/error_diary.py",
+      "sourceSHA256": "c741d79871d45fc7360835590721c88702fa692779926851127bdb77f4bb40bc",
+      "sourceSameAsBase": true,
+      "separateCopyCandidateNotAdopted": true,
+      "counterexampleExplainedInDossier": true,
+      "overallAdaptivityApproval": "NOT_CLAIMED"
+    },
+    "dossier": {
+      "status": "COHERENT_WITH_PINNED_EVIDENCE",
+      "path": "officina-di-fisica/docs/evidence/diary-presentation-20261211/RIPRESA-EPOCH-H2B.md",
+      "sha256": "fdf365235192123be6fa4e5c1f31826d1d52834762873bcff28fa9a8ddf94289",
+      "previousDossierSHA256": "13fcd2d2072321cc1bd5b33bc78cc9a5da89a5816e00f21b9bac4e7e626fcd2c",
+      "previousDossierReadInFull": true,
+      "finalDiffRead": true,
+      "finalDiffScope": "One paragraph documenting ordinary hosting merge, unchanged H2b manifest and 1409 native blobs.",
+      "distinctionsPreserved": [
+        "Native f47 run success versus ordinary final-head CI",
+        "1409 generated files versus 1423 selected deposit blobs before its receipt",
+        "219 preview packages versus 206 question batches",
+        "9987 total preview cases versus 9936 question CLI cases",
+        "991 published versions unchanged within controlled coexistence versus new publication",
+        "Technical/numerical results versus human/scientific adoption",
+        "History/help/date client copy versus separate server recommendation copy"
+      ]
+    }
+  },
+  "currentOrdinaryChecksRead": [
+    {
+      "id": 48721824953,
+      "name": "Cric corpus engineering",
+      "head": "42c9ffa0fcbf14a6c14cc8c233ee8157a9c85d87",
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "id": 48721824965,
+      "name": "Officina di Fisica",
+      "head": "42c9ffa0fcbf14a6c14cc8c233ee8157a9c85d87",
+      "status": "in_progress",
+      "conclusion": null
+    }
+  ],
+  "ordinaryGateConclusion": "PENDING_AT_OBSERVATION; no successful final-head gate inferred from the native f47 run.",
+  "findings": [],
+  "materialLimits": [
+    "Review is pinned to 42c9ffa0fcbf14a6c14cc8c233ee8157a9c85d87 and e0e6c46727cc6caace40589841fd6cc545215620. It does not cover future commits or later CI outcomes.",
+    "No test suite, fingerprint producer, screenshot review, browser journey, provider call, database query, deployment, merge or worktree mutation was performed in this review.",
+    "The native 536-file measurement is producer evidence read; this review independently compares 533 tracked Git runtime paths and preserves the three external dependency pins without rereading installed dependencies.",
+    "952 tests, 36 counterprobes and preview/coexistence results belong to the native producer f47. The final ordinary PR checks were still in progress.",
+    "The existing server wording overstates recorded evidence. It remains a documented separate follow-up; this PR does not claim overall adaptivity or scientific adoption.",
+    "Previously recorded visual limitations and human acceptance remain open; no new visual approval is implied."
+  ],
+  "scientificApproval": false,
+  "humanApproval": "NOT_RUN",
+  "publicationAction": "NONE",
+  "repositoryMutation": false,
+  "artifactPins": [
+    {
+      "path": "officina-di-fisica/docs/evidence/diary-presentation-20261211/RIPRESA-EPOCH-H2B.md",
+      "gitBlob": "2b35736cc38c08ef82ad66b9bf81e05363673564",
+      "sha256": "fdf365235192123be6fa4e5c1f31826d1d52834762873bcff28fa9a8ddf94289",
+      "bytes": 13706
+    },
+    {
+      "path": "officina-di-fisica/docs/evidence/diary-presentation-20261211/hosting-alignment-e0e6.json",
+      "gitBlob": "e1b64c212bbd0530eb771b02497f846349d7f370",
+      "sha256": "f0d0558488805e5d15f605f40a44f04c13ad2ca5fb9a0eb16a8031f03f87f98d",
+      "bytes": 2328
+    },
+    {
+      "path": "officina-di-fisica/docs/evidence/diary-presentation-20261211/epoch-native-deposit.json",
+      "gitBlob": "f64ef1ec9b57349e83e5092911d6a287b0918a16",
+      "sha256": "e75ea4c89883610aac2a6adbaad3849ba19d3b9beb8e05e8a50f1c600425a494",
+      "bytes": 1035
+    },
+    {
+      "path": "officina-di-fisica/docs/evidence/diary-presentation-20261211/diary-ui-review-f47.json",
+      "gitBlob": "9dce0d510db1cace513b5c153f0dedd9f83abc41",
+      "sha256": "6913f88d48c4846e2c5af540d39a548bab6f95ae06336db262a0c717e342a907",
+      "bytes": 9512
+    },
+    {
+      "path": "officina-di-fisica/docs/evidence/diary-presentation-20261211/completion-actual-boundary-inputs.json",
+      "gitBlob": "c74b89556842c249acb16504562e1af96491ccfe",
+      "sha256": "929b381f501ed51f94c5827b5434140637566974a905fa38aba589b034493cad",
+      "bytes": 886
+    }
+  ]
+}

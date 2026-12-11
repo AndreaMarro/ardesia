@@ -1,0 +1,87 @@
+{
+  "passed": true,
+  "tests": 17,
+  "cases": [
+    {
+      "name": "Historical counters travel from real Python runner through filter/parser, without input double count",
+      "passed": true
+    },
+    {
+      "name": "Existing installed filter/parser reproduce missing-write failure",
+      "passed": true
+    },
+    {
+      "name": "Explicit zero remains present; omitted field remains absent",
+      "passed": true
+    },
+    {
+      "name": "Limit is input minus cache reads, inclusive",
+      "passed": true
+    },
+    {
+      "name": "Unsafe, negative, fractional, null, boolean and string counters are rejected in final and stream",
+      "passed": true
+    },
+    {
+      "name": "Infinity/NaN cannot become a valid JSON counter",
+      "passed": true
+    },
+    {
+      "name": "Every byte boundary preserves projected accounting",
+      "passed": true
+    },
+    {
+      "name": "Unteriminated final line and repeated flush never double count",
+      "passed": true
+    },
+    {
+      "name": "Repeated cumulative terminal snapshots are replaced, not summed",
+      "passed": true
+    },
+    {
+      "name": "Later final snapshot omitting writes clears stale value",
+      "passed": true
+    },
+    {
+      "name": "Invalid later snapshot is incomplete and does not inherit stale writes",
+      "passed": true
+    },
+    {
+      "name": "Stream callback and all three real final adapter accounting projections agree",
+      "passed": true
+    },
+    {
+      "name": "Legacy no-write totals, parser state and price are bit-identical",
+      "passed": true
+    },
+    {
+      "name": "Pricing engine/rate card unchanged; historical existing costs never repriced",
+      "passed": true
+    },
+    {
+      "name": "Projected accounting buffer excludes content and invalid-string contents",
+      "passed": true
+    },
+    {
+      "name": "Stderr cannot introduce usage; preserved validation for safe maximum",
+      "passed": true
+    },
+    {
+      "name": "Corresponding candidate TypeScript modules execute same counterproof",
+      "passed": true
+    }
+  ],
+  "networkCalls": 0,
+  "nativeProcessesStarted": 0,
+  "nativeDatabaseTests": "NOT_RUN",
+  "fullMonorepoBuild": "NOT_RUN",
+  "realModules": [
+    "createUsageCheckpointLog",
+    "createCodexJsonlParser",
+    "parseCodexJsonl",
+    "priceCodexReceipt",
+    "shared/money"
+  ],
+  "executeAccounting": "Exact installed stream callback and three final accounting property projections; full adapter execution NOT_RUN",
+  "bridgeSHA256": "acaa9432416ff00ca5e706f5cb91f2b1c99bfb41a97ccde7dbf2447252548e4f"
+}

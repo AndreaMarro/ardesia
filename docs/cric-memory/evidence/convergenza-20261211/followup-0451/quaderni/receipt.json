@@ -1,0 +1,95 @@
+{
+  "recorded_at": "2026-12-11T04:43:36.256104+01:00",
+  "owner": "Astra / notebook_sources",
+  "status": "READ_ONLY_RELEASE_ADOPTION_ASSESSMENT_COMPLETED",
+  "source_commit": "3e80a78b2b4a78f9fe7c90a3b0a737d4d17a5bb8",
+  "production_base_reported": "b9e34a00a3c29579478288dffd38ece37608d207",
+  "scope": "Native backup, PDF durability, seed handling and distinction between access fix and six-item adoption; no live archive access",
+  "six_downloaded_sources_match_observed_git_blobs": {
+    "app.py": true,
+    "server/store.py": true,
+    "server/printing.py": true,
+    "server/adapters/hosted.py": true,
+    "server/adapters/neon_archive.py": true,
+    "server/adapters/hosted_transfer.py": true
+  },
+  "key_findings": {
+    "six_targets_in_automatic_v1_allowlist": 0,
+    "other_allowlisted_seed_v2_records": 89,
+    "actual_live_eligibility_of_89": "NOT_VERIFIED",
+    "publicly_observed_target_version_1": 5,
+    "C6_live_version": "NOT_VERIFIED_EXAM_FILTER",
+    "native_book_count": 13,
+    "changed_pdf_bundle_count_b9_to_candidate": 6,
+    "same_fingerprint_renderer_fonts_figures_between_b9_and_candidate": true,
+    "missing_live_pdf_response_status": 409,
+    "runtime_consults_hosted_seed_sha": false,
+    "normal_vercel_entry_invokes_initialize": false
+  },
+  "planned_native_operations_not_executed_by_reviewer": [
+    "Neon export_archive() READ ONLY",
+    "Offline integrity and six-head/13-fingerprint inspection",
+    "conserva_fascicoli.py from old checkout, conditional on actual PDF availability",
+    "Access fix release with current editorial heads retained",
+    "Separate future astra/1 import/publish for six items"
+  ],
+  "excluded_from_accessfix": [
+    "General --provision",
+    "store.initialize()",
+    "app.py command against live archive",
+    "Six-item editorial adoption"
+  ],
+  "operator_runtime": {
+    "reviewer_installations": 0,
+    "replay_venv_psycopg_found": false,
+    "subsequent_root_preparation": {
+      "recorded_at": "2026-12-11T04:43:36.256104+01:00",
+      "status": "REPORTED_BY_ROOT_NOT_EXECUTED_BY_REVIEWER",
+      "operator_dependency": "Private venv with psycopg[binary]3.2.13 prepared by root",
+      "operator_source": "b9 snapshot; 598 Git blobs verified by root",
+      "native_export": "Root reports preparing READ ONLY export_archive and offline inspection",
+      "secrets": "NOT_READ_BY_REVIEWER"
+    }
+  },
+  "reviewer_live_db_connections": 0,
+  "reviewer_credential_reads": 0,
+  "reviewer_env_reads": 0,
+  "reviewer_provider_calls": 0,
+  "reviewer_runtime_or_db_mutations": 0,
+  "limits": [
+    "Live schema, current payloads/drafts/history, durable PDF bytes and fingerprint matches are not observed by this reviewer.",
+    "Root reported the production backend and subsequent operator preparation; these are attributed observations, not executions by the reviewer.",
+    "No backup/deployment success is claimed by this receipt.",
+    "SQLite export restoration into an existing Neon archive is not provided by import_if_absent()."
+  ],
+  "files": {
+    "PIANO.md": {
+      "bytes": 13231,
+      "sha256": "6b12e4498eabb45edeb9e0421bc5b3f7923ffa4953256a9010dba6242aa46b23"
+    },
+    "source-pins.json": {
+      "bytes": 1617,
+      "sha256": "29b7cbdf727e9a6a4f04a32f52be2af2a51c48277198614115d652a6e3afe3b0"
+    },
+    "git-pins-observed.json": {
+      "bytes": 1001,
+      "sha256": "1aec0540723acd43c64c46ff68eba932917f3ff06f11d484d19983aed66a8f87"
+    },
+    "observations.json": {
+      "bytes": 6135,
+      "sha256": "0bcac939c8f68e7b47f0a586715167aec9a78fee2c047e6712c446b3bfc3bde8"
+    },
+    "public-metadata-before-release.json": {
+      "bytes": 3084,
+      "sha256": "62399073dc23fe2cb8cd522cd7a503f675b491f09bbade62cdb71d1ac97a3edb"
+    },
+    "web-excerpt.json": {
+      "bytes": 8946,
+      "sha256": "3ce280f168d9a9faf8c391c95327bc885522c243f3cb5b1569a1701bdef47c27"
+    },
+    "author-route-excerpts.json": {
+      "bytes": 6024,
+      "sha256": "90fccb4598a9a17b570f24b2be950f40bb9c087bdd9046fa86d6e18fc9781c02"
+    }
+  }
+}

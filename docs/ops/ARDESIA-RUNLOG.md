@@ -1514,3 +1514,20 @@ Dossier notebook di 20 file acquisito; 18 oracoli revisionati con 4 citazioni pa
 Verifica 2026-12-11T04:04:02.677383+01:00: schema e viste 251 nodi/926 relazioni, 33 test memoria PASS; 1.221 destinazioni, 819 verificate, zero errori noti, 402 non verificate, nessun controllo HTTP. Nessuna certificazione del contenuto dedotta.
 
 Review avversaria 2026-12-11T04:08:07.718537+01:00: nessun blocco sostanziale nel perimetro; unico refuso corretto nel record95 e derivati rigenerati. Ricevuta memory-review-0406.json; gli hash del revisore precedono questa correzione dichiarata.
+
+## 2026-12-11 — ripresa della conversazione, osservazione 05:45 CET
+
+Root ha recuperato gli allegati e i dossier effettivi oltre l’estratto e acquisito i file rimasti fuori dal checkpoint precedente. #417 e #418 erano già integrate e pubblicate: nessuna replica del rilascio o della conservazione dei 13 PDF. La verifica indipendente registra 282 controlli HTTP/provenienza e 18 osservazioni browser in sola lettura. Cinque FAIL HTTPS per mismatch di commit restano conservati; il nuovo run 48715069569 con release194d ha superato quel guard ma rilevato un tipo MIME errato della copertina, ancora in correzione circoscritta.
+
+La demo pubblica del diario è completata nella #419: 4 file cambiati su 27, cronologia semantica, immagini coerenti, 19 verifiche locali e review indipendente. Merge dd440e001 alle05:40:28 dopo dieci check CI riusciti; staging separato, promozione da attestare. La #416 mantiene un’epoch H2b distinta e il suo owner. C3.12 ha ora TeX/PDF verificati: manuale233 pagine con sola115 cambiata, capitolo33 pagine con sola17 cambiata; tre nuovi file privati consegnati, non adozione nel libro #405. Il checkpoint acquisisce r2 delle fonti e diagnosi cache-write senza inventare esecuzione NotebookLM o contabilità corretta.
+
+Prossimo passaggio: leggere checkpoint e Convergenza correnti; chiudere rilascio #419, gate #416 e difetto MIME; adottare candidati editoriali dal titolare e provare il lettore notebook. Presidio orario aggiornato e rapporto delle10 salvato, nessuna garanzia di lavoro continuo inferita dalla pianificazione. Riferimento: docs/cric-memory/evidence/convergenza-20261211/resume-20261211/README.md.
+
+## Ripresa e consegne verificate — 2026-12-11T06:18:03.993720+01:00
+
+Root ha pubblicato #419 e #420 dopo i gate ordinari e controlli pubblici sui byte effettivi. La seconda modifica soltanto Materiali: tre fonti originali e tre alternative OpenStax, 27 file/8 esclusioni/nove controlli browser. C3.12 TeX/PDF completata privatamente, sola pagina115 del manuale; nessuna adozione implicita in #405. Patch cache-write offline:50Python+17JS, build/adozione da verificare. #421 hosting supera lo staging HTTP, CI e promozione pendenti; #416 chiude prove native H2b. [Checkpoint](../cric-memory/evidence/convergenza-20261211/checkpoint.json) e [dossier](../cric-memory/evidence/convergenza-20261211/README.md) contengono timestamp, owner, hash e limiti. Il primo collector staging passava --scope a curl e il primo confronto trattava una lambda compilata come sorgente: esiti conservati, strumenti corretti senza cambiare gli assert del prodotto.
+
+
+## Ripresa CRIC — 2026-12-11T06:45:02.005085+01:00
+
+Diario419 e fonti420 pubblicati; hosting421 integrato e pubblicato con sette HTTP e cinque smoke PASS, guard post-merge e0e6/8bfb conservato FAIL. Diario416 conclude il gate nativo H2b (952 Python,36 Node,219 anteprime); final42c9 comprende421 e deposito1409file, CI/review finali in corso. Root mantiene release e memoria. Ricognizione cache conclusa; build isolato resta bloccato dalla chiusura sorgenti/dipendenze. NotebookLM: contesto Browser assente, zero domande/import. Aggiornati ingressi correnti, Pages75/23 e presidio senza nuova pianificazione. Review originale e rettifica dei tre link sparse conservate; i link esistono in Git. [Checkpoint](../cric-memory/evidence/convergenza-20261211/checkpoint.json).

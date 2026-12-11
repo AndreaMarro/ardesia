@@ -1,0 +1,144 @@
+{
+  "schema": "public-memory-checkpoint-bundle/1",
+  "recorded_at": "2026-12-11T04:51:31.164772+01:00",
+  "owner": "Astra / notebook_sources",
+  "bundle_name": "checkpoint-evidence-public-20261211",
+  "status": "PREPARED_FOR_SINGLE_ROOT_INTEGRATION_NOT_PUBLISHED",
+  "manifest_role": "Indice dei payload pubblici, provenienza, trasformazioni, controlli e limiti; hash del manifest comunicato separatamente",
+  "payload_file_count": 7,
+  "copied_evidence_count": 6,
+  "new_note_count": 1,
+  "manifest_includes_itself_in_hash_list": false,
+  "original_copies_byte_identical": 5,
+  "sanitized_copies": 1,
+  "files": [
+    {
+      "path": "and279/review.md",
+      "role": "Revisione scientifica indipendente dei quattro addenda; limiti di citazione, italiano e stato NotebookLM",
+      "bytes": 7699,
+      "sha256": "a33638275328f0687148f625c2db26748ce45c7777ad1017602156de3255efa6",
+      "source_dossier_path": "notebook-addendum-and279-review-20261211/public/review.md",
+      "source_bytes": 7699,
+      "source_sha256": "a33638275328f0687148f625c2db26748ce45c7777ad1017602156de3255efa6",
+      "transformation": "BYTE_IDENTICAL",
+      "redactions": []
+    },
+    {
+      "path": "and279/receipt.json",
+      "role": "Ricevuta della review, fonti consultate, controcalcoli e hash; originali privati esclusi",
+      "bytes": 6712,
+      "sha256": "70e960aceecd50c5cf4d5127031ce7cb4baec66add1e470e1c9eaab050f47a3e",
+      "source_dossier_path": "notebook-addendum-and279-review-20261211/public/receipt.json",
+      "source_bytes": 6712,
+      "source_sha256": "70e960aceecd50c5cf4d5127031ce7cb4baec66add1e470e1c9eaab050f47a3e",
+      "transformation": "BYTE_IDENTICAL",
+      "redactions": []
+    },
+    {
+      "path": "and279/r2-receipt.json",
+      "role": "Ricevuta del deposito privato r2 e delle due precisazioni attuate; testo r2 escluso",
+      "bytes": 4465,
+      "sha256": "f63b3810ed4b90596f147d28694c70b533aac9722299e672614969482f9de3dc",
+      "source_dossier_path": "notebook-addendum-and279-review-20261211/public/r2-receipt.json",
+      "source_bytes": 4465,
+      "source_sha256": "f63b3810ed4b90596f147d28694c70b533aac9722299e672614969482f9de3dc",
+      "transformation": "BYTE_IDENTICAL",
+      "redactions": []
+    },
+    {
+      "path": "quaderni/PIANO.md",
+      "role": "Diagnosi e sequenza operativa per accessfix, conservazione PDF e adozione editoriale separata",
+      "bytes": 13231,
+      "sha256": "6b12e4498eabb45edeb9e0421bc5b3f7923ffa4953256a9010dba6242aa46b23",
+      "source_dossier_path": "quaderni-adoption-readiness-20261211/PIANO.md",
+      "source_bytes": 13231,
+      "source_sha256": "6b12e4498eabb45edeb9e0421bc5b3f7923ffa4953256a9010dba6242aa46b23",
+      "transformation": "BYTE_IDENTICAL",
+      "redactions": []
+    },
+    {
+      "path": "quaderni/receipt.json",
+      "role": "Ricevuta della diagnosi di sola lettura e impronte degli artefatti sorgente",
+      "bytes": 4017,
+      "sha256": "d4e90adfdbe02b8c13f95e991e55c6f3cd11cfa29ffed8a155633c1565c1b0f2",
+      "source_dossier_path": "quaderni-adoption-readiness-20261211/receipt.json",
+      "source_bytes": 4017,
+      "source_sha256": "d4e90adfdbe02b8c13f95e991e55c6f3cd11cfa29ffed8a155633c1565c1b0f2",
+      "transformation": "BYTE_IDENTICAL",
+      "redactions": []
+    },
+    {
+      "path": "quaderni/observations-public.json",
+      "role": "Osservazioni su allowlist, sei target, confronto Git e dipendenza operatore; percorso locale omesso",
+      "bytes": 6061,
+      "sha256": "3db8016709aff9dd0282584cf263cff0a6a3c2889a95d23deb69741e36b4ced6",
+      "source_dossier_path": "quaderni-adoption-readiness-20261211/observations.json",
+      "source_bytes": 6135,
+      "source_sha256": "0bcac939c8f68e7b47f0a586715167aec9a78fee2c047e6712c446b3bfc3bde8",
+      "transformation": "REDACT_ONE_LOCAL_OPERATOR_PATH",
+      "redactions": [
+        "operator_dependency_probe.python: valore assoluto locale omesso; tutti gli altri dati conservati"
+      ]
+    },
+    {
+      "path": "NOTA.md",
+      "role": "Nota datata di integrazione, risultati verificati, aggiornamento root attribuito e minimizzazione",
+      "bytes": 4480,
+      "sha256": "54210586cb5234dfec39882063d31a0d6be2c1695da34cd3518f0b58cc560c23",
+      "transformation": "NEW_DATED_NOTE"
+    }
+  ],
+  "receipt_relations": {
+    "and279_review_matches_receipt": true,
+    "r2_references_same_review": true,
+    "quaderni_plan_matches_receipt": true,
+    "quaderni_receipt_references_original_observations": true
+  },
+  "selection_scope": "Selected evidence only. Original receipt references to supporting source files are retained; those supporting files are not all distributed in this bundle.",
+  "sanitization_rule": "Only operator_dependency_probe.python in observations-public.json is replaced. The original diagnostic receipt remains byte-identical and references the original observations hash, not the sanitized copy.",
+  "privacy_check": {
+    "checked_files": [
+      "NOTA.md",
+      "and279/r2-receipt.json",
+      "and279/receipt.json",
+      "and279/review.md",
+      "manifest.json",
+      "quaderni/PIANO.md",
+      "quaderni/observations-public.json",
+      "quaderni/receipt.json"
+    ],
+    "exact_private_notebook_reference_count": 6,
+    "exact_private_url_or_id_hits": 0,
+    "notebook_url_pattern_hits": 0,
+    "database_uri_hits": 0,
+    "absolute_local_path_hits": 0,
+    "credential_marker_hits": 0,
+    "public_link_domains": [
+      "openstax.org",
+      "archive.nptel.ac.in",
+      "pressbooks.bccampus.ca"
+    ],
+    "scope": "Exact known notebook URLs/IDs plus pattern checks and manual review of selected document contents; private reference values are not distributed."
+  },
+  "root_reported_update": {
+    "event_at": "2026-12-11T04:42:56+01:00",
+    "source": "Message from root; backup not opened by this reviewer",
+    "backup_status": "SUCCESS_REPORTED_BY_ROOT",
+    "counts_as_reported": "991 heads/versions",
+    "six_targets": "version 1, no draft, reported by root",
+    "thirteen_pdfs": "b9 fingerprints match, or PDFs already durable, reported by root",
+    "not_equivalent_to": "Receipt of subsequent PDF preservation or deployment"
+  },
+  "excluded": [
+    "Original addendum text",
+    "Full private r2 text",
+    "Private diffs and working scripts",
+    "Backup files and archive contents",
+    "Database URIs and credentials",
+    "Notebook URLs and IDs"
+  ],
+  "notebook_answers_status": "NOT_RUN",
+  "second_reader_status": "NOT_VERIFIED",
+  "actual_notebook_source_inventory": "NOT_VERIFIED",
+  "actions_performed": "Local selection, one-field redaction, hash/byte comparisons, receipt relationship checks and public-bundle privacy inspection. No Git, Pages, State Space, live DB or provider operation."
+}

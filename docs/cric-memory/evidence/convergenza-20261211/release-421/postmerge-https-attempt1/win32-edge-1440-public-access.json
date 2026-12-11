@@ -1,0 +1,29 @@
+{
+  "profile": "win32-edge-1440-public-access",
+  "url": "https://quaderni-ardesia-cric.vercel.app",
+  "status": "FAIL",
+  "stage": "release",
+  "startedAt": "2026-12-11T05:31:45.143Z",
+  "trigger": "push",
+  "mode": "release",
+  "expectedCommit": "e0e6c46727cc6caace40589841fd6cc545215620",
+  "testCommit": "e0e6c46727cc6caace40589841fd6cc545215620",
+  "testSourcesSha256": {
+    "browser-pubblicazione.mjs": "092e3b8d49a8b9152643b049c856888460b29fce655a732974dc2a801a3c949a",
+    "https-release-contract.mjs": "5376d45f290cc793ae517b27e4d0b41e95a56d6592ff38cd0310c8b1c426eced",
+    "public-access-journey.mjs": "d27bf433df9e920393d1c709452adf4176f94ee148acc07c5d5e8bb33e03c9a7"
+  },
+  "observedCommits": {
+    "first": "8bfb7fe9df12a187ac548dea64f90789030dcabf",
+    "beforePath": "8bfb7fe9df12a187ac548dea64f90789030dcabf",
+    "afterPath": null
+  },
+  "verification": "PINNED_RELEASE",
+  "failure": "La distribuzione attesa deve precedere il collaudo HTTPS.\n+ actual - expected\n\n+ '8bfb7fe9df12a187ac548dea64f90789030dcabf'\n- 'e0e6c46727cc6caace40589841fd6cc545215620'\n",
+  "state": {
+    "focus": ""
+  },
+  "errors": [],
+  "requests": [],
+  "recordedAt": "2026-12-11T05:35:48.010Z"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": "cric.patch-representation/v1",
+  "recordedAt": "2026-12-11T06:27:02.300179+01:00",
+  "reason": "Required git diff --check rejects nine space-prefixed empty context lines in tracked diff artifact. Git accepts empty context lines without the prefix; resulting source bytes tested equal.",
+  "changedContextLines": 9,
+  "originalPatchSHA256": "fa57c3c449dc5d9637790400132fee05cb280afd857d860a55e03e0ccb12bcda",
+  "normalizedPatchSHA256": "6923664b66f1778e103fadf3b9f799eadf88df9605416f21405784ced9638908",
+  "losslessOriginal": "harness-cache-write.patch.original.base64",
+  "originalManifest": "manifest-original.json",
+  "applyCheck": "PASS",
+  "applicationToExactBaselines": "PASS",
+  "candidateFiles": [
+    {
+      "file": "harness/bounded_runner.py",
+      "sha256": "2a444f5080975e96b33b1061b12cd1e25f828808a9e6aa3d6dd57360fc74a830",
+      "matchesOriginalCandidate": true
+    },
+    {
+      "file": "harness/model_entrypoint.py",
+      "sha256": "402bf166d3f5c028367059b5ffd4990a254e14d99648aa04271c5f2f2cb5eb8a",
+      "matchesOriginalCandidate": true
+    }
+  ],
+  "productSourceChangedByRepresentation": false,
+  "originalTestsRepeated": false
+}

@@ -1,4 +1,16 @@
-# Ripresa CRIC · 10 dicembre 2026
+# Ripresa CRIC · 11 dicembre 2026
+
+## Ripresa corrente — 2026-12-11T06:45:02.005085+01:00
+
+Leggere il [checkpoint](../cric-memory/evidence/convergenza-20261211/checkpoint.json), la [Convergenza](https://chatgpt.com/space/page_d508e072e97c8191adc5e8ce4573dd8a), il principio e il Piano V4, poi head e ricevute successive. #419, #420 e #421 sono pubblicate. Non ripetere PDF, AND-289/290, addendum r2 o distribuzioni concluse.
+
+1. **Diario #416 e rilascio Quaderni:** head finale 42c9ffa0, H2b su 536 file. Il run nativo 48717483014 è SUCCESS (952 Python, 36 Node, 219 anteprime); 1.409 file depositati byte identici, hosting #421 incluso. State_and_ci osserva i check finali e history svolge review distinta. Root integra normalmente dopo quei gate, prepara dal merge esatto e pubblica con health uguale alla stessa SHA, poi verifica il percorso HTTPS originale. Il guard post-merge #421 e0e6/8bfb resta FAIL, non viene cancellato o indebolito.
+2. **Cache-write:** candidata offline con 50 Python e 17 gruppi JS PASS. La [ricognizione del launcher e delle cache](../cric-memory/evidence/convergenza-20261211/native-cache-write/offline-candidate-20261211/runtime-build-readiness.json) è conclusa. Acquisire sorgenti e dipendenze pin coerenti, poi build isolato minimo shared → adapter-utils → codex-local, packaging versionato e nuovo runner/spool. Non basta la corrispondenza di due file TS/dist per dichiarare identica tutta l’installazione. Nessuna hotpatch dell’installato o riscrittura del ledger.
+3. **Libro e notebook:** adottare C3.12 nel ramo del titolare #405 preservando copertina e allineamento web/PDF. Il tentativo NotebookLM delle 06:18 è bloccato dal contesto Browser originario assente: riprendere da un contesto autorizzato disponibile, verificare inventario/accesso dei sei notebook, poi le 18 domande con fonti. URL/ID operativi restano privati; una bibliografia candidata non prova l’esecuzione di NotebookLM.
+4. **Precisione del diario:** le due frasi server che attribuiscono autonomia alla sola assenza di aiuti registrati sono una candidata separata, non inclusa in #416. I tre contratti originali e due nuovi hanno baseline 3 PASS/2 FAIL attesi, candidata 5 PASS. Il ramo del prerequisito usa weak_prerequisite da trace; non esiste una chiave repeatedErrors.
+5. **Continuità:** root integra la memoria sul ramo docs/cric-release-checkpoint-20261211-0430 e aggiorna le Page con date proprie. Il presidio sceglie un incremento ancora senza writer; il rapporto delle 10 è già pianificato. Verificare successori e ownership prima di riaprire un filone.
+
+Inizializzazione generale, migrazione automatica dei sei target e adozione editoriale mantengono i rispettivi gate. Prove tecniche e accettazione umana/scientifica sono stati distinti. I tre link storici del 28 ottobre esistono nel tree Git, sebbene assenti dal checkout sparse: conservarli.
 
 ## Ripresa CRIC — 2026-12-11T04:03:15.026952+01:00
 

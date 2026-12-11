@@ -1,0 +1,34 @@
+{
+  "schema": "cric.pr421-failed-jobs-rerun-request/v1",
+  "requestedAt": "2026-12-11T06:26:05.392895+01:00",
+  "rootPromotionAuthorization": "Root reported promotion421 at06:25:01CET and public7/7 PASS at06:25:32–37, then explicitly authorized only the five failed PR smoke jobs.",
+  "runId": 48718096634,
+  "priorAttempt": 1,
+  "event": "pull_request",
+  "mode": "smoke",
+  "headSHA": "8bfb7fe9df12a187ac548dea64f90789030dcabf",
+  "priorFailureJobIds": [
+    149757507149,
+    149757507578,
+    149757507591,
+    149757507615,
+    149757507702
+  ],
+  "priorReceiptSHA256": "f240ffaf5e47fb99fd6e81f6069afcff93a11f0c8aa880368f6ceddff9782323",
+  "publicHTTPReceiptSHA256": "753c68dd0216a5ef79d0af77706d36c6fa0e4070d7264c24eb498355b679bde4",
+  "command": [
+    "gh",
+    "run",
+    "rerun",
+    "48718096634",
+    "--failed",
+    "--repo",
+    "AndreaMarro/ardesia"
+  ],
+  "assertionsChanged": false,
+  "newWorkflowDispatch": false,
+  "cliExitCode": 0,
+  "cliStdout": "",
+  "cliStderr": "",
+  "acceptedAt": "2026-12-11T06:26:06.480185+01:00"
+}

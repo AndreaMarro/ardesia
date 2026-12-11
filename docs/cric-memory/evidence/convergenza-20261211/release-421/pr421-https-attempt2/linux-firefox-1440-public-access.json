@@ -1,0 +1,105 @@
+{
+  "profile": "linux-firefox-1440-public-access",
+  "url": "https://quaderni-ardesia-cric.vercel.app",
+  "status": "PASS",
+  "stage": "complete",
+  "startedAt": "2026-12-11T05:27:17.325Z",
+  "trigger": "pull_request",
+  "mode": "smoke",
+  "expectedCommit": null,
+  "testCommit": "7e53954c6652c7fb7dfc9c3e002ccc2f7d9ae4e3",
+  "testSourcesSha256": {
+    "browser-pubblicazione.mjs": "092e3b8d49a8b9152643b049c856888460b29fce655a732974dc2a801a3c949a",
+    "https-release-contract.mjs": "5376d45f290cc793ae517b27e4d0b41e95a56d6592ff38cd0310c8b1c426eced",
+    "public-access-journey.mjs": "d27bf433df9e920393d1c709452adf4176f94ee148acc07c5d5e8bb33e03c9a7"
+  },
+  "observedCommits": {
+    "first": "8bfb7fe9df12a187ac548dea64f90789030dcabf",
+    "beforePath": "8bfb7fe9df12a187ac548dea64f90789030dcabf",
+    "afterPath": "8bfb7fe9df12a187ac548dea64f90789030dcabf"
+  },
+  "verification": "OBSERVED_RELEASE_SMOKE",
+  "release": "8bfb7fe9df12a187ac548dea64f90789030dcabf",
+  "os": "Linux 7.0.0-1020-azure",
+  "engine": "firefox",
+  "version": "150.0.2",
+  "viewport": {
+    "width": 1440,
+    "height": 960
+  },
+  "emulatedTouch": false,
+  "reducedMotion": true,
+  "publicContract": {
+    "checks": [
+      "Public cover and index are available; complete-file responses are recorded separately",
+      "Account entry reaches the actual email/password form; no credentials are submitted",
+      "All six public sample exercises open without following provider links",
+      "The public worked sample gives feedback without creating an account",
+      "A synthetic demo retains identity but cannot start complete-course practice"
+    ],
+    "boundaries": [
+      {
+        "actor": "guest",
+        "path": "/manuale/fisica-per-medicina.pdf",
+        "status": 403,
+        "contentType": "text/html; charset=utf-8",
+        "responseBytes": 628,
+        "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+      },
+      {
+        "actor": "guest",
+        "path": "/manuale/C1.json",
+        "status": 403,
+        "contentType": "text/html; charset=utf-8",
+        "responseBytes": 628,
+        "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+      },
+      {
+        "actor": "guest",
+        "path": "/manuale/C6.json",
+        "status": 403,
+        "contentType": "text/html; charset=utf-8",
+        "responseBytes": 628,
+        "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+      },
+      {
+        "actor": "synthetic_demo",
+        "path": "/manuale/fisica-per-medicina.pdf",
+        "status": 403,
+        "contentType": "text/html; charset=utf-8",
+        "responseBytes": 628,
+        "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+      },
+      {
+        "actor": "synthetic_demo",
+        "path": "/manuale/C1.json",
+        "status": 403,
+        "contentType": "text/html; charset=utf-8",
+        "responseBytes": 628,
+        "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+      },
+      {
+        "actor": "synthetic_demo",
+        "path": "/manuale/C6.json",
+        "status": 403,
+        "contentType": "text/html; charset=utf-8",
+        "responseBytes": 628,
+        "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+      }
+    ],
+    "accessBoundary": "PASS",
+    "enforced": true,
+    "syntheticDemo": true,
+    "authorizedCurriculum": "NOT_RUN_ON_HOSTED",
+    "credentialsSubmitted": false,
+    "providerPagesOpened": false
+  },
+  "boundaryPolicy": {
+    "enforceBoundary": true,
+    "observationOnly": false,
+    "scope": "PUBLIC_ACCESS_BOUNDARY"
+  },
+  "candidateBoundaryVerified": false,
+  "pageErrors": [],
+  "recordedAt": "2026-12-11T05:27:27.550Z"
+}

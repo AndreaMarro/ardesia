@@ -1,5 +1,15 @@
 # Situazione osservata e prossimi incarichi
 
+## Stato verificato — 2026-12-11T06:45:02.005085+01:00
+
+La demo [#419](https://github.com/AndreaMarro/ardesia/pull/419), le fonti alternative [#420](https://github.com/AndreaMarro/ardesia/pull/420) e il MIME della copertina [#421](https://github.com/AndreaMarro/ardesia/pull/421) sono integrati e pubblicati. Il [checkpoint](evidence/convergenza-20261211/checkpoint.json) conserva prove, commit e limiti. #419 ha 35 controlli HTTP e sei browser pubblici; #420 ha 35 HTTP e nove browser. #421 ha sette HTTP e cinque smoke HTTPS PASS, mentre il guard post-merge e0e6/health8bfb resta FAIL prima del percorso: equivalenza dei 607 file provata, identità di release da chiudere con il prossimo rilascio.
+
+Il diario personale #416 ha concluso il gate nativo H2b: 952 test Python, 36 controprove Node e 219 anteprime. La head 42c9ffa0 include il hosting #421 e il deposito identico di 1.409 file; restano i check finali, merge e pubblicazione. Nessuna migrazione o accettazione editoriale dei sei candidati viene dedotta; la prova storica dei 13 PDF e delle 991 heads/versioni mantiene la data 04:50:43.
+
+C3.12 TeX/PDF è pronto come candidata privata. NotebookLM è concretamente bloccato dal contesto Browser originario assente, con zero domande/import. Cache-write è verificato offline; la ricognizione launcher/cache è terminata e il passo mancante è acquisire la chiusura coerente di sorgenti/dipendenze per il build isolato. Root mantiene memoria e rilasci; i responsabili e gli incarichi liberi sono nella [Convergenza](https://chatgpt.com/space/page_d508e072e97c8191adc5e8ce4573dd8a).
+
+Le osservazioni sotto conservano la data e il perimetro originari.
+
 ## Aggiornamento 2026-12-11T04:03:15.026952+01:00
 
 Il [checkpoint corrente](evidence/convergenza-20261211/checkpoint.json) registra la landing #413 e memoria #414 integrate, il [dossier notebook](evidence/convergenza-20261211/notebook-audit/README.md) e il [rapporto nativo AND-290](evidence/convergenza-20261211/model-report-v4/README.md). La candidata integrata e il diario mantengono gate e responsabilità distinti. Le sezioni seguenti sono fotografie datate; non trasferiscono automaticamente PASS, pubblicazione o accettazione a versioni diverse.

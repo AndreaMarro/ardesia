@@ -1,0 +1,4010 @@
+{
+  "observed_at": "2026-12-11T06:04:07.770762+01:00",
+  "scope": "isolated_source_and_existing_static_producer_only",
+  "source_sha": "8bfb7fe9df12a187ac548dea64f90789030dcabf",
+  "application_tree": "d28d2d320013bec9d6c75c8455e3aed6228af5e2",
+  "selection": [
+    "api",
+    "server",
+    "multidiscipline",
+    "content",
+    "contracts",
+    "policies",
+    "migrations",
+    "static",
+    "materials",
+    "tools/pubblica_statici.py",
+    "tools/inventario.py",
+    "vercel.json",
+    ".vercelignore",
+    "requirements.txt",
+    ".python-version",
+    "app.py",
+    "package.json",
+    "package-lock.json"
+  ],
+  "source_files": {
+    ".python-version": {
+      "git_blob": "e4fba2183587225f216eeada4c78dfab6b2e65f5",
+      "sha256": "7b55f8e67b5623c4bef3fa691288da9437d79d3aba156de48d481db32ac7d16d",
+      "bytes": 5
+    },
+    ".vercelignore": {
+      "git_blob": "ef546217a97c593e996b03107047584310f42b3f",
+      "sha256": "f5375c0afff45d9be76d21c3d878bf632fc832506671e99d2a1fbdf02c7f5d17",
+      "bytes": 157
+    },
+    "api/index.py": {
+      "git_blob": "67256e5b9bbc99e5c75e6da6432b82416870a4fe",
+      "sha256": "3e4e1c52ccdd16ec565987e21c1cf1895e984bd2fe6b3d1a9a5b8da614d65fbe",
+      "bytes": 1040
+    },
+    "app.py": {
+      "git_blob": "001b72bc053ad89aa871ba3a07d5edf494ed7a7c",
+      "sha256": "2eb3d91491b05e67c0649245864891a1385f998eb9f6cc2a59bcfca3f6aade26",
+      "bytes": 5208
+    },
+    "content/C1.json": {
+      "git_blob": "b83361ce5227d3f78aee3f4cae1b198310c2aeaa",
+      "sha256": "7d4d07e1c535d6e38eed41295db2efb88e4943effd01be664454ff9b04fe0363",
+      "bytes": 203434
+    },
+    "content/C2.json": {
+      "git_blob": "0af3f951bc9610b73be80ba6834aaf8f58398b4b",
+      "sha256": "f6d45850205e33cf050133fd4b84d56f94b7fec34d35769fd137f52ebd2b7bac",
+      "bytes": 194566
+    },
+    "content/C3.json": {
+      "git_blob": "ca26e80fd556ec7260673ec9828ecadc9f859515",
+      "sha256": "d61ed2abbad1e291283a14ca116791d747baaeea117bd27c03880e5f85cc79de",
+      "bytes": 193627
+    },
+    "content/C4.json": {
+      "git_blob": "9a425d8ffb3fe0b7c7bc8efcf8adbc367021a696",
+      "sha256": "c019579d5cbef69f747550c8b852ea44e5fef72a2d1a3b01d5f19b0914cefe7e",
+      "bytes": 210377
+    },
+    "content/C5.json": {
+      "git_blob": "52e962df72178a8607016331027ea07c5fc901db",
+      "sha256": "5768291c224a5fee487a61d976cb99d8e01c737969aecec5a63ee89d3944c8ed",
+      "bytes": 189851
+    },
+    "content/C6.json": {
+      "git_blob": "83cea727f6b17471a0fcaa29b6b25b0c7241e0b8",
+      "sha256": "a1f057b347bc34afc7e51c23cbf7bdec534c373b51c715f79d6dc2bd811d6eaa",
+      "bytes": 152370
+    },
+    "content/banchi.json": {
+      "git_blob": "9dc2c01a4aed0e684a1e49bd8ca50847828be599",
+      "sha256": "c0494a9091cca33b7631b68df1cb7b472c63d0e5481e7dbd391ae1b46e326bdf",
+      "bytes": 37443
+    },
+    "content/catalog.json": {
+      "git_blob": "81aa9e1c34b14ab24c502317d6073a2da16865ad",
+      "sha256": "d748fc64cf4e8eec21791fc92009d73f7831da795116c74d82522f26827f1050",
+      "bytes": 1244
+    },
+    "content/esempi-di-copertura.json": {
+      "git_blob": "a2656d03194861e8e8f16ac1f849076fa95f2f81",
+      "sha256": "a2db79961bac47ce346d482990d1fb47105151d0650de9c4e05c5b7a5e311d82",
+      "bytes": 21236
+    },
+    "content/esperienze-C1.json": {
+      "git_blob": "ddc370f134af5dfa66c759cf6279a7adb6ca8c1d",
+      "sha256": "84d13bd2658be3b0ce2a55bf7dc698d64ceae151b09deafeabd71507a41d70e3",
+      "bytes": 51788
+    },
+    "content/esperienze-C2.json": {
+      "git_blob": "18392cc5fa65f9c2287e0fa5ef4f920eee3e6d9e",
+      "sha256": "33a38d74b953889eccce3281c4413060aa6af14f6a7c022d5049b927137656c1",
+      "bytes": 51464
+    },
+    "content/esperienze-C3.json": {
+      "git_blob": "1fb6f3340556c68c7d510f321d6bdcb3ba8caccc",
+      "sha256": "2738799d5195ca5eda77c4dce1cdc79f708237e5660bb9cabcc7fac4f80ea3ff",
+      "bytes": 45385
+    },
+    "content/esperienze-C4.json": {
+      "git_blob": "446efafb89df634bb3deaa797aa75c6283cd867e",
+      "sha256": "b56b6df61c44009e1508cf0e2cb7992b936db985e37f8c21fc9afd51b811e58d",
+      "bytes": 36805
+    },
+    "content/esperienze-C5.json": {
+      "git_blob": "370e90e0a313381adc59b81a66e67f00680536f5",
+      "sha256": "7fff6e6703886003c45695e95b3361f8e09875da4b080ae17e6aa26d33f9bd84",
+      "bytes": 36269
+    },
+    "content/esperienze-C6.json": {
+      "git_blob": "99de16c44b74009e237bdaa0153ba14b178073f6",
+      "sha256": "6e6877e96bd91712fbcc15e530486c31a4c8087227e1292b9093876b465c292c",
+      "bytes": 8109
+    },
+    "content/labs.json": {
+      "git_blob": "567277b359e48bcd36fea4d43f80e1af56e0a0ed",
+      "sha256": "b8f94d6ee2b4794bea54b51f53e339da53ee635d4074d546a6afb15e732e61ab",
+      "bytes": 6308
+    },
+    "content/lotto-001.json": {
+      "git_blob": "7a916f67ef55d1ecb8098519acea7a9e070f4de5",
+      "sha256": "71c563d3ea98f92602f04d1956df968bf125b85fad72521bd6742d8070e53e2a",
+      "bytes": 4769
+    },
+    "content/metodo.json": {
+      "git_blob": "8402c51f73868d80d16bf10109ac237897ad170e",
+      "sha256": "dae8291fb86b18ca1324a3c926b1bfaf5b618ab01d3ce44e9fcd5218bf93842a",
+      "bytes": 22975
+    },
+    "contracts/catalog-search-v1.schema.json": {
+      "git_blob": "09dc1accfb2dd6b8887c395bff859cc18bbc99a5",
+      "sha256": "6901f201811a416d200925b4db47de7456bfd367db748ef7843dd79e05115e43",
+      "bytes": 1341
+    },
+    "contracts/corpus-acceptance-withdrawals-v1.schema.json": {
+      "git_blob": "1d9710565127517162ca40e70e5ac9c0e52ab14f",
+      "sha256": "b84c2c2d1de56bdab53bb6b12bc2e1afe3ac21f7edc6d5813fb885964f59edbf",
+      "bytes": 2221
+    },
+    "contracts/corpus-batches-v1.schema.json": {
+      "git_blob": "fc5c5785a876b23e298e9e0f1ab789c369d246b1",
+      "sha256": "665b65b922acc807b438d89a2f038029b7c403e398c6c71be8ac52cc4c8e7bc5",
+      "bytes": 1686
+    },
+    "contracts/corpus-entry-v1.schema.json": {
+      "git_blob": "9f5cc12bed40ffe2a62b52f148b71cb60c5d0c2a",
+      "sha256": "168b1286da1d34fbd92e7891a1559d63118bf36a1bf0814994c9edaedbb07d04",
+      "bytes": 2588
+    },
+    "contracts/corpus-ownership-v1.schema.json": {
+      "git_blob": "ca6b22ca1b570263e43129217d221419e773e86b",
+      "sha256": "81078530c93e292f6d715a663a6afd18626c2c5d371cd07bb6666e7653706551",
+      "bytes": 2601
+    },
+    "contracts/engine-ref-v1.schema.json": {
+      "git_blob": "98cd8dc41448d440fe8af3f72a112837e83dbded",
+      "sha256": "63ad37f4383c726ceaf2034c8f3c0c2207baaa8c33f4dd7a63e190c3b2ef338c",
+      "bytes": 441
+    },
+    "contracts/engine-v1.schema.json": {
+      "git_blob": "620e6942d8dbc8da8bf5b2ad8a50e8c61a01dab6",
+      "sha256": "82c68827ce9cfcd3a8019cee8278bcad979a5e84128854acd6da4906fba15100",
+      "bytes": 3120
+    },
+    "contracts/engine.d.ts": {
+      "git_blob": "846def4e9987872158ef4c39fd92c9176cf82b90",
+      "sha256": "de1760b0df0b5902d4b57aa2bb1a347c87a4520f00e4fe2d0d543bf9e972b0e6",
+      "bytes": 711
+    },
+    "contracts/error-diary-v1.schema.json": {
+      "git_blob": "031492f653c035a32381c01c01785afc87f935d6",
+      "sha256": "892e07ba4bbea0f409d788c96db6846b90dce5fc613c73d64d4cfb9ac96371fd",
+      "bytes": 5482
+    },
+    "contracts/error-diary-v2.schema.json": {
+      "git_blob": "7cd268a51f9f45643c0d7fd4e2ae246ad410a986",
+      "sha256": "a5a8976ff26c08c3ebbc32a3c33b1449a79503465d5a9ab88b824e06baf257b4",
+      "bytes": 6250
+    },
+    "contracts/exam-v1.schema.json": {
+      "git_blob": "cb4c9fa9a0079ffe61d9153da6f03afeb199a7d9",
+      "sha256": "c7d61fd7feaae3d9cb783a29146d5a1b133ef673e620784d1dac2e3a0ee04a0e",
+      "bytes": 1072
+    },
+    "contracts/experiment-assessment-v1.schema.json": {
+      "git_blob": "232dfc5873fcaafdc6191f5a4ff71bd324c07516",
+      "sha256": "937df48ca60e874797cf9428a00732eaf6974d1ae7abdc162743f03ceef4ddf5",
+      "bytes": 451
+    },
+    "contracts/external-reports-v1.schema.json": {
+      "git_blob": "3b97138d20efca0d95449490b7e2f86976c41f5d",
+      "sha256": "8a21253c811db7550aa8a275488326d2e7ee7d1e1e7b4ccb8c5d7226803166e1",
+      "bytes": 9095
+    },
+    "contracts/library-v1.schema.json": {
+      "git_blob": "c61631bc8a0671c83838ce2930d5a218da42840c",
+      "sha256": "3d818665151e80508f0db5b60cdd11b4aa164032c42a3359102bf334c8d822be",
+      "bytes": 1786
+    },
+    "contracts/openapi.json": {
+      "git_blob": "0cd818777ac73e103f1e5d70d7b8d238b3a4736d",
+      "sha256": "2d334021fd46ceb35d563911344aef1b11acf2f53a89cd8f12e95d25f6717d97",
+      "bytes": 21950
+    },
+    "contracts/pathway-v1.schema.json": {
+      "git_blob": "a30f48022ae12fac20a1a7eaa0c6a567c4ac046c",
+      "sha256": "fba19d401ff2db39caac674dd57c6a65bfac109cc0f47d883aa1d45752cdb813",
+      "bytes": 2822
+    },
+    "contracts/proposal-v1.schema.json": {
+      "git_blob": "fc191c210f6c58b7b6b0ae2b0a91dd20b2e64ded",
+      "sha256": "e3129637784d73377647ef317376a5af41f22d7869c374a164fabc17fe260805",
+      "bytes": 546
+    },
+    "contracts/reading-preferences-v1.schema.json": {
+      "git_blob": "3335d53552452680cc42aa99c2c0c32c24ea6279",
+      "sha256": "8f6188421a36523f3ac5c8722c8ecee75ad5afe9e4f34156581151382d43557e",
+      "bytes": 778
+    },
+    "contracts/tsconfig.json": {
+      "git_blob": "307e6f8fa229b175dc71213703ebb43152eec219",
+      "sha256": "650a0d5ace38e55304554fdc783d82413bdf1f9784864691d039f6f33be35636",
+      "bytes": 206
+    },
+    "materials/C1-dispensa.pdf": {
+      "git_blob": "fa3c14f98447d7b65575d95cc85a580833276bf5",
+      "sha256": "9092c23f880f24bdaaeafe747ce68bfd46c87bfeb892f4b2ae27d5ccf1de6ed0",
+      "bytes": 701297
+    },
+    "materials/C1-dispensa.stamp": {
+      "git_blob": "eb264511dc362a4e675d16334b3449dc96f35ed0",
+      "sha256": "05c620816d05718ee1ea9eda6902eaa0c564020ce5e9906ebe8af6b96ce3e948",
+      "bytes": 24
+    },
+    "materials/C1-esercizi.pdf": {
+      "git_blob": "8405385a03e4842b5d3002dd14678d5fd26eabaa",
+      "sha256": "85ccd1e2ba51824479d4c287e597a25e92156d4bba1a5bd648edd25fc59aec38",
+      "bytes": 1477657
+    },
+    "materials/C1-esercizi.stamp": {
+      "git_blob": "ef91f78630b7714e0dcde540020a928a4a224c07",
+      "sha256": "952b7778459bc5bcd45dffad78c12d866a6b34941342a6adbc52321d86ea0736",
+      "bytes": 24
+    },
+    "materials/C2-dispensa.pdf": {
+      "git_blob": "fea1643cbc264c3952db102d1e5242126e4ef454",
+      "sha256": "6b44ac38324f4e9104e2d465443e673ec7b7ccb0190f933977e66d839715efd0",
+      "bytes": 679006
+    },
+    "materials/C2-dispensa.stamp": {
+      "git_blob": "a94961988e2bb9ddbcdf19053f7cba1b1a65db15",
+      "sha256": "9e389aa966518bf3f09157aa60b66d1b43344ed61591c4f825dd54cd3f08f26a",
+      "bytes": 24
+    },
+    "materials/C2-esercizi.pdf": {
+      "git_blob": "07cdacbcd65a1289725c70321bdc6d53919aab17",
+      "sha256": "0144a7df95563ddbac85cffe726ca4b5351bbaf545829cdb870a17bd1d45c46b",
+      "bytes": 1318467
+    },
+    "materials/C2-esercizi.stamp": {
+      "git_blob": "7bb3ee1fd7c3e549991d22a3c70b1433fbedeb65",
+      "sha256": "ff1660e4f0e6c099e5913332491ad5da7392b56df076cf87a1ec98ed8d7a9dc8",
+      "bytes": 24
+    },
+    "materials/C3-dispensa.pdf": {
+      "git_blob": "5ba392c464151b50e00570c1b9de79b04a8ce62b",
+      "sha256": "94db3ca17f3f42e2f53892885f33ec2849fbc015ca3b4dbb91d69dcb32291032",
+      "bytes": 850864
+    },
+    "materials/C3-dispensa.stamp": {
+      "git_blob": "18ae1ba529ce6343b6ed29c6988c37b601722ad7",
+      "sha256": "b014867f413358abc7dc47ad62f6a50301a8991fff4aa72da8fbb68c4bdb3986",
+      "bytes": 24
+    },
+    "materials/C3-esercizi.pdf": {
+      "git_blob": "558571f0ae0e2905a32322510a0d4e4cd362bb07",
+      "sha256": "0316c274e106c140ce012c285d33a759675c40770eebadd592faff91c582acbe",
+      "bytes": 1460721
+    },
+    "materials/C3-esercizi.stamp": {
+      "git_blob": "dea90ac0e6cbd8c4044141459cba9533ce254adc",
+      "sha256": "29803ca0caaf1a5cfc252da797e60f01cf805588699b33ac7de69a8e36fb5123",
+      "bytes": 24
+    },
+    "materials/C4-dispensa.pdf": {
+      "git_blob": "cb358bb71d1206d837b79f3a07f879405323698b",
+      "sha256": "7a9d3cd77c45db9d6c97aaf4b58ac48338708fb9bdb5f2f97e57f6e3ccea6901",
+      "bytes": 870170
+    },
+    "materials/C4-dispensa.stamp": {
+      "git_blob": "a2eefdbe0c6b7a8e35582979de028d22ff4b7835",
+      "sha256": "ed0e9fb74f14b5c4e56fb9905902077e5fbc1ac24f9486bd42055f9cdcd2b35b",
+      "bytes": 24
+    },
+    "materials/C4-esercizi.pdf": {
+      "git_blob": "de8183f62acca43e09f4aa7ad518a95db30c33c5",
+      "sha256": "51fd0d232dad2435d868bb029b0a56f2a7f10ad75d4e8aafdd885220df46e2dd",
+      "bytes": 1627862
+    },
+    "materials/C4-esercizi.stamp": {
+      "git_blob": "ea30d15eb694dc33f14ed363c8e410e2f6671b10",
+      "sha256": "1b20db583b11e1a8fb10a14e31048bab1b2bc72e4db3966a5df6ff9b455d0e4f",
+      "bytes": 24
+    },
+    "materials/C5-dispensa.pdf": {
+      "git_blob": "554ead6cc25fb2d43070c4cb822706fccfc8ee6d",
+      "sha256": "ee1cecef25f3abc84ba384cc10af2e1d1bdefc703abe14a4fc4277a603599b5e",
+      "bytes": 948988
+    },
+    "materials/C5-dispensa.stamp": {
+      "git_blob": "5d651a3f69d68f0c1e2596d126ef66da1ee871f4",
+      "sha256": "0833b0b9a087c8c3670bdf484e4dbd9cbb8f1d45d5d4dfb480ffe7de85f7b66e",
+      "bytes": 24
+    },
+    "materials/C5-esercizi.pdf": {
+      "git_blob": "e78359ff284611c108c14db8c099406f92355e29",
+      "sha256": "8cdc76b14c48044ba592cf72409429006691f87486afe55b777816c593ed69e3",
+      "bytes": 1369620
+    },
+    "materials/C5-esercizi.stamp": {
+      "git_blob": "6fe0a441267686d79703352c8fc98d73fa59a6bf",
+      "sha256": "5bbd651c288621e47b8cc2196cf1046bdf75b5f4d72ac3a3ee577177fe92bf5a",
+      "bytes": 24
+    },
+    "materials/C6-dispensa.pdf": {
+      "git_blob": "9f392e485394c27e6b5c6abc87a4d3da2c3a0bb6",
+      "sha256": "0abb08b41e1669cd4e7fb8a4a94b9b53e0164ca6b453f36ba03344f8d49afaed",
+      "bytes": 547449
+    },
+    "materials/C6-dispensa.stamp": {
+      "git_blob": "fc89d2f69def47d6f5e339060794ca67a4523877",
+      "sha256": "b97ebca89de9e10722e5d9f6851d1faef5ccc15808dcb490aa83b19bfb97a12a",
+      "bytes": 24
+    },
+    "materials/C6-esercizi.pdf": {
+      "git_blob": "70e71a85e7e033501d92f407b664e78457db5b18",
+      "sha256": "87e7ecfa2dd465c85fef04b7c5f33b40f87f876c4a177950d9dafc5ff5151368",
+      "bytes": 552021
+    },
+    "materials/C6-esercizi.stamp": {
+      "git_blob": "6cfa66e8d1895f877bfe4520654b4cec3c16e7ad",
+      "sha256": "8fa2bc312dce72b7f505faa2bee1adaa1c8355a056f9b1c2d49a6f7e6cd2ab7b",
+      "bytes": 24
+    },
+    "materials/C6-simulazioni.pdf": {
+      "git_blob": "afa0f9e49dc9ae220e5fe2de51995ab8ad0edf1b",
+      "sha256": "674ee269f3ac1fea9754d969ffe488121336268a9d925e6ade299762c4d669f7",
+      "bytes": 1136792
+    },
+    "materials/C6-simulazioni.stamp": {
+      "git_blob": "4fd73470feda17c2865d391a67db81fae647f1c6",
+      "sha256": "4cf6cdb2af9afc4153c3102e886f2d500aa6700c1eb92461ccd03f4d9be5de07",
+      "bytes": 24
+    },
+    "migrations/001_initial.sql": {
+      "git_blob": "0f56c8c6e4ace5a836c8b99620d0ced68db41e0f",
+      "sha256": "ff256b4fbd2a8b5add5a94c82b54a8d48d9cce15b6691b22905e90293d3f49ea",
+      "bytes": 2070
+    },
+    "migrations/002_run_policies.sql": {
+      "git_blob": "4b483da7cf465975badd5a004e244ab24942f398",
+      "sha256": "b8d3f4ccde1a92f32f2197cd703409905b3a1c14c4d2446fbe6d3a2673f980f4",
+      "bytes": 116
+    },
+    "migrations/003_engine_releases.sql": {
+      "git_blob": "630437eec48968e00f207c6664029ad41ebe26a8",
+      "sha256": "c035b4dcc6aeeb13187f1311b2814c3640a103b8bf0db3138d2ba314157249f9",
+      "bytes": 137
+    },
+    "migrations/004_reading_preferences.sql": {
+      "git_blob": "f58617e7fb46a218f408449c63b24558a8d02d1c",
+      "sha256": "ace95a4a7f270ea725efa656fff3c06353a283d64d75cf32bd54f62f968e26d2",
+      "bytes": 157
+    },
+    "migrations/005_external_reports.sql": {
+      "git_blob": "1eb3378268ad31c290977217362e262432c8dd4b",
+      "sha256": "1781c84d42037c232e51150226d96345e0f741da3d25e1c054b587f5a98e50a1",
+      "bytes": 402
+    },
+    "migrations/edizioni-iniziali.json": {
+      "git_blob": "f478296177f165e50a0265d6ea2ff3f008fe7e39",
+      "sha256": "08131823807590cd2197caa2c2318f127bc90705e01c23801b84c58709877be8",
+      "bytes": 7293
+    },
+    "multidiscipline/contracts/disciplines-v1.schema.json": {
+      "git_blob": "bcf95575523665735a6ae79cf8595ce375b5c2ec",
+      "sha256": "d05b9964be1ee9b7d384b93d18a9d74943f166cae5929e52208bbe4217399e26",
+      "bytes": 24904
+    },
+    "multidiscipline/contracts/paths.json": {
+      "git_blob": "9d11529c5b3445ae0df81655f92b504b681aa8b6",
+      "sha256": "7dcf5ab5d4e11cbe9331317f5c7416fd7b4fb6bda1e2699d5ae08a924282a793",
+      "bytes": 11416
+    },
+    "multidiscipline/contracts/resource-case-paths.json": {
+      "git_blob": "02decbcafe4dd6553885de319352575495bf3009",
+      "sha256": "a92d9ccf563b215ecd13a84c0cd1a4481ab66761cc78da07c7e460846cd99dac",
+      "bytes": 13256
+    },
+    "multidiscipline/contracts/resource-cases-v1.schema.json": {
+      "git_blob": "edb1dec8c304cd3531a6c097d59116ef760cbcec",
+      "sha256": "32b54717e4a583792ad66724f27d169a42be4e02a80cdf1c66a1273dd23748ff",
+      "bytes": 19945
+    },
+    "multidiscipline/editions.py": {
+      "git_blob": "b7593abf904e0af7bbf4e9fec1e8ab168469bbac",
+      "sha256": "1c32ceb28546c5fd6a34f3782491f9bee91ff0b8ac11324b4b30475f887c8a01",
+      "bytes": 10903
+    },
+    "multidiscipline/fonts.conf": {
+      "git_blob": "331d3c4ffc4fcb103858be6ad0c9a911e406835a",
+      "sha256": "abb83cce52c7a6514330f57bf3b9772f8004339f219f8b7739d0334482860167",
+      "bytes": 513
+    },
+    "multidiscipline/frontend.py": {
+      "git_blob": "eae2b852ae5f25e7dcc4e805f92264e90c5991b1",
+      "sha256": "c8409fcc37d59f144c3bbb38df8ec1270a00cc24ff253b19af340b1d3d9571b7",
+      "bytes": 23765
+    },
+    "multidiscipline/pack.py": {
+      "git_blob": "1588da33c5c7250ce49ac19d1551615b6b2ef05e",
+      "sha256": "ada801cb12d45ab19d176b8a4d596f7acd4e1f35ca4208bf7cd9f893c484c06f",
+      "bytes": 10123
+    },
+    "multidiscipline/print-fonts/DejaVu-LICENSE.txt": {
+      "git_blob": "8d71958606b824c4acd30a7fce0133d254419f37",
+      "sha256": "f88d5294af5a772f9114eb385009e3478d62b21f3e5bbc34d159d328047c8867",
+      "bytes": 8815
+    },
+    "multidiscipline/print-fonts/DejaVuSans.ttf": {
+      "git_blob": "e5f7eecce43be41ff0703ed99e1553029b849f14",
+      "sha256": "7da195a74c55bef988d0d48f9508bd5d849425c1770dba5d7bfc6ce9ed848954",
+      "bytes": 757076
+    },
+    "multidiscipline/rational.py": {
+      "git_blob": "680f94742413dd4d5cee28739886662725815905",
+      "sha256": "e2bb563455b872f9fcbd6c10f4945d612c5dbc5514a2bb69c784a5bd8e9ab51f",
+      "bytes": 7881
+    },
+    "multidiscipline/resource_cases.py": {
+      "git_blob": "4a23ee87f5499ceead4fba9fc504a61afe5053ce",
+      "sha256": "c25df756cf97265533e0bb93023a69728861820bc4119ccef4786596272565cc",
+      "bytes": 24896
+    },
+    "multidiscipline/resource_frontend.py": {
+      "git_blob": "d63feb258c477be5797ce98a00401dd57dddd122",
+      "sha256": "a5a6a431800cca820687452a54919aac668664de60a586a87641a210620e2b22",
+      "bytes": 5455
+    },
+    "multidiscipline/static/discipline.css": {
+      "git_blob": "3a9b455a4a7cefed2ccd88a611f630a6e87f8ca6",
+      "sha256": "ed05024f6ecb1ae64fbc5bd456bab20c2ef0c54ecfeb646409aaf0f5786088ca",
+      "bytes": 10010
+    },
+    "multidiscipline/static/impaginazione-lettore.css": {
+      "git_blob": "9fa06fb7d0e48aaa1711f35737b0fe11bb7f5a7c",
+      "sha256": "7080b21898c96ebb6dd04723f6fc4a9b893303a5ad139ced74f8e29a8f2f119a",
+      "bytes": 3291
+    },
+    "multidiscipline/static/js/carta-galleggiamento.js": {
+      "git_blob": "e4a97a4b63b96ff411bfb36de2a622e7f000302d",
+      "sha256": "167da6ee1baeb9a23e8575139c4927c4b469933066f0bbfd11716f4fbe745ce0",
+      "bytes": 1816
+    },
+    "multidiscipline/static/js/commerce-promise.js": {
+      "git_blob": "c8d1a8dad2127e4344053ae05902326597b11747",
+      "sha256": "dcbbd98ac9c64361037cd12a80389caf90a7c13ea8e4533cdeb0c285999eb3b1",
+      "bytes": 2675
+    },
+    "multidiscipline/static/js/consegna-raccolta.js": {
+      "git_blob": "ed79e6a42d401d33c233c87fd6ed020637fc9ebb",
+      "sha256": "9a6692579ec526b0ead394bac71df33a28504726dfc6a61c4821fb8c6283064a",
+      "bytes": 7947
+    },
+    "multidiscipline/static/js/discipline-esame.js": {
+      "git_blob": "35bfecd82f509c90d6b2734279a4c6a920f45fee",
+      "sha256": "ecd8f06e129d0df2877ca9f44c0fa484e4dff8c87ca8f7594d11cbdf7e8b3b3f",
+      "bytes": 9266
+    },
+    "multidiscipline/static/js/discipline-grafici.js": {
+      "git_blob": "550dfeda38316f264a563d05c78fff39ab50a6f4",
+      "sha256": "31a283512d3a603294ef33d3d6c76c0bbe29845409aec2c1865b90ae2d28ee57",
+      "bytes": 6881
+    },
+    "multidiscipline/static/js/discipline-ingresso.js": {
+      "git_blob": "b1f4ce2f7f4e1641050fc866637ff9b9d30375b2",
+      "sha256": "a12e0e11e9c77e511d470addfcf962f303374c3e42a7d1df36646b6ded68d61d",
+      "bytes": 2291
+    },
+    "multidiscipline/static/js/discipline-pratica.js": {
+      "git_blob": "acc471d5ed6c64583a785b4df3eef2ed9b319829",
+      "sha256": "acae7c13db6882221730951124192724e956e65240862aa0dd0fba8a8cf530f9",
+      "bytes": 10358
+    },
+    "multidiscipline/static/js/discipline.js": {
+      "git_blob": "eb68ae11491bacd81092675be87a85bf81f59e84",
+      "sha256": "2c5e514a451cbe7ec881a10c5534b206267a5311698d1e5540746adab0f4d3ae",
+      "bytes": 22220
+    },
+    "multidiscipline/static/js/figure-lettura.js": {
+      "git_blob": "ee85cfba02faaf01fccbeeef2e26f963a9f735cf",
+      "sha256": "c2dc7cfabbad644354b8ba98962a2fa006a6a37430f8a817985656eae2ce5a2e",
+      "bytes": 1941
+    },
+    "multidiscipline/static/js/formule-focus.js": {
+      "git_blob": "545dc364764101c2c21037742743839b1ab714a6",
+      "sha256": "56e4a1dad84c18ba7da0eedfcb0e24973a5e6f08a1c906a22e09185779fd9caa",
+      "bytes": 2716
+    },
+    "multidiscipline/static/js/galleggiamento.js": {
+      "git_blob": "b236694e79780c82b4c280062db6d4defd7574c2",
+      "sha256": "11ee99c0b88d8a0668db44479bf0225ae4acffdf08b487abcc01e93e8cdea944",
+      "bytes": 718
+    },
+    "multidiscipline/static/js/lettore-indice.js": {
+      "git_blob": "6699ce657ec0aaef63c0e1c25824ffa77bb6bfc8",
+      "sha256": "b7a04998ca01f0917fa975cb339bede09c963f7b5355598acf3923f26d33ae61",
+      "bytes": 1886
+    },
+    "multidiscipline/static/js/lettura-breve.js": {
+      "git_blob": "5cc489d8c6e9ca9f8579a8c8b19ae1871ed716e5",
+      "sha256": "7cf3d6548fe3c9c62dd483d8a653be492f821846921e7a6a5dec4d488dd3d36e",
+      "bytes": 4099
+    },
+    "multidiscipline/static/js/recupero-rientro.js": {
+      "git_blob": "122c5b6202563dabec90c415724fae5b6c5235cc",
+      "sha256": "161d72a6ff91d51ea95cb5e3b78ad48f8f0a1a329744fcba3a0b20a96f37984d",
+      "bytes": 5422
+    },
+    "multidiscipline/static/js/risorse-contesto.js": {
+      "git_blob": "d8c59dc4a184b4f8ebb7edb54f3ba7e8a8e91902",
+      "sha256": "1199ff3cf5957c1f72306d51bd9528ebacbdff9f70ac7051af8a873208659daf",
+      "bytes": 6642
+    },
+    "multidiscipline/static/js/risorse-stato.js": {
+      "git_blob": "3b8829aad8ecdd571b4bbc8cd2eebd0decf43001",
+      "sha256": "d8bb7d97c501cc7566d118f059b3f234a6783b1e27468a4bf3f20c5758fcb849",
+      "bytes": 1798
+    },
+    "multidiscipline/static/js/risorse-usabilita.js": {
+      "git_blob": "89d592f1b063f9e6d0cc280820782a8c50762d87",
+      "sha256": "09f666f1f7c8e99e5243d375a59463a28e2ae1551498650570a37362071dd751",
+      "bytes": 3961
+    },
+    "multidiscipline/static/js/risorse.js": {
+      "git_blob": "4c3c212a4635059e6599865c8cf1abfdd17bc8d7",
+      "sha256": "6ca146c2e1b3516bbfd7bcced86bb3f4b7d159c21a480329479ca5a8df3205b5",
+      "bytes": 25921
+    },
+    "multidiscipline/static/js/ritmo-lettura.js": {
+      "git_blob": "b9af61b06aac62f9669de514c6109acd64f50e7b",
+      "sha256": "d23e84222374b7bf6387af3b40cbfde6e84bef621c522c5677f1c08b68c23a92",
+      "bytes": 6183
+    },
+    "multidiscipline/static/risorse.css": {
+      "git_blob": "ac5cfaffe2a223a7a0138e2b4f8f9ea3c24c5dc3",
+      "sha256": "77c799fc64a0ec6721bd22d6b3f4e4b8c981a35af9591a7e1f1c4646f2c93f2e",
+      "bytes": 7110
+    },
+    "multidiscipline/study.py": {
+      "git_blob": "2ef9be37629d47cf845847bfc2afc392cd108a47",
+      "sha256": "fb8598cdc59f23e989e0186432b7d87c3bb21693de34755b49904927b1eda0aa",
+      "bytes": 20901
+    },
+    "multidiscipline/web.py": {
+      "git_blob": "d2cbafb529dfc8a4d454f5ec1495b32ef7b96c9d",
+      "sha256": "35464bdf5a9f033d036d480a4fd1e7f456b10311b9e463a3b333b67268a43228",
+      "bytes": 10895
+    },
+    "package-lock.json": {
+      "git_blob": "0f09e5056134460272c1f818fe6efee619e2ab66",
+      "sha256": "4d136237b0f18b6d2c709251be9dd3825fb6b409a5a3f94dfe0c8686440a532c",
+      "bytes": 48108
+    },
+    "package.json": {
+      "git_blob": "84bf8b9935844d87bc9e85c655850821af5b725f",
+      "sha256": "1ceaf4e9313cebcd296324a6ee48eeb0dfd858e20fe0ff8efb4d97d0e90f76f9",
+      "bytes": 535
+    },
+    "policies/exams.json": {
+      "git_blob": "eecc77876b3f1a1499836154e9b3c7c9868a21db",
+      "sha256": "c2431c2a3705491a38299240f08ea657f89ad90f5c092d1b91f8e2b130f7dbf3",
+      "bytes": 154
+    },
+    "requirements.txt": {
+      "git_blob": "42b6348842f74fac552a470e5008e28933aa8e3e",
+      "sha256": "f9b63ed1317ff365b631101ee2f540f2f4b0b376c0756c3acb93fb4bd05e7f0d",
+      "bytes": 77
+    },
+    "server/adapters/cloud_chrome.py": {
+      "git_blob": "56da7cc56f7c47d885c1d12d55257e8d356986ad",
+      "sha256": "f619e4dcfa74566fa2cee31197ddf35c1005098ee27f247a5c2b570bf30821aa",
+      "bytes": 5826
+    },
+    "server/adapters/contracts.py": {
+      "git_blob": "4c50710778ec3a42686e8c23cdf5574c967ac447",
+      "sha256": "53e1ea6c8fc912b749e5074eac7384f66ecbcfe89723e51642d3b26475bc07bc",
+      "bytes": 3925
+    },
+    "server/adapters/editorial_mcp.py": {
+      "git_blob": "b0ba1aae8b566451afc8c0133063e0599e2d9283",
+      "sha256": "3b604ec2b2207ee49c8781daba8db033da310d8c8b2bb07d0012ff7c49723aa6",
+      "bytes": 3977
+    },
+    "server/adapters/editorial_sandbox.py": {
+      "git_blob": "918c01e81204609c5c6818e4808f3d1bfa561b45",
+      "sha256": "9e3512ace2266c93ffa9dc7e97325eabacb8a829e8f02e149cb84b99869569ea",
+      "bytes": 680
+    },
+    "server/adapters/engines.py": {
+      "git_blob": "2d75f9cc4a5e75df24f8a93a7ed31dc935fbfd60",
+      "sha256": "c1bd1a5eb81f568fd86b22195ffb27ca633758b2282d46bed492d13275aca936",
+      "bytes": 4817
+    },
+    "server/adapters/exam_policies.py": {
+      "git_blob": "f67c75798a09c31508f137dbf52b2a08ed1ad0fb",
+      "sha256": "137fa066420195e32d010a41d820c38b5cc10ce7d32722b23ed8babcda5ec0c0",
+      "bytes": 793
+    },
+    "server/adapters/external_report_sources.py": {
+      "git_blob": "aeed9de109bf6f220c4fe311468f69250b15556e",
+      "sha256": "0686b79f0027182f3cd389882f6e9ec311fd1598c13f2bba62d078eb3704a7d2",
+      "bytes": 1051
+    },
+    "server/adapters/external_reports.py": {
+      "git_blob": "70ccba9f6a12284bbd6a5d1eb4cc1b5c3162fbb0",
+      "sha256": "6b66ef443a02f614e311cc90cfd0dfa51de64105c8e8a374060adf76894f0eb3",
+      "bytes": 1776
+    },
+    "server/adapters/hosted.py": {
+      "git_blob": "1b6846ff4091a61adafed4fe58006726f6e56cfa",
+      "sha256": "6beb87a5719ff0c9c7f129d175c8687f76de2297b25a061267fcfe3f75e4fdb0",
+      "bytes": 7679
+    },
+    "server/adapters/hosted_transfer.py": {
+      "git_blob": "3f840f9d025727e04eaa424768e2c37891b2317a",
+      "sha256": "b3e7d7894b4ed207dd8e2cb5c3be40a48a7e2f9ba9301e763b5ae17ed6d0d9d5",
+      "bytes": 4978
+    },
+    "server/adapters/learning_repository.py": {
+      "git_blob": "5f43a634e1b2f3b18fb23b7498708dc7d114299a",
+      "sha256": "69bb24698577f3edeb1d8fa84d18a404e34cf5e6619dd861aa3ba6e8c60ba487",
+      "bytes": 547
+    },
+    "server/adapters/migrations.py": {
+      "git_blob": "243b79d9b2ce582631b8b1b6fc82c0cd32928452",
+      "sha256": "d0e262abde2ecc9f22b04504749c4f067827d76c2152fd72335196416a73e465",
+      "bytes": 943
+    },
+    "server/adapters/neon_archive.py": {
+      "git_blob": "9b139db3fbc0b685155eb70e97241b4e7c027f5b",
+      "sha256": "50c2a63317c5294d96785dc11d98c6d0c124e31668b11f1f6558646c0f8db178",
+      "bytes": 13491
+    },
+    "server/adapters/orders.py": {
+      "git_blob": "ac37ec040066d87f577ec097e50d97c03a21346d",
+      "sha256": "71e374176da5ec20d0b1aa91296d5b3ba694c05546aba046882dbe138ff22b3e",
+      "bytes": 1868
+    },
+    "server/adapters/providers.py": {
+      "git_blob": "5efc3d6742e19b4f4010083d84b8f37aadbd5d80",
+      "sha256": "f37b7edf4d70269db25b7970ddf0fd30a604db15f602d4f7ebae9466dde17550",
+      "bytes": 2591
+    },
+    "server/adapters/publication.py": {
+      "git_blob": "a92e65edf719df24a7c6485e12e715f338b1b475",
+      "sha256": "5c652b4d48350164af45059ac35050c0e34bb0b67515e79005dd7d2458d15cde",
+      "bytes": 804
+    },
+    "server/adapters/reading_preferences.py": {
+      "git_blob": "ee2511b9caa5eb168411dc80f973df2b74b07e1b",
+      "sha256": "e6167b20406af3447402b5caf8da6663b610b8166c06e7f1effa0d75d4c60e7a",
+      "bytes": 1400
+    },
+    "server/adapters/review_repository.py": {
+      "git_blob": "77107ae2608464bf041a3aeccfffbd2cefe87d26",
+      "sha256": "e8032885c1d779ab7567656f0c104b0dbd6849c0feb9e02f4dbf0c0716b2183e",
+      "bytes": 11342
+    },
+    "server/adapters/study_repository.py": {
+      "git_blob": "7ae0ebf069a9c36fbc3124b47b9a208559304a2d",
+      "sha256": "f0345eaf17ec2e484520fd5a04e3644665735fc2a87f98ed0b505c739c77bf8c",
+      "bytes": 4413
+    },
+    "server/application/error_diary.py": {
+      "git_blob": "f28cf3e2d17861d3b6221a6e1197ef6095b03195",
+      "sha256": "f6994c0297908a7aa35ab209cb5518e27fa069816a42c268b532c290b4d66ff8",
+      "bytes": 8398
+    },
+    "server/application/external_reports.py": {
+      "git_blob": "c2355c87150547b44142a359502a1f03f5fa094f",
+      "sha256": "a041f6c7559dbc189384daf50b5fbb07aa549c932907e4cbd2d0dacd1bb75343",
+      "bytes": 3694
+    },
+    "server/application/formative.py": {
+      "git_blob": "c73d74b4a05feecf20460fa47aae8161c2f53658",
+      "sha256": "fdcc70defd50ccf7a20f2bcf728b8bc1cf8f9279405d2a71224d604a7a40cc90",
+      "bytes": 706
+    },
+    "server/application/orders.py": {
+      "git_blob": "4c7f4188d8ee6544422a4d0e5e5002b5e435b4f5",
+      "sha256": "b75b317b163eb41fd8628a16445cc95def20a570640c3b389dadebe49e01c636",
+      "bytes": 6751
+    },
+    "server/application/pathways.py": {
+      "git_blob": "46b89ff6fe98f7fc69295fbefac1b1e1a36416e9",
+      "sha256": "e399aca2a0191b341dec3321fcdfc921240cf1ff5f1a6b40da055764596ed86a",
+      "bytes": 505
+    },
+    "server/application/publication.py": {
+      "git_blob": "f7c159a1166a0924323ef55850a97b7b9e8ac696",
+      "sha256": "d6a8885720bfa4c7f19d6e43082cdf67ce5a9c1cbee6e0ceffdac0aacf7203a8",
+      "bytes": 1059
+    },
+    "server/application/review.py": {
+      "git_blob": "e189096fb45ef97f4577d83e6a8938d4680b5689",
+      "sha256": "51e20bc13e71eb7469384afa44a25f22563f45be807668c3b9ee65a6da3f6d1d",
+      "bytes": 7497
+    },
+    "server/application/study.py": {
+      "git_blob": "fe855a4a8856db553caab3212b73e5f6026cebb8",
+      "sha256": "a3f5cd40dc5bb959f5138c32edcdcf09de290e7a43e5230815ae48a24466dc23",
+      "bytes": 16118
+    },
+    "server/application/study_port.py": {
+      "git_blob": "66f42d44fc04f0a06aca1553fde3b54ecfa963ce",
+      "sha256": "4705481de3db5468f7cd45cbb661a6abd7ca774fdb2351a1660875f180e25b74",
+      "bytes": 1614
+    },
+    "server/commerce.py": {
+      "git_blob": "7bb24163a95383f9d27d9b3d79701ea7c433af90",
+      "sha256": "ef44f536ef1009afb420b20b74eecbc9744a16311d74058991bc7d569b019437",
+      "bytes": 607
+    },
+    "server/domain/assessment.py": {
+      "git_blob": "f71bc96049b1d2a663728b5349b777d17883469e",
+      "sha256": "a3c488245e0f64d26150fbb389220ac2c09dd500643bc0a45066637ff0b5a9df",
+      "bytes": 2858
+    },
+    "server/domain/authoring.py": {
+      "git_blob": "b2dd298c426ce30384386562ac413ee22026376a",
+      "sha256": "bc42796627ca84424576ba189058dd6f37ddbc694d929a6e900fafb0e26dfa94",
+      "bytes": 10842
+    },
+    "server/domain/catalog.py": {
+      "git_blob": "4569f77234c8b78939f66c007fd3be2abb2ed343",
+      "sha256": "a469d450ebeb90b184a1962d0ff5cc526df41e1d2b3ec9e351b2134ad93f6bbb",
+      "bytes": 1202
+    },
+    "server/domain/catalog_search.py": {
+      "git_blob": "aa7389eab14cbbe1c5af89b8b68681daab8b8458",
+      "sha256": "abcb7a2be99f328a9bbba513477418da44d96b42d32244924e06972fd1355561",
+      "bytes": 2865
+    },
+    "server/domain/error_diary.py": {
+      "git_blob": "b47dca9bab81296c8b91e6d11501d4fa3ad7137d",
+      "sha256": "c741d79871d45fc7360835590721c88702fa692779926851127bdb77f4bb40bc",
+      "bytes": 4194
+    },
+    "server/domain/errors.py": {
+      "git_blob": "f48493aa288d5256b43a785fd1046fc4a03be7d8",
+      "sha256": "490933f371486b1732269879be0839caf8ec11f6dca0f7c5f4591d005dcd5088",
+      "bytes": 285
+    },
+    "server/domain/experiment_assessment.py": {
+      "git_blob": "a29408278380b0674c414fe54ea378190299b79b",
+      "sha256": "c51189c0daed89da19c943900736daa2646bd9862b68edc4c793fc882e4f06f6",
+      "bytes": 1398
+    },
+    "server/domain/external_reports.py": {
+      "git_blob": "d21c55caa59828fd41be3423842ce7c045201143",
+      "sha256": "6aa99ef16188ee96a339496dd66431b103c8bc5e5f1328848fabc3e9bb4e6952",
+      "bytes": 6368
+    },
+    "server/domain/identity.py": {
+      "git_blob": "ae1c9bb5011b5a2f27fdb1b6806d8e4b4120de3f",
+      "sha256": "49b2da3c41ea173d5c472b12de359003f07c7b367a6a1bc39125b52c48b8e5f2",
+      "bytes": 636
+    },
+    "server/domain/method.py": {
+      "git_blob": "e7f4904a85b3ca5d13b1e26553d7b95b3b143a91",
+      "sha256": "4932a47e3c95512ac5df906efbe02d27eee4e947e66af1bf0540bd50d5f8bcca",
+      "bytes": 3483
+    },
+    "server/domain/orders.py": {
+      "git_blob": "f80673e0fa82654972be827027794b830f38119b",
+      "sha256": "40b438616b8e7c46bcb60244c506b990f541528711f6ef20e18280c49136bb2e",
+      "bytes": 880
+    },
+    "server/domain/pathway.py": {
+      "git_blob": "47a42a952acfdf7fce3648fd225066dc11ac38cf",
+      "sha256": "38f7998cc4b823adf237a02403cc14ff65af744120f824bfa30239234412b2c9",
+      "bytes": 3142
+    },
+    "server/domain/science.py": {
+      "git_blob": "eef56240bd516e5c3689469afcc00f1f6c5b05b8",
+      "sha256": "e0a9ed5ed033a5a80578f5b0b552aa3cf8a19bc802d1a83d8378089bfde2704f",
+      "bytes": 2620
+    },
+    "server/domain/teaching-notes.json": {
+      "git_blob": "77a3a820817d032a31b808e39c2b2d85fac4451d",
+      "sha256": "1a288f148ea6394e15d0bc2a09758f3e75dc175b47cda89cfc7050b8cda8dabe",
+      "bytes": 6641
+    },
+    "server/editor.py": {
+      "git_blob": "8e0d62630aa17383cc492a0da8f7290ad1bf1ba3",
+      "sha256": "5662186a96e8194bfb37f12c57f03703c445aed3d60974b42dfcb7753c8bd4b9",
+      "bytes": 9836
+    },
+    "server/editorial/service.py": {
+      "git_blob": "332a0cc8e6f702f639f4a0158315eb6c275310c5",
+      "sha256": "9e3d94d968b72ac8f0f4c4e78ed6e18b8eff1e7990cad15b87a90529ae00d8e8",
+      "bytes": 4846
+    },
+    "server/learning.py": {
+      "git_blob": "d45ba1439d5f44d4143f571dfe7648ca3faa93ac",
+      "sha256": "518a5ccb6e0e250afa354eec51f21a2036e944129eaca18bcf861fcde029f596",
+      "bytes": 1167
+    },
+    "server/manual_assets.py": {
+      "git_blob": "2812879727d700d3159a0ebe237eeb31fbc038fb",
+      "sha256": "d2237486ba066e7c452be9f9881503be8701445160724879fbd89fa4e7d69714",
+      "bytes": 3026
+    },
+    "server/method.py": {
+      "git_blob": "ecd7f6586d25110a184baa27ee759cd30d84086c",
+      "sha256": "621ac9eeafd304ac10d2a8f061cce31a738b5990a7c04c77c0e86836033452f8",
+      "bytes": 93
+    },
+    "server/printing.py": {
+      "git_blob": "c64d0471ddd946e86d9da1467735b428a601b0f8",
+      "sha256": "39a13eab4b5c692b2d96ac0bf75e783704129138f5bf05dc7fe3978ed3606605",
+      "bytes": 29757
+    },
+    "server/store.py": {
+      "git_blob": "fcf9f9eed0487da69d628b45754c6e7fe9d18bc6",
+      "sha256": "6b276d1f395eec9bae893727b9a96da244f531fd6fcd9a4d1ef73973fb1d9b47",
+      "bytes": 8762
+    },
+    "server/web.py": {
+      "git_blob": "1a6182deb259fbf1bf2083d6c44fd798919cd28a",
+      "sha256": "5112d9b2f82590fb0f1112d6a1383d06a1e7a54ea7dad5bf1305033fa2e01e16",
+      "bytes": 41970
+    },
+    "static/banchi.css": {
+      "git_blob": "0af43da7c6e92b8d13261dfdf7deae4eb8106586",
+      "sha256": "e7f77ff24d451bd5f77d2512d2ef2de089173e805a96e453dd7bf7dc2c5deed7",
+      "bytes": 14338
+    },
+    "static/figures/C1-Q008-1.svg": {
+      "git_blob": "557371a5581b803af3a3ba44cd8a40bb0faa0b35",
+      "sha256": "6fff43981024c5897d51504b20ff39642b8a945301896b411fbb666a9b55dfd7",
+      "bytes": 972
+    },
+    "static/figures/C1-Q008-2.svg": {
+      "git_blob": "83cdf7b0c80f93db50e42fc8af8ce2d78e9551dd",
+      "sha256": "e7654f92fe828d4e365ada9a67bd9f3be3c0a73fd6a408ac7d74fcfa41d56b3b",
+      "bytes": 728
+    },
+    "static/figures/C1-Q013-1.svg": {
+      "git_blob": "827a2ef1ada8581297f8ca0ab71b8c406886942b",
+      "sha256": "d6f9f3f72e53f8c032f5df91d298b59c61315122390e85c20653cb36be4f747d",
+      "bytes": 983
+    },
+    "static/figures/C1-Q013-2.svg": {
+      "git_blob": "f1b3e01575410872f243554c8626372be8eef574",
+      "sha256": "5acc0d412895c9a45a5f292e6d7d61c6e3d72b267aff43d910863d5fd371cfd1",
+      "bytes": 1281
+    },
+    "static/figures/C1-Q022-sequenza.svg": {
+      "git_blob": "a77aba35be89a965235ed393031bbb308f5a9c47",
+      "sha256": "c5e1e4b39a6cf70fedfb2f04f0be7d3de7d8ef0b1462c4c251d3d0f6cf2f510e",
+      "bytes": 1403
+    },
+    "static/figures/C1-Q023-2.svg": {
+      "git_blob": "221da675f003581db7295bab7bd160946fc3e636",
+      "sha256": "d00422fe0f4074814b14d335937955b7e3995ddb4d4b7bf13a4b2f89c2c154bf",
+      "bytes": 904
+    },
+    "static/figures/C1-Q027-andata.svg": {
+      "git_blob": "1670d402d360ee183d4beed30474d3e831ae9140",
+      "sha256": "9fffc659e21752c39fb316a666beea8d7bc451f29735eed1f9356a1bd7e86843",
+      "bytes": 1404
+    },
+    "static/figures/C1-Q027-ritorno.svg": {
+      "git_blob": "e271b649e1bc3c600d81f6f7ed949ed2caade0ea",
+      "sha256": "9c6068cb514a0744b161fe03ea515ad809b749e1cac92334c49ba7cf69f2d2f0",
+      "bytes": 1485
+    },
+    "static/figures/C1-Q027-somma.svg": {
+      "git_blob": "3bd4bae11676110a37acfeaa351d3068304ce3b2",
+      "sha256": "b144763e97eba20ed7ac24521b7cd2a47372a97d875a66a4ca99130c0db9b105",
+      "bytes": 996
+    },
+    "static/figures/C1-Q034-1.svg": {
+      "git_blob": "cf202509156b6fcbad0d5f302e0b41557ba7b195",
+      "sha256": "14edfe32c254f2795b72c6b4cd20fa06dbb0098839115eee22254dbc07c80705",
+      "bytes": 948
+    },
+    "static/figures/C1-Q034-2.svg": {
+      "git_blob": "ebc4a3e830f0099860ee6ac38bef7d3a507d1e63",
+      "sha256": "ca0f73f487c284d82fef57313802d94ef223a70a0a1a2c5caca7070378def4d2",
+      "bytes": 798
+    },
+    "static/figures/C1-Q037-centripeta.svg": {
+      "git_blob": "47f713bd805d17b42161628aecc0bd2377c62ca1",
+      "sha256": "51db646edec206aed56e8a56c331cc57d0b41039c0c9a04d0b35c2bb97b31b9f",
+      "bytes": 1691
+    },
+    "static/figures/C1-Q044-1.svg": {
+      "git_blob": "4e8220ec17b68999c64be4d27056805439f9dfe2",
+      "sha256": "0728e9a3ec9705d83b21dc01e48d9a771ba065385e50600b152df70ec873468a",
+      "bytes": 1023
+    },
+    "static/figures/C1-Q044-2.svg": {
+      "git_blob": "da9cf9a7714448553890b39e651b8e100b0364ba",
+      "sha256": "8afd87beb024f3afee6a9533fc66f03d1eed2152de6a9f0e7dffcfa70d4a3aae",
+      "bytes": 1046
+    },
+    "static/figures/C1-Q056-1.svg": {
+      "git_blob": "1696e0cace6b7ea3a06b05ad2773b7167808a599",
+      "sha256": "0dc260d074ebb7038218bee26589c917914dbea313ef63cbc9d03abc4510a343",
+      "bytes": 1016
+    },
+    "static/figures/C1-Q056-2.svg": {
+      "git_blob": "2d5f456c30ed733efc7e776633011fec8df527ae",
+      "sha256": "80d78ec26c22ca891261cd75a980d15050d3afca139fcd914a6f287e96b8de4d",
+      "bytes": 753
+    },
+    "static/figures/C1-Q064-2.svg": {
+      "git_blob": "188da4501449ab4e80e4ca47265706c3b9881421",
+      "sha256": "94d3f6f40d269a075b66550c7d9757a5e2f8857ba2e22d972c388680bdaa8d76",
+      "bytes": 1064
+    },
+    "static/figures/C1-Q077-1.svg": {
+      "git_blob": "17eb845fd5ef68e4dfa1f3f51317509c07e46b87",
+      "sha256": "02c4f77e23b818ae28f7d296ce07b0ecbe56ae3f8c816c7a9ffe3c0678fa2af1",
+      "bytes": 965
+    },
+    "static/figures/C1-Q077-2.svg": {
+      "git_blob": "0fc02f914a6ab9b0ee976a18b4a0f00508ded7ef",
+      "sha256": "69636510a658935bbeda2f2a21a1ecd09616ee735fd161caa7665270d25f2557",
+      "bytes": 1062
+    },
+    "static/figures/C1-Q078-attrito.svg": {
+      "git_blob": "668f0449ef945ed6b30671e3b1557d45602c34f3",
+      "sha256": "cf480176a069609ca47e92db899b79976e75f200a2d6a26f460c006197ad5840",
+      "bytes": 2429
+    },
+    "static/figures/C1-Q083-1.svg": {
+      "git_blob": "592330f3f97d9902a81181c4ba0531ea61a6f8a3",
+      "sha256": "e059ea2c2a281b75d78c20c42e4b38ef59f3f876a4682a8126ec1a88ae120812",
+      "bytes": 921
+    },
+    "static/figures/C1-Q083-2.svg": {
+      "git_blob": "6f405b1235342ca58eb4bc03262ca0627042300d",
+      "sha256": "763823b531bdac4fd42991bf24f24cb67833d3fb982291c584a18b413567904e",
+      "bytes": 812
+    },
+    "static/figures/C1-Q095-1.svg": {
+      "git_blob": "53dc4bb29ff42087480d1ce33967050525dae940",
+      "sha256": "7bac7acc6a4097c72c19010574d540b7071c1c5ddb10e158022be6523d75e5ce",
+      "bytes": 1201
+    },
+    "static/figures/C1-Q095-2.svg": {
+      "git_blob": "5a2f5db818d42a013301f4a3110db53439ded987",
+      "sha256": "1b66b3070b61405a811fbd56b0236d905b1beca78dbfe6c55f3ea7cce4277ed1",
+      "bytes": 1246
+    },
+    "static/figures/C1-aggancio.svg": {
+      "git_blob": "4dcf4328711c29c95320a0f965c0da22670feeff",
+      "sha256": "94627f0e1d0c8ad0326d7ccf7894ab420ad9a5b8a40772809b4176362773db95",
+      "bytes": 2494
+    },
+    "static/figures/C1-aree.svg": {
+      "git_blob": "1bb8d55d24c1a0a077f847fcccea598ce05a195c",
+      "sha256": "1b947997bf88af2b574c2a775f16ee5a9c160a045eecf29d6ddf30b12182c717",
+      "bytes": 2250
+    },
+    "static/figures/C1-ascensore.svg": {
+      "git_blob": "1bd483f640e476c47a2cea7eda87d91aa23785ef",
+      "sha256": "94d0a446107d71a2b193ede59de57c73d4c26db7fe2dbc81e6f64dcb4cd2c8e1",
+      "bytes": 1838
+    },
+    "static/figures/C1-bordo.svg": {
+      "git_blob": "72a76b0a218ad56b63992dffa82b2e7d9bd0e640",
+      "sha256": "97e21bb158e0b3cb3bfa9eebc52f03883fc70d40d2a2c13bc04bd9b1a42e0771",
+      "bytes": 2004
+    },
+    "static/figures/C1-cdm.svg": {
+      "git_blob": "adf1dcc31d161dd0e830ac0e5012704031e6e1a9",
+      "sha256": "3906b02224c15b11aa2dd7ec3dae9d455eeb3c2f44c15ebaeb3490c8d077ef77",
+      "bytes": 2094
+    },
+    "static/figures/C1-circolo.svg": {
+      "git_blob": "1d6c4eff0cda573efd03b6fdcaee96e7051910c5",
+      "sha256": "158b6a3f5b0614ce90034b870182536612b95171a10fc9cb51ee6d7d749341cf",
+      "bytes": 1734
+    },
+    "static/figures/C1-corsie.svg": {
+      "git_blob": "8aded7862d4e3a93c4c1ab32786934b2e02eefbb",
+      "sha256": "994baad429211ba07fb5ef33a83d036fa667e79e251dea36e1fe131cba1fbeb8",
+      "bytes": 2359
+    },
+    "static/figures/C1-energia.svg": {
+      "git_blob": "3afbda2fea61311d35276263d9ff55dfcf87a8c8",
+      "sha256": "13899393ff8432b08112f3766b163b4223d5d6f3d3541630b24f5a56faa1d21b",
+      "bytes": 1951
+    },
+    "static/figures/C1-fermi.svg": {
+      "git_blob": "5b0cecd1196ffc1101e578e9290f6c850448936b",
+      "sha256": "c8c539d525b9c32f360c858035f784ff66275c1acd4f0c9835d63d11db117c83",
+      "bytes": 2173
+    },
+    "static/figures/C1-forze.svg": {
+      "git_blob": "d1c17e85474d0496f9d56d9617f32636fed8f726",
+      "sha256": "23032966207743fa88c6b6c4491a80d13b9da68c1e913bd4ebd8719f610c620a",
+      "bytes": 2056
+    },
+    "static/figures/C1-hooke.svg": {
+      "git_blob": "273314175f28b95bf7a9fb74eb89d30b3916a46c",
+      "sha256": "94b769fab79d345b6aeaf8be2dc8b71760bdde6e57ab6adf2b46e402aaa67997",
+      "bytes": 1643
+    },
+    "static/figures/C1-impulso.svg": {
+      "git_blob": "1a02ec6578c8ae862f504bb3e02c649fa37e16b5",
+      "sha256": "da0e022c6e42c1509d6a7c3f5721cc633f046ff164b2ab06878cab7b931f8402",
+      "bytes": 2117
+    },
+    "static/figures/C1-leva.svg": {
+      "git_blob": "69e688f498fa98dce20cc14c8ba3d107452659a1",
+      "sha256": "e708c2fc539832a2dc4f5de2015f9b3cba8584883f3a7900ba2e1ad74a6f1d41",
+      "bytes": 2307
+    },
+    "static/figures/C1-molla.svg": {
+      "git_blob": "0d61a04b8397dadec68eabf664ef8cac359fe139",
+      "sha256": "0a74e505ec7655923b437653802e23302be900f6f2292751d1c56735f41868c1",
+      "bytes": 2256
+    },
+    "static/figures/C1-p-tempo.svg": {
+      "git_blob": "ead5176b2bc7b496a560e7d3e7fbf2505d8de097",
+      "sha256": "34ca1fe8598e5012c18d0bea437db5c570d092f81aa43c4ab868a766876c5c28",
+      "bytes": 1641
+    },
+    "static/figures/C1-parabola.svg": {
+      "git_blob": "e419806f890326340b36f8b298b0bfcb4756f986",
+      "sha256": "dd8d8c1f3bd2470e26e9867d6d5475286f1bfab0030be95597f689031df37bcb",
+      "bytes": 2200
+    },
+    "static/figures/C1-pattinatori.svg": {
+      "git_blob": "414d0f91404464922f79f2e907c4fbceec31a741",
+      "sha256": "78bc46058a68d680c29093d58b365d026e5b94d388064b3c544f4793376a81ec",
+      "bytes": 2341
+    },
+    "static/figures/C1-pattino-inerziale.svg": {
+      "git_blob": "709f014331fc14b43a664ed0ef3075e82ce90800",
+      "sha256": "e2e6c96b33f06ac62f1f4e361af537b46f5db6588028256f68094547c96d73d2",
+      "bytes": 1926
+    },
+    "static/figures/C1-porzioni.svg": {
+      "git_blob": "faf80c5c33a021f2697b41640518ed93dbed396d",
+      "sha256": "7d9cbe10708ac5f8e0edb498d4a7cfc88ca95d98b40f72663d6b7a473afc3a79",
+      "bytes": 2168
+    },
+    "static/figures/C1-posizione.svg": {
+      "git_blob": "ebab7d71e14a57f9912d1b81910f15d6da3aff27",
+      "sha256": "60f8e433938fb419332373efd343b8986057bea63c44691770fa8d40454e6d89",
+      "bytes": 2610
+    },
+    "static/figures/C1-scala.svg": {
+      "git_blob": "2bbb5c2b169cd8ffcef5b28969167661fca57856",
+      "sha256": "6c59566179802d99d4bc34c78f1a5074d2c3c1f0fd273c850631d0992ec19bad",
+      "bytes": 3075
+    },
+    "static/figures/C1-tiro30.svg": {
+      "git_blob": "4695c7a82b3a01577ef849b0081709b91666326a",
+      "sha256": "1b9ea2f613745a10509b8eea0b943e644f853043859f64b2abb28430338c6cf8",
+      "bytes": 2223
+    },
+    "static/figures/C1-trapezio.svg": {
+      "git_blob": "da4cf246cba3dfbde363130f7a5c51e930cb24d1",
+      "sha256": "bd1e6154064957e88331a1dc81700a0c655593d269b4a8e0f210c4a2c87c5a6f",
+      "bytes": 2243
+    },
+    "static/figures/C1-velocita.svg": {
+      "git_blob": "0702c9dd02d77805817b455ea6313ecdfe38cdae",
+      "sha256": "0983a43aa7f3bb6aeb9493172a1bdc7361ef602887b9bb29c0e4db4e02776d3a",
+      "bytes": 2085
+    },
+    "static/figures/C1-vettore.svg": {
+      "git_blob": "8be9e45f8ea7994df7cfe5a1db9bd27370d37c26",
+      "sha256": "aba4cee638235b6a99ea823d57361e3b1366cd79ce92b8ac46240ec29580ff8c",
+      "bytes": 2302
+    },
+    "static/figures/C1-vneg.svg": {
+      "git_blob": "2b9e5f22b97f388a2777a4727be18bc21a90e92f",
+      "sha256": "9aa88588eea1f37f99ada7adc022777697cc21ec0ab5fd2a1c28c56c589c8c32",
+      "bytes": 1936
+    },
+    "static/figures/C2-Q007-superficie.svg": {
+      "git_blob": "1fbf541ca0eaef72fd8a4940e1f904da12abe858",
+      "sha256": "a41dffaa6919c6017f6e7f6ab3c033f618de17ba0b40f55d03cb8686c6573e6c",
+      "bytes": 1425
+    },
+    "static/figures/C2-Q062-sezione.svg": {
+      "git_blob": "707e8d4412a2ab9ffe8dc62efe3aa6ab64d95f20",
+      "sha256": "2c2568cf7992fa7c57852dfa64727c191f50c8ee85460176394833d3750e3afe",
+      "bytes": 2354
+    },
+    "static/figures/C2-bernoulli.svg": {
+      "git_blob": "a912813f41421c144172357fcf48f36b1e0fe3b0",
+      "sha256": "cf0bdde00128d3ba1f7d84cedc7062963a565dcd3b263873fb08d7dcec7efa63",
+      "bytes": 1978
+    },
+    "static/figures/C2-capillare.svg": {
+      "git_blob": "1aadbf3c075e814b93fd4a926122a4722da6e974",
+      "sha256": "3bd5058865211ddca1631b5195f13e3e0f788681e80720f125762914dc710de2",
+      "bytes": 1829
+    },
+    "static/figures/C2-colonna.svg": {
+      "git_blob": "63126cdf177f9978c6a7513ba8572b2679521242",
+      "sha256": "cb4402efed8b277b255f7e8019f634ad90f691557fc5bfeceb1b69598e9d6944",
+      "bytes": 1943
+    },
+    "static/figures/C2-condotto.svg": {
+      "git_blob": "5afb24972c6590f44fc88da72b509efe6c694fef",
+      "sha256": "403e01941806532289c8c82f6751978bcd4512d6235e08069cc3e7bf65bb02ba",
+      "bytes": 1720
+    },
+    "static/figures/C2-dirama.svg": {
+      "git_blob": "d436bdbd55d32ed5cd62d362342da7ce1a8975bf",
+      "sha256": "7a3295a71362d746c67346fead28e7e41f30322499db9cbc0ea065b121095e6e",
+      "bytes": 1997
+    },
+    "static/figures/C2-dpq.svg": {
+      "git_blob": "c6578bbaba5fb323cd4802711e13209401a88cc8",
+      "sha256": "ed51bafe7d0d1fe19ffd05d51ed9f8877b66c7cacf9715aab9ca5fd6e8d5189f",
+      "bytes": 1637
+    },
+    "static/figures/C2-efflusso.svg": {
+      "git_blob": "2b52643f756ba78bc497b08b89be7481fda3c626",
+      "sha256": "c317f8b741114f2cd273b5b0bed1acb11a43c5674802f2d0ede4296c78b466ee",
+      "bytes": 1770
+    },
+    "static/figures/C2-gocce.svg": {
+      "git_blob": "dda4465f3dcc63dc44712ab5dc97dca900701b7d",
+      "sha256": "31a831c8b55812ba94ecce576f5afadfbce74989bfae54d681efacf5c3e536ff",
+      "bytes": 1668
+    },
+    "static/figures/C2-manometro.svg": {
+      "git_blob": "c596399dba5251245adc472afea50c9d320eee14",
+      "sha256": "6422c8e2f436ca33deee8b7d18294ffed0c4095e40d3fba6205dd616ea0bd90c",
+      "bytes": 2152
+    },
+    "static/figures/C2-membrana.svg": {
+      "git_blob": "726b803541caa5c83fc1507785c2ac0cbc9c30b3",
+      "sha256": "772b8d0bfb56f06eb29bf1e5d3fd29ea669f2ec099393f2866fc9bc5fb117ebd",
+      "bytes": 1780
+    },
+    "static/figures/C2-mv.svg": {
+      "git_blob": "fb21a3daf868ce3676273c61469e4fd31d8ea3f3",
+      "sha256": "e1c2db0325040554cc91c70451106bae68b94ed8012848bcdaea12ca1199ba5c",
+      "bytes": 1642
+    },
+    "static/figures/C2-nodi.svg": {
+      "git_blob": "2671491009565626d04597885667fc7b0309bb89",
+      "sha256": "81086fecea9a0b5ec7b360224cb982f4feee56d6ecd4146b2c5c6de3b1df4a0f",
+      "bytes": 1994
+    },
+    "static/figures/C2-ph.svg": {
+      "git_blob": "2238a219d425f4e70bb70be5fc9a1d3f97bc458f",
+      "sha256": "99890eabd1e80fb39574f405da8e77d91913716912291a5219493cf628e39bc3",
+      "bytes": 2043
+    },
+    "static/figures/C2-piastre.svg": {
+      "git_blob": "d1caf611d16b558febf1e1a9c621837f7c3c4934",
+      "sha256": "ea3f68a1d20e7e356868c0884ef020ab0dd607a41e237c87e781d4379a9fab1f",
+      "bytes": 2123
+    },
+    "static/figures/C2-pressa.svg": {
+      "git_blob": "4748d723ae41e56e28ecfdce0b72b37604e62fed",
+      "sha256": "fb80bdf658d0cfc13979a52d2565a71c06f4788e49d6e6b921d746782d8808eb",
+      "bytes": 2041
+    },
+    "static/figures/C2-profilo.svg": {
+      "git_blob": "9e359939da0311f13f167c2846544aa580432fb2",
+      "sha256": "73907de291ed86769e15e3d90e407b6ee78198524df50a8d456a8101df798b4c",
+      "bytes": 2262
+    },
+    "static/figures/C2-raggio.svg": {
+      "git_blob": "611b892dace3598560774495de08cf7899af5daa",
+      "sha256": "edfcf1d6ba50e668f509b138b751154ce5bf1be7c81ad58561316ae072a02178",
+      "bytes": 1974
+    },
+    "static/figures/C2-reti.svg": {
+      "git_blob": "32fa43f76abf601129e59b667e1f963228c4e97c",
+      "sha256": "2dbdd5ee675dab5d935061d55a2aa6c63b3a5f616a1ee48da17684ea1af3a377",
+      "bytes": 2519
+    },
+    "static/figures/C2-rettangolo.svg": {
+      "git_blob": "d59aaa02a9d0a216a4856ea53deb3062b03cfe38",
+      "sha256": "6f7f8849fed4a60954fc5411065dd675fbcc314c649efe74137c0017fd7a6db1",
+      "bytes": 2128
+    },
+    "static/figures/C2-spinta.svg": {
+      "git_blob": "35ce7e025ec352b13120b13d702b7d4311208227",
+      "sha256": "2ecac15c1e05af22a89873203a18b57b63ba18235f8c9fd10acc52628b6a132f",
+      "bytes": 2102
+    },
+    "static/figures/C2-strati.svg": {
+      "git_blob": "81f017e45d7bfaca65ad23e39c035a48e3f16998",
+      "sha256": "f46f81593447ebc68faa77ba1f0537cf8ff0714beb4f43e5c058aa17f01dc87a",
+      "bytes": 1855
+    },
+    "static/figures/C2-traccianti.svg": {
+      "git_blob": "cc145642edf3eef88abfc8ee9d0e4389272f1225",
+      "sha256": "6299886015baa1a631f72237d6349b9ddc160bb0319c8d3e905b93038ac65841",
+      "bytes": 2243
+    },
+    "static/figures/C3-Q051-bilancio.svg": {
+      "git_blob": "891127881d936547335cfdb7050d2d709cb08e28",
+      "sha256": "6d5e31020b04f90b707235da6d1fa66e40b55d7b9cef6262a9f54ed2e3d0a7f9",
+      "bytes": 1818
+    },
+    "static/figures/C3-bilancio.svg": {
+      "git_blob": "a726dca25b3a59e6ae3d0aad5508eaa8153779f7",
+      "sha256": "0e2f94b8ca3e6ee11ccd8e3d0cc40d77782dca7a43315db6928fa6259035a815",
+      "bytes": 2073
+    },
+    "static/figures/C3-ciclo.svg": {
+      "git_blob": "15a5c17324204d0d56a51bcbdbcd21917147d0f9",
+      "sha256": "84d1b1fb87683ae92240d45760932a7a844a5e01da70037130d703d64690cb03",
+      "bytes": 2775
+    },
+    "static/figures/C3-compressione.svg": {
+      "git_blob": "94584ed31ce2529728ff46143854d2b0b8002edd",
+      "sha256": "d5d094fbd32e0532a21a45ab170b8517b10c54f59155ba6793c5de5091945829",
+      "bytes": 2121
+    },
+    "static/figures/C3-confine.svg": {
+      "git_blob": "ef0ab1132d49c05ea2ea8c6254f5f036ddb6cbd7",
+      "sha256": "60305e8f10320fd9030f3ac8a7b3a7d7ba25adbff8489be42e864d1e06ff39f4",
+      "bytes": 2617
+    },
+    "static/figures/C3-convezione.svg": {
+      "git_blob": "2fe5ec48f28e612c998458c1356bc9647217ef8d",
+      "sha256": "8452b3e37127429e12ea1133f3930953d26de939ecfb578860a3baef9a2b2610",
+      "bytes": 2000
+    },
+    "static/figures/C3-due-cilindri.svg": {
+      "git_blob": "07b29a190d0f373e0994ddea5139de2b3b547248",
+      "sha256": "cce5a1ed943fd9f48d84ff72c5610163e4ef685563a9fe1c3d833d34bc1ecdcd",
+      "bytes": 2885
+    },
+    "static/figures/C3-entropia.svg": {
+      "git_blob": "bb063a89f3eb30c1bea50d49639a4ffc21c07921",
+      "sha256": "8d95c2e3952150bb1a206ee74e61635e13fa841522aa1a06383d736ed49c7782",
+      "bytes": 2384
+    },
+    "static/figures/C3-espansione-libera.svg": {
+      "git_blob": "0a524fc541c9ff735549d820a74615b198e55955",
+      "sha256": "2680bd9d79eae11adcf6592bfc4d9e8f32091c106462c93d5c3babac9a08bb0e",
+      "bytes": 3372
+    },
+    "static/figures/C3-fasi.svg": {
+      "git_blob": "10c382286b9c3c9c6ef61c11894b7ee503defe07",
+      "sha256": "59316774d57a882676062fc86650c6a080c6aebda3180da2e5aaf83fc6940828",
+      "bytes": 2521
+    },
+    "static/figures/C3-isoterma.svg": {
+      "git_blob": "0be72f08b51ef51de1bbe890d288a83d899b94ae",
+      "sha256": "f2b86e9001fe906ef43b1f6b54c3af3908e51e2ea3b3bdf9930aeafda5c00e47",
+      "bytes": 4613
+    },
+    "static/figures/C3-macchina.svg": {
+      "git_blob": "e276774385236f23ee7929c9c7907ce2b588c6fc",
+      "sha256": "d731c50778f96cbb5e0038adb43ee4196ed99af557dece4c7de381d1485fb193",
+      "bytes": 2647
+    },
+    "static/figures/C3-parete.svg": {
+      "git_blob": "272b72aba8605fad96591550d835f9d0b4957d18",
+      "sha256": "c7241066dc2e892527868cecb8fa7cbb1c14a2771b080d6c17b3edaf2ed4346f",
+      "bytes": 2358
+    },
+    "static/figures/C3-percorsi.svg": {
+      "git_blob": "1baf4a683845bfc0dd7e7735a055108d8188c356",
+      "sha256": "3bf54a3478de1a5cc2c30b33268d91d49456b432af41d5df7b0bdd2560edb85f",
+      "bytes": 6605
+    },
+    "static/figures/C3-prova-cammini.svg": {
+      "git_blob": "c1a0a2153dc97e65ca32aae9c8201936ff29dc46",
+      "sha256": "62aaa5e7c76a6986cca392b30c61cbd38c62b6afa8352fcc8ed46b05412dd772",
+      "bytes": 3173
+    },
+    "static/figures/C3-prova-ciclo.svg": {
+      "git_blob": "5d64136ad8b5441a0fd81071757ce19889f3aeaa",
+      "sha256": "85f2835752fe4c6e09bb0381531082ebd28b7db56bf2cdb88e2ef835d0f79e73",
+      "bytes": 3139
+    },
+    "static/figures/C3-prova-fusione.svg": {
+      "git_blob": "67160954912f7d5c28ff9d4e6898a235b286d564",
+      "sha256": "3b190caf012ab205ccbb17ffb226a3b770775b746de99a5609b90e415068be86",
+      "bytes": 2478
+    },
+    "static/figures/C3-prova-orizzontale.svg": {
+      "git_blob": "dee8538cae65ac69244fcae1008c4a3096719609",
+      "sha256": "29c2a4c9f869ab7258771916005a2691dc9e077253da0fd771fc1cd426f6c7ff",
+      "bytes": 2593
+    },
+    "static/figures/C3-prova-pT.svg": {
+      "git_blob": "79d903182dcce42f6c9c1ae0af5a13d12d3b6355",
+      "sha256": "5e4fa69d52942d9c6e8b224fde3a22c1f1a25c3bbe21f7bce99a256a72eb6e7c",
+      "bytes": 2581
+    },
+    "static/figures/C3-prova-plateau.svg": {
+      "git_blob": "47eab4e528b0b91b77d5b08f5c95381f3c159c66",
+      "sha256": "c20768346679635a811da91402fa38aac622c01d31391d347635e2e025e3488d",
+      "bytes": 3217
+    },
+    "static/figures/C3-prova-rette.svg": {
+      "git_blob": "86351ec5dc8ff33ed7d9461330856942f87720b1",
+      "sha256": "c70185967c834e27187a628940c4ccc52398cc34253ed91a45d94a2d4ac5ac6a",
+      "bytes": 2807
+    },
+    "static/figures/C3-prova-scambi.svg": {
+      "git_blob": "561e42cfa4cdce3e87c2e6e3723a7bae053f7ae2",
+      "sha256": "8e11e8b919e44db5cd8fc87e604ef9808a793258ec9f61027319615b746300f6",
+      "bytes": 1929
+    },
+    "static/figures/C3-prova-trapezio.svg": {
+      "git_blob": "592372ece3ab650dc090b9abe1193f99448f25a6",
+      "sha256": "5a786b34be73e1809103eba7f59b70d7b8b27045007dd34f89858133ce0e2739",
+      "bytes": 3733
+    },
+    "static/figures/C3-prova-triangolo.svg": {
+      "git_blob": "a36830baa94fc168726cc014f4b12fbdff47e43e",
+      "sha256": "8cb171d4b2ce4ff6fcd15397ae0fd05b5c96c3ef5331bda79534f8b982381593",
+      "bytes": 3678
+    },
+    "static/figures/C3-prova-verticale.svg": {
+      "git_blob": "278321a370a24550946f0aad6ad0f43aa8a4feed",
+      "sha256": "74cfe8082059c5cefd032341097b9683a477aca1af76f4cb48c19fba257a8514",
+      "bytes": 2629
+    },
+    "static/figures/C3-rigido.svg": {
+      "git_blob": "26bef36faaff42d655f9b82085f2a1fd9ea06cc2",
+      "sha256": "c41643ea4e0e5fc86b52a952cc7db66e49e3678d8059ce2321ee5c0577d8eca2",
+      "bytes": 2365
+    },
+    "static/figures/C3-scambi.svg": {
+      "git_blob": "08593c1a23bd0ff68d5700377a2280b046da3483",
+      "sha256": "5fe72c5b200c4e14ad3db3c88469737cf19a1aca4b1516c9c391b025dc6f9c8f",
+      "bytes": 2197
+    },
+    "static/figures/C3-scambio-radiante.svg": {
+      "git_blob": "989a7fc6bcc8cd92769280225e1ab38044b84f40",
+      "sha256": "a349e16243c82c568314d88b0d4bfa7fdff3ac244ddf983b0e448af6276c74a9",
+      "bytes": 2017
+    },
+    "static/figures/C4-Q055-parallelo.svg": {
+      "git_blob": "09714fc89aa964dad8a0d1b31df173f437f40108",
+      "sha256": "88f4d678b8a82b71d4e77e51e11730e284d9fd9750919fc4601f60c4c316587b",
+      "bytes": 1570
+    },
+    "static/figures/C4-Q091-flusso-v2.svg": {
+      "git_blob": "a3b0d4577e928deee8e46a1c7b8b6c6cddfdc190",
+      "sha256": "2c94107ff4bf4b0168641192dcb1cfef38d8105285311490894ac2791f24f25c",
+      "bytes": 1730
+    },
+    "static/figures/C4-bussola-nord.svg": {
+      "git_blob": "34a9804848e3f284f82a0e6dc4f346fdb7ff0226",
+      "sha256": "0df5c1a38e4a58f25dd5608367a1bba41d61ce7382b7e995c1449b6663b30794",
+      "bytes": 3025
+    },
+    "static/figures/C4-campo.svg": {
+      "git_blob": "a3a580d00d7ac96991af7e4772b60b681e3c3fdc",
+      "sha256": "9b7701684b5420ce228ee2ca927067718ff9837dbab4d9ac886295251f8cb071",
+      "bytes": 2450
+    },
+    "static/figures/C4-condensatore.svg": {
+      "git_blob": "842ee2310bf22f6a87540cdf2ec277f31c274fae",
+      "sha256": "20cde9e81acdea30d4f7134a03b4634ecaa613c4dd13d2f55278e7027f8f6ce9",
+      "bytes": 2706
+    },
+    "static/figures/C4-coulomb.svg": {
+      "git_blob": "a741e699fe0ea3f5f792da155bb2f8164d07f158",
+      "sha256": "e3478c630a080624cafaa8361d262ab0ce201ff83a2e86ea9922b9e900d95611",
+      "bytes": 2486
+    },
+    "static/figures/C4-dipolo-indotto.svg": {
+      "git_blob": "4fc6f6309708a668482015af62df7f1d14f09cf6",
+      "sha256": "fdd00e7ed9fe6b2155948bca6bdc0a8a322c0f5f169a20511d804c3541778c4c",
+      "bytes": 2601
+    },
+    "static/figures/C4-dipolo.svg": {
+      "git_blob": "fabbff04aa22e98bb31b1e9b783d8157ffbe9ff6",
+      "sha256": "6a73d914ea2c4c15badb8b44f48dc1ba440da27283d610b2d7db212921a4fe49",
+      "bytes": 2550
+    },
+    "static/figures/C4-filo-b.svg": {
+      "git_blob": "1cd31b77fbccd08a2ca5c1140493b7aa78222806",
+      "sha256": "35676e416c40db8b8bcb2e852d6f021550458dff9fc7f1565b694c055d4ab61a",
+      "bytes": 2117
+    },
+    "static/figures/C4-flusso.svg": {
+      "git_blob": "7e719c8778685ea901395882b40d0790d31f33ed",
+      "sha256": "a0c10ef39955c42e2cbc9066e37e89d0befec67fb18b5e8f4f9eca1bb4745cd9",
+      "bytes": 2235
+    },
+    "static/figures/C4-induzione-terra.svg": {
+      "git_blob": "ab81c9c16de1490eac0a2c9607377f83828611cb",
+      "sha256": "20696a28c54e925e57b31c167bcecb1efdf28330cff10870d2d29a368917dc9d",
+      "bytes": 3762
+    },
+    "static/figures/C4-lenz-decrescente.svg": {
+      "git_blob": "ac14041822911caf834ec21c92d2c4d091e64c2b",
+      "sha256": "c48efc27347a24e10ace757e58d61ed6942e987512d7e6b8623bbc4141914071",
+      "bytes": 9620
+    },
+    "static/figures/C4-lenz.svg": {
+      "git_blob": "4e413d76ee93316167ac60a68c647a8d7798ca61",
+      "sha256": "9e5bb14e0620e1ac15ff6193dddcf1c9b463cad0339d7de1ed5920d386db6f5a",
+      "bytes": 9669
+    },
+    "static/figures/C4-materiali.svg": {
+      "git_blob": "738a042d4555029f30200ef593c7136eec049b2e",
+      "sha256": "9a2737ac65cad7f65f6570bac50e031c3ec7008f301286036fc58d55631e65ba",
+      "bytes": 4292
+    },
+    "static/figures/C4-ohm.svg": {
+      "git_blob": "40676da41dc745d959571ba6fa360b7f14aa65b5",
+      "sha256": "e9aba90c0cdb89af126e62d397fb00952c59d5b527d5108c64ae34af5180874b",
+      "bytes": 2466
+    },
+    "static/figures/C4-orbita.svg": {
+      "git_blob": "fcf1ec133bf292ea4e95b5e4bb7c2fe6e60262ef",
+      "sha256": "3c95346817907b8731c5b62f7880236e4b97c2411770f9bc617dcc576d89b3c5",
+      "bytes": 9148
+    },
+    "static/figures/C4-potenziale.svg": {
+      "git_blob": "2f33d92f9cff863a3ae2d9386377eea9904d660d",
+      "sha256": "3b9790e70b1a7f14bd3bc095e2017700b4d8af1f7b256585a5b499893c97a2ba",
+      "bytes": 2490
+    },
+    "static/figures/C4-prova-Bneg.svg": {
+      "git_blob": "6ba95ad7ad6888d91a35daba4f4045b3fa8fd9ff",
+      "sha256": "af820df18c512a61311c8c992ccadd157b212a02d0c8d16ef157153b5d5818ed",
+      "bytes": 7477
+    },
+    "static/figures/C4-prova-Cmista.svg": {
+      "git_blob": "f3e8ab5a752e6b3a90ac05e2bb21f9fab2fc7783",
+      "sha256": "baf517caff41db75da41710d9c96ac17c80b22431a574b58e3f0851a4ee13aa5",
+      "bytes": 3403
+    },
+    "static/figures/C4-prova-Ctre.svg": {
+      "git_blob": "039e228043fd2b6fd75b0a4ea381909c07df8dbe",
+      "sha256": "92e56da33d453554986e850661dde5dd27d6fa2d0250d0d625e05a32c4ab421a",
+      "bytes": 3348
+    },
+    "static/figures/C4-prova-IV.svg": {
+      "git_blob": "ccbf70de68629f3e7b14836f739d2142737716b8",
+      "sha256": "6eca2cf7c736f7795b42a6d01f78fdafd03f1c7f7510a532a2ea2e631cd53788",
+      "bytes": 2859
+    },
+    "static/figures/C4-prova-Rmista.svg": {
+      "git_blob": "865e740edde9d8b5052b98a00e32af31ac461ce2",
+      "sha256": "f5d58d24e085b7de5b53503fadd8a2197e255391335aaa4e3324f32a00256049",
+      "bytes": 3232
+    },
+    "static/figures/C4-prova-Rpar.svg": {
+      "git_blob": "9401c7c4e35759807cfe9783c3cca0d388283dd3",
+      "sha256": "cdbfa07edc13e1236ced0b9124938675524e24a6144fce4a9c95f4a90a5ffddb",
+      "bytes": 2975
+    },
+    "static/figures/C4-prova-campo-nullo.svg": {
+      "git_blob": "e8ed4589cd34e58b78b8e1d8df7bf39e7c645e5f",
+      "sha256": "eb9d408e1eb05aa1e37d3dded2d1a59536f7e4ea56c03d45a3950268503cae56",
+      "bytes": 2672
+    },
+    "static/figures/C4-prova-campo.svg": {
+      "git_blob": "c793e6be032dc9ab08946e62a1e4cdab04aecd39",
+      "sha256": "8f657958f96e4f0b18a9e8fd74dded0a066a6adb7bd3695e4d4860431ba2638f",
+      "bytes": 2259
+    },
+    "static/figures/C4-prova-componenti.svg": {
+      "git_blob": "b0ca024b23d9058caa9467f546d2f628fdf400ec",
+      "sha256": "4761dc3599a9b50a2230e4735026d73a7f2d95cdbef755bd0a77afc04eee96e5",
+      "bytes": 1815
+    },
+    "static/figures/C4-prova-crono.svg": {
+      "git_blob": "e77ef451ae6af4d1237019cc6d262ae7b974b898",
+      "sha256": "b113a718b8f126b118d246cd22b1077859e73e3664c6a7c30d24cc8ff0639513",
+      "bytes": 3075
+    },
+    "static/figures/C4-prova-dipolo.svg": {
+      "git_blob": "b760dad8e99e41db586e7dbf7cb8dea5c299daf4",
+      "sha256": "291b90fc577af89771975f92021f059fdbd9cb6126cfb07848144017f2af6ec6",
+      "bytes": 2362
+    },
+    "static/figures/C4-prova-equipot.svg": {
+      "git_blob": "13201c077156c3a8e5099f57811ec68dd1b357a5",
+      "sha256": "60cefe38475e886157ab0b2472c395eabdca917ca82a8294c39b7ea6ae8252d6",
+      "bytes": 3145
+    },
+    "static/figures/C4-prova-flussot.svg": {
+      "git_blob": "544b8e921b0a2aa1cf5ee7624a2d326563833092",
+      "sha256": "7ff02ccbdf19d8bd8b1566b041c43d3fdbabbad7dfa88f16a826311440a686dc",
+      "bytes": 3022
+    },
+    "static/figures/C4-prova-obliquo.svg": {
+      "git_blob": "7ef7488c3e9afc8f54fba72937f64c9d409e822e",
+      "sha256": "a3b51be84a2776e8f015f86d9ed31bc1d79e9a4c20d3880b87373826b76d16c1",
+      "bytes": 2329
+    },
+    "static/figures/C4-prova-proiettile.svg": {
+      "git_blob": "fe47df4b3f6dd0605e85333ac4b5c462925bca50",
+      "sha256": "31a640c8ace9f775e97e1d7f07bc2f4475be93ac9d7bc1f3f3edd67d09c1771d",
+      "bytes": 2713
+    },
+    "static/figures/C4-prova-serie.svg": {
+      "git_blob": "865a386b733f8952370af0b4b498ed5097db2efc",
+      "sha256": "d76bec03f7a48fe965142b4acabd08158e8cf5f12afd5afefb45991e775220b7",
+      "bytes": 2475
+    },
+    "static/figures/C4-prova-switch.svg": {
+      "git_blob": "1a325b01c1d7540fb18aacb6acf04ad62aca6fe4",
+      "sha256": "64606ec2ca31325d667c6f6a46f2bc3ad680cbbfec11b9f7d1ee58390fcb056c",
+      "bytes": 3321
+    },
+    "static/figures/C4-reti-c.svg": {
+      "git_blob": "1319e7a365e904cbb5e14a038b6f706aa4f3802c",
+      "sha256": "25ad5b7d73608cd8da31f1eaf583372363a27b0cd411ae5d0dffe7408821afbb",
+      "bytes": 4380
+    },
+    "static/figures/C4-reti.svg": {
+      "git_blob": "782a396f4961952c3292934aa80a357f5052f2c0",
+      "sha256": "07ebbd01de644aef59e43dd7fd9bda2389f55fd148901332d65e108644272333",
+      "bytes": 4173
+    },
+    "static/figures/C5-Q045-eco.svg": {
+      "git_blob": "518dceb57edd66d3de496b7885de8c154820c263",
+      "sha256": "21ebeb9c59404dec247aaea5bedf84a477b1a6084c17115d98315d9f24740202",
+      "bytes": 1797
+    },
+    "static/figures/C5-attenuazione.svg": {
+      "git_blob": "7d7699ff3ed3e389604987ca5c71b997b8a4ee40",
+      "sha256": "be137de5807896ee23ffe8b0ee181c48a4faea98ab6831eb294bfd734f2cc233",
+      "bytes": 10358
+    },
+    "static/figures/C5-campi.svg": {
+      "git_blob": "30a1815afd6f6389315d0259adeb09ad87cd641a",
+      "sha256": "76eecac175a09dc3230ea84a31ba22df7f6e9376f053542355c0a67aaa6db120",
+      "bytes": 2295
+    },
+    "static/figures/C5-doppler.svg": {
+      "git_blob": "746d3d629e05d8f340c12d0e8d3a175c47ce86af",
+      "sha256": "618c6baecf5fe6b62d60f5e4c1ea7ad9bf1a475edeb1701e443a9758432c4697",
+      "bytes": 2025
+    },
+    "static/figures/C5-due-fronti.svg": {
+      "git_blob": "95404f5e6dc62044385f2bc3503d253c1dec4c80",
+      "sha256": "40341e7154851bd86d00d0ff8d5aab16cee1da6d82e8f945ebe6de592cbdbf3c",
+      "bytes": 2711
+    },
+    "static/figures/C5-emivita.svg": {
+      "git_blob": "f6d885d1fd40f41999f10704b17be57d2cf5ada4",
+      "sha256": "a7100392247d5f3be71ecc60e462678a7fc2c1b8a84035c708e88b30866e394b",
+      "bytes": 6953
+    },
+    "static/figures/C5-istantanea.svg": {
+      "git_blob": "7152ae2d1fa42e1f909c0189d3259b8fd9a06520",
+      "sha256": "d43a90344af8b498b583d626992faf25ef227ba03a0e23b3c6fff7e9d87ff0ff",
+      "bytes": 10156
+    },
+    "static/figures/C5-lente-reale.svg": {
+      "git_blob": "6cc79e1be55187bfd8a1fec9271be6b8f52399fc",
+      "sha256": "fc2ef2fc62d53691378c1258e2eb72017bbe6cbb7e66ab664720cce13c45f7f4",
+      "bytes": 3294
+    },
+    "static/figures/C5-lente-virtuale.svg": {
+      "git_blob": "b2a189675f47c28236d366c783ce2290072e3f13",
+      "sha256": "774c01eee8661d1802b9f7cccca4a8f893c99673ded0e538ffc7ee3a2eff05f5",
+      "bytes": 3573
+    },
+    "static/figures/C5-orologio.svg": {
+      "git_blob": "980a72ff1c87285a756626f55193375e06414f59",
+      "sha256": "88d0ae6a4be838086f101e1e53c8648e8d6ac258e7e2610ecc3ada42726e6e6b",
+      "bytes": 10136
+    },
+    "static/figures/C5-rifrazione.svg": {
+      "git_blob": "0ea2c439b0ef8344bb24c26af6f280897701c095",
+      "sha256": "12fbefd55feb65146632a6cf1295e143c2014048c7ad44b5cb09b71df277a26e",
+      "bytes": 2455
+    },
+    "static/figures/C5-sei-massimi.svg": {
+      "git_blob": "ce670fe60010601721283a6b82d2f28a6b380f0d",
+      "sha256": "da399748274ad7caf667007a5d67510ab6479d0958b03ed4dd678d09ecf7bd82",
+      "bytes": 10025
+    },
+    "static/figures/C5-semilog.svg": {
+      "git_blob": "b981d7aeb30ee348c2716a2de8ee508d573ee579",
+      "sha256": "9e87cbddef63dcc72c9e959c4fb52fe77558e600ae23d72e9f328dc2f8d2e3aa",
+      "bytes": 3806
+    },
+    "static/figures/C5-sensore-inclinato.svg": {
+      "git_blob": "5732863edc6a46a1e4d8b5b1e5e483f80640d72f",
+      "sha256": "44dee0f4591f98daf63639c99c8af1e7266bfe7a3ef5b9ad1bef0fc601f24f28",
+      "bytes": 2142
+    },
+    "static/figures/C5-sfere.svg": {
+      "git_blob": "0e4e052066465b7c3b97009295709b0f72d4e87a",
+      "sha256": "acdc645c86411fc4b259a623a655074d88e843c4a2bd19cd2af9d2f3922f4f9b",
+      "bytes": 2227
+    },
+    "static/figures/C5-somma.svg": {
+      "git_blob": "1096e2fdf565b18f1c44df1b3f56f6c20308015b",
+      "sha256": "a8f1e00e24ed8ad239163fcf84ff0eb5848c920d2748b29393769dbe0f55c069",
+      "bytes": 2476
+    },
+    "static/figures/C5-spettro.svg": {
+      "git_blob": "a0fd3663e9b14f22b4411640434d9815d144a815",
+      "sha256": "bfff537db5e0ad8070bd0e10742483e7d3ae4daa72e4ab52da1aba442a95012d",
+      "bytes": 2795
+    },
+    "static/figures/C5-suono.svg": {
+      "git_blob": "f41523d16c209ffd7f085a3f3ed03c9dc75d2a72",
+      "sha256": "ca709649408be8fa8f52ce9afbecde2b3eddaac7490c95d514291e022e9f12d8",
+      "bytes": 8050
+    },
+    "static/figures/C6-ciclo.svg": {
+      "git_blob": "28b4a097b272b5567d70b3189375dec11d410e3f",
+      "sha256": "48b3a84e6157c63e2da70b85bb2465ebf97366494256da54713eaea3e83e0206",
+      "bytes": 2900
+    },
+    "static/figures/C6-corrente.svg": {
+      "git_blob": "b9baffa5e27e8411defc34b6e4cee819db247c5c",
+      "sha256": "97ebf0678d685bb2a3ec149960ab9be197ffcd6847ac648792cabdd4efdd8ac8",
+      "bytes": 2618
+    },
+    "static/figures/C6-galleggiante.svg": {
+      "git_blob": "6577bf4971d6a46601c448bb848171918c7dc700",
+      "sha256": "75e4ab92441954d2100ccfacf1bc402a8222ffc8c00b69f042b1e54289990a61",
+      "bytes": 1329
+    },
+    "static/figures/C6-impulso.svg": {
+      "git_blob": "f734660168b5a43ffcbd3dc8d1375449b684bc79",
+      "sha256": "818cfbff146d51678ff0108ea02de3196227923dc3d68103aab48a4a85e11c04",
+      "bytes": 2212
+    },
+    "static/figures/C6-pendenza.svg": {
+      "git_blob": "a3541a6fdca3870555b34b59d26930d664b49e29",
+      "sha256": "adbf3c8b52ee4e4104d7ac77f4502f118fd40d0c8b928fbf1fe819ee5a807aff",
+      "bytes": 2011
+    },
+    "static/figures/C6-pompa.svg": {
+      "git_blob": "2f3dc4357352ddfb480b43575884228b950035f5",
+      "sha256": "24c5a9679e704c11392cbdedde8f62513d448fd978238ff044257da9bb84e274",
+      "bytes": 2194
+    },
+    "static/figures/C6-ponte.svg": {
+      "git_blob": "73d216d080b609d246b6a70fce85703b1ca312ac",
+      "sha256": "16cfcb0c66c406598497b5d31a33a73826d47c39b1776dc67d8b8dde1ba8e8f6",
+      "bytes": 3914
+    },
+    "static/figures/C6-raccordo.svg": {
+      "git_blob": "9a2b4a8b6aa168e9ee24323d1ecb7cacace11db4",
+      "sha256": "2af815dc5eb5d0c9c8803de72877aa6d9e4583cf9477053f097f025c4f5892ed",
+      "bytes": 2003
+    },
+    "static/figures/C6-specchi-ingresso.svg": {
+      "git_blob": "73117553cce00b95a7d1f23aea935dff1f54c45c",
+      "sha256": "08540ba8ebccdd680e1df64c5326bc09101c9397409378ee065886f632dc4b36",
+      "bytes": 4997
+    },
+    "static/figures/C6-specchi-uscita.svg": {
+      "git_blob": "360e81fb1fb7712cd0ca91ec92645968aff47e62",
+      "sha256": "446d66abea9e923b1d390dc87498a6690b4723d48a3da4eaec71410d21220703",
+      "bytes": 5250
+    },
+    "static/giornale.css": {
+      "git_blob": "5fdb03a880df6bc4da5dee725f7cb06a3d6d99db",
+      "sha256": "0e3d38c6d9afcc0ebf2cb16b92e89b838b852102f8b0ff51672b0d6875f29473",
+      "bytes": 8205
+    },
+    "static/guida-docente.css": {
+      "git_blob": "8836ac168ed73b016c038a255f04e01cb7d127b0",
+      "sha256": "4f17398db69ce9f5d6749c7e750fea8953789604c9be633c2ec612bb4ac16b2f",
+      "bytes": 1579
+    },
+    "static/identita/copertina-attiva.svg": {
+      "git_blob": "2f5ac9e8b4869d8cc6a9ecf24df5b2348e56011d",
+      "sha256": "524379455bcf2db283cec44365835bad6a64bf695d703ad78d241f00eb62c9a0",
+      "bytes": 30339
+    },
+    "static/identita/copertina.svg": {
+      "git_blob": "07050a25da958a58d1ffa18776a970f0c683aee9",
+      "sha256": "555b1894847069daf85eeea3a3f1f1869e2264e701b5bc3def5c45f21c882006",
+      "bytes": 26633
+    },
+    "static/identita/cric-al-banco.svg": {
+      "git_blob": "fbc03511af2d59a615784bf839a247f5602352f0",
+      "sha256": "d8ebca62f41d3be270afcdd27a229e884f0df3f55d70c708e4bfd2cdadedd90c",
+      "bytes": 29743
+    },
+    "static/identita/cric-in-cammino.svg": {
+      "git_blob": "e3092a8a098a478371a1cb7bc15866449e548212",
+      "sha256": "dfce8ab224c11e77a1baf0b6c62085a0566f9cd224ce74b6fa061e902865a57e",
+      "bytes": 26020
+    },
+    "static/identita/esperienza.css": {
+      "git_blob": "6ebaeef19d68a1f7bcac2d3b94ea931a2a29a2e1",
+      "sha256": "3888bc6d8542c211fe88b2d9ca7c77fed1a709f1f1ff0dc5a7f874676ed6d86b",
+      "bytes": 2798
+    },
+    "static/identita/gesti.svg": {
+      "git_blob": "89a0121f23c6d8667592980d520e432f9d568007",
+      "sha256": "81876ddfaa2b3449b7ff898841296eabdf12fb06b31818a49f954c175ed7f265",
+      "bytes": 55959
+    },
+    "static/identita/segno.svg": {
+      "git_blob": "4b729dce457a389b939dc14676423bb4e832eea7",
+      "sha256": "5cda75bb72e616b30793ff9c901be37f79ed515f1ee8db0f2423630bf817cdd2",
+      "bytes": 817
+    },
+    "static/index.html": {
+      "git_blob": "62eb7e1b066ba3eb438b3dab52d7559c7043183f",
+      "sha256": "ccdc165e68a698ad48db11229dfe596283a99f1ca8b93b5d21abbad447e07939",
+      "bytes": 2298
+    },
+    "static/js/account.js": {
+      "git_blob": "bd54f887c37f525846c5c497e5f82d6436c5c3ab",
+      "sha256": "19936ed38722e45af5a61bb3bd5d42b88abad8e2910e24b670c6f2fb73842dbc",
+      "bytes": 17285
+    },
+    "static/js/anteprima.js": {
+      "git_blob": "06776dd0576a2e837c443c8e6f33230787dfb917",
+      "sha256": "141ccb1814a105bff935ee85847a92bba10a45885878bcf5abb0ab23af208bfa",
+      "bytes": 6685
+    },
+    "static/js/app.js": {
+      "git_blob": "7b2950402734a58edd0ad70329cb990f5fc715e1",
+      "sha256": "51d466642452e53e655b6cfd7b099d16f5f79de0165a5ee96d612c8fe9f350c5",
+      "bytes": 32865
+    },
+    "static/js/ascolto.js": {
+      "git_blob": "2672a19bf05c8165e2ec7163b1fbbb4d931d6b78",
+      "sha256": "4d39a6d70c7c4cd5137f2a9eccb1250cfa1816fd89b9047c3d371779a080b983",
+      "bytes": 6188
+    },
+    "static/js/attivita-metodo.js": {
+      "git_blob": "c9b4c2286ad245def60c9716da85c795bdf46afc",
+      "sha256": "2b550172bbad1416b5457366ce369540e886f04d408d771deeaecd0a290e4944",
+      "bytes": 5924
+    },
+    "static/js/banchi/aula.js": {
+      "git_blob": "67f0dbc4bcb829dc6fc9d05d17441c0689da2a3e",
+      "sha256": "44c74446d0d60b20e9dad05b32321f1000f026acdec386ca5aa2f74c20421967",
+      "bytes": 4885
+    },
+    "static/js/banchi/banco.js": {
+      "git_blob": "11006fb48012d5900b8b64419166e11bc703c9a5",
+      "sha256": "d76d1baf964e819b717394221478edae57e0877ffb70c87db4a4d5c75b38efb3",
+      "bytes": 35766
+    },
+    "static/js/banchi/catalogo.js": {
+      "git_blob": "ac233e372b6410c9fa73dbe4ac65b3910744a519",
+      "sha256": "4aa0261293b98126c06c6af91ce27c2dd32e214856b04d488e3662e040d36a95",
+      "bytes": 4099
+    },
+    "static/js/banchi/collegamenti.js": {
+      "git_blob": "e0adb08b933620cf04b2a2fa49f9d217a2d15c9a",
+      "sha256": "23755d6085231531bab2cd86c9791e307e7cad132c96be4f6fdcbaabe6f0e5b7",
+      "bytes": 1481
+    },
+    "static/js/banchi/etichette.js": {
+      "git_blob": "59a8342a31809a3420db112da6c576414d91d34d",
+      "sha256": "455ae33c790be4e207e5b5667918c44ea16c95f49e1fea0b13cc92f08aa003f3",
+      "bytes": 778
+    },
+    "static/js/banchi/grafici.js": {
+      "git_blob": "85c3c2a2d8ecca6dc18cf4de6bb4114e636258de",
+      "sha256": "e5567e88ee6df5c604f8e62228da5e70841556ad0b55fb212fd4d091fdeee3fd",
+      "bytes": 5880
+    },
+    "static/js/banchi/misure.js": {
+      "git_blob": "eda18becfc3692153bff3d50c39f00ebb57e174d",
+      "sha256": "46c769f22651529e439b1396e59a017d2c429310b7ae59e2a9717b2ced93c66d",
+      "bytes": 1512
+    },
+    "static/js/banchi/modelli/calore.js": {
+      "git_blob": "0388ffb2c24dbf7b46ee6997052c9d702be2666f",
+      "sha256": "83c89a3140ba5a3386eff0cff54a1aa2575c26ea1e973779b19303026c13bc23",
+      "bytes": 2236
+    },
+    "static/js/banchi/modelli/campo.js": {
+      "git_blob": "3c63aa3ea6590bdda90d9d224b4e2dfd5b1952f8",
+      "sha256": "3750efefa281d28712a973bea921544fb83dc5ad9eb2da7e0c09fe6fac6d50c3",
+      "bytes": 3362
+    },
+    "static/js/banchi/modelli/circuito.js": {
+      "git_blob": "5df6bc7365fcb00f0aff68859023a1414b51e7fb",
+      "sha256": "107b9e8defed3aaa6d04883442951ed20b7b2cdfdefb658f3ef746c24185a757",
+      "bytes": 2686
+    },
+    "static/js/banchi/modelli/gas.js": {
+      "git_blob": "fae493e82491aafd8997e8e78da5ae9326976c4f",
+      "sha256": "7981d292be241bb3c7921f755072bda44ab52e5be92f9ae203958a19b7ec1a6d",
+      "bytes": 2335
+    },
+    "static/js/banchi/modelli/induzione.js": {
+      "git_blob": "5323764513f7be3182517855aa8b0ca7c04a093a",
+      "sha256": "14bec092bcfb1d23b0c5ad97426b75c003f56bd427ce30c6d65c0859319f48bc",
+      "bytes": 2454
+    },
+    "static/js/banchi/modelli/lente.js": {
+      "git_blob": "0ea9f83160302a261010ac4a108b97b37112a2bb",
+      "sha256": "507968894afce56c49b0305e2c9719780f2b3987493ddd2aea3dc572bff51cf6",
+      "bytes": 4442
+    },
+    "static/js/banchi/modelli/onde.js": {
+      "git_blob": "cfd9dfc4295b0e57c0f19f30fc3a36a528ad5c1e",
+      "sha256": "3fb789376d62279c115c5facf666c10c39160068210585a5755ee86daa2dbb7c",
+      "bytes": 3734
+    },
+    "static/js/banchi/modelli/piano.js": {
+      "git_blob": "1adeb6431e52bc2f13f243f03297f2e8caef8063",
+      "sha256": "0575020da70a7759527f307b6ba291777f79ff0a710e313b1a4cb7ee012de6e2",
+      "bytes": 2826
+    },
+    "static/js/banchi/modelli/stevino.js": {
+      "git_blob": "0136b251e6895c2c5c678a394895032180399ecd",
+      "sha256": "620d9363d38867ce854c0f9c567bc8c63d5519a44f1ce1dfd0dddf1f315da0af",
+      "bytes": 2066
+    },
+    "static/js/banchi/modelli/tubo.js": {
+      "git_blob": "7b74f06bfdd9f8f15499216485b81b85b921acd4",
+      "sha256": "ebe96bda5301f124182d7bd6ee3042b9ecad61b46689ea26a093deac784c3cd6",
+      "bytes": 3958
+    },
+    "static/js/banchi/modelli/volo.js": {
+      "git_blob": "8a6272d497d2ba532173256c38a54fd31f534ec9",
+      "sha256": "bb6280ec67bca5f07e80aa382b6a45c72717189887561090f9807493e1912713",
+      "bytes": 3301
+    },
+    "static/js/banchi/quaderno.js": {
+      "git_blob": "79f67c96106081abebedc354ac5bb342025e8020",
+      "sha256": "ecc32226e0fa1781b36cac952fa926a2ac17be6b4eae491ef6ef5744fcd8885a",
+      "bytes": 15609
+    },
+    "static/js/banchi/scena.js": {
+      "git_blob": "bcd6d1079f32142c0f905e3b09324d47458453d3",
+      "sha256": "4d94c92a834573062a2af541df113bad06bd11ca538b31bddddc5ec8621a5095",
+      "bytes": 13180
+    },
+    "static/js/banchi/scene/calore.js": {
+      "git_blob": "fcf6a53e1de615e22c78cf31967c6cd1d67a249d",
+      "sha256": "80272a42fbf7edd5a130df801c3819482aaca55471ed992e5fb411085f897f4e",
+      "bytes": 1337
+    },
+    "static/js/banchi/scene/campo.js": {
+      "git_blob": "9e667ed13d74f2edf6436cf058138252c3b3793b",
+      "sha256": "cd1728f04b9bb954c15bd555eec5c0958d96bf166f498d68d2fcb1ee051f18c4",
+      "bytes": 4665
+    },
+    "static/js/banchi/scene/circuito.js": {
+      "git_blob": "5bdf9384e1a477238cdeadc2cb232988cf15b234",
+      "sha256": "049ed16c1cc2bd6d2c2662c4de38399d3b1bb00a5adabeb17bed06780df49701",
+      "bytes": 2179
+    },
+    "static/js/banchi/scene/gas.js": {
+      "git_blob": "a26ebe72140e4f7856802a32738bb41d7a5a0a32",
+      "sha256": "c39a13bb813bd6f2602a767cbf6e1e42f954092291ca320d3a61352491953223",
+      "bytes": 1817
+    },
+    "static/js/banchi/scene/induzione.js": {
+      "git_blob": "ff7074b26b61f4b4282e62ed43077298bd705b0e",
+      "sha256": "b7b69747eae9b3941fc8db44047faa5ebad34e49d0a0b924b6765f4b4ec252a2",
+      "bytes": 2017
+    },
+    "static/js/banchi/scene/lente.js": {
+      "git_blob": "9218cdc43577de4870c1ad51a6b4c2967acce50a",
+      "sha256": "8a238ff78b82cdd796b796691e147128c00a5a0f9d089d2398896c92a4c104b5",
+      "bytes": 2738
+    },
+    "static/js/banchi/scene/onde.js": {
+      "git_blob": "7e5415c686fcfe2a7e5e998dc1fc9e3823bf9e3d",
+      "sha256": "082076476beef18b03506417958bbec7f5d1e75c9278f8824cfde68cdf0ed139",
+      "bytes": 4278
+    },
+    "static/js/banchi/scene/piano.js": {
+      "git_blob": "4311600fb01a337858971a6f6996b9455acc95bd",
+      "sha256": "a0a2eb65280c953bd0084e6daafcfaf20e369832f59cf0df68350af7cbd8eab2",
+      "bytes": 2042
+    },
+    "static/js/banchi/scene/stevino.js": {
+      "git_blob": "f49e4d42a9c33a938879375c9a0d776ff8242ea2",
+      "sha256": "75836bd9014a1b8b23278efd3be3482dcecea533abf9c9a9d6ff3c71b9581c0c",
+      "bytes": 1731
+    },
+    "static/js/banchi/scene/tubo.js": {
+      "git_blob": "3821a5c29048de566aeb3b37d5172f8037fbc6b8",
+      "sha256": "a401bc41dbd89e106e01adefcec9298dabae15ad552992eef8f55e8364225667",
+      "bytes": 2295
+    },
+    "static/js/banchi/scene/volo.js": {
+      "git_blob": "fe09b8d2ce856dbc1db138ab69797b9a24705613",
+      "sha256": "11f7d3a7935596f7064fa91067ff837e3ca2469d178040c22e6531e86d28cc37",
+      "bytes": 2711
+    },
+    "static/js/banchi/tavola.js": {
+      "git_blob": "0ed101727d679e0c0c6905b0fca004bd1843fbe2",
+      "sha256": "9082781b0fbf88f421742cf8f10f3f098f51e9aac131118a5691e1b6e11cc4a8",
+      "bytes": 20492
+    },
+    "static/js/banchi/voci/apparati/campi.js": {
+      "git_blob": "0551e7834c1206899015bc97d3585a002b4159b6",
+      "sha256": "abe625fbfe7fdee0bb58cb5f15db9bbfa0d04402a59ce6c21404b330965d37a6",
+      "bytes": 9077
+    },
+    "static/js/banchi/voci/apparati/fluidi.js": {
+      "git_blob": "8af3244989537248449ec8aab90ecf31901618c5",
+      "sha256": "af69df10f5dfe80cfa82dc86ca9d19d8a09fea212b6cd9657cdce6110cd1e510",
+      "bytes": 12347
+    },
+    "static/js/banchi/voci/apparati/meccanica.js": {
+      "git_blob": "6cf26d7902dc17ad2cc5a229fd8adaec6e90efba",
+      "sha256": "9be7ce68847af3d901374e98c7511921d6177d939c547e9b03f2c07a0ebd857d",
+      "bytes": 12886
+    },
+    "static/js/banchi/voci/apparati/onde.js": {
+      "git_blob": "2b5b14c95d80b799dbf2e5a74faf215fe6cbe3d1",
+      "sha256": "e574ef211064fb60670fb92e26af220e55143f89b53caf6a59af8070e684208e",
+      "bytes": 14876
+    },
+    "static/js/banchi/voci/apparati/termica.js": {
+      "git_blob": "2ed9df814bc1ff887ba3f96198d097b7638a270f",
+      "sha256": "6c0e4fbb45dc41d79ed452684d9e7660acdc1429e0deb90cc660f2fe430f3687",
+      "bytes": 9962
+    },
+    "static/js/banchi/voci/assessment-selection.js": {
+      "git_blob": "2ecab3e27a01716768fdec38f8decfebcfa8c3d2",
+      "sha256": "2f5435b6c9e8b76667d0a95f35860f835117cf8230a635c4c3a54c479fbc54b3",
+      "bytes": 1102
+    },
+    "static/js/banchi/voci/confronti.js": {
+      "git_blob": "75b88ddc464dd085553f7a29241ae3925e412180",
+      "sha256": "83f1ab0d443dc93eb72c0318e32856179486643257c5bbf136e686464fdc6c39",
+      "bytes": 4981
+    },
+    "static/js/banchi/voci/engines.js": {
+      "git_blob": "f0d14b34a3e4e8f711d0c6a5757c47fa8cc4fcea",
+      "sha256": "09a6447a971d0e90c49cfea0307e82ea75f4441a7174c017768d6d62ad514dab",
+      "bytes": 2692
+    },
+    "static/js/banchi/voci/esperimento.js": {
+      "git_blob": "61f15a390a06db072d595d604b8ba6ca200bcd91",
+      "sha256": "afc65e5238f949f996fb65a0ed86161b8e1453e729e1e1ac0c35a5b363d2878b",
+      "bytes": 11191
+    },
+    "static/js/banchi/voci/geometria.js": {
+      "git_blob": "538e43867f976bbd849a058e117f19bcdfd10bd1",
+      "sha256": "986bdbfad0cf6e6e057002ee2efdeff0a08df31bfb45f9c046063fcba5840f08",
+      "bytes": 6738
+    },
+    "static/js/banchi/voci/legende.js": {
+      "git_blob": "765642e65abb234604281f02fdf88f0646cfeed5",
+      "sha256": "eb303ca6a6013377462b51c92b541a650ee2686257cd7e4ee39fea5221a521f7",
+      "bytes": 5744
+    },
+    "static/js/banchi/voci/misure-affiancate.js": {
+      "git_blob": "fe2ba60f5082500a0ce7dabed797b2fc845f0826",
+      "sha256": "2f3d2c629fdd4cced15556b49608b40e171d6c41468e29b8cbcdf34cb09be8a8",
+      "bytes": 2822
+    },
+    "static/js/banchi/voci/modelli/C1.js": {
+      "git_blob": "bd1c7736f472a84e33d0ca3c2f4377eb70931ca0",
+      "sha256": "e5818f20fd19d00fc73434fcacef752d06331efc41d198ffe8c185063e97fa34",
+      "bytes": 12953
+    },
+    "static/js/banchi/voci/modelli/C2.js": {
+      "git_blob": "ba32b6d383b87cdd264fc6bdb9058b486fe9f0e4",
+      "sha256": "b2f34605fa017f39adda2c3baf67355c8816870383ba558bf851cee25cb4210a",
+      "bytes": 12992
+    },
+    "static/js/banchi/voci/modelli/C3.js": {
+      "git_blob": "4eddf6e39b1b235440f8c0d9ee93d9256107d34d",
+      "sha256": "b01a2fd9b40c4ebefa7a124d543ba6933708d95a7bd95e4e613dca88a05e53cd",
+      "bytes": 10928
+    },
+    "static/js/banchi/voci/modelli/C4.js": {
+      "git_blob": "a0b9c48c2a733670fc2eb0f27e8dd02b0cc19e68",
+      "sha256": "744e0bc87af325c155ebd95817a66f7522aaf9a23d8661df33904128dba1f533",
+      "bytes": 9167
+    },
+    "static/js/banchi/voci/modelli/C5.js": {
+      "git_blob": "810c32a555f9f88efb66e9b51f28bd8ad7af5da5",
+      "sha256": "dfc57d38d68cfb81a0684a57751bd6c3104a0e78cd755a81ca4c68c5978a5616",
+      "bytes": 10534
+    },
+    "static/js/banchi/voci/modelli/C6.js": {
+      "git_blob": "4882407a4b667df74f3625513bacef4c3a07dad7",
+      "sha256": "6e1af33f3af9fe5cc96b6216a110efe3123517e32c22c5dc856ac29d9b79129c",
+      "bytes": 2374
+    },
+    "static/js/banchi/voci/orologi.js": {
+      "git_blob": "fd4d4b1a37f972194f48f79242d55db1a4c5523a",
+      "sha256": "30dd8ab535a31b514c0db13d97d2b046a1add160a7ca7d374deea0d991be73a6",
+      "bytes": 9914
+    },
+    "static/js/banchi/voci/tavola.js": {
+      "git_blob": "093c851a659669ecec2f065de9210b7e6844b890",
+      "sha256": "cc3f7fa8da541109fdda9f8bacca23eea43d1031b2145688b2d80513f47d5283",
+      "bytes": 4953
+    },
+    "static/js/c2-aiuti.js": {
+      "git_blob": "7b988314e22109ea5f786bd2c84ab699047b5cf3",
+      "sha256": "7238eae822517397ca4a2b5cd9e7d3b6cd079818832cfafe506fa8ac7e4259b5",
+      "bytes": 1308
+    },
+    "static/js/diario.js": {
+      "git_blob": "b381f09f59ba1b027b633e5a0a93c8de98243fc2",
+      "sha256": "ab0dfc7935eaa9fddd66bc99241ea58a9fd10952c41d63305e381e58b17115f3",
+      "bytes": 10158
+    },
+    "static/js/editor.js": {
+      "git_blob": "bf5d6e555a6a7cbbbc2ab37b2ad75f7e432c4fa5",
+      "sha256": "6286d8e7b705998bea3ad08a4572de3432c794b52853af7a72f28ecaa1bda4d6",
+      "bytes": 60327
+    },
+    "static/js/espressioni.js": {
+      "git_blob": "9281e563b13f23b2e12a34e8bf4c871a0cbfc93f",
+      "sha256": "be3221b97d0f1cee948645f051ae6c0b2681d2ddd0aa1891d2d606e3ab9c7753",
+      "bytes": 3788
+    },
+    "static/js/external-reports.js": {
+      "git_blob": "1eb9b0ee57fb561faca83db16b55ba962478753a",
+      "sha256": "fcfdf6600408bf9fa7dc220677bf816e3c418dfbdcc8cdec4bb4e4301fd2a20a",
+      "bytes": 10589
+    },
+    "static/js/giornale.js": {
+      "git_blob": "9d83216a3be7a0aadc1e083722e57d3f8301633e",
+      "sha256": "e79ebe32a57344c6f6853ba479f180b94f3389bf20cf22ec729c030110bb372a",
+      "bytes": 16338
+    },
+    "static/js/grafico-metodo.js": {
+      "git_blob": "bb7a67c339ebef6bf040004017b49a7b7707a78f",
+      "sha256": "23c98f884e3007e9401c766e02b286b06243e2b0acaa7bc347c03fb4f238b904",
+      "bytes": 5209
+    },
+    "static/js/guida-docente.js": {
+      "git_blob": "a92f440df64fb2cfc1807c7a84d053e9ea3b7fda",
+      "sha256": "a20ffdc79480ef3fa55adcb9531f0094a0e360dd41fc64e83c00b6539ad1cd58",
+      "bytes": 2415
+    },
+    "static/js/labs.js": {
+      "git_blob": "11dfe3fdd25342b59dd8500ea1d7918078882850",
+      "sha256": "529893993dde3e2e67737835c85f9707fbcc0f6a3a7af690a7bde55152e76b63",
+      "bytes": 16570
+    },
+    "static/js/lettura.js": {
+      "git_blob": "c077573ca03505d1c819acf2b0ae9b38cb28be1c",
+      "sha256": "8d46cfee6c59121932262b35bfe33f1867ae5f7f7a7d4f2c6f3f83fa8f934c07",
+      "bytes": 5431
+    },
+    "static/js/manuale.js": {
+      "git_blob": "d9727de1a7580fd73c98855212ada2ba6126a156",
+      "sha256": "37704e6e4a742d850a3b012ea789fa6967b2e7741d5f28a7ebd37aa3484b6116",
+      "bytes": 11835
+    },
+    "static/js/metodo.js": {
+      "git_blob": "3fefda82351a47945fe27b0dfbc6986a9cfd81b3",
+      "sha256": "5e086ed5c8ee8dff92a76880cf0e443467034f133bbf0538efb5b744a899d9eb",
+      "bytes": 19180
+    },
+    "static/js/models.js": {
+      "git_blob": "0215b63ca2f2db7bb010f635470318b8ec99a096",
+      "sha256": "525733758bad90ae00913d497d0916ff683168370fc9a1e320dd16e0c7a9faa6",
+      "bytes": 2124
+    },
+    "static/js/notebook-pilots.js": {
+      "git_blob": "00a1f7657e308c4d4f8452280897812314215461",
+      "sha256": "e9679d4221315c769c4642a3f88d6b98bdef70b46835b68c30cd9e444f20882d",
+      "bytes": 1418
+    },
+    "static/js/percorso.js": {
+      "git_blob": "187ac5129230c91a0f6b580b499519dec8acc984",
+      "sha256": "6969628344010a9c6da3714e1fcfdf19f1b4323982216dabe4f04c280a7676e7",
+      "bytes": 2919
+    },
+    "static/js/practice.js": {
+      "git_blob": "a10d21db541b969fff099c36edaf38e64874b5a4",
+      "sha256": "dc4a6189dc0b848244c7d67fb462ffda756253fdd7a8767057d27ab1b8d6f3ad",
+      "bytes": 18430
+    },
+    "static/js/preferenze-lettura.js": {
+      "git_blob": "ed5cf04607c5fabbc7f28702aff70618e9dd07b9",
+      "sha256": "638628dfcb481058b81011a0e917119d2af7466d9f9798198cd7c305e97b99df",
+      "bytes": 10222
+    },
+    "static/js/primo-passo.js": {
+      "git_blob": "fe43b16908208249ea843ce721f16e34e75a2d44",
+      "sha256": "e8d92b0e07b166df6a87292ffab41b12814c74445b9fd8a2d35aab47b4bce932",
+      "bytes": 5324
+    },
+    "static/js/primopasso.js": {
+      "git_blob": "709db8bd7de849715739b071a6a2bfc8a535c6cf",
+      "sha256": "09e7dc05f345d8f7e3a15be71b3394787493358f8f12d18005ed2a3a46bc1cf8",
+      "bytes": 8144
+    },
+    "static/js/recupero/bozza.js": {
+      "git_blob": "c001719893819dec38b82f6ceeeb9b2cd9d4bc05",
+      "sha256": "c9f99a8a23029db6bbecc1580a8a2a021bba13b4699dcb3881fb406eda279061",
+      "bytes": 3440
+    },
+    "static/js/recupero/campo.js": {
+      "git_blob": "8525f49da269ed17a2fb028ed4e19000fb3d7a1a",
+      "sha256": "73335c47b51acd592c82884175cdc5da1ca14110052e8440db29e79befc2ac81",
+      "bytes": 10621
+    },
+    "static/js/recupero/cinematica.js": {
+      "git_blob": "ed0c2b564d8c775bb3425f916dd192578bc17681",
+      "sha256": "3fa8e8e37c1021b4bec0a5ff7094ce61e25938ffc72369c124923996498fa5cb",
+      "bytes": 2227
+    },
+    "static/js/recupero/pista.js": {
+      "git_blob": "a8820f789f8bc97f9bb11ca981a494d1803cc816",
+      "sha256": "88eceb74cd91b3a4f09b3dd8442df130b991284d462fbd8f5b39c8b42366d122",
+      "bytes": 5093
+    },
+    "static/js/ricerca.js": {
+      "git_blob": "61a0fc9604b7e362ae303bc98d30e4487d30f9c4",
+      "sha256": "b45a178b796403a9da7c89442184a2ace35efa43a83c67dffcf1a3a49c207de3",
+      "bytes": 5128
+    },
+    "static/js/studente-model.js": {
+      "git_blob": "8cab61be3eebdd71a1fea7c5d3609dfd5f01b0c1",
+      "sha256": "62e8bafb62a52783cb347290ca145c0222cbd0fdfd79f2faa3b26129b927ba32",
+      "bytes": 4289
+    },
+    "static/js/studente.js": {
+      "git_blob": "634e9c57cfc708977aba5d46e3fa9d558a4beee0",
+      "sha256": "1c4a0e5ae7ba79952400bb082676e3cd643552d94112f161cb4534c877eee808",
+      "bytes": 21044
+    },
+    "static/js/trasferimento.js": {
+      "git_blob": "0404f52629e4f9151113b4f50bdd5c6ca18dea1e",
+      "sha256": "830308ffac83b895d9f5db91213b32f73812e15102d01596947b57c2542a8d1b",
+      "bytes": 1744
+    },
+    "static/js/ui.js": {
+      "git_blob": "97e43462ffee32c61e8857b148db57f2e99b6af5",
+      "sha256": "77e5f000f5e1a1fe028fff32dad97be29ad72b46d753787a19ad36164cb98f27",
+      "bytes": 8678
+    },
+    "static/lab-models.json": {
+      "git_blob": "98150207e3bd765a5e63b4b6b8e11265ae2cdf2c",
+      "sha256": "2e4397ef2dc7e63ad2a75eae804228221ca74506d43f1cc73ef2de78ed1b6b27",
+      "bytes": 1687
+    },
+    "static/manuale/C1.json": {
+      "git_blob": "3ef05eafce4054ab2efff17b78bd2bc81ed1b516",
+      "sha256": "1125edc4e599fba20e444101414e23f98c9e41d02773bf0b11a05c22855c6fcb",
+      "bytes": 237341
+    },
+    "static/manuale/C2.json": {
+      "git_blob": "65dd67df31fdec9b3b5f6eaa30da0debb2646a48",
+      "sha256": "d19b183ace62ef8f4a8026dafb71663e7ec7dbe5275d06c5297c00454bf0852e",
+      "bytes": 147620
+    },
+    "static/manuale/C3.json": {
+      "git_blob": "001f67d2bf3f1d32298cb763fa5a8031ec6f382a",
+      "sha256": "714411e56672477268480da113854552ccc76d149cce839534396655f245b3c2",
+      "bytes": 144751
+    },
+    "static/manuale/C4.json": {
+      "git_blob": "77b86ef5483c2ed393e574bf307ae6fbbcb783cf",
+      "sha256": "5cf38f2dcca8d1a0833793f35fc79a7a6973322362c25b5212883b9786d218a9",
+      "bytes": 153445
+    },
+    "static/manuale/C5.json": {
+      "git_blob": "f7caabcd8b02e3fba3f1697eb5f7d510515d4116",
+      "sha256": "f412c9ee768d58dbe03d9e5e48c076ce8a74e413c7d5aeb2538e4c7dbcc3e41a",
+      "bytes": 152063
+    },
+    "static/manuale/C6.json": {
+      "git_blob": "8b8cbb7bd42ed592944a7c4dea0740653e39b8da",
+      "sha256": "31eb1f7e9cdb501dac80411422271667c9de6ee797769c8f14e2bd348923158a",
+      "bytes": 56312
+    },
+    "static/manuale/apertura.json": {
+      "git_blob": "5605ba1cec1a463443b353f1c1681a3147f553b6",
+      "sha256": "f36590d798cff109ac487c4a7af99cfeb0553a5cdc092c0f3338d04ae493f791",
+      "bytes": 45
+    },
+    "static/manuale/base.json": {
+      "git_blob": "4e69c7e32be4c48afe27632e7bd15838ccc2e75b",
+      "sha256": "d3700f809762f48d538d94e93ab88852362e5bfd4ac6473724a11fb486a84c51",
+      "bytes": 61870
+    },
+    "static/manuale/bibliografia.json": {
+      "git_blob": "8242e01dfd4bf4870524a426f36ca4cfdf5f9b0b",
+      "sha256": "7592b5a3b3c9982f3926f21024c9ad13ab2e7986d79fe0eea8d6b318199a6c43",
+      "bytes": 17
+    },
+    "static/manuale/copertina.webp": {
+      "git_blob": "22354a46e03b3052762ee4ede63c59e48fe5e2b4",
+      "sha256": "e8d4ae18e47a22903d85ce82c71a49369080754917c65b97b70436b5b04eb7ed",
+      "bytes": 69912
+    },
+    "static/manuale/fisica-per-medicina.pdf": {
+      "git_blob": "0189a7a469066463643251bc9d84063daa1c9304",
+      "sha256": "1be062c0d62385c28614ad9adb174382e68000464d8e210dca5854d266493b22",
+      "bytes": 1422875
+    },
+    "static/manuale/indice.json": {
+      "git_blob": "44ca7b7969f4cb5c92a456a886e5379386932ec6",
+      "sha256": "3010b1b4000605c69c3f7e3a7c54eefc1c16e9ddd27b6eb4648082d3899029f5",
+      "bytes": 31750
+    },
+    "static/manuale/lettura.css": {
+      "git_blob": "1da363da530e6cd946cbac13e3b084198165f63a",
+      "sha256": "64049ea91b37d30b4b85287e69d2ac5e7ccd41cc18454b5198477c7dd5ee6507",
+      "bytes": 4769
+    },
+    "static/manuale/tavole/u0t1.svg": {
+      "git_blob": "d9ada7212fe47df5a50afb3ca202b4ab5f7e8661",
+      "sha256": "9b1f166ce4b2082f96c093908bc5c0ceeb9eb1060e5c4ce183104f63cd82936d",
+      "bytes": 8625
+    },
+    "static/manuale/tavole/u0t10.svg": {
+      "git_blob": "9161b45a6ffcdea7dcb14288d288735bef07d613",
+      "sha256": "7f167492486baadac247117ac7416adc42cbe494b957f571103f9d51f00ad53b",
+      "bytes": 18728
+    },
+    "static/manuale/tavole/u0t11.svg": {
+      "git_blob": "64a3bc4214613ee2cd96dd36fc0eb450f0cecc1f",
+      "sha256": "a02e28b34ad5756cc8733daffdf13f1d69e6f105fdd6b706323383510e73ec47",
+      "bytes": 14709
+    },
+    "static/manuale/tavole/u0t12.svg": {
+      "git_blob": "d6bb40cce8f8cd6ad80c72c33b5f36a49378c45b",
+      "sha256": "d9281c967ded00b7002fce4a18b7916421fa3b48d537b57325daeb7dc45433c6",
+      "bytes": 26350
+    },
+    "static/manuale/tavole/u0t2.svg": {
+      "git_blob": "0d0586baafb392ce609a6810f3d6309e0c8ce831",
+      "sha256": "d80e605de504494d53c98f7cd654e105a0421f16477053dd4c098a55791d0246",
+      "bytes": 10702
+    },
+    "static/manuale/tavole/u0t8.svg": {
+      "git_blob": "94400982dc72dc7987d8cd8e4b413e3e1e32a989",
+      "sha256": "10f3730ae833ba3376af251c473a9fd94c680f278f0335cac11bf322306f2323",
+      "bytes": 9867
+    },
+    "static/manuale/tavole/u1l2.svg": {
+      "git_blob": "b85bd6f8a9cce2327e38b665fe6c25cfa65da0eb",
+      "sha256": "14295b39e756cd43e6e6e4483d47ab41423d2b7efd1b81e33b386c59799a2d7e",
+      "bytes": 19626
+    },
+    "static/manuale/tavole/u1l4.svg": {
+      "git_blob": "da5eb29570eceeba170a6c4ec161962a79fb4bf0",
+      "sha256": "f740acef62145612932a154378dc16b2d93d1f03a9676c5df256b4a987ee0a70",
+      "bytes": 15905
+    },
+    "static/manuale/tavole/u1t12.svg": {
+      "git_blob": "2867572a8cdbe9671dda28a19638517b2c2ac535",
+      "sha256": "fa29642e4bace7792a49de9565d969fb54bcfa16f723b8c775f42b7dd98d48b2",
+      "bytes": 13273
+    },
+    "static/manuale/tavole/u1t14.svg": {
+      "git_blob": "4cc6d4e99fd027a97ca7c12a036c6287f9c03f07",
+      "sha256": "be182605bfea40256cfeb378039452cb98e361b432866b8f11a4ba964619e94f",
+      "bytes": 12020
+    },
+    "static/manuale/tavole/u1t17.svg": {
+      "git_blob": "9546421beca1abef11267934c973d582be4418b8",
+      "sha256": "b49929388c098eaab8f690a04333502c746667aec6dbdad9b175e7e5a79b16aa",
+      "bytes": 17400
+    },
+    "static/manuale/tavole/u1t19.svg": {
+      "git_blob": "955a4613cfbe5cf223e14e2ba0b958ea72193436",
+      "sha256": "4a6240f3e684ca8a7b8399631af4605abd271cb169c18361f1022547c5b0bca0",
+      "bytes": 12581
+    },
+    "static/manuale/tavole/u1t21.svg": {
+      "git_blob": "5ae29b9d00ce35d4c04fe45e6aa344bbfd01de7a",
+      "sha256": "49af24e40721ed4326b6533e4e639bd531b0f316fae46e7b73a1d05dd4dc4656",
+      "bytes": 15766
+    },
+    "static/manuale/tavole/u1t23.svg": {
+      "git_blob": "7872a5754314e382458a58571bec3ae5e64395b9",
+      "sha256": "cc98c8e49797d21e178070dc4da86b4a380af4535f5c1b516e7e71979272ed91",
+      "bytes": 18058
+    },
+    "static/manuale/tavole/u1t27.svg": {
+      "git_blob": "37b713dd7cd46a0762041dc1911ca74be4c287db",
+      "sha256": "fa46740eb227c3451e71fb0a9ef0a0dc4a2ab8bf545242334d9f72887da5a493",
+      "bytes": 14789
+    },
+    "static/manuale/tavole/u1t29.svg": {
+      "git_blob": "6432c57c6338a3a34c0357c657598c5eaa11a416",
+      "sha256": "70ce8bbda31bac94cd05d3815bf2687aa8a36a846e8b0425658312ca8ca1c002",
+      "bytes": 17562
+    },
+    "static/manuale/tavole/u1t3.svg": {
+      "git_blob": "0300204b5cb3536d76e88bc2852ffc311b09d521",
+      "sha256": "ad52772368b1c1cf8074f6f89a0f036db9313ace087bd1b6ab55d89f5526b05e",
+      "bytes": 15892
+    },
+    "static/manuale/tavole/u1t33.svg": {
+      "git_blob": "36ad448afefe76f588e752134c75a3d36ed6c1d0",
+      "sha256": "52f7a33b81c5ea47e4daf3798bd1473edc81ec3793a7b0c2fb480ef1b48fe972",
+      "bytes": 20688
+    },
+    "static/manuale/tavole/u1t37.svg": {
+      "git_blob": "68d3e4381be95da6b65826b671d7485f890fec05",
+      "sha256": "d5871808bbacac588a6470a3daed4c71b89802e738e956f725a2ee1e3a9c84e9",
+      "bytes": 13842
+    },
+    "static/manuale/tavole/u1t6.svg": {
+      "git_blob": "8d13b726ca97e9846642f79f5ccc5daa53d9a555",
+      "sha256": "7821923149405a032cc62ca6c9690b4332fee0e5503e093cd528aa4a8d2af889",
+      "bytes": 14444
+    },
+    "static/manuale/tavole/u1t8.svg": {
+      "git_blob": "bcde6ac9bdc52ae72bfa82675bbe04ca465551cf",
+      "sha256": "3637bc7961fdd7a424da6caac5d3e8c166e3860519edd705fbbf73ff526031c9",
+      "bytes": 10382
+    },
+    "static/manuale/tavole/u2l2.svg": {
+      "git_blob": "d6f7aa1340731850625155165e4df071aaa751a2",
+      "sha256": "1cd7a3ef0eedfa1c1ae6d425d06433a4c7a90f0ca09246eb1a3f99b7eaa23056",
+      "bytes": 11965
+    },
+    "static/manuale/tavole/u2t14.svg": {
+      "git_blob": "86a64ce192610630f49fc0403b808647dbfae3a2",
+      "sha256": "ab535a1983dcbbe81f54f9e51466a767decda105575cc484010922854c1b3f0d",
+      "bytes": 17447
+    },
+    "static/manuale/tavole/u2t17.svg": {
+      "git_blob": "f23626f3f354a851b8c2d044d699fef0418b2ce7",
+      "sha256": "ef222970bd76584c7e2cdee44c67db5644b7463d235a727f37c47fbf25f709ef",
+      "bytes": 12289
+    },
+    "static/manuale/tavole/u2t18.svg": {
+      "git_blob": "e0b52ca515ae7ea494724d5a1d8476fcaddc4d16",
+      "sha256": "fb082d11762d90e7882e15fc96a161f5c0a8e4e100d83d6080935105fc79fa19",
+      "bytes": 9398
+    },
+    "static/manuale/tavole/u2t21.svg": {
+      "git_blob": "11824244711a312511d960472919825356e3514c",
+      "sha256": "dacabec8ba77b3af26a88bbdcd9ffd19a739766bb3f53e770bcff8f4f6d9f506",
+      "bytes": 9700
+    },
+    "static/manuale/tavole/u2t3.svg": {
+      "git_blob": "f8250da85e545ee95e8eb7149148d6b8672dcd79",
+      "sha256": "c16425a74818ea0fbc31bc408a1ccc734d525a7b26e1bddf9ba41e6e18277975",
+      "bytes": 22143
+    },
+    "static/manuale/tavole/u2t6.svg": {
+      "git_blob": "e486a1960076a9940d63f64c6282b6c28f501e96",
+      "sha256": "9fa910bcb0e5321a0b8085814b3e678524ccaf26c1bfb4399c2564ab604b73da",
+      "bytes": 14290
+    },
+    "static/manuale/tavole/u2t8.svg": {
+      "git_blob": "6f8203cfda74c16f9fddb0a9731656154cec64e3",
+      "sha256": "668beb6d8ff252b4cbac232c4fd752a6b23273a8c88c054eaaa8be44b0705669",
+      "bytes": 18330
+    },
+    "static/manuale/tavole/u3l3.svg": {
+      "git_blob": "ce7ffab86c23a8d814cf567ec1fb351990316cce",
+      "sha256": "f40f670f252aa803d7f1d3cd83e7a22d2519fb7fc5f7afc3f4476c42394eb39c",
+      "bytes": 17074
+    },
+    "static/manuale/tavole/u3t12.svg": {
+      "git_blob": "227b329781bae11ffdf1b13effef516db9c297d0",
+      "sha256": "ebc443fb6788895b43dd28f0ab718e9b891f107b4e6a334c436dd812b86df212",
+      "bytes": 17371
+    },
+    "static/manuale/tavole/u3t15.svg": {
+      "git_blob": "71754d5fb52a9cd3763c1872e8a6482f4dcbe2e9",
+      "sha256": "b17e7d14eac9f84e53e89a10da8acf968e55cf9b85bd02c72a7abdb0a8980211",
+      "bytes": 17777
+    },
+    "static/manuale/tavole/u3t17.svg": {
+      "git_blob": "ab50303950f279c3901f5916dd297a5f37970ad9",
+      "sha256": "47ef9652f2662f6129aacedce3acce7a079619434010070f6bf79629ae5e36c0",
+      "bytes": 22560
+    },
+    "static/manuale/tavole/u3t21.svg": {
+      "git_blob": "90916b9f1cfc5c0657332653bbbba697a1aff0e1",
+      "sha256": "6dc25335d4a262e70af0307ae23aa1f5e61e8d2e19ce7ecbf02f2cb7cf6a34f2",
+      "bytes": 11339
+    },
+    "static/manuale/tavole/u3t4.svg": {
+      "git_blob": "53a54537852a168d16dcddd90bd27dd0cf5a023e",
+      "sha256": "477b380321a936373208295e77cc9fbefd6b1c7075b2c1fdf526b5d424285f61",
+      "bytes": 20620
+    },
+    "static/manuale/tavole/u3t7.svg": {
+      "git_blob": "f6a4c19708bb7243a03fa796a06fb3bd8db58e5f",
+      "sha256": "4dcc24194efe108e5de9399dc698e5afeaa43dba7a583cba75751571ac69be04",
+      "bytes": 18573
+    },
+    "static/manuale/tavole/u4l1.svg": {
+      "git_blob": "6e9ef5b56bb96c8887572ca6483b52190185909b",
+      "sha256": "02a69fc8a98d228873ea6b1a0f54385f831e42907f5197672ff73ab6f4bd3177",
+      "bytes": 14693
+    },
+    "static/manuale/tavole/u4l4.svg": {
+      "git_blob": "b955554f84198bfe073c2b4b3755b9a759817f68",
+      "sha256": "5572be6f48e0469b2d8a6d14b6ae232dd486bb3ff31698c8a1d2701f25fcd318",
+      "bytes": 13080
+    },
+    "static/manuale/tavole/u4t11.svg": {
+      "git_blob": "3246c1d5e5cccad26fc4a76263ab484a587b9c8b",
+      "sha256": "e0f99998d84088df8a0d46e873fbf756da3d4b56778efc752fa42f0419a968d7",
+      "bytes": 15616
+    },
+    "static/manuale/tavole/u4t16.svg": {
+      "git_blob": "79e57cc765b5150c6b03a2515e4740dc4f20e33f",
+      "sha256": "a74c0242945d00c9c8175868f1483067fd11ffb5bb34ad24b6fa55d24f3a3e36",
+      "bytes": 11475
+    },
+    "static/manuale/tavole/u4t20.svg": {
+      "git_blob": "58a9eb3bf775d0cd77461f696f0969339d40c77b",
+      "sha256": "bde60268d6661186a3f28fa94610eca46fb3f099503e56e99c3e757948413910",
+      "bytes": 17291
+    },
+    "static/manuale/tavole/u4t23.svg": {
+      "git_blob": "c3c2948b9ea8c058e774b9608944174d59c16028",
+      "sha256": "b7131ef5246590094446886ed9c8ef26936b3d31d8bf07c0d9e1030a5828556b",
+      "bytes": 13234
+    },
+    "static/manuale/tavole/u4t24.svg": {
+      "git_blob": "3a362aa45d2f28d3ec10af0f0f6917d421871062",
+      "sha256": "e9620444dddf1b5a31256bab0b92ba1f335b8d521a60ecff8f700a5fe0ee3c6e",
+      "bytes": 19150
+    },
+    "static/manuale/tavole/u4t3.svg": {
+      "git_blob": "4425b4e37a600e3fef92f6c54dbb728671e1b73b",
+      "sha256": "27d52c040077d8515e6b856431fda7650c14e94efcb084d342daa5f743d9723a",
+      "bytes": 16675
+    },
+    "static/manuale/tavole/u4t8.svg": {
+      "git_blob": "c9f0569c7a16bc22eae03c36b92f36df8eed3c65",
+      "sha256": "9431c6b1023aa58b3172a76220ebd68c7ec41c56c3b2391bd39d03300902fd2d",
+      "bytes": 16672
+    },
+    "static/manuale/tavole/u5l1.svg": {
+      "git_blob": "11cf8667ebc13bc85e1a1b6b3ac946c283171e54",
+      "sha256": "c2a42a34cf7ce60472eff0be50b118e01da2f93469d6f3d95d2e414d85c8e170",
+      "bytes": 17244
+    },
+    "static/manuale/tavole/u5t10.svg": {
+      "git_blob": "25a2786e2c14ebf91a8dcd14d6011f0a54d66a7b",
+      "sha256": "66c3630850a82bdf7e85e86ee3318c7a5dc41004cb6c47b36cc67f400233272d",
+      "bytes": 13718
+    },
+    "static/manuale/tavole/u5t13.svg": {
+      "git_blob": "893e0baed37aef1f763990b2aac4728a9233a48e",
+      "sha256": "19871f7bae3709d18b76cb2107d88845ff4c83b3949c355a5c4d6c6ec698c76d",
+      "bytes": 12779
+    },
+    "static/manuale/tavole/u5t15.svg": {
+      "git_blob": "95af43e328334be14dfefbc9b8a91104d4a6a804",
+      "sha256": "707e684bf77665ba08c8adcebb7db13359b3bfc2eabdebe226afbdff1721029e",
+      "bytes": 23296
+    },
+    "static/manuale/tavole/u5t18.svg": {
+      "git_blob": "ab204b2875428ad03f9dd0a90f8fef7a87b5f989",
+      "sha256": "3c56e8aa2bd94389a574aced4fe79c6774e62942b0da877ccdc34db8451a9d5f",
+      "bytes": 8117
+    },
+    "static/manuale/tavole/u5t2.svg": {
+      "git_blob": "68ca72ab7890894cf5cee0c08e0e53205e44fa54",
+      "sha256": "6eec3590bdc0037ad021ba0b1e0f5b050b13a47064cd66fa2e219da0fc459c07",
+      "bytes": 9742
+    },
+    "static/manuale/tavole/u5t23.svg": {
+      "git_blob": "102fa47da8f4ef6c2b8ec1cddcd999a41cdffa41",
+      "sha256": "4b8fbc72097da13944ec3e891ded384d51a5e9c3f34510aff557dc7b35f9bb09",
+      "bytes": 20852
+    },
+    "static/manuale/tavole/u5t6.svg": {
+      "git_blob": "5c259c58b4bb3014bd9f7bf39b369c8c7c7d43c8",
+      "sha256": "36a691da2bfa26a1e2949551870dc59a23724c093e74836fb03e5883ae486a8b",
+      "bytes": 10238
+    },
+    "static/manuale/tavole/u5t8.svg": {
+      "git_blob": "30ea8330e874907ebc0c847cbca306f852b40acd",
+      "sha256": "7a582e05f3fefa344ba070a1e72a13e9fbc23d3483915500ca79759911772264",
+      "bytes": 15038
+    },
+    "static/manuale/tavole/u6t1.svg": {
+      "git_blob": "0ab5cbacf5e0909853c0fd3928132784b9d75bf5",
+      "sha256": "7113b5e0057607d1e2363e63f8428c5cc5105d78a623cb9c198e6f2855e54343",
+      "bytes": 15062
+    },
+    "static/manuale/tavole/u6t5.svg": {
+      "git_blob": "a021d66dc60ebfec6b5ab1716daff01a06db5887",
+      "sha256": "6c38920a7c53522b59bc35e11aa5e5e9b8df72a0d7ce0b81a1849f3d8850b38d",
+      "bytes": 8325
+    },
+    "static/manuale/tavole/u6t8.svg": {
+      "git_blob": "b051bedb2ccf92a033bb361609685a7c7210d4b1",
+      "sha256": "49a010621e58cdc4a5db010a47cd058a8c30a1e92fbc64cca35e20f53d9738f5",
+      "bytes": 9999
+    },
+    "static/manuale.html": {
+      "git_blob": "b96260684237458ddc129fd5e5424f96f66ad0b1",
+      "sha256": "3084bdcc9a1ed07ca0c0acdd4e62a439fad4cf3aa8398fb45b9b3ae77ed1229e",
+      "bytes": 2428
+    },
+    "static/materie.svg": {
+      "git_blob": "160d9668df06088b0287b845dbfb20f230d94e65",
+      "sha256": "acdfac4733cb980b719339361385bd0e85faee9d20922204c46b53c5351a95eb",
+      "bytes": 3606
+    },
+    "static/metodo.css": {
+      "git_blob": "2dc1dc0322f9cd59e843fa672c886fdbc716ee18",
+      "sha256": "3ef77e8440480e7b0c27fd75f05373e124c7b90f6e94106b22c1e15ef1083b5b",
+      "bytes": 6354
+    },
+    "static/primo-passo.css": {
+      "git_blob": "90625a52f389053064b4bf451b702136dc086b41",
+      "sha256": "b69041754763f235d7f5d33d6f393ca2431b1dd1a5ad06edba949bda8b507528",
+      "bytes": 2325
+    },
+    "static/recupero-campo.css": {
+      "git_blob": "bcda444be87a877389e00eceb48a3de6855fdfa9",
+      "sha256": "c80484d8543cd8f27df8849e91c2289048ef8bc9b283bc3c8e487453886e6b62",
+      "bytes": 3611
+    },
+    "static/scopri/assets/baskervville-OFL.txt": {
+      "git_blob": "06a98f12831c2a50097efe77347df68991441749",
+      "sha256": "1eb924b634a41586eb2ea9776cde83c30822647086762ef534756bfea7b91126",
+      "bytes": 4400
+    },
+    "static/scopri/assets/baskervville1.woff2": {
+      "git_blob": "668f6f4732b4515951ab3100f51f54831e0c451c",
+      "sha256": "b5575f64623c031fb1cda07069f6c2b8a2a1b0fceec115af5b518bd0b5e6cc93",
+      "bytes": 31472
+    },
+    "static/scopri/assets/copertina.webp": {
+      "git_blob": "22354a46e03b3052762ee4ede63c59e48fe5e2b4",
+      "sha256": "e8d4ae18e47a22903d85ce82c71a49369080754917c65b97b70436b5b04eb7ed",
+      "bytes": 69912
+    },
+    "static/scopri/assets/percorsi.js": {
+      "git_blob": "d98d300bca8d8948fdce09d09aacb01cf5fcdbb4",
+      "sha256": "e4049acd9ff639fa79e1c57ac058b1fe863d7cf2bc06f1762928a8a5d5a285e3",
+      "bytes": 514
+    },
+    "static/scopri/assets/poster-manuale.jpg": {
+      "git_blob": "6b5f13be04522a895321f4c282833fc3d755f0c5",
+      "sha256": "5448a7368b391e01d1b1058e9bd6408dc97f6127ba137d4637ef0349884ea92b",
+      "bytes": 111157
+    },
+    "static/scopri/assets/poster-raccordo.jpg": {
+      "git_blob": "dd00737dbf0bcb3d81d075608fb2ce0abf583259",
+      "sha256": "1e7cc7d211ae4c6dc0a4c8f79a2030f27a8dbec4e3e98977c11de6f72bf67c34",
+      "bytes": 100171
+    },
+    "static/scopri/assets/scopri.css": {
+      "git_blob": "5de71fb6965b850cc011440e7c0cd7174ab3f62e",
+      "sha256": "dca74fc6dcebfda5b9594aef0e6d2cc120a20d66af3eeb7153430fe9017ed61b",
+      "bytes": 6163
+    },
+    "static/scopri/assets/segno.svg": {
+      "git_blob": "4b729dce457a389b939dc14676423bb4e832eea7",
+      "sha256": "5cda75bb72e616b30793ff9c901be37f79ed515f1ee8db0f2423630bf817cdd2",
+      "bytes": 817
+    },
+    "static/scopri/assets/worksans-OFL.txt": {
+      "git_blob": "8e24d3951326e74a17596cd7e28267925a12727a",
+      "sha256": "2786ce9d9f2272d1382d3ccb7a6e5887ac87dba5c8dd09266ba1ceb7be16d711",
+      "bytes": 4395
+    },
+    "static/scopri/assets/worksans2.woff2": {
+      "git_blob": "bb43dfee66f3c2d304f4eaa270b6cff4a47b6b83",
+      "sha256": "72cd8f67849cc714f3364eeeb378df9a49f4aff00e6a3640fad36c9c93a9b197",
+      "bytes": 50524
+    },
+    "static/scopri/estratto-fluidi.pdf": {
+      "git_blob": "3b09f344e1263d9e51f551cbbdc45ff597b39ef3",
+      "sha256": "fad2978f55bdc5cf5951689511c70929e0046cdd874503a5b9fcefda4874a890",
+      "bytes": 132342
+    },
+    "static/scopri/index.html": {
+      "git_blob": "7af637006a37f769cb2264a2ba79b30347a429fa",
+      "sha256": "26e5d96fc373bc6472fdc9cd95dea2d2edd92f652bd90a41b788a448c74e57bf",
+      "bytes": 9367
+    },
+    "static/scopri/media/dentro-il-manuale.mp4": {
+      "git_blob": "7a7b065b52665678fc0661c208aeef5aa77f0927",
+      "sha256": "b82464e5e03e2bd2369b27ba9c1a28ef06e745ffe92523e07682bc83c141b1e8",
+      "bytes": 799038
+    },
+    "static/scopri/media/dentro-il-manuale.vtt": {
+      "git_blob": "8f4349b19b1d0b9686ba7822034738b97e89b7fb",
+      "sha256": "25b24eeb67ad7213b4814c2f7b481a5e36606325d57cc6ac2f06ec20d4df125c",
+      "bytes": 569
+    },
+    "static/scopri/media/il-primo-passo.mp4": {
+      "git_blob": "335085e0919485c25a43d6b9c914cc0eaf3b6e74",
+      "sha256": "8da41ec322fab78e86df9c3a0746998c8a0ee68f0cb06a3b7b36bcbe43190fd1",
+      "bytes": 688097
+    },
+    "static/scopri/media/il-primo-passo.vtt": {
+      "git_blob": "5b0cd7801a7b8494a18d0bd9b488c45f18a7b7b1",
+      "sha256": "075ae45264c2a4699e5d5bdc3a6d1c95fde700f7a26406036ea0f70fddb6bd37",
+      "bytes": 319
+    },
+    "static/scopri/presentazione.pdf": {
+      "git_blob": "4296a8814539971c53e4f9d51461ce15eb7e5235",
+      "sha256": "592dc36b189a01574301b5e14d3a75525fa39c214df7b142b7c65c870ec65586",
+      "bytes": 1190388
+    },
+    "static/studente.css": {
+      "git_blob": "318f9eb2bd548719f04a53e0ec99696be0484fa2",
+      "sha256": "f3051534791751ef5ae8dc831f2ab19c01aabcc258c02e0a117d145fb18055b5",
+      "bytes": 21134
+    },
+    "static/studente.html": {
+      "git_blob": "e9ed7bb0b4c141d37d63c9611bd7b551f7875462",
+      "sha256": "c1ab0baaa0f4d63595b4225bb6b6d34fcf89f322a02f7a28fba5a4164c43c8c3",
+      "bytes": 2204
+    },
+    "static/style.css": {
+      "git_blob": "b94f9ac07e47ae2b1db92d509a01f6dd909fcf3b",
+      "sha256": "fefcace756714d571e0126c114649f748bdb96520c94f6b2394cc8dbb9513fb3",
+      "bytes": 37166
+    },
+    "static/type/baskervville-OFL.txt": {
+      "git_blob": "8190b39d702997d3ed2a7b9fa002bf3abc99e465",
+      "sha256": "93e68d5aa74b1d3194a26c3ad4003b14058aa488c4861416bad8125a96dcf1d9",
+      "bytes": 4401
+    },
+    "static/type/baskervville0.woff2": {
+      "git_blob": "99df16dd53621890339f59c60fb9671fc5eebdbc",
+      "sha256": "92a42504be0b5e5493e5dd09d67ca400720a50c1bc5c9fcea8ef83ceae793c23",
+      "bytes": 33564
+    },
+    "static/type/baskervville1.woff2": {
+      "git_blob": "668f6f4732b4515951ab3100f51f54831e0c451c",
+      "sha256": "b5575f64623c031fb1cda07069f6c2b8a2a1b0fceec115af5b518bd0b5e6cc93",
+      "bytes": 31472
+    },
+    "static/type/type.css": {
+      "git_blob": "6144fb48c7ddd1730e4400ff998d5fe26a75655c",
+      "sha256": "f6de9f167d07896d5bd25b4108ebaac1f216f85098b0042dc6db896297c7ce46",
+      "bytes": 3103
+    },
+    "static/type/worksans-OFL.txt": {
+      "git_blob": "d3a046cf574819c79d216914d71d987d6a2be34b",
+      "sha256": "749aca05078664ce682dce1b1b10096ac397cb088c1a6df4e1bb56f0092a9272",
+      "bytes": 4396
+    },
+    "static/type/worksans2.woff2": {
+      "git_blob": "bb43dfee66f3c2d304f4eaa270b6cff4a47b6b83",
+      "sha256": "72cd8f67849cc714f3364eeeb378df9a49f4aff00e6a3640fad36c9c93a9b197",
+      "bytes": 50524
+    },
+    "static/vendor/KaTeX-LICENSE": {
+      "git_blob": "37c6433e3bedca7a97e08fe35d98582a5f7bac0c",
+      "sha256": "766ccc1f306c885aa45542a9846bbd0a505b27a0374f146778171c2254ce18e3",
+      "bytes": 1107
+    },
+    "static/vendor/fonts/KaTeX_AMS-Regular.ttf": {
+      "git_blob": "c6f9a5e7c03f9e64e9c7b4773a8e37ade8eaf406",
+      "sha256": "68534840bcfdd2bffb6f0e8deb48684dd01e7f04ea2813267577afb906de1d13",
+      "bytes": 63632
+    },
+    "static/vendor/fonts/KaTeX_AMS-Regular.woff": {
+      "git_blob": "b804d7b33a3fa5b2587d2d1d55006aed678e3eb2",
+      "sha256": "30da91e84c893f875e252689faebdc590b2871145e8adc7f9a9d4dbd8ce0b251",
+      "bytes": 33516
+    },
+    "static/vendor/fonts/KaTeX_AMS-Regular.woff2": {
+      "git_blob": "0acaaff03d4bb7606de02a827aeee338e5a86910",
+      "sha256": "0cdd387c9590a1a9f9794560022dbb59654a7d86f187aa0c81495ad42d3a7308",
+      "bytes": 28076
+    },
+    "static/vendor/fonts/KaTeX_Caligraphic-Bold.ttf": {
+      "git_blob": "9ff4a5e04421e5107f74c28e27354e0b2a4e7ef8",
+      "sha256": "07d8e303ce4fc12b4bb54f1004170dd190a1f3db45d400fe68060df3e0897268",
+      "bytes": 12368
+    },
+    "static/vendor/fonts/KaTeX_Caligraphic-Bold.woff": {
+      "git_blob": "9759710d1d3e16eb10012d56babb73f2479ba9f0",
+      "sha256": "1ae6bd7475590e97e7f145a89e09ccde322f7a6bc0b91607b1c8b8ee28290fed",
+      "bytes": 7716
+    },
+    "static/vendor/fonts/KaTeX_Caligraphic-Bold.woff2": {
+      "git_blob": "f390922eceffe1f6dfb81a3dc086a92d98171b02",
+      "sha256": "de7701e42cf1f4cf0b766c03fb27977207eee2f4fd5d76fa82188406da43ea4c",
+      "bytes": 6912
+    },
+    "static/vendor/fonts/KaTeX_Caligraphic-Regular.ttf": {
+      "git_blob": "f522294ff0f3f8c52dfdaef7ebfaa06ebfcfaabf",
+      "sha256": "ed0b74372feefcbb9c0666b2e210da37b7e49fa7fbbf3eeb11db5f693dacfbb7",
+      "bytes": 12344
+    },
+    "static/vendor/fonts/KaTeX_Caligraphic-Regular.woff": {
+      "git_blob": "9bdd534fd2beb9b878f0219da9d63ffba56677e2",
+      "sha256": "3398dd02302557a793f2863f88e02d96ce10df2abffa07c8e9fa90775116e65c",
+      "bytes": 7656
+    },
+    "static/vendor/fonts/KaTeX_Caligraphic-Regular.woff2": {
+      "git_blob": "75344a1f98e37e2c631e178065854c3a81fb842f",
+      "sha256": "5d53e70ad607c2352162dec9e0923fb54ecdafaccbf604cd8dcf7d00facb989b",
+      "bytes": 6908
+    },
+    "static/vendor/fonts/KaTeX_Fraktur-Bold.ttf": {
+      "git_blob": "4e98259c3b54076d684bf3459baeaeae8dbce97a",
+      "sha256": "9163df9c7122432e6495b4229fa9071cf9ae86a758ae5efc4924ec2e1a6dbce1",
+      "bytes": 19584
+    },
+    "static/vendor/fonts/KaTeX_Fraktur-Bold.woff": {
+      "git_blob": "e7730f66275c87c28f26530d89264cffecf90be0",
+      "sha256": "9be7ceb88004ab8ad124082246fbfcca4091e36385d4ec6ed1df67375dad50fb",
+      "bytes": 13296
+    },
+    "static/vendor/fonts/KaTeX_Fraktur-Bold.woff2": {
+      "git_blob": "395f28beac23c7b0f7f3a1e714bd8dac253dd3bc",
+      "sha256": "74444efd593c005e3f4573b44524704c0af0a937fe911cca9e94068d0d140d3f",
+      "bytes": 11348
+    },
+    "static/vendor/fonts/KaTeX_Fraktur-Regular.ttf": {
+      "git_blob": "b8461b275fae76efd0d21fd0f1aaa696a5b10f9a",
+      "sha256": "1e6f9579e90e2cac37f8f60a597c436e075c114385652b7cbeb0dec0421291b3",
+      "bytes": 19572
+    },
+    "static/vendor/fonts/KaTeX_Fraktur-Regular.woff": {
+      "git_blob": "acab069f90b6fe6301a004e6f8beaf6a0db48bce",
+      "sha256": "5e28753be717dac97f559f49bc10be9cf3c124ddcabda6659d11cb68febc6463",
+      "bytes": 13208
+    },
+    "static/vendor/fonts/KaTeX_Fraktur-Regular.woff2": {
+      "git_blob": "735f6948d63c8cc7f8233735bb9c8d843c83d804",
+      "sha256": "51814d270d06ff0255dba0799994fa4d8c84d11f09951d47595f4abb1f3602dc",
+      "bytes": 11316
+    },
+    "static/vendor/fonts/KaTeX_Main-Bold.ttf": {
+      "git_blob": "4060e627dc341c1854260cbc3f7386e222a4d297",
+      "sha256": "138ac28d1663b3037e9c5f52371fa5c63d8324f4a38d22cd573e6ea3a3fd0cf8",
+      "bytes": 51336
+    },
+    "static/vendor/fonts/KaTeX_Main-Bold.woff": {
+      "git_blob": "f38136ac1cc2dcdc9d9b10b8521487468b1f768c",
+      "sha256": "c76c5d696297d51b9cb1639c7da4334f0e7dec81b42b11213b5e25ef671bb822",
+      "bytes": 29912
+    },
+    "static/vendor/fonts/KaTeX_Main-Bold.woff2": {
+      "git_blob": "ab2ad21da6fbe6c171bb869240954d0ead8f68fd",
+      "sha256": "0f60d1b897938ec918c8ce073092411baf9438f6739465693ff18b0f9d20b021",
+      "bytes": 25324
+    },
+    "static/vendor/fonts/KaTeX_Main-BoldItalic.ttf": {
+      "git_blob": "dc007977ee709a236d9e82719cf7d4e5577a81b9",
+      "sha256": "70ee1f64a20f2048c21940ef46d0144fd215baa953ca69afd1e31e98544f708f",
+      "bytes": 32968
+    },
+    "static/vendor/fonts/KaTeX_Main-BoldItalic.woff": {
+      "git_blob": "67807b0bd4f867853271f5917fb3adf377f93f53",
+      "sha256": "a6f7ec0d846ac7ad975adb8959c37ed49b94acbc4ae436db9ce9e20287e4a64c",
+      "bytes": 19412
+    },
+    "static/vendor/fonts/KaTeX_Main-BoldItalic.woff2": {
+      "git_blob": "5931794de4a2a485fa70099bf2659b145976d043",
+      "sha256": "99cd42a3c072d918f2f44984a807cf7aa16e13545fd0875fc07c6c65f99e715b",
+      "bytes": 16780
+    },
+    "static/vendor/fonts/KaTeX_Main-Italic.ttf": {
+      "git_blob": "0e9b0f354ad460202bba554359f5adcc8da666b7",
+      "sha256": "0d85ae7cc30f23790a7f1a58c4a112fdca8aae769b6ba11429af1d98b1b6cb3a",
+      "bytes": 33580
+    },
+    "static/vendor/fonts/KaTeX_Main-Italic.woff": {
+      "git_blob": "6f43b594b6c1d863a0e3f93b001f8dd503316464",
+      "sha256": "f1d6ef86f3b11a528bd5185199bd2443ecb2b0dead96d88674b5a2c12be24bdf",
+      "bytes": 19676
+    },
+    "static/vendor/fonts/KaTeX_Main-Italic.woff2": {
+      "git_blob": "b50920e138807f385d0b0359f4f0f09891f18406",
+      "sha256": "97479ca6cce906abc961ecac96faa5f9ca2e61b8e7670d475826bcdee9a7c267",
+      "bytes": 16988
+    },
+    "static/vendor/fonts/KaTeX_Main-Regular.ttf": {
+      "git_blob": "dd45e1ed2e18b32c516d9b481ebed3cb8bffa711",
+      "sha256": "d0332f52868370fd83ae7fa46470f90c8f2eab2fcf12bc4f88080b340c95a830",
+      "bytes": 53580
+    },
+    "static/vendor/fonts/KaTeX_Main-Regular.woff": {
+      "git_blob": "21f5812968c42392a3eaea9b0c6320870b6b8b38",
+      "sha256": "c6368d87e8a1a3a5d337623d83d8dc4b868f242a9ad476237d6f8d1e0f168cdc",
+      "bytes": 30772
+    },
+    "static/vendor/fonts/KaTeX_Main-Regular.woff2": {
+      "git_blob": "eb24a7ba282b03d830fa6c63ee897d92a5188736",
+      "sha256": "c2342cd8b869e01752a9321dc17213fc40d4d04c79688c1d43f2cf316abd7866",
+      "bytes": 26272
+    },
+    "static/vendor/fonts/KaTeX_Math-BoldItalic.ttf": {
+      "git_blob": "728ce7a1e2cb689df32c3a6c26e1bd072dcf2acb",
+      "sha256": "f9377ab0271cda59af24bcffbd46a4d0c8a3572ffafdbb38de2ad5ea7b0d5ee5",
+      "bytes": 31196
+    },
+    "static/vendor/fonts/KaTeX_Math-BoldItalic.woff": {
+      "git_blob": "0ae390d74c9f665cf8b1e5ea5483395da7513444",
+      "sha256": "850c0af5c2238497febaf5e461d880bf458c341f42f4f330f1b1ab5698b1998e",
+      "bytes": 18668
+    },
+    "static/vendor/fonts/KaTeX_Math-BoldItalic.woff2": {
+      "git_blob": "29657023adc09956249f6295746c8ce4469b50d3",
+      "sha256": "dc47344dbb6cb5b655c8460d561f4df5f501b90c804ad3c6cec65fe322351ab1",
+      "bytes": 16400
+    },
+    "static/vendor/fonts/KaTeX_Math-Italic.ttf": {
+      "git_blob": "70d559b4e937ca1b805eb39f544cbebe3c58ca6f",
+      "sha256": "08ce98e51b04d58945a301e639e02b6998af29fdfd61a7b8afdd07bbfc479d4a",
+      "bytes": 31308
+    },
+    "static/vendor/fonts/KaTeX_Math-Italic.woff": {
+      "git_blob": "eb5159d4c1ca83fb92b3190223698427df0e010c",
+      "sha256": "8a8d244581371912b8f3f5a23e2437cb2a59cd9bcaebb0346e722c05737a2571",
+      "bytes": 18748
+    },
+    "static/vendor/fonts/KaTeX_Math-Italic.woff2": {
+      "git_blob": "215c143fd7805a5c2b222bd7892a1a2b09610020",
+      "sha256": "7af58c5ec8f132a2ddde9027c6d7814decce4d3b822a11192a42a20e2e973264",
+      "bytes": 16440
+    },
+    "static/vendor/fonts/KaTeX_SansSerif-Bold.ttf": {
+      "git_blob": "2f65a8a3a6d3628d11ea9c26c9077cef672fe427",
+      "sha256": "1ece03f79f95277d57dc7f6b435a74e1379b0d46104a8530286b60ff49369ea0",
+      "bytes": 24504
+    },
+    "static/vendor/fonts/KaTeX_SansSerif-Bold.woff": {
+      "git_blob": "8d47c02d9408d34b2a9d566c0fe0d42bf82fb735",
+      "sha256": "ece03cfd83e22c212cdef66feb8442d25a083beb988db3f1883f3f9738d750ba",
+      "bytes": 14408
+    },
+    "static/vendor/fonts/KaTeX_SansSerif-Bold.woff2": {
+      "git_blob": "cfaa3bda59246b49e94298478d6de3b3208066c8",
+      "sha256": "e99ae51144bf1232efcc1bfe5add36262c6866b0faab24fa75740e1b98577a62",
+      "bytes": 12216
+    },
+    "static/vendor/fonts/KaTeX_SansSerif-Italic.ttf": {
+      "git_blob": "d5850df98ec19de2eee9ff922ef59586efe471d0",
+      "sha256": "3931dd81faed86ba021bb2bbdc36f5bed9a38d6b4f4077aca59b265aa1b02083",
+      "bytes": 22364
+    },
+    "static/vendor/fonts/KaTeX_SansSerif-Italic.woff": {
+      "git_blob": "7e02df963621a5e26d53d510f0b4992eebde1c60",
+      "sha256": "91ee67500cc0129aa0ace3ac5c61ff1692102f0f31d02b69347fba35dcb75bf2",
+      "bytes": 14112
+    },
+    "static/vendor/fonts/KaTeX_SansSerif-Italic.woff2": {
+      "git_blob": "349c06dc609f896392fd5bc8b364d3bc3efc9330",
+      "sha256": "00b26ac825e2095056396e0553b8ac26d3f8ad158c3826e28b4c45b385c4714a",
+      "bytes": 12028
+    },
+    "static/vendor/fonts/KaTeX_SansSerif-Regular.ttf": {
+      "git_blob": "537279f6bd2184ed32f1a5168850609147d58ee6",
+      "sha256": "f36ea897e19f4a2e571d1e900e4e3710e438deb05a842486045ba0a3e616a4ad",
+      "bytes": 19436
+    },
+    "static/vendor/fonts/KaTeX_SansSerif-Regular.woff": {
+      "git_blob": "31b84829b42edae20d0148eeec0d922dad2108c4",
+      "sha256": "11e4dc8a6471ff6d6ee561d53d10fde8f7489e798257ff449c5d37c197435605",
+      "bytes": 12316
+    },
+    "static/vendor/fonts/KaTeX_SansSerif-Regular.woff2": {
+      "git_blob": "a90eea85f6f7bded69ff5d40114447a6d8b48cfe",
+      "sha256": "68e8c73ef42afd3ccec58bf0fba302cce448938e7fc020a5e31f8a952eee1342",
+      "bytes": 10344
+    },
+    "static/vendor/fonts/KaTeX_Script-Regular.ttf": {
+      "git_blob": "fd679bf374af72f2a183b97b40c9c7e9e51fbe5e",
+      "sha256": "1c67f068fea8bb09bf099c088b1cf64bd27516a6e07f4684344873564bb66a67",
+      "bytes": 16648
+    },
+    "static/vendor/fonts/KaTeX_Script-Regular.woff": {
+      "git_blob": "0e7da821eee0dd05a0a6f0b16c2c1345dc573a84",
+      "sha256": "d96cdf2b3bdd4d64a8fd5f74a4c467f123a8a73931cd435889f08ffaf9bf947a",
+      "bytes": 10588
+    },
+    "static/vendor/fonts/KaTeX_Script-Regular.woff2": {
+      "git_blob": "b3048fc115681ee6c1bc86b0aa158cfbbf59daa3",
+      "sha256": "036d4e95149b69ff9bcc0cd55771efeb25ffa3947293e69acd78d5ac328c684b",
+      "bytes": 9644
+    },
+    "static/vendor/fonts/KaTeX_Size1-Regular.ttf": {
+      "git_blob": "871fd7d19d8658f64d8696ed9cdfc82c821ed76d",
+      "sha256": "95b6d2f1a50173bfedb8c63e1d1c99b10427d0a4df4201cb44513b226951a22b",
+      "bytes": 12228
+    },
+    "static/vendor/fonts/KaTeX_Size1-Regular.woff": {
+      "git_blob": "7f292d91184f257054ef77cc1cd3443db757c9cc",
+      "sha256": "c943cc986384f59e86bea5fd7dc50a9c4dfe567a7c05eb40d6790720dead97c9",
+      "bytes": 6496
+    },
+    "static/vendor/fonts/KaTeX_Size1-Regular.woff2": {
+      "git_blob": "c5a8462fbfe2c39a7c1857b9e296e62500a8a8a5",
+      "sha256": "6b47c40166b6dbe21a5dfca7718413f2147fd2399be1ba605d8ad39cedf25dfe",
+      "bytes": 5468
+    },
+    "static/vendor/fonts/KaTeX_Size2-Regular.ttf": {
+      "git_blob": "7a212caf91c0007e826fee2d622bf48acbd30dde",
+      "sha256": "a6b2099fb555c60e3a0db3a08842ebf1d732c6eb4e4bf44913613bed4fc4e39b",
+      "bytes": 11508
+    },
+    "static/vendor/fonts/KaTeX_Size2-Regular.woff": {
+      "git_blob": "d241d9be2d317f7b39b401d96c8b18836acea0fa",
+      "sha256": "2014c523c3210bcc166648c4d4cc57f05b747df07a24277bf71c51e67dc79e3d",
+      "bytes": 6188
+    },
+    "static/vendor/fonts/KaTeX_Size2-Regular.woff2": {
+      "git_blob": "e1bccfe2403a4ed770c1697ae7c15b9e1cd9bc4e",
+      "sha256": "d04c54219f9eaec6d4d4fd42dfb28785975a4794d6b2fc71e566b9cd6db842dd",
+      "bytes": 5208
+    },
+    "static/vendor/fonts/KaTeX_Size3-Regular.ttf": {
+      "git_blob": "00bff3495fa9d2f98c1c9ce436add6a1bcfe87fb",
+      "sha256": "500e04d54f0d51666332c9d2089aa803be22aa878eca539e59fa53c6e522b082",
+      "bytes": 7588
+    },
+    "static/vendor/fonts/KaTeX_Size3-Regular.woff": {
+      "git_blob": "e6e9b658dcf1cd031ac82b6b8f312444c55d4fc0",
+      "sha256": "6ab6b62e9b62dae2c00dd90f791bd10950be0ecc3490d7d6045f51c2e8fe0949",
+      "bytes": 4420
+    },
+    "static/vendor/fonts/KaTeX_Size3-Regular.woff2": {
+      "git_blob": "249a28662218a7a17ad8bd1fe072169ecb666a49",
+      "sha256": "73d591271b1604960cb10bb90fee021670af7297017e0e98480b332d11f51995",
+      "bytes": 3624
+    },
+    "static/vendor/fonts/KaTeX_Size4-Regular.ttf": {
+      "git_blob": "74f08921f00f71f413ca42c9d1c90202e672ef38",
+      "sha256": "c647367d1dd4e162468717d020e1fc0f1dc5c26ebfdffbe55261713bf88c5877",
+      "bytes": 10364
+    },
+    "static/vendor/fonts/KaTeX_Size4-Regular.woff": {
+      "git_blob": "e1ec5457664f438ce5a1cc6dd8409bf60ca7804b",
+      "sha256": "99f9c6750b489c9462bf04900bd3f939df9b829339daaaaa99ef5495cdddea58",
+      "bytes": 5980
+    },
+    "static/vendor/fonts/KaTeX_Size4-Regular.woff2": {
+      "git_blob": "680c13085076a2f6c5a7e695935ec3f21cddb65f",
+      "sha256": "a4af7d414440a1c1790825cfb700cf9cf43b0f2c4b04f0ebc523011ad9853ec0",
+      "bytes": 4928
+    },
+    "static/vendor/fonts/KaTeX_Typewriter-Regular.ttf": {
+      "git_blob": "c83252c5714c71a3e0ec62195884167339a0129b",
+      "sha256": "f01f3e87d9c6a61c0c081ceb577abd864eb00a612f7ac1620dd6915fad2ef5aa",
+      "bytes": 27556
+    },
+    "static/vendor/fonts/KaTeX_Typewriter-Regular.woff": {
+      "git_blob": "2432419f28936aff53ddfa2a732d027e6a6648fd",
+      "sha256": "e14fed02b1aba7ce9f5afd5844b5d0321b22351febc720e0de8b8723527609f7",
+      "bytes": 16028
+    },
+    "static/vendor/fonts/KaTeX_Typewriter-Regular.woff2": {
+      "git_blob": "771f1af705f5cef5f578b3a1e7d8eff66f9b76b0",
+      "sha256": "71d517d67827787cfabdf186914cc3358eda539e37931941f2b2fd4a21f68c0b",
+      "bytes": 13568
+    },
+    "static/vendor/katex.min.css": {
+      "git_blob": "6cf31989a19818b6466acafe19b72a64d8703ba7",
+      "sha256": "0289a02cf451a44dd73add683a09644252363871ac11713a647b732cee8b1ee3",
+      "bytes": 23827
+    },
+    "static/vendor/katex.min.js": {
+      "git_blob": "a638f462889d892f7e53694218655faba8ee82c6",
+      "sha256": "a29d2961d3146de5949d78ac7c1a9d93ae54955bad22a6db4fbe836e88e8bf48",
+      "bytes": 272537
+    },
+    "static/vendor/sre-4.1.5/LICENSE": {
+      "git_blob": "f433b1a53f5b830a205fd2df78e2b34974656c7b",
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+      "bytes": 10174
+    },
+    "static/vendor/sre-4.1.5/NOTICE": {
+      "git_blob": "192570004632ed34e9943abfcd5c57f23eba6395",
+      "sha256": "ba7f102be240256f7206168d44429dc7185c7d6802b786257223f6e5c78dc40f",
+      "bytes": 337
+    },
+    "static/vendor/sre-4.1.5/mathmaps/base.json": {
+      "git_blob": "1267294a213eefe9b7fb7f6d218ba9c3af8c7c0c",
+      "sha256": "9b21f937d18d7b231228aa7b425ff06251526b47a021f48832f2ace5a9fb5b75",
+      "bytes": 208653
+    },
+    "static/vendor/sre-4.1.5/mathmaps/it.json": {
+      "git_blob": "6da31279460097db15cde5b98b058d1546c1f8d9",
+      "sha256": "9c5d61a4d32b2c6f0c4f9d33b95903cecbdafa6e41eec394a51295c03192795c",
+      "bytes": 279155
+    },
+    "static/vendor/sre-4.1.5/sre.js": {
+      "git_blob": "f9abd0d315aa7c819572e0d9cd3cd6f6f4051517",
+      "sha256": "d5c339578187a04f6324ad2841a1ac89e94d97cdf6b8c38bb62a72511ff41428",
+      "bytes": 362625
+    },
+    "static/vendor/three-r180/LICENSE": {
+      "git_blob": "cf781430404b0ae0ba7d8dea3457a3515dd7c9b9",
+      "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601",
+      "bytes": 1081
+    },
+    "static/vendor/three-r180/LICENSE-boost": {
+      "git_blob": "36b7cd93cdfbac762f5be4c6ce276df2ea6305c2",
+      "sha256": "c9bff75738922193e67fa726fa225535870d2aa1059f91452c411736284ad566",
+      "bytes": 1338
+    },
+    "static/vendor/three-r180/LICENSE-earcut": {
+      "git_blob": "21b48915f91320709a294274dfa418a1491455e7",
+      "sha256": "324139c19d87af03fda38afea1590e00ca354c4159bdb2ae9e9cec070cfa46a8",
+      "bytes": 738
+    },
+    "static/vendor/three-r180/LICENSE-eventdispatcher": {
+      "git_blob": "8e4a9190b3fdb9e2573f32546cc37ba1060c9fbf",
+      "sha256": "f6be4a43cdb6a751010711ed619162fcba3628739f0cbb9020141253857ed204",
+      "bytes": 1068
+    },
+    "static/vendor/three-r180/OrbitControls.js": {
+      "git_blob": "922031290109a91ba73aa92d400d033b6c325647",
+      "sha256": "6c860c6b342200f8aef65493319c12bfb2d652107355b1d25eb2154371128391",
+      "bytes": 38719
+    },
+    "static/vendor/three-r180/three.core.min.js": {
+      "git_blob": "70c40977daa0f6e1e312c6b58e9bfe49cb5a87a4",
+      "sha256": "61ba0df005b05991361d040d8ff670e1aadfd0ce7aeebd1fdb0725957a8957de",
+      "bytes": 381124
+    },
+    "static/vendor/three-r180/three.module.min.js": {
+      "git_blob": "20d3c112761a519c7780a5ccc9f72a40937fa83b",
+      "sha256": "e2b5ee6bccd38fd6d8a2428546b83c5f2426d84b152ef82be8055556e3b40eb6",
+      "bytes": 338908
+    },
+    "tools/inventario.py": {
+      "git_blob": "4a4fcdde5e10e0c4bd9cec5bf600757e7b8bdac3",
+      "sha256": "a5bb5dd2307e8e8056e32ccde317a901ba79340c0c38c2d0c450254f401ba9bd",
+      "bytes": 32003
+    },
+    "tools/pubblica_statici.py": {
+      "git_blob": "fbae0d715fcdfb1d055133d18ff74f9ae466e716",
+      "sha256": "717b99ea786141ad4042c03aa29bc295ac0db931b9590e3668a1f3958ab704c4",
+      "bytes": 1900
+    },
+    "vercel.json": {
+      "git_blob": "bac74dd818d169f0f0d5c625238e3d1492363b44",
+      "sha256": "9ed4b984e7c1bd4b807b74318f6cfe973e81024d7776ab97da6465b2017cb34b",
+      "bytes": 1576
+    }
+  },
+  "source_file_count": 607,
+  "source_bytes": 27617791,
+  "public_files": {
+    "banchi.css": {
+      "bytes": 14338,
+      "sha256": "e7f77ff24d451bd5f77d2512d2ef2de089173e805a96e453dd7bf7dc2c5deed7"
+    },
+    "giornale.css": {
+      "bytes": 8205,
+      "sha256": "0e3d38c6d9afcc0ebf2cb16b92e89b838b852102f8b0ff51672b0d6875f29473"
+    },
+    "guida-docente.css": {
+      "bytes": 1579,
+      "sha256": "4f17398db69ce9f5d6749c7e750fea8953789604c9be633c2ec612bb4ac16b2f"
+    },
+    "identita/copertina-attiva.svg": {
+      "bytes": 30339,
+      "sha256": "524379455bcf2db283cec44365835bad6a64bf695d703ad78d241f00eb62c9a0"
+    },
+    "identita/copertina.svg": {
+      "bytes": 26633,
+      "sha256": "555b1894847069daf85eeea3a3f1f1869e2264e701b5bc3def5c45f21c882006"
+    },
+    "identita/cric-al-banco.svg": {
+      "bytes": 29743,
+      "sha256": "d8ebca62f41d3be270afcdd27a229e884f0df3f55d70c708e4bfd2cdadedd90c"
+    },
+    "identita/cric-in-cammino.svg": {
+      "bytes": 26020,
+      "sha256": "dfce8ab224c11e77a1baf0b6c62085a0566f9cd224ce74b6fa061e902865a57e"
+    },
+    "identita/esperienza.css": {
+      "bytes": 2798,
+      "sha256": "3888bc6d8542c211fe88b2d9ca7c77fed1a709f1f1ff0dc5a7f874676ed6d86b"
+    },
+    "identita/gesti.svg": {
+      "bytes": 55959,
+      "sha256": "81876ddfaa2b3449b7ff898841296eabdf12fb06b31818a49f954c175ed7f265"
+    },
+    "identita/segno.svg": {
+      "bytes": 817,
+      "sha256": "5cda75bb72e616b30793ff9c901be37f79ed515f1ee8db0f2423630bf817cdd2"
+    },
+    "index.html": {
+      "bytes": 2298,
+      "sha256": "ccdc165e68a698ad48db11229dfe596283a99f1ca8b93b5d21abbad447e07939"
+    },
+    "js/account.js": {
+      "bytes": 17285,
+      "sha256": "19936ed38722e45af5a61bb3bd5d42b88abad8e2910e24b670c6f2fb73842dbc"
+    },
+    "js/anteprima.js": {
+      "bytes": 6685,
+      "sha256": "141ccb1814a105bff935ee85847a92bba10a45885878bcf5abb0ab23af208bfa"
+    },
+    "js/app.js": {
+      "bytes": 34546,
+      "sha256": "3a6c796fa9c089a981749c5f3a89160463896473364a9c03b927150aa7981e05"
+    },
+    "js/ascolto.js": {
+      "bytes": 6188,
+      "sha256": "4d39a6d70c7c4cd5137f2a9eccb1250cfa1816fd89b9047c3d371779a080b983"
+    },
+    "js/attivita-metodo.js": {
+      "bytes": 5924,
+      "sha256": "2b550172bbad1416b5457366ce369540e886f04d408d771deeaecd0a290e4944"
+    },
+    "js/banchi/aula.js": {
+      "bytes": 4885,
+      "sha256": "44c74446d0d60b20e9dad05b32321f1000f026acdec386ca5aa2f74c20421967"
+    },
+    "js/banchi/banco.js": {
+      "bytes": 35766,
+      "sha256": "d76d1baf964e819b717394221478edae57e0877ffb70c87db4a4d5c75b38efb3"
+    },
+    "js/banchi/catalogo.js": {
+      "bytes": 4099,
+      "sha256": "4aa0261293b98126c06c6af91ce27c2dd32e214856b04d488e3662e040d36a95"
+    },
+    "js/banchi/collegamenti.js": {
+      "bytes": 1481,
+      "sha256": "23755d6085231531bab2cd86c9791e307e7cad132c96be4f6fdcbaabe6f0e5b7"
+    },
+    "js/banchi/etichette.js": {
+      "bytes": 778,
+      "sha256": "455ae33c790be4e207e5b5667918c44ea16c95f49e1fea0b13cc92f08aa003f3"
+    },
+    "js/banchi/grafici.js": {
+      "bytes": 5880,
+      "sha256": "e5567e88ee6df5c604f8e62228da5e70841556ad0b55fb212fd4d091fdeee3fd"
+    },
+    "js/banchi/misure.js": {
+      "bytes": 1512,
+      "sha256": "46c769f22651529e439b1396e59a017d2c429310b7ae59e2a9717b2ced93c66d"
+    },
+    "js/banchi/modelli/calore.js": {
+      "bytes": 2236,
+      "sha256": "83c89a3140ba5a3386eff0cff54a1aa2575c26ea1e973779b19303026c13bc23"
+    },
+    "js/banchi/modelli/campo.js": {
+      "bytes": 3362,
+      "sha256": "3750efefa281d28712a973bea921544fb83dc5ad9eb2da7e0c09fe6fac6d50c3"
+    },
+    "js/banchi/modelli/circuito.js": {
+      "bytes": 2686,
+      "sha256": "107b9e8defed3aaa6d04883442951ed20b7b2cdfdefb658f3ef746c24185a757"
+    },
+    "js/banchi/modelli/gas.js": {
+      "bytes": 2335,
+      "sha256": "7981d292be241bb3c7921f755072bda44ab52e5be92f9ae203958a19b7ec1a6d"
+    },
+    "js/banchi/modelli/induzione.js": {
+      "bytes": 2454,
+      "sha256": "14bec092bcfb1d23b0c5ad97426b75c003f56bd427ce30c6d65c0859319f48bc"
+    },
+    "js/banchi/modelli/lente.js": {
+      "bytes": 4442,
+      "sha256": "507968894afce56c49b0305e2c9719780f2b3987493ddd2aea3dc572bff51cf6"
+    },
+    "js/banchi/modelli/onde.js": {
+      "bytes": 3734,
+      "sha256": "3fb789376d62279c115c5facf666c10c39160068210585a5755ee86daa2dbb7c"
+    },
+    "js/banchi/modelli/piano.js": {
+      "bytes": 2826,
+      "sha256": "0575020da70a7759527f307b6ba291777f79ff0a710e313b1a4cb7ee012de6e2"
+    },
+    "js/banchi/modelli/stevino.js": {
+      "bytes": 2066,
+      "sha256": "620d9363d38867ce854c0f9c567bc8c63d5519a44f1ce1dfd0dddf1f315da0af"
+    },
+    "js/banchi/modelli/tubo.js": {
+      "bytes": 3958,
+      "sha256": "ebe96bda5301f124182d7bd6ee3042b9ecad61b46689ea26a093deac784c3cd6"
+    },
+    "js/banchi/modelli/volo.js": {
+      "bytes": 3301,
+      "sha256": "bb6280ec67bca5f07e80aa382b6a45c72717189887561090f9807493e1912713"
+    },
+    "js/banchi/quaderno.js": {
+      "bytes": 15609,
+      "sha256": "ecc32226e0fa1781b36cac952fa926a2ac17be6b4eae491ef6ef5744fcd8885a"
+    },
+    "js/banchi/scena.js": {
+      "bytes": 13180,
+      "sha256": "4d94c92a834573062a2af541df113bad06bd11ca538b31bddddc5ec8621a5095"
+    },
+    "js/banchi/scene/calore.js": {
+      "bytes": 1337,
+      "sha256": "80272a42fbf7edd5a130df801c3819482aaca55471ed992e5fb411085f897f4e"
+    },
+    "js/banchi/scene/campo.js": {
+      "bytes": 4665,
+      "sha256": "cd1728f04b9bb954c15bd555eec5c0958d96bf166f498d68d2fcb1ee051f18c4"
+    },
+    "js/banchi/scene/circuito.js": {
+      "bytes": 2179,
+      "sha256": "049ed16c1cc2bd6d2c2662c4de38399d3b1bb00a5adabeb17bed06780df49701"
+    },
+    "js/banchi/scene/gas.js": {
+      "bytes": 1817,
+      "sha256": "c39a13bb813bd6f2602a767cbf6e1e42f954092291ca320d3a61352491953223"
+    },
+    "js/banchi/scene/induzione.js": {
+      "bytes": 2017,
+      "sha256": "b7b69747eae9b3941fc8db44047faa5ebad34e49d0a0b924b6765f4b4ec252a2"
+    },
+    "js/banchi/scene/lente.js": {
+      "bytes": 2738,
+      "sha256": "8a238ff78b82cdd796b796691e147128c00a5a0f9d089d2398896c92a4c104b5"
+    },
+    "js/banchi/scene/onde.js": {
+      "bytes": 4278,
+      "sha256": "082076476beef18b03506417958bbec7f5d1e75c9278f8824cfde68cdf0ed139"
+    },
+    "js/banchi/scene/piano.js": {
+      "bytes": 2042,
+      "sha256": "a0a2eb65280c953bd0084e6daafcfaf20e369832f59cf0df68350af7cbd8eab2"
+    },
+    "js/banchi/scene/stevino.js": {
+      "bytes": 1731,
+      "sha256": "75836bd9014a1b8b23278efd3be3482dcecea533abf9c9a9d6ff3c71b9581c0c"
+    },
+    "js/banchi/scene/tubo.js": {
+      "bytes": 2295,
+      "sha256": "a401bc41dbd89e106e01adefcec9298dabae15ad552992eef8f55e8364225667"
+    },
+    "js/banchi/scene/volo.js": {
+      "bytes": 2711,
+      "sha256": "11f7d3a7935596f7064fa91067ff837e3ca2469d178040c22e6531e86d28cc37"
+    },
+    "js/banchi/tavola.js": {
+      "bytes": 20492,
+      "sha256": "9082781b0fbf88f421742cf8f10f3f098f51e9aac131118a5691e1b6e11cc4a8"
+    },
+    "js/banchi/voci/apparati/campi.js": {
+      "bytes": 9077,
+      "sha256": "abe625fbfe7fdee0bb58cb5f15db9bbfa0d04402a59ce6c21404b330965d37a6"
+    },
+    "js/banchi/voci/apparati/fluidi.js": {
+      "bytes": 12347,
+      "sha256": "af69df10f5dfe80cfa82dc86ca9d19d8a09fea212b6cd9657cdce6110cd1e510"
+    },
+    "js/banchi/voci/apparati/meccanica.js": {
+      "bytes": 12886,
+      "sha256": "9be7ce68847af3d901374e98c7511921d6177d939c547e9b03f2c07a0ebd857d"
+    },
+    "js/banchi/voci/apparati/onde.js": {
+      "bytes": 14876,
+      "sha256": "e574ef211064fb60670fb92e26af220e55143f89b53caf6a59af8070e684208e"
+    },
+    "js/banchi/voci/apparati/termica.js": {
+      "bytes": 9962,
+      "sha256": "6c0e4fbb45dc41d79ed452684d9e7660acdc1429e0deb90cc660f2fe430f3687"
+    },
+    "js/banchi/voci/assessment-selection.js": {
+      "bytes": 1102,
+      "sha256": "2f5435b6c9e8b76667d0a95f35860f835117cf8230a635c4c3a54c479fbc54b3"
+    },
+    "js/banchi/voci/confronti.js": {
+      "bytes": 4981,
+      "sha256": "83f1ab0d443dc93eb72c0318e32856179486643257c5bbf136e686464fdc6c39"
+    },
+    "js/banchi/voci/engines.js": {
+      "bytes": 2692,
+      "sha256": "09a6447a971d0e90c49cfea0307e82ea75f4441a7174c017768d6d62ad514dab"
+    },
+    "js/banchi/voci/esperimento.js": {
+      "bytes": 11232,
+      "sha256": "0e05f33f62268e0b26bfff5cd9ab726979ed7e1d9176b7d87089707133074c09"
+    },
+    "js/banchi/voci/geometria.js": {
+      "bytes": 6738,
+      "sha256": "986bdbfad0cf6e6e057002ee2efdeff0a08df31bfb45f9c046063fcba5840f08"
+    },
+    "js/banchi/voci/legende.js": {
+      "bytes": 5744,
+      "sha256": "eb303ca6a6013377462b51c92b541a650ee2686257cd7e4ee39fea5221a521f7"
+    },
+    "js/banchi/voci/misure-affiancate.js": {
+      "bytes": 2822,
+      "sha256": "2f3d2c629fdd4cced15556b49608b40e171d6c41468e29b8cbcdf34cb09be8a8"
+    },
+    "js/banchi/voci/modelli/C1.js": {
+      "bytes": 12953,
+      "sha256": "e5818f20fd19d00fc73434fcacef752d06331efc41d198ffe8c185063e97fa34"
+    },
+    "js/banchi/voci/modelli/C2.js": {
+      "bytes": 12992,
+      "sha256": "b2f34605fa017f39adda2c3baf67355c8816870383ba558bf851cee25cb4210a"
+    },
+    "js/banchi/voci/modelli/C3.js": {
+      "bytes": 10928,
+      "sha256": "b01a2fd9b40c4ebefa7a124d543ba6933708d95a7bd95e4e613dca88a05e53cd"
+    },
+    "js/banchi/voci/modelli/C4.js": {
+      "bytes": 9167,
+      "sha256": "744e0bc87af325c155ebd95817a66f7522aaf9a23d8661df33904128dba1f533"
+    },
+    "js/banchi/voci/modelli/C5.js": {
+      "bytes": 10534,
+      "sha256": "dfc57d38d68cfb81a0684a57751bd6c3104a0e78cd755a81ca4c68c5978a5616"
+    },
+    "js/banchi/voci/modelli/C6.js": {
+      "bytes": 2374,
+      "sha256": "6e1af33f3af9fe5cc96b6216a110efe3123517e32c22c5dc856ac29d9b79129c"
+    },
+    "js/banchi/voci/orologi.js": {
+      "bytes": 9914,
+      "sha256": "30dd8ab535a31b514c0db13d97d2b046a1add160a7ca7d374deea0d991be73a6"
+    },
+    "js/banchi/voci/tavola.js": {
+      "bytes": 4953,
+      "sha256": "cc3f7fa8da541109fdda9f8bacca23eea43d1031b2145688b2d80513f47d5283"
+    },
+    "js/c2-aiuti.js": {
+      "bytes": 1308,
+      "sha256": "7238eae822517397ca4a2b5cd9e7d3b6cd079818832cfafe506fa8ac7e4259b5"
+    },
+    "js/diario.js": {
+      "bytes": 10158,
+      "sha256": "ab0dfc7935eaa9fddd66bc99241ea58a9fd10952c41d63305e381e58b17115f3"
+    },
+    "js/editor.js": {
+      "bytes": 60327,
+      "sha256": "6286d8e7b705998bea3ad08a4572de3432c794b52853af7a72f28ecaa1bda4d6"
+    },
+    "js/espressioni.js": {
+      "bytes": 3788,
+      "sha256": "be3221b97d0f1cee948645f051ae6c0b2681d2ddd0aa1891d2d606e3ab9c7753"
+    },
+    "js/external-reports.js": {
+      "bytes": 10589,
+      "sha256": "fcfdf6600408bf9fa7dc220677bf816e3c418dfbdcc8cdec4bb4e4301fd2a20a"
+    },
+    "js/giornale.js": {
+      "bytes": 16338,
+      "sha256": "e79ebe32a57344c6f6853ba479f180b94f3389bf20cf22ec729c030110bb372a"
+    },
+    "js/grafico-metodo.js": {
+      "bytes": 5209,
+      "sha256": "23c98f884e3007e9401c766e02b286b06243e2b0acaa7bc347c03fb4f238b904"
+    },
+    "js/guida-docente.js": {
+      "bytes": 2415,
+      "sha256": "a20ffdc79480ef3fa55adcb9531f0094a0e360dd41fc64e83c00b6539ad1cd58"
+    },
+    "js/labs.js": {
+      "bytes": 16570,
+      "sha256": "529893993dde3e2e67737835c85f9707fbcc0f6a3a7af690a7bde55152e76b63"
+    },
+    "js/lettura.js": {
+      "bytes": 6170,
+      "sha256": "7e7b638fa44219b0193fa97874b603ad2fa01ec90c130b8f1a50e82637f91fe0"
+    },
+    "js/manuale.js": {
+      "bytes": 11835,
+      "sha256": "37704e6e4a742d850a3b012ea789fa6967b2e7741d5f28a7ebd37aa3484b6116"
+    },
+    "js/metodo.js": {
+      "bytes": 19180,
+      "sha256": "5e086ed5c8ee8dff92a76880cf0e443467034f133bbf0538efb5b744a899d9eb"
+    },
+    "js/models.js": {
+      "bytes": 2124,
+      "sha256": "525733758bad90ae00913d497d0916ff683168370fc9a1e320dd16e0c7a9faa6"
+    },
+    "js/notebook-pilots.js": {
+      "bytes": 1418,
+      "sha256": "e9679d4221315c769c4642a3f88d6b98bdef70b46835b68c30cd9e444f20882d"
+    },
+    "js/percorso.js": {
+      "bytes": 2919,
+      "sha256": "6969628344010a9c6da3714e1fcfdf19f1b4323982216dabe4f04c280a7676e7"
+    },
+    "js/practice.js": {
+      "bytes": 18430,
+      "sha256": "dc4a6189dc0b848244c7d67fb462ffda756253fdd7a8767057d27ab1b8d6f3ad"
+    },
+    "js/preferenze-lettura.js": {
+      "bytes": 9603,
+      "sha256": "6075848bd7bb12a27b88e148f24aa2b61aebf8efb28e5e6e6c791fd61782f782"
+    },
+    "js/primo-passo.js": {
+      "bytes": 5324,
+      "sha256": "e8d92b0e07b166df6a87292ffab41b12814c74445b9fd8a2d35aab47b4bce932"
+    },
+    "js/primopasso.js": {
+      "bytes": 8144,
+      "sha256": "09e7dc05f345d8f7e3a15be71b3394787493358f8f12d18005ed2a3a46bc1cf8"
+    },
+    "js/recupero/bozza.js": {
+      "bytes": 3440,
+      "sha256": "c9f99a8a23029db6bbecc1580a8a2a021bba13b4699dcb3881fb406eda279061"
+    },
+    "js/recupero/campo.js": {
+      "bytes": 10826,
+      "sha256": "25e2a0f5253e738aae4826e9998ce381ce009b49e8d41b2da6b339211de4e11b"
+    },
+    "js/recupero/cinematica.js": {
+      "bytes": 2227,
+      "sha256": "3fa8e8e37c1021b4bec0a5ff7094ce61e25938ffc72369c124923996498fa5cb"
+    },
+    "js/recupero/pista.js": {
+      "bytes": 5093,
+      "sha256": "88eceb74cd91b3a4f09b3dd8442df130b991284d462fbd8f5b39c8b42366d122"
+    },
+    "js/ricerca.js": {
+      "bytes": 5128,
+      "sha256": "b45a178b796403a9da7c89442184a2ace35efa43a83c67dffcf1a3a49c207de3"
+    },
+    "js/studente-model.js": {
+      "bytes": 4289,
+      "sha256": "62e8bafb62a52783cb347290ca145c0222cbd0fdfd79f2faa3b26129b927ba32"
+    },
+    "js/studente.js": {
+      "bytes": 21044,
+      "sha256": "1c4a0e5ae7ba79952400bb082676e3cd643552d94112f161cb4534c877eee808"
+    },
+    "js/trasferimento.js": {
+      "bytes": 1744,
+      "sha256": "830308ffac83b895d9f5db91213b32f73812e15102d01596947b57c2542a8d1b"
+    },
+    "js/ui.js": {
+      "bytes": 9067,
+      "sha256": "1b81ad263fbe0a5565aa85731f2eeb4746914bc849be4a212b8e55007fe866a9"
+    },
+    "lab-models.json": {
+      "bytes": 1687,
+      "sha256": "2e4397ef2dc7e63ad2a75eae804228221ca74506d43f1cc73ef2de78ed1b6b27"
+    },
+    "manuale/copertina.webp": {
+      "bytes": 69912,
+      "sha256": "e8d4ae18e47a22903d85ce82c71a49369080754917c65b97b70436b5b04eb7ed"
+    },
+    "manuale/indice.json": {
+      "bytes": 31750,
+      "sha256": "3010b1b4000605c69c3f7e3a7c54eefc1c16e9ddd27b6eb4648082d3899029f5"
+    },
+    "manuale/lettura.css": {
+      "bytes": 4769,
+      "sha256": "64049ea91b37d30b4b85287e69d2ac5e7ccd41cc18454b5198477c7dd5ee6507"
+    },
+    "manuale.html": {
+      "bytes": 2428,
+      "sha256": "3084bdcc9a1ed07ca0c0acdd4e62a439fad4cf3aa8398fb45b9b3ae77ed1229e"
+    },
+    "materie.svg": {
+      "bytes": 3606,
+      "sha256": "acdfac4733cb980b719339361385bd0e85faee9d20922204c46b53c5351a95eb"
+    },
+    "metodo.css": {
+      "bytes": 6354,
+      "sha256": "3ef77e8440480e7b0c27fd75f05373e124c7b90f6e94106b22c1e15ef1083b5b"
+    },
+    "multidiscipline/discipline.css": {
+      "bytes": 10010,
+      "sha256": "ed05024f6ecb1ae64fbc5bd456bab20c2ef0c54ecfeb646409aaf0f5786088ca"
+    },
+    "multidiscipline/index.html": {
+      "bytes": 2401,
+      "sha256": "03e3fde7a622a51b2155f0cfdae7183a537713d5033db7e6258db7683bf8042c"
+    },
+    "multidiscipline/js/account.js": {
+      "bytes": 18045,
+      "sha256": "83991c67db44de70cee10b82d906d360c1715ce328c82834fac881598dcee1e4"
+    },
+    "multidiscipline/js/app.js": {
+      "bytes": 36278,
+      "sha256": "002a866df8b0a4559273c2c62f0a8ac4fe015d4525f8e5ecfbe0289c1b4ee764"
+    },
+    "multidiscipline/js/carta-galleggiamento.js": {
+      "bytes": 1816,
+      "sha256": "167da6ee1baeb9a23e8575139c4927c4b469933066f0bbfd11716f4fbe745ce0"
+    },
+    "multidiscipline/js/commerce-promise.js": {
+      "bytes": 2675,
+      "sha256": "dcbbd98ac9c64361037cd12a80389caf90a7c13ea8e4533cdeb0c285999eb3b1"
+    },
+    "multidiscipline/js/consegna-raccolta.js": {
+      "bytes": 7947,
+      "sha256": "9a6692579ec526b0ead394bac71df33a28504726dfc6a61c4821fb8c6283064a"
+    },
+    "multidiscipline/js/discipline-esame.js": {
+      "bytes": 9266,
+      "sha256": "ecd8f06e129d0df2877ca9f44c0fa484e4dff8c87ca8f7594d11cbdf7e8b3b3f"
+    },
+    "multidiscipline/js/discipline-grafici.js": {
+      "bytes": 6881,
+      "sha256": "31a283512d3a603294ef33d3d6c76c0bbe29845409aec2c1865b90ae2d28ee57"
+    },
+    "multidiscipline/js/discipline-ingresso.js": {
+      "bytes": 2291,
+      "sha256": "a12e0e11e9c77e511d470addfcf962f303374c3e42a7d1df36646b6ded68d61d"
+    },
+    "multidiscipline/js/discipline-pratica.js": {
+      "bytes": 10358,
+      "sha256": "acae7c13db6882221730951124192724e956e65240862aa0dd0fba8a8cf530f9"
+    },
+    "multidiscipline/js/discipline.js": {
+      "bytes": 22220,
+      "sha256": "2c5e514a451cbe7ec881a10c5534b206267a5311698d1e5540746adab0f4d3ae"
+    },
+    "multidiscipline/js/figure-lettura.js": {
+      "bytes": 1941,
+      "sha256": "c2dc7cfabbad644354b8ba98962a2fa006a6a37430f8a817985656eae2ce5a2e"
+    },
+    "multidiscipline/js/formule-focus.js": {
+      "bytes": 2716,
+      "sha256": "56e4a1dad84c18ba7da0eedfcb0e24973a5e6f08a1c906a22e09185779fd9caa"
+    },
+    "multidiscipline/js/galleggiamento.js": {
+      "bytes": 718,
+      "sha256": "11ee99c0b88d8a0668db44479bf0225ae4acffdf08b487abcc01e93e8cdea944"
+    },
+    "multidiscipline/js/lettore-indice.js": {
+      "bytes": 1886,
+      "sha256": "b7a04998ca01f0917fa975cb339bede09c963f7b5355598acf3923f26d33ae61"
+    },
+    "multidiscipline/js/lettura-breve.js": {
+      "bytes": 4099,
+      "sha256": "7cf3d6548fe3c9c62dd483d8a653be492f821846921e7a6a5dec4d488dd3d36e"
+    },
+    "multidiscipline/js/practice.js": {
+      "bytes": 18883,
+      "sha256": "54874d700e472089f08e739413ce346f2cd5a5c707f18dc17f24806f48b6ba75"
+    },
+    "multidiscipline/js/recupero-rientro.js": {
+      "bytes": 5422,
+      "sha256": "161d72a6ff91d51ea95cb5e3b78ad48f8f0a1a329744fcba3a0b20a96f37984d"
+    },
+    "multidiscipline/js/risorse-banco.js": {
+      "bytes": 37239,
+      "sha256": "2389fe74f22cd6320592395ab8cc2bcc261b0d737662d6788501bed70589b54e"
+    },
+    "multidiscipline/js/risorse-contesto.js": {
+      "bytes": 6642,
+      "sha256": "1199ff3cf5957c1f72306d51bd9528ebacbdff9f70ac7051af8a873208659daf"
+    },
+    "multidiscipline/js/risorse-stato.js": {
+      "bytes": 1798,
+      "sha256": "d8bb7d97c501cc7566d118f059b3f234a6783b1e27468a4bf3f20c5758fcb849"
+    },
+    "multidiscipline/js/risorse-usabilita.js": {
+      "bytes": 3961,
+      "sha256": "09f666f1f7c8e99e5243d375a59463a28e2ae1551498650570a37362071dd751"
+    },
+    "multidiscipline/js/risorse.js": {
+      "bytes": 25921,
+      "sha256": "6ca146c2e1b3516bbfd7bcced86bb3f4b7d159c21a480329479ca5a8df3205b5"
+    },
+    "multidiscipline/js/ritmo-lettura.js": {
+      "bytes": 6183,
+      "sha256": "d23e84222374b7bf6387af3b40cbfde6e84bef621c522c5677f1c08b68c23a92"
+    },
+    "multidiscipline/risorse.css": {
+      "bytes": 7110,
+      "sha256": "77c799fc64a0ec6721bd22d6b3f4e4b8c981a35af9591a7e1f1c4646f2c93f2e"
+    },
+    "primo-passo.css": {
+      "bytes": 2325,
+      "sha256": "b69041754763f235d7f5d33d6f393ca2431b1dd1a5ad06edba949bda8b507528"
+    },
+    "recupero-campo.css": {
+      "bytes": 3611,
+      "sha256": "c80484d8543cd8f27df8849e91c2289048ef8bc9b283bc3c8e487453886e6b62"
+    },
+    "scopri/assets/baskervville-OFL.txt": {
+      "bytes": 4400,
+      "sha256": "1eb924b634a41586eb2ea9776cde83c30822647086762ef534756bfea7b91126"
+    },
+    "scopri/assets/baskervville1.woff2": {
+      "bytes": 31472,
+      "sha256": "b5575f64623c031fb1cda07069f6c2b8a2a1b0fceec115af5b518bd0b5e6cc93"
+    },
+    "scopri/assets/copertina.webp": {
+      "bytes": 69912,
+      "sha256": "e8d4ae18e47a22903d85ce82c71a49369080754917c65b97b70436b5b04eb7ed"
+    },
+    "scopri/assets/percorsi.js": {
+      "bytes": 514,
+      "sha256": "e4049acd9ff639fa79e1c57ac058b1fe863d7cf2bc06f1762928a8a5d5a285e3"
+    },
+    "scopri/assets/poster-manuale.jpg": {
+      "bytes": 111157,
+      "sha256": "5448a7368b391e01d1b1058e9bd6408dc97f6127ba137d4637ef0349884ea92b"
+    },
+    "scopri/assets/poster-raccordo.jpg": {
+      "bytes": 100171,
+      "sha256": "1e7cc7d211ae4c6dc0a4c8f79a2030f27a8dbec4e3e98977c11de6f72bf67c34"
+    },
+    "scopri/assets/scopri.css": {
+      "bytes": 6163,
+      "sha256": "dca74fc6dcebfda5b9594aef0e6d2cc120a20d66af3eeb7153430fe9017ed61b"
+    },
+    "scopri/assets/segno.svg": {
+      "bytes": 817,
+      "sha256": "5cda75bb72e616b30793ff9c901be37f79ed515f1ee8db0f2423630bf817cdd2"
+    },
+    "scopri/assets/worksans-OFL.txt": {
+      "bytes": 4395,
+      "sha256": "2786ce9d9f2272d1382d3ccb7a6e5887ac87dba5c8dd09266ba1ceb7be16d711"
+    },
+    "scopri/assets/worksans2.woff2": {
+      "bytes": 50524,
+      "sha256": "72cd8f67849cc714f3364eeeb378df9a49f4aff00e6a3640fad36c9c93a9b197"
+    },
+    "scopri/estratto-fluidi.pdf": {
+      "bytes": 132342,
+      "sha256": "fad2978f55bdc5cf5951689511c70929e0046cdd874503a5b9fcefda4874a890"
+    },
+    "scopri/index.html": {
+      "bytes": 9367,
+      "sha256": "26e5d96fc373bc6472fdc9cd95dea2d2edd92f652bd90a41b788a448c74e57bf"
+    },
+    "scopri/media/dentro-il-manuale.mp4": {
+      "bytes": 799038,
+      "sha256": "b82464e5e03e2bd2369b27ba9c1a28ef06e745ffe92523e07682bc83c141b1e8"
+    },
+    "scopri/media/dentro-il-manuale.vtt": {
+      "bytes": 569,
+      "sha256": "25b24eeb67ad7213b4814c2f7b481a5e36606325d57cc6ac2f06ec20d4df125c"
+    },
+    "scopri/media/il-primo-passo.mp4": {
+      "bytes": 688097,
+      "sha256": "8da41ec322fab78e86df9c3a0746998c8a0ee68f0cb06a3b7b36bcbe43190fd1"
+    },
+    "scopri/media/il-primo-passo.vtt": {
+      "bytes": 319,
+      "sha256": "075ae45264c2a4699e5d5bdc3a6d1c95fde700f7a26406036ea0f70fddb6bd37"
+    },
+    "scopri/presentazione.pdf": {
+      "bytes": 1190388,
+      "sha256": "592dc36b189a01574301b5e14d3a75525fa39c214df7b142b7c65c870ec65586"
+    },
+    "studente.css": {
+      "bytes": 21134,
+      "sha256": "f3051534791751ef5ae8dc831f2ab19c01aabcc258c02e0a117d145fb18055b5"
+    },
+    "studente.html": {
+      "bytes": 2204,
+      "sha256": "c1ab0baaa0f4d63595b4225bb6b6d34fcf89f322a02f7a28fba5a4164c43c8c3"
+    },
+    "style.css": {
+      "bytes": 40538,
+      "sha256": "10a78e912e1499b8612831bc0e24a39db83fe0327d1ca2ef4f06ba72d9f5f268"
+    },
+    "type/baskervville-OFL.txt": {
+      "bytes": 4401,
+      "sha256": "93e68d5aa74b1d3194a26c3ad4003b14058aa488c4861416bad8125a96dcf1d9"
+    },
+    "type/baskervville0.woff2": {
+      "bytes": 33564,
+      "sha256": "92a42504be0b5e5493e5dd09d67ca400720a50c1bc5c9fcea8ef83ceae793c23"
+    },
+    "type/baskervville1.woff2": {
+      "bytes": 31472,
+      "sha256": "b5575f64623c031fb1cda07069f6c2b8a2a1b0fceec115af5b518bd0b5e6cc93"
+    },
+    "type/type.css": {
+      "bytes": 3103,
+      "sha256": "f6de9f167d07896d5bd25b4108ebaac1f216f85098b0042dc6db896297c7ce46"
+    },
+    "type/worksans-OFL.txt": {
+      "bytes": 4396,
+      "sha256": "749aca05078664ce682dce1b1b10096ac397cb088c1a6df4e1bb56f0092a9272"
+    },
+    "type/worksans2.woff2": {
+      "bytes": 50524,
+      "sha256": "72cd8f67849cc714f3364eeeb378df9a49f4aff00e6a3640fad36c9c93a9b197"
+    },
+    "vendor/KaTeX-LICENSE": {
+      "bytes": 1107,
+      "sha256": "766ccc1f306c885aa45542a9846bbd0a505b27a0374f146778171c2254ce18e3"
+    },
+    "vendor/fonts/KaTeX_AMS-Regular.ttf": {
+      "bytes": 63632,
+      "sha256": "68534840bcfdd2bffb6f0e8deb48684dd01e7f04ea2813267577afb906de1d13"
+    },
+    "vendor/fonts/KaTeX_AMS-Regular.woff": {
+      "bytes": 33516,
+      "sha256": "30da91e84c893f875e252689faebdc590b2871145e8adc7f9a9d4dbd8ce0b251"
+    },
+    "vendor/fonts/KaTeX_AMS-Regular.woff2": {
+      "bytes": 28076,
+      "sha256": "0cdd387c9590a1a9f9794560022dbb59654a7d86f187aa0c81495ad42d3a7308"
+    },
+    "vendor/fonts/KaTeX_Caligraphic-Bold.ttf": {
+      "bytes": 12368,
+      "sha256": "07d8e303ce4fc12b4bb54f1004170dd190a1f3db45d400fe68060df3e0897268"
+    },
+    "vendor/fonts/KaTeX_Caligraphic-Bold.woff": {
+      "bytes": 7716,
+      "sha256": "1ae6bd7475590e97e7f145a89e09ccde322f7a6bc0b91607b1c8b8ee28290fed"
+    },
+    "vendor/fonts/KaTeX_Caligraphic-Bold.woff2": {
+      "bytes": 6912,
+      "sha256": "de7701e42cf1f4cf0b766c03fb27977207eee2f4fd5d76fa82188406da43ea4c"
+    },
+    "vendor/fonts/KaTeX_Caligraphic-Regular.ttf": {
+      "bytes": 12344,
+      "sha256": "ed0b74372feefcbb9c0666b2e210da37b7e49fa7fbbf3eeb11db5f693dacfbb7"
+    },
+    "vendor/fonts/KaTeX_Caligraphic-Regular.woff": {
+      "bytes": 7656,
+      "sha256": "3398dd02302557a793f2863f88e02d96ce10df2abffa07c8e9fa90775116e65c"
+    },
+    "vendor/fonts/KaTeX_Caligraphic-Regular.woff2": {
+      "bytes": 6908,
+      "sha256": "5d53e70ad607c2352162dec9e0923fb54ecdafaccbf604cd8dcf7d00facb989b"
+    },
+    "vendor/fonts/KaTeX_Fraktur-Bold.ttf": {
+      "bytes": 19584,
+      "sha256": "9163df9c7122432e6495b4229fa9071cf9ae86a758ae5efc4924ec2e1a6dbce1"
+    },
+    "vendor/fonts/KaTeX_Fraktur-Bold.woff": {
+      "bytes": 13296,
+      "sha256": "9be7ceb88004ab8ad124082246fbfcca4091e36385d4ec6ed1df67375dad50fb"
+    },
+    "vendor/fonts/KaTeX_Fraktur-Bold.woff2": {
+      "bytes": 11348,
+      "sha256": "74444efd593c005e3f4573b44524704c0af0a937fe911cca9e94068d0d140d3f"
+    },
+    "vendor/fonts/KaTeX_Fraktur-Regular.ttf": {
+      "bytes": 19572,
+      "sha256": "1e6f9579e90e2cac37f8f60a597c436e075c114385652b7cbeb0dec0421291b3"
+    },
+    "vendor/fonts/KaTeX_Fraktur-Regular.woff": {
+      "bytes": 13208,
+      "sha256": "5e28753be717dac97f559f49bc10be9cf3c124ddcabda6659d11cb68febc6463"
+    },
+    "vendor/fonts/KaTeX_Fraktur-Regular.woff2": {
+      "bytes": 11316,
+      "sha256": "51814d270d06ff0255dba0799994fa4d8c84d11f09951d47595f4abb1f3602dc"
+    },
+    "vendor/fonts/KaTeX_Main-Bold.ttf": {
+      "bytes": 51336,
+      "sha256": "138ac28d1663b3037e9c5f52371fa5c63d8324f4a38d22cd573e6ea3a3fd0cf8"
+    },
+    "vendor/fonts/KaTeX_Main-Bold.woff": {
+      "bytes": 29912,
+      "sha256": "c76c5d696297d51b9cb1639c7da4334f0e7dec81b42b11213b5e25ef671bb822"
+    },
+    "vendor/fonts/KaTeX_Main-Bold.woff2": {
+      "bytes": 25324,
+      "sha256": "0f60d1b897938ec918c8ce073092411baf9438f6739465693ff18b0f9d20b021"
+    },
+    "vendor/fonts/KaTeX_Main-BoldItalic.ttf": {
+      "bytes": 32968,
+      "sha256": "70ee1f64a20f2048c21940ef46d0144fd215baa953ca69afd1e31e98544f708f"
+    },
+    "vendor/fonts/KaTeX_Main-BoldItalic.woff": {
+      "bytes": 19412,
+      "sha256": "a6f7ec0d846ac7ad975adb8959c37ed49b94acbc4ae436db9ce9e20287e4a64c"
+    },
+    "vendor/fonts/KaTeX_Main-BoldItalic.woff2": {
+      "bytes": 16780,
+      "sha256": "99cd42a3c072d918f2f44984a807cf7aa16e13545fd0875fc07c6c65f99e715b"
+    },
+    "vendor/fonts/KaTeX_Main-Italic.ttf": {
+      "bytes": 33580,
+      "sha256": "0d85ae7cc30f23790a7f1a58c4a112fdca8aae769b6ba11429af1d98b1b6cb3a"
+    },
+    "vendor/fonts/KaTeX_Main-Italic.woff": {
+      "bytes": 19676,
+      "sha256": "f1d6ef86f3b11a528bd5185199bd2443ecb2b0dead96d88674b5a2c12be24bdf"
+    },
+    "vendor/fonts/KaTeX_Main-Italic.woff2": {
+      "bytes": 16988,
+      "sha256": "97479ca6cce906abc961ecac96faa5f9ca2e61b8e7670d475826bcdee9a7c267"
+    },
+    "vendor/fonts/KaTeX_Main-Regular.ttf": {
+      "bytes": 53580,
+      "sha256": "d0332f52868370fd83ae7fa46470f90c8f2eab2fcf12bc4f88080b340c95a830"
+    },
+    "vendor/fonts/KaTeX_Main-Regular.woff": {
+      "bytes": 30772,
+      "sha256": "c6368d87e8a1a3a5d337623d83d8dc4b868f242a9ad476237d6f8d1e0f168cdc"
+    },
+    "vendor/fonts/KaTeX_Main-Regular.woff2": {
+      "bytes": 26272,
+      "sha256": "c2342cd8b869e01752a9321dc17213fc40d4d04c79688c1d43f2cf316abd7866"
+    },
+    "vendor/fonts/KaTeX_Math-BoldItalic.ttf": {
+      "bytes": 31196,
+      "sha256": "f9377ab0271cda59af24bcffbd46a4d0c8a3572ffafdbb38de2ad5ea7b0d5ee5"
+    },
+    "vendor/fonts/KaTeX_Math-BoldItalic.woff": {
+      "bytes": 18668,
+      "sha256": "850c0af5c2238497febaf5e461d880bf458c341f42f4f330f1b1ab5698b1998e"
+    },
+    "vendor/fonts/KaTeX_Math-BoldItalic.woff2": {
+      "bytes": 16400,
+      "sha256": "dc47344dbb6cb5b655c8460d561f4df5f501b90c804ad3c6cec65fe322351ab1"
+    },
+    "vendor/fonts/KaTeX_Math-Italic.ttf": {
+      "bytes": 31308,
+      "sha256": "08ce98e51b04d58945a301e639e02b6998af29fdfd61a7b8afdd07bbfc479d4a"
+    },
+    "vendor/fonts/KaTeX_Math-Italic.woff": {
+      "bytes": 18748,
+      "sha256": "8a8d244581371912b8f3f5a23e2437cb2a59cd9bcaebb0346e722c05737a2571"
+    },
+    "vendor/fonts/KaTeX_Math-Italic.woff2": {
+      "bytes": 16440,
+      "sha256": "7af58c5ec8f132a2ddde9027c6d7814decce4d3b822a11192a42a20e2e973264"
+    },
+    "vendor/fonts/KaTeX_SansSerif-Bold.ttf": {
+      "bytes": 24504,
+      "sha256": "1ece03f79f95277d57dc7f6b435a74e1379b0d46104a8530286b60ff49369ea0"
+    },
+    "vendor/fonts/KaTeX_SansSerif-Bold.woff": {
+      "bytes": 14408,
+      "sha256": "ece03cfd83e22c212cdef66feb8442d25a083beb988db3f1883f3f9738d750ba"
+    },
+    "vendor/fonts/KaTeX_SansSerif-Bold.woff2": {
+      "bytes": 12216,
+      "sha256": "e99ae51144bf1232efcc1bfe5add36262c6866b0faab24fa75740e1b98577a62"
+    },
+    "vendor/fonts/KaTeX_SansSerif-Italic.ttf": {
+      "bytes": 22364,
+      "sha256": "3931dd81faed86ba021bb2bbdc36f5bed9a38d6b4f4077aca59b265aa1b02083"
+    },
+    "vendor/fonts/KaTeX_SansSerif-Italic.woff": {
+      "bytes": 14112,
+      "sha256": "91ee67500cc0129aa0ace3ac5c61ff1692102f0f31d02b69347fba35dcb75bf2"
+    },
+    "vendor/fonts/KaTeX_SansSerif-Italic.woff2": {
+      "bytes": 12028,
+      "sha256": "00b26ac825e2095056396e0553b8ac26d3f8ad158c3826e28b4c45b385c4714a"
+    },
+    "vendor/fonts/KaTeX_SansSerif-Regular.ttf": {
+      "bytes": 19436,
+      "sha256": "f36ea897e19f4a2e571d1e900e4e3710e438deb05a842486045ba0a3e616a4ad"
+    },
+    "vendor/fonts/KaTeX_SansSerif-Regular.woff": {
+      "bytes": 12316,
+      "sha256": "11e4dc8a6471ff6d6ee561d53d10fde8f7489e798257ff449c5d37c197435605"
+    },
+    "vendor/fonts/KaTeX_SansSerif-Regular.woff2": {
+      "bytes": 10344,
+      "sha256": "68e8c73ef42afd3ccec58bf0fba302cce448938e7fc020a5e31f8a952eee1342"
+    },
+    "vendor/fonts/KaTeX_Script-Regular.ttf": {
+      "bytes": 16648,
+      "sha256": "1c67f068fea8bb09bf099c088b1cf64bd27516a6e07f4684344873564bb66a67"
+    },
+    "vendor/fonts/KaTeX_Script-Regular.woff": {
+      "bytes": 10588,
+      "sha256": "d96cdf2b3bdd4d64a8fd5f74a4c467f123a8a73931cd435889f08ffaf9bf947a"
+    },
+    "vendor/fonts/KaTeX_Script-Regular.woff2": {
+      "bytes": 9644,
+      "sha256": "036d4e95149b69ff9bcc0cd55771efeb25ffa3947293e69acd78d5ac328c684b"
+    },
+    "vendor/fonts/KaTeX_Size1-Regular.ttf": {
+      "bytes": 12228,
+      "sha256": "95b6d2f1a50173bfedb8c63e1d1c99b10427d0a4df4201cb44513b226951a22b"
+    },
+    "vendor/fonts/KaTeX_Size1-Regular.woff": {
+      "bytes": 6496,
+      "sha256": "c943cc986384f59e86bea5fd7dc50a9c4dfe567a7c05eb40d6790720dead97c9"
+    },
+    "vendor/fonts/KaTeX_Size1-Regular.woff2": {
+      "bytes": 5468,
+      "sha256": "6b47c40166b6dbe21a5dfca7718413f2147fd2399be1ba605d8ad39cedf25dfe"
+    },
+    "vendor/fonts/KaTeX_Size2-Regular.ttf": {
+      "bytes": 11508,
+      "sha256": "a6b2099fb555c60e3a0db3a08842ebf1d732c6eb4e4bf44913613bed4fc4e39b"
+    },
+    "vendor/fonts/KaTeX_Size2-Regular.woff": {
+      "bytes": 6188,
+      "sha256": "2014c523c3210bcc166648c4d4cc57f05b747df07a24277bf71c51e67dc79e3d"
+    },
+    "vendor/fonts/KaTeX_Size2-Regular.woff2": {
+      "bytes": 5208,
+      "sha256": "d04c54219f9eaec6d4d4fd42dfb28785975a4794d6b2fc71e566b9cd6db842dd"
+    },
+    "vendor/fonts/KaTeX_Size3-Regular.ttf": {
+      "bytes": 7588,
+      "sha256": "500e04d54f0d51666332c9d2089aa803be22aa878eca539e59fa53c6e522b082"
+    },
+    "vendor/fonts/KaTeX_Size3-Regular.woff": {
+      "bytes": 4420,
+      "sha256": "6ab6b62e9b62dae2c00dd90f791bd10950be0ecc3490d7d6045f51c2e8fe0949"
+    },
+    "vendor/fonts/KaTeX_Size3-Regular.woff2": {
+      "bytes": 3624,
+      "sha256": "73d591271b1604960cb10bb90fee021670af7297017e0e98480b332d11f51995"
+    },
+    "vendor/fonts/KaTeX_Size4-Regular.ttf": {
+      "bytes": 10364,
+      "sha256": "c647367d1dd4e162468717d020e1fc0f1dc5c26ebfdffbe55261713bf88c5877"
+    },
+    "vendor/fonts/KaTeX_Size4-Regular.woff": {
+      "bytes": 5980,
+      "sha256": "99f9c6750b489c9462bf04900bd3f939df9b829339daaaaa99ef5495cdddea58"
+    },
+    "vendor/fonts/KaTeX_Size4-Regular.woff2": {
+      "bytes": 4928,
+      "sha256": "a4af7d414440a1c1790825cfb700cf9cf43b0f2c4b04f0ebc523011ad9853ec0"
+    },
+    "vendor/fonts/KaTeX_Typewriter-Regular.ttf": {
+      "bytes": 27556,
+      "sha256": "f01f3e87d9c6a61c0c081ceb577abd864eb00a612f7ac1620dd6915fad2ef5aa"
+    },
+    "vendor/fonts/KaTeX_Typewriter-Regular.woff": {
+      "bytes": 16028,
+      "sha256": "e14fed02b1aba7ce9f5afd5844b5d0321b22351febc720e0de8b8723527609f7"
+    },
+    "vendor/fonts/KaTeX_Typewriter-Regular.woff2": {
+      "bytes": 13568,
+      "sha256": "71d517d67827787cfabdf186914cc3358eda539e37931941f2b2fd4a21f68c0b"
+    },
+    "vendor/katex.min.css": {
+      "bytes": 23827,
+      "sha256": "0289a02cf451a44dd73add683a09644252363871ac11713a647b732cee8b1ee3"
+    },
+    "vendor/katex.min.js": {
+      "bytes": 272537,
+      "sha256": "a29d2961d3146de5949d78ac7c1a9d93ae54955bad22a6db4fbe836e88e8bf48"
+    },
+    "vendor/sre-4.1.5/LICENSE": {
+      "bytes": 10174,
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+    },
+    "vendor/sre-4.1.5/NOTICE": {
+      "bytes": 337,
+      "sha256": "ba7f102be240256f7206168d44429dc7185c7d6802b786257223f6e5c78dc40f"
+    },
+    "vendor/sre-4.1.5/mathmaps/base.json": {
+      "bytes": 208653,
+      "sha256": "9b21f937d18d7b231228aa7b425ff06251526b47a021f48832f2ace5a9fb5b75"
+    },
+    "vendor/sre-4.1.5/mathmaps/it.json": {
+      "bytes": 279155,
+      "sha256": "9c5d61a4d32b2c6f0c4f9d33b95903cecbdafa6e41eec394a51295c03192795c"
+    },
+    "vendor/sre-4.1.5/sre.js": {
+      "bytes": 362625,
+      "sha256": "d5c339578187a04f6324ad2841a1ac89e94d97cdf6b8c38bb62a72511ff41428"
+    },
+    "vendor/three-r180/LICENSE": {
+      "bytes": 1081,
+      "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601"
+    },
+    "vendor/three-r180/LICENSE-boost": {
+      "bytes": 1338,
+      "sha256": "c9bff75738922193e67fa726fa225535870d2aa1059f91452c411736284ad566"
+    },
+    "vendor/three-r180/LICENSE-earcut": {
+      "bytes": 738,
+      "sha256": "324139c19d87af03fda38afea1590e00ca354c4159bdb2ae9e9cec070cfa46a8"
+    },
+    "vendor/three-r180/LICENSE-eventdispatcher": {
+      "bytes": 1068,
+      "sha256": "f6be4a43cdb6a751010711ed619162fcba3628739f0cbb9020141253857ed204"
+    },
+    "vendor/three-r180/OrbitControls.js": {
+      "bytes": 38719,
+      "sha256": "6c860c6b342200f8aef65493319c12bfb2d652107355b1d25eb2154371128391"
+    },
+    "vendor/three-r180/three.core.min.js": {
+      "bytes": 381124,
+      "sha256": "61ba0df005b05991361d040d8ff670e1aadfd0ce7aeebd1fdb0725957a8957de"
+    },
+    "vendor/three-r180/three.module.min.js": {
+      "bytes": 338908,
+      "sha256": "e2b5ee6bccd38fd6d8a2428546b83c5f2426d84b152ef82be8055556e3b40eb6"
+    }
+  },
+  "public_file_count": 232,
+  "public_manual_files": [
+    "manuale/copertina.webp",
+    "manuale/indice.json",
+    "manuale/lettura.css"
+  ],
+  "producer_exit_code": 0,
+  "producer_stdout": "",
+  "producer_stderr": "",
+  "source_unchanged": true,
+  "manual_allowlist_exact": true,
+  "protected_figures_absent": true,
+  "deployment_performed": false,
+  "database_access_performed": false,
+  "result": "PASS"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": "cric.cache-write-independent-static-review/v1",
+  "recordedAt": "2026-12-11T06:06:51.553927+01:00",
+  "reviewer": "/root/runtime_reconstruction",
+  "verdict": "NO_BLOCKING_FINDING_IN_BOUNDED_STATIC_DELTA",
+  "patches": {
+    "harness-cache-write.patch": "fa57c3c449dc5d9637790400132fee05cb280afd857d860a55e03e0ccb12bcda",
+    "paperclip-upstream.patch": "2d707b6024cca41a80a699e5a5ef8ef01542f724a72b89ca412d7bb4d178cab0"
+  },
+  "findings": [],
+  "observations": [
+    "Python validates exact int (excluding bool), JS validates Number.isSafeInteger, and cache writes are bounded by input minus cache reads. Zero is retained; absent optional values remain absent.",
+    "aggregate_usage validates every row, bounds all sums, and only emits aggregate cache_write_tokens when every response includes it. A later missing value removes the optional aggregate rather than retaining a stale partial sum.",
+    "The parser removes stale cacheWriteTokens before each terminal receipt, then copies the new value only after validation. The existing per-run input-minus-cache-read interpretation is preserved; shared UsageSummary explicitly defines writes as a subset of inputTokens.",
+    "The runner stores the response and usage receipt before adding them to in-memory totals, rejects repeated response IDs, and rereads the dispatch census and provider/usage receipts before its sole terminal usage event. A reconciliation failure marks UNKNOWN_BILLING and prevents that event.",
+    "The entrypoint uses the same aggregate helper after its existing stronger request/payload, status, reserve and provenance checks. No new retry, provider call, database write, rate card or historical cost rewrite is introduced by these two diffs."
+  ],
+  "limits": [
+    "Static inspection of the two supplied patches and relevant surrounding Python/TypeScript source only. No tests, builds, native calls or provider/DB operations were run by this reviewer.",
+    "This review does not certify the full installed Paperclip build or TypeScript compilation. The pinned upstream patch, offline dist patch and actual installation remain separate artifacts.",
+    "The supplied pricing observation is an estimate under a named rate card, not an invoice or a native billing proof. Old receipts remain immutable; any new native pricing observation must be reported separately.",
+    "The new terminal reconciliation is a bounded consistency check over local receipts, not an adversarial filesystem tamper-proof attestation."
+  ]
+}

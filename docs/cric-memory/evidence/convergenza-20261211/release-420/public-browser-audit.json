@@ -1,0 +1,127 @@
+{
+  "schema": "cric.public-materials-focused-browser/v1",
+  "startedAt": "2026-12-11T05:06:13.740Z",
+  "finishedAt": "2026-12-11T05:06:16.658Z",
+  "timestamps": "UTC; user timezone Europe/Rome",
+  "sourceMerge": "8f51c8ec3e029f6947c2b43ec51c1e7bbc09da60",
+  "deploymentId": "dpl_91R7EcqsKVUedpARkeeW4eBJX9NH",
+  "checks": [
+    {
+      "name": "six-labelled-source-links-1440",
+      "pass": true,
+      "details": {
+        "status": 200,
+        "links": [
+          {
+            "href": "https://pressbooks.bccampus.ca/collegephysics/chapter/variation-of-pressure-with-depth-in-a-fluid/",
+            "text": "Pressione e profondità ↗"
+          },
+          {
+            "href": "https://openstax.org/books/college-physics-2e/pages/11-4-variation-of-pressure-with-depth-in-a-fluid",
+            "text": "Alternativa: OpenStax § 11.4 (inglese) ↗"
+          },
+          {
+            "href": "https://pressbooks.bccampus.ca/collegephysics/chapter/gauge-pressure-absolute-pressure-and-pressure-measurement/",
+            "text": "Pressione relativa, assoluta e manometri ↗"
+          },
+          {
+            "href": "https://openstax.org/books/college-physics-2e/pages/11-6-gauge-pressure-absolute-pressure-and-pressure-measurement",
+            "text": "Alternativa: OpenStax § 11.6 (inglese) ↗"
+          },
+          {
+            "href": "https://pressbooks.bccampus.ca/collegephysics/chapter/pascals-principle/",
+            "text": "Pascal e il rapporto fra forze e aree ↗"
+          },
+          {
+            "href": "https://openstax.org/books/college-physics-2e/pages/11-5-pascals-principle",
+            "text": "Alternativa: OpenStax § 11.5 (inglese) ↗"
+          }
+        ]
+      }
+    },
+    {
+      "name": "no-horizontal-overflow-1440",
+      "pass": true,
+      "details": {
+        "viewport": 1440,
+        "scroll": 1440
+      }
+    },
+    {
+      "name": "six-links-keyboard-sequence-1440",
+      "pass": true,
+      "details": {
+        "links": 6
+      }
+    },
+    {
+      "name": "six-labelled-source-links-320",
+      "pass": true,
+      "details": {
+        "status": 200,
+        "links": [
+          {
+            "href": "https://pressbooks.bccampus.ca/collegephysics/chapter/variation-of-pressure-with-depth-in-a-fluid/",
+            "text": "Pressione e profondità ↗"
+          },
+          {
+            "href": "https://openstax.org/books/college-physics-2e/pages/11-4-variation-of-pressure-with-depth-in-a-fluid",
+            "text": "Alternativa: OpenStax § 11.4 (inglese) ↗"
+          },
+          {
+            "href": "https://pressbooks.bccampus.ca/collegephysics/chapter/gauge-pressure-absolute-pressure-and-pressure-measurement/",
+            "text": "Pressione relativa, assoluta e manometri ↗"
+          },
+          {
+            "href": "https://openstax.org/books/college-physics-2e/pages/11-6-gauge-pressure-absolute-pressure-and-pressure-measurement",
+            "text": "Alternativa: OpenStax § 11.6 (inglese) ↗"
+          },
+          {
+            "href": "https://pressbooks.bccampus.ca/collegephysics/chapter/pascals-principle/",
+            "text": "Pascal e il rapporto fra forze e aree ↗"
+          },
+          {
+            "href": "https://openstax.org/books/college-physics-2e/pages/11-5-pascals-principle",
+            "text": "Alternativa: OpenStax § 11.5 (inglese) ↗"
+          }
+        ]
+      }
+    },
+    {
+      "name": "no-horizontal-overflow-320",
+      "pass": true,
+      "details": {
+        "viewport": 320,
+        "scroll": 320
+      }
+    },
+    {
+      "name": "six-links-keyboard-sequence-320",
+      "pass": true,
+      "details": {
+        "links": 6
+      }
+    },
+    {
+      "name": "no-js-six-source-links",
+      "pass": true,
+      "details": {
+        "status": 200
+      }
+    },
+    {
+      "name": "no-page-errors",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "no-service-writes",
+      "pass": true,
+      "details": []
+    }
+  ],
+  "status": "PASS",
+  "limitations": [
+    "External destinations were reviewed separately before merge; this pass verifies their public anchors, keyboard order, narrow layout and no-JavaScript availability."
+  ]
+}

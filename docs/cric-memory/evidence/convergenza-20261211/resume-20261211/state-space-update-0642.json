@@ -1,0 +1,102 @@
+{
+  "recorded_at": "2026-12-11T06:42:00+01:00",
+  "owner": "root",
+  "state": "**Stato verificato e limiti, 11 dicembre 2026, 06:42 CET; responsabile root.** [La demo pubblica del diario](https://cric.studio/diario/) è completata nella [#419](https://github.com/AndreaMarro/ardesia/pull/419), integrata alle 05:40:28 e pubblicata alle 05:48. La [#420](https://github.com/AndreaMarro/ardesia/pull/420) è integrata alle 05:57:12 e pubblicata nella [pagina Materiali](https://cric.studio/materiali/): tre fonti originali e tre alternative OpenStax; 27 hash pubblici, otto esclusioni 404 e nove prove browser alle 06:05–06:06. La [#421](https://github.com/AndreaMarro/ardesia/pull/421) è pubblicata dalle 06:25 e integrata alle 06:29:34, merge e0e6c467; corregge soltanto il MIME della copertina. Sette controlli HTTP pubblici e cinque smoke HTTPS nativi PASS; i 607 file distribuiti della head 8bfb7fe9 sono identici al merge e0e6. Il guard HTTPS post-merge resta FAIL perché l’health dichiara ancora 8bfb, con percorso non iniziato: l’equivalenza dei file non viene trasformata in PASS del guard. La prossima distribuzione #416 partirà dal merge esatto. I 282 controlli HTTP/provenienza e 18 osservazioni browser delle 05:22–05:23 restano prove storiche #417. I 13 PDF e 991 heads/991 versioni erano preservati alle 04:50:43: nessun nuovo readback live o adozione editoriale viene dedotto.",
+  "ownership": "**Responsabilità correnti — 11 dicembre 2026, 06:42 CET; root.** Root resta unico writer della memoria e unico integratore/deployer. #419, #420 e #421 sono pubblicate. `state_and_ci` ha terminato il deposito nativo della #416 e segue i check ordinari della head 42c9ffa0: runtime H2b identico su 536 file, completamento Actions 48717483014 SUCCESS con 952 test Python, 36 controprove Node e 219 anteprime riusate; 1.409 file nativi depositati byte identici. #421 è incluso con merge normale. Merge e pubblicazione #416 ancora pendenti; la revisione indipendente della nuova head è in corso. `runtime_reconstruction` osserva soltanto i run post-merge #421; non avvia repliche. La patch cache-write è verificata offline (50 test Python e 17 gruppi JS), ma non installata: la ricognizione launcher/cache è conclusa, mancano sorgenti e dipendenze coerenti per il build isolato. Il tentativo NotebookLM delle 06:18 è bloccato dall’assenza del contesto Browser originario: zero domande, import o condivisioni; 18 risposte reali restano NOT RUN. C3.12 TeX/PDF è completato come candidata privata, non adottato nella #405/AND-219, che mantiene il suo titolare. Il presidio orario deve scegliere un difetto libero e consegnare a root senza modificare diario #416, libro #405, memoria o release. PDF, AND-289/290 e addendum r2 non vanno rigenerati.",
+  "pages": [
+    {
+      "id": "page_d508e072e97c8191adc5e8ce4573dd8a",
+      "receipt": {
+        "new_sequence": 75,
+        "through_sequence": 75,
+        "operation_results": [
+          {
+            "operation_index": 0,
+            "preceding_block_id": null,
+            "created_block_ids": [],
+            "continuation_position": {
+              "block_id": "a412e9a3-2d84-4d8d-ab9e-c9ab50f7343b",
+              "relative_position_base64": "ALOL7csMDEE="
+            },
+            "affected_blocks": [
+              {
+                "block_id": "a412e9a3-2d84-4d8d-ab9e-c9ab50f7343b",
+                "hash": "48c8b6b8c185269034c9cb3d5debb4faa04ccfb975b608fa20004bd1808d3159"
+              }
+            ]
+          },
+          {
+            "operation_index": 1,
+            "preceding_block_id": "5898d8b9-1253-40a5-853f-bedf7ae869cc",
+            "created_block_ids": [],
+            "continuation_position": {
+              "block_id": "ca54b181-c184-4ef4-9843-9f4a86c751c9",
+              "relative_position_base64": "ALOL7csMzQZB"
+            },
+            "affected_blocks": [
+              {
+                "block_id": "ca54b181-c184-4ef4-9843-9f4a86c751c9",
+                "hash": "5d3a2993567a6b8911df3e778356f4a0f565f5d1e843dcdca5a0800ae450ea06"
+              }
+            ]
+          },
+          {
+            "operation_index": 2,
+            "preceding_block_id": "d11a53d9-822d-4ddd-bf91-73775f6e7d3f",
+            "created_block_ids": [],
+            "continuation_position": {
+              "block_id": "4e640c86-af62-4e9c-9096-867f1e0e8245",
+              "relative_position_base64": "AOS33fYLhwhB"
+            },
+            "affected_blocks": [
+              {
+                "block_id": "4e640c86-af62-4e9c-9096-867f1e0e8245",
+                "hash": "93b2dee9bb1ea9ce9cf41ac88fb6d25ca323042ad6be6a978bfbfa31361e8435"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "page_fd335b009744819183a6b600bcdde880",
+      "receipt": {
+        "new_sequence": 23,
+        "through_sequence": 23,
+        "operation_results": [
+          {
+            "operation_index": 0,
+            "preceding_block_id": null,
+            "created_block_ids": [],
+            "continuation_position": {
+              "block_id": "877e2ee3-57e2-475c-bc79-d644020a885d",
+              "relative_position_base64": "AOXAjYQCT0E="
+            },
+            "affected_blocks": [
+              {
+                "block_id": "877e2ee3-57e2-475c-bc79-d644020a885d",
+                "hash": "22e5da70bc065c84329d80bde9ea24d0f0e181fa692d457439b8a9c774cdfcf7"
+              }
+            ]
+          },
+          {
+            "operation_index": 1,
+            "preceding_block_id": "3b5cf888-be6a-4c14-b2de-d3c5363d2be0",
+            "created_block_ids": [],
+            "continuation_position": {
+              "block_id": "f2bcb247-e5aa-4252-8543-3badd48be3b9",
+              "relative_position_base64": "AMfA2bgNqQ1B"
+            },
+            "affected_blocks": [
+              {
+                "block_id": "f2bcb247-e5aa-4252-8543-3badd48be3b9",
+                "hash": "5d3a2993567a6b8911df3e778356f4a0f565f5d1e843dcdca5a0800ae450ea06"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "scope": "Only observed header, current state and ownership blocks changed; no private Library or NotebookLM links added."
+}

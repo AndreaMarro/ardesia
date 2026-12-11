@@ -1,0 +1,35 @@
+{
+  "schema": "cric.landing-anonymous-digest-audit/v1",
+  "startedAt": "2026-12-11T05:42:37.318411+01:00",
+  "sourceMerge": "dd440e0016c9de87be4947444d513a4e856f6558",
+  "url": "https://ardesia-cric-medicina-bdp4yrigg-andreas-projects-6d4e9791.vercel.app",
+  "manifestSHA256": "c65f59162bb16ae746432ce779b457831201fb7e6c6a5107a8f11352630ce81f",
+  "expectedFiles": 27,
+  "authenticationUsed": false,
+  "methods": [
+    "GET"
+  ],
+  "writesToService": false,
+  "protectionChanged": false,
+  "checks": [
+    {
+      "path": "/",
+      "status": 302,
+      "contentType": "text/plain",
+      "contentEncoding": null,
+      "bytes": 263,
+      "sha256": "078d44efe538819a52deef2d03cc221b5b81ea1ae1f577dc80710db061c3766f",
+      "expectedSHA256": "8a558d3697ea225a236a2ca6319a56708b59a343007df5d2f7683ce4a7511763",
+      "matches": false,
+      "redirect": {
+        "host": "vercel.com",
+        "path": "/sso-api"
+      }
+    }
+  ],
+  "status": "BLOCKED_PROVIDER_AUTH",
+  "reason": "Anonymous staging request is gated. Stopped before the asset comparison; no login or protection change attempted.",
+  "assetComparison": "NOT_RUN",
+  "unrequestedFiles": 26,
+  "finishedAt": "2026-12-11T05:42:37.552949+01:00"
+}

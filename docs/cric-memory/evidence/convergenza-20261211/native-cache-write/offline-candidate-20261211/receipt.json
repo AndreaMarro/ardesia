@@ -1,0 +1,72 @@
+{
+  "schema": "cric.native-cache-write-offline-candidate/v1",
+  "recordedAt": "2026-12-11T06:03:22.220771+01:00",
+  "status": "OFFLINE_CANDIDATE_VERIFIED_NOT_INSTALLED",
+  "candidateVersion": "4.2.0-cache-write-candidate.1",
+  "reusedDiagnosis": "native-cache-write/diagnosis.md dated 2026-12-11T04:16:59+01:00",
+  "sourceProvenance": {
+    "installedPackageVersion": "2026.1207.0",
+    "officialRepository": "https://github.com/paperclipai/paperclip",
+    "tag": "v2026.1207.0",
+    "commit": "89c6e38ad182962d6deb99f58580b822131316f2",
+    "exactSourceDistAstMatches": [
+      "parse.ts",
+      "usage-checkpoint.ts"
+    ],
+    "gitHeadInInstalledPackage": false,
+    "claim": "Strong file correspondence only for changed upstream modules, not blanket equivalence of the entire installation"
+  },
+  "validation": {
+    "pythonTests": 50,
+    "pythonHistoricalRegressionTests": 34,
+    "pythonNewCounterproofs": 16,
+    "javascriptCounterproofGroups": 17,
+    "patchesApplyAndMatchCandidate": true,
+    "livePilotPinsMatch": true,
+    "fullMonorepoBuild": "NOT_RUN",
+    "nativeSchemaDatabaseIntegration": "NOT_RUN"
+  },
+  "observedCounters": {
+    "inputTokensIncludingWrites": 7205,
+    "cachedInputTokens": 0,
+    "cacheWriteTokens": 5962,
+    "ordinaryInputTokens": 1243,
+    "outputTokens": 2962,
+    "totalTokens": 10167
+  },
+  "pricing": {
+    "unchangedRateCard": "openai-standard-2026-09-30",
+    "counterfactualEstimateUsdExact": "0.002350550",
+    "originalCostUsdExactPreserved": "0.002201500",
+    "invoiceObserved": false,
+    "historicalCorrectionApplied": false
+  },
+  "actions": {
+    "providerCalls": 0,
+    "heartbeats": 0,
+    "databaseCalls": 0,
+    "installedPackageChanges": 0,
+    "policyChanges": 0,
+    "ledgerChanges": 0,
+    "nativeRunCreated": false,
+    "nativeDeployment": false
+  },
+  "limitations": [
+    "Full TypeScript monorepo build and declaration/source-map generation still required for normal adoption.",
+    "The offline JS bridge uses exact extracted pure helpers and the unchanged money module. It does not import operational DB/process modules.",
+    "Final adapter accounting property projections and the installed stream callback were executed; the full adapter process was not started.",
+    "The real native usage schema has a separate 2147483647-token limit; it was read, not executed. The bounded pilot cap remains far below it.",
+    "Existing pilot receipts do not satisfy the new cache-write reconciliation contract; do not rewrite or reuse the historical spool as a new run.",
+    "Single cache-write rate and no distinct TTL counters remain existing contract limitations.",
+    "Partial provider coverage omits aggregate cache-write, leaving legacy price assumptions visible; it is not evidence that omitted writes equal zero."
+  ],
+  "nextAdoption": [
+    "Review the seven-file patch and complete the standard build/typecheck at the pinned upstream revision.",
+    "Version/package regenerated adapter artifacts through ordinary release procedures; do not hot-patch installed dist.",
+    "Prepare a new reviewed harness package with fresh pins/binding and new spool, preserving old pilot receipts.",
+    "At the next separately authorized native run, observe schema/receipt/final merge once; no retroactive ledger correction."
+  ],
+  "humanApproval": "NOT_RUN",
+  "scientificApproval": false,
+  "publicationAction": "NONE"
+}

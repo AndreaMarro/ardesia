@@ -1,0 +1,143 @@
+{
+  "recorded_at": "2026-12-11T05:33:38.339869+01:00",
+  "status": "PRIVATE_EDITORIAL_CANDIDATE_VERIFIED_NOT_ADOPTED",
+  "page_id": "u3t12",
+  "manual_page": 115,
+  "standalone_C3_page": 17,
+  "scope": "Completes only missing native TeX/PDF composition of the existing C3 proposal. No runtime, DB, notebook, PR405 or deployment write.",
+  "source_pins": [
+    {
+      "edition": "manuale",
+      "baseline_sha256": "915ee1c6c695b2c9d0e698e3b97eebae6915c8880bffd7fea68b3daf3e88db27",
+      "candidate_sha256": "fe41fc3aadf994c509c0eb499fdb3e602e8698b0ece4240157f35751f6a6ed84",
+      "outside_u3t12_byte_identical": true,
+      "reverse_check_byte_identical": true
+    },
+    {
+      "edition": "C3",
+      "baseline_sha256": "03ae377b357a47a53ee9ff3cb1a934f4300e5ebd1a8fe2a479a06c57c4ae41c1",
+      "candidate_sha256": "85392849a16c9a5118e9b6313622f87fbf16435cd9c2d17f67967440adea2fe0",
+      "outside_u3t12_byte_identical": true,
+      "reverse_check_byte_identical": true
+    }
+  ],
+  "native_pdf_review": [
+    {
+      "edition": "manuale",
+      "pages": 233,
+      "printed_page_reviewed": 115,
+      "baseline_sha256": "daaaf53051429530eb7849e30d63f98748efb21478922c43fc60e2a0b4b063fe",
+      "candidate_sha256": "bf812b180da414b327e9f25d05a04311eabb1664cf9d6e0d31f2a2d3ea5d81bf",
+      "candidate_bytes": 841089,
+      "text_changed_pages": [
+        115
+      ],
+      "pixels_changed_pages_at_72dpi": [
+        115
+      ],
+      "links_changed_pages": [
+        115
+      ],
+      "all_old_destinations_preserved_on_u3t12": true,
+      "additional_link_destinations": [
+        "{\"kind\": 4, \"nameddest\": \"u3t11\", \"page\": 113, \"to\": [42.52, 603.78], \"zoom\": 0.0}"
+      ],
+      "outline_equal": true,
+      "text_blocks_outside_page": [],
+      "unchanged_other_pages": 232
+    },
+    {
+      "edition": "C3",
+      "pages": 33,
+      "printed_page_reviewed": 17,
+      "baseline_sha256": "584114ff91dd647e24ce4ed82ef391c1ef8f06c88b4c6ce6c010a49e8db846ef",
+      "candidate_sha256": "803bec1c68e9923ca7f05c12a866018a7a7e4334b8084528d39037fe632e5484",
+      "candidate_bytes": 219661,
+      "text_changed_pages": [
+        17
+      ],
+      "pixels_changed_pages_at_72dpi": [
+        17
+      ],
+      "links_changed_pages": [
+        17
+      ],
+      "all_old_destinations_preserved_on_u3t12": true,
+      "additional_link_destinations": [
+        "{\"kind\": 4, \"nameddest\": \"u3t11\", \"page\": 15, \"to\": [42.52, 603.78], \"zoom\": 0.0}"
+      ],
+      "outline_equal": true,
+      "text_blocks_outside_page": [],
+      "unchanged_other_pages": 32
+    }
+  ],
+  "countercalculations": {
+    "W_upper_J": 400,
+    "W_lower_J": 200,
+    "W_upper_minus_lower_J": 200,
+    "W_reverse_upper_J": -400,
+    "W_reverse_upper_minus_reverse_lower_J": -200,
+    "optional_monoatomic_ideal_delta_U_J": 150,
+    "optional_monoatomic_ideal_Q_upper_J": 550,
+    "optional_monoatomic_ideal_Q_lower_J": 350
+  },
+  "native_patch_sha256": "3678653760f482c814e643430dadccedc7f7cb3ffa5146aa13ca2111dda13320",
+  "patch_apply_verified_on_temporary_copies": true,
+  "build_passes": {
+    "manuale-candidate": [
+      0,
+      0
+    ],
+    "C3-baseline": [
+      0,
+      0
+    ],
+    "C3-candidate": [
+      0,
+      0
+    ]
+  },
+  "private_saved_pdf_equivalence": [
+    {
+      "filename": "CRIC_C3-12_pagina115_candidata_2026-12-11.pdf",
+      "saved_pages": 1,
+      "original_sha256": "65c3d624cda42c6b89a1854d823ffb6eac436bb7f171a3d2c519b4b2f49a2b94",
+      "saved_sha256": "e07073c6f73ef815ecbb4b80e3dbadc8aaa4014e84f12ee534e246d23171abc7",
+      "saved_bytes": 165335,
+      "text_different_pages": [],
+      "pixel_different_pages_72dpi": [],
+      "link_different_pages": [],
+      "outline_equal": true
+    },
+    {
+      "filename": "CRIC_manuale233p_candidato_C3-12_2026-12-11.pdf",
+      "saved_pages": 233,
+      "original_sha256": "bf812b180da414b327e9f25d05a04311eabb1664cf9d6e0d31f2a2d3ea5d81bf",
+      "saved_sha256": "a20266269e760e5cb92acf062f8bc8ee56f758d6fb5357a95363a1688bc1f9b1",
+      "saved_bytes": 1425170,
+      "text_different_pages": [],
+      "pixel_different_pages_72dpi": [],
+      "link_different_pages": [],
+      "outline_equal": true
+    }
+  ],
+  "private_sources_archive": {
+    "sha256": "cdf813930d1c90fe9398b3cd13a17bb8d0e66c77f41cd88c77d81b400aee8ea1",
+    "bytes": 721369
+  },
+  "source_405_unchanged_head": "25965bf8da689883f7a1a4ac28bbf629ae65b52a",
+  "source_412_head": "98efc05f39a503c9769d08cb6286b4ff7cfa1383",
+  "rejected_initial_layout": {
+    "reason": "234 pages and footer split despite successful TeX exit",
+    "excluded_from_delivery": true
+  },
+  "limits": [
+    "No browser/responsive/screen-reader test",
+    "No adoption in #405",
+    "No deploy or external publication",
+    "No complete-manual scientific review",
+    "No notebook import or second-reader test",
+    "The illustrated #405 cover is not combined into this native-source candidate."
+  ],
+  "public_checkpoint_content": "Receipt and hashes only. No protected page, full TeX/PDF, private notebook URL or private saved-file identifier."
+}

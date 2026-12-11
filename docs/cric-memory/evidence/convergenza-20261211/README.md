@@ -1,6 +1,18 @@
 # Ardesia–CRIC: convergenza, qualità e lavoro verificabile
 
-## Stato corrente registrato 2026-12-11T04:03:15.026952+01:00
+## Ripresa verificata — 2026-12-11T06:45:02.005085+01:00
+
+La demo pubblica del diario [#419](https://github.com/AndreaMarro/ardesia/pull/419) e le tre fonti alternative [#420](https://github.com/AndreaMarro/ardesia/pull/420) sono pubblicate e verificate. Il seguito hosting [#421](https://github.com/AndreaMarro/ardesia/pull/421) è pubblicato dalle 06:25 e integrato alle 06:29:34: la sola copertina ora ha MIME image/webp. [Controllo pubblico](release-421/public-http-8bfb7fe9d.json): sette casi PASS. Cinque smoke HTTPS nativi PASS; il successivo guard di release resta FAIL perché l’health della head 8bfb non coincide con il merge e0e6, pur con [607 file identici](release-421/release8bfb-mergee0e6-equivalence.json). Il prossimo rilascio partirà dal merge esatto.
+
+- [Diario personale #416](https://github.com/AndreaMarro/ardesia/pull/416): completamento nativo 48717483014 SUCCESS sulla f47, 952 test Python, 36 controprove Node e 219 anteprime riusate. La head finale 42c9ffa0 comprende #421 e 1.409 file nativi depositati identici; runtime H2b su 536 file, unico delta applicativo static/js/diario.js. CI e review della head finale precedono merge e pubblicazione. [Dossier esatto](https://github.com/AndreaMarro/ardesia/blob/42c9ffa0fcbf14a6c14cc8c233ee8157a9c85d87/officina-di-fisica/docs/evidence/diary-presentation-20261211/RIPRESA-EPOCH-H2B.md).
+- [Libro C3.12](resume-20261211/book-resume-receipt.json): TeX, calcoli, segni, figura e impaginazione completati; sola pagina 115 cambiata nel manuale di 233 pagine e sola pagina 17 nel capitolo C3 di 33. Tre file privati completi consegnati, nessuna adozione implicita in #405.
+- [Notebook e fonti](followup-0451/NOTA.md): quattro casi completati nella r2. Il [tentativo delle 06:18](resume-20261211/notebook-inventory-readonly/redacted-access-receipt.json) è bloccato dal contesto Browser originario mancante: zero sessioni o risposte. Il registro storico contiene sei notebook; inventario corrente, lettore e 18 risposte reali restano da verificare.
+- [Cache-write, candidata offline](native-cache-write/offline-candidate-20261211/README.md): 50 test Python e 17 gruppi JS PASS, review distinta. La [ricognizione del launcher e delle cache è conclusa](native-cache-write/offline-candidate-20261211/runtime-build-readiness.json): mancano sorgenti e dipendenze coerenti per il build isolato minimo shared → adapter-utils → codex-local. Non è installata; nessuna inferenza o rettifica contabile.
+- [Review della memoria](resume-20261211/independent-review.json) e [rettifica del checkout sparse](resume-20261211/sparse-checkout-link-correction.json): i tre riferimenti storici esistono in Git e sono conservati. La review non copre per implicazione gli aggiornamenti successivi.
+
+Il [checkpoint](checkpoint.json) identifica stati, versioni e titolari. [Raccordo State Space](resume-20261211/state-space-update-0642.json) e [presidio aggiornato](resume-20261211/automation-update-0642.json) mantengono le date delle rispettive osservazioni. Root è l’unico integratore e writer della memoria; il presidio sceglie un incremento ancora libero. Il rapporto delle 10 è già pianificato. Accettazione umana, adozione editoriale dei sei quesiti e prove tecniche restano distinti. Le sezioni sotto sono osservazioni storiche.
+
+## Snapshot precedente registrato 2026-12-11T04:03:15.026952+01:00
 
 Il [principio unificatore](../../sources/PRINCIPIO-UNIFICATORE-20261211.md) è integrato in #408; la memoria #414 è integrata con CI riuscita. La [landing pubblica](https://cric.studio/#libro) conserva il rilascio #413: prezzi confermati, sei prove, tre pagine autentiche, rimandi descritti e ingrandimento contestuale.
 
