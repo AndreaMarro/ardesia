@@ -186,7 +186,7 @@ def regenerate_science_and_closures():
         spec['verifier'] = name
         print('Fresh scientific report:', spec['id'], report['acceptedCount'], flush=True)
     closures = []
-    closed_at = datetime.now(timezone.utc).isoformat()
+    closed_at = datetime.now(timezone.utc).isoformat().replace('+00:00', 'Z')
     for row, prior_row in zip(ledger['withdrawals'], prior_ledger['withdrawals']):
         report = reports[row['batchId']]
         matching = [r for r in report['records'] if r['id'] == row['recordId']]

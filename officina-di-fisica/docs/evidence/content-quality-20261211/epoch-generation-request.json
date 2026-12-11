@@ -1,6 +1,6 @@
 {
-  "preparedAt": "2026-12-11T03:30:55.533359+01:00",
-  "preparedParent": "2c5768aee860a54d6dbadd30c9fb96c6bbdc1890",
+  "preparedAt": "2026-12-11T03:33:58.333776+01:00",
+  "preparedParent": "4fcfe54d89be75e5b5294ebbbba83fb2e0e3dba1",
   "runtimeSha256": "37f764f190399e4e1ce814528a948b1d164cad3d9f378d5850363a5c736e2aad",
   "files": {
     "officina-di-fisica/tools/corpus_engineering/bench_mechanics_fluids_activity_verifier_20261211.py": "efb8c873e8338d56903d9956880d97b99337718095f6dddca09122f3d2119d15",
@@ -14,7 +14,7 @@
     "officina-di-fisica/tools/corpus_engineering/experiments_vectors_revision_verifier_20261211.py": "d5877612552a367efaf3ef70d4c4068818d7aa85cd8b153fe75f4adf6180c08f",
     "officina-di-fisica/tools/corpus_engineering/experiments_forces_revision_verifier_20261211.py": "b2702d605cad14a145bcf2642cbad2e66ff8eb87dc87b5bfb6b7158ed7f6aef8",
     "officina-di-fisica/tools/corpus_engineering/observed_epoch_20261211.py": "7da43b5a7104f6f469dd1dd1a80763dfdc69d4e557004094b351ddc5edd6aad9",
-    "officina-di-fisica/tools/corpus_engineering/refresh_current_epoch_20261211.py": "89c10b90140f95a23a48fc128c76025750eb4a9e359a518110b22aa97fad0a3d",
+    "officina-di-fisica/tools/corpus_engineering/refresh_current_epoch_20261211.py": "155658f4705b26ccd7bed1d83ef3f46ff3ec97722d8ccbd378c6c04240d150f7",
     "officina-di-fisica/tools/corpus_engineering/run_tests.py": "83e072966efcda6a2505a09f861b0b6939f43b8079dadd2673b7cce03576d71f",
     "officina-di-fisica/tests/corpus/archived_f7_consumer.py": "26318d5288b13c1745f014fe697b50cf03a682c6d9e8d6b60b0f575b7783edc8",
     "officina-di-fisica/tests/corpus/test_current_epoch_20261211.py": "5d0a3b808237cdc27ea72bcc44a4d8bc8f601d4724b811f92f4ff5ad06575962",
@@ -48,8 +48,9 @@
     "officina-di-fisica/editorial/reviews/current/37f764f190399e4e1ce814528a948b1d164cad3d9f378d5850363a5c736e2aad/observations/layout/grouped/check-viewport.mjs.log": "4716d342fb85667531068c5ec466e344ed2244601edbff198c49e7a49646bb7d",
     "officina-di-fisica/editorial/reviews/current/37f764f190399e4e1ce814528a948b1d164cad3d9f378d5850363a5c736e2aad/observations/layout/normal/browser-normal-visibility.mjs.log": "bdb9edcfa9061307d58d72d5e36e9ce01421346fcfc11a5c7db8fbfdc14e12ad",
     "officina-di-fisica/editorial/reviews/current/37f764f190399e4e1ce814528a948b1d164cad3d9f378d5850363a5c736e2aad/observations/layout/normal/check-complete-glyphs.mjs.log": "0b945335ef7bac3234260f365ed447b765030e1494fd68a81b625aa8d2bd1b22",
-    "officina-di-fisica/docs/evidence/content-quality-20261211/deposit-completeness-correction.json": "dee553204841a5ac257bd790b13cc3ee5c7702113ec90fd7f10b35a5a9a0c045"
+    "officina-di-fisica/docs/evidence/content-quality-20261211/deposit-completeness-correction.json": "dee553204841a5ac257bd790b13cc3ee5c7702113ec90fd7f10b35a5a9a0c045",
+    "officina-di-fisica/docs/evidence/content-quality-20261211/current-epoch-date-correction.json": "4abf0b284bc123b6a6fec05862b080f481131a325432a61e7a0bc44cbccb29ee"
   },
   "scope": "Read-only Actions: generate a local candidate only. No push, merge, deployment or human approval. Historical source and current observations remain separate.",
-  "followup": "Restore fifteen byte-exact logs omitted by the original git ignore, without changing any manifest pin or scientific assertion. The previous refused report identified missing normal visibility log files. No observation protocol is rerun."
+  "followup": "All nine scientific reports passed after the exact log deposit repair. Correct only the closure UTC serialization to the existing mandatory Z suffix; unchanged schema/physics/identity checks. No browser recollection."
 }
