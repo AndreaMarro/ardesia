@@ -1,0 +1,243 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-12-11T09:25:03.945708+01:00",
+  "timezone": "Europe/Rome",
+  "reviewer": "/root/subscriber_content_audit",
+  "scope": "Revisione statica circoscritta di router, controller e selettori del consumer bbcac288; preparazione di una visita autorizzata dopo login ordinario.",
+  "commit": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+  "source_root": "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/quaderni-release-416-bbcac2884df6/officina-di-fisica",
+  "inputs": [
+    {
+      "path": "static/js/app.js",
+      "sha256": "51d466642452e53e655b6cfd7b099d16f5f79de0165a5ee96d612c8fe9f350c5"
+    },
+    {
+      "path": "static/js/account.js",
+      "sha256": "19936ed38722e45af5a61bb3bd5d42b88abad8e2910e24b670c6f2fb73842dbc"
+    },
+    {
+      "path": "static/js/studente.js",
+      "sha256": "1c4a0e5ae7ba79952400bb082676e3cd643552d94112f161cb4534c877eee808"
+    },
+    {
+      "path": "static/js/practice.js",
+      "sha256": "dc4a6189dc0b848244c7d67fb462ffda756253fdd7a8767057d27ab1b8d6f3ad"
+    },
+    {
+      "path": "static/js/ui.js",
+      "sha256": "77e5f000f5e1a1fe028fff32dad97be29ad72b46d753787a19ad36164cb98f27"
+    },
+    {
+      "path": "static/js/lettura.js",
+      "sha256": "8d46cfee6c59121932262b35bfe33f1867ae5f7f7a7d4f2c6f3f83fa8f934c07"
+    },
+    {
+      "path": "static/js/preferenze-lettura.js",
+      "sha256": "638628dfcb481058b81011a0e917119d2af7466d9f9798198cd7c305e97b99df"
+    },
+    {
+      "path": "static/js/recupero/bozza.js",
+      "sha256": "c9f99a8a23029db6bbecc1580a8a2a021bba13b4699dcb3881fb406eda279061"
+    },
+    {
+      "path": "server/web.py",
+      "sha256": "5112d9b2f82590fb0f1112d6a1383d06a1e7a54ea7dad5bf1305033fa2e01e16"
+    },
+    {
+      "path": "server/printing.py",
+      "sha256": "39a13eab4b5c692b2d96ac0bf75e783704129138f5bf05dc7fe3978ed3606605"
+    },
+    {
+      "path": "server/application/study.py",
+      "sha256": "a3f5cd40dc5bb959f5138c32edcdcf09de290e7a43e5230815ae48a24466dc23"
+    },
+    {
+      "path": "server/store.py",
+      "sha256": "6b276d1f395eec9bae893727b9a96da244f531fd6fcd9a4d1ef73973fb1d9b47"
+    },
+    {
+      "path": "server/domain/catalog.py",
+      "sha256": "a469d450ebeb90b184a1962d0ff5cc526df41e1d2b3ec9e351b2134ad93f6bbb"
+    }
+  ],
+  "actions_performed": [
+    "Sola lettura di file sorgente e calcolo SHA-256; nessun account o token usato; nessuna chiamata prodotto HTTP/DB; nessun test o modifica del prodotto."
+  ],
+  "conclusion": {
+    "safe_ui_solution_route": "La scheda Fascicoli PDF consente di consultare le sei soluzioni pubblicate, nei cinque eserciziari C1–C5 e nelle Simulazioni C6, senza creare run, tentativi, letture registrate o esposizioni. Occorre l'accesso già abilitato a ciascun corso; C6 include i fascicoli C1–C5.",
+    "version_number_limitation": "Il PDF espone ID e titolo della soluzione ma non stampa il numero di versione del singolo quesito. Non esiste nella UI studente verificata una vista delle sei soluzioni con il loro numero v che sia al contempo priva di scritture di studio.",
+    "question_ui_limitation": "Per un corso posseduto, #materiale/<ID>/<corso> recupera l'outline ma rende solo Prova a rispondere e Inizia il quesito; testo, soluzione e v non vengono mostrati in questa schermata. Inizia il quesito crea una run.",
+    "c6_catalog_limitation": "C6-Q053 è un quesito di simulazione (exam), escluso dal normale elenco Esercizi e dalla raccolta Errori e recupero; il suo fascicolo pertinente è Simulazioni."
+  },
+  "short_visit": [
+    {
+      "step": 1,
+      "action": "Login ordinario, eseguito dall'utente, con account già abilitato.",
+      "effect": "Crea/aggiorna la sessione di autenticazione; il client pulisce bozze di sessioni diverse dal sessionStorage e segnala il cambio accesso in localStorage. Non è una scrittura di letture/run/tentativi.",
+      "source": [
+        "static/js/account.js:26–43",
+        "server/web.py:205–213",
+        "static/js/ui.js:79–85",
+        "static/js/recupero/bozza.js:27–45"
+      ],
+      "note": "Il ritorno del form dipende da next. Preferire #accedi/entra/microcorsi, o #accedi/entra/oggi già esposto; non predisporre un ritorno #prova/<run>."
+    },
+    {
+      "step": 2,
+      "action": "Oggi → Scegli un altro argomento (#microcorsi) → Apri i materiali (#corso/Cn).",
+      "effect": "GET /api/state, /api/studio, diari e /api/course; nessuna scrittura di storico.",
+      "source": [
+        "static/js/studente.js:62–85",
+        "static/js/studente.js:88–103"
+      ]
+    },
+    {
+      "step": 3,
+      "action": "Aprire la scheda Fascicoli PDF (#corso/Cn/pdf). In C1 la navigazione è dentro Indice del microcorso e accesso. Con C6 basta #corso/C6/pdf per tutti i fascicoli inclusi.",
+      "effect": "GET /api/course/Cn; nessuna registrazione di lettura.",
+      "source": [
+        "static/js/app.js:186–222",
+        "static/js/app.js:235–244"
+      ]
+    },
+    {
+      "step": 4,
+      "action": "Usare i link ↓ Esercizi con soluzioni (C1–C5) e ↓ Simulazioni (C6), quindi cercare nel PDF l'ID del quesito e la sua sezione Soluzioni.",
+      "effect": "GET /download/<corso>/<fascicolo>, con verifica entitlement. Può materializzare una cache PDF nel filesystem del servizio; non modifica lo storico nel DB.",
+      "source": [
+        "server/web.py:796–812",
+        "server/printing.py:42–53",
+        "server/printing.py:106–124",
+        "server/printing.py:471–524"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "C1-Q009",
+      "title": "Velocità annotata in reparto",
+      "visible_label": "↓ Esercizi con soluzioni",
+      "href": "/download/C1/esercizi"
+    },
+    {
+      "id": "C2-Q051",
+      "title": "Una stenosi idealizzata",
+      "visible_label": "↓ Esercizi con soluzioni",
+      "href": "/download/C2/esercizi"
+    },
+    {
+      "id": "C3-Q051",
+      "title": "Espansione con apporto limitato",
+      "visible_label": "↓ Esercizi con soluzioni",
+      "href": "/download/C3/esercizi"
+    },
+    {
+      "id": "C4-Q051",
+      "title": "Un parallelo dentro una serie",
+      "visible_label": "↓ Esercizi con soluzioni",
+      "href": "/download/C4/esercizi"
+    },
+    {
+      "id": "C5-Q051",
+      "title": "Il mezzo mancante",
+      "visible_label": "↓ Esercizi con soluzioni",
+      "href": "/download/C5/esercizi"
+    },
+    {
+      "id": "C6-Q053",
+      "title": "Una focale da due distanze uguali",
+      "visible_label": "↓ Simulazioni",
+      "href": "/download/C6/simulazioni"
+    }
+  ],
+  "avoid_for_read_only": [
+    {
+      "action": "Inizia il quesito; Prova un problema; avvio Allenamento/Diagnosi/Simulazione; Prova un caso diverso",
+      "effect": "L'avvio esplicito chiama POST /api/runs e crea una run; l'apertura della sola pagina Allenati non equivale di per sé a un avvio.",
+      "source": [
+        "static/js/app.js:262–268",
+        "static/js/app.js:313–318",
+        "static/js/ui.js:197–201"
+      ]
+    },
+    {
+      "action": "Apri la scheda di recupero",
+      "effect": "POST /api/recupero registra l'esposizione all'ID e alla versione; un futuro tentativo sullo stesso quesito/versione può contare come assistito. La sola apertura del tab e la scelta dei select non inviano il POST.",
+      "source": [
+        "static/js/practice.js:33–67",
+        "server/web.py:607–635",
+        "server/application/study.py:211–213"
+      ]
+    },
+    {
+      "action": "Continua l'attività; Rivedi/Riprendi una run esistente (#prova/<run>)",
+      "effect": "Il GET /api/run/<run> può finalizzare una prova scaduta, salvare la run e registrare esposizioni/tentativi relativi a risposte già presenti. Un GET di run non è universalmente privo di scritture.",
+      "source": [
+        "static/js/studente.js:69–72",
+        "static/js/studente.js:133–134",
+        "server/web.py:294–303",
+        "server/application/study.py:287–296"
+      ]
+    },
+    {
+      "action": "Segna come letta / Segna la nuova versione come letta",
+      "effect": "POST /api/read modifica reads. Aprire una lezione/esempio esegue soltanto la query del readVersion e non marca automaticamente la lettura.",
+      "source": [
+        "static/js/app.js:303–319",
+        "server/web.py:685–704"
+      ]
+    },
+    {
+      "action": "Cambiare preferenze di lettura o attivare Un passaggio alla volta",
+      "effect": "Il cambio esplicito delle preferenze può eseguire POST /api/v1/me/reading-preferences. L'installazione del lettore applica preferenze già lette e non salva automaticamente.",
+      "source": [
+        "static/js/lettura.js:90–104",
+        "static/js/preferenze-lettura.js:85–118",
+        "static/js/preferenze-lettura.js:140–155"
+      ]
+    }
+  ],
+  "optional_read_only_metadata": {
+    "description": "Endpoint esistente utilizzabile dopo autenticazione per verificare il numero v; non è un link esposto nella UI e non contiene le soluzioni.",
+    "method": "GET",
+    "paths": [
+      "/api/item/C1-Q009",
+      "/api/item/C2-Q051",
+      "/api/item/C3-Q051",
+      "/api/item/C4-Q051",
+      "/api/item/C5-Q051",
+      "/api/item/C6-Q053"
+    ],
+    "returns": [
+      "id",
+      "version",
+      "prompt",
+      "figures",
+      "type",
+      "options",
+      "unit",
+      "tolerance",
+      "kind",
+      "title",
+      "course"
+    ],
+    "source": [
+      "server/web.py:636–664",
+      "server/application/study.py:15–26"
+    ],
+    "effect": "Richiede can_read, legge la versione live e non registra esposizione, lettura, run o tentativo.",
+    "executed": false
+  },
+  "evidence_boundary": {
+    "current_auth_browser_test": "NOT_RUN",
+    "current_network_or_database_test": "NOT_RUN",
+    "prior_current_archive_receipt": "../subscriber/current-content-receipt.json",
+    "prior_observed_at": "2026-12-11T08:49:07.883091+01:00",
+    "prior_observation": "I sei target erano live v1 e i PDF durevoli coerenti con quella pubblicazione. Questo audit statico non sostituisce una nuova osservazione autenticata né dimostra che un iscritto abbia aperto ora i file.",
+    "pdf_binding": "Il fingerprint include ID, versione e digest del payload. locate accetta il PDF corrispondente; se manca, il download restituisce 409 e non rigenera l'edizione sul percorso studente.",
+    "source": [
+      "server/printing.py:56–124",
+      "server/web.py:796–812"
+    ]
+  }
+}

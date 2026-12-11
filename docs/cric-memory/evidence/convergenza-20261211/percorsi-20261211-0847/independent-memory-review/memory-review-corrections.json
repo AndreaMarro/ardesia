@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-12-11T09:12:33.000+01:00",
+  "owner": "root/subscriber_content_audit",
+  "status": "ALL_FOUR_FINDINGS_CLOSED",
+  "scope": "Targeted closure of M1–M4 only; no deployment observation, new feature review or suite replay.",
+  "prior_review": {
+    "file": "memory-review-initial.json",
+    "sha256": "d542e78adbabeef864111fc9f17ec39c5eb94504f27c2184c867a182cbf3ad38"
+  },
+  "inputs": [
+    {
+      "path": "docs/cric-memory/README.md",
+      "bytes": 15616,
+      "sha256": "97b4a0ce4c1429e3ffd94a34d8d8754cd358adb3105bbdd5d810b4f4981c66be"
+    },
+    {
+      "path": "docs/cric-memory/STATUS.md",
+      "bytes": 39070,
+      "sha256": "19de1f117404fbdc8f67350689ef0c4de9eaea4913c6a31a200c845af4e9bebd"
+    },
+    {
+      "path": "docs/ops/NEXT-SESSION-PROMPT.md",
+      "bytes": 54554,
+      "sha256": "2deb679d6feebbab7d54640156f2d7acae716e15de73d3dc1153e7f33b147397"
+    },
+    {
+      "path": "docs/ops/ARDESIA-RUNLOG.md",
+      "bytes": 373908,
+      "sha256": "08419c70672ac8b21d4c5affee26f368343c929d32acb1d3f50b7abfb1e5e254"
+    },
+    {
+      "path": "docs/cric-memory/records/95-convergenza-20261211.json",
+      "bytes": 40983,
+      "sha256": "6ba873c43a368466749b334c1a4705eb131bfcfcec5f73ea15a35f26163c31d2"
+    },
+    {
+      "path": "docs/cric-memory/records/98-notebook-sources-20261211.json",
+      "bytes": 9940,
+      "sha256": "3644f8e5fd4e6be7c8ee361f841023747f31f28bf629ece7c13084623f9ae88a"
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/checkpoint.json",
+      "bytes": 61404,
+      "sha256": "8d4128b6ad6a23e76c5433d24eefb70cd9c879e65bac798065d62f7a1b10eac8"
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/percorsi-20261211-0847/README.md",
+      "bytes": 8737,
+      "sha256": "100d6f30f1561c5888cf97e7e20d5d8c5b663b90c62b8b4c3f97c3e2a20f95c8"
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/percorsi-20261211-0847/outcome.json",
+      "bytes": 5680,
+      "sha256": "2030641aef300161f3290256b942879717d14dda3c3394a3cb2bc70c765e964a"
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/percorsi-20261211-0847/outcome-initial-0904.json",
+      "bytes": 4716,
+      "sha256": "e1ca3d0dbc08e9bab302b65ed50ab4a19f229cdebfd0c179402d74eb0980ac13"
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/percorsi-20261211-0847/pr424-readonly-current.json",
+      "bytes": 10060,
+      "sha256": "e817f816e86aaa58f4eac54c801b53eb7cb23a5868b5b53b9a552e2994d70240"
+    }
+  ],
+  "findings": [
+    {
+      "id": "M1",
+      "status": "CLOSED",
+      "evidence": "README and STATUS now say the second-reader test and 18-question batch remain to be run. NEXT uses reale delle 08:49; RUNLOG uses recupero C2 and a grammatical two-sentence #424 description; record98 uses dell’estensione. The requested literal corrections are present."
+    },
+    {
+      "id": "M2",
+      "status": "CLOSED",
+      "evidence_base": "docs/cric-memory/evidence/convergenza-20261211",
+      "references_verified": 6,
+      "all_exist": true,
+      "shared_objects_identical": true,
+      "evidence": "outcome.json declares the repository-relative evidence_base. All six current receipt/review/binding paths resolve from it. Outcome, checkpoint.current_three_checks and record95.scope.current_three_checks remain equal."
+    },
+    {
+      "id": "M3",
+      "status": "CLOSED",
+      "pr": "https://github.com/AndreaMarro/ardesia/pull/425",
+      "reviewed_head": "35356d8c3074e18f081c13b43b0a3d35a2469d83",
+      "public_manifest_sha256": "f2e0ff80f6589b897e8183fb9a7e67f2420df37a6b865ef960953ff7dff82e6d",
+      "controller_sha256": "d9375b6c1c8a7297b3af3f419cdb4857716cfcf58a637264b5721b0ff28005bc",
+      "review_sha256": "5bc2d517c64057570b1a81725080d2a38de6b3e65e5268112fe0c1a9fbf05f46",
+      "evidence": "Both the structured mobile record and dated README provenance note identify PR and exact reviewed head. State remains CANDIDATE_REVIEWED_NOT_PUBLISHED; no future release is inferred."
+    },
+    {
+      "id": "M4",
+      "status": "CLOSED",
+      "acquisition_started_at": "2026-12-11T09:11:00.091811+01:00",
+      "acquisition_completed_at": "2026-12-11T09:11:00.865735+01:00",
+      "receipt": "pr424-readonly-current.json",
+      "receipt_sha256": "e817f816e86aaa58f4eac54c801b53eb7cb23a5868b5b53b9a552e2994d70240",
+      "evidence": "New read-only GitHub acquisition has an explicit interval and raw provider payload. Summary uses its completed_at as observed_at. Previous 09:04 timestamp is explicitly labeled synthesis; initial outcome is preserved unchanged.",
+      "head": "1f01837dbbc94c64321bec93fa5c347ac1b66441",
+      "open_draft": true,
+      "failed_checks": [
+        "evidence",
+        "collaudo"
+      ]
+    }
+  ],
+  "historical_preservation": {
+    "initial_outcome_file": "outcome-initial-0904.json",
+    "bytes": 4716,
+    "sha256": "e1ca3d0dbc08e9bab302b65ed50ab4a19f229cdebfd0c179402d74eb0980ac13",
+    "matches_reviewed_initial_bytes": true
+  },
+  "dates": {
+    "future_acquisition_claims_found": false,
+    "revised_at": "2026-12-11T09:11:00.867240+01:00",
+    "top_level_time_explicitly_synthesis": true
+  },
+  "remaining_findings": [],
+  "not_performed": [
+    "No memory/product modifications",
+    "No Page or Git mutation",
+    "No test suite rerun",
+    "No new C2 or Notebook interaction",
+    "No deployment verification or acceptance"
+  ],
+  "reviewer_conclusion": "The four requested documentation corrections are verified on the pinned bytes. This closes the memory review scope and does not attest later merge or publication."
+}

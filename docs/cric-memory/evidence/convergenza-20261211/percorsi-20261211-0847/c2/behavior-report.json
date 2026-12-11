@@ -1,0 +1,141 @@
+{
+  "observedAt": "2026-12-11T07:50:59.411Z",
+  "sourceCommit": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+  "syntheticFixture": true,
+  "productionWrites": false,
+  "profiles": [
+    {
+      "engine": "chromium",
+      "browserVersion": "148.0.7778.96",
+      "width": 320,
+      "height": 740,
+      "steps": [
+        "Risposta errata salvata; recupero lasciato senza seguire il consiglio; ricarica conserva risposta, aiuti, versione, timestamp e run.",
+        "Il retest Q041 richiede volume accumulato, non altra portata di ramo; risposta 3 L registrata separatamente, tentativo originale identico."
+      ],
+      "screenshots": [
+        "chromium-320-wrong-answer.png",
+        "chromium-320-recommendation-5min.png",
+        "chromium-320-different-reasoning.png"
+      ],
+      "original": {
+        "id": "C2-Q044",
+        "version": 1,
+        "response": 18,
+        "correct": false,
+        "prompt": "Da un raccordo escono due rami. In ingresso transitano 36 mL/s, nel primo ramo si misurano 840 mL/min. Quanto scorre in mL/s nel secondo ramo, in stato stazionario?",
+        "run": "DshXdyT7rNH00Ldp7Gor"
+      },
+      "helpChoices": [
+        "Le unità di misura",
+        "La ripartizione fra i rami",
+        "Non so ancora"
+      ],
+      "defaultRecommendation": {
+        "reason": "Per la sessione breve, ricostruisci il passaggio indicato e scegli quando provare il nuovo caso.",
+        "step": "explanation"
+      },
+      "defaultCardText": "11/12/26, 08:51\nUn ramo laterale non misurato\n\nC2-Q044 · edizione 1\n\nPassaggio da verificare · Dimensioni e unità\n\nNon sottrarre portate espresse per minuto e per secondo.\n\nÈ un’indicazione associata al quesito, non una causa accertata del tuo errore.\n\nQuale passaggio vuoi controllare?\n\nIl numero da solo non rivela il procedimento. Scegli ciò che riconosci nel tuo tentativo.\n\nLe unità di misura\nLa ripartizione fra i rami\nNon so ancora\n\nPer la sessione breve, ricostruisci il passaggio indicato e scegli quando provare il nuovo caso.\n\nRileggi la spiegazione\nRivedi la tua risposta\nPassaggi del recupero\nTentativi e aiuti\n\nRiprova dal 12 dicembre 2026",
+      "explicitSkipControl": 0,
+      "skip": {
+        "action": "Torna al quaderno senza scegliere un aiuto o aprire il retest; poi ricarica",
+        "originalUnchanged": true,
+        "beforeSha256": "4e7f17e223c4d79d00984fe5b1c4173bd6b83de15b64c98b18c21c196df45b54",
+        "afterSha256": "4e7f17e223c4d79d00984fe5b1c4173bd6b83de15b64c98b18c21c196df45b54",
+        "attemptCount": 1
+      },
+      "retryRecommendation": "Hai scelto 15 minuti. Applica lo stesso principio a un problema diverso. Il livello è lo stesso del primo quesito (2 su 3).",
+      "next": {
+        "id": "C2-Q041",
+        "version": 1,
+        "prompt": "In una vasca entrano 9 L/min e ne escono 5 L/min. Quanto volume si accumula in 45 s a portate costanti?",
+        "run": "Ne-1s4M0qsJ1ta2T2xny",
+        "reasoning": "Dal bilancio stazionario di un raccordo, Q₂ = Q_ingresso − Q₁, al bilancio con accumulo: ΔV = (Q_in − Q_out) Δt. Cambiano incognita, ruolo del tempo e ipotesi di assenza/presenza di accumulo."
+      },
+      "retestPause": {
+        "originalUnchanged": true,
+        "newUnansweredRunUnchanged": true
+      },
+      "finalEvidence": {
+        "errorStillPresent": true,
+        "originalResponse": "18",
+        "transferAt": 1796975465,
+        "delayedAt": null,
+        "claim": "Una risposta corretta successiva su famiglia diversa senza aiuti registrati; non prova generale di autonomia o trasferimento."
+      },
+      "noHorizontalOverflow": true,
+      "pageErrors": [],
+      "externalRequests": [],
+      "status": "PASS"
+    },
+    {
+      "engine": "webkit",
+      "browserVersion": "26.4",
+      "width": 390,
+      "height": 844,
+      "steps": [
+        "Risposta errata salvata; recupero lasciato senza seguire il consiglio; ricarica conserva risposta, aiuti, versione, timestamp e run.",
+        "Il retest Q041 richiede volume accumulato, non altra portata di ramo; risposta 3 L registrata separatamente, tentativo originale identico."
+      ],
+      "screenshots": [
+        "webkit-390-wrong-answer.png",
+        "webkit-390-recommendation-5min.png",
+        "webkit-390-different-reasoning.png"
+      ],
+      "original": {
+        "id": "C2-Q044",
+        "version": 1,
+        "response": 18,
+        "correct": false,
+        "prompt": "Da un raccordo escono due rami. In ingresso transitano 36 mL/s, nel primo ramo si misurano 840 mL/min. Quanto scorre in mL/s nel secondo ramo, in stato stazionario?",
+        "run": "xMXgHb40dGo4dItHmghm"
+      },
+      "helpChoices": [
+        "Le unità di misura",
+        "La ripartizione fra i rami",
+        "Non so ancora"
+      ],
+      "defaultRecommendation": {
+        "reason": "Per la sessione breve, ricostruisci il passaggio indicato e scegli quando provare il nuovo caso.",
+        "step": "explanation"
+      },
+      "defaultCardText": "11/12/26, 08:51\nUn ramo laterale non misurato\n\nC2-Q044 · edizione 1\n\nPassaggio da verificare · Dimensioni e unità\n\nNon sottrarre portate espresse per minuto e per secondo.\n\nÈ un’indicazione associata al quesito, non una causa accertata del tuo errore.\n\nQuale passaggio vuoi controllare?\n\nIl numero da solo non rivela il procedimento. Scegli ciò che riconosci nel tuo tentativo.\n\nLe unità di misura\nLa ripartizione fra i rami\nNon so ancora\n\nPer la sessione breve, ricostruisci il passaggio indicato e scegli quando provare il nuovo caso.\n\nRileggi la spiegazione\nRivedi la tua risposta\nPassaggi del recupero\nTentativi e aiuti\n\nRiprova dal 12 dicembre 2026",
+      "explicitSkipControl": 0,
+      "skip": {
+        "action": "Torna al quaderno senza scegliere un aiuto o aprire il retest; poi ricarica",
+        "originalUnchanged": true,
+        "beforeSha256": "53c09304d3636b770d3a4d1a09b1dcf31a3709dab90df53d23b94488b3fcea43",
+        "afterSha256": "53c09304d3636b770d3a4d1a09b1dcf31a3709dab90df53d23b94488b3fcea43",
+        "attemptCount": 1
+      },
+      "retryRecommendation": "Hai scelto 15 minuti. Applica lo stesso principio a un problema diverso. Il livello è lo stesso del primo quesito (2 su 3).",
+      "next": {
+        "id": "C2-Q041",
+        "version": 1,
+        "prompt": "In una vasca entrano 9 L/min e ne escono 5 L/min. Quanto volume si accumula in 45 s a portate costanti?",
+        "run": "MBZFkyhjKyMsqmWTGg3O",
+        "reasoning": "Dal bilancio stazionario di un raccordo, Q₂ = Q_ingresso − Q₁, al bilancio con accumulo: ΔV = (Q_in − Q_out) Δt. Cambiano incognita, ruolo del tempo e ipotesi di assenza/presenza di accumulo."
+      },
+      "retestPause": {
+        "originalUnchanged": true,
+        "newUnansweredRunUnchanged": true
+      },
+      "finalEvidence": {
+        "errorStillPresent": true,
+        "originalResponse": "18",
+        "transferAt": 1796975470,
+        "delayedAt": null,
+        "claim": "Una risposta corretta successiva su famiglia diversa senza aiuti registrati; non prova generale di autonomia o trasferimento."
+      },
+      "noHorizontalOverflow": true,
+      "pageErrors": [],
+      "externalRequests": [],
+      "status": "PASS"
+    }
+  ],
+  "limits": [
+    "Browser isolato su localhost; non un accesso di abbonato reale.",
+    "Contenuto dal backup storico delle 04:50, non una lettura live attuale."
+  ],
+  "finishedAt": "2026-12-11T07:51:10.318Z"
+}

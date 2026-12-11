@@ -1,0 +1,411 @@
+{
+  "schema": "cric.landing-public-byte-audit/v1",
+  "startedAt": "2026-12-11T09:18:42.489229+01:00",
+  "sourceMerge": "b8dd41d8d1c19555565e5803d464a38cc6ccb47f",
+  "expectedDeployment": "dpl_3jNrSjzLC7qw7UxoXkxJrztxaYTR",
+  "url": "https://cric.studio",
+  "manifestSHA256": "f2e0ff80f6589b897e8183fb9a7e67f2420df37a6b865ef960953ff7dff82e6d",
+  "anonymous": true,
+  "methods": [
+    "GET"
+  ],
+  "serviceWrites": false,
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "contentEncoding": null,
+      "bytesRead": 26878,
+      "sha256": "4e4824b4348eb7745d7919c3e2c866bd8ff4d067cf6ec4fe5a1d335cb81ea3d1",
+      "expectedSHA256": "4e4824b4348eb7745d7919c3e2c866bd8ff4d067cf6ec4fe5a1d335cb81ea3d1",
+      "kind": "published_file",
+      "pass": true
+    },
+    {
+      "path": "/estratto-fluidi.pdf",
+      "status": 200,
+      "contentType": "application/pdf",
+      "contentEncoding": null,
+      "bytesRead": 130180,
+      "sha256": "b14b5c8d264206a90342dc997aefc40776f870532ea057e3928e0efc260a28a9",
+      "expectedSHA256": "b14b5c8d264206a90342dc997aefc40776f870532ea057e3928e0efc260a28a9",
+      "kind": "published_file",
+      "pass": true
+    },
+    {
+      "path": "/materiali/index.html",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "contentEncoding": null,
+      "bytesRead": 5896,
+      "sha256": "303da2161beb264f014a03ddbf46ce91f2432e8ef9ffbf49ee7efb8b8545f6ca",
+      "expectedSHA256": "303da2161beb264f014a03ddbf46ce91f2432e8ef9ffbf49ee7efb8b8545f6ca",
+      "kind": "published_file",
+      "pass": true
+    },
+    {
+      "path": "/diario/index.html",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "contentEncoding": null,
+      "bytesRead": 7428,
+      "sha256": "534a9ccc5239847bd2372d1d2d166f285f855d975b7d379a3aa105969389c450",
+      "expectedSHA256": "534a9ccc5239847bd2372d1d2d166f285f855d975b7d379a3aa105969389c450",
+      "kind": "published_file",
+      "pass": true
+    },
+    {
+      "path": "/assets/offerta.css",
+      "status": 200,
+      "contentType": "text/css; charset=utf-8",
+      "contentEncoding": null,
+      "bytesRead": 10544,
+      "sha256": "be0cc7f7212f8551c420891255db48720c42ecb5e96207ad766e284bffa1f5b0",
+      "expectedSHA256": "be0cc7f7212f8551c420891255db48720c42ecb5e96207ad766e284bffa1f5b0",
+      "kind": "published_file",
+      "pass": true
+    },
+    {
+      "path": "/assets/baskervville-OFL.txt",
+      "status": 200,
+      "contentType": "text/plain; charset=utf-8",
+      "contentEncoding": null,
+      "bytesRead": 4400,
+      "sha256": "1eb924b634a41586eb2ea9776cde83c30822647086762ef534756bfea7b91126",
+      "expectedSHA256": "1eb924b634a41586eb2ea9776cde83c30822647086762ef534756bfea7b91126",
+      "kind": "published_file",
+      "pass": true
+    },
+    {
+      "path": "/assets/segno.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "contentEncoding": null,
+      "bytesRead": 817,
+      "sha256": "5cda75bb72e616b30793ff9c901be37f79ed515f1ee8db0f2423630bf817cdd2",
+      "expectedSHA256": "5cda75bb72e616b30793ff9c901be37f79ed515f1ee8db0f2423630bf817cdd2",
+      "kind": "published_file",
+      "pass": true
+    },
+    {
+      "path": "/assets/estratto-2.png",
+      "status": 200,
+      "contentType": "image/png",
+      "contentEncoding": null,
+      "bytesRead": 140699,
+      "sha256": "42c2aec4b4566111019272cefc886d1d06c64bc5d7437f5b0538ee1fbe0ad0a7",
+      "expectedSHA256": "42c2aec4b4566111019272cefc886d1d06c64bc5d7437f5b0538ee1fbe0ad0a7",
+      "kind": "published_file",
+      "pass": true
+    },
+    {
+      "path": "/assets/estratto-3.png",
+      "status": 200,
+      "contentType": "image/png",
+      "contentEncoding": null,
+      "bytesRead": 164890,
+      "sha256": "26ccafb9df953ffb93b16604b9ec358ce9014942a659b4c650d72d99c8705f3e",
+      "expectedSHA256": "26ccafb9df953ffb93b16604b9ec358ce9014942a659b4c650d72d99c8705f3e",
+      "kind": "published_file",
+      "pass": true
+    },
+    {
+      "path": "/assets/estratto-1.png",
+      "status": 200,
+      "contentType": "image/png",
+      "contentEncoding": null,
+      "bytesRead": 162541,
+      "sha256": "a621c8f33db752730e0b19218b32914afe98e339c08f22ab248f109ccc374cb6",
+      "expectedSHA256": "a621c8f33db752730e0b19218b32914afe98e339c08f22ab248f109ccc374cb6",
+      "kind": "published_file",
+      "pass": true
+    },
+    {
+      "path": "/assets/estratto-pagina-73.webp",
+      "status": 200,
+      "contentType": "image/webp",
+      "contentEncoding": null,
+      "bytesRead": 57276,
+      "sha256": "be40fddbe505946018b7f217fefee96f5e4f2d6b41e5dd8a0d0118e8fc292d2f",
+      "expectedSHA256": "be40fddbe505946018b7f217fefee96f5e4f2d6b41e5dd8a0d0118e8fc292d2f",
+      "kind": "published_file",
+      "pass": true
+    },
+    {
+      "path": "/assets/worksans-OFL.txt",
+      "status": 200,
+      "contentType": "text/plain; charset=utf-8",
+      "contentEncoding": null,
+      "bytesRead": 4395,
+      "sha256": "2786ce9d9f2272d1382d3ccb7a6e5887ac87dba5c8dd09266ba1ceb7be16d711",
+      "expectedSHA256": "2786ce9d9f2272d1382d3ccb7a6e5887ac87dba5c8dd09266ba1ceb7be16d711",
+      "kind": "published_file",
+      "pass": true
+    },
+    {
+      "path": "/assets/offerta.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=utf-8",
+      "contentEncoding": null,
+      "bytesRead": 1449,
+      "sha256": "440ca6637f47bb08ab9c1e15c0390b7b22720869452a40fb9d4ca505fb363579",
+      "expectedSHA256": "440ca6637f47bb08ab9c1e15c0390b7b22720869452a40fb9d4ca505fb363579",
+      "kind": "published_file",
+      "pass": true
+    },
+    {
+      "path": "/assets/andrea-marro.webp",
+      "status": 200,
+      "contentType": "image/webp",
+      "contentEncoding": null,
+      "bytesRead": 60518,
+      "sha256": "509e194a7df12af2c542324d3d21f46167bd12fc152aa887645e5bcc3948fb48",
+      "expectedSHA256": "509e194a7df12af2c542324d3d21f46167bd12fc152aa887645e5bcc3948fb48",
+      "kind": "published_file",
+      "pass": true
+    },
+    {
+      "path": "/assets/baskervville1.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "contentEncoding": null,
+      "bytesRead": 31472,
+      "sha256": "b5575f64623c031fb1cda07069f6c2b8a2a1b0fceec115af5b518bd0b5e6cc93",
+      "expectedSHA256": "b5575f64623c031fb1cda07069f6c2b8a2a1b0fceec115af5b518bd0b5e6cc93",
+      "kind": "published_file",
+      "pass": true
+    },
+    {
+      "path": "/assets/copertina.webp",
+      "status": 200,
+      "contentType": "image/webp",
+      "contentEncoding": null,
+      "bytesRead": 69912,
+      "sha256": "e8d4ae18e47a22903d85ce82c71a49369080754917c65b97b70436b5b04eb7ed",
+      "expectedSHA256": "e8d4ae18e47a22903d85ce82c71a49369080754917c65b97b70436b5b04eb7ed",
+      "kind": "published_file",
+      "pass": true
+    },
+    {
+      "path": "/assets/anteprima.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=utf-8",
+      "contentEncoding": null,
+      "bytesRead": 4466,
+      "sha256": "d9375b6c1c8a7297b3af3f419cdb4857716cfcf58a637264b5721b0ff28005bc",
+      "expectedSHA256": "d9375b6c1c8a7297b3af3f419cdb4857716cfcf58a637264b5721b0ff28005bc",
+      "kind": "published_file",
+      "pass": true
+    },
+    {
+      "path": "/assets/edizione.css",
+      "status": 200,
+      "contentType": "text/css; charset=utf-8",
+      "contentEncoding": null,
+      "bytesRead": 16881,
+      "sha256": "825c2d3b5849812ae0683a97bca192ff822aa2308b7eda2100d20afa55d03e44",
+      "expectedSHA256": "825c2d3b5849812ae0683a97bca192ff822aa2308b7eda2100d20afa55d03e44",
+      "kind": "published_file",
+      "pass": true
+    },
+    {
+      "path": "/assets/worksans2.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "contentEncoding": null,
+      "bytesRead": 50524,
+      "sha256": "72cd8f67849cc714f3364eeeb378df9a49f4aff00e6a3640fad36c9c93a9b197",
+      "expectedSHA256": "72cd8f67849cc714f3364eeeb378df9a49f4aff00e6a3640fad36c9c93a9b197",
+      "kind": "published_file",
+      "pass": true
+    },
+    {
+      "path": "/media/diario-desktop.webp",
+      "status": 200,
+      "contentType": "image/webp",
+      "contentEncoding": null,
+      "bytesRead": 27190,
+      "sha256": "6d0e5519b276f5b1d165bb88c987063b67049bd1ca6e8d425be4ab4e01c3d448",
+      "expectedSHA256": "6d0e5519b276f5b1d165bb88c987063b67049bd1ca6e8d425be4ab4e01c3d448",
+      "kind": "published_file",
+      "pass": true
+    },
+    {
+      "path": "/media/diario-mobile.webp",
+      "status": 200,
+      "contentType": "image/webp",
+      "contentEncoding": null,
+      "bytesRead": 24264,
+      "sha256": "a69e92e56ae5109ca01ea6d961e9527840adb310dd81408b7c949cf3a15a091b",
+      "expectedSHA256": "a69e92e56ae5109ca01ea6d961e9527840adb310dd81408b7c949cf3a15a091b",
+      "kind": "published_file",
+      "pass": true
+    },
+    {
+      "path": "/prove/c1/index.html",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "contentEncoding": null,
+      "bytesRead": 5045,
+      "sha256": "8d14d4f877abc699665e40182ae575b5e120b77f76fbed0e8440f5bb77e700a0",
+      "expectedSHA256": "8d14d4f877abc699665e40182ae575b5e120b77f76fbed0e8440f5bb77e700a0",
+      "kind": "published_file",
+      "pass": true
+    },
+    {
+      "path": "/prove/c6/index.html",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "contentEncoding": null,
+      "bytesRead": 5043,
+      "sha256": "7e580b4bcb4a14086df6da11953ec47e0417484084201c8e5c61caea93f04d47",
+      "expectedSHA256": "7e580b4bcb4a14086df6da11953ec47e0417484084201c8e5c61caea93f04d47",
+      "kind": "published_file",
+      "pass": true
+    },
+    {
+      "path": "/prove/c3/index.html",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "contentEncoding": null,
+      "bytesRead": 5292,
+      "sha256": "f9d7f4b9a697f329b8b870b26a2ce3337b124cf42b26344c18f9c63a4bd38dad",
+      "expectedSHA256": "f9d7f4b9a697f329b8b870b26a2ce3337b124cf42b26344c18f9c63a4bd38dad",
+      "kind": "published_file",
+      "pass": true
+    },
+    {
+      "path": "/prove/c4/index.html",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "contentEncoding": null,
+      "bytesRead": 5089,
+      "sha256": "662fd1a988c7af0072a960e3a046ea349ec178d01f23d71bc6affd2e77ff931f",
+      "expectedSHA256": "662fd1a988c7af0072a960e3a046ea349ec178d01f23d71bc6affd2e77ff931f",
+      "kind": "published_file",
+      "pass": true
+    },
+    {
+      "path": "/prove/c5/index.html",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "contentEncoding": null,
+      "bytesRead": 4969,
+      "sha256": "d0cde0802e5c421dda97f5f76e56aa246f42a64961adc2697cf38e3e0701973f",
+      "expectedSHA256": "d0cde0802e5c421dda97f5f76e56aa246f42a64961adc2697cf38e3e0701973f",
+      "kind": "published_file",
+      "pass": true
+    },
+    {
+      "path": "/prove/c2/index.html",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "contentEncoding": null,
+      "bytesRead": 4988,
+      "sha256": "71aab1f013f8482882758e651bd6fd298123e747daad9b8666d13a037af054b4",
+      "expectedSHA256": "71aab1f013f8482882758e651bd6fd298123e747daad9b8666d13a037af054b4",
+      "kind": "published_file",
+      "pass": true
+    },
+    {
+      "path": "/manuale.pdf",
+      "status": 404,
+      "contentType": "text/plain; charset=utf-8",
+      "contentEncoding": null,
+      "bytesRead": 79,
+      "sha256": "1904e40fd3b47be5a87832191cd5d5216b6df9556fdbefec43783d1efdf2cef6",
+      "expectedSHA256": null,
+      "kind": "exclusion",
+      "pass": true
+    },
+    {
+      "path": "/fisica-per-medicina.pdf",
+      "status": 404,
+      "contentType": "text/plain; charset=utf-8",
+      "contentEncoding": null,
+      "bytesRead": 79,
+      "sha256": "b358caac14b9830729c2975d9e2546385a885fa5a39f1e43e9ad361b3cb7bb5b",
+      "expectedSHA256": null,
+      "kind": "exclusion",
+      "pass": true
+    },
+    {
+      "path": "/manuale/fisica-per-medicina.pdf",
+      "status": 404,
+      "contentType": "text/plain; charset=utf-8",
+      "contentEncoding": null,
+      "bytesRead": 79,
+      "sha256": "3920d543447cacb1a792ef6e66807fbc0a60f6bb7e04ffe8db698db20d205180",
+      "expectedSHA256": null,
+      "kind": "exclusion",
+      "pass": true
+    },
+    {
+      "path": "/manuale/C1.json",
+      "status": 404,
+      "contentType": "text/plain; charset=utf-8",
+      "contentEncoding": null,
+      "bytesRead": 79,
+      "sha256": "96bfa4c3d4d150cfbe166debe79030c3fdab167494b8b01de85462b63d9bc526",
+      "expectedSHA256": null,
+      "kind": "exclusion",
+      "pass": true
+    },
+    {
+      "path": "/manuale/C6.json",
+      "status": 404,
+      "contentType": "text/plain; charset=utf-8",
+      "contentEncoding": null,
+      "bytesRead": 79,
+      "sha256": "73f11650355381a6b488df2a0f17f4b37414bdab471417ca7a1f95e1736c3301",
+      "expectedSHA256": null,
+      "kind": "exclusion",
+      "pass": true
+    },
+    {
+      "path": "/studente.html",
+      "status": 404,
+      "contentType": "text/plain; charset=utf-8",
+      "contentEncoding": null,
+      "bytesRead": 79,
+      "sha256": "7af3c2be3efb344ba16931800b409deea9f2fd1cec802a2571920addf6924479",
+      "expectedSHA256": null,
+      "kind": "exclusion",
+      "pass": true
+    },
+    {
+      "path": "/api/health",
+      "status": 404,
+      "contentType": "text/plain; charset=utf-8",
+      "contentEncoding": null,
+      "bytesRead": 79,
+      "sha256": "a95aef7910c6a6d923739e034f49ef94c9f0c4284ba939ff7696ab81f7a7c3db",
+      "expectedSHA256": null,
+      "kind": "exclusion",
+      "pass": true
+    },
+    {
+      "path": "/api/state",
+      "status": 404,
+      "contentType": "text/plain; charset=utf-8",
+      "contentEncoding": null,
+      "bytesRead": 79,
+      "sha256": "622335a0e4a4a5405c06c784595c1c90006ef2583e75434a9987a77fb9d32962",
+      "expectedSHA256": null,
+      "kind": "exclusion",
+      "pass": true
+    }
+  ],
+  "limitations": [
+    "Checks observed public response bytes and eight explicit exclusions; no exhaustive arbitrary-path or assistive-technology audit."
+  ],
+  "status": "PASS",
+  "finishedAt": "2026-12-11T09:18:44.828593+01:00",
+  "summary": {
+    "passed": 35,
+    "failed": 0,
+    "filesChecked": 27,
+    "exclusionsChecked": 8
+  }
+}

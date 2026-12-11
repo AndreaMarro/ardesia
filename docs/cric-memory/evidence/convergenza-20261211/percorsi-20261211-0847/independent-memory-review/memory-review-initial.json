@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-12-11T09:09:14.248406+01:00",
+  "owner": "root/subscriber_content_audit",
+  "status": "FACTS_SUPPORTED_SMALL_DOCUMENTATION_CORRECTIONS_REQUESTED",
+  "scope": "Only the new 09:04 sections, two record updates, current_three_checks and the new dossier; no historic re-audit or future release gate.",
+  "reviewed_worktree": {
+    "branch": "docs/cric-three-checks-20261211-0852",
+    "head": "b15805900b869be44abea4a886c00eddae567343",
+    "state": "uncommitted root-owned edits"
+  },
+  "inputs": [
+    {
+      "path": "docs/cric-memory/README.md",
+      "bytes": 15592,
+      "sha256": "fb461a4dcb3fa20a6b87f9ba4771b28149251e3109b7bfb6b69722d60a620a53"
+    },
+    {
+      "path": "docs/cric-memory/STATUS.md",
+      "bytes": 39046,
+      "sha256": "507c3f3e61375e8eb66b9a0bff25bf1813795d93b29676fbb821811a8cdd92e0"
+    },
+    {
+      "path": "docs/ops/NEXT-SESSION-PROMPT.md",
+      "bytes": 54547,
+      "sha256": "dc397d0045cc8d15d007df5c55601c654196139c5c4b03d817772d16a384134a"
+    },
+    {
+      "path": "docs/ops/ARDESIA-RUNLOG.md",
+      "bytes": 373891,
+      "sha256": "1ca6e73ad09abba1ea000968bb8e57ce4d25f3b99478a405e7028ec181602fed"
+    },
+    {
+      "path": "docs/cric-memory/records/95-convergenza-20261211.json",
+      "bytes": 39931,
+      "sha256": "1ef4f31bd6c829df2c6ac873d356dcab19770f077d97210c30ba852265ce4e58"
+    },
+    {
+      "path": "docs/cric-memory/records/98-notebook-sources-20261211.json",
+      "bytes": 9939,
+      "sha256": "28f82875af4ca09fda15ee8019f23af4eb296b2fab105055630acf1b1ba5ade3"
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/checkpoint.json",
+      "bytes": 60418,
+      "sha256": "62fe4b24b6f3a7809c93432e9af8e5ab33ac1d1000f5efbd2ce9b989440649c3"
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/percorsi-20261211-0847/README.md",
+      "bytes": 8116,
+      "sha256": "1e972f30678919c88c8db3b5f87cb0cfde74f05ceba03160a1f2c7f915daafcf"
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/percorsi-20261211-0847/outcome.json",
+      "bytes": 4716,
+      "sha256": "e1ca3d0dbc08e9bab302b65ed50ab4a19f229cdebfd0c179402d74eb0980ac13"
+    }
+  ],
+  "checks": {
+    "outcome_equals_checkpoint_current_three_checks": true,
+    "outcome_equals_record95_current_three_checks": true,
+    "notebook_outcome_equals_record98_latest_live_attempt": true,
+    "six_live_versions_are_v1": true,
+    "native_read_only_current_snapshot_reflected": true,
+    "c2_synthetic_local_scope_preserved": true,
+    "c2_explicit_skip_not_invented": true,
+    "c2_overflow_scope_limited_to_final_screen": true,
+    "notebook_current_response_count_one_not_zero": true,
+    "notebook_owner_not_second_reader": true,
+    "old_extension_failure_preserved_as_historical": true,
+    "mobile_candidate_not_published_claim_preserved": true,
+    "human_acceptance_not_inferred": true
+  },
+  "privacy": {
+    "reviewed_directory": "docs/cric-memory/evidence/convergenza-20261211/percorsi-20261211-0847",
+    "private_notebook_urls_found": 0,
+    "database_uri_literals_found": 0,
+    "sqlite_images_found": 0,
+    "session_cookie_values_found": 0,
+    "note": "Scoped literal and file-type inspection, not a general secret-scanner certification. No account address, credentials or student identity in the new narrative."
+  },
+  "validation_acquired": {
+    "source": "docs/cric-memory/evidence/convergenza-20261211/percorsi-20261211-0847/memory-validation.json",
+    "sha256": "00e6ac9fc0c6b33d193569990b9599068dc8d12307651143a8052495b55fc76f",
+    "observed_at": "2026-12-11T09:05:06.525690+01:00",
+    "commands_success": 5,
+    "tests_passed": 33,
+    "nodes": 251,
+    "relations": 926,
+    "links": {
+      "destinations": 1348,
+      "verified": 923,
+      "known_errors": 0,
+      "unverified": 425,
+      "http_requests": 0
+    },
+    "reviewer_reexecuted_tests": false
+  },
+  "findings": [
+    {
+      "id": "M1",
+      "severity": "low",
+      "target": [
+        "docs/cric-memory/README.md",
+        "docs/cric-memory/STATUS.md",
+        "docs/ops/NEXT-SESSION-PROMPT.md",
+        "docs/ops/ARDESIA-RUNLOG.md",
+        "docs/cric-memory/records/98-notebook-sources-20261211.json"
+      ],
+      "finding": "Small Italian and spacing errors in the new text.",
+      "required_corrections": [
+        "Secondo lettore e lotto di 18 domande resta distinti → La prova con un secondo lettore e il lotto di 18 domande restano da eseguire.",
+        "reale08:49 → reale delle 08:49; recuperoC2 → recupero C2.",
+        "#424, due stringhe resta draft separata → La #424, limitata a due frasi, resta una bozza separata.",
+        "della estensione → dell’estensione."
+      ],
+      "verification": "Read changed literals in only the new sections; regenerate record-derived views if record98 summary changes."
+    },
+    {
+      "id": "M2",
+      "severity": "medium",
+      "target": [
+        "docs/cric-memory/evidence/convergenza-20261211/percorsi-20261211-0847/outcome.json",
+        "checkpoint.current_three_checks",
+        "record95.scope.current_three_checks"
+      ],
+      "finding": "Five receipt/review/payload_binding values resolve relative to the parent Convergenza folder, not relative to outcome.json itself; the base is not declared.",
+      "required_correction": "Declare an explicit repository-relative evidence_base for the shared object, or use unambiguous full repository-relative paths consistently. Preserve original evidence files.",
+      "observed_resolution": {
+        "relative_to_outcome_directory_exists": 0,
+        "relative_to_convergenza_directory_exists": 5
+      },
+      "verification": "Resolve every reference against the declared base and keep equality across the three shared copies."
+    },
+    {
+      "id": "M3",
+      "severity": "medium",
+      "target": [
+        "New dossier README mobile section",
+        "outcome.mobile",
+        "checkpoint.current_three_checks.mobile",
+        "record95.scope.current_three_checks.mobile"
+      ],
+      "finding": "The mobile candidate is described as reviewed but no PR link or candidate commit is attached to that entry; only the baseline is pinned.",
+      "required_correction": "Link the already existing PR #425 and record the full reviewed candidate head. Keep candidate/reviewed/not-published state until a separate dated release addendum.",
+      "verification": "The reference identifies the current reviewed implementation without relying on a future merge or deployment."
+    },
+    {
+      "id": "M4",
+      "severity": "provenance_question",
+      "target": "outcome.pr424.observed_at",
+      "finding": "09:04:19 is also the synthesis time. The raw pr424-readonly.json has provider updatedAt and job times, but no acquisition timestamp. It is not independently evident whether the PR was read again at 09:04.",
+      "required_correction_if_applicable": "If this is inherited from the earlier read, preserve its original observed/acquired time separately from the 09:04 recording time. Do not invent a fresh observation.",
+      "verification": "Use the actual acquisition log or explicitly label the timestamp as synthesis; no new CI run is requested."
+    }
+  ],
+  "dates": {
+    "future_observations_found": false,
+    "qualifier": "All explicitly reviewed new timestamps are before review time; historical sections retain historical dates. PR424 acquisition precision remains the separate M4 provenance question."
+  },
+  "not_performed": [
+    "No edits to memory or product",
+    "No Page/Git mutation",
+    "No DB operation",
+    "No repeated C2/Notebook/mobile test",
+    "No future release confirmation"
+  ]
+}

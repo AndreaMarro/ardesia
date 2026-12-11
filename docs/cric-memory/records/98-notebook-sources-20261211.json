@@ -4,15 +4,15 @@
       "id": "EVIDENCE-NOTEBOOK-SOURCES-20261211",
       "type": "evidence",
       "title": "11 dicembre: fonti e prove dei sei notebook",
-      "summary": "18 input e oracoli separati revisionati; quattro addenda completano le citazioni entro le ipotesi dichiarate, r2 privata riletta alle04:31:05. Registro di sei notebook recuperato. Tentativo live06:18 bloccato: Browser richiede il contesto originario; zero sessioni, risposte o import. Inventario corrente e accessi lettore restano non verificati.",
+      "summary": "Pilot C2 reale nel profilo autorizzato Andrea: nove fonti selezionate, una nuova domanda serie/parallelo completata e citazione 6 aperta pertinente. Rapporti 4/2/2 verificati. Non secondo lettore, non 18 risposte preparate né inventario degli altri cinque notebook. Il blocco storico delle 06:18 dell’estensione resta conservato; nessun import o permesso cambiato.",
       "work_status": "in_progress",
       "evidence_status": "observed",
       "acceptance_status": "pending",
-      "recorded_at": "2026-12-11T04:03:15.026952+01:00",
-      "observed_at": "2026-12-11T06:20:10.639768+01:00",
+      "recorded_at": "2026-12-11T09:04:19.588931+01:00",
+      "observed_at": "2026-12-11T09:04:19.588931+01:00",
       "scope": {
-        "recorded_at": "2026-12-11T05:39:08.479858+01:00",
-        "status": "18_ORACLES_AND_FOUR_ADDENDA_REVIEWED_REAL_READER_NOT_RUN",
+        "recorded_at": "2026-12-11T09:04:19.588931+01:00",
+        "status": "ONE_REAL_C2_RESPONSE_SECOND_READER_PENDING",
         "receipt": "notebook-audit/README.md",
         "review": "notebook-audit/review.md",
         "notebooks_identified": 6,
@@ -21,10 +21,10 @@
         "conceptual_oracles": 12,
         "internal_locators": 22,
         "public_dossier_files": 20,
-        "imported_source_inventory": "OWNER_REPORT_AND_STATIC_REGISTRY_ONLY_NOT_LIVE_VERIFIED",
+        "imported_source_inventory": "C2 nine selected entries observed; five others untested",
         "private_notebook_urls": "RETAINED_ONLY_IN_RESTRICTED_OPERATIONAL_DOSSIER",
-        "reader_access": "NOT_VERIFIED",
-        "notebook_responses": "NOT_RUN",
+        "reader_access": "Authorized Andrea context; second reader NOT_RUN",
+        "notebook_responses": "One new C2 question, prepared18question batch NOT_RUN",
         "scheduled_followup": "Four-gap addendum completed; next gate is actual inventory, permissions and reader responses, not another rewrite.",
         "historical_partial_citations": [
           "C2-03",
@@ -48,21 +48,56 @@
             "summary": "18 input e oracoli separati già revisionati; quattro addenda completano le citazioni entro le ipotesi dichiarate. Edizione privata r2 depositata e riletta alle 04:31:05. Inventario importato, accessi e risposte NotebookLM reali non verificati; originali e URL privati conservati fuori dal dossier pubblico.",
             "observed_at": "2026-12-11T05:39:08.479858+01:00",
             "superseded_at": "2026-12-11T06:20:10.639768+01:00"
+          },
+          {
+            "summary": "18 input e oracoli separati revisionati; quattro addenda completano le citazioni entro le ipotesi dichiarate, r2 privata riletta alle04:31:05. Registro di sei notebook recuperato. Tentativo live06:18 bloccato: Browser richiede il contesto originario; zero sessioni, risposte o import. Inventario corrente e accessi lettore restano non verificati.",
+            "observed_at": "2026-12-11T06:20:10.639768+01:00",
+            "superseded_at": "2026-12-11T09:04:19.588931+01:00"
           }
         ],
         "latest_live_attempt": {
-          "recorded_at": "2026-12-11T06:18:49.603761+01:00",
-          "status": "BLOCKED_BROWSER_CONTEXT_UNAVAILABLE",
-          "receipt": "resume-20261211/notebook-inventory-readonly/redacted-access-receipt.json",
-          "registered_notebooks": 6,
-          "registry_recorded_at": "2026-12-11T03:28:59+01:00",
-          "registry_event_date": "2026-12-09",
-          "registered_source_count_per_notebook": 1,
-          "current_source_counts": null,
-          "live_tabs_read": 0,
-          "queries_sent": 0,
-          "reason": "Connected Browser requires the originating browser context; no session was established."
-        }
+          "receipt": "percorsi-20261211-0847/notebook/live-pilot-receipt.json",
+          "observed_at": "2026-12-11T08:52:01+01:00",
+          "status": "REAL_RESPONSE_AND_CITATION_OBSERVED",
+          "course": "C2",
+          "selected_sources": 9,
+          "new_queries": 1,
+          "access_context": "Authorized Andrea profile with editing controls; second reader NOT_RUN",
+          "new_citation_opened": "6:C2-dispensa.pdf, supports series/parallel reasoning",
+          "prepared18question_batch": "NOT_RUN; this is one fresh out-of-batch question",
+          "raw_export": false,
+          "imports_or_sharing_changes": false,
+          "requested_first_real_pilot": "COMPLETED in authorized Andrea context; a second reader is additional coverage, not a prerequisite for this first pilot."
+        },
+        "current_three_checks": {
+          "receipt": "percorsi-20261211-0847/notebook/live-pilot-receipt.json",
+          "observed_at": "2026-12-11T08:52:01+01:00",
+          "status": "REAL_RESPONSE_AND_CITATION_OBSERVED",
+          "course": "C2",
+          "selected_sources": 9,
+          "new_queries": 1,
+          "access_context": "Authorized Andrea profile with editing controls; second reader NOT_RUN",
+          "new_citation_opened": "6:C2-dispensa.pdf, supports series/parallel reasoning",
+          "prepared18question_batch": "NOT_RUN; this is one fresh out-of-batch question",
+          "raw_export": false,
+          "imports_or_sharing_changes": false,
+          "requested_first_real_pilot": "COMPLETED in authorized Andrea context; a second reader is additional coverage, not a prerequisite for this first pilot."
+        },
+        "prior_live_attempts": [
+          {
+            "recorded_at": "2026-12-11T06:18:49.603761+01:00",
+            "status": "BLOCKED_BROWSER_CONTEXT_UNAVAILABLE",
+            "receipt": "resume-20261211/notebook-inventory-readonly/redacted-access-receipt.json",
+            "registered_notebooks": 6,
+            "registry_recorded_at": "2026-12-11T03:28:59+01:00",
+            "registry_event_date": "2026-12-09",
+            "registered_source_count_per_notebook": 1,
+            "current_source_counts": null,
+            "live_tabs_read": 0,
+            "queries_sent": 0,
+            "reason": "Connected Browser requires the originating browser context; no session was established."
+          }
+        ]
       },
       "sources": [
         {
@@ -99,6 +134,11 @@
           "path": "docs/cric-memory/evidence/convergenza-20261211/resume-20261211/notebook-inventory-readonly/redacted-access-receipt.json",
           "observed_at": "2026-12-11T06:18:49.603761+01:00",
           "method": "Read operational registry in private scope; browser context unavailable before session/navigation, redacted receipt acquired with exactSHA256."
+        },
+        {
+          "path": "docs/cric-memory/evidence/convergenza-20261211/percorsi-20261211-0847/outcome.json",
+          "observed_at": "2026-12-11T09:04:19.588931+01:00",
+          "method": "Dated root synthesis of native read-only archive, isolated real-browser C2 scenario, public mobile journey, and one live Notebook UI response; scopes separated."
         }
       ],
       "tags": [

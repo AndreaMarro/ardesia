@@ -1,0 +1,153 @@
+{
+  "recordedAt": "2026-12-11T09:01:16.090992+01:00",
+  "reviewer": "c2_choice_test",
+  "author": "mobile_journey_test",
+  "baseCommit": "b15805900b869be44abea4a886c00eddae567343",
+  "candidateRuntimeSHA256": "d9375b6c1c8a7297b3af3f419cdb4857716cfcf58a637264b5721b0ff28005bc",
+  "inputFiles": [
+    {
+      "key": "baseline-runtime",
+      "path": "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/mobile-journey-current/baseline-site/assets/anteprima.js",
+      "bytes": 3548,
+      "sha256": "1c195678b7f3368262bc773243673c02fabc4e09639fff98de5fbdea02a27340"
+    },
+    {
+      "key": "candidate-runtime",
+      "path": "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/mobile-journey-current/candidate-site/assets/anteprima.js",
+      "bytes": 4466,
+      "sha256": "d9375b6c1c8a7297b3af3f419cdb4857716cfcf58a637264b5721b0ff28005bc"
+    },
+    {
+      "key": "overlay-runtime",
+      "path": "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/mobile-journey-current/repo/docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/ripresa-libro-20261211/overlay/assets/anteprima.js",
+      "bytes": 4466,
+      "sha256": "d9375b6c1c8a7297b3af3f419cdb4857716cfcf58a637264b5721b0ff28005bc"
+    },
+    {
+      "key": "base-manifest",
+      "path": "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/mobile-journey-current/repo/docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/orientamento-fonti-20261211/manifest.json",
+      "bytes": 2814,
+      "sha256": "7df07f1af4715e0c8474683fa56297f7c4eba2b695ae9d16db247e2dd9d98e9c"
+    },
+    {
+      "key": "candidate-manifest",
+      "path": "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/mobile-journey-current/repo/docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/ripresa-libro-20261211/manifest.json",
+      "bytes": 3041,
+      "sha256": "f2e0ff80f6589b897e8183fb9a7e67f2420df37a6b865ef960953ff7dff82e6d"
+    },
+    {
+      "key": "builder",
+      "path": "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/mobile-journey-current/repo/docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/ripresa-libro-20261211/build.py",
+      "bytes": 1014,
+      "sha256": "bb5b18e99215caa53ff1c25398f9b7eb35a0dafc30000ca66c4e84583a8260c0"
+    },
+    {
+      "key": "original-protocol",
+      "path": "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/mobile-journey-current/repo/docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/ripresa-libro-20261211/verification-first-attempt/audit.cjs",
+      "bytes": 9872,
+      "sha256": "9f6cc035924028a29f0127513aded200a672ce74a8cb94e516db5aa3ffbecde5"
+    },
+    {
+      "key": "original-report",
+      "path": "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/mobile-journey-current/repo/docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/ripresa-libro-20261211/verification-first-attempt/report.json",
+      "bytes": 14992,
+      "sha256": "70627246c2066a01a35faa8ce012e506419ce139a25c4b8809d2acbb549e836d"
+    },
+    {
+      "key": "current-protocol",
+      "path": "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/mobile-journey-current/repo/docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/ripresa-libro-20261211/audit.cjs",
+      "bytes": 10047,
+      "sha256": "a9b165537728dd993c401c5049fef7973c41ee9814327595bdd91506fa52141e"
+    },
+    {
+      "key": "nojs-followup-report",
+      "path": "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/mobile-journey-current/repo/docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/ripresa-libro-20261211/verification-nojs-followup/report.json",
+      "bytes": 1898,
+      "sha256": "160936a2e421643eb7338360c66bd8c1ddcbe66347523527f69d1bf11cef8a9f"
+    },
+    {
+      "key": "independent-protocol",
+      "path": "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/current-three-checks-0849/mobile-review/counterexample.cjs",
+      "bytes": 4458,
+      "sha256": "b283f3730c0d4df86f96ed0f4b46da0e2fb7317e8539bb23389086160d007b5f"
+    },
+    {
+      "key": "independent-report",
+      "path": "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/current-three-checks-0849/mobile-review/counterexample-report.json",
+      "bytes": 655,
+      "sha256": "76015dd15bdb99667000bff77654d54bb2ce251f422f0d8d7b24133b244e3bb1"
+    },
+    {
+      "key": "independent-console",
+      "path": "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/current-three-checks-0849/mobile-review/counterexample-console.txt",
+      "bytes": 655,
+      "sha256": "76015dd15bdb99667000bff77654d54bb2ce251f422f0d8d7b24133b244e3bb1"
+    },
+    {
+      "key": "author-readme",
+      "path": "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/mobile-journey-current/repo/docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/ripresa-libro-20261211/README.md",
+      "bytes": 4465,
+      "sha256": "df546fe78890b8fc26cf3e381b15eb5dff7ccecfedb1c86f882ea78369fce474"
+    },
+    {
+      "key": "author-receipt",
+      "path": "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/mobile-journey-current/repo/docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/ripresa-libro-20261211/receipt.json",
+      "bytes": 4159,
+      "sha256": "2c053d96bda3bad4ad0d2e3253c1632eeeb151f6868ba2a42125576fcecd837c"
+    },
+    {
+      "key": "author-artifact-manifest",
+      "path": "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/mobile-journey-current/repo/docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/ripresa-libro-20261211/artifact-manifest.json",
+      "bytes": 4028,
+      "sha256": "2523fd2a6566042d678b9685da2cce41b5c6f6b6c34441eda097ca71cc5103f2"
+    }
+  ],
+  "inputChecks": {
+    "baselinePublicFiles": 27,
+    "candidatePublicFiles": 27,
+    "changedFiles": [
+      "assets/anteprima.js"
+    ],
+    "candidateMatchesManifest": true,
+    "storageReferences": [
+      "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/mobile-journey-current/candidate-site/assets/anteprima.js:18:      const saved = JSON.parse(sessionStorage.getItem(positionKey));",
+      "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/mobile-journey-current/candidate-site/assets/anteprima.js:26:      try { sessionStorage.setItem(positionKey, JSON.stringify({opened, index})); }"
+    ],
+    "authorArtifactManifestFiles": 25,
+    "authorArtifactsMatchManifest": true
+  },
+  "observedTests": {
+    "original": {
+      "passed": 11,
+      "total": 12,
+      "failure": "Chromium no-javascript: protocollo di scroll non stabile; conservato"
+    },
+    "targetedFollowup": {
+      "passed": 1,
+      "total": 1,
+      "scope": "Solo Chromium no-javascript"
+    },
+    "independent": {
+      "passed": 1,
+      "total": 1,
+      "scope": "JSON malformato, nessuna scrittura iniziale, chiusura e nessuna modifica a chiavi estranee"
+    }
+  },
+  "checks": {
+    "cleanFirstVisit": "PASS: stato chiuso senza scrittura iniziale",
+    "voluntaryClose": "PASS: opened=false conservato in sessionStorage e ripristinato dopo ritorno/reload",
+    "returnFromC2AndBack": "PASS nei report autore per pagine 72/73 e navigazione Back; non rieseguito dal reviewer",
+    "malformedOrInvalidPosition": "PASS: guard tipizzata/range nel codice e controesempio indipendente JSON malformato",
+    "storageUnavailable": "PASS nel report autore: nessuna eccezione e navigazione locale disponibile, senza memoria al ritorno",
+    "storageNamespace": "PASS: unica chiave cric-book-preview:v1 nel build; valori estranei intatti nel controesempio",
+    "noJavascript": "PASS in WebKit originale e nel follow-up Chromium; HTML/CSS invariati"
+  },
+  "findings": [],
+  "decision": "Nessun rilievo bloccante per la correzione circoscritta; procedere nel normale flusso di CI, integrazione e verifica della versione pubblicata.",
+  "limits": [
+    "Review di codice e manifest più una controprova indipendente; le 12 prove originali non sono state ripetute.",
+    "Nessun telefono fisico, sessione di abbonato, revisione scientifica o accettazione umana.",
+    "Nessun merge/deploy o modifica al prodotto da parte del reviewer."
+  ],
+  "finalizedAt": "2026-12-11T09:02:55.844917+01:00"
+}

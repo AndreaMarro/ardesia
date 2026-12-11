@@ -1,0 +1,108 @@
+{
+  "recorded_at": "2026-12-11T08:52:03.346820+01:00",
+  "source_commit": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+  "status": "SOURCE_PATHS_VERIFIED_ONLY",
+  "paths": [
+    {
+      "path": "server/store.py",
+      "source_commit": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+      "sha256": "6b276d1f395eec9bae893727b9a96da244f531fd6fcd9a4d1ef73973fb1d9b47",
+      "lines": [
+        134,
+        173
+      ],
+      "text": "def published(db):\n    rows = db.execute(\n        \"SELECT payload FROM heads JOIN versions ON heads.id=versions.id AND live=v\"\n    )\n    live = {r[\"id\"]: r for r in (released(json.loads(row[0])) for row in rows)}\n    # Hide current activities whose course, required skill or embedded resource was withdrawn.\n    while True:\n        unavailable = []\n        for key, r in live.items():\n            dependencies = {r[\"course\"], *r.get(\"prerequisites\", [])}\n            if r.get(\"skill\"):\n                dependencies.add(r[\"skill\"])\n            dependencies.update(\n                b[\"ref\"]\n                for b in r[\"blocks\"] + r.get(\"promptBlocks\", [])\n                if b.get(\"ref\")\n            )\n            removed_topic = (r[\"kind\"] == \"experiment\"\n                             and r[\"topic\"] not in live.get(r[\"skill\"], {}).get(\"coverage\", ()))\n            if removed_topic or not dependencies.issubset(live):\n                unavailable.append(key)\n        if not unavailable:\n            return list(live.values())\n        for key in unavailable:\n            del live[key]\n\n\ndef record(db, key, version=None):\n    if version is None:\n        row = db.execute(\n            \"SELECT payload FROM heads JOIN versions USING(id) WHERE heads.id=? AND v=live\",\n            (key,),\n        ).fetchone()\n    else:\n        row = db.execute(\n            \"SELECT payload FROM versions WHERE id=? AND v=?\", (key, version)\n        ).fetchone()\n    require(row, \"Materiale non disponibile.\", 404)\n    payload = json.loads(row[0])\n    return released(payload) if version is None else payload"
+    },
+    {
+      "path": "server/store.py",
+      "source_commit": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+      "sha256": "6b276d1f395eec9bae893727b9a96da244f531fd6fcd9a4d1ef73973fb1d9b47",
+      "lines": [
+        196,
+        234
+      ],
+      "text": "def can_read(db, user, rows, rec):\n    if rec[\"kind\"] == \"experiment\":\n        lesson = next((r for r in rows if r[\"kind\"] == \"lesson\" and r[\"id\"] == rec[\"skill\"]), None)\n        return bool(lesson and rec[\"topic\"] in lesson.get(\"coverage\", ())\n                    and can_read(db, user, rows, lesson))\n    if rec[\"kind\"] == \"course\":\n        return True\n    if rec[\"kind\"] in (\"lesson\", \"example\", \"question\") and not rec.get(\"exam\"):\n        group = (\n            r\n            for r in rows\n            if r[\"kind\"] == rec[\"kind\"]\n            and r[\"course\"] == rec[\"course\"]\n            and not r.get(\"exam\")\n        )\n        first = min(group, key=lambda r: (r.get(\"order\", 0), r[\"id\"]), default=None)\n        if first and first[\"id\"] == rec[\"id\"]:\n            return True\n    if rec[\"kind\"] in (\"lab\", \"bench\") and rec[\"course\"] == \"C2\":\n        return True\n    return bool(grants(db, user, rows) & courses_for(rows, rec))\n\n\ndef entitled(db, user, rows, key):\n    courses = [c for c in rows if c[\"kind\"] == \"course\" and c[\"id\"] == key]\n    if not courses:\n        return False\n    owned = grants(db, user, rows)\n    includes = {key}\n    while True:\n        parents = {\n            c[\"id\"]\n            for c in rows\n            if c[\"kind\"] == \"course\" and includes.intersection(c.get(\"includes\", []))\n        }\n        if parents <= includes:\n            break\n        includes.update(parents)\n    return bool(includes & owned)"
+    },
+    {
+      "path": "server/application/study.py",
+      "source_commit": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+      "sha256": "a3f5cd40dc5bb959f5138c32edcdcf09de290e7a43e5230815ae48a24466dc23",
+      "lines": [
+        185,
+        206
+      ],
+      "text": "    qs = choose(repo, user, rows, d)\n    require(qs, \"Nessun quesito disponibile per questa selezione.\", 409)\n    uid = secrets.token_urlsafe(15)\n    stamp = repo.now()\n    policy = repo.exam_policy(rows, d[\"course\"]) if mode == \"exam\" else None\n    durations = policy[\"minutes\"] if policy else [50, 65, 75]\n    minutes = d.get(\"minutes\", durations[0])\n    require(minutes in durations, \"Durata non supportata.\")\n    items = [\n        {\n            \"id\": q[\"id\"],\n            \"v\": q[\"version\"],\n            \"answer\": None,\n            \"sent\": False,\n            \"hints\": 0,\n            \"aided\": False,\n            \"changes\": 0,\n            \"blank\": False,\n        }\n        for q in qs\n    ]\n    deadline = stamp + minutes * 60 if mode == \"exam\" else None"
+    },
+    {
+      "path": "server/application/study.py",
+      "source_commit": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+      "sha256": "a3f5cd40dc5bb959f5138c32edcdcf09de290e7a43e5230815ae48a24466dc23",
+      "lines": [
+        226,
+        242
+      ],
+      "text": "    require(run, \"Sessione non trovata.\", 404)\n    require(\n        repo.entitled(user, rows, run[\"course\"]), \"Accesso al percorso richiesto.\", 403\n    )\n    mode = run[\"mode\"]\n    policy = repo.run_policy(rid, run[\"course\"]) if mode == \"exam\" else None\n    sealed = mode in (\"exam\", \"mid\", \"final\", \"diagnosis\")\n    items = json.loads(run[\"items\"])\n    qs = [repo.record(k[\"id\"], k[\"v\"]) for k in items]\n    finished = run[\"finished\"]\n    expired = bool(run[\"deadline\"] and repo.now() >= run[\"deadline\"])\n    if d and not finished and not expired:\n        action = d.get(\"action\")\n        if action == \"finish\":\n            finished = repo.now()\n        else:\n            idx = d.get(\"idx\")"
+    },
+    {
+      "path": "server/application/study.py",
+      "source_commit": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+      "sha256": "a3f5cd40dc5bb959f5138c32edcdcf09de290e7a43e5230815ae48a24466dc23",
+      "lines": [
+        302,
+        325
+      ],
+      "text": "            **{\n                key: k[key]\n                for key in (\"answer\", \"sent\", \"hints\", \"changes\", \"blank\", \"aided\")\n            },\n        )\n        if not sealed:\n            out[\"hintTexts\"] = q.get(\"hints\", [])[: k[\"hints\"]]\n            out[\"hasHint\"] = k[\"hints\"] < len(q.get(\"hints\", []))\n        if finished or (not sealed and k[\"sent\"]):\n            correct = None if k[\"answer\"] is None else matches(q[\"answer\"], k[\"answer\"])\n            right += int(correct is True)\n            wrong += int(correct is False)\n            out.update(\n                correct=correct,\n                solution=q[\"blocks\"],\n                key=q[\"answer\"][\"value\"],\n                skill=q[\"skill\"],\n                error=q.get(\"error\", {}),\n                prerequisites=q[\"prerequisites\"],\n            )\n        result.append(out)\n    return {\n        \"id\": rid,\n        \"course\": run[\"course\"],"
+    },
+    {
+      "path": "server/adapters/study_repository.py",
+      "source_commit": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+      "sha256": "f0345eaf17ec2e484520fd5a04e3644665735fc2a87f98ed0b505c739c77bf8c",
+      "lines": [
+        1,
+        27
+      ],
+      "text": "\"\"\"SQLite implementation of the study port, scoped to the request transaction.\"\"\"\nimport json\nfrom .. import store\nfrom .exam_policies import bundled, exam_policy\n\n\nclass SQLiteStudy:\n    def __init__(self, connection):\n        self.db = connection\n\n    def now(self):\n        return store.NOW()\n\n    def entitled(self, user, rows, course):\n        return store.entitled(self.db, user, rows, course)\n\n    def published(self):\n        return store.published(self.db)\n\n    def record(self, key, version):\n        return store.record(self.db, key, version)\n\n    def attempts(self, uid):\n        return self.db.execute(\"SELECT * FROM attempts WHERE user=? ORDER BY stamp,rowid\", (uid,))\n\n    def diary_attempts(self, uid):\n        return self.db.execute(\"\"\""
+    },
+    {
+      "path": "server/printing.py",
+      "source_commit": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+      "sha256": "39a13eab4b5c692b2d96ac0bf75e783704129138f5bf05dc7fe3978ed3606605",
+      "lines": [
+        106,
+        124
+      ],
+      "text": "def locate(rows, c, b, db=None):\n    stamp = fingerprint(rows, c, b)\n    if hosted.enabled() and db is not None:\n        cache = DATA / \"pdf\" / (stamp + \".pdf\")\n        if cache.is_file():\n            return cache\n        raw = hosted.load_bytes(db, \"pdf/\" + stamp)\n        if raw:\n            cache.parent.mkdir(parents=True, exist_ok=True)\n            with tempfile.NamedTemporaryFile(dir=cache.parent, delete=False) as tmp:\n                tmp.write(raw)\n            Path(tmp.name).replace(cache)\n            return cache\n    for root in (DATA / \"pdf\", ROOT / \"materials\"):\n        f = root / (c + \"-\" + b + \".pdf\")\n        m = f.with_suffix(\".stamp\")\n        if f.is_file() and m.is_file() and m.read_text().strip() == stamp:\n            return f\n    return None"
+    },
+    {
+      "path": "server/web.py",
+      "source_commit": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+      "sha256": "5112d9b2f82590fb0f1112d6a1383d06a1e7a54ea7dad5bf1305033fa2e01e16",
+      "lines": [
+        796,
+        808
+      ],
+      "text": "        if not post and p[0] == \"download\" and len(p) == 3:\n            from .printing import locate\n\n            require(entitled(db, u, rows, p[1]), \"Accesso al percorso richiesto.\", 403)\n            f = locate(rows, p[1], p[2], db)\n            require(f, \"Edizione PDF da rigenerare nell’area autore.\", 409)\n            return (\n                f.read_bytes(),\n                \"application/pdf\",\n                {\n                    \"Content-Disposition\": 'attachment; filename=\"'\n                    + p[1]\n                    + \"-\""
+    },
+    {
+      "path": "api/index.py",
+      "source_commit": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+      "sha256": "3e4e1c52ccdd16ec565987e21c1cf1895e984bd2fe6b3d1a9a5b8da614d65fbe",
+      "lines": [
+        1,
+        25
+      ],
+      "text": "\"\"\"Vercel entry point for the same authorized routes used by the desktop launcher.\"\"\"\nimport ipaddress\nimport os\nfrom pathlib import Path\nimport tempfile\nfrom server.adapters.cloud_chrome import VERSION as CHROMIUM_VERSION\n\ntemporary = Path(tempfile.gettempdir())\n# The pinned serverless browser extracts its fallback fonts outside /tmp/fonts.\nos.environ.update(\n    ASTRA_HOSTED=\"1\",\n    ASTRA_HTTPS=\"1\",\n    ASTRA_DATA=str(temporary / \"officina\"),\n    FONTCONFIG_FILE=str(Path(__file__).resolve().parents[1] / \"multidiscipline\" / \"fonts.conf\"),\n    XDG_DATA_HOME=str(temporary / f\"officina-chromium-{CHROMIUM_VERSION}\" / \"fonts\"),\n)\nfrom multidiscipline.web import Handler\n\n\nclass handler(Handler):\n    def client_ip(self):\n        # Vercel sets this header at ingress independently of a caller's X-Forwarded-For.\n        forwarded = self.headers.get(\"X-Vercel-Forwarded-For\", \"\").split(\",\")[0].strip()\n        try:\n            return str(ipaddress.ip_address(forwarded))"
+    }
+  ],
+  "interpretation": [
+    "published() and record() use heads.live unless an explicit version is requested.",
+    "study.start stores each selected question id and version in the run.",
+    "study.details loads the stored version and exposes its blocks when the response becomes visible.",
+    "printing.locate selects the immutable PDF by the fingerprint of current published rows, ahead of any bundled file.",
+    "No authenticated browser or HTTP request is implied by these source excerpts."
+  ],
+  "limitations": [
+    "Non-author profiles in the archive may be synthetic test profiles; entitlement does not prove a paid customer or a human study session.",
+    "The standalone complete manual PDF is a separate protected static resource, not one of the13 generated course fascicles."
+  ]
+}

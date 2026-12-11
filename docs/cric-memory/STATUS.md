@@ -1,5 +1,21 @@
 # Situazione osservata e prossimi incarichi
 
+## Esito corrente delle tre verifiche — 2026-12-11T09:26:42.169472+01:00
+
+La [correzione mobile #425](evidence/convergenza-20261211/release-425/README.md) è pubblicata su cric.studio: ritornando dalla prova C2 si ritrova la pagina 73 del libro. Dieci check della PR e due workflow sul merge riusciti; 27 hash pubblici, otto esclusioni 404 e due percorsi reali WebKit/Chromium a 390 × 844 px conformi. È emulazione mobile, non prova su telefono fisico.
+
+Il [dossier delle tre verifiche](evidence/convergenza-20261211/percorsi-20261211-0847/README.md) registra sei v1 ancora servite dall’archivio, C2 Q044 → Q041 con errore e retest conservati e una domanda nuova NotebookLM C2 con citazione aperta. Questo primo pilot autorizzato è concluso; un secondo lettore e il lotto di 18 domande sono coperture ulteriori. Il browser Quaderni resta ospite, con accesso mediante email e password da un account già abilitato. Nessuna adozione v2 o modifica allo storico. La #424 resta una bozza separata di due frasi, con i propri check falliti.
+
+Le sezioni successive conservano le fotografie e i limiti delle rispettive date. Le prove del rilascio non equivalgono ad accettazione scientifica o editoriale.
+
+## Tre verifiche del percorso — 2026-12-11T09:04:19.588931+01:00
+
+Il [dossier corrente](evidence/convergenza-20261211/percorsi-20261211-0847/README.md) distingue ciò che è nei sorgenti da ciò che serve l'archivio: alle 08:49 tutti i sei target sono ancora v1, con 991 heads/versioni e 13 fascicoli invariati. Il caso C2 Q044 → Q041 conserva errore e retest dopo uscita e reload in Chromium 320 / WebKit 390 isolati; cambia da portata senza accumulo a volume accumulato nel tempo. Uscita tramite Torna al quaderno, nessun rinvio persistito.
+
+Notebook C2 ha ora una prima risposta realmente osservata e una citazione aperta, da nove fonti nel profilo autorizzato Andrea. La prova con un secondo lettore e il lotto di 18 domande restano da eseguire. Il percorso mobile pubblico mostra un ritorno alla copertina: correzione separata nel solo controller della landing, con stato corrente nella ricevuta. #424 è ancora draft e non implementa queste capacità; due check falliti sulla head 1f01837d.
+
+La sessione Quaderni di uno studente non è stata provata. Nessuna adozione v2, modifica dello storico o accettazione editoriale implicita. #422 è già integrata e CI post-merge riuscita; gli snapshot sottostanti conservano le proprie date. La memoria di questo incremento segue il normale flusso PR/check.
+
 ## Stato verificato — 2026-12-11T07:33:49.046381+01:00
 
 Il lavoro interrotto ha ora consegne utilizzabili: [diario personale #416](https://github.com/AndreaMarro/ardesia/pull/416) su [Quaderni](https://quaderni-ardesia-cric.vercel.app/), [home #423](https://github.com/AndreaMarro/ardesia/pull/423) su [cric.studio/#libro](https://cric.studio/#libro), demo #419 e fonti alternative #420 pubblicate. [Checkpoint](evidence/convergenza-20261211/checkpoint.json) e ricevute distinguono versioni, eventi e osservazioni.

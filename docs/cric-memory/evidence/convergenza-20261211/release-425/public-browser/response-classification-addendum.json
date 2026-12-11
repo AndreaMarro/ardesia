@@ -1,0 +1,40 @@
+{
+  "registeredAt": "2026-12-11T09:22:16.987658+01:00",
+  "rawReportSHA256": "49b2202fc8b82049c0c8c072cc17363b4df9da7a872bbaa4df4a7e6b25267092",
+  "rawField": "assetRedirects",
+  "rawFieldMeaning": "Collector records all HTTP300..399 here; name is provisional and is not an HTTP redirect classification.",
+  "observedStatuses": [
+    {
+      "engine": "webkit",
+      "url": "https://cric.studio/assets/anteprima.js",
+      "status": 304,
+      "location": null
+    },
+    {
+      "engine": "webkit",
+      "url": "https://cric.studio/assets/anteprima.js",
+      "status": 304,
+      "location": null
+    },
+    {
+      "engine": "chromium",
+      "url": "https://cric.studio/assets/anteprima.js",
+      "status": 304,
+      "location": null
+    },
+    {
+      "engine": "chromium",
+      "url": "https://cric.studio/assets/anteprima.js",
+      "status": 304,
+      "location": null
+    }
+  ],
+  "classification": {
+    "notModified304": 4,
+    "actualRedirectStatuses301302303307308": 0,
+    "locationPresent": 0
+  },
+  "initialFailureInterpretation": "Playwright error used the words redirect responses. Original collector did not capture status or Location, so the exact first response cannot be retrospectively classified from that message alone.",
+  "runtimeChanged": false,
+  "rerunScope": "Both previously incomplete profiles only; no extra suites."
+}

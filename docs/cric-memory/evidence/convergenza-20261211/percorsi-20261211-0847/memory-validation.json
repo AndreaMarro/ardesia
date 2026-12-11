@@ -1,0 +1,56 @@
+{
+  "observed_at": "2026-12-11T09:05:06.525690+01:00",
+  "results": [
+    {
+      "command": [
+        "python3",
+        "bin/cric_memory.py",
+        "validate"
+      ],
+      "exit_code": 0,
+      "tail": "OK validate: 251 nodi, 926 relazioni.\nControlli locali; fonti remote e verità delle affermazioni non certificate.\n"
+    },
+    {
+      "command": [
+        "python3",
+        "bin/cric_memory.py",
+        "build"
+      ],
+      "exit_code": 0,
+      "tail": "OK build: 251 nodi, 926 relazioni.\nGenerati: INDEX.md, graph.json, index.html\nControlli locali; fonti remote e verità delle affermazioni non certificate.\n"
+    },
+    {
+      "command": [
+        "python3",
+        "bin/cric_memory.py",
+        "check",
+        "--generated"
+      ],
+      "exit_code": 0,
+      "tail": "OK check: 251 nodi, 926 relazioni.\nGenerati: INDEX.md, graph.json, index.html\nControlli locali; fonti remote e verità delle affermazioni non certificate.\n"
+    },
+    {
+      "command": [
+        "python3",
+        "bin/cric_memory_links.py"
+      ],
+      "exit_code": 0,
+      "tail": "CRIC links: 1348 destinations, 923 verified, 0 known errors, 425 unverified; 0 HTTP requests.\n"
+    },
+    {
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_cric_memory*.py"
+      ],
+      "exit_code": 0,
+      "tail": ".................................\n----------------------------------------------------------------------\nRan 33 tests in 3.514s\n\nOK\n"
+    }
+  ],
+  "scope": "Memory only; no product suite rerun"
+}

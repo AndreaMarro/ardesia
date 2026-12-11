@@ -4,7 +4,7 @@ Generato da `python3 bin/cric_memory.py build`; modificare i record, non questo 
 
 Situazione dichiarata: **2026-12-11**. La validazione tecnica non attesta la verità delle affermazioni.
 
-Impronta degli input: `c89a90130369891f0829daa29a45b040365110eb2fd24527327dfdcfcd597625`.
+Impronta degli input: `8795cb9b0e96cb168019c0c21e55d9df52b606de9c11eb245f7fec75de765439`.
 
 | Nodo | Tipo | Lavoro | Prove | Accettazione |
 | --- | --- | --- | --- | --- |
@@ -3245,7 +3245,7 @@ Collegamenti e rimandi inversi:
 
 ## EVIDENCE-CONVERGENZA-20261211 — 11 dicembre: rettifica Paperclip, landing e audit di qualità
 
-Diario personale416 integrato e pubblicato dal merge esatto:5HTTPS PINNED\_RELEASE e2CIpush SUCCESS; home423 pubblica con27hash+8esclusioni404 e percorsoTab/Enter320/1440. Demo419, fonti420 e hosting421 conservati nei successori. C3.12 TeX/PDF privata completata; adozione libro e sei spiegazioni distinte. NotebookLM bloccato dal contesto Browser assente; cache-write offline verificato, build/adozione non eseguiti. Seguito di due frasi server conservato, non adottato. Nessuna accettazione editoriale implicita.
+Tre verifiche: archivio corrente alle 08:49 con sei v1 e 991 versioni/13 PDF invariati; recupero C2 Q044→Q041 provato in browser isolati con scelta e persistenza; prima domanda reale Notebook C2 con citazione aperta nel profilo autorizzato Andrea. Ritorno mobile corretto nella #425, integrata e pubblicata: 27 hash, 8 esclusioni e 2 percorsi pubblici riusciti. La vista di uno studente autenticato e l’adozione delle sei v2 restano distinte; nessuna modifica allo storico o accettazione editoriale implicita.
 
 Fonti:
 
@@ -3331,6 +3331,8 @@ Fonti:
 - [docs/cric-memory/evidence/convergenza-20261211/resume-20261211/final-review-clarification.json](../../docs/cric-memory/evidence/convergenza-20261211/resume-20261211/final-review-clarification.json)
 - [docs/cric-memory/evidence/convergenza-20261211/resume-20261211/memory-validation-final.json](../../docs/cric-memory/evidence/convergenza-20261211/resume-20261211/memory-validation-final.json)
 - [docs/cric-memory/evidence/convergenza-20261211/resume-20261211/final-indexed-manifest-verification.json](../../docs/cric-memory/evidence/convergenza-20261211/resume-20261211/final-indexed-manifest-verification.json)
+- [docs/cric-memory/evidence/convergenza-20261211/percorsi-20261211-0847/outcome.json](../../docs/cric-memory/evidence/convergenza-20261211/percorsi-20261211-0847/outcome.json)
+- [docs/cric-memory/evidence/convergenza-20261211/release-425/release-receipt.json](../../docs/cric-memory/evidence/convergenza-20261211/release-425/release-receipt.json)
 
 Collegamenti e rimandi inversi:
 
@@ -3514,7 +3516,7 @@ Collegamenti e rimandi inversi:
 
 ## EVIDENCE-NOTEBOOK-SOURCES-20261211 — 11 dicembre: fonti e prove dei sei notebook
 
-18 input e oracoli separati revisionati; quattro addenda completano le citazioni entro le ipotesi dichiarate, r2 privata riletta alle04:31:05. Registro di sei notebook recuperato. Tentativo live06:18 bloccato: Browser richiede il contesto originario; zero sessioni, risposte o import. Inventario corrente e accessi lettore restano non verificati.
+Pilot C2 reale nel profilo autorizzato Andrea: nove fonti selezionate, una nuova domanda serie/parallelo completata e citazione 6 aperta pertinente. Rapporti 4/2/2 verificati. Non secondo lettore, non 18 risposte preparate né inventario degli altri cinque notebook. Il blocco storico delle 06:18 dell’estensione resta conservato; nessun import o permesso cambiato.
 
 Fonti:
 
@@ -3525,6 +3527,7 @@ Fonti:
 - [docs/cric-memory/evidence/convergenza-20261211/followup-0451/and279/receipt.json](../../docs/cric-memory/evidence/convergenza-20261211/followup-0451/and279/receipt.json)
 - [docs/cric-memory/evidence/convergenza-20261211/followup-0451/and279/r2-receipt.json](../../docs/cric-memory/evidence/convergenza-20261211/followup-0451/and279/r2-receipt.json)
 - [docs/cric-memory/evidence/convergenza-20261211/resume-20261211/notebook-inventory-readonly/redacted-access-receipt.json](../../docs/cric-memory/evidence/convergenza-20261211/resume-20261211/notebook-inventory-readonly/redacted-access-receipt.json)
+- [docs/cric-memory/evidence/convergenza-20261211/percorsi-20261211-0847/outcome.json](../../docs/cric-memory/evidence/convergenza-20261211/percorsi-20261211-0847/outcome.json)
 
 Collegamenti e rimandi inversi:
 

@@ -1,0 +1,152 @@
+{
+  "observed_at": "2026-12-11T07:25:48.135880+01:00",
+  "code_sha": "bbf86119203acd0496905cddaa4e70385f2391b4",
+  "pr": 423,
+  "integration_sha": "4e1102b246f793ec2f5bfe6250ffebd2dedb9335",
+  "integration_status": "MERGED",
+  "files": 27,
+  "html_pages": 9,
+  "manifest_sha256": "7df07f1af4715e0c8474683fa56297f7c4eba2b695ae9d16db247e2dd9d98e9c",
+  "deployment_id": "dpl_AVjqyFX7BozcpDL3eYVgR3mWsJbS",
+  "target": "production",
+  "published_at": null,
+  "status": "PUBLISHED_VERIFIED",
+  "url": "https://cric.studio/",
+  "production_receipt": "release-423/release-receipt.json",
+  "public_http": {
+    "exact_hash_matches": 27,
+    "excluded_paths_404": 8,
+    "receipt": "release-423/public-byte-audit.json",
+    "observed_at": "2026-12-11T07:25:48.135880+01:00"
+  },
+  "local_browser": {
+    "scope": "Original producer10checks plus one independent real-Tab/visual check320/1440; source and scope distinguished in review",
+    "receipt": "release-423/independent-review/independent-pr423-review.json"
+  },
+  "hosted_smoke": {
+    "status": "PASS",
+    "viewports": [
+      320,
+      1440
+    ],
+    "scope": "One run after promotion; home/materials byte identity, four actual Tab steps, Enter, visible unique anchor and next Tab into sources; normal motion; no external source navigation",
+    "receipt": "release-423/public-browser/public-review-receipt.json",
+    "observed_at_utc": "2026-12-11T06:26:17.481Z"
+  },
+  "full_manual_in_bundle": false,
+  "full_manual_other_origin": "Anonymous application access denied by deployed #417; public Git history remains separate",
+  "prices": "CONFIRMED_AND_PUBLISHED",
+  "samples": [
+    "/prove/c1/",
+    "/prove/c2/",
+    "/prove/c3/",
+    "/prove/c4/",
+    "/prove/c5/",
+    "/prove/c6/"
+  ],
+  "owner": "root",
+  "next_increment": "Select one unowned need after checking current ownership; do not repeat completed releases.",
+  "source_content_sha": "69be4e121b7a8a22ffe94f070b8de2229d4db4d5",
+  "book_excerpt": {
+    "pages": 3,
+    "printed_pages": [
+      72,
+      73,
+      74
+    ],
+    "external_links_described": 3,
+    "internal_links": 6,
+    "sha256": "b14b5c8d264206a90342dc997aefc40776f870532ea057e3928e0efc260a28a9",
+    "source_dossier_pr": 412,
+    "source_dossier_head": "98efc05f39a503c9769d08cb6286b4ff7cfa1383",
+    "cover_changed": false,
+    "full_book_published": false,
+    "source_dossier_status": "DRAFT_REDUCED_TO_PATCH_RECIPE_HASHES_AND_SCOPED_EVIDENCE; complete sources remain in older public Git history"
+  },
+  "attribution": {
+    "finding": "Dot",
+    "description_review": "content_audit",
+    "implementation": "landing_implementation",
+    "source_and_visual_review": "root"
+  },
+  "postmerge_ci": {
+    "status": "SUCCESS",
+    "workflow_success": 2,
+    "runs": [
+      48727112397,
+      48727112554
+    ],
+    "receipt": "release-423/postmerge-ci.json"
+  },
+  "last_completed_increment": {
+    "recorded_at": "2026-12-11T07:33:49.046381+01:00",
+    "pr": 423,
+    "head": "bbf86119203acd0496905cddaa4e70385f2391b4",
+    "integration_sha": "4e1102b246f793ec2f5bfe6250ffebd2dedb9335",
+    "merged_at": "2026-12-11T07:17:11+01:00",
+    "changed_files": [
+      "index.html"
+    ],
+    "premerge_success": 10,
+    "postmerge_workflows_success": 2,
+    "status": "PUBLISHED_VERIFIED",
+    "receipt": "release-423/release-receipt.json"
+  },
+  "public_diary_increment": {
+    "recorded_at": "2026-12-11T05:39:08.479858+01:00",
+    "pr": 419,
+    "head": "85f58533fc835a3d8583409aeac116781f94f7ef",
+    "branch": "fix/cric-diario-demo-20261211",
+    "manifest_sha256": "c65f59162bb16ae746432ce779b457831201fb7e6c6a5107a8f11352630ce81f",
+    "file_count": 27,
+    "changed_files": [
+      "index.html",
+      "diario/index.html",
+      "media/diario-desktop.webp",
+      "media/diario-mobile.webp"
+    ],
+    "browser": {
+      "pass": 19,
+      "fail": 0,
+      "not_run": 0,
+      "engines": [
+        "Chromium",
+        "WebKit",
+        "Firefox"
+      ],
+      "no_javascript": true
+    },
+    "independent_review": "REVIEWED_NO_BLOCKING_FINDINGS",
+    "limits": "Synthetic public demo, not personal diary or evidence of learner autonomy; initial 8 navigation-race failures retained.",
+    "integration_status": "MERGED",
+    "integration_sha": "dd440e0016c9de87be4947444d513a4e856f6558",
+    "merged_at": "2026-12-11T05:40:28+01:00",
+    "premerge_success": 10,
+    "staging_deployment": "dpl_CGbvoEwYGduMFE2rzJnnfxsZ7BPA",
+    "promotion": "COMPLETED",
+    "postmerge_workflows_success": 2,
+    "postmerge_jobs_success": 8,
+    "promotion_requested_at": "2026-12-11T05:48:31+01:00",
+    "production_alias_resolved_to_candidate_at": "2026-12-11T05:48:42+01:00",
+    "production_alias": "cric.studio",
+    "public_verification": "35HTTP_AND6BROWSER_PASS"
+  },
+  "published_observed_at": "2026-12-11T07:25:48.135880+01:00",
+  "completed_increment_420": {
+    "recorded_at": "2026-12-11T06:15:53.040042+01:00",
+    "pr": 420,
+    "head": "5ce7938bad594a38abb2c6f49ebfb2e9b107ff5c",
+    "integration_sha": "8f51c8ec3e029f6947c2b43ec51c1e7bbc09da60",
+    "merged_at": "2026-12-11T05:57:12+01:00",
+    "changed_files": [
+      "materiali/index.html"
+    ],
+    "sources_original": 3,
+    "sources_alternative": 3,
+    "premerge_success": 10,
+    "postmerge_workflows_success": 2,
+    "status": "PUBLISHED_VERIFIED",
+    "receipt": "release-420/release-receipt.json",
+    "event_time_note": "Exact promotion completion time not captured; public observation retained separately."
+  }
+}

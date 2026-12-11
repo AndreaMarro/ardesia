@@ -1,5 +1,29 @@
 # Ripresa CRIC · 11 dicembre 2026
 
+## Priorità dopo le tre verifiche — 2026-12-11T09:26:42.169472+01:00
+
+La #425 è integrata e pubblicata; non rifare il rilascio. [Dossier](../cric-memory/evidence/convergenza-20261211/percorsi-20261211-0847/README.md) e [ricevuta](../cric-memory/evidence/convergenza-20261211/release-425/release-receipt.json) distinguono codice, archivio, test isolati e sito pubblico.
+
+1. **Vista di chi è iscritto.** Usare l’accesso ordinario di un account già abilitato, se disponibile. Prima di aprire un quesito, controllare le scritture del consumer: la verifica non deve creare tentativi o alterare storico. Prova attuale: lettura nativa alle 08:49, sei v1 e 991 heads/versioni invariati; browser autenticato ancora non attestato.
+2. **Sei spiegazioni v2.** Revisione editoriale distinta e adozione con il percorso versionato ordinario, conservando v1 e tentativi. I sorgenti aggiornati non costituiscono adozione. Primo passo: confronto degli ID e delle versioni nel dossier, senza initialize.
+3. **Scelta nel recupero.** Il caso Q044 → Q041 funziona e cambia ragionamento. Valutare un rinvio esplicito e le etichette residue “da solo”, senza attribuire la funzione alla #424. Un nuovo runtime richiede le proprie prove e impronte; non trasferire i PASS precedenti.
+4. **Notebook.** Il primo pilot reale C2 è completato: nove fonti, una domanda nuova e citazione pertinente aperta. Un secondo lettore, gli altri cinque notebook e i 18 input preparati sono estensioni, non un motivo per dichiarare fallita la prima prova riuscita.
+5. **Continuità.** Libro #405 e cache-write conservano titolari e gate. Acquisire l’esito della PR della presente memoria e della sua CI nella Page/#367; non creare cicli di commit per descrivere il commit stesso. L’automazione oraria risulta in pausa, il rapporto delle 10 attivo nell’ultima osservazione: nessuna modifica automatica richiesta.
+
+Queste priorità sostituiscono operativamente gli snapshot sottostanti, che restano storia datata.
+
+## Ripresa corrente — 2026-12-11T09:04:19.588931+01:00
+
+Leggere il [dossier delle tre verifiche](../cric-memory/evidence/convergenza-20261211/percorsi-20261211-0847/README.md), il checkpoint e la Page Convergenza prima degli snapshot sotto. #422 è integrata e CI post-merge riuscita; #416/#423 restano le release di partenza. I sei target sono ancora v1 nell'archivio reale delle 08:49. Una nuova domanda Notebook C2 con citazione è riuscita: non ripeterla per riparare la consegna.
+
+1. **Sessione studente reale.** Primo passo: normale accesso a un account già autorizzato; il browser attuale di Quaderni è ospite. Accettazione: lettura dei contenuti e delle versioni effettivamente servite, senza scrivere tentativi o alterare storia. La fotografia DB e i profili sintetici non sostituiscono la sessione.
+2. **Continuità del libro mobile.** Primo passo: leggere la ricevuta della correzione e la PR corrente prima di toccare il controller. Accettazione: pagina e apertura conservate nel ritorno landing/libro/C2 e Indietro, nuova scheda pulita, chiusura volontaria rispettata; release distinta dalla prova locale.
+3. **Adozione delle sei spiegazioni.** Primo passo: titolare editoriale e confronto preciso v1/v2. Accettazione: percorso editoriale normale, v1 conservate, attività esistenti legate alla versione originale; nessun initialize. L'audit non autorizza un aggiornamento automatico.
+4. **Recupero e notebook.** Il caso C2 Q044 → Q041 è provato con Torna al quaderno, non con rinvio persistito. Rendere esplicita la scelta e correggere altre etichette «da solo» richiede un seguito distinto da #424. Notebook: verificare un secondo lettore già autorizzato; una prova nel profilo Andrea non certifica i sei corsi o le 18 domande preparate.
+5. **Convergenza restante.** #424 draft con collaudo/evidence falliti; leggere log e impronta prima di nuovi producer. Libro #405 e cache-write conservano titolari e gate. Presidio orario osservato in pausa, rapporto delle 10 attivo: nessuna modifica automatica del calendario in questa sessione.
+
+Le righe precedenti sono priorità nuove; gli snapshot seguenti conservano valore storico e non assegnano nuovamente i lavori conclusi.
+
 ## Ripresa corrente — 2026-12-11T07:33:49.046381+01:00
 
 Leggere [checkpoint](../cric-memory/evidence/convergenza-20261211/checkpoint.json), [Convergenza](https://chatgpt.com/space/page_d508e072e97c8191adc5e8ce4573dd8a), principio e Piano V4, poi head e ricevute successive. #416 è pubblicata dal merge bbcac288: HTTPS release e CI push concluse con successo. La home #423 è pubblica dal merge 4e1102b2, con 35 controlli HTTP e prova Tab/Enter a 320/1440 px. Non riaprire i rilasci conclusi, rigenerare rapporti AND-289/290 o ripetere l’addendum fonti r2. Verificare la disposizione della memoria nella PR #422 corrente.

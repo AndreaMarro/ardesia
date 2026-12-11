@@ -1,0 +1,86 @@
+{
+  "recorded_at": "2026-12-11T09:27:16.184453+01:00",
+  "owner": "root",
+  "commands": [
+    {
+      "command": [
+        "python3",
+        "bin/cric_memory.py",
+        "validate"
+      ],
+      "exitCode": 0,
+      "log": "memory-final-check-1.txt",
+      "sha256": "ba84b36d42a731fbf5957331a73bc5336d5f0f131b58bb62d43cac05931cbdca"
+    },
+    {
+      "command": [
+        "python3",
+        "bin/cric_memory.py",
+        "build"
+      ],
+      "exitCode": 0,
+      "log": "memory-final-check-2.txt",
+      "sha256": "9bb0b00803424f5200f4d6d154de6cc366e061e2f2409bec3de4bf0845b56a55"
+    },
+    {
+      "command": [
+        "python3",
+        "bin/cric_memory.py",
+        "check",
+        "--generated"
+      ],
+      "exitCode": 0,
+      "log": "memory-final-check-3.txt",
+      "sha256": "36b1282c80d0a51505a16fdecff2b0e37f5ca13d2b1fa4cc216fe5a7daec25d5"
+    },
+    {
+      "command": [
+        "python3",
+        "bin/cric_memory_links.py"
+      ],
+      "exitCode": 0,
+      "log": "memory-final-check-4.txt",
+      "sha256": "d698222430ad87f8a930b01c850b676cc577a6adcada2a632998a67a7b75e711"
+    },
+    {
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_cric_memory*.py"
+      ],
+      "exitCode": 0,
+      "log": "memory-final-check-5.txt",
+      "sha256": "e565c27383586225df3c517e99404f9f72f792ca26c58acd138263966163a48c"
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exitCode": 0,
+      "log": "memory-final-check-6.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "status": "PASS",
+  "network_scope": "Local link audit; new GitHub and Space destinations were read separately with native tools. No broad HTTP link crawl.",
+  "product_tests_repeated": false,
+  "staged_check": {
+    "observed_at": "2026-12-11T09:30:32.617217+01:00",
+    "command": [
+      "git",
+      "diff",
+      "--cached",
+      "--check"
+    ],
+    "exit_code": 0,
+    "normalization_receipt": "subscriber-readme-normalization.json",
+    "initial_worktree_diff_did_not_cover_untracked_files": true
+  }
+}
