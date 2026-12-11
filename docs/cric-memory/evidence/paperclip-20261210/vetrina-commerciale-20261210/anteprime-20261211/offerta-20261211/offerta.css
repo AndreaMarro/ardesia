@@ -1,0 +1,112 @@
+/* 11 December 2026: offer and sample pages, in the existing Quaderno essenziale style. */
+:root{font-size:18px}
+main{min-width:0}
+.offer-hero{gap:clamp(28px,5vw,70px);padding-block:clamp(38px,6vw,78px)}
+.offer-hero h1{margin-block:12px 20px}
+.offer-headline{max-width:39ch;font-size:1.04rem;line-height:1.5;color:var(--navy);margin-bottom:17px}
+.offer-headline strong{white-space:nowrap}
+.offer-hero .lead{max-width:44ch;font-size:1.03rem}
+.hero-prices{font-size:.87rem;line-height:1.7;padding:15px 0;border-block:1px solid var(--line);margin-top:20px!important}
+.teacher-inline{display:flex;align-items:center;gap:12px;margin-top:22px;font-size:.86rem}
+.teacher-inline img{width:50px;height:50px;border-radius:50%;object-fit:cover}
+.teacher-inline strong,.teacher-inline span{display:block}
+.teacher-inline span{font-size:.78rem;color:var(--muted)}
+.offer-hero .actions{margin-top:22px}
+.course-section,.method-section,.family-section,.materials-grid,.source-preview{padding-block:clamp(42px,6vw,78px)}
+.course-section,.method-section,.family-section,.source-preview{border-top:1px solid var(--line)}
+.section-heading{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 56px;align-items:end;margin-bottom:32px}
+.section-heading>p{max-width:48ch;color:var(--muted)}
+.course-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.course-card{display:flex;flex-direction:column;min-width:0;padding:25px;background:#fffdf6;border:1px solid var(--line);border-top:3px solid var(--blue);scroll-margin-top:24px}
+.course-card h3{font-size:clamp(1.7rem,2.1vw,1.96rem);line-height:1.12;min-height:2.25em;margin-bottom:17px}
+.course-purpose{font-size:.92rem;line-height:1.55}
+.course-topics{font-size:.8rem;color:var(--muted);line-height:1.65;margin:15px 0 25px!important}
+.course-offer{display:flex;flex-direction:column;gap:3px;margin-top:auto;padding-top:18px;border-top:1px solid var(--line)}
+.price{display:block;font:400 2.45rem/1.1 var(--serif);letter-spacing:-.03em;color:var(--navy);white-space:nowrap}
+.price>span{font-size:.7em}
+.offer-duration{display:block;font-size:.85rem;line-height:1.6;margin-top:6px}
+.offer-included{display:block;font-size:.77rem;line-height:1.55;color:var(--muted)}
+.course-card>.btn{justify-content:space-between;margin-top:22px;font-size:.87rem;padding-inline:14px}
+.course-dates{font-size:.79rem;justify-content:space-between;margin-top:5px}
+.catalog-note{max-width:78ch;margin-top:22px!important;font-size:.84rem;color:var(--muted)}
+.method-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px}
+.method-grid article{min-width:0;border-top:1px solid var(--line);padding-top:18px}
+.step-number{display:block;font:400 2.2rem/1.1 var(--serif);color:var(--blue);margin-bottom:18px}
+.method-grid h3{font-size:1.7rem;margin-bottom:13px}
+.method-grid p{font-size:.9rem;max-width:39ch}
+.method-grid a{font-size:.8rem;margin-top:12px}
+.book-links{padding-top:0;padding-bottom:clamp(44px,6vw,72px)}
+.book-links>h3{font-size:clamp(1.8rem,3vw,2.7rem);margin-bottom:15px}
+.book-links>p:not(.label){max-width:72ch;font-size:.94rem}
+.book-link-list{list-style:none;padding:0;margin:27px 0 0}
+.book-link-list>li{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 42px;border-top:1px solid #b6bdb8;padding-block:21px}
+.book-link-list h4{font:600 .94rem/1.5 var(--sans);margin:0 0 6px}
+.book-link-list p{font-size:.81rem;color:var(--muted)}
+.book-link-list a{display:block;min-height:44px;padding-block:8px;font-size:.85rem;line-height:1.5}
+.link-context{display:block;font-size:.77rem;color:var(--muted);font-weight:400}
+.book-scope{border-top:1px solid #b6bdb8;font-size:.86rem}
+.book-scope summary{min-height:48px;cursor:pointer;padding-block:14px;font-weight:550}
+.book-scope p{max-width:75ch;padding-bottom:20px}
+.diary-showcase .split{align-items:center}
+.diary-showcase figcaption{font-size:.78rem;color:var(--muted);margin-top:12px;max-width:56ch}
+.diary-showcase .btn,.notebook-preview .btn{margin-top:23px}
+.family-section h2{margin-bottom:25px}
+.family-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 56px}
+.family-grid p{max-width:51ch;margin:0;font-size:.96rem}
+.contact-general{display:flex;width:fit-content;margin-top:9px;font-size:.84rem}
+.trial-hero,.diary-hero{padding-block:clamp(35px,6vw,72px)}
+.trial-hero .back,.diary-hero .back{display:flex;width:fit-content;font-size:.82rem;margin-bottom:22px}
+.dark-text{color:var(--blue)}
+.trial-hero h1{max-width:19ch;font-size:clamp(2.8rem,5.3vw,4.8rem);margin-block:14px 22px}
+.trial-hero h1 em,.diary-hero h1 em{color:var(--blue);font-weight:400}
+.trial-hero .lead,.diary-hero .lead{max-width:62ch;font-size:1.08rem}
+.trial-offer{display:flex;align-items:baseline;gap:12px 24px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:22px;margin-top:26px}
+.trial-offer .price{font-size:2.5rem}
+.trial-offer .offer-duration,.trial-offer .offer-included{font-size:.88rem;margin:0}
+.trial-layout{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:30px 60px;align-items:start;padding-block:clamp(36px,5vw,64px)}
+.trial-question,.trial-aside{min-width:0}
+.trial-question h2{font-size:clamp(2rem,3.8vw,3rem);margin-bottom:24px}
+.trial-question .question{font-size:1.05rem;font-weight:500;line-height:1.65;padding-left:17px;margin-top:0}
+.trial-prompt{margin-top:22px!important;font-size:.92rem;color:var(--muted)}
+.trial-question .sample-answer{margin-top:22px;padding:12px 22px}
+.trial-question .sample-answer summary{font-size:.94rem;padding-block:12px}
+.trial-question .solution-steps{margin-block:15px 10px;padding-left:1.25em}
+.trial-question .solution-steps h4{font-size:.97rem}
+.trial-question .solution-steps p{font-size:.94rem;line-height:1.7}
+.trial-question .solution-steps li{margin-bottom:22px}
+.trial-aside{background:#fffdf6;border:1px solid var(--line);border-top:3px solid var(--blue);padding:26px}
+.trial-aside h3{font-size:1.8rem;line-height:1.15;margin-bottom:20px}
+.trial-aside p{font-size:.9rem;line-height:1.65}
+.trial-aside .btn{font-size:.86rem;margin-top:24px;width:100%;justify-content:space-between;padding-inline:14px}
+.trial-aside .line{font-size:.8rem;margin-top:10px}
+.trial-next{padding-block:32px 58px;border-top:1px solid var(--line)}
+.trial-next p{font-size:.95rem;margin-bottom:12px}
+.trial-next .line{display:flex;width:fit-content;font-size:.85rem}
+.diary-hero{border-bottom:1px solid var(--line)}
+.diary-hero .btn{margin-top:25px}
+.diary-hero .smallprint{max-width:74ch}
+#dimostrazione h2{font-size:clamp(2.2rem,4vw,3.5rem);margin-bottom:25px}
+#dimostrazione .solution-steps{margin-top:25px;padding-left:1.3em}
+#dimostrazione .solution-steps p{font-size:.94rem;margin-top:8px}
+#dimostrazione .solution-steps strong{font-size:.97rem}
+.materials-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:45px 56px;border-top:1px solid var(--line)}
+.materials-grid article{min-width:0}
+.materials-grid h2{font-size:clamp(2rem,3.5vw,3rem);margin-bottom:19px}
+.materials-grid p{max-width:50ch}
+.materials-grid .btn{margin-top:23px;font-size:.86rem}
+.materials-grid .line{display:flex;width:fit-content;margin-top:12px;font-size:.83rem}
+.source-preview h2{margin-bottom:25px}
+.source-preview>p:not(.label){max-width:73ch}
+.source-list{list-style:none;margin:28px 0 0;padding:0}
+.source-list li{padding-block:20px;border-top:1px solid var(--line)}
+.source-list a{display:flex;align-items:center;gap:12px;min-height:44px;font-weight:550}
+.source-list p{font-size:.83rem;color:var(--muted);margin-top:7px}
+/* Visibility is the default. JavaScript opts only offscreen elements into a one-time reveal. */
+.reveal-pending{opacity:0;transform:translateY(14px)}
+.reveal-pending.is-revealed{opacity:1;transform:none;transition:opacity .42s ease,transform .42s ease}
+@media(max-width:1050px){.course-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.course-card h3{min-height:0}.mast nav{gap:8px 18px}.mast nav a{font-size:.78rem}}
+@media(max-width:900px){:root{font-size:16px}.section-heading{gap:24px 36px}.trial-layout{gap:30px}.method-grid{gap:24px}.offer-hero .lead{font-size:1rem}.offer-headline{font-size:1rem}}
+@media(max-width:700px){.section-heading,.method-grid,.family-grid,.trial-layout,.book-link-list>li{grid-template-columns:minmax(0,1fr)}.section-heading{gap:21px}.method-grid{gap:27px}.method-grid h3{font-size:1.75rem}.method-grid p{max-width:55ch}.family-grid{gap:16px}.trial-layout{padding-block:35px}.trial-aside{margin-top:5px}.trial-hero .lead,.diary-hero .lead{font-size:1rem}.trial-offer{gap:10px 20px}.trial-offer .offer-included{flex-basis:100%}.book-link-list>li{gap:8px}.book-links>h3{font-size:2rem}}
+@media(max-width:600px){.offer-hero{padding-top:26px}.offer-hero h1{margin-block:8px 15px}.offer-headline{max-width:34ch;margin-bottom:15px}.hero-prices{font-size:.85rem;padding-block:12px;margin-top:17px!important}.teacher-inline{margin-top:17px}.offer-hero .actions{margin-top:18px}.course-grid,.materials-grid{grid-template-columns:minmax(0,1fr)}.course-card{padding:23px}.course-card h3{font-size:2rem}.course-purpose{font-size:1rem}.course-topics{font-size:.87rem}.course-offer .offer-duration{font-size:.92rem}.course-offer .offer-included{font-size:.84rem}.course-card>.btn{font-size:.94rem}.course-dates{font-size:.87rem}.course-section{padding-top:38px}.book-links{padding-top:0}.book-link-list a{font-size:.9rem}.book-scope{font-size:.9rem}.diary-showcase .split{gap:30px}.trial-hero h1{font-size:clamp(2.7rem,9.4vw,3.6rem)}.trial-question .sample-answer{padding:10px 15px}.trial-question .solution-steps p{font-size:.97rem}.trial-question .solution-steps h4{font-size:1rem}.trial-aside{padding:23px}.trial-aside p{font-size:.95rem}.trial-aside .btn{font-size:.93rem}.trial-aside .line{font-size:.88rem}.trial-next .line{font-size:.9rem}.materials-grid{gap:40px}.materials-grid h2{font-size:2.45rem}.family-grid p{font-size:1rem}}
+@media(prefers-reduced-motion:reduce){.reveal-pending,.reveal-pending.is-revealed{opacity:1!important;transform:none!important;transition:none!important}}
+@media print{.reveal-pending,.reveal-pending.is-revealed{opacity:1!important;transform:none!important}.course-grid,.materials-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.course-card,.trial-aside{break-inside:avoid}.course-dates,.trial-aside .btn,.trial-aside .line{display:none}.course-section,.method-section,.family-section,.trial-hero,.diary-hero,.trial-layout{padding-block:20px}.trial-layout{display:block}.trial-aside{margin-top:20px}.trial-question details{display:block}}

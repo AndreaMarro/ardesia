@@ -1,0 +1,92 @@
+{
+  "recordedAt": "2026-12-11T01:17:04.555451+01:00",
+  "sourceCommit": "08227b5b959fa33e3adceae7f7d6e151e0d5991f",
+  "scientificSourceIndexSha256": "482590fb02b45807eaa30df97fb65f833290931b5f858a6433a7cb6363bae125",
+  "priceAuthorization": "Explicit user confirmation relayed by coordinator on 11 December 2026: C1–C5 39 EUR, four 90-minute meetings; C6 55 EUR, six 90-minute meetings; materials included; cohort dates not confirmed.",
+  "courses": [
+    {
+      "id": "c1",
+      "code": "C1",
+      "title": "Strumenti e meccanica",
+      "description": "Misure, grafici, forze ed energia: parti dai dati e scegli le relazioni che servono.",
+      "sampleTitle": "L’accelerazione media",
+      "questionHtml": "Un carrello passa da +2 m/s a +8 m/s in 3 s. Quanto vale l’accelerazione media e che cosa indica il suo segno?",
+      "answerHtml": "<summary>Apri la spiegazione completa</summary><ol class=\"solution-steps\"><li><h4>Scegli il riferimento.</h4><p>Le velocità sono componenti lungo lo stesso asse. Il segno positivo indica il verso scelto come positivo.</p></li><li><h4>Calcola la variazione.</h4><p>Sottrai la velocità iniziale da quella finale: Δv = 8 − 2 = +6 m/s. La velocità è quindi aumentata di 6 m/s lungo quell’asse.</p></li><li><h4>Dividi per il tempo.</h4><p>Per definizione, a<sub>media</sub> = Δv/Δt = 6/3 = +2 m/s². L’unità m/s² significa che stai dividendo una variazione di velocità per un tempo.</p></li><li><h4>Interpreta il risultato.</h4><p>Il valore medio è positivo. Dai soli valori iniziale e finale non puoi concludere che l’accelerazione sia rimasta costante durante tutti i 3 s.</p></li></ol>",
+      "topicsHtml": "Misure e vettori · Cinematica · Forze · Energia",
+      "priceEUR": 39,
+      "meetings": 4,
+      "minutesPerMeeting": 90,
+      "hours": 6
+    },
+    {
+      "id": "c2",
+      "code": "C2",
+      "title": "Fluidi",
+      "description": "Pressione, portata e viscosità: distingui ciò che cambia da ciò che resta costante.",
+      "sampleTitle": "La differenza di pressione",
+      "questionHtml": "Due sonde nello stesso recipiente d’acqua in quiete si trovano a 20 cm di dislivello. Quanto cresce la pressione scendendo dalla più alta alla più bassa? Usa ρ = 1000 kg/m³ e g ≈ 10 m/s².",
+      "answerHtml": "<summary>Apri la spiegazione completa</summary><ol class=\"solution-steps\"><li><h4>Controlla il modello.</h4><p>L’acqua è in quiete e ha densità uniforme. Le due sonde si trovano nello stesso liquido connesso: puoi applicare la legge di Stevino.</p></li><li><h4>Converti il dislivello.</h4><p>Nella formula con grandezze del Sistema Internazionale, 20 cm diventano 0,20 m. Conta la distanza verticale fra le sonde.</p></li><li><h4>Calcola la differenza.</h4><p>Prendendo Δh positivo verso il basso, Δp = ρgΔh = 1000 × 10 × 0,20 = 2000 Pa = 2 kPa.</p></li><li><h4>Controlla il segno.</h4><p>La sonda più bassa misura 2 kPa in più. La pressione sulla superficie contribuisce a entrambe le letture e si elimina nella loro differenza.</p></li></ol>",
+      "topicsHtml": "Idrostatica · Continuità · Viscosità · Superfici",
+      "priceEUR": 39,
+      "meetings": 4,
+      "minutesPerMeeting": 90,
+      "hours": 6
+    },
+    {
+      "id": "c3",
+      "code": "C3",
+      "title": "Termodinamica",
+      "description": "Calore, gas e primo principio: segui gli scambi di energia e dai un significato ai segni.",
+      "sampleTitle": "La temperatura di una miscela",
+      "questionHtml": "Mescoli 200 g d’acqua a 20 °C con 100 g d’acqua a 80 °C. Qual è la temperatura finale, se non ci sono dispersioni e il recipiente assorbe una quantità di calore trascurabile?",
+      "answerHtml": "<summary>Apri la spiegazione completa</summary><ol class=\"solution-steps\"><li><h4>Dichiara le ipotesi.</h4><p>Considera costante e uguale il calore specifico delle due quantità d’acqua. Non avvengono cambiamenti di stato. Il calore ceduto dall’acqua calda viene assorbito da quella fredda.</p></li><li><h4>Scrivi il bilancio.</h4><p>Converti le masse: 200 g = 0,200 kg e 100 g = 0,100 kg. Con T la temperatura finale: 0,200c(T − 20) + 0,100c(T − 80) = 0, dove c è espresso in J/(kg·K). Le differenze di temperatura hanno lo stesso valore numerico in kelvin e in gradi Celsius. Dividi tutta l’equazione per 0,100c.</p></li><li><h4>Risolvi, un passaggio alla volta.</h4><p>Ottieni 2(T − 20) + (T − 80) = 0, quindi 2T − 40 + T − 80 = 0. Da 3T = 120 segue T = 40 °C.</p></li><li><h4>Verifica il significato.</h4><p>40 °C è compreso fra 20 °C e 80 °C ed è più vicino alla temperatura della massa maggiore. I calori scambiati hanno uguale modulo: 0,200c × 20 = 0,100c × 40.</p></li></ol>",
+      "topicsHtml": "Gas ideali · Calore · Primo principio · Cicli",
+      "priceEUR": 39,
+      "meetings": 4,
+      "minutesPerMeeting": 90,
+      "hours": 6
+    },
+    {
+      "id": "c4",
+      "code": "C4",
+      "title": "Elettricità e magnetismo",
+      "description": "Campi, tensioni e circuiti: collega il disegno alle leggi e ai calcoli.",
+      "sampleTitle": "Due resistori in parallelo",
+      "questionHtml": "Due resistori ideali da 6 Ω e 3 Ω sono collegati in parallelo a una sorgente ideale da 12 V. Quali correnti li attraversano?",
+      "answerHtml": "<summary>Apri la spiegazione completa</summary><ol class=\"solution-steps\"><li><h4>Riconosci i nodi.</h4><p>I due resistori sono collegati agli stessi due nodi. Per questo la differenza di potenziale ai loro capi è la stessa: 12 V.</p></li><li><h4>Applica la legge di Ohm a ogni ramo.</h4><p>Dal legame V = RI ricavi I = V/R. Nel resistore da 6 Ω passa I₁ = 12/6 = 2 A; in quello da 3 Ω passa I₂ = 12/3 = 4 A.</p></li><li><h4>Controlla il risultato.</h4><p>A parità di tensione, dimezzare la resistenza raddoppia la corrente. Il ramo da 3 Ω è quindi attraversato dalla corrente maggiore.</p></li><li><h4>Ricomponi il circuito.</h4><p>La sorgente fornisce I = I₁ + I₂ = 6 A. La resistenza equivalente è 12/6 = 2 Ω, inferiore a entrambe le resistenze dei rami.</p></li></ol>",
+      "topicsHtml": "Campo elettrico · Potenziale · Circuiti · Induzione",
+      "priceEUR": 39,
+      "meetings": 4,
+      "minutesPerMeeting": 90,
+      "hours": 6
+    },
+    {
+      "id": "c5",
+      "code": "C5",
+      "title": "Onde, ottica e radiazioni",
+      "description": "Onde, luce e radiazioni: interpreta le grandezze, scegli il modello e controlla le unità.",
+      "sampleTitle": "La frequenza di una corda",
+      "questionHtml": "Una corda ideale lunga 1,5 m è fissa ai due estremi. Le onde si propagano a 6 m/s. Quanto vale la frequenza del modo fondamentale?",
+      "answerHtml": "<summary>Apri la spiegazione completa</summary><ol class=\"solution-steps\"><li><h4>Parti dai vincoli.</h4><p>Gli estremi fissi sono nodi: non oscillano. Nel modo fondamentale c’è un solo ventre fra i due nodi.</p></li><li><h4>Trova la lunghezza d’onda.</h4><p>Fra quei due nodi è contenuta mezza lunghezza d’onda: L = λ/2. Quindi λ = 2L = 2 × 1,5 = 3 m.</p></li><li><h4>Ricava la frequenza.</h4><p>Dalla relazione v = λf ottieni f = v/λ = 6/3 = 2 Hz.</p></li><li><h4>Controlla le unità.</h4><p>(m/s)/m = 1/s, cioè hertz. La frequenza indica due oscillazioni complete al secondo; non coincide con la velocità di propagazione.</p></li></ol>",
+      "topicsHtml": "Onde e suono · Ottica · Spettro · Radioattività",
+      "priceEUR": 39,
+      "meetings": 4,
+      "minutesPerMeeting": 90,
+      "hours": 6
+    },
+    {
+      "id": "c6",
+      "code": "C6",
+      "title": "Ripasso complessivo",
+      "description": "Collega gli argomenti, affronta problemi misti e allena il controllo dei risultati.",
+      "sampleTitle": "La potenza utile di una pompa",
+      "questionHtml": "Una pompa solleva 2 kg d’acqua di 3 m in 3 s. Qual è la potenza media trasferita all’acqua contro la gravità? Usa g ≈ 10 m/s² e trascura le variazioni di energia cinetica.",
+      "answerHtml": "<summary>Apri la spiegazione completa</summary><ol class=\"solution-steps\"><li><h4>Individua l’energia che cambia.</h4><p>L’acqua sale: aumenta la sua energia potenziale gravitazionale. Nel modello indicato, ΔE = mgh.</p></li><li><h4>Calcola l’energia.</h4><p>Sostituisci i dati: ΔE = 2 × 10 × 3 = 60 J.</p></li><li><h4>Passa dall’energia alla potenza.</h4><p>La potenza media è l’energia trasferita nell’unità di tempo: P = ΔE/Δt = 60/3 = 20 W. Un watt equivale a un joule al secondo.</p></li><li><h4>Distingui acqua e motore.</h4><p>20 W è la potenza utile contro la gravità. Se ci sono perdite, la potenza assorbita dalla pompa è maggiore; per calcolarla serve conoscere il rendimento.</p></li></ol>",
+      "topicsHtml": "Vincoli e reti · Energia · Grafici · Problemi misti",
+      "priceEUR": 55,
+      "meetings": 6,
+      "minutesPerMeeting": 90,
+      "hours": 9
+    }
+  ]
+}

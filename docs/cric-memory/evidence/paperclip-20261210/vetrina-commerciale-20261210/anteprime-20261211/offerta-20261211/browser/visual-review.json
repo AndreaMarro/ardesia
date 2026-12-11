@@ -1,0 +1,89 @@
+{
+  "observedAt": "2026-12-11T01:27:44.364773+01:00",
+  "reviewer": "landing_implementation",
+  "finalManifestSHA256": "e206aea92e313d810e71cd8d6b9e9840b7a68411b3830c51209546c95c5625b5",
+  "scope": "Direct inspection of original screenshots. Final images other than the book are byte-identical to images inspected before the isolated focus fix; final book image matches the inspected image after waiting for the transition. No image alteration.",
+  "screenshots": [
+    {
+      "name": "hero-1440.png",
+      "sha256": "b90c2b79f75070d8eda872b569d7fbf468d1568e11cf8f4018c5135c01538d98",
+      "directlyObserved": true,
+      "identicalToFirstRun": true
+    },
+    {
+      "name": "courses-desktop.png",
+      "sha256": "3daf4005a81e56ad16b6b72452fd655f1aa6484cf5a14283879c2700cf290a1e",
+      "directlyObserved": true,
+      "identicalToFirstRun": true
+    },
+    {
+      "name": "sample-c3-desktop.png",
+      "sha256": "2f6402b8347fd920f78eefcb8ad62ebd7ead13ead7736a7441f39d23ec942ba4",
+      "directlyObserved": true,
+      "identicalToFirstRun": true
+    },
+    {
+      "name": "diary-desktop.png",
+      "sha256": "a7235e66178e4a55e6bd788fa95c30b05f1783e9caae80d4995528fe66fd0729",
+      "directlyObserved": true,
+      "identicalToFirstRun": true
+    },
+    {
+      "name": "hero-768.png",
+      "sha256": "f3ced12cb809d10d6d4b7513d64d345d1ec0583a09f63527805b9df45ce0984a",
+      "directlyObserved": true,
+      "identicalToFirstRun": true
+    },
+    {
+      "name": "hero-390.png",
+      "sha256": "2d138ec8b3f22c44606eac618fbe49ee8598f61f240081ff6a44a8f688677751",
+      "directlyObserved": true,
+      "identicalToFirstRun": true
+    },
+    {
+      "name": "course-mobile.png",
+      "sha256": "7c0cc7213a7869fb7c60d9e277584e011033bc8828b22e7c155f6e39ada78ad4",
+      "directlyObserved": false,
+      "identicalToFirstRun": true
+    },
+    {
+      "name": "book-mobile.png",
+      "sha256": "a80b10a8736c24485a178d07bca2b1c8333a1b7cc4193ebc2e42d146c1b49feb",
+      "directlyObserved": true,
+      "identicalToFirstRun": false
+    },
+    {
+      "name": "hero-320.png",
+      "sha256": "58e0cbe006ad0e513b4290c35b722e910ccb401a765e20508eb43bf12792f675",
+      "directlyObserved": true,
+      "identicalToFirstRun": true
+    },
+    {
+      "name": "sample-c4-mobile.png",
+      "sha256": "892dd0f648b9c7948c76b5a2516ac2c9bf6df341f43cbfc6331ab121eaa68e6e",
+      "directlyObserved": true,
+      "identicalToFirstRun": true
+    },
+    {
+      "name": "materials-mobile.png",
+      "sha256": "526edc47374407d12f1754441e75d41a66edf8618ea6b4803c69cb543d73d063",
+      "directlyObserved": true,
+      "identicalToFirstRun": true
+    }
+  ],
+  "notAcceptedAsFinal": [
+    "first-run/book-mobile.png: opening transition still in progress"
+  ],
+  "findings": [
+    "Prices and duration visible in first screen at all four viewports.",
+    "No clipped heading, price, course button or sample explanation observed.",
+    "Course grid retains consistent spacing and original colours/fonts.",
+    "Sample explanation at 320 px is readable without horizontal scrolling.",
+    "Three-page book at mobile width is an overview; PDF remains available for zoom."
+  ],
+  "limits": [
+    "No screen reader or physical device review.",
+    "Not a WCAG certification.",
+    "Course-mobile.png was not separately opened for this visual receipt."
+  ]
+}

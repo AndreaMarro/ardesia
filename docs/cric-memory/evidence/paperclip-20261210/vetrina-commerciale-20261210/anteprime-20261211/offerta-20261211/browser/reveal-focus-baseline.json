@@ -1,0 +1,17 @@
+{
+  "observedAt": "2026-12-11T00:24:27.383Z",
+  "scope": "Programmatic focus with preventScroll on a link inside two nested reveal sections. Does not claim an observed normal-tab visual failure.",
+  "before": {
+    "scrollY": 0,
+    "parentClass": "tint reveal-pending",
+    "childClass": "wrap book-links reveal-pending"
+  },
+  "after": {
+    "scrollY": 0,
+    "parentClass": "tint reveal-pending",
+    "parentOpacity": "0",
+    "childClass": "wrap book-links reveal-pending is-revealed",
+    "childOpacity": "1",
+    "focused": true
+  }
+}
