@@ -1,5 +1,17 @@
 # Ripresa CRIC · 11 dicembre 2026
 
+## Ripresa corrente — 2026-12-11T14:10:10+01:00
+
+[Missione del pomeriggio](../cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/README.md). Prima di ripetere qualunque operazione leggere ricevute successive nella PR e nella Convergenza: questa fotografia precede l’integrazione.
+
+1. **Landing, root.** Chiudere la candidata apertura-editoriale20261211 mediante PR e CI, distribuire i soli28file del build verificato e confrontare ogni hash. Accettazione: percorso prova/libro/diario pubblico e nessun PDF integrale.
+2. **Recupero, root/reviewer.** Nuova epoch sulla versione esatta con dipendenze installate; produttori e219anteprime originali, ricevute nuove e storiche conservate. Migrazione006 soloSQL, senza initialize dell’archivio. Accettazione: storico e contratti precedenti conservati, rinvio/ripresa persistenti nel consumer.
+3. **Paperclip, runtime_recovery.** Acquisire diagnosiAND291 e patch isolata; isolare un solo trigger prima del prossimo wake. Riconciliare saldo provider corrente e scadenza, non aumentare cap usando50menoledger come saldo osservato. AND280/281/282 conservano dipendenze.
+4. **Sei edizioni e libro, titolari editoriali.** Applicare due ritocchi C3/C4 in proposte versionate, verificare rendering e percorso editoriale. Conservare #405/AND219 e non dedurre adozione dal sorgente.
+5. **Marketing/notebook, product_direction e titolare notebook.** Acquisire clip mute autentiche senza claim di autonomia; conservare AND278. Estendere il pilot C2 agli altri corsi con fonti/citazioni effettive e secondo lettore quando accessibile. Nessun messaggio a terzi, annuncio o timer ricorrente.
+
+## Fotografie precedenti conservate
+
 ## Ripresa corrente — 2026-12-11T11:47:14.422890+01:00
 
 [Stato corrente](../cric-memory/STATUS.md) · [checkpoint](../cric-memory/evidence/convergenza-20261211/checkpoint.json) · [indice della sessione](../cric-memory/evidence/convergenza-20261211/session-closure-20261211/README.md) · [Convergenza](https://chatgpt.com/space/page_d508e072e97c8191adc5e8ce4573dd8a). La #425 è pubblicata; la #427 è integrata e la sua CI post-merge è conclusa, 8/8 SUCCESS. Il Piano V4 e il principio unificatore restano i riferimenti.

@@ -1613,3 +1613,13 @@ Prossimi incarichi: chiudere la candidata con prove e rilascio ordinari; poi ris
 Riscontro conclusivo della candidata locale: gate PASS, controprova del link generico respinta, entrambi gli ingressi e ritorno provati in Chromium 1280 / WebKit 390, data 2→3 dicembre; review indipendente conclusa alle 11:52:24 CET senza nuove esecuzioni. Le ricevute sono nel dossier della candidata, con le proprie date. La pubblicazione resta da osservare.
 
 Validazione della memoria conclusa: schema e viste generate PASS (251 nodi, 926 relazioni); 1.414 destinazioni, 978 verificate localmente, zero errori noti e 436 non verificate, zero richieste HTTP; 33 test esistenti PASS. Primo tentativo fermato dal generatore assente nella checkout sparse; materializzati i tre percorsi canonici mancanti e conservato il primo FAIL. Ricevute acquisite nel dossier alle 2026-12-11T11:58:41.961619+01:00.
+
+## Missione commerciale e rinvio persistente — 2026-12-11T14:10:10+01:00
+
+Il mandato urgente è stato letto integralmente; chat e sette Pages canoniche riconciliate. [Dossier della missione](../cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/README.md). Baseline main3036e588/#428 e prodotto bbcac288. Native collaboration: Astra design, Sol6.1review, Sol6.2runtime, Luna memoria/scienza.
+
+La nuova landing ha28file e passa3browser×9larghezze,6percorsi e9casi fallback/tastiera. Il rinvio persistente usa il database esistente, senza secondo storico; una prima controprova trovava che Oggi ignorava il rinvio quando esisteva il run aperto. Il fix deferredRuns copre anche le pagine precedenti. Prove successive320/390/1440PASS, inclusi errore503 e hash invariato dei tentativi. Nuova epoch e migrazione di produzione restano da eseguire.
+
+Paperclip ha interrogato il catalogo con successo e zero token; le corse duplicate hanno rivelato una race fra riapertura, sweepassegnazioni e avvio manuale. I fallimenti restano tali, configurazioni ripristinate e nessuna nuova inferenza. Il saldo50USD storico è recuperato dalle chat, distinto da3,88542348USD del ledger nativo. Nessuna riattivazione ChatGPT o spesa aggiuntiva.
+
+Prossimi passi e accettazione: integrazione/rilascio landing; epoch recovery; scheduler e saldo; adozione editoriale; clip/notebook, nei cinque incarichi del NEXT. Nessuna dichiarazione anticipata di pubblicazione o approvazione umana.
