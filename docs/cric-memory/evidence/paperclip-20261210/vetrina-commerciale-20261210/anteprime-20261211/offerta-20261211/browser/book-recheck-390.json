@@ -1,0 +1,108 @@
+{
+  "startedAt": "2026-12-11T00:21:04.756Z",
+  "timezone": "Europe/Rome",
+  "scope": "Targeted retry of the sole failed image decode wait plus heading accessible-name verification. Application bytes unchanged.",
+  "checks": [
+    {
+      "page": 72,
+      "status": "PASS",
+      "image": {
+        "src": "/assets/estratto-1.png",
+        "width": 738,
+        "height": 1080
+      }
+    },
+    {
+      "page": 73,
+      "status": "PASS",
+      "image": {
+        "src": "/assets/estratto-2.png",
+        "width": 738,
+        "height": 1080
+      }
+    },
+    {
+      "page": 74,
+      "status": "PASS",
+      "image": {
+        "src": "/assets/estratto-3.png",
+        "width": 738,
+        "height": 1080
+      }
+    }
+  ],
+  "requests": [
+    {
+      "url": "http://127.0.0.1:3184/assets/estratto-pagina-73.webp",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:3184/assets/estratto-1.png",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:3184/assets/estratto-2.png",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:3184/assets/estratto-3.png",
+      "status": 200
+    }
+  ],
+  "errors": [],
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "manifestSHA256": "79d1c5170e67f8ecb7da38cfd52c0f63d82a9894de96531a41eefc1d481f453a",
+  "screenshot": {
+    "name": "book-390-verified.png",
+    "sha256": "a80b10a8736c24485a178d07bca2b1c8333a1b7cc4193ebc2e42d146c1b49feb",
+    "visuallyReviewed": false
+  },
+  "boundaryFocus": "PASS",
+  "headings": [
+    {
+      "name": "Fisica per Medicina.",
+      "accessibleNameMatches": true
+    },
+    {
+      "name": "Sei microcorsi. Sei prove da aprire.",
+      "accessibleNameMatches": true
+    },
+    {
+      "name": "Prima il problema. Poi il perché.",
+      "accessibleNameMatches": true
+    },
+    {
+      "name": "Si comincia da una domanda.",
+      "accessibleNameMatches": true
+    },
+    {
+      "name": "Ritrova il punto da riprendere.",
+      "accessibleNameMatches": true
+    },
+    {
+      "name": "Libro, esercizi e fonti da ritrovare.",
+      "accessibleNameMatches": true
+    },
+    {
+      "name": "Le lezioni con Andrea Marro.",
+      "accessibleNameMatches": true
+    },
+    {
+      "name": "Una scelta con elementi chiari.",
+      "accessibleNameMatches": true
+    },
+    {
+      "name": "Le cose utili da sapere.",
+      "accessibleNameMatches": true
+    },
+    {
+      "name": "Chiedi le date. Decidi con calma.",
+      "accessibleNameMatches": true
+    }
+  ],
+  "status": "PASS",
+  "finishedAt": "2026-12-11T00:21:07.379Z"
+}

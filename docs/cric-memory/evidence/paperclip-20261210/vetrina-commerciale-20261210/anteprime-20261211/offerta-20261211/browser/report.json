@@ -1,0 +1,563 @@
+{
+  "startedAt": "2026-12-11T00:25:23.703Z",
+  "timezone": "Europe/Rome",
+  "canonicalOrigin": "https://cric.studio",
+  "baseSourceCommit": "08227b5b959fa33e3adceae7f7d6e151e0d5991f",
+  "manifestSHA256": "e206aea92e313d810e71cd8d6b9e9840b7a68411b3830c51209546c95c5625b5",
+  "scope": "Fresh isolated Chromium; local static candidate; four viewport sizes; actual navigation, sample solutions, original book, scroll reveal, reduced motion and no JavaScript. No account, external contact, payment or hosted-browser claim.",
+  "checks": [
+    {
+      "label": "1440 home HTTP/hash/heading",
+      "status": "PASS",
+      "evidence": {
+        "route": "/",
+        "status": 200,
+        "sha256": "9d56183a767a0211bf2c1c7e81788ebfb5f8209b10fa7337e32b6df682191760"
+      }
+    },
+    {
+      "label": "1440 price and duration visible in first screen",
+      "status": "PASS",
+      "evidence": {
+        "text": "C1–C5: 39 € per corso, 4 incontri da 90 minuti.\nC6: 55 €, 6 incontri da 90 minuti.",
+        "bottom": 676.828125,
+        "viewportHeight": 1000
+      }
+    },
+    {
+      "label": "1440 home no horizontal overflow or spoken media",
+      "status": "PASS",
+      "evidence": {
+        "viewport": 1440,
+        "document": 1440,
+        "body": 1440
+      }
+    },
+    {
+      "label": "1440 six specific course destinations and offers",
+      "status": "PASS",
+      "evidence": {
+        "viewport": 1440,
+        "document": 1440,
+        "body": 1440
+      }
+    },
+    {
+      "label": "1440 original book and boundary focus",
+      "status": "PASS",
+      "evidence": {
+        "page74ImageDecoded": true,
+        "keyboardBoundaryFocus": true
+      }
+    },
+    {
+      "label": "1440 book destinations explicit",
+      "status": "PASS",
+      "evidence": [
+        {
+          "href": "/estratto-fluidi.pdf#page=1",
+          "text": "Apri pagina 72 nell’estratto PDF"
+        },
+        {
+          "href": "https://pressbooks.bccampus.ca/collegephysics/chapter/variation-of-pressure-with-depth-in-a-fluid/",
+          "text": "Pressione e profondità\nCollege Physics · fonte pubblica in inglese ↗"
+        },
+        {
+          "href": "/estratto-fluidi.pdf#page=2",
+          "text": "Apri pagina 73 nell’estratto PDF"
+        },
+        {
+          "href": "https://pressbooks.bccampus.ca/collegephysics/chapter/gauge-pressure-absolute-pressure-and-pressure-measurement/",
+          "text": "Pressione relativa, assoluta e manometri\nCollege Physics · fonte pubblica in inglese ↗"
+        },
+        {
+          "href": "/estratto-fluidi.pdf#page=3",
+          "text": "Apri pagina 74 nell’estratto PDF"
+        },
+        {
+          "href": "https://pressbooks.bccampus.ca/collegephysics/chapter/pascals-principle/",
+          "text": "Pascal e il rapporto fra forze e aree\nCollege Physics · fonte pubblica in inglese ↗"
+        }
+      ]
+    },
+    {
+      "label": "1440 C1 sample route and complete explanation",
+      "status": "PASS",
+      "evidence": {
+        "route": "/prove/c1/",
+        "status": 200,
+        "sha256": "8d14d4f877abc699665e40182ae575b5e120b77f76fbed0e8440f5bb77e700a0"
+      }
+    },
+    {
+      "label": "1440 C2 sample route and complete explanation",
+      "status": "PASS",
+      "evidence": {
+        "route": "/prove/c2/",
+        "status": 200,
+        "sha256": "71aab1f013f8482882758e651bd6fd298123e747daad9b8666d13a037af054b4"
+      }
+    },
+    {
+      "label": "1440 C3 sample route and complete explanation",
+      "status": "PASS",
+      "evidence": {
+        "route": "/prove/c3/",
+        "status": 200,
+        "sha256": "f9d7f4b9a697f329b8b870b26a2ce3337b124cf42b26344c18f9c63a4bd38dad"
+      }
+    },
+    {
+      "label": "1440 C4 sample route and complete explanation",
+      "status": "PASS",
+      "evidence": {
+        "route": "/prove/c4/",
+        "status": 200,
+        "sha256": "662fd1a988c7af0072a960e3a046ea349ec178d01f23d71bc6affd2e77ff931f"
+      }
+    },
+    {
+      "label": "1440 C5 sample route and complete explanation",
+      "status": "PASS",
+      "evidence": {
+        "route": "/prove/c5/",
+        "status": 200,
+        "sha256": "d0cde0802e5c421dda97f5f76e56aa246f42a64961adc2697cf38e3e0701973f"
+      }
+    },
+    {
+      "label": "1440 C6 sample route and complete explanation",
+      "status": "PASS",
+      "evidence": {
+        "route": "/prove/c6/",
+        "status": 200,
+        "sha256": "7e580b4bcb4a14086df6da11953ec47e0417484084201c8e5c61caea93f04d47"
+      }
+    },
+    {
+      "label": "1440 materials route, sample scope and public sources",
+      "status": "PASS",
+      "evidence": {
+        "route": "/materiali/",
+        "status": 200,
+        "sha256": "f512dfe2af80246709a44c2efa7c301a8ffed90b9c2a1bcad1dfeb9712ba0538"
+      }
+    },
+    {
+      "label": "1440 diary four dated demonstrations",
+      "status": "PASS",
+      "evidence": {
+        "route": "/diario/",
+        "status": 200,
+        "sha256": "03703c721fb2e6326f30774ed8fdd59607d29601bb853103281627b437599d3a"
+      }
+    },
+    {
+      "label": "768 home HTTP/hash/heading",
+      "status": "PASS",
+      "evidence": {
+        "route": "/",
+        "status": 200,
+        "sha256": "9d56183a767a0211bf2c1c7e81788ebfb5f8209b10fa7337e32b6df682191760"
+      }
+    },
+    {
+      "label": "768 price and duration visible in first screen",
+      "status": "PASS",
+      "evidence": {
+        "text": "C1–C5: 39 € per corso, 4 incontri da 90 minuti.\nC6: 55 €, 6 incontri da 90 minuti.",
+        "bottom": 549.125,
+        "viewportHeight": 1024
+      }
+    },
+    {
+      "label": "768 home no horizontal overflow or spoken media",
+      "status": "PASS",
+      "evidence": {
+        "viewport": 768,
+        "document": 768,
+        "body": 768
+      }
+    },
+    {
+      "label": "768 six specific course destinations and offers",
+      "status": "PASS",
+      "evidence": {
+        "viewport": 768,
+        "document": 768,
+        "body": 768
+      }
+    },
+    {
+      "label": "768 book destinations explicit",
+      "status": "PASS",
+      "evidence": [
+        {
+          "href": "/estratto-fluidi.pdf#page=1",
+          "text": "Apri pagina 72 nell’estratto PDF"
+        },
+        {
+          "href": "https://pressbooks.bccampus.ca/collegephysics/chapter/variation-of-pressure-with-depth-in-a-fluid/",
+          "text": "Pressione e profondità\nCollege Physics · fonte pubblica in inglese ↗"
+        },
+        {
+          "href": "/estratto-fluidi.pdf#page=2",
+          "text": "Apri pagina 73 nell’estratto PDF"
+        },
+        {
+          "href": "https://pressbooks.bccampus.ca/collegephysics/chapter/gauge-pressure-absolute-pressure-and-pressure-measurement/",
+          "text": "Pressione relativa, assoluta e manometri\nCollege Physics · fonte pubblica in inglese ↗"
+        },
+        {
+          "href": "/estratto-fluidi.pdf#page=3",
+          "text": "Apri pagina 74 nell’estratto PDF"
+        },
+        {
+          "href": "https://pressbooks.bccampus.ca/collegephysics/chapter/pascals-principle/",
+          "text": "Pascal e il rapporto fra forze e aree\nCollege Physics · fonte pubblica in inglese ↗"
+        }
+      ]
+    },
+    {
+      "label": "390 home HTTP/hash/heading",
+      "status": "PASS",
+      "evidence": {
+        "route": "/",
+        "status": 200,
+        "sha256": "9d56183a767a0211bf2c1c7e81788ebfb5f8209b10fa7337e32b6df682191760"
+      }
+    },
+    {
+      "label": "390 price and duration visible in first screen",
+      "status": "PASS",
+      "evidence": {
+        "text": "C1–C5: 39 € per corso, 4 incontri da 90 minuti.\nC6: 55 €, 6 incontri da 90 minuti.",
+        "bottom": 576.296875,
+        "viewportHeight": 844
+      }
+    },
+    {
+      "label": "390 home no horizontal overflow or spoken media",
+      "status": "PASS",
+      "evidence": {
+        "viewport": 390,
+        "document": 390,
+        "body": 390
+      }
+    },
+    {
+      "label": "390 six specific course destinations and offers",
+      "status": "PASS",
+      "evidence": {
+        "viewport": 390,
+        "document": 390,
+        "body": 390
+      }
+    },
+    {
+      "label": "390 original book and boundary focus",
+      "status": "PASS",
+      "evidence": {
+        "page74ImageDecoded": true,
+        "keyboardBoundaryFocus": true
+      }
+    },
+    {
+      "label": "390 book destinations explicit",
+      "status": "PASS",
+      "evidence": [
+        {
+          "href": "/estratto-fluidi.pdf#page=1",
+          "text": "Apri pagina 72 nell’estratto PDF"
+        },
+        {
+          "href": "https://pressbooks.bccampus.ca/collegephysics/chapter/variation-of-pressure-with-depth-in-a-fluid/",
+          "text": "Pressione e profondità\nCollege Physics · fonte pubblica in inglese ↗"
+        },
+        {
+          "href": "/estratto-fluidi.pdf#page=2",
+          "text": "Apri pagina 73 nell’estratto PDF"
+        },
+        {
+          "href": "https://pressbooks.bccampus.ca/collegephysics/chapter/gauge-pressure-absolute-pressure-and-pressure-measurement/",
+          "text": "Pressione relativa, assoluta e manometri\nCollege Physics · fonte pubblica in inglese ↗"
+        },
+        {
+          "href": "/estratto-fluidi.pdf#page=3",
+          "text": "Apri pagina 74 nell’estratto PDF"
+        },
+        {
+          "href": "https://pressbooks.bccampus.ca/collegephysics/chapter/pascals-principle/",
+          "text": "Pascal e il rapporto fra forze e aree\nCollege Physics · fonte pubblica in inglese ↗"
+        }
+      ]
+    },
+    {
+      "label": "320 home HTTP/hash/heading",
+      "status": "PASS",
+      "evidence": {
+        "route": "/",
+        "status": 200,
+        "sha256": "9d56183a767a0211bf2c1c7e81788ebfb5f8209b10fa7337e32b6df682191760"
+      }
+    },
+    {
+      "label": "320 price and duration visible in first screen",
+      "status": "PASS",
+      "evidence": {
+        "text": "C1–C5: 39 € per corso, 4 incontri da 90 minuti.\nC6: 55 €, 6 incontri da 90 minuti.",
+        "bottom": 642.359375,
+        "viewportHeight": 720
+      }
+    },
+    {
+      "label": "320 home no horizontal overflow or spoken media",
+      "status": "PASS",
+      "evidence": {
+        "viewport": 320,
+        "document": 320,
+        "body": 320
+      }
+    },
+    {
+      "label": "320 six specific course destinations and offers",
+      "status": "PASS",
+      "evidence": {
+        "viewport": 320,
+        "document": 320,
+        "body": 320
+      }
+    },
+    {
+      "label": "320 book destinations explicit",
+      "status": "PASS",
+      "evidence": [
+        {
+          "href": "/estratto-fluidi.pdf#page=1",
+          "text": "Apri pagina 72 nell’estratto PDF"
+        },
+        {
+          "href": "https://pressbooks.bccampus.ca/collegephysics/chapter/variation-of-pressure-with-depth-in-a-fluid/",
+          "text": "Pressione e profondità\nCollege Physics · fonte pubblica in inglese ↗"
+        },
+        {
+          "href": "/estratto-fluidi.pdf#page=2",
+          "text": "Apri pagina 73 nell’estratto PDF"
+        },
+        {
+          "href": "https://pressbooks.bccampus.ca/collegephysics/chapter/gauge-pressure-absolute-pressure-and-pressure-measurement/",
+          "text": "Pressione relativa, assoluta e manometri\nCollege Physics · fonte pubblica in inglese ↗"
+        },
+        {
+          "href": "/estratto-fluidi.pdf#page=3",
+          "text": "Apri pagina 74 nell’estratto PDF"
+        },
+        {
+          "href": "https://pressbooks.bccampus.ca/collegephysics/chapter/pascals-principle/",
+          "text": "Pascal e il rapporto fra forze e aree\nCollege Physics · fonte pubblica in inglese ↗"
+        }
+      ]
+    },
+    {
+      "label": "320 C1 sample route and complete explanation",
+      "status": "PASS",
+      "evidence": {
+        "route": "/prove/c1/",
+        "status": 200,
+        "sha256": "8d14d4f877abc699665e40182ae575b5e120b77f76fbed0e8440f5bb77e700a0"
+      }
+    },
+    {
+      "label": "320 C2 sample route and complete explanation",
+      "status": "PASS",
+      "evidence": {
+        "route": "/prove/c2/",
+        "status": 200,
+        "sha256": "71aab1f013f8482882758e651bd6fd298123e747daad9b8666d13a037af054b4"
+      }
+    },
+    {
+      "label": "320 C3 sample route and complete explanation",
+      "status": "PASS",
+      "evidence": {
+        "route": "/prove/c3/",
+        "status": 200,
+        "sha256": "f9d7f4b9a697f329b8b870b26a2ce3337b124cf42b26344c18f9c63a4bd38dad"
+      }
+    },
+    {
+      "label": "320 C4 sample route and complete explanation",
+      "status": "PASS",
+      "evidence": {
+        "route": "/prove/c4/",
+        "status": 200,
+        "sha256": "662fd1a988c7af0072a960e3a046ea349ec178d01f23d71bc6affd2e77ff931f"
+      }
+    },
+    {
+      "label": "320 C5 sample route and complete explanation",
+      "status": "PASS",
+      "evidence": {
+        "route": "/prove/c5/",
+        "status": 200,
+        "sha256": "d0cde0802e5c421dda97f5f76e56aa246f42a64961adc2697cf38e3e0701973f"
+      }
+    },
+    {
+      "label": "320 C6 sample route and complete explanation",
+      "status": "PASS",
+      "evidence": {
+        "route": "/prove/c6/",
+        "status": 200,
+        "sha256": "7e580b4bcb4a14086df6da11953ec47e0417484084201c8e5c61caea93f04d47"
+      }
+    },
+    {
+      "label": "320 materials route, sample scope and public sources",
+      "status": "PASS",
+      "evidence": {
+        "route": "/materiali/",
+        "status": 200,
+        "sha256": "f512dfe2af80246709a44c2efa7c301a8ffed90b9c2a1bcad1dfeb9712ba0538"
+      }
+    },
+    {
+      "label": "320 diary four dated demonstrations",
+      "status": "PASS",
+      "evidence": {
+        "route": "/diario/",
+        "status": 200,
+        "sha256": "03703c721fb2e6326f30774ed8fdd59607d29601bb853103281627b437599d3a"
+      }
+    },
+    {
+      "label": "focus reveals the nested section and every reveal ancestor",
+      "status": "PASS",
+      "evidence": [
+        {
+          "id": "",
+          "classes": "wrap book-links reveal-pending is-revealed",
+          "revealed": true
+        },
+        {
+          "id": "libro",
+          "classes": "tint reveal-pending is-revealed",
+          "revealed": true
+        }
+      ]
+    },
+    {
+      "label": "reduced motion initial and book",
+      "status": "PASS",
+      "evidence": {
+        "transition": "0s",
+        "animation": "none"
+      }
+    },
+    {
+      "label": "reduced motion changed during visit reveals remaining content",
+      "status": "PASS",
+      "evidence": {
+        "pendingAfterPreferenceChange": 0
+      }
+    },
+    {
+      "label": "without JavaScript home content and original pages visible",
+      "status": "PASS",
+      "evidence": {
+        "viewport": 320,
+        "document": 320,
+        "body": 320
+      }
+    },
+    {
+      "label": "without JavaScript native sample explanation opens",
+      "status": "PASS",
+      "evidence": {
+        "viewport": 320,
+        "document": 320,
+        "body": 320
+      }
+    },
+    {
+      "label": "original three-page PDF and no full manual route",
+      "status": "PASS",
+      "evidence": {
+        "excerpt": 200,
+        "fullManual": 404,
+        "excerptSHA256": "fad2978f55bdc5cf5951689511c70929e0046cdd874503a5b9fcefda4874a890"
+      }
+    },
+    {
+      "label": "no page errors or external account/contact requests",
+      "status": "PASS",
+      "evidence": {
+        "errors": 0,
+        "externalRequests": 0
+      }
+    }
+  ],
+  "screenshots": [
+    {
+      "name": "hero-1440.png",
+      "sha256": "b90c2b79f75070d8eda872b569d7fbf468d1568e11cf8f4018c5135c01538d98",
+      "visuallyReviewed": false
+    },
+    {
+      "name": "courses-desktop.png",
+      "sha256": "3daf4005a81e56ad16b6b72452fd655f1aa6484cf5a14283879c2700cf290a1e",
+      "visuallyReviewed": false
+    },
+    {
+      "name": "sample-c3-desktop.png",
+      "sha256": "2f6402b8347fd920f78eefcb8ad62ebd7ead13ead7736a7441f39d23ec942ba4",
+      "visuallyReviewed": false
+    },
+    {
+      "name": "diary-desktop.png",
+      "sha256": "a7235e66178e4a55e6bd788fa95c30b05f1783e9caae80d4995528fe66fd0729",
+      "visuallyReviewed": false
+    },
+    {
+      "name": "hero-768.png",
+      "sha256": "f3ced12cb809d10d6d4b7513d64d345d1ec0583a09f63527805b9df45ce0984a",
+      "visuallyReviewed": false
+    },
+    {
+      "name": "hero-390.png",
+      "sha256": "2d138ec8b3f22c44606eac618fbe49ee8598f61f240081ff6a44a8f688677751",
+      "visuallyReviewed": false
+    },
+    {
+      "name": "course-mobile.png",
+      "sha256": "7c0cc7213a7869fb7c60d9e277584e011033bc8828b22e7c155f6e39ada78ad4",
+      "visuallyReviewed": false
+    },
+    {
+      "name": "book-mobile.png",
+      "sha256": "a80b10a8736c24485a178d07bca2b1c8333a1b7cc4193ebc2e42d146c1b49feb",
+      "visuallyReviewed": false
+    },
+    {
+      "name": "hero-320.png",
+      "sha256": "58e0cbe006ad0e513b4290c35b722e910ccb401a765e20508eb43bf12792f675",
+      "visuallyReviewed": false
+    },
+    {
+      "name": "sample-c4-mobile.png",
+      "sha256": "892dd0f648b9c7948c76b5a2516ac2c9bf6df341f43cbfc6331ab121eaa68e6e",
+      "visuallyReviewed": false
+    },
+    {
+      "name": "materials-mobile.png",
+      "sha256": "526edc47374407d12f1754441e75d41a66edf8618ea6b4803c69cb543d73d063",
+      "visuallyReviewed": false
+    }
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "browserVersion": "148.0.7778.96",
+  "finishedAt": "2026-12-11T00:25:50.896Z",
+  "passed": 45,
+  "failed": 0
+}
