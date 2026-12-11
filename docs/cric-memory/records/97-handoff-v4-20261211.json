@@ -1,0 +1,65 @@
+{
+  "nodes": [
+    {
+      "id": "EVIDENCE-HANDOFF-V4-20261211",
+      "type": "evidence",
+      "title": "11 dicembre: consegna nativa circoscritta v4",
+      "summary": "AND-289 conclude realmente un rapporto deterministico su Paperclip; run succeeded, documento identico, ticket done e gate invariato. AND-288 e retry falliti restano nella storia. Zero richieste provider; nessuna prova di ciclo continuo o accettazione prodotto.",
+      "work_status": "in_progress",
+      "evidence_status": "observed",
+      "acceptance_status": "pending",
+      "recorded_at": "2026-12-11T03:03:27+01:00",
+      "observed_at": "2026-12-11T02:49:55.175705+01:00",
+      "scope": {
+        "bounded_delivery": "verified",
+        "continuous_controller": "not_installed",
+        "model_requests": 0,
+        "human_product_acceptance": "not_run"
+      },
+      "sources": [
+        {
+          "path": "docs/cric-memory/evidence/convergenza-20261211/handoff-v4/OBSERVED-NATIVE.md",
+          "observed_at": "2026-12-11T03:03:27+01:00",
+          "method": "Root native API execution and exact readback, preserved failure and restoration receipts"
+        }
+      ],
+      "tags": [
+        "Paperclip",
+        "handoff",
+        "esperimento",
+        "controprova",
+        "principio-unificatore"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "EDGE-HANDOFF-V4-20261211-01",
+      "from": "PRINCIPLE-ARDESIA-UNIFICATORE-20261211",
+      "to": "EVIDENCE-HANDOFF-V4-20261211",
+      "type": "related_to",
+      "reason": "Relazione registrata 2026-12-11T03:03:27+01:00: beneficio verificabile e limite operativo distinti; nessuna approvazione prodotto dedotta."
+    },
+    {
+      "id": "EDGE-HANDOFF-V4-20261211-02",
+      "from": "WORK-PAPERCLIP-LOCAL-BOOTSTRAP",
+      "to": "EVIDENCE-HANDOFF-V4-20261211",
+      "type": "supported_by",
+      "reason": "Relazione registrata 2026-12-11T03:03:27+01:00: beneficio verificabile e limite operativo distinti; nessuna approvazione prodotto dedotta."
+    },
+    {
+      "id": "EDGE-HANDOFF-V4-20261211-03",
+      "from": "EVIDENCE-CONVERGENZA-20261211",
+      "to": "EVIDENCE-HANDOFF-V4-20261211",
+      "type": "documents",
+      "reason": "Relazione registrata 2026-12-11T03:03:27+01:00: beneficio verificabile e limite operativo distinti; nessuna approvazione prodotto dedotta."
+    },
+    {
+      "id": "EDGE-HANDOFF-V4-20261211-04",
+      "from": "WORK-MEMORY-MAINTENANCE",
+      "to": "EVIDENCE-HANDOFF-V4-20261211",
+      "type": "supported_by",
+      "reason": "Relazione registrata 2026-12-11T03:03:27+01:00: beneficio verificabile e limite operativo distinti; nessuna approvazione prodotto dedotta."
+    }
+  ]
+}

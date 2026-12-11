@@ -1,5 +1,17 @@
 # Situazione osservata e prossimi incarichi
 
+## Stato verificato 2026-12-11T03:03:27+01:00
+
+Il [principio unificatore](sources/PRINCIPIO-UNIFICATORE-20261211.md) è integrato in [#408](https://github.com/AndreaMarro/ardesia/pull/408). Il [Piano unico V4](https://chatgpt.com/space/page_6bc21ec3547c8191b5f109cf64959fed) resta strategia canonica; il [documento Git](evidence/convergenza-20261211/PIANO-OPERATIVO-PRINCIPIO-20261211.md) è il suo allegato operativo.
+
+La [#413](https://github.com/AndreaMarro/ardesia/pull/413) è pubblica su [cric.studio/#libro](https://cric.studio/#libro): link di ingrandimento accanto alle tre pagine, descrizioni e focus leggibile. Proposta Dot, implementazione e review separate. I 27 file pubblici corrispondono al manifest; otto percorsi esclusi sono 404 e tre controlli mirati nel browser pubblico passano. Le [ricevute](evidence/convergenza-20261211/release-413/release-receipt.json) mantengono distinta la CI post-merge.
+
+Paperclip ha completato AND-289: [prova nativa v4](evidence/convergenza-20261211/handoff-v4/OBSERVED-NATIVE.md), documento riletto, conflitto verificato, ticket done, run succeeded. Zero chiamate provider; configurazione ripristinata. Il gate AND-283 resta aperto con proprietario Astra. Questo non è un controller continuo: i nove rapporti precedenti, i tre collaboratori della sessione e l'automazione hanno identità e prove distinte.
+
+La raccolta sul runtime integrato H37f comprende 632 casi più 480 casi di layout, depositati come dati verificabili. Restano i report DRAFT originali richiesti dal gate e i verificatori datati; nessuna accettazione globale. #411 ha un confine pubblico rigoroso verificato localmente, ma il vecchio dominio Quaderni espone ancora materiali completi. Il repository Git è pubblico: un gate applicativo non privatizza la sua storia.
+
+Il presidio ha consegnato [locandina, social e testi](evidence/convergenza-20261211/marketing/consegna-presidio-0259/README.md), acquisiti e riletti senza distribuzione. L'[audit del diario](evidence/convergenza-20261211/diary-counterproof/README.md) distingue comportamento nativo corretto nei casi osservati da etichetta troppo forte e risposte fuori schema. Notebook e manuale completo restano da verificare nei rispettivi perimetri. [Checkpoint datato](evidence/convergenza-20261211/checkpoint.json).
+
 ## Stato verificato 2026-12-11T02:23:06.411022+01:00
 
 La [#410](https://github.com/AndreaMarro/ardesia/pull/410) è integrata e pubblica su cric.studio: le tre pagine del libro spiegano le fonti anche nel PDF. [Ricevuta](evidence/convergenza-20261211/release-410/release-receipt.json): 27 hash HTTPS esatti, otto esclusioni 404, cinque controlli browser hosted. La #409 resta la base commerciale; non ridistribuirla.

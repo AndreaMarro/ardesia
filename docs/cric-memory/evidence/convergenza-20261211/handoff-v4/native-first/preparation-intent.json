@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-11T02:42:55.938473+01:00",
+  "contractId": "c6bc7e00-cdc5-4494-a74c-8475c94bf4f7",
+  "payload": {
+    "projectId": "090d98eb-333b-4bba-8c95-236e8fd27dae",
+    "title": "Rapporto · Prova nativa della consegna v4 (senza modello)",
+    "description": "2026-12-11T02:42:55.938473+01:00 · cric-delivery-v4:c6bc7e00-cdc5-4494-a74c-8475c94bf4f7\n\nIncarico limitato a una prova deterministica della consegna di un rapporto. Nessuna chiamata a modelli o provider. Leggere gli input fissati alla revisione 4cc39cd3269afba9a8383e699d0d8113e1e0927f; verificarne gli hash, registrare il solo documento report, rileggerlo e provare il conflitto su una seconda creazione senza revisione. Concludere soltanto questo incarico dopo conferma della consegna. AND-283 resta un gate distinto, aperto, con proprietario e policy invariati. Nessun contenuto di prodotto viene approvato. Accettazione: byte registrati identici, HTTP 409 sulla controprova del nuovo documento unlocked, gate invariato, run nativo riuscito dopo uscita e ripristino del binding precedente da parte del coordinatore. Una sola esecuzione; un esito incerto richiede riconciliazione, senza ripetere chiamate o mutazioni.",
+    "status": "in_progress",
+    "scope": "board",
+    "priority": "medium",
+    "assigneeAgentId": "cd239dc3-848b-4cb7-98ee-57bb96c695cb"
+  },
+  "providerRequests": 0,
+  "dispatchRequests": 0,
+  "budgetPolicies": [
+    {
+      "scopeType": "company",
+      "scopeId": "f481b77b-34ab-40a9-8e1d-5d7456b74dbd",
+      "status": "ok",
+      "hardStopEnabled": true,
+      "unpricedUsagePolicy": "block",
+      "unpricedEventCount": 0,
+      "pendingRunCount": 3,
+      "remainingAmount": 811.6778019999999,
+      "observedAmount": 388.322198,
+      "metric": "billed_cents"
+    },
+    {
+      "scopeType": "project",
+      "scopeId": "090d98eb-333b-4bba-8c95-236e8fd27dae",
+      "status": "ok",
+      "hardStopEnabled": true,
+      "unpricedUsagePolicy": "block",
+      "unpricedEventCount": 0,
+      "pendingRunCount": 3,
+      "remainingAmount": 611.6778019999999,
+      "observedAmount": 388.322198,
+      "metric": "billed_cents"
+    },
+    {
+      "scopeType": "agent",
+      "scopeId": "cd239dc3-848b-4cb7-98ee-57bb96c695cb",
+      "status": "ok",
+      "hardStopEnabled": true,
+      "unpricedUsagePolicy": "block",
+      "unpricedEventCount": 0,
+      "pendingRunCount": 0,
+      "remainingAmount": 24.71541,
+      "observedAmount": 0.28459,
+      "metric": "billed_cents"
+    }
+  ]
+}

@@ -4,7 +4,7 @@ Generato da `python3 bin/cric_memory.py build`; modificare i record, non questo 
 
 Situazione dichiarata: **2026-12-11**. La validazione tecnica non attesta la verità delle affermazioni.
 
-Impronta degli input: `b91c7f3ea142ab6597c3c86476ee72dd9304025e500b47583cefd894d243fec4`.
+Impronta degli input: `5026c69cedb72052407077aba6f20b1a79d22a4a4aee69143ca369eaade20f69`.
 
 | Nodo | Tipo | Lavoro | Prove | Accettazione |
 | --- | --- | --- | --- | --- |
@@ -143,6 +143,7 @@ Impronta degli input: `b91c7f3ea142ab6597c3c86476ee72dd9304025e500b47583cefd894d
 | [EVIDENCE-CRIC-20261210-PRODOTTO-KIT — Manuale, sei guide docente e kit commerciale integrati](#node-EVIDENCE-CRIC-20261210-PRODOTTO-KIT) | evidence | implemented | verified | pending |
 | [EVIDENCE-DAIANA-HOSTED-20261207 — Candidata Daiana: quindici gruppi hosted PASS sulla SHA distribuita](#node-EVIDENCE-DAIANA-HOSTED-20261207) | evidence | completed | observed | not_applicable |
 | [EVIDENCE-DOTS-RECOVERY-20261207 — Recuperate sei Pages e undici artefatti Dots](#node-EVIDENCE-DOTS-RECOVERY-20261207) | evidence | completed | observed | not_applicable |
+| [EVIDENCE-HANDOFF-V4-20261211 — 11 dicembre: consegna nativa circoscritta v4](#node-EVIDENCE-HANDOFF-V4-20261211) | evidence | in_progress | observed | pending |
 | [EVIDENCE-LOCAL-AGENTS-NOT-STARTED — Avvio locale non verificato: Paperclip parziale e Desktop Commander senza dispositivi](#node-EVIDENCE-LOCAL-AGENTS-NOT-STARTED) | evidence | historical | claimed | not_applicable |
 | [EVIDENCE-PAPERCLIP-20261209 — Paperclip: incarico reale e rettifica delle inferenze](#node-EVIDENCE-PAPERCLIP-20261209) | evidence | completed | observed | not_applicable |
 | [EVIDENCE-PAPERCLIP-20261210 — Paperclip · manuale illustrato, diario e ripresa del corpus](#node-EVIDENCE-PAPERCLIP-20261210) | evidence | completed | observed | not_applicable |
@@ -3243,7 +3244,7 @@ Collegamenti e rimandi inversi:
 
 ## EVIDENCE-CONVERGENZA-20261211 — 11 dicembre: rettifica Paperclip, landing e audit di qualità
 
-11 dicembre: #410 integrata e pubblicata alle 02:17 CET, 27 hash HTTPS e 8 esclusioni verificate, 5 controlli hosted sul libro. Astra AND-287 consegnata senza nuova inferenza. Principio, Pages e automazione riallineati. #407 mobile corretto nella CI originale; #411 accessi e raccolta corpus integrata ancora in corso, nessuna accettazione globale.
+11 dicembre: principio unificatore integrato in #408; #413 pubblicata con ingrandimento contestuale del libro proposto da Dot. AND-289 dimostra consegna nativa v4 senza provider e senza chiudere il gate. Raccolti 1.112 casi sul runtime integrato, prove depositate ma accettazione corpus ancora aperta. Marketing AND-278 acquisito; limiti del diario, Quaderni e Git pubblico dichiarati.
 
 Fonti:
 
@@ -3265,12 +3266,21 @@ Fonti:
 - [docs/cric-memory/evidence/convergenza-20261211/automation-principio-20261211.json](../../docs/cric-memory/evidence/convergenza-20261211/automation-principio-20261211.json)
 - [docs/cric-memory/evidence/convergenza-20261211/swarm/join-20261211/astra-handoff-recovery-20261211.json](../../docs/cric-memory/evidence/convergenza-20261211/swarm/join-20261211/astra-handoff-recovery-20261211.json)
 - [docs/cric-memory/evidence/convergenza-20261211/source-representation-20261211.json](../../docs/cric-memory/evidence/convergenza-20261211/source-representation-20261211.json)
+- [docs/cric-memory/evidence/convergenza-20261211/release-413/release-receipt.json](../../docs/cric-memory/evidence/convergenza-20261211/release-413/release-receipt.json)
+- [docs/cric-memory/evidence/convergenza-20261211/handoff-v4/OBSERVED-NATIVE.md](../../docs/cric-memory/evidence/convergenza-20261211/handoff-v4/OBSERVED-NATIVE.md)
+- [docs/cric-memory/evidence/convergenza-20261211/state-space-four-docs-20261211.json](../../docs/cric-memory/evidence/convergenza-20261211/state-space-four-docs-20261211.json)
+- [docs/cric-memory/evidence/convergenza-20261211/budget-observed-0255.json](../../docs/cric-memory/evidence/convergenza-20261211/budget-observed-0255.json)
+- [docs/cric-memory/evidence/convergenza-20261211/automation-observed-0301.json](../../docs/cric-memory/evidence/convergenza-20261211/automation-observed-0301.json)
+- [docs/cric-memory/evidence/convergenza-20261211/diary-counterproof/README.md](../../docs/cric-memory/evidence/convergenza-20261211/diary-counterproof/README.md)
+- [docs/cric-memory/evidence/convergenza-20261211/marketing/consegna-presidio-0259/acquisition.json](../../docs/cric-memory/evidence/convergenza-20261211/marketing/consegna-presidio-0259/acquisition.json)
+- [docs/cric-memory/evidence/convergenza-20261211/repository-visibility-0233.json](../../docs/cric-memory/evidence/convergenza-20261211/repository-visibility-0233.json)
 
 Collegamenti e rimandi inversi:
 
 - → `motivated_by` [CRIC-PR-044](#node-CRIC-PR-044) — Relazione registrata 2026-12-11T00:22:00+01:00: fonte e perimetro nel dossier; nessuna data storica inferita.
 - → `related_to` [CRIC-PR-010](#node-CRIC-PR-010) — Relazione registrata 2026-12-11T00:22:00+01:00: fonte e perimetro nel dossier; nessuna data storica inferita.
 - → `related_to` [CRIC-PR-057](#node-CRIC-PR-057) — Relazione registrata 2026-12-11T00:22:00+01:00: fonte e perimetro nel dossier; nessuna data storica inferita.
+- → `documents` [EVIDENCE-HANDOFF-V4-20261211](#node-EVIDENCE-HANDOFF-V4-20261211) — Relazione registrata 2026-12-11T03:03:27+01:00: beneficio verificabile e limite operativo distinti; nessuna approvazione prodotto dedotta.
 - ← `documents` [AREA-MEMORY](#node-AREA-MEMORY) — Relazione registrata 2026-12-11T00:22:00+01:00: fonte e perimetro nel dossier; nessuna data storica inferita.
 - ← `supported_by` [WORK-PAPERCLIP-LOCAL-BOOTSTRAP](#node-WORK-PAPERCLIP-LOCAL-BOOTSTRAP) — Relazione registrata 2026-12-11T00:22:00+01:00: fonte e perimetro nel dossier; nessuna data storica inferita.
 - ← `supported_by` [WORK-MEMORY-MAINTENANCE](#node-WORK-MEMORY-MAINTENANCE) — Relazione registrata 2026-12-11T00:22:00+01:00: fonte e perimetro nel dossier; nessuna data storica inferita.
@@ -3407,6 +3417,23 @@ Collegamenti e rimandi inversi:
 - → `documents` [DOC-CRIC-EXTERNAL-PILOTS](#node-DOC-CRIC-EXTERNAL-PILOTS)
 - ← `documents` [SESSION-20261207-DAIANA](#node-SESSION-20261207-DAIANA)
 - ← `supported_by` [EVIDENCE-C5-PDF-20261207](#node-EVIDENCE-C5-PDF-20261207)
+
+<a id="node-EVIDENCE-HANDOFF-V4-20261211"></a>
+
+## EVIDENCE-HANDOFF-V4-20261211 — 11 dicembre: consegna nativa circoscritta v4
+
+AND-289 conclude realmente un rapporto deterministico su Paperclip; run succeeded, documento identico, ticket done e gate invariato. AND-288 e retry falliti restano nella storia. Zero richieste provider; nessuna prova di ciclo continuo o accettazione prodotto.
+
+Fonti:
+
+- [docs/cric-memory/evidence/convergenza-20261211/handoff-v4/OBSERVED-NATIVE.md](../../docs/cric-memory/evidence/convergenza-20261211/handoff-v4/OBSERVED-NATIVE.md)
+
+Collegamenti e rimandi inversi:
+
+- ← `related_to` [PRINCIPLE-ARDESIA-UNIFICATORE-20261211](#node-PRINCIPLE-ARDESIA-UNIFICATORE-20261211) — Relazione registrata 2026-12-11T03:03:27+01:00: beneficio verificabile e limite operativo distinti; nessuna approvazione prodotto dedotta.
+- ← `supported_by` [WORK-PAPERCLIP-LOCAL-BOOTSTRAP](#node-WORK-PAPERCLIP-LOCAL-BOOTSTRAP) — Relazione registrata 2026-12-11T03:03:27+01:00: beneficio verificabile e limite operativo distinti; nessuna approvazione prodotto dedotta.
+- ← `documents` [EVIDENCE-CONVERGENZA-20261211](#node-EVIDENCE-CONVERGENZA-20261211) — Relazione registrata 2026-12-11T03:03:27+01:00: beneficio verificabile e limite operativo distinti; nessuna approvazione prodotto dedotta.
+- ← `supported_by` [WORK-MEMORY-MAINTENANCE](#node-WORK-MEMORY-MAINTENANCE) — Relazione registrata 2026-12-11T03:03:27+01:00: beneficio verificabile e limite operativo distinti; nessuna approvazione prodotto dedotta.
 
 <a id="node-EVIDENCE-LOCAL-AGENTS-NOT-STARTED"></a>
 
@@ -4007,6 +4034,7 @@ Fonti:
 
 Collegamenti e rimandi inversi:
 
+- → `related_to` [EVIDENCE-HANDOFF-V4-20261211](#node-EVIDENCE-HANDOFF-V4-20261211) — Relazione registrata 2026-12-11T03:03:27+01:00: beneficio verificabile e limite operativo distinti; nessuna approvazione prodotto dedotta.
 - → `related_to` [PROJECT-CRIC](#node-PROJECT-CRIC) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
 - → `related_to` [AREA-PRINCIPLES](#node-AREA-PRINCIPLES) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
 - → `related_to` [DOC-PRINCIPLES](#node-DOC-PRINCIPLES) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
@@ -5653,6 +5681,7 @@ Collegamenti e rimandi inversi:
 - → `implements` [CRIC-PR-044](#node-CRIC-PR-044)
 - → `part_of` [AREA-MEMORY](#node-AREA-MEMORY)
 - → `supported_by` [EVIDENCE-CONVERGENZA-20261211](#node-EVIDENCE-CONVERGENZA-20261211) — Relazione registrata 2026-12-11T00:22:00+01:00: fonte e perimetro nel dossier; nessuna data storica inferita.
+- → `supported_by` [EVIDENCE-HANDOFF-V4-20261211](#node-EVIDENCE-HANDOFF-V4-20261211) — Relazione registrata 2026-12-11T03:03:27+01:00: beneficio verificabile e limite operativo distinti; nessuna approvazione prodotto dedotta.
 - → `located_at` [DOC-RUNLOG](#node-DOC-RUNLOG)
 - → `documents` [SESSION-20261207-DAIANA](#node-SESSION-20261207-DAIANA)
 - ← `implements` [SESSION-20261209-QUADERNO](#node-SESSION-20261209-QUADERNO) — Recupero tracciato nel grafo
@@ -5687,6 +5716,7 @@ Collegamenti e rimandi inversi:
 - → `supported_by` [EVIDENCE-PAPERCLIP-20261209](#node-EVIDENCE-PAPERCLIP-20261209) — Prima esecuzione osservata e conteggio corretto delle inferenze, con ambito circoscritto.
 - → `supported_by` [EVIDENCE-PAPERCLIP-20261210](#node-EVIDENCE-PAPERCLIP-20261210) — Configurazione locale e ricevute delle inferenze.
 - → `supported_by` [EVIDENCE-CONVERGENZA-20261211](#node-EVIDENCE-CONVERGENZA-20261211) — Relazione registrata 2026-12-11T00:22:00+01:00: fonte e perimetro nel dossier; nessuna data storica inferita.
+- → `supported_by` [EVIDENCE-HANDOFF-V4-20261211](#node-EVIDENCE-HANDOFF-V4-20261211) — Relazione registrata 2026-12-11T03:03:27+01:00: beneficio verificabile e limite operativo distinti; nessuna approvazione prodotto dedotta.
 - → `related_to` [EVIDENCE-LOCAL-AGENTS-NOT-STARTED](#node-EVIDENCE-LOCAL-AGENTS-NOT-STARTED) — Riscontro storico del 6 dicembre, conservato; il blocco corrente di accesso/avvio è superato dalla prima esecuzione osservata del 9 dicembre.
 - → `related_to` [WORK-MEMORY-MAINTENANCE](#node-WORK-MEMORY-MAINTENANCE) — Ogni worker deve leggere contesto limitato e produrre una consegna tracciata.
 - ← `documents` [DOC-STUDENT-PAPERCLIP-20261208](#node-DOC-STUDENT-PAPERCLIP-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito

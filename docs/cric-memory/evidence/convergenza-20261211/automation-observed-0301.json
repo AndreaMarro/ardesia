@@ -1,0 +1,22 @@
+{
+  "observedAt": "2026-12-11T03:00:57+01:00",
+  "source": "Automations.peek",
+  "id": "Automation_079c5a0f91c08191a68bdd37eb92b505",
+  "updatedAt": "2026-12-11T01:16:05.418044+00:00",
+  "enabled": true,
+  "schedule": "BEGIN:VEVENT\nDTSTART;TZID=Europe/Rome:20261210T094500\nRRULE:FREQ=HOURLY\nEND:VEVENT",
+  "lastRun": {
+    "id": "2b10ff44-688c-8327-bfe7-62e944f8df58",
+    "recorded_status": "in_progress",
+    "scheduled_for": "2026-12-11T01:45:00Z",
+    "started_at": "2026-12-11T01:49:17.668976Z",
+    "completed_at": null,
+    "chat_ref": null
+  },
+  "latestResult": {
+    "runId": "31b6907d-abf8-8327-8c62-5526afb1a7e3",
+    "completedAt": "2026-12-11T00:47:03.228454Z",
+    "requiresUserAction": false
+  },
+  "limits": "Recorded in_progress is not independent proof of worker liveness; latest_result is from the earlier run, not the current run."
+}

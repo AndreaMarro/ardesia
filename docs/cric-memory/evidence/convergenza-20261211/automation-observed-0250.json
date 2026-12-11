@@ -1,0 +1,167 @@
+{
+  "recordedAt": "2026-12-11T02:50:16+01:00",
+  "source": "automations.peek observed at 02:49; detail read at 02:50:16",
+  "id": "Automation_079c5a0f91c08191a68bdd37eb92b505",
+  "is_enabled": true,
+  "schedule_status": "active",
+  "schedule": "BEGIN:VEVENT\nDTSTART;TZID=Europe/Rome:20261210T094500\nRRULE:FREQ=HOURLY\nEND:VEVENT",
+  "updated_at": "2026-12-11T01:16:05.418044+00:00",
+  "run_details": {
+    "last_run": {
+      "id": "2b10ff44-688c-8327-bfe7-62e944f8df58",
+      "recorded_status": "in_progress",
+      "scheduled_for": "2026-12-11T01:45:00Z",
+      "started_at": "2026-12-11T01:49:17.668976Z",
+      "completed_at": null,
+      "chat_ref": null
+    },
+    "latest_result": {
+      "run_id": "31b6907d-abf8-8327-8c62-5526afb1a7e3",
+      "created_at": "2026-12-11T00:47:02.797733Z",
+      "scheduled_for": "2026-12-11T00:45:00Z",
+      "completed_at": "2026-12-11T00:47:03.228454Z",
+      "content_text": "**Aggiornamento dell'11 dicembre, ore 01:46.** La nuova landing su cric.studio supera anche i due workflow CI successivi all'integrazione della #409. Lo stato tecnico è stato rigenerato alle 01:46:13. Paperclip conserva le protezioni contabili e non presenta nuovi incidenti di budget.\n\n**Nuovo impedimento rilevante:** sul MacBook Air restano soltanto 402 MiB liberi. Ho evitato ulteriori raccolte pesanti, installazioni e duplicazioni dei materiali. Non ho cancellato file né avviato inferenze a pagamento. Le due Page canoniche sono state consultate, ma la loro sincronizzazione con il rilascio #409 non è ancora completata. Le candidate #405 e #407 restano bloccate dai rispettivi controlli scientifici e tecnici.",
+      "content_truncated": false,
+      "chat_ref": {
+        "type": "chatgpt",
+        "id": "6b1b2b0f-2b04-83eb-840c-6da24422d787"
+      },
+      "is_unread": true,
+      "requires_user_action": false,
+      "is_failure_message": false
+    },
+    "run_history": {
+      "runs": [
+        {
+          "id": "2b10ff44-688c-8327-bfe7-62e944f8df58",
+          "recorded_status": "in_progress",
+          "scheduled_for": "2026-12-11T01:45:00Z",
+          "started_at": "2026-12-11T01:49:17.668976Z",
+          "completed_at": null
+        },
+        {
+          "id": "31b6907d-abf8-8327-8c62-5526afb1a7e3",
+          "recorded_status": "completed",
+          "scheduled_for": "2026-12-11T00:45:00Z",
+          "started_at": "2026-12-11T00:43:52.146716Z",
+          "completed_at": "2026-12-11T00:47:03.228454Z"
+        },
+        {
+          "id": "5bafbe19-9254-8327-a448-c8386523e01b",
+          "recorded_status": "completed",
+          "scheduled_for": "2026-12-10T23:45:00Z",
+          "started_at": "2026-12-10T23:40:30.339165Z",
+          "completed_at": "2026-12-10T23:45:20.513034Z"
+        },
+        {
+          "id": "059e1311-44cc-8327-921a-18afdde83bcc",
+          "recorded_status": "completed",
+          "scheduled_for": "2026-12-10T22:45:00Z",
+          "started_at": "2026-12-10T22:43:12.179946Z",
+          "completed_at": "2026-12-10T22:43:26.879242Z"
+        },
+        {
+          "id": "15bbd096-e6ec-8327-9021-353cd8d3e2fd",
+          "recorded_status": "completed",
+          "scheduled_for": "2026-12-10T21:45:00Z",
+          "started_at": "2026-12-10T21:42:04.766853Z",
+          "completed_at": "2026-12-10T21:45:15.915013Z"
+        },
+        {
+          "id": "0be7ae61-6b78-8327-989c-f8d169e4ec0e",
+          "recorded_status": "completed",
+          "scheduled_for": "2026-12-10T20:45:00Z",
+          "started_at": "2026-12-10T20:45:57.186249Z",
+          "completed_at": "2026-12-10T20:54:45.718161Z"
+        },
+        {
+          "id": "47b6772c-2a90-832b-b815-f707bdee1a65",
+          "recorded_status": "completed",
+          "scheduled_for": "2026-12-10T19:45:00Z",
+          "started_at": "2026-12-10T19:43:58.112972Z",
+          "completed_at": "2026-12-10T19:46:06.564205Z"
+        },
+        {
+          "id": "ebbe45ed-da1c-832b-9cef-146ce2cfde4f",
+          "recorded_status": "completed",
+          "scheduled_for": "2026-12-10T18:45:00Z",
+          "started_at": "2026-12-10T19:09:15.094040Z",
+          "completed_at": "2026-12-10T19:11:57.064370Z"
+        },
+        {
+          "id": "e71670d2-f000-832b-b401-2da28c210f3f",
+          "recorded_status": "completed",
+          "scheduled_for": "2026-12-10T17:45:00Z",
+          "started_at": "2026-12-10T17:46:05.263794Z",
+          "completed_at": "2026-12-10T17:48:57.779182Z"
+        },
+        {
+          "id": "0daa1c2a-c944-832b-beb1-e3b4a705439d",
+          "recorded_status": "completed",
+          "scheduled_for": "2026-12-10T16:45:00Z",
+          "started_at": "2026-12-10T16:41:38.254785Z",
+          "completed_at": "2026-12-10T16:44:43.618486Z"
+        },
+        {
+          "id": "4a614b05-6f94-832b-a39f-fae9c14c4b64",
+          "recorded_status": "completed",
+          "scheduled_for": "2026-12-10T15:45:00Z",
+          "started_at": "2026-12-10T15:41:27.914721Z",
+          "completed_at": "2026-12-10T15:43:49.290084Z"
+        },
+        {
+          "id": "26223eb4-3ebc-832b-84ea-385840deafbf",
+          "recorded_status": "completed",
+          "scheduled_for": "2026-12-10T14:45:00Z",
+          "started_at": "2026-12-10T14:47:31.877223Z",
+          "completed_at": "2026-12-10T14:49:49.492957Z"
+        },
+        {
+          "id": "500a9407-ba20-832b-b79b-6628354aac16",
+          "recorded_status": "completed",
+          "scheduled_for": "2026-12-10T13:45:00Z",
+          "started_at": "2026-12-10T13:42:38.004585Z",
+          "completed_at": "2026-12-10T13:46:14.990991Z"
+        },
+        {
+          "id": "b58e7d8f-3748-832b-8b10-e79f3b78612f",
+          "recorded_status": "completed",
+          "scheduled_for": "2026-12-10T12:45:00Z",
+          "started_at": "2026-12-10T12:47:48.209322Z",
+          "completed_at": "2026-12-10T12:51:21.247262Z"
+        },
+        {
+          "id": "355d557b-acb0-832b-89ac-c1919a5b40ba",
+          "recorded_status": "completed",
+          "scheduled_for": "2026-12-10T11:45:00Z",
+          "started_at": "2026-12-10T11:44:34.480783Z",
+          "completed_at": "2026-12-10T11:47:48.582375Z"
+        },
+        {
+          "id": "24839bbc-2e54-832b-9e08-2a270577783c",
+          "recorded_status": "completed",
+          "scheduled_for": "2026-12-10T10:45:00Z",
+          "started_at": "2026-12-10T10:41:22.995037Z",
+          "completed_at": "2026-12-10T10:50:40.562509Z"
+        },
+        {
+          "id": "7fbf7b97-0680-832f-88ff-ba5016dccd84",
+          "recorded_status": "completed",
+          "scheduled_for": "2026-12-10T09:45:00Z",
+          "started_at": "2026-12-10T09:48:27.874899Z",
+          "completed_at": "2026-12-10T10:10:10.301785Z"
+        },
+        {
+          "id": "fa292a47-34f0-832f-88c0-7e77dc05c1e6",
+          "recorded_status": "completed",
+          "scheduled_for": "2026-12-10T08:45:00Z",
+          "started_at": "2026-12-10T08:44:17.555583Z",
+          "completed_at": "2026-12-10T08:58:00.801901Z"
+        }
+      ],
+      "has_more": false
+    },
+    "delivery_status": "unknown"
+  },
+  "limitation": "in_progress is a recorded state, not independent proof of current worker liveness; latest_result belongs to the preceding completed run."
+}

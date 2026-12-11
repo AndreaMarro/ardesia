@@ -1,0 +1,62 @@
+{
+  "recorded_at": "2026-12-11T03:02:33.125604+01:00",
+  "producer_recorded_at": "2026-12-11T02:59:42+01:00",
+  "source_comment": "https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7607137731",
+  "source_page_block": "f84f337d-324c-48c7-a6ce-fb59b86ce975",
+  "owner": "presidio AND-278",
+  "integration_review": "Astra coordinatore",
+  "files": [
+    {
+      "file": "CRIC-locandina-A4-qr-check.png",
+      "bytes": 468,
+      "sha256": "d38feb11b91c7a316b8e67f758b09c8a1cb460950c63ef6244086dcc1d6e8a0c"
+    },
+    {
+      "file": "CRIC-locandina-A4.pdf",
+      "bytes": 268386,
+      "sha256": "c02049090eae2d34f144b8980260010ec160e7cbc37b95ed7336782289e6c8e0"
+    },
+    {
+      "file": "CRIC-locandina-A4.png",
+      "bytes": 239634,
+      "sha256": "52e8eeeb860aa974a12e30a569d20cd328c263f4c0df3a2a82b674bd2db3c471"
+    },
+    {
+      "file": "CRIC-social-4x5-qr-check.png",
+      "bytes": 404,
+      "sha256": "3ac526ea03a200740ceeb534c1146cf57302e5349bc1a4dce473151f2e6ad0d7"
+    },
+    {
+      "file": "CRIC-social-4x5.png",
+      "bytes": 184608,
+      "sha256": "46b4f9debb7e543f27f98b8781add0a4ab091b8777d4d15d9fa0ba1cca86c9ba"
+    },
+    {
+      "file": "build.py",
+      "bytes": 8353,
+      "sha256": "ed0046537636edb8aff1d9e401596214690490d92aa4f99527aef5a722107156"
+    },
+    {
+      "file": "copy.md",
+      "bytes": 1515,
+      "sha256": "217b83875a417f8051a55fd3326c69c9482b5a0a4b109c56b1e707ba082bbdff"
+    },
+    {
+      "file": "receipt.json",
+      "bytes": 9745,
+      "sha256": "a47798fdb093464b9c69501fca4b5e271f19c0b9056be765e2af02269c831adf"
+    }
+  ],
+  "root_review": {
+    "copy": "read in full; confirmed prices, duration, materials and CTA; no unsupported success or availability claims",
+    "visual": "both final A4 and social images viewed directly; no clipping or overlap observed; small manual page is contextual illustration, not readable body copy",
+    "qr": "producer OpenCV result read, hashes of crop receipts independently compared; root did not repeat decoding",
+    "consumer_links": "producer TLS receipt read; no external contact action invoked"
+  },
+  "limits": [
+    "Not a physical-phone QR test",
+    "No human aesthetic approval",
+    "No distribution or advertising purchase",
+    "Historical cover variant retained at original producer path, not duplicated in this dossier"
+  ]
+}

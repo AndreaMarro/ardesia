@@ -1,0 +1,538 @@
+{
+  "recordedAt": "2026-12-11T02:52:38.852330+01:00",
+  "owner": "root",
+  "copiedFiles": [
+    {
+      "path": "handoff-v4/native-first/created-issue.json",
+      "sha256": "5eda122f663639c6604490d96aa6225e31e0dcb83658ae0a65e7e56cb695dd5b",
+      "bytes": 624
+    },
+    {
+      "path": "handoff-v4/native-first/delivery_contract.py",
+      "sha256": "c53d1a515cdebb96b85ac0bc5c7327094cc5a2017ff04c0f0d8033a15c02638e",
+      "bytes": 16052
+    },
+    {
+      "path": "handoff-v4/native-first/dispatch-intent.json",
+      "sha256": "491c93509b90ea29bdbc18cb63c37121c6c05e00a83f354daf9bacc638cf138a",
+      "bytes": 545
+    },
+    {
+      "path": "handoff-v4/native-first/dispatch-result.json",
+      "sha256": "402378499d7ef6e21003eb6384fe3eeb0efb55bc879c81abaf8f23bdc3c06737",
+      "bytes": 533
+    },
+    {
+      "path": "handoff-v4/native-first/native_delivery_probe.py",
+      "sha256": "b0272fe77e82bc50e59b9b837fe8aaecc98ebcc8f1dc25ca383e5fc8b366cdd7",
+      "bytes": 12617
+    },
+    {
+      "path": "handoff-v4/native-first/preparation-intent.json",
+      "sha256": "eb11058a013009f91096994a6afaa8dfe7fb0f6f7efa065bcfc32ef3090b6999",
+      "bytes": 2485
+    },
+    {
+      "path": "handoff-v4/native-first/prepare_native_probe.py",
+      "sha256": "fce2cba5c8d1ff917a7f619117af2864a106236365dfba539e43d5ce54dee2b4",
+      "bytes": 8585
+    },
+    {
+      "path": "handoff-v4/native-first/prepared.json",
+      "sha256": "b60403217905b725951eff96cc9a7dcb0bc3d0ca0e58e1efbf9e78ea595ba5e7",
+      "bytes": 687
+    },
+    {
+      "path": "handoff-v4/native-first/probe-binding.json",
+      "sha256": "d00cbd1dc6ffd22e751790af0bad8a3c24dcdc08baba50227a07d4d146844c25",
+      "bytes": 349
+    },
+    {
+      "path": "handoff-v4/native-first/probe-contract.json",
+      "sha256": "60900810dce0370a8bd64fe41b0dcb3ebf5ec4b3918881c70a12abb9f8f1e575",
+      "bytes": 1149
+    },
+    {
+      "path": "handoff-v4/native-first/probe-input-manifest.json",
+      "sha256": "63855dafd68568b884ac6dd8b07570c05bc164c5579592fe34354937480efcff",
+      "bytes": 747
+    },
+    {
+      "path": "handoff-v4/native-first/probe-leases/a6b8090555af75b9fca9d4f15a32f46683ee19152473e0b91f50f45cdc01a830.lease.json",
+      "sha256": "d434113120822972574853feece3d969ca10b4b52efe8740981629d15040969b",
+      "bytes": 180
+    },
+    {
+      "path": "handoff-v4/native-first/probe-spool/75d0f71d-289a-4de4-82a8-5dc0cba60a81/delivery-plan.json",
+      "sha256": "bc3f6a9f0f72d2ee4c59439cb18423f82d386574dca6800db64755063d68345e",
+      "bytes": 1252
+    },
+    {
+      "path": "handoff-v4/native-first/probe-spool/75d0f71d-289a-4de4-82a8-5dc0cba60a81/failure.json",
+      "sha256": "acbdaebb5ec0916488d46f2790b7eddff475e284295747736f2d48038671647c",
+      "bytes": 164
+    },
+    {
+      "path": "handoff-v4/native-first/probe-spool/75d0f71d-289a-4de4-82a8-5dc0cba60a81/http-01.intent.json",
+      "sha256": "328c6d126a0bb5b35e5d52e3227780f85ab0adc9c202e63fbffec144ad64faa3",
+      "bytes": 123
+    },
+    {
+      "path": "handoff-v4/native-first/probe-spool/75d0f71d-289a-4de4-82a8-5dc0cba60a81/http-01.result.json",
+      "sha256": "314df2b581e79f027a5b571980a9e05bb004b88b1aa32645ab9c10a0781a70b3",
+      "bytes": 271
+    },
+    {
+      "path": "handoff-v4/native-first/probe-spool/75d0f71d-289a-4de4-82a8-5dc0cba60a81/http-02.intent.json",
+      "sha256": "10a21b77f9a7f8621951958aa67e3359bb25685f632e3167751d768a2ac3e8c7",
+      "bytes": 115
+    },
+    {
+      "path": "handoff-v4/native-first/probe-spool/75d0f71d-289a-4de4-82a8-5dc0cba60a81/http-02.result.json",
+      "sha256": "25181b5c174e5d02a71f5e96ca4f8a742ffaa42b56ee5ce136ae3a5e5bcbe2e1",
+      "bytes": 264
+    },
+    {
+      "path": "handoff-v4/native-first/probe-spool/75d0f71d-289a-4de4-82a8-5dc0cba60a81/http-03.intent.json",
+      "sha256": "f9d876636f7e68ec604407284bf060c305bc67bd8e199c742f805b700043ca61",
+      "bytes": 115
+    },
+    {
+      "path": "handoff-v4/native-first/probe-spool/75d0f71d-289a-4de4-82a8-5dc0cba60a81/http-03.result.json",
+      "sha256": "31fd00dcbbe22c6024f9e3a055f3f9bec7eeb0d045a36816d3f823bed3632ec0",
+      "bytes": 264
+    },
+    {
+      "path": "handoff-v4/native-first/probe-spool/75d0f71d-289a-4de4-82a8-5dc0cba60a81/http-04.intent.json",
+      "sha256": "741b48441b8f711fd2924880d5b2aac327acf79f7488fb6cb674a8101725b371",
+      "bytes": 115
+    },
+    {
+      "path": "handoff-v4/native-first/probe-spool/75d0f71d-289a-4de4-82a8-5dc0cba60a81/http-04.result.json",
+      "sha256": "2038af11439766244c5f78b5820b22f04db1ebbbd615690dcf99b1f3722bd0c4",
+      "bytes": 262
+    },
+    {
+      "path": "handoff-v4/native-first/probe-spool/75d0f71d-289a-4de4-82a8-5dc0cba60a81/http-05.intent.json",
+      "sha256": "caab2820dab0a1421c827ee9f3e3b3e40a70661a7b5476d6fb466c4c6e074e2a",
+      "bytes": 132
+    },
+    {
+      "path": "handoff-v4/native-first/probe-spool/75d0f71d-289a-4de4-82a8-5dc0cba60a81/http-05.result.json",
+      "sha256": "4403641b46019afce637a42d5ad38befcb42c173f333b0e8a100973fea8f0b5a",
+      "bytes": 277
+    },
+    {
+      "path": "handoff-v4/native-first/probe-spool/75d0f71d-289a-4de4-82a8-5dc0cba60a81/http-06.intent.json",
+      "sha256": "475b9f1b2425ecfcb392f175048c010c38b33f64f9103575cc747d0c12897b8f",
+      "bytes": 212
+    },
+    {
+      "path": "handoff-v4/native-first/probe-spool/75d0f71d-289a-4de4-82a8-5dc0cba60a81/http-06.result.json",
+      "sha256": "89d9b215bcb3cff5084dda41c40ab17735a29513f1f208f2d5eff9234775fc82",
+      "bytes": 359
+    },
+    {
+      "path": "handoff-v4/native-first/probe-spool/75d0f71d-289a-4de4-82a8-5dc0cba60a81/http-07.intent.json",
+      "sha256": "452b1dd6bbec97db7d801c9490024db6e7dc02c7bdbaa357076f24a75eced173",
+      "bytes": 132
+    },
+    {
+      "path": "handoff-v4/native-first/probe-spool/75d0f71d-289a-4de4-82a8-5dc0cba60a81/http-07.result.json",
+      "sha256": "17891af5bc3070ec743fcefd5688ee7ff37a6a971a1873d3b36e9a877dd45e7e",
+      "bytes": 279
+    },
+    {
+      "path": "handoff-v4/native-first/probe-spool/75d0f71d-289a-4de4-82a8-5dc0cba60a81/http-08.intent.json",
+      "sha256": "1399150f44e089b1a1e760ea4fde9dff6da54892188f7812c420cf61b8d0c6c3",
+      "bytes": 212
+    },
+    {
+      "path": "handoff-v4/native-first/probe-spool/75d0f71d-289a-4de4-82a8-5dc0cba60a81/http-08.result.json",
+      "sha256": "913aa37be3f89ba34b8cb6f51f42d8f38506bdd096387179231efaeefcf2a777",
+      "bytes": 358
+    },
+    {
+      "path": "handoff-v4/native-first/probe-spool/75d0f71d-289a-4de4-82a8-5dc0cba60a81/http-09.intent.json",
+      "sha256": "14eacf2ee107537e1e3b0f335e94b5834911b6afc94a97ec6d5d9219ce50d880",
+      "bytes": 132
+    },
+    {
+      "path": "handoff-v4/native-first/probe-spool/75d0f71d-289a-4de4-82a8-5dc0cba60a81/http-09.result.json",
+      "sha256": "daa27a92479015d98fecf348128e123214648ee0319f8ba06192cc0a1bd325f4",
+      "bytes": 279
+    },
+    {
+      "path": "handoff-v4/native-first/probe-spool/75d0f71d-289a-4de4-82a8-5dc0cba60a81/http-10.intent.json",
+      "sha256": "77de5d5d679195bb50f661db8fb0afc084b2d8dafb230f869bd40327a2af41bc",
+      "bytes": 123
+    },
+    {
+      "path": "handoff-v4/native-first/probe-spool/75d0f71d-289a-4de4-82a8-5dc0cba60a81/http-10.result.json",
+      "sha256": "9ff3585b4261692c48e2289d767c2eaad35d881aff2f428457d7b6ae7c96ad30",
+      "bytes": 271
+    },
+    {
+      "path": "handoff-v4/native-first/probe-spool/75d0f71d-289a-4de4-82a8-5dc0cba60a81/http-11.intent.json",
+      "sha256": "7ab4331ec15db94a7002254e6590ad32a3330dc1aaf6a40fad7fd63252eb3368",
+      "bytes": 115
+    },
+    {
+      "path": "handoff-v4/native-first/probe-spool/75d0f71d-289a-4de4-82a8-5dc0cba60a81/http-11.result.json",
+      "sha256": "6559ef9998a55d6aac99b89b4c264b7a920416a50d92a489ffd6fd0c40e0439a",
+      "bytes": 264
+    },
+    {
+      "path": "handoff-v4/native-first/probe-spool/75d0f71d-289a-4de4-82a8-5dc0cba60a81/http-12.intent.json",
+      "sha256": "9934e5c1d1f6390458a362bd027841f91bb524e34363bce565177f94567f897d",
+      "bytes": 115
+    },
+    {
+      "path": "handoff-v4/native-first/probe-spool/75d0f71d-289a-4de4-82a8-5dc0cba60a81/http-12.result.json",
+      "sha256": "b085d575d39c98dbba78fa54e223aa150379953c3ec11980c206078d886f76ac",
+      "bytes": 264
+    },
+    {
+      "path": "handoff-v4/native-first/probe-spool/75d0f71d-289a-4de4-82a8-5dc0cba60a81/http-13.intent.json",
+      "sha256": "efb83388c205132fd56256bb9410551530a19d8f859524188bee63830cef2907",
+      "bytes": 115
+    },
+    {
+      "path": "handoff-v4/native-first/probe-spool/75d0f71d-289a-4de4-82a8-5dc0cba60a81/http-13.result.json",
+      "sha256": "05b158960c05abf485746f3787eb230808c3417deb1d7b8783e008bd34274c65",
+      "bytes": 262
+    },
+    {
+      "path": "handoff-v4/native-first/probe-spool/75d0f71d-289a-4de4-82a8-5dc0cba60a81/http-14.intent.json",
+      "sha256": "72d44567e2aa95a48ff3ac02ac405f20c4f33d72bb47e2490dd0ebaa47365b1e",
+      "bytes": 132
+    },
+    {
+      "path": "handoff-v4/native-first/probe-spool/75d0f71d-289a-4de4-82a8-5dc0cba60a81/http-14.result.json",
+      "sha256": "d1c2ef28ed3d03540ef288fb03a94ee6ebdb60e4762e7d21ad390aeb2513132e",
+      "bytes": 279
+    },
+    {
+      "path": "handoff-v4/native-first/probe-spool/75d0f71d-289a-4de4-82a8-5dc0cba60a81/http-15.intent.json",
+      "sha256": "35ea63d8a62c83e8bd122b4fe740a0b2b277efc2633856374695257757aaf2c7",
+      "bytes": 197
+    },
+    {
+      "path": "handoff-v4/native-first/probe-spool/75d0f71d-289a-4de4-82a8-5dc0cba60a81/http-15.result.json",
+      "sha256": "9451e2cae88d581cfe4be950ea4a2fff905c27bd4f5357042182d907242668d2",
+      "bytes": 547
+    },
+    {
+      "path": "handoff-v4/native-first/probe-spool/75d0f71d-289a-4de4-82a8-5dc0cba60a81/registration-plan.json",
+      "sha256": "907eca07269413bd97c78a28d71bc0120cc11fd9cd69d217ab63972d33703dca",
+      "bytes": 1050
+    },
+    {
+      "path": "handoff-v4/native-first/probe-spool/75d0f71d-289a-4de4-82a8-5dc0cba60a81/report.md",
+      "sha256": "90bf285df63285f88c6ad0fa1124f95930aa7e3442ea2b934eddccb7278795d9",
+      "bytes": 736
+    },
+    {
+      "path": "handoff-v4/native-first/probe-spool/75d0f71d-289a-4de4-82a8-5dc0cba60a81/started.json",
+      "sha256": "b7dcde0c39499aa760691aefe51143ce985d81203f31ce4942d0bf1d200bd0b3",
+      "bytes": 194
+    },
+    {
+      "path": "handoff-v4/native-first/probe-spool/af809b84-d03c-4585-85b7-66e063fa99d4/failure.json",
+      "sha256": "39bb988c816796921e93f1ef2bc7ba835931f8891d76a06f9c9731e3efca210b",
+      "bytes": 164
+    },
+    {
+      "path": "handoff-v4/native-first/probe-spool/af809b84-d03c-4585-85b7-66e063fa99d4/started.json",
+      "sha256": "127bcd7c00653be1ca76fcd115e33074ed75329ba5f9844af2bb888ca98b76df",
+      "bytes": 194
+    },
+    {
+      "path": "handoff-v4/native-first/restoration.json",
+      "sha256": "39471588109c4c78e07017375329153e781bfc7280466ccd59cc622d681bf9f9",
+      "bytes": 421
+    },
+    {
+      "path": "handoff-v4/native-corrected/clear-error-receipt.json",
+      "sha256": "6a9a2daae90cf81207c0c7dde081d7c462bc0f8ec83e540fb49df29278561fd9",
+      "bytes": 391
+    },
+    {
+      "path": "handoff-v4/native-corrected/created-issue.json",
+      "sha256": "fffba1e9454cbc5ea4eaa89c95fd4c02bc7a565e3d1eaa15b6bd1e0a10547f6a",
+      "bytes": 632
+    },
+    {
+      "path": "handoff-v4/native-corrected/delivery_contract.py",
+      "sha256": "a785224869c1fe6bfa7d3197a6c33ea07d195d344f1eb8ff1709c0d71140621f",
+      "bytes": 15933
+    },
+    {
+      "path": "handoff-v4/native-corrected/dispatch-intent.json",
+      "sha256": "08a10022bb8d9dd9fa9ac0f6f4c5e145d29a917aaf3457bc84573a12a7255239",
+      "bytes": 489
+    },
+    {
+      "path": "handoff-v4/native-corrected/dispatch-result.json",
+      "sha256": "66c4b897e4886e3ccbd0d17f502b909899a3ce6c3eb022f9577ffce32b58579b",
+      "bytes": 533
+    },
+    {
+      "path": "handoff-v4/native-corrected/native_delivery_probe.py",
+      "sha256": "94119ada806550fdb621a477675dea5e708ba775c504c055f34c4cd655a072ca",
+      "bytes": 12590
+    },
+    {
+      "path": "handoff-v4/native-corrected/preparation-intent.json",
+      "sha256": "19e61c08cf5dda80e968c4f22082c4e9c638438d3b353f5ad576f179227b35fa",
+      "bytes": 2493
+    },
+    {
+      "path": "handoff-v4/native-corrected/prepare_native_probe.py",
+      "sha256": "70bd579d845712b454c22cca6a69dea12db557f751083d3e2c48742804b45640",
+      "bytes": 8595
+    },
+    {
+      "path": "handoff-v4/native-corrected/prepared.json",
+      "sha256": "2238a82f879e96c1ef161dfdee09a5c0fd86b9a9d5540292b1566a205ee9a992",
+      "bytes": 687
+    },
+    {
+      "path": "handoff-v4/native-corrected/prior-probe-superseded.json",
+      "sha256": "58a5362e7e3701590935cb58f9b21c927ae39f6483426ee4cc10e8d51d5821b4",
+      "bytes": 302
+    },
+    {
+      "path": "handoff-v4/native-corrected/probe-binding.json",
+      "sha256": "006e86dc610e4e6b8572b7664c58a4c3e24f85b25527f741ca05c92e779b234e",
+      "bytes": 349
+    },
+    {
+      "path": "handoff-v4/native-corrected/probe-contract.json",
+      "sha256": "75107da28c7856474aec0b32394c05e48382cde097ea35b70ea82489c0c3e3db",
+      "bytes": 1157
+    },
+    {
+      "path": "handoff-v4/native-corrected/probe-input-manifest.json",
+      "sha256": "8c0131b57a0a8615ad9bf695546fdd98a2b06748fbd893d8b0629c03f913d39b",
+      "bytes": 747
+    },
+    {
+      "path": "handoff-v4/native-corrected/probe-leases/b6984f2fe432216ff5b68347648db0ddaa2f298e7ffb8c36a01a85444e490ba5.lease.json",
+      "sha256": "e78f5158089642936dcd7101fc6f33cae1938948ce63af38faa9660f72b4f441",
+      "bytes": 180
+    },
+    {
+      "path": "handoff-v4/native-corrected/probe-spool/6a127fd3-9ecb-47d2-9644-a9baaf8fe3ac/delivery-plan.json",
+      "sha256": "a8c876da82313ef44b068de62ee1e31081cb7723ba880326f3d4e4cf68e764ab",
+      "bytes": 1221
+    },
+    {
+      "path": "handoff-v4/native-corrected/probe-spool/6a127fd3-9ecb-47d2-9644-a9baaf8fe3ac/http-01.intent.json",
+      "sha256": "d34f5092883aeff0ef3a90ecb93a7c8fa97164319a349c9611226e2f0994ad19",
+      "bytes": 123
+    },
+    {
+      "path": "handoff-v4/native-corrected/probe-spool/6a127fd3-9ecb-47d2-9644-a9baaf8fe3ac/http-01.result.json",
+      "sha256": "48c604dd1fc1a6bff827053015a3a6bbc572d45261587488b2880228b4cb74ae",
+      "bytes": 271
+    },
+    {
+      "path": "handoff-v4/native-corrected/probe-spool/6a127fd3-9ecb-47d2-9644-a9baaf8fe3ac/http-02.intent.json",
+      "sha256": "da1e81c222e6b7f540a03fd6287639377d2beed54026f8f9b5d987db76debf3e",
+      "bytes": 115
+    },
+    {
+      "path": "handoff-v4/native-corrected/probe-spool/6a127fd3-9ecb-47d2-9644-a9baaf8fe3ac/http-02.result.json",
+      "sha256": "555f7edd10fd04fb62d32beca0a2a08f793809b18710b24cc32599550d3cbb4e",
+      "bytes": 264
+    },
+    {
+      "path": "handoff-v4/native-corrected/probe-spool/6a127fd3-9ecb-47d2-9644-a9baaf8fe3ac/http-03.intent.json",
+      "sha256": "5bbedf396a320e6c67888d31f09f0d8805faf22699288f20ddf4e7a3c81ee55c",
+      "bytes": 115
+    },
+    {
+      "path": "handoff-v4/native-corrected/probe-spool/6a127fd3-9ecb-47d2-9644-a9baaf8fe3ac/http-03.result.json",
+      "sha256": "e1ebc93f91a65b546fecac7ec284b544b482d754cd5c3fd96a63fb34c26b73d5",
+      "bytes": 264
+    },
+    {
+      "path": "handoff-v4/native-corrected/probe-spool/6a127fd3-9ecb-47d2-9644-a9baaf8fe3ac/http-04.intent.json",
+      "sha256": "ac84db0de67d6f1054b9bfb6906b98996e58b632d6f66280eb83f817483aeff5",
+      "bytes": 115
+    },
+    {
+      "path": "handoff-v4/native-corrected/probe-spool/6a127fd3-9ecb-47d2-9644-a9baaf8fe3ac/http-04.result.json",
+      "sha256": "9953f5c59b39fd2d56ce5b5f5aa724cc170a4457828674695b0e4a78fc5aa2e5",
+      "bytes": 262
+    },
+    {
+      "path": "handoff-v4/native-corrected/probe-spool/6a127fd3-9ecb-47d2-9644-a9baaf8fe3ac/http-05.intent.json",
+      "sha256": "c7e8fc94864cf79c5dbb571a0cb3668f0d54642b67bf528c36236be2c1229805",
+      "bytes": 132
+    },
+    {
+      "path": "handoff-v4/native-corrected/probe-spool/6a127fd3-9ecb-47d2-9644-a9baaf8fe3ac/http-05.result.json",
+      "sha256": "b5f22692f9a7c32617f46be4237c0cc69c521d05c449d14e792941475f315d44",
+      "bytes": 277
+    },
+    {
+      "path": "handoff-v4/native-corrected/probe-spool/6a127fd3-9ecb-47d2-9644-a9baaf8fe3ac/http-06.intent.json",
+      "sha256": "bd5d24fe92bfe77ad8198e9969ddbddf1f78384f406d9082e74c1f5a731c9fdd",
+      "bytes": 212
+    },
+    {
+      "path": "handoff-v4/native-corrected/probe-spool/6a127fd3-9ecb-47d2-9644-a9baaf8fe3ac/http-06.result.json",
+      "sha256": "cb7b9a6370c271df456f0e00da0a31254d27eb709c4b63a0d35e2d63b9b5fbb5",
+      "bytes": 359
+    },
+    {
+      "path": "handoff-v4/native-corrected/probe-spool/6a127fd3-9ecb-47d2-9644-a9baaf8fe3ac/http-07.intent.json",
+      "sha256": "959ea7b712be7a3fdc26ca33e87b9a17399efa362f126a78c88822e55a6478c5",
+      "bytes": 132
+    },
+    {
+      "path": "handoff-v4/native-corrected/probe-spool/6a127fd3-9ecb-47d2-9644-a9baaf8fe3ac/http-07.result.json",
+      "sha256": "f98b35b86d5ab3b1a0b9c43de436411a13b2987f57a02c5d3f00ba18aa33da73",
+      "bytes": 279
+    },
+    {
+      "path": "handoff-v4/native-corrected/probe-spool/6a127fd3-9ecb-47d2-9644-a9baaf8fe3ac/http-08.intent.json",
+      "sha256": "d3e65febeb04947e3ccbcbb9e4115d4577c5a722295c42bfb0647c1667897cd9",
+      "bytes": 212
+    },
+    {
+      "path": "handoff-v4/native-corrected/probe-spool/6a127fd3-9ecb-47d2-9644-a9baaf8fe3ac/http-08.result.json",
+      "sha256": "b5a89d341f63ea0523f3b527183363b3a915f23049d074a8107f40143615f8dd",
+      "bytes": 358
+    },
+    {
+      "path": "handoff-v4/native-corrected/probe-spool/6a127fd3-9ecb-47d2-9644-a9baaf8fe3ac/http-09.intent.json",
+      "sha256": "003c699bef93a46f76f5866a4338b7cce9c60fb717aba18e4cc0bc7e9b513c4a",
+      "bytes": 132
+    },
+    {
+      "path": "handoff-v4/native-corrected/probe-spool/6a127fd3-9ecb-47d2-9644-a9baaf8fe3ac/http-09.result.json",
+      "sha256": "b3d1d84f4938f005853e6eb8df9d7b473126017c6857d7c9c89b05ac58fcd09e",
+      "bytes": 279
+    },
+    {
+      "path": "handoff-v4/native-corrected/probe-spool/6a127fd3-9ecb-47d2-9644-a9baaf8fe3ac/http-10.intent.json",
+      "sha256": "f9d9fd42e40fc192533b74c6afc35eb11c46d6852c6216a01462b11f79b97d84",
+      "bytes": 123
+    },
+    {
+      "path": "handoff-v4/native-corrected/probe-spool/6a127fd3-9ecb-47d2-9644-a9baaf8fe3ac/http-10.result.json",
+      "sha256": "2f4b8195bb68a1c24d778115cb7fa5744f27a2eb17a73e12a5976cb9442af870",
+      "bytes": 271
+    },
+    {
+      "path": "handoff-v4/native-corrected/probe-spool/6a127fd3-9ecb-47d2-9644-a9baaf8fe3ac/http-11.intent.json",
+      "sha256": "a859b42728cdc8b9dca09026d0182fb29feaf6c0f7c75717b8fe9a85e037775a",
+      "bytes": 115
+    },
+    {
+      "path": "handoff-v4/native-corrected/probe-spool/6a127fd3-9ecb-47d2-9644-a9baaf8fe3ac/http-11.result.json",
+      "sha256": "f88f7c03e3362f359491ba29c06695490bb80d185d6d8deab110b9cb7194c9e0",
+      "bytes": 264
+    },
+    {
+      "path": "handoff-v4/native-corrected/probe-spool/6a127fd3-9ecb-47d2-9644-a9baaf8fe3ac/http-12.intent.json",
+      "sha256": "349e3d74a92f19cd17cfbc5e876cbaf2cecb4f33f7254442e2f93aee18f5ef80",
+      "bytes": 115
+    },
+    {
+      "path": "handoff-v4/native-corrected/probe-spool/6a127fd3-9ecb-47d2-9644-a9baaf8fe3ac/http-12.result.json",
+      "sha256": "170f3d4d853f5603f4e64d533f0ec5654721784d50f6e927a0ddb79291f1bc32",
+      "bytes": 264
+    },
+    {
+      "path": "handoff-v4/native-corrected/probe-spool/6a127fd3-9ecb-47d2-9644-a9baaf8fe3ac/http-13.intent.json",
+      "sha256": "62c58646831571e3a52e74cec0d4b4924ffaa495bb223b3f503c238d55179994",
+      "bytes": 115
+    },
+    {
+      "path": "handoff-v4/native-corrected/probe-spool/6a127fd3-9ecb-47d2-9644-a9baaf8fe3ac/http-13.result.json",
+      "sha256": "b2d95e4cc71ec201510a531b8ca7b71ba83ada17a7307094bca58707c8c5b158",
+      "bytes": 262
+    },
+    {
+      "path": "handoff-v4/native-corrected/probe-spool/6a127fd3-9ecb-47d2-9644-a9baaf8fe3ac/http-14.intent.json",
+      "sha256": "d58bd7ab9036d98bdf145f1c308570a29db8d78286750406ddafa0b0b235e51f",
+      "bytes": 132
+    },
+    {
+      "path": "handoff-v4/native-corrected/probe-spool/6a127fd3-9ecb-47d2-9644-a9baaf8fe3ac/http-14.result.json",
+      "sha256": "e4ee0241f9dde26c2aa8b0ef3472ac071f79a585245a9e284c39eecab74e2a8d",
+      "bytes": 279
+    },
+    {
+      "path": "handoff-v4/native-corrected/probe-spool/6a127fd3-9ecb-47d2-9644-a9baaf8fe3ac/http-15.intent.json",
+      "sha256": "9fd4b855d2a2b27edb0a4a71a62f8ba477b8a5b34c82faa8a51ede769e597d07",
+      "bytes": 197
+    },
+    {
+      "path": "handoff-v4/native-corrected/probe-spool/6a127fd3-9ecb-47d2-9644-a9baaf8fe3ac/http-15.result.json",
+      "sha256": "0188b570d050a6ebaf3644948340cdd83d94523180004f077181c80655c5fa92",
+      "bytes": 344
+    },
+    {
+      "path": "handoff-v4/native-corrected/probe-spool/6a127fd3-9ecb-47d2-9644-a9baaf8fe3ac/http-16.intent.json",
+      "sha256": "68c3b0a38e23479772adcd65e07cf0615285d058679742fb886a5f176056fb28",
+      "bytes": 115
+    },
+    {
+      "path": "handoff-v4/native-corrected/probe-spool/6a127fd3-9ecb-47d2-9644-a9baaf8fe3ac/http-16.result.json",
+      "sha256": "8fef4d80d148bed839243d29a3e273eb7f4fdd89ede04bbe8fdd62d146627998",
+      "bytes": 264
+    },
+    {
+      "path": "handoff-v4/native-corrected/probe-spool/6a127fd3-9ecb-47d2-9644-a9baaf8fe3ac/registration-plan.json",
+      "sha256": "152ed8763cca96768bfcc6def99a93a2ad6d33933e969fe64203d3d3cdd2243b",
+      "bytes": 1058
+    },
+    {
+      "path": "handoff-v4/native-corrected/probe-spool/6a127fd3-9ecb-47d2-9644-a9baaf8fe3ac/report.md",
+      "sha256": "cc66fe6c015e29d322427a30e04f2e28341afd6074868d79bf88adb712943895",
+      "bytes": 736
+    },
+    {
+      "path": "handoff-v4/native-corrected/probe-spool/6a127fd3-9ecb-47d2-9644-a9baaf8fe3ac/result.json",
+      "sha256": "6333ca2e0318c126c65447d7c1a4a2d0f80afdb0dba4b3c59e11f88806419575",
+      "bytes": 594
+    },
+    {
+      "path": "handoff-v4/native-corrected/probe-spool/6a127fd3-9ecb-47d2-9644-a9baaf8fe3ac/started.json",
+      "sha256": "b2f7dad4404bdec40ca04454a5f32a5192e613a78fcf06dfb43f5494f8244f07",
+      "bytes": 194
+    },
+    {
+      "path": "handoff-v4/native-corrected/restoration-and-final.json",
+      "sha256": "5acf7d835391c11819b9110fed044203d4d0f2b00f8a85638aa79f938919e491",
+      "bytes": 1105
+    },
+    {
+      "path": "state-space-four-docs-20261211.json",
+      "sha256": "d2d58722c4d0efe828e05d3145a56dc82cddc3a2a7bd708b760ad78196389c43",
+      "bytes": 30656
+    },
+    {
+      "path": "astra-gate-owner-20261211.json",
+      "sha256": "c9bf1f9223c6f1414fee23d59db6b1a8cc95e1c41f46d0cb0cebff53ee32a558",
+      "bytes": 1618
+    },
+    {
+      "path": "astra-gate-owner-assessment-20261211.json",
+      "sha256": "a7bfadc799aa153e0a0484f8d3517dc8aea9106e50a32419a5aa632280e7e817",
+      "bytes": 757
+    }
+  ],
+  "excluded": [
+    "private adapter backups",
+    "input duplicates already versioned at the pinned Git commit",
+    "Python cache"
+  ],
+  "secretsCopied": false,
+  "nativeResults": "First attempt failed and preserved; corrected native report-only run succeeded; both executed without provider requests"
+}

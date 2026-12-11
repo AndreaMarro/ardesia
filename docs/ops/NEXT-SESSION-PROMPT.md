@@ -1,5 +1,15 @@
 # Ripresa CRIC · 10 dicembre 2026
 
+## Ripresa operativa 2026-12-11T03:20:08.093442+01:00
+
+Generare lo stato tecnico, verificandone il perimetro: la classificazione generica di officina-di-fisica come orphan_base non ne revoca il ruolo di ramo prodotto; il vecchio dominio lavagna non è cric.studio. Leggere principio, Piano V4, Mappa, Convergenza, [checkpoint](../cric-memory/evidence/convergenza-20261211/checkpoint.json) e ultime ricevute, poi head/check attuali. #408 e #413 sono già integrate; non ridistribuire landing, estratto o marketing in assenza di delta.
+
+1. **Convergenza corpus/accessi — content_audit con science_quality.** Primo passo: esito della raccolta originale delle 219 anteprime e dei nuovi verificatori. Dipendenza: runtime integrato H37f che contiene #407 e #411, preservando i test della be537. Accettazione: tutti i gate normali verdi sulla medesima candidata, provenienza delle PR conservata, quindi pubblicazione e prove hosted rigorose; lo smoke legacy b9 non certifica il nuovo confine.
+2. **Notebook/fonti — notebook_sources, raccordo con Dot.** Primo passo: ID/URL e ricevute dei sei notebook esistenti; distinguere import osservato dal proprietario, bibliografia candidata e secondo lettore. Accettazione: matrice datata e fonti puntuali con limiti/diritti, tre domande con rubriche per corso; nessuna risposta del notebook inventata. C2 riceve separatamente la proposta del pilot nativo, se riuscito.
+3. **Paperclip model_report v4 — science_quality implementa, root rivede e dispone.** Primo passo: nuovo entrypoint e binding isolati, preflight v4 prima di ogni intento provider, riconciliazione reale delle ricevute e handoff già provato. Dipendenza: review e test del delta. Un solo nuovo report-only, cap 0,05 USD, lease monouso, nessun gate sbloccato. Prova: rapporto utile con uso reale, documento riletto, run e contabilità osservati; non ripetere AND-289 o vecchie sintesi.
+4. **Diario — incremento successivo isolato.** Primo passo: dossier delle controprove. Dipendenza: termine della raccolta H37f. Accettazione: «nessun aiuto registrato» distinto da autonomia, campo ignoto esplicito, date validate e diario leggibile; preservare aiuti, retest, isolamento e revoca.
+5. **Memoria e continuità — root.** Primo passo: head e CI #414 dopo correzione del metadata PR; review normale, integrazione e CI post-merge. Acquisire le nuove consegne senza duplicarle; appendere risultati e limiti. Il ciclo programmato precedente è failed, causa non esposta, e la ripresa richiesta è inline. Verificare il prossimo esito reale; non attribuire a esso il vecchio latest_result.
+
 ## Ripresa verificata 2026-12-11T02:23:06.411022+01:00
 
 1. #410 è già pubblicata, merge f8a475d8, deployment dpl_8EYs8xyZSSVGbQWq82pCoAr4h4NE. Nuovo estratto e 27 hash verificati; nessun redeploy duplicato.
