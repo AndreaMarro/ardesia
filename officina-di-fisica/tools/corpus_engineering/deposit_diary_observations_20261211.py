@@ -246,7 +246,25 @@ def main():
                "scientificApproval": False, "humanApproval": "NOT_RUN", "publicationAction": "NONE",
                "limits": "Synthetic disposable observations; public repository adds roughly60–100MB to this branch. Contains educational examples and collector source as verification evidence in a public repository; no complete manual, Notebook archive or real learner identity. No acceptance renewed by deposition."}
     (target / "deposit.json").write_text(canonical(receipt))
-    run_git("add", "--", "officina-di-fisica/" + DESTINATION)
+    # The repository ignores *.log; every already inspected manifest member
+    # must be represented exactly in the index, including those genuine logs.
+    run_git("add", "--force", "--", "officina-di-fisica/" + DESTINATION)
+    expected_paths = {"officina-di-fisica/" + DESTINATION + "/" + row["path"] for row in all_files}
+    expected_paths.add("officina-di-fisica/" + DESTINATION + "/deposit.json")
+    staged = run_git("ls-files", "--stage", "--", "officina-di-fisica/" + DESTINATION).splitlines()
+    observed_index = {}
+    for entry in staged:
+        metadata, name = entry.split("\t", 1)
+        mode, oid, stage = metadata.split()
+        if mode != "100644" or stage != "0" or name in observed_index:
+            raise ValueError("Unexpected mode, conflict or duplicate in evidence index")
+        raw = (REPO / name).read_bytes()
+        expected_oid = hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest()
+        if oid != expected_oid:
+            raise ValueError("Index differs from inspected evidence bytes: " + name)
+        observed_index[name] = oid
+    if set(observed_index) != expected_paths:
+        raise ValueError("The complete evidence manifest is not represented in Git")
     run_git("diff", "--cached", "--check")
     if any(not p.startswith("officina-di-fisica/" + DESTINATION + "/") for p in run_git("diff", "--cached", "--name-only").splitlines()):
         raise ValueError("Unexpected path in evidence-only commit")

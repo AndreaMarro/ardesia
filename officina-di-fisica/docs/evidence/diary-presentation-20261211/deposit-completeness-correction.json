@@ -1,0 +1,111 @@
+{
+  "recordedAt": "2026-12-11T04:46:59.402921+00:00",
+  "status": "EXACT_MISSING_CAPTURE_LOGS_PREPARED_BEFORE_NATIVE_ACCEPTANCE",
+  "runtimeSha256": "2b0a5b1a2693d60846174d8c99eb2f65fa01a7be5aa3ac9bc49248ce4a491462",
+  "originalDepositCommit": "a514b471e626e4550a43b892d58a01630ff7ba04",
+  "comparedCommit": "14d286a80d3ebc97fadfb565bbcc407bc6d16f8f",
+  "preparedFilesInOriginalReceipt": 1639,
+  "trackedOriginalFilesBeforeCorrection": 1624,
+  "missingOriginalFiles": 15,
+  "missingOriginalBytes": 28096,
+  "cause": "The inherited one-time deposit tool used git add without force; officina-di-fisica/.gitignore ignores *.log. Its successful result covered producer-byte inspection and the push, but did not prove a complete Git index. Audit caught fifteen absent original logs before running new scientific acceptance.",
+  "repair": "Restore the fifteen exact bytes from the independently downloaded successful H2b artifacts, using explicit paths and force-add only those known log files. Add a complete Git index/path/blob identity gate to the new diary deposit tool. Preserve the earlier receipt and activation commit unchanged.",
+  "priorCodeSha256": "6cfc9d00387ca3908ba85f0a6b1a49e5efbe54c2fe7ecf2f2b8a5f8b32e01829",
+  "correctedCodeSha256": "996cb4052d2688e11c42f0c0db082eba6ab95a0fb6112d64e3f1bb81a37eddc6",
+  "files": [
+    {
+      "path": "protocols/047/process.log",
+      "sha256": "a9e2982ee8e296a9ceebf7741eacb9ae49c1aa55aced2bd9b673cfe806ee8e51",
+      "bytes": 6982,
+      "gitBlobSha1": "dd3a73d4b6ec1ab48f3b62039b12fdb0eddff2a0"
+    },
+    {
+      "path": "protocols/040/process.log",
+      "sha256": "6fd023c829746bd96bc5759b406194427faefdef8f1804d15553dc87cb096546",
+      "bytes": 127,
+      "gitBlobSha1": "293be5869615b88920a31bea2a3747e2fa013e31"
+    },
+    {
+      "path": "protocols/035/process.log",
+      "sha256": "d9472fafb5e5b921ea742518e9d352682c09a7bd1546053f3a3178a730d3cb47",
+      "bytes": 120,
+      "gitBlobSha1": "aae758e1d3dc4cd92b156994669cc37f8a2c764a"
+    },
+    {
+      "path": "protocols/036/process.log",
+      "sha256": "c2a3af91ad2ea4f966a801cf367c56af534edf390f939c02eac4541459d5715f",
+      "bytes": 127,
+      "gitBlobSha1": "2a7be8d8bfee2655908f230e2f2557da3218d2cc"
+    },
+    {
+      "path": "protocols/revisions/process.log",
+      "sha256": "2fa02a60e0b67f8786645ac142fa7c1cae67b2364414963c39721ec2fedf0ae9",
+      "bytes": 130,
+      "gitBlobSha1": "e5fdb3224182a89db11facb54a55c1c5d25502c4"
+    },
+    {
+      "path": "protocols/048/process.log",
+      "sha256": "fcd3356a213ff2c6145de30af7df98b4b41a88453b66f673504b191d444c2212",
+      "bytes": 127,
+      "gitBlobSha1": "072d74e61c9d5a09a48016b297f6139b7d339e87"
+    },
+    {
+      "path": "protocols/049/process.log",
+      "sha256": "111302d450ce24d8071606f913d302110226442dbf2e626727eb3fd54ce73e6d",
+      "bytes": 128,
+      "gitBlobSha1": "20dfc08fd317b9985e0509dda5821e800d818128"
+    },
+    {
+      "path": "protocols/039/process.log",
+      "sha256": "7d9d0a5beb8eb49f71ec0e83d85acb4f872b4135cf08d292757d48bbc3d5b814",
+      "bytes": 127,
+      "gitBlobSha1": "d7d9a1c270eb3a861c7447c79fc2605329be5b71"
+    },
+    {
+      "path": "protocols/049-clock/process.log",
+      "sha256": "e663132b84736afb04f62648b30412aff80279b7fa4b8e1a7bc323dcec80de3e",
+      "bytes": 133,
+      "gitBlobSha1": "312ccf29d946e52c3d61e2c41a93564701031497"
+    },
+    {
+      "path": "layout/grouped/check-label-projection.mjs.log",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3,
+      "gitBlobSha1": "fe51488c7066f6687ef680d6bfaa4f7768ef205c"
+    },
+    {
+      "path": "layout/grouped/census.mjs.log",
+      "sha256": "eef7195bbd157f9d259e97867350c40dbebc50ab28a531c0595f4409f5308ec5",
+      "bytes": 2370,
+      "gitBlobSha1": "37d3a9ad0c5c597a4cf90ef8d3ea43697a306c1e"
+    },
+    {
+      "path": "layout/grouped/check-viewport.mjs.log",
+      "sha256": "4716d342fb85667531068c5ec466e344ed2244601edbff198c49e7a49646bb7d",
+      "bytes": 23,
+      "gitBlobSha1": "a2bc480a78aa0435fc1686b329edbec6cf0609c9"
+    },
+    {
+      "path": "layout/grouped/browser-canary.mjs.log",
+      "sha256": "205bb0c7563483de255df5cb249815bcc39486495deba21e1044bc7fcf77533d",
+      "bytes": 12576,
+      "gitBlobSha1": "6eab8a8d8ddc345ebbb3727d7f84ace2d7e5a3df"
+    },
+    {
+      "path": "layout/normal/check-complete-glyphs.mjs.log",
+      "sha256": "0b945335ef7bac3234260f365ed447b765030e1494fd68a81b625aa8d2bd1b22",
+      "bytes": 531,
+      "gitBlobSha1": "2d3af1783552bcabd94b1a351d83359b92be4955"
+    },
+    {
+      "path": "layout/normal/browser-normal-visibility.mjs.log",
+      "sha256": "bdb9edcfa9061307d58d72d5e36e9ce01421346fcfc11a5c7db8fbfdc14e12ad",
+      "bytes": 4592,
+      "gitBlobSha1": "e3f1e29bc1139ba718bd29476572d17711e83d24"
+    }
+  ],
+  "originalManifestPinsChanged": false,
+  "scientificApproval": false,
+  "humanApproval": "NOT_RUN",
+  "publicationAction": "NONE"
+}
