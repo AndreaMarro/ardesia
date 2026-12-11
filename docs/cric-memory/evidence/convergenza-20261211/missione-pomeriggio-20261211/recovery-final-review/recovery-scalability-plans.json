@@ -1,0 +1,83 @@
+{
+  "scope": "Static SQL review and EXPLAIN QUERY PLAN on empty in-memory SQLite schema001+006. No load or production operation. Query plans are observed, latency/capacity is not measured.",
+  "sqliteVersion": "3.53.1",
+  "schemaInputHashes": {
+    "migrations/001_initial.sql": "ff256b4fbd2a8b5add5a94c82b54a8d48d9cce15b6691b22905e90293d3f49ea",
+    "migrations/006_diary_recovery_choices.sql": "709461693c8b8f534b13cefc2a04e2d0fc939f95fcdd8c412f9cff73a8a08939"
+  },
+  "indexes": {
+    "choices": [
+      [
+        0,
+        "sqlite_autoindex_diary_recovery_choices_1",
+        1,
+        "pk",
+        0
+      ]
+    ],
+    "attempts": [
+      [
+        0,
+        "attempts_student",
+        0,
+        "c",
+        0
+      ],
+      [
+        1,
+        "sqlite_autoindex_attempts_1",
+        1,
+        "pk",
+        0
+      ]
+    ]
+  },
+  "queryPlans": {
+    "readChoices": [
+      [
+        3,
+        0,
+        62,
+        "SEARCH diary_recovery_choices USING INDEX sqlite_autoindex_diary_recovery_choices_1 (user=?)"
+      ]
+    ],
+    "readSingleChoice": [
+      [
+        3,
+        0,
+        39,
+        "SEARCH diary_recovery_choices USING INDEX sqlite_autoindex_diary_recovery_choices_1 (user=? AND run=? AND idx=?)"
+      ]
+    ],
+    "diaryAttempts": [
+      [
+        6,
+        0,
+        62,
+        "SEARCH a USING INDEX attempts_student (user=?)"
+      ],
+      [
+        13,
+        0,
+        46,
+        "SEARCH r USING INDEX sqlite_autoindex_runs_1 (id=?)"
+      ],
+      [
+        69,
+        0,
+        0,
+        "USE TEMP B-TREE FOR ORDER BY"
+      ]
+    ]
+  },
+  "runtime": "fd7a3e6aee0ccf14e8e2ce4c67a913473be9bd1a9fdf86b83b696fb408c86639",
+  "reviewedFileSha256": {
+    "server/application/error_diary.py": "bf5abc9bc94403615925577677d512b89d26aa3dfa227be374dd9262746d3468",
+    "server/adapters/study_repository.py": "8e6449cb102a8c427cb229170f7c350984e44b7a164de4681975685ccb6c8128",
+    "server/adapters/neon_archive.py": "50c2a63317c5294d96785dc11d98c6d0c124e31668b11f1f6558646c0f8db178",
+    "static/js/studente.js": "7835350b534905920023b1d7ff95d94a0496a974bccf280c3d0efa7f81054162",
+    "static/js/studente-model.js": "894af9e5d18e30e9260ad2a83c37c34f1fc0bc9ab6e3c9d3ab4108e73d6afa30",
+    "migrations/006_diary_recovery_choices.sql": "709461693c8b8f534b13cefc2a04e2d0fc939f95fcdd8c412f9cff73a8a08939"
+  },
+  "reviewedPlatformFilesEqualFrozen86a4": true
+}

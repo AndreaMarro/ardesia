@@ -1,6 +1,76 @@
 # Ripresa CRIC · 11 dicembre 2026
 
-## Ripresa corrente — 2026-12-11T14:10:10+01:00
+## Ripresa corrente — 2026-12-11T17:16:42+01:00
+
+La landing **#432 è pubblicata** su `cric.studio`, deployment `dpl_5nFqdWV6YD3whx67ULBAZn63x4Zm`. Cinque workflow della PR e tre sul merge sono riusciti. La verifica anonima delle 16:46:36 CET conferma 33 hash, otto destinazioni private o applicative escluse con HTTP 404 ed entrambe le scelte della demo a 320 px, senza overflow, errori o richieste esterne. Cambia una frase; gli altri 32 file coincidono con la #431. Le prove funzionali complete restano attribuite alla #431, conservata anche come rollback.
+
+L’app **#430 è pubblicata** sul deployment `dpl_8GEfgGT3XdBm8opB2FaFb2LY7KPY`, codice del merge esatto `1c590f56c4977ca36c82d6da89afbb5a7c1e362d`. HTTPS e health sono verificati alle **17:09:10.744398 CET**; root ha riletto indipendentemente l’alias alle **17:09:37 CET**. Il contratto v3 coincide con il sorgente. Senza autenticazione non risultano sessione o diritti sui corsi e il diario C2 restituisce HTTP 401. Entrambe le CI post merge sono riuscite: sul merge esatto sono attestati 958 test in 898,829 secondi, 36 controprove e 219 anteprime riusate, senza nuovi render o fallimenti. Le esecuzioni `b168` e `86a4` conservano i propri tempi e ricevute.
+
+**SQL006 e l’adozione reale delle 18 soluzioni approvate e dei sette PDF sono concluse.** L’archivio è ora alla revisione **294**, schema **6**, con **24.440.832 byte**, 991 head e 1.009 versioni. Sono preservate tutte le 991 versioni precedenti, 45 tentativi, 13 PDF e 74 parti PDF; i 13 download correnti risultano pronti. I 18 target sono esattamente le versioni 2 del manifest approvato `da841e…`; nessuna inizializzazione. L’intent di adozione delle **17:10:05.812257 CET** è distinto dalla registrazione successiva al readback, alle **17:10:17.018809 CET**. Il primo tentativo SQL006 annullato, il rollback e la correzione del confronto delle righe restano nella storia. Per la migrazione, il tempo dell’intent non è stato confuso con quello della rilettura. Il confine anonimo è verificato; **non è ancora osservato un percorso autenticato reale da studente**.
+
+**Azioni ancora aperte**
+
+1. **Misurare la crescita dell’archivio, responsabile runtime.** Baseline già nota: 24.440.832 byte alla revisione 294. Primo passo: misurare numero e dimensione delle pagine, delta di una scelta, cold/delta/hot e cache PDF, senza ripetere lo stesso conteggio. Dipendenza: osservabilità redatta sul backend effettivo. Accettazione: misure ripetibili prima di decidere separazioni di storage; nessun taglio arbitrario di `deferredRuns`.
+2. **Verificare la candidata Paperclip in un’istanza isolata, responsabile runtime e reviewer.** Primo passo: rileggere il GO offline e le sue precondizioni. Dipendenza: processo dedicato e grafo isolato, senza installazioni o retry già dedotti. Accettazione: provenienza e diagnostiche native, conteggio reale di wake e run, consegna e contabilità; nessuna idempotenza generale presunta.
+3. **Estendere le prove NotebookLM quando l’accesso è disponibile, titolare notebook.** Primo passo: verificare autorizzazione e contesto prima di aprire gli account. Dipendenza: superamento del blocco autorizzativo. Accettazione: domande e citazioni nuove realmente osservate, distinte dal pilot C2 e dalle controprove pubbliche.
+4. **Verificare il percorso ordinario dello studente, root con una sessione autorizzata.** Primo passo: osservare l’accesso già disponibile e aprire i materiali correnti. Dipendenza: sessione ordinaria abilitata. Accettazione: PDF e contenuti effettivamente aperti e collegati alle nuove versioni, senza avviare tentativi o alterare lo storico. Il confine anonimo già verificato non sostituisce questa prova.
+5. **Concludere il seguito del libro, titolare esistente di #405/AND-219.** Primo passo: rileggere la candidata privata C3.12 e i gate editoriali ancora pertinenti. Dipendenza: ownership e decisione editoriale del libro. Accettazione: disposizione esplicita e percorso versionato ordinario; l’adozione dei 18 quesiti non costituisce pubblicazione del libro.
+
+Andrea ha indicato il diario originale e scritto «bello questo»: preferenza visiva per pagine, linea del tempo e storia dell’esercizio, registrata con data di acquisizione Europe/Rome e ora dell’evento sconosciuta. La landing riusa il renderer originale; il componente condiviso riduce divergenze e manutenzione durante la crescita. Questa preferenza non estende l’approvazione alle altre parti del prodotto o del corpus e non costituisce una prova autenticata. Restano le direttive di far lavorare molto lo sciame con responsabilità distinte e di considerare la scalabilità. Metadati finali acquisiti; la Page è aggiornata alla sequenza 108.
+
+**Ricevute:** [Landing 432](../cric-memory/evidence/convergenza-20261211/release-432/release-receipt.json) · [Promozione app](../cric-memory/evidence/convergenza-20261211/release-430/production-promotion.json) · [Adozione live](../cric-memory/evidence/convergenza-20261211/release-430/production-adoption-18-plus-7.json).
+
+
+
+La verifica del consumer usa il gestore canonico su una **copia in memoria del readback live**, con rete disabilitata e identità sintetica locale: 18 soluzioni corrispondenti all’approvazione, 13 download pronti, 20 oggetti PDF e 122 parti. Non aggiunge tentativi in produzione e non è un percorso autenticato reale. I file privati finali sono salvati; i 18 contenuti, le 111 formule e i sette PDF restano byte-identici. Nel repository sono presenti soltanto i metadati redatti, senza payload o identificativi di consegna.
+
+La **Page canonica è aggiornata alla sequenza 108**, sugli stessi blocchi e senza cambiare istruzioni. Questa chiusura documentale è una preparazione locale per review e normale PR: il commit locale è autorizzato dopo i gate; push e integrazione Git non sono ancora avvenuti.
+
+## Cronologia conservata
+
+## Ripresa storico — 2026-12-11T15:56:43+01:00
+
+La landing #429 resta pubblica sui due alias verificati. La candidata inline `ecf5f6889fec7801146e04b34065c06eb149d2be` comprende 33 file, un PDF e 12 funzioni: QA root con cinque profili e 64 controlli, più sei profili JavaScript Firefox/WebKit e due fallback PASS. Audio reale indisponibile. Trasporto del ramo aggiornato in corso; PR, CI e rilascio restano da root, la candidata non è già pubblicata.
+
+Recupero #430 ancora DRAFT sulla head `86a4a798a5bdc8d04d4c5bc2269a6669a523e0bf`: 958/958 test PASS in 782,906 secondi, package SHA-256 `f4be56575b251eac0d4b6862685ba501e8ae43484662fdade7f50cdff0098950`, preview 86a4 PASS; release HOLD per il locator ambiguo nella CI browser. Quaderni di produzione resta al commit bbcac, schema 5, revisione 292; nessuna release di recupero è dedotta.
+
+Tutte le 18 soluzioni sono approvate esplicitamente sul manifest da841e; pacchetto privato finale e clone 18 v2 PASS, adozione reale non ancora eseguita. Pubblicare le nuove edizioni invalida i download PDF correnti: rigenerazione privata canonica sul clone PASS con sette nuovi PDF e i 13 precedenti conservati. I vecchi conteggi 14 contenuto/2 formule/2 invariati descrivono il confronto storico del dossier, non le 18 adozioni live.
+
+AND-292 si è fermato in sicurezza alle 15:37:13 CET: due wake e un run, race recovery/assegnazione sulla provenienza, agente paused, coda vuota e nessuna richiesta provider osservata. Ledger 3,88542348 USD invariato, eventi senza tariffa 40→41 senza attribuire loro un prezzo. Modello dispatch offline: quattro test PASS; vera candidata richiesta ancora non installata. Credito storico 50 USD del 10 dicembre, scadenza 12 dicembre; saldo corrente non osservato.
+
+Direttive acquisite ora, con ora dell’evento utente non nota: tutte le funzioni chiare inline nella landing senza ingresso nell’app; fare lavorare molto lo sciame con ownership distinta e consegne verificabili; ricordare la scalabilità. La Page Convergenza esistente è riportata da root alla seq105; nessuna Page o nuovo nodo creato. Scalabilità è un requisito da considerare e verificare, non una capacità misurata già attestata. Notebook: 15 casi con fonti pubbliche, zero nuove interrogazioni NotebookLM per blocco autorizzativo automatico; pilot C2 precedente conservato.
+
+1. **Landing, root.** Chiudere PR/CI/release della candidata esatta; accettazione: hash pubblici e percorsi dopo pubblicazione osservata.
+2. **Recupero, root/reviewer.** Concludere correzione harness, nuova CI e gate di release; dipendenza: suite958PASS/package esatto; accettazione: deployment e archivio dopo operazione reale.
+3. **Editoriale, runtime/root.** Rileggere la prova dei sette PDF canonici sul clone e il consumer, conservando13vecchi; poi adozione versionata delle18approvate e rilettura18v2 live con storico intatto.
+4. **Sciame/process, runtime/reviewer.** Preparare vera riparazione nativa della race dopo modello offline; review prima di installazione/dispatch con contabilità e provenienza conservate.
+5. **Scalabilità e memoria, root/sciame.** Usare gli incarichi esistenti con ownership e prove proporzionate; registrare colli di bottiglia, capacità e limiti osservati. Aggiornare esiti finali senza seconda Page o risultati inferiti da soli test locali.
+
+
+
+Ultimo raccordo: la nuova head `f30bee712cd3c67ef72cbb6bc65885141f217030` aggiunge sopra ecf5 soltanto workflow CI dedicato e README; manifest del build identico. Trasporto in corso, nessuna PR ancora. Per il recupero la suite 958 PASS resta valida, ma la release è HOLD: la CI Officina ha trovato un locator browser ambiguo fra due CTA; il reviewer lo riproduce e corregge solo l’harness.
+
+Sette PDF canonici sul clone PASS: 323 pagine, 8.986.742 byte, manifest `6072c393b48325c186d81ad0f62c2bf123aa768b4bacaaa38a28349073dfae4f`; 13 download correnti HTTP200 e 13 PDF precedenti intatti. Operatore atomico 18 edizioni più sette PDF provato sul clone con rollback byte-identico secondo root. Nessuna adozione o scrittura di produzione.
+
+La review mirata di scalabilità trova accesso puntuale e lettura per utente indicizzati; ogni pagina elabora comunque la storia completa e `deferredRuns` cresce senza limite proprio. Nessuna misura di capacità, latenza o concorrenza hosted: questi sono limiti concreti da osservare, non un blocco funzionale dimostrato. La ricevuta della Page Convergenza seq105 è acquisita senza creare un’altra Page.
+
+## Cronologia conservata
+
+## Ripresa storico — 2026-12-11T15:14:19+01:00
+
+La landing #429 è pubblicata sui due alias cric.studio e ardesia-cric-medicina.vercel.app: 28 hash, otto esclusioni e due percorsi pubblici PASS; CI post merge 48791311480 e memoria 48791311536 SUCCESS. Il recupero #430 resta DRAFT sulla head `04043e590496cd072a81ea57d34317e1be5b9c31`: preview di collaudo PASS, epoch fd7a congelata in verifica, full suite/nuova CI/rilascio in attesa. Quaderni di produzione resta al commit `bbcac2884df669871c2f19eaed1df1f004d672d0`, schema 5, revisione 292.
+
+Credito storico: 50 USD disponibili nella chat del 10 dicembre, scadenza 12 dicembre; saldo attuale non osservato. Il ledger Paperclip di 3,88542348 USD non è un saldo. Nessuna nuova inferenza pagata. Preflight process offline: prima review NO-GO, v2 in correzione, nessun worker o wake installato. Notebook: 15 casi con fonti pubbliche, zero nuove interrogazioni NotebookLM per blocco della revisione automatica dell’autorizzazione; pilot C2 precedente conservato. Editoriale: 18 proposte private, 14 revisioni di contenuto, due ricomposizioni formule e due invariati; tutti i 18 target di produzione ancora v1, nessuna adozione. HTML/ZIP definitivi aggiornati, hash registrati nei metadati editoriali; prova root dell’HTML offline PASS a 320/390/1440 px con 18 quesiti e 111 formule, zero richieste esterne. Clone di adozione in corso; nessuna adozione reale.
+
+1. **Recupero, root.** Leggere le ricevute della epoch fd7a congelata, terminare full suite e CI della candidata esatta. Dipendenza: produttori e gate runtime. Accettazione: nuova prova riferita alla SHA, poi disposizione esplicita di release; conservare produzione invariata fino a quel momento.
+2. **Process, responsabile runtime/reviewer.** Correggere la v2 partendo dal [NO-GO storico](../cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/process-preflight-historical/README.md). Dipendenza: isolamento e ammissione del singolo dispatch dimostrabili. Accettazione: review risolta prima di installare o avviare un worker; nessuna spesa dedotta dal ledger.
+3. **Editoriale, titolare/root.** Leggere la prova root dell’HTML offline e gli hash HTML/ZIP definitivi; completare il clone di adozione senza scritture sulla produzione. Dipendenza: decisione editoriale sui [18 target e produzione v1](../cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/editorial-metadata/README.md). Accettazione: decisione editoriale e adozione versionata distinte, storico e tentativi conservati.
+4. **Notebook, titolare.** Riprendere le prove live solo con accesso autorizzato disponibile; leggere prima la [controprova pubblica](../cric-memory/evidence/convergenza-20261211/notebook-audit/controprova-1411/README.md). Accettazione: nuove domande e citazioni realmente osservate; non ripetere il pilot C2 come se fosse fallito.
+5. **Memoria, root.** Dopo l’eventuale pubblicazione aggiornare SHA, disposizione PR, CI, deployment e osservazione pubblica nel checkpoint esistente e nei record pertinenti. Nessuna pubblicazione è avvenuta in questo consolidamento locale.
+
+## Cronologia conservata
+
+## Ripresa storica — 2026-12-11T14:10:10+01:00
 
 [Missione del pomeriggio](../cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/README.md). Prima di ripetere qualunque operazione leggere ricevute successive nella PR e nella Convergenza: questa fotografia precede l’integrazione.
 
@@ -12,7 +82,7 @@
 
 ## Fotografie precedenti conservate
 
-## Ripresa corrente — 2026-12-11T11:47:14.422890+01:00
+## Ripresa storica — 2026-12-11T11:47:14.422890+01:00
 
 [Stato corrente](../cric-memory/STATUS.md) · [checkpoint](../cric-memory/evidence/convergenza-20261211/checkpoint.json) · [indice della sessione](../cric-memory/evidence/convergenza-20261211/session-closure-20261211/README.md) · [Convergenza](https://chatgpt.com/space/page_d508e072e97c8191adc5e8ce4573dd8a). La #425 è pubblicata; la #427 è integrata e la sua CI post-merge è conclusa, 8/8 SUCCESS. Il Piano V4 e il principio unificatore restano i riferimenti.
 
@@ -40,7 +110,7 @@ La #425 è integrata e pubblicata; non rifare il rilascio. [Dossier](../cric-mem
 
 Queste priorità sostituiscono operativamente gli snapshot sottostanti, che restano storia datata.
 
-## Ripresa corrente — 2026-12-11T09:04:19.588931+01:00
+## Ripresa storica — 2026-12-11T09:04:19.588931+01:00
 
 Leggere il [dossier delle tre verifiche](../cric-memory/evidence/convergenza-20261211/percorsi-20261211-0847/README.md), il checkpoint e la Page Convergenza prima degli snapshot sotto. #422 è integrata e CI post-merge riuscita; #416/#423 restano le release di partenza. I sei target sono ancora v1 nell'archivio reale delle 08:49. Una nuova domanda Notebook C2 con citazione è riuscita: non ripeterla per riparare la consegna.
 
@@ -52,7 +122,7 @@ Leggere il [dossier delle tre verifiche](../cric-memory/evidence/convergenza-202
 
 Le righe precedenti sono priorità nuove; gli snapshot seguenti conservano valore storico e non assegnano nuovamente i lavori conclusi.
 
-## Ripresa corrente — 2026-12-11T07:33:49.046381+01:00
+## Ripresa storica — 2026-12-11T07:33:49.046381+01:00
 
 Leggere [checkpoint](../cric-memory/evidence/convergenza-20261211/checkpoint.json), [Convergenza](https://chatgpt.com/space/page_d508e072e97c8191adc5e8ce4573dd8a), principio e Piano V4, poi head e ricevute successive. #416 è pubblicata dal merge bbcac288: HTTPS release e CI push concluse con successo. La home #423 è pubblica dal merge 4e1102b2, con 35 controlli HTTP e prova Tab/Enter a 320/1440 px. Non riaprire i rilasci conclusi, rigenerare rapporti AND-289/290 o ripetere l’addendum fonti r2. Verificare la disposizione della memoria nella PR #422 corrente.
 

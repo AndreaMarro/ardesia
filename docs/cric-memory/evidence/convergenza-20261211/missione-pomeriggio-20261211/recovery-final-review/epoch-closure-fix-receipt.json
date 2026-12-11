@@ -1,0 +1,87 @@
+{
+  "runtimeSha256": "fd7a3e6aee0ccf14e8e2ce4c67a913473be9bd1a9fdf86b83b696fb408c86639",
+  "runtimeInputs": 538,
+  "receiptBeforeSha256": "50dcde1fea71d15f731f0338fca403d597c417c7a93dcf80bf9c67e1917ce00e",
+  "receiptAfterSha256": "5dae18f3d49aaec1527cd359c91358f1f784c4254a01b213ff4ebb35d635eb85",
+  "priorLedger": {
+    "path": "editorial/reviews/archive/runtime-2b0a-before-recovery-20261211/withdrawals-v1.json",
+    "sha256": "235a2a62d76fdeb28632d65d92dad66c8a2db169f3edcd2156db24182dcad6e6"
+  },
+  "priorLedgerEqualsGitHistorical": true,
+  "currentLedger": {
+    "path": "editorial/acceptance/withdrawals-v1.json",
+    "sha256": "58b82838d668928aa6de500d0c4f86f61bce15d29fa2b8341dc4758d25b33133"
+  },
+  "closures": 6,
+  "modifiedPaths": [
+    "editorial/reviews/current/fd7a3e6aee0ccf14e8e2ce4c67a913473be9bd1a9fdf86b83b696fb408c86639/six-acceptance-closures.json",
+    "editorial/reviews/current/fd7a3e6aee0ccf14e8e2ce4c67a913473be9bd1a9fdf86b83b696fb408c86639/science-generation.json"
+  ],
+  "testsModified": false,
+  "closureDataModified": false,
+  "baseCommit": "e1f1c1cd3d3eabeacffc0670fe7dde69c6793fa5",
+  "fixCommit": "86a4a798a5bdc8d04d4c5bc2269a6669a523e0bf",
+  "fixTree": "94f49a414a4006b6873c9555ca2cfbfcddf321b1",
+  "recordedAt": "2026-12-11T14:36:01.903475+00:00",
+  "bundle": "recovery-closure-receipt-fix.bundle",
+  "bundleBytes": 49815,
+  "bundleSha256": "6fa92adda5e41ef820bf2b0c74f3aba1e1593eb1d391aaf1c7f3d45b4e5e61e3",
+  "tests": {
+    "ReleaseAcceptance": {
+      "passed": 2,
+      "seconds": 0.44
+    },
+    "release_scienceModule": {
+      "passed": 7,
+      "seconds": 13.499
+    }
+  },
+  "fullCorpusBefore": {
+    "commit": "75779d9d64ea38d7421b256c5a5a80689ba61723",
+    "total": 958,
+    "passed": 957,
+    "errors": 1,
+    "durationSeconds": 817.334,
+    "log": "epoch-full-corpus-tests.log"
+  },
+  "fullCorpusAfter": {
+    "commit": "86a4a798a5bdc8d04d4c5bc2269a6669a523e0bf",
+    "status": "PASS",
+    "total": 958,
+    "errors": 0,
+    "failures": 0,
+    "durationSeconds": 782.906,
+    "log": "epoch-full-corpus-tests-after-receipt-fix.log",
+    "logSha256": "9757e0e8933292469f540f992682bae902ca32e7fb6fc20223e0aec41b17b39d"
+  },
+  "etlRequired": false,
+  "etlReason": "Neither this auxiliary receipt nor science-generation is consumed by corpus_engineering.__main__/evidence/pipeline. Registry, science reports, withdrawal ledger, source refs, verifiers and existing 56 checkpoint files are unchanged. Only direct science-generation receipt pin updated.",
+  "sourceConsumerSearch": "Only test_release_science consumes six-acceptance-closures. Only science-generation pins its bytes; no dependent pin of science-generation exists.",
+  "sourceWorktreeClean": true,
+  "publicationAction": "NONE",
+  "allRetainedCorpusFilesByteIdentical": 1646,
+  "freshIncrementalOriginalComparisonFileCount": 56,
+  "packageExactFixCommit": {
+    "status": "PASS",
+    "byteReproducible": true,
+    "smoke": "PASS",
+    "bytes": 57959531,
+    "sha256": "f4be56575b251eac0d4b6862685ba501e8ae43484662fdade7f50cdff0098950",
+    "draftSources": 0,
+    "draftFigures": 0,
+    "log": "epoch-package-86a4.log",
+    "boundaryLog": "epoch-release-boundary-86a4.log"
+  },
+  "sourceWorktreeCleanAfterFullTests": true,
+  "updatedAt": "2026-12-11T14:49:56.160887+00:00",
+  "runtimeConfirmedAfterFullSuite": {
+    "sha256": "fd7a3e6aee0ccf14e8e2ce4c67a913473be9bd1a9fdf86b83b696fb408c86639",
+    "inputs": 538
+  },
+  "scalabilityReview": {
+    "report": "RECOVERY-SCALABILITY.md",
+    "plans": "recovery-scalability-plans.json",
+    "scope": "Read-only source review and empty in-memory query plans, no load or capacity measurement",
+    "blockingDefectFound": false
+  }
+}

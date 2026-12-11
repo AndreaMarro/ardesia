@@ -1,0 +1,61 @@
+{
+  "status": "PASS",
+  "recordedAt": "2026-12-11T15:14:05.361883+00:00",
+  "sourceCommit": "b168cdba0670be3435900d2635703e81b3ff2bd9",
+  "sourceTree": "6647709af017446f4be046cb61f35886dc8be262",
+  "priorSourceCommit": "86a4a798a5bdc8d04d4c5bc2269a6669a523e0bf",
+  "canonicalProducer": "tools/package_release.py:build and smoke, unmodified",
+  "canonicalBoundary": "tools.corpus_engineering.release_check.check, unmodified",
+  "builds": [
+    {
+      "path": "/workspace/scratch/9b9e7a9605c3/verification/release-b168-a/officina-b168.zip",
+      "bytes": 57961081,
+      "sha256": "cfd9a607dd444bceb9830835b491380b22828cecd2ab9c2f3ac501063a20ee1d",
+      "boundary": {
+        "draftSourcesInRelease": 0,
+        "draftFiguresInRelease": 0
+      }
+    },
+    {
+      "path": "/workspace/scratch/9b9e7a9605c3/verification/release-b168-b/officina-b168.zip",
+      "bytes": 57961081,
+      "sha256": "cfd9a607dd444bceb9830835b491380b22828cecd2ab9c2f3ac501063a20ee1d",
+      "boundary": {
+        "draftSourcesInRelease": 0,
+        "draftFiguresInRelease": 0
+      }
+    }
+  ],
+  "byteReproducible": true,
+  "smoke": "PASS on identical output bytes",
+  "priorPackage": {
+    "path": "/workspace/scratch/9b9e7a9605c3/verification/epoch-receipt-fix/officina-di-fisica/var/recovery-release-86a4.zip",
+    "bytes": 57959531,
+    "sha256": "f4be56575b251eac0d4b6862685ba501e8ae43484662fdade7f50cdff0098950"
+  },
+  "archiveEntries": 1416,
+  "sameEntryOrderAndMetadata": true,
+  "changedDistributedFiles": [
+    {
+      "path": "officina-di-fisica/tests/browser-diario.mjs",
+      "beforeBytes": 10464,
+      "afterBytes": 11776,
+      "beforeSha256": "ea4197b6a549bc3271ed3ab048b7038e69f014930cceb00ac11d9a68f8b45229",
+      "afterSha256": "a01bf327387d75fed15359b32d41c763fd235216151f63f6a6d01fe3ac847bf8"
+    },
+    {
+      "path": "officina-di-fisica/tests/diary-evidence-fixtures.mjs",
+      "beforeBytes": 4638,
+      "afterBytes": 4876,
+      "beforeSha256": "7851da7a22976965711da20575e5559cde567d5dfafb8938c235e65629897715",
+      "afterSha256": "397b58b08c8e872ffb2cf6455e46ef75320d5106dff7d3dcc7379eed97f8f06e"
+    }
+  ],
+  "unchangedDistributedFiles": 1414,
+  "runtimeSha256": "fd7a3e6aee0ccf14e8e2ce4c67a913473be9bd1a9fdf86b83b696fb408c86639",
+  "runtimeInputs": 538,
+  "completeRuntimeManifestUnchanged": true,
+  "checkoutUnmodifiedAndClean": true,
+  "testsRepeated": "Canonical package smoke only; no corpus958 replay",
+  "productionActions": "NONE"
+}

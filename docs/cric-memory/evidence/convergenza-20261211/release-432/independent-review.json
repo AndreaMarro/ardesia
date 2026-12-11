@@ -1,0 +1,110 @@
+{
+  "status": "PASS_READ_ONLY_EVIDENCE_CHAIN_REVIEW",
+  "owner": "native independent_verification, separate from Paperclip",
+  "observedAt": "2026-12-11T15:54:59.089255+00:00",
+  "recordedAt": "2026-12-11T15:54:59.089255+00:00",
+  "timestampScope": "Metadata/source hash readback and recording time; substantive review completed in the immediately preceding turn. Native metadata calls and tests were not repeated.",
+  "sources": [
+    {
+      "path": "verification/landing432-release-receipt.json",
+      "sha256": "500cfd6226aa293867ac509c99eee8facaec27ddef6fe64743836e20b87a96ab"
+    },
+    {
+      "path": "verification/landing431-release-receipt.json",
+      "sha256": "7ce8da7b6b38a707dfe41328d6888555f51e4c19d6d07d51a1f86c6f170e4297"
+    },
+    {
+      "path": "verification/landing-copy/production/report.json",
+      "sha256": "0b404888bfe9197a0940a5c8eefb48fba26433f389c02ccae523862293a2538b"
+    },
+    {
+      "path": "verification/landing-copy/vercel-file-manifest.json",
+      "sha256": "15172e82e5b62f253e1c4f182d9e61c697fe3e9be2299b592e3f6a7014f5449a"
+    },
+    {
+      "path": "landing/docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/scelta-ripasso-20261211/build.py",
+      "sha256": "8b73c3f4e106813b62141473f7d068ee5ac2182d4bf5599ae4df379d6ebba556"
+    },
+    {
+      "path": "landing/docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/scelta-ripasso-20261211/manifest.json",
+      "sha256": "cb1b99d56be2abe50e8c0b8f4608ff2465cd1107cc87e7e4cc368bf37838077b"
+    },
+    {
+      "path": "landing/docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/strumenti-in-vetrina-20261211/manifest.json",
+      "sha256": "240b6893542ca8990a229c05f6d3c11c514ef584e480768dd67249f19c581191"
+    },
+    {
+      "path": "landing/.github/workflows/cric-vetrina.yml",
+      "sha256": "99a58f3c1bcac8f3dd8d9af2fbbd0466cb734c6e0e49ebd1cad0f33608656060"
+    }
+  ],
+  "publicPackage": {
+    "files": 33,
+    "unchangedFilesFrom431": 32,
+    "onlyPublicFileChanged": "index.html",
+    "onlyContentChange": "One ripasso paragraph; reverting that exact paragraph recovers the 431 home SHA256",
+    "paragraphReversalRecovers431": true,
+    "byteDelta": 4,
+    "totalBytes": 1148273,
+    "manifestSHA256": "cb1b99d56be2abe50e8c0b8f4608ff2465cd1107cc87e7e4cc368bf37838077b",
+    "homeSHA256": "0d882ad10b8dad60d1d90cbaf6e17e214548815cd2ed95f8ab5afcc9339113b6",
+    "uploadEntriesSHA1AndSizesMatched": 33,
+    "privateAndAppExclusionsPassed": 8
+  },
+  "git": {
+    "sourceHead": "b17cc83f3c5b38b1725b1edd41b1fa8d8bae43c1",
+    "mergeSHA": "3a45a48ee57d0e0fe486394565c4126c7cb57520",
+    "sourceAndMergeTree": "d3da63245309e783bbf6047bbc7142cfe11c66d1",
+    "prior431Merge": "a0799e794ed03010f011e9d04e4e1b25a600f654",
+    "mergeParentsVerified": true,
+    "repositoryDeltaScope": "Wrapper/workflow, manifest, documentation and evidence changed; one-paragraph-only claim refers to the published 33-file package."
+  },
+  "nativeCIVerification": {
+    "method": "GitHub commit workflow-run metadata retrieved during the preceding review",
+    "allCompletedSuccessfully": true,
+    "prRunIDs": [
+      48814490723,
+      48814490362,
+      48814490526,
+      48814490575,
+      48814490538
+    ],
+    "postMergeRunIDs": [
+      48815783730,
+      48815783785,
+      48815783661
+    ],
+    "exactIDsMatchedReleaseReceipt": true,
+    "callsRepeatedDuringRecording": false
+  },
+  "productionMetadata": {
+    "url": "https://cric.studio/",
+    "deployment": "dpl_5nFqdWV6YD3whx67ULBAZn63x4Zm",
+    "rollbackDeployment431": "dpl_3qmdfoD6Unm8FqpyJHkkGM4wtDod",
+    "receiptAndPublicReportAgree": true,
+    "deploymentMetadataScope": "Consistency of sanitized release receipt and public verification report; no private access file or Vercel dump read."
+  },
+  "workflowReview": {
+    "newWrapperPins431Manifest": true,
+    "newWrapperVerifiesExactParagraphReversal": true,
+    "workflowBuildsAndVerifies432Variant": true,
+    "priorPublicBoundaryCounterproofRetained": true,
+    "contentsPermission": "read",
+    "checkoutCredentialsPersisted": false,
+    "runnerTempUsedOnlyInShellCommands": true
+  },
+  "concreteInconsistenciesFound": [],
+  "limits": [
+    "432 is not a new full-feature QA. Full interaction and Firefox/WebKit evidence remains attributed to 431.",
+    "Review of recorded public verification and exact local package identities; no browser or suite rerun.",
+    "Public report scope is 320 px, both local choices, 33 matching files, 8 exclusions, no page errors or external requests.",
+    "No private-access file, credential, production student data or full Vercel dump read."
+  ],
+  "actions": {
+    "sourceOrApplicationFilesModified": false,
+    "remoteWrites": false,
+    "browserRuns": 0,
+    "suiteRuns": 0,
+    "GitWrites": "NONE"
+  }
+}

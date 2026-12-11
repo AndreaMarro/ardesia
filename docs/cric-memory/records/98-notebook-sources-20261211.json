@@ -4,15 +4,15 @@
       "id": "EVIDENCE-NOTEBOOK-SOURCES-20261211",
       "type": "evidence",
       "title": "11 dicembre: fonti e prove dei sei notebook",
-      "summary": "Pilot C2 reale nel profilo autorizzato Andrea: nove fonti selezionate, una nuova domanda serie/parallelo completata e citazione 6 aperta pertinente. Rapporti 4/2/2 verificati. Non secondo lettore, non 18 risposte preparate né inventario degli altri cinque notebook. Il blocco storico delle 06:18 dell’estensione resta conservato; nessun import o permesso cambiato.",
+      "summary": "Nuova controprova su 15 casi C1 e C3–C6 con fonti pubbliche: 19 occorrenze Git e sei gruppi razionali. Zero nuove interrogazioni NotebookLM e nessuna citazione privata osservata: apertura dell’origine bloccata dalla revisione automatica dell’autorizzazione, senza deduzioni sullo stato dell’account. Pilot C2 precedente conservato separatamente; altri accessi e secondo lettore restano da verificare.",
       "work_status": "in_progress",
       "evidence_status": "observed",
       "acceptance_status": "pending",
-      "recorded_at": "2026-12-11T09:04:19.588931+01:00",
-      "observed_at": "2026-12-11T09:04:19.588931+01:00",
+      "recorded_at": "2026-12-11T15:14:19+01:00",
+      "observed_at": "2026-12-11T15:14:19+01:00",
       "scope": {
         "recorded_at": "2026-12-11T09:04:19.588931+01:00",
-        "status": "ONE_REAL_C2_RESPONSE_SECOND_READER_PENDING",
+        "status": "PUBLIC_SOURCE_COUNTERPROOF_COMPLETE_PRIVATE_NOTEBOOK_ACCESS_BLOCKED",
         "receipt": "notebook-audit/README.md",
         "review": "notebook-audit/review.md",
         "notebooks_identified": 6,
@@ -24,7 +24,7 @@
         "imported_source_inventory": "C2 nine selected entries observed; five others untested",
         "private_notebook_urls": "RETAINED_ONLY_IN_RESTRICTED_OPERATIONAL_DOSSIER",
         "reader_access": "Authorized Andrea context; second reader NOT_RUN",
-        "notebook_responses": "One new C2 question, prepared18question batch NOT_RUN",
+        "notebook_responses": "Previous C2 pilot preserved; zero new queries in 15-case counterproof",
         "scheduled_followup": "Four-gap addendum completed; next gate is actual inventory, permissions and reader responses, not another rewrite.",
         "historical_partial_citations": [
           "C2-03",
@@ -53,6 +53,11 @@
             "summary": "18 input e oracoli separati revisionati; quattro addenda completano le citazioni entro le ipotesi dichiarate, r2 privata riletta alle04:31:05. Registro di sei notebook recuperato. Tentativo live06:18 bloccato: Browser richiede il contesto originario; zero sessioni, risposte o import. Inventario corrente e accessi lettore restano non verificati.",
             "observed_at": "2026-12-11T06:20:10.639768+01:00",
             "superseded_at": "2026-12-11T09:04:19.588931+01:00"
+          },
+          {
+            "summary": "Pilot C2 reale nel profilo autorizzato Andrea: nove fonti selezionate, una nuova domanda serie/parallelo completata e citazione 6 aperta pertinente. Rapporti 4/2/2 verificati. Non secondo lettore, non 18 risposte preparate né inventario degli altri cinque notebook. Il blocco storico delle 06:18 dell’estensione resta conservato; nessun import o permesso cambiato.",
+            "observed_at": "2026-12-11T09:04:19.588931+01:00",
+            "superseded_at": "2026-12-11T15:14:19+01:00"
           }
         ],
         "latest_live_attempt": {
@@ -97,7 +102,19 @@
             "queries_sent": 0,
             "reason": "Connected Browser requires the originating browser context; no session was established."
           }
-        ]
+        ],
+        "current_consolidation": {
+          "recorded_at": "2026-12-11T15:14:19+01:00",
+          "method": "Local documentary consolidation; no live service calls",
+          "checkpoint": "docs/cric-memory/evidence/convergenza-20261211/checkpoint.json"
+        },
+        "current_counterproof": {
+          "public_source_cases": 15,
+          "new_notebooklm_queries": 0,
+          "reason": "Automatic approval review blocked private account access",
+          "previous_c2_pilot": "PRESERVED",
+          "receipt": "notebook-audit/controprova-1411/README.md"
+        }
       },
       "sources": [
         {
@@ -139,6 +156,16 @@
           "path": "docs/cric-memory/evidence/convergenza-20261211/percorsi-20261211-0847/outcome.json",
           "observed_at": "2026-12-11T09:04:19.588931+01:00",
           "method": "Dated root synthesis of native read-only archive, isolated real-browser C2 scenario, public mobile journey, and one live Notebook UI response; scopes separated."
+        },
+        {
+          "path": "docs/cric-memory/evidence/convergenza-20261211/notebook-audit/controprova-1411/README.md",
+          "observed_at": "2026-12-11T15:14:19+01:00",
+          "method": "Local receipt read; scope and original observation times preserved"
+        },
+        {
+          "path": "docs/cric-memory/evidence/convergenza-20261211/notebook-audit/controprova-1411/receipt.json",
+          "observed_at": "2026-12-11T15:14:19+01:00",
+          "method": "Local receipt read; scope and original observation times preserved"
         }
       ],
       "tags": [

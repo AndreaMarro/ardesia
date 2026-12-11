@@ -1,0 +1,48 @@
+{
+  "parent": "04043e590496cd072a81ea57d34317e1be5b9c31",
+  "tree": "0b82ca275ad4575e357eecfe1e4db05ba7ca75d9",
+  "commit": "75779d9d64ea38d7421b256c5a5a80689ba61723",
+  "bundle": "recovery-fd7a-epoch.bundle",
+  "bundleBytes": 60667475,
+  "bundleSHA256": "42d66cad0815cd0f7973cc85efe75289d78b920da11b3dcb947480fc15cb755f",
+  "changedPaths": 2432,
+  "newUniqueUtf8Blobs": 585,
+  "newUniqueBinaryBlobs": 9,
+  "reusedParentBlobs": 1618,
+  "publicationAction": "NONE",
+  "fullNativeGates": "PENDING on this exact local commit",
+  "recordedAt": "2026-12-11T15:18:23.555584+01:00",
+  "status": "FORMALLY_SOURCE_FROZEN_FOR_REVIEW_AND_DRAFT_CI",
+  "runtimeSHA256": "fd7a3e6aee0ccf14e8e2ce4c67a913473be9bd1a9fdf86b83b696fb408c86639",
+  "protectedRuntimeInputs": 538,
+  "freshIncrementalComparedFiles": 56,
+  "generation": "292f031dedda2d373fd61c47445a382e111477ffa7613422fe16ffae84e87906",
+  "generationManifestSHA256": "d172bf600043952e6d71fa9e858be1b1ed2f97a3aecac4d6a1bad073031ed1a7",
+  "committedWorktreeClean": true,
+  "diffWhitespaceCheck": "PASS",
+  "credentialPatternScan": "No strong credential patterns matched in bundle data",
+  "epochPairTests": {
+    "passed": 12,
+    "durationSeconds": 21.149
+  },
+  "freshPreview": {
+    "rendered": 219,
+    "reused": 0,
+    "failed": 0,
+    "cases": 9987
+  },
+  "newRegistryPreview": {
+    "reused": 219,
+    "rendered": 0,
+    "failed": 0
+  },
+  "fullNativeGatesCurrentlyRunning": [
+    "tools.corpus_engineering.run_tests",
+    "tools.corpus_engineering.batches",
+    "package_release.py --verify and release_check",
+    "browser-batches-resume.test.mjs"
+  ],
+  "humanApproval": "NOT_RUN",
+  "editorialAdoption": "NONE",
+  "productionDatabaseWrites": false
+}

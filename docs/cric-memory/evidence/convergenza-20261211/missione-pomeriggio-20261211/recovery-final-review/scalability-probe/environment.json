@@ -1,0 +1,74 @@
+{
+  "observed_at": "2026-12-11T16:15:20+01:00",
+  "source_ref": "86a4a798a5bdc8d04d4c5bc2269a6669a523e0bf",
+  "reviewed_runtime_sha256": "fd7a3e6aee0ccf14e8e2ce4c67a913473be9bd1a9fdf86b83b696fb408c86639",
+  "source_repository_path": "/workspace/scratch/9b9e7a9605c3/platform",
+  "source_method": "git archive of exact commit object; server/content/migrations/policies plus two student JavaScript files; temporary extracted snapshot removed after run",
+  "working_tree_mutated": false,
+  "runtime_source": "SQLiteStudy + ErrorDiary.page() from frozen commit 86a4",
+  "profile_shape": "one incorrect attempt per unique synthetic run; all A choices deferred, so returned distinct deferredRuns are maximized for each attempt count; B has seven distinct runs with three deferred and four active",
+  "fixture_seed": "canonical store.initialize() into temporary ASTRA_DATA, then synthetic users/access/runs/attempts/recovery choices",
+  "hosted_credentials_read": false,
+  "hosted_network_or_API_used": false,
+  "environment_policy": "inherited environment cleared before runtime import; only ASTRA_DATA set to temporary directory; no environment values logged",
+  "database_retained": false,
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "sqlite": "3.53.1",
+  "source_file_sha256": {
+    "server/application/error_diary.py": {
+      "sha256": "bf5abc9bc94403615925577677d512b89d26aa3dfa227be374dd9262746d3468",
+      "expected_from_plan": "bf5abc9bc94403615925577677d512b89d26aa3dfa227be374dd9262746d3468"
+    },
+    "server/adapters/study_repository.py": {
+      "sha256": "8e6449cb102a8c427cb229170f7c350984e44b7a164de4681975685ccb6c8128",
+      "expected_from_plan": "8e6449cb102a8c427cb229170f7c350984e44b7a164de4681975685ccb6c8128"
+    },
+    "server/adapters/neon_archive.py": {
+      "sha256": "50c2a63317c5294d96785dc11d98c6d0c124e31668b11f1f6558646c0f8db178",
+      "expected_from_plan": "50c2a63317c5294d96785dc11d98c6d0c124e31668b11f1f6558646c0f8db178"
+    },
+    "static/js/studente.js": {
+      "sha256": "7835350b534905920023b1d7ff95d94a0496a974bccf280c3d0efa7f81054162",
+      "expected_from_plan": "7835350b534905920023b1d7ff95d94a0496a974bccf280c3d0efa7f81054162"
+    },
+    "static/js/studente-model.js": {
+      "sha256": "894af9e5d18e30e9260ad2a83c37c34f1fc0bc9ab6e3c9d3ab4108e73d6afa30",
+      "expected_from_plan": "894af9e5d18e30e9260ad2a83c37c34f1fc0bc9ab6e3c9d3ab4108e73d6afa30"
+    },
+    "migrations/006_diary_recovery_choices.sql": {
+      "sha256": "709461693c8b8f534b13cefc2a04e2d0fc939f95fcdd8c412f9cff73a8a08939",
+      "expected_from_plan": "709461693c8b8f534b13cefc2a04e2d0fc939f95fcdd8c412f9cff73a8a08939"
+    }
+  },
+  "canonical_seed_support_files": {
+    "server/store.py": {
+      "sha256": "6b276d1f395eec9bae893727b9a96da244f531fd6fcd9a4d1ef73973fb1d9b47",
+      "git_blob": "fcf9f9eed0487da69d628b45754c6e7fe9d18bc6"
+    },
+    "server/adapters/migrations.py": {
+      "sha256": "d0e262abde2ecc9f22b04504749c4f067827d76c2152fd72335196416a73e465",
+      "git_blob": "243b79d9b2ce582631b8b1b6fc82c0cd32928452"
+    },
+    "migrations/001_initial.sql": {
+      "sha256": "ff256b4fbd2a8b5add5a94c82b54a8d48d9cce15b6691b22905e90293d3f49ea",
+      "git_blob": "0f56c8c6e4ace5a836c8b99620d0ced68db41e0f"
+    }
+  },
+  "source_commit_time": "2026-12-11T15:35:35+01:00",
+  "archived_project_bytes": 1853440,
+  "source_archive_sha256": "64ba542cdb22d0db0473c2a88d43a94d13584107e81732c4501ab758cb917209",
+  "source_tree": "94f49a414a4006b6873c9555ca2cfbfcddf321b1",
+  "source_plan_sha256": "4edcb7dbe78f995ca5128350b33c97f182282ea2a47d3edf19a6a6733c40ea28",
+  "probe_script_sha256": "cd97f1f650a3de1726da67132296a2d647894339897ed938be996bb6e50d9940",
+  "hosted_adapter_enabled": false,
+  "synthetic_question_source": {
+    "id": "C1-Q001",
+    "version": 1,
+    "course": "C1"
+  },
+  "store_initialize_ms_local": 49.015,
+  "temporary_AST_DATA": "temporary directory; removed after probe (path deliberately not retained)",
+  "wall_elapsed_seconds": 0.738,
+  "time_limit_exceeded": false
+}

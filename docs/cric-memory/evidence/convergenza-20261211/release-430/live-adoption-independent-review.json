@@ -1,0 +1,74 @@
+{
+  "recordedAt": "2026-12-11T17:11:48.104127+01:00",
+  "reviewer": "independent_verification",
+  "result": "PASS_RECEIPT_CHAIN",
+  "method": "Read only of the four supplied local receipts; metadata comparisons only. No DB, network, browser, Mac or test execution.",
+  "sources": [
+    {
+      "path": "runtime-mission/diary-migration/production-006-live-receipt.json",
+      "sha256": "ced2f9d874fa7510e4d58bd1a0da19c5eca4a2c55413efccdad4f5602354ff39",
+      "bytes": 1426,
+      "dates": {
+        "observedAt": "2026-12-11T17:06:57.547078+01:00",
+        "retryAuthorizationAt": "2026-12-11T17:04:34+01:00"
+      }
+    },
+    {
+      "path": "runtime-mission/diary-migration/hosted-proof/production-promotion-1c590f5.json",
+      "sha256": "b72d5f1745f68dd86921d8696c0c0fd616a6684422e1b4e50ac7aadcc8097466",
+      "bytes": 951,
+      "dates": {
+        "readbackVerifiedAt": "2026-12-11T17:09:10.744398+01:00"
+      }
+    },
+    {
+      "path": "runtime-mission/diary-migration/production-adoption-18-plus-7-live-receipt.json",
+      "sha256": "bcf03c574a8cbb458995b9af9d5b174c6161deafcc8f89d46e07b189ecd02c70",
+      "bytes": 2273,
+      "dates": {
+        "intentAt": "2026-12-11T17:10:05.812257+01:00",
+        "readbackRecordedAt": "2026-12-11T17:10:17.018809+01:00"
+      }
+    },
+    {
+      "path": "verification/app430-production-alias-readback.json",
+      "sha256": "68c90d3e768eec5d354eeadcc7f005dfbb32b5ba912a5446780bbb090c1c2908",
+      "bytes": 419,
+      "dates": {
+        "recordedAt": "2026-12-11T17:09:37+01:00"
+      }
+    }
+  ],
+  "releaseSHA": "1c590f56c4977ca36c82d6da89afbb5a7c1e362d",
+  "productionDeploymentID": "dpl_8GEfgGT3XdBm8opB2FaFb2LY7KPY",
+  "approvedManifestSHA256": "da841e947ad62483c198dbe3c0aec8dacaebdb3d7bc49a72f0fb875201e98c06",
+  "archiveRevisionChain": [
+    292,
+    293,
+    294
+  ],
+  "checks": {
+    "source_identity": true,
+    "deployment_identity": true,
+    "project_alias_identity": true,
+    "migration_schema_and_revision": true,
+    "migration_to_adoption_snapshot_identity": true,
+    "adoption_revision": true,
+    "approved_manifest_and_targets": true,
+    "legacy_preservation_attested": true,
+    "pdf_supply_attested": true,
+    "live_application_and_readback_attested": true,
+    "anonymous_boundary_scope": true,
+    "chronology": true
+  },
+  "inconsistencies": [],
+  "attribution": "Live DB migration/adoption/readback are attested by runtime receipts; native Vercel alias readback is attested by root. The reviewer did not query Neon or Vercel.",
+  "limits": [
+    "ApprovalReference is reviewed as metadata and matched to the approved manifest/18 v2 targets; no new scientific review.",
+    "observedAt on the migration receipt is an operator observation timestamp, not a separately recorded postcommit timestamp. Its sameLegacyRowsOnReadback attests readback.",
+    "Adoption intentAt precedes the distinct readbackRecordedAt; only the latter is labeled recorded after native verification.",
+    "PDF rendering at 86a4 is linked by the receipt declaration of identical runtime and assets; no PDF bytes or source tree were re-audited here.",
+    "CurrentDownloadsReady attests staged canonical download readiness, not a new authenticated production download journey.",
+    "Anonymous promotion probes and alias readback do not establish a real student journey; no such journey is claimed."
+  ]
+}

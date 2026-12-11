@@ -1,0 +1,29 @@
+{
+  "recordedAt": "2026-12-11T17:07:29+01:00",
+  "status": "SQL006_STOP_CLOSED_GO_REMAINING_RELEASE_STAGES",
+  "owner": "root",
+  "sourceSHA": "1c590f56c4977ca36c82d6da89afbb5a7c1e362d",
+  "reviewedReceipt": "runtime-mission/diary-migration/production-006-live-receipt.json",
+  "migration": {
+    "intentAt": "2026-12-11T17:06:57.547078+01:00",
+    "readbackCompletedAt": "not separately recorded; receipt observed by root at recordedAt",
+    "schemaBefore": 5,
+    "schemaAfter": 6,
+    "revisionBefore": 292,
+    "revisionAfter": 293,
+    "archiveSHA256": "1261ade26f48b8d978d3d60808b7a564d0b3960286f507834f0d5192b871c8d8",
+    "oldRowsPreserved": true,
+    "legacyTables": 22,
+    "legacyRows": 2293,
+    "heads": 991,
+    "versions": 991,
+    "attempts": 45,
+    "PDFParts": 74,
+    "initializeOrProvisionCalled": false
+  },
+  "next": [
+    "Promote exact READY deployment dpl_8GEfgGT3XdBm8opB2FaFb2LY7KPY; verify health and anonymous boundary",
+    "Then execute originally approved canonical 18 v2 plus7 PDF adoption with a new fresh backup/fence and live readback"
+  ],
+  "limits": "Approval for these remaining stages already existed. This closes the SQL006 stop after verified migration; it does not claim promotion or adoption completed."
+}

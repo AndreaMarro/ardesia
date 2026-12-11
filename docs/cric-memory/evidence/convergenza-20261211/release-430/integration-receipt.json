@@ -1,0 +1,118 @@
+{
+  "recordedAt": "2026-12-11T16:34:45+01:00",
+  "owner": "root",
+  "pr": "https://github.com/AndreaMarro/ardesia/pull/430",
+  "status": "MERGED_POSTMERGE_CI_PENDING",
+  "sourceHead": "b168cdba0670be3435900d2635703e81b3ff2bd9",
+  "base": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+  "mergeSHA": "1c590f56c4977ca36c82d6da89afbb5a7c1e362d",
+  "mergeAndHeadTree": "6647709af017446f4be046cb61f35886dc8be262",
+  "prWorkflowRuns": [
+    {
+      "id": 48811412293,
+      "name": "pr-contract",
+      "status": "completed",
+      "conclusion": "success",
+      "run_number": 740,
+      "jobs_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/48811412293/jobs",
+      "logs_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/48811412293/logs",
+      "workflow_id": 396013825
+    },
+    {
+      "id": 48811205036,
+      "name": "Cric corpus engineering",
+      "status": "completed",
+      "conclusion": "success",
+      "run_number": 166,
+      "jobs_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/48811205036/jobs",
+      "logs_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/48811205036/logs",
+      "workflow_id": 429351701
+    },
+    {
+      "id": 48811204305,
+      "name": "pr-contract",
+      "status": "completed",
+      "conclusion": "success",
+      "run_number": 739,
+      "jobs_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/48811204305/jobs",
+      "logs_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/48811204305/logs",
+      "workflow_id": 396013825
+    },
+    {
+      "id": 48811204422,
+      "name": "Officina V2 - Controlli didattici",
+      "status": "completed",
+      "conclusion": "success",
+      "run_number": 156,
+      "jobs_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/48811204422/jobs",
+      "logs_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/48811204422/logs",
+      "workflow_id": 426372909
+    },
+    {
+      "id": 48811204326,
+      "name": "marketing-static",
+      "status": "completed",
+      "conclusion": "success",
+      "run_number": 499,
+      "jobs_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/48811204326/jobs",
+      "logs_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/48811204326/logs",
+      "workflow_id": 394493392
+    },
+    {
+      "id": 48811204335,
+      "name": "ci",
+      "status": "completed",
+      "conclusion": "success",
+      "run_number": 1111,
+      "jobs_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/48811204335/jobs",
+      "logs_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/48811204335/logs",
+      "workflow_id": 307271034
+    },
+    {
+      "id": 48811204632,
+      "name": "Officina di Fisica",
+      "status": "completed",
+      "conclusion": "success",
+      "run_number": 206,
+      "jobs_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/48811204632/jobs",
+      "logs_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/48811204632/logs",
+      "workflow_id": 425978743
+    }
+  ],
+  "distinctPRWorkflows": 6,
+  "prExecutions": 7,
+  "mergeMethod": "Normal merge with exact expected head; no force or admin bypass",
+  "nativeCorpusJob": 150074737664,
+  "nativeCorpusRun": 48811205036,
+  "proofLines": [
+    "2026-12-11T15:26:14.2844215Z Ran 958 tests in 655.070s",
+    "2026-12-11T15:32:21.8002015Z # pass 36",
+    "2026-12-11T15:32:21.8016950Z # fail 0",
+    "2026-12-11T15:32:22.7472569Z {\"batches\":219,\"workers\":4,\"reused\":219,\"rendered\":0,\"failed\":0,\"registrySha256\":\"2e27918fa7bb1f9aec27b4c59748169f4ce0f765921e714844a9bd849f1929e4\"}"
+  ],
+  "postmergeRuns": [
+    {
+      "id": 48815141543,
+      "name": "Officina di Fisica",
+      "status": "in_progress",
+      "conclusion": null,
+      "run_number": 207,
+      "jobs_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/48815141543/jobs",
+      "logs_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/48815141543/logs",
+      "workflow_id": 425978743
+    },
+    {
+      "id": 48815141503,
+      "name": "Cric corpus engineering",
+      "status": "in_progress",
+      "conclusion": null,
+      "run_number": 167,
+      "jobs_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/48815141503/jobs",
+      "logs_url": "https://api.github.com/repos/AndreaMarro/ardesia/actions/runs/48815141503/logs",
+      "workflow_id": 429351701
+    }
+  ],
+  "productionActions": "NONE; schema5/archive292 until separate live release",
+  "approvedEditorialManifest": "da841e947ad62483c198dbe3c0aec8dacaebdb3d7bc49a72f0fb875201e98c06",
+  "editorialState": "Approval retained; no adoption yet"
+}

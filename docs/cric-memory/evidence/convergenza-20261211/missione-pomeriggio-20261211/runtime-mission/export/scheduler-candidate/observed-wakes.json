@@ -1,0 +1,101 @@
+{
+  "source": "Paperclip native API read at 2026-12-11 after terminal settlement",
+  "terminalRuns": [
+    {
+      "id": "ca92b960-9d80-4f56-8037-67e325b99ae7",
+      "status": "failed",
+      "agentId": "cd239dc3-848b-4cb7-98ee-57bb96c695cb",
+      "issueId": "cc1bc8b6-8cc4-4e4f-85f1-b40d1a5de1eb",
+      "invocationSource": "automation",
+      "triggerDetail": "system",
+      "contextSnapshot": {
+        "issueId": "cc1bc8b6-8cc4-4e4f-85f1-b40d1a5de1eb",
+        "source": "issue.assigned_work_invariant",
+        "wakeReason": "issue_continuation_needed",
+        "retryReason": null,
+        "retryOfRunId": null,
+        "previousRunId": "c4ca44b7-11a1-43f7-9202-92d096e3d46a"
+      }
+    },
+    {
+      "id": "cff990b1-16d7-40dd-a081-36aa7c0b11cc",
+      "status": "failed",
+      "agentId": "cd239dc3-848b-4cb7-98ee-57bb96c695cb",
+      "issueId": "cc1bc8b6-8cc4-4e4f-85f1-b40d1a5de1eb",
+      "invocationSource": "automation",
+      "triggerDetail": "system",
+      "contextSnapshot": {
+        "issueId": "cc1bc8b6-8cc4-4e4f-85f1-b40d1a5de1eb",
+        "source": "issue.assigned_work_invariant",
+        "wakeReason": "transient_failure_retry",
+        "retryReason": "transient_failure",
+        "retryOfRunId": "ca92b960-9d80-4f56-8037-67e325b99ae7",
+        "previousRunId": "c4ca44b7-11a1-43f7-9202-92d096e3d46a"
+      }
+    },
+    {
+      "id": "5793ff89-ba19-4379-b885-185bc2d5e3d9",
+      "status": "failed",
+      "agentId": "cd239dc3-848b-4cb7-98ee-57bb96c695cb",
+      "issueId": "cc1bc8b6-8cc4-4e4f-85f1-b40d1a5de1eb",
+      "invocationSource": "on_demand",
+      "triggerDetail": "manual",
+      "contextSnapshot": {
+        "issueId": "cc1bc8b6-8cc4-4e4f-85f1-b40d1a5de1eb",
+        "source": null,
+        "wakeReason": "Controprova della chiusura nativa prima dell’uscita",
+        "retryReason": null,
+        "retryOfRunId": null,
+        "previousRunId": null
+      }
+    }
+  ],
+  "wakeDiagnostics": {
+    "wakeRequestCount": 7,
+    "truncated": false,
+    "events": [
+      {
+        "kind": "wake_request",
+        "status": "failed",
+        "source": "automation",
+        "runId": "cff990b1-16d7-40dd-a081-36aa7c0b11cc"
+      },
+      {
+        "kind": "wake_request",
+        "status": "failed",
+        "source": "on_demand",
+        "runId": "5793ff89-ba19-4379-b885-185bc2d5e3d9"
+      },
+      {
+        "kind": "wake_request",
+        "status": "failed",
+        "source": "automation",
+        "runId": "ca92b960-9d80-4f56-8037-67e325b99ae7"
+      },
+      {
+        "kind": "wake_request",
+        "status": "skipped",
+        "source": "automation",
+        "runId": null
+      },
+      {
+        "kind": "wake_request",
+        "status": "failed",
+        "source": "automation",
+        "runId": "c4ca44b7-11a1-43f7-9202-92d096e3d46a"
+      },
+      {
+        "kind": "wake_request",
+        "status": "completed",
+        "source": "on_demand",
+        "runId": "efdcb93d-815c-43b0-b821-884e62e83e11"
+      },
+      {
+        "kind": "wake_request",
+        "status": "skipped",
+        "source": "assignment",
+        "runId": null
+      }
+    ]
+  }
+}

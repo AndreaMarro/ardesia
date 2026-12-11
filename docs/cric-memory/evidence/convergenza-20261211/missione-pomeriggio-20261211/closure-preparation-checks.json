@@ -1,0 +1,68 @@
+{
+  "recorded_at": "2026-12-11T16:18:25+01:00",
+  "timezone": "Europe/Rome",
+  "checks": [
+    {
+      "command": [
+        "python3",
+        "bin/cric_memory.py",
+        "validate"
+      ],
+      "exit_code": 0,
+      "log": "closure-preparation-gate-1.txt"
+    },
+    {
+      "command": [
+        "python3",
+        "bin/cric_memory.py",
+        "build"
+      ],
+      "exit_code": 0,
+      "log": "closure-preparation-gate-2.txt"
+    },
+    {
+      "command": [
+        "python3",
+        "bin/cric_memory.py",
+        "check",
+        "--generated"
+      ],
+      "exit_code": 0,
+      "log": "closure-preparation-gate-3.txt"
+    },
+    {
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_cric_memory*.py"
+      ],
+      "exit_code": 0,
+      "log": "closure-preparation-gate-4.txt"
+    },
+    {
+      "command": [
+        "python3",
+        "bin/cric_memory_links.py",
+        "--output",
+        "docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/closure-preparation-links.json"
+      ],
+      "exit_code": 0,
+      "log": "closure-preparation-gate-5.txt"
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exit_code": 0,
+      "log": "closure-preparation-gate-6.txt"
+    }
+  ],
+  "scope": "Local preparation only; final live states pending; no commit/push"
+}

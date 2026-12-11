@@ -1,0 +1,93 @@
+{
+  "observedAt": "2026-12-11T14:26:40.884138+01:00",
+  "targetArchive": "production",
+  "nativeExportReadOnly": true,
+  "transportTLS": "verify-full",
+  "archive": {
+    "revision": 292,
+    "bytes": 15355904,
+    "sha256": "29c0435537f49850bd61eb9272d77d69bae34c0dacf1c61fa4a3ad99eb10ab28",
+    "databaseMatches": true,
+    "operatorRoleOwnsArchiveTable": true
+  },
+  "sameMetadataBeforeAndAfterExport": true,
+  "backupPrivatePermission": "0o600",
+  "backupPristineSHA256": "29c0435537f49850bd61eb9272d77d69bae34c0dacf1c61fa4a3ad99eb10ab28",
+  "migratedCopySHA256": "1261ade26f48b8d978d3d60808b7a564d0b3960286f507834f0d5192b871c8d8",
+  "noProductionWrites": true,
+  "initializeOrProvisionCalled": false,
+  "dryRun": {
+    "schemaBefore": {
+      "sqliteUserVersion": 5,
+      "hostedSchema": "5"
+    },
+    "schemaAfter": {
+      "sqliteUserVersion": 6,
+      "hostedSchema": "6",
+      "newTable": "diary_recovery_choices"
+    },
+    "sql006SHA256": "709461693c8b8f534b13cefc2a04e2d0fc939f95fcdd8c412f9cff73a8a08939",
+    "legacyTables": 22,
+    "legacyRowsCompared": 2293,
+    "legacyRowsUnchangedExceptHostedSchema": true,
+    "oldSchemaDefinitionsUnchanged": true,
+    "headsCount": 991,
+    "versionsCount": 991,
+    "headsSHA256": "3c3b63bd5e746880bbd0f15cc2495c70c3a2e4e62508175b7a06de8e6df94eb7",
+    "versionsSHA256": "aa806f2afedae6f3250216186ddd41e9fd79bda6045689e158a2a0f9c9087861",
+    "attemptsCount": 45,
+    "attemptsUnchanged": true,
+    "durableFilePartsCount": 74,
+    "durableFilePartsUnchanged": true,
+    "targetVersions": [
+      {
+        "id": "C1-Q009",
+        "live": 1,
+        "draft": null,
+        "latest": 1,
+        "versions": 1
+      },
+      {
+        "id": "C2-Q051",
+        "live": 1,
+        "draft": null,
+        "latest": 1,
+        "versions": 1
+      },
+      {
+        "id": "C3-Q051",
+        "live": 1,
+        "draft": null,
+        "latest": 1,
+        "versions": 1
+      },
+      {
+        "id": "C4-Q051",
+        "live": 1,
+        "draft": null,
+        "latest": 1,
+        "versions": 1
+      },
+      {
+        "id": "C5-Q051",
+        "live": 1,
+        "draft": null,
+        "latest": 1,
+        "versions": 1
+      },
+      {
+        "id": "C6-Q053",
+        "live": 1,
+        "draft": null,
+        "latest": 1,
+        "versions": 1
+      }
+    ],
+    "seedMetadataUnchanged": true,
+    "insertedDiaryChoices": 0,
+    "foreignKeyViolations": 0,
+    "integrityCheck": "ok",
+    "rollbackRestoredSchema": true,
+    "idempotentReapply": true
+  }
+}

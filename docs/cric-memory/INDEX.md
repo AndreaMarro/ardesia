@@ -4,7 +4,7 @@ Generato da `python3 bin/cric_memory.py build`; modificare i record, non questo 
 
 Situazione dichiarata: **2026-12-11**. La validazione tecnica non attesta la verità delle affermazioni.
 
-Impronta degli input: `e2635cdb8e56572c96e82e7129a6651c90d9afe122ea3e0e98f6a671190e4654`.
+Impronta degli input: `a2efc5d1f6f5d79bdf293a78ba841b71fe119c0515ebdbac1f286a0dfa70f909`.
 
 | Nodo | Tipo | Lavoro | Prove | Accettazione |
 | --- | --- | --- | --- | --- |
@@ -3245,7 +3245,7 @@ Collegamenti e rimandi inversi:
 
 ## EVIDENCE-CONVERGENZA-20261211 — 11 dicembre: rettifica Paperclip, landing e audit di qualità
 
-Missione pomeridiana: baseline #428 pubblicata verificata; nuova apertura commerciale con prova diretta e diario originale, 28file e matrice3browser×9larghezze locale PASS. Rinvio/ripresa persistente implementato e provato nel ramo prodotto, nuova epoch/CI/rilascio ancora distinti. Paperclip: catalogo reale zero-token riuscito, race scheduler documentata prima del provider. Credito storico50USD recuperato dalle chat, saldo corrente non osservato; nessun nuovo consumo inferenziale o aumento cap. Sei v2 rilette, due microcorrezioni residue e adozione editoriale distinta.
+La landing #432 e l’app #430 sono pubblicate. Health HTTPS del merge esatto \`1c590f…\` verificato alle 17:09:10 CET e alias \`dpl\_8GE…\` riletto indipendentemente alle 17:09:37 CET. SQL006 e adozione canonica delle 18 versioni 2 più sette PDF sono concluse: archivio revisione 294/schema 6, 991 head e 1.009 versioni. Sono preservate 991 versioni precedenti, 45 tentativi, 13 PDF e 74 parti; 13 download correnti pronti. Intent e registrazione dopo readback sono distinti. Confine anonimo HTTP 401; nessun percorso autenticato reale ancora osservato. Negativo SQL006, rollback e correzione conservati. Restano misure di crescita, Paperclip isolato, Notebook autorizzato, percorso studente e libro.
 
 Fonti:
 
@@ -3343,6 +3343,47 @@ Fonti:
 - [docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/accesso-diario-20261211/evidence/diagnosis.json](../../docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/accesso-diario-20261211/evidence/diagnosis.json)
 - [docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/receipt.json](../../docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/receipt.json)
 - [docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/apertura-editoriale-20261211/README.md](../../docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/apertura-editoriale-20261211/README.md)
+- [docs/cric-memory/evidence/convergenza-20261211/release-429/README.md](../../docs/cric-memory/evidence/convergenza-20261211/release-429/README.md)
+- [docs/cric-memory/evidence/convergenza-20261211/release-429/report.json](../../docs/cric-memory/evidence/convergenza-20261211/release-429/report.json)
+- [docs/cric-memory/evidence/convergenza-20261211/release-429/github-receipt.json](../../docs/cric-memory/evidence/convergenza-20261211/release-429/github-receipt.json)
+- [docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/editorial-metadata/README.md](../../docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/editorial-metadata/README.md)
+- [docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/documentation-review-historical/SCOPE-ADDENDUM.md](../../docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/documentation-review-historical/SCOPE-ADDENDUM.md)
+- [docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/diary-migration/hosted-proof/HOSTED-PR430.md](../../docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/diary-migration/hosted-proof/HOSTED-PR430.md)
+- [docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/landing-inline-candidate/README.md](../../docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/landing-inline-candidate/README.md)
+- [docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/recovery-final-review/86a4-package-and-suite.json](../../docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/recovery-final-review/86a4-package-and-suite.json)
+- [docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/editorial-metadata/human-approval.json](../../docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/editorial-metadata/human-approval.json)
+- [docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/editorial-metadata/pdf-consumption-gate.json](../../docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/editorial-metadata/pdf-consumption-gate.json)
+- [docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/user-directives-current.json](../../docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/user-directives-current.json)
+- [docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/recovery-final-review/RECOVERY-SCALABILITY.md](../../docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/recovery-final-review/RECOVERY-SCALABILITY.md)
+- [docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/editorial-metadata/editorial-pdf-rehearsal-86a4a79.json](../../docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/editorial-metadata/editorial-pdf-rehearsal-86a4a79.json)
+- [docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/space-update-105.json](../../docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/space-update-105.json)
+- [docs/cric-memory/evidence/convergenza-20261211/release-431/README.md](../../docs/cric-memory/evidence/convergenza-20261211/release-431/README.md)
+- [docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/recovery-final-review/release-b168-receipt.json](../../docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/recovery-final-review/release-b168-receipt.json)
+- [docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/editorial-metadata/approved-pdf-independent-review.json](../../docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/editorial-metadata/approved-pdf-independent-review.json)
+- [docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/recovery-final-review/scalability-probe/observations.json](../../docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/recovery-final-review/scalability-probe/observations.json)
+- [docs/cric-memory/evidence/convergenza-20261211/release-430/integration-receipt.json](../../docs/cric-memory/evidence/convergenza-20261211/release-430/integration-receipt.json)
+- [docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/space-update-106.json](../../docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/space-update-106.json)
+- [docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/original-diary-visual-preference.json](../../docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/original-diary-visual-preference.json)
+- [docs/cric-memory/evidence/convergenza-20261211/release-432/README.md](../../docs/cric-memory/evidence/convergenza-20261211/release-432/README.md)
+- [docs/cric-memory/evidence/convergenza-20261211/release-430/pr424-disposition.json](../../docs/cric-memory/evidence/convergenza-20261211/release-430/pr424-disposition.json)
+- [docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/editorial-metadata/pdf-visual-metadata.json](../../docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/editorial-metadata/pdf-visual-metadata.json)
+- [docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/recovery-final-review/storage-scalability-review.md](../../docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/recovery-final-review/storage-scalability-review.md)
+- [docs/cric-memory/evidence/convergenza-20261211/release-432/independent-review.json](../../docs/cric-memory/evidence/convergenza-20261211/release-432/independent-review.json)
+- [docs/cric-memory/evidence/convergenza-20261211/release-430/postmerge-ci-go.json](../../docs/cric-memory/evidence/convergenza-20261211/release-430/postmerge-ci-go.json)
+- [docs/cric-memory/evidence/convergenza-20261211/release-430/postmerge-corpus-receipt.json](../../docs/cric-memory/evidence/convergenza-20261211/release-430/postmerge-corpus-receipt.json)
+- [docs/cric-memory/evidence/convergenza-20261211/release-430/sql006-reconciled-retry-event.json](../../docs/cric-memory/evidence/convergenza-20261211/release-430/sql006-reconciled-retry-event.json)
+- [docs/cric-memory/evidence/convergenza-20261211/release-430/sql006-row-normalization-proof.json](../../docs/cric-memory/evidence/convergenza-20261211/release-430/sql006-row-normalization-proof.json)
+- [docs/cric-memory/evidence/convergenza-20261211/release-430/sql006-retry-go.json](../../docs/cric-memory/evidence/convergenza-20261211/release-430/sql006-retry-go.json)
+- [docs/cric-memory/evidence/convergenza-20261211/release-430/sql006-live-receipt.json](../../docs/cric-memory/evidence/convergenza-20261211/release-430/sql006-live-receipt.json)
+- [docs/cric-memory/evidence/convergenza-20261211/release-430/migration-readback-review.json](../../docs/cric-memory/evidence/convergenza-20261211/release-430/migration-readback-review.json)
+- [docs/cric-memory/evidence/convergenza-20261211/release-430/sql006-live-outcome-event.json](../../docs/cric-memory/evidence/convergenza-20261211/release-430/sql006-live-outcome-event.json)
+- [docs/cric-memory/evidence/convergenza-20261211/release-430/production-promotion.json](../../docs/cric-memory/evidence/convergenza-20261211/release-430/production-promotion.json)
+- [docs/cric-memory/evidence/convergenza-20261211/release-430/production-alias-readback.json](../../docs/cric-memory/evidence/convergenza-20261211/release-430/production-alias-readback.json)
+- [docs/cric-memory/evidence/convergenza-20261211/release-430/production-adoption-18-plus-7.json](../../docs/cric-memory/evidence/convergenza-20261211/release-430/production-adoption-18-plus-7.json)
+- [docs/cric-memory/evidence/convergenza-20261211/release-430/live-adoption-independent-review.json](../../docs/cric-memory/evidence/convergenza-20261211/release-430/live-adoption-independent-review.json)
+- [docs/cric-memory/evidence/convergenza-20261211/release-430/student-consumer-readback-copy.json](../../docs/cric-memory/evidence/convergenza-20261211/release-430/student-consumer-readback-copy.json)
+- [docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/editorial-metadata/delivery-final-metadata.json](../../docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/editorial-metadata/delivery-final-metadata.json)
+- [docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/space-update-108.json](../../docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/space-update-108.json)
 
 Collegamenti e rimandi inversi:
 
@@ -3492,7 +3533,7 @@ Collegamenti e rimandi inversi:
 
 ## EVIDENCE-HANDOFF-V4-20261211 — 11 dicembre: consegna nativa circoscritta v4
 
-AND-289 e AND-290 conservano le prove di consegna nativa e il ripristino. La diagnosi 10:40–10:44 trova servizio acceso, 27 agenti idle/3 paused e nessun run attivo nel campione; timer disattivati e contratti scaduti. Non è installato un controller continuo. AND-282 senza owner ha una bozza non applicata; ripresa non avviata e contabilità non completamente riconciliata.
+Paperclip: candidata board-only verificata offline su due JS pinned, patch e slice ricostruite identiche,6testautore più7controprove PASS e guardworker invariato. GO circoscritto alla candidata e alla verifica in istanza isolata; nessuna installazione o nuovo pilot. Il primo enqueue perso rimane fail-closed con perdita di liveness, senza garanzia generale di idempotenza; isolamento completo al preflight/worker. AND292 resta fallito in sicurezza, senza nuove richieste provider osservate.
 
 Fonti:
 
@@ -3501,6 +3542,10 @@ Fonti:
 - [docs/cric-memory/evidence/convergenza-20261211/session-closure-20261211/paperclip/receipt.json](../../docs/cric-memory/evidence/convergenza-20261211/session-closure-20261211/paperclip/receipt.json)
 - [docs/cric-memory/evidence/convergenza-20261211/session-closure-20261211/paperclip/manifest.json](../../docs/cric-memory/evidence/convergenza-20261211/session-closure-20261211/paperclip/manifest.json)
 - [docs/cric-memory/evidence/convergenza-20261211/session-closure-20261211/paperclip/AND-282-reconciliation-draft.md](../../docs/cric-memory/evidence/convergenza-20261211/session-closure-20261211/paperclip/AND-282-reconciliation-draft.md)
+- [docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/process-preflight-historical/README.md](../../docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/process-preflight-historical/README.md)
+- [docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/process-preflight-historical/independent-review/README.md](../../docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/process-preflight-historical/independent-review/README.md)
+- [docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/process-preflight-current/native-pilot-and292.json](../../docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/process-preflight-current/native-pilot-and292.json)
+- [docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/process-preflight-current/independent-native-review/README.md](../../docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/process-preflight-current/independent-native-review/README.md)
 
 Collegamenti e rimandi inversi:
 
@@ -3529,7 +3574,7 @@ Collegamenti e rimandi inversi:
 
 ## EVIDENCE-NOTEBOOK-SOURCES-20261211 — 11 dicembre: fonti e prove dei sei notebook
 
-Pilot C2 reale nel profilo autorizzato Andrea: nove fonti selezionate, una nuova domanda serie/parallelo completata e citazione 6 aperta pertinente. Rapporti 4/2/2 verificati. Non secondo lettore, non 18 risposte preparate né inventario degli altri cinque notebook. Il blocco storico delle 06:18 dell’estensione resta conservato; nessun import o permesso cambiato.
+Nuova controprova su 15 casi C1 e C3–C6 con fonti pubbliche: 19 occorrenze Git e sei gruppi razionali. Zero nuove interrogazioni NotebookLM e nessuna citazione privata osservata: apertura dell’origine bloccata dalla revisione automatica dell’autorizzazione, senza deduzioni sullo stato dell’account. Pilot C2 precedente conservato separatamente; altri accessi e secondo lettore restano da verificare.
 
 Fonti:
 
@@ -3541,6 +3586,8 @@ Fonti:
 - [docs/cric-memory/evidence/convergenza-20261211/followup-0451/and279/r2-receipt.json](../../docs/cric-memory/evidence/convergenza-20261211/followup-0451/and279/r2-receipt.json)
 - [docs/cric-memory/evidence/convergenza-20261211/resume-20261211/notebook-inventory-readonly/redacted-access-receipt.json](../../docs/cric-memory/evidence/convergenza-20261211/resume-20261211/notebook-inventory-readonly/redacted-access-receipt.json)
 - [docs/cric-memory/evidence/convergenza-20261211/percorsi-20261211-0847/outcome.json](../../docs/cric-memory/evidence/convergenza-20261211/percorsi-20261211-0847/outcome.json)
+- [docs/cric-memory/evidence/convergenza-20261211/notebook-audit/controprova-1411/README.md](../../docs/cric-memory/evidence/convergenza-20261211/notebook-audit/controprova-1411/README.md)
+- [docs/cric-memory/evidence/convergenza-20261211/notebook-audit/controprova-1411/receipt.json](../../docs/cric-memory/evidence/convergenza-20261211/notebook-audit/controprova-1411/receipt.json)
 
 Collegamenti e rimandi inversi:
 

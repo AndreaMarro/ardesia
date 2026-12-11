@@ -1,0 +1,31 @@
+{
+  "liveRevision": 292,
+  "liveSchema": 5,
+  "liveSHA256": "29c0435537f49850bd61eb9272d77d69bae34c0dacf1c61fa4a3ad99eb10ab28",
+  "originalAttemptHadIntent": true,
+  "originalAttemptHadCommitReceipt": false,
+  "originalAttemptRolledBack": true,
+  "nativeReadOnlyRowReproduced": true,
+  "correctedNativeReadOnlyIntegrity": true,
+  "actualArchiveConnectionWriterCloneRollback": true,
+  "nonOKSequencesRejected": 3,
+  "productionWritesInProof": 0,
+  "oldFailure": "integrity_check failed",
+  "normalizedHelperSHA256": "a0f6ef2a7064d2db6e8c05f4328412a4ce6ab3ce4bb86facef3a961a0b76c728",
+  "delta": "Compare [tuple(row) for row in rows] to [(\"ok\",)] so sqlite3.Row and tuples are equivalent while each complete result row is retained.",
+  "firstIntentRecordedAt": "2026-12-11T17:01:13.157581+01:00",
+  "proofFileRecordedAt": "2026-12-11T17:02:42.506956+01:00",
+  "recordedProofFileSHA256": "ee93f6837588b90c9cb47094ce1c232f114de592703833153cdd25d4dac3ac33",
+  "exactFailureTimestampRecorded": false,
+  "exactReadOnlyObservationTimestampRecorded": false,
+  "operatorSHA256FirstAndCorrectedPreparation": "814f067adce07c457b25571d5448f244c2141e7b106d86cb723f6ad7f5b0a2f1",
+  "operatorByteIdentical": true,
+  "neonArchiveAdapterSHA256": "50c2a63317c5294d96785dc11d98c6d0c124e31668b11f1f6558646c0f8db178",
+  "originalHelperSHA256": "bc065e909f3ce62075c991525679c0e79caa1360bd4fb59b5e03e905a8a4ac9c",
+  "nonOKIntegritySequencesRejected": [
+    [["bad page"]],
+    [["ok"], ["unexpected issue"]],
+    []
+  ],
+  "foreignKeyCounterproof": "A local SQLite fixture using sqlite3.Row returned ok for integrity_check while containing one foreign-key violation. The helper preserved the violation and the caller's acceptance check rejects nonempty results."
+}

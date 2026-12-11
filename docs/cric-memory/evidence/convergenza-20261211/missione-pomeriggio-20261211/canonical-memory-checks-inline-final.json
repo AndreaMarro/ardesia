@@ -1,0 +1,69 @@
+{
+  "recorded_at": "2026-12-11T15:59:42+01:00",
+  "timezone": "Europe/Rome",
+  "mode": "OFFLINE_MEMORY_ONLY",
+  "checks": [
+    {
+      "command": [
+        "python3",
+        "bin/cric_memory.py",
+        "validate"
+      ],
+      "exit_code": 0,
+      "log": "memory-inline-final-gate-1.txt"
+    },
+    {
+      "command": [
+        "python3",
+        "bin/cric_memory.py",
+        "build"
+      ],
+      "exit_code": 0,
+      "log": "memory-inline-final-gate-2.txt"
+    },
+    {
+      "command": [
+        "python3",
+        "bin/cric_memory.py",
+        "check",
+        "--generated"
+      ],
+      "exit_code": 0,
+      "log": "memory-inline-final-gate-3.txt"
+    },
+    {
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_cric_memory*.py"
+      ],
+      "exit_code": 0,
+      "log": "memory-inline-final-gate-4.txt"
+    },
+    {
+      "command": [
+        "python3",
+        "bin/cric_memory_links.py",
+        "--output",
+        "/workspace/scratch/9b9e7a9605c3/mission-report/docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/offline-link-check-inline-final.json"
+      ],
+      "exit_code": 0,
+      "log": "memory-inline-final-gate-5.txt"
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exit_code": 0,
+      "log": "memory-inline-final-gate-6.txt"
+    }
+  ],
+  "scope": "251nodes926edges retained; schema/generated parity/33memory tests/offline links, no publication/adoption inferred"
+}

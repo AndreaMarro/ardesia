@@ -1,0 +1,77 @@
+{
+  "agentStatus": "paused",
+  "issue": "AND-292",
+  "issueStatus": "blocked",
+  "allRuns": [
+    {
+      "id": "2aec1962-56ff-46af-8c5c-ef853b293ae0",
+      "issueId": "11fbedaa-8184-4b87-82fe-84484c159e56",
+      "agentId": "290d66a3-2502-4802-9079-039fd53415db",
+      "wakeupRequestId": "c86c2121-9fdf-4675-a0cd-e9b7b573bd2c",
+      "invocationSource": "assignment",
+      "startedAt": "2026-12-11T14:37:10.100Z",
+      "finishedAt": "2026-12-11T14:37:13.105Z",
+      "status": "failed",
+      "errorCode": "adapter_failed",
+      "exitCode": 2,
+      "accounting": {
+        "status": "unpriced",
+        "providerRequestId": null,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "receiptID": "55aa0347-7662-4827-85b6-1e0f7d235406"
+      }
+    }
+  ],
+  "newOtherAgentRuns": 0,
+  "liveRuns": 0,
+  "wakeCount": 2,
+  "wakeEvents": [
+    {
+      "kind": "wake_request",
+      "agentId": "290d66a3-2502-4802-9079-039fd53415db",
+      "source": "assignment",
+      "reason": "other",
+      "status": "coalesced",
+      "coalescedCount": 1,
+      "runId": "2aec1962-56ff-46af-8c5c-ef853b293ae0",
+      "claimedAt": null
+    },
+    {
+      "kind": "wake_request",
+      "agentId": "290d66a3-2502-4802-9079-039fd53415db",
+      "source": "assignment",
+      "reason": "issue_assigned",
+      "status": "failed",
+      "coalescedCount": 0,
+      "runId": "2aec1962-56ff-46af-8c5c-ef853b293ae0",
+      "claimedAt": "2026-12-11T14:37:10.100Z"
+    }
+  ],
+  "ledgerBefore": {
+    "spendCentsExact": "388.5423480",
+    "eventCount": 328,
+    "unpricedEventCount": 40,
+    "pendingRunCount": 3,
+    "unknownBillingEventCount": 1,
+    "budgetCents": 1200
+  },
+  "ledgerAfter": {
+    "spendCentsExact": "388.5423480",
+    "eventCount": 329,
+    "unpricedEventCount": 41,
+    "pendingRunCount": 3,
+    "unknownBillingEventCount": 2,
+    "budgetCents": 1200
+  },
+  "deterministicResultMatches": false,
+  "claim": null,
+  "result": null,
+  "wakeDiagnosticTruncated": false,
+  "nativeWorkerFailure": "unexpected run or wake source",
+  "observedSource": "issue.assigned_todo_liveness_dispatch",
+  "ownerCount": 1,
+  "timersEnabled": 0,
+  "providerInferenceRequestsObserved": 0,
+  "paidAdmissionUSD": 0
+}
