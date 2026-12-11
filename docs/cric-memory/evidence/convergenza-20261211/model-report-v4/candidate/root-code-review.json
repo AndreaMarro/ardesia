@@ -1,0 +1,42 @@
+{
+  "recordedAt": "2026-12-11T03:50:40.694084+01:00",
+  "reviewer": "Astra coordinatore",
+  "decision": "APPROVED_CODE_FOR_ONE_NATIVE_PILOT",
+  "scope": "One native model_report for the three public PDF examples 72–74; three provider POSTs maximum, cap 0.05 USD. No NotebookLM or product writing. Gate AND-283 remains independent.",
+  "agentCandidateManifestSHA256": "bfbc409afe0323b1d42fc7d5a71057bfd0743aaf648e2e715231a4811dd2df02",
+  "rootRead": [
+    "full final model_entrypoint.py",
+    "transport_argv.py",
+    "prepare_model_report.py",
+    "control_model_report.py",
+    "pilot_profile.py",
+    "retained-runner.diff",
+    "adapter-transport-inspection.json",
+    "input manifest, root targets and full public PDF extraction (earlier in this session)"
+  ],
+  "verification": {
+    "agentOfflineTests": 34,
+    "independentTransportPureChecks": 24,
+    "rootManifestFilesVerified": 20,
+    "rootSyntaxChecks": [
+      "prepare_model_report.py",
+      "control_model_report.py"
+    ]
+  },
+  "adversarialCorrections": [
+    "All runtime code and inputs pinned before preparation imports, including transport_argv.py",
+    "Input Broker and native identities checked before first issue mutation",
+    "O_EXCL intents and parent-directory fsync; optimized Python rejected",
+    "Installed CLI transport grammar and entrypoint version fixed",
+    "Changed final gate stops dispatch but does not prevent read-only observation or exact restoration",
+    "Already restored configuration reconciled without another PATCH; complete adapter checked before restoration"
+  ],
+  "limits": [
+    "Offline tests are not a native model execution",
+    "--deliver-existing only within the same still-running run; post-terminal board recovery must not repeat inference",
+    "Run adoption after wake is an observation, not an atomic scheduling guarantee; contract lease protects against a second model execution",
+    "Provider invoice and balance not observed",
+    "No whole-book or human product acceptance"
+  ],
+  "providerRequestsAtReview": 0
+}

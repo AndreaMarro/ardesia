@@ -1,0 +1,90 @@
+{
+  "schema": "cric.c2-excerpt-review-inputs.v4",
+  "recordedAt": "2026-12-11T02:32:36.723761+00:00",
+  "sourceCommit": "69be4e121b7a8a22ffe94f070b8de2229d4db4d5",
+  "publicPdfSHA256": "b14b5c8d264206a90342dc997aefc40776f870532ea057e3928e0efc260a28a9",
+  "publicPdfURL": "https://cric.studio/estratto-fluidi.pdf",
+  "printedPages": [
+    72,
+    73,
+    74
+  ],
+  "publicationEvidenceSHA256": "48190fa3dfaa638419b9dead693c7a4eed7ccd8ca83b545d173500e04393524e",
+  "publicationEvidence": "source-release-receipt.json",
+  "rootTargetsSHA256": "cb9414642dff4c97189f6829ac10a2d6ff238e11b0f5adef5a953e551afbf373",
+  "archiveSHA256": "3159da39a9b4dafb3cd78b73463be67cbd9ec66d6c71ede827517fe32145ceda",
+  "files": {
+    "_sources/public-excerpt.pdf": "b14b5c8d264206a90342dc997aefc40776f870532ea057e3928e0efc260a28a9",
+    "_sources/pdf-layout.txt": "32086fa0065dd598899069795e10d508a4f13da6d05b8fc5c1d5802dd1321469",
+    "review/pages-72-73.txt": "b1fd52fb1807c4e5f197f29476ac8feda41b9c36461079d62d16d0016d34d3be",
+    "review/page-74.txt": "d29a9e40d4333ad04c48854e2471bd9f9956c746fef31ee790cf5535efba09a4"
+  },
+  "pdfSplitAt": 3584,
+  "segments": {
+    "review/pages-72-73.txt": [
+      {
+        "source": "_sources/pdf-layout.txt",
+        "start": 0,
+        "end": 3584,
+        "printedPages": [
+          72,
+          73
+        ]
+      }
+    ],
+    "review/page-74.txt": [
+      {
+        "source": "_sources/pdf-layout.txt",
+        "start": 3584,
+        "end": 5594,
+        "printedPages": [
+          74
+        ]
+      }
+    ]
+  },
+  "readPlans": {
+    "luna-c2-excerpt": [
+      {
+        "name": "review/pages-72-73.txt",
+        "offset": 0,
+        "length": 3584
+      },
+      {
+        "name": "review/page-74.txt",
+        "offset": 0,
+        "length": 2010
+      }
+    ]
+  },
+  "referencesInPdf": [
+    {
+      "printedPage": 72,
+      "url": "https://pressbooks.bccampus.ca/collegephysics/chapter/variation-of-pressure-with-depth-in-a-fluid/",
+      "contents": "NOT_FETCHED"
+    },
+    {
+      "printedPage": 73,
+      "url": "https://pressbooks.bccampus.ca/collegephysics/chapter/gauge-pressure-absolute-pressure-and-pressure-measurement/",
+      "contents": "NOT_FETCHED"
+    },
+    {
+      "printedPage": 74,
+      "url": "https://pressbooks.bccampus.ca/collegephysics/chapter/pascals-principle/",
+      "contents": "NOT_FETCHED"
+    }
+  ],
+  "notebookAccess": "NOT_PERFORMED",
+  "externalSourceContents": "NOT_FETCHED",
+  "extraction": {
+    "tool": "pdftotext",
+    "flags": [
+      "-layout",
+      "-nopgbrk",
+      "-f N",
+      "-l N"
+    ],
+    "version": "pdftotext version 25.03.0",
+    "limit": "Text extraction preserves extracted characters, not visual layout or mathematical typesetting."
+  }
+}

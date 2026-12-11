@@ -1,5 +1,9 @@
 # Situazione osservata e prossimi incarichi
 
+## Aggiornamento 2026-12-11T04:03:15.026952+01:00
+
+Il [checkpoint corrente](evidence/convergenza-20261211/checkpoint.json) registra la landing #413 e memoria #414 integrate, il [dossier notebook](evidence/convergenza-20261211/notebook-audit/README.md) e il [rapporto nativo AND-290](evidence/convergenza-20261211/model-report-v4/README.md). La candidata integrata e il diario mantengono gate e responsabilità distinti. Le sezioni seguenti sono fotografie datate; non trasferiscono automaticamente PASS, pubblicazione o accettazione a versioni diverse.
+
 ## Stato verificato 2026-12-11T03:03:27+01:00
 
 Il [principio unificatore](sources/PRINCIPIO-UNIFICATORE-20261211.md) è integrato in [#408](https://github.com/AndreaMarro/ardesia/pull/408). Il [Piano unico V4](https://chatgpt.com/space/page_6bc21ec3547c8191b5f109cf64959fed) resta strategia canonica; il [documento Git](evidence/convergenza-20261211/PIANO-OPERATIVO-PRINCIPIO-20261211.md) è il suo allegato operativo.

@@ -1,0 +1,14 @@
+{
+  "recordedAt": "2026-12-11T04:09:43.568773+01:00",
+  "reason": "git diff --cached --check flags the literal one-space context lines of an archived unified diff. Preserve the exact original in a lossless deterministic gzip; no whitespace rule or test changed.",
+  "source": "candidate/retained-runner.diff",
+  "stored": "candidate/retained-runner.diff.gz",
+  "sourceSHA256": "17cc658f6eff0aba8fabf176504b74c4b8795a085a182d39ec7c20be321feeba",
+  "storedSHA256": "fffe3dd5edf1786d585f1e5e463ecab3665a003d954d7e710a20b220cad616db",
+  "roundTripByteEqual": true,
+  "liveCodeAndNativeInputsChanged": false,
+  "historicalReviewManifest": "candidate/review-manifest.json",
+  "historicalAuth": "candidate/root-preparation-authorization.json",
+  "reproduction": "Decompress retained-runner.diff.gz to retained-runner.diff if reconstructing the original package; all executable code pins remain unchanged.",
+  "priorManifestSHA256": "cd69380e124412eec375b18f28a218659bc6f17ebd1956423d6c25ee186bd3d8"
+}

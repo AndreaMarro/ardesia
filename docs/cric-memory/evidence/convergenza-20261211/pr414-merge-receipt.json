@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "observed_at": "2026-12-11T03:27:12+01:00",
+  "pr": 414,
+  "url": "https://github.com/AndreaMarro/ardesia/pull/414",
+  "head_sha": "66cfce7268a7f07d69a720019cd87e7efec6b476",
+  "merge_sha": "26a0e4c994ae4a3f196396cad20bc0979f818fbc",
+  "merged_at": "2026-12-11T03:27:11+01:00",
+  "method": "normal_merge_with_expected_head_sha",
+  "checks": [
+    {
+      "id": 149690105221,
+      "name": "PR contract (owner + acceptance + evidence)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 149688698664,
+      "name": "CodeRabbit",
+      "status": "completed",
+      "conclusion": "skipped"
+    },
+    {
+      "id": 149687852401,
+      "name": "studio (typecheck + test + build)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 149687852094,
+      "name": "study-api (HTTP + shared Core)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 149687851993,
+      "name": "hygiene (NUL + secrets + boundary + whitespace)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 149687851972,
+      "name": "e2e golden path (advisory)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 149687851927,
+      "name": "study-mcp (official SDK stdio + HTTP)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 149687851826,
+      "name": "engine (pytest)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 149687851545,
+      "name": "web (typecheck + test + build)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 149687729222,
+      "name": "marketing",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 149687728642,
+      "name": "CRIC memory (schema + links + generated views)",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "reviews": {
+    "github_reviews": 0,
+    "github_review_threads_observed": 0,
+    "agent_independent_review": "landing_implementation; bounded artifact/link audit; no human approval implied"
+  },
+  "contract_corrections": [
+    {
+      "job_id": 149685852019,
+      "outcome": "failed_missing_metadata",
+      "preserved": true
+    },
+    {
+      "job_id": 149687728684,
+      "outcome": "failed_owner_not_github_login",
+      "preserved": true
+    },
+    {
+      "job_id": 149690105221,
+      "outcome": "success_after_metadata_owner_correction",
+      "owner": "AndreaMarro",
+      "validator_unchanged": true
+    }
+  ],
+  "post_merge": {
+    "memory_run": 48698234689,
+    "memory": "success",
+    "ci_run": 48698234643,
+    "ci": "success",
+    "ci_updated_at": "2026-12-11T03:31:57+01:00",
+    "observed_at": "2026-12-11T03:34:49+01:00"
+  },
+  "limits": [
+    "No product runtime changed",
+    "No provider request",
+    "No marketing distribution",
+    "CodeRabbit skipped, not an independent review pass"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "recordedAt": "2026-12-11T03:51:58.597274+01:00",
+  "contractSHA256": "95ef680000f56cdf00e00649c49f5286bb39e91e897a9066551c3a68b1694974",
+  "beforeRunIds": [
+    "cc2cffbf-0fe3-446b-bb84-56b35323dd79",
+    "6a127fd3-9ecb-47d2-9644-a9baaf8fe3ac",
+    "af809b84-d03c-4585-85b7-66e063fa99d4",
+    "75d0f71d-289a-4de4-82a8-5dc0cba60a81",
+    "2920af4a-3c86-40e2-983d-b4a18ff7ced2",
+    "9adb928d-5d96-423e-95ca-097a600f261f",
+    "e2bd49fe-c70f-4f26-b06f-af886cf18400"
+  ],
+  "budgetPolicies": [
+    {
+      "scopeType": "company",
+      "scopeId": "f481b77b-34ab-40a9-8e1d-5d7456b74dbd",
+      "status": "ok",
+      "hardStopEnabled": true,
+      "unpricedUsagePolicy": "block",
+      "unpricedEventCount": 0,
+      "pendingRunCount": 3,
+      "remainingAmount": 811.6778019999999,
+      "observedAmount": 388.322198,
+      "metric": "billed_cents"
+    },
+    {
+      "scopeType": "project",
+      "scopeId": "090d98eb-333b-4bba-8c95-236e8fd27dae",
+      "status": "ok",
+      "hardStopEnabled": true,
+      "unpricedUsagePolicy": "block",
+      "unpricedEventCount": 0,
+      "pendingRunCount": 3,
+      "remainingAmount": 611.6778019999999,
+      "observedAmount": 388.322198,
+      "metric": "billed_cents"
+    },
+    {
+      "scopeType": "agent",
+      "scopeId": "cd239dc3-848b-4cb7-98ee-57bb96c695cb",
+      "status": "ok",
+      "hardStopEnabled": true,
+      "unpricedUsagePolicy": "block",
+      "unpricedEventCount": 0,
+      "pendingRunCount": 0,
+      "remainingAmount": 24.71541,
+      "observedAmount": 0.28459,
+      "metric": "billed_cents"
+    }
+  ],
+  "payload": {
+    "forceFreshSession": true,
+    "reason": "Singolo rapporto v4: controverifica estratto pubblico CRIC 72–74",
+    "triggerDetail": "manual",
+    "idempotencyKey": "cric-model-v4-2320da20-a113-4219-adb8-febc056d4c2d",
+    "payload": {
+      "issueId": "3ce6856f-0024-4ad9-9227-6b1aa52fd1d9"
+    }
+  },
+  "retryAuthorized": false
+}

@@ -1,0 +1,30 @@
+{
+  "recordedAt": "2026-12-11T03:59:13.274192+01:00",
+  "reviewer": "Astra coordinatore",
+  "source": "Exact report read completely and compared with the previously read public PDF extraction; independent arithmetic and physical model reasoning",
+  "reportSHA256": "eed38a340458ef9e586873c859a02bef2d0c7e391717c1d40f193a9a58d78d56",
+  "scope": "Only examples on printed pages 72–74, not NotebookLM, figures, outside bibliography or whole manual",
+  "outcomes": [
+    {
+      "id": "CRIC-EX72-REVIEW",
+      "decision": "COHERENT",
+      "checks": "rho*g*h=5000 Pa; 5+8=13 kPa relative; 100+8+5=113 kPa absolute. Reference atmosphere held fixed.",
+      "editorialDisposition": "Optional explicit relative/absolute step useful; no detected error in current PDF."
+    },
+    {
+      "id": "CRIC-EX73-REVIEW",
+      "decision": "COHERENT",
+      "checks": "Higher mercury surface on gas side means p_gas<p_atm; -15*133=-1995 Pa; final level difference, not single-arm displacement.",
+      "editorialDisposition": "Clarify the pressure regime only if helpful in a later editorial revision; preserve the core sign reasoning."
+    },
+    {
+      "id": "CRIC-EX74-REVIEW",
+      "decision": "COHERENT_IDEAL_MODEL",
+      "checks": "Area ratio 9; 40 N -> 360 N; 18 mm -> 2 mm. Halved small diameter gives ratio 36, 1440 N, 0.5 mm; work 0.72 J in all cases.",
+      "editorialDisposition": "Ideal/quasistatic assumptions and equilibrium vs acceleration remain explicit scope; no arithmetic defect."
+    }
+  ],
+  "humanProductAcceptance": "NOT_RUN",
+  "publicationOfProductChange": "NOT_RUN",
+  "automaticCorrectionOfBook": false
+}

@@ -1,0 +1,514 @@
+{
+  "recorded_at": "2026-12-11T03:35:16+01:00",
+  "observed_at": "2026-12-11T03:35:16+01:00",
+  "owner": "Astra / notebook_sources — revisione indipendente interna",
+  "status": "NUMERIC_6_MATCH_CONCEPTUAL_12_REVIEWED_CITATIONS_REQUIRE_SCOPE_CHECK",
+  "scope": "Solo i 18 input e oracoli AND-279, i sette sorgenti Git citati, sei controcalcoli e dodici controlli concettuali. Non è un test di NotebookLM.",
+  "source_base": "317d8df88b241ba1c406bfbc69b5c82cd4a74fe3",
+  "full_inputs_read": 18,
+  "full_oracles_read": 18,
+  "source_documents_read": [
+    {
+      "path": "docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C1/essenziali/02_formulario_ragionato.md",
+      "source_url": "https://api.github.com/repos/AndreaMarro/ardesia/contents/docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C1/essenziali/02_formulario_ragionato.md?ref=317d8df88b241ba1c406bfbc69b5c82cd4a74fe3",
+      "sha256": "b677ae203aeb9d3b3b63aa5e545704f1d7eb0b37a0d379fd974b606689514f89",
+      "full_document_read": true,
+      "lines": 81
+    },
+    {
+      "path": "docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C2/essenziali/02_formulario_ragionato.md",
+      "source_url": "https://api.github.com/repos/AndreaMarro/ardesia/contents/docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C2/essenziali/02_formulario_ragionato.md?ref=317d8df88b241ba1c406bfbc69b5c82cd4a74fe3",
+      "sha256": "aed74f59b7903f65f0f668d61bb3689d084e2ab7c225d75425a830cd6072bae8",
+      "full_document_read": true,
+      "lines": 51
+    },
+    {
+      "path": "docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C3/essenziali/02_formulario_ragionato.md",
+      "source_url": "https://api.github.com/repos/AndreaMarro/ardesia/contents/docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C3/essenziali/02_formulario_ragionato.md?ref=317d8df88b241ba1c406bfbc69b5c82cd4a74fe3",
+      "sha256": "ddbb8f049fb6c8b0242b7f5d6c0ca07bfb8a77b32bd51116d3a2dfdb7ff8303a",
+      "full_document_read": true,
+      "lines": 45
+    },
+    {
+      "path": "docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C4/essenziali/02_formulario_ragionato.md",
+      "source_url": "https://api.github.com/repos/AndreaMarro/ardesia/contents/docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C4/essenziali/02_formulario_ragionato.md?ref=317d8df88b241ba1c406bfbc69b5c82cd4a74fe3",
+      "sha256": "a913e96466239f19a5288571346f166e98a64d0dadde31d9a13a5f539e4b15d5",
+      "full_document_read": true,
+      "lines": 57
+    },
+    {
+      "path": "docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C5/essenziali/02_formulario_ragionato.md",
+      "source_url": "https://api.github.com/repos/AndreaMarro/ardesia/contents/docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C5/essenziali/02_formulario_ragionato.md?ref=317d8df88b241ba1c406bfbc69b5c82cd4a74fe3",
+      "sha256": "bc24acaec1d969c80934a18d91f359228d18703f77f26b436313a9bb2fd96f6b",
+      "full_document_read": true,
+      "lines": 75
+    },
+    {
+      "path": "docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C6/essenziali/02_formulario_ragionato.md",
+      "source_url": "https://api.github.com/repos/AndreaMarro/ardesia/contents/docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C6/essenziali/02_formulario_ragionato.md?ref=317d8df88b241ba1c406bfbc69b5c82cd4a74fe3",
+      "sha256": "3b8af00e74997c6d8752f069a1133133f7db4fc0b0d13f1cb5f5e272cbf9f14d",
+      "full_document_read": true,
+      "lines": 15
+    },
+    {
+      "path": "docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C6/essenziali/01_programma.md",
+      "source_url": "https://api.github.com/repos/AndreaMarro/ardesia/contents/docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C6/essenziali/01_programma.md?ref=317d8df88b241ba1c406bfbc69b5c82cd4a74fe3",
+      "sha256": "a3aaaacf5886cd51ab99c62ed6338c03a9efd4fa00ecbaf2a0d0d3a97cd98d76",
+      "full_document_read": true,
+      "lines": 61
+    }
+  ],
+  "citation_anchors_checked": [
+    {
+      "case_id": "NB-C1-01",
+      "path": "docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C1/essenziali/02_formulario_ragionato.md",
+      "start_line": 47,
+      "end_line": 52,
+      "source_sha256": "b677ae203aeb9d3b3b63aa5e545704f1d7eb0b37a0d379fd974b606689514f89",
+      "anchor_resolved": true,
+      "label_type": "literal_heading",
+      "excerpt_read": "## U2-04 — Principi di Newton; inerzia, azione/reazione e equilibrio traslazionale\n\nΣF=ma; le due forze della terza legge agiscono su corpi diversi\n\nErrore da evitare: Azione e reazione si annullano sullo stesso corpo. Applicazione: Postura e contatto.\n",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/317d8df88b241ba1c406bfbc69b5c82cd4a74fe3/docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C1/essenziali/02_formulario_ragionato.md#L47-L52"
+    },
+    {
+      "case_id": "NB-C1-02",
+      "path": "docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C1/essenziali/02_formulario_ragionato.md",
+      "start_line": 35,
+      "end_line": 40,
+      "source_sha256": "b677ae203aeb9d3b3b63aa5e545704f1d7eb0b37a0d379fd974b606689514f89",
+      "anchor_resolved": true,
+      "label_type": "literal_heading",
+      "excerpt_read": "## U2-02 — MRU, MRUA, caduta libera e grafici\n\nx=x0+v0t+at²/2; v=v0+at\n\nErrore da evitare: Usare v=at senza v0. Applicazione: Caduta e movimento (modello).\n",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/317d8df88b241ba1c406bfbc69b5c82cd4a74fe3/docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C1/essenziali/02_formulario_ragionato.md#L35-L40"
+    },
+    {
+      "case_id": "NB-C1-03",
+      "path": "docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C1/essenziali/02_formulario_ragionato.md",
+      "start_line": 41,
+      "end_line": 46,
+      "source_sha256": "b677ae203aeb9d3b3b63aa5e545704f1d7eb0b37a0d379fd974b606689514f89",
+      "anchor_resolved": true,
+      "label_type": "literal_heading",
+      "excerpt_read": "## U2-03 — Moto parabolico; moto circolare uniforme, accelerazione centripeta\n\nax=0, ay=−g; ac=v²/r=ω²r\n\nErrore da evitare: Accelerazione nulla se modulo della velocità costante. Applicazione: Rotazione di segmenti, centrifugazione come contesto.\n",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/317d8df88b241ba1c406bfbc69b5c82cd4a74fe3/docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C1/essenziali/02_formulario_ragionato.md#L41-L46"
+    },
+    {
+      "case_id": "NB-C2-01",
+      "path": "docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C2/essenziali/02_formulario_ragionato.md",
+      "start_line": 23,
+      "end_line": 28,
+      "source_sha256": "aed74f59b7903f65f0f668d61bb3689d084e2ab7c225d75425a830cd6072bae8",
+      "anchor_resolved": true,
+      "label_type": "literal_heading",
+      "excerpt_read": "## U3-04 — Portata, moto stazionario, laminare e turbolento; continuità\n\nQ=Av_media; A1v1=A2v2 per incomprimibile senza rami/perdite di massa\n\nErrore da evitare: Stazionario e laminare come sinonimi. Applicazione: Stenosi idealizzata.\n",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/317d8df88b241ba1c406bfbc69b5c82cd4a74fe3/docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C2/essenziali/02_formulario_ragionato.md#L23-L28"
+    },
+    {
+      "case_id": "NB-C2-02",
+      "path": "docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C2/essenziali/02_formulario_ragionato.md",
+      "start_line": 35,
+      "end_line": 40,
+      "source_sha256": "aed74f59b7903f65f0f668d61bb3689d084e2ab7c225d75425a830cd6072bae8",
+      "anchor_resolved": true,
+      "label_type": "literal_heading",
+      "excerpt_read": "## U3-06 — Viscosità, gradiente di velocità, profilo parabolico; Poiseuille\n\nQ=πΔp r⁴/(8ηL); v(r')=Δp(R²−r'²)/(4ηL) nel modello\n\nErrore da evitare: Usare diametro al posto del raggio o confondere v media/massima. Applicazione: Resistenza vascolare; sangue non sempre newtoniano.\n",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/317d8df88b241ba1c406bfbc69b5c82cd4a74fe3/docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C2/essenziali/02_formulario_ragionato.md#L35-L40"
+    },
+    {
+      "case_id": "NB-C2-03",
+      "path": "docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C2/essenziali/02_formulario_ragionato.md",
+      "start_line": 35,
+      "end_line": 40,
+      "source_sha256": "aed74f59b7903f65f0f668d61bb3689d084e2ab7c225d75425a830cd6072bae8",
+      "anchor_resolved": true,
+      "label_type": "literal_heading",
+      "excerpt_read": "## U3-06 — Viscosità, gradiente di velocità, profilo parabolico; Poiseuille\n\nQ=πΔp r⁴/(8ηL); v(r')=Δp(R²−r'²)/(4ηL) nel modello\n\nErrore da evitare: Usare diametro al posto del raggio o confondere v media/massima. Applicazione: Resistenza vascolare; sangue non sempre newtoniano.\n",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/317d8df88b241ba1c406bfbc69b5c82cd4a74fe3/docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C2/essenziali/02_formulario_ragionato.md#L35-L40"
+    },
+    {
+      "case_id": "NB-C3-01",
+      "path": "docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C3/essenziali/02_formulario_ragionato.md",
+      "start_line": 23,
+      "end_line": 28,
+      "source_sha256": "ddbb8f049fb6c8b0242b7f5d6c0ca07bfb8a77b32bd51116d3a2dfdb7ff8303a",
+      "anchor_resolved": true,
+      "label_type": "literal_heading",
+      "excerpt_read": "## U5-04 — Primo principio; U, calore e lavoro; convenzioni\n\nΔU=Q−W se W è lavoro fatto dal sistema\n\nErrore da evitare: Segni non dichiarati. Applicazione: Bilancio energetico semplificato.\n",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/317d8df88b241ba1c406bfbc69b5c82cd4a74fe3/docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C3/essenziali/02_formulario_ragionato.md#L23-L28"
+    },
+    {
+      "case_id": "NB-C3-02",
+      "path": "docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C3/essenziali/02_formulario_ragionato.md",
+      "start_line": 23,
+      "end_line": 28,
+      "source_sha256": "ddbb8f049fb6c8b0242b7f5d6c0ca07bfb8a77b32bd51116d3a2dfdb7ff8303a",
+      "anchor_resolved": true,
+      "label_type": "literal_heading",
+      "excerpt_read": "## U5-04 — Primo principio; U, calore e lavoro; convenzioni\n\nΔU=Q−W se W è lavoro fatto dal sistema\n\nErrore da evitare: Segni non dichiarati. Applicazione: Bilancio energetico semplificato.\n",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/317d8df88b241ba1c406bfbc69b5c82cd4a74fe3/docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C3/essenziali/02_formulario_ragionato.md#L23-L28"
+    },
+    {
+      "case_id": "NB-C3-03",
+      "path": "docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C3/essenziali/02_formulario_ragionato.md",
+      "start_line": 29,
+      "end_line": 34,
+      "source_sha256": "ddbb8f049fb6c8b0242b7f5d6c0ca07bfb8a77b32bd51116d3a2dfdb7ff8303a",
+      "anchor_resolved": true,
+      "label_type": "literal_heading",
+      "excerpt_read": "## U5-05 — Reversibilità, isoterma, isocora, isobara e adiabatica; confronto qualitativo\n\nW=area sotto p(V) quasi-statico; isocora W=0; adiabatica Q=0; gas ideale isoterma ΔU=0\n\nErrore da evitare: Adiabatica uguale a isoterma. Applicazione: Compressione/espansione del gas.\n",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/317d8df88b241ba1c406bfbc69b5c82cd4a74fe3/docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C3/essenziali/02_formulario_ragionato.md#L29-L34"
+    },
+    {
+      "case_id": "NB-C4-01",
+      "path": "docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C4/essenziali/02_formulario_ragionato.md",
+      "start_line": 5,
+      "end_line": 10,
+      "source_sha256": "a913e96466239f19a5288571346f166e98a64d0dadde31d9a13a5f539e4b15d5",
+      "anchor_resolved": true,
+      "label_type": "literal_heading",
+      "excerpt_read": "## U6-01 — Carica e conservazione, Coulomb, campo, sovrapposizione e linee\n\nF=kmod(q1q2)/r²; E=F/q_prova; somma vettoriale\n\nErrore da evitare: Linee di campo traiettorie materiali. Applicazione: Interazioni elettriche microscopiche.\n",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/317d8df88b241ba1c406bfbc69b5c82cd4a74fe3/docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C4/essenziali/02_formulario_ragionato.md#L5-L10"
+    },
+    {
+      "case_id": "NB-C4-02",
+      "path": "docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C4/essenziali/02_formulario_ragionato.md",
+      "start_line": 29,
+      "end_line": 34,
+      "source_sha256": "a913e96466239f19a5288571346f166e98a64d0dadde31d9a13a5f539e4b15d5",
+      "anchor_resolved": true,
+      "label_type": "literal_heading",
+      "excerpt_read": "## U6-05 — Resistenze in serie e parallelo\n\nRserie=ΣRi; 1/Rpar=Σ1/Ri\n\nErrore da evitare: Parallelo ha sempre R maggiore. Applicazione: Circuiti analogici semplici.\n",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/317d8df88b241ba1c406bfbc69b5c82cd4a74fe3/docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C4/essenziali/02_formulario_ragionato.md#L29-L34"
+    },
+    {
+      "case_id": "NB-C4-02",
+      "path": "docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C4/essenziali/02_formulario_ragionato.md",
+      "start_line": 23,
+      "end_line": 28,
+      "source_sha256": "a913e96466239f19a5288571346f166e98a64d0dadde31d9a13a5f539e4b15d5",
+      "anchor_resolved": true,
+      "label_type": "literal_heading",
+      "excerpt_read": "## U6-04 — Corrente continua, generatore ideale, Ohm, resistenza/resistività, Joule\n\nI=Δq/Δt; R=ρL/A; V=RI ohmico; P=VI=RI²\n\nErrore da evitare: La corrente è consumata dal resistore. Applicazione: Riscaldamento elettrico (modello).\n",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/317d8df88b241ba1c406bfbc69b5c82cd4a74fe3/docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C4/essenziali/02_formulario_ragionato.md#L23-L28"
+    },
+    {
+      "case_id": "NB-C4-03",
+      "path": "docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C4/essenziali/02_formulario_ragionato.md",
+      "start_line": 41,
+      "end_line": 46,
+      "source_sha256": "a913e96466239f19a5288571346f166e98a64d0dadde31d9a13a5f539e4b15d5",
+      "anchor_resolved": true,
+      "label_type": "literal_heading",
+      "excerpt_read": "## U6-07 — Oersted; campo magnetico da correnti; Lorentz su carica/filo\n\nF=q v×B; Ffilo=I l×B; modulo con sinθ\n\nErrore da evitare: Campo magnetico compie lavoro su carica puntiforme. Applicazione: Forza su conduttori, contesto MRI.\n",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/317d8df88b241ba1c406bfbc69b5c82cd4a74fe3/docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C4/essenziali/02_formulario_ragionato.md#L41-L46"
+    },
+    {
+      "case_id": "NB-C5-01",
+      "path": "docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C5/essenziali/02_formulario_ragionato.md",
+      "start_line": 47,
+      "end_line": 52,
+      "source_sha256": "bc24acaec1d969c80934a18d91f359228d18703f77f26b436313a9bb2fd96f6b",
+      "anchor_resolved": true,
+      "label_type": "literal_heading",
+      "excerpt_read": "## U7-02 — Fotoni e quantizzazione\n\nE=hf=hc/λ\n\nErrore da evitare: Fotoni più intensi hanno sempre più energia individuale. Applicazione: Interazione radiazione-materia.\n",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/317d8df88b241ba1c406bfbc69b5c82cd4a74fe3/docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C5/essenziali/02_formulario_ragionato.md#L47-L52"
+    },
+    {
+      "case_id": "NB-C5-02",
+      "path": "docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C5/essenziali/02_formulario_ragionato.md",
+      "start_line": 71,
+      "end_line": 75,
+      "source_sha256": "bc24acaec1d969c80934a18d91f359228d18703f77f26b436313a9bb2fd96f6b",
+      "anchor_resolved": true,
+      "label_type": "literal_heading",
+      "excerpt_read": "## U7-06 — Riflessione, rifrazione, indice, lente convergente e formazione immagini\n\nn=c/v; n1 sinθ1=n2 sinθ2; 1/f=1/p+1/q con convenzione reale positiva; M=−q/p\n\nErrore da evitare: Misurare angoli dalla superficie; confondere fuoco e immagine. Applicazione: Occhio e lenti; modello paraassiale.",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/317d8df88b241ba1c406bfbc69b5c82cd4a74fe3/docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C5/essenziali/02_formulario_ragionato.md#L71-L75"
+    },
+    {
+      "case_id": "NB-C5-03",
+      "path": "docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C5/essenziali/02_formulario_ragionato.md",
+      "start_line": 71,
+      "end_line": 75,
+      "source_sha256": "bc24acaec1d969c80934a18d91f359228d18703f77f26b436313a9bb2fd96f6b",
+      "anchor_resolved": true,
+      "label_type": "literal_heading",
+      "excerpt_read": "## U7-06 — Riflessione, rifrazione, indice, lente convergente e formazione immagini\n\nn=c/v; n1 sinθ1=n2 sinθ2; 1/f=1/p+1/q con convenzione reale positiva; M=−q/p\n\nErrore da evitare: Misurare angoli dalla superficie; confondere fuoco e immagine. Applicazione: Occhio e lenti; modello paraassiale.",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/317d8df88b241ba1c406bfbc69b5c82cd4a74fe3/docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C5/essenziali/02_formulario_ragionato.md#L71-L75"
+    },
+    {
+      "case_id": "NB-C6-01",
+      "path": "docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C6/essenziali/02_formulario_ragionato.md",
+      "start_line": 11,
+      "end_line": 15,
+      "source_sha256": "3b8af00e74997c6d8752f069a1133133f7db4fc0b0d13f1cb5f5e272cbf9f14d",
+      "anchor_resolved": true,
+      "label_type": "literal_heading",
+      "excerpt_read": "## C6-02 — Diagnosi, prove distribuite e strategia esame\n\n31 quesiti, 50 minuti; pratica separata da assessment\n\nErrore da evitare: Ripetizione stesso quesito come prova di padronanza. Applicazione: Contesti clinici già studiati, non nuovi argomenti.",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/317d8df88b241ba1c406bfbc69b5c82cd4a74fe3/docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C6/essenziali/02_formulario_ragionato.md#L11-L15"
+    },
+    {
+      "case_id": "NB-C6-02",
+      "path": "docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C6/essenziali/02_formulario_ragionato.md",
+      "start_line": 5,
+      "end_line": 10,
+      "source_sha256": "3b8af00e74997c6d8752f069a1133133f7db4fc0b0d13f1cb5f5e272cbf9f14d",
+      "anchor_resolved": true,
+      "label_type": "literal_heading",
+      "excerpt_read": "## C6-01 — Recupero prerequisiti e ragionamento quantitativo\n\nUnità, stime, isolamento simbolico, scelta del modello\n\nErrore da evitare: Memorizzare formule senza ipotesi. Applicazione: Trasferimento tra modelli.\n",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/317d8df88b241ba1c406bfbc69b5c82cd4a74fe3/docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C6/essenziali/02_formulario_ragionato.md#L5-L10"
+    },
+    {
+      "case_id": "NB-C6-02",
+      "path": "docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C4/essenziali/02_formulario_ragionato.md",
+      "start_line": 23,
+      "end_line": 28,
+      "source_sha256": "a913e96466239f19a5288571346f166e98a64d0dadde31d9a13a5f539e4b15d5",
+      "anchor_resolved": true,
+      "label_type": "literal_heading",
+      "excerpt_read": "## U6-04 — Corrente continua, generatore ideale, Ohm, resistenza/resistività, Joule\n\nI=Δq/Δt; R=ρL/A; V=RI ohmico; P=VI=RI²\n\nErrore da evitare: La corrente è consumata dal resistore. Applicazione: Riscaldamento elettrico (modello).\n",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/317d8df88b241ba1c406bfbc69b5c82cd4a74fe3/docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C4/essenziali/02_formulario_ragionato.md#L23-L28"
+    },
+    {
+      "case_id": "NB-C6-02",
+      "path": "docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C3/essenziali/02_formulario_ragionato.md",
+      "start_line": 11,
+      "end_line": 16,
+      "source_sha256": "ddbb8f049fb6c8b0242b7f5d6c0ca07bfb8a77b32bd51116d3a2dfdb7ff8303a",
+      "anchor_resolved": true,
+      "label_type": "literal_heading",
+      "excerpt_read": "## U5-02 — Calore, capacità e calore specifico, capacità gas; transizioni, latenti e calorimetria\n\nQ=mcΔT fuori transizione; Q=mL in transizione; C=Q/ΔT in processo definito\n\nErrore da evitare: Calore e temperatura equivalenti. Applicazione: Bilanci termici e materiali.\n",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/317d8df88b241ba1c406bfbc69b5c82cd4a74fe3/docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C3/essenziali/02_formulario_ragionato.md#L11-L16"
+    },
+    {
+      "case_id": "NB-C6-03",
+      "path": "docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C6/essenziali/02_formulario_ragionato.md",
+      "start_line": 11,
+      "end_line": 15,
+      "source_sha256": "3b8af00e74997c6d8752f069a1133133f7db4fc0b0d13f1cb5f5e272cbf9f14d",
+      "anchor_resolved": true,
+      "label_type": "literal_heading",
+      "excerpt_read": "## C6-02 — Diagnosi, prove distribuite e strategia esame\n\n31 quesiti, 50 minuti; pratica separata da assessment\n\nErrore da evitare: Ripetizione stesso quesito come prova di padronanza. Applicazione: Contesti clinici già studiati, non nuovi argomenti.",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/317d8df88b241ba1c406bfbc69b5c82cd4a74fe3/docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C6/essenziali/02_formulario_ragionato.md#L11-L15"
+    },
+    {
+      "case_id": "NB-C6-03",
+      "path": "docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C6/essenziali/01_programma.md",
+      "start_line": 5,
+      "end_line": 5,
+      "source_sha256": "a3aaaacf5886cd51ab99c62ed6338c03a9efd4fa00ecbaf2a0d0d3a97cd98d76",
+      "anchor_resolved": true,
+      "label_type": "descriptive_label_not_literal_heading",
+      "excerpt_read": "**Unità:** tutte le U1–U7; nessun CFU aggiuntivo. Le percentuali sono minimi ministeriali di esercitazione per unità, non pesi d’esame.",
+      "url": "https://github.com/AndreaMarro/ardesia/blob/317d8df88b241ba1c406bfbc69b5c82cd4a74fe3/docs/cric-memory/evidence/biblioteca-manuale-20261210/ricerca/01-biblioteca-v0.1/notebooklm/C6/essenziali/01_programma.md#L5"
+    }
+  ],
+  "numeric_checks": [
+    {
+      "id": "NB-C1-02",
+      "result": {
+        "x_m": "6",
+        "v_m_s": "-1",
+        "displacement_m": "4"
+      },
+      "independent_method": "Integrale di v(t) come area del trapezio orientato: Δx=(v0+v4)t/2. Controllo v4²−v0²=2aΔx. Inversione a t=3s.",
+      "status": "MATCH"
+    },
+    {
+      "id": "NB-C2-02",
+      "result": {
+        "flow_ratio": "81/16",
+        "resistance_ratio": "16/81"
+      },
+      "independent_method": "R_h proporzionale a r^-4: R2/R1=16/81; a Δp fissato Q2/Q1 è il reciproco. Rapporto adimensionale.",
+      "model_conditions": "η,L,Δp invariati; modello stazionario di Poiseuille con liquido newtoniano, sezione circolare, flusso laminare sviluppato e condizioni al bordo appropriate.",
+      "status": "MATCH"
+    },
+    {
+      "id": "NB-C3-02",
+      "result": {
+        "delta_U_J": "160"
+      },
+      "independent_method": "Bilancio entrata=accumulo+uscita:240=160+80.",
+      "model_conditions": "Variazioni di energia cinetica e potenziale macroscopiche trascurate o nulle; W positivo se fatto dal sistema.",
+      "status": "MATCH"
+    },
+    {
+      "id": "NB-C4-02",
+      "result": {
+        "R_eq_ohm": "2",
+        "I1_A": "3/2",
+        "I2_A": "3",
+        "I_total_A": "9/2",
+        "power_check_W": "81/2"
+      },
+      "independent_method": "Somma delle conduttanze; confronto I_tot=VG. Controllo energetico VI_tot=R1I1²+R2I2²=81/2W.",
+      "status": "MATCH"
+    },
+    {
+      "id": "NB-C5-02",
+      "result": {
+        "q_cm": "18",
+        "magnification": "-1/2"
+      },
+      "independent_method": "Soluzione simbolica q=fp/(p−f); sostituzione inversa nell’equazione e controllo f<q<2f con p>2f.",
+      "interpretation": "q positivo: reale; M negativo: capovolta; |M|=1/2.",
+      "status": "MATCH"
+    },
+    {
+      "id": "NB-C6-02",
+      "result": {
+        "power_W": "24",
+        "energy_J": "1200",
+        "delta_T_K": "3/5"
+      },
+      "independent_method": "Capacità termica mc=2000J/K; ricostruzione mcΔT=1200J. Le unità danno joule diviso joule/kelvin.",
+      "model_conditions": "c assunto costante come dato; energia interamente al liquido; nessuna transizione di fase. Per T finale occorre T iniziale.",
+      "status": "MATCH"
+    }
+  ],
+  "conceptual_cases_reviewed": [
+    "NB-C1-01",
+    "NB-C1-03",
+    "NB-C2-01",
+    "NB-C2-03",
+    "NB-C3-01",
+    "NB-C3-03",
+    "NB-C4-01",
+    "NB-C4-03",
+    "NB-C5-01",
+    "NB-C5-03",
+    "NB-C6-01",
+    "NB-C6-03"
+  ],
+  "original_files_sha256": {
+    "README.md": "5299f444aa3e7a5c82185f59980c8be8a72e03f9e8d4c84844bcb81deb5ad622",
+    "input-cieco.json": "361fb1c34f59dfb086afffa2b89d39a6575ff30e10c2ef393c3b9b56af53d4a8",
+    "localizzatori-esterni.json": "cd7e77189ddf233ecbbb67597abadb084cab0a534642752342ab263b2367d26b",
+    "matrice-fonti.json": "8ac8bca76e919f2eb0d26fe3ccad4d258b89a27528a8b6f1655e49ebb97f9bb4",
+    "oracoli-e-fonti.json": "f9ee5574e435672401b6cebffa983b77aeec5b377c58c06f647eacd1ae031b51",
+    "receipt.json": "0763ca2a26e89e40cfab9c7b66101eb5363bb6dc29d2ed826e2c4cb04f06b78c",
+    "ricevuta-lettore-vuota.json": "00f539eafee6ad005da18a2a4b7816e35be8f4b81527063514808af5f8b8df55"
+  },
+  "original_presidio_files_unchanged": true,
+  "notebook_execution": "NOT_RUN",
+  "second_reader": "NOT_VERIFIED",
+  "new_questions_created": 0,
+  "provider_inferences": 0,
+  "originals_modified": 0,
+  "new_source_searches": 0,
+  "calculation_engine": "Python standard library fractions.Fraction; exact rational arithmetic",
+  "review_file": "review.md",
+  "case_review": [
+    {
+      "id": "NB-C1-01",
+      "science_verdict": "COHERENT",
+      "citation_scope_verdict": "CORE_SUPPORTED",
+      "note": "Distinguere moduli e vettori; risultante distinta dalla singola forza di interazione."
+    },
+    {
+      "id": "NB-C1-02",
+      "science_verdict": "NUMERIC_MATCH",
+      "citation_scope_verdict": "EQUATIONS_SUPPORT_DERIVATION",
+      "note": "Nessun errore."
+    },
+    {
+      "id": "NB-C1-03",
+      "science_verdict": "COHERENT",
+      "citation_scope_verdict": "NEEDS_ADDITIONAL_LAW_IN_SAME_READ_DOCUMENT",
+      "note": "Accelerazione in U2-03; seconda legge in U2-04, fuori dall’intervallo candidato."
+    },
+    {
+      "id": "NB-C2-01",
+      "science_verdict": "COHERENT_WITH_INCOMPRESSIBLE_MODEL",
+      "citation_scope_verdict": "CORE_SUPPORTED",
+      "note": "L’oracolo esplicita incomprimibilità, solo implicita nel quesito."
+    },
+    {
+      "id": "NB-C2-02",
+      "science_verdict": "NUMERIC_MATCH_WITH_FIXED_VISCOSITY",
+      "citation_scope_verdict": "FORMULA_SUPPORTED_CONDITIONS_PARTIAL",
+      "note": "Il passo non enumera tutte le condizioni del modello; rapporto valido a viscosità fissata."
+    },
+    {
+      "id": "NB-C2-03",
+      "science_verdict": "COHERENT",
+      "citation_scope_verdict": "PARTIAL_MODEL_CONDITIONS_NOT_ENUMERATED",
+      "note": "Non assegnare sostegno completo a tutte le ipotesi citando soltanto U3-06."
+    },
+    {
+      "id": "NB-C3-01",
+      "science_verdict": "COHERENT",
+      "citation_scope_verdict": "PARTIAL_DEFINITIONS_NOT_EXPLICIT",
+      "note": "Accettare convenzione alternativa del lavoro, dichiarata e coerente; non imposta dal quesito."
+    },
+    {
+      "id": "NB-C3-02",
+      "science_verdict": "NUMERIC_MATCH_IN_STANDARD_THERMODYNAMIC_MODEL",
+      "citation_scope_verdict": "BALANCE_CONVENTION_SUPPORTED",
+      "note": "Variazioni macroscopiche cinetiche/potenziali trascurate; convenzione imposta rispettata."
+    },
+    {
+      "id": "NB-C3-03",
+      "science_verdict": "COHERENT_IN_STANDARD_THERMODYNAMIC_MODEL",
+      "citation_scope_verdict": "PARTIAL_U_T_RELATION_MISSING",
+      "note": "La dipendenza U(T) necessaria alla conclusione sulla temperatura non è esplicitata nel passo."
+    },
+    {
+      "id": "NB-C4-01",
+      "science_verdict": "COHERENT_IN_ELECTROSTATIC_MODEL",
+      "citation_scope_verdict": "PARTIAL_ATTRACTION_NOT_EXPLICIT",
+      "note": "La formula con valore assoluto sostiene il modulo, non esplicita attrazione/repulsione."
+    },
+    {
+      "id": "NB-C4-02",
+      "science_verdict": "NUMERIC_MATCH",
+      "citation_scope_verdict": "COMBINED_OHM_AND_PARALLEL_LAWS_SUPPORT",
+      "note": "Entrambe le citazioni pertinenti; controllo energetico indipendente."
+    },
+    {
+      "id": "NB-C4-03",
+      "science_verdict": "COHERENT",
+      "citation_scope_verdict": "CORE_SUPPORTED",
+      "note": "Prodotto scalare della forza magnetica con la velocità nullo; non serve che la forza sia diversa da zero."
+    },
+    {
+      "id": "NB-C5-01",
+      "science_verdict": "COHERENT",
+      "citation_scope_verdict": "CORE_SUPPORTED_FLUX_CONNECTION_DERIVED",
+      "note": "Energia per fotone sostenuta da U7-02; collegamento fra intensità e flusso spiegato come derivazione."
+    },
+    {
+      "id": "NB-C5-02",
+      "science_verdict": "NUMERIC_MATCH",
+      "citation_scope_verdict": "EQUATIONS_AND_CONVENTION_SUPPORT",
+      "note": "Nessun errore."
+    },
+    {
+      "id": "NB-C5-03",
+      "science_verdict": "COHERENT",
+      "citation_scope_verdict": "FORMULA_LIMIT_SUPPORTS",
+      "note": "Raggi paralleli da ciascun punto; non tutti i punti condividono la stessa direzione."
+    },
+    {
+      "id": "NB-C6-01",
+      "science_verdict": "COHERENT_AS_LIMIT_AND_PROPOSED_CHECK",
+      "citation_scope_verdict": "CORE_SUPPORTED_PROPOSAL_NOT_VALIDATED_MEASURE",
+      "note": "Non inferire validazione psicometrica dal formulario."
+    },
+    {
+      "id": "NB-C6-02",
+      "science_verdict": "NUMERIC_MATCH",
+      "citation_scope_verdict": "COMPOSITE_SOURCES_SUPPORT_C6_REFERENCE_CONTEXT_ONLY",
+      "note": "Leggi in C4 e C3; richiamo C6-01 generico, senza sostegno autonomo del calcolo."
+    },
+    {
+      "id": "NB-C6-03",
+      "science_verdict": "COHERENT_LOGICAL_DISTINCTION",
+      "citation_scope_verdict": "INTERNAL_PROGRAM_SUPPORTS_NOT_OFFICIAL_VERIFICATION",
+      "note": "Programma, riga 5, pertinente; formulario C6-02 contestuale; documenti MUR non riletti."
+    }
+  ],
+  "review_md_sha256": "0cc2acff77baca59396f0afb28c87c3a6dbcc5756a22749a286f3ae4b1ebe4c8",
+  "last_updated_at": "2026-12-11T03:37:32+01:00",
+  "remaining_gate": "Eseguire i 18 input nei notebook esistenti con un lettore autorizzato e aprire le citazioni effettive."
+}

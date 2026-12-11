@@ -1,6 +1,17 @@
 # Ardesia–CRIC: convergenza, qualità e lavoro verificabile
 
-## Stato corrente registrato 2026-12-11T01:10:22+01:00
+## Stato corrente registrato 2026-12-11T04:03:15.026952+01:00
+
+Il [principio unificatore](../../sources/PRINCIPIO-UNIFICATORE-20261211.md) è integrato in #408; la memoria #414 è integrata con CI riuscita. La [landing pubblica](https://cric.studio/#libro) conserva il rilascio #413: prezzi confermati, sei prove, tre pagine autentiche, rimandi descritti e ingrandimento contestuale.
+
+- [Notebook e fonti](notebook-audit/README.md): 18 input separati dagli oracoli, sei calcoli verificati e quattro citazioni parziali. Accessi e risposte NotebookLM reali non verificati.
+- [AND-290, modello e consegna nativa](model-report-v4/README.md): run riuscito, rapporto riletto e identico, configurazioni ripristinate. Cache letta e scritta distinte; stima nativa e fattura non sono equivalenti.
+- Candidata integrata #407+#411: 219 anteprime e 9.987 casi raccolti; sei closure, 219 importazioni temporanee e 86 controprove passate. Checkpoint e suite finali ancora in corso. Corretto il deposito iniziale: 15 log mancanti ripristinati senza cambiare gli originali.
+- Diario: correzione isolata di etichette e date in collaudo; nessuna accettazione globale dell'adattività. Marketing AND-278 già acquisito. Il ciclo programmato corrente produce un addendum mirato, senza duplicare i materiali.
+
+[Checkpoint](checkpoint.json), [Pages rilette](state-space-readback-0400.json) e [monitor dell'attività](automation-observed-0400.json) separano eventi, osservazioni e limiti. Il vecchio alias Quaderni e la storia Git pubblica restano limiti dichiarati fino a una verifica successiva pertinente.
+
+## Snapshot storico registrato 2026-12-11T01:10:22+01:00
 
 - **Pubblico:** [cric.studio](https://cric.studio/) serve la landing già collaudata, SHA `08227b5`, 39 file. Il dominio è verificato; tre risposte HTTPS sono state confrontate per hash alle 01:07:43 CET. [Ricevuta dominio](domain-cric-studio.json), [rilascio](landing-production.json).
 - **Collaudo:** 60/60 controlli locali su quattro larghezze e due prove senza JavaScript; 5/5 controlli hosted. Corretto un difetto reale di focus all'ultima pagina del libro. Non è una certificazione globale di accessibilità.

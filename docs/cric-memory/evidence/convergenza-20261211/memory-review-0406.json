@@ -1,0 +1,171 @@
+{
+  "schema": "cric.memory-independent-review/v1",
+  "recorded_at": "2026-12-11T04:06:28+01:00",
+  "timezone": "Europe/Rome",
+  "reviewer": "/root/notebook_sources",
+  "status": "NO_SUBSTANTIVE_BLOCKER_FOUND_ONE_EDITORIAL_FINDING",
+  "review_mode": "READ_ONLY_MAC_WORKTREE_AND_EXISTING_RECEIPTS",
+  "target": {
+    "device_id": "1c3d3cf1-b069-4c67-89bd-6e3b14b8b7af",
+    "worktree": "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/memory",
+    "branch": "docs/cric-notebook-pilot-20261211-0333",
+    "head": "26a0e4c994ae4a3f196396cad20bc0979f818fbc",
+    "changes": "Uncommitted working-tree delta observed between 04:03 and 04:06 CET"
+  },
+  "reviewed_scope": [
+    "Diff di README, STATUS, allegato operativo V4, checkpoint, record 95/97, RUNLOG e NEXT; nuovo record 98.",
+    "Manifest notebook e modello; README e ricevute pertinenti a stato delle prove, consumi e costi.",
+    "Quattro archi del nuovo nodo e destinazioni locali introdotte; presenza dei valori privati noti e dei file esplicitamente esclusi."
+  ],
+  "checks": {
+    "relative_markdown_file_targets": {
+      "count": 29,
+      "missing": 0,
+      "scope": "Solo link nelle righe Markdown aggiunte o nei nuovi file Markdown; frammenti ed endpoint esterni esclusi."
+    },
+    "record_source_file_targets": {
+      "count": 38,
+      "missing": 0,
+      "records": [
+        95,
+        97,
+        98
+      ],
+      "scope": "sources[].path locali, inclusi i riferimenti storici già presenti nei tre record."
+    },
+    "new_edges": [
+      {
+        "id": "EDGE-NOTEBOOK-SOURCES-20261211-01",
+        "from": "PRINCIPLE-ARDESIA-UNIFICATORE-20261211",
+        "to": "EVIDENCE-NOTEBOOK-SOURCES-20261211",
+        "from_exists": true,
+        "to_exists": true,
+        "same_graph_edge": true
+      },
+      {
+        "id": "EDGE-NOTEBOOK-SOURCES-20261211-02",
+        "from": "WORK-C1-C6-QUADERNI",
+        "to": "EVIDENCE-NOTEBOOK-SOURCES-20261211",
+        "from_exists": true,
+        "to_exists": true,
+        "same_graph_edge": true
+      },
+      {
+        "id": "EDGE-NOTEBOOK-SOURCES-20261211-03",
+        "from": "EVIDENCE-CONVERGENZA-20261211",
+        "to": "EVIDENCE-NOTEBOOK-SOURCES-20261211",
+        "from_exists": true,
+        "to_exists": true,
+        "same_graph_edge": true
+      },
+      {
+        "id": "EDGE-NOTEBOOK-SOURCES-20261211-04",
+        "from": "WORK-MEMORY-MAINTENANCE",
+        "to": "EVIDENCE-NOTEBOOK-SOURCES-20261211",
+        "from_exists": true,
+        "to_exists": true,
+        "same_graph_edge": true
+      }
+    ],
+    "manifests": [
+      {
+        "directory": "notebook-audit",
+        "manifest_sha256": "f591e3fd21a557d8626a939036302b74bed62e7f96af0cea05f35a646b41cda4",
+        "manifest_entries": 17,
+        "files_on_disk": 20,
+        "errors": [],
+        "not_in_manifest": [
+          "manifest.json",
+          "review-receipt.json",
+          "review.md"
+        ]
+      },
+      {
+        "directory": "model-report-v4",
+        "manifest_sha256": "cd69380e124412eec375b18f28a218659bc6f17ebd1956423d6c25ee186bd3d8",
+        "manifest_entries": 52,
+        "files_on_disk": 53,
+        "errors": [],
+        "not_in_manifest": [
+          "manifest.json"
+        ]
+      }
+    ],
+    "notebook_review_sha_matches_receipt": true,
+    "previous_checkpoint": {
+      "sha256": "b20892a5ba4f8607560e7e487d551288e9390e3bb68afafc01a35ed307cdd752",
+      "head_version_sha256": "b20892a5ba4f8607560e7e487d551288e9390e3bb68afafc01a35ed307cdd752",
+      "bytes_equal": true,
+      "recorded_at": "2026-12-11T03:14:29.578161+01:00"
+    },
+    "notebook_status": {
+      "real_notebook_answers": "NOT_RUN",
+      "second_reader": "NOT_VERIFIED",
+      "import_inventory": "Static registry and dated owner declaration; no live inventory verified",
+      "internal_review": "18 oracles, comprising 6 numeric checks and 12 conceptual reviews; distinct from notebook execution"
+    },
+    "usage_projection_arithmetic": {
+      "input": 7205,
+      "output": 2962,
+      "cache_read": 0,
+      "cache_write": 5962,
+      "native_rate_card_arithmetic_usd": "0.0022015",
+      "conservative_rate_card_arithmetic_usd": "0.00328225"
+    },
+    "cost_scope": "Coerenza aritmetica dei metadati pubblicati e dei massimi tariffari già dichiarati; stima nativa 0.0022015 USD e limite conservativo 0.00328225 USD distinti da fattura e saldo provider non osservati.",
+    "privacy": {
+      "url_count": 6,
+      "id_count": 6,
+      "new_or_modified_files": 93,
+      "archive_members_checked": 4,
+      "hits_without_values": [],
+      "generic_notebook_url_hits_without_values": [],
+      "private_values_exported": false
+    },
+    "known_excluded_original_basenames_present": [],
+    "limited_pattern_scan": {
+      "credential_or_private_key_or_raw_reasoning_field_hits": [],
+      "scope": "Scansione mirata dei file aggiunti/modificati e dei quattro membri ZIP. Non è una verifica generale di assenza di ogni dato riservato."
+    }
+  },
+  "findings": [
+    {
+      "id": "MEM-EDITORIAL-001",
+      "severity": "LOW",
+      "file": "docs/cric-memory/records/95-convergenza-20261211.json",
+      "line": 7,
+      "issue": "Manca uno spazio nel summary: «limiti contabili espliciti.219 anteprime».",
+      "consequence": "Refuso propagato nei derivati del grafo; nessuna conseguenza sui gate.",
+      "requested_change": "Inserire lo spazio nel record canonico e rigenerare i derivati nel normale flusso root.",
+      "reviewer_mutation": "NONE"
+    }
+  ],
+  "source_file_sha256": {
+    "docs/cric-memory/records/95-convergenza-20261211.json": "0ece57d2c5152c7f239684870741ba63ef8b424f9162ac15932e12fe3695ab74",
+    "docs/cric-memory/records/97-handoff-v4-20261211.json": "7f5a9415fe69239716314948705fcf000f3d428382d7edd1db6898934fd5737e",
+    "docs/cric-memory/records/98-notebook-sources-20261211.json": "449a7a794f770e36415b4e917610cd2c91b70d9dd8dc447ff762e367802f4839",
+    "docs/cric-memory/STATUS.md": "f3fac43832c84ea0f84d130f351adb45b76a259f71621ed8ffb055a8b67e3634",
+    "docs/cric-memory/INDEX.md": "de0f1ec82b2ee7c94fff727b9673d93805d8e82dae290491b8f0da9db6377d66",
+    "docs/cric-memory/graph.json": "51aadf2c84659e34ce87778afd7071059d770afc7a904105c681d7bd2e2350a3",
+    "docs/cric-memory/evidence/convergenza-20261211/README.md": "57717076129e56f079bbdf8e88e1ef303746cef580a9288c8b42b4b075ac9713",
+    "docs/cric-memory/evidence/convergenza-20261211/checkpoint.json": "289db108cd054fcfda673f28a0dbee0457cebc38b74e819d8d59979ebe7f8d38",
+    "docs/cric-memory/evidence/convergenza-20261211/PIANO-OPERATIVO-PRINCIPIO-20261211.md": "e6629372a99094b70fb356445160d0099dd2e11b40dafe4923c1d9243673d8ea",
+    "docs/ops/ARDESIA-RUNLOG.md": "997dc20f76a9d12524d95989cfaa15ffad11d41995960e739d8a3e1083c3d55c",
+    "docs/ops/NEXT-SESSION-PROMPT.md": "a621ebbac09d686c228f891d2f7625e6b59414f51c02053fe6461a6382cdbaee",
+    "docs/cric-memory/evidence/convergenza-20261211/notebook-audit/review.md": "0cc2acff77baca59396f0afb28c87c3a6dbcc5756a22749a286f3ae4b1ebe4c8",
+    "docs/cric-memory/evidence/convergenza-20261211/notebook-audit/review-receipt.json": "e4b50ae6925bdb0ad86b4bb5cb3288e9765d44e9018a68e5498fe61cc0dfbb10"
+  },
+  "limits": [
+    "Non ho eseguito i 33 test, lo schema, il link checker del progetto o altri gate che root stava già eseguendo.",
+    "Nessuna API nativa, inferenza provider, esecuzione del codice produttivo, raccolta browser o prova NotebookLM.",
+    "Gli stati native succeeded/done, la consegna e il ripristino sono letture di ricevute root esistenti, non nuove osservazioni API indipendenti.",
+    "Non ho ricalcolato la fattura provider né verificato tariffe esterne correnti; la distinzione cache letta/scritta deriva dalle proiezioni d’uso conservate.",
+    "Il controllo delle identità private confronta sei URL e sei ID noti senza esportarli; non certifica assenza universale di segreti.",
+    "Gli hash si riferiscono al worktree e alle date indicati; successive modifiche del writer richiedono una nuova ricevuta o una delimitazione esplicita del delta."
+  ],
+  "writes": {
+    "mac_worktree": 0,
+    "production": 0,
+    "cloud_receipt_only": "work/memory-root-review-20261211/receipt-0406.json"
+  }
+}
