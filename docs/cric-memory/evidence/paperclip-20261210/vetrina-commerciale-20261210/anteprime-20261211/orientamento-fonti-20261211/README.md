@@ -1,0 +1,6 @@
+# Orientamento alle fonti dalla home
+Registrazione 2026-12-11T06:57:49.185057+01:00; responsabile presidio AND-279, review/integrazione/rilascio root. Base pubblica #420: `8f51c8ec3e029f6947c2b43ec51c1e7bbc09da60`.
+
+Il blocco «Dove portano i rimandi del libro?» offre tre link originali BCcampus: Chromium isolato riceve 403 su tutti, e non trova un accesso diretto alle alternative della pagina Materiali. Aggiunto un unico collegamento descrittivo a /materiali/#fonti, conservando originali e PDF. Nessuna duplicazione dei riferimenti.
+
+Build concatenata 27 file: cambia soltanto index.html. 10 verifiche positive del percorso e 3 osservazioni HTTP 403 (non PASS di accesso), tre alternative OpenStax HTTP 200 e otto esclusioni della base 404, assenti nella candidata. Tastiera, 1440/390/320 px, reduced motion e senza JavaScript. Report, ricevuta e manifest nella directory. Il primo tentativo Python ha fallito la verifica CA locale; curl di sistema senza bypass TLS ha consentito il confronto dei byte. Italiano riletto. Nessun dato personale aggiunto, invio, spesa o modifica notebook. Nessun test su persone o prova di efficacia, nessun deploy. Criterio di accettazione: collegamento raggiungibile dalle tre larghezze e senza JS; tre alternative al target; perimetro invariato.
