@@ -7,5 +7,10 @@
   "targeted_green": 1,
   "migration_upgrade_rollback_retry_green": 1,
   "runtime_code_changed": false,
-  "production_migration_performed_by_this_check": false
+  "production_migration_performed_by_this_check": false,
+  "logs": {
+    "before": "before.txt",
+    "after": "after.txt",
+    "migration": "migration.txt"
+  }
 }

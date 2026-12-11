@@ -1,0 +1,14 @@
+test_additive_install_legacy_rows_retry_reopen_and_rollback (test_discipline_study.Disciplines.test_additive_install_legacy_rows_retry_reopen_and_rollback) ... FAIL
+
+======================================================================
+FAIL: test_additive_install_legacy_rows_retry_reopen_and_rollback (test_discipline_study.Disciplines.test_additive_install_legacy_rows_retry_reopen_and_rollback)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/9b9e7a9605c3/platform/officina-di-fisica/tests/test_discipline_study.py", line 85, in test_additive_install_legacy_rows_retry_reopen_and_rollback
+    self.assertEqual(before[-1], 5)
+AssertionError: 6 != 5
+
+----------------------------------------------------------------------
+Ran 1 test in 0.116s
+
+FAILED (failures=1)
