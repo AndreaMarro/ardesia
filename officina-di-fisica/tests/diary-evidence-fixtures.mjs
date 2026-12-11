@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 
 export async function verifyDiaryPresentation(page, { base, payload, originRun, shell = '', minutes = '5' }) {
   assert.ok(['127.0.0.1', 'localhost'].includes(new URL(base).hostname), 'disposable loopback fixture only');
-  const version = shell ? 'v2' : 'v1';
+  const version = shell ? 'v3' : 'v1';
   const pattern = '**/api/' + version + '/courses/C1/error-diary?*';
   const native = payload.items.find(item => item.run === originRun);
   assert.equal(native?.assisted, false);
@@ -33,10 +33,15 @@ export async function verifyDiaryPresentation(page, { base, payload, originRun, 
     for (const [label, mutate, support, review] of cases) {
       const altered = structuredClone(payload);
       mutate(altered.items.find(item => item.run === originRun));
-      await page.route(pattern, route => route.fulfill({ status: 200, json: altered }));
+      let interceptions = 0;
+      await page.route(pattern, route => {
+        interceptions += 1;
+        return route.fulfill({ status: 200, json: altered });
+      });
       try {
         await page.goto(base + (shell || '/') + '?diary-evidence=' + observations.length + '#studio/diario/C1/1/' + minutes);
         await page.locator('#diary-total').waitFor();
+        assert.equal(interceptions, 1, label + ': altered ' + version + ' response reached the actual consumer');
         assert.equal(await page.locator('.diary-entry').count(), payload.items.length, label + ': preserve other entries');
         const card = page.locator('.diary-entry[data-run="' + originRun + '"]');
         if (await card.getAttribute('open') === null) await card.locator(':scope > summary').click();
@@ -57,7 +62,7 @@ export async function verifyDiaryPresentation(page, { base, payload, originRun, 
           assert.match(reviewText, /1970/);
         }
         observations.push({ case: label, responseAltered: label !== 'native false', shell: shell || 'legacy',
-          passed: true, entriesVisible: payload.items.length, support, review: reviewText });
+          endpointVersion: version, interceptions, passed: true, entriesVisible: payload.items.length, support, review: reviewText });
       } finally {
         await page.unroute(pattern);
       }
