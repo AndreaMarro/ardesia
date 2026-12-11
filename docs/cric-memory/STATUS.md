@@ -1,5 +1,13 @@
 # Situazione osservata e prossimi incarichi
 
+## Stato verificato 2026-12-11T02:23:06.411022+01:00
+
+La [#410](https://github.com/AndreaMarro/ardesia/pull/410) è integrata e pubblica su cric.studio: le tre pagine del libro spiegano le fonti anche nel PDF. [Ricevuta](evidence/convergenza-20261211/release-410/release-receipt.json): 27 hash HTTPS esatti, otto esclusioni 404, cinque controlli browser hosted. La #409 resta la base commerciale; non ridistribuirla.
+
+AND-287 è concluso limitatamente alla consegna del rapporto Astra, senza nuova inferenza. Il run fallito resta tale; i gate finali restano aperti. Il contratto v4 viene preparato offline prima di nuovi job. Pages 12/47 e automazione esistente aggiornate; prossima occorrenza 02:45 CET.
+
+La #407 ha superato la CI originale sul difetto mobile C4; corpus ed accessi #411 richiedono ancora un tree e prove coerenti. La promozione Quaderni non è ancora avvenuta. Le osservazioni sottostanti mantengono le proprie date.
+
 ## Stato riconciliato 2026-12-11T02:04:26+01:00
 
 La vetrina [cric.studio](https://cric.studio/) è pubblicata da #409: prezzi 39 €/55 €, sei prove, libro sfogliabile e diario dimostrativo;27 file confrontati byte per byte. [Ricevute](evidence/convergenza-20261211/release-409/checkpoint-0141.json). La candidata #407 ora include la correzione C4 a 320px sulla head 38294f8; il gate delle prove corpus richiede rinnovo con i produttori originali. Il vecchio manuale completo su Quaderni resta oggetto di una correzione separata degli accessi.

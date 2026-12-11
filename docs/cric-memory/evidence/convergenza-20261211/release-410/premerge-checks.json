@@ -1,0 +1,79 @@
+{
+  "at": "2026-12-11T02:16:20.248148+01:00",
+  "pr": 410,
+  "head": "2341c840ab507f1c4593d1e44c03c0d06bc29482",
+  "base": "10e90f9747cf2f1ccf36495e4ffd600138f07dec",
+  "state": "open",
+  "mergeable": true,
+  "mergeableState": "clean",
+  "checks": [
+    {
+      "bucket": "pass",
+      "link": "https://github.com/AndreaMarro/ardesia/actions/runs/48687876439/job/149655456670",
+      "name": "web (typecheck + test + build)",
+      "state": "SUCCESS"
+    },
+    {
+      "bucket": "pass",
+      "link": "https://github.com/AndreaMarro/ardesia/actions/runs/48687876439/job/149655456389",
+      "name": "studio (typecheck + test + build)",
+      "state": "SUCCESS"
+    },
+    {
+      "bucket": "pass",
+      "link": "https://github.com/AndreaMarro/ardesia/actions/runs/48687876439/job/149655456585",
+      "name": "engine (pytest)",
+      "state": "SUCCESS"
+    },
+    {
+      "bucket": "pass",
+      "link": "https://github.com/AndreaMarro/ardesia/actions/runs/48687876439/job/149655455969",
+      "name": "e2e golden path (advisory)",
+      "state": "SUCCESS"
+    },
+    {
+      "bucket": "pass",
+      "link": "https://github.com/AndreaMarro/ardesia/actions/runs/48687876439/job/149655456581",
+      "name": "hygiene (NUL + secrets + boundary + whitespace)",
+      "state": "SUCCESS"
+    },
+    {
+      "bucket": "pass",
+      "link": "https://github.com/AndreaMarro/ardesia/actions/runs/48687876439/job/149655456934",
+      "name": "study-api (HTTP + shared Core)",
+      "state": "SUCCESS"
+    },
+    {
+      "bucket": "pass",
+      "link": "https://github.com/AndreaMarro/ardesia/actions/runs/48687876439/job/149655456319",
+      "name": "study-mcp (official SDK stdio + HTTP)",
+      "state": "SUCCESS"
+    },
+    {
+      "bucket": "skipping",
+      "link": "https://app.coderabbit.ai/change-stack/AndreaMarro/ardesia/pull/410",
+      "name": "CodeRabbit",
+      "state": "SKIPPED"
+    },
+    {
+      "bucket": "pass",
+      "link": "https://github.com/AndreaMarro/ardesia/actions/runs/48687876863/job/149655317142",
+      "name": "CRIC memory (schema + links + generated views)",
+      "state": "SUCCESS"
+    },
+    {
+      "bucket": "pass",
+      "link": "https://github.com/AndreaMarro/ardesia/actions/runs/48687876619/job/149655316675",
+      "name": "marketing",
+      "state": "SUCCESS"
+    },
+    {
+      "bucket": "pass",
+      "link": "https://github.com/AndreaMarro/ardesia/actions/runs/48687876981/job/149655318356",
+      "name": "PR contract (owner + acceptance + evidence)",
+      "state": "SUCCESS"
+    }
+  ],
+  "allRelevantChecksPass": true,
+  "codeRabbit": "SKIPPED"
+}

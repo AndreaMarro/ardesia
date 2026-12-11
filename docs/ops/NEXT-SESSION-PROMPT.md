@@ -1,5 +1,13 @@
 # Ripresa CRIC · 10 dicembre 2026
 
+## Ripresa verificata 2026-12-11T02:23:06.411022+01:00
+
+1. #410 è già pubblicata, merge f8a475d8, deployment dpl_8EYs8xyZSSVGbQWq82pCoAr4h4NE. Nuovo estratto e 27 hash verificati; nessun redeploy duplicato.
+2. AND-287: consegna del solo rapporto recuperata, run failed storico conservato. Non riavviare Astra per quella sintesi. Lead ripristinato al precedente job delimitato con timer/wake spenti; v4 offline a landing_implementation, senza chiamate modello.
+3. science_quality possiede #411: corregge clic reale sul login e fixture con grant espliciti; inventario 13 host mostra pubblico soltanto l’alias Quaderni corrente. Non cancellare i deployment protetti.
+4. content_audit possiede #407 e raccolta originale sul tree integrato con #411; mobile C4 remoto PASS. #412 contiene sorgenti/PDF dei rimandi, distinto da #405.
+5. Pages e automazione sono riallineate al principio; prossima occorrenza 02:45 CET. Dot deve attestare la presa in carico delle fonti/notebook e testi commerciali nella Page. Rileggere lo stato corrente e non dedurre l’esecuzione da queste assegnazioni.
+
 ## Ripresa ricalibrata 2026-12-11T02:04:26+01:00
 
 Leggere [principio](../cric-memory/sources/PRINCIPIO-UNIFICATORE-20261211.md), [piano operativo](../cric-memory/evidence/convergenza-20261211/PIANO-OPERATIVO-PRINCIPIO-20261211.md), [checkpoint](../cric-memory/evidence/convergenza-20261211/checkpoint.json) e Pages correnti. #409 è già pubblicata: nessun redeploy duplicato. Lo sciame ha nove rapporti; Astra non va reinvocata per riparare la consegna.

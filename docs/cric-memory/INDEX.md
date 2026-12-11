@@ -4,7 +4,7 @@ Generato da `python3 bin/cric_memory.py build`; modificare i record, non questo 
 
 Situazione dichiarata: **2026-12-11**. La validazione tecnica non attesta la verità delle affermazioni.
 
-Impronta degli input: `16f4e7ef204f96f72f61cfca7e5d6d1795b9b87253a5ee832737340c59db73da`.
+Impronta degli input: `b91c7f3ea142ab6597c3c86476ee72dd9304025e500b47583cefd894d243fec4`.
 
 | Nodo | Tipo | Lavoro | Prove | Accettazione |
 | --- | --- | --- | --- | --- |
@@ -3243,7 +3243,7 @@ Collegamenti e rimandi inversi:
 
 ## EVIDENCE-CONVERGENZA-20261211 — 11 dicembre: rettifica Paperclip, landing e audit di qualità
 
-11 dicembre: vetrina #409 pubblicata con prezzi confermati, sei prove contestuali e27 file verificati;45 controlli locali,27 hash pubblici,8 esclusioni404 e7 smoke hosted. Nove rapporti reali dello sciame, recovery e spesa a listino distinti. C4 su telefono corretto in #407, nuove CI e rinnovo delle prove corpus da leggere sulle versioni esatte. Principio unificatore adottato; integrazione documentale e Pages separate dalla pubblicazione del prodotto.
+11 dicembre: #410 integrata e pubblicata alle 02:17 CET, 27 hash HTTPS e 8 esclusioni verificate, 5 controlli hosted sul libro. Astra AND-287 consegnata senza nuova inferenza. Principio, Pages e automazione riallineati. #407 mobile corretto nella CI originale; #411 accessi e raccolta corpus integrata ancora in corso, nessuna accettazione globale.
 
 Fonti:
 
@@ -3260,6 +3260,11 @@ Fonti:
 - [docs/cric-memory/evidence/convergenza-20261211/swarm/join-20261211/astra-result/report.md](../../docs/cric-memory/evidence/convergenza-20261211/swarm/join-20261211/astra-result/report.md)
 - [docs/cric-memory/evidence/convergenza-20261211/swarm/join-20261211/astra-cost-reconciliation.json](../../docs/cric-memory/evidence/convergenza-20261211/swarm/join-20261211/astra-cost-reconciliation.json)
 - [docs/cric-memory/evidence/convergenza-20261211/PIANO-OPERATIVO-PRINCIPIO-20261211.md](../../docs/cric-memory/evidence/convergenza-20261211/PIANO-OPERATIVO-PRINCIPIO-20261211.md)
+- [docs/cric-memory/evidence/convergenza-20261211/release-410/release-receipt.json](../../docs/cric-memory/evidence/convergenza-20261211/release-410/release-receipt.json)
+- [docs/cric-memory/evidence/convergenza-20261211/state-space-principio-20261211.json](../../docs/cric-memory/evidence/convergenza-20261211/state-space-principio-20261211.json)
+- [docs/cric-memory/evidence/convergenza-20261211/automation-principio-20261211.json](../../docs/cric-memory/evidence/convergenza-20261211/automation-principio-20261211.json)
+- [docs/cric-memory/evidence/convergenza-20261211/swarm/join-20261211/astra-handoff-recovery-20261211.json](../../docs/cric-memory/evidence/convergenza-20261211/swarm/join-20261211/astra-handoff-recovery-20261211.json)
+- [docs/cric-memory/evidence/convergenza-20261211/source-representation-20261211.json](../../docs/cric-memory/evidence/convergenza-20261211/source-representation-20261211.json)
 
 Collegamenti e rimandi inversi:
 
@@ -4029,7 +4034,7 @@ Collegamenti e rimandi inversi:
 
 ## PROJECT-CRIC — CRIC: progetto, principi e prove
 
-11 dicembre: CRIC serve sei anteprime commerciali su cric.studio, prezzi 39 €/55 € confermati e pubblicati con #409. Libro, quiz, adattività e accesso alla piattaforma restano cantieri con prove e gate distinti. Il principio unificatore di Andrea collega conoscenza, bellezza, autonomia e sostenibilità: interoperabilità, consegne verificate e memoria epistemica. Non si presume certificazione globale del contenuto né efficacia commerciale.
+11 dicembre: CRIC pubblica sei prove commerciali, prezzi confermati 39 €/55 € e tre pagine del libro con fonti spiegate anche nel PDF (#410). Il principio unificatore governa semplicità, profondità e autonomia. Restano distinti accessi della piattaforma, corpus, notebook, diario e accettazione umana.
 
 Fonti:
 
@@ -5625,7 +5630,7 @@ Collegamenti e rimandi inversi:
 
 ## WORK-MEMORY-MAINTENANCE — Ogni agente mantiene memoria e collegamenti
 
-11 dicembre: principio unificatore primario inserito come nodo trasversale con fonte e relazioni ai piani, ai principi e ai lavori esistenti. Riconciliate prove #409, nove rapporti e contabilità Astra; mantenuti snapshot precedenti, errori e limiti. Un solo writer per area, Page come sintesi corrente e Git come memoria versionata; aggiornamento della programmazione da verificare nella ricevuta.
+11 dicembre: principio unificatore collegato al grafo, quattro documenti strategici e piano operativo. Pages rilette alle sequenze 12/47, note storiche preservate. Automazione esistente aggiornata senza duplicazione, attiva con prossima occorrenza 02:45 CET. Prove e cronologia restano separate dalle consegne future.
 
 Fonti:
 
@@ -5666,7 +5671,7 @@ Collegamenti e rimandi inversi:
 
 ## WORK-PAPERCLIP-LOCAL-BOOTSTRAP — Rendere osservabile un primo worker locale e il suo costo
 
-11 dicembre: nove rapporti reali, sei Luna, due Sol 6.1 e sintesi Astra 6.2. Quattro run nativi succeeded; quattro recovery di consegna senza inferenza; Astra rapporto completo ma handoff HTTP422. Costo Astra riconciliato a listino0,205368 USD, nessun incidente budget efficace al checkpoint 01:41. Rimane il difetto del percorso di review e il ripristino del coordinatore; nessuna autonomia continua dedotta dal numero degli agenti.
+11 dicembre: nove rapporti reali disponibili. La consegna circoscritta Astra AND-287 è recuperata senza nuova inferenza; run failed e gate finali conservati. Il precedente adapter delimitato è ripristinato con avvio automatico spento; un contratto v4 con preflight e destinatario reale è in preparazione offline. Nessuna dichiarazione di autonomia continua.
 
 Fonti:
 

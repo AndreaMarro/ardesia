@@ -1,6 +1,6 @@
 # Principio unificatore — Complessità, conoscenza, bellezza e autonomia
 
-**11 dicembre 2026 — Andrea Marro**  
+**11 dicembre 2026 — Andrea Marro**
 **Statuto filosofico, epistemologico e progettuale trasversale**
 
 ## 1. Principio fondamentale

@@ -1,0 +1,84 @@
+{
+  "recorded_at": "2026-12-11T02:12:11.302359+01:00",
+  "scope": "AND-287 report delivery only; not final release or human acceptance",
+  "issue": {
+    "id": "1c0aebc4-a362-4ced-80fd-594d3f5c9571",
+    "identifier": "AND-287",
+    "title": "CRIC 11 dic · Pre-review snapshot · Sintesi critica degli otto rapporti",
+    "status": "done",
+    "statusVersion": 3,
+    "assigneeAgentId": "74efe95f-3bea-40c2-b62e-eaf4a204bbe1",
+    "assigneeUserId": null
+  },
+  "recovery": {
+    "id": "26875827-7e38-4535-ab41-af5768828c77",
+    "companyId": "f481b77b-34ab-40a9-8e1d-5d7456b74dbd",
+    "sourceIssueId": "1c0aebc4-a362-4ced-80fd-594d3f5c9571",
+    "recoveryIssueId": null,
+    "kind": "stranded_assigned_issue",
+    "status": "resolved",
+    "ownerType": "board",
+    "ownerAgentId": null,
+    "ownerUserId": null,
+    "previousOwnerAgentId": "74efe95f-3bea-40c2-b62e-eaf4a204bbe1",
+    "returnOwnerAgentId": "74efe95f-3bea-40c2-b62e-eaf4a204bbe1",
+    "cause": "stranded_assigned_issue",
+    "fingerprint": "source_scoped_recovery:f481b77b-34ab-40a9-8e1d-5d7456b74dbd:1c0aebc4-a362-4ced-80fd-594d3f5c9571:stranded_assigned_issue",
+    "evidence": {
+      "latestRunId": "2a8ea1bc-981b-4173-b93c-924fef9da143",
+      "retryReason": null,
+      "sourceRunId": null,
+      "recoveryCause": "stranded_assigned_issue",
+      "routingPolicy": "board_escalation_no_takeover_v1",
+      "sourceIssueId": "1c0aebc4-a362-4ced-80fd-594d3f5c9571",
+      "failureSummary": "The failure details are kept with the run.",
+      "handoffAttempt": null,
+      "previousStatus": "in_progress",
+      "correctiveRunId": null,
+      "latestRunStatus": "failed",
+      "sourceIdentifier": "AND-287",
+      "latestIssueStatus": "in_progress",
+      "latestRunErrorCode": "adapter_failed",
+      "maxHandoffAttempts": null,
+      "missingDisposition": null
+    },
+    "nextAction": "This attempt could not be finished. Press Retry to start it again from the saved work.",
+    "wakePolicy": {
+      "type": "board_escalation",
+      "reason": "stranded_assigned_issue",
+      "preservesSourceAssignee": true
+    },
+    "monitorPolicy": null,
+    "attemptCount": 1,
+    "maxAttempts": null,
+    "timeoutAt": null,
+    "lastAttemptAt": "2026-12-11T00:31:39.327Z",
+    "outcome": "owner_completed",
+    "resolutionNote": "2026-12-11T02:12:11.302359+01:00 · Recupero deterministico della sola consegna AND-287 da parte del coordinatore root. Il rapporto Astra è completo, commento nativo f9d2a5af-329d-43c1-b844-1cf7ec42e984, SHA256 e347a8db4ae313b1bef11f38f21485a53d3936712cf491ed140955943eb08659. Il root ha letto il rapporto e gli otto originali; accetta la consegna circoscritta di sintesi sullo snapshot 08227b5, con lettura Astra dei soli 10647 caratteri selezionati. I rilievi su autonomia/trasferimento alimentano AND-277/278 e la #409; accessi, notebook, corpus e libro completo restano verifiche aperte. Non è approvazione umana del prodotto, né decisione di rilascio, né chiusura dei gate AND-280–283. Il run originale failed e il suo costo stimato di 0.205368 USD sono conservati. Il 422 riguarda il passaggio a in_review privo di percorso formale, dedotto dal codice e dall’intento registrato: il corpo della risposta non era conservato. Nessuna nuova inferenza o retry. Ripristinato il precedente adapter delimitato del lead, senza abilitare heartbeat o wake-on-demand; prima di una futura esecuzione occorre un incarico e un seguito nativo espliciti.",
+    "resolvedAt": "2026-12-11T01:12:11.634Z",
+    "createdAt": "2026-12-11T00:31:39.320Z",
+    "updatedAt": "2026-12-11T01:12:11.634Z"
+  },
+  "native_run": {
+    "id": "2a8ea1bc-981b-4173-b93c-924fef9da143",
+    "status": "failed",
+    "unchanged_failure": true
+  },
+  "report_sha256": "e347a8db4ae313b1bef11f38f21485a53d3936712cf491ed140955943eb08659",
+  "root_review": "Accepted bounded report deliverable after reading original reports and synthesis; constraints and remaining blockers preserved",
+  "model_calls": 0,
+  "provider_cost_new": 0,
+  "adapter": {
+    "restored_previous_config": true,
+    "previous_config_is_bounded_job_not_generic_controller": true,
+    "heartbeat_enabled": false,
+    "wakeOnDemand": false,
+    "budget_unchanged": true
+  },
+  "diagnosis": {
+    "status": 422,
+    "inference_from_installed_source": "missing real review path on agent-authored transition to in_review",
+    "original_http_error_body_retained": false
+  },
+  "resolution_note": "2026-12-11T02:12:11.302359+01:00 · Recupero deterministico della sola consegna AND-287 da parte del coordinatore root. Il rapporto Astra è completo, commento nativo f9d2a5af-329d-43c1-b844-1cf7ec42e984, SHA256 e347a8db4ae313b1bef11f38f21485a53d3936712cf491ed140955943eb08659. Il root ha letto il rapporto e gli otto originali; accetta la consegna circoscritta di sintesi sullo snapshot 08227b5, con lettura Astra dei soli 10647 caratteri selezionati. I rilievi su autonomia/trasferimento alimentano AND-277/278 e la #409; accessi, notebook, corpus e libro completo restano verifiche aperte. Non è approvazione umana del prodotto, né decisione di rilascio, né chiusura dei gate AND-280–283. Il run originale failed e il suo costo stimato di 0.205368 USD sono conservati. Il 422 riguarda il passaggio a in_review privo di percorso formale, dedotto dal codice e dall’intento registrato: il corpo della risposta non era conservato. Nessuna nuova inferenza o retry. Ripristinato il precedente adapter delimitato del lead, senza abilitare heartbeat o wake-on-demand; prima di una futura esecuzione occorre un incarico e un seguito nativo espliciti."
+}

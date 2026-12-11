@@ -1478,3 +1478,15 @@ Recuperate le ricevute #409: merge 10e90f9, pubblicazione01:40:22 CET,27 hash es
 L’ultimo ciclo programmato01:45 è concluso 01:47; ha verificato CI postmerge e disco 402 MiB. Alla ripresa root il disco 393 MiB impone lavoro cloud e riduzione delle copie nel solo worktree nuovo. Non sono stati cancellati dati personali. Le competenze Convex sono state consultate: non esiste necessità dimostrata di migrare il backend. HuggingFace paper_search ha restituito UNAVAILABLE; ricerca ripresa su fonti primarie arXiv/NeurIPS.
 
 Le prossime cinque azioni, dipendenze e prove sono nel NEXT e nel piano operativo. La sincronizzazione Pages/automazione e la CI di questa nuova memoria richiedono proprie ricevute successive.
+
+## Sessione 2026-12-11T02:23:06.411022+01:00 — consegne e programmazione sul principio
+
+Pubblicata #410 alle 02:17 CET: descrizioni delle tre fonti dentro le pagine del libro, soli quattro asset cambiati, 27 hash HTTPS corrispondenti e cinque verifiche browser pubbliche. Il root ha visto tre screenshot locali; lo screenshot pubblico ha lo stesso hash del campione mobile. Sorgente completa conservata nella #412, senza sovrascrivere copertina o lavoro #405.
+
+Recuperata con API nativa la sola consegna AND-287: rapporto già completo, revisione del coordinatore, ticket done e run failed originale conservato; nessun nuovo POST al modello. Ripristinato il precedente adapter delimitato con heartbeat e wake-on-demand disabilitati. Preparazione v4 isolata assegnata al collaboratore dopo il rilascio, per evitare una nuova inferenza senza contratto di consegna valido.
+
+Mappa e Convergenza aggiornate e rilette, sequenze 12 e 47: 172 blocchi precedenti controllati senza variazioni inattese. Aggiornato il prompt dell’automazione esistente, mantenendo calendario e modello: prossima occorrenza 02:45 CET. Tre writer di prodotto separati; a Dot restano fonti/notebook e marketing con presa in carico da osservare.
+
+Revisione avversaria degli accessi #411: il clic #entra non apriva il login, correzione richiesta e poi verificata dall’autore; account e diritti separati, vecchie fixture da adeguare a grant sintetici senza cambiare assert. Inventario anonimo del titolare: 13 host, 39 richieste limitate, 12 host protetti e solo alias Quaderni pubblico. Nessuna cancellazione o modifica SSO.
+
+La prima CI della nuova memoria ha rifiutato tre hard break Markdown. Gli input originali del modello sono ora conservati in una serializzazione JSON reversibile verificata, con copia di consultazione senza spazi finali; il testo del principio perde soltanto due spazi. Nessuna regola CI, prova modello o hash storico è alterato. Ricevute e limiti nel dossier.
