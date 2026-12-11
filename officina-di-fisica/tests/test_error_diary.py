@@ -2,6 +2,7 @@ import json
 import unittest
 from pathlib import Path
 
+from server.domain.assessment import trace
 from server.domain.error_diary import CATEGORIES, choose_retest, follow_up, recommendation
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -78,6 +79,40 @@ class DiaryEvidence(unittest.TestCase):
         fresh = follow_up(source,[source])
         self.assertEqual(recommendation(fresh,1,False,5,30+day)["step"],"retry")
         self.assertNotEqual(recommendation(fresh,1,False,15,40),recommendation(fresh,1,False,15,40,assisted=True))
+
+    def test_transfer_reason_describes_recorded_help_without_claiming_autonomy(self):
+        # The same retained rows are compatible with external help that the
+        # application cannot observe. A false aided flag does not prove solitude.
+        source = dict(seq=1, stamp=1000, family="A", correct=False, aided=False)
+        other = dict(seq=2, stamp=1100, family="B", correct=True, aided=False)
+        observed = follow_up(source, [source, other])
+        self.assertEqual(observed["transferAt"], 1100)
+        self.assertEqual(observed["due"], 1100 + 3 * 86400)
+        for minutes in (5, 15):
+            decision = recommendation(observed, 1, False, minutes, 1101)
+            self.assertEqual(decision["step"], "review")
+            self.assertIn("senza aiuti registrati", decision["reason"])
+            self.assertNotRegex(decision["reason"], r"da solo|autonom")
+        assisted = follow_up(source, [source, dict(other, aided=True)])
+        self.assertIsNone(assisted["transferAt"])
+        self.assertEqual(recommendation(observed, 1, False, 15, observed["due"])["step"], "retry")
+
+    def test_prerequisite_reason_qualifies_repeated_errors_by_recorded_help(self):
+        # trace counts latest answers in distinct families with aided == 0.
+        # It cannot establish whether the learner received unrecorded help.
+        attempts = [dict(skill="P", family=family, stamp=1000 + seq,
+                         correct=False, aided=0) for seq, family in enumerate(("A", "B"))]
+        mastery = trace(attempts)["P"]
+        self.assertEqual((mastery["state"], mastery["wrong"]), ("da consolidare", 2))
+        source = dict(seq=1, stamp=1100, family="C", correct=False, aided=False)
+        observed = follow_up(source, [source])
+        for minutes in (5, 15):
+            decision = recommendation(observed, 1, mastery["state"] == "da consolidare", minutes, 1101)
+            self.assertEqual(decision["step"], "prerequisite")
+            self.assertIn("tentativi senza aiuti registrati", decision["reason"])
+            self.assertNotRegex(decision["reason"], r"da solo|autonom")
+        assisted_mastery = trace([dict(attempt, aided=1) for attempt in attempts])["P"]
+        self.assertNotEqual(assisted_mastery["state"], "da consolidare")
 
     def test_every_distributed_study_question_has_a_distinct_family_and_actual_resources(self):
         rows = [r for file in (ROOT/"content").glob("*.json") if file.name!="catalog.json" for r in json.loads(file.read_text())]

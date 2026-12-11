@@ -1,0 +1,9 @@
+# Diario: precisione delle motivazioni, 11 dicembre 2026
+
+Presidio, AND-273 / #367; verifica locale 07:54–08:00 CET, base prodotto bbcac2884df669871c2f19eaed1df1f004d672d0. Root resta integratore/deployer e writer della memoria. Origine: archivio domain-copy-followup-originals.json su main b158059, patch SHA256 f8f2c067328c6ef61fc3c7c9b51d4528364aa832b2cac51a2fb297bb28764cee. Dieci file originali verificati; patch applicata senza adattamenti. Due sole costanti stringa nell'AST del dominio; test aggiunti dalla patch originale. Assenza di aiuto registrato non dimostra autonomia. Il prerequisito debole deriva da trace.
+
+- unittest test_error_diary.py: 6/6 PASS, incluso inventario effettivo.
+- probe_application.py: ErrorDiary.page reale con repository sintetico, due motivazioni, 5/15 minuti, v1/v2. Otto risposte complete prima/dopo; differisce esclusivamente next.reason della voce target. Non è un test HTTP, browser o DB.
+- Fingerprint misurati eseguendo il produttore originale runtime_fingerprint.py su ricostruzione isolata dei 536 file: base 2b0a5b1a2693d60846174d8c99eb2f65fa01a7be5aa3ac9bc49248ce4a491462, candidata 9a0f95f929f949e7b7c22351f9a6f91758a4956152702990a8b1680eb9f498a0. Un solo file runtime cambia. Le ricevute non sostituiscono i report nativi.
+
+Gate non chiuso: il produttore precedente cric-diary-observations-20261211.yml e le richieste/collector H2b sono specifici della precedente epoca. Necessario assegnare il produttore per la nuova identità, raccogliere osservazioni originali e rigenerare le prove tramite i gate normali. Nessun pin cambiato a mano, nessuna nuova cattura pesante manuale o PASS trasferito. PR candidata non pronta per merge. Nessun deploy, accesso DB, inferenza a pagamento o modifica memoria root. Checkout sparse iniziale mostrava cancellazioni nel solo worktree nuovo; ripristinato index e file richiesti, stato pulito prima della patch. Nessuna cancellazione inclusa.
