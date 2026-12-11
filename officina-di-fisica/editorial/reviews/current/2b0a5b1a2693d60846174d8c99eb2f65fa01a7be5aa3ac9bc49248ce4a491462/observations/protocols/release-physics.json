@@ -1,0 +1,312 @@
+{
+  "runtimeSha256": "2b0a5b1a2693d60846174d8c99eb2f65fa01a7be5aa3ac9bc49248ce4a491462",
+  "sourceCommit": "5d1dc8dc7b601aef959d10d564c75462be74708d",
+  "collectorProvenance": "1351da1aab8c2a557db37dcc406c89f52f7bf475",
+  "oracleSha256": {
+    "tools/corpus_engineering/experiments_C2_code_partial_review.py": "f2af77d4abe3e994a8c66e37b077ee434c57c812bfbd90d2a86b047f0e50e1d3",
+    "tools/corpus_engineering/experiments_C2_flows_interfaces_code_verifier.py": "3cf1525e7f7e6fb218a6a13f597d3be88e13c94ae9b06c5636fa7a457109e070",
+    "tools/corpus_engineering/experiments_flow_continuity_code_verifier.py": "ca9a0e57de8aa986621e90c40b249ea248209d4478c1907879c3f1f890ff792b",
+    "tools/corpus_engineering/experiments_hydraulics_buoyancy_code_verifier.py": "3caa097ff76f021b1f28219530b47346bf60f18dab82a21085049bd30c744887",
+    "tools/corpus_engineering/experiments_C3_code_partial_verifier.py": "9a0002b990b8bc181f90dd233a1122e2d8b48c77ecdcee240d9c8e72e16f1843",
+    "tools/corpus_engineering/experiments_C4_code_partial_verifier.py": "0b45859434d079801542ebd75182f55ea10cc3365b02b21d8123fc63ee805655",
+    "tools/corpus_engineering/experiments_C5_code_partial_verifier.py": "88d1d3e15656fb6e6ba44f18cb0cf09251ccb5fca01451ade2a7fe8bc388f142",
+    "tools/corpus_engineering/experiments_C6_code_partial_verifier.py": "9d3f07e2947463a754bff9e9151704f3bfa5e79b96ed6f2767f975291b7cdc43",
+    "tools/corpus_engineering/pipeline.py": "a3fc3a5756851fff487a1568aba085bfddcacb7d5d891c44dddd0f00ba146ef0",
+    "tools/corpus_engineering/runtime_fingerprint.py": "c23abf00cb3665ac9d5b90c1f8256852045a7582fa5e8bae5acf31462b619ab8",
+    "tools/corpus_engineering/experiments_pressure_hydrostatics_047_1a35_verifier.py": "5fb99817d6661298f38a86b6c9edb3813ba8ec0e6cfe5a3c3c85c58f2f7feaf5",
+    "tools/corpus_engineering/experiments_pressure_hydrostatics_047_verifier.py": "0f75b233d5737b423db0d3e9e3649cd9637b46d480226a32d39c0464b87b3de0"
+  },
+  "groups": [
+    {
+      "course": "C2",
+      "group": "hydraulics-buoyancy",
+      "ids": [
+        "SIM-C2-L003-02",
+        "SIM-C2-L003-03",
+        "SIM-C2-L004-01",
+        "SIM-C2-L004-02",
+        "SIM-C2-L004-03"
+      ],
+      "controlStates": 77,
+      "observationsSha256": "8a38b6c4f4db345a3d9dd3fd5f7b115a23e2a560455fc58529773b3e4fe5130a"
+    },
+    {
+      "course": "C2",
+      "group": "flow-continuity",
+      "ids": [
+        "SIM-C2-L005-01",
+        "SIM-C2-L005-02",
+        "SIM-C2-L005-03",
+        "SIM-C2-L005-04",
+        "SIM-C2-L005-05"
+      ],
+      "controlStates": 68,
+      "observationsSha256": "8d90f687fff8f4d2210d808b9dec885e9f3bffcd46b501540526f5f6f27c1827"
+    },
+    {
+      "course": "C2",
+      "group": "bernoulli",
+      "ids": [
+        "SIM-C2-L006-01",
+        "SIM-C2-L006-02",
+        "SIM-C2-L006-03",
+        "SIM-C2-L006-04"
+      ],
+      "controlStates": 58,
+      "observationsSha256": "96a6a5272485c3ae70f66bf72243feae55f4492c073a64dae23d027624676e8b"
+    },
+    {
+      "course": "C2",
+      "group": "viscosity-poiseuille",
+      "ids": [
+        "SIM-C2-L007-01",
+        "SIM-C2-L007-02",
+        "SIM-C2-L007-03",
+        "SIM-C2-L007-04",
+        "SIM-C2-L007-05",
+        "SIM-C2-L008-01",
+        "SIM-C2-L008-02",
+        "SIM-C2-L008-03",
+        "SIM-C2-L008-04"
+      ],
+      "controlStates": 116,
+      "observationsSha256": "a355f5ab25c29939ce13dcbf80b3592a5731a18676c4610b4c2a39525f71af50"
+    },
+    {
+      "course": "C2",
+      "group": "networks",
+      "ids": [
+        "SIM-C2-L009-01",
+        "SIM-C2-L009-02",
+        "SIM-C2-L009-03"
+      ],
+      "controlStates": 24,
+      "observationsSha256": "57a7082a98d183068d96d4ad1aa1e622290307d227af9c4fdf8e4601e697a2af"
+    },
+    {
+      "course": "C2",
+      "group": "capillarity",
+      "ids": [
+        "SIM-C2-L010-01",
+        "SIM-C2-L010-02",
+        "SIM-C2-L010-03",
+        "SIM-C2-L010-04",
+        "SIM-C2-L010-05"
+      ],
+      "controlStates": 72,
+      "observationsSha256": "f976c9ab722bf0567f9c51a7565e9d6549e1e788a2b8e2af76d33de2af5311df"
+    },
+    {
+      "course": "C3",
+      "group": "state",
+      "ids": [
+        "SIM-C3-L01-01",
+        "SIM-C3-L01-02",
+        "SIM-C3-L01-03",
+        "SIM-C3-L01-04",
+        "SIM-C3-L02-01",
+        "SIM-C3-L02-02"
+      ],
+      "controlStates": 127,
+      "observationsSha256": "6e9f3a23d05bcf0b64c34cb02bddb5f675eef4c27875960cbb0cc35857c62b27"
+    },
+    {
+      "course": "C3",
+      "group": "calorimetry",
+      "ids": [
+        "SIM-C3-L03-01",
+        "SIM-C3-L03-02",
+        "SIM-C3-L03-03",
+        "SIM-C3-L03-04",
+        "SIM-C3-L04-01",
+        "SIM-C3-L04-02",
+        "SIM-C3-L04-03"
+      ],
+      "controlStates": 153,
+      "observationsSha256": "739e6718190aa6b295815a5a5983ab5b8bf83f54df0792149c22b206941d2069"
+    },
+    {
+      "course": "C3",
+      "group": "first-law",
+      "ids": [
+        "SIM-C3-L05-01",
+        "SIM-C3-L05-02",
+        "SIM-C3-L05-03",
+        "SIM-C3-L06-01",
+        "SIM-C3-L06-02",
+        "SIM-C3-L06-03",
+        "SIM-C3-L06-04"
+      ],
+      "controlStates": 132,
+      "observationsSha256": "67fb3c0e20b2e6f1c38ab62f1f6c478f006a9553a3ccc4167a1b0cb7d47a9ed3"
+    },
+    {
+      "course": "C3",
+      "group": "paths",
+      "ids": [
+        "SIM-C3-L07-01",
+        "SIM-C3-L07-02",
+        "SIM-C3-L07-03",
+        "SIM-C3-L07-04",
+        "SIM-C3-L07-05",
+        "SIM-C3-L08-01",
+        "SIM-C3-L08-02",
+        "SIM-C3-L08-03"
+      ],
+      "controlStates": 96,
+      "observationsSha256": "01d0e9219f81f4c9b13b83cd117ec5a1a327f8c159bca5a12ccd27aca2aee884"
+    },
+    {
+      "course": "C3",
+      "group": "entropy",
+      "ids": [
+        "SIM-C3-L09-01",
+        "SIM-C3-L09-02",
+        "SIM-C3-L09-03",
+        "SIM-C3-L09-04",
+        "SIM-C3-L10-01",
+        "SIM-C3-L10-02",
+        "SIM-C3-L10-03",
+        "SIM-C3-L10-04"
+      ],
+      "controlStates": 116,
+      "observationsSha256": "c237be3b0ecc9213f66c9bd624c202552b91666eb1dc1ef49bcdb83b701d78b1"
+    },
+    {
+      "course": "C4",
+      "group": "electrostatics",
+      "ids": [
+        "SIM-C4-L01-01",
+        "SIM-C4-L01-02",
+        "SIM-C4-L02-01",
+        "SIM-C4-L02-02",
+        "SIM-C4-L02-03",
+        "SIM-C4-L03-01",
+        "SIM-C4-L03-02",
+        "SIM-C4-L03-03"
+      ],
+      "controlStates": 110,
+      "observationsSha256": "86a3ee5f8b223ee302383ce4b5d47aee1ce9fd6f8fad9e804ffdf7c7dc3f6156"
+    },
+    {
+      "course": "C4",
+      "group": "materials-current",
+      "ids": [
+        "SIM-C4-L04-01",
+        "SIM-C4-L04-02",
+        "SIM-C4-L05-01",
+        "SIM-C4-L05-02",
+        "SIM-C4-L05-03",
+        "SIM-C4-L05-04",
+        "SIM-C4-L05-05"
+      ],
+      "controlStates": 80,
+      "observationsSha256": "d74c11d5fa1d6ed55d21bf981ce843350614fad31f69148aab3e1ba264f74c65"
+    },
+    {
+      "course": "C4",
+      "group": "capacitors",
+      "ids": [
+        "SIM-C4-L06-01",
+        "SIM-C4-L06-02",
+        "SIM-C4-L07-01",
+        "SIM-C4-L07-02",
+        "SIM-C4-L07-03",
+        "SIM-C4-L08-01",
+        "SIM-C4-L08-02"
+      ],
+      "controlStates": 88,
+      "observationsSha256": "70fbb1d906ccc139798857d42726569ad123ec7fe219c655fc086f21eaeb5f0a"
+    },
+    {
+      "course": "C4",
+      "group": "magnetism",
+      "ids": [
+        "SIM-C4-L09-01",
+        "SIM-C4-L09-02",
+        "SIM-C4-L09-03",
+        "SIM-C4-L10-01",
+        "SIM-C4-L10-02",
+        "SIM-C4-L10-03",
+        "SIM-C4-L10-04"
+      ],
+      "controlStates": 160,
+      "observationsSha256": "7246427913608b884d994d9ad22ca2e7a97fa34eec6fb585fc525d7e43c309ba"
+    },
+    {
+      "course": "C5",
+      "group": "oscillation-waves",
+      "ids": [
+        "SIM-C5-L01-01",
+        "SIM-C5-L01-02",
+        "SIM-C5-L02-01",
+        "SIM-C5-L02-02",
+        "SIM-C5-L02-03",
+        "SIM-C5-L02-04",
+        "SIM-C5-L03-01",
+        "SIM-C5-L03-02"
+      ],
+      "controlStates": 158,
+      "observationsSha256": "c5b76854e83ecdd4172d58eafa51d2eb536f13bd2798ec7c14760e66aa55a1ed"
+    },
+    {
+      "course": "C5",
+      "group": "energy-sound",
+      "ids": [
+        "SIM-C5-L04-01",
+        "SIM-C5-L04-02",
+        "SIM-C5-L04-03",
+        "SIM-C5-L05-01",
+        "SIM-C5-L05-02",
+        "SIM-C5-L05-03"
+      ],
+      "controlStates": 69,
+      "observationsSha256": "ec94b7dad306767728017dea87b64aea406bf264303e95707ecdcf2f2485c289"
+    },
+    {
+      "course": "C5",
+      "group": "fields-photons",
+      "ids": [
+        "SIM-C5-L06-01",
+        "SIM-C5-L06-02",
+        "SIM-C5-L06-03",
+        "SIM-C5-L07-01",
+        "SIM-C5-L07-02",
+        "SIM-C5-L07-03"
+      ],
+      "controlStates": 106,
+      "observationsSha256": "d87a66e136d91f0e9ac8042bed55b5ecd4e065c94c5ffba820bc05a70de6887d"
+    },
+    {
+      "course": "C5",
+      "group": "nuclear-optics",
+      "ids": [
+        "SIM-C5-L08-01",
+        "SIM-C5-L08-02",
+        "SIM-C5-L08-03",
+        "SIM-C5-L09-01",
+        "SIM-C5-L09-02",
+        "SIM-C5-L10-01",
+        "SIM-C5-L10-02"
+      ],
+      "controlStates": 97,
+      "observationsSha256": "debed961512446852741c805a019b00c00645285d836b2275c7401dbf4c3d539"
+    },
+    {
+      "course": "C6",
+      "group": "cross-domain",
+      "ids": [
+        "SIM-C6-L01-01",
+        "SIM-C6-L02-01",
+        "SIM-C6-L03-01",
+        "SIM-C6-L04-01",
+        "SIM-C6-L05-01",
+        "SIM-C6-L06-01"
+      ],
+      "controlStates": 97,
+      "observationsSha256": "17a2317b48060f8e034049cdfb61f7cd761f7a41c19c6714b5f4c24a6b903fe8"
+    }
+  ],
+  "publicationAction": "NONE",
+  "activityCredit": 0
+}
