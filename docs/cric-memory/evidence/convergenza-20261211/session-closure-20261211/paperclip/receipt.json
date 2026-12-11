@@ -1,0 +1,408 @@
+{
+  "registeredAt": "2026-12-11T10:44:39.801248+01:00",
+  "observationRange": {
+    "apiFirst": "2026-12-11T10:40:32.803211+01:00",
+    "apiLast": "2026-12-11T10:42:26.791194+01:00",
+    "process": "2026-12-11T10:44:39.746396+01:00"
+  },
+  "method": "READ_ONLY_NATIVE_PAPERCLIP_API_AND_LOCAL_GUARDS",
+  "api": {
+    "requests": 12,
+    "allGET": true,
+    "all200": true,
+    "host": "127.0.0.1:3100",
+    "serverPID": 17989,
+    "providerRequests": 0,
+    "dispatches": 0,
+    "configurationWrites": 0,
+    "budgetWrites": 0
+  },
+  "agents": {
+    "registered": 30,
+    "statusCounts": {
+      "idle": 27,
+      "paused": 3
+    },
+    "heartbeatTimerEnabled": 0,
+    "wakeEnabled": [
+      {
+        "name": "vision",
+        "status": "paused"
+      },
+      {
+        "name": "openai2",
+        "status": "paused"
+      }
+    ],
+    "pausedDetails": [
+      {
+        "id": "4e50d6a2-8400-4864-b675-69428bfbf0fa",
+        "name": "CRIC V2 · Luna · link, QR e risorse",
+        "status": "paused",
+        "pauseReason": null,
+        "pausedAt": "2026-12-11T00:31:39.264Z",
+        "latestObservedRuns": [
+          {
+            "id": "3106fb79-4e5e-494d-8eff-3bdc8405992d",
+            "agentId": "4e50d6a2-8400-4864-b675-69428bfbf0fa",
+            "issueId": "a994e703-3f5d-4a5a-8441-2e8c18575808",
+            "status": "failed",
+            "invocationSource": "automation",
+            "triggerDetail": "system",
+            "startedAt": "2026-12-10T23:57:52.055Z",
+            "finishedAt": "2026-12-10T23:58:00.107Z",
+            "createdAt": "2026-12-10T23:57:24.383Z",
+            "updatedAt": "2026-12-10T23:58:01.442Z",
+            "errorCode": "adapter_failed",
+            "exitCode": 1,
+            "contextIssueId": "a994e703-3f5d-4a5a-8441-2e8c18575808",
+            "contextProjectId": null
+          },
+          {
+            "id": "0396e60b-75e3-4da8-a5e9-a004e194492a",
+            "agentId": "4e50d6a2-8400-4864-b675-69428bfbf0fa",
+            "issueId": "a994e703-3f5d-4a5a-8441-2e8c18575808",
+            "status": "failed",
+            "invocationSource": "automation",
+            "triggerDetail": "system",
+            "startedAt": "2026-12-10T23:57:19.640Z",
+            "finishedAt": "2026-12-10T23:57:23.965Z",
+            "createdAt": "2026-12-10T23:57:17.189Z",
+            "updatedAt": "2026-12-10T23:57:24.595Z",
+            "errorCode": "adapter_failed",
+            "exitCode": 1,
+            "contextIssueId": "a994e703-3f5d-4a5a-8441-2e8c18575808",
+            "contextProjectId": null
+          },
+          {
+            "id": "3293cc4d-fe1b-4640-b6ca-3e9f4c02c5f1",
+            "agentId": "4e50d6a2-8400-4864-b675-69428bfbf0fa",
+            "issueId": "a994e703-3f5d-4a5a-8441-2e8c18575808",
+            "status": "failed",
+            "invocationSource": "automation",
+            "triggerDetail": "system",
+            "startedAt": "2026-12-10T23:55:41.654Z",
+            "finishedAt": "2026-12-10T23:55:46.595Z",
+            "createdAt": "2026-12-10T23:55:41.324Z",
+            "updatedAt": "2026-12-10T23:55:47.378Z",
+            "errorCode": "adapter_failed",
+            "exitCode": 1,
+            "contextIssueId": "a994e703-3f5d-4a5a-8441-2e8c18575808",
+            "contextProjectId": null
+          }
+        ]
+      },
+      {
+        "id": "75494973-ddeb-4b9a-aaf5-a19425af4763",
+        "name": "vision",
+        "status": "paused",
+        "pauseReason": "setup",
+        "pausedAt": "2026-12-05T23:45:36.364Z",
+        "latestObservedRuns": []
+      },
+      {
+        "id": "aa223f5c-5126-430f-94c0-0e4677299750",
+        "name": "openai2",
+        "status": "paused",
+        "pauseReason": "manual",
+        "pausedAt": "2026-12-09T10:01:58.081Z",
+        "latestObservedRuns": []
+      }
+    ]
+  },
+  "runs": {
+    "sample": "latest100 returned by native company endpoint",
+    "returned": 100,
+    "activeCountInSample": 0,
+    "latestRun": {
+      "id": "c8a9af1b-28c3-4bf4-bb09-8265057cab2c",
+      "agentId": "cd239dc3-848b-4cb7-98ee-57bb96c695cb",
+      "issueId": "3ce6856f-0024-4ad9-9227-6b1aa52fd1d9",
+      "status": "succeeded",
+      "invocationSource": "on_demand",
+      "triggerDetail": "manual",
+      "startedAt": "2026-12-11T02:52:00.264Z",
+      "finishedAt": "2026-12-11T02:52:35.129Z",
+      "createdAt": "2026-12-11T02:52:00.043Z",
+      "updatedAt": "2026-12-11T02:52:35.719Z",
+      "errorCode": null,
+      "exitCode": 0,
+      "contextIssueId": "3ce6856f-0024-4ad9-9227-6b1aa52fd1d9",
+      "contextProjectId": null
+    },
+    "latestIssue": "AND-290",
+    "lastSuccessfulFinishCET": "2026-12-11T03:52:35.129000+01:00"
+  },
+  "tickets": {
+    "projectScopedReturned": 289,
+    "statusCounts": {
+      "in_review": 29,
+      "done": 246,
+      "backlog": 4,
+      "blocked": 8,
+      "todo": 1,
+      "cancelled": 1
+    },
+    "inProgress": 0,
+    "todoIdentifiers": [
+      "AND-282"
+    ],
+    "todoAND282": {
+      "assigneeAgentId": null,
+      "assigneeUserId": null,
+      "executionRunId": null,
+      "checkoutRunId": null,
+      "updatedAt": "2026-12-10T23:39:23.063Z",
+      "sourceRefs": [
+        "#405",
+        "#406",
+        "#407"
+      ],
+      "readyForDispatch": false,
+      "reason": "Owner absent and brief tied to earlier snapshots; first reconcile newer completed deliveries."
+    }
+  },
+  "budget": {
+    "policies": [
+      {
+        "policyId": "8f51857e-9263-468a-9aa0-56dde552929c",
+        "companyId": "f481b77b-34ab-40a9-8e1d-5d7456b74dbd",
+        "scopeType": "project",
+        "scopeId": "090d98eb-333b-4bba-8c95-236e8fd27dae",
+        "scopeName": "CRIC — verifica runtime Paperclip",
+        "metric": "billed_cents",
+        "windowKind": "lifetime",
+        "amount": 1000,
+        "observedAmount": 388.542348,
+        "observedAmountExact": "388.5423480",
+        "reservationCents": "0.0000000",
+        "unpricedEventCount": 0,
+        "pendingRunCount": 3,
+        "unpricedUsagePolicy": "block",
+        "remainingAmount": 611.457652,
+        "utilizationPercent": 38.85,
+        "warnPercent": 70,
+        "hardStopEnabled": true,
+        "notifyEnabled": true,
+        "isActive": true,
+        "status": "ok",
+        "paused": false,
+        "pauseReason": null,
+        "windowStart": "1970-01-01T00:00:00.000Z",
+        "windowEnd": "9999-01-01T00:00:00.000Z"
+      },
+      {
+        "policyId": "698dff8b-d8e2-4d33-9385-9ae67009642c",
+        "companyId": "f481b77b-34ab-40a9-8e1d-5d7456b74dbd",
+        "scopeType": "company",
+        "scopeId": "f481b77b-34ab-40a9-8e1d-5d7456b74dbd",
+        "scopeName": "Andrea Marro",
+        "metric": "billed_cents",
+        "windowKind": "calendar_month_utc",
+        "amount": 1200,
+        "observedAmount": 388.542348,
+        "observedAmountExact": "388.5423480",
+        "reservationCents": "0.0000000",
+        "unpricedEventCount": 0,
+        "pendingRunCount": 3,
+        "unpricedUsagePolicy": "block",
+        "remainingAmount": 811.457652,
+        "utilizationPercent": 32.38,
+        "warnPercent": 80,
+        "hardStopEnabled": true,
+        "notifyEnabled": true,
+        "isActive": true,
+        "status": "ok",
+        "paused": false,
+        "pauseReason": null,
+        "windowStart": "2026-12-01T00:00:00.000Z",
+        "windowEnd": "2027-01-01T00:00:00.000Z"
+      },
+      {
+        "policyId": "af0dd0d9-9f20-4199-9922-3465dbc28d54",
+        "companyId": "f481b77b-34ab-40a9-8e1d-5d7456b74dbd",
+        "scopeType": "project",
+        "scopeId": "ff592c30-5711-4571-8d9b-cf8ab1c3be8e",
+        "scopeName": "Ardesia — Microcorsi Medicina",
+        "metric": "billed_cents",
+        "windowKind": "lifetime",
+        "amount": 200,
+        "observedAmount": 0,
+        "observedAmountExact": "0.0000000",
+        "reservationCents": "0.0000000",
+        "unpricedEventCount": 0,
+        "pendingRunCount": 0,
+        "unpricedUsagePolicy": "block",
+        "remainingAmount": 200,
+        "utilizationPercent": 0,
+        "warnPercent": 70,
+        "hardStopEnabled": true,
+        "notifyEnabled": true,
+        "isActive": true,
+        "status": "ok",
+        "paused": false,
+        "pauseReason": null,
+        "windowStart": "1970-01-01T00:00:00.000Z",
+        "windowEnd": "9999-01-01T00:00:00.000Z"
+      }
+    ],
+    "activeIncidentCount": 0,
+    "nativeRecordedUSD": "3.88542348",
+    "invoiceOrProviderBalanceVerified": false,
+    "unpricedEventCountPolicy": 0,
+    "costQualityEventsFirstPage": 25,
+    "costQualityHasMoreEvents": true,
+    "costQualityEventReasons": {
+      "missing_price": 25
+    },
+    "pendingRunCountPolicy": 3,
+    "pendingReceiptReadback": [
+      {
+        "id": "1a32fb19-eafc-4d3e-8b95-38251dad24ec",
+        "agentId": "4e50d6a2-8400-4864-b675-69428bfbf0fa",
+        "issueId": "c94bfa64-0e44-4b1e-9733-fc470f6594d6",
+        "status": "succeeded",
+        "startedAt": "2026-12-10T23:28:06.455Z",
+        "finishedAt": "2026-12-10T23:28:11.553Z",
+        "createdAt": "2026-12-10T23:28:06.114Z",
+        "updatedAt": "2026-12-10T23:28:13.445Z",
+        "errorCode": null,
+        "exitCode": 0,
+        "qualityReason": "receipt_unavailable",
+        "agentName": "CRIC V2 · Luna · link, QR e risorse"
+      },
+      {
+        "id": "88e87aab-dd23-488b-8226-2c7ccef9c6d1",
+        "agentId": "974d1473-5707-4611-a661-c5adae7356c1",
+        "issueId": "1fff7c3b-fd94-43ce-b8bc-f8369e12b567",
+        "status": "cancelled",
+        "startedAt": "2026-12-10T07:02:21.610Z",
+        "finishedAt": "2026-12-10T07:02:29.148Z",
+        "createdAt": "2026-12-10T07:02:21.270Z",
+        "updatedAt": "2026-12-10T07:02:32.710Z",
+        "errorCode": "cancelled",
+        "exitCode": null,
+        "qualityReason": "receipt_unavailable",
+        "agentName": "CRIC · Revisore B · scienza e didattica"
+      },
+      {
+        "id": "a4f23aad-9273-4934-942c-5b2dc9c19b6e",
+        "agentId": "33d7499c-6322-46fa-9d63-37ebeb419ebb",
+        "issueId": "3f64588d-15ea-44f1-ad5f-6e64965a8dfa",
+        "status": "cancelled",
+        "startedAt": "2026-12-10T05:32:29.999Z",
+        "finishedAt": "2026-12-10T05:32:58.993Z",
+        "createdAt": "2026-12-10T05:32:29.879Z",
+        "updatedAt": "2026-12-10T05:35:48.203Z",
+        "errorCode": "cancelled",
+        "exitCode": null,
+        "qualityReason": "receipt_unavailable",
+        "agentName": "CRIC · Revisore A · architettura"
+      }
+    ],
+    "meaning": "Three missing receipts belong to terminated runs, not to an active execution queue. Budget overview OK does not certify complete cost reconciliation."
+  },
+  "guards": {
+    "observedAt": "2026-12-11T10:41:09.289809+01:00",
+    "files": [
+      {
+        "path": "STOP",
+        "exists": false,
+        "modifiedAt": null
+      },
+      {
+        "path": "lancio-20261211/STOP",
+        "exists": false,
+        "modifiedAt": null
+      },
+      {
+        "path": "lancio-20261211/harness-v2/STOP",
+        "exists": false,
+        "modifiedAt": null
+      },
+      {
+        "path": "lancio-20261211/harness-v2/handoff-model-v4-20261211/STOP",
+        "exists": false,
+        "modifiedAt": null
+      },
+      {
+        "path": "queue/quota.json",
+        "modifiedAt": "2026-12-10T07:51:36.846829+01:00",
+        "sha256": "e4c52d2e635fc549aebb25e909b9abc04f0b3a65e19a2cc825bc89f9889ebc7d",
+        "fields": {
+          "runs": 36,
+          "expires": 1796940000
+        },
+        "expiresCET": "2026-12-10T23:00:00+01:00",
+        "expiredAtObservation": true
+      },
+      {
+        "path": "engineering/quota.json",
+        "modifiedAt": "2026-12-10T08:13:22.294147+01:00",
+        "sha256": "cf66a34f5cfe06d3b6c3f438d0454d78b038b11c0898c848e8f17d3d2f21b852",
+        "fields": {
+          "runs": 48,
+          "micros": 840000,
+          "expires": 1796940000
+        },
+        "expiresCET": "2026-12-10T23:00:00+01:00",
+        "expiredAtObservation": true
+      },
+      {
+        "path": "officina/quota.json",
+        "modifiedAt": "2026-12-10T09:25:43.957266+01:00",
+        "sha256": "ebaae45283242312a2eb77df94a88985de0d6b2c65db1b9befb8bd74503ca914",
+        "fields": {
+          "runs": 120,
+          "micros": 1400000,
+          "expires": 1796940000
+        },
+        "expiresCET": "2026-12-10T23:00:00+01:00",
+        "expiredAtObservation": true
+      },
+      {
+        "path": "rilascio/quota.json",
+        "modifiedAt": "2026-12-10T10:25:11.084685+01:00",
+        "sha256": "0568ef92cd2f43e209471a88f4539a18c61b64eda262b9d5051771dce541063a",
+        "fields": {
+          "runs": 64,
+          "micros": 5000000,
+          "expires": 1796940000
+        },
+        "expiresCET": "2026-12-10T23:00:00+01:00",
+        "expiredAtObservation": true
+      },
+      {
+        "path": "lancio-20261211/harness-v2/handoff-model-v4-20261211/model-contract.json",
+        "modifiedAt": "2026-12-11T03:51:49.283853+01:00",
+        "sha256": "a1e0911d8953681046513418c4e317add63353865b7db023d3707d5db95f9cd6",
+        "fields": {
+          "workMode": "model_report",
+          "expiresAt": "2026-12-11T04:16:49.282077+01:00"
+        },
+        "expiredAtObservation": true
+      }
+    ]
+  },
+  "conclusion": "Service online, no agent working at observation; automatic heartbeat disabled and observed launch windows expired. Budget cap not exhausted.",
+  "nextMinimalWork": {
+    "ticket": "AND-282",
+    "ownerCurrently": null,
+    "work": "Prepare a no-model draft reconciling its outdated references with the latest release receipts and assigning the remaining scope to its true owner.",
+    "draftFile": "AND-282-reconciliation-draft.md",
+    "applied": false,
+    "avoidDuplicate": "Do not restart previous landing/manual/report executions.",
+    "beforeAnyNewInference": [
+      "Select one verified unfinished deliverable with one owner.",
+      "Create a new pinned contract/manifest and lease within existing caps; do not extend an expired or consumed contract.",
+      "Reconcile retained receipt/data-quality items and preserve the existing reserve.",
+      "Use one bounded invoke only after the new input and output are reviewable; keep timers off until separately justified."
+    ]
+  },
+  "limits": [
+    "Run sample is the latest100, combined with all30 current agent statuses and289 project ticket statuses.",
+    "Exact administrative reason for the Luna link/QR pause is absent from pauseReason; previous adapter_failed runs do not prove that cause.",
+    "Cost-quality events were read only on the first page; hasMoreEvents=true.",
+    "No browser, credentials dump, model request, task change, restart or financial mutation."
+  ]
+}

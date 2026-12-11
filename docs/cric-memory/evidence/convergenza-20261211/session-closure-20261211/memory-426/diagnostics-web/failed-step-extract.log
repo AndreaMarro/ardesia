@@ -1,0 +1,36 @@
+web (typecheck + test + build)	Install browser for the backend-free public preview	﻿2026-12-11T08:32:42.6573338Z ##[group]Run npx playwright install --with-deps chromium
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:42.6574041Z ^[[36;1mnpx playwright install --with-deps chromium^[[0m
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:42.6601596Z shell: /usr/bin/bash -e {0}
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:42.6602002Z ##[endgroup]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.1615801Z Installing dependencies...
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.1691272Z Switching to root user to install dependencies...
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.3155794Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [152 B]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.3391885Z Hit:2 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble InRelease
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.3431879Z Get:3 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.3486776Z Err:6 https://packages.microsoft.com/ubuntu/24.04/prod noble InRelease
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.3487282Z   403  Forbidden [IP: 13.107.246.40 443]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.3490376Z Get:4 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.3914021Z Get:5 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.4987335Z Get:7 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1550 kB]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.5344390Z Get:8 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-updates/main Translation-en [329 kB]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.5441664Z Get:9 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [1757 kB]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.5765467Z Get:10 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-updates/universe Translation-en [363 kB]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.5840085Z Get:11 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [2082 kB]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.6169423Z Get:12 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-updates/restricted Translation-en [471 kB]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.6277004Z Get:13 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Packages [50.7 kB]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.6318630Z Get:14 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-updates/multiverse Translation-en [14.9 kB]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.6353236Z Get:15 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-backports/universe amd64 Packages [31.2 kB]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.6393880Z Get:16 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-security/main amd64 Packages [1310 kB]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.6632239Z Get:17 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-security/main Translation-en [259 kB]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.6700967Z Get:18 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1289 kB]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.6915254Z Get:19 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-security/universe Translation-en [273 kB]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.6963953Z Get:20 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [1979 kB]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.7208529Z Get:21 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-security/restricted Translation-en [451 kB]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.7276921Z Get:22 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-security/multiverse amd64 Packages [54.3 kB]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.7303076Z Get:23 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-security/multiverse Translation-en [13.5 kB]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:59.0728420Z Reading package lists...
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:59.0858814Z E: Failed to fetch https://packages.microsoft.com/ubuntu/24.04/prod/dists/noble/InRelease  403  Forbidden [IP: 13.107.246.40 443]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:59.0859785Z E: The repository 'https://packages.microsoft.com/ubuntu/24.04/prod noble InRelease' is no longer signed.
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:59.0879397Z Failed to install browsers
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:59.0879827Z Error: Installation process exited with code: 100
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:59.1066954Z ##[error]Process completed with exit code 1.

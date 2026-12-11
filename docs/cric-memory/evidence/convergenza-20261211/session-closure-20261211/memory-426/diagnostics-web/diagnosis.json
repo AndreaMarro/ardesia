@@ -1,0 +1,82 @@
+{
+  "recorded_at": "2026-12-11T09:36:54.147809+01:00",
+  "timezone": "Europe/Rome",
+  "reviewer": "/root/subscriber_content_audit",
+  "scope": "Diagnosi in sola lettura del solo job web della PR #426; nessun rerun, suite, modifica a codice/workflow/PR.",
+  "pr": 426,
+  "expected_head": "0763b961211861e5a3e3a8019f5d722a9a34e3b1",
+  "observed_head": "0763b961211861e5a3e3a8019f5d722a9a34e3b1",
+  "run_id": 48745517018,
+  "job_id": 149848022867,
+  "job_url": "https://github.com/AndreaMarro/ardesia/actions/runs/48745517018/job/149848022867",
+  "observed_job_conclusion": "failure",
+  "classification": "INFRASTRUCTURE_DEPENDENCY_PROVISIONING_FAILURE",
+  "cause": {
+    "step_number": 10,
+    "step_name": "Install browser for the backend-free public preview",
+    "command": "npx playwright install --with-deps chromium",
+    "upstream": "https://packages.microsoft.com/ubuntu/24.04/prod/dists/noble/InRelease",
+    "upstream_http_status": 403,
+    "apt_exit_code": 100,
+    "step_exit_code": 1,
+    "failed_at": "2026-12-11T09:32:59+01:00",
+    "details": "APT non riesce a scaricare InRelease dal repository Microsoft preconfigurato del runner. L’installazione delle dipendenze del browser termina prima dell’esecuzione dei collaudi browser. Il messaggio sulla firma è conseguente al download negato; il log non dimostra una firma effettivamente invalida."
+  },
+  "document_change_failure_observed": false,
+  "flakiness": "Non determinabile da un solo episodio. È dimostrato il 403 della dipendenza APT esterna; non è dimostrato che un secondo tentativo riesca.",
+  "passed_before_failure": [
+    "npm ci --no-audit --no-fund",
+    "npm run typecheck:web",
+    "npm run test:web",
+    "npm run build:web",
+    "Public static build (all cases must match Core)"
+  ],
+  "not_executed_after_failure": [
+    "Public preview in a real browser, with no API",
+    "Run astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86",
+    "Install the disposable Study API environment",
+    "Exact lesson, sources and student journey on the compiled merge tree",
+    "Build the ordinary Studio paired with Aula for the unified G0",
+    "Unified teacher and student G0, followed by PDF composition geometry",
+    "Teacher physics pathways in a real browser, on disposable SQLite",
+    "Independent study and science library on the current merge tree"
+  ],
+  "minimum_remedy": {
+    "proposal": "Il minimo tentativo operativo è rieseguire soltanto questo job sullo stesso head, dopo che root ha gestito il PR contract indipendente, per verificare se il provisioning su un nuovo runner ottiene accesso al repository. Non richiede una modifica della documentazione. La riuscita resta da osservare.",
+    "executed": false,
+    "if_recurs": "Trattare separatamente il provisioning del runner o la dipendenza APT esterna: valutare un ambiente browser già predisposto o un problema di accesso del repository Microsoft. Non serve cambiare i contenuti della memoria e non è dimostrata la necessità di una patch di prodotto."
+  },
+  "independent_contract_job": {
+    "job_id": 149848022043,
+    "reviewed": false,
+    "owner": "root"
+  },
+  "raw_log_provenance": "stdout integrale di gh run view 48745517018 --job 149848022867 --log, acquisito sul Mac con sessione gh già configurata; formato CLI originale conservato senza filtri.",
+  "evidence": [
+    {
+      "file": "job-149848022867.raw.log",
+      "sha256": "e2fb3eede144ffc938c5470daac21c4852cb43ca38474adb272afbad39badf33",
+      "bytes": 158527
+    },
+    {
+      "file": "job-149848022867.json",
+      "sha256": "26babdfc7bb5fc5f7057c27f538c9f8983e7974db08a7d7659580956151a9cbe",
+      "bytes": 5422
+    },
+    {
+      "file": "run-48745517018-summary.json",
+      "sha256": "d599fe9ce7432fd3876a17a5d4aff0e8df34deee8e1eea8679ab5d44aa6aa12a",
+      "bytes": 392
+    },
+    {
+      "file": "acquisition.json",
+      "sha256": "1758b6846da243ffb73a411a81735b7a257c038940754ddcb912c1aa1015cba0",
+      "bytes": 1759
+    },
+    {
+      "file": "failed-step-extract.log",
+      "sha256": "5206db7fd8d808a63caf518fa80c873ebf58646c900da848217092f21141a44d",
+      "bytes": 6882
+    }
+  ]
+}

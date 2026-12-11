@@ -1,11 +1,11 @@
 {
-  "recorded_at": "2026-12-11T09:26:42.169472+01:00",
-  "observed_at": "2026-12-11T09:26:42.169472+01:00",
+  "recorded_at": "2026-12-11T11:16:33.143198+01:00",
+  "observed_at": "2026-12-11T11:16:33.143198+01:00",
   "timezone": "Europe/Rome",
   "owner": "root / ripresa della conversazione",
-  "status": "THREE_CHECKS_MOBILE_PUBLISHED_AUTHENTICATED_STUDENT_VIEW_PENDING",
+  "status": "SESSION_CONSOLIDATED_426_CLOSED_PAPERCLIP_DIAGNOSED_AUTH_AND_EDITORIAL_GATES_OPEN",
   "mandate_source": "MANDATO-20261211.md",
-  "memory_base": "b8dd41d8d1c19555565e5803d464a38cc6ccb47f",
+  "memory_base": "69d5089faa2e7e99f036762aa01fe871623e1bf5",
   "product_base": "bbcac2884df669871c2f19eaed1df1f004d672d0",
   "native_budget": {
     "observed_at": "2026-12-11T03:53:54.089178+01:00",
@@ -679,24 +679,40 @@
         "type": "chatgpt",
         "id": "6b1b2b0f-2b04-83eb-840c-6da24422d787"
       }
+    },
+    "latest_documentary_registration": {
+      "recorded_at": "2026-12-11T11:16:33.143198+01:00",
+      "current_page_sequences_before_this_consolidation": {
+        "map": 30,
+        "convergence": 92
+      },
+      "source": "Root full Page reads retained; proposed reorganization preserves historical blocks. Final saved sequences are recorded in Page/PR handoff.",
+      "hourly_status": "paused on owner request",
+      "hourly_owner_request_at": "2026-12-11T08:42:35+01:00",
+      "hourly_native_updated_at": "2026-12-11T08:43:44.735755+01:00",
+      "automation_observed_at": "2026-12-11T10:30:44+01:00",
+      "report10_status": "completed",
+      "report10_delivery": "UNKNOWN",
+      "automations_modified": false
     }
   },
   "human_acceptance": "NOT_RUN",
   "new_documentation_integration": {
-    "pr": 422,
-    "url": "https://github.com/AndreaMarro/ardesia/pull/422",
+    "pr": 426,
+    "url": "https://github.com/AndreaMarro/ardesia/pull/426",
     "status": "MERGED_AND_POSTMERGE_CI_SUCCESS",
-    "preparation_base_merge": "620293960dd266467ccd5cddc239a5359e5f9e73",
-    "scope": "Successor memory to merged415, includes completed416/423. Resolve final head, merge and disposition from the PR and dated Page/issue handoff; no self-referential future commit asserted.",
-    "previous_status": "FINAL_EVIDENCE_PREPARED_PENDING_ORDINARY_PR_CI",
-    "merge": "b15805900b869be44abea4a886c00eddae567343",
-    "merged_at": "2026-12-11T07:45:46+01:00",
-    "observed_at": "2026-12-11T07:54:09+01:00",
+    "reviewed_head": "0763b961211861e5a3e3a8019f5d722a9a34e3b1",
+    "merge": "69d5089faa2e7e99f036762aa01fe871623e1bf5",
+    "merged_at": "2026-12-11T10:29:38+01:00",
+    "observed_at": "2026-12-11T10:36:17.638296+01:00",
     "postmerge_runs": [
-      48730864509,
-      48730864501
+      48754586992,
+      48754586932
     ],
-    "handoff": "https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7612690239"
+    "postmerge_jobs_success": 8,
+    "receipt": "session-closure-20261211/memory-426/postmerge-ci-terminal.json",
+    "handoff": "https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7616310731",
+    "application_deployment": false
   },
   "new_marketing_messages_sent": false,
   "marketing": {
@@ -791,8 +807,8 @@
     "book_links": "Describe destination, subject and access level; publish only verified public samples"
   },
   "swarm": {
-    "observed_at": "2026-12-11T04:03:15.026952+01:00",
-    "status": "NINE_MODEL_REPORTS_DELIVERED; BOUNDED_NATIVE_DELIVERY_V4_PROVED; THREE_SESSION_WORKERS_COORDINATED",
+    "observed_at": "2026-12-11T10:44:39.746396+01:00",
+    "status": "HISTORICAL_REPORTS_AND_V4_PILOTS_COMPLETE; CURRENT_DIAGNOSIS_NO_ACTIVE_WORK_IN_OBSERVED_SAMPLE",
     "baseline_source": "08227b5b959fa33e3adceae7f7d6e151e0d5991f",
     "first_wave": [
       {
@@ -969,16 +985,66 @@
       "native_pricing_limitation": "Cache writes separately observed but not separately priced by native aggregate; no invoice claim."
     },
     "current_session": {
-      "recorded_at": "2026-12-11T05:39:08.479858+01:00",
+      "recorded_at": "2026-12-11T11:16:33.143198+01:00",
       "coordinator": "root",
       "workers": [
-        "state_and_ci",
-        "runtime_reconstruction",
-        "history_and_directives"
+        "subscriber_content_audit",
+        "c2_choice_test",
+        "mobile_journey_test"
       ],
-      "scope": "Native ChatGPT collaboration, distinct from historical Paperclip reports and scheduled presidio",
+      "scope": "Native ChatGPT collaboration for coverage/privacy, Pages organization and chat/prose review; not Paperclip execution",
       "provider_jobs_repeated": 0
-    }
+    },
+    "prior_status_before_current_diagnosis": "NINE_MODEL_REPORTS_DELIVERED; BOUNDED_NATIVE_DELIVERY_V4_PROVED; THREE_SESSION_WORKERS_COORDINATED",
+    "current_diagnosis": {
+      "recorded_at": "2026-12-11T11:16:33.143198+01:00",
+      "observed_from": "2026-12-11T10:40:32.803211+01:00",
+      "observed_to": "2026-12-11T10:44:39.746396+01:00",
+      "status": "DIAGNOSIS_COMPLETE_RESTART_NOT_STARTED",
+      "receipt": "session-closure-20261211/paperclip/receipt.json",
+      "manifest": "session-closure-20261211/paperclip/manifest.json",
+      "agents": {
+        "total": 30,
+        "idle": 27,
+        "paused": 3,
+        "running": 0,
+        "heartbeat_timer_enabled": 0
+      },
+      "runs_scope": {
+        "last_runs_returned": 100,
+        "active_or_queued": 0,
+        "last_success": "AND-290",
+        "last_success_at": "2026-12-11T03:52:35+01:00"
+      },
+      "issues_scope": {
+        "returned": 289,
+        "in_progress": 0,
+        "only_todo": "AND-282",
+        "assignee": null
+      },
+      "campaign_contracts": "Expired at2026-12-10T23:00:00+01:00",
+      "model_contract_expires_at": "2026-12-11T04:16:49.282077+01:00",
+      "cost": {
+        "native_ledger_usd": "3.88542348",
+        "runtime_project_cap_usd": 10,
+        "company_monthly_cap_usd": 12,
+        "provider_invoice_or_balance": false,
+        "quality_first_page_missing_price": 25,
+        "has_more_events": true,
+        "pending_receipt_runs": 3,
+        "pending_receipt_runs_all_terminal": true,
+        "reconciled": false
+      },
+      "and282_draft": "session-closure-20261211/paperclip/AND-282-reconciliation-draft.md",
+      "and282_applied": false,
+      "restart_owner": null,
+      "coordinator": "root",
+      "restarted": false,
+      "configuration_changed": false,
+      "limitation": "Observed API/process snapshot, not an exhaustive historic run census or a future liveness guarantee. Native ChatGPT collaborators are distinct from Paperclip agents."
+    },
+    "prior_observed_at_before_current_diagnosis": "2026-12-11T04:03:15.026952+01:00",
+    "recorded_at": "2026-12-11T11:21:21.345353+01:00"
   },
   "ui_ux": {
     "observed_at": "2026-12-11T00:53:40+01:00",
@@ -1015,12 +1081,13 @@
     }
   },
   "current_owners": {
-    "root": "Only memory writer/integrator/deployer for this session",
-    "subscriber_content_audit": "Current read-only audit and C2/Notebook review completed",
-    "c2_choice_test": "C2 proof completed; independent mobile review",
-    "mobile_journey_test": "Single landing controller correction, no Quaderni runtime or DB writes",
+    "root": "Only documentation writer/integrator; coordinating new diary report.",
+    "subscriber_content_audit": "Documentation acquisition/privacy/packaging reviews complete; earlier archive/UI audit complete.",
+    "c2_choice_test": "Documentation coherence and Pages organization reviews complete; earlier C2/mobile work complete.",
+    "mobile_journey_test": "Earlier landing patch, Paperclip diagnosis and prose review complete; read-only investigation of newly reported missing diary assigned. No product writer active.",
     "book_405_owner": "Previous ownership preserved; adoption still distinct",
-    "scheduled_presidio": "Hourly automation observed paused; this session does not reactivate it"
+    "scheduled_presidio": "Hourly ChatGPT automation paused on owner request; no reactivation",
+    "paperclip_restart": "Unassigned"
   },
   "legacy_access": {
     "recorded_at": "2026-12-11T05:39:08.479858+01:00",
@@ -1149,7 +1216,7 @@
     "new_dossier_412": "Reduced current tree to patches/recipe/hashes/scoped evidence; earlier public full source commit remains reachable",
     "visibility_or_history_mutations": "NONE"
   },
-  "last_updated_at": "2026-12-11T09:26:42.169472+01:00",
+  "last_updated_at": "2026-12-11T11:25:01.563291+01:00",
   "reconstruction": {
     "recorded_at": "2026-12-11T05:39:08.479858+01:00",
     "inputs": [
@@ -1197,30 +1264,39 @@
   },
   "open_gates": [
     {
-      "owner": "root / authorized learner",
-      "task": "Ordinary login returning to Oggi; visit course PDF tab and existing download links. Avoid starting exercises, opening recovery or expired runs, or marking readings. PDF solutions are visible by ID but version numbers remain established by the native archive audit.",
-      "recorded_at": "2026-12-11T09:26:42.169472+01:00"
+      "owner": "Andrea for requested manual login; root for observation",
+      "task": "Read ordinary course PDF materials after an authorized session is available; preserve attempts/history.",
+      "depends_on": "Authenticated session not yet observed",
+      "acceptance": "Actual PDF/content readback tied to audited IDs; no exercise start/resume or mark-as-read",
+      "recorded_at": "2026-12-11T11:16:33.143198+01:00"
     },
     {
-      "owner": "editorial owner",
-      "task": "Review and adopt six v2 through normal versioned path, preserving v1 and existing attempts; no initialize.",
-      "recorded_at": "2026-12-11T09:26:42.169472+01:00"
+      "owner": "Root coordination; Paperclip writer unassigned",
+      "task": "Reconcile AND-282 and choose one free unfinished deliverable before any new run.",
+      "depends_on": "Current input/version, unique owner, valid contract/lease, cost reserve and quality preflight",
+      "acceptance": "Concrete artifact and exit criterion in the existing task; this documentation does not restart runtime",
+      "recorded_at": "2026-12-11T11:16:33.143198+01:00"
     },
     {
-      "owner": "diary owner",
-      "task": "Separate explicit optional deferral and remaining studente-model.js autonomy wording from two-string424; new runtime needs its own gates.",
-      "recorded_at": "2026-12-11T09:26:42.169472+01:00"
+      "owner": "Existing editorial owner to reconcile",
+      "task": "Review and adopt six v2 through normal versioned path.",
+      "depends_on": "Editorial review and ordinary adoption gate",
+      "acceptance": "v1 and historical attempts preserved; no initialize",
+      "recorded_at": "2026-12-11T11:16:33.143198+01:00"
     },
     {
-      "owner": "authorized notebook reader",
-      "task": "Optional next coverage: a second existing reader and other notebooks. The requested first real C2 pilot is complete.",
-      "recorded_at": "2026-12-11T09:26:42.169472+01:00",
-      "required_for_requested_first_pilot": false
+      "owner": "Diary owner to verify",
+      "task": "Keep424 two-string patch separate from explicit deferral/autonomy wording.",
+      "depends_on": "Current424 logs/fingerprint and next scoped requirement",
+      "acceptance": "Own evidence for a new runtime; no inheritedPASS",
+      "recorded_at": "2026-12-11T11:16:33.143198+01:00"
     },
     {
-      "owner": "book405 / cache-write owners",
-      "task": "Existing book and isolated cache-build work retain their distinct ownership and acceptance gates.",
-      "recorded_at": "2026-12-11T09:26:42.169472+01:00"
+      "owner": "Existing book405/AND-219 and cache-build owners",
+      "task": "ReconcileC3.12 adoption and supported isolated build; assign Notebook expansion separately if selected.",
+      "depends_on": "Source/dependency closure and distinct editorial gates",
+      "acceptance": "No dist hotpatch; pilotC2 remains complete, second reader/18questions are additional coverage",
+      "recorded_at": "2026-12-11T11:16:33.143198+01:00"
     }
   ],
   "memory_review": {
@@ -1308,7 +1384,7 @@
       "versions": 991,
       "heads_unchanged": true,
       "versions_unchanged": true,
-      "authenticated_student_browser": "NOT_RUN; root cloud browser shows guest landing",
+      "authenticated_student_browser": "NOT_RUN_AUTHENTICATED; manual authentication takeover requested, successful login not observed",
       "entitled_profile_limit": "May be historical synthetic profile, not proof of a paying customer",
       "adoption_performed": false,
       "login_form_observed": "Email and password; guest demo explicitly does not enable full courses. No credentials entered and no new account created.",
@@ -1316,7 +1392,8 @@
         "receipt": "percorsi-20261211-0847/subscriber-readonly-navigation.json",
         "path": "Microcorsi → Apri i materiali → Fascicoli PDF; C1–C5 Esercizi con soluzioni, C6 Simulazioni",
         "limit": "PDFs expose the six solutions but do not print version numbers. Avoid exercise start, recovery, expired run reopening and mark-as-read controls. Static route audit only; authenticated visit remains pending."
-      }
+      },
+      "manual_handoff_receipt": "session-closure-20261211/auth-handoff.json"
     },
     "c2_recovery": {
       "receipt": "percorsi-20261211-0847/c2/closure-receipt.json",
@@ -1395,11 +1472,17 @@
     },
     "review": "percorsi-20261211-0847/c2-notebook-independent-review.json",
     "automation": {
+      "recorded_at": "2026-12-11T11:16:33.143198+01:00",
+      "observed_at": "2026-12-11T10:30:44+01:00",
       "hourly_observed_paused": true,
+      "owner_stop_request_at": "2026-12-11T08:42:35+01:00",
       "hourly_source_updated_at": "2026-12-11T08:43:44.735755+01:00",
-      "report10_observed_active": true,
-      "report10_observed_at": "2026-12-11T09:00:47+01:00",
-      "observation_precision": "Root acquisition sequence; hourly status retains source update time, no exact event time inferred",
+      "report10_observed_active": false,
+      "report10_status": "completed",
+      "report10_started_at": "2026-12-11T10:03:32.215286+01:00",
+      "report10_completed_at": "2026-12-11T10:06:30.911419+01:00",
+      "delivery": "UNKNOWN",
+      "receipt": "session-closure-20261211/memory-426/auth-and-automation-closure.json",
       "modified_in_this_session": false
     },
     "evidence_base": "docs/cric-memory/evidence/convergenza-20261211",
@@ -1407,10 +1490,105 @@
     "observation_precision": "Top-level timestamp records this synthesis. Every event retains its own source observation; no exact authentication UI timestamp was captured."
   },
   "current_verification_owners": {
+    "recorded_at": "2026-12-11T11:25:01.563291+01:00",
+    "root": "Only documentation writer/integrator;426 and425 closure complete; authenticated learner visit remains unobserved.",
+    "subscriber_content_audit": "Live archive/readonly route and documentation coverage/privacy reviews delivered.",
+    "c2_choice_test": "C2 test, mobile independent review and Pages organization review delivered.",
+    "mobile_journey_test": "Earlier scoped deliveries complete; now read-only investigation of user-reported missing diary. No patch/deploy.",
+    "paperclip_restart": "Unassigned; AND-282 draft not applied; no runtime restart in this documentation increment."
+  },
+  "previous_checkpoint_revision": {
+    "revision": "69d5089faa2e7e99f036762aa01fe871623e1bf5",
+    "path": "docs/cric-memory/evidence/convergenza-20261211/checkpoint.json",
     "recorded_at": "2026-12-11T09:26:42.169472+01:00",
-    "root": "Release425 complete; canonical memory integration and authenticated learner observation remain.",
-    "subscriber_content_audit": "Read-only content audit and memory review delivered; read-only UI route assessment in progress.",
-    "c2_choice_test": "C2 scenario, mobile review and public release journey delivered.",
-    "mobile_journey_test": "PR425 authored, integrated and published by root."
-  }
+    "reason": "Prior snapshot retained in Git; new consolidation closes426 and records later Paperclip/auth/automation evidence."
+  },
+  "observation_precision": "Top-level time is documentary synthesis. Native events retain the timestamps in their own receipts; no new product/runtime observation is implied.",
+  "documentation_integration_history": [
+    {
+      "pr": 422,
+      "url": "https://github.com/AndreaMarro/ardesia/pull/422",
+      "status": "MERGED_AND_POSTMERGE_CI_SUCCESS",
+      "preparation_base_merge": "620293960dd266467ccd5cddc239a5359e5f9e73",
+      "scope": "Successor memory to merged415, includes completed416/423. Resolve final head, merge and disposition from the PR and dated Page/issue handoff; no self-referential future commit asserted.",
+      "previous_status": "FINAL_EVIDENCE_PREPARED_PENDING_ORDINARY_PR_CI",
+      "merge": "b15805900b869be44abea4a886c00eddae567343",
+      "merged_at": "2026-12-11T07:45:46+01:00",
+      "observed_at": "2026-12-11T07:54:09+01:00",
+      "postmerge_runs": [
+        48730864509,
+        48730864501
+      ],
+      "handoff": "https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7612690239"
+    }
+  ],
+  "paperclip_current": {
+    "recorded_at": "2026-12-11T11:16:33.143198+01:00",
+    "observed_from": "2026-12-11T10:40:32.803211+01:00",
+    "observed_to": "2026-12-11T10:44:39.746396+01:00",
+    "status": "DIAGNOSIS_COMPLETE_RESTART_NOT_STARTED",
+    "receipt": "session-closure-20261211/paperclip/receipt.json",
+    "manifest": "session-closure-20261211/paperclip/manifest.json",
+    "agents": {
+      "total": 30,
+      "idle": 27,
+      "paused": 3,
+      "running": 0,
+      "heartbeat_timer_enabled": 0
+    },
+    "runs_scope": {
+      "last_runs_returned": 100,
+      "active_or_queued": 0,
+      "last_success": "AND-290",
+      "last_success_at": "2026-12-11T03:52:35+01:00"
+    },
+    "issues_scope": {
+      "returned": 289,
+      "in_progress": 0,
+      "only_todo": "AND-282",
+      "assignee": null
+    },
+    "campaign_contracts": "Expired at2026-12-10T23:00:00+01:00",
+    "model_contract_expires_at": "2026-12-11T04:16:49.282077+01:00",
+    "cost": {
+      "native_ledger_usd": "3.88542348",
+      "runtime_project_cap_usd": 10,
+      "company_monthly_cap_usd": 12,
+      "provider_invoice_or_balance": false,
+      "quality_first_page_missing_price": 25,
+      "has_more_events": true,
+      "pending_receipt_runs": 3,
+      "pending_receipt_runs_all_terminal": true,
+      "reconciled": false
+    },
+    "and282_draft": "session-closure-20261211/paperclip/AND-282-reconciliation-draft.md",
+    "and282_applied": false,
+    "restart_owner": null,
+    "coordinator": "root",
+    "restarted": false,
+    "configuration_changed": false,
+    "limitation": "Observed API/process snapshot, not an exhaustive historic run census or a future liveness guarantee. Native ChatGPT collaborators are distinct from Paperclip agents."
+  },
+  "session_consolidation": {
+    "recorded_at": "2026-12-11T11:16:33.143198+01:00",
+    "status": "PREPARED_FOR_ORDINARY_PR_REVIEW_AND_CI",
+    "source_base": "69d5089faa2e7e99f036762aa01fe871623e1bf5",
+    "dossier": "session-closure-20261211/README.md",
+    "source_manifest": "session-closure-20261211/source-manifest.json",
+    "chat_directives": "session-closure-20261211/chat-directives.json",
+    "human_product_acceptance": "Not inferred",
+    "new_runtime_calls": 0,
+    "new_model_calls": 0,
+    "new_app_deployments": 0,
+    "disposition": "Read the ordinary PR and dated Pages; this source does not claim its own future integration."
+  },
+  "reported_regressions": [
+    {
+      "recorded_at": "2026-12-11T11:25:01.563291+01:00",
+      "receipt": "session-closure-20261211/diary-user-report.json",
+      "status": "REPORTED_NOT_YET_LOCALIZED",
+      "owner": "root",
+      "read_only_investigator": "mobile_journey_test"
+    }
+  ]
 }

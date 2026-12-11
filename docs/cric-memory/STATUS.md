@@ -1,5 +1,27 @@
 # Situazione osservata e prossimi incarichi
 
+## Stato corrente — 2026-12-11T11:16:33.143198+01:00
+
+**Responsabile del raccordo: root.** [Indice completo della sessione](evidence/convergenza-20261211/session-closure-20261211/README.md) · [checkpoint](evidence/convergenza-20261211/checkpoint.json) · [incarichi nello State Space](https://chatgpt.com/space/page_d508e072e97c8191adc5e8ce4573dd8a). Le date di riga indicano l’ultima prova, non una nuova interrogazione dei servizi.
+
+| Ambito | Stato osservato e prova | Responsabile / seguito |
+| --- | --- | --- |
+| Diario visto ieri | Segnalazione diretta dell’utente, registrata 2026-12-11T11:25:01.563291+01:00; artefatto e causa ancora da identificare. | Root coordina; confronto in sola lettura assegnato. [Perimetro](evidence/convergenza-20261211/session-closure-20261211/diary-user-report.json). |
+| Release pubbliche | Diario 416, demo 419, fonti 420/423 e ritorno mobile 425 conclusi nei rispettivi perimetri. Ultima prova mobile 09:20:49, emulata. | Consegne chiuse; nessun nuovo rilascio in questo consolidamento. |
+| Sei spiegazioni |08:49:07:v1 nell’archivio servito, v2 nei sorgenti; 991 heads, 991 versioni e 13 PDF invariati. | Adozione editoriale distinta; titolare da riconciliare. |
+| Vista da iscritto |NOT_RUN_AUTHENTICATED; takeover manuale richiesto nel turno terminato 10:49:33, istante esatto del tool non restituito. | Andrea: accesso richiesto. Root: riscontro dei PDF quando la sessione è disponibile. |
+| RecuperoC2 |Q044 → Q041 verificato 08:52:20 in ambiente isolato; persistenza e diverso ragionamento. Nessun rinvio persistito. | Caso richiesto concluso; eventuale rinvio esplicito e bozza #424 sono seguiti distinti. |
+| Notebook C2 |Primo pilot reale completato, ricevuta 08:52:01:9 fonti, domanda nuova, citazione pertinente. | Root: prova conclusa. Secondo lettore/18 domande/altri corsi non attestati. |
+| Memoria #426 |Merge 69d5089 alle 10:29:38; CI sul merge: tutti gli 8 job riusciti, osservata 10:36:17. | Root: chiusura acquisita. Nuovo consolidamento segue la propria PR. |
+| Paperclip |Diagnosi 10:40–10:44: servizio acceso, 27 idle/3 paused, nessun run attivo nel campione, contratti scaduti. | Diagnosi conclusa; ripresa da assegnare. AND-282 bozza non applicata; nessun avvio. |
+| Automazioni ChatGPT |Stop oraria richiesto 08:42:35, nativa paused aggiornata 08:43:44; rapporto delle 10 completato 10:06:30, consegna non attestata. | Nessuna riattivazione o nuovo calendario. |
+| Libro/cache |C3.12 privata pronta, adozione#405 aperta. Cache 50 test Python e 17 gruppi di test JavaScript offline, build/adozione aperti. | Titolari precedenti e gate conservati; riconciliare prima di scrivere. |
+
+**Direttive rilette:** ricerche mirate sui quattro fili CRIC/Paperclip, con estratti parziali e attribuzione completa per titolo non certificata, con la precedente chat Paperclip come supplemento. Prezzi 39/55 EUR confermati, anteprime pubbliche, clip brevi mute ammesse; qualità e coordinamento restano prioritari. 50 EUR indicati dall’utente sono distinti dai cap nativi 10/12 USD e dal saldo del provider, non verificato. [Provenienza e limiti](evidence/convergenza-20261211/session-closure-20261211/chat-directives.json).
+
+## Cronologia conservata
+
+Gli aggiornamenti seguenti restano fotografie datate; il loro testo originario non viene trasformato retroattivamente in stato corrente.
 ## Esito corrente delle tre verifiche — 2026-12-11T09:26:42.169472+01:00
 
 La [correzione mobile #425](evidence/convergenza-20261211/release-425/README.md) è pubblicata su cric.studio: ritornando dalla prova C2 si ritrova la pagina 73 del libro. Dieci check della PR e due workflow sul merge riusciti; 27 hash pubblici, otto esclusioni 404 e due percorsi reali WebKit/Chromium a 390 × 844 px conformi. È emulazione mobile, non prova su telefono fisico.

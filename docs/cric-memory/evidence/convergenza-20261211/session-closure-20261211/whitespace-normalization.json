@@ -1,0 +1,30 @@
+{
+  "recorded_at": "2026-12-11T11:21:21.590568+01:00",
+  "owner": "root",
+  "cause": "Initial staged git diff --check failed on native log trailing whitespace; original failure retained in validation receipt/log.",
+  "entries": [
+    {
+      "path": "memory-426/diagnostics-web/job-149848022867.raw.log",
+      "before_sha256": "e2fb3eede144ffc938c5470daac21c4852cb43ca38474adb272afbad39badf33",
+      "after_sha256": "4b7dcb268c26e8e086fedd18840334e8e488ed89dae759a80c3340d75b657286",
+      "before_bytes": 158527,
+      "after_bytes": 158490,
+      "transformation": "Only ASCII spaces/tabs at line ends removed in expanded copy; original preserved byte-identically as ZIP member.",
+      "archive": "source-originals.zip",
+      "member": "memory-426/diagnostics-web/job-149848022867.raw.log"
+    },
+    {
+      "path": "validation/08-command.log",
+      "before_sha256": "28ba694d1a93d081040ea3480e8c20ea0cea616f1b05343caeea883591073076",
+      "after_sha256": "a81f2bd0dc88fdcffa8050a186171f17b170d4a06926a1e4570a13c8809e598f",
+      "before_bytes": 9007,
+      "after_bytes": 8970,
+      "transformation": "Only ASCII spaces/tabs at line ends removed in expanded copy; original preserved byte-identically as ZIP member.",
+      "archive": "source-originals.zip",
+      "member": "validation/08-command.log"
+    }
+  ],
+  "native_manifests_scope": "Native manifests bind original bytes; for normalized copies resolve the original ZIP member using source-manifest.json.",
+  "originals_modified": false,
+  "privacy_original_in_archive": false
+}

@@ -1,0 +1,120 @@
+{
+  "recorded_at": "2026-12-11T11:18:42.760264+01:00",
+  "owner": "root",
+  "base": "69d5089faa2e7e99f036762aa01fe871623e1bf5",
+  "scope": "Documentation/schema/generated views/local links; no product suite rerun",
+  "commands": [
+    {
+      "command": [
+        "python3",
+        "bin/cric_memory.py",
+        "validate"
+      ],
+      "started_at": "2026-12-11T11:18:42.817491+01:00",
+      "finished_at": "2026-12-11T11:18:43.148372+01:00",
+      "exit_code": 0,
+      "log": "validation/01-command.log",
+      "log_sha256": "ba84b36d42a731fbf5957331a73bc5336d5f0f131b58bb62d43cac05931cbdca"
+    },
+    {
+      "command": [
+        "python3",
+        "bin/cric_memory.py",
+        "build"
+      ],
+      "started_at": "2026-12-11T11:18:43.149808+01:00",
+      "finished_at": "2026-12-11T11:18:43.509623+01:00",
+      "exit_code": 0,
+      "log": "validation/02-command.log",
+      "log_sha256": "9bb0b00803424f5200f4d6d154de6cc366e061e2f2409bec3de4bf0845b56a55"
+    },
+    {
+      "command": [
+        "python3",
+        "bin/cric_memory.py",
+        "check",
+        "--generated"
+      ],
+      "started_at": "2026-12-11T11:18:43.510359+01:00",
+      "finished_at": "2026-12-11T11:18:43.887714+01:00",
+      "exit_code": 0,
+      "log": "validation/03-command.log",
+      "log_sha256": "36b1282c80d0a51505a16fdecff2b0e37f5ca13d2b1fa4cc216fe5a7daec25d5"
+    },
+    {
+      "command": [
+        "python3",
+        "bin/cric_memory_links.py",
+        "--output",
+        "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/memory/docs/cric-memory/evidence/convergenza-20261211/session-closure-20261211/validation/links-local.json"
+      ],
+      "started_at": "2026-12-11T11:18:43.888703+01:00",
+      "finished_at": "2026-12-11T11:18:58.131236+01:00",
+      "exit_code": 0,
+      "log": "validation/04-command.log",
+      "log_sha256": "effb6ef0a595b119a280565280dba72c4f87e10a91c38ed052117a5c8a09c481"
+    },
+    {
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_cric_memory*.py"
+      ],
+      "started_at": "2026-12-11T11:18:58.132433+01:00",
+      "finished_at": "2026-12-11T11:19:02.901527+01:00",
+      "exit_code": 0,
+      "log": "validation/05-command.log",
+      "log_sha256": "5ab03a8becfa09890bec16ff16d3c0b3e47aa65d6d519bf9c5165cc73fc4f0d3"
+    },
+    {
+      "command": [
+        "python3",
+        "bin/cric_memory.py",
+        "context",
+        "Paperclip",
+        "--limit",
+        "3",
+        "--json"
+      ],
+      "started_at": "2026-12-11T11:19:02.902593+01:00",
+      "finished_at": "2026-12-11T11:19:03.264856+01:00",
+      "exit_code": 0,
+      "log": "validation/06-command.log",
+      "log_sha256": "f0582874a2446b577d9097f7fd4c0445d041e6d891f14d23cafbf0a5a3c10ea7"
+    },
+    {
+      "command": [
+        "git",
+        "add",
+        "docs/cric-memory",
+        "docs/ops/ARDESIA-RUNLOG.md",
+        "docs/ops/NEXT-SESSION-PROMPT.md"
+      ],
+      "started_at": "2026-12-11T11:19:03.265512+01:00",
+      "finished_at": "2026-12-11T11:19:03.610905+01:00",
+      "exit_code": 0,
+      "log": "validation/07-command.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--cached",
+        "--check"
+      ],
+      "started_at": "2026-12-11T11:19:03.611468+01:00",
+      "finished_at": "2026-12-11T11:19:03.693850+01:00",
+      "exit_code": 2,
+      "log": "validation/08-command.log",
+      "log_sha256": "28ba694d1a93d081040ea3480e8c20ea0cea616f1b05343caeea883591073076"
+    }
+  ],
+  "status": "FAILED",
+  "finished_at": "2026-12-11T11:19:03.694700+01:00"
+}

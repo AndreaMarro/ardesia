@@ -6155,7 +6155,7 @@
       "edges": 926,
       "nodes": 251,
       "record_files": 19,
-      "sources": 810
+      "sources": 818
     },
     "generator": "bin/cric_memory.py",
     "inputs": [
@@ -6229,7 +6229,7 @@
       },
       {
         "path": "docs/cric-memory/records/95-convergenza-20261211.json",
-        "sha256": "ece968713c14d50690e5188610051a0ff2b991e6cc79d57cfb4bb0906d72feb4"
+        "sha256": "e20189a580db35e251ceff37ec80cdd322c64aa6e2a5c91d35132ecfc5b9df6d"
       },
       {
         "path": "docs/cric-memory/records/96-principio-unificatore-20261211.json",
@@ -6237,7 +6237,7 @@
       },
       {
         "path": "docs/cric-memory/records/97-handoff-v4-20261211.json",
-        "sha256": "7f5a9415fe69239716314948705fcf000f3d428382d7edd1db6898934fd5737e"
+        "sha256": "9fed4da39848ded45150494249dd4895c8d2387189e9d1943996a286d7b6109b"
       },
       {
         "path": "docs/cric-memory/records/98-notebook-sources-20261211.json",
@@ -6248,7 +6248,7 @@
         "sha256": "537f28ebe91737c97df35edb3279dc06f556f841581fd2d0d1de7feee10db944"
       }
     ],
-    "source_hash": "8795cb9b0e96cb168019c0c21e55d9df52b606de9c11eb245f7fec75de765439"
+    "source_hash": "1b14b20113d44b226e39455d706c28aeeba858796a3751a423f0ad716e6fff5c"
   },
   "nodes": [
     {
@@ -10776,17 +10776,23 @@
       "acceptance_status": "pending",
       "evidence_status": "observed",
       "id": "EVIDENCE-CONVERGENZA-20261211",
-      "observed_at": "2026-12-11T09:26:42.169472+01:00",
-      "recorded_at": "2026-12-11T09:26:42.169472+01:00",
+      "observed_at": "2026-12-11T11:16:33.143198+01:00",
+      "recorded_at": "2026-12-11T11:16:33.143198+01:00",
       "scope": {
         "current_three_checks": {
           "automation": {
+            "delivery": "UNKNOWN",
             "hourly_observed_paused": true,
             "hourly_source_updated_at": "2026-12-11T08:43:44.735755+01:00",
             "modified_in_this_session": false,
-            "observation_precision": "Root acquisition sequence; hourly status retains source update time, no exact event time inferred",
-            "report10_observed_active": true,
-            "report10_observed_at": "2026-12-11T09:00:47+01:00"
+            "observed_at": "2026-12-11T10:30:44+01:00",
+            "owner_stop_request_at": "2026-12-11T08:42:35+01:00",
+            "receipt": "session-closure-20261211/memory-426/auth-and-automation-closure.json",
+            "recorded_at": "2026-12-11T11:16:33.143198+01:00",
+            "report10_completed_at": "2026-12-11T10:06:30.911419+01:00",
+            "report10_observed_active": false,
+            "report10_started_at": "2026-12-11T10:03:32.215286+01:00",
+            "report10_status": "completed"
           },
           "c2_recovery": {
             "environment": "localhost, synthetic accounts, real consumer/API/persistence, no HTTP mocks",
@@ -10876,11 +10882,12 @@
           "subscriber": {
             "adoption_performed": false,
             "archive_observed_at": "2026-12-11T08:49:07.883091+01:00",
-            "authenticated_student_browser": "NOT_RUN; root cloud browser shows guest landing",
+            "authenticated_student_browser": "NOT_RUN_AUTHENTICATED; manual authentication takeover requested, successful login not observed",
             "entitled_profile_limit": "May be historical synthetic profile, not proof of a paying customer",
             "heads": 991,
             "heads_unchanged": true,
             "login_form_observed": "Email and password; guest demo explicitly does not enable full courses. No credentials entered and no new account created.",
+            "manual_handoff_receipt": "session-closure-20261211/auth-handoff.json",
             "readonly_navigation": {
               "limit": "PDFs expose the six solutions but do not print version numbers. Avoid exercise start, recovery, expired run reopening and mark-as-read controls. Static route audit only; authenticated visit remains pending.",
               "path": "Microcorsi → Apri i materiali → Fascicoli PDF; C1–C5 Esercizi con soluzioni, C6 Simulazioni",
@@ -10993,8 +11000,92 @@
           "url": "https://cric.studio/"
         },
         "limitation": "Le prove simulate, il deploy READY e il campione scientifico hanno ambiti distinti; consultare le singole ricevute.",
+        "memory426": {
+          "application_deployment": false,
+          "handoff": "https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7616310731",
+          "merge": "69d5089faa2e7e99f036762aa01fe871623e1bf5",
+          "merged_at": "2026-12-11T10:29:38+01:00",
+          "observed_at": "2026-12-11T10:36:17.638296+01:00",
+          "postmerge_jobs_success": 8,
+          "postmerge_runs": [
+            48754586992,
+            48754586932
+          ],
+          "pr": 426,
+          "receipt": "session-closure-20261211/memory-426/postmerge-ci-terminal.json",
+          "reviewed_head": "0763b961211861e5a3e3a8019f5d722a9a34e3b1",
+          "status": "MERGED_AND_POSTMERGE_CI_SUCCESS",
+          "url": "https://github.com/AndreaMarro/ardesia/pull/426"
+        },
+        "new_user_report": {
+          "product_mutated": false,
+          "receipt": "docs/cric-memory/evidence/convergenza-20261211/session-closure-20261211/diary-user-report.json",
+          "recorded_at": "2026-12-11T11:25:01.563291+01:00",
+          "status": "REPORTED_NOT_YET_LOCALIZED"
+        },
+        "observation_precision": "Latest observed_at dates this synthesis; native observations retain their own receipt timestamps.",
+        "paperclip_current": {
+          "agents": {
+            "heartbeat_timer_enabled": 0,
+            "idle": 27,
+            "paused": 3,
+            "running": 0,
+            "total": 30
+          },
+          "and282_applied": false,
+          "and282_draft": "session-closure-20261211/paperclip/AND-282-reconciliation-draft.md",
+          "campaign_contracts": "Expired at2026-12-10T23:00:00+01:00",
+          "configuration_changed": false,
+          "coordinator": "root",
+          "cost": {
+            "company_monthly_cap_usd": 12,
+            "has_more_events": true,
+            "native_ledger_usd": "3.88542348",
+            "pending_receipt_runs": 3,
+            "pending_receipt_runs_all_terminal": true,
+            "provider_invoice_or_balance": false,
+            "quality_first_page_missing_price": 25,
+            "reconciled": false,
+            "runtime_project_cap_usd": 10
+          },
+          "issues_scope": {
+            "assignee": null,
+            "in_progress": 0,
+            "only_todo": "AND-282",
+            "returned": 289
+          },
+          "limitation": "Observed API/process snapshot, not an exhaustive historic run census or a future liveness guarantee. Native ChatGPT collaborators are distinct from Paperclip agents.",
+          "manifest": "session-closure-20261211/paperclip/manifest.json",
+          "model_contract_expires_at": "2026-12-11T04:16:49.282077+01:00",
+          "observed_from": "2026-12-11T10:40:32.803211+01:00",
+          "observed_to": "2026-12-11T10:44:39.746396+01:00",
+          "receipt": "session-closure-20261211/paperclip/receipt.json",
+          "recorded_at": "2026-12-11T11:16:33.143198+01:00",
+          "restart_owner": null,
+          "restarted": false,
+          "runs_scope": {
+            "active_or_queued": 0,
+            "last_runs_returned": 100,
+            "last_success": "AND-290",
+            "last_success_at": "2026-12-11T03:52:35+01:00"
+          },
+          "status": "DIAGNOSIS_COMPLETE_RESTART_NOT_STARTED"
+        },
         "receipt": "docs/cric-memory/evidence/convergenza-20261211/checkpoint.json",
         "repository": "AndreaMarro/ardesia",
+        "session_consolidation": {
+          "chat_directives": "session-closure-20261211/chat-directives.json",
+          "disposition": "Read the ordinary PR and dated Pages; this source does not claim its own future integration.",
+          "dossier": "session-closure-20261211/README.md",
+          "human_product_acceptance": "Not inferred",
+          "new_app_deployments": 0,
+          "new_model_calls": 0,
+          "new_runtime_calls": 0,
+          "recorded_at": "2026-12-11T11:16:33.143198+01:00",
+          "source_base": "69d5089faa2e7e99f036762aa01fe871623e1bf5",
+          "source_manifest": "session-closure-20261211/source-manifest.json",
+          "status": "PREPARED_FOR_ORDINARY_PR_REVIEW_AND_CI"
+        },
         "summary_history": [
           {
             "observed_at": "2026-12-11T01:10:22+01:00",
@@ -11040,6 +11131,11 @@
             "observed_at": "2026-12-11T09:04:19.588931+01:00",
             "summary": "Lettura live delle 08:49: sei target ancora v1, v2 solo nei sorgenti; 991 heads/versioni e 13 fascicoli invariati. Caso C2 Q044 → Q041: scelta tramite Torna al quaderno e persistenza provate in due browser isolati, ragionamento da portata senza accumulo a volume accumulato; nessun rinvio persistito. Notebook C2: nove fonti selezionate, una nuova risposta reale e citazione 6 aperta nel profilo Andrea, non secondo lettore. Mobile: difetto di ritorno alla copertina riprodotto e correzione separata; leggere ricevuta corrente per integrazione e pubblicazione. #424 draft distinta con 2 check falliti. Sessione browser di studente non provata; nessuna adozione v2 o modifica allo storico.",
             "superseded_at": "2026-12-11T09:26:42.169472+01:00"
+          },
+          {
+            "observed_at": "2026-12-11T09:26:42.169472+01:00",
+            "summary": "Tre verifiche: archivio corrente alle 08:49 con sei v1 e 991 versioni/13 PDF invariati; recupero C2 Q044→Q041 provato in browser isolati con scelta e persistenza; prima domanda reale Notebook C2 con citazione aperta nel profilo autorizzato Andrea. Ritorno mobile corretto nella #425, integrata e pubblicata: 27 hash, 8 esclusioni e 2 percorsi pubblici riusciti. La vista di uno studente autenticato e l’adozione delle sei v2 restano distinte; nessuna modifica allo storico o accettazione editoriale implicita.",
+            "superseded_at": "2026-12-11T11:16:33.143198+01:00"
           }
         ]
       },
@@ -11464,9 +11560,34 @@
           "method": "Root acquired native merge and CI receipts, verified all provider/public hashes and independent public browser journey; no learner history writes.",
           "observed_at": "2026-12-11T09:26:42.169472+01:00",
           "path": "docs/cric-memory/evidence/convergenza-20261211/release-425/release-receipt.json"
+        },
+        {
+          "method": "Index of the whole session and evidence mapping",
+          "observed_at": "2026-12-11T11:16:33.143198+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/session-closure-20261211/README.md"
+        },
+        {
+          "method": "Hash-checked acquisition with explicit privacy derivation",
+          "observed_at": "2026-12-11T11:16:33.143198+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/session-closure-20261211/source-manifest.json"
+        },
+        {
+          "method": "Selected Personal Context extracts; not complete transcripts",
+          "observed_at": "2026-12-11T11:16:33.143198+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/session-closure-20261211/chat-directives.json"
+        },
+        {
+          "method": "Root conversation provenance; manual takeover requested, not authenticated",
+          "observed_at": "2026-12-11T11:16:33.143198+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/session-closure-20261211/auth-handoff.json"
+        },
+        {
+          "method": "Direct owner report; localization of artifact/regression pending.",
+          "observed_at": "2026-12-11T11:25:01.563291+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/session-closure-20261211/diary-user-report.json"
         }
       ],
-      "summary": "Tre verifiche: archivio corrente alle 08:49 con sei v1 e 991 versioni/13 PDF invariati; recupero C2 Q044→Q041 provato in browser isolati con scelta e persistenza; prima domanda reale Notebook C2 con citazione aperta nel profilo autorizzato Andrea. Ritorno mobile corretto nella #425, integrata e pubblicata: 27 hash, 8 esclusioni e 2 percorsi pubblici riusciti. La vista di uno studente autenticato e l’adozione delle sei v2 restano distinte; nessuna modifica allo storico o accettazione editoriale implicita.",
+      "summary": "Sessione consolidata con le prove già canoniche e la chiusura della #426: merge 69d5089 e CI: tutti gli 8 job riusciti. 425 pubblicata, archivio ancora sei v1, recupero C2 e primo pilot Notebook conclusi nei rispettivi perimetri. DiagnosiPaperclip: servizio acceso ma nessun lavoro attivo nel campione; ripresa non avviata. OrariaChatGPT in pausa su richiesta, rapporto delle 10 completato; takeover richiesto ma login non osservato. Quattro chat pertinenti recuperate per estratti, con limiti e priorità conservati.",
       "tags": [
         "Paperclip",
         "Luna",
@@ -11833,11 +11954,58 @@
       "acceptance_status": "pending",
       "evidence_status": "observed",
       "id": "EVIDENCE-HANDOFF-V4-20261211",
-      "observed_at": "2026-12-11T03:53:54.089178+01:00",
-      "recorded_at": "2026-12-11T03:03:27+01:00",
+      "observed_at": "2026-12-11T10:44:39.746396+01:00",
+      "recorded_at": "2026-12-11T11:16:33.143198+01:00",
       "scope": {
         "bounded_delivery": "verified",
         "continuous_controller": "not_installed",
+        "current_runtime_diagnosis": {
+          "agents": {
+            "heartbeat_timer_enabled": 0,
+            "idle": 27,
+            "paused": 3,
+            "running": 0,
+            "total": 30
+          },
+          "and282_applied": false,
+          "and282_draft": "session-closure-20261211/paperclip/AND-282-reconciliation-draft.md",
+          "campaign_contracts": "Expired at2026-12-10T23:00:00+01:00",
+          "configuration_changed": false,
+          "coordinator": "root",
+          "cost": {
+            "company_monthly_cap_usd": 12,
+            "has_more_events": true,
+            "native_ledger_usd": "3.88542348",
+            "pending_receipt_runs": 3,
+            "pending_receipt_runs_all_terminal": true,
+            "provider_invoice_or_balance": false,
+            "quality_first_page_missing_price": 25,
+            "reconciled": false,
+            "runtime_project_cap_usd": 10
+          },
+          "issues_scope": {
+            "assignee": null,
+            "in_progress": 0,
+            "only_todo": "AND-282",
+            "returned": 289
+          },
+          "limitation": "Observed API/process snapshot, not an exhaustive historic run census or a future liveness guarantee. Native ChatGPT collaborators are distinct from Paperclip agents.",
+          "manifest": "session-closure-20261211/paperclip/manifest.json",
+          "model_contract_expires_at": "2026-12-11T04:16:49.282077+01:00",
+          "observed_from": "2026-12-11T10:40:32.803211+01:00",
+          "observed_to": "2026-12-11T10:44:39.746396+01:00",
+          "receipt": "session-closure-20261211/paperclip/receipt.json",
+          "recorded_at": "2026-12-11T11:16:33.143198+01:00",
+          "restart_owner": null,
+          "restarted": false,
+          "runs_scope": {
+            "active_or_queued": 0,
+            "last_runs_returned": 100,
+            "last_success": "AND-290",
+            "last_success_at": "2026-12-11T03:52:35+01:00"
+          },
+          "status": "DIAGNOSIS_COMPLETE_RESTART_NOT_STARTED"
+        },
         "deterministic_probe_model_requests": 0,
         "human_product_acceptance": "not_run",
         "model_report": "verified_single_bounded_run",
@@ -11848,6 +12016,11 @@
             "observed_at": "2026-12-11T02:49:55.175705+01:00",
             "summary": "AND-289 conclude realmente un rapporto deterministico su Paperclip; run succeeded, documento identico, ticket done e gate invariato. AND-288 e retry falliti restano nella storia. Zero richieste provider; nessuna prova di ciclo continuo o accettazione prodotto.",
             "superseded_at": "2026-12-11T04:03:15.026952+01:00"
+          },
+          {
+            "observed_at": "2026-12-11T03:53:54.089178+01:00",
+            "summary": "AND-289 prova la consegna deterministica; AND-290 prova modello, letture e consegna v4 nel run nativo succeeded. Report identico, solo ticket di rapporto done, gate invariato, configurazioni ripristinate. 3 richieste Luna; cache-write e stima nativa distinti. Nessun controller continuo generico o accettazione prodotto.",
+            "superseded_at": "2026-12-11T11:16:33.143198+01:00"
           }
         ]
       },
@@ -11861,9 +12034,24 @@
           "method": "Root native execution, exact report readback and restoration; independent scoped content review",
           "observed_at": "2026-12-11T04:03:15.026952+01:00",
           "path": "docs/cric-memory/evidence/convergenza-20261211/model-report-v4/README.md"
+        },
+        {
+          "method": "Native read-only12GET and process observation; bounded sample",
+          "observed_at": "2026-12-11T10:44:39.746396+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/session-closure-20261211/paperclip/receipt.json"
+        },
+        {
+          "method": "Native16member integrity manifest copied byte-identically",
+          "observed_at": "2026-12-11T11:16:33.143198+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/session-closure-20261211/paperclip/manifest.json"
+        },
+        {
+          "method": "Prepared reconciliation draft; not applied",
+          "observed_at": "2026-12-11T11:16:33.143198+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/session-closure-20261211/paperclip/AND-282-reconciliation-draft.md"
         }
       ],
-      "summary": "AND-289 prova la consegna deterministica; AND-290 prova modello, letture e consegna v4 nel run nativo succeeded. Report identico, solo ticket di rapporto done, gate invariato, configurazioni ripristinate. 3 richieste Luna; cache-write e stima nativa distinti. Nessun controller continuo generico o accettazione prodotto.",
+      "summary": "AND-289 e AND-290 conservano le prove di consegna nativa e il ripristino. La diagnosi 10:40–10:44 trova servizio acceso, 27 agenti idle/3 paused e nessun run attivo nel campione; timer disattivati e contratti scaduti. Non è installato un controller continuo. AND-282 senza owner ha una bozza non applicata; ripresa non avviata e contabilità non completamente riconciliata.",
       "tags": [
         "Paperclip",
         "handoff",

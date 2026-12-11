@@ -1,0 +1,82 @@
+{
+  "acquired_from": "2026-12-11T10:29:34.531192+01:00",
+  "acquired_until": "2026-12-11T10:29:37.076788+01:00",
+  "timezone": "Europe/Rome",
+  "commands": [
+    [
+      "pr426-native.json",
+      [
+        "gh",
+        "pr",
+        "view",
+        "426",
+        "--json",
+        "number,url,state,isDraft,headRefOid,baseRefName,headRefName,mergeStateStatus,mergeable,reviewDecision,statusCheckRollup"
+      ]
+    ],
+    [
+      "run48745517018-summary.json",
+      [
+        "gh",
+        "api",
+        "repos/{owner}/{repo}/actions/runs/48745517018",
+        "--jq",
+        "{id,run_attempt,event,status,conclusion,head_sha,head_branch,created_at,updated_at,html_url,path}"
+      ]
+    ],
+    [
+      "run48745517018-jobs-latest.json",
+      [
+        "gh",
+        "api",
+        "repos/{owner}/{repo}/actions/runs/48745517018/jobs?filter=latest&per_page=100"
+      ]
+    ],
+    [
+      "run48746383476-summary.json",
+      [
+        "gh",
+        "api",
+        "repos/{owner}/{repo}/actions/runs/48746383476",
+        "--jq",
+        "{id,run_attempt,event,status,conclusion,head_sha,head_branch,created_at,updated_at,html_url,path}"
+      ]
+    ],
+    [
+      "run48746383476-jobs.json",
+      [
+        "gh",
+        "api",
+        "repos/{owner}/{repo}/actions/runs/48746383476/jobs?filter=latest&per_page=100"
+      ]
+    ]
+  ],
+  "results": [
+    {
+      "file": "pr426-native.json",
+      "sha256": "657af08f813d9bfa5eca4f7475d47250f4f8ba38405a6e78a33b0f970083a3c9",
+      "bytes": 3936
+    },
+    {
+      "file": "run48745517018-summary.json",
+      "sha256": "b341cc38e09f091c4937b5d8a9a087f42e0606eabe8bb1cbc01cb0de18a86647",
+      "bytes": 392
+    },
+    {
+      "file": "run48745517018-jobs-latest.json",
+      "sha256": "0cdbfcd5a9d9ec4ccc25b7a79bc6294204bf663d756aea680ba33e8e6595c31c",
+      "bytes": 23742
+    },
+    {
+      "file": "run48746383476-summary.json",
+      "sha256": "ecd4718a9acb1e6d896ab7f8ea003576e7498d8b4a412d51e80c35402cd41ae9",
+      "bytes": 401
+    },
+    {
+      "file": "run48746383476-jobs.json",
+      "sha256": "f7425140ce726034fed21424fae7505fda1bb90c4a709cbf91c56ee4853f691a",
+      "bytes": 2070
+    }
+  ],
+  "scope": "Solo lettura nativa della PR426, del run CI e del nuovo PR contract. Nessuna modifica, rerun, merge o suite."
+}
