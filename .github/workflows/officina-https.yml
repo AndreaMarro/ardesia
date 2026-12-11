@@ -6,6 +6,7 @@ on:
       - 'officina-di-fisica/api/**'
       - 'officina-di-fisica/vercel.json'
       - 'officina-di-fisica/tests/browser-pubblicazione.mjs'
+      - 'officina-di-fisica/tests/public-access-journey.mjs'
       - '.github/workflows/officina-https.yml'
   push:
     branches: [officina-di-fisica]
@@ -14,6 +15,7 @@ on:
       - 'officina-di-fisica/api/**'
       - 'officina-di-fisica/vercel.json'
       - 'officina-di-fisica/tests/browser-pubblicazione.mjs'
+      - 'officina-di-fisica/tests/public-access-journey.mjs'
       - '.github/workflows/officina-https.yml'
   workflow_dispatch:
     inputs:
@@ -33,7 +35,7 @@ jobs:
         include:
           - {os: windows-2025, browser: edge, install: msedge}
           - {os: windows-2025, browser: firefox, install: firefox}
-          - {os: ubuntu-24.04, browser: chromium, install: chromium, parameters: '--webgl'}
+          - {os: ubuntu-24.04, browser: chromium, install: chromium}
           - {os: ubuntu-24.04, browser: firefox, install: firefox}
           - {os: macos-15, browser: webkit, install: webkit}
     runs-on: ${{ matrix.os }}
@@ -44,7 +46,10 @@ jobs:
     env:
       OFFICINA_BASE_URL: https://quaderni-ardesia-cric.vercel.app
       ASTRA_EVIDENCE: prove-https
-      # PR: smoke della release osservata, non prova del codice candidato.
+      # PR: osservazione della release live, mai prova della candidata.
+      # Solo la SHA legacy b9e34 già inventariata può registrare un confine
+      # ancora esposto come osservazione, senza PASS di sicurezza. Release e
+      # tutte le altre SHA devono rispettare il nuovo confine pubblico.
       OFFICINA_HTTPS_MODE: ${{ github.event_name == 'pull_request' && 'smoke' || 'release' }}
       OFFICINA_COMMIT_ATTESO: ${{ github.event_name == 'push' && github.sha || inputs.expected_commit || '' }}
       OFFICINA_TEST_COMMIT: ${{ github.sha }}
@@ -61,7 +66,7 @@ jobs:
         run: |
           $ErrorActionPreference = 'Stop'
           New-Item -ItemType Directory -Force -Path officina-di-fisica/tests | Out-Null
-          foreach ($file in @('package.json','package-lock.json','tests/browser-pubblicazione.mjs','tests/https-release-contract.mjs')) {
+          foreach ($file in @('package.json','package-lock.json','tests/browser-pubblicazione.mjs','tests/https-release-contract.mjs','tests/public-access-journey.mjs')) {
             $url = "https://raw.githubusercontent.com/$env:GITHUB_REPOSITORY/$env:GITHUB_SHA/officina-di-fisica/$file"
             Invoke-WebRequest -Uri $url -OutFile "officina-di-fisica/$file"
           }

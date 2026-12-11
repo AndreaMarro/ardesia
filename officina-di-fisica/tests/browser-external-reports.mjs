@@ -1,4 +1,5 @@
 // Only the added voluntary-report journey; isolated browser and temporary SQLite store.
+import {grantTestAccess} from './grant-test-access.mjs';
 import assert from 'node:assert/strict';
 import { createRequire } from 'node:module';
 import { spawn } from 'node:child_process';
@@ -68,6 +69,7 @@ try {
   record('Six real notebook links are visibly marked as pilot drafts; provider pages are not opened');
   await page.setViewportSize({width:390,height:900});
   await api('/demo',{});
+  await grantTestAccess(context.request,origin,path.join(scratch,'data'),['C2']);
   await openNotebook();
   await page.getByText('Aggiungi una segnalazione volontaria',{exact:true}).click();
   const form=page.locator('[data-external-form]');

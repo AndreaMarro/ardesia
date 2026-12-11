@@ -39,7 +39,7 @@ function preflight(overrides) {
         HTTPS_CONTRACT_TRIPWIRE: marker, HTTPS_CONTRACT_IMPORT_TRIPWIRE: importMarker, ...overrides},
     });
     assert.equal(result.error, undefined, result.error?.message);
-    const report = path.join(directory, [os.platform(), 'chromium', 1440, 'banco'].join('-') + '.json');
+    const report = path.join(directory, [os.platform(), 'chromium', 1440, 'public-access'].join('-') + '.json');
     return {status: result.status, imported: existsSync(importMarker), launched: existsSync(marker), stderr: result.stderr,
       receipt: existsSync(report) ? JSON.parse(readFileSync(report, 'utf8')) : null};
   } finally { rmSync(directory, {recursive: true, force: true}); }
