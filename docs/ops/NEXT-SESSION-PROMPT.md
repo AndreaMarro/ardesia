@@ -1,5 +1,17 @@
 # Ripresa CRIC · 10 dicembre 2026
 
+## Ripresa CRIC — 2026-12-11T04:03:15.026952+01:00
+
+Leggere prima il checkpoint CRIC e Convergenza; non ripetere AND-290 o le 219 anteprime già raccolte. Priorità correnti:
+
+1. Chiudere i normali gate della candidata integrata #407+#411 sul runtime H37f, poi rilascio e controllo degli accessi hosted.
+2. Integrare separatamente il delta del diario dopo prove e CI, preservando i casi nativi.
+3. Ricevere l’addendum alle quattro citazioni parziali; eseguire poi inventario e prova reale dei notebook dal ruolo autorizzato.
+4. Completare calendario e verifica dei materiali di marketing, senza invii o spesa pubblicitaria impliciti.
+5. Prima di altre inferenze, includere le scritture cache nella riconciliazione contabile con una modifica supportata da prove; preservare cap e riserva.
+
+Le sezioni precedenti conservate sotto sono storiche: confrontarle con lo stato corrente prima di agire.
+
 ## Ripresa operativa 2026-12-11T03:20:08.093442+01:00
 
 Generare lo stato tecnico, verificandone il perimetro: la classificazione generica di officina-di-fisica come orphan_base non ne revoca il ruolo di ramo prodotto; il vecchio dominio lavagna non è cric.studio. Leggere principio, Piano V4, Mappa, Convergenza, [checkpoint](../cric-memory/evidence/convergenza-20261211/checkpoint.json) e ultime ricevute, poi head/check attuali. #408 e #413 sono già integrate; non ridistribuire landing, estratto o marketing in assenza di delta.

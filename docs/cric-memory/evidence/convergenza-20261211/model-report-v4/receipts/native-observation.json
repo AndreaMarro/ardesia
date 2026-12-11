@@ -1,0 +1,107 @@
+{
+  "observedAt": "2026-12-11T03:53:54.089178+01:00",
+  "run": {
+    "id": "c8a9af1b-28c3-4bf4-bb09-8265057cab2c",
+    "companyId": "f481b77b-34ab-40a9-8e1d-5d7456b74dbd",
+    "agentId": "cd239dc3-848b-4cb7-98ee-57bb96c695cb",
+    "issueId": "3ce6856f-0024-4ad9-9227-6b1aa52fd1d9",
+    "status": "succeeded",
+    "startedAt": "2026-12-11T02:52:00.264Z",
+    "finishedAt": "2026-12-11T02:52:35.129Z",
+    "exitCode": 0,
+    "errorCode": null,
+    "usage": {
+      "model": "gpt-6-luna",
+      "provider": "openai",
+      "costStatus": "estimated",
+      "billingType": "metered_api",
+      "inputTokens": 7205,
+      "outputTokens": 2962,
+      "cachedInputTokens": 0,
+      "costUsdExact": "0.002201500",
+      "pricingProvenance": {
+        "source": "rate_card",
+        "version": "openai-standard-2026-09-30",
+        "evidence": "https://developers.openai.com/api/docs/pricing; standard processing assumed; short per-request context assumed; cache writes not separately reported",
+        "contextTier": "short",
+        "serviceTier": "standard",
+        "inputCentsPerMillion": "10.0000000",
+        "outputCentsPerMillion": "50.0000000",
+        "cacheWriteCentsPerMillion": "12.5000000",
+        "cachedInputCentsPerMillion": "1.0000000"
+      },
+      "accountingReceiptId": "85b68625-a693-4011-b652-69b229516b2d",
+      "accountingReceiptReceivedAt": "2026-12-11T02:52:34.981Z"
+    }
+  },
+  "issue": {
+    "id": "3ce6856f-0024-4ad9-9227-6b1aa52fd1d9",
+    "identifier": "AND-290",
+    "status": "done",
+    "scope": "board",
+    "companyId": "f481b77b-34ab-40a9-8e1d-5d7456b74dbd",
+    "projectId": "090d98eb-333b-4bba-8c95-236e8fd27dae",
+    "assigneeAgentId": "cd239dc3-848b-4cb7-98ee-57bb96c695cb",
+    "parentId": null,
+    "executionPolicy": null,
+    "executionState": null,
+    "reviewPolicy": null
+  },
+  "document": {
+    "id": "d23a5b62-9ca0-4b0b-86a2-b5df689fe4f2",
+    "latestRevisionId": "645a5466-b78b-41ab-b985-a960d046fcf4",
+    "issueId": "3ce6856f-0024-4ad9-9227-6b1aa52fd1d9",
+    "companyId": "f481b77b-34ab-40a9-8e1d-5d7456b74dbd",
+    "key": "report",
+    "format": "markdown",
+    "lockedAt": null
+  },
+  "documentBytesMatch": true,
+  "reportSHA256": "eed38a340458ef9e586873c859a02bef2d0c7e391717c1d40f193a9a58d78d56",
+  "budgets": {
+    "companyId": "f481b77b-34ab-40a9-8e1d-5d7456b74dbd",
+    "activeIncidents": [],
+    "policies": [
+      {
+        "scopeType": "agent",
+        "scopeId": "cd239dc3-848b-4cb7-98ee-57bb96c695cb",
+        "metric": "billed_cents",
+        "remainingAmount": 24.495260000000002,
+        "status": "ok",
+        "hardStopEnabled": true,
+        "unpricedUsagePolicy": "block",
+        "unpricedEventCount": 0,
+        "pendingRunCount": 0,
+        "isActive": true
+      },
+      {
+        "scopeType": "project",
+        "scopeId": "090d98eb-333b-4bba-8c95-236e8fd27dae",
+        "metric": "billed_cents",
+        "remainingAmount": 611.457652,
+        "status": "ok",
+        "hardStopEnabled": true,
+        "unpricedUsagePolicy": "block",
+        "unpricedEventCount": 0,
+        "pendingRunCount": 3,
+        "isActive": true
+      },
+      {
+        "scopeType": "company",
+        "scopeId": "f481b77b-34ab-40a9-8e1d-5d7456b74dbd",
+        "metric": "billed_cents",
+        "remainingAmount": 811.457652,
+        "status": "ok",
+        "hardStopEnabled": true,
+        "unpricedUsagePolicy": "block",
+        "unpricedEventCount": 0,
+        "pendingRunCount": 3,
+        "isActive": true
+      }
+    ]
+  },
+  "providerInvoice": "NOT_OBSERVED",
+  "providerBalance": "NOT_OBSERVED",
+  "originalReceiptSHA256": "4aa936f5573e3a1fb64bc5ffb7a03d40644c61f2401d93bbeca5b0828e313bac",
+  "redaction": "Native config fingerprints, other project policy and unrelated usage metadata omitted; source retained on Mac"
+}

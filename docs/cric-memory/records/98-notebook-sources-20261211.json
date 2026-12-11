@@ -1,0 +1,97 @@
+{
+  "nodes": [
+    {
+      "id": "EVIDENCE-NOTEBOOK-SOURCES-20261211",
+      "type": "evidence",
+      "title": "11 dicembre: fonti e prove dei sei notebook",
+      "summary": "Sei identità recuperate dal registro, 18 input con oracoli separati, 22 localizzatori interni e 8 esterni. Sei calcoli e dodici oracoli concettuali revisionati; quattro citazioni parziali. Inventari importati e accessi reali restano da verificare; URL privati esclusi dal dossier pubblico.",
+      "work_status": "in_progress",
+      "evidence_status": "observed",
+      "acceptance_status": "pending",
+      "recorded_at": "2026-12-11T04:03:15.026952+01:00",
+      "observed_at": "2026-12-11T03:41:19+01:00",
+      "scope": {
+        "recorded_at": "2026-12-11T04:03:15.026952+01:00",
+        "status": "MATRIX_AND_18_ORACLES_REVIEWED_READER_EXECUTION_NOT_RUN",
+        "receipt": "notebook-audit/README.md",
+        "review": "notebook-audit/review.md",
+        "notebooks_identified": 6,
+        "inputs_and_separate_oracles": 18,
+        "numeric_checks": 6,
+        "conceptual_oracles": 12,
+        "partially_supported_citations": [
+          "C2-03",
+          "C3-03",
+          "C4-01",
+          "C3-01"
+        ],
+        "internal_locators": 22,
+        "public_dossier_files": 20,
+        "imported_source_inventory": "OWNER_REPORT_AND_STATIC_REGISTRY_ONLY_NOT_LIVE_VERIFIED",
+        "private_notebook_urls": "RETAINED_ONLY_IN_RESTRICTED_OPERATIONAL_DOSSIER",
+        "reader_access": "NOT_VERIFIED",
+        "notebook_responses": "NOT_RUN",
+        "scheduled_followup": "One original DRAFT addendum for four citation gaps; preserve originals and permissions."
+      },
+      "sources": [
+        {
+          "path": "docs/cric-memory/evidence/convergenza-20261211/notebook-audit/README.md",
+          "observed_at": "2026-12-11T04:03:15.026952+01:00",
+          "method": "Verified acquisition and scoped review; no live NotebookLM execution inferred"
+        },
+        {
+          "path": "docs/cric-memory/evidence/convergenza-20261211/notebook-audit/review.md",
+          "observed_at": "2026-12-11T04:03:15.026952+01:00",
+          "method": "Verified acquisition and scoped review; no live NotebookLM execution inferred"
+        },
+        {
+          "path": "docs/cric-memory/evidence/convergenza-20261211/notebook-audit/review-receipt.json",
+          "observed_at": "2026-12-11T04:03:15.026952+01:00",
+          "method": "Verified acquisition and scoped review; no live NotebookLM execution inferred"
+        },
+        {
+          "path": "docs/cric-memory/evidence/convergenza-20261211/notebook-audit/manifest.json",
+          "observed_at": "2026-12-11T04:03:15.026952+01:00",
+          "method": "Verified acquisition and scoped review; no live NotebookLM execution inferred"
+        }
+      ],
+      "tags": [
+        "notebook",
+        "fonti",
+        "didattica",
+        "controprova",
+        "privacy"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "EDGE-NOTEBOOK-SOURCES-20261211-01",
+      "from": "PRINCIPLE-ARDESIA-UNIFICATORE-20261211",
+      "to": "EVIDENCE-NOTEBOOK-SOURCES-20261211",
+      "type": "related_to",
+      "reason": "Relazione registrata 2026-12-11T04:03:15.026952+01:00: citazioni, accessi e risultati sperimentali hanno prove e limiti distinti."
+    },
+    {
+      "id": "EDGE-NOTEBOOK-SOURCES-20261211-02",
+      "from": "WORK-C1-C6-QUADERNI",
+      "to": "EVIDENCE-NOTEBOOK-SOURCES-20261211",
+      "type": "supported_by",
+      "reason": "Relazione registrata 2026-12-11T04:03:15.026952+01:00: citazioni, accessi e risultati sperimentali hanno prove e limiti distinti."
+    },
+    {
+      "id": "EDGE-NOTEBOOK-SOURCES-20261211-03",
+      "from": "EVIDENCE-CONVERGENZA-20261211",
+      "to": "EVIDENCE-NOTEBOOK-SOURCES-20261211",
+      "type": "documents",
+      "reason": "Relazione registrata 2026-12-11T04:03:15.026952+01:00: citazioni, accessi e risultati sperimentali hanno prove e limiti distinti."
+    },
+    {
+      "id": "EDGE-NOTEBOOK-SOURCES-20261211-04",
+      "from": "WORK-MEMORY-MAINTENANCE",
+      "to": "EVIDENCE-NOTEBOOK-SOURCES-20261211",
+      "type": "supported_by",
+      "reason": "Relazione registrata 2026-12-11T04:03:15.026952+01:00: citazioni, accessi e risultati sperimentali hanno prove e limiti distinti."
+    }
+  ]
+}

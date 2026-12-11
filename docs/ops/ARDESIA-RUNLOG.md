@@ -1505,3 +1505,12 @@ Il monitor dell'attività programmata ha riclassificato il run corrente come fai
 La [#414](https://github.com/AndreaMarro/ardesia/pull/414) consolida il checkpoint, il nodo EVIDENCE-HANDOFF-V4-20261211 e quattro relazioni: 250 nodi, 922 relazioni, 33 test memoria PASS. Link: 1.191 destinazioni, 789 verificate, zero errori noti e 402 non verificate, zero HTTP nel controllo locale. Review indipendente: 45 link Markdown, 31 riferimenti checkpoint, 12 endpoint e otto hash marketing. Corretti un orario passato presentato come futuro e la contraddizione tra riuso del ticket e nuovo report-only. Rettificati terminologia dei test, riferimenti correnti e italiano. Nessuna review simulata come approvazione umana.
 
 Errore del coordinatore: la prima descrizione di #414 mancava del metadata previsto dal template; il gate l'ha respinta. Aggiunto il blocco con owner, criterio, prove e rischi, senza cambiare il controllo. Le ricevute originali e gli snapshot precedenti sono preservati. Stato tecnico rigenerato alle 03:18:50; i limiti del generatore monorepo e del checkout sparso sono registrati in [questa nota](../cric-memory/evidence/convergenza-20261211/state-and-contract-0320.json). Per le prossime cinque azioni, dipendenze e prove usare il NEXT aggiornato; questa voce non attesta la futura integrazione della #414.
+
+
+## 2026-12-11T04:03:15.026952+01:00 — Notebook, modello e consegna v4
+
+Dossier notebook di 20 file acquisito; 18 oracoli revisionati con 4 citazioni parziali. AND-290 succeeded, rapporto identico, gate invariato, adapter/runtime/budget ripristinati. 53 file di codice e ricevute circoscritte, nessun dato privato dei notebook o credenziale. Conservati errori di fixture e limiti contabili cache-write. Memoria #414 integrata; nuova revisione documentale sul ramo docs/cric-notebook-pilot-20261211-0333. Vedere docs/cric-memory/evidence/convergenza-20261211/checkpoint.json per stato e prove.
+
+Verifica 2026-12-11T04:04:02.677383+01:00: schema e viste 251 nodi/926 relazioni, 33 test memoria PASS; 1.221 destinazioni, 819 verificate, zero errori noti, 402 non verificate, nessun controllo HTTP. Nessuna certificazione del contenuto dedotta.
+
+Review avversaria 2026-12-11T04:08:07.718537+01:00: nessun blocco sostanziale nel perimetro; unico refuso corretto nel record95 e derivati rigenerati. Ricevuta memory-review-0406.json; gli hash del revisore precedono questa correzione dichiarata.

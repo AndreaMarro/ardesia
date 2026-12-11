@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-12-11T03:27:52+01:00",
+  "author": "Astra coordinatore",
+  "status": "PROPOSTA_DI_CONTROVERIFICA_NON_ACCETTAZIONE",
+  "source": {
+    "url": "https://cric.studio/estratto-fluidi.pdf",
+    "sha256": "b14b5c8d264206a90342dc997aefc40776f870532ea057e3928e0efc260a28a9",
+    "original_pages": [
+      72,
+      73,
+      74
+    ]
+  },
+  "scope": "Controverifica avversaria di tre esempi già presenti nell'estratto pubblico. Le domande sono istruzioni di revisione del coordinatore, non quesiti recuperati da NotebookLM e non una seconda raccolta AND-279. Le fonti esterne nominate nelle pagine non sono incluse e non devono essere dichiarate lette.",
+  "candidates": [
+    {
+      "id": "CRIC-EX72-REVIEW",
+      "page": 72,
+      "text": "Controlla l'esempio della vasca: p_atm=100 kPa, profondità 0,5 m, densità dell'acqua 1000 kg/m³ e g≈10 m/s². La chiusura aumenta di 8 kPa la pressione sopra l'acqua rispetto alla situazione iniziale. Ricostruisci pressione relativa e assoluta, verifica la risposta 13 kPa e cerca eventuali ambiguità di riferimento, segno o ipotesi. Se non trovi errori, dichiaralo senza inventarne."
+    },
+    {
+      "id": "CRIC-EX73-REVIEW",
+      "page": 73,
+      "text": "Controlla l'esempio del manometro a U con mercurio: la superficie dal lato del gas supera quella aperta di 15 mm. Ricostruisci il segno della pressione relativa e la conversione in pascal; distingui il dislivello finale dallo spostamento di un solo ramo. Valuta se la spiegazione del libro è comprensibile e se richiede un'ipotesi esplicita."
+    },
+    {
+      "id": "CRIC-EX74-REVIEW",
+      "page": 74,
+      "text": "Controlla i pistoni: diametro grande triplo, forza d'ingresso 40 N, corsa d'ingresso 18 mm; poi dimezza solo il diametro piccolo. Verifica rapporti di area, forze, spostamenti e lavoro. Distingui forza disponibile, equilibrio e condizioni ideali; cerca un errore o un limite concreto della spiegazione senza attribuire fonti esterne non lette."
+    }
+  ],
+  "output_contract": "Per ciascun ID: esito coerente/errore/ambiguo/non verificabile; tutti i passaggi essenziali e unità; citazione breve del punto nel PDF con pagina; limite e proposta editoriale solo se motivati. Chiusura: tre controlli circoscritti non certificano il libro né l'efficacia didattica.",
+  "provider_budget_usd_max": 0.05,
+  "dispatch_authorized": false
+}

@@ -1,0 +1,108 @@
+{
+  "recordedAt": "2026-12-11T03:59:13.274192+01:00",
+  "transformation": "Identity, model, status and full usage only; output and other provider metadata omitted. Originals retained on Mac.",
+  "responses": [
+    {
+      "file": "01-provider.json",
+      "originalSHA256": "c4a65834aeb302af1e399d5bf1fc40d83be6a4f74e995ecd16cc530ef39f36f2",
+      "provider": {
+        "id": "resp_0ac5ec956653033f016b1b6557a7a087d2be0f4754d09f1d43",
+        "model": "gpt-6-luna",
+        "status": "completed",
+        "created_at": 1796957527,
+        "completed_at": 1796957528,
+        "service_tier": "default",
+        "usage": {
+          "input_tokens": 1108,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 33,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 1141
+        },
+        "max_output_tokens": 2048
+      },
+      "outputTypes": [
+        "function_call"
+      ],
+      "requestSHA256": "c4e4106d037685fbfb5905f5831e442e6c4aba0f8864add49b30503efa171a38"
+    },
+    {
+      "file": "02-provider.json",
+      "originalSHA256": "bc5905f2db6139915b283c0f272d04c54bf470845bc3ef4f841341792013ba88",
+      "provider": {
+        "id": "resp_0ac5ec956653033f016b1b6559f88487d2ab010b7168c2ce61",
+        "model": "gpt-6-luna",
+        "status": "completed",
+        "created_at": 1796957530,
+        "completed_at": 1796957530,
+        "service_tier": "default",
+        "usage": {
+          "input_tokens": 2594,
+          "input_tokens_details": {
+            "cache_write_tokens": 2462,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 2462
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 31,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 2625
+        },
+        "max_output_tokens": 2048
+      },
+      "outputTypes": [
+        "function_call"
+      ],
+      "requestSHA256": "d78cd41bb68fb603f4fd4903c5193f0c531db0ba125cf9967197828aa28278da"
+    },
+    {
+      "file": "03-provider.json",
+      "originalSHA256": "db4b49ebfbdafb6f94a5eb228c0007e583e613c33de43700b9cfabd883556930",
+      "provider": {
+        "id": "resp_0ac5ec956653033f016b1b655c5c3487d2872f4f25ff3885da",
+        "model": "gpt-6-luna",
+        "status": "completed",
+        "created_at": 1796957532,
+        "completed_at": 1796957550,
+        "service_tier": "default",
+        "usage": {
+          "input_tokens": 3503,
+          "input_tokens_details": {
+            "cache_write_tokens": 3500,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 3500
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 2898,
+          "output_tokens_details": {
+            "reasoning_tokens": 1284
+          },
+          "total_tokens": 6401
+        },
+        "max_output_tokens": 8192
+      },
+      "outputTypes": [
+        "reasoning",
+        "reasoning",
+        "reasoning",
+        "message"
+      ],
+      "requestSHA256": "bef3e192103729442fc02946488b0ab5de23e8caaabd59790670f94a269da31f"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "recorded_at": "2026-12-11T04:04:02.677383+01:00",
+  "checks": [
+    {
+      "command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bin/state/project_state.py"
+      ],
+      "exit_code": 0,
+      "output": "scritto artifacts/state/project.json\nscritto docs/ops/CURRENT.md\n  repo: MEASURED\n  pull_requests: MEASURED\n  required_checks: MEASURED\n  deploy: MEASURED\n  certification: RETIRED\n  e2e: MEASURED\n"
+    },
+    {
+      "command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bin/cric_memory.py",
+        "validate"
+      ],
+      "exit_code": 0,
+      "output": "OK validate: 251 nodi, 926 relazioni.\nControlli locali; fonti remote e verità delle affermazioni non certificate.\n"
+    },
+    {
+      "command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bin/cric_memory.py",
+        "build"
+      ],
+      "exit_code": 0,
+      "output": "OK build: 251 nodi, 926 relazioni.\nGenerati: INDEX.md, graph.json, index.html\nControlli locali; fonti remote e verità delle affermazioni non certificate.\n"
+    },
+    {
+      "command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bin/cric_memory.py",
+        "check"
+      ],
+      "exit_code": 0,
+      "output": "OK check: 251 nodi, 926 relazioni.\nControlli locali; fonti remote e verità delle affermazioni non certificate.\n"
+    },
+    {
+      "command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_cric_memory*.py"
+      ],
+      "exit_code": 0,
+      "output": ".................................\n----------------------------------------------------------------------\nRan 33 tests in 3.027s\n\nOK\n"
+    },
+    {
+      "command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bin/cric_memory_links.py",
+        "--output",
+        "docs/cric-memory/evidence/convergenza-20261211/memory-links-0404.json"
+      ],
+      "exit_code": 0,
+      "output": "CRIC links: 1221 destinations, 819 verified, 0 known errors, 402 unverified; 0 HTTP requests.\nReceipt: docs/cric-memory/evidence/convergenza-20261211/memory-links-0404.json\n"
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exit_code": 0,
+      "output": ""
+    }
+  ],
+  "scope": "Memory structure, generated views, existing tests, local/Git link resolution and whitespace. No new product or hosted execution."
+}

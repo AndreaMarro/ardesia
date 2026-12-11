@@ -1,0 +1,626 @@
+{
+  "recorded_at": "2026-12-11T03:14:29.578161+01:00",
+  "observed_at": "2026-12-11T03:14:29.578161+01:00",
+  "timezone": "Europe/Rome",
+  "owner": "Astra coordinatore",
+  "status": "IN_PROGRESS",
+  "mandate_source": "MANDATO-20261211.md",
+  "memory_base": "4cc39cd3269afba9a8383e699d0d8113e1e0927f",
+  "product_base": "b9e34a00a3c29579478288dffd38ece37608d207",
+  "native_budget": {
+    "observed_at": "2026-12-11T02:55:13.914014+01:00",
+    "company_recorded_usd": "3.88322198",
+    "company_cap_usd": "12",
+    "project_cap_usd": "10",
+    "company_remaining_usd": "8.11677802",
+    "project_remaining_usd": "6.11677802",
+    "effective_unpriced_event_count": 0,
+    "pending_runs": 3,
+    "hard_stop_enabled": true,
+    "unpriced_policy": "block",
+    "historic_uncertainty_buffer_usd": "1.133",
+    "provider_current_balance": "UNAVAILABLE",
+    "source": "GET /api/companies/f481b77b-34ab-40a9-8e1d-5d7456b74dbd/budgets/overview",
+    "latest_receipt": "budget-observed-0255.json",
+    "active_incidents": 0,
+    "cost_scope": "native ledger and explicit rate-card adjustment; not provider invoice or current credit balance",
+    "historical_raw_unpriced_event_count": {
+      "value": 34,
+      "observed_at": "2026-12-11T01:41:00+01:00",
+      "current_recount": "NOT_RUN"
+    }
+  },
+  "pilot": {
+    "model": "gpt-6-luna",
+    "agent_id": "4e50d6a2-8400-4864-b675-69428bfbf0fa",
+    "issue": "AND-275",
+    "status": "SUCCEEDED_REAL_TOOL_REPORT_USAGE_AND_HANDOFF",
+    "first_invoke": "SKIPPED_WAKE_ON_DEMAND_FALSE_NO_RUN",
+    "wake_on_demand_enabled_at": "2026-12-11T00:19:48+01:00",
+    "timer_enabled": false,
+    "failed_run_ids": [
+      "964c3816-e308-4a42-9844-0d939e853ce2",
+      "e240eb1f-14e2-495e-9d90-80339d7a172c",
+      "f67772dc-7c2e-46af-b059-df95adbd739e"
+    ],
+    "cause": "PermissionError [Errno1] opening approved ZIP in Documents before broker/spool/HTTP; native retry attempted twice",
+    "provider_requests_on_these_runs": 0,
+    "native_accounting_status": "unpriced; costUsd null; do not rewrite as billed zero",
+    "recorded_cost_delta_usd": "0",
+    "input_provisioning_fix": "VERIFIED_PINNED_SNAPSHOT_IN_PAPERCLIP_WORKSPACE",
+    "runtime_proof": "PASS_SCOPED_BASELINE35",
+    "simulated_tests": 45,
+    "independent_review": "harness/INDEPENDENT-REVIEW-20261211.md",
+    "runner_sha256": "fb3f5a4b0e91e247bd2a1c818178c7b037cb54881f8121cf523a27b1a1b54fdc",
+    "baseline_files": 35,
+    "archive_sha256": "57809ca9f2e57a570ade09f8ad4ec7aa342d1b643dc8615cc37d446bcd46675c",
+    "native_auth_probe": {
+      "run_id": "1a32fb19-eafc-4d3e-8b95-38251dad24ec",
+      "status": "SUCCEEDED_GET_ONLY_NOT_INFERENCE",
+      "observed_at": "2026-12-11T00:28:10+01:00",
+      "anonymous_run_get": 404,
+      "anonymous_budget_get": 401,
+      "managed_auth_run_get": 200,
+      "managed_auth_budget_get": 200,
+      "credential_values_logged": false
+    },
+    "auth_fix": "Managed PAPERCLIP_API_KEY and X-Paperclip-Run-Id only to fixed loopback native endpoints; provider key separate",
+    "known_native_repair": "issue.deliberate_wait_disposition_repair after GET-only probe; not a model retry",
+    "real_truncated_run": "8be1cb8a-7202-4278-acc9-99c0512a84f3",
+    "real_truncated_run_at": "2026-12-11T00:34:51+01:00",
+    "real_request_count": 3,
+    "real_tool_reads": 2,
+    "real_tool_scope": "index.html offset0/4800 length5000 of old35file baseline",
+    "first_real_usage": {
+      "input_tokens": 6554,
+      "output_tokens": 2222,
+      "estimated_cost_usd": "0.001766400",
+      "provider_invoice": "NOT_OBSERVED",
+      "cache_write_tokens_reported": 3748,
+      "cache_write_pricing": "native estimate does not separately price cache writes; conservative reserve preserved"
+    },
+    "first_real_failure": "max_output_tokens in final response; not a completed review",
+    "runner_version": "1.0.3",
+    "max_output_tokens_per_request": 8192,
+    "max_requests": 3,
+    "reserved_upper_usd": "0.049788",
+    "cap_usd": "0.05",
+    "current_run": "835c956d-5653-4555-95d4-baf72712fa87",
+    "current_run_started_at": "2026-12-11T00:37:17+01:00",
+    "finished_at": "2026-12-10T23:37:40.167Z",
+    "report_receipt": "harness/pilot-success.json",
+    "estimated_success_cost_usd": "0.001389780",
+    "provider_input_includes_cached": 5290,
+    "provider_output_tokens": 2110,
+    "native_input_excludes_cached": 3132,
+    "cached_input_tokens": 2158,
+    "handoff": "AND275 in_review, lead owns next review; not done",
+    "next_work": "Superseded by four real parallel reviews on the 39-file snapshot; see swarm. Original35 pilot remains historical."
+  },
+  "landing": {
+    "observed_at": "2026-12-11T02:58:43.100+01:00",
+    "code_sha": "e2744b76c003b4aa0e54184ea3d1b8b1588573bf",
+    "pr": 413,
+    "integration_sha": "317d8df88b241ba1c406bfbc69b5c82cd4a74fe3",
+    "integration_status": "MERGED",
+    "files": 27,
+    "html_pages": 9,
+    "manifest_sha256": "7e0f557f8f9c2113c03bab8cda28fc0c176ce06abaf5897f27db766df29559fc",
+    "deployment_id": "dpl_BUHPhZUYFXtim1cpntUqiGdTxyXN",
+    "target": "production",
+    "published_at": "2026-12-11T02:58:10.311761+01:00",
+    "status": "PUBLIC_HTTP200_HASH_MATCH",
+    "url": "https://cric.studio/",
+    "production_receipt": "release-413/release-receipt.json",
+    "public_http": {
+      "exact_hash_matches": 27,
+      "excluded_paths_404": 8,
+      "receipt": "release-413/hosted-http.json"
+    },
+    "local_browser": {
+      "result": "8/8 PASS",
+      "scope": "Page enlargement, descriptions, focus and layout of 3 unchanged excerpt pages",
+      "viewports": [
+        "1440",
+        "390",
+        "320",
+        "720x500 CSS reflow with scale2"
+      ],
+      "limitations": [
+        "isolated Chromium",
+        "200% layout emulated, not OS native zoom",
+        "PDF fragments reader-dependent, no phone PDF-viewer certification"
+      ]
+    },
+    "hosted_smoke": {
+      "observed_at": "2026-12-11T02:58:43.100+01:00",
+      "checks": "3/3 PASS",
+      "receipt": "release-413/hosted/report.json"
+    },
+    "full_manual_in_bundle": false,
+    "full_manual_other_origin": "OPEN_SEPARATE_ACCESS_PATCH_IN_PROGRESS",
+    "prices": "CONFIRMED_AND_PUBLISHED",
+    "samples": [
+      "/prove/c1/",
+      "/prove/c2/",
+      "/prove/c3/",
+      "/prove/c4/",
+      "/prove/c5/",
+      "/prove/c6/"
+    ],
+    "owner": "landing_implementation",
+    "next_increment": "Public book-page enlargement delivered; preserve fixed runtime while access/corpus work converges",
+    "source_content_sha": "69be4e121b7a8a22ffe94f070b8de2229d4db4d5",
+    "book_excerpt": {
+      "pages": 3,
+      "printed_pages": [
+        72,
+        73,
+        74
+      ],
+      "external_links_described": 3,
+      "internal_links": 6,
+      "sha256": "b14b5c8d264206a90342dc997aefc40776f870532ea057e3928e0efc260a28a9",
+      "source_dossier_pr": 412,
+      "source_dossier_head": "98efc05f39a503c9769d08cb6286b4ff7cfa1383",
+      "cover_changed": false,
+      "full_book_published": false,
+      "source_dossier_status": "DRAFT_REDUCED_TO_PATCH_RECIPE_HASHES_AND_SCOPED_EVIDENCE; complete sources remain in older public Git history"
+    },
+    "attribution": {
+      "finding": "Dot",
+      "description_review": "content_audit",
+      "implementation": "landing_implementation",
+      "source_and_visual_review": "root"
+    },
+    "postmerge_ci": {
+      "observed_at": "2026-12-11T03:03:46+01:00",
+      "status": "SUCCESS",
+      "workflow_success": 2,
+      "job_success": 8,
+      "premerge_success": 10,
+      "premerge_skipped": [
+        "CodeRabbit"
+      ],
+      "receipt": "release-413/release-receipt.json"
+    }
+  },
+  "content": {
+    "questions": 605,
+    "examples": 106,
+    "lessons": 56,
+    "one_block_solutions": 273,
+    "unique_family_ids": 605,
+    "full_scientific_review": "NOT_RUN",
+    "six_proposals": {
+      "status": "C4_ORIGINAL_REMOTE_CI_PASS_CORPUS_RENEWAL_OPEN",
+      "pr": 407,
+      "head": "38294f8ae6666ac5d5f82bfd1d3d1596ca5d5423",
+      "question_count": 6,
+      "other_questions_unchanged": 599,
+      "adoption_to_initialized_copies": "EXISTING_AUTHOR_GATE_REQUIRED",
+      "human_acceptance": "NOT_RUN",
+      "ci_status": "Officina di Fisica original workflow 48686053792 SUCCESS on 38294f8; corpus gate still failed, 940 tests / 29 failures / 23 errors. Follow the exact GitHub result and integrated capture.",
+      "derivatives": "Original producers regenerated six PDFs: C1–C5 exercises and C6 simulations; stamps updated",
+      "browser_original": "Chrome+WebKit original suite exit0,335.25seconds,isolated temporary DB/accounts, reported by content_audit",
+      "owner": "content_audit",
+      "corpus_gate": "Current H37f producer bytes deposited after scoped root review; new verifier modules and remaining original DRAFT preview reports in progress. Historical ledgers and proofs immutable.",
+      "adoption": "Seed and exported PDFs do not automatically migrate existing initialized databases",
+      "integrated_collection": {
+        "recorded_at": "2026-12-11T03:03:27+01:00",
+        "reporter": "content_audit",
+        "branch": "fix/cric-runtime-evidence-20261211",
+        "head_reported": "ffd9097b409ef3131e3378b2eafaa5be2d49038d",
+        "candidate_tree_reported": "fd6fd624c3f3f3a3e1dc260573c76207c8c083f6",
+        "expected_runtime": "37f764f190399e4e1ce814528a948b1d164cad3d9f378d5850363a5c736e2aad",
+        "runtime_files": 536,
+        "status": "1112_CASES_COLLECTED_DEPOSIT_SUCCEEDED_ACCEPTANCE_NOT_RENEWED",
+        "scope": "Original producers with explicit synthetic grants; no ledger or historical verifier change",
+        "original_protocol_cases": 632,
+        "additional_layout_cases": 480,
+        "case_count_is_question_count": false,
+        "producer_runs": [
+          48690725360,
+          48693076503
+        ],
+        "deposit_run": 48694742937,
+        "deposit_files": 1639,
+        "deposit_stored_bytes": 87300952,
+        "remaining_gate": "Original batches.py DRAFT preview reports and dated verification modules; collection is evidence, not scientific approval"
+      }
+    },
+    "adaptivity_counterexample": "C4-Q003/Q007/Q009 yields stable lesson status without Coulomb calculation",
+    "notebook_reader_access": "NOT_RUN_SECOND_ACCOUNT",
+    "coordinator_reproduction": {
+      "observed_at": "2026-12-11T00:23:25+01:00",
+      "result": "PASS_COUNTS_AND_REAL_ASSESSMENT_COUNTEREXAMPLE",
+      "receipt": "content/coordinator-rerun.json"
+    },
+    "count_scope": "605 quesiti e 767 record nei 6 JSON principali; catalogo attuale 991 record / 606 quesiti (513 studio + 93 simulazione), aggiunta C6-AQ01. Legacy 4606 DRAFT è un ambito storico distinto.",
+    "diary_counterproof": {
+      "observed_at": "2026-12-11T02:32:46+01:00",
+      "receipt": "diary-counterproof/counterproof.json",
+      "summary": "Native support/date/retest/access rules preserved in observed cases. UI 'autonoma' overstates no registered help. Missing/invalid field UI defects reproduced only with out-of-schema injected responses.",
+      "native_observations": 18,
+      "schema_checks": 10,
+      "browser_observations": 6,
+      "product_patch": "NOT_APPLIED_DURING_FIXED_RUNTIME_COLLECTION"
+    }
+  },
+  "book_visual_review": {
+    "observed_at": "2026-12-11T00:22:14+01:00",
+    "status": "PASS_SCOPED_NO_BLOCKING_LAYOUT_DEFECT",
+    "pages_observed": 16,
+    "pages_total": 233,
+    "pages_not_observed": 217,
+    "source_pr": 405,
+    "source_sha": "25965bf8da689883f7a1a4ac28bbf629ae65b52a",
+    "source_pdf_sha256": "a22be7e263fd68876513b7741323f7a20e56ceb65f77f39bcb2b20dde424da41",
+    "internal_pages_pixel_equal_to_archive": 15,
+    "tag_structure_present": false,
+    "mobile_browser": "NOT_RUN",
+    "scope": "copertina;72–74;38–39;87–88;114–115;146–147;182–183;206–207",
+    "receipt": "book/evidence.json"
+  },
+  "state_space": {
+    "convergence_page": "https://chatgpt.com/space/page_d508e072e97c8191adc5e8ce4573dd8a",
+    "convergence_sequence": 52,
+    "map_page": "https://chatgpt.com/space/page_fd335b009744819183a6b600bcdde880",
+    "map_sequence": 15,
+    "automation_updated_at": "2026-12-11T02:12:05.606165+00:00",
+    "automation_id": "Automation_079c5a0f91c08191a68bdd37eb92b505",
+    "cadence": "hourly at minute45, Europe/Rome",
+    "subsequent_automatic_run_observed": true,
+    "ticket_updates_receipt": "ticket-handoff.json",
+    "convergence_sequence_last_read": 52,
+    "current_page_update": "READ_BACK_VERIFIED_4_MAP_AND_8_CONVERGENCE_BLOCKS; other content preserved",
+    "next_scheduled": null,
+    "last_run": {
+      "id": "2b10ff44-688c-8327-bfe7-62e944f8df58",
+      "recorded_status": "failed",
+      "scheduled_for": "2026-12-11T01:45:00Z",
+      "started_at": "2026-12-11T02:03:24.616340Z",
+      "completed_at": "2026-12-11T02:07:35.028599Z",
+      "chat_ref": null
+    },
+    "pages_receipt": "state-space-principio-20261211.json",
+    "automation_receipt": "automation-principio-20261211.json",
+    "observed_at": "2026-12-11T03:00:57+01:00",
+    "four_documents_receipt": "state-space-four-docs-20261211.json",
+    "strategic_plan": "V4 sole strategic plan; Git operational document is an execution annex",
+    "v4_sequence": 35,
+    "research_sequence": 4,
+    "continuity_sequence": 5,
+    "automation_status_receipt": "automation-recovery-0314.json",
+    "automation_liveness": "NOT_INDEPENDENTLY_VERIFIED",
+    "latest_result_is_from_prior_run": true,
+    "next_scheduled_status": "NOT_INDEPENDENTLY_OBSERVED; last scheduled_for is historical",
+    "current_pages_receipt": "state-space-checkpoint-0309.json",
+    "immediate_run": "INLINE_IN_CURRENT_CONVERSATION; no new background run",
+    "failure_cause": "NOT_EXPOSED"
+  },
+  "human_acceptance": "NOT_RUN",
+  "new_documentation_integration": "PR408_MERGED; current dated checkpoint and native receipts awaiting new PR",
+  "new_marketing_messages_sent": false,
+  "marketing": {
+    "observed_at": "2026-12-11T00:27:52+01:00",
+    "calendar_source": "https://www.mur.gov.it/it/news/lunedi-13072026/medicina-al-le-iscrizioni-al-semestre-aperto",
+    "first_exam": "2026-12-10",
+    "second_exam": "2027-01-11",
+    "positioning": "preparazione del secondo appello",
+    "drafts": "MARKETING-20261211.md",
+    "sent": false,
+    "ad_spend": false,
+    "latest_contribution": {
+      "producer": "presidio AND-278",
+      "recorded_at": "2026-12-11T02:59:42+01:00",
+      "acquired_at": "2026-12-11T03:02:33.125604+01:00",
+      "path": "marketing/consegna-presidio-0259/README.md",
+      "artifacts": [
+        "A4 PDF",
+        "A4 PNG",
+        "social1080x1350",
+        "student/family/short copy",
+        "reproducible source"
+      ],
+      "root_review": "Exact hash comparison, full copy read, both images viewed",
+      "qr": "Producer OpenCV decoded both rendered crops to https://cric.studio/; physical phone not tested",
+      "sent": false,
+      "ad_spend": false,
+      "human_acceptance": "NOT_RUN"
+    }
+  },
+  "documentation_checks": {
+    "observed_at": "2026-12-11T02:24:15.738291+01:00",
+    "nodes": 250,
+    "edges": 922,
+    "previous_fresh_validation": "#408 final premerge:33tests,249nodes,918edges; no implication for current changed tree",
+    "latest_validation": "PASS_SCOPED_MEMORY_GRAPH_AND_LINKS",
+    "whitespace_ci_failure": {
+      "head": "5d6e0cf466d7060366f855b7768e5b17834de6ae",
+      "job": 149655635969,
+      "cause": "3 source/excerpt Markdown hard-break lines",
+      "remedy": "Lossless original JSON + normalized display; source wording unchanged; no CI rule changed",
+      "receipt": "source-representation-20261211.json"
+    },
+    "memory_tests": 33,
+    "links_summary": "1191 destinations,789verified,0knownerrors,402unverified;0HTTP",
+    "validation_receipt": "memory-validation-0306.json"
+  },
+  "exam_format": {
+    "observed_at": "2026-12-11T00:27:00+01:00",
+    "status": "NO_CURRENT_DISCREPANCY_FOUND_SCOPED",
+    "files_verified_against_git": 14,
+    "papers": 3,
+    "questions_per_paper": 31,
+    "multiple_choice": 21,
+    "completion": 10,
+    "minutes": 50,
+    "wrong_penalty": 0.1,
+    "receipt": "exam-format/evidence.json"
+  },
+  "documentation_review": {
+    "observed_at": "2026-12-11T00:31:03+01:00",
+    "reviewer": "landing_implementation",
+    "findings_fixed": [
+      "Old current scope fields moved exclusively into preserved historical checkpoint",
+      "Open Graph wording corrected to references, not new assets",
+      "Italian spacing and concordance corrected"
+    ],
+    "history_preserved": "4 prior checkpoints compared exactly by reviewer",
+    "limits": "No rerun of memory tests by reviewer; runtime outcome still pending",
+    "latest": {
+      "recorded_at": "2026-12-11T03:14:29.578161+01:00",
+      "reviewer": "landing_implementation",
+      "mode": "read_only_independent_review",
+      "links_checked": 45,
+      "checkpoint_local_references": 31,
+      "edge_endpoints": 12,
+      "marketing_files_hashed": 8,
+      "blocking_findings_fixed": [
+        "Stale next_scheduled and automation_updated_at",
+        "Reuse-ticket rule contradicted required new bounded report ticket"
+      ],
+      "precision_fixes": [
+        "Current checkpoint after integration instead of old #408 head for next pilot",
+        "Name V4/Map/Convergence",
+        "Browser controls not all separate user journeys",
+        "Italian date elision"
+      ],
+      "product_tests_repeated": false,
+      "automation_state_changed_after_review": "separate current receipt preserves failed recorded run and inline recovery"
+    }
+  },
+  "prior_checkpoint": "history/checkpoint-022306.json",
+  "commercial_decision": {
+    "recorded_at": "2026-12-11T01:10:22+01:00",
+    "event_time": "NOT_EXPOSED_BY_CHAT",
+    "source": "explicit owner confirmation in current chat, repeated in newest user message",
+    "status": "OWNER_CONFIRMED",
+    "currency": "EUR",
+    "C1_C5": {
+      "price_each": 39,
+      "meetings": 4,
+      "minutes_each": 90,
+      "hours_total": 6,
+      "materials_included": true
+    },
+    "C6": {
+      "price": 55,
+      "meetings": 6,
+      "minutes_each": 90,
+      "hours_total": 9,
+      "materials_included": true
+    },
+    "cohort_dates": "NOT_DEFINED",
+    "seat_availability": "NOT_DEFINED",
+    "contact_action": "Chiedi le prossime date",
+    "book_links": "Describe destination, subject and access level; publish only verified public samples"
+  },
+  "swarm": {
+    "observed_at": "2026-12-11T03:03:27+01:00",
+    "status": "NINE_MODEL_REPORTS_DELIVERED; BOUNDED_NATIVE_DELIVERY_V4_PROVED; THREE_SESSION_WORKERS_COORDINATED",
+    "baseline_source": "08227b5b959fa33e3adceae7f7d6e151e0d5991f",
+    "first_wave": [
+      {
+        "role": "luna-links",
+        "run_id": "8ae579fc-ce93-420f-b42e-a966e6e5f83e",
+        "issue": "AND274",
+        "native_estimated_usd": "0.0021565"
+      },
+      {
+        "role": "luna-index",
+        "run_id": "811c3373-9cea-424d-8bd2-c8c6e6a973b0",
+        "issue": "AND279",
+        "native_estimated_usd": "0.0022732"
+      },
+      {
+        "role": "luna-negatives",
+        "run_id": "8d1949ba-f282-4086-bdd9-af5a298104d2",
+        "issue": "AND277",
+        "native_estimated_usd": "0.0028279"
+      },
+      {
+        "role": "luna-claims",
+        "run_id": "056ab8ec-78b1-4a2f-a425-26f1aa664f45",
+        "issue": "AND278",
+        "native_estimated_usd": "0.0027244"
+      }
+    ],
+    "overlap_observed": "2026-12-11 00:55:09–00:55:39 Europe/Rome",
+    "first_four_reports_read_by_root": true,
+    "first_four_disposition": "in_review, lead assigned after success; wake and timer disabled",
+    "first_four_cost_sum_usd": "0.0099820",
+    "cost_is_provider_invoice": false,
+    "remaining_roles": [
+      "luna-coverage/AND275",
+      "luna-memory/AND284",
+      "sol-oracle/AND285",
+      "sol-adversary/AND286"
+    ],
+    "astra_synthesis": {
+      "issue": "AND-287",
+      "run": "2a8ea1bc-981b-4173-b93c-924fef9da143",
+      "model": "gpt-6.2-astra",
+      "report_completed_at": "2026-12-11T01:31:36+01:00",
+      "report_sha256": "e347a8db4ae313b1bef11f38f21485a53d3936712cf491ed140955943eb08659",
+      "native_status": "failed",
+      "failure_stage": "handoff HTTP422 after complete model result",
+      "selected_input_characters": 10647,
+      "full_original_reports_read_by_model": false,
+      "provider_requests": 2,
+      "tool_reads": 1,
+      "input_tokens": 6441,
+      "output_tokens": 3571,
+      "cost_adjustment_id": "0f96ce38-58d3-467c-a4cb-0fb80889720c",
+      "no_repeat_inference": true,
+      "issue_status": "done",
+      "delivery_recovery_status": "ROOT_ACCEPTED_BOUNDED_REPORT_ONLY",
+      "recovered_at": "2026-12-11T02:12:11.302359+01:00",
+      "recovery_receipt": "swarm/join-20261211/astra-handoff-recovery-20261211.json",
+      "new_model_calls_for_recovery": 0,
+      "lead_adapter": "Previous bounded job restored; not a generic controller; automatic wake remains disabled"
+    },
+    "v2_hook_review": "Own-issue in_review before exit; transfer after success; rejects native mode; no policy/dependency edits",
+    "offline_tests": "42 distinct PASS, root unittest invocation70 includes repeated imported tests",
+    "final_gates": "AND-280–282 not closed; AND-283 assigned to existing Astra owner through normal API, remains backlog. No product approval.",
+    "next_increment_requires_new_review": true,
+    "receipt": "swarm/prepared-four-workers-v2.json",
+    "owner": "coordinator; implementation owners listed separately",
+    "followup_reported": {
+      "recorded_at": "2026-12-11T01:12:00+01:00",
+      "reporter": "science_quality",
+      "model_reports_complete": 8,
+      "native_succeeded": 4,
+      "native_failed_after_model_report": 4,
+      "cause": "commentClientRequestId required UUID; v2 sent prefixed string, native PATCH400",
+      "recovery": "Coordinator handoff in progress; no repeated model inference",
+      "root_remaining_report_read": "PENDING_EXPORT"
+    },
+    "original_reports": 8,
+    "original_models": {
+      "gpt-6-luna": 6,
+      "gpt-6.1-sol": 2
+    },
+    "original_reports_read_by_root": true,
+    "first_four_native_status": "succeeded",
+    "second_four_native_status": "failed; report recovered without new inference",
+    "original_eight_native_estimated_usd": "0.1170834",
+    "astra_rate_card_usd": "0.205368",
+    "v4_harness": {
+      "owner": "coordinator; independent review science_quality/landing_implementation",
+      "status": "NATIVE_ZERO_PROVIDER_DELIVERY_CONFIRMED",
+      "receipt": "handoff-v4/OBSERVED-NATIVE.md",
+      "current_planner_sha256": "a785224869c1fe6bfa7d3197a6c33ea07d195d344f1eb8ff1709c0d71140621f",
+      "offline_tests": 37,
+      "installed_source_checks": 11,
+      "failed_probe": {
+        "issue": "AND-288",
+        "run": "75d0f71d-289a-4de4-82a8-5dc0cba60a81",
+        "status": "failed",
+        "cause": "expectedExecutionPolicy permitted only in policy-only update",
+        "automatic_retry": "lease rejected before HTTP",
+        "issue_final": "cancelled as failed/superseded"
+      },
+      "successful_probe": {
+        "issue": "AND-289",
+        "run": "6a127fd3-9ecb-47d2-9644-a9baaf8fe3ac",
+        "finished_at": "2026-12-11T02:49:16.231+01:00",
+        "status": "succeeded",
+        "ticket_status": "done",
+        "provider_requests": 0,
+        "model_state": "not_requested",
+        "native_http_calls": 16,
+        "report_sha256": "cc66fe6c015e29d322427a30e04f2e28341afd6074868d79bf88adb712943895",
+        "final_gate_unchanged": true
+      },
+      "adapter_restored": true,
+      "runtime_restored": true,
+      "wake_on_demand": false,
+      "timer": false,
+      "continuous_model_controller": "NOT_INSTALLED",
+      "model_report_v4_pilot": "ISOLATED_WIRING_IN_PREPARATION; no new provider request",
+      "historical_v3_unchanged": true
+    },
+    "historical_runtime_snapshot": {
+      "idle": 27,
+      "paused": 3,
+      "active_runs": 0,
+      "scope": "previous checkpoint observation, not current liveness"
+    }
+  },
+  "ui_ux": {
+    "observed_at": "2026-12-11T00:53:40+01:00",
+    "document": "ui-ux/README.md",
+    "source_receipt": "ui-ux/source-receipt.json",
+    "decision": "Quaderno essenziale chosen9Dec",
+    "references": "Recovered historical design atlas/radar/standard; not all external products freshly tested",
+    "review": "6/6 relative links and two source hashes independently matched",
+    "scalability": "Contracts and separation specified; load capacity not measured"
+  },
+  "unifying_principle": {
+    "node_id": "PRINCIPLE-ARDESIA-UNIFICATORE-20261211",
+    "source": "docs/cric-memory/sources/PRINCIPIO-UNIFICATORE-20261211.md",
+    "source_sha256": "76811fa873d0bce84762108025be48373594f95401407a9144493f5327d0e090",
+    "author": "Andrea Marro",
+    "event_date": "2026-12-11",
+    "event_time": "NOT_EXPOSED_BY_CHAT",
+    "observed_at": "2026-12-11T02:04:26+01:00",
+    "recorded_at": "2026-12-11T02:04:26+01:00",
+    "status": "OWNER_DIRECTIVE_ADOPTED",
+    "classification": "normative philosophy and project criteria; not an empirical finding",
+    "implementation_rule": "verifiable benefit, one writer per area, independent review, progressive disclosure, reversible increments, evidence before status",
+    "source_representation_receipt": "source-representation-20261211.json",
+    "integration": {
+      "pr": 408,
+      "head": "f95d9cca46a82ad19a28f9356fe6b85fa5856f40",
+      "merge": "4cc39cd3269afba9a8383e699d0d8113e1e0927f",
+      "merged_at": "2026-12-11T02:33:05+01:00",
+      "premerge_success": 12,
+      "skipped": [
+        "CodeRabbit"
+      ],
+      "postmerge_workflows": "2success"
+    }
+  },
+  "current_owners": {
+    "coordinator": "Canonical memory, V4 execution annex, native bounded handoff, integration and guarded Page updates",
+    "landing_implementation": "#413 published; final receipt and adversarial checkpoint review only",
+    "content_audit": "#407 and integrated H37f corpus evidence / dated verifiers; #412 reduced source dossier",
+    "science_quality": "#411 final gates; isolated model_report v4 wiring under preparation, no provider called",
+    "dot": "Observed live keyboard review and enlargement proposal implemented in #413; notebook reader assignment still lacks verified delivery",
+    "scheduled_presidio": "AND-278 marketing artifacts delivered02:59, acquired by coordinator03:02",
+    "notebook_sources": "Inline recovery: six existing notebooks and source matrix; second-reader access unverified"
+  },
+  "legacy_access": {
+    "recorded_at": "2026-12-11T03:03:27+01:00",
+    "owner": "science_quality",
+    "pr": 411,
+    "code_head_reviewed": "10ae7ac87f1d654e25e9249f94b823b4dbd2d670",
+    "current_head_reported": "be537ebb7394265c8fe2caea397b7c2054564367",
+    "status": "LOCAL_STRICT_BOUNDARY_PASS; REMOTE_CANDIDATE_CI_AND_CORPUS_CONVERGENCE_PENDING",
+    "root_review": "Runtime access implementation previously read; complete22file tests/workflow/evidence diff reviewed03:00, original private assertions moved unchanged to explicit local fixture",
+    "public_exposure": "Public Quaderni alias on b9e34 still returns206 for fullPDF/C1/C6 to guest/demo; latest hosted smoke explicitly labels LEGACY_EXPOSURE_OBSERVED, never candidate PASS",
+    "deployment_inventory_reported": {
+      "ready_deployments": 7,
+      "aliases": 6,
+      "unique_hosts": 13,
+      "anonymous_gets": 39,
+      "protected_host_requests_302": 36,
+      "public_host": "quaderni-ardesia-cric.vercel.app",
+      "reporter": "science_quality",
+      "scope": "No cookies, credentials, bypass or redirect following; at most 128 bytes each",
+      "conclusion": "No deletion needed for observed immutable deployments; promote the corrected current alias after normal gates"
+    },
+    "full_product_review": "NOT_RUN"
+  },
+  "repository_visibility": {
+    "observed_at": "2026-12-11T02:33:00+01:00",
+    "status": "PUBLIC",
+    "receipt": "repository-visibility-0233.json",
+    "full_content_already_in_history": true,
+    "gate_scope": "Application and deployment routes, not GitHub history",
+    "new_dossier_412": "Reduced current tree to patches/recipe/hashes/scoped evidence; earlier public full source commit remains reachable",
+    "visibility_or_history_mutations": "NONE"
+  }
+}

@@ -1,0 +1,123 @@
+CRIC / C2 FLUIDI                                                  MUR U3    INDICE
+
+C2.02   /   PRESSIONE E IDROSTATICA
+
+
+Stevino e la scelta dello zero
+Un sensore immerso in un recipiente aperto segna zero alla
+superficie e dà letture crescenti mentre scende. Che cosa è stato
+sottratto? La pressione atmosferica locale, che già agiva sul sensore
+prima dell’immersione.
+L’equilibrio della colonna Isola mentalmente un cilindro verticale
+di liquido fermo, di sezione A e altezza h. La base riceve una forza
+verso l’alto pA. In cima la forza p0 A punta in basso, come il peso
+ρAhg. Le forze sui fianchi sono orizzontali. Per densità costante,
+dividendo il bilancio per A, ottieni la legge di Stevino.
+                     p = p0 + ρgh,            prel = p − patm .
+Qui h cresce verso il basso e g è l’accelerazione di gravità. Pressioni
+uguali a pari quota richiedono uno stesso liquido connesso in quiete.
+La larghezza della vasca scompare dal calcolo.
+Una differenza di livello Con g ≃ 10 m/s2 , in acqua ogni 10 cm
+di discesa aggiungono 1000 · 10 · 0,10 = 1000 Pa. Se l’aria preme a
+100 kPa, a mezzo metro si misurano 105 kPa assoluti.
+
+ PROVA   Una vasca viene chiusa e la pressione sopra l’acqua sale
+ di 8 kPa. Quanto legge ora lo stesso sensore a mezzo metro,
+ riferito all’aria esterna invariata?
+ Risposta Ai 5 kPa idrostatici si aggiungono gli 8 kPa imposti. La
+ lettura relativa sale a 13 kPa.
+
+La fonte collegata College Physics 11.4 apre un capitolo pubblico in inglese sulla
+pressione in profondità. Confronta la derivazione della legge con l’equilibrio della
+colonna in questa pagina.
+
+
+
+C2.03 Due colonne per misurare la pressione                           Laboratorio 1
+
+C2.09 Bernoulli come bilancio di energia                             C6.02 · ripasso
+
+Pressione e profondità · 11.4 ↗                                   ← Fonti →      72
+CRIC / C2 FLUIDI                                                 MUR U3     INDICE
+
+C2.03   /   PRESSIONE E IDROSTATICA
+
+
+Due colonne per misurare la pressione
+Nel barometro di Torricelli una colonna di mercurio rimane sospesa
+in un tubo capovolto, immerso in una vaschetta. In alto rimane
+una regione a pressione quasi nulla. La pressione atmosferica sulla
+vaschetta bilancia la colonna.
+               patm ≃ ρHg gh,             760 mmHg ≃ 101,3 kPa.
+Manometro a U Qui entrambe le pressioni contano. Il gas a sinistra
+spinge la superficie più in basso. Alla linea tratteggiata la pressione
+coincide nei due bracci dello stesso liquido fermo.
+                  gas                  aria
+
+
+                                              h
+                                                  pgas = patm + ρgh
+
+
+
+
+Un dislivello Con acqua e h = 20 cm la sovrapressione vale circa
+2 kPa. Se entrambi i livelli si sono mossi di 10 cm in versi opposti,
+il dislivello da inserire è già 20 cm. Conta la separazione verticale
+finale.
+
+  PROVA Con mercurio il livello dal lato del gas supera di 15 mm
+ quello aperto. Qual è la pressione relativa?
+ Risposta Il gas preme meno dell’aria. Vale −15 mmHg, circa
+ −2 kPa perché 1 mmHg ≃ 133 Pa. La pressione assoluta resta
+ positiva.
+
+La fonte collegata College Physics 11.6 apre un capitolo pubblico in inglese sulla
+pressione relativa, su quella assoluta e sui manometri. Cerca il riferimento
+atmosferico prima di confrontare le colonne.
+C2.02 Stevino e la scelta dello zero                                  Laboratorio 1
+
+C2.11 Il getto che esce da un serbatoio                        M05 · formule inverse
+
+Pressioni e manometri · 11.6 ↗                                    ← Fonti →      73
+CRIC / C2 FLUIDI                                                     MUR U3      INDICE
+
+C2.04   /   PRESSIONE E IDROSTATICA
+
+
+Pascal e il costo del guadagno di forza
+Come può una mano sostenere un carico molto più pesante della
+forza che esercita? Immagina due pistoni collegati da olio confinato,
+fermi alla stessa quota. Trascura attrito e peso dei pistoni. Una spinta
+aggiuntiva su quello piccolo altera la pressione in tutto l’olio.
+Che cosa si trasmette Secondo il principio di Pascal, in equilibrio la
+variazione di pressione imposta al liquido incomprimibile si ritrova
+in ogni punto. Se le quote differiscono, rimane anche la differenza
+idrostatica preesistente. Per due pistoni di aree A1 e A2 , le forze
+aggiuntive soddisfano
+                      F1     F
+                          = 2,         A1 s1 = A2 s2 .
+                      A1     A2
+La seconda uguaglianza esprime la conservazione del volume negli
+spostamenti di modulo s1 e s2 . Per piccoli movimenti con dislivello
+trascurabile il lavoro in ingresso F1 s1 uguaglia quello in uscita F2 s2 .
+Una piattaforma Se il diametro grande vale tre volte quello piccolo,
+il rapporto delle aree è nove. Bastano 40 N per equilibrare 360 N. Una
+corsa d’ingresso di 18 mm solleva la piattaforma di appena 2 mm.
+
+  PROVA A parità di forza applicata e di pistone grande, che succede
+  dimezzando il diametro piccolo?
+  Risposta L’area piccola scende a un quarto. Pressione aggiuntiva
+  e forza in uscita quadruplicano. A pari corsa in entrata lo
+  spostamento in uscita diventa un quarto.
+
+La fonte collegata College Physics 11.5 apre un capitolo pubblico in inglese sul
+principio di Pascal e sui pistoni idraulici. Confronta il rapporto fra forze e aree con il
+modello usato qui.
+
+
+C2.01 La forza su un centimetro quadrato                                    Laboratorio 1
+
+C2.07 Quanta acqua passa in un secondo?                                C1.28 · meccanica
+
+Pascal e pistoni · 11.5 ↗                                             ← Fonti →        74

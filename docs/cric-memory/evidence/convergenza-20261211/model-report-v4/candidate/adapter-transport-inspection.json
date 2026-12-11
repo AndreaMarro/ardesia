@@ -1,0 +1,53 @@
+{
+  "recordedAt": "2026-12-11T03:43:18.634188+01:00",
+  "scope": "Read-only installed source/config inspection; pure argument generator, no new heartbeat/provider",
+  "adapterVersion": "2026.1207.0",
+  "sourceSHA256": {
+    "adapter-codex-local/dist/server/codex-args.js": "253749ed83b95b7dc0d993ecc25c3e73d0f593fd506783654e2ab5c37794f52c",
+    "adapter-codex-local/dist/server/execute.js": "221e101c0ec4a0b8c1580751a17cc0ab2132c967fff7034a8f9e793599cefc5b",
+    "adapter-codex-local/dist/index.js": "2ff43335188dd84a95406528b0f05282d849f0dc35ce7cf35a2eef515ffc16a6",
+    "adapter-utils/dist/codex-observability-profile.js": "2736de63eb1b442d611a57f8cc0dc00fc602462d31392bfb0738f4a3daff7793"
+  },
+  "nativeReadCount": 3,
+  "nativeReads": [
+    "GET producer Luna agent; only non-secret transport fields reported",
+    "GET existing heartbeat run summaries for producer Luna",
+    "GET existing zero-provider run6a127fd3-9ecb-47d2-9644-a9baaf8fe3ac"
+  ],
+  "observedNonSecretAgentFields": {
+    "model": "gpt-6-luna",
+    "modelReasoningEffort": "medium",
+    "search": false,
+    "fastMode": false,
+    "dangerouslyBypassApprovalsAndSandbox": false,
+    "extraArgs": null,
+    "args": null
+  },
+  "pureInstalledGeneratorExecution": {
+    "recordedAt": "2026-12-11T02:41:40.958Z",
+    "function": "buildCodexExecArgs",
+    "options": {"skipGitRepoCheck": false, "networkAccess": true},
+    "args": ["exec", "--json", "-c", "sandbox_mode=\"workspace-write\"", "-c", "sandbox_workspace_write.network_access=true", "--model", "gpt-6-luna", "-c", "model_reasoning_effort=\"medium\"", "-"],
+    "fastModeApplied": false
+  },
+  "executeSourceObservation": {
+    "sourceLines": "1080–1092 and1182–1186",
+    "behavior": "Uses generated args, optionally prefixes observability, always prefixes four shell-environment config pairs, passes args to custom command and prompt as stdin."
+  },
+  "priorRunLog": {
+    "runId": "6a127fd3-9ecb-47d2-9644-a9baaf8fe3ac",
+    "statusObserved": "succeeded",
+    "logSHA256": "fee530e1e1673e50d49dd58d03ec7f29b7c140c7be8f4c4f155fe94b2e7d870e",
+    "commandArgsPresentInLog": false
+  },
+  "observedPreFixVersionOutput": "cric-native-report-delivery-probe/20261211",
+  "fixScope": "Own version handled before probe import; allowlisted transport recognized but never interpreted as model, prompt, environment, path or tool configuration.",
+  "providerRequests": 0,
+  "newHeartbeatDispatches": 0,
+  "nativeMutations": 0,
+  "limits": [
+    "Not a real run of the new model-report entrypoint",
+    "No full argv stored in the earlier native probe log",
+    "Future adapter/config changes outside the recognized grammar fail closed"
+  ]
+}

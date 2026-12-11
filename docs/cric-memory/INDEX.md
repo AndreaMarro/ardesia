@@ -4,7 +4,7 @@ Generato da `python3 bin/cric_memory.py build`; modificare i record, non questo 
 
 Situazione dichiarata: **2026-12-11**. La validazione tecnica non attesta la verità delle affermazioni.
 
-Impronta degli input: `5026c69cedb72052407077aba6f20b1a79d22a4a4aee69143ca369eaade20f69`.
+Impronta degli input: `b9b6ac3af1db0cbb3e507d1e681ffdcbfcf5ddc5d0b35aefdc6b1949a5d452bc`.
 
 | Nodo | Tipo | Lavoro | Prove | Accettazione |
 | --- | --- | --- | --- | --- |
@@ -145,6 +145,7 @@ Impronta degli input: `5026c69cedb72052407077aba6f20b1a79d22a4a4aee69143ca369eaa
 | [EVIDENCE-DOTS-RECOVERY-20261207 — Recuperate sei Pages e undici artefatti Dots](#node-EVIDENCE-DOTS-RECOVERY-20261207) | evidence | completed | observed | not_applicable |
 | [EVIDENCE-HANDOFF-V4-20261211 — 11 dicembre: consegna nativa circoscritta v4](#node-EVIDENCE-HANDOFF-V4-20261211) | evidence | in_progress | observed | pending |
 | [EVIDENCE-LOCAL-AGENTS-NOT-STARTED — Avvio locale non verificato: Paperclip parziale e Desktop Commander senza dispositivi](#node-EVIDENCE-LOCAL-AGENTS-NOT-STARTED) | evidence | historical | claimed | not_applicable |
+| [EVIDENCE-NOTEBOOK-SOURCES-20261211 — 11 dicembre: fonti e prove dei sei notebook](#node-EVIDENCE-NOTEBOOK-SOURCES-20261211) | evidence | in_progress | observed | pending |
 | [EVIDENCE-PAPERCLIP-20261209 — Paperclip: incarico reale e rettifica delle inferenze](#node-EVIDENCE-PAPERCLIP-20261209) | evidence | completed | observed | not_applicable |
 | [EVIDENCE-PAPERCLIP-20261210 — Paperclip · manuale illustrato, diario e ripresa del corpus](#node-EVIDENCE-PAPERCLIP-20261210) | evidence | completed | observed | not_applicable |
 | [EVIDENCE-PAPERCLIP-20261210-AND268-LOCAL — AND-268 · quattro correzioni C2 e raccolta locale verificata](#node-EVIDENCE-PAPERCLIP-20261210-AND268-LOCAL) | evidence | implemented | verified | pending |
@@ -3244,7 +3245,7 @@ Collegamenti e rimandi inversi:
 
 ## EVIDENCE-CONVERGENZA-20261211 — 11 dicembre: rettifica Paperclip, landing e audit di qualità
 
-11 dicembre: principio unificatore integrato in #408; #413 pubblicata con ingrandimento contestuale del libro proposto da Dot. AND-289 dimostra consegna nativa v4 senza provider e senza chiudere il gate. Raccolti 1.112 casi sul runtime integrato, prove depositate ma accettazione corpus ancora aperta. Marketing AND-278 acquisito; limiti del diario, Quaderni e Git pubblico dichiarati.
+Principio integrato in #408 e memoria #414; landing #413 pubblica. Dossier dei sei notebook e 18 oracoli revisionati, quattro citazioni parziali. AND-290 completa realmente il modello e la consegna nativa, con ripristino e limiti contabili espliciti. 219 anteprime e verificatori del runtime integrato passano; suite finale e pubblicazione Quaderni ancora aperte. Diario su incremento distinto.
 
 Fonti:
 
@@ -3274,6 +3275,12 @@ Fonti:
 - [docs/cric-memory/evidence/convergenza-20261211/diary-counterproof/README.md](../../docs/cric-memory/evidence/convergenza-20261211/diary-counterproof/README.md)
 - [docs/cric-memory/evidence/convergenza-20261211/marketing/consegna-presidio-0259/acquisition.json](../../docs/cric-memory/evidence/convergenza-20261211/marketing/consegna-presidio-0259/acquisition.json)
 - [docs/cric-memory/evidence/convergenza-20261211/repository-visibility-0233.json](../../docs/cric-memory/evidence/convergenza-20261211/repository-visibility-0233.json)
+- [docs/cric-memory/evidence/convergenza-20261211/notebook-audit/README.md](../../docs/cric-memory/evidence/convergenza-20261211/notebook-audit/README.md)
+- [docs/cric-memory/evidence/convergenza-20261211/notebook-audit/review.md](../../docs/cric-memory/evidence/convergenza-20261211/notebook-audit/review.md)
+- [docs/cric-memory/evidence/convergenza-20261211/model-report-v4/README.md](../../docs/cric-memory/evidence/convergenza-20261211/model-report-v4/README.md)
+- [docs/cric-memory/evidence/convergenza-20261211/state-space-readback-0400.json](../../docs/cric-memory/evidence/convergenza-20261211/state-space-readback-0400.json)
+- [docs/cric-memory/evidence/convergenza-20261211/automation-observed-0400.json](../../docs/cric-memory/evidence/convergenza-20261211/automation-observed-0400.json)
+- [docs/cric-memory/evidence/convergenza-20261211/pr414-merge-receipt.json](../../docs/cric-memory/evidence/convergenza-20261211/pr414-merge-receipt.json)
 
 Collegamenti e rimandi inversi:
 
@@ -3281,6 +3288,7 @@ Collegamenti e rimandi inversi:
 - → `related_to` [CRIC-PR-010](#node-CRIC-PR-010) — Relazione registrata 2026-12-11T00:22:00+01:00: fonte e perimetro nel dossier; nessuna data storica inferita.
 - → `related_to` [CRIC-PR-057](#node-CRIC-PR-057) — Relazione registrata 2026-12-11T00:22:00+01:00: fonte e perimetro nel dossier; nessuna data storica inferita.
 - → `documents` [EVIDENCE-HANDOFF-V4-20261211](#node-EVIDENCE-HANDOFF-V4-20261211) — Relazione registrata 2026-12-11T03:03:27+01:00: beneficio verificabile e limite operativo distinti; nessuna approvazione prodotto dedotta.
+- → `documents` [EVIDENCE-NOTEBOOK-SOURCES-20261211](#node-EVIDENCE-NOTEBOOK-SOURCES-20261211) — Relazione registrata 2026-12-11T04:03:15.026952+01:00: citazioni, accessi e risultati sperimentali hanno prove e limiti distinti.
 - ← `documents` [AREA-MEMORY](#node-AREA-MEMORY) — Relazione registrata 2026-12-11T00:22:00+01:00: fonte e perimetro nel dossier; nessuna data storica inferita.
 - ← `supported_by` [WORK-PAPERCLIP-LOCAL-BOOTSTRAP](#node-WORK-PAPERCLIP-LOCAL-BOOTSTRAP) — Relazione registrata 2026-12-11T00:22:00+01:00: fonte e perimetro nel dossier; nessuna data storica inferita.
 - ← `supported_by` [WORK-MEMORY-MAINTENANCE](#node-WORK-MEMORY-MAINTENANCE) — Relazione registrata 2026-12-11T00:22:00+01:00: fonte e perimetro nel dossier; nessuna data storica inferita.
@@ -3422,11 +3430,12 @@ Collegamenti e rimandi inversi:
 
 ## EVIDENCE-HANDOFF-V4-20261211 — 11 dicembre: consegna nativa circoscritta v4
 
-AND-289 conclude realmente un rapporto deterministico su Paperclip; run succeeded, documento identico, ticket done e gate invariato. AND-288 e retry falliti restano nella storia. Zero richieste provider; nessuna prova di ciclo continuo o accettazione prodotto.
+AND-289 prova la consegna deterministica; AND-290 prova modello, letture e consegna v4 nel run nativo succeeded. Report identico, solo ticket di rapporto done, gate invariato, configurazioni ripristinate. 3 richieste Luna; cache-write e stima nativa distinti. Nessun controller continuo generico o accettazione prodotto.
 
 Fonti:
 
 - [docs/cric-memory/evidence/convergenza-20261211/handoff-v4/OBSERVED-NATIVE.md](../../docs/cric-memory/evidence/convergenza-20261211/handoff-v4/OBSERVED-NATIVE.md)
+- [docs/cric-memory/evidence/convergenza-20261211/model-report-v4/README.md](../../docs/cric-memory/evidence/convergenza-20261211/model-report-v4/README.md)
 
 Collegamenti e rimandi inversi:
 
@@ -3450,6 +3459,26 @@ Collegamenti e rimandi inversi:
 - → `part_of` [SESSION-20261205-06-SUMMA](#node-SESSION-20261205-06-SUMMA) — Conserva la parte finale operativa, inclusi tentativi non riusciti.
 - ← `supersedes` [EVIDENCE-PAPERCLIP-20261209](#node-EVIDENCE-PAPERCLIP-20261209) — Supera il precedente blocco operativo nello stato corrente, conservando il riscontro storico.
 - ← `related_to` [WORK-PAPERCLIP-LOCAL-BOOTSTRAP](#node-WORK-PAPERCLIP-LOCAL-BOOTSTRAP) — Riscontro storico del 6 dicembre, conservato; il blocco corrente di accesso/avvio è superato dalla prima esecuzione osservata del 9 dicembre.
+
+<a id="node-EVIDENCE-NOTEBOOK-SOURCES-20261211"></a>
+
+## EVIDENCE-NOTEBOOK-SOURCES-20261211 — 11 dicembre: fonti e prove dei sei notebook
+
+Sei identità recuperate dal registro, 18 input con oracoli separati, 22 localizzatori interni e 8 esterni. Sei calcoli e dodici oracoli concettuali revisionati; quattro citazioni parziali. Inventari importati e accessi reali restano da verificare; URL privati esclusi dal dossier pubblico.
+
+Fonti:
+
+- [docs/cric-memory/evidence/convergenza-20261211/notebook-audit/README.md](../../docs/cric-memory/evidence/convergenza-20261211/notebook-audit/README.md)
+- [docs/cric-memory/evidence/convergenza-20261211/notebook-audit/review.md](../../docs/cric-memory/evidence/convergenza-20261211/notebook-audit/review.md)
+- [docs/cric-memory/evidence/convergenza-20261211/notebook-audit/review-receipt.json](../../docs/cric-memory/evidence/convergenza-20261211/notebook-audit/review-receipt.json)
+- [docs/cric-memory/evidence/convergenza-20261211/notebook-audit/manifest.json](../../docs/cric-memory/evidence/convergenza-20261211/notebook-audit/manifest.json)
+
+Collegamenti e rimandi inversi:
+
+- ← `related_to` [PRINCIPLE-ARDESIA-UNIFICATORE-20261211](#node-PRINCIPLE-ARDESIA-UNIFICATORE-20261211) — Relazione registrata 2026-12-11T04:03:15.026952+01:00: citazioni, accessi e risultati sperimentali hanno prove e limiti distinti.
+- ← `supported_by` [WORK-C1-C6-QUADERNI](#node-WORK-C1-C6-QUADERNI) — Relazione registrata 2026-12-11T04:03:15.026952+01:00: citazioni, accessi e risultati sperimentali hanno prove e limiti distinti.
+- ← `documents` [EVIDENCE-CONVERGENZA-20261211](#node-EVIDENCE-CONVERGENZA-20261211) — Relazione registrata 2026-12-11T04:03:15.026952+01:00: citazioni, accessi e risultati sperimentali hanno prove e limiti distinti.
+- ← `supported_by` [WORK-MEMORY-MAINTENANCE](#node-WORK-MEMORY-MAINTENANCE) — Relazione registrata 2026-12-11T04:03:15.026952+01:00: citazioni, accessi e risultati sperimentali hanno prove e limiti distinti.
 
 <a id="node-EVIDENCE-PAPERCLIP-20261209"></a>
 
@@ -4035,6 +4064,7 @@ Fonti:
 Collegamenti e rimandi inversi:
 
 - → `related_to` [EVIDENCE-HANDOFF-V4-20261211](#node-EVIDENCE-HANDOFF-V4-20261211) — Relazione registrata 2026-12-11T03:03:27+01:00: beneficio verificabile e limite operativo distinti; nessuna approvazione prodotto dedotta.
+- → `related_to` [EVIDENCE-NOTEBOOK-SOURCES-20261211](#node-EVIDENCE-NOTEBOOK-SOURCES-20261211) — Relazione registrata 2026-12-11T04:03:15.026952+01:00: citazioni, accessi e risultati sperimentali hanno prove e limiti distinti.
 - → `related_to` [PROJECT-CRIC](#node-PROJECT-CRIC) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
 - → `related_to` [AREA-PRINCIPLES](#node-AREA-PRINCIPLES) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
 - → `related_to` [DOC-PRINCIPLES](#node-DOC-PRINCIPLES) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
@@ -4667,6 +4697,7 @@ Collegamenti e rimandi inversi:
 - → `supported_by` [EVIDENCE-DAIANA-HOSTED-20261207](#node-EVIDENCE-DAIANA-HOSTED-20261207)
 - → `supported_by` [EVIDENCE-C5-ACCESS-20261206](#node-EVIDENCE-C5-ACCESS-20261206)
 - → `supported_by` [EVIDENCE-CONVERGENZA-20261211](#node-EVIDENCE-CONVERGENZA-20261211) — Relazione registrata 2026-12-11T00:22:00+01:00: fonte e perimetro nel dossier; nessuna data storica inferita.
+- → `supported_by` [EVIDENCE-NOTEBOOK-SOURCES-20261211](#node-EVIDENCE-NOTEBOOK-SOURCES-20261211) — Relazione registrata 2026-12-11T04:03:15.026952+01:00: citazioni, accessi e risultati sperimentali hanno prove e limiti distinti.
 - → `related_to` [WORK-CORPUS-RECONCILE](#node-WORK-CORPUS-RECONCILE) — Il manifest non sostituisce il registro del corpus.
 - → `part_of` [MILESTONE-C1-C6-DEC10](#node-MILESTONE-C1-C6-DEC10) — I quaderni sono parte della prontezza dei sei corsi.
 - ← `documents` [DOC-STUDENT-PHASES-20261208](#node-DOC-STUDENT-PHASES-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
@@ -5682,6 +5713,7 @@ Collegamenti e rimandi inversi:
 - → `part_of` [AREA-MEMORY](#node-AREA-MEMORY)
 - → `supported_by` [EVIDENCE-CONVERGENZA-20261211](#node-EVIDENCE-CONVERGENZA-20261211) — Relazione registrata 2026-12-11T00:22:00+01:00: fonte e perimetro nel dossier; nessuna data storica inferita.
 - → `supported_by` [EVIDENCE-HANDOFF-V4-20261211](#node-EVIDENCE-HANDOFF-V4-20261211) — Relazione registrata 2026-12-11T03:03:27+01:00: beneficio verificabile e limite operativo distinti; nessuna approvazione prodotto dedotta.
+- → `supported_by` [EVIDENCE-NOTEBOOK-SOURCES-20261211](#node-EVIDENCE-NOTEBOOK-SOURCES-20261211) — Relazione registrata 2026-12-11T04:03:15.026952+01:00: citazioni, accessi e risultati sperimentali hanno prove e limiti distinti.
 - → `located_at` [DOC-RUNLOG](#node-DOC-RUNLOG)
 - → `documents` [SESSION-20261207-DAIANA](#node-SESSION-20261207-DAIANA)
 - ← `implements` [SESSION-20261209-QUADERNO](#node-SESSION-20261209-QUADERNO) — Recupero tracciato nel grafo

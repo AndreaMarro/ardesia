@@ -4,23 +4,38 @@
       "id": "EVIDENCE-HANDOFF-V4-20261211",
       "type": "evidence",
       "title": "11 dicembre: consegna nativa circoscritta v4",
-      "summary": "AND-289 conclude realmente un rapporto deterministico su Paperclip; run succeeded, documento identico, ticket done e gate invariato. AND-288 e retry falliti restano nella storia. Zero richieste provider; nessuna prova di ciclo continuo o accettazione prodotto.",
+      "summary": "AND-289 prova la consegna deterministica; AND-290 prova modello, letture e consegna v4 nel run nativo succeeded. Report identico, solo ticket di rapporto done, gate invariato, configurazioni ripristinate. 3 richieste Luna; cache-write e stima nativa distinti. Nessun controller continuo generico o accettazione prodotto.",
       "work_status": "in_progress",
       "evidence_status": "observed",
       "acceptance_status": "pending",
       "recorded_at": "2026-12-11T03:03:27+01:00",
-      "observed_at": "2026-12-11T02:49:55.175705+01:00",
+      "observed_at": "2026-12-11T03:53:54.089178+01:00",
       "scope": {
         "bounded_delivery": "verified",
         "continuous_controller": "not_installed",
-        "model_requests": 0,
-        "human_product_acceptance": "not_run"
+        "model_requests": 3,
+        "human_product_acceptance": "not_run",
+        "summary_history": [
+          {
+            "summary": "AND-289 conclude realmente un rapporto deterministico su Paperclip; run succeeded, documento identico, ticket done e gate invariato. AND-288 e retry falliti restano nella storia. Zero richieste provider; nessuna prova di ciclo continuo o accettazione prodotto.",
+            "observed_at": "2026-12-11T02:49:55.175705+01:00",
+            "superseded_at": "2026-12-11T04:03:15.026952+01:00"
+          }
+        ],
+        "deterministic_probe_model_requests": 0,
+        "model_report": "verified_single_bounded_run",
+        "model_report_receipt": "docs/cric-memory/evidence/convergenza-20261211/model-report-v4/README.md"
       },
       "sources": [
         {
           "path": "docs/cric-memory/evidence/convergenza-20261211/handoff-v4/OBSERVED-NATIVE.md",
           "observed_at": "2026-12-11T03:03:27+01:00",
           "method": "Root native API execution and exact readback, preserved failure and restoration receipts"
+        },
+        {
+          "path": "docs/cric-memory/evidence/convergenza-20261211/model-report-v4/README.md",
+          "observed_at": "2026-12-11T04:03:15.026952+01:00",
+          "method": "Root native execution, exact report readback and restoration; independent scoped content review"
         }
       ],
       "tags": [
