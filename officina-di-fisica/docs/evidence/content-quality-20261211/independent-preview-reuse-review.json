@@ -1,0 +1,121 @@
+{
+  "schema": "cric.independent-preview-reuse-review/v1",
+  "created_at": "2026-12-11T03:58:42+01:00",
+  "timezone": "Europe/Rome",
+  "reviewer": "/root/notebook_sources",
+  "review_mode": "READ_ONLY_CODE_AND_EXISTING_JSON_EVIDENCE",
+  "status": "NO_NEW_CONCRETE_DEFECT_FOUND_WITHIN_REVIEWED_SCOPE",
+  "purpose": "Rendere durevole la revisione indipendente già conclusa dei wrapper per il riuso delle osservazioni H37, senza attribuirle una nuova esecuzione browser o un gate globale.",
+  "reviewed_wrappers": [
+    {
+      "path": "candidate/officina-di-fisica/tools/corpus_engineering/complete_current_epoch_20261211.py",
+      "sha256": "a5022fc0244f1b757f570c10828525e561f268b0e4358d1586f37a576fb13b14",
+      "bytes": 12233,
+      "digest_observed_at": "2026-12-11T03:58:42+01:00"
+    },
+    {
+      "path": "candidate/officina-di-fisica/tools/corpus_engineering/resume_saved_previews.mjs",
+      "sha256": "7a7303ce4a0963ffa327a7d214e4e0bdae74f96806679e6e73382feab2e6b9f2",
+      "bytes": 3697,
+      "digest_observed_at": "2026-12-11T03:58:42+01:00"
+    }
+  ],
+  "digest_provenance": {
+    "captured_at_receipt_creation": true,
+    "previous_review_exact_timestamp": "NOT_RECORDED",
+    "continuity_statement": {
+      "source": "/root/content_audit — messaggi di consegna di questa ricevuta del 2026-12-11",
+      "claim": "I due wrapper non sono stati modificati dopo la revisione; il delta ulteriore riguarda soltanto il workflow di upload della directory controllata var/current-epoch-output con include-hidden-files=true."
+    },
+    "workflow_delta_independently_reviewed_in_this_receipt": false
+  },
+  "native_sources": [
+    {
+      "path": "reference/officina-di-fisica/tests/corpus/browser-batches-resume.mjs",
+      "read_scope": "FULL_SOURCE",
+      "git_blob_pin": "0586b8c7dcebbaf72bcbdd20a725f1db427596bb",
+      "sha256": "95742b52f29e8b94d18aedf49245e737badfdf00a20d70279a577a36b5a1bef9",
+      "digest_rechecked_at_receipt_creation": true
+    },
+    {
+      "path": "reference/officina-di-fisica/tests/corpus/browser-batches.mjs",
+      "read_scope": "FULL_SOURCE",
+      "git_blob_pin": "9a52cc2163597138608bfa71713069110d6fca0f",
+      "sha256": "6da021319685cc5c64b724c0defc040d87a176f2114fa29d4c9a6b0b52521d2b",
+      "digest_rechecked_at_receipt_creation": true
+    },
+    {
+      "url": "https://api.github.com/repos/AndreaMarro/ardesia/contents/officina-di-fisica/tools/corpus_engineering/persist_previews.mjs?ref=aee3316694d2aef1eb1312e2eea127fb00a78437",
+      "read_scope": "FULL_SOURCE_VIA_GITHUB_CONNECTOR",
+      "ref": "aee3316694d2aef1eb1312e2eea127fb00a78437"
+    },
+    {
+      "path": "reference/officina-di-fisica/tests/corpus/browser-drafts.mjs",
+      "read_scope": "HASH_VERIFICATION_ONLY",
+      "git_blob_pin": "ecdfec1d4936a5bd85d3cab6419cbdfad71462ed",
+      "sha256": "b77d90368c3fa4d7fee43db65b402804615e0ba353f6514d699864e2cbd46372",
+      "digest_rechecked_at_receipt_creation": true
+    },
+    {
+      "path": "reference/officina-di-fisica/tools/corpus_engineering/runtime_fingerprint.py",
+      "read_scope": "HASH_VERIFICATION_ONLY",
+      "git_blob_pin": "90a14e3784ddade504157448bfda1a8f0681bb7f",
+      "sha256": "c23abf00cb3665ac9d5b90c1f8256852045a7582fa5e8bae5acf31462b619ab8",
+      "digest_rechecked_at_receipt_creation": true
+    },
+    {
+      "path": "reference/officina-di-fisica/editorial/batches/registry.json",
+      "read_scope": "HASH_VERIFICATION_ONLY",
+      "git_blob_pin": "7b590eb6103d2a1b76f1813243ce6c7cae6027d5",
+      "sha256": "f212151beeee83940950ed627738c746138a8e96c0320b3b1f42ab193b19e41b",
+      "digest_rechecked_at_receipt_creation": true
+    }
+  ],
+  "existing_json_evidence": {
+    "root": "private-preview-success/files/",
+    "reports": 219,
+    "completion_markers": 219,
+    "cases": 9987,
+    "sum_distinct_ids_within_each_package": 3329,
+    "globally_unique_record_ids": "NOT_CHECKED",
+    "viewports": [
+      1440,
+      768,
+      320
+    ],
+    "runtime_before_after_full_object_equal": true,
+    "runtime_sha256": "37f764f190399e4e1ce814528a948b1d164cad3d9f378d5850363a5c736e2aad",
+    "checks_observed": [
+      "Report batch, marker batch e directory concordano; previewOnly è true.",
+      "Ogni marker dichiara terminalExitCode 0 e terminalSignal null; questa revisione non riesegue i processi che li hanno prodotti.",
+      "Il runtimeFingerprint completo di ogni report concorda con lo snapshot runtime-before; runtime-before e runtime-after coincidono.",
+      "Gli hash runtime e protocollo runtime dei marker concordano con gli snapshot osservati.",
+      "Gli hash dei tre osservatori concordano con i file di riferimento e i relativi pin Git.",
+      "Lo SHA256 di ogni report concorda con il marker; packageSha concorda tra report e marker.",
+      "Le coppie ID × viewport sono uniche per package; ogni ID osservato ha una riga per ciascuna delle tre larghezze.",
+      "Il caseCount di ogni marker coincide con il numero delle righe del relativo report."
+    ]
+  },
+  "code_review_findings": [
+    "Il wrapper di completamento vincola producer run, commit, workflow, archivio e runtime; la validazione nativa di persistenza precede il runner originale.",
+    "Lo stager riusa report e marker originali dopo la validazione nativa rispetto a package, runtime, protocollo e viewport correnti; non genera un PASS globale.",
+    "Il vecchio registrySha non è un vincolo globale dello stager: il riuso avviene per package, mentre resta obbligatoria la validazione globale del registry corrente.",
+    "Il runner originale rivalida le osservazioni; il wrapper esige il riepilogo batches=219, reused=219, rendered=0, failed=0 prima di proseguire.",
+    "Non è stato rilevato un nuovo difetto concreto nel perimetro letto; questo esito non sostituisce il completamento della pipeline nativa."
+  ],
+  "limits": [
+    "Nessuna nuova raccolta browser e nessuna esecuzione di Playwright.",
+    "Nessun gate nativo o globale rieseguito dalla revisione indipendente.",
+    "I byte di tutti i package non sono stati rivalidati indipendentemente in questo controllo JSON; tale verifica resta affidata ai validatori nativi della pipeline di completamento.",
+    "I conteggi 219/219/9987 descrivono gli artefatti esistenti letti, non nuovi test eseguiti.",
+    "La revisione non certifica la correttezza scientifica o la qualità visiva di ogni caso, né l’approvazione umana.",
+    "La modifica successiva del workflow relativa ai file nascosti è descritta dal responsabile content_audit; non è inclusa in questa revisione dei due wrapper.",
+    "Nessun provider o API inferenziale invocato, nessuna modifica ai due wrapper, ai package o al ramo content."
+  ],
+  "native_completion_pipeline_status": "NOT_EXECUTED_BY_THIS_REVIEWER",
+  "human_approval": "NOT_RUN",
+  "publication": "NONE",
+  "writes_in_this_followup": [
+    "independent-preview-reuse-review.json"
+  ]
+}

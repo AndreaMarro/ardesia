@@ -17,7 +17,10 @@ jobs:
   generate:
     if: github.repository == 'AndreaMarro/ardesia'
     runs-on: ubuntu-24.04
-    timeout-minutes: 90
+    timeout-minutes: 180
+    permissions:
+      contents: read
+      actions: read
     defaults:
       run:
         working-directory: officina-di-fisica
@@ -49,7 +52,7 @@ jobs:
       - name: Verify the exact candidate inputs
         run: |
           python3 - <<'PYCODE'
-          import hashlib, json, subprocess
+          import hashlib, json, subprocess, os
           from pathlib import Path
           from tools.corpus_engineering.runtime_fingerprint import runtime_fingerprint
           request = json.loads(Path('docs/evidence/content-quality-20261211/epoch-generation-request.json').read_bytes())
@@ -60,10 +63,13 @@ jobs:
                   raise ValueError('Explicit candidate input changed: ' + name)
           if runtime_fingerprint(Path('.'))['sha256'] != request['runtimeSha256']:
               raise ValueError('Candidate runtime differs from actual observations')
+          with open(os.environ['GITHUB_ENV'], 'a') as output:
+              output.write('CRIC_COMPLETE_EPOCH=' + ('1' if request.get('completion') else '0') + '\n')
           PYCODE
       - name: Run original scientific comparators and disposable integrations
         run: python3 -m tools.corpus_engineering.refresh_current_epoch_20261211
       - name: Run current counterprobes and actual historical fixture tests
+        if: env.CRIC_COMPLETE_EPOCH != '1'
         run: |
           python3 -m tools.corpus_engineering.run_tests \
             test_current_epoch_20261211 \
@@ -78,11 +84,26 @@ jobs:
             test_normal_visibility_140_review \
             test_release_science.InstalledPressureVisibility \
             test_release_science.ReleaseAcceptance
+      - name: Complete original preview reuse, checkpoint and full native gates
+        if: env.CRIC_COMPLETE_EPOCH == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -m tools.corpus_engineering.complete_current_epoch_20261211
+      - name: Retain the validated candidate release separately
+        if: success() && env.CRIC_COMPLETE_EPOCH == '1'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: cric-integrated-release-candidate-${{ github.sha }}
+          path: |
+            officina-di-fisica/var/current-epoch-release.zip
+            officina-di-fisica/var/current-epoch-release-receipt.json
+          retention-days: 14
       - name: Retain the candidate for independent inspection
         if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
           name: cric-current-epoch-candidate-${{ github.sha }}
+          include-hidden-files: true
           path: officina-di-fisica/var/current-epoch-output/
           if-no-files-found: warn
           retention-days: 14
