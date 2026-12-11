@@ -1,0 +1,16 @@
+{
+  "observedAt": "2026-12-11T03:57:59+01:00",
+  "exit": 0,
+  "head": "a4f67b7a8882fd3871efff0610acf553dbaf7272",
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-m",
+    "unittest",
+    "-v",
+    "tests.test_error_diary",
+    "tests.test_workflows.Workflows.test_error_diary_across_courses_and_editions",
+    "tests.test_workflows.Workflows.test_error_diary_excludes_sealed_exam_until_delivery"
+  ],
+  "outputTail": "test_aided_review_does_not_replace_first_independent_transfer (tests.test_error_diary.DiaryEvidence.test_aided_review_does_not_replace_first_independent_transfer) ... ok\ntest_every_distributed_study_question_has_a_distinct_family_and_actual_resources (tests.test_error_diary.DiaryEvidence.test_every_distributed_study_question_has_a_distinct_family_and_actual_resources) ... ok\ntest_revisiting_the_same_family_keeps_the_new_case_available (tests.test_error_diary.DiaryEvidence.test_revisiting_the_same_family_keeps_the_new_case_available) ... ok\ntest_transfer_and_due_need_independent_observations (tests.test_error_diary.DiaryEvidence.test_transfer_and_due_need_independent_observations) ... ok\ntest_error_diary_across_courses_and_editions (tests.test_workflows.Workflows.test_error_diary_across_courses_and_editions) ... ok\ntest_error_diary_excludes_sealed_exam_until_delivery (tests.test_workflows.Workflows.test_error_diary_excludes_sealed_exam_until_delivery) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 2.225s\n\nOK\n",
+  "providerRequests": 0
+}

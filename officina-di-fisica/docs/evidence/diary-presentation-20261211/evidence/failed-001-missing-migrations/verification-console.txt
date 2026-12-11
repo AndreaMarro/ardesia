@@ -1,0 +1,25 @@
+
+Traceback (most recent call last):
+  File "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/diary-next-verification-20261211/verify_diary.py", line 18, in <module>
+    fixture.setUp();fixture.grant('C1');student=fixture.student
+    ~~~~~~~~~~~~~^^
+  File "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/diary-next-20261211/officina-di-fisica/tests/test_manual_access.py", line 26, in setUp
+    from multidiscipline import web
+  File "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/diary-next-20261211/officina-di-fisica/multidiscipline/web.py", line 11, in <module>
+    from server import commerce, store
+  File "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/diary-next-20261211/officina-di-fisica/server/commerce.py", line 2, in <module>
+    from .adapters.orders import SQLiteOrders
+  File "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/diary-next-20261211/officina-di-fisica/server/adapters/orders.py", line 1, in <module>
+    from .. import store
+  File "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/diary-next-20261211/officina-di-fisica/server/store.py", line 49, in <module>
+    SCHEMA = (ROOT / "migrations/001_initial.sql").read_text()
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/pathlib/_local.py", line 546, in read_text
+    return PathBase.read_text(self, encoding, errors, newline)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/pathlib/_abc.py", line 632, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/pathlib/_local.py", line 537, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/diary-next-20261211/officina-di-fisica/migrations/001_initial.sql'

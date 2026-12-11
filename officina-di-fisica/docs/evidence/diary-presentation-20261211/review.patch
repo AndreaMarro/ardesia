@@ -1,0 +1,198 @@
+--- a/officina-di-fisica/static/js/diario.js
++++ b/officina-di-fisica/static/js/diario.js
+@@ -3,6 +3,16 @@
+ 
+ const route = (course, page, minutes) => 'studio/diario/' + encodeURIComponent(course) + '/' + page + '/' + minutes;
+ const day = new Intl.DateTimeFormat('it-IT', { day: 'numeric', month: 'long', year: 'numeric' });
++
++// The API uses nonnegative integer seconds; JavaScript Date has a finite range.
++const validStamp = value => Number.isInteger(value) && value >= 0 && value <= 8640000000000;
++
++function reviewSummary(evidence) {
++  if (validStamp(evidence.reviewedAt)) return 'Ripasso registrato il ' + day.format(evidence.reviewedAt * 1000);
++  if (evidence.reviewedAt !== null) return 'Informazioni sul ripasso non disponibili.';
++  return validStamp(evidence.due) ? 'Riprova dal ' + day.format(evidence.due * 1000)
++    : 'Data del prossimo ripasso non disponibile.';
++}
+ 
+ function resource(item, course) {
+   if (item.kind === 'lab') return 'lab/' + encodeURIComponent(item.id) + '/' + encodeURIComponent(course);
+@@ -24,7 +34,7 @@
+ }
+ 
+ function card(entry, index, course, selected) {
+-  const evidence = entry.observed;
++  const evidence = entry.observed ?? {};
+   const resourceStep = (step, heading) => '<li><strong>' + heading + '</strong> ' +
+     (action(entry, step, index, course) || '<span>Risorsa attualmente indisponibile.</span>') + '</li>';
+   const question = entry.question;
+@@ -35,23 +45,27 @@
+     esc(question.prompt) + '</p><p>Hai risposto <strong>' + esc(question.response) +
+     (question.unit && question.unit !== '1' ? ' ' + esc(question.unit) : '') + '</strong>.</p></details>' : '';
+   const history = [
+-    entry.assisted ? 'Risposta iniziale con supporto.' : 'Risposta iniziale autonoma.',
++    entry.assisted === true ? 'Risposta iniziale con supporto.'
++      : entry.assisted === false ? 'Nessun aiuto registrato per la risposta iniziale.'
++        : 'Aiuti nella risposta iniziale: informazione non disponibile.',
+     entry.hints ? 'Indizi aperti in quel tentativo: ' + entry.hints + '.' : '',
+     entry.solutionAvailable ? 'Svolgimento disponibile per questa edizione.' : '',
+     evidence.assistedAfter ? 'Risposte successive con supporto: ' + evidence.assistedAfter + '.' : '',
+-    evidence.transferAt !== null ? 'Risposta autonoma su una famiglia diversa il ' + date(evidence.transferAt) + '.' : '',
+-    evidence.reviewedAt !== null ? 'Ripasso con risposta corretta il ' + date(evidence.reviewedAt) + '.' : '',
+-    evidence.delayedAt !== null ? 'Un’ulteriore famiglia risolta autonomamente a distanza il ' + date(evidence.delayedAt) + '.' : '',
++    validStamp(evidence.transferAt) ? 'Risposta senza aiuti registrati su una famiglia diversa il ' + date(evidence.transferAt) + '.' : '',
++    validStamp(evidence.reviewedAt) ? 'Ripasso con risposta corretta il ' + date(evidence.reviewedAt) + '.' : '',
++    validStamp(evidence.delayedAt) ? 'Un’ulteriore famiglia risolta senza aiuti registrati a distanza il ' + date(evidence.delayedAt) + '.' : '',
++    ['transferAt', 'reviewedAt', 'delayedAt'].some(key => evidence[key] !== null && !validStamp(evidence[key]))
++      ? 'Alcune date del percorso non sono disponibili.' : '',
+   ].filter(Boolean);
+   const retry = action(entry, 'retry', index, course);
+   const next = action(entry, entry.next.step, index, course, true);
+   const showRetry = retry && entry.next.step !== 'retry' &&
+-    !Number.isFinite(evidence.delayedAt) &&
+-    (Number.isFinite(evidence.reviewedAt) ||
+-      (Number.isFinite(evidence.assistedCorrectAt) && !Number.isFinite(evidence.transferAt)));
++    evidence.delayedAt === null &&
++    (validStamp(evidence.reviewedAt) ||
++      (validStamp(evidence.assistedCorrectAt) && evidence.transferAt === null));
+   const familiar = entry.retryAvailable && !entry.retryFresh ? 'Hai già incontrato questo esercizio nel quaderno.' : '';
+   return `<details class="diary-entry" name="diary-cases" data-diario-item="${index}" data-run="${esc(entry.run)}" data-index="${entry.index}"${selected ? ' open' : ''}>
+-    <summary><span class="diary-date">${esc(date(entry.at))}</span><strong>${esc(entry.title)}</strong></summary>
++    <summary><span class="diary-date">${esc(validStamp(entry.at) ? date(entry.at) : 'Data non disponibile')}</span><strong>${esc(entry.title)}</strong></summary>
+     <div class="diary-body">${original}<h3>Passaggio da verificare · ${esc(entry.category)}</h3><p>${esc(entry.diagnosis)}</p>
+       <p class="small">È un’indicazione associata al quesito, non una causa accertata del tuo errore.</p>
+       ${question?.id === 'C2-Q044' ? '<section class="c2-help" data-c2-diary-help></section>' : ''}
+@@ -64,7 +78,7 @@
+           ${showRetry ? '' : familiar}</li></ol>
+       </details>
+       <details class="diary-steps"><summary>Tentativi e aiuti</summary><ul>${history.map(t => '<li>' + esc(t) + '</li>').join('')}</ul></details>
+-      <p class="diary-review">${evidence.reviewedAt !== null ? 'Ripasso registrato il ' : 'Riprova dal '}${day.format((evidence.reviewedAt ?? evidence.due) * 1000)}</p>
++      <p class="diary-review">${esc(reviewSummary(evidence))}</p>
+     </div></details>`;
+ }
+ 
+--- a/officina-di-fisica/tests/browser-diario.mjs
++++ b/officina-di-fisica/tests/browser-diario.mjs
+@@ -1,4 +1,5 @@
+ import {grantTestAccess} from './grant-test-access.mjs';
++import {verifyDiaryPresentation} from './diary-evidence-fixtures.mjs';
+ // Follow two attempts through the learner interface on a disposable installation.
+ import assert from 'node:assert/strict';
+ import { execFileSync, spawn } from 'node:child_process';
+@@ -70,6 +71,7 @@
+     page = await context.newPage();
+     page.setDefaultTimeout(10000);
+     const errors = [], audits = {};
++    let presentation = [];
+     page.on('pageerror', error => errors.push(error.message));
+     await page.goto(base + '/#studio');
+     await page.getByRole('button', { name: 'Apri un quaderno di prova' }).click();
+@@ -117,8 +119,12 @@
+     assert.match(await card.innerText(), /Hai scelto 15 minuti/);
+     assert.match(await card.innerText(), /livello è lo stesso del primo quesito \(2 su 3\)/);
+     await card.getByText('Tentativi e aiuti', { exact: true }).press('Enter');
+-    assert.match(await card.innerText(), /Risposta iniziale autonoma/);
++    assert.match(await card.innerText(), /Nessun aiuto registrato per la risposta iniziale/);
+     audits.errore = await inspect(page, name, 'errore');
++    if (engine === chromium && width === 1440) {
++      const payload = await (await context.request.get(base + '/api/v1/courses/C1/error-diary?minutes=15&page=1')).json();
++      presentation = await verifyDiaryPresentation(page, { base, payload, originRun: await card.getAttribute('data-run'), minutes: '15' });
++    }
+ 
+     await retry.press('Enter');
+     await page.locator('.exercise-prompt').waitFor();
+@@ -127,8 +133,8 @@
+     await readDiary(page);
+     await page.reload();
+     await card.getByText('Tentativi e aiuti', { exact: true }).press('Enter');
+-    assert.match(await card.innerText(), /Risposta autonoma su una famiglia diversa/);
+-    assert.doesNotMatch(await card.innerText(), /Un’ulteriore famiglia risolta autonomamente a distanza/);
++    assert.match(await card.innerText(), /Risposta senza aiuti registrati su una famiglia diversa/);
++    assert.doesNotMatch(await card.innerText(), /Un’ulteriore famiglia risolta senza aiuti registrati a distanza/);
+     audits.trasferimento = await inspect(page, name, 'trasferimento');
+     if (engine === chromium && width === 1440) {
+       await page.goto(base + '/#materiale/C1-Q027/C1');
+@@ -152,7 +158,7 @@
+     await page.locator('#auth').waitFor();
+     assert.equal(await page.locator('.diary-entry').count(), 0);
+     assert.deepEqual(errors, []);
+-    return { name, width, height, scale, browser: browser.version(), fallback: mobile, audits, errors };
++    return { name, width, height, scale, browser: browser.version(), fallback: mobile, audits, presentation, errors };
+   } catch (error) {
+     console.error(name, page?.url(), await page?.locator('main').innerText().catch(() => ''));
+     throw error;
+--- a/officina-di-fisica/tests/diary-evidence-fixtures.mjs
++++ b/officina-di-fisica/tests/diary-evidence-fixtures.mjs
+@@ -0,0 +1,72 @@
++// Fault injection is confined to one diary entry; native observations remain distinct.
++import assert from 'node:assert/strict';
++
++export async function verifyDiaryPresentation(page, { base, payload, originRun, shell = '', minutes = '5' }) {
++  assert.ok(['127.0.0.1', 'localhost'].includes(new URL(base).hostname), 'disposable loopback fixture only');
++  const version = shell ? 'v2' : 'v1';
++  const pattern = '**/api/' + version + '/courses/C1/error-diary?*';
++  const native = payload.items.find(item => item.run === originRun);
++  assert.equal(native?.assisted, false);
++  assert.equal(native.observed.reviewedAt, null);
++  const unknown = 'Aiuti nella risposta iniziale: informazione non disponibile.';
++  const noHelp = 'Nessun aiuto registrato per la risposta iniziale.';
++  const cases = [
++    ['native false', () => {}, noHelp, /^Riprova dal /],
++    ['assisted omitted', item => { delete item.assisted; }, unknown, /^Riprova dal /],
++    ['assisted null', item => { item.assisted = null; }, unknown, /^Riprova dal /],
++    ['reviewedAt omitted', item => { delete item.observed.reviewedAt; }, noHelp, /^Informazioni sul ripasso non disponibili\.$/],
++    ['reviewedAt invalid', item => { item.observed.reviewedAt = 'invalid'; }, noHelp, /^Informazioni sul ripasso non disponibili\.$/],
++    ['reviewedAt outside Date range', item => { item.observed.reviewedAt = 8640000000001; }, noHelp, /^Informazioni sul ripasso non disponibili\.$/],
++    ['due omitted', item => { delete item.observed.due; }, noHelp, /^Data del prossimo ripasso non disponibile\.$/],
++    ['due invalid', item => { item.observed.due = 'invalid'; }, noHelp, /^Data del prossimo ripasso non disponibile\.$/],
++    ['at omitted', item => { delete item.at; }, noHelp, /^Riprova dal /],
++    ['at invalid', item => { item.at = 'invalid'; }, noHelp, /^Riprova dal /],
++    ['other observations invalid', item => {
++      item.observed.transferAt = 'invalid'; item.observed.delayedAt = 8640000000001;
++    }, noHelp, /^Riprova dal /],
++    ['explicit review at zero', item => { item.observed.reviewedAt = 0; }, noHelp, /^Ripasso registrato il /],
++  ];
++  const observations = [], errors = [];
++  const recordError = error => errors.push(error.message);
++  page.on('pageerror', recordError);
++  try {
++    for (const [label, mutate, support, review] of cases) {
++      const altered = structuredClone(payload);
++      mutate(altered.items.find(item => item.run === originRun));
++      await page.route(pattern, route => route.fulfill({ status: 200, json: altered }));
++      try {
++        await page.goto(base + (shell || '/') + '?diary-evidence=' + observations.length + '#studio/diario/C1/1/' + minutes);
++        await page.locator('#diary-total').waitFor();
++        assert.equal(await page.locator('.diary-entry').count(), payload.items.length, label + ': preserve other entries');
++        const card = page.locator('.diary-entry[data-run="' + originRun + '"]');
++        if (await card.getAttribute('open') === null) await card.locator(':scope > summary').click();
++        await card.getByText('Tentativi e aiuti', { exact: true }).click();
++        const text = await card.innerText();
++        assert.ok(text.includes(support), label + ': accurate support state');
++        assert.doesNotMatch(text, /Risposta iniziale autonoma|Invalid Date|Invalid time value/);
++        if (support === unknown) assert.ok(!text.includes(noHelp));
++        const reviewText = await card.locator('.diary-review').innerText();
++        assert.match(reviewText, review, label);
++        if (label.startsWith('at ')) assert.equal(await card.locator('.diary-date').innerText(), 'Data non disponibile');
++        if (label === 'other observations invalid') {
++          assert.ok(text.includes('Alcune date del percorso non sono disponibili.'));
++          assert.doesNotMatch(text, /Risposta senza aiuti registrati su una famiglia diversa il |Un’ulteriore famiglia risolta senza aiuti registrati a distanza il /);
++        }
++        if (label === 'explicit review at zero') {
++          assert.ok(text.includes('Ripasso con risposta corretta il '));
++          assert.match(reviewText, /1970/);
++        }
++        observations.push({ case: label, responseAltered: label !== 'native false', shell: shell || 'legacy',
++          passed: true, entriesVisible: payload.items.length, support, review: reviewText });
++      } finally {
++        await page.unroute(pattern);
++      }
++    }
++    assert.deepEqual(errors, []);
++  } finally {
++    page.off('pageerror', recordError);
++    await page.goto(base + (shell || '/') + '#studio/diario/C1/1/' + minutes);
++    await page.locator('#diary-total').waitFor();
++  }
++  return observations;
++}

@@ -1,0 +1,441 @@
+{
+  "observedAt": "2026-12-11T03:58:09+01:00",
+  "commit": "a4f67b7a8882fd3871efff0610acf553dbaf7272",
+  "environment": "actual composed backend, disposable SQLite and synthetic accounts, loopback only",
+  "sourceHashes": {
+    "static/js/diario.js": "feb0d896b1babf7a9ed67a0d2fffa7f08adac6ce1e8276ec1462fbe6ce7988c6",
+    "server/application/error_diary.py": "f6994c0297908a7aa35ab209cb5518e27fa069816a42c268b532c290b4d66ff8",
+    "server/domain/error_diary.py": "c741d79871d45fc7360835590721c88702fa692779926851127bdb77f4bb40bc",
+    "server/application/study.py": "a3f5cd40dc5bb959f5138c32edcdcf09de290e7a43e5230815ae48a24466dc23",
+    "contracts/error-diary-v1.schema.json": "892e07ba4bbea0f409d788c96db6846b90dce5fc613c73d64d4cfb9ac96371fd",
+    "contracts/error-diary-v2.schema.json": "a5a8976ff26c08c3ebbc32a3c33b1449a79503465d5a9ab88b824e06baf257b4"
+  },
+  "nativeObservations": [
+    {
+      "case": "native_wrong_without_registered_support",
+      "assisted": false,
+      "hints": 0,
+      "atType": "int"
+    },
+    {
+      "case": "native_hint_then_false_client_claim_and_invalid_stamp",
+      "assisted": true,
+      "hints": 1,
+      "atType": "int",
+      "meaning": "server retained support and generated its own timestamp"
+    },
+    {
+      "case": "new_attempt_after_same_question_feedback",
+      "assisted": true,
+      "hints": 0,
+      "meaning": "prior exposure remains assistance even without a new hint"
+    },
+    {
+      "case": "native_v1_v2_required_fields",
+      "itemsPerVersion": {
+        "v1": 3,
+        "v2": 3
+      },
+      "assistedAlwaysBoolean": true,
+      "timestampsAlwaysIntOrNull": true,
+      "assistedCorrectAt": "v2 only"
+    },
+    {
+      "case": "native_course_access",
+      "actor": "guest",
+      "version": "v1",
+      "course": "C1",
+      "status": 401,
+      "publicMessage": "Accedi per salvare il tuo lavoro."
+    },
+    {
+      "case": "native_course_access",
+      "actor": "guest",
+      "version": "v1",
+      "course": "C2",
+      "status": 401,
+      "publicMessage": "Accedi per salvare il tuo lavoro."
+    },
+    {
+      "case": "native_course_access",
+      "actor": "guest",
+      "version": "v1",
+      "course": "C9",
+      "status": 401,
+      "publicMessage": "Accedi per salvare il tuo lavoro."
+    },
+    {
+      "case": "native_course_access",
+      "actor": "guest",
+      "version": "v2",
+      "course": "C1",
+      "status": 401,
+      "publicMessage": "Accedi per salvare il tuo lavoro."
+    },
+    {
+      "case": "native_course_access",
+      "actor": "guest",
+      "version": "v2",
+      "course": "C2",
+      "status": 401,
+      "publicMessage": "Accedi per salvare il tuo lavoro."
+    },
+    {
+      "case": "native_course_access",
+      "actor": "guest",
+      "version": "v2",
+      "course": "C9",
+      "status": 401,
+      "publicMessage": "Accedi per salvare il tuo lavoro."
+    },
+    {
+      "case": "native_course_access",
+      "actor": "owner",
+      "version": "v1",
+      "course": "C1",
+      "status": 200,
+      "publicMessage": null
+    },
+    {
+      "case": "native_course_access",
+      "actor": "owner",
+      "version": "v1",
+      "course": "C2",
+      "status": 403,
+      "publicMessage": "Apri il quaderno del percorso."
+    },
+    {
+      "case": "native_course_access",
+      "actor": "owner",
+      "version": "v1",
+      "course": "C9",
+      "status": 403,
+      "publicMessage": "Apri il quaderno del percorso."
+    },
+    {
+      "case": "native_course_access",
+      "actor": "owner",
+      "version": "v2",
+      "course": "C1",
+      "status": 200,
+      "publicMessage": null
+    },
+    {
+      "case": "native_course_access",
+      "actor": "owner",
+      "version": "v2",
+      "course": "C2",
+      "status": 403,
+      "publicMessage": "Apri il quaderno del percorso."
+    },
+    {
+      "case": "native_course_access",
+      "actor": "owner",
+      "version": "v2",
+      "course": "C9",
+      "status": 403,
+      "publicMessage": "Apri il quaderno del percorso."
+    },
+    {
+      "case": "native_retest_version_and_idempotency",
+      "v1Status": 200,
+      "v2Status": 404,
+      "duplicateReturnsSameRun": true
+    },
+    {
+      "case": "revocation_rechecked",
+      "getStatus": 403,
+      "retestStatus": 403
+    }
+  ],
+  "browser": {
+    "observedAt": "2026-12-11T02:58:09.305Z",
+    "schemaChecks": [
+      {
+        "version": "v1",
+        "case": "native response",
+        "valid": true
+      },
+      {
+        "version": "v1",
+        "case": "assisted omitted",
+        "valid": false
+      },
+      {
+        "version": "v1",
+        "case": "assisted null",
+        "valid": false
+      },
+      {
+        "version": "v1",
+        "case": "reviewedAt omitted",
+        "valid": false
+      },
+      {
+        "version": "v1",
+        "case": "reviewedAt string",
+        "valid": false
+      },
+      {
+        "version": "v2",
+        "case": "native response",
+        "valid": true
+      },
+      {
+        "version": "v2",
+        "case": "assisted omitted",
+        "valid": false
+      },
+      {
+        "version": "v2",
+        "case": "assisted null",
+        "valid": false
+      },
+      {
+        "version": "v2",
+        "case": "reviewedAt omitted",
+        "valid": false
+      },
+      {
+        "version": "v2",
+        "case": "reviewedAt string",
+        "valid": false
+      }
+    ],
+    "observations": [
+      {
+        "case": "native false",
+        "responseAltered": false,
+        "shell": "legacy",
+        "passed": true,
+        "entriesVisible": 3,
+        "support": "Nessun aiuto registrato per la risposta iniziale.",
+        "review": "Riprova dal 12 dicembre 2026"
+      },
+      {
+        "case": "assisted omitted",
+        "responseAltered": true,
+        "shell": "legacy",
+        "passed": true,
+        "entriesVisible": 3,
+        "support": "Aiuti nella risposta iniziale: informazione non disponibile.",
+        "review": "Riprova dal 12 dicembre 2026"
+      },
+      {
+        "case": "assisted null",
+        "responseAltered": true,
+        "shell": "legacy",
+        "passed": true,
+        "entriesVisible": 3,
+        "support": "Aiuti nella risposta iniziale: informazione non disponibile.",
+        "review": "Riprova dal 12 dicembre 2026"
+      },
+      {
+        "case": "reviewedAt omitted",
+        "responseAltered": true,
+        "shell": "legacy",
+        "passed": true,
+        "entriesVisible": 3,
+        "support": "Nessun aiuto registrato per la risposta iniziale.",
+        "review": "Informazioni sul ripasso non disponibili."
+      },
+      {
+        "case": "reviewedAt invalid",
+        "responseAltered": true,
+        "shell": "legacy",
+        "passed": true,
+        "entriesVisible": 3,
+        "support": "Nessun aiuto registrato per la risposta iniziale.",
+        "review": "Informazioni sul ripasso non disponibili."
+      },
+      {
+        "case": "reviewedAt outside Date range",
+        "responseAltered": true,
+        "shell": "legacy",
+        "passed": true,
+        "entriesVisible": 3,
+        "support": "Nessun aiuto registrato per la risposta iniziale.",
+        "review": "Informazioni sul ripasso non disponibili."
+      },
+      {
+        "case": "due omitted",
+        "responseAltered": true,
+        "shell": "legacy",
+        "passed": true,
+        "entriesVisible": 3,
+        "support": "Nessun aiuto registrato per la risposta iniziale.",
+        "review": "Data del prossimo ripasso non disponibile."
+      },
+      {
+        "case": "due invalid",
+        "responseAltered": true,
+        "shell": "legacy",
+        "passed": true,
+        "entriesVisible": 3,
+        "support": "Nessun aiuto registrato per la risposta iniziale.",
+        "review": "Data del prossimo ripasso non disponibile."
+      },
+      {
+        "case": "at omitted",
+        "responseAltered": true,
+        "shell": "legacy",
+        "passed": true,
+        "entriesVisible": 3,
+        "support": "Nessun aiuto registrato per la risposta iniziale.",
+        "review": "Riprova dal 12 dicembre 2026"
+      },
+      {
+        "case": "at invalid",
+        "responseAltered": true,
+        "shell": "legacy",
+        "passed": true,
+        "entriesVisible": 3,
+        "support": "Nessun aiuto registrato per la risposta iniziale.",
+        "review": "Riprova dal 12 dicembre 2026"
+      },
+      {
+        "case": "other observations invalid",
+        "responseAltered": true,
+        "shell": "legacy",
+        "passed": true,
+        "entriesVisible": 3,
+        "support": "Nessun aiuto registrato per la risposta iniziale.",
+        "review": "Riprova dal 12 dicembre 2026"
+      },
+      {
+        "case": "explicit review at zero",
+        "responseAltered": true,
+        "shell": "legacy",
+        "passed": true,
+        "entriesVisible": 3,
+        "support": "Nessun aiuto registrato per la risposta iniziale.",
+        "review": "Ripasso registrato il 1 gennaio 1970"
+      },
+      {
+        "case": "native prior exposure with zero new hints",
+        "responseAltered": false,
+        "shell": "legacy",
+        "passed": true
+      },
+      {
+        "case": "native false",
+        "responseAltered": false,
+        "shell": "/studente.html",
+        "passed": true,
+        "entriesVisible": 3,
+        "support": "Nessun aiuto registrato per la risposta iniziale.",
+        "review": "Riprova dal 12 dicembre 2026"
+      },
+      {
+        "case": "assisted omitted",
+        "responseAltered": true,
+        "shell": "/studente.html",
+        "passed": true,
+        "entriesVisible": 3,
+        "support": "Aiuti nella risposta iniziale: informazione non disponibile.",
+        "review": "Riprova dal 12 dicembre 2026"
+      },
+      {
+        "case": "assisted null",
+        "responseAltered": true,
+        "shell": "/studente.html",
+        "passed": true,
+        "entriesVisible": 3,
+        "support": "Aiuti nella risposta iniziale: informazione non disponibile.",
+        "review": "Riprova dal 12 dicembre 2026"
+      },
+      {
+        "case": "reviewedAt omitted",
+        "responseAltered": true,
+        "shell": "/studente.html",
+        "passed": true,
+        "entriesVisible": 3,
+        "support": "Nessun aiuto registrato per la risposta iniziale.",
+        "review": "Informazioni sul ripasso non disponibili."
+      },
+      {
+        "case": "reviewedAt invalid",
+        "responseAltered": true,
+        "shell": "/studente.html",
+        "passed": true,
+        "entriesVisible": 3,
+        "support": "Nessun aiuto registrato per la risposta iniziale.",
+        "review": "Informazioni sul ripasso non disponibili."
+      },
+      {
+        "case": "reviewedAt outside Date range",
+        "responseAltered": true,
+        "shell": "/studente.html",
+        "passed": true,
+        "entriesVisible": 3,
+        "support": "Nessun aiuto registrato per la risposta iniziale.",
+        "review": "Informazioni sul ripasso non disponibili."
+      },
+      {
+        "case": "due omitted",
+        "responseAltered": true,
+        "shell": "/studente.html",
+        "passed": true,
+        "entriesVisible": 3,
+        "support": "Nessun aiuto registrato per la risposta iniziale.",
+        "review": "Data del prossimo ripasso non disponibile."
+      },
+      {
+        "case": "due invalid",
+        "responseAltered": true,
+        "shell": "/studente.html",
+        "passed": true,
+        "entriesVisible": 3,
+        "support": "Nessun aiuto registrato per la risposta iniziale.",
+        "review": "Data del prossimo ripasso non disponibile."
+      },
+      {
+        "case": "at omitted",
+        "responseAltered": true,
+        "shell": "/studente.html",
+        "passed": true,
+        "entriesVisible": 3,
+        "support": "Nessun aiuto registrato per la risposta iniziale.",
+        "review": "Riprova dal 12 dicembre 2026"
+      },
+      {
+        "case": "at invalid",
+        "responseAltered": true,
+        "shell": "/studente.html",
+        "passed": true,
+        "entriesVisible": 3,
+        "support": "Nessun aiuto registrato per la risposta iniziale.",
+        "review": "Riprova dal 12 dicembre 2026"
+      },
+      {
+        "case": "other observations invalid",
+        "responseAltered": true,
+        "shell": "/studente.html",
+        "passed": true,
+        "entriesVisible": 3,
+        "support": "Nessun aiuto registrato per la risposta iniziale.",
+        "review": "Riprova dal 12 dicembre 2026"
+      },
+      {
+        "case": "explicit review at zero",
+        "responseAltered": true,
+        "shell": "/studente.html",
+        "passed": true,
+        "entriesVisible": 3,
+        "support": "Nessun aiuto registrato per la risposta iniziale.",
+        "review": "Ripasso registrato il 1 gennaio 1970"
+      },
+      {
+        "case": "native prior exposure with zero new hints",
+        "responseAltered": false,
+        "shell": "/studente.html",
+        "passed": true
+      }
+    ],
+    "limitation": "Twenty-two UI cases alter one entry of an actual response; they do not claim those values were produced by the backend. Four UI controls use native responses."
+  },
+  "productFilesModifiedDuringVerification": false,
+  "providerRequests": 0,
+  "baseCommit": "a5863eda94381b11ddfb1f9ac002904c17cb6dff",
+  "priorCounterproofSHA256": "d2fd4cc9f43680ef8cdc860e80f455c85e1fc37f43aa3d2848d5cf4dab49ab5b"
+}
