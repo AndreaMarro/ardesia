@@ -1,0 +1,286 @@
+{
+  "recordedAt": "2026-12-11T05:19:59.518942+00:00",
+  "status": "CURRENT_DIARY_WORKFLOW_PASSED_AND_FOUR_IMAGES_REVIEWED",
+  "workflowRunId": 48717494820,
+  "workflowConclusion": "success",
+  "jobId": 149755609160,
+  "headCommit": "f47a75a80f52707ee6a19e73b2e73d0d2e425522",
+  "testedMergeCommit": "1b4896da1e6941dd81c0e56ebcc0b7cdcbae4276",
+  "artifactId": 16489582286,
+  "artifactBytes": 58547862,
+  "artifactSha256": "50cd4fa10e2e1e93867e85c06a52cd4896ea9b70513bdd987ba933d7cd4e1ee3",
+  "diaryReportSha256": "a3be830ee3e6aa7710fa2e47a4ceb814902e510861a69a7cdabb76ad2083676e",
+  "configurations": [
+    {
+      "name": "chromium-1440",
+      "width": 1440,
+      "height": 900,
+      "scale": 1,
+      "browser": "158.0.8127.88",
+      "fallback": false
+    },
+    {
+      "name": "webkit-1440",
+      "width": 1440,
+      "height": 900,
+      "scale": 1,
+      "browser": "26.4",
+      "fallback": false
+    },
+    {
+      "name": "chromium-320",
+      "width": 320,
+      "height": 740,
+      "scale": 1,
+      "browser": "158.0.8127.88",
+      "fallback": true
+    },
+    {
+      "name": "webkit-390",
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "browser": "26.4",
+      "fallback": true
+    },
+    {
+      "name": "chromium-640-zoom2",
+      "width": 640,
+      "height": 450,
+      "scale": 2,
+      "browser": "158.0.8127.88",
+      "fallback": false
+    }
+  ],
+  "axeScans": 15,
+  "axeViolations": 0,
+  "reportedBrowserErrors": 0,
+  "nativeProducerPresentationChecks": {
+    "cases": 12,
+    "nativeControls": 1,
+    "deliberatelyAlteredResponses": 11,
+    "allPassed": true,
+    "scope": "The12 fixture cases repeated by the desktop native browser producer are not added to the separate26-case historical presentation suite as independent new evidence."
+  },
+  "images": {
+    "chromium-1440-errore.png": {
+      "sha256": "d205b8188ff15b0f60e1bbd271da48e7b7dc6ab060ca246f45342337c304f451",
+      "bytes": 102167,
+      "dimensions": [
+        1440,
+        900
+      ],
+      "actuallyReadInStaticReview": false
+    },
+    "chromium-1440-trasferimento.png": {
+      "sha256": "e48c46f6e7ca6c33562c8829f4dc66283e780753a2fd8e122c48ffca0437fb11",
+      "bytes": 105812,
+      "dimensions": [
+        1440,
+        900
+      ],
+      "actuallyReadInStaticReview": false
+    },
+    "chromium-1440-vuoto.png": {
+      "sha256": "4ee6a851d19c7e9a9990bb0f0c7484acce752130ef02dd7f4900a2eada06bbc5",
+      "bytes": 66997,
+      "dimensions": [
+        1440,
+        900
+      ],
+      "actuallyReadInStaticReview": false
+    },
+    "chromium-320-errore-pagina.png": {
+      "sha256": "ee8b3ec0ad1d27410e4b08bcc3644a60b27d36d5d3a9181ddc25fe8aec9e2240",
+      "bytes": 103706,
+      "dimensions": [
+        320,
+        1534
+      ],
+      "actuallyReadInStaticReview": false
+    },
+    "chromium-320-errore.png": {
+      "sha256": "d98c1c4c34adbee2679c556b2ea551cc8a822da447889d49249ba4b133f0cda6",
+      "bytes": 56477,
+      "dimensions": [
+        320,
+        740
+      ],
+      "actuallyReadInStaticReview": true
+    },
+    "chromium-320-trasferimento-pagina.png": {
+      "sha256": "88ed5789ac2b86b84d36c9304e35ba86de0def698e18a337e5aabef52f28a971",
+      "bytes": 104869,
+      "dimensions": [
+        320,
+        1539
+      ],
+      "actuallyReadInStaticReview": false
+    },
+    "chromium-320-trasferimento.png": {
+      "sha256": "151f1d97dc3b47ddeca368cade9d649a6cde8400f0db30f09c19e1c9d580d85f",
+      "bytes": 58054,
+      "dimensions": [
+        320,
+        740
+      ],
+      "actuallyReadInStaticReview": true
+    },
+    "chromium-320-vuoto.png": {
+      "sha256": "09d9b81b165d15152f4fa8d0b3d617b3965aa83fe1d094c39b9bc0a2af05a10e",
+      "bytes": 48281,
+      "dimensions": [
+        320,
+        740
+      ],
+      "actuallyReadInStaticReview": false
+    },
+    "chromium-640-zoom2-errore.png": {
+      "sha256": "216683e7641b6fc886ba77ae6055001d4249646a9de442e6b734ea8ddba70c31",
+      "bytes": 101773,
+      "dimensions": [
+        1280,
+        900
+      ],
+      "actuallyReadInStaticReview": true
+    },
+    "chromium-640-zoom2-trasferimento.png": {
+      "sha256": "cf24eb7a522c422a757a6fb04962ce1853232ddca546a9e39a8e4fcf4bec9e1b",
+      "bytes": 101994,
+      "dimensions": [
+        1280,
+        900
+      ],
+      "actuallyReadInStaticReview": false
+    },
+    "chromium-640-zoom2-vuoto.png": {
+      "sha256": "ad103d7cb40adf789d1411e885023486d3690cb86eab857d27da4c79dd7fd683",
+      "bytes": 102009,
+      "dimensions": [
+        1280,
+        900
+      ],
+      "actuallyReadInStaticReview": false
+    },
+    "webkit-1440-errore.png": {
+      "sha256": "66c7a97ce53ccd2fbce26f6f87007a65cc88b3e7688574c61d1af84f1a8817ec",
+      "bytes": 115581,
+      "dimensions": [
+        1440,
+        900
+      ],
+      "actuallyReadInStaticReview": false
+    },
+    "webkit-1440-trasferimento.png": {
+      "sha256": "0a6c8c600bbce7ea45d1d4e7c351f0dd3400875ec3300d7eafeb330129b8ed0c",
+      "bytes": 120447,
+      "dimensions": [
+        1440,
+        900
+      ],
+      "actuallyReadInStaticReview": false
+    },
+    "webkit-1440-vuoto.png": {
+      "sha256": "589ac28caec3d769f41467935da503a2c9a0fffa0c1052fe3d6cdac06c24fb1e",
+      "bytes": 77442,
+      "dimensions": [
+        1440,
+        900
+      ],
+      "actuallyReadInStaticReview": false
+    },
+    "webkit-390-errore-pagina.png": {
+      "sha256": "55dd01cda6b6f1d8c12cfa56897d3bd5109ce1a6cdc78d954c2ffe2013ee67bc",
+      "bytes": 119225,
+      "dimensions": [
+        390,
+        1400
+      ],
+      "actuallyReadInStaticReview": true
+    },
+    "webkit-390-errore.png": {
+      "sha256": "3b53bb09d0183a949fb26c98880ec5c570132046e1744a1dd64c4d8f93cefcba",
+      "bytes": 76407,
+      "dimensions": [
+        390,
+        844
+      ],
+      "actuallyReadInStaticReview": false
+    },
+    "webkit-390-trasferimento-pagina.png": {
+      "sha256": "9e09384dbd75a8b73b7516ff8399da1aab7534147820c8311c04b661e97d137e",
+      "bytes": 122148,
+      "dimensions": [
+        390,
+        1405
+      ],
+      "actuallyReadInStaticReview": false
+    },
+    "webkit-390-trasferimento.png": {
+      "sha256": "a3326ef9d74b5192e908b3c8a4d2524dd091e98a9db983ff026586f5b8d232be",
+      "bytes": 79096,
+      "dimensions": [
+        390,
+        844
+      ],
+      "actuallyReadInStaticReview": false
+    },
+    "webkit-390-vuoto.png": {
+      "sha256": "dfbf8f62052611704b3e1978ba4fa9e595d3e861b3e1cf6c377e38c0caf1ed4b",
+      "bytes": 65448,
+      "dimensions": [
+        390,
+        844
+      ],
+      "actuallyReadInStaticReview": false
+    }
+  },
+  "staticReview": {
+    "reviewer": "state_and_ci",
+    "imagesRead": [
+      "chromium-320-errore.png",
+      "chromium-320-trasferimento.png",
+      "chromium-640-zoom2-errore.png",
+      "webkit-390-errore-pagina.png"
+    ],
+    "observations": [
+      "In the320px scrolled card, history labels and actions wrap inside the card and the focus outline is visible.",
+      "The390px WebKit full page keeps filters, error card, retry, history, review date and navigation within the page width.",
+      "The640px/2x viewport keeps heading and filters in bounds; the native closed course selector truncates its long selected label. This image does not show the lower scrolled card.",
+      "The transfer card uses the new history wording without recorded help; the unchanged domain recommendation above it still uses stronger wording, recorded separately below."
+    ],
+    "blockingLayoutOverlapObserved": false,
+    "scope": "Four images actually read. No claim to a human review of all19 images or all user states."
+  },
+  "releaseRuntimeComparison": {
+    "matchingCommonFiles": 532,
+    "differentCommonFiles": [],
+    "notDistributed": [
+      "tools/corpus_engineering/draft_import.py",
+      "node_modules/axe-core/axe.min.js",
+      "node_modules/axe-core/package.json",
+      "node_modules/playwright/package.json"
+    ],
+    "diarioJsSha256": "feb0d896b1babf7a9ed67a0d2fffa7f08adac6ce1e8276ec1462fbe6ce7988c6",
+    "domainErrorDiarySha256": "c741d79871d45fc7360835590721c88702fa692779926851127bdb77f4bb40bc"
+  },
+  "separateDomainCopyFinding": {
+    "sourcePath": "officina-di-fisica/server/domain/error_diary.py",
+    "function": "recommendation",
+    "sourceUnchangedFrom010fb": true,
+    "branches": [
+      "transferAt is present and review is not yet due",
+      "weak_prerequisite derived from repeated errors"
+    ],
+    "observedTransferCopy": "Hai già risposto da solo su una famiglia diversa.",
+    "preexistingRepeatedErrorCopy": "Anche il prerequisito ha più errori autonomi.",
+    "explicitCounterexample": "A learner could receive external help and submit a correct answer in another family without opening in-app aids. The recorded aided flag remains false and transferAt is present, so the current recommendation says da solo even though the external context is unknown. Similarly repeated errors with no in-app aids do not establish autonomy. This is a hypothetical counterexample, not an observed learner event.",
+    "disposition": "Root assigned a separate minimal domain-copy delta and relevant contract tests after closure of416. No runtime change or adoption in this evidence epoch.",
+    "scope416": "History labels, explicit/unknown support state and valid/unknown dates.",
+    "overallAdaptivityApproval": "NOT_CLAIMED"
+  },
+  "scientificApproval": false,
+  "humanApproval": "NOT_RUN",
+  "publicationAction": "NONE",
+  "finalHeadGate": "The future Git tree after exact native-data deposit must pass its own ordinary PR checks."
+}

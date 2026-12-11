@@ -1,0 +1,55 @@
+{
+  "schema": "cric.diary-completion-deposit-independent-review/v1",
+  "recordedAt": "2026-12-11T06:09:35.022153+01:00",
+  "reviewer": "history_and_directives",
+  "status": "STATIC_REVIEW_NO_REMAINING_BLOCKING_FINDINGS_IN_READ_SCOPE",
+  "initialToolSHA256": "70618828642209b05623690e68947cf3ba1a9902d1fb61dc0f9c1e972a8eca49",
+  "reviewedToolSHA256": "c1dc724ef7bd220d5d0eb44bd0a7af824ba75e0450df9d2ef587c08c2a9a4c20",
+  "scope": [
+    "Read complete original 225-line external deposit script",
+    "Read the three revised boundary helpers and call sites",
+    "Read the separate 10-counterprobe receipt; did not rerun it"
+  ],
+  "resolvedFindings": [
+    {
+      "finding": "Registry acceptanceWithdrawals could be normalized away before validating the new reference",
+      "resolution": "require_ledger_reference checks exact ledger path and SHA256 against manifest bytes before normalization",
+      "status": "RESOLVED_BY_CODE_READ"
+    },
+    {
+      "finding": "Nested completion-log basenames could collapse to the same deposit filename",
+      "resolution": "require_flat_logs accepts only direct completion-logs/*.log entries and checks destination uniqueness",
+      "status": "RESOLVED_BY_CODE_READ"
+    },
+    {
+      "finding": "An intermediate symlink inside the checkout could redirect a write outside the allowed logical subtree",
+      "resolution": "require_plain_target rejects symlinks in every ancestor and final target; applied to manifest targets and entire selected set before writing",
+      "status": "RESOLVED_BY_CODE_READ"
+    }
+  ],
+  "otherBoundariesRead": [
+    "Default validation only; --apply required for local writes/staging",
+    "Exact inspection hash, ZIP hash/size, producer HEAD and existing diary branch",
+    "No execution/import of any downloaded artifact member",
+    "Data file whitelist, bounded archive and rejected duplicate/path/symlink members",
+    "Historical H37 bytes compared against immutable Git revision",
+    "Selected index blob census and changed-path subset checked after staging",
+    "No commit, push, merge, publishing or deployment"
+  ],
+  "counterprobesRead": {
+    "file": "completion-deposit-counterprobes.json",
+    "sha256": "1108b8f5a208d7626ad83c14aae9dfc405cc41bcc5fef6ab9599ee204f3106b3",
+    "count": 10,
+    "reportedPass": 10,
+    "executedByThisReviewer": false
+  },
+  "limits": [
+    "Static code review only, not validation of the final native completion artifact",
+    "No new product suite, helper test, live API, shell mutation on device or --apply executed by this reviewer",
+    "No concurrent adversarial writer was assessed; the designated branch writer must remain exclusive",
+    "Ordinary final PR checks and integration remain separate"
+  ],
+  "humanApproval": "NOT_RUN",
+  "scientificApproval": false,
+  "publicationAction": "NONE"
+}
