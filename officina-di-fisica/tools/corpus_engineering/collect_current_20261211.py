@@ -63,6 +63,9 @@ def observed_historical_manifest(commit, expected_sha):
     """Measure an actual archived installation; never relabel the current tree."""
     roots = ["server", "static", "content", "contracts", "migrations", "policies", "extensions",
              "package.json", "package-lock.json", "tools/corpus_engineering/draft_import.py"]
+    present = set(subprocess.check_output(["git", "ls-tree", "--name-only", commit + ":officina-di-fisica"],
+                                          cwd=APP.parent, text=True).splitlines())
+    roots = [name for name in roots if name.split("/")[0] in present]
     raw = subprocess.check_output(["git", "archive", commit + ":officina-di-fisica", "--", *roots], cwd=APP.parent)
     with TemporaryDirectory(prefix="baseline-runtime-", dir=APP / "var") as tmp:
         dest = Path(tmp)
