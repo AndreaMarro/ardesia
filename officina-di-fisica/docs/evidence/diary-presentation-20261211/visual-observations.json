@@ -1,0 +1,109 @@
+{
+  "recordedAt": "2026-12-11T05:38:43.411614+01:00",
+  "runtimeSha256": "2b0a5b1a2693d60846174d8c99eb2f65fa01a7be5aa3ac9bc49248ce4a491462",
+  "captureCommit": "51814019429f034dde54538a27ac2465396ad586",
+  "captureRun": 48713463112,
+  "independentReview": {
+    "reviewer": "Astra / history_and_directives",
+    "receivedAt": "2026-12-11T05:38:14.092585+01:00",
+    "scope": "Only the visible pixels of the six supplied files. No claim about off-screen material, animation, controls, DOM overflow, screen reader, input validation, numerical correctness, or broader scientific acceptance.",
+    "receipt": "docs/evidence/diary-presentation-20261211/independent-visual-review.json",
+    "receiptSha256": "ba42ad781818400ab4b6dd777e759fe86b5e75753bbe14a35deaf2849f43add3",
+    "images": [
+      {
+        "path": "048/SIM-C1-L006-02-narrow-false-1.png",
+        "sha256": "c2bb0104aa33203a321ddb476a7fe41baf4ed91de77853adc3bc4ddba98b9ac6",
+        "finding": "Non osservo testo sovrapposto o tagliato orizzontalmente nella porzione mostrata. Le etichette delle tre letture vanno a capo entro le colonne.",
+        "limits": [
+          "Cattura di viewport: estremi superiore e inferiore non comprendono l’intera pagina; la scheda Comprendi sottostante non è leggibile integralmente.",
+          "Nessun grafico cartesiano o comportamento interattivo verificabile da questa immagine."
+        ]
+      },
+      {
+        "path": "048/SIM-C1-L007-02-narrow-true-0.png",
+        "sha256": "2772525086031770ae3828f226984a913bb1c554afed519f3a531916db5be83c",
+        "finding": "La scheda di calcolo è leggibile e non presenta sovrapposizioni visibili. La colonna della potenza media ha una spezzatura di parola scomoda.",
+        "limits": [
+          "La tavola è tagliata dal bordo superiore della cattura: non valuto la scena completa.",
+          "È visibile soltanto l’intestazione «Grafici e misure» in fondo; i grafici non sono mostrati."
+        ]
+      },
+      {
+        "path": "049/SIM-C1-L010-02-narrow-false-90.png",
+        "sha256": "3183a2090ce4ab333d45260ac2d70722e2c757c2e94615544c21b62817bcdd5e",
+        "finding": "Etichette delle misure disposte su più righe entro le rispettive colonne; non osservo sovrapposizioni o overflow orizzontale nella porzione mostrata.",
+        "limits": [
+          "La parte inferiore della scheda Comprendi non è inclusa.",
+          "La figura è una singola posa: nessuna rotazione, interazione o correttezza numerica è stata provata dal revisore."
+        ]
+      },
+      {
+        "path": "049/SIM-C1-L010-05-narrow-true-4.png",
+        "sha256": "f193f9f0ee960a99c8cd0c1fb55c53ea3e872408ed5049ac579ab4cf08b9a488",
+        "finding": "Titolo su due righe, istruzione e controlli contenuti nella scheda; non osservo sovrapposizioni o tagli orizzontali nella porzione mostrata.",
+        "limits": [
+          "La scheda Comprendi in basso è mostrata soltanto all’inizio.",
+          "Le piccole frecce del diagramma sono visibili, ma questa sola immagine non dimostra l’intero modello o la dinamica."
+        ]
+      },
+      {
+        "path": "revisions/SIM-C1-L002-04-320-native-reading.png",
+        "sha256": "f354f294726e38297dc4fdd1c8d6c569049f382c8616bf1f76192ba86aacbcf1",
+        "finding": "Il testo e le formule mostrate restano entro i bordi della colonna; non osservo sovrapposizioni o clipping delle formule. Il diagramma a tre pannelli risulta molto piccolo nella larghezza catturata.",
+        "limits": [
+          "È una cattura del contenitore larga 296 px, non una prova separata di viewport o zoom.",
+          "Le etichette interne del piccolo diagramma non si leggono con la stessa facilità della didascalia; la review non attesta la loro accessibilità.",
+          "Nessun ascolto, focus da tastiera o navigazione del lettore è stato eseguito."
+        ]
+      },
+      {
+        "path": "revisions/SIM-C1-L005-05-320-fallback-bench.png",
+        "sha256": "eb4f572ccd401c32e3052a7b28baa6ed2dfcd9e12bc30eac06e9320263f4e3c3",
+        "finding": "Contenuti e letture entro il bordo della scheda. Il riquadro di focus di «Legenda e gesti» arriva sulla prima riga della descrizione.",
+        "limits": [
+          "Il messaggio e la tavola dimostrano soltanto ciò che è visibile nello screenshot; il revisore non ha disabilitato WebGL né confrontato due esecuzioni.",
+          "Il contatto del bordo di focus con la prima riga è un limite visivo osservato, non una prova della geometria DOM."
+        ]
+      }
+    ]
+  },
+  "directReview": {
+    "reviewer": "Astra / state_and_ci",
+    "observedAt": "2026-12-11T05:38:43.411614+01:00",
+    "scope": "Four newly captured H2b images actually inspected using view_image; numerical and geometric assertions are independently recorded by the producer. No new browser interaction or universal screenshot review is claimed.",
+    "images": [
+      {
+        "path": "grouped/SIM-C1-L008-01-320-native-x5-tnull.png",
+        "sha256": "7e036e37899708dd08c52357fcecd6eb056f011491e752b6f9a6fe5de0f714bd",
+        "finding": "The scene is contained. The native text Due estremi alla stessa quota overlaps the initial path endpoint. This is outside the bounded arrow-tip oracle and remains a visible limitation."
+      },
+      {
+        "path": "grouped/SIM-C1-L007-01-320-native-x120-tnull.png",
+        "sha256": "abdf584c557a4e3db12b3460d0adea59068d1b149e19e1692de935236dc0c98d",
+        "finding": "The x/y labels, vectors and board remain inside the image. No clipped label is visible in this sample."
+      },
+      {
+        "path": "normal/draft-140-v2-320-native-75-stage.png",
+        "sha256": "dfb22d402796d6a50760c189598714fa116293fe7b8308d569e10eaac14375f9",
+        "finding": "The steep guide, mass and force arrows remain visible within the captured scene."
+      },
+      {
+        "path": "normal/draft-140-v2-320-fallback-75-instrument.png",
+        "sha256": "41b2b40901029d490a7cefabe207be476a58ec398555602a6621fcbb549fbd7d",
+        "finding": "The controls, explanation, legend and numerical readings fit inside the captured instrument. No clipped text is visible in this sample."
+      }
+    ]
+  },
+  "status": "SCOPED_REVIEW_WITH_KNOWN_READABILITY_LIMITS",
+  "knownLimitations": [
+    "320px undefined-average wording wraps intervallo across lines",
+    "320px focus outline meets the first legend line",
+    "Native L008-01 x=5 text overlaps the initial path endpoint; outside the bounded arrow-tip oracle",
+    "The three-panel L002-04 diagram is contained but its internal labels are very small"
+  ],
+  "followup": "These known bounded readability limitations are preserved explicitly. This diary change does not modify the scientific scene runtime, and no new universal visual or scientific approval is claimed.",
+  "scientificApproval": false,
+  "acceptanceRenewed": false,
+  "humanApproval": "NOT_RUN",
+  "publicationAction": "NONE"
+}

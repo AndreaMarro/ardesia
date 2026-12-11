@@ -1,0 +1,36 @@
+{
+  "observedAt": "2026-12-11T05:38:43.472721+01:00",
+  "runtimeProfileSha256": "2b0a5b1a2693d60846174d8c99eb2f65fa01a7be5aa3ac9bc49248ce4a491462",
+  "captureCommit": "51814019429f034dde54538a27ac2465396ad586",
+  "reviewer": "Astra / state_and_ci; independent selected-image review is separately linked",
+  "scientificApproval": false,
+  "humanApproval": "NOT_RUN",
+  "publicationAction": "NONE",
+  "selectedVisualInspection": [
+    {
+      "path": "normal/draft-140-v2-320-native-75-stage.png",
+      "sha256": "dfb22d402796d6a50760c189598714fa116293fe7b8308d569e10eaac14375f9",
+      "finding": "The steep guide, mass and force arrows remain visible within the captured scene."
+    },
+    {
+      "path": "normal/draft-140-v2-320-fallback-75-instrument.png",
+      "sha256": "41b2b40901029d490a7cefabe207be476a58ec398555602a6621fcbb549fbd7d",
+      "finding": "The controls, explanation, legend and numerical readings fit inside the captured instrument. No clipped text is visible in this sample."
+    }
+  ],
+  "visualReviewReceipt": "docs/evidence/diary-presentation-20261211/visual-observations.json",
+  "visualReviewReceiptSha256": "e27963cf95c9650d7101dc9a81d34c139fcf467498aaf7358ce5bb64fa18ede9",
+  "limits": "Only the fixed matrices, default camera and stated viewports/renderers. A scoped visual sample does not certify every image or every user camera. Known endpoint-label overlap and two narrow-text/focus issues remain documented.",
+  "terminalReview": "PASS_AI_BOUNDED_VISIBILITY",
+  "realConsumerCases": 128,
+  "geometry": {
+    "nativeConfigurations": 32,
+    "forceGlyphs": 64,
+    "allTipsUnoccluded": true,
+    "allHeadVerticesUnoccluded": true,
+    "allCenterlinesUnoccluded": true,
+    "allEntireGlyphMeshesInsideViewport": true,
+    "shaftRimOcclusions": [],
+    "method": "Actual declarative consumer elements, independent reconstruction with same documented Three mesh parameters and native base, camera rays toward all complete cone vertices and101 centerline points; own glyph excluded from self-occlusion, other force included. Width-specific native frusta. No production scene mutation."
+  }
+}
