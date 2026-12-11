@@ -1,0 +1,105 @@
+{
+  "scope": "Read-only native Vercel metadata and Git source inspection; no build, DB mutation, deployment or promotion",
+  "candidateCommit": "3e80a78b2b4a78f9fe7c90a3b0a737d4d17a5bb8",
+  "runtimeSha256": "37f764f190399e4e1ce814528a948b1d164cad3d9f378d5850363a5c736e2aad",
+  "project": {
+    "id": "prj_v5IpwtGmelu98vQVQzInfnbvQ0YJ",
+    "name": "quaderni-ardesia-cric",
+    "teamId": "team_23uD0RgdInaTaOPEL0EGltup",
+    "framework": null,
+    "rootDirectory": "NOT_EXPOSED_IN_NORMALIZED_RESPONSE",
+    "gitConnection": "NOT_EXPOSED_IN_NORMALIZED_RESPONSE"
+  },
+  "production": {
+    "id": "dpl_DtZ6M3BUcRkKAPDqNbAhdvJr7txW",
+    "source": "cli",
+    "state": "READY",
+    "target": "production",
+    "regions": [
+      "dub1"
+    ],
+    "sourceCommit": "b9e34a00a3c29579478288dffd38ece37608d207"
+  },
+  "lastPreview": {
+    "id": "dpl_9ehmsY53hjbFD5UFuHaFFP88jQaw",
+    "target": null,
+    "readyState": "READY"
+  },
+  "artifactDistinction": "tools/package_release.py is an offline installation; Vercel requires Git source including api/index.py, vercel.json and requirements.txt",
+  "liveSixRecordVersions": "NOT_READ",
+  "databasePublication": "NOT_RUN",
+  "officialDocumentation": [
+    "https://vercel.com/docs/cli/deploy",
+    "https://vercel.com/docs/cli/promote",
+    "https://vercel.com/docs/monorepos/monorepo-faq",
+    "https://vercel.com/docs/cli/deploying-from-cli"
+  ],
+  "receiptWrittenAt": "2026-12-11T04:19:30.148073+01:00",
+  "sourceFiles": {
+    "tools/pubblica_statici.py": {
+      "gitBlob": "fbae0d715fcdfb1d055133d18ff74f9ae466e716",
+      "sha256": "717b99ea786141ad4042c03aa29bc295ac0db931b9590e3668a1f3958ab704c4"
+    },
+    "vercel.json": {
+      "gitBlob": "68a1bbfbf9c0c05c6f8f4a38f2399149dea83aa2",
+      "sha256": "71eba84d897c65f9ee32dba7a272a19cfd24a259120e1b74650e039d81578e87"
+    },
+    ".vercelignore": {
+      "gitBlob": "ef546217a97c593e996b03107047584310f42b3f",
+      "sha256": "f5375c0afff45d9be76d21c3d878bf632fc832506671e99d2a1fbdf02c7f5d17"
+    },
+    "tools/package_release.py": {
+      "gitBlob": "d0cf0c8040abf5d048ae3edfa89b92a2b8831798",
+      "sha256": "998a3319790f2e79993982ff5996a4e497a8789b4f75a798eeb9938061b05880"
+    },
+    "README.md": {
+      "gitBlob": "4a13ff3c0f268fe9ba3c8ae33b203ec023cc883e",
+      "sha256": "f7456789bd2a99e2644ac3ec377b99bdf5b25d27421fb7fd513f92019680f614"
+    },
+    "requirements.txt": {
+      "gitBlob": "42b6348842f74fac552a470e5008e28933aa8e3e",
+      "sha256": "f9b63ed1317ff365b631101ee2f540f2f4b0b376c0756c3acb93fb4bd05e7f0d"
+    },
+    "docs/verifica-prodotto/pubblicazione-vercel.md": {
+      "gitBlob": "0d8c6e63f3534232b475ef1ded7ccc1875eb2bdd",
+      "sha256": "c3cc28554f9059e57a0657fcbb0aa45ae0f3220c0a266fca07571f3ac5a9759f"
+    },
+    "api/index.py": {
+      "gitBlob": "67256e5b9bbc99e5c75e6da6432b82416870a4fe",
+      "sha256": "3e4e1c52ccdd16ec565987e21c1cf1895e984bd2fe6b3d1a9a5b8da614d65fbe"
+    },
+    "server/manual_assets.py": {
+      "gitBlob": "2812879727d700d3159a0ebe237eeb31fbc038fb",
+      "sha256": "d2237486ba066e7c452be9f9881503be8701445160724879fbd89fa4e7d69714"
+    },
+    "tools/prepara_archivio_cloud.py": {
+      "gitBlob": "65ac5dc34a827a9a90ba53402b32854d19c7f092",
+      "sha256": "35f60ca9aa06bff140c509715641063d313ab61924bcb4ec7e5c2977ea1b1581"
+    },
+    "tools/conserva_fascicoli.py": {
+      "gitBlob": "5035571c32ca7fe5933f2ad232cfd49a4b09f9fb",
+      "sha256": "7f84a4aa35bf5d0e8c00b6f7185918c17c86f60c0262760c48193087091dca0b"
+    },
+    "tests/test_hosted_package.py": {
+      "gitBlob": "7eb5fbd5564b4175e2d769424be59e81b6fd4cba",
+      "sha256": "c7aa44b9851fc0a4049fc950ff4a3b7d13f15b2fba8a39bb53f75f8da3d1abbb"
+    },
+    "server/editor.py": {
+      "gitBlob": "8e0d62630aa17383cc492a0da8f7290ad1bf1ba3",
+      "sha256": "5662186a96e8194bfb37f12c57f03703c445aed3d60974b42dfcb7753c8bd4b9"
+    },
+    "server/printing.py": {
+      "gitBlob": "c64d0471ddd946e86d9da1467735b428a601b0f8",
+      "sha256": "39a13eab4b5c692b2d96ac0bf75e783704129138f5bf05dc7fe3978ed3606605"
+    },
+    "multidiscipline/web.py": {
+      "gitBlob": "d2cbafb529dfc8a4d454f5ec1495b32ef7b96c9d",
+      "sha256": "35464bdf5a9f033d036d480a4fd1e7f456b10311b9e463a3b333b67268a43228"
+    }
+  },
+  "procedureSha256": "3814812006f647001bb3153fb6b1976cee14914ee1e0615ea4a4467b69bc9b1f",
+  "observationWindow": {
+    "after": "2026-12-11T04:14:27+01:00",
+    "before": "2026-12-11T04:19:30.148073+01:00"
+  }
+}

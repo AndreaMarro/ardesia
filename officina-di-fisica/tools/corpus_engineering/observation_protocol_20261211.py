@@ -11,4 +11,3 @@ def adapt_protocol(raw: str, spec: dict, old: str, new: str, helper: str) -> str
         raise ValueError("Synthetic-identity fixture marker is not unique")
     result = result.replace(marker, marker + "\n" + spec["fixture"]["call"], 1)
     return result + "\n" + helper
-

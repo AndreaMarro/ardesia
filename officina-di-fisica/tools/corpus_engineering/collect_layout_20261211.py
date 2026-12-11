@@ -16,7 +16,7 @@ import subprocess
 import sys
 
 from .runtime_fingerprint import runtime_fingerprint
-from .collect_current_20261211 import checked_run, sha, write_json
+from .collect_current_20261211 import checked_run, sha, write_json, reviewed_observer_bytes
 
 APP = Path(__file__).resolve().parents[2]
 REQUEST = APP / "docs/evidence/content-quality-20261211/layout-observations/request.json"
@@ -78,7 +78,7 @@ def main():
     before = runtime_fingerprint(APP)
     if before != expected or before["sha256"] != request["runtimeSha256"]:
         raise ValueError("The runtime differs from the already observed combined tree")
-    helper = input_file(request["helperPath"]).read_bytes()
+    helper = reviewed_observer_bytes(request["helperPath"])
     if sha(helper) != request["helperSha256"]:
         raise ValueError("Disposable access fixture changed")
     head = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=APP, text=True).strip()
@@ -88,6 +88,10 @@ def main():
     shutil.copyfile(REQUEST, OUT / "request.json")
     result = {"observedAt": datetime.now(timezone.utc).isoformat(), "checkoutCommit": head,
               "runtimeSha256": before["sha256"], "requestSha256": sha(REQUEST.read_bytes()),
+              "observerSourcePackaging": {
+                  "transform": "one final LF removed; exact original fixture used in generated protocols",
+                  "fixtureOriginalSha256": sha(helper),
+                  "fixtureStoredSha256": sha(input_file(request["helperPath"]).read_bytes())},
               "groups": [], "historicalEvidenceModified": False, "scientificApproval": False,
               "humanApproval": "NOT_RUN", "publicationAction": "NONE"}
     try:

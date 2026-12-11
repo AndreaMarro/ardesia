@@ -27,3 +27,16 @@ Il runner originale viene poi eseguito sul registro corrente. La fase richiede 2
 Nella CI ordinaria, `resume_saved_previews.mjs` prepara i soli report e marker già presenti per quel runtime. Usa i validatori originali prima di copiarli e lascia obbligatorio il controllo globale del runner. Non scrive nuovi marker o esiti positivi. Il codice di rendering e i tre protocolli che determinano i marker restano invariati.
 
 La fase di completamento è un produttore di una candidata locale. Non possiede permessi di scrittura GitHub, non effettua merge e non distribuisce il prodotto. La ricevuta terminale effettiva, il tree pubblicato della PR di convergenza e i suoi controlli ordinari determinano il successivo esito: questa preparazione non li sostituisce.
+
+
+## Chiusura integrata osservata l’11 dicembre 2026
+
+Il run [48702499577](https://github.com/AndreaMarro/ardesia/actions/runs/48702499577), concluso alle 04:23:28 CET sulla sorgente `3e80a78b2b4a78f9fe7c90a3b0a737d4d17a5bb8`, ha completato 946 test nativi del corpus, 36 controprove del riuso, tutti i controlli dei pacchetti, il confronto di convivenza e il confezionamento offline. Il runner originale ha riusato 219 pacchetti: nessun nuovo render e nessun fallimento. Sono 9.936 casi dei 3.312 quesiti più 51 casi delle 17 revisioni di attività, per 9.987 casi complessivi.
+
+Il checkpoint fresco e quello incrementale coincidono byte per byte: generazione `6a4fc2749cc186b36eb3350f998b565a951cd5ac04da6714d191afcc5712c1c8`. Le 4.606 domande e le 385 attività di questo inventario storico restano un perimetro diverso dalle 605 domande dei sei JSON principali e dalle 606 del catalogo corrente. Il checkpoint registra zero approvazioni umane; il controllo aritmetico automatico registra 519 PASS e 4.087 NOT_RUN. Questi numeri non costituiscono una certificazione generale dei contenuti.
+
+Il deposito riporta i 1.409 payload originali e conserva le prove precedenti. Il [confronto con Git](completion-48702499577/git-data-verification.json) verifica tutti gli identificatori dei blob, le dimensioni e i modi senza differenze. La [ricevuta](completion-48702499577/source-receipt.json), il [manifest](completion-48702499577/payload-manifest.json) e i [log originali](completion-48702499577/logs/) distinguono produttore, tempo, campo della prova e limiti. L’artifact contiene 70,61 MB non compressi; i 1.409 payload richiedono 70,11 MB di percorsi, con 28,64 MB di nuovi oggetti unici prima della compressione Git. Le immagini già depositate non vengono duplicate. Il costo monetario di Actions non è stato letto: la durata osservata del job è circa 23 minuti, non una stima di fattura.
+
+Il registro finale ha SHA-256 `425a4432da93efbea63e70c67369d2fbdce8d3c0075fe82d76be198b235c8a3d`; la richiesta preview corrispondente ha SHA-256 `ad7994ea60adf55f9a6ceab23daf60548c6b61876d0a66c6fb7dd39640a89dee`. Il registro e la richiesta intermedi del run 48700152807 restano documentati come osservazione precedente, senza vincolare i byte del run finale.
+
+Questa chiusura tecnica non esegue merge, deployment o pubblicazione editoriale. Il commit finale deve ancora superare i controlli ordinari della PR integrata. Lo ZIP della prova è una distribuzione offline dal commit produttore, non un sorgente Vercel né una build anticipata del futuro merge.
