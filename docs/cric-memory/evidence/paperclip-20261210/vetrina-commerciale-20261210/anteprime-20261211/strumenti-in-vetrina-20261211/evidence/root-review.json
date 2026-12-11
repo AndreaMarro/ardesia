@@ -1,0 +1,162 @@
+{
+  "recorded_at": "2026-12-11T15:48:48.532653+01:00",
+  "owner": "Root independent review",
+  "status": "PASS",
+  "home_sha256": "b65a949ce4797e049176a90417dd714a24eb32d9c878d6a78cfee2e9a71130d5",
+  "manifest_sha256": "240b6893542ca8990a229c05f6d3c11c514ef584e480768dd67249f19c581191",
+  "profiles": [
+    {
+      "width": 320,
+      "js": true,
+      "errors": [],
+      "externalRequests": [],
+      "documents": [
+        "http://127.0.0.1:43409/",
+        "http://127.0.0.1:43409/"
+      ],
+      "checks": [
+        "original diary two dated pages and assisted state",
+        "revision choice in-page, no persistence claim",
+        "three tube radii change shown flow",
+        "hint and worked answer disclosed separately",
+        "two authentic wave scene views, loaded images",
+        "pressure graph and inverse formula",
+        "reading enlargement, next step and honest unavailable voice state",
+        "mobile navigation words not broken",
+        "quiz incorrect then correct feedback",
+        "all six course worked examples",
+        "accent-insensitive course filter and hidden-course anchor restore",
+        "book page 73 retained across anchors and reload",
+        "no external request, private app navigation or iframe"
+      ],
+      "localItalianVoiceCount": 0,
+      "status": "PASS"
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "errors": [],
+      "externalRequests": [],
+      "documents": [
+        "http://127.0.0.1:43409/",
+        "http://127.0.0.1:43409/"
+      ],
+      "checks": [
+        "original diary two dated pages and assisted state",
+        "revision choice in-page, no persistence claim",
+        "three tube radii change shown flow",
+        "hint and worked answer disclosed separately",
+        "two authentic wave scene views, loaded images",
+        "pressure graph and inverse formula",
+        "reading enlargement, next step and honest unavailable voice state",
+        "mobile navigation words not broken",
+        "quiz incorrect then correct feedback",
+        "all six course worked examples",
+        "accent-insensitive course filter and hidden-course anchor restore",
+        "book page 73 retained across anchors and reload",
+        "no external request, private app navigation or iframe"
+      ],
+      "localItalianVoiceCount": 0,
+      "status": "PASS"
+    },
+    {
+      "width": 320,
+      "js": false,
+      "errors": [],
+      "externalRequests": [],
+      "documents": [
+        "http://127.0.0.1:43409/"
+      ],
+      "checks": [
+        "diary static fallback readable",
+        "revision choice in-page, no persistence claim",
+        "three tube radii change shown flow",
+        "hint and worked answer disclosed separately",
+        "two authentic wave scene views, loaded images",
+        "pressure graph and inverse formula",
+        "reading enlargement, next step and honest unavailable voice state",
+        "mobile navigation words not broken",
+        "quiz incorrect then correct feedback",
+        "all six course worked examples",
+        "no external request, private app navigation or iframe"
+      ],
+      "status": "PASS"
+    },
+    {
+      "width": 390,
+      "js": true,
+      "errors": [],
+      "externalRequests": [],
+      "documents": [
+        "http://127.0.0.1:41817/",
+        "http://127.0.0.1:41817/"
+      ],
+      "checks": [
+        "original diary two dated pages and assisted state",
+        "revision choice in-page, no persistence claim",
+        "three tube radii change shown flow",
+        "hint and worked answer disclosed separately",
+        "two authentic wave scene views, loaded images",
+        "pressure graph and inverse formula",
+        "reading enlargement, next step and honest unavailable voice state",
+        "mobile navigation words not broken",
+        "quiz incorrect then correct feedback",
+        "all six course worked examples",
+        "accent-insensitive course filter and hidden-course anchor restore",
+        "book page 73 retained across anchors and reload",
+        "no external request, private app navigation or iframe"
+      ],
+      "localItalianVoiceCount": 0,
+      "status": "PASS"
+    },
+    {
+      "width": 390,
+      "js": true,
+      "keyboard": true,
+      "errors": [],
+      "externalRequests": [],
+      "documents": [
+        "http://127.0.0.1:41817/",
+        "http://127.0.0.1:41817/"
+      ],
+      "checks": [
+        "original diary two dated pages and assisted state",
+        "revision choice in-page, no persistence claim",
+        "three tube radii change shown flow",
+        "hint and worked answer disclosed separately",
+        "two authentic wave scene views, loaded images",
+        "pressure graph and inverse formula",
+        "reading enlargement, next step and honest unavailable voice state",
+        "mobile navigation words not broken",
+        "quiz incorrect then correct feedback",
+        "all six course worked examples",
+        "accent-insensitive course filter and hidden-course anchor restore",
+        "book page 73 retained across anchors and reload",
+        "keyboard disclosure activation",
+        "no external request, private app navigation or iframe"
+      ],
+      "localItalianVoiceCount": 0,
+      "status": "PASS"
+    }
+  ],
+  "visual_review": {
+    "diary_desktop": "Original two-page notebook with dates and assisted state visible",
+    "mobile": "Stacked notebook, navigation no broken words after CSS correction",
+    "waves": "Two source-rendered views inspected; labels and descriptions agree",
+    "scope": "Browser emulation, no physical device or human student study"
+  },
+  "harness_corrections": [
+    {
+      "first_run": "first-results/report.json",
+      "cause": "Initial harness selected deliberately hidden mobile toolbar instead of visible time-axis buttons; no product mutation."
+    },
+    {
+      "first_run": "final-results/report.json",
+      "cause": "Two390 profiles checked lazy image completion too early; screenshot showed it loaded. Rerun waits for actual image completion. Source bytes unchanged."
+    }
+  ],
+  "limits": [
+    "Installed Italian voice unavailable in observed browser; fallback tested, actual spoken output not claimed.",
+    "Production deployment not yet verified by this receipt."
+  ]
+}
