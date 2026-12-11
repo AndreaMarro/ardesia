@@ -1,0 +1,226 @@
+TAP version 13
+# Subtest: a second run reuses completed identical batches instead of spawning renderers again
+ok 1 - a second run reuses completed identical batches instead of spawning renderers again
+  ---
+  duration_ms: 247.751204
+  type: 'test'
+  ...
+# Subtest: a report written before terminal exit is not a completion marker
+ok 2 - a report written before terminal exit is not a completion marker
+  ---
+  duration_ms: 862.414637
+  type: 'test'
+  ...
+# Subtest: absent or nonterminal markers always rerender
+ok 3 - absent or nonterminal markers always rerender
+  ---
+  duration_ms: 607.574313
+  type: 'test'
+  ...
+# Subtest: nonzero exit after a complete passing report never writes a marker
+ok 4 - nonzero exit after a complete passing report never writes a marker
+  ---
+  duration_ms: 411.39741
+  type: 'test'
+  ...
+# Subtest: exit zero without a fresh report cannot certify an old report
+ok 5 - exit zero without a fresh report cannot certify an old report
+  ---
+  duration_ms: 285.893138
+  type: 'test'
+  ...
+# Subtest: terminal exit zero rejects invalid evidence: duplicate
+ok 6 - terminal exit zero rejects invalid evidence: duplicate
+  ---
+  duration_ms: 143.018061
+  type: 'test'
+  ...
+# Subtest: terminal exit zero rejects invalid evidence: missing
+ok 7 - terminal exit zero rejects invalid evidence: missing
+  ---
+  duration_ms: 135.44148
+  type: 'test'
+  ...
+# Subtest: terminal exit zero rejects invalid evidence: unknown-id
+ok 8 - terminal exit zero rejects invalid evidence: unknown-id
+  ---
+  duration_ms: 133.050061
+  type: 'test'
+  ...
+# Subtest: terminal exit zero rejects invalid evidence: violation
+ok 9 - terminal exit zero rejects invalid evidence: violation
+  ---
+  duration_ms: 129.388758
+  type: 'test'
+  ...
+# Subtest: terminal exit zero rejects invalid evidence: overflow
+ok 10 - terminal exit zero rejects invalid evidence: overflow
+  ---
+  duration_ms: 136.886956
+  type: 'test'
+  ...
+# Subtest: terminal exit zero rejects invalid evidence: formula
+ok 11 - terminal exit zero rejects invalid evidence: formula
+  ---
+  duration_ms: 131.401454
+  type: 'test'
+  ...
+# Subtest: terminal exit zero rejects invalid evidence: nonfinite
+ok 12 - terminal exit zero rejects invalid evidence: nonfinite
+  ---
+  duration_ms: 128.854488
+  type: 'test'
+  ...
+# Subtest: terminal exit zero rejects invalid evidence: missing-formula
+ok 13 - terminal exit zero rejects invalid evidence: missing-formula
+  ---
+  duration_ms: 129.377598
+  type: 'test'
+  ...
+# Subtest: terminal exit zero rejects invalid evidence: missing-figure
+ok 14 - terminal exit zero rejects invalid evidence: missing-figure
+  ---
+  duration_ms: 130.970407
+  type: 'test'
+  ...
+# Subtest: package changes invalidate only their own batch
+ok 15 - package changes invalidate only their own batch
+  ---
+  duration_ms: 328.042428
+  type: 'test'
+  ...
+# Subtest: changed input invalidates completed batches: static/renderer.js
+ok 16 - changed input invalidates completed batches: static/renderer.js
+  ---
+  duration_ms: 302.020882
+  type: 'test'
+  ...
+# Subtest: changed input invalidates completed batches: tests/corpus/browser-drafts.mjs
+ok 17 - changed input invalidates completed batches: tests/corpus/browser-drafts.mjs
+  ---
+  duration_ms: 301.887231
+  type: 'test'
+  ...
+# Subtest: changed input invalidates completed batches: tools/corpus_engineering/runtime_fingerprint.py
+ok 18 - changed input invalidates completed batches: tools/corpus_engineering/runtime_fingerprint.py
+  ---
+  duration_ms: 308.332799
+  type: 'test'
+  ...
+# Subtest: changed input invalidates completed batches: tests/corpus/browser-batches.mjs
+ok 19 - changed input invalidates completed batches: tests/corpus/browser-batches.mjs
+  ---
+  duration_ms: 301.652297
+  type: 'test'
+  ...
+# Subtest: changed input invalidates completed batches: tests/corpus/browser-batches-resume.mjs
+ok 20 - changed input invalidates completed batches: tests/corpus/browser-batches-resume.mjs
+  ---
+  duration_ms: 305.406635
+  type: 'test'
+  ...
+# Subtest: report bytes are bound even when JSON meaning is unchanged
+ok 21 - report bytes are bound even when JSON meaning is unchanged
+  ---
+  duration_ms: 306.254458
+  type: 'test'
+  ...
+# Subtest: rebound report hashes cannot disguise duplicate coverage
+ok 22 - rebound report hashes cannot disguise duplicate coverage
+  ---
+  duration_ms: 305.276461
+  type: 'test'
+  ...
+# Subtest: registry additions deny global success but retain valid individual markers
+ok 23 - registry additions deny global success but retain valid individual markers
+  ---
+  duration_ms: 305.305803
+  type: 'test'
+  ...
+# Subtest: a cached package changed during another batch denies global success
+ok 24 - a cached package changed during another batch denies global success
+  ---
+  duration_ms: 541.613228
+  type: 'test'
+  ...
+# Subtest: activity revision packages use the same markers and duplicate IDs are rejected
+ok 25 - activity revision packages use the same markers and duplicate IDs are rejected
+  ---
+  duration_ms: 282.604098
+  type: 'test'
+  ...
+# Subtest: bounded workers keep real processes concurrent without exceeding the chosen limit
+ok 26 - bounded workers keep real processes concurrent without exceeding the chosen limit
+  ---
+  duration_ms: 630.435255
+  type: 'test'
+  ...
+# Subtest: renewing the report hash cannot hide invalid package digest
+ok 27 - renewing the report hash cannot hide invalid package digest
+  ---
+  duration_ms: 304.716003
+  type: 'test'
+  ...
+# Subtest: renewing the report hash cannot hide invalid protocol digest
+ok 28 - renewing the report hash cannot hide invalid protocol digest
+  ---
+  duration_ms: 302.896158
+  type: 'test'
+  ...
+# Subtest: renewing the report hash cannot hide invalid runtime file map
+ok 29 - renewing the report hash cannot hide invalid runtime file map
+  ---
+  duration_ms: 303.893258
+  type: 'test'
+  ...
+# Subtest: renewing the report hash cannot hide invalid protected assets
+ok 30 - renewing the report hash cannot hide invalid protected assets
+  ---
+  duration_ms: 305.053804
+  type: 'test'
+  ...
+# Subtest: renewing the report hash cannot hide invalid unsupported viewport
+ok 31 - renewing the report hash cannot hide invalid unsupported viewport
+  ---
+  duration_ms: 302.37942
+  type: 'test'
+  ...
+# Subtest: renewing the report hash cannot hide invalid missing rendered formula
+ok 32 - renewing the report hash cannot hide invalid missing rendered formula
+  ---
+  duration_ms: 303.252684
+  type: 'test'
+  ...
+# Subtest: renewing the report hash cannot hide invalid invalid formula dimensions
+ok 33 - renewing the report hash cannot hide invalid invalid formula dimensions
+  ---
+  duration_ms: 307.425776
+  type: 'test'
+  ...
+# Subtest: all four permitted workers render and then reuse their own evidence
+ok 34 - all four permitted workers render and then reuse their own evidence
+  ---
+  duration_ms: 621.781411
+  type: 'test'
+  ...
+# Subtest: question registry IDs must exactly match the package before render and on resume
+ok 35 - question registry IDs must exactly match the package before render and on resume
+  ---
+  duration_ms: 308.810399
+  type: 'test'
+  ...
+# Subtest: activity revision candidates must belong to the declared activity IDs, including on resume
+ok 36 - activity revision candidates must belong to the declared activity IDs, including on resume
+  ---
+  duration_ms: 380.757908
+  type: 'test'
+  ...
+1..36
+# tests 36
+# suites 0
+# pass 36
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 11355.16775

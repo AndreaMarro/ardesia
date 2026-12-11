@@ -1,0 +1,29 @@
+{
+  "observedAt": "2026-12-11T04:34:37.075420+01:00",
+  "sourceHead": "3e80a78b2b4a78f9fe7c90a3b0a737d4d17a5bb8",
+  "verifiedDataTree": "9baf5e7d16d13564fa5d18ea220fe2523fafee14",
+  "verifiedDataAppTree": "acf9886736e96bf5d899ca382a0eca2432a580d0",
+  "expectedPayloads": 1409,
+  "verifiedPayloads": 1409,
+  "missing": 0,
+  "hashSizeModeMismatches": 0,
+  "appRootDelta": [
+    "editorial"
+  ],
+  "runtimeSha256": "37f764f190399e4e1ce814528a948b1d164cad3d9f378d5850363a5c736e2aad",
+  "nativeRuntimeFilesChangedByDeposit": 0,
+  "method": "Git REST tree entries compared with independently computed SHA-1 blob IDs, lengths and mode 100644 for all 1409 original payloads; full source SHA-256 matched artifact manifest before construction. All app root entries except editorial retain their original Git tree/blob identities.",
+  "previewRequestSuccession": {
+    "priorRun48700152807": {
+      "registrySha256": "8c8efb906b36699991cff3b31447761b82c3311097843a62d1c49a6888e803d7",
+      "requestSha256": "fcd9885dbf6adb9eac8c34bf631f59be2373793b3343191a6be0ace85c271f73"
+    },
+    "finalRun48702499577": {
+      "registrySha256": "425a4432da93efbea63e70c67369d2fbdce8d3c0075fe82d76be198b235c8a3d",
+      "requestSha256": "ad7994ea60adf55f9a6ceab23daf60548c6b61876d0a66c6fb7dd39640a89dee"
+    },
+    "reason": "Each run generates fresh dated reports and closure bindings. Only the final originals are deposited; the intermediate receipt remains attributable to its own run."
+  },
+  "branchMutationAtInspection": "NONE; only unreferenced Git objects existed",
+  "scope": "This data-tree check precedes the final documentation commit. Final PR CI remains required."
+}
