@@ -1,0 +1,36 @@
+{
+  "officialCommit": "89c6e38ad182962d6deb99f58580b822131316f2",
+  "officialTag": "v2026.1207.0",
+  "installedVersion": "2026.1207.0",
+  "method": "Node stripTypeScriptTypes transform + Acorn full-file AST equality, removing only start/end/loc/raw",
+  "node": "v24.22.3",
+  "fullMonorepoBuild": "NOT_RUN",
+  "correspondences": [
+    {
+      "ts": "packages/adapters/codex-local/src/server/parse.ts",
+      "js": "adapter-codex-local/dist/server/parse.js",
+      "officialSHA256": "331943a4538faeaed09133d55db74438b506604a12935e4180846391afec65a3",
+      "installedSHA256": "223b32e411d925637e00c674bac2a6f15c8c003a4b22442f5c8a1c64d832f510",
+      "normalizedAstSHA256": "2938a01d081386220445cf921b6dae707fa743c00a13fa0e258178d4077d4b59",
+      "astEqual": true
+    },
+    {
+      "ts": "packages/adapter-utils/src/usage-checkpoint.ts",
+      "js": "adapter-utils/dist/usage-checkpoint.js",
+      "officialSHA256": "eb80eafd853a7bac69be81b62f6eb0188c5cc5df685cb9506027da033a516971",
+      "installedSHA256": "cb23a68f0a2f7616e9489951fa42884d02cd60ea1f6be457dc077e2191226e3a",
+      "normalizedAstSHA256": "bcf83a3e7a261beafd1ef1b65f4ba05c74861ac21fa42cb284cd874cfc1003c5",
+      "astEqual": true
+    }
+  ],
+  "helperBridge": {
+    "functions": [
+      "asString",
+      "parseObject",
+      "parseJson"
+    ],
+    "sourceSHA256": "62fe9818225c27a9b0452b56eb647d2dc11c3b94bac423e092c45dc25ac12a17",
+    "extractedSHA256": "acaa9432416ff00ca5e706f5cb91f2b1c99bfb41a97ccde7dbf2447252548e4f"
+  },
+  "pricingModule": "Unmodified installed dist with exact shared/money module"
+}

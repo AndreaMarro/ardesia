@@ -4,7 +4,7 @@ Generato da `python3 bin/cric_memory.py build`; modificare i record, non questo 
 
 Situazione dichiarata: **2026-12-11**. La validazione tecnica non attesta la verità delle affermazioni.
 
-Impronta degli input: `b9b6ac3af1db0cbb3e507d1e681ffdcbfcf5ddc5d0b35aefdc6b1949a5d452bc`.
+Impronta degli input: `c89a90130369891f0829daa29a45b040365110eb2fd24527327dfdcfcd597625`.
 
 | Nodo | Tipo | Lavoro | Prove | Accettazione |
 | --- | --- | --- | --- | --- |
@@ -3245,7 +3245,7 @@ Collegamenti e rimandi inversi:
 
 ## EVIDENCE-CONVERGENZA-20261211 — 11 dicembre: rettifica Paperclip, landing e audit di qualità
 
-Principio integrato in #408 e memoria #414; landing #413 pubblica. Dossier dei sei notebook e 18 oracoli revisionati, quattro citazioni parziali. AND-290 completa realmente il modello e la consegna nativa, con ripristino e limiti contabili espliciti. 219 anteprime e verificatori del runtime integrato passano; suite finale e pubblicazione Quaderni ancora aperte. Diario su incremento distinto.
+Diario personale416 integrato e pubblicato dal merge esatto:5HTTPS PINNED\_RELEASE e2CIpush SUCCESS; home423 pubblica con27hash+8esclusioni404 e percorsoTab/Enter320/1440. Demo419, fonti420 e hosting421 conservati nei successori. C3.12 TeX/PDF privata completata; adozione libro e sei spiegazioni distinte. NotebookLM bloccato dal contesto Browser assente; cache-write offline verificato, build/adozione non eseguiti. Seguito di due frasi server conservato, non adottato. Nessuna accettazione editoriale implicita.
 
 Fonti:
 
@@ -3281,6 +3281,56 @@ Fonti:
 - [docs/cric-memory/evidence/convergenza-20261211/state-space-readback-0400.json](../../docs/cric-memory/evidence/convergenza-20261211/state-space-readback-0400.json)
 - [docs/cric-memory/evidence/convergenza-20261211/automation-observed-0400.json](../../docs/cric-memory/evidence/convergenza-20261211/automation-observed-0400.json)
 - [docs/cric-memory/evidence/convergenza-20261211/pr414-merge-receipt.json](../../docs/cric-memory/evidence/convergenza-20261211/pr414-merge-receipt.json)
+- [docs/cric-memory/evidence/convergenza-20261211/resume-20261211/acquisition.json](../../docs/cric-memory/evidence/convergenza-20261211/resume-20261211/acquisition.json)
+- [docs/cric-memory/evidence/convergenza-20261211/resume-20261211/readonly-runtime/README.md](../../docs/cric-memory/evidence/convergenza-20261211/resume-20261211/readonly-runtime/README.md)
+- [docs/cric-memory/evidence/convergenza-20261211/resume-20261211/book-resume-receipt.json](../../docs/cric-memory/evidence/convergenza-20261211/resume-20261211/book-resume-receipt.json)
+- [docs/cric-memory/evidence/convergenza-20261211/resume-20261211/pr412-integration-audit.json](../../docs/cric-memory/evidence/convergenza-20261211/resume-20261211/pr412-integration-audit.json)
+- [docs/cric-memory/evidence/convergenza-20261211/followup-0451/NOTA.md](../../docs/cric-memory/evidence/convergenza-20261211/followup-0451/NOTA.md)
+- [docs/cric-memory/evidence/convergenza-20261211/followup-0451/and279/r2-receipt.json](../../docs/cric-memory/evidence/convergenza-20261211/followup-0451/and279/r2-receipt.json)
+- [docs/cric-memory/evidence/convergenza-20261211/native-cache-write/diagnosis.md](../../docs/cric-memory/evidence/convergenza-20261211/native-cache-write/diagnosis.md)
+- [docs/cric-memory/evidence/convergenza-20261211/release-417/pdf-preservation-receipt.json](../../docs/cric-memory/evidence/convergenza-20261211/release-417/pdf-preservation-receipt.json)
+- [docs/cric-memory/evidence/convergenza-20261211/release-418/hosted-report.json](../../docs/cric-memory/evidence/convergenza-20261211/release-418/hosted-report.json)
+- [docs/cric-memory/evidence/convergenza-20261211/release-419/release-receipt.json](../../docs/cric-memory/evidence/convergenza-20261211/release-419/release-receipt.json)
+- [docs/cric-memory/evidence/convergenza-20261211/release-420/release-receipt.json](../../docs/cric-memory/evidence/convergenza-20261211/release-420/release-receipt.json)
+- [docs/cric-memory/evidence/convergenza-20261211/release-421/stage-http-8bfb7fe9d-v2.json](../../docs/cric-memory/evidence/convergenza-20261211/release-421/stage-http-8bfb7fe9d-v2.json)
+- [docs/cric-memory/evidence/convergenza-20261211/native-cache-write/offline-candidate-20261211/receipt.json](../../docs/cric-memory/evidence/convergenza-20261211/native-cache-write/offline-candidate-20261211/receipt.json)
+- [docs/cric-memory/evidence/convergenza-20261211/native-cache-write/offline-candidate-20261211/adoption-review.md](../../docs/cric-memory/evidence/convergenza-20261211/native-cache-write/offline-candidate-20261211/adoption-review.md)
+- [docs/cric-memory/evidence/convergenza-20261211/native-cache-write/offline-candidate-20261211/independent-runtime-review.json](../../docs/cric-memory/evidence/convergenza-20261211/native-cache-write/offline-candidate-20261211/independent-runtime-review.json)
+- [docs/cric-memory/evidence/convergenza-20261211/native-cache-write/offline-candidate-20261211/runtime-build-readiness.json](../../docs/cric-memory/evidence/convergenza-20261211/native-cache-write/offline-candidate-20261211/runtime-build-readiness.json)
+- [docs/cric-memory/evidence/convergenza-20261211/native-cache-write/offline-candidate-20261211/patch-representation.json](../../docs/cric-memory/evidence/convergenza-20261211/native-cache-write/offline-candidate-20261211/patch-representation.json)
+- [docs/cric-memory/evidence/convergenza-20261211/resume-20261211/notebook-inventory-readonly/redacted-access-receipt.json](../../docs/cric-memory/evidence/convergenza-20261211/resume-20261211/notebook-inventory-readonly/redacted-access-receipt.json)
+- [docs/cric-memory/evidence/convergenza-20261211/resume-20261211/independent-review.json](../../docs/cric-memory/evidence/convergenza-20261211/resume-20261211/independent-review.json)
+- [docs/cric-memory/evidence/convergenza-20261211/resume-20261211/sparse-checkout-link-correction.json](../../docs/cric-memory/evidence/convergenza-20261211/resume-20261211/sparse-checkout-link-correction.json)
+- [docs/cric-memory/evidence/convergenza-20261211/resume-20261211/automation-update-0642.json](../../docs/cric-memory/evidence/convergenza-20261211/resume-20261211/automation-update-0642.json)
+- [docs/cric-memory/evidence/convergenza-20261211/resume-20261211/state-space-update-0642.json](../../docs/cric-memory/evidence/convergenza-20261211/resume-20261211/state-space-update-0642.json)
+- [docs/cric-memory/evidence/convergenza-20261211/release-421/publication-manifest.json](../../docs/cric-memory/evidence/convergenza-20261211/release-421/publication-manifest.json)
+- [docs/cric-memory/evidence/convergenza-20261211/release-421/publication-acquisition.json](../../docs/cric-memory/evidence/convergenza-20261211/release-421/publication-acquisition.json)
+- [docs/cric-memory/evidence/convergenza-20261211/resume-20261211/pr416-final-head-independent-review.json](../../docs/cric-memory/evidence/convergenza-20261211/resume-20261211/pr416-final-head-independent-review.json)
+- [docs/cric-memory/evidence/convergenza-20261211/release-421/postmerge-final-observation.json](../../docs/cric-memory/evidence/convergenza-20261211/release-421/postmerge-final-observation.json)
+- [docs/cric-memory/evidence/convergenza-20261211/release-421/postmerge-addendum-manifest.json](../../docs/cric-memory/evidence/convergenza-20261211/release-421/postmerge-addendum-manifest.json)
+- [docs/cric-memory/evidence/convergenza-20261211/resume-20261211/latest-contributions-receipt.json](../../docs/cric-memory/evidence/convergenza-20261211/resume-20261211/latest-contributions-receipt.json)
+- [docs/cric-memory/evidence/convergenza-20261211/resume-20261211/pr422-metadata-correction.json](../../docs/cric-memory/evidence/convergenza-20261211/resume-20261211/pr422-metadata-correction.json)
+- [docs/cric-memory/evidence/convergenza-20261211/release-416/pr416-final-ci-receipt.json](../../docs/cric-memory/evidence/convergenza-20261211/release-416/pr416-final-ci-receipt.json)
+- [docs/cric-memory/evidence/convergenza-20261211/release-416/merge-receipt.json](../../docs/cric-memory/evidence/convergenza-20261211/release-416/merge-receipt.json)
+- [docs/cric-memory/evidence/convergenza-20261211/release-416/static-review-final.json](../../docs/cric-memory/evidence/convergenza-20261211/release-416/static-review-final.json)
+- [docs/cric-memory/evidence/convergenza-20261211/release-416/script-acquisition.json](../../docs/cric-memory/evidence/convergenza-20261211/release-416/script-acquisition.json)
+- [docs/cric-memory/evidence/convergenza-20261211/resume-20261211/and219-readonly-availability.json](../../docs/cric-memory/evidence/convergenza-20261211/resume-20261211/and219-readonly-availability.json)
+- [docs/cric-memory/evidence/convergenza-20261211/release-416/release-receipt.json](../../docs/cric-memory/evidence/convergenza-20261211/release-416/release-receipt.json)
+- [docs/cric-memory/evidence/convergenza-20261211/release-416/publication/manifest.json](../../docs/cric-memory/evidence/convergenza-20261211/release-416/publication/manifest.json)
+- [docs/cric-memory/evidence/convergenza-20261211/release-416/publication-addendum/manifest.json](../../docs/cric-memory/evidence/convergenza-20261211/release-416/publication-addendum/manifest.json)
+- [docs/cric-memory/evidence/convergenza-20261211/release-423/release-receipt.json](../../docs/cric-memory/evidence/convergenza-20261211/release-423/release-receipt.json)
+- [docs/cric-memory/evidence/convergenza-20261211/release-423/publication-manifest.json](../../docs/cric-memory/evidence/convergenza-20261211/release-423/publication-manifest.json)
+- [docs/cric-memory/evidence/convergenza-20261211/release-423/independent-review/independent-pr423-review.json](../../docs/cric-memory/evidence/convergenza-20261211/release-423/independent-review/independent-pr423-review.json)
+- [docs/cric-memory/evidence/convergenza-20261211/release-423/public-browser/public-review-receipt.json](../../docs/cric-memory/evidence/convergenza-20261211/release-423/public-browser/public-review-receipt.json)
+- [docs/cric-memory/evidence/convergenza-20261211/resume-20261211/new-contribution-0659-receipt.json](../../docs/cric-memory/evidence/convergenza-20261211/resume-20261211/new-contribution-0659-receipt.json)
+- [docs/cric-memory/evidence/convergenza-20261211/resume-20261211/domain-copy-followup-originals.json](../../docs/cric-memory/evidence/convergenza-20261211/resume-20261211/domain-copy-followup-originals.json)
+- [docs/cric-memory/evidence/convergenza-20261211/resume-20261211/state-space-update-final.json](../../docs/cric-memory/evidence/convergenza-20261211/resume-20261211/state-space-update-final.json)
+- [docs/cric-memory/evidence/convergenza-20261211/resume-20261211/automation-update-final.json](../../docs/cric-memory/evidence/convergenza-20261211/resume-20261211/automation-update-final.json)
+- [docs/cric-memory/evidence/convergenza-20261211/resume-20261211/generated-state-final.json](../../docs/cric-memory/evidence/convergenza-20261211/resume-20261211/generated-state-final.json)
+- [docs/cric-memory/evidence/convergenza-20261211/resume-20261211/targeted-final-review.json](../../docs/cric-memory/evidence/convergenza-20261211/resume-20261211/targeted-final-review.json)
+- [docs/cric-memory/evidence/convergenza-20261211/resume-20261211/final-review-clarification.json](../../docs/cric-memory/evidence/convergenza-20261211/resume-20261211/final-review-clarification.json)
+- [docs/cric-memory/evidence/convergenza-20261211/resume-20261211/memory-validation-final.json](../../docs/cric-memory/evidence/convergenza-20261211/resume-20261211/memory-validation-final.json)
+- [docs/cric-memory/evidence/convergenza-20261211/resume-20261211/final-indexed-manifest-verification.json](../../docs/cric-memory/evidence/convergenza-20261211/resume-20261211/final-indexed-manifest-verification.json)
 
 Collegamenti e rimandi inversi:
 
@@ -3464,7 +3514,7 @@ Collegamenti e rimandi inversi:
 
 ## EVIDENCE-NOTEBOOK-SOURCES-20261211 — 11 dicembre: fonti e prove dei sei notebook
 
-Sei identità recuperate dal registro, 18 input con oracoli separati, 22 localizzatori interni e 8 esterni. Sei calcoli e dodici oracoli concettuali revisionati; quattro citazioni parziali. Inventari importati e accessi reali restano da verificare; URL privati esclusi dal dossier pubblico.
+18 input e oracoli separati revisionati; quattro addenda completano le citazioni entro le ipotesi dichiarate, r2 privata riletta alle04:31:05. Registro di sei notebook recuperato. Tentativo live06:18 bloccato: Browser richiede il contesto originario; zero sessioni, risposte o import. Inventario corrente e accessi lettore restano non verificati.
 
 Fonti:
 
@@ -3472,6 +3522,9 @@ Fonti:
 - [docs/cric-memory/evidence/convergenza-20261211/notebook-audit/review.md](../../docs/cric-memory/evidence/convergenza-20261211/notebook-audit/review.md)
 - [docs/cric-memory/evidence/convergenza-20261211/notebook-audit/review-receipt.json](../../docs/cric-memory/evidence/convergenza-20261211/notebook-audit/review-receipt.json)
 - [docs/cric-memory/evidence/convergenza-20261211/notebook-audit/manifest.json](../../docs/cric-memory/evidence/convergenza-20261211/notebook-audit/manifest.json)
+- [docs/cric-memory/evidence/convergenza-20261211/followup-0451/and279/receipt.json](../../docs/cric-memory/evidence/convergenza-20261211/followup-0451/and279/receipt.json)
+- [docs/cric-memory/evidence/convergenza-20261211/followup-0451/and279/r2-receipt.json](../../docs/cric-memory/evidence/convergenza-20261211/followup-0451/and279/r2-receipt.json)
+- [docs/cric-memory/evidence/convergenza-20261211/resume-20261211/notebook-inventory-readonly/redacted-access-receipt.json](../../docs/cric-memory/evidence/convergenza-20261211/resume-20261211/notebook-inventory-readonly/redacted-access-receipt.json)
 
 Collegamenti e rimandi inversi:
 

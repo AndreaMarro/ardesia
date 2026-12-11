@@ -1,0 +1,54 @@
+{
+  "owner": "root",
+  "source_sha": "4e1102b246f793ec2f5bfe6250ffebd2dedb9335",
+  "source_reviewed_head": "bbf86119203acd0496905cddaa4e70385f2391b4",
+  "project_id": "prj_23ISOa4Bc636NBPK1IXwiGSUzl3o",
+  "deployment_id": "dpl_AVjqyFX7BozcpDL3eYVgR3mWsJbS",
+  "rollback_deployment": "dpl_91R7EcqsKVUedpARkeeW4eBJX9NH",
+  "promotion_requested_at_utc": "2026-12-11 06:25:04 UTC",
+  "first_alias_observation": {
+    "observed_at_utc": "2026-12-11 06:25:06 UTC",
+    "deployment_id": "dpl_91R7EcqsKVUedpARkeeW4eBJX9NH"
+  },
+  "alias_observed_at_utc": "2026-12-11 06:25:45 UTC",
+  "alias": "cric.studio",
+  "alias_resolved_to_source": true,
+  "integration_at": "2026-12-11T07:17:11+01:00",
+  "promotion_request_count": 1,
+  "methods_before_promotion": [
+    "27 provider file UID comparisons",
+    "authenticated home GET hash"
+  ],
+  "credentials_persisted": false,
+  "metadata_projection_limit": "Empty meta object in MCP projection; no fabricated metadata binding. Exact selected source/build/provider file identity is proven separately.",
+  "recorded_at": "2026-12-11T07:28:15.647926+01:00",
+  "status": "PUBLISHED_VERIFIED",
+  "url": "https://cric.studio/",
+  "manifest_sha256": "7df07f1af4715e0c8474683fa56297f7c4eba2b695ae9d16db247e2dd9d98e9c",
+  "changed_public_files": [
+    "index.html"
+  ],
+  "premerge_checks_success": 10,
+  "premerge_checks_skipped": [
+    "CodeRabbit"
+  ],
+  "postmerge_workflows_success": 2,
+  "postmerge_checks_success": 8,
+  "public_http": {
+    "passed": 35,
+    "failed": 0,
+    "filesChecked": 27,
+    "exclusionsChecked": 8
+  },
+  "public_http_finished_at": "2026-12-11T07:25:48.135880+01:00",
+  "public_browser_status": "PASS",
+  "public_browser_viewports": [
+    320,
+    1440
+  ],
+  "public_browser_finished_at_utc": "2026-12-11T06:26:17.481Z",
+  "public_browser_receipt": "public-browser/public-review-receipt.json",
+  "provider_files_compared": 27,
+  "editorial_adoption": false,
+  "scope": "New contextual home link to existing source alternatives; 26 other public files unchanged. Real Tab and Enter on two widths. No external link availability guarantee, no learner-efficacy claim, no private-content adoption."
+}

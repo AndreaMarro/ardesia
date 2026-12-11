@@ -1,0 +1,90 @@
+{
+  "schema": "cric.public-cover-http/v1",
+  "startedAt": "2026-12-11T06:25:32.912477+01:00",
+  "finishedAt": "2026-12-11T06:25:37.683267+01:00",
+  "sourceSHA": "8bfb7fe9df12a187ac548dea64f90789030dcabf",
+  "deploymentId": "dpl_ESMAc6iNtqSeKXnqfoxtbmG8nYa4",
+  "url": "https://quaderni-ardesia-cric.vercel.app",
+  "anonymous": true,
+  "applicationWrites": false,
+  "checks": [
+    {
+      "method": "GET",
+      "path": "/manuale/copertina.webp",
+      "status": 200,
+      "contentType": "image/webp",
+      "cacheControl": "no-store",
+      "nosniff": "nosniff",
+      "bytes": 69912,
+      "pass": true,
+      "sha256": "e8d4ae18e47a22903d85ce82c71a49369080754917c65b97b70436b5b04eb7ed"
+    },
+    {
+      "method": "HEAD",
+      "path": "/manuale/copertina.webp",
+      "status": 200,
+      "contentType": "image/webp",
+      "cacheControl": "no-store",
+      "nosniff": "nosniff",
+      "bytes": 0,
+      "pass": true
+    },
+    {
+      "method": "GET",
+      "path": "/manuale/fisica-per-medicina.pdf",
+      "status": 403,
+      "contentType": "application/json; charset=utf-8",
+      "cacheControl": "no-store",
+      "nosniff": "nosniff",
+      "bytes": 117,
+      "pass": true
+    },
+    {
+      "method": "GET",
+      "path": "/manuale/C1.json",
+      "status": 403,
+      "contentType": "application/json; charset=utf-8",
+      "cacheControl": "no-store",
+      "nosniff": "nosniff",
+      "bytes": 117,
+      "pass": true
+    },
+    {
+      "method": "GET",
+      "path": "/manuale/C6.json",
+      "status": 403,
+      "contentType": "application/json; charset=utf-8",
+      "cacheControl": "no-store",
+      "nosniff": "nosniff",
+      "bytes": 117,
+      "pass": true
+    },
+    {
+      "method": "GET",
+      "path": "/manuale/../manuale/fisica-per-medicina.pdf",
+      "status": 403,
+      "contentType": "application/json; charset=utf-8",
+      "cacheControl": "no-store",
+      "nosniff": "nosniff",
+      "bytes": 117,
+      "pass": true
+    },
+    {
+      "method": "GET",
+      "path": "/api/health",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "cacheControl": "no-store",
+      "nosniff": "nosniff",
+      "bytes": 102,
+      "pass": true,
+      "health": {
+        "commit": "8bfb7fe9df12a187ac548dea64f90789030dcabf",
+        "edition": "1.1.0",
+        "product": "officina-di-fisica"
+      }
+    }
+  ],
+  "status": "PASS",
+  "limits": "Seven targeted HTTP observations; full native HTTPS smoke tracked separately, no database readback or scientific acceptance."
+}

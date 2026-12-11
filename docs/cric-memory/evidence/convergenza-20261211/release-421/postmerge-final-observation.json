@@ -1,0 +1,45 @@
+{
+  "schema": "cric.pr421-postmerge-workflows/v1",
+  "recordedAt": "2026-12-11T06:48:31.481326+01:00",
+  "mergeCommit": "e0e6c46727cc6caace40589841fd6cc545215620",
+  "runs": [
+    {
+      "id": 48721063622,
+      "name": "Officina HTTPS multipiattaforma",
+      "head_sha": "e0e6c46727cc6caace40589841fd6cc545215620",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "failure",
+      "run_attempt": 1,
+      "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/48721063622",
+      "created_at": "2026-12-11T05:29:36Z",
+      "updated_at": "2026-12-11T05:35:51Z"
+    },
+    {
+      "id": 48721063688,
+      "name": "Officina di Fisica",
+      "head_sha": "e0e6c46727cc6caace40589841fd6cc545215620",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "run_attempt": 1,
+      "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/48721063688",
+      "created_at": "2026-12-11T05:29:36Z",
+      "updated_at": "2026-12-11T05:44:09Z"
+    },
+    {
+      "id": 48721063670,
+      "name": "Cric corpus engineering",
+      "head_sha": "e0e6c46727cc6caace40589841fd6cc545215620",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "run_attempt": 1,
+      "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/48721063670",
+      "created_at": "2026-12-11T05:29:36Z",
+      "updated_at": "2026-12-11T05:47:47Z"
+    }
+  ],
+  "observerRepeatedAnyWorkflow": false,
+  "scope": "Post-merge statuses remain separate from green PR smoke and the607-source equivalence. The release guard identity mismatch is preserved in postmerge-https-attempt1."
+}

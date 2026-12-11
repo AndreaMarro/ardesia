@@ -1,0 +1,21 @@
+{
+  "schema": "cric.readonly-runtime-audit/v1",
+  "started_at": "2026-12-11T05:22:20.548174+01:00",
+  "reviewer": "/root/runtime_reconstruction",
+  "expected_commit": "194d0710532b583b89c3da008639741953efa427",
+  "status": "FAIL",
+  "checks": [],
+  "limitations": [
+    "Read-only anonymous GET/HEAD requests only; no demo account or enrollment created.",
+    "No authenticated student journey, no database export and no editorial publication.",
+    "PDF continuity and 991-head equality are historical native receipts at 04:50 CET; this audit verifies receipt and backup bytes, not a new live database transaction.",
+    "Vercel READY and commit metadata are joined to observed public bytes; metadata alone is not treated as application correctness."
+  ],
+  "error": "URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)'))",
+  "finished_at": "2026-12-11T05:22:20.614249+01:00",
+  "summary": {
+    "checks": 0,
+    "passed": 0,
+    "failed": []
+  }
+}

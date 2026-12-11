@@ -4,34 +4,65 @@
       "id": "EVIDENCE-NOTEBOOK-SOURCES-20261211",
       "type": "evidence",
       "title": "11 dicembre: fonti e prove dei sei notebook",
-      "summary": "Sei identità recuperate dal registro, 18 input con oracoli separati, 22 localizzatori interni e 8 esterni. Sei calcoli e dodici oracoli concettuali revisionati; quattro citazioni parziali. Inventari importati e accessi reali restano da verificare; URL privati esclusi dal dossier pubblico.",
+      "summary": "18 input e oracoli separati revisionati; quattro addenda completano le citazioni entro le ipotesi dichiarate, r2 privata riletta alle04:31:05. Registro di sei notebook recuperato. Tentativo live06:18 bloccato: Browser richiede il contesto originario; zero sessioni, risposte o import. Inventario corrente e accessi lettore restano non verificati.",
       "work_status": "in_progress",
       "evidence_status": "observed",
       "acceptance_status": "pending",
       "recorded_at": "2026-12-11T04:03:15.026952+01:00",
-      "observed_at": "2026-12-11T03:41:19+01:00",
+      "observed_at": "2026-12-11T06:20:10.639768+01:00",
       "scope": {
-        "recorded_at": "2026-12-11T04:03:15.026952+01:00",
-        "status": "MATRIX_AND_18_ORACLES_REVIEWED_READER_EXECUTION_NOT_RUN",
+        "recorded_at": "2026-12-11T05:39:08.479858+01:00",
+        "status": "18_ORACLES_AND_FOUR_ADDENDA_REVIEWED_REAL_READER_NOT_RUN",
         "receipt": "notebook-audit/README.md",
         "review": "notebook-audit/review.md",
         "notebooks_identified": 6,
         "inputs_and_separate_oracles": 18,
         "numeric_checks": 6,
         "conceptual_oracles": 12,
-        "partially_supported_citations": [
-          "C2-03",
-          "C3-03",
-          "C4-01",
-          "C3-01"
-        ],
         "internal_locators": 22,
         "public_dossier_files": 20,
         "imported_source_inventory": "OWNER_REPORT_AND_STATIC_REGISTRY_ONLY_NOT_LIVE_VERIFIED",
         "private_notebook_urls": "RETAINED_ONLY_IN_RESTRICTED_OPERATIONAL_DOSSIER",
         "reader_access": "NOT_VERIFIED",
         "notebook_responses": "NOT_RUN",
-        "scheduled_followup": "One original DRAFT addendum for four citation gaps; preserve originals and permissions."
+        "scheduled_followup": "Four-gap addendum completed; next gate is actual inventory, permissions and reader responses, not another rewrite.",
+        "historical_partial_citations": [
+          "C2-03",
+          "C3-03",
+          "C4-01",
+          "C3-01"
+        ],
+        "addendum_receipt": "followup-0451/and279/r2-receipt.json",
+        "addendum_original_at": "2026-12-11T04:16:33.450890+01:00",
+        "addendum_review_at": "2026-12-11T04:27:45.339203+01:00",
+        "private_r2_readback_at": "2026-12-11T04:31:05.558103+01:00",
+        "private_r2_sha256": "98627afdcb4598f5ce71ffe30921f52d1096e02f501a818eb6c261a4d754e9e4",
+        "four_gap_editorial_status": "RESOLVED_IN_PRIVATE_R2_WITH_SCOPE_CLARIFICATIONS_NOT_IMPORTED",
+        "summary_history": [
+          {
+            "summary": "Sei identità recuperate dal registro, 18 input con oracoli separati, 22 localizzatori interni e 8 esterni. Sei calcoli e dodici oracoli concettuali revisionati; quattro citazioni parziali. Inventari importati e accessi reali restano da verificare; URL privati esclusi dal dossier pubblico.",
+            "observed_at": "2026-12-11T03:41:19+01:00",
+            "superseded_at": "2026-12-11T05:39:08.479858+01:00"
+          },
+          {
+            "summary": "18 input e oracoli separati già revisionati; quattro addenda completano le citazioni entro le ipotesi dichiarate. Edizione privata r2 depositata e riletta alle 04:31:05. Inventario importato, accessi e risposte NotebookLM reali non verificati; originali e URL privati conservati fuori dal dossier pubblico.",
+            "observed_at": "2026-12-11T05:39:08.479858+01:00",
+            "superseded_at": "2026-12-11T06:20:10.639768+01:00"
+          }
+        ],
+        "latest_live_attempt": {
+          "recorded_at": "2026-12-11T06:18:49.603761+01:00",
+          "status": "BLOCKED_BROWSER_CONTEXT_UNAVAILABLE",
+          "receipt": "resume-20261211/notebook-inventory-readonly/redacted-access-receipt.json",
+          "registered_notebooks": 6,
+          "registry_recorded_at": "2026-12-11T03:28:59+01:00",
+          "registry_event_date": "2026-12-09",
+          "registered_source_count_per_notebook": 1,
+          "current_source_counts": null,
+          "live_tabs_read": 0,
+          "queries_sent": 0,
+          "reason": "Connected Browser requires the originating browser context; no session was established."
+        }
       },
       "sources": [
         {
@@ -53,6 +84,21 @@
           "path": "docs/cric-memory/evidence/convergenza-20261211/notebook-audit/manifest.json",
           "observed_at": "2026-12-11T04:03:15.026952+01:00",
           "method": "Verified acquisition and scoped review; no live NotebookLM execution inferred"
+        },
+        {
+          "path": "docs/cric-memory/evidence/convergenza-20261211/followup-0451/and279/receipt.json",
+          "observed_at": "2026-12-11T05:39:08.479858+01:00",
+          "method": "Acquired and read retained receipt; original event timestamps and limits preserved, no wider acceptance inferred."
+        },
+        {
+          "path": "docs/cric-memory/evidence/convergenza-20261211/followup-0451/and279/r2-receipt.json",
+          "observed_at": "2026-12-11T05:39:08.479858+01:00",
+          "method": "Acquired and read retained receipt; original event timestamps and limits preserved, no wider acceptance inferred."
+        },
+        {
+          "path": "docs/cric-memory/evidence/convergenza-20261211/resume-20261211/notebook-inventory-readonly/redacted-access-receipt.json",
+          "observed_at": "2026-12-11T06:18:49.603761+01:00",
+          "method": "Read operational registry in private scope; browser context unavailable before session/navigation, redacted receipt acquired with exactSHA256."
         }
       ],
       "tags": [

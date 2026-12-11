@@ -1,5 +1,29 @@
 # Situazione osservata e prossimi incarichi
 
+## Stato verificato — 2026-12-11T07:33:49.046381+01:00
+
+Il lavoro interrotto ha ora consegne utilizzabili: [diario personale #416](https://github.com/AndreaMarro/ardesia/pull/416) su [Quaderni](https://quaderni-ardesia-cric.vercel.app/), [home #423](https://github.com/AndreaMarro/ardesia/pull/423) su [cric.studio/#libro](https://cric.studio/#libro), demo #419 e fonti alternative #420 pubblicate. [Checkpoint](evidence/convergenza-20261211/checkpoint.json) e ricevute distinguono versioni, eventi e osservazioni.
+
+Il diario distingue aiuto registrato, aiuto ignoto e date non valide. La head finale ha superato 952 test Python, 36 controprove Node e 219 anteprime riusate. Il merge bbcac288 è distribuito con la stessa identità: [cinque profili HTTPS PINNED_RELEASE](https://github.com/AndreaMarro/ardesia/actions/runs/48726346226) PASS, 30/30 risposte riservate 403 per ospite/demo e nessun errore pagina. Anche [Officina](https://github.com/AndreaMarro/ardesia/actions/runs/48725501918) e [corpus](https://github.com/AndreaMarro/ardesia/actions/runs/48725501887) sono SUCCESS dopo il merge. I FAIL precedenti restano storici. [Ricevuta completa](evidence/convergenza-20261211/release-416/release-receipt.json).
+
+La home collega le tre alternative OpenStax già presenti. [Pubblicazione](evidence/convergenza-20261211/release-423/release-receipt.json): 27 hash esatti e otto esclusioni 404 alle 07:25:48; Tab/Enter e target a 320/1440 px PASS alle 07:26:17; due workflow post-merge riusciti. Riferimenti originali, PDF e diario restano invariati. La disponibilità delle fonti esterne conserva il limite dell’osservazione.
+
+C3.12 è completato privatamente: sola pagina 115 cambiata nel manuale di 233 pagine. L’adozione in #405/AND-219 richiede riconciliare il lavoro del titolare precedente; l’attività nativa corrente non è osservata. NotebookLM resta bloccato dal contesto Browser originario assente, con zero domande/import. Cache-write è verificato offline (50 Python, 17 gruppi JS), non installato: manca la chiusura sorgenti/dipendenze per il build isolato. Le due frasi del dominio del diario sono una candidata separata, non già pubblicata.
+
+Nessuna nuova lettura DB: i 13 PDF e 991 heads/versioni conservano la prova live delle 04:50:43. La coesistenza dei 991 verificata nel corpus è una fixture controllata. Sei spiegazioni candidate, approvazione umana e revisione scientifica completa conservano i propri gate. La storia Git pubblica resta distinta dal confine applicativo.
+
+Le sezioni seguenti sono fotografie storiche. La memoria #422 è preparata per il flusso ordinario PR/CI; la sua futura integrazione non è anticipata da questo testo.
+
+## Snapshot storico — 2026-12-11T06:45:02.005085+01:00
+
+La demo [#419](https://github.com/AndreaMarro/ardesia/pull/419), le fonti alternative [#420](https://github.com/AndreaMarro/ardesia/pull/420) e il MIME della copertina [#421](https://github.com/AndreaMarro/ardesia/pull/421) sono integrati e pubblicati. Il [checkpoint](evidence/convergenza-20261211/checkpoint.json) conserva prove, commit e limiti. #419 ha 35 controlli HTTP e sei browser pubblici; #420 ha 35 HTTP e nove browser. #421 ha sette HTTP e cinque smoke HTTPS PASS, mentre il guard post-merge e0e6/health8bfb resta FAIL prima del percorso: equivalenza dei 607 file provata, identità di release da chiudere con il prossimo rilascio.
+
+Il diario personale #416 ha concluso il gate nativo H2b: 952 test Python, 36 controprove Node e 219 anteprime. La head 42c9ffa0 include il hosting #421 e il deposito identico di 1.409 file; restano i check finali, merge e pubblicazione. Nessuna migrazione o accettazione editoriale dei sei candidati viene dedotta; la prova storica dei 13 PDF e delle 991 heads/versioni mantiene la data 04:50:43.
+
+C3.12 TeX/PDF è pronto come candidata privata. NotebookLM è concretamente bloccato dal contesto Browser originario assente, con zero domande/import. Cache-write è verificato offline; la ricognizione launcher/cache è terminata e il passo mancante è acquisire la chiusura coerente di sorgenti/dipendenze per il build isolato. Root mantiene memoria e rilasci; i responsabili e gli incarichi liberi sono nella [Convergenza](https://chatgpt.com/space/page_d508e072e97c8191adc5e8ce4573dd8a).
+
+Le osservazioni sotto conservano la data e il perimetro originari.
+
 ## Aggiornamento 2026-12-11T04:03:15.026952+01:00
 
 Il [checkpoint corrente](evidence/convergenza-20261211/checkpoint.json) registra la landing #413 e memoria #414 integrate, il [dossier notebook](evidence/convergenza-20261211/notebook-audit/README.md) e il [rapporto nativo AND-290](evidence/convergenza-20261211/model-report-v4/README.md). La candidata integrata e il diario mantengono gate e responsabilità distinti. Le sezioni seguenti sono fotografie datate; non trasferiscono automaticamente PASS, pubblicazione o accettazione a versioni diverse.

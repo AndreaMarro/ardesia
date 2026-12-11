@@ -1,0 +1,110 @@
+{
+  "schema": "cric.convergenza-new-contributions-readonly/v1",
+  "recordedAt": "2026-12-11T05:48:56.395Z",
+  "reviewer": "/root/history_and_directives",
+  "status": "SCOPED_READ_COMPLETED",
+  "sourcePage": {
+    "url": "https://chatgpt.com/space/page_d508e072e97c8191adc5e8ce4573dd8a",
+    "title": "Convergenza e incarichi",
+    "currentSequence": 75,
+    "projectionThroughSequence": 75,
+    "updatedAt": "2026-12-11T05:41:35.659641Z",
+    "blockCount": 110
+  },
+  "historyLimit": {
+    "requestedAfterSequence": 73,
+    "returnedThroughSequence": 75,
+    "resyncRequired": true,
+    "reason": "checkpoint_compacted",
+    "completeSequence73SnapshotAvailable": false,
+    "exactAttributionToSequence74": "NOT_VERIFIED",
+    "action": "Read current Page and retain the two dated AND-277 blocks; do not reconstruct compacted history or attribute root's sequence75 update to another contributor."
+  },
+  "retainedCurrentBlocks": [
+    {
+      "blockId": "ef760b39-56f2-4b23-9d11-1ee5b6bb19a6",
+      "sha256": "a492e755c9f50fd2490d2c81d6d519f1b865698e6c640c2e00f35bb9b7dc44f7",
+      "markdown": "**11 dicembre 2026, 06:30 CET · verifica del confine tra diario e adattività, AND-277.** [Diario pubblico](https://cric.studio/diario/) HTTP 200: contiene quattro tentativi inventati, una ripresa dello stesso problema dopo tre giorni e avvertenze già pubbliche che escludono conclusioni su aiuti esterni e generalizzazione. Confermato nel sorgente, non simulato. [Quaderni](https://quaderni-ardesia-cric.vercel.app/api/health) serve `8bfb7fe9df12a187ac548dea64f90789030dcabf` ([#421](https://github.com/AndreaMarro/ardesia/pull/421), correzione hosting, non adattività). La [#416](https://github.com/AndreaMarro/ardesia/pull/416) è ancora bozza a `f47a75a80f52707ee6a19e73b2e73d0d2e425522`: il testo distingue aiuto registrato, assenza esplicita di registrazione e informazione ignota; il delta non modifica l’algoritmo. La dicitura del percorso #417 è più precisa, ma il conteggio di famiglie non distingue da solo tipi di ragionamento realmente diversi."
+    },
+    {
+      "blockId": "58ced75a-3864-432c-a48b-94d3fe3a0c97",
+      "sha256": "fbfa49c132fb0c115917840fdfec52d1c5d0907e22e72676f5d886d233f20631",
+      "markdown": "**11 dicembre 2026, 06:30 CET · matrice di controprove eseguita, 12/12, su un oracolo separato.** Caso guida C4, reti resistive: dopo un esempio guidato, cambiare 30/60 Ω in 20/40 Ω nello stesso schema è pratica, anche con ID/famiglia diversa. Passare alla **stessa competenza** in una tabella che esplicita nodi comuni, chiedendo di ricostruire combinazione e corrente, è un candidato al trasferimento se non già visto, corretto e senza aiuto registrato. A distanza, proporre un’altra rappresentazione (ad esempio scegliere la resistenza di serie da una corrente di ingresso assegnata), non riprendere la stessa tabella. Coperti: stesso quesito a tempo, ID nuovo sullo stesso schema, caso già visto, aiuto registrato o ignoto, data senza fuso, competenza diversa, errore, nuovo schema, ulteriore schema a 72 ore, un secondo prima e riuso dello stesso schema di trasferimento. Le 72 ore sono **un valore dimostrativo**, non una soglia di efficacia né una nuova regola CRIC. «Candidato» descrive una prova più informativa, non dimostra autonomia reale. Per l’integratore: conservare evento e versione senza sovrascrivere il tentativo; associare a ciascun esercizio una firma pedagogica verificabile (modello, incognita, rappresentazione) separata dal suo ID; usare dati sintetici per confrontare i tre esiti sullo stesso runtime. Nessuna scrittura o prova da abbonato su produzione."
+    }
+  ],
+  "findings": [
+    {
+      "id": "AND277_0630_DIARY_SCOPE",
+      "eventTimeAsStated": "2026-12-11T06:30:00+01:00",
+      "sourceBlock": "ef760b39-56f2-4b23-9d11-1ee5b6bb19a6",
+      "observation": "The contribution distinguishes the public synthetic diary, hosting421 and client-only diary416. It warns that different family IDs do not alone establish different reasoning.",
+      "versionScope": "Its reference to f47 as the current416 head is a dated06:30 observation; later42c9 review remains separate.",
+      "effectOnClosure": "No new runtime change, scientific approval or new blocking gate for416."
+    },
+    {
+      "id": "AND277_0630_ORACLE_MATRIX",
+      "eventTimeAsStated": "2026-12-11T06:30:00+01:00",
+      "sourceBlock": "58ced75a-3864-432c-a48b-94d3fe3a0c97",
+      "claimedResult": "12/12 counterexamples on a separate oracle",
+      "verificationByThisReview": "The Page declaration was read; no linked executable matrix, artifact or independent execution receipt was supplied in the block.",
+      "runtimeEvidence": "NOT_ESTABLISHED_BY_THIS_CONTRIBUTION",
+      "hypotheses": "72hours is explicitly demonstrative; candidate transfer does not prove real autonomy.",
+      "existingProposal": "The block addresses the integrator and proposes preserving event/version and separating a verifiable pedagogical signature from item ID. No new writer acceptance or implementation is evidenced.",
+      "effectOnClosure": "Keep as a separate pedagogical finding; do not transfer the declared12/12 to runtime acceptance or global adaptivity approval."
+    },
+    {
+      "id": "PRESIDIO_0645",
+      "observation": "No delivery or new ownership explicitly dated06:45 was found in the current Page or the issue367 comments returned in the queried window.",
+      "scope": "This is an absence of an observed delivery in these surfaces, not proof that the scheduled run did not start or is inactive.",
+      "automationRuntimeQueried": false
+    },
+    {
+      "id": "BOOK405",
+      "pullRequest": 405,
+      "url": "https://github.com/AndreaMarro/ardesia/pull/405",
+      "state": "open",
+      "draft": true,
+      "head": "25965bf8da689883f7a1a4ac28bbf629ae65b52a",
+      "headRef": "feat/cric-libro-definitivo-20261210",
+      "base": "b9e34a00a3c29579478288dffd38ece37608d207",
+      "updatedAt": "2026-12-10T19:54:10Z",
+      "recentCommentsReturned": 0,
+      "commentWindowSince": "2026-12-11T04:30:00Z",
+      "observation": "The observed head remains25965bf8, the previously known cover/cartiglio draft. No new C3 adoption commit or new ownership receipt was observed in the queried PR metadata/comments.",
+      "limit": "Unpublished work or another worker's local activity was not inspected; no inference that the book owner is inactive."
+    }
+  ],
+  "issue367": {
+    "url": "https://github.com/AndreaMarro/ardesia/issues/367",
+    "queriedSince": "2026-12-11T04:30:00Z",
+    "perPage": 100,
+    "returnedComments": 1,
+    "comments": [
+      {
+        "id": 7610241735,
+        "url": "https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7610241735",
+        "createdAt": "2026-12-11T04:51:06Z",
+        "updatedAt": "2026-12-11T04:51:06Z",
+        "classification": "Already acquired420 source-link delivery; no new contribution for this closure."
+      }
+    ]
+  },
+  "changesToCurrentOwnership": "None established by the read sources. Root's already-acquired sequence75 ownership update was not treated as a new independent contribution.",
+  "newPlanCreated": false,
+  "pageModified": false,
+  "githubModified": false,
+  "externalMessagesSent": false,
+  "notebookAccessPerformed": false,
+  "privateNotebookIdentifiersRetained": false,
+  "privateLibraryIdentifiersRetained": false,
+  "scientificApproval": false,
+  "humanApproval": "NOT_RUN",
+  "publicationAction": "NONE",
+  "limits": [
+    "Current Page sequence75 was read after the history endpoint reported checkpoint_compacted. Exact edit actors and the73→74 delta could not be established.",
+    "The two retained blocks are dated source statements, not independent validation of their claimed12/12 oracle execution.",
+    "Only issue367 comments and PR405 metadata/comments in the stated time window were added as sources. No scheduler or native worker status was read.",
+    "No private file or NotebookLM URL/ID is included; older unrelated Page content was not copied into this receipt.",
+    "No Page edits, external messages, product writes, NotebookLM access, tests, inferences, or new plans."
+  ]
+}

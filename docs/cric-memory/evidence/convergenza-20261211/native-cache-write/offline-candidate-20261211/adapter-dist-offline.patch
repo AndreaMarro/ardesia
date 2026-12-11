@@ -1,0 +1,56 @@
+diff --git a/adapter-utils/dist/usage-checkpoint.js b/adapter-utils/dist/usage-checkpoint.js
+index eee2e1f..c9cdafd 100644
+--- a/adapter-utils/dist/usage-checkpoint.js
++++ b/adapter-utils/dist/usage-checkpoint.js
+@@ -4,7 +4,7 @@ const fields = new Set([
+     "type", "subtype", "role", "id", "session_id", "sessionID", "thread_id", "model", "modelID", "providerID",
+     "usage", "usageMetadata", "modelUsage", "message", "part", "info", "stats", "tokens", "cost", "total",
+     "input", "output", "cache", "read", "write", "input_tokens", "output_tokens", "cached_input_tokens",
+-    "cache_read_input_tokens", "cache_creation_input_tokens", "inputTokens", "outputTokens", "cacheReadInputTokens",
++    "cache_write_tokens", "cache_read_input_tokens", "cache_creation_input_tokens", "inputTokens", "outputTokens", "cacheReadInputTokens",
+     "cacheCreationInputTokens", "cachedInputTokens", "promptTokenCount", "candidatesTokenCount", "cachedContentTokenCount",
+     "reasoning", "cacheRead", "cacheWrite", "prompt", "candidates", "totalTokenCount", "total_tokens", "toolUsePromptTokenCount", "messages",
+     "thoughtsTokenCount", "inputTokens", "totalTokens", "cached", "thoughts", "total_cost_usd", "cost_usd", "costUSD", "costUsd",
+diff --git a/adapter-codex-local/dist/server/parse.js b/adapter-codex-local/dist/server/parse.js
+index 4052887..d9bcba3 100644
+--- a/adapter-codex-local/dist/server/parse.js
++++ b/adapter-codex-local/dist/server/parse.js
+@@ -41,12 +41,17 @@ export function createCodexJsonlParser() {
+                 const reported = parseObject(event.usage);
+                 const validCount = (value) => typeof value === "number" && Number.isSafeInteger(value) && value >= 0;
+                 const cached = reported.cached_input_tokens ?? 0;
++                const hasWrites = Object.hasOwn(reported, "cache_write_tokens");
++                delete usage.cacheWriteTokens;
+                 usageComplete = validCount(reported.input_tokens) && validCount(reported.output_tokens)
+-                    && validCount(cached) && cached <= reported.input_tokens;
++                    && validCount(cached) && cached <= reported.input_tokens
++                  && (!hasWrites || (validCount(reported.cache_write_tokens)
++                    && reported.cache_write_tokens <= reported.input_tokens - cached));
+                 if (usageComplete) {
+                     usage.inputTokens = reported.input_tokens;
+                     usage.cachedInputTokens = cached;
+                     usage.outputTokens = reported.output_tokens;
++                    if (hasWrites) usage.cacheWriteTokens = reported.cache_write_tokens;
+                     usageReported = true;
+                 }
+             }
+diff --git a/adapter-codex-local/dist/server/parse.d.ts b/adapter-codex-local/dist/server/parse.d.ts
+index 78e0f9f..ce4ae4b 100644
+--- a/adapter-codex-local/dist/server/parse.d.ts
++++ b/adapter-codex-local/dist/server/parse.d.ts
+@@ -5,6 +5,7 @@ export declare function parseCodexJsonl(stdout: string): {
+     usage: {
+         cachedInputTokens: number;
+         outputTokens: number;
++        cacheWriteTokens?: number;
+         inputTokens: number;
+     };
+     usageBasis: "per_run";
+@@ -21,6 +22,7 @@ export declare function createCodexJsonlParser(): (stdout: string) => {
+     usage: {
+         cachedInputTokens: number;
+         outputTokens: number;
++        cacheWriteTokens?: number;
+         inputTokens: number;
+     };
+     usageBasis: "per_run";

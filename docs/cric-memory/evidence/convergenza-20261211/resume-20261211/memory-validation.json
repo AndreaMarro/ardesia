@@ -1,0 +1,24 @@
+{
+  "recorded_at": "2026-12-11T05:50:43.978690+01:00",
+  "schema_build_generated": {
+    "exit_code": 0,
+    "nodes": 251,
+    "edges": 926,
+    "source": "root native terminal invocation validate/build/check"
+  },
+  "unit_tests": {
+    "command": "python3 -m unittest discover -s tests -p 'test_cric_memory*.py'",
+    "exit_code": 0,
+    "tests": 33,
+    "seconds": 2.998
+  },
+  "links": {
+    "destinations": 1261,
+    "verified": 849,
+    "known_errors": 0,
+    "unverified": 412,
+    "http_requests": 0,
+    "receipt": "memory-links.json"
+  },
+  "limits": "Local consistency checks; remote source truth, runtime and human acceptance are separate. Later receipt-only changes require generated-view recheck, not a claim that they existed during the unit run."
+}

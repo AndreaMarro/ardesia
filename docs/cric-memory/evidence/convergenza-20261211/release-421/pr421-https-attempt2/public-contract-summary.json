@@ -1,0 +1,400 @@
+{
+  "schema": "cric.pr421-native-public-contract-summary/v1",
+  "recordedAt": "2026-12-11T06:29:59.814722+01:00",
+  "runId": 48718096634,
+  "runAttempt": 2,
+  "profiles": [
+    {
+      "profile": "darwin-webkit-1440-public-access",
+      "status": "PASS",
+      "mode": "smoke",
+      "verification": "OBSERVED_RELEASE_SMOKE",
+      "candidateBoundaryVerified": false,
+      "boundaryPolicy": {
+        "enforceBoundary": true,
+        "observationOnly": false,
+        "scope": "PUBLIC_ACCESS_BOUNDARY"
+      },
+      "publicContract": {
+        "checks": [
+          "Public cover and index are available; complete-file responses are recorded separately",
+          "Account entry reaches the actual email/password form; no credentials are submitted",
+          "All six public sample exercises open without following provider links",
+          "The public worked sample gives feedback without creating an account",
+          "A synthetic demo retains identity but cannot start complete-course practice"
+        ],
+        "boundaries": [
+          {
+            "actor": "guest",
+            "path": "/manuale/fisica-per-medicina.pdf",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "guest",
+            "path": "/manuale/C1.json",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "guest",
+            "path": "/manuale/C6.json",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "synthetic_demo",
+            "path": "/manuale/fisica-per-medicina.pdf",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "synthetic_demo",
+            "path": "/manuale/C1.json",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "synthetic_demo",
+            "path": "/manuale/C6.json",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          }
+        ],
+        "accessBoundary": "PASS",
+        "enforced": true,
+        "syntheticDemo": true,
+        "authorizedCurriculum": "NOT_RUN_ON_HOSTED",
+        "credentialsSubmitted": false,
+        "providerPagesOpened": false
+      },
+      "reportSHA256": "36b4543af67896a901296405ae900f0fdc3c438b9ec6e59a51152909fe4b65b0"
+    },
+    {
+      "profile": "linux-chromium-1440-public-access",
+      "status": "PASS",
+      "mode": "smoke",
+      "verification": "OBSERVED_RELEASE_SMOKE",
+      "candidateBoundaryVerified": false,
+      "boundaryPolicy": {
+        "enforceBoundary": true,
+        "observationOnly": false,
+        "scope": "PUBLIC_ACCESS_BOUNDARY"
+      },
+      "publicContract": {
+        "checks": [
+          "Public cover and index are available; complete-file responses are recorded separately",
+          "Account entry reaches the actual email/password form; no credentials are submitted",
+          "All six public sample exercises open without following provider links",
+          "The public worked sample gives feedback without creating an account",
+          "A synthetic demo retains identity but cannot start complete-course practice"
+        ],
+        "boundaries": [
+          {
+            "actor": "guest",
+            "path": "/manuale/fisica-per-medicina.pdf",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "guest",
+            "path": "/manuale/C1.json",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "guest",
+            "path": "/manuale/C6.json",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "synthetic_demo",
+            "path": "/manuale/fisica-per-medicina.pdf",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "synthetic_demo",
+            "path": "/manuale/C1.json",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "synthetic_demo",
+            "path": "/manuale/C6.json",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          }
+        ],
+        "accessBoundary": "PASS",
+        "enforced": true,
+        "syntheticDemo": true,
+        "authorizedCurriculum": "NOT_RUN_ON_HOSTED",
+        "credentialsSubmitted": false,
+        "providerPagesOpened": false
+      },
+      "reportSHA256": "58c4c5ef6734ab7c3ac274f17cbcefd6f6cd6724cf4919c7cdd6e108ec5b3db8"
+    },
+    {
+      "profile": "linux-firefox-1440-public-access",
+      "status": "PASS",
+      "mode": "smoke",
+      "verification": "OBSERVED_RELEASE_SMOKE",
+      "candidateBoundaryVerified": false,
+      "boundaryPolicy": {
+        "enforceBoundary": true,
+        "observationOnly": false,
+        "scope": "PUBLIC_ACCESS_BOUNDARY"
+      },
+      "publicContract": {
+        "checks": [
+          "Public cover and index are available; complete-file responses are recorded separately",
+          "Account entry reaches the actual email/password form; no credentials are submitted",
+          "All six public sample exercises open without following provider links",
+          "The public worked sample gives feedback without creating an account",
+          "A synthetic demo retains identity but cannot start complete-course practice"
+        ],
+        "boundaries": [
+          {
+            "actor": "guest",
+            "path": "/manuale/fisica-per-medicina.pdf",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "guest",
+            "path": "/manuale/C1.json",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "guest",
+            "path": "/manuale/C6.json",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "synthetic_demo",
+            "path": "/manuale/fisica-per-medicina.pdf",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "synthetic_demo",
+            "path": "/manuale/C1.json",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "synthetic_demo",
+            "path": "/manuale/C6.json",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          }
+        ],
+        "accessBoundary": "PASS",
+        "enforced": true,
+        "syntheticDemo": true,
+        "authorizedCurriculum": "NOT_RUN_ON_HOSTED",
+        "credentialsSubmitted": false,
+        "providerPagesOpened": false
+      },
+      "reportSHA256": "be8d827c3cbe40b3f10f0915dc1f2e7330a0e2dc289e808b7a22ae7bd046fe8a"
+    },
+    {
+      "profile": "win32-edge-1440-public-access",
+      "status": "PASS",
+      "mode": "smoke",
+      "verification": "OBSERVED_RELEASE_SMOKE",
+      "candidateBoundaryVerified": false,
+      "boundaryPolicy": {
+        "enforceBoundary": true,
+        "observationOnly": false,
+        "scope": "PUBLIC_ACCESS_BOUNDARY"
+      },
+      "publicContract": {
+        "checks": [
+          "Public cover and index are available; complete-file responses are recorded separately",
+          "Account entry reaches the actual email/password form; no credentials are submitted",
+          "All six public sample exercises open without following provider links",
+          "The public worked sample gives feedback without creating an account",
+          "A synthetic demo retains identity but cannot start complete-course practice"
+        ],
+        "boundaries": [
+          {
+            "actor": "guest",
+            "path": "/manuale/fisica-per-medicina.pdf",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "guest",
+            "path": "/manuale/C1.json",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "guest",
+            "path": "/manuale/C6.json",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "synthetic_demo",
+            "path": "/manuale/fisica-per-medicina.pdf",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "synthetic_demo",
+            "path": "/manuale/C1.json",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "synthetic_demo",
+            "path": "/manuale/C6.json",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          }
+        ],
+        "accessBoundary": "PASS",
+        "enforced": true,
+        "syntheticDemo": true,
+        "authorizedCurriculum": "NOT_RUN_ON_HOSTED",
+        "credentialsSubmitted": false,
+        "providerPagesOpened": false
+      },
+      "reportSHA256": "e810e6e3d00049842c7b302d1e30217d4925eb6e740cdbf63c30e7d308a40bfc"
+    },
+    {
+      "profile": "win32-firefox-1440-public-access",
+      "status": "PASS",
+      "mode": "smoke",
+      "verification": "OBSERVED_RELEASE_SMOKE",
+      "candidateBoundaryVerified": false,
+      "boundaryPolicy": {
+        "enforceBoundary": true,
+        "observationOnly": false,
+        "scope": "PUBLIC_ACCESS_BOUNDARY"
+      },
+      "publicContract": {
+        "checks": [
+          "Public cover and index are available; complete-file responses are recorded separately",
+          "Account entry reaches the actual email/password form; no credentials are submitted",
+          "All six public sample exercises open without following provider links",
+          "The public worked sample gives feedback without creating an account",
+          "A synthetic demo retains identity but cannot start complete-course practice"
+        ],
+        "boundaries": [
+          {
+            "actor": "guest",
+            "path": "/manuale/fisica-per-medicina.pdf",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "guest",
+            "path": "/manuale/C1.json",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "guest",
+            "path": "/manuale/C6.json",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "synthetic_demo",
+            "path": "/manuale/fisica-per-medicina.pdf",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "synthetic_demo",
+            "path": "/manuale/C1.json",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          },
+          {
+            "actor": "synthetic_demo",
+            "path": "/manuale/C6.json",
+            "status": 403,
+            "contentType": "text/html; charset=utf-8",
+            "responseBytes": 628,
+            "responseSHA256": "505c50c5c0871804b77dba5b26137604a80fd448c2f75f4112f02d45b9754c18"
+          }
+        ],
+        "accessBoundary": "PASS",
+        "enforced": true,
+        "syntheticDemo": true,
+        "authorizedCurriculum": "NOT_RUN_ON_HOSTED",
+        "credentialsSubmitted": false,
+        "providerPagesOpened": false
+      },
+      "reportSHA256": "80310f480c7a67719a131ede0f4a8c20ac634abe301581ce70ba7498ea09b564"
+    }
+  ],
+  "scope": "Same PR smoke after promotion; all five observed the deployed8bfb release before and after the path. Not the separate pinned-release dispatch reserved for416.",
+  "databaseDirectAccessByObserver": false
+}

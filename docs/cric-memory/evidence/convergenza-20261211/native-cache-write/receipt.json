@@ -1,0 +1,268 @@
+{
+  "schema": "cric.native-cache-write-diagnosis/v1",
+  "recorded_at": "2026-12-11T04:16:59+01:00",
+  "timezone": "Europe/Rome",
+  "owner": "/root/notebook_sources",
+  "status": "READ_ONLY_DIAGNOSIS_COMPLETE_PROPOSAL_NOT_IMPLEMENTED",
+  "installed_package_version": "2026.1207.0",
+  "version_scope": "Versione dichiarata dai package installati; nessuna equivalenza con una distribuzione upstream intatta presunta.",
+  "native_contract_support": {
+    "usage_summary_field": "cacheWriteTokens",
+    "semantics": "Subset of inputTokens; inputTokens already includes cache writes and excludes cachedInputTokens.",
+    "receipt_schema": true,
+    "receipt_jsonb_storage": true,
+    "usage_json_projection": true,
+    "rate_card_pricing": true,
+    "separate_cost_event_token_column": false,
+    "ttl_specific_counter_or_pricing_context": false
+  },
+  "codex_wire_support": {
+    "current_parser_fields": [
+      "input_tokens",
+      "cached_input_tokens",
+      "output_tokens"
+    ],
+    "cache_write_tokens_recognized": false,
+    "cache_write_tokens_retained_by_checkpoint_filter": false,
+    "adding_only_runner_field_is_sufficient": false
+  },
+  "pilot": {
+    "issue": "AND-290",
+    "input_tokens": 7205,
+    "output_tokens": 2962,
+    "cached_read_tokens": 0,
+    "cache_write_tokens_by_request": [
+      0,
+      2462,
+      3500
+    ],
+    "cache_write_tokens": 5962,
+    "observed_ttl": "ttl_30m_tokens",
+    "original_native_estimate_usd": "0.002201500",
+    "original_native_estimate_action": "PRESERVE_UNCHANGED",
+    "counterfactual_using_installed_rate_card_usd": "0.00235055",
+    "counterfactual_delta_usd": "0.00014905",
+    "existing_conservative_upper_usd": "0.00328225",
+    "historic_uncertainty_buffer_usd": "1.133",
+    "provider_invoice": "NOT_OBSERVED",
+    "provider_balance": "NOT_OBSERVED",
+    "current_provider_tariff_verified": false
+  },
+  "proposal": {
+    "status": "NOT_IMPLEMENTED",
+    "scope": "Solo nuove emissioni future dopo modifica revisionata e testata del produttore, filtro contabile e parser Codex. Il core receipt/rate-card/ledger esistente è riutilizzato.",
+    "wire_extension_proposed": "usage.cache_write_tokens",
+    "mapped_native_field": "usage.cacheWriteTokens",
+    "existing_native_field_is_supported": true,
+    "proposed_wire_extension_is_currently_supported": false,
+    "validation": "Intero non negativo e sicuro; cache_write_tokens <= input_tokens - cached_input_tokens. Assenza distinta da zero; totale emesso una volta e riconciliato alle ricevute immutabili.",
+    "historical_replay": "DO_NOT_REEMIT_AND290_OR_MODIFY_ITS_RECEIPTS",
+    "ttl_limitation": "Il contratto nativo ha un solo conteggio e una sola tariffa cache-write: non rappresenta separatamente durate cache miste.",
+    "new_ledger": false,
+    "budget_policy_change": false
+  },
+  "offline_counterproof": {
+    "status": "PROPOSED_NOT_RUN",
+    "arithmetic_only_executed": true,
+    "cases": [
+      "Evento AND-290 arricchito con cache_write_tokens: dimostrare che filtro/parser correnti lo perdono.",
+      "Nuova catena filtro+parser: output 7205 input/0 cache-read/5962 cache-write/2962 output e totale token 10167, senza contare due volte le scritture.",
+      "Input100/cache-read20/cache-write30/output10: native input80, write30, cache-read20, totale110.",
+      "Contatore assente distinto da zero; stringa, frazione, negativo o oltre input-cache-read rifiutati come usage incompleta.",
+      "Log spezzato in chunk e passaggi onUsage/flush/finale conservano il campo; schema e merge nativi mantengono il dato.",
+      "PriceCodexReceipt sintetico produce 0.00235055 con la rate card installata; costo preesistente resta invariato.",
+      "Tre ricevute uniche sommate una volta; recupero/consegna senza seconda inferenza o secondo evento contabile."
+    ]
+  },
+  "sources": [
+    {
+      "path": "/Users/andreamarro/.npm/_npx/43414d9b790239bb/node_modules/@paperclipai/adapter-codex-local/dist/server/parse.js",
+      "sha256": "223b32e411d925637e00c674bac2a6f15c8c003a4b22442f5c8a1c64d832f510",
+      "read_ranges": [
+        [
+          15,
+          94
+        ]
+      ]
+    },
+    {
+      "path": "/Users/andreamarro/.npm/_npx/43414d9b790239bb/node_modules/@paperclipai/adapter-codex-local/dist/server/parse.d.ts",
+      "sha256": "7cf813964298d0f5ba55be56ecf6b15e8290910559a118040d2546e75f4d8db6",
+      "read_ranges": [
+        [
+          1,
+          32
+        ]
+      ]
+    },
+    {
+      "path": "/Users/andreamarro/.npm/_npx/43414d9b790239bb/node_modules/@paperclipai/adapter-utils/dist/usage-checkpoint.js",
+      "sha256": "cb23a68f0a2f7616e9489951fa42884d02cd60ea1f6be457dc077e2191226e3a",
+      "read_ranges": [
+        [
+          3,
+          29
+        ],
+        [
+          85,
+          162
+        ]
+      ]
+    },
+    {
+      "path": "/Users/andreamarro/.npm/_npx/43414d9b790239bb/node_modules/@paperclipai/adapter-utils/dist/types.d.ts",
+      "sha256": "6969ffe613c48796bb1d58f76f9b8b7a9a70e42e9e0fcb3bf7eff2cef87590a0",
+      "read_ranges": [
+        [
+          21,
+          64
+        ]
+      ]
+    },
+    {
+      "path": "/Users/andreamarro/.npm/_npx/43414d9b790239bb/node_modules/@paperclipai/adapter-codex-local/dist/server/execute.js",
+      "sha256": "221e101c0ec4a0b8c1580751a17cc0ab2132c967fff7034a8f9e793599cefc5b",
+      "read_ranges": [
+        [
+          1176,
+          1215
+        ],
+        [
+          1383,
+          1393
+        ]
+      ]
+    },
+    {
+      "path": "/Users/andreamarro/.npm/_npx/43414d9b790239bb/node_modules/@paperclipai/server/dist/services/codex-pricing.js",
+      "sha256": "3d423162c115460a2303e38ae64e0a697d5e354e058271f56e55ad8fc368b72f",
+      "read_ranges": [
+        [
+          1,
+          85
+        ]
+      ]
+    },
+    {
+      "path": "/Users/andreamarro/.npm/_npx/43414d9b790239bb/node_modules/@paperclipai/server/dist/services/usage-receipts.js",
+      "sha256": "e7c5fd80e37366aec06ceb72ed7b51e8cf0b6970176f6faebfe3bf474af76eec",
+      "read_ranges": [
+        [
+          25,
+          54
+        ],
+        [
+          120,
+          243
+        ],
+        [
+          704,
+          724
+        ],
+        [
+          779,
+          825
+        ]
+      ]
+    },
+    {
+      "path": "/Users/andreamarro/.npm/_npx/43414d9b790239bb/node_modules/@paperclipai/server/dist/services/heartbeat/runtime-execution.js",
+      "sha256": "fddb596010224075ab811b8a5a11cdf2cbdba5f7bfda180a31c9a3b10cb566b2",
+      "read_ranges": [
+        [
+          324,
+          329
+        ],
+        [
+          732,
+          740
+        ]
+      ]
+    },
+    {
+      "path": "/Users/andreamarro/.npm/_npx/43414d9b790239bb/node_modules/@paperclipai/server/dist/services/heartbeat/run-lifecycle.js",
+      "sha256": "1d7f448a6ef7114cdc885ab9be069863e726b3173641f8be4b32ddb6e81e26c0",
+      "read_ranges": [
+        [
+          783,
+          786
+        ],
+        [
+          825,
+          831
+        ]
+      ]
+    },
+    {
+      "path": "/Users/andreamarro/.npm/_npx/43414d9b790239bb/node_modules/@paperclipai/server/dist/services/heartbeat/run-state.js",
+      "sha256": "d31403d7310eabf745b2adf7c23f61b43e5b686359ec11aa2e1ecfbe5a1b0da2",
+      "read_ranges": [
+        [
+          509,
+          551
+        ]
+      ]
+    },
+    {
+      "path": "/Users/andreamarro/.npm/_npx/43414d9b790239bb/node_modules/@paperclipai/server/dist/services/run-cost-accounting.js",
+      "sha256": "f71a5198865f1d8f49911cdf08397fb60cdbb5e2f3d3e55ee4de264582c1fcfc",
+      "read_ranges": [
+        [
+          341,
+          422
+        ]
+      ]
+    },
+    {
+      "path": "/Users/andreamarro/.npm/_npx/43414d9b790239bb/node_modules/@paperclipai/db/dist/schema/accounting.js",
+      "sha256": "cc616092da2c24bec65bf853560b073ffbd6df7aac5f487c4fe7c19af85f6576",
+      "read_ranges": [
+        [
+          21,
+          36
+        ],
+        [
+          103,
+          124
+        ]
+      ]
+    },
+    {
+      "path": "/Users/andreamarro/.npm/_npx/43414d9b790239bb/node_modules/@paperclipai/db/dist/schema/cost_events.js",
+      "sha256": "2d88fb8dfa842070c1cb11f2f075e3b23260a550cdfeaa998d6e6c03ca9a2c87",
+      "read_ranges": [
+        [
+          10,
+          43
+        ]
+      ]
+    }
+  ],
+  "harness_sources_cloud": [
+    {
+      "path": "/workspace/scratch/fa43ca10e3a4/work/handoff-model-v4-20261211/bounded_runner.py",
+      "sha256": "a998b67e1cd1c623eb88d48b534fbcad3c251190c0c4df37d26d96f0dd97f56f",
+      "scope": "Copia del codice del pilot letta; nessuna nuova esecuzione."
+    },
+    {
+      "path": "/workspace/scratch/fa43ca10e3a4/work/handoff-model-v4-20261211/model_entrypoint.py",
+      "sha256": "701c6b3ae592108fd20b84c13304c62326af68639fde2e5421e1558ad68e1a32",
+      "scope": "Copia del codice del pilot letta; nessuna nuova esecuzione."
+    }
+  ],
+  "limits": [
+    "Nessuna API nativa, database, provider, policy, runtime o sorgente installato modificato.",
+    "Nessuna nuova inferenza, replay di AND-290 o scrittura di costo/fattura.",
+    "Eseguita solo aritmetica Decimal e lettura/hash dei sorgenti; le controprove funzionali sono proposte, non eseguite.",
+    "Il conteggio cache-write è persistibile nei JSON nativi; cost_events non ha una colonna token dedicata, quindi eventuali viste aggregate richiedono una verifica separata.",
+    "Nessuna tariffa provider corrente verificata: il valore controfattuale usa esclusivamente la rate card installata già selezionata dal pilot.",
+    "Il limite conservativo e la riserva esistenti rimangono validi nel perimetro dichiarato; nessun nuovo blocco globale richiesto."
+  ],
+  "writes": {
+    "installed_sources": 0,
+    "native_accounting": 0,
+    "provider": 0,
+    "policy": 0,
+    "cloud_diagnostic_artifacts_only": true
+  }
+}

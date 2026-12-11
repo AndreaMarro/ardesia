@@ -1,0 +1,116 @@
+{
+  "schema": "cric.pr421-original-https-attempt/v1",
+  "recordedAt": "2026-12-11T06:11:28.114864+01:00",
+  "run": {
+    "id": 48718096634,
+    "run_attempt": 1,
+    "event": "pull_request",
+    "head_sha": "8bfb7fe9df12a187ac548dea64f90789030dcabf",
+    "status": "completed",
+    "conclusion": "failure",
+    "created_at": "2026-12-11T05:05:55Z",
+    "updated_at": "2026-12-11T05:08:16Z",
+    "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/48718096634"
+  },
+  "jobs": [
+    {
+      "id": 149757507149,
+      "name": "percorso (ubuntu-24.04, firefox, firefox)",
+      "status": "completed",
+      "conclusion": "failure",
+      "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/48718096634/job/149757507149"
+    },
+    {
+      "id": 149757507578,
+      "name": "percorso (ubuntu-24.04, chromium, chromium)",
+      "status": "completed",
+      "conclusion": "failure",
+      "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/48718096634/job/149757507578"
+    },
+    {
+      "id": 149757507591,
+      "name": "percorso (windows-2025, firefox, firefox)",
+      "status": "completed",
+      "conclusion": "failure",
+      "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/48718096634/job/149757507591"
+    },
+    {
+      "id": 149757507615,
+      "name": "percorso (windows-2025, edge, msedge)",
+      "status": "completed",
+      "conclusion": "failure",
+      "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/48718096634/job/149757507615"
+    },
+    {
+      "id": 149757507702,
+      "name": "percorso (macos-15, webkit, webkit)",
+      "status": "completed",
+      "conclusion": "failure",
+      "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/48718096634/job/149757507702"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 16489805210,
+      "name": "https-macos-15-webkit",
+      "archiveFile": "https-macos-15-webkit.zip",
+      "archiveSHA256": "b31342451f812926eba0bcd2402d8c3e46eb90c363d0876a6615fba0019cfbdf",
+      "reportFile": "darwin-webkit-1440-public-access.json",
+      "reportSHA256": "2b65dabe00ee6f5aab0085651353f251896011b9e3999dee7bee2efcc4ab885f",
+      "testCommit": "7e53954c6652c7fb7dfc9c3e002ccc2f7d9ae4e3",
+      "observedBeforePath": "194d0710532b583b89c3da008639741953efa427",
+      "failureStage": "path",
+      "mode": "smoke"
+    },
+    {
+      "id": 16489725538,
+      "name": "https-ubuntu-24.04-firefox",
+      "archiveFile": "https-ubuntu-24.04-firefox.zip",
+      "archiveSHA256": "7d750a11d9d43f93596625877a773268cd26c3566e66c7e7d4b17739566f240d",
+      "reportFile": "linux-firefox-1440-public-access.json",
+      "reportSHA256": "03eb02231233d716435c647955e111506edec2606a32521f88c655ced8f21174",
+      "testCommit": "7e53954c6652c7fb7dfc9c3e002ccc2f7d9ae4e3",
+      "observedBeforePath": "194d0710532b583b89c3da008639741953efa427",
+      "failureStage": "path",
+      "mode": "smoke"
+    },
+    {
+      "id": 16489561452,
+      "name": "https-windows-2025-edge",
+      "archiveFile": "https-windows-2025-edge.zip",
+      "archiveSHA256": "def5d26811aedd23a2ad694d3c45156e4ccb74ff14ebaf5903d4ad3f99a32d15",
+      "reportFile": "win32-edge-1440-public-access.json",
+      "reportSHA256": "78aff08126d47e5d6ac6cf222dd0ca9edb2347c133d0be8f4cb411b7725ca086",
+      "testCommit": "7e53954c6652c7fb7dfc9c3e002ccc2f7d9ae4e3",
+      "observedBeforePath": "194d0710532b583b89c3da008639741953efa427",
+      "failureStage": "path",
+      "mode": "smoke"
+    },
+    {
+      "id": 16488349136,
+      "name": "https-ubuntu-24.04-chromium",
+      "archiveFile": "https-ubuntu-24.04-chromium.zip",
+      "archiveSHA256": "99ab74e3025a1881bd5d001d3b0e8a322c9669c77ada6797920720b3132d44b6",
+      "reportFile": "linux-chromium-1440-public-access.json",
+      "reportSHA256": "be1402c29a205101e1f6c486a14681c8e2ed2a7e9f2a727b79e2cb73c4184d5f",
+      "testCommit": "7e53954c6652c7fb7dfc9c3e002ccc2f7d9ae4e3",
+      "observedBeforePath": "194d0710532b583b89c3da008639741953efa427",
+      "failureStage": "path",
+      "mode": "smoke"
+    },
+    {
+      "id": 16487629555,
+      "name": "https-windows-2025-firefox",
+      "archiveFile": "https-windows-2025-firefox.zip",
+      "archiveSHA256": "84415b7ac52a7d02fae295d5c62fed8cba03ba3c6126f12b4140c7a6c9d7d9ac",
+      "reportFile": "win32-firefox-1440-public-access.json",
+      "reportSHA256": "7332252e7dde17b6363df34e29233bc95b3581d90e7b2c118c9b4ef4cbf562c8",
+      "testCommit": "7e53954c6652c7fb7dfc9c3e002ccc2f7d9ae4e3",
+      "observedBeforePath": "194d0710532b583b89c3da008639741953efa427",
+      "failureStage": "path",
+      "mode": "smoke"
+    }
+  ],
+  "preservedBeforeAnyRerun": true,
+  "rerunRequested": false
+}

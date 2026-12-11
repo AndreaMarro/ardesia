@@ -6155,7 +6155,7 @@
       "edges": 926,
       "nodes": 251,
       "record_files": 19,
-      "sources": 754
+      "sources": 807
     },
     "generator": "bin/cric_memory.py",
     "inputs": [
@@ -6229,7 +6229,7 @@
       },
       {
         "path": "docs/cric-memory/records/95-convergenza-20261211.json",
-        "sha256": "bd80b56ab692302140874b9f76dbaabda4aa18a039493a3385a8e69b3809d9a0"
+        "sha256": "51b35f6b4dab81ae4268239ae000b8878118fa96fac69b2faff42af66538f016"
       },
       {
         "path": "docs/cric-memory/records/96-principio-unificatore-20261211.json",
@@ -6241,14 +6241,14 @@
       },
       {
         "path": "docs/cric-memory/records/98-notebook-sources-20261211.json",
-        "sha256": "449a7a794f770e36415b4e917610cd2c91b70d9dd8dc447ff762e367802f4839"
+        "sha256": "751f5853f08aa5156cfcef9c38606f4d57f17ff44cab614f1a308df30d1059d2"
       },
       {
         "path": "docs/cric-memory/viewer.template.html",
         "sha256": "537f28ebe91737c97df35edb3279dc06f556f841581fd2d0d1de7feee10db944"
       }
     ],
-    "source_hash": "b9b6ac3af1db0cbb3e507d1e681ffdcbfcf5ddc5d0b35aefdc6b1949a5d452bc"
+    "source_hash": "c89a90130369891f0829daa29a45b040365110eb2fd24527327dfdcfcd597625"
   },
   "nodes": [
     {
@@ -10776,8 +10776,8 @@
       "acceptance_status": "pending",
       "evidence_status": "observed",
       "id": "EVIDENCE-CONVERGENZA-20261211",
-      "observed_at": "2026-12-11T04:03:15.026952+01:00",
-      "recorded_at": "2026-12-11T00:22:00+01:00",
+      "observed_at": "2026-12-11T07:33:49.046381+01:00",
+      "recorded_at": "2026-12-11T07:33:49.046381+01:00",
       "scope": {
         "event_window": "10–11 dicembre 2026 Europe/Rome",
         "limitation": "Le prove simulate, il deploy READY e il campione scientifico hanno ambiti distinti; consultare le singole ricevute.",
@@ -10803,6 +10803,21 @@
             "observed_at": "2026-12-11T03:03:27+01:00",
             "summary": "11 dicembre: principio unificatore integrato in #408; #413 pubblicata con ingrandimento contestuale del libro proposto da Dot. AND-289 dimostra consegna nativa v4 senza provider e senza chiudere il gate. Raccolti 1.112 casi sul runtime integrato, prove depositate ma accettazione corpus ancora aperta. Marketing AND-278 acquisito; limiti del diario, Quaderni e Git pubblico dichiarati.",
             "superseded_at": "2026-12-11T04:03:15.026952+01:00"
+          },
+          {
+            "observed_at": "2026-12-11T04:03:15.026952+01:00",
+            "summary": "Principio integrato in #408 e memoria #414; landing #413 pubblica. Dossier dei sei notebook e 18 oracoli revisionati, quattro citazioni parziali. AND-290 completa realmente il modello e la consegna nativa, con ripristino e limiti contabili espliciti. 219 anteprime e verificatori del runtime integrato passano; suite finale e pubblicazione Quaderni ancora aperte. Diario su incremento distinto.",
+            "superseded_at": "2026-12-11T05:39:08.479858+01:00"
+          },
+          {
+            "observed_at": "2026-12-11T05:54:33.457671+01:00",
+            "summary": "Ripresa documentata oltre l’estratto: #417 accessi Quaderni e #419 demo pubblica del diario pubblicate con verifiche circoscritte. C3.12 ha TeX/PDF privati verificati, con la sola pagina 115 modificata. Addendum notebook r2 acquisito; diario personale H2b in raccolta nativa. Tipo MIME della copertina in correzione hosting separata; adozione editoriale e lettore NotebookLM restano aperti.",
+            "superseded_at": "2026-12-11T06:15:53.040042+01:00"
+          },
+          {
+            "observed_at": "2026-12-11T06:15:53.040042+01:00",
+            "summary": "Ripresa degli allegati e dei dossier: diario pubblico419 e fonti alternative420 pubblicati e verificati. C3.12 TeX/PDF privati completati, sola pagina115 del manuale modificata. Cache-write: candidata offline50Python+17JS, build/adozione da verificare. Diario personale416 nei gate nativi finali; hosting421 verificato in staging e ancora da promuovere. NotebookLM e accettazione editoriale restano distinti.",
+            "superseded_at": "2026-12-11T06:45:02.005085+01:00"
           }
         ]
       },
@@ -10967,9 +10982,259 @@
           "method": "Root read or verified acquisition; original event timestamps and limitations retained",
           "observed_at": "2026-12-11T04:03:15.026952+01:00",
           "path": "docs/cric-memory/evidence/convergenza-20261211/pr414-merge-receipt.json"
+        },
+        {
+          "method": "Acquired and read retained receipt; original event timestamps and limits preserved, no wider acceptance inferred.",
+          "observed_at": "2026-12-11T05:39:08.479858+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/resume-20261211/acquisition.json"
+        },
+        {
+          "method": "Acquired and read retained receipt; original event timestamps and limits preserved, no wider acceptance inferred.",
+          "observed_at": "2026-12-11T05:39:08.479858+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/resume-20261211/readonly-runtime/README.md"
+        },
+        {
+          "method": "Acquired and read retained receipt; original event timestamps and limits preserved, no wider acceptance inferred.",
+          "observed_at": "2026-12-11T05:39:08.479858+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/resume-20261211/book-resume-receipt.json"
+        },
+        {
+          "method": "Acquired and read retained receipt; original event timestamps and limits preserved, no wider acceptance inferred.",
+          "observed_at": "2026-12-11T05:39:08.479858+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/resume-20261211/pr412-integration-audit.json"
+        },
+        {
+          "method": "Acquired and read retained receipt; original event timestamps and limits preserved, no wider acceptance inferred.",
+          "observed_at": "2026-12-11T05:39:08.479858+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/followup-0451/NOTA.md"
+        },
+        {
+          "method": "Acquired and read retained receipt; original event timestamps and limits preserved, no wider acceptance inferred.",
+          "observed_at": "2026-12-11T05:39:08.479858+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/followup-0451/and279/r2-receipt.json"
+        },
+        {
+          "method": "Acquired and read retained receipt; original event timestamps and limits preserved, no wider acceptance inferred.",
+          "observed_at": "2026-12-11T05:39:08.479858+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/native-cache-write/diagnosis.md"
+        },
+        {
+          "method": "Acquired and read retained receipt; original event timestamps and limits preserved, no wider acceptance inferred.",
+          "observed_at": "2026-12-11T05:39:08.479858+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/release-417/pdf-preservation-receipt.json"
+        },
+        {
+          "method": "Acquired and read retained receipt; original event timestamps and limits preserved, no wider acceptance inferred.",
+          "observed_at": "2026-12-11T05:39:08.479858+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/release-418/hosted-report.json"
+        },
+        {
+          "method": "Root reconciled normal Git integration, staging identity and independent public byte/browser observations.",
+          "observed_at": "2026-12-11T05:54:33.457671+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/release-419/release-receipt.json"
+        },
+        {
+          "method": "Receipt acquired byte-exact and read; original observations and limitations retained.",
+          "observed_at": "2026-12-11T06:15:53.040042+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/release-420/release-receipt.json"
+        },
+        {
+          "method": "Receipt acquired byte-exact and read; original observations and limitations retained.",
+          "observed_at": "2026-12-11T06:15:53.040042+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/release-421/stage-http-8bfb7fe9d-v2.json"
+        },
+        {
+          "method": "Receipt acquired byte-exact and read; original observations and limitations retained.",
+          "observed_at": "2026-12-11T06:15:53.040042+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/native-cache-write/offline-candidate-20261211/receipt.json"
+        },
+        {
+          "method": "Receipt acquired byte-exact and read; original observations and limitations retained.",
+          "observed_at": "2026-12-11T06:15:53.040042+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/native-cache-write/offline-candidate-20261211/adoption-review.md"
+        },
+        {
+          "method": "Receipt acquired byte-exact and read; original observations and limitations retained.",
+          "observed_at": "2026-12-11T06:15:53.040042+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/native-cache-write/offline-candidate-20261211/independent-runtime-review.json"
+        },
+        {
+          "method": "Read scoped receipt and verify exact acquisition; no native build/install or NotebookLM execution inferred.",
+          "observed_at": "2026-12-11T06:28:51.317075+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/native-cache-write/offline-candidate-20261211/runtime-build-readiness.json"
+        },
+        {
+          "method": "Read scoped receipt and verify exact acquisition; no native build/install or NotebookLM execution inferred.",
+          "observed_at": "2026-12-11T06:28:51.317075+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/native-cache-write/offline-candidate-20261211/patch-representation.json"
+        },
+        {
+          "method": "Read scoped receipt and verify exact acquisition; no native build/install or NotebookLM execution inferred.",
+          "observed_at": "2026-12-11T06:28:51.317075+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/resume-20261211/notebook-inventory-readonly/redacted-access-receipt.json"
+        },
+        {
+          "method": "Receipt acquired exactly; original observation time and scope retained.",
+          "observed_at": "2026-12-11T06:45:02.005085+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/resume-20261211/independent-review.json"
+        },
+        {
+          "method": "Receipt acquired exactly; original observation time and scope retained.",
+          "observed_at": "2026-12-11T06:45:02.005085+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/resume-20261211/sparse-checkout-link-correction.json"
+        },
+        {
+          "method": "Receipt acquired exactly; original observation time and scope retained.",
+          "observed_at": "2026-12-11T06:45:02.005085+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/resume-20261211/automation-update-0642.json"
+        },
+        {
+          "method": "Receipt acquired exactly; original observation time and scope retained.",
+          "observed_at": "2026-12-11T06:45:02.005085+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/resume-20261211/state-space-update-0642.json"
+        },
+        {
+          "method": "Exact receipt acquired; original provenance and scope preserved",
+          "observed_at": "2026-12-11T06:46:01.181599+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/release-421/publication-manifest.json"
+        },
+        {
+          "method": "Exact receipt acquired; original provenance and scope preserved",
+          "observed_at": "2026-12-11T06:46:01.181599+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/release-421/publication-acquisition.json"
+        },
+        {
+          "method": "Exact receipt acquired; original provenance and scope preserved",
+          "observed_at": "2026-12-11T06:46:01.181599+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/resume-20261211/pr416-final-head-independent-review.json"
+        },
+        {
+          "method": "Dated receipt acquired with original scope and limits; no transfer of oracle claims to runtime acceptance.",
+          "observed_at": "2026-12-11T06:51:16.212112+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/release-421/postmerge-final-observation.json"
+        },
+        {
+          "method": "Dated receipt acquired with original scope and limits; no transfer of oracle claims to runtime acceptance.",
+          "observed_at": "2026-12-11T06:51:16.212112+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/release-421/postmerge-addendum-manifest.json"
+        },
+        {
+          "method": "Dated receipt acquired with original scope and limits; no transfer of oracle claims to runtime acceptance.",
+          "observed_at": "2026-12-11T06:51:16.212112+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/resume-20261211/latest-contributions-receipt.json"
+        },
+        {
+          "method": "Dated receipt acquired with original scope and limits; no transfer of oracle claims to runtime acceptance.",
+          "observed_at": "2026-12-11T06:51:16.212112+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/resume-20261211/pr422-metadata-correction.json"
+        },
+        {
+          "method": "Exact dated receipt acquired; gate, integration and release states remain separate",
+          "observed_at": "2026-12-11T07:08:04.429025+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/release-416/pr416-final-ci-receipt.json"
+        },
+        {
+          "method": "Exact dated receipt acquired; gate, integration and release states remain separate",
+          "observed_at": "2026-12-11T07:08:04.429025+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/release-416/merge-receipt.json"
+        },
+        {
+          "method": "Exact dated receipt acquired; gate, integration and release states remain separate",
+          "observed_at": "2026-12-11T07:08:04.429025+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/release-416/static-review-final.json"
+        },
+        {
+          "method": "Exact dated receipt acquired; gate, integration and release states remain separate",
+          "observed_at": "2026-12-11T07:08:04.429025+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/release-416/script-acquisition.json"
+        },
+        {
+          "method": "Exact dated receipt acquired; gate, integration and release states remain separate",
+          "observed_at": "2026-12-11T07:08:04.429025+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/resume-20261211/and219-readonly-availability.json"
+        },
+        {
+          "method": "Exact dated receipt acquired; original event times and scope retained. No editorial, DB or wider runtime acceptance inferred.",
+          "observed_at": "2026-12-11T07:33:49.046381+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/release-416/release-receipt.json"
+        },
+        {
+          "method": "Exact dated receipt acquired; original event times and scope retained. No editorial, DB or wider runtime acceptance inferred.",
+          "observed_at": "2026-12-11T07:33:49.046381+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/release-416/publication/manifest.json"
+        },
+        {
+          "method": "Exact dated receipt acquired; original event times and scope retained. No editorial, DB or wider runtime acceptance inferred.",
+          "observed_at": "2026-12-11T07:33:49.046381+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/release-416/publication-addendum/manifest.json"
+        },
+        {
+          "method": "Exact dated receipt acquired; original event times and scope retained. No editorial, DB or wider runtime acceptance inferred.",
+          "observed_at": "2026-12-11T07:33:49.046381+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/release-423/release-receipt.json"
+        },
+        {
+          "method": "Exact dated receipt acquired; original event times and scope retained. No editorial, DB or wider runtime acceptance inferred.",
+          "observed_at": "2026-12-11T07:33:49.046381+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/release-423/publication-manifest.json"
+        },
+        {
+          "method": "Exact dated receipt acquired; original event times and scope retained. No editorial, DB or wider runtime acceptance inferred.",
+          "observed_at": "2026-12-11T07:33:49.046381+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/release-423/independent-review/independent-pr423-review.json"
+        },
+        {
+          "method": "Exact dated receipt acquired; original event times and scope retained. No editorial, DB or wider runtime acceptance inferred.",
+          "observed_at": "2026-12-11T07:33:49.046381+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/release-423/public-browser/public-review-receipt.json"
+        },
+        {
+          "method": "Exact dated receipt acquired; original event times and scope retained. No editorial, DB or wider runtime acceptance inferred.",
+          "observed_at": "2026-12-11T07:33:49.046381+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/resume-20261211/new-contribution-0659-receipt.json"
+        },
+        {
+          "method": "Exact dated receipt acquired; original event times and scope retained. No editorial, DB or wider runtime acceptance inferred.",
+          "observed_at": "2026-12-11T07:33:49.046381+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/resume-20261211/domain-copy-followup-originals.json"
+        },
+        {
+          "method": "Exact dated receipt acquired; original event times and scope retained. No editorial, DB or wider runtime acceptance inferred.",
+          "observed_at": "2026-12-11T07:33:49.046381+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/resume-20261211/state-space-update-final.json"
+        },
+        {
+          "method": "Exact dated receipt acquired; original event times and scope retained. No editorial, DB or wider runtime acceptance inferred.",
+          "observed_at": "2026-12-11T07:33:49.046381+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/resume-20261211/automation-update-final.json"
+        },
+        {
+          "method": "Exact dated receipt acquired; original event times and scope retained. No editorial, DB or wider runtime acceptance inferred.",
+          "observed_at": "2026-12-11T07:33:49.046381+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/resume-20261211/generated-state-final.json"
+        },
+        {
+          "method": "Dated receipt acquired exactly; review input snapshot and later writer corrections/validation are distinct.",
+          "observed_at": "2026-12-11T07:38:08.218598+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/resume-20261211/targeted-final-review.json"
+        },
+        {
+          "method": "Dated receipt acquired exactly; review input snapshot and later writer corrections/validation are distinct.",
+          "observed_at": "2026-12-11T07:38:08.218598+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/resume-20261211/final-review-clarification.json"
+        },
+        {
+          "method": "Dated receipt acquired exactly; review input snapshot and later writer corrections/validation are distinct.",
+          "observed_at": "2026-12-11T07:38:08.218598+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/resume-20261211/memory-validation-final.json"
+        },
+        {
+          "method": "Dated receipt acquired exactly; review input snapshot and later writer corrections/validation are distinct.",
+          "observed_at": "2026-12-11T07:38:08.218598+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/resume-20261211/final-indexed-manifest-verification.json"
         }
       ],
-      "summary": "Principio integrato in #408 e memoria #414; landing #413 pubblica. Dossier dei sei notebook e 18 oracoli revisionati, quattro citazioni parziali. AND-290 completa realmente il modello e la consegna nativa, con ripristino e limiti contabili espliciti. 219 anteprime e verificatori del runtime integrato passano; suite finale e pubblicazione Quaderni ancora aperte. Diario su incremento distinto.",
+      "summary": "Diario personale416 integrato e pubblicato dal merge esatto:5HTTPS PINNED_RELEASE e2CIpush SUCCESS; home423 pubblica con27hash+8esclusioni404 e percorsoTab/Enter320/1440. Demo419, fonti420 e hosting421 conservati nei successori. C3.12 TeX/PDF privata completata; adozione libro e sei spiegazioni distinte. NotebookLM bloccato dal contesto Browser assente; cache-write offline verificato, build/adozione non eseguiti. Seguito di due frasi server conservato, non adottato. Nessuna accettazione editoriale implicita.",
       "tags": [
         "Paperclip",
         "Luna",
@@ -11416,30 +11681,61 @@
       "acceptance_status": "pending",
       "evidence_status": "observed",
       "id": "EVIDENCE-NOTEBOOK-SOURCES-20261211",
-      "observed_at": "2026-12-11T03:41:19+01:00",
+      "observed_at": "2026-12-11T06:20:10.639768+01:00",
       "recorded_at": "2026-12-11T04:03:15.026952+01:00",
       "scope": {
+        "addendum_original_at": "2026-12-11T04:16:33.450890+01:00",
+        "addendum_receipt": "followup-0451/and279/r2-receipt.json",
+        "addendum_review_at": "2026-12-11T04:27:45.339203+01:00",
         "conceptual_oracles": 12,
-        "imported_source_inventory": "OWNER_REPORT_AND_STATIC_REGISTRY_ONLY_NOT_LIVE_VERIFIED",
-        "inputs_and_separate_oracles": 18,
-        "internal_locators": 22,
-        "notebook_responses": "NOT_RUN",
-        "notebooks_identified": 6,
-        "numeric_checks": 6,
-        "partially_supported_citations": [
+        "four_gap_editorial_status": "RESOLVED_IN_PRIVATE_R2_WITH_SCOPE_CLARIFICATIONS_NOT_IMPORTED",
+        "historical_partial_citations": [
           "C2-03",
           "C3-03",
           "C4-01",
           "C3-01"
         ],
+        "imported_source_inventory": "OWNER_REPORT_AND_STATIC_REGISTRY_ONLY_NOT_LIVE_VERIFIED",
+        "inputs_and_separate_oracles": 18,
+        "internal_locators": 22,
+        "latest_live_attempt": {
+          "current_source_counts": null,
+          "live_tabs_read": 0,
+          "queries_sent": 0,
+          "reason": "Connected Browser requires the originating browser context; no session was established.",
+          "receipt": "resume-20261211/notebook-inventory-readonly/redacted-access-receipt.json",
+          "recorded_at": "2026-12-11T06:18:49.603761+01:00",
+          "registered_notebooks": 6,
+          "registered_source_count_per_notebook": 1,
+          "registry_event_date": "2026-12-09",
+          "registry_recorded_at": "2026-12-11T03:28:59+01:00",
+          "status": "BLOCKED_BROWSER_CONTEXT_UNAVAILABLE"
+        },
+        "notebook_responses": "NOT_RUN",
+        "notebooks_identified": 6,
+        "numeric_checks": 6,
         "private_notebook_urls": "RETAINED_ONLY_IN_RESTRICTED_OPERATIONAL_DOSSIER",
+        "private_r2_readback_at": "2026-12-11T04:31:05.558103+01:00",
+        "private_r2_sha256": "98627afdcb4598f5ce71ffe30921f52d1096e02f501a818eb6c261a4d754e9e4",
         "public_dossier_files": 20,
         "reader_access": "NOT_VERIFIED",
         "receipt": "notebook-audit/README.md",
-        "recorded_at": "2026-12-11T04:03:15.026952+01:00",
+        "recorded_at": "2026-12-11T05:39:08.479858+01:00",
         "review": "notebook-audit/review.md",
-        "scheduled_followup": "One original DRAFT addendum for four citation gaps; preserve originals and permissions.",
-        "status": "MATRIX_AND_18_ORACLES_REVIEWED_READER_EXECUTION_NOT_RUN"
+        "scheduled_followup": "Four-gap addendum completed; next gate is actual inventory, permissions and reader responses, not another rewrite.",
+        "status": "18_ORACLES_AND_FOUR_ADDENDA_REVIEWED_REAL_READER_NOT_RUN",
+        "summary_history": [
+          {
+            "observed_at": "2026-12-11T03:41:19+01:00",
+            "summary": "Sei identità recuperate dal registro, 18 input con oracoli separati, 22 localizzatori interni e 8 esterni. Sei calcoli e dodici oracoli concettuali revisionati; quattro citazioni parziali. Inventari importati e accessi reali restano da verificare; URL privati esclusi dal dossier pubblico.",
+            "superseded_at": "2026-12-11T05:39:08.479858+01:00"
+          },
+          {
+            "observed_at": "2026-12-11T05:39:08.479858+01:00",
+            "summary": "18 input e oracoli separati già revisionati; quattro addenda completano le citazioni entro le ipotesi dichiarate. Edizione privata r2 depositata e riletta alle 04:31:05. Inventario importato, accessi e risposte NotebookLM reali non verificati; originali e URL privati conservati fuori dal dossier pubblico.",
+            "superseded_at": "2026-12-11T06:20:10.639768+01:00"
+          }
+        ]
       },
       "sources": [
         {
@@ -11461,9 +11757,24 @@
           "method": "Verified acquisition and scoped review; no live NotebookLM execution inferred",
           "observed_at": "2026-12-11T04:03:15.026952+01:00",
           "path": "docs/cric-memory/evidence/convergenza-20261211/notebook-audit/manifest.json"
+        },
+        {
+          "method": "Acquired and read retained receipt; original event timestamps and limits preserved, no wider acceptance inferred.",
+          "observed_at": "2026-12-11T05:39:08.479858+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/followup-0451/and279/receipt.json"
+        },
+        {
+          "method": "Acquired and read retained receipt; original event timestamps and limits preserved, no wider acceptance inferred.",
+          "observed_at": "2026-12-11T05:39:08.479858+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/followup-0451/and279/r2-receipt.json"
+        },
+        {
+          "method": "Read operational registry in private scope; browser context unavailable before session/navigation, redacted receipt acquired with exactSHA256.",
+          "observed_at": "2026-12-11T06:18:49.603761+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/resume-20261211/notebook-inventory-readonly/redacted-access-receipt.json"
         }
       ],
-      "summary": "Sei identità recuperate dal registro, 18 input con oracoli separati, 22 localizzatori interni e 8 esterni. Sei calcoli e dodici oracoli concettuali revisionati; quattro citazioni parziali. Inventari importati e accessi reali restano da verificare; URL privati esclusi dal dossier pubblico.",
+      "summary": "18 input e oracoli separati revisionati; quattro addenda completano le citazioni entro le ipotesi dichiarate, r2 privata riletta alle04:31:05. Registro di sei notebook recuperato. Tentativo live06:18 bloccato: Browser richiede il contesto originario; zero sessioni, risposte o import. Inventario corrente e accessi lettore restano non verificati.",
       "tags": [
         "notebook",
         "fonti",

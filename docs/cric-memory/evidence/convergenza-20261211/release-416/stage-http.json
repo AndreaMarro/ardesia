@@ -1,0 +1,121 @@
+{
+  "schema": "cric.release416-http/v2",
+  "startedAt": "2026-12-11T07:07:20.200487+01:00",
+  "finishedAt": "2026-12-11T07:07:40.155007+01:00",
+  "deployment": "https://quaderni-ardesia-cric-lj63o3gsh-andreas-projects-6d4e9791.vercel.app",
+  "sourceSHA": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+  "authentication": "Vercel CLI account access; no application credentials supplied by this collector",
+  "methods": [
+    "GET",
+    "HEAD"
+  ],
+  "applicationWrites": false,
+  "credentialsPersisted": false,
+  "checks": [
+    {
+      "method": "GET",
+      "path": "/manuale/copertina.webp",
+      "exitCode": 0,
+      "status": 200,
+      "expectedStatus": 200,
+      "pass": true,
+      "contentType": "image/webp",
+      "cacheControl": "no-store",
+      "nosniff": "nosniff",
+      "bytes": 69912,
+      "sha256": "e8d4ae18e47a22903d85ce82c71a49369080754917c65b97b70436b5b04eb7ed",
+      "expectedSHA256": "e8d4ae18e47a22903d85ce82c71a49369080754917c65b97b70436b5b04eb7ed"
+    },
+    {
+      "method": "HEAD",
+      "path": "/manuale/copertina.webp",
+      "exitCode": 0,
+      "status": 200,
+      "expectedStatus": 200,
+      "pass": true,
+      "contentType": "image/webp",
+      "cacheControl": "no-store",
+      "nosniff": "nosniff",
+      "bytes": 0
+    },
+    {
+      "method": "GET",
+      "path": "/manuale/fisica-per-medicina.pdf",
+      "exitCode": 0,
+      "status": 403,
+      "expectedStatus": 403,
+      "pass": true,
+      "contentType": "application/json; charset=utf-8",
+      "cacheControl": "no-store",
+      "nosniff": "nosniff",
+      "bytes": 117
+    },
+    {
+      "method": "GET",
+      "path": "/manuale/C1.json",
+      "exitCode": 0,
+      "status": 403,
+      "expectedStatus": 403,
+      "pass": true,
+      "contentType": "application/json; charset=utf-8",
+      "cacheControl": "no-store",
+      "nosniff": "nosniff",
+      "bytes": 117
+    },
+    {
+      "method": "GET",
+      "path": "/manuale/C6.json",
+      "exitCode": 0,
+      "status": 403,
+      "expectedStatus": 403,
+      "pass": true,
+      "contentType": "application/json; charset=utf-8",
+      "cacheControl": "no-store",
+      "nosniff": "nosniff",
+      "bytes": 117
+    },
+    {
+      "method": "GET",
+      "path": "/manuale/../manuale/fisica-per-medicina.pdf",
+      "exitCode": 0,
+      "status": 403,
+      "expectedStatus": 403,
+      "pass": true,
+      "pathScope": "curl-normalized PDF request; not literal traversal",
+      "contentType": "application/json; charset=utf-8",
+      "cacheControl": "no-store",
+      "nosniff": "nosniff",
+      "bytes": 117
+    },
+    {
+      "method": "GET",
+      "path": "/api/health",
+      "exitCode": 0,
+      "status": 200,
+      "expectedStatus": 200,
+      "pass": true,
+      "contentType": "application/json; charset=utf-8",
+      "cacheControl": "no-store",
+      "nosniff": "nosniff",
+      "bytes": 102,
+      "healthCommit": "bbcac2884df669871c2f19eaed1df1f004d672d0"
+    },
+    {
+      "method": "GET",
+      "path": "/js/diario.js",
+      "exitCode": 0,
+      "status": 200,
+      "expectedStatus": 200,
+      "pass": true,
+      "contentType": "application/javascript; charset=utf-8",
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "nosniff": "nosniff",
+      "bytes": 10976,
+      "sha256": "feb0d896b1babf7a9ed67a0d2fffa7f08adac6ce1e8276ec1462fbe6ce7988c6",
+      "expectedSHA256": "feb0d896b1babf7a9ed67a0d2fffa7f08adac6ce1e8276ec1462fbe6ce7988c6"
+    }
+  ],
+  "status": "PASS",
+  "expectedChecks": 8,
+  "scope": "Eight scoped HTTP/source checks, not a full native user journey or live database inventory. The dot-segment PDF path is normalized by curl; this is not a literal traversal test."
+}

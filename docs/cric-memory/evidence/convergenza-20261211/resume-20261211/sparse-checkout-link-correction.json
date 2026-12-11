@@ -1,0 +1,71 @@
+{
+  "schema": "cric.memory-independent-review-correction/v1",
+  "recordedAt": "2026-12-11T05:34:32.916Z",
+  "reviewer": "/root/history_and_directives",
+  "status": "CORRECTION_CONFIRMED",
+  "originalReview": {
+    "path": "independent-review.json",
+    "sha256": "807738e3ed0945234ad592f0b18591fc874b77268837980deb28b9f6964d21aa",
+    "bytes": 25982,
+    "unchanged": true
+  },
+  "supersededFinding": "HISTORICAL_NEXT_LINKS",
+  "correction": "The three historical NEXT link targets exist as blobs in the reviewed Git commit. They are absent only from its sparse worktree. The original classification as missing or unavailable references was incorrect and is withdrawn.",
+  "cause": "The original reference inspection used filesystem Path.exists() without resolving missing paths against the Git tree.",
+  "verifiedCommit": "8f51c8ec3e029f6947c2b43ec51c1e7bbc09da60",
+  "observedCurrentHead": "8f51c8ec3e029f6947c2b43ec51c1e7bbc09da60",
+  "observedAt": "2026-12-11T05:34:08.099858+00:00",
+  "timezone": "Europe/Rome",
+  "sparseCheckout": true,
+  "targets": [
+    {
+      "path": "docs/product/ARDESIA_specifiche_integrali_ricostruite_2026-10-28.md",
+      "gitExists": true,
+      "gitObjectType": "blob",
+      "gitBlobId": "8b49347b417ed2057ca83aac997a3ca615d4976f",
+      "bytes": 137958,
+      "presentInWorktree": false
+    },
+    {
+      "path": "docs/design/visual-reference-library/ARDESIA_atlante_visivo_36_modelli_2026-10-28.html",
+      "gitExists": true,
+      "gitObjectType": "blob",
+      "gitBlobId": "054d97f1173d3e7be4eea46f94e5c2e3f02f1f8c",
+      "bytes": 3717734,
+      "presentInWorktree": false
+    },
+    {
+      "path": "docs/design/visual-reference-library/README.md",
+      "gitExists": true,
+      "gitObjectType": "blob",
+      "gitBlobId": "f6fecd32f326eb27179e5dc0761cbb3808a4dde2",
+      "bytes": 8489,
+      "presentInWorktree": false
+    }
+  ],
+  "correctedReferenceSummary": {
+    "initialFilesystemReferencesChecked": 332,
+    "targetsAbsentFromSparseWorktree": 3,
+    "previouslyFlaggedTargetsExistingInGit": 3,
+    "missingGitTargetsAmongFlaggedReferences": 0,
+    "noSuccessorRequired": true
+  },
+  "requiredDocumentAction": "Preserve all three historical links. Do not mark them broken or unavailable on the basis of the earlier review.",
+  "otherFindings": "The current README entry and the already-completed cache-readiness next-action wording remain distinct observations; this correction makes no claim about later writer updates.",
+  "verificationMethod": [
+    "git cat-file -e <pinned-commit>:<target-path>",
+    "git rev-parse <pinned-commit>:<target-path>",
+    "git cat-file -t <blob>",
+    "git cat-file -s <blob>",
+    "git config --get core.sparseCheckout",
+    "filesystem existence read for contrast"
+  ],
+  "checkoutExpanded": false,
+  "repositoryModified": false,
+  "testsRun": 0,
+  "publicationAction": "NONE",
+  "limits": [
+    "Three Git objects checked; their document contents were not re-reviewed.",
+    "The original review is retained byte-identical for provenance; this separate correction supersedes only the false missing-link claim and related counts."
+  ]
+}

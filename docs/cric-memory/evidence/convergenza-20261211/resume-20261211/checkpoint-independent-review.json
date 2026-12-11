@@ -1,0 +1,132 @@
+{
+  "schema": "cric.independent-checkpoint-review/v1",
+  "recorded_at": "2026-12-11T05:44:54.723652+01:00",
+  "timezone": "Europe/Rome",
+  "reviewer": "Astra / history_and_directives",
+  "mode": "READ_ONLY_CHECKPOINT_REVIEW_NO_SUITE",
+  "status": "NO_REMAINING_BLOCKER_IN_REVIEWED_SNAPSHOT",
+  "reviewed_snapshot": {
+    "checkpoint_path": "docs/cric-memory/evidence/convergenza-20261211/checkpoint.json",
+    "checkpoint_sha256": "9ff8c9a513b32da1f48a711caef563fed280c1036983535ccc8236bba8639c3b",
+    "worktree_head_before_fast_forward": "a5e70fc9b53dbc60da2f6a7728b6b7611c88e60b",
+    "worktree_head_after_fast_forward": "dd440e0016c9de87be4947444d513a4e856f6558",
+    "branch": "docs/cric-release-checkpoint-20261211-0430",
+    "scope": [
+      "checkpoint.json",
+      "records/95-convergenza-20261211.json",
+      "records/98-notebook-sources-20261211.json",
+      "new followup-0451, native-cache-write, release-417, release-418 and resume-20261211 evidence"
+    ]
+  },
+  "verified": {
+    "historical_checkpoint": {
+      "path": "history/checkpoint-040807.json",
+      "sha256": "e09ffd5e3e93049ee158b077fae274ea79a9db3419f5173411f1416e91674850",
+      "byte_identical_to_HEAD_checkpoint": true,
+      "rechecked_after_fast_forward": true
+    },
+    "manifests": [
+      {
+        "path": "followup-0451/manifest.json",
+        "entries": 7,
+        "hash_and_size_matches": 7,
+        "findings": []
+      },
+      {
+        "path": "resume-20261211/readonly-runtime/manifest.json",
+        "entries": 8,
+        "hash_and_size_matches": 8,
+        "findings": []
+      },
+      {
+        "path": "resume-20261211/acquisition.json",
+        "entries": 12,
+        "hash_and_size_matches": 12,
+        "findings": []
+      }
+    ],
+    "all_record95_98_source_paths_exist": true,
+    "new_markdown_relative_links": {
+      "checked": 14,
+      "resolved": 14
+    },
+    "semantic_consistency": [
+      "Private notebook addendum r2 completion is distinguished from actual source inventory, reader access and NotebookLM responses, which remain unverified/not run.",
+      "The r2 receipt identifies preparation at 04:30:01 and readback at 04:31:05, with private edition SHA256 98627afdcb4598f5ce71ffe30921f52d1096e02f501a818eb6c261a4d754e9e4.",
+      "PDF preservation remains a historical observation at 04:50:43: 13 PDFs, 991 heads and 991 versions unchanged; no new live database readback or editorial adoption is inferred.",
+      "The Quaderni plan uses baseVersion=max(v), including drafts, and separates access fix, PDF preservation and adoption of the six candidates.",
+      "Cache-write diagnosis remains unimplemented; counterfactual estimates are separate from the existing ledger and provider invoices.",
+      "H37 evidence and the new H2b increment remain distinct.",
+      "The private C3 book candidate is not represented as adopted into PR405 or combined with its illustrated cover."
+    ]
+  },
+  "resolved_findings": [
+    {
+      "id": "receipt419-relative-path",
+      "field": "landing.local_browser.receipt_419",
+      "finding": "The relative evidence path was absent before the worktree fast-forward.",
+      "resolution": "After the fast-forward to dd440e0016c9de87be4947444d513a4e856f6558 the exact destination exists.",
+      "destination_sha256": "2914ffb75a72403494ec2f0690af9342d9d5808dd79832c56f73340b6bad85d2",
+      "status": "RESOLVED"
+    }
+  ],
+  "minor_findings": [
+    {
+      "id": "diary-full-commit-pin",
+      "severity": "traceability",
+      "field": "content.diary_counterproof.product_patch.head_reported",
+      "observed": "518140194",
+      "suggested": "51814019429f034dde54538a27ac2465396ad586",
+      "status": "REPORTED_TO_ROOT_NOT_EDITED_BY_REVIEWER"
+    },
+    {
+      "id": "summary-spacing",
+      "severity": "editorial",
+      "observed": [
+        "pagina115",
+        "alle04:31:05"
+      ],
+      "suggested": [
+        "pagina 115",
+        "alle 04:31:05"
+      ],
+      "status": "REPORTED_TO_ROOT_NOT_EDITED_BY_REVIEWER"
+    }
+  ],
+  "privacy_review": {
+    "method": "Read selected evidence, inspect large JSON value schemas, check new-file inventory and redacted pattern matches. No secret values were printed.",
+    "full_manual_or_pdf_copies_found": false,
+    "binary_or_base64_pdf_payloads_found": false,
+    "database_backups_found": false,
+    "private_notebook_urls_or_identifiers_found": false,
+    "credential_or_database_uri_patterns_found": false,
+    "student_identifying_fields_found": false,
+    "urls_with_query_parameters_found": false,
+    "large_json_scope": "File names, hashes, byte counts and HTTP observations; not complete source content or student payloads.",
+    "book_receipts_scope": "Hashes and verification scope only; private saved-file identifiers and full deliverables excluded.",
+    "limitation": "No findings in the inspected snapshot; this is not a universal proof against every possible encoding or future edit."
+  },
+  "known_pending_work_not_reported_as_defects": [
+    "Root will replace the provisional automation and book-review times with the effective receipt times.",
+    "Generated views, README, STATUS and NEXT remain under the root writer’s pending update.",
+    "The subsequent PR419 staging, postmerge CI and production promotion are outside this reviewed snapshot."
+  ],
+  "review_limits": [
+    "Only the exact checkpoint snapshot and retained files described above were reviewed.",
+    "No test suite, product producer, deployment, browser journey, database operation or provider request was executed for this review.",
+    "Read-only source and receipt checks are not a rerun of historical operations.",
+    "No claim of human or global scientific acceptance.",
+    "Later edits and the final checkpoint delta require their own bounded review.",
+    "This receipt was written from the completed review; no additional checks were performed while saving it."
+  ],
+  "mutations_by_reviewer": {
+    "Mac": false,
+    "Git": false,
+    "Pages": false,
+    "runtime": false,
+    "receipt_saved_locally_only": true
+  },
+  "scientificApproval": false,
+  "humanApproval": "NOT_RUN",
+  "publicationAction": "NONE"
+}

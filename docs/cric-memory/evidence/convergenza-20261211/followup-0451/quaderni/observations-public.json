@@ -1,0 +1,166 @@
+{
+  "declared_source_commit": "3e80a78b2b4a78f9fe7c90a3b0a737d4d17a5bb8",
+  "comparison_base": "b9e34a00a3c29579478288dffd38ece37608d207",
+  "automatic_migration": {
+    "baseline_count": 89,
+    "seed_v2_candidate_count": 89,
+    "six_target_membership": [
+      {
+        "id": "C1-Q009",
+        "seed_version": 2,
+        "kind": "question",
+        "exam": false,
+        "included_in_automatic_v1_migration": false
+      },
+      {
+        "id": "C2-Q051",
+        "seed_version": 2,
+        "kind": "question",
+        "exam": false,
+        "included_in_automatic_v1_migration": false
+      },
+      {
+        "id": "C3-Q051",
+        "seed_version": 2,
+        "kind": "question",
+        "exam": false,
+        "included_in_automatic_v1_migration": false
+      },
+      {
+        "id": "C4-Q051",
+        "seed_version": 2,
+        "kind": "question",
+        "exam": false,
+        "included_in_automatic_v1_migration": false
+      },
+      {
+        "id": "C5-Q051",
+        "seed_version": 2,
+        "kind": "question",
+        "exam": false,
+        "included_in_automatic_v1_migration": false
+      },
+      {
+        "id": "C6-Q053",
+        "seed_version": 2,
+        "kind": "question",
+        "exam": true,
+        "included_in_automatic_v1_migration": false
+      }
+    ],
+    "migration_list_sha256": "08131823807590cd2197caa2c2318f127bc90705e01c23801b84c58709877be8"
+  },
+  "old_vs_new_sources": [
+    {
+      "path": "server/printing.py",
+      "same": true,
+      "old_sha256": "39a13eab4b5c692b2d96ac0bf75e783704129138f5bf05dc7fe3978ed3606605",
+      "new_sha256": "39a13eab4b5c692b2d96ac0bf75e783704129138f5bf05dc7fe3978ed3606605"
+    },
+    {
+      "path": "server/store.py",
+      "same": false,
+      "old_sha256": "f60548e76bac29257fbaa095f7537711d73d131b74e1e16d573281f8fa3ad228",
+      "new_sha256": "6b276d1f395eec9bae893727b9a96da244f531fd6fcd9a4d1ef73973fb1d9b47"
+    },
+    {
+      "path": "server/adapters/neon_archive.py",
+      "same": true,
+      "old_sha256": "50c2a63317c5294d96785dc11d98c6d0c124e31668b11f1f6558646c0f8db178",
+      "new_sha256": "50c2a63317c5294d96785dc11d98c6d0c124e31668b11f1f6558646c0f8db178"
+    },
+    {
+      "path": "server/adapters/hosted.py",
+      "same": true,
+      "old_sha256": "6beb87a5719ff0c9c7f129d175c8687f76de2297b25a061267fcfe3f75e4fdb0",
+      "new_sha256": "6beb87a5719ff0c9c7f129d175c8687f76de2297b25a061267fcfe3f75e4fdb0"
+    },
+    {
+      "path": "multidiscipline/web.py",
+      "same": true,
+      "old_sha256": "35464bdf5a9f033d036d480a4fd1e7f456b10311b9e463a3b333b67268a43228",
+      "new_sha256": "35464bdf5a9f033d036d480a4fd1e7f456b10311b9e463a3b333b67268a43228"
+    },
+    {
+      "path": "tools/conserva_fascicoli.py",
+      "same": true,
+      "old_sha256": "7f84a4aa35bf5d0e8c00b6f7185918c17c86f60c0262760c48193087091dca0b",
+      "new_sha256": "7f84a4aa35bf5d0e8c00b6f7185918c17c86f60c0262760c48193087091dca0b"
+    },
+    {
+      "path": "tools/prepara_archivio_cloud.py",
+      "same": true,
+      "old_sha256": "35f60ca9aa06bff140c509715641063d313ab61924bcb4ec7e5c2977ea1b1581",
+      "new_sha256": "35f60ca9aa06bff140c509715641063d313ab61924bcb4ec7e5c2977ea1b1581"
+    },
+    {
+      "path": "static/identita/segno.svg",
+      "same": true,
+      "old_sha256": "5cda75bb72e616b30793ff9c901be37f79ed515f1ee8db0f2423630bf817cdd2",
+      "new_sha256": "5cda75bb72e616b30793ff9c901be37f79ed515f1ee8db0f2423630bf817cdd2"
+    },
+    {
+      "path": "static/type/worksans2.woff2",
+      "same": true,
+      "old_sha256": "72cd8f67849cc714f3364eeeb378df9a49f4aff00e6a3640fad36c9c93a9b197",
+      "new_sha256": "72cd8f67849cc714f3364eeeb378df9a49f4aff00e6a3640fad36c9c93a9b197"
+    },
+    {
+      "path": "static/type/baskervville1.woff2",
+      "same": true,
+      "old_sha256": "b5575f64623c031fb1cda07069f6c2b8a2a1b0fceec115af5b518bd0b5e6cc93",
+      "new_sha256": "b5575f64623c031fb1cda07069f6c2b8a2a1b0fceec115af5b518bd0b5e6cc93"
+    },
+    {
+      "path": "static/type/baskervville0.woff2",
+      "same": true,
+      "old_sha256": "92a42504be0b5e5493e5dd09d67ca400720a50c1bc5c9fcea8ef83ceae793c23",
+      "new_sha256": "92a42504be0b5e5493e5dd09d67ca400720a50c1bc5c9fcea8ef83ceae793c23"
+    }
+  ],
+  "changed_paths": [
+    "officina-di-fisica/content/C1.json",
+    "officina-di-fisica/content/C2.json",
+    "officina-di-fisica/content/C3.json",
+    "officina-di-fisica/content/C4.json",
+    "officina-di-fisica/content/C5.json",
+    "officina-di-fisica/content/C6.json",
+    "officina-di-fisica/materials/C1-esercizi.pdf",
+    "officina-di-fisica/materials/C1-esercizi.stamp",
+    "officina-di-fisica/materials/C2-esercizi.pdf",
+    "officina-di-fisica/materials/C2-esercizi.stamp",
+    "officina-di-fisica/materials/C3-esercizi.pdf",
+    "officina-di-fisica/materials/C3-esercizi.stamp",
+    "officina-di-fisica/materials/C4-esercizi.pdf",
+    "officina-di-fisica/materials/C4-esercizi.stamp",
+    "officina-di-fisica/materials/C5-esercizi.pdf",
+    "officina-di-fisica/materials/C5-esercizi.stamp",
+    "officina-di-fisica/materials/C6-simulazioni.pdf",
+    "officina-di-fisica/materials/C6-simulazioni.stamp"
+  ],
+  "operator_dependency_probe": {
+    "python": "[percorso locale dell’interprete omesso]",
+    "version": "3.13.2",
+    "psycopg_module_found": false,
+    "module_origin": null
+  },
+  "live_backend": {
+    "reported_by": "root",
+    "backend": "Neon",
+    "archive": "production",
+    "connection_secret": "NOT_READ_BY_REVIEWER"
+  },
+  "source_db_accesses": 0,
+  "provider_calls": 0,
+  "package_installations": 0,
+  "observed_at": "2026-12-11T04:39:36+01:00",
+  "recorded_at": "2026-12-11T04:43:36.256104+01:00",
+  "root_followup": {
+    "recorded_at": "2026-12-11T04:43:36.256104+01:00",
+    "status": "REPORTED_BY_ROOT_NOT_EXECUTED_BY_REVIEWER",
+    "operator_dependency": "Private venv with psycopg[binary]3.2.13 prepared by root",
+    "operator_source": "b9 snapshot; 598 Git blobs verified by root",
+    "native_export": "Root reports preparing READ ONLY export_archive and offline inspection",
+    "secrets": "NOT_READ_BY_REVIEWER"
+  }
+}

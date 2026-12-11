@@ -1,0 +1,13 @@
+{
+  "notice": "Only accounting counters and source hashes from historical receipts. Response IDs, request contents, output, credentials and native identities excluded. No new provider request.",
+  "rows": [
+    {"sourceSHA256":"c4a65834aeb302af1e399d5bf1fc40d83be6a4f74e995ecd16cc530ef39f36f2","sourceBytes":3353,"usage":{"input_tokens":1108,"input_tokens_details":{"cache_write_tokens":0,"cache_write_tokens_details":{"ttl_12h_tokens":0,"ttl_30m_tokens":0},"cached_tokens":0},"output_tokens":33,"output_tokens_details":{"reasoning_tokens":0},"total_tokens":1141}},
+    {"sourceSHA256":"bc5905f2db6139915b283c0f272d04c54bf470845bc3ef4f841341792013ba88","sourceBytes":3351,"usage":{"input_tokens":2594,"input_tokens_details":{"cache_write_tokens":2462,"cache_write_tokens_details":{"ttl_12h_tokens":0,"ttl_30m_tokens":2462},"cached_tokens":0},"output_tokens":31,"output_tokens_details":{"reasoning_tokens":0},"total_tokens":2625}},
+    {"sourceSHA256":"db4b49ebfbdafb6f94a5eb228c0007e583e613c33de43700b9cfabd883556930","sourceBytes":33178,"usage":{"input_tokens":3503,"input_tokens_details":{"cache_write_tokens":3500,"cache_write_tokens_details":{"ttl_12h_tokens":0,"ttl_30m_tokens":3500},"cached_tokens":0},"output_tokens":2898,"output_tokens_details":{"reasoning_tokens":1284},"total_tokens":6401}}
+  ],
+  "expectedProtocolUsage":{"input_tokens":7205,"cached_input_tokens":0,"output_tokens":2962,"cache_write_tokens":5962},
+  "expectedOrdinaryInputTokens":1243,
+  "legacyRecordedCostUsdExact":"0.002201500",
+  "candidateRateCardEstimateUsdExact":"0.002350550",
+  "invoiceObserved":false
+}

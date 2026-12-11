@@ -1,0 +1,51 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "regions": [
+    "dub1"
+  ],
+  "buildCommand": "python3 tools/pubblica_statici.py",
+  "outputDirectory": "public",
+  "installCommand": "node --version",
+  "functions": {
+    "api/index.py": {
+      "maxDuration": 180,
+      "excludeFiles": "{editorial/**,docs/**,tests/**,test/**,preview/**,public/**,distribuzione/**,examples/**,tools/corpus_engineering/**,node_modules/**,var/**,data/**,.git/**,.env*,**/__pycache__/**,**/*.pyc,**/*.log}",
+      "includeFiles": "{multidiscipline/**,server/**,content/**,contracts/**,policies/**,migrations/**,static/**,materials/**,extensions/**,tools/inventario.py}"
+    }
+  },
+  "routes": [
+    {
+      "src": "/(.*)",
+      "headers": {
+        "X-Content-Type-Options": "nosniff",
+        "Referrer-Policy": "same-origin",
+        "Content-Security-Policy": "default-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; form-action 'self'"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/manuale/copertina\\.webp$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "dest": "/manuale/copertina.webp",
+      "headers": {
+        "Content-Type": "image/webp",
+        "Cache-Control": "no-store"
+      }
+    },
+    {
+      "src": "/(?:api|asset|download|figures|[mM][aA][nN][uU][aA][lL][eE])/.*",
+      "dest": "/api/index.py"
+    },
+    {
+      "src": "/$",
+      "dest": "/multidiscipline/index.html"
+    },
+    {
+      "handle": "filesystem"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "schema": "cric.staged-cover-http/v1",
+  "startedAt": "2026-12-11T06:10:02.824436+01:00",
+  "finishedAt": "2026-12-11T06:10:19.273828+01:00",
+  "deployment": "https://quaderni-ardesia-cric-df9ssthmh-andreas-projects-6d4e9791.vercel.app",
+  "sourceSHA": "8bfb7fe9df12a187ac548dea64f90789030dcabf",
+  "authentication": "Vercel CLI account access; application requests anonymous",
+  "methods": [
+    "GET",
+    "HEAD"
+  ],
+  "applicationWrites": false,
+  "credentialsPersisted": false,
+  "checks": [
+    {
+      "method": "GET",
+      "path": "/manuale/copertina.webp",
+      "exitCode": 2,
+      "status": null,
+      "contentType": null,
+      "cacheControl": null,
+      "nosniff": null,
+      "bytes": 0,
+      "expectedStatus": 200,
+      "pass": false,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "method": "HEAD",
+      "path": "/manuale/copertina.webp",
+      "exitCode": 2,
+      "status": null,
+      "contentType": null,
+      "cacheControl": null,
+      "nosniff": null,
+      "bytes": 0,
+      "expectedStatus": 200,
+      "pass": false
+    },
+    {
+      "method": "GET",
+      "path": "/manuale/fisica-per-medicina.pdf",
+      "exitCode": 2,
+      "status": null,
+      "contentType": null,
+      "cacheControl": null,
+      "nosniff": null,
+      "bytes": 0,
+      "expectedStatus": 403,
+      "pass": false
+    },
+    {
+      "method": "GET",
+      "path": "/manuale/C1.json",
+      "exitCode": 2,
+      "status": null,
+      "contentType": null,
+      "cacheControl": null,
+      "nosniff": null,
+      "bytes": 0,
+      "expectedStatus": 403,
+      "pass": false
+    },
+    {
+      "method": "GET",
+      "path": "/manuale/C6.json",
+      "exitCode": 2,
+      "status": null,
+      "contentType": null,
+      "cacheControl": null,
+      "nosniff": null,
+      "bytes": 0,
+      "expectedStatus": 403,
+      "pass": false
+    },
+    {
+      "method": "GET",
+      "path": "/manuale/../manuale/fisica-per-medicina.pdf",
+      "exitCode": 2,
+      "status": null,
+      "contentType": null,
+      "cacheControl": null,
+      "nosniff": null,
+      "bytes": 0,
+      "expectedStatus": 403,
+      "pass": false
+    },
+    {
+      "method": "GET",
+      "path": "/api/health",
+      "exitCode": 2,
+      "status": null,
+      "contentType": null,
+      "cacheControl": null,
+      "nosniff": null,
+      "bytes": 0,
+      "expectedStatus": 200,
+      "pass": false
+    }
+  ],
+  "status": "FAIL"
+}

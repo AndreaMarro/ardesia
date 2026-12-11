@@ -1,0 +1,78 @@
+{
+  "schema": "cric.public-landing-journey/v1",
+  "startedAt": "2026-12-11T04:51:25.605Z",
+  "timezone": "Europe/Rome",
+  "reviewer": "/root/runtime_reconstruction",
+  "sourceMerge": "dd440e0016c9de87be4947444d513a4e856f6558",
+  "manifestSHA256": "c65f59162bb16ae746432ce779b457831201fb7e6c6a5107a8f11352630ce81f",
+  "url": "https://cric.studio",
+  "anonymous": true,
+  "checks": [
+    {
+      "width": 1440,
+      "step": "published-diary",
+      "status": "PASS",
+      "sourceSHA256": "534a9ccc5239847bd2372d1d2d166f285f855d975b7d379a3aa105969389c450",
+      "dimensions": {
+        "viewport": 1440,
+        "document": 1440,
+        "body": 1440
+      }
+    },
+    {
+      "width": 1440,
+      "step": "pressure-example-with-explanation",
+      "status": "PASS",
+      "path": "/prove/c2/",
+      "keyboardActivation": "Enter after programmatic focus"
+    },
+    {
+      "width": 1440,
+      "step": "return-to-C2-course",
+      "status": "PASS",
+      "path": "/#c2"
+    },
+    {
+      "width": 320,
+      "step": "published-diary",
+      "status": "PASS",
+      "sourceSHA256": "534a9ccc5239847bd2372d1d2d166f285f855d975b7d379a3aa105969389c450",
+      "dimensions": {
+        "viewport": 320,
+        "document": 320,
+        "body": 320
+      }
+    },
+    {
+      "width": 320,
+      "step": "pressure-example-with-explanation",
+      "status": "PASS",
+      "path": "/prove/c2/",
+      "keyboardActivation": "Enter after programmatic focus"
+    },
+    {
+      "width": 320,
+      "step": "return-to-C2-course",
+      "status": "PASS",
+      "path": "/#c2"
+    }
+  ],
+  "errors": [],
+  "screenshots": [
+    {
+      "file": "public-diary-1440.png",
+      "sha256": "1ae6acd381cf1d68c618be8714db22456515fb4e2ca86ce57f43ab1c4508d9d2"
+    },
+    {
+      "file": "public-diary-320.png",
+      "sha256": "bae8b23f7bfac1937b3ed4d150317c1b0be93e1fc4a935f9b1b88334b9d65f89"
+    }
+  ],
+  "limitations": [
+    "Chromium at 1440 and 320 px; focused deployed journey only. The separate local 19-check suite covers other engines and no-JavaScript.",
+    "No credentials, personal notebook, WhatsApp message, provider navigation, POST or enrollment."
+  ],
+  "chromiumVersion": "148.0.7778.96",
+  "status": "PASS",
+  "finishedAt": "2026-12-11T04:51:29.255Z"
+}

@@ -1,0 +1,138 @@
+{
+  "schema": "cric.readonly-browser-audit/v1",
+  "startedAt": "2026-12-11T04:23:23.925Z",
+  "timezone": "Europe/Rome",
+  "reviewer": "/root/runtime_reconstruction",
+  "status": "PASS",
+  "checks": [
+    {
+      "kind": "direct_sample_deeplink",
+      "width": 1440,
+      "course": "C1",
+      "radioChoices": 3,
+      "pass": true
+    },
+    {
+      "kind": "direct_sample_deeplink",
+      "width": 1440,
+      "course": "C2",
+      "radioChoices": 3,
+      "pass": true
+    },
+    {
+      "kind": "direct_sample_deeplink",
+      "width": 1440,
+      "course": "C3",
+      "radioChoices": 3,
+      "pass": true
+    },
+    {
+      "kind": "direct_sample_deeplink",
+      "width": 1440,
+      "course": "C4",
+      "radioChoices": 3,
+      "pass": true
+    },
+    {
+      "kind": "direct_sample_deeplink",
+      "width": 1440,
+      "course": "C5",
+      "radioChoices": 3,
+      "pass": true
+    },
+    {
+      "kind": "direct_sample_deeplink",
+      "width": 1440,
+      "course": "C6",
+      "radioChoices": 3,
+      "pass": true
+    },
+    {
+      "kind": "denial_to_account_form",
+      "width": 1440,
+      "credentialsSubmitted": false,
+      "pass": true
+    },
+    {
+      "kind": "landing_to_c2_solution",
+      "width": 1440,
+      "overflow": false,
+      "pass": true
+    },
+    {
+      "kind": "readonly_no_page_errors",
+      "width": 1440,
+      "blockedMethods": [],
+      "externalRequests": [],
+      "pageErrors": [],
+      "pass": true
+    },
+    {
+      "kind": "direct_sample_deeplink",
+      "width": 320,
+      "course": "C1",
+      "radioChoices": 3,
+      "pass": true
+    },
+    {
+      "kind": "direct_sample_deeplink",
+      "width": 320,
+      "course": "C2",
+      "radioChoices": 3,
+      "pass": true
+    },
+    {
+      "kind": "direct_sample_deeplink",
+      "width": 320,
+      "course": "C3",
+      "radioChoices": 3,
+      "pass": true
+    },
+    {
+      "kind": "direct_sample_deeplink",
+      "width": 320,
+      "course": "C4",
+      "radioChoices": 3,
+      "pass": true
+    },
+    {
+      "kind": "direct_sample_deeplink",
+      "width": 320,
+      "course": "C5",
+      "radioChoices": 3,
+      "pass": true
+    },
+    {
+      "kind": "direct_sample_deeplink",
+      "width": 320,
+      "course": "C6",
+      "radioChoices": 3,
+      "pass": true
+    },
+    {
+      "kind": "denial_to_account_form",
+      "width": 320,
+      "credentialsSubmitted": false,
+      "pass": true
+    },
+    {
+      "kind": "landing_to_c2_solution",
+      "width": 320,
+      "overflow": false,
+      "pass": true
+    },
+    {
+      "kind": "readonly_no_page_errors",
+      "width": 320,
+      "blockedMethods": [],
+      "externalRequests": [],
+      "pageErrors": [],
+      "pass": true
+    }
+  ],
+  "limitations": [
+    "Read-only subset, not the native publicAccessJourney suite; no synthetic demo account, POST or enrollment.",
+    "Chromium emulation at 1440 and 320 px; not physical devices or a complete accessibility audit."
+  ],
+  "finishedAt": "2026-12-11T04:23:33.172Z"
+}

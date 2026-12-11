@@ -1,0 +1,64 @@
+{
+  "schema": "cric.release416-publication-terminal-ci-addendum/v1",
+  "recordedAt": "2026-12-11T07:24:00.320806+01:00",
+  "sourceSHA": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+  "previousManifest": {
+    "path": "../publication-receipts-20261211/manifest.json",
+    "sha256": "1190cb6965849f0cf487fb155fce3bb5bcdb7c789ed984be6c2b87b562ca5cf5",
+    "unchanged": true
+  },
+  "fileCount": 3,
+  "totalBytes": 33471,
+  "entries": [
+    {
+      "path": "postmerge-ci-observer-final.json",
+      "sha256": "a4f9c443486d965fd5a556e00c900b5f1bb0bd179417738e12e0a5f9e07841c8",
+      "bytes": 1184,
+      "copiedByteExact": true
+    },
+    {
+      "path": "postmerge-run-48725501918-final.json",
+      "sha256": "75de4cbfe83773d62c29c03ce0b9b9f56e1ae937c90749885a12fe54d8aac322",
+      "bytes": 29057,
+      "copiedByteExact": true
+    },
+    {
+      "path": "postmerge-run-48725501887-final.json",
+      "sha256": "5b3bf82f9beb6cdb0333c2b68df2f5e31e50cb3b558e1ac26c5cdfe1ec6bef62",
+      "bytes": 3230,
+      "copiedByteExact": true
+    }
+  ],
+  "automaticPushRuns": [
+    {
+      "run": 48725501918,
+      "name": "Officina di Fisica",
+      "status": "completed",
+      "conclusion": "success",
+      "receipt": "postmerge-run-48725501918-final.json",
+      "sha256": "75de4cbfe83773d62c29c03ce0b9b9f56e1ae937c90749885a12fe54d8aac322",
+      "headSha": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+      "jobs": 13,
+      "jobsSuccess": 13
+    },
+    {
+      "run": 48725501887,
+      "name": "Cric corpus engineering",
+      "status": "completed",
+      "conclusion": "success",
+      "receipt": "postmerge-run-48725501887-final.json",
+      "sha256": "5b3bf82f9beb6cdb0333c2b68df2f5e31e50cb3b558e1ac26c5cdfe1ec6bef62",
+      "headSha": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+      "jobs": 1,
+      "jobsSuccess": 1
+    }
+  ],
+  "terminalObservationFinishedAt": "2026-12-11T07:23:27.982718+01:00",
+  "pendingRunIDs": [],
+  "observerProcessFinished": true,
+  "nativeReleaseRunRemainsSeparate": 48726346226,
+  "noRerunsOrDispatches": true,
+  "noProviderOrDatabaseActions": true,
+  "noMemoryWorktreeWrites": true,
+  "scope": "Terminal metadata for the two original automatic push workflows. Original run/job JSON preserved; no test, native journey or producer repeated. This addendum does not replace the earlier provider/native acquisition snapshot."
+}

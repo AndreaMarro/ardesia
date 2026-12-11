@@ -1,0 +1,53 @@
+[
+  {
+    "executables": {
+      "node": "/usr/local/bin/node",
+      "pnpm": "/opt/homebrew/bin/pnpm",
+      "npm": "/usr/local/bin/npm",
+      "tsc": null,
+      "corepack": "/usr/local/bin/corepack"
+    }
+  },
+  {
+    "official_path": "package.json",
+    "ref": "89c6e38ad182962d6deb99f58580b822131316f2",
+    "git_blob": "bf14b05f6dd6276a8fbc9da8fa5b6ff031d60b8c",
+    "sha256": "ae5477c60152b25b91961ca36ba9006f729d250bf70476a0c09d974f8ecbfdab",
+    "bytes": 12348
+  },
+  {
+    "official_path": "pnpm-workspace.yaml",
+    "ref": "89c6e38ad182962d6deb99f58580b822131316f2",
+    "git_blob": "ad1a1dc57de43860ef657e0971003e518b47a8b4",
+    "sha256": "0037fcf2027577d662505981d4df5a6acb5a16c8830da04511c542154862012f",
+    "bytes": 2493
+  },
+  {
+    "official_path": "pnpm-lock.yaml",
+    "ref": "89c6e38ad182962d6deb99f58580b822131316f2",
+    "git_blob": "ad688a5c9e7a190afa2e670d5a9a45b4781156ab",
+    "sha256": "d44e2238d0db22352b3fc884c409a47cd769b83ecec2ac5288ac1bc9ddea5eb3",
+    "bytes": 650765,
+    "importers": [
+      {
+        "header": "  packages/adapter-utils:",
+        "text": "  packages/adapter-utils:\n    dependencies:\n      '@paperclipai/shared':\n        specifier: workspace:*\n        version: link:../shared\n      acpx:\n        specifier: 0.22.0\n        version: 0.22.0(patch_hash=7cirnxnu5r6knlf33oxlyqv52u)\n      picocolors:\n        specifier: ^1.1.1\n        version: 1.1.1\n      smol-toml:\n        specifier: ^1.9.1\n        version: 1.9.1\n    devDependencies:\n      '@types/node':\n        specifier: ^24.0.0\n        version: 24.13.3\n      tsx:\n        specifier: ^4.23.15\n        version: 4.23.15\n      typescript:\n        specifier: ^7.0.2\n        version: 7.0.2\n"
+      },
+      {
+        "header": "  packages/adapters/codex-local:",
+        "text": "  packages/adapters/codex-local:\n    dependencies:\n      '@agentclientprotocol/codex-acp':\n        specifier: ^1.6.2\n        version: 1.6.2(patch_hash=ikwowizcryf7a6uamqpmevexvq)\n      '@paperclipai/adapter-utils':\n        specifier: workspace:*\n        version: link:../../adapter-utils\n      '@paperclipai/shared':\n        specifier: workspace:*\n        version: link:../../shared\n      picocolors:\n        specifier: ^1.1.1\n        version: 1.1.1\n    devDependencies:\n      '@types/node':\n        specifier: ^24.0.0\n        version: 24.13.3\n      typescript:\n        specifier: ^7.0.2\n        version: 7.0.2\n"
+      },
+      {
+        "header": "  packages/shared:",
+        "text": "  packages/shared:\n    dependencies:\n      three:\n        specifier: 0.185.1\n        version: 0.185.1\n      zod:\n        specifier: ^4.6.6\n        version: 4.6.7\n    devDependencies:\n      '@types/node':\n        specifier: ^24.0.0\n        version: 24.13.3\n      '@types/three':\n        specifier: 0.185.4\n        version: 0.185.4\n      typescript:\n        specifier: ^7.0.2\n        version: 7.0.2\n"
+      }
+    ]
+  },
+  {
+    "official_path": "packages/shared/package.json",
+    "ref": "89c6e38ad182962d6deb99f58580b822131316f2",
+    "git_blob": "0d417d9a3db4fd099b1fe2e0c0a3fa52eee243cf",
+    "sha256": "904498f1ea468d0b61037f6d2b8f52bfe899a20c8035e011db7c03c97ca8e607",
+    "bytes": 1717
+  }
+]

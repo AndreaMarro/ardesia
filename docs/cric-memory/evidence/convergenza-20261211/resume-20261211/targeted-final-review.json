@@ -1,0 +1,196 @@
+{
+  "schema": "cric.memory422-final-targeted-review/v1",
+  "recordedAt": "2026-12-11T06:37:23.944Z",
+  "reviewer": "/root/history_and_directives",
+  "status": "SCOPED_REVIEW_COMPLETED_NO_RESIDUAL_BLOCKING_FINDING",
+  "snapshot": {
+    "declaredReadyAt": "2026-12-11T07:33:49.046381+01:00",
+    "initialReadCompletedAt": "2026-12-11T06:34:40.324453+00:00",
+    "timezone": "Europe/Rome",
+    "inputCount": 12,
+    "checkpointSHA256": "6160d1860d7eee413b5f4c0cb26d58e1dbbc397d1ef49c81802bead86d0d9cdc",
+    "record95SHA256": "375d38e0dbac5d3b7742567711c5112cd178b62a4bbc12eea003aa4c18d80aea",
+    "atomicCommitSnapshot": false
+  },
+  "scope": {
+    "currentSectionsOnly": [
+      "docs/cric-memory/README.md",
+      "docs/cric-memory/STATUS.md",
+      "docs/ops/NEXT-SESSION-PROMPT.md",
+      "docs/cric-memory/evidence/convergenza-20261211/README.md",
+      "docs/cric-memory/evidence/convergenza-20261211/checkpoint.json",
+      "docs/cric-memory/records/95-convergenza-20261211.json"
+    ],
+    "referenceReceiptsOnly": [
+      "release-416/release-receipt.json",
+      "release-416/publication/manifest.json",
+      "release-416/publication-addendum/manifest.json",
+      "release-423/release-receipt.json",
+      "release-423/publication-manifest.json",
+      "release-423/public-browser/public-review-receipt.json"
+    ],
+    "method": "Compared current prose/status fields with the six specified final receipts, checked dates/versions/counts and presence of material limits. Hashes cover complete input files; historical prose was not audited.",
+    "globalLinkScan": false,
+    "manifestFileTreeScan": false,
+    "testsOrBuildsRun": 0,
+    "repositoryWrites": 0,
+    "productOrDatabaseRequests": 0
+  },
+  "verifiedConsistency": {
+    "release416": {
+      "status": "COHERENT",
+      "sourceMerge": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+      "reviewedHead": "42c9ffa0fcbf14a6c14cc8c233ee8157a9c85d87",
+      "integrationAt": "2026-12-11T07:04:55+01:00",
+      "publicObservedAt": "2026-12-11T07:10:38.605947+01:00",
+      "nativeHTTPSRun": 48726346226,
+      "mode": "release",
+      "verification": "PINNED_RELEASE",
+      "profilesPASS": 5,
+      "privateBoundary403": 30,
+      "privateBoundaryTotal": 30,
+      "pushRuns": [
+        48725501918,
+        48725501887
+      ],
+      "pushWorkflowsConcluded": "SUCCESS",
+      "pushObservationFinishedAt": "2026-12-11T07:23:27.982718+01:00",
+      "currentReleaseNotConfusedWithHistorical421GuardFailure": true,
+      "partialProviderCoveragePreserved": {
+        "returned": 441,
+        "comparableMatched": 440,
+        "compiledLambdaExcluded": 1,
+        "notReturned": 399
+      },
+      "reviewLimit": "Native and CI outcomes were read in the specified receipts; no source suite, browser run or producer was repeated."
+    },
+    "release423": {
+      "status": "COHERENT",
+      "sourceMerge": "4e1102b246f793ec2f5bfe6250ffebd2dedb9335",
+      "reviewedHead": "bbf86119203acd0496905cddaa4e70385f2391b4",
+      "integrationAt": "2026-12-11T07:17:11+01:00",
+      "publicHashMatches": 27,
+      "exclusions404": 8,
+      "publicHTTPFinishedAt": "2026-12-11T07:25:48.135880+01:00",
+      "keyboardViewports": [
+        320,
+        1440
+      ],
+      "realTabAndEnter": true,
+      "keyboardFinishedAtUTC": "2026-12-11T06:26:17.481Z",
+      "postmergeWorkflowsSuccess": 2,
+      "onlyPublicFileChanged": "index.html",
+      "freshExternalAvailabilityNotClaimed": true,
+      "reviewLimit": "The independently produced public keyboard receipt was read, not rerun or visually re-reviewed."
+    },
+    "crossReceiptPins": {
+      "publication416SHA256": "1190cb6965849f0cf487fb155fce3bb5bcdb7c789ed984be6c2b87b562ca5cf5",
+      "publication416AddendumPinsSameManifest": true,
+      "publication423ManifestPinsReleaseReceipt": true,
+      "publication423ManifestPinsPublicBrowserReceipt": true,
+      "scope": "Only relationships among the twelve permitted input files were checked; no expanded manifest/blob audit."
+    },
+    "memory422": {
+      "status": "PREPARED_PENDING_ORDINARY_PR_CI",
+      "mergedClaimPresent": false,
+      "futureIntegrationNotAnticipated": true
+    },
+    "remainingLimits": {
+      "bookC3": "Private233-page manual candidate with only page115 changed; adoption in405 not performed, selected405 cover not combined, full scientific review not performed.",
+      "bookOwner": "Current nativeAND-219 activity unobserved; unavailable helper locator is not treated as an API failure or owner inactivity.",
+      "notebooks": "Existing six notebooks and18questions/oracles are distinct from live reader tests; browser-context attempt blocked, zero sessions/questions/imports.",
+      "cacheWrite": "50Python and17JS groups are offline candidate evidence; build closure incomplete, normal build and native installation not performed; no ledger rewrite.",
+      "domainCopy": "Separate two-string server candidate with5 passing contracts remains unadopted; no automatic transfer of H2b proof to a changed future runtime.",
+      "liveData": "13PDF and991heads/version observations retain04:50:43 provenance; no fresh DB inventory. Native991 coexistence is explicitly a controlled fixture.",
+      "acceptance": "Human acceptance, scientific/editorial adoption and the six candidate explanations retain separate gates.",
+      "pedagogicalOracle": "The12/12 Page contribution remains a dated statement without a linked independent executable receipt, not runtime adoption."
+    }
+  },
+  "findings": [
+    {
+      "id": "NEXT_REPORT_TIME_WORDING",
+      "severity": "low",
+      "originalInput": "docs/ops/NEXT-SESSION-PROMPT.md",
+      "originalSHA256": "d4cfa4c182010c4811cd97d05569aa67eb2408bc6ed910366251ed67e3db86de",
+      "originalText": "il rapporto delle10 è già salvato",
+      "observation": "Could be read as an already produced report; checkpoint records a future one_time_report_at of10:00.",
+      "resolutionStatus": "RESOLVED_AS_REPORTED_BY_SOLE_WRITER",
+      "reportedResolvedAt": "2026-12-11T07:36:00+01:00",
+      "replacementText": "l’aggiornamento delle10 è già programmato",
+      "reportedCorrectedSHA256": "64f6331eeddf84a3e9331af4fc0d35a05fddfb567a2b8aca1cd8e19462842e70",
+      "separateWriterReceipt": "docs/cric-memory/evidence/convergenza-20261211/resume-20261211/final-review-clarification.json",
+      "resolutionEvidence": "Root message; no additional read requested or performed."
+    }
+  ],
+  "laterWriterUpdatesExcluded": {
+    "checkpointDocumentationChecks": "Root reported adding only validation results after the reviewed snapshot.",
+    "runlog": "Root reported appending33unit/schema/link outcomes.",
+    "newFileValidationReceipt": "May be acquired by root without changing reviewed semantic state.",
+    "limitation": "This review does not certify later bytes, final staged tree, PR422CI, merge or Page disposition."
+  },
+  "scientificApproval": false,
+  "humanApproval": "NOT_RUN",
+  "publicationAction": "NONE",
+  "inputPins": [
+    {
+      "path": "docs/cric-memory/README.md",
+      "sha256": "a4fcfc88408fe829c8f7281596c4feae2d42480ce5647f3ae0f760401e719fed",
+      "bytes": 14305
+    },
+    {
+      "path": "docs/cric-memory/STATUS.md",
+      "sha256": "8ac63fb5be8032b90c0e405d549bd657333418e9a8f7ad3ea243e1a167eda423",
+      "bytes": 37759
+    },
+    {
+      "path": "docs/ops/NEXT-SESSION-PROMPT.md",
+      "sha256": "d4cfa4c182010c4811cd97d05569aa67eb2408bc6ed910366251ed67e3db86de",
+      "bytes": 52346
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/README.md",
+      "sha256": "fc5be60c1d024d58cc1b80a78648c1b3a29b823c6b77358bca0aeadbace5ff7c",
+      "bytes": 26532
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/checkpoint.json",
+      "sha256": "6160d1860d7eee413b5f4c0cb26d58e1dbbc397d1ef49c81802bead86d0d9cdc",
+      "bytes": 51469
+    },
+    {
+      "path": "docs/cric-memory/records/95-convergenza-20261211.json",
+      "sha256": "375d38e0dbac5d3b7742567711c5112cd178b62a4bbc12eea003aa4c18d80aea",
+      "bytes": 31543
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/release-416/release-receipt.json",
+      "sha256": "2b91e8b5387eb4ddb1ee6b1b7c6127ebc22980a8118b67b9c7c151987e8f9b36",
+      "bytes": 2166
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/release-416/publication/manifest.json",
+      "sha256": "1190cb6965849f0cf487fb155fce3bb5bcdb7c789ed984be6c2b87b562ca5cf5",
+      "bytes": 8887
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/release-416/publication-addendum/manifest.json",
+      "sha256": "4a1a7fedc1b676de09feefda761d581123646bfc5e90603ceabb41d6e9b79d5d",
+      "bytes": 2352
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/release-423/release-receipt.json",
+      "sha256": "92a729fb32f132fb675ccd75c41879d81ae596900f45492912a43f8c58068033",
+      "bytes": 2155
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/release-423/publication-manifest.json",
+      "sha256": "0817e39372b1452ab183cd38c8cea86bad52ab74b9b179024b893b94d06de48e",
+      "bytes": 5547
+    },
+    {
+      "path": "docs/cric-memory/evidence/convergenza-20261211/release-423/public-browser/public-review-receipt.json",
+      "sha256": "328afa27adccdaf32adbf5abba308ba1c5da200d754d0a53f12a08ce1f2ba1a4",
+      "bytes": 4172
+    }
+  ]
+}

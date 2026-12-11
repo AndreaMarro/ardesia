@@ -1,0 +1,251 @@
+{
+  "schema": "cric.pr421-postmerge-https-failure/v1",
+  "recordedAt": "2026-12-11T06:36:21.069641+01:00",
+  "run": {
+    "id": 48721063622,
+    "run_attempt": 1,
+    "event": "push",
+    "head_sha": "e0e6c46727cc6caace40589841fd6cc545215620",
+    "status": "completed",
+    "conclusion": "failure",
+    "created_at": "2026-12-11T05:29:36Z",
+    "updated_at": "2026-12-11T05:35:51Z",
+    "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/48721063622"
+  },
+  "jobs": [
+    {
+      "id": 149767339333,
+      "name": "percorso (windows-2025, firefox, firefox)",
+      "status": "completed",
+      "conclusion": "failure",
+      "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/48721063622/job/149767339333"
+    },
+    {
+      "id": 149767339701,
+      "name": "percorso (ubuntu-24.04, chromium, chromium)",
+      "status": "completed",
+      "conclusion": "failure",
+      "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/48721063622/job/149767339701"
+    },
+    {
+      "id": 149767339711,
+      "name": "percorso (ubuntu-24.04, firefox, firefox)",
+      "status": "completed",
+      "conclusion": "failure",
+      "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/48721063622/job/149767339711"
+    },
+    {
+      "id": 149767339723,
+      "name": "percorso (macos-15, webkit, webkit)",
+      "status": "completed",
+      "conclusion": "failure",
+      "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/48721063622/job/149767339723"
+    },
+    {
+      "id": 149767339763,
+      "name": "percorso (windows-2025, edge, msedge)",
+      "status": "completed",
+      "conclusion": "failure",
+      "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/48721063622/job/149767339763"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 16490905478,
+      "name": "https-ubuntu-24.04-chromium",
+      "archiveFile": "https-ubuntu-24.04-chromium.zip",
+      "archiveSHA256": "99b01026bf5ca9fd10a72ba5c0481184e1eefe5ca5aac4c2b6f5853dfe880c31",
+      "reportFile": "linux-chromium-1440-public-access.json",
+      "reportSHA256": "9ec2648683934d5f219c05da17141a6be6c86c29e8aa035ce86446d0122b1570",
+      "report": {
+        "profile": "linux-chromium-1440-public-access",
+        "url": "https://quaderni-ardesia-cric.vercel.app",
+        "status": "FAIL",
+        "stage": "release",
+        "startedAt": "2026-12-11T05:30:58.608Z",
+        "trigger": "push",
+        "mode": "release",
+        "expectedCommit": "e0e6c46727cc6caace40589841fd6cc545215620",
+        "testCommit": "e0e6c46727cc6caace40589841fd6cc545215620",
+        "testSourcesSha256": {
+          "browser-pubblicazione.mjs": "092e3b8d49a8b9152643b049c856888460b29fce655a732974dc2a801a3c949a",
+          "https-release-contract.mjs": "5376d45f290cc793ae517b27e4d0b41e95a56d6592ff38cd0310c8b1c426eced",
+          "public-access-journey.mjs": "d27bf433df9e920393d1c709452adf4176f94ee148acc07c5d5e8bb33e03c9a7"
+        },
+        "observedCommits": {
+          "first": "8bfb7fe9df12a187ac548dea64f90789030dcabf",
+          "beforePath": "8bfb7fe9df12a187ac548dea64f90789030dcabf",
+          "afterPath": null
+        },
+        "verification": "PINNED_RELEASE",
+        "failure": "La distribuzione attesa deve precedere il collaudo HTTPS.\n+ actual - expected\n\n+ '8bfb7fe9df12a187ac548dea64f90789030dcabf'\n- 'e0e6c46727cc6caace40589841fd6cc545215620'\n",
+        "state": {
+          "focus": ""
+        },
+        "errors": [],
+        "requests": [],
+        "recordedAt": "2026-12-11T05:35:02.077Z"
+      }
+    },
+    {
+      "id": 16490846856,
+      "name": "https-windows-2025-edge",
+      "archiveFile": "https-windows-2025-edge.zip",
+      "archiveSHA256": "db3df0a811fb161d19257e8007240cb0f644f0831db23c02a435be6eff8bef97",
+      "reportFile": "win32-edge-1440-public-access.json",
+      "reportSHA256": "63ea5e9c4327a4a2fc583b2910b15b8106c2ba66cb3036874f09cba8fb1c6210",
+      "report": {
+        "profile": "win32-edge-1440-public-access",
+        "url": "https://quaderni-ardesia-cric.vercel.app",
+        "status": "FAIL",
+        "stage": "release",
+        "startedAt": "2026-12-11T05:31:45.143Z",
+        "trigger": "push",
+        "mode": "release",
+        "expectedCommit": "e0e6c46727cc6caace40589841fd6cc545215620",
+        "testCommit": "e0e6c46727cc6caace40589841fd6cc545215620",
+        "testSourcesSha256": {
+          "browser-pubblicazione.mjs": "092e3b8d49a8b9152643b049c856888460b29fce655a732974dc2a801a3c949a",
+          "https-release-contract.mjs": "5376d45f290cc793ae517b27e4d0b41e95a56d6592ff38cd0310c8b1c426eced",
+          "public-access-journey.mjs": "d27bf433df9e920393d1c709452adf4176f94ee148acc07c5d5e8bb33e03c9a7"
+        },
+        "observedCommits": {
+          "first": "8bfb7fe9df12a187ac548dea64f90789030dcabf",
+          "beforePath": "8bfb7fe9df12a187ac548dea64f90789030dcabf",
+          "afterPath": null
+        },
+        "verification": "PINNED_RELEASE",
+        "failure": "La distribuzione attesa deve precedere il collaudo HTTPS.\n+ actual - expected\n\n+ '8bfb7fe9df12a187ac548dea64f90789030dcabf'\n- 'e0e6c46727cc6caace40589841fd6cc545215620'\n",
+        "state": {
+          "focus": ""
+        },
+        "errors": [],
+        "requests": [],
+        "recordedAt": "2026-12-11T05:35:48.010Z"
+      }
+    },
+    {
+      "id": 16490712023,
+      "name": "https-ubuntu-24.04-firefox",
+      "archiveFile": "https-ubuntu-24.04-firefox.zip",
+      "archiveSHA256": "5ec38aa2be9d57df481ba7fcd4f83b2c7d460a539a4179dc808c2bde24ebf55a",
+      "reportFile": "linux-firefox-1440-public-access.json",
+      "reportSHA256": "31858ade444a6b399212397f1af02d5713cdf7ae71d8b3e01c69376adf829d2a",
+      "report": {
+        "profile": "linux-firefox-1440-public-access",
+        "url": "https://quaderni-ardesia-cric.vercel.app",
+        "status": "FAIL",
+        "stage": "release",
+        "startedAt": "2026-12-11T05:31:03.924Z",
+        "trigger": "push",
+        "mode": "release",
+        "expectedCommit": "e0e6c46727cc6caace40589841fd6cc545215620",
+        "testCommit": "e0e6c46727cc6caace40589841fd6cc545215620",
+        "testSourcesSha256": {
+          "browser-pubblicazione.mjs": "092e3b8d49a8b9152643b049c856888460b29fce655a732974dc2a801a3c949a",
+          "https-release-contract.mjs": "5376d45f290cc793ae517b27e4d0b41e95a56d6592ff38cd0310c8b1c426eced",
+          "public-access-journey.mjs": "d27bf433df9e920393d1c709452adf4176f94ee148acc07c5d5e8bb33e03c9a7"
+        },
+        "observedCommits": {
+          "first": "8bfb7fe9df12a187ac548dea64f90789030dcabf",
+          "beforePath": "8bfb7fe9df12a187ac548dea64f90789030dcabf",
+          "afterPath": null
+        },
+        "verification": "PINNED_RELEASE",
+        "failure": "La distribuzione attesa deve precedere il collaudo HTTPS.\n+ actual - expected\n\n+ '8bfb7fe9df12a187ac548dea64f90789030dcabf'\n- 'e0e6c46727cc6caace40589841fd6cc545215620'\n",
+        "state": {
+          "focus": ""
+        },
+        "errors": [],
+        "requests": [],
+        "recordedAt": "2026-12-11T05:35:05.790Z"
+      }
+    },
+    {
+      "id": 16490443625,
+      "name": "https-windows-2025-firefox",
+      "archiveFile": "https-windows-2025-firefox.zip",
+      "archiveSHA256": "383635c4f476c45bbfb6e4c4e2a6f90daecd14859c7b7050b916243225a7daf6",
+      "reportFile": "win32-firefox-1440-public-access.json",
+      "reportSHA256": "5c280ef3f0a067c947a82e84a6fd73713e9071a8ab4359b4c9f2338d46c6677a",
+      "report": {
+        "profile": "win32-firefox-1440-public-access",
+        "url": "https://quaderni-ardesia-cric.vercel.app",
+        "status": "FAIL",
+        "stage": "release",
+        "startedAt": "2026-12-11T05:30:06.541Z",
+        "trigger": "push",
+        "mode": "release",
+        "expectedCommit": "e0e6c46727cc6caace40589841fd6cc545215620",
+        "testCommit": "e0e6c46727cc6caace40589841fd6cc545215620",
+        "testSourcesSha256": {
+          "browser-pubblicazione.mjs": "092e3b8d49a8b9152643b049c856888460b29fce655a732974dc2a801a3c949a",
+          "https-release-contract.mjs": "5376d45f290cc793ae517b27e4d0b41e95a56d6592ff38cd0310c8b1c426eced",
+          "public-access-journey.mjs": "d27bf433df9e920393d1c709452adf4176f94ee148acc07c5d5e8bb33e03c9a7"
+        },
+        "observedCommits": {
+          "first": "8bfb7fe9df12a187ac548dea64f90789030dcabf",
+          "beforePath": "8bfb7fe9df12a187ac548dea64f90789030dcabf",
+          "afterPath": null
+        },
+        "verification": "PINNED_RELEASE",
+        "failure": "La distribuzione attesa deve precedere il collaudo HTTPS.\n+ actual - expected\n\n+ '8bfb7fe9df12a187ac548dea64f90789030dcabf'\n- 'e0e6c46727cc6caace40589841fd6cc545215620'\n",
+        "state": {
+          "focus": ""
+        },
+        "errors": [],
+        "requests": [],
+        "recordedAt": "2026-12-11T05:34:09.400Z"
+      }
+    },
+    {
+      "id": 16490438842,
+      "name": "https-macos-15-webkit",
+      "archiveFile": "https-macos-15-webkit.zip",
+      "archiveSHA256": "9e8034237219e82b2afeb41b6f564511dac0b23e99328c0f535fb9ca27bc4c81",
+      "reportFile": "darwin-webkit-1440-public-access.json",
+      "reportSHA256": "5a5d4ece5d0d11178ae3523d04693ccf8055a0f093099c070857ddf63630c54f",
+      "report": {
+        "profile": "darwin-webkit-1440-public-access",
+        "url": "https://quaderni-ardesia-cric.vercel.app",
+        "status": "FAIL",
+        "stage": "release",
+        "startedAt": "2026-12-11T05:30:58.827Z",
+        "trigger": "push",
+        "mode": "release",
+        "expectedCommit": "e0e6c46727cc6caace40589841fd6cc545215620",
+        "testCommit": "e0e6c46727cc6caace40589841fd6cc545215620",
+        "testSourcesSha256": {
+          "browser-pubblicazione.mjs": "092e3b8d49a8b9152643b049c856888460b29fce655a732974dc2a801a3c949a",
+          "https-release-contract.mjs": "5376d45f290cc793ae517b27e4d0b41e95a56d6592ff38cd0310c8b1c426eced",
+          "public-access-journey.mjs": "d27bf433df9e920393d1c709452adf4176f94ee148acc07c5d5e8bb33e03c9a7"
+        },
+        "observedCommits": {
+          "first": "8bfb7fe9df12a187ac548dea64f90789030dcabf",
+          "beforePath": "8bfb7fe9df12a187ac548dea64f90789030dcabf",
+          "afterPath": null
+        },
+        "verification": "PINNED_RELEASE",
+        "failure": "La distribuzione attesa deve precedere il collaudo HTTPS.\n+ actual - expected\n\n+ '8bfb7fe9df12a187ac548dea64f90789030dcabf'\n- 'e0e6c46727cc6caace40589841fd6cc545215620'\n",
+        "state": {
+          "focus": ""
+        },
+        "errors": [],
+        "requests": [],
+        "recordedAt": "2026-12-11T05:35:02.719Z"
+      }
+    }
+  ],
+  "expectedCommit": "e0e6c46727cc6caace40589841fd6cc545215620",
+  "observedBeforePathCommit": "8bfb7fe9df12a187ac548dea64f90789030dcabf",
+  "mode": "release",
+  "verification": "PINNED_RELEASE",
+  "status": "FAIL",
+  "pathExecuted": false,
+  "sourceEquivalenceReceiptSHA256": "b36dfb4ec5e1e8c9affdaac6273811ea350babe4610af7dd9c91b0989ed572ff",
+  "interpretation": "All five jobs stop at the unchanged exact release-identity guard. Selected607 source blobs are equivalent, but the live environment identifies the deployed release head8bfb rather than canonical mergee0e6. Byte equivalence is not a guard PASS. The separate green PR smoke remains an observation of8bfb.",
+  "observerRerunRequested": false,
+  "observerWorkflowDispatchRequested": false,
+  "healthMetadataChanged": false,
+  "nextPinnedReleaseVerification": "Reserved by root for the actual416 version after its integration and publication."
+}

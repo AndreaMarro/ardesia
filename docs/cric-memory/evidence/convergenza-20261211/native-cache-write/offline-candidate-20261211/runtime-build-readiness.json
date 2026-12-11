@@ -1,0 +1,297 @@
+{
+  "schema": "cric.cache-write-build-readiness-recon/v1",
+  "status": "BLOCKED_LOCAL_BUILD_CLOSURE_INCOMPLETE",
+  "scope": "Targeted read-only launcher/lock/source/cache inspection. Original application database never opened. Only a disposable copy of pnpm package metadata queried.",
+  "activeInstance": {
+    "pid": 17989,
+    "instance": "default",
+    "address": "127.0.0.1:3100",
+    "startedAt": "2026-12-10T20:18:52.967Z",
+    "cli": "~/.npm/_npx/43414d9b790239bb/node_modules/paperclipai/dist/index.js",
+    "invocation": "paperclipai run",
+    "node": {
+      "activeProcessExecutable": "/opt/homebrew/Cellar/node@24/24.23.0_1/bin/node",
+      "activeExecutableVersion": "v24.23.0"
+    },
+    "rootDependencySpec": "paperclipai ^2026.1207.0",
+    "lockedPaperclipVersion": "2026.1207.0",
+    "lockfileVersion": 3,
+    "lockSHA256": "75d96b79db684609be38d156ae7a21db48cc71303897e5737c96bb89884c7664",
+    "configSHA256": "a85ab2cef48a430126065fc56c65dcf2bb15dcc5a720d64ac792c79e9b66f01a",
+    "lockAndConfigUnchanged": true,
+    "launchAgentOwner": "No dedicated Paperclip launch agent identified; the observed process is parented by PID1. Do not infer a service owner from this."
+  },
+  "sourcePrerequisites": {
+    "installedSourcePrerequisites": [
+      {
+        "relativePath": "adapter-utils/src/usage-checkpoint.ts",
+        "exists": false
+      },
+      {
+        "relativePath": "adapter-utils/src/types.ts",
+        "exists": false
+      },
+      {
+        "relativePath": "adapter-utils/tsconfig.json",
+        "exists": false
+      },
+      {
+        "relativePath": "adapter-codex-local/src/server/parse.ts",
+        "exists": false
+      },
+      {
+        "relativePath": "adapter-codex-local/src/server/codex-auth-merge-decision.cjs",
+        "exists": false
+      },
+      {
+        "relativePath": "adapter-codex-local/src/server/codex-auth-merge-extract.sh",
+        "exists": false
+      },
+      {
+        "relativePath": "adapter-codex-local/tsconfig.json",
+        "exists": false
+      },
+      {
+        "relativePath": "shared/src/index.ts",
+        "exists": false
+      },
+      {
+        "relativePath": "shared/src/money.ts",
+        "exists": false
+      },
+      {
+        "relativePath": "shared/tsconfig.json",
+        "exists": false
+      }
+    ],
+    "rootWorkspaceMetadata": {
+      "pnpm-lock.yaml": false,
+      "pnpm-workspace.yaml": false,
+      "tsconfig.base.json": false
+    }
+  },
+  "sourceSearch": {
+    "method": "rg --files --hidden --no-ignore --no-config --maxdepth 6, excluding node_modules and .git; only pnpm workspace/lock names and adjacent package name inspected",
+    "roots": [
+      {
+        "unignoredBoundedRoot": "~/VOLUME 3",
+        "status": 1,
+        "metadataFiles": 0,
+        "paperclipMatches": []
+      },
+      {
+        "unignoredBoundedRoot": "~/Paperclip-Workspaces",
+        "status": 1,
+        "metadataFiles": 0,
+        "paperclipMatches": []
+      },
+      {
+        "unignoredBoundedRoot": "~/Codex-Outputs",
+        "status": 1,
+        "metadataFiles": 0,
+        "paperclipMatches": []
+      },
+      {
+        "unignoredBoundedRoot": "~/Documents/Codex",
+        "status": 1,
+        "metadataFiles": 0,
+        "paperclipMatches": []
+      },
+      {
+        "unignoredBoundedRoot": "~/Documents/GitHub",
+        "status": 1,
+        "metadataFiles": 0,
+        "paperclipMatches": []
+      },
+      {
+        "unignoredBoundedRoot": "~/.codex/worktrees",
+        "status": 1,
+        "metadataFiles": 0,
+        "paperclipMatches": []
+      },
+      {
+        "unignoredBoundedRoot": "~/Developer",
+        "status": 1,
+        "metadataFiles": 0,
+        "paperclipMatches": []
+      },
+      {
+        "unignoredBoundedRoot": "~/.paperclip/instances/default/workspaces",
+        "status": 1,
+        "metadataFiles": 0,
+        "paperclipMatches": []
+      },
+      {
+        "unignoredBoundedRoot": "~/.paperclip/instances/default/isolated-workspaces",
+        "status": 1,
+        "metadataFiles": 0,
+        "paperclipMatches": []
+      }
+    ],
+    "indexedSearch": {
+      "workspaceMatches": 0,
+      "limitation": "Spotlight result is supplementary only."
+    },
+    "limitation": "No global filesystem absence claim; the nine actual development/workspace roots were bounded to depth6."
+  },
+  "cache": {
+    "v3": [
+      {
+        "name": "zod",
+        "version": "4.4.3",
+        "files": 718
+      },
+      {
+        "name": "typescript",
+        "version": "5.9.3",
+        "files": 132
+      },
+      {
+        "name": "tsx",
+        "version": "4.22.4",
+        "files": 50
+      },
+      {
+        "name": "picocolors",
+        "version": "1.1.1",
+        "files": 7
+      },
+      {
+        "name": "@types/node",
+        "version": "22.19.20",
+        "files": 73
+      },
+      {
+        "name": "zod",
+        "version": "3.25.76",
+        "files": 596
+      }
+    ],
+    "v11": {
+      "indexRows": 294,
+      "packages": {
+        "typescript-eslint@8.64.0": 2433,
+        "@typescript-eslint/tsconfig-utils@8.64.0": 1865,
+        "@typescript-eslint/eslint-plugin@8.64.0": 86507,
+        "@typescript-eslint/scope-manager@8.64.0": 62942,
+        "@typescript-eslint/parser@8.64.0": 1741,
+        "@typescript-eslint/typescript-estree@8.64.0": 17004,
+        "@typescript-eslint/type-utils@8.64.0": 8978,
+        "@typescript-eslint/utils@8.64.0": 14932,
+        "@typescript-eslint/visitor-keys@8.64.0": 1876,
+        "@typescript-eslint/types@8.64.0": 2479,
+        "@typescript-eslint/project-service@8.64.0": 2007,
+        "typescript@6.0.3": 25335,
+        "@types/node@24.13.3": 12381,
+        "zod-validation-error@4.0.2": 3213,
+        "zod@4.4.3": 122142,
+        "picocolors@1.1.1": 1226
+      },
+      "originalMetadataUnchanged": true,
+      "snapshotTemporary": true
+    },
+    "projectPointer": "The only v11 project pointer targets a missing Ardesia studio path, not a Paperclip checkout",
+    "packageManager": {
+      "required": "pnpm9.15.4",
+      "installedCellarVersions": [
+        "12.26.0"
+      ],
+      "checkedCorepackCachesExist": false
+    },
+    "limitation": "Metadata presence is not a full integrity verification of package file contents. npm's separate download cache was not exhaustively audited."
+  },
+  "installedDependencies": [
+    {
+      "dependencyName": "typescript",
+      "actualPackageLocations": []
+    },
+    {
+      "dependencyName": "@types/node",
+      "actualPackageLocations": [
+        {
+          "path": "~/.npm/_npx/43414d9b790239bb/node_modules/@types/node/package.json",
+          "version": "26.6.11"
+        }
+      ]
+    },
+    {
+      "dependencyName": "@types/three",
+      "actualPackageLocations": []
+    },
+    {
+      "dependencyName": "tsx",
+      "actualPackageLocations": [
+        {
+          "path": "~/.npm/_npx/43414d9b790239bb/node_modules/@paperclipai/adapter-utils/node_modules/tsx/package.json",
+          "version": "4.23.15"
+        }
+      ]
+    },
+    {
+      "dependencyName": "acpx",
+      "actualPackageLocations": [
+        {
+          "path": "~/.npm/_npx/43414d9b790239bb/node_modules/@paperclipai/adapter-utils/node_modules/acpx/package.json",
+          "version": "0.22.0"
+        }
+      ]
+    },
+    {
+      "dependencyName": "@agentclientprotocol/codex-acp",
+      "actualPackageLocations": [
+        {
+          "path": "~/.npm/_npx/43414d9b790239bb/node_modules/@agentclientprotocol/codex-acp/package.json",
+          "version": "1.13.1"
+        }
+      ]
+    }
+  ],
+  "readOnlyBlockers": [
+    {
+      "item": "Complete Paperclip TypeScript source/build closure",
+      "required": "shared + adapter-utils + codex-local sources, root workspace/lock/tsconfig, helper assets and dependency patches at 89c6e38ad182962d6deb99f58580b822131316f2",
+      "observed": "The active package is dist-only; 10 specific source/config prerequisites and 3 root workspace files are absent. No complete source workspace found in the targeted roots."
+    },
+    {
+      "item": "typescript@7.0.2",
+      "observed": "No compiler at inspected package locations; pnpm v3 indexes5.9.3 and v11 indexes6.0.3 only. Neither matches the fixed lock."
+    },
+    {
+      "item": "@types/three@0.185.4",
+      "observed": "Not present in the inspected installed package locations or either pnpm index."
+    },
+    {
+      "item": "Pinned package-manager environment",
+      "observed": "pnpm12.26.0 is present; pnpm9.15.4 and its Corepack cache were not found in inspected default locations. No version bootstrap attempted."
+    }
+  ],
+  "nodeQualification": {
+    "activeNode": "v24.23.0",
+    "activeNodeMeetsSourceEngine": true,
+    "usrLocalNode": "v22.14.0",
+    "usrLocalNodeMeetsSourceEngine": false,
+    "action": "Any eventual build must select the known qualified node explicitly; no PATH changed."
+  },
+  "space": {
+    "freeBytesAtEnd": 3281620992,
+    "freeBytesInitially": 4181966848,
+    "assessment": "Closure already incomplete; no complete-tree size or peak-build space requirement established. Space was not claimed as the decisive blocker."
+  },
+  "actions": {
+    "applicationDatabaseCalls": 0,
+    "providerCalls": 0,
+    "heartbeats": 0,
+    "networkDownloads": 0,
+    "installedChanges": 0,
+    "launcherChanges": 0,
+    "lockChanges": 0,
+    "policyChanges": 0,
+    "ledgerChanges": 0,
+    "buildAttempted": false,
+    "typecheckAttempted": false,
+    "isolatedBuildCopyCreated": false,
+    "pnpmMetadataSnapshotCopiedAndDeleted": true
+  },
+  "nextStep": "Acquire only the missing pinned source/development closure in a separate build workspace before attempting normal build/typecheck. Do not substitute cached TypeScript5.9.3/6.0.3 or patch the active dist.",
+  "recordedAt": "2026-12-11T06:21:02.151669+01:00"
+}
