@@ -40,6 +40,8 @@ class ElectricEditions(unittest.TestCase):
                 store.initialize()
             with store.connect() as db:
                 before = list(db.execute("SELECT id,v,payload,actor,stamp FROM versions ORDER BY id,v"))
+                db.execute("INSERT INTO users VALUES(?, 'c4-test@example.test', '!', 'lettore', 1)", (student["id"],))
+                db.execute("INSERT INTO access VALUES(?, 'C4', 'verifica')", (student["id"],))
                 rows = store.published(db)
                 def begin(token):
                     return {"course":"C4", "mode":"practice", "item":"C4-Q091", "requestId":token}
