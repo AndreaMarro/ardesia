@@ -1,6 +1,16 @@
 # Ripresa CRIC · 11 dicembre 2026
 
-## Ripresa corrente — 2026-12-11T19:42:31+01:00
+## Ripresa corrente — 2026-12-11T19:55:37+01:00
+
+**Diario completo e materiali già online; correzione del testo del campione in corso.** La #434 serve il quaderno a quattro argomenti e dieci giornate e i nove strumenti visibili. Il readback anonimo completo resta quello delle 19:35:46 CET (34 file e otto esclusioni). La chiusura #435 è integrata in `77a5ac5733dba740c3cf80046810bb45873856b5`; i cinque workflow PR sono riusciti, la CI post merge è ancora in corso al momento di questa registrazione.
+
+Il controllo Dot delle 19:47, confermato sul sorgente da root e independent_verification, ha individuato una frase inesatta nella demo: tra 6 dicembre, 15 UTC, e 9 dicembre, 09 UTC, passano 66 ore. Le frasi «almeno tre giorni», «ulteriore famiglia» e «prove su casi diversi» non sono sostenute dai dati sintetici dell’esempio. È una discrepanza narrativa della fixture, non una diagnosi del classificatore dei dati reali.
+
+Root coordina una correzione circoscritta a cinque testi in due file pubblici. La candidata è `diario-testi-fedeli-20261211`, sul ramo `fix/diario-testi-fedeli-20261211`, base del merge #435. Cambiano le diciture delle risposte registrate, nella versione con e senza JavaScript; restano date, logica, stile, controlli, materiali e confine pubblico. Candidata implementata: manifest `42bad5a52a68a6c0f4762c8eab98a345710c2a8b668e01b5ab1feca34bc702f2`, 34 file / 1.184.984 byte, 32 file immutati. La reversibilità riottiene tutti i byte della #434; dodici controprove di confine e due symlink sono riusciti. Chromium JS 320 px e fallback no-JS 390 px sono riusciti nelle prove mirate, senza riattribuire i sei profili precedenti. Review indipendente GO alle 19:59:53 CET: tutte le cinque sostituzioni invertite recuperano i 34 hash originali e le quattordici controprove sono riuscite. Le catture ora inquadrano i testi del quaderno. La preview è READY senza alias pubblici e conserva la distinzione tra sorgente esatto e toolbar del provider; non è ancora un rilascio. Verificare lo stato della PR associata al ramo prima di riprendere: se integrata e pubblicata, passare direttamente ai NEXT esistenti, senza riaprire questo stesso rilascio o una chiusura ricorsiva.
+
+**Precisione storica:** GitHub registra il merge #434 alle 19:28:08 CET; il precedente valore 19:28:07 era anticipato di un secondo. Le ricevute originali conservano i loro byte; la rettifica è esplicita nella memoria.
+
+## Fotografia precedente — 2026-12-11T19:42:31+01:00
 
 **Diario e materiali: #434 pubblicata — 11 dicembre 2026, acquisizione 2026-12-11T19:42:31+01:00.** Il feedback «metti il diario bello!!» e «spiega meglio» è seguito dal rilascio del campione originale completo: quattro argomenti e dieci giorni, renderer, CSS e font corsivo identici al sorgente dell’app `1c590f56`. Nove strumenti sono visibili; le sei domande dei corsi sono aperte e le risposte restano chiuse. Il pacchetto contiene 34 file e 1.185.108 byte, manifest `a93c880a1f30252d23245ef6ecce91040386a01a8c97d6e05508256e0903eef6`.
 

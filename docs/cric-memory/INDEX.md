@@ -4,7 +4,7 @@ Generato da `python3 bin/cric_memory.py build`; modificare i record, non questo 
 
 Situazione dichiarata: **2026-12-11**. La validazione tecnica non attesta la verità delle affermazioni.
 
-Impronta degli input: `8206fa09f9b53ecf6a4bcf150f6b2a3171d2409c3025e168437ecd51839a3002`.
+Impronta degli input: `77aadae0b6a63e10f2402565724f50e8eb770bb0c3f40b8f7f5b02e1790f425e`.
 
 | Nodo | Tipo | Lavoro | Prove | Accettazione |
 | --- | --- | --- | --- | --- |
@@ -3245,7 +3245,7 @@ Collegamenti e rimandi inversi:
 
 ## EVIDENCE-CONVERGENZA-20261211 — 11 dicembre: rettifica Paperclip, landing e audit di qualità
 
-La landing #434 è pubblicata con quaderno originale completo, quattro argomenti e dieci giorni, nove strumenti visibili e domande dei sei corsi aperte con risposte chiuse. Tutte le CI PR e post merge sono riuscite. Produzione \`dpl\_A2jnmyZrLDQehUquVk9kb5FzLr6x\`; alle 19:35:46 CET il controllo anonimo conferma 34 file identici nei byte e negli hash e otto percorsi riservati HTTP404. La prova live conferma quaderno, viste 3D e quiz. Un problema di selezione del radio nell’automazione è risolto cliccando l’etichetta, senza cambiare l’app. Chiusura documentale e correzione del solo harness ancora non committate, nuova PR senza ID. Restano valide le distinte prove e limitazioni dell’app430, dell’adozione18+7 e della scalabilità.
+La landing #434 è pubblicata con quaderno completo, nove strumenti visibili e sei domande dei microcorsi aperte. La chiusura #435 è integrata in 77a5ac57, con CI post merge in corso e payload pubblico invariato. Un rilievo Dot acquisito alle 19:47 e confermato nel sorgente individua 66 ore fra due eventi C2, a fronte della frase almeno tre giorni e di famiglie distinte non documentate nel campione. Root coordina una correzione di cinque testi pubblici in due file, con cronologia, logica, stile e area personale invariati. Nuova candidata collaudata e recensita GO alle 19:59:53, non ancora pubblicata; prove e limiti dei rilasci precedenti conservati.
 
 Fonti:
 
@@ -3393,6 +3393,14 @@ Fonti:
 - [docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-materiali-visibili-20261211/qa/public-readback.json](../../docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-materiali-visibili-20261211/qa/public-readback.json)
 - [docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-materiali-visibili-20261211/qa/independent-review.md](../../docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-materiali-visibili-20261211/qa/independent-review.md)
 - [docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-materiali-visibili-20261211/qa/canonical-path-check.json](../../docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-materiali-visibili-20261211/qa/canonical-path-check.json)
+- [docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-testi-fedeli-20261211/README.md](../../docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-testi-fedeli-20261211/README.md)
+- [docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-testi-fedeli-20261211/manifest.json](../../docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-testi-fedeli-20261211/manifest.json)
+- [docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-testi-fedeli-20261211/qa/text-delta-report.json](../../docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-testi-fedeli-20261211/qa/text-delta-report.json)
+- [docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-testi-fedeli-20261211/qa/counterproof.json](../../docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-testi-fedeli-20261211/qa/counterproof.json)
+- [docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-testi-fedeli-20261211/qa/browser/report.json](../../docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-testi-fedeli-20261211/qa/browser/report.json)
+- [docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-testi-fedeli-20261211/qa/independent/review.md](../../docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-testi-fedeli-20261211/qa/independent/review.md)
+- [docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-testi-fedeli-20261211/qa/preview-readback.json](../../docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-testi-fedeli-20261211/qa/preview-readback.json)
+- [docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-testi-fedeli-20261211/qa/browser/capture-correction.json](../../docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-testi-fedeli-20261211/qa/browser/capture-correction.json)
 
 Collegamenti e rimandi inversi:
 
