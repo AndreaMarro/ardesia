@@ -194,7 +194,7 @@ async function route() {
     if (error.status === 401 || error.status === 403) {
       root.innerHTML = `<h1>Questo capitolo richiede l’accesso al percorso</h1>
         <p>Accedi con l’account abilitato al corso. Puoi continuare a consultare l’indice e le anteprime pubbliche.</p>
-        <a class="button solid" href="/studente.html#entra">Accedi al tuo account</a>
+        <a class="button solid" href="/studente.html#accedi/entra/oggi">Accedi al tuo account</a>
         <a class="button" href="https://cric.studio/materiali/">Esplora le anteprime</a>
         <a class="button" href="#indice">Torna all’indice</a>`;
     } else {

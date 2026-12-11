@@ -47,6 +47,6 @@ def access_notice():
             "<title>Accesso al manuale · CRIC</title><link rel=\"stylesheet\" href=\"/style.css\">"
             "<main><h1>Questo materiale richiede l’accesso al percorso</h1>"
             "<p>I capitoli seguono i corsi abilitati sul tuo account. Il PDF integrale richiede l’accesso a tutti e sei i corsi.</p>"
-            "<p><a href=\"/studente.html#entra\">Accedi al tuo account</a></p>"
+            "<p><a href=\"/studente.html#accedi/entra/oggi\">Accedi al tuo account</a></p>"
             "<p><a href=\"https://cric.studio/materiali/\">Esplora le anteprime pubbliche</a> · "
             "<a href=\"/manuale.html#indice\">Consulta l’indice del manuale</a></p></main></html>").encode("utf-8")
