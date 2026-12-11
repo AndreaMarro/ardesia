@@ -1,0 +1,321 @@
+{
+  "schema": "cric.public-cover-routing-config-review/v1",
+  "recordedAt": "2026-12-11T05:59:28.691921+01:00",
+  "baseCommit": "010fb4a12284b849f28da57fc3ef9e0ea4084539",
+  "baseConfigSHA256": "71eba84d897c65f9ee32dba7a272a19cfd24a259120e1b74650e039d81578e87",
+  "candidateConfigSHA256": "71eba84d897c65f9ee32dba7a272a19cfd24a259120e1b74650e039d81578e87",
+  "status": "FAIL",
+  "checks": [
+    {
+      "check": "one exact terminal GET/HEAD cover rule",
+      "pass": false
+    },
+    {
+      "check": "all original config and route order preserved",
+      "pass": false
+    },
+    {
+      "check": "baseline cover reaches the Python function",
+      "pass": true
+    },
+    {
+      "check": "public cover GET",
+      "pass": false,
+      "path": "/manuale/copertina.webp",
+      "method": "GET",
+      "selected": {
+        "src": "/(?:api|asset|download|figures|[mM][aA][nN][uU][aA][lL][eE])/.*",
+        "dest": "/api/index.py"
+      }
+    },
+    {
+      "check": "public cover HEAD",
+      "pass": false,
+      "path": "/manuale/copertina.webp",
+      "method": "HEAD",
+      "selected": {
+        "src": "/(?:api|asset|download|figures|[mM][aA][nN][uU][aA][lL][eE])/.*",
+        "dest": "/api/index.py"
+      }
+    },
+    {
+      "check": "existing protected route unchanged",
+      "pass": true,
+      "path": "/manuale/C1.json",
+      "method": "GET"
+    },
+    {
+      "check": "existing protected route unchanged",
+      "pass": true,
+      "path": "/manuale/C1.json",
+      "method": "HEAD"
+    },
+    {
+      "check": "existing protected route unchanged",
+      "pass": true,
+      "path": "/manuale/C6.json",
+      "method": "GET"
+    },
+    {
+      "check": "existing protected route unchanged",
+      "pass": true,
+      "path": "/manuale/C6.json",
+      "method": "HEAD"
+    },
+    {
+      "check": "existing protected route unchanged",
+      "pass": true,
+      "path": "/manuale/fisica-per-medicina.pdf",
+      "method": "GET"
+    },
+    {
+      "check": "existing protected route unchanged",
+      "pass": true,
+      "path": "/manuale/fisica-per-medicina.pdf",
+      "method": "HEAD"
+    },
+    {
+      "check": "existing protected route unchanged",
+      "pass": true,
+      "path": "/manuale/indice.json",
+      "method": "GET"
+    },
+    {
+      "check": "existing protected route unchanged",
+      "pass": true,
+      "path": "/manuale/indice.json",
+      "method": "HEAD"
+    },
+    {
+      "check": "existing protected route unchanged",
+      "pass": true,
+      "path": "/manuale/lettura.css",
+      "method": "GET"
+    },
+    {
+      "check": "existing protected route unchanged",
+      "pass": true,
+      "path": "/manuale/lettura.css",
+      "method": "HEAD"
+    },
+    {
+      "check": "existing protected route unchanged",
+      "pass": true,
+      "path": "/manuale/copertinaXwebp",
+      "method": "GET"
+    },
+    {
+      "check": "existing protected route unchanged",
+      "pass": true,
+      "path": "/manuale/copertinaXwebp",
+      "method": "HEAD"
+    },
+    {
+      "check": "existing protected route unchanged",
+      "pass": true,
+      "path": "/manuale/copertina.webp.pdf",
+      "method": "GET"
+    },
+    {
+      "check": "existing protected route unchanged",
+      "pass": true,
+      "path": "/manuale/copertina.webp.pdf",
+      "method": "HEAD"
+    },
+    {
+      "check": "existing protected route unchanged",
+      "pass": true,
+      "path": "/manuale/copertina.webp/",
+      "method": "GET"
+    },
+    {
+      "check": "existing protected route unchanged",
+      "pass": true,
+      "path": "/manuale/copertina.webp/",
+      "method": "HEAD"
+    },
+    {
+      "check": "existing protected route unchanged",
+      "pass": true,
+      "path": "/manuale/copertina.webp/extra",
+      "method": "GET"
+    },
+    {
+      "check": "existing protected route unchanged",
+      "pass": true,
+      "path": "/manuale/copertina.webp/extra",
+      "method": "HEAD"
+    },
+    {
+      "check": "existing protected route unchanged",
+      "pass": true,
+      "path": "/manuale/Copertina.webp",
+      "method": "GET"
+    },
+    {
+      "check": "existing protected route unchanged",
+      "pass": true,
+      "path": "/manuale/Copertina.webp",
+      "method": "HEAD"
+    },
+    {
+      "check": "existing protected route unchanged",
+      "pass": true,
+      "path": "/MANUALE/copertina.webp",
+      "method": "GET"
+    },
+    {
+      "check": "existing protected route unchanged",
+      "pass": true,
+      "path": "/MANUALE/copertina.webp",
+      "method": "HEAD"
+    },
+    {
+      "check": "existing protected route unchanged",
+      "pass": true,
+      "path": "/manuale/copertina.WEBP",
+      "method": "GET"
+    },
+    {
+      "check": "existing protected route unchanged",
+      "pass": true,
+      "path": "/manuale/copertina.WEBP",
+      "method": "HEAD"
+    },
+    {
+      "check": "existing protected route unchanged",
+      "pass": true,
+      "path": "/manuale/../manuale/C1.json",
+      "method": "GET"
+    },
+    {
+      "check": "existing protected route unchanged",
+      "pass": true,
+      "path": "/manuale/../manuale/C1.json",
+      "method": "HEAD"
+    },
+    {
+      "check": "existing protected route unchanged",
+      "pass": true,
+      "path": "/manuale/%2e%2e/manuale/C1.json",
+      "method": "GET"
+    },
+    {
+      "check": "existing protected route unchanged",
+      "pass": true,
+      "path": "/manuale/%2e%2e/manuale/C1.json",
+      "method": "HEAD"
+    },
+    {
+      "check": "existing protected route unchanged",
+      "pass": true,
+      "path": "/manuale/copertina%2ewebp",
+      "method": "GET"
+    },
+    {
+      "check": "existing protected route unchanged",
+      "pass": true,
+      "path": "/manuale/copertina%2ewebp",
+      "method": "HEAD"
+    },
+    {
+      "check": "existing protected route unchanged",
+      "pass": true,
+      "path": "/manuale/copertina.webp%00",
+      "method": "GET"
+    },
+    {
+      "check": "existing protected route unchanged",
+      "pass": true,
+      "path": "/manuale/copertina.webp%00",
+      "method": "HEAD"
+    },
+    {
+      "check": "existing protected route unchanged",
+      "pass": true,
+      "path": "/figures/C1/example.svg",
+      "method": "GET"
+    },
+    {
+      "check": "existing protected route unchanged",
+      "pass": true,
+      "path": "/figures/C1/example.svg",
+      "method": "HEAD"
+    },
+    {
+      "check": "existing protected route unchanged",
+      "pass": true,
+      "path": "/download/manuale.pdf",
+      "method": "GET"
+    },
+    {
+      "check": "existing protected route unchanged",
+      "pass": true,
+      "path": "/download/manuale.pdf",
+      "method": "HEAD"
+    },
+    {
+      "check": "existing protected route unchanged",
+      "pass": true,
+      "path": "/asset/manuale/C1.json",
+      "method": "GET"
+    },
+    {
+      "check": "existing protected route unchanged",
+      "pass": true,
+      "path": "/asset/manuale/C1.json",
+      "method": "HEAD"
+    },
+    {
+      "check": "existing protected route unchanged",
+      "pass": true,
+      "path": "/api/state",
+      "method": "GET"
+    },
+    {
+      "check": "existing protected route unchanged",
+      "pass": true,
+      "path": "/api/state",
+      "method": "HEAD"
+    },
+    {
+      "check": "non-read cover method still reaches original function",
+      "pass": true,
+      "path": "/manuale/copertina.webp",
+      "method": "POST"
+    },
+    {
+      "check": "non-read cover method still reaches original function",
+      "pass": true,
+      "path": "/manuale/copertina.webp",
+      "method": "PUT"
+    },
+    {
+      "check": "non-read cover method still reaches original function",
+      "pass": true,
+      "path": "/manuale/copertina.webp",
+      "method": "PATCH"
+    },
+    {
+      "check": "non-read cover method still reaches original function",
+      "pass": true,
+      "path": "/manuale/copertina.webp",
+      "method": "DELETE"
+    },
+    {
+      "check": "non-read cover method still reaches original function",
+      "pass": true,
+      "path": "/manuale/copertina.webp",
+      "method": "OPTIONS"
+    },
+    {
+      "check": "global security headers remain before the terminal route",
+      "pass": true
+    }
+  ],
+  "limitations": [
+    "Regex selection model only. Vercel deployment compilation and actual HTTP behavior require a separate provider test.",
+    "Paths are literal normalized-path candidates. Percent encoding, dot-segment and query normalization at the edge are not simulated.",
+    "This check does not create sessions, read a production database, deploy or publish content."
+  ]
+}

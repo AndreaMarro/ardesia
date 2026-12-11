@@ -1,0 +1,24 @@
+{
+  "schema": "cric.public-cover-independent-static-review/v1",
+  "reviewer": "/root/history_and_directives",
+  "candidateConfigSHA256": "9ed4b984e7c1bd4b807b74318f6cfe973e81024d7776ab97da6465b2017cb34b",
+  "verdict": "NO_BLOCKING_FINDING_IN_BOUNDED_STATIC_DELTA",
+  "read": [
+    "candidate-vercel.json",
+    "verify_routing.py",
+    "config-baseline-red.json",
+    "config-candidate-green.json",
+    "http-mime-before.json",
+    "native-result.json"
+  ],
+  "finding": "The route is anchored exactly, the dot is escaped, only GET/HEAD are admitted, and it is terminal after global continue headers and before the protected wildcard. No chapter/PDF path or mutating method is admitted by the new rule.",
+  "testsRunByReviewer": 0,
+  "networkCallsByReviewer": 0,
+  "humanApproval": false,
+  "scientificApproval": false,
+  "limits": [
+    "The 51 checks model Python regex selection, not Vercel execution or edge normalization.",
+    "Candidate GET/HEAD and private-route regressions require actual observation after provider build/deploy.",
+    "Identical cover bytes on the separate landing corroborate the asset; they do not prove Quaderni routing."
+  ]
+}
