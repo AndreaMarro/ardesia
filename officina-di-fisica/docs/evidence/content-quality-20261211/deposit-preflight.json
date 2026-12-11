@@ -1,0 +1,52 @@
+{
+  "observedAt": "2026-12-11T02:56:33.247921+01:00",
+  "status": "LOCAL_VALIDATION_ONLY_NO_REMOTE_WRITE",
+  "checks": [
+    "real632case754hashcollectionaccepted",
+    "no_account_or_session_fields_in_real_evidence",
+    "reject:../bad.json",
+    "reject:/tmp/bad.json",
+    "reject:035/storageState.json",
+    "reject:035/database.sqlite",
+    "reject:035/a.exe",
+    "reject_sensitive_payload",
+    "reject_sensitive_payload",
+    "reject_sensitive_payload",
+    "reject:unlisted",
+    "reject:bad_hash",
+    "reject:wrong_runtime"
+  ],
+  "scriptSha256": "460f5e1b37fe166b88819967abb9272072d4624e859570a0690248ea0db6b572",
+  "fileCount": 1639,
+  "sourceBytes": 87190703,
+  "remoteTransport": "NOT_RUN",
+  "concurrentRefGuard": "CODE_READ_NOT_REMOTE_RACE_TESTED",
+  "artifacts": [
+    {
+      "kind": "protocols",
+      "artifactId": 16477266070,
+      "runId": 48690725360,
+      "producerCommit": "cf1057209f68d467cee615036c50f77ce318ff3c",
+      "archiveBytes": 54255782,
+      "archiveSha256": "271804b4706b8f37c7e4edeae5ce08ba581afeabbe00ea28d2c80bc5e6b909c9",
+      "collectionSha256": "8717b8a124f97570112ef6d0fc64d8358518c6bb6683f27fc42476e5596b4748",
+      "fileCount": 760,
+      "rawBytes": 58388227
+    },
+    {
+      "kind": "layout",
+      "artifactId": 16476668539,
+      "runId": 48693076503,
+      "producerCommit": "b30df43ee7c7f8001ad1c54abea9ce96e3f0b259",
+      "archiveBytes": 15334570,
+      "archiveSha256": "a13229fedde99154cce6c402c576a63a1b9532456da1d7aefd94fd018163cf31",
+      "collectionSha256": "0a17b8b1a194fa805be5cdc928c433e36ede9f1b5c26cfa950b09d04372df70c",
+      "fileCount": 879,
+      "rawBytes": 28802476
+    }
+  ],
+  "codeAdjustments": [
+    "Two different approved artifact kinds are required",
+    "Git authentication uses the documented x-access-token basic credential format only in subprocess environment"
+  ]
+}
