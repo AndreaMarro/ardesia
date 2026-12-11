@@ -1,0 +1,224 @@
+{
+  "observed_at": "2026-12-11T01:02:05+01:00",
+  "status": "FOUR_PREREVIEW_WORKERS_STAGED_NO_DISPATCH",
+  "source_commit": "08227b5b959fa33e3adceae7f7d6e151e0d5991f",
+  "public_manifest_sha256": "1761137f3aab155975162c1a7d8e095f5a40f02e7b9a2c2ab3d0bbc22c973374",
+  "archive_sha256": "724b81e3e359a098d82f31ecc77e1d14b841377415d29dc4ac35b954a32b48f4",
+  "review_manifest_sha256": "2f503122f70c5a535c78b162487c7eb7f5346485ed8378631cbe161bea58ab33",
+  "review_archive_sha256": "8f1e9d0b0f24c03d9bedfc05ee690aad5f6cce4ba380890396721adfdf437424",
+  "runner_sha256": "31a657122ef416ae15923217ad761c3a48aba8daa3c757f00ffcae53d622a33d",
+  "broker_sha256": "860b8001c990e3f5f0ec039ee5de0d873961ac21fbe9d2a71c2eb14a9de12660",
+  "profiles_sha256": "263e0710e8bef0792037c3c797dbdc688681583174bb5ee7b825f08c70c81cde",
+  "workers": [
+    {
+      "observed_at": "2026-12-11T01:02:01+01:00",
+      "role": "luna-coverage",
+      "agent_id": "c4397427-5065-45a2-84cc-827ab8921412",
+      "agent_name": "CRIC V2 · Luna · copertura didattica",
+      "issue_id": "c94bfa64-0e44-4b1e-9733-fc470f6594d6",
+      "ticket": "AND-275",
+      "issueAssignment": "NOT_CHANGED_ROOT_DISPATCH_OWNS",
+      "model": "gpt-6-luna",
+      "cwd": "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/harness-v2/swarm-v2/luna-coverage",
+      "command": "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/harness-v2/swarm-v2/luna-coverage/worker",
+      "config_sha256": "0fcee1ae8cc80b94c5b7483b34e00c294e283c7b19d8f858d1b9729d59efd57a",
+      "modelAvailability": "GET_MODELS_REQUIRED_AT_RUNTIME",
+      "readPlan": [
+        {
+          "name": "review/luna-coverage-1.txt",
+          "offset": 0,
+          "length": 5000
+        },
+        {
+          "name": "review/luna-coverage-2.txt",
+          "offset": 0,
+          "length": 5000
+        }
+      ],
+      "offline_real_archive_validation": [
+        {
+          "name": "review/luna-coverage-1.txt",
+          "sha256": "c4b16db68c93a0097e2925584ad0c14088debcaee20be1fea181c006504d2a34",
+          "characters": 5000,
+          "serializedBytes": 5654
+        },
+        {
+          "name": "review/luna-coverage-2.txt",
+          "sha256": "a17937086ca4d614dae4d11a5638a60302b4907e30e8fa2a65ced39604cc7a10",
+          "characters": 5000,
+          "serializedBytes": 5676
+        }
+      ],
+      "reservedUpperUsd": "0.043644",
+      "capUsd": "0.05",
+      "heartbeat": {
+        "enabled": false,
+        "cooldownSec": 10,
+        "intervalSec": 300,
+        "wakeOnDemand": false,
+        "maxConcurrentRuns": 1,
+        "skipTimerWhenNoActionableWork": true
+      },
+      "providerRequestsDispatched": 0
+    },
+    {
+      "observed_at": "2026-12-11T01:02:02+01:00",
+      "role": "luna-memory",
+      "agent_id": "cd239dc3-848b-4cb7-98ee-57bb96c695cb",
+      "agent_name": "CRIC V2 · Luna · memoria e handoff",
+      "issue_id": "eeef4000-6333-4abd-9633-87fa3811fc0e",
+      "ticket": "AND-284",
+      "issueAssignment": "NOT_CHANGED_ROOT_DISPATCH_OWNS",
+      "model": "gpt-6-luna",
+      "cwd": "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/harness-v2/swarm-v2/luna-memory",
+      "command": "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/harness-v2/swarm-v2/luna-memory/worker",
+      "config_sha256": "1b820803cb795ed9a31d9dd649b31b4fa7073274c0bed6456826efe7ff29a161",
+      "modelAvailability": "GET_MODELS_REQUIRED_AT_RUNTIME",
+      "readPlan": [
+        {
+          "name": "review/luna-memory-1.txt",
+          "offset": 0,
+          "length": 4899
+        },
+        {
+          "name": "review/luna-memory-2.txt",
+          "offset": 0,
+          "length": 690
+        }
+      ],
+      "offline_real_archive_validation": [
+        {
+          "name": "review/luna-memory-1.txt",
+          "sha256": "33e94cb0864b63aafc2fb97cec923ff3266b8f6eea51ea3963a679aa4d6df282",
+          "characters": 4899,
+          "serializedBytes": 5764
+        },
+        {
+          "name": "review/luna-memory-2.txt",
+          "sha256": "0b879cb338a5cf333b59d60a556f5d234fdc32fc3383086e751d31b2292f8c0a",
+          "characters": 690,
+          "serializedBytes": 1195
+        }
+      ],
+      "reservedUpperUsd": "0.043644",
+      "capUsd": "0.05",
+      "heartbeat": {
+        "enabled": false,
+        "cooldownSec": 10,
+        "intervalSec": 300,
+        "wakeOnDemand": false,
+        "maxConcurrentRuns": 1,
+        "skipTimerWhenNoActionableWork": true
+      },
+      "providerRequestsDispatched": 0
+    },
+    {
+      "observed_at": "2026-12-11T01:02:03+01:00",
+      "role": "sol-oracle",
+      "agent_id": "9d03bc83-a89b-465d-9234-c60c3ea31417",
+      "agent_name": "CRIC V2 · Sol 6.1 · oracoli indipendenti",
+      "issue_id": "3ad51250-cbf2-4e62-95b6-56116988eff4",
+      "ticket": "AND-285",
+      "issueAssignment": "NOT_CHANGED_ROOT_DISPATCH_OWNS",
+      "model": "gpt-6.1-sol",
+      "cwd": "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/harness-v2/swarm-v2/sol-oracle",
+      "command": "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/harness-v2/swarm-v2/sol-oracle/worker",
+      "config_sha256": "ebd395fba0c626da5b33c0a3f8d4c78904a74f5e23c43a9d6e96afd5706b28a3",
+      "modelAvailability": "GET_MODELS_REQUIRED_AT_RUNTIME",
+      "readPlan": [
+        {
+          "name": "review/sol-oracle-1.txt",
+          "offset": 0,
+          "length": 5000
+        },
+        {
+          "name": "review/sol-oracle-2.txt",
+          "offset": 0,
+          "length": 4646
+        }
+      ],
+      "offline_real_archive_validation": [
+        {
+          "name": "review/sol-oracle-1.txt",
+          "sha256": "938353c656e02b6d97009f13fafbe435686c393d32870c47eee522b6f2630dc4",
+          "characters": 5000,
+          "serializedBytes": 5629
+        },
+        {
+          "name": "review/sol-oracle-2.txt",
+          "sha256": "ee56330a7767285a4ee28e669abd73f67507b465fca58bb96e3df49f039f4771",
+          "characters": 4646,
+          "serializedBytes": 5271
+        }
+      ],
+      "reservedUpperUsd": "0.87288",
+      "capUsd": "1.00",
+      "heartbeat": {
+        "enabled": false,
+        "cooldownSec": 10,
+        "intervalSec": 300,
+        "wakeOnDemand": false,
+        "maxConcurrentRuns": 1,
+        "skipTimerWhenNoActionableWork": true
+      },
+      "providerRequestsDispatched": 0
+    },
+    {
+      "observed_at": "2026-12-11T01:02:05+01:00",
+      "role": "sol-adversary",
+      "agent_id": "f574dfd3-921b-4af4-9a79-240076aec2da",
+      "agent_name": "CRIC V2 · Sol 6.1 · avversario adattività",
+      "issue_id": "a358a01a-2aa6-44c1-8cc4-72aa19f1b105",
+      "ticket": "AND-286",
+      "issueAssignment": "NOT_CHANGED_ROOT_DISPATCH_OWNS",
+      "model": "gpt-6.1-sol",
+      "cwd": "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/harness-v2/swarm-v2/sol-adversary",
+      "command": "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/harness-v2/swarm-v2/sol-adversary/worker",
+      "config_sha256": "3cc04e7030563f80d55f12c32f3d2de51712089a5c878649049c5875a6c0c34e",
+      "modelAvailability": "GET_MODELS_REQUIRED_AT_RUNTIME",
+      "readPlan": [
+        {
+          "name": "review/sol-adversary-1.txt",
+          "offset": 0,
+          "length": 4900
+        },
+        {
+          "name": "review/sol-adversary-2.txt",
+          "offset": 0,
+          "length": 4446
+        }
+      ],
+      "offline_real_archive_validation": [
+        {
+          "name": "review/sol-adversary-1.txt",
+          "sha256": "9927e37c9bd95c7756bb9f82c14f5ba97a10c6b845783d5d70444f8efcc643bf",
+          "characters": 4900,
+          "serializedBytes": 5450
+        },
+        {
+          "name": "review/sol-adversary-2.txt",
+          "sha256": "cb01d5ba7d8232ec4dd36793006c3530c3998992f7c027b534054629b685e2e8",
+          "characters": 4446,
+          "serializedBytes": 5084
+        }
+      ],
+      "reservedUpperUsd": "0.87288",
+      "capUsd": "1.00",
+      "heartbeat": {
+        "enabled": false,
+        "cooldownSec": 10,
+        "intervalSec": 300,
+        "wakeOnDemand": false,
+        "maxConcurrentRuns": 1,
+        "skipTimerWhenNoActionableWork": true
+      },
+      "providerRequestsDispatched": 0
+    }
+  ],
+  "historic_uncertainty_buffer_usd": "1.133",
+  "remaining_batch_cap_usd": "2.10",
+  "providerRequestsDispatched": 0,
+  "Astra": "AND287_DEPENDENT_JOIN_NOT_CONFIGURED_BEFORE_EIGHT_REPORTS",
+  "handoff_sha256": "e19d31a9ceccc9d363fd610cc50e9dd0ac104ce411c3a02baaa175c7a9ef800f",
+  "publication": "NO_MUTATION_BY_WORKERS"
+}

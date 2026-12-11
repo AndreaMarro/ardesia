@@ -1,0 +1,162 @@
+{
+  "observed_at": "2026-12-11T00:23:25.325798+01:00",
+  "product_sha": "b9e34a00a3c29579478288dffd38ece37608d207",
+  "scope": "6 JSON pubblicati e funzione assessment.trace; prova offline, nessuna sessione studente reale",
+  "courses": [
+    {
+      "course": "C1",
+      "kinds": {
+        "lesson": 10,
+        "example": 20,
+        "question": 100
+      },
+      "one_block_solutions": 28,
+      "median_solution_whitespace_tokens": 22.0,
+      "unique_families": 100,
+      "note": "Lunghezza e numero di blocchi sono indicatori strutturali, non criteri di correttezza o qualità sufficienti."
+    },
+    {
+      "course": "C2",
+      "kinds": {
+        "lesson": 10,
+        "example": 20,
+        "question": 100
+      },
+      "one_block_solutions": 35,
+      "median_solution_whitespace_tokens": 22.0,
+      "unique_families": 100,
+      "note": "Lunghezza e numero di blocchi sono indicatori strutturali, non criteri di correttezza o qualità sufficienti."
+    },
+    {
+      "course": "C3",
+      "kinds": {
+        "lesson": 10,
+        "example": 20,
+        "question": 100
+      },
+      "one_block_solutions": 36,
+      "median_solution_whitespace_tokens": 23.0,
+      "unique_families": 100,
+      "note": "Lunghezza e numero di blocchi sono indicatori strutturali, non criteri di correttezza o qualità sufficienti."
+    },
+    {
+      "course": "C4",
+      "kinds": {
+        "lesson": 10,
+        "example": 20,
+        "question": 100
+      },
+      "one_block_solutions": 26,
+      "median_solution_whitespace_tokens": 26.0,
+      "unique_families": 100,
+      "note": "Lunghezza e numero di blocchi sono indicatori strutturali, non criteri di correttezza o qualità sufficienti."
+    },
+    {
+      "course": "C5",
+      "kinds": {
+        "lesson": 10,
+        "example": 20,
+        "question": 100
+      },
+      "one_block_solutions": 48,
+      "median_solution_whitespace_tokens": 26.5,
+      "unique_families": 100,
+      "note": "Lunghezza e numero di blocchi sono indicatori strutturali, non criteri di correttezza o qualità sufficienti."
+    },
+    {
+      "course": "C6",
+      "kinds": {
+        "lesson": 6,
+        "example": 6,
+        "question": 105
+      },
+      "one_block_solutions": 100,
+      "median_solution_whitespace_tokens": 27,
+      "unique_families": 105,
+      "note": "Lunghezza e numero di blocchi sono indicatori strutturali, non criteri di correttezza o qualità sufficienti."
+    }
+  ],
+  "totals": {
+    "questions": 605,
+    "items": 767,
+    "unique_families": 605,
+    "one_block_solutions": 273
+  },
+  "missing_prerequisite_or_skill_ids": [],
+  "adaptivity_counterexample": {
+    "items": [
+      {
+        "id": "C4-Q003",
+        "prompt": "Quale prefisso SI, scritto in lettere, corrisponde a 10⁻⁹ e si usa spesso per le piccole cariche?",
+        "answer": "nano",
+        "difficulty": 1
+      },
+      {
+        "id": "C4-Q007",
+        "prompt": "Come si definisce, con un aggettivo, la forza fra due cariche puntiformi ferme di segno opposto?",
+        "answer": "attrattiva",
+        "difficulty": 1
+      },
+      {
+        "id": "C4-Q009",
+        "prompt": "Un oggetto inizialmente neutro diventa positivo per elettrizzazione per strofinio. Quale cambiamento microscopico è coerente?",
+        "answer": "Ha perso elettroni",
+        "difficulty": 1
+      }
+    ],
+    "history": [
+      {
+        "skill": "C4-L01",
+        "family": "prefisso-sotto-il-microcoulomb",
+        "correct": true,
+        "aided": 0,
+        "stamp": 100,
+        "seq": 0
+      },
+      {
+        "skill": "C4-L01",
+        "family": "segni-opposti",
+        "correct": true,
+        "aided": 0,
+        "stamp": 101,
+        "seq": 1
+      },
+      {
+        "skill": "C4-L01",
+        "family": "uno-sfregamento-lascia-il-materiale-positivo",
+        "correct": true,
+        "aided": 0,
+        "stamp": 102,
+        "seq": 2
+      }
+    ],
+    "actual_trace": {
+      "C4-L01": {
+        "state": "risultati stabili",
+        "families": 3,
+        "good": 3,
+        "wrong": 0,
+        "due": 604902,
+        "last": 102,
+        "aided": 0
+      }
+    },
+    "coverage_declared_by_lesson": [
+      "6.1 Carica elettrica, segno, unità e conservazione",
+      "6.1 Interazione fra cariche puntiformi e legge di Coulomb"
+    ],
+    "interpretation": "Lo stato è ottenibile senza una prova di calcolo o proporzionalità nella legge di Coulomb. Non dimostra falsa risposta scientifica: mostra un limite della granularità del criterio di stabilità."
+  },
+  "source_sha256": {
+    "C1.json": "52d9c0632dc21b51fdd1a4acce48f8d510cabf685e07f5167ed0ce80a1d532da",
+    "C2.json": "3f033d3c8b67dbdcb7c89a5776af7b51c1a381ebdf27b12f0c9baa9f414aaf9c",
+    "C3.json": "9eef05394aa6ebf4a7a7aa8459452aab9579b22247e93aa7932a5f4c6b28a01a",
+    "C4.json": "7f986647ca91777d98fb40ba9b21fcb3b64ddd13b6fbe9b5b4ecbf325df4be01",
+    "C5.json": "b7f6f2a29ac06466449da55d3c2e515d25df1f0f5ef6b5adbae2b1c059d7d2fe",
+    "C6.json": "87d544b3c3fa0e3cc83e3925ad67ac652761b1d74d7b4fd329d6dac7922f70ed",
+    "assessment.py": "ae7e0e908a21fe40e5fead76fc49f5063a6d9022d1f954cc327aba637fd1aab7"
+  },
+  "scientific_full_corpus": "NOT_RUN",
+  "browser_render": "NOT_RUN",
+  "human_learner_effectiveness": "NOT_RUN"
+}

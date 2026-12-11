@@ -1,5 +1,9 @@
 # Contratto di continuità per ogni agente e chat
 
+## Obbligo di data · mandato dell'11 dicembre 2026
+
+Per ogni nuovo fatto, incarico, decisione o prova indicare data e ora con fuso Europe/Rome, fonte/versione, owner, stato e limiti. Separare data dell'evento, osservazione e registrazione quando differiscono. Una data storica ignota resta ignota; non ricavarla dalla data di importazione. Conservare le correzioni e gli snapshot. I record del grafo devono avere `recorded_at` e `observed_at`; per osservazioni non ancora effettuate usare uno stato non verificato e precisare nella fonte che la data riguarda soltanto la registrazione della proposta. [Fonte primaria](evidence/convergenza-20261211/MANDATO-20261211.md).
+
 [Ingresso](README.md) · [Schema](SCHEMA.md) · [Protocollo storico già vigente](../ops/AGENTMEMORY-SEMANTIC-PROTOCOL.md)
 
 ## Obbligo e ambito

@@ -1,0 +1,96 @@
+{
+  "observed_at": "2026-12-11T00:40:36+01:00",
+  "run_id": "835c956d-5653-4555-95d4-baf72712fa87",
+  "status": "succeeded",
+  "finished_at": "2026-12-10T23:37:40.167Z",
+  "model": "gpt-6-luna",
+  "source": {
+    "archive_sha256": "57809ca9f2e57a570ade09f8ad4ec7aa342d1b643dc8615cc37d446bcd46675c",
+    "source_sha": "68cc026c279836edf294874e0b808fac3251e0d2",
+    "baseline_files": 35,
+    "not_new_landing39": true
+  },
+  "request_count": 3,
+  "tools": [
+    "read_text",
+    "preview-integrity"
+  ],
+  "read_evidence": [
+    {
+      "characters": 5000,
+      "name": "index.html",
+      "offset": 0,
+      "sha256": "4df337e8b4cf84cafc0327dd57ad555c91ed0fa3722c7a5d30bc6cfd83b1cdf5"
+    }
+  ],
+  "native_usage": {
+    "inputTokens": 3132,
+    "cachedInputTokens": 2158,
+    "outputTokens": 2110,
+    "costUsdExact": "0.001389780",
+    "costStatus": "estimated",
+    "pricingProvenance": {
+      "source": "rate_card",
+      "version": "openai-standard-2026-09-30",
+      "evidence": "https://developers.openai.com/api/docs/pricing; standard processing assumed; short per-request context assumed; cache writes not separately reported",
+      "contextTier": "short",
+      "serviceTier": "standard",
+      "inputCentsPerMillion": "10.0000000",
+      "outputCentsPerMillion": "50.0000000",
+      "cacheWriteCentsPerMillion": "12.5000000",
+      "cachedInputCentsPerMillion": "1.0000000"
+    }
+  },
+  "provider_usage": {
+    "cached_input_tokens": 2158,
+    "input_tokens": 5290,
+    "output_tokens": 2110
+  },
+  "usage_receipts": [
+    {
+      "at": "2026-12-11T00:37:26+01:00",
+      "providerResponseId": "resp_0ccf1fe01ac9bbe8016b1b37b5966887d29e6c119cf9586d01",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 570,
+        "output_tokens": 28
+      },
+      "billingState": "usage_received",
+      "priceStatus": "native_pricing_required",
+      "observedCostUpperUsd": "0.0001565"
+    },
+    {
+      "at": "2026-12-11T00:37:27+01:00",
+      "providerResponseId": "resp_0ccf1fe01ac9bbe8016b1b37b6e75087d2a3cbbdd107f68cf6",
+      "usage": {
+        "cached_input_tokens": 2158,
+        "input_tokens": 2161,
+        "output_tokens": 133
+      },
+      "billingState": "usage_received",
+      "priceStatus": "native_pricing_required",
+      "observedCostUpperUsd": "0.00060675"
+    },
+    {
+      "at": "2026-12-11T00:37:39+01:00",
+      "providerResponseId": "resp_0ccf1fe01ac9bbe8016b1b37b8decc87d2888da2751591b167",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 2559,
+        "output_tokens": 1949
+      },
+      "billingState": "usage_received",
+      "priceStatus": "native_pricing_required",
+      "observedCostUpperUsd": "0.00161425"
+    }
+  ],
+  "report_sha256": "8826296a2eac9af3726aaf6c4e2a8c00b34ae4b3c99e93d2d101f03d3c177708",
+  "report": "pilot-report.md",
+  "handoff": {
+    "issue": "AND-275",
+    "status": "in_review",
+    "assignee_agent_id": "74efe95f-3bea-40c2-b62e-eaf4a204bbe1",
+    "whole_landing_done": false
+  },
+  "scope": "Positive proof of bounded model/tool/report/accounting cycle; editorial report partial and independent review required; no human acceptance or publication"
+}

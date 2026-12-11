@@ -1,5 +1,19 @@
 # Ripresa CRIC · 10 dicembre 2026
 
+**Aggiornamento 2026-12-11T01:10:22+01:00:** partire dal [checkpoint corrente](../cric-memory/evidence/convergenza-20261211/checkpoint.json). cric.studio serve 08227b5. Prezzi confermati39 € per C1–C5(4×90minuti),55 € C6(6×90minuti),materiali inclusi. Landing_implementation possiede incremento 2 con 6 prove, link contestuali, prezzi, descrizioni estratto, rimozione video parlati e animazioni sobrie. Content_audit possiede #407, audit dei link del libro e ricerca primaria. Science_quality possiede avvio dei 4 restanti e Astra AND287; non ripetere run esistenti. Gate finali 280–283 invariati. Root possiede memoria/StateSpace/automazione. Verificare nuove head CI e ricevute datate, non trasferire PASS da commit precedenti. Resta esposto il vecchio manuale su Quaderni: non dichiarare globalmente completato «solo prove».
+
+## Priorità dell'11 dicembre 2026
+
+Leggi prima [dossier e ricevuta corrente](../cric-memory/evidence/convergenza-20261211/README.md), il [mandato datato](../cric-memory/evidence/convergenza-20261211/MANDATO-20261211.md) e la [Page Convergenza](https://chatgpt.com/space/page_d508e072e97c8191adc5e8ce4573dd8a). Il preflight aveva un falso blocco corretto; contatori grezzi 10+2 non equivalgono a blocco nativo. Non cambiare hard stop né inventare saldi. Tutti gli aggiornamenti devono avere data/fonte/owner.
+
+1. **Paperclip:** leggere l'esito del pilot e le ricevute, non rilanciare su esito incerto. Primo passo: checkpoint e spool; dipendenza: ammissione nativa; prova: strumenti reali, artefatto e consumo. Poi lavori Luna/Sol distinti entro budget.
+2. **Landing #406:** codice e847732, ricevuta fcacfba5, 39 file. Preview READY ma SSO; vecchi test dei 35 file non validano la nuova. Primo passo: percorso d'accesso autorizzato; prova: libro, tastiera, telefono e diario, poi pubblicazione separata.
+3. **Contenuti/adattività:** sei spiegazioni candidate e messaggio aderente alle prove, poi lotti semantici C6/C2/C4. Primo passo: head/ownership e diff; prova: risposte preservate, passaggi motivati, rendering e gate della nuova SHA. #405/AND-219 conserva la raccolta: non sostituire soltanto i fingerprint.
+4. **Libro/notebook:** controllo visivo di pagine reali e test secondo lettore dei sei notebook, tre domande con citazioni pertinenti ciascuno. Confrontare manifesti e recuperare sette allegati mancanti. Non duplicare notebook né dichiarare accesso da impostazioni proprietario.
+5. **Memoria/marketing:** aggiornare i record esistenti, RUNLOG, NEXT e Page; CI e merge ordinari. Messaggi commerciali basati sui risultati provati; nessun invio a persone senza autorizzazione.
+
+Le istruzioni e gli snapshot precedenti rimangono nel rispettivo ambito storico.
+
 ## Ripresa biblioteca PR #401 — 10 dicembre 2026
 
 La candidata documentale conserva il [manuale, i sorgenti e le ricerche](../cric-memory/evidence/biblioteca-manuale-20261210/README.md) e corregge i soli blocchi tecnici del primo caricamento. Main corrente è stato unito con merge ordinario; nessun gate indebolito e nessuna accettazione editoriale dedotta.

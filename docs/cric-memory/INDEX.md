@@ -2,9 +2,9 @@
 
 Generato da `python3 bin/cric_memory.py build`; modificare i record, non questo file.
 
-Situazione dichiarata: **2026-12-09**. La validazione tecnica non attesta la verità delle affermazioni.
+Situazione dichiarata: **2026-12-11**. La validazione tecnica non attesta la verità delle affermazioni.
 
-Impronta degli input: `fef6fe17ee3dc9548fbf45f7ae6790842b4e0b65e323aa029a740d1b87647619`.
+Impronta degli input: `ce44633a419b075cbb8a063960c6b2fe1e902e45612148cec2c0557db93c62a9`.
 
 | Nodo | Tipo | Lavoro | Prove | Accettazione |
 | --- | --- | --- | --- | --- |
@@ -137,6 +137,7 @@ Impronta degli input: `fef6fe17ee3dc9548fbf45f7ae6790842b4e0b65e323aa029a740d1b8
 | [EVIDENCE-C5-PDF-20261207 — C5: candidato del 7 dicembre, 25 pagine e nuova identità](#node-EVIDENCE-C5-PDF-20261207) | evidence | completed | observed | pending |
 | [EVIDENCE-C5-QUADERNO — Quaderno illustrato C5 di due pagine](#node-EVIDENCE-C5-QUADERNO) | evidence | completed | verified | pending |
 | [EVIDENCE-C6-PDF-EXAM-OVERLAP — C6: il PDF riusa tutti i 93 ID/versione delle simulazioni a tempo](#node-EVIDENCE-C6-PDF-EXAM-OVERLAP) | evidence | completed | verified | not_applicable |
+| [EVIDENCE-CONVERGENZA-20261211 — 11 dicembre: rettifica Paperclip, landing e audit di qualità](#node-EVIDENCE-CONVERGENZA-20261211) | evidence | in_progress | observed | pending |
 | [EVIDENCE-CORPUS-FAILURE — Riconciliazione: 1.806 test, 17 failure, 28 errori](#node-EVIDENCE-CORPUS-FAILURE) | evidence | completed | verified | not_applicable |
 | [EVIDENCE-CORPUS-PAIRED-PINS-20261206 — Corpus: ricevuta congelata confrontata su F5 e bd36dc01](#node-EVIDENCE-CORPUS-PAIRED-PINS-20261206) | evidence | historical | observed | not_applicable |
 | [EVIDENCE-CRIC-20261210-PRODOTTO-KIT — Manuale, sei guide docente e kit commerciale integrati](#node-EVIDENCE-CRIC-20261210-PRODOTTO-KIT) | evidence | implemented | verified | pending |
@@ -249,7 +250,7 @@ Impronta degli input: `fef6fe17ee3dc9548fbf45f7ae6790842b4e0b65e323aa029a740d1b8
 | [WORK-MANDATE-36 — 36 · Sistema efficace di passaggio di consegne tra agenti, provider e conversazioni](#node-WORK-MANDATE-36) | work | unknown | claimed | not_applicable |
 | [WORK-MANDATE-37 — 37 · Resoconto di quanto verificato, realizzato e ancora aperto](#node-WORK-MANDATE-37) | work | unknown | claimed | not_applicable |
 | [WORK-MEMORY-MAINTENANCE — Ogni agente mantiene memoria e collegamenti](#node-WORK-MEMORY-MAINTENANCE) | work | active | observed | not_applicable |
-| [WORK-PAPERCLIP-LOCAL-BOOTSTRAP — Rendere osservabile un primo worker locale e il suo costo](#node-WORK-PAPERCLIP-LOCAL-BOOTSTRAP) | work | completed | observed | pending |
+| [WORK-PAPERCLIP-LOCAL-BOOTSTRAP — Rendere osservabile un primo worker locale e il suo costo](#node-WORK-PAPERCLIP-LOCAL-BOOTSTRAP) | work | in_progress | observed | pending |
 | [WORK-QUADERNO-ESSENZIALE-20261209 — Applicazione dello standard al ciclo studente](#node-WORK-QUADERNO-ESSENZIALE-20261209) | work | implemented | observed | pending |
 | [WORK-R11-COHERENCE — R1.1: sincronizzare figura e testo di B](#node-WORK-R11-COHERENCE) | work | in_progress | observed | pending |
 | [WORK-R11-EXPLANATION — R1.1: lessico, approfondimenti e previsione](#node-WORK-R11-EXPLANATION) | work | in_progress | observed | pending |
@@ -307,6 +308,7 @@ Fonti:
 
 Collegamenti e rimandi inversi:
 
+- → `documents` [EVIDENCE-CONVERGENZA-20261211](#node-EVIDENCE-CONVERGENZA-20261211) — Relazione registrata 2026-12-11T00:22:00+01:00: fonte e perimetro nel dossier; nessuna data storica inferita.
 - → `part_of` [PROJECT-CRIC](#node-PROJECT-CRIC)
 - ← `part_of` [DOC-PROTOCOL](#node-DOC-PROTOCOL)
 - ← `part_of` [CODE-STATE](#node-CODE-STATE)
@@ -1024,6 +1026,7 @@ Collegamenti e rimandi inversi:
 - ← `related_to` [CRIC-PR-007](#node-CRIC-PR-007) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `motivated_by` [WORK-MANDATE-09](#node-WORK-MANDATE-09) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
 - ← `related_to` [CRIC-PR-008](#node-CRIC-PR-008) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
+- ← `related_to` [EVIDENCE-CONVERGENZA-20261211](#node-EVIDENCE-CONVERGENZA-20261211) — Relazione registrata 2026-12-11T00:22:00+01:00: fonte e perimetro nel dossier; nessuna data storica inferita.
 - ← `related_to` [CRIC-PR-032](#node-CRIC-PR-032) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `motivated_by` [WORK-DAIANA-REVIEW-CANDIDATE](#node-WORK-DAIANA-REVIEW-CANDIDATE)
 - ← `motivated_by` [WORK-MANDATE-22](#node-WORK-MANDATE-22) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
@@ -1910,13 +1913,14 @@ Collegamenti e rimandi inversi:
 
 ## CRIC-PR-043 — Grafo di conoscenza con provenienza
 
-Fornire una rete consultabile di idee, principi, decisioni, attività, file, implementazioni e prove, con identificativi stabili e rimandi espliciti. La relazione deve spiegare quale elemento attua, supporta, dipende da o supera un altro. Criterio operativo: Per ogni elemento rilevante: fonte, stato, versione/data, limiti, dipendenze e collegamenti. Il grafo è disponibile insieme alla descrizione testuale, non al suo posto.
+Fornire una rete consultabile di idee, principi, decisioni, attività, file, implementazioni e prove, con identificativi stabili e rimandi espliciti. La relazione deve spiegare quale elemento attua, supporta, dipende da o supera un altro. Criterio operativo: Per ogni elemento rilevante: fonte, stato, versione/data, limiti, dipendenze e collegamenti. Il grafo è disponibile insieme alla descrizione testuale, non al suo posto. Precisazione dell'11 dicembre: ogni nuovo fatto, incarico, prova e decisione deve essere datato; la registrazione non sostituisce la data dell'evento, se ignota.
 
 Fonti:
 
 - [Mandato integrale di Andrea, 30 sezioni e 37 risultati attesi — §26](https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/MANDATO-CRIC-20261203.md)
 - [Messaggio diretto: memoria collegata per ogni agente](../../docs/cric-memory/sources/USER-DIRECTIVES-20261205.md#memoria-e-grafo)
 - [docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md](../../docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md)
+- [docs/cric-memory/evidence/convergenza-20261211/MANDATO-20261211.md](../../docs/cric-memory/evidence/convergenza-20261211/MANDATO-20261211.md)
 
 Collegamenti e rimandi inversi:
 
@@ -1944,13 +1948,14 @@ Collegamenti e rimandi inversi:
 
 ## CRIC-PR-044 — Aggiornamento incrementale per ogni agente
 
-Ogni agente o nuova chat deve lasciare conoscenza collegata e utile al lavoro successivo: esiti, decisioni, parti incompiute, fonti, relazioni e prossimo passo. L’aggiornamento fa parte della consegna. Criterio operativo: Prima leggere l’ingresso e lo stato; durante e alla fine aggiornare i nodi pertinenti, collegare le prove e documentare il prossimo passo anche in caso di interruzione.
+Ogni agente o nuova chat deve lasciare conoscenza collegata e utile al lavoro successivo: esiti, decisioni, parti incompiute, fonti, relazioni e prossimo passo. L’aggiornamento fa parte della consegna. Criterio operativo: Prima leggere l’ingresso e lo stato; durante e alla fine aggiornare i nodi pertinenti, collegare le prove e documentare il prossimo passo anche in caso di interruzione. Precisazione dell'11 dicembre: ogni nuovo fatto, incarico, prova e decisione deve essere datato; la registrazione non sostituisce la data dell'evento, se ignota.
 
 Fonti:
 
 - [Messaggio diretto: memoria collegata per ogni agente](../../docs/cric-memory/sources/USER-DIRECTIVES-20261205.md#memoria-e-grafo)
 - [Mandato integrale di Andrea, 30 sezioni e 37 risultati attesi — §§26–28](https://github.com/AndreaMarro/ardesia/blob/37862c5d76233ec6ac9e0b03b88bb3c6d9978d73/officina-di-fisica/docs/MANDATO-CRIC-20261203.md)
 - [docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md](../../docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md)
+- [docs/cric-memory/evidence/convergenza-20261211/MANDATO-20261211.md](../../docs/cric-memory/evidence/convergenza-20261211/MANDATO-20261211.md)
 
 Collegamenti e rimandi inversi:
 
@@ -1964,6 +1969,7 @@ Collegamenti e rimandi inversi:
 - ← `implements` [WORK-MEMORY-MAINTENANCE](#node-WORK-MEMORY-MAINTENANCE)
 - ← `related_to` [CRIC-PR-041](#node-CRIC-PR-041) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `motivated_by` [WORK-MANDATE-36](#node-WORK-MANDATE-36) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
+- ← `motivated_by` [EVIDENCE-CONVERGENZA-20261211](#node-EVIDENCE-CONVERGENZA-20261211) — Relazione registrata 2026-12-11T00:22:00+01:00: fonte e perimetro nel dossier; nessuna data storica inferita.
 - ← `motivated_by` [DECISION-ARDESIA-UNIFIED-DIRECTION](#node-DECISION-ARDESIA-UNIFIED-DIRECTION) — Riusa il principio esistente senza duplicarne identità e storia.
 - ← `related_to` [CRIC-PR-043](#node-CRIC-PR-043) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `related_to` [CRIC-PR-045](#node-CRIC-PR-045) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
@@ -2274,6 +2280,7 @@ Collegamenti e rimandi inversi:
 - ← `related_to` [CRIC-PR-056](#node-CRIC-PR-056) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `related_to` [CRIC-PR-038](#node-CRIC-PR-038) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `related_to` [CRIC-PR-011](#node-CRIC-PR-011) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
+- ← `related_to` [EVIDENCE-CONVERGENZA-20261211](#node-EVIDENCE-CONVERGENZA-20261211) — Relazione registrata 2026-12-11T00:22:00+01:00: fonte e perimetro nel dossier; nessuna data storica inferita.
 - ← `motivated_by` [WORK-LEARNING-OBSERVATION](#node-WORK-LEARNING-OBSERVATION)
 - ← `related_to` [CRIC-PR-037](#node-CRIC-PR-037) — Relazione concettuale esplicita nel catalogo; non implica implementazione o causalità.
 - ← `documents` [DOC-PRINCIPLES](#node-DOC-PRINCIPLES)
@@ -3215,6 +3222,34 @@ Fonti:
 Collegamenti e rimandi inversi:
 
 - ← `related_to` [WORK-C1-C6-QUADERNI](#node-WORK-C1-C6-QUADERNI) — Scelta fra pratica e misura di prima esposizione da non confondere.
+
+<a id="node-EVIDENCE-CONVERGENZA-20261211"></a>
+
+## EVIDENCE-CONVERGENZA-20261211 — 11 dicembre: rettifica Paperclip, landing e audit di qualità
+
+11 dicembre: landing di 39 file pubblica e collaudata, dominio cric.studio verificato; prezzi39 €/55 € confermati dal proprietario, nuovo incremento in lavorazione. Quattro revisioni Luna reali in parallelo, hook e ulteriori review Sol/Luna preparati; sintesi Astra subordinata agli otto rapporti. Sei quesiti riscritti con derivati rigenerati; CI delle head correnti distinta dalle prove locali. Recuperati riferimenti UI/UX e standard Quaderno essenziale. Limiti su libro, fonti, accesso completo e adattività esplicitamente registrati.
+
+Fonti:
+
+- [docs/cric-memory/evidence/convergenza-20261211/README.md](../../docs/cric-memory/evidence/convergenza-20261211/README.md)
+- [docs/cric-memory/evidence/convergenza-20261211/MANDATO-20261211.md](../../docs/cric-memory/evidence/convergenza-20261211/MANDATO-20261211.md)
+- [docs/cric-memory/evidence/convergenza-20261211/content/AUDIT-QUALITA-20261211.md](../../docs/cric-memory/evidence/convergenza-20261211/content/AUDIT-QUALITA-20261211.md)
+- [docs/cric-memory/evidence/convergenza-20261211/science/EVIDENCE-MEMO.md](../../docs/cric-memory/evidence/convergenza-20261211/science/EVIDENCE-MEMO.md)
+- [docs/cric-memory/evidence/convergenza-20261211/checkpoint.json](../../docs/cric-memory/evidence/convergenza-20261211/checkpoint.json)
+- [docs/cric-memory/evidence/convergenza-20261211/ui-ux/README.md](../../docs/cric-memory/evidence/convergenza-20261211/ui-ux/README.md)
+- [docs/cric-memory/evidence/convergenza-20261211/domain-cric-studio.json](../../docs/cric-memory/evidence/convergenza-20261211/domain-cric-studio.json)
+- [docs/cric-memory/evidence/convergenza-20261211/swarm/prepared-four-workers-v2.json](../../docs/cric-memory/evidence/convergenza-20261211/swarm/prepared-four-workers-v2.json)
+
+Collegamenti e rimandi inversi:
+
+- → `motivated_by` [CRIC-PR-044](#node-CRIC-PR-044) — Relazione registrata 2026-12-11T00:22:00+01:00: fonte e perimetro nel dossier; nessuna data storica inferita.
+- → `related_to` [CRIC-PR-010](#node-CRIC-PR-010) — Relazione registrata 2026-12-11T00:22:00+01:00: fonte e perimetro nel dossier; nessuna data storica inferita.
+- → `related_to` [CRIC-PR-057](#node-CRIC-PR-057) — Relazione registrata 2026-12-11T00:22:00+01:00: fonte e perimetro nel dossier; nessuna data storica inferita.
+- ← `documents` [AREA-MEMORY](#node-AREA-MEMORY) — Relazione registrata 2026-12-11T00:22:00+01:00: fonte e perimetro nel dossier; nessuna data storica inferita.
+- ← `supported_by` [WORK-PAPERCLIP-LOCAL-BOOTSTRAP](#node-WORK-PAPERCLIP-LOCAL-BOOTSTRAP) — Relazione registrata 2026-12-11T00:22:00+01:00: fonte e perimetro nel dossier; nessuna data storica inferita.
+- ← `supported_by` [WORK-MEMORY-MAINTENANCE](#node-WORK-MEMORY-MAINTENANCE) — Relazione registrata 2026-12-11T00:22:00+01:00: fonte e perimetro nel dossier; nessuna data storica inferita.
+- ← `supported_by` [WORK-C1-C6-QUADERNI](#node-WORK-C1-C6-QUADERNI) — Relazione registrata 2026-12-11T00:22:00+01:00: fonte e perimetro nel dossier; nessuna data storica inferita.
+- ← `supported_by` [WORK-CORPUS-RECONCILE](#node-WORK-CORPUS-RECONCILE) — Relazione registrata 2026-12-11T00:22:00+01:00: fonte e perimetro nel dossier; nessuna data storica inferita.
 
 <a id="node-EVIDENCE-CORPUS-FAILURE"></a>
 
@@ -4515,7 +4550,7 @@ Collegamenti e rimandi inversi:
 
 ## WORK-C1-C6-QUADERNI — Quaderni CRIC, accesso e continuità fra risorse
 
-Tredici PDF nativi C1–C6 scaricati nella candidata 76072e79 con byte e SHA-256 registrati; quaderno Core e ripresa R1.2 provati nel browser hosted. Distribuiti anche il C5 Dots da 25 pagine e il campione da due, preservando la separazione fra materiali di review e edizioni native. Restano patch sorgente dell’indice/banco C5, accessibilità assistiva e valutazione scientifico-editoriale completa; i piloti C1/C2 non diventano nativi per implicazione. Seguito Space: Dot riferisce il banco esteso LAB3D-09 ancora a passi di 1 cm, con correzione locale non inclusa nella build e nessuna nuova patch nel blocco; resta distinto dal LAB-C5 semplice e dal collaudo dei PDF. Archivio del 10 dicembre nella PR #401: PDF integrale di 233 pagine, sorgenti e fascicoli C1–C6, copertine separate e ricerche; correzione tecnica delle copie leggibili senza variazioni scientifiche. La presenza dei file e il superamento dei gate non approvano il materiale.
+11 dicembre 2026: #401 integra manuale 233 pagine, sorgenti e ricerche. Sei unità del LaTeX riesaminate scientificamente hanno calcoli coerenti; nessuna certificazione dell'intero libro. Catalogo storico di 79 fonti, 30 senza localizzatore puntuale; le ricevute Notebook successive riferiscono 9 fonti per C1–C5 e 50 per C6 nell'account proprietario. Prova con secondo account lettore ancora aperta, sette allegati della seconda ricerca non recuperati. Distinguere le edizioni/ZIP e non duplicare i sei notebook. La landing nuova presenta tre pagine autentiche senza distribuire il manuale completo.
 
 Fonti:
 
@@ -4524,6 +4559,7 @@ Fonti:
 - [docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json](../../docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json)
 - [docs/cric-memory/evidence/dots-recovery-20261207/space-current-followup.json](../../docs/cric-memory/evidence/dots-recovery-20261207/space-current-followup.json)
 - [docs/cric-memory/evidence/biblioteca-manuale-20261210/README.md](../../docs/cric-memory/evidence/biblioteca-manuale-20261210/README.md)
+- [docs/cric-memory/evidence/convergenza-20261211/README.md](../../docs/cric-memory/evidence/convergenza-20261211/README.md)
 
 Collegamenti e rimandi inversi:
 
@@ -4537,6 +4573,7 @@ Collegamenti e rimandi inversi:
 - → `supported_by` [EVIDENCE-C5-PDF-20261207](#node-EVIDENCE-C5-PDF-20261207)
 - → `supported_by` [EVIDENCE-DAIANA-HOSTED-20261207](#node-EVIDENCE-DAIANA-HOSTED-20261207)
 - → `supported_by` [EVIDENCE-C5-ACCESS-20261206](#node-EVIDENCE-C5-ACCESS-20261206)
+- → `supported_by` [EVIDENCE-CONVERGENZA-20261211](#node-EVIDENCE-CONVERGENZA-20261211) — Relazione registrata 2026-12-11T00:22:00+01:00: fonte e perimetro nel dossier; nessuna data storica inferita.
 - → `related_to` [WORK-CORPUS-RECONCILE](#node-WORK-CORPUS-RECONCILE) — Il manifest non sostituisce il registro del corpus.
 - → `part_of` [MILESTONE-C1-C6-DEC10](#node-MILESTONE-C1-C6-DEC10) — I quaderni sono parte della prontezza dei sei corsi.
 - ← `documents` [DOC-STUDENT-PHASES-20261208](#node-DOC-STUDENT-PHASES-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
@@ -4547,7 +4584,7 @@ Collegamenti e rimandi inversi:
 
 ## WORK-CORPUS-RECONCILE — Riconciliare il patrimonio avanzato senza importarlo ciecamente
 
-AND-2 ha identificato un mismatch lente.js sulla head PR #395 4a35. AND-3 ha riprodotto 143 falsi stati a fuoco sul bordo della tolleranza e scritto una patch: la candidata passa 1.160.166 stati UI più 17 casi discriminanti; cinque test Node originali PASS. Equazioni C5 invariate. Il coordinatore ha riprodotto il difetto nella UI originale e verificato nove osservazioni candidate in 3D e Tavola 2D, tutte conformi; 1.320 file controllati, una sola modifica. Prova circoscritta: profilo globale, 22 casi storici, pin e accettazione scientifica separati. Patrimonio e prove precedenti restano nel proprio ambito, senza promozione DRAFT. Correzione pubblicata nella draft PR #397, head d8c9b0cb sopra #395; integrazione pendente.
+11 dicembre 2026: il prodotto osservato è b9e34a00a3c29579478288dffd38ece37608d207. Audit strutturale dei sei JSON: 605 quesiti, 106 esempi, 56 lezioni; 273 soluzioni in un solo blocco e 605 family distinti. Un caso reale di assessment.trace assegna risultati stabili a C4-L01 dopo tre risposte facili, senza calcolo di Coulomb. Sei riscritture e una correzione di etichetta sono candidate separate; non è revisione completa del corpus. #405/AND-219 mantiene ownership della raccolta e dei fingerprint; non sostituire i pin per ereditare prove di un'altra revisione.
 
 Fonti:
 
@@ -4559,6 +4596,7 @@ Fonti:
 - [docs/cric-memory/evidence/daiana-review-20261207/hosted/open-activity-reconciliation.json](../../docs/cric-memory/evidence/daiana-review-20261207/hosted/open-activity-reconciliation.json)
 - [docs/cric-memory/evidence/paperclip-optics-20261209/README.md](../../docs/cric-memory/evidence/paperclip-optics-20261209/README.md)
 - [docs/cric-memory/evidence/paperclip-optics-20261209/code-pr-receipt.json](../../docs/cric-memory/evidence/paperclip-optics-20261209/code-pr-receipt.json)
+- [docs/cric-memory/evidence/convergenza-20261211/README.md](../../docs/cric-memory/evidence/convergenza-20261211/README.md)
 
 Collegamenti e rimandi inversi:
 
@@ -4569,6 +4607,7 @@ Collegamenti e rimandi inversi:
 - → `supported_by` [EVIDENCE-PAPERCLIP-20261210-REPLAY-035](#node-EVIDENCE-PAPERCLIP-20261210-REPLAY-035) — Replay distinti e prova locale, riconciliazione generale non conclusa.
 - → `blocked_by` [EVIDENCE-CORPUS-FAILURE](#node-EVIDENCE-CORPUS-FAILURE)
 - → `supported_by` [EVIDENCE-CORPUS-PAIRED-PINS-20261206](#node-EVIDENCE-CORPUS-PAIRED-PINS-20261206)
+- → `supported_by` [EVIDENCE-CONVERGENZA-20261211](#node-EVIDENCE-CONVERGENZA-20261211) — Relazione registrata 2026-12-11T00:22:00+01:00: fonte e perimetro nel dossier; nessuna data storica inferita.
 - → `supported_by` [CLAIM-CORPUS-ADVANCED](#node-CLAIM-CORPUS-ADVANCED)
 - → `part_of` [AREA-WORK](#node-AREA-WORK)
 - → `supported_by` [EVIDENCE-DAIANA-HOSTED-20261207](#node-EVIDENCE-DAIANA-HOSTED-20261207)
@@ -5524,7 +5563,7 @@ Collegamenti e rimandi inversi:
 
 ## WORK-MEMORY-MAINTENANCE — Ogni agente mantiene memoria e collegamenti
 
-Aggiornare i nodi esistenti, fonti e relazioni significative nello stesso incremento, appendere RUNLOG, aggiornare NEXT, validare e rigenerare. Nessuna seconda autorità. PR392 integra il dossier su main 8a2f; il workflow memoria riesce, il web fallisce per una fixture errata. Riproduzione e correzione locale verificate nel seguito, con CI e integrazione remote da leggere nella PR effettiva. Nella stessa PR #393 il failure S19 della head 16b è circoscritto al runner Ubuntu 26.04 non supportato da Playwright 1.60; pin a Ubuntu 24.04 preparato e da verificare in CI. Seguito 10 dicembre, PR #401: archivio bibliografico riconciliato con main corrente; 13 copie leggibili normalizzate conservando originali e manifest storici nello ZIP, 95 hash correnti e sette artefatti esatti verificati. Contratto PR e whitespace corretti nella candidata; nuova CI e integrazione restano da osservare.
+11 dicembre: archivio#401 integrato; dossier di convergenza con prove di pubblicazione landing, dominio cric.studio, prezzi confermati, quattro rapporti native e matrice UI/UX. Ogni aggiornamento ha data di registrazione e osservazione, senza ricostruire timestamp ignoti. Il checkpoint corrente distingue consegna, test, integrazione e pubblicazione. Nuova candidata documentale in preparazione per GitHub.
 
 Fonti:
 
@@ -5537,6 +5576,7 @@ Fonti:
 - [docs/cric-memory/evidence/biblioteca-manuale-20261210/NORMALIZZAZIONE.json](../../docs/cric-memory/evidence/biblioteca-manuale-20261210/NORMALIZZAZIONE.json)
 - [docs/ops/ARDESIA-RUNLOG.md#sessione-20261210-biblioteca-pr401](../../docs/ops/ARDESIA-RUNLOG.md#sessione-20261210-biblioteca-pr401)
 - [https://github.com/AndreaMarro/ardesia/pull/405](https://github.com/AndreaMarro/ardesia/pull/405)
+- [docs/cric-memory/evidence/convergenza-20261211/README.md](../../docs/cric-memory/evidence/convergenza-20261211/README.md)
 
 Collegamenti e rimandi inversi:
 
@@ -5544,6 +5584,7 @@ Collegamenti e rimandi inversi:
 - → `located_at` [DOC-NEXT](#node-DOC-NEXT)
 - → `implements` [CRIC-PR-044](#node-CRIC-PR-044)
 - → `part_of` [AREA-MEMORY](#node-AREA-MEMORY)
+- → `supported_by` [EVIDENCE-CONVERGENZA-20261211](#node-EVIDENCE-CONVERGENZA-20261211) — Relazione registrata 2026-12-11T00:22:00+01:00: fonte e perimetro nel dossier; nessuna data storica inferita.
 - → `located_at` [DOC-RUNLOG](#node-DOC-RUNLOG)
 - → `documents` [SESSION-20261207-DAIANA](#node-SESSION-20261207-DAIANA)
 - ← `implements` [SESSION-20261209-QUADERNO](#node-SESSION-20261209-QUADERNO) — Recupero tracciato nel grafo
@@ -5561,7 +5602,7 @@ Collegamenti e rimandi inversi:
 
 ## WORK-PAPERCLIP-LOCAL-BOOTSTRAP — Rendere osservabile un primo worker locale e il suo costo
 
-Paperclip/Codex ha eseguito AND-2 e AND-3. AND-2: 19/20 impronte e 38 input invariati; rettifica a due inferenze riuscite, 71.672 input non in cache, 597.632 in cache, 6.186 output. AND-3: run 0c6e3cc0 riuscito, test indipendente e patch candidata; 22 input/23 file tracciati invariati. Nove osservazioni candidate nel browser sono conformi. Ricevuta riuscita inclusa nell’abbonamento, ma il consumo del tentativo interrotto 43ac è unavailable: gli zeri non sono una misura. Bootstrap circoscritto completato; AND-1 resta bloccato/openai2 in pausa. Nessuna autonomia generale o rivalidazione globale dedotta. AND-3 è done; worker idle, nessun run attivo e heartbeat disattivato al controllo finale.
+11 dicembre: Mac e Paperclip accessibili; falso blocco del preflight corretto senza indebolire le policy native. Pilot di 35 file distinto dalla landing di 39 file. Quattro Luna hanno realmente revisionato in parallelo lo snapshot 08227b5 e prodotto rapporti con strumenti, hash e costi nativi stimati. Altri due Luna e due Sol 6.1 preparati; stato di dispatch e successiva sintesi Astra 6.2 da leggere nella ricevuta corrente. Nessun saldo provider dedotto dalla contabilità locale.
 
 Fonti:
 
@@ -5569,11 +5610,13 @@ Fonti:
 - [Avvio dal server funzionante riferito e ticket ristretto](../../docs/cric-memory/projects/2026-12-08-studente/10_paperclip_avvio.md)
 - [docs/cric-memory/evidence/paperclip-optics-20261209/checkpoint.json](../../docs/cric-memory/evidence/paperclip-optics-20261209/checkpoint.json)
 - [docs/cric-memory/evidence/paperclip-optics-20261209/closure-receipt.json](../../docs/cric-memory/evidence/paperclip-optics-20261209/closure-receipt.json)
+- [docs/cric-memory/evidence/convergenza-20261211/README.md](../../docs/cric-memory/evidence/convergenza-20261211/README.md)
 
 Collegamenti e rimandi inversi:
 
 - → `supported_by` [EVIDENCE-PAPERCLIP-20261209](#node-EVIDENCE-PAPERCLIP-20261209) — Prima esecuzione osservata e conteggio corretto delle inferenze, con ambito circoscritto.
 - → `supported_by` [EVIDENCE-PAPERCLIP-20261210](#node-EVIDENCE-PAPERCLIP-20261210) — Configurazione locale e ricevute delle inferenze.
+- → `supported_by` [EVIDENCE-CONVERGENZA-20261211](#node-EVIDENCE-CONVERGENZA-20261211) — Relazione registrata 2026-12-11T00:22:00+01:00: fonte e perimetro nel dossier; nessuna data storica inferita.
 - → `related_to` [EVIDENCE-LOCAL-AGENTS-NOT-STARTED](#node-EVIDENCE-LOCAL-AGENTS-NOT-STARTED) — Riscontro storico del 6 dicembre, conservato; il blocco corrente di accesso/avvio è superato dalla prima esecuzione osservata del 9 dicembre.
 - → `related_to` [WORK-MEMORY-MAINTENANCE](#node-WORK-MEMORY-MAINTENANCE) — Ogni worker deve leggere contesto limitato e produrre una consegna tracciata.
 - ← `documents` [DOC-STUDENT-PAPERCLIP-20261208](#node-DOC-STUDENT-PAPERCLIP-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito

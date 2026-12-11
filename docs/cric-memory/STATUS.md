@@ -1,5 +1,11 @@
 # Situazione osservata e prossimi incarichi
 
+## 11 dicembre 2026 · Fruibilità, qualità e rettifica Paperclip
+
+**Aggiornamento dell'11 dicembre 2026.** [Convergenza, audit e rettifiche](evidence/convergenza-20261211/README.md) · [ricevuta corrente](evidence/convergenza-20261211/checkpoint.json) · [mandato primario](evidence/convergenza-20261211/MANDATO-20261211.md). Landing, Paperclip, libro, notebook e adattività hanno stati e prove distinti; le sezioni precedenti restano cronologia.
+
+**Registrazione 2026-12-11T01:10:22+01:00.** Landing di 39 file pubblicata e collaudata (60/60 locali,2 senza JavaScript,5/5 hosted); cric.studio verificato conHTTPS e hash. Prezzi39 €/55 € confermati; nuovo incremento commerciale e descrizioni dei link del libro in lavorazione. Quattro rapporti Luna reali prodotti in parallelo; altri due Luna e due Sol preparati, stato preciso e Astra nella ricevuta. #407 rigenera i derivati e supera la suite browser originale isolata; CI nuova e integrazione ancora da osservare. Restano aperti audit completo del libro/corpus, lettore notebook, accesso al vecchio manuale completo e controprove dell’adattività.
+
 ## Biblioteca, manuale e copertine — 10 dicembre 2026
 
 [Dossier e manifest](evidence/biblioteca-manuale-20261210/README.md). Archiviazione documentale richiesta: manuale PDF 233 pagine, sorgenti integrali e separati, sei quaderni, due copertine e ricerche C1–C6. Il manuale mantiene la precedente copertina; la versione ARDESIA-CRIC blu/giallo è il riferimento grafico successivo. Archivio privato completo nello Space; il secondo report non dispone dei sette allegati strutturati originari. Non è un'accettazione editoriale o una modifica prodotto.

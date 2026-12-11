@@ -1,5 +1,9 @@
 # Principi, idee e decisioni da rispettare
 
+## Precisazione dell'11 dicembre 2026
+
+Il [mandato primario](evidence/convergenza-20261211/MANDATO-20261211.md) rafforza qualità delle spiegazioni, armonia visiva, semplicità, fonti e adattività, con priorità alla landing di anteprime. Ogni fatto, incarico e prova nello State Space deve avere una data. Evento, osservazione e registrazione sono distinti; le date ignote si dichiarano tali. La crescita dello sciame deve produrre risultati verificabili, con owner unico e verifica indipendente; il numero di agenti configurati non misura la qualità.
+
 ## Precisazioni dell’8 dicembre 2026
 
 La [fonte della conversazione](projects/2026-12-08-studente/01_evoluzione_idee_e_mandato.md) precisa principi già esistenti: `CRIC-PR-010` (adattività con evidenze e ipotesi correggibili), `CRIC-PR-017` (una domanda iniziale e tre dopo gli esercizi, senza interrompere il parlato), `CRIC-PR-023` (integrazioni prioritarie, compatibilità provata), `CRIC-PR-030` (docente su aggregati, condivisione individuale volontaria). La semplicità e il riuso selettivo confermano `CRIC-PR-002/040`; nessuna scelta visiva dell’assistente diventa una preferenza già approvata di Andrea.

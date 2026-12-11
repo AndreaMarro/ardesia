@@ -1,5 +1,7 @@
 # Estetica e design dell'esperienza
 
+**Nota di aggiornamento 2026-12-11T01:10:22+01:00:** la scelta allora pendente è stata risolta il 9 dicembre con «Quaderno essenziale». [Decisione e fonte](../../evidence/quaderno-essenziale-20261209/README.md), [raccordo attuale](../../evidence/convergenza-20261211/ui-ux/README.md). Il testo storico sotto resta conservato.
+
 **Direzione proposta, non ancora selezionata da Andrea.** Le immagini sono concept generativi, non schermate dell'app e non prove di accuratezza scientifica o accessibilità. [Anteprime e limiti](visuals/README.md).
 
 ## Identità raccomandata

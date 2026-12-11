@@ -1,0 +1,336 @@
+{
+  "recorded_at": "2026-12-11T01:12:00+01:00",
+  "observed_at": "2026-12-11T01:10:22+01:00",
+  "timezone": "Europe/Rome",
+  "owner": "Astra coordinatore",
+  "status": "IN_PROGRESS",
+  "mandate_source": "MANDATO-20261211.md",
+  "memory_base": "45a781a20b51fde3dad9990b24815975cbe2ce18",
+  "product_base": "b9e34a00a3c29579478288dffd38ece37608d207",
+  "native_budget": {
+    "observed_at": "2026-12-11T00:22:28+01:00",
+    "company_recorded_usd": "3.5576144",
+    "company_cap_usd": "12",
+    "project_cap_usd": "10",
+    "company_remaining_usd": "8.4423856",
+    "project_remaining_usd": "6.4423856",
+    "effective_unpriced_event_count": 0,
+    "pending_runs": 2,
+    "hard_stop_enabled": true,
+    "unpriced_policy": "block",
+    "historic_uncertainty_buffer_usd": "1.133",
+    "provider_current_balance": "UNAVAILABLE",
+    "source": "GET /api/companies/f481b77b-34ab-40a9-8e1d-5d7456b74dbd/budgets/overview",
+    "latest_receipt": "harness/budget-after-pilot.json"
+  },
+  "pilot": {
+    "model": "gpt-6-luna",
+    "agent_id": "4e50d6a2-8400-4864-b675-69428bfbf0fa",
+    "issue": "AND-275",
+    "status": "SUCCEEDED_REAL_TOOL_REPORT_USAGE_AND_HANDOFF",
+    "first_invoke": "SKIPPED_WAKE_ON_DEMAND_FALSE_NO_RUN",
+    "wake_on_demand_enabled_at": "2026-12-11T00:19:48+01:00",
+    "timer_enabled": false,
+    "failed_run_ids": [
+      "964c3816-e308-4a42-9844-0d939e853ce2",
+      "e240eb1f-14e2-495e-9d90-80339d7a172c",
+      "f67772dc-7c2e-46af-b059-df95adbd739e"
+    ],
+    "cause": "PermissionError [Errno1] opening approved ZIP in Documents before broker/spool/HTTP; native retry attempted twice",
+    "provider_requests_on_these_runs": 0,
+    "native_accounting_status": "unpriced; costUsd null; do not rewrite as billed zero",
+    "recorded_cost_delta_usd": "0",
+    "input_provisioning_fix": "VERIFIED_PINNED_SNAPSHOT_IN_PAPERCLIP_WORKSPACE",
+    "runtime_proof": "PASS_SCOPED_BASELINE35",
+    "simulated_tests": 45,
+    "independent_review": "harness/INDEPENDENT-REVIEW-20261211.md",
+    "runner_sha256": "fb3f5a4b0e91e247bd2a1c818178c7b037cb54881f8121cf523a27b1a1b54fdc",
+    "baseline_files": 35,
+    "archive_sha256": "57809ca9f2e57a570ade09f8ad4ec7aa342d1b643dc8615cc37d446bcd46675c",
+    "native_auth_probe": {
+      "run_id": "1a32fb19-eafc-4d3e-8b95-38251dad24ec",
+      "status": "SUCCEEDED_GET_ONLY_NOT_INFERENCE",
+      "observed_at": "2026-12-11T00:28:10+01:00",
+      "anonymous_run_get": 404,
+      "anonymous_budget_get": 401,
+      "managed_auth_run_get": 200,
+      "managed_auth_budget_get": 200,
+      "credential_values_logged": false
+    },
+    "auth_fix": "Managed PAPERCLIP_API_KEY and X-Paperclip-Run-Id only to fixed loopback native endpoints; provider key separate",
+    "known_native_repair": "issue.deliberate_wait_disposition_repair after GET-only probe; not a model retry",
+    "real_truncated_run": "8be1cb8a-7202-4278-acc9-99c0512a84f3",
+    "real_truncated_run_at": "2026-12-11T00:34:51+01:00",
+    "real_request_count": 3,
+    "real_tool_reads": 2,
+    "real_tool_scope": "index.html offset0/4800 length5000 of old35file baseline",
+    "first_real_usage": {
+      "input_tokens": 6554,
+      "output_tokens": 2222,
+      "estimated_cost_usd": "0.001766400",
+      "provider_invoice": "NOT_OBSERVED",
+      "cache_write_tokens_reported": 3748,
+      "cache_write_pricing": "native estimate does not separately price cache writes; conservative reserve preserved"
+    },
+    "first_real_failure": "max_output_tokens in final response; not a completed review",
+    "runner_version": "1.0.3",
+    "max_output_tokens_per_request": 8192,
+    "max_requests": 3,
+    "reserved_upper_usd": "0.049788",
+    "cap_usd": "0.05",
+    "current_run": "835c956d-5653-4555-95d4-baf72712fa87",
+    "current_run_started_at": "2026-12-11T00:37:17+01:00",
+    "finished_at": "2026-12-10T23:37:40.167Z",
+    "report_receipt": "harness/pilot-success.json",
+    "estimated_success_cost_usd": "0.001389780",
+    "provider_input_includes_cached": 5290,
+    "provider_output_tokens": 2110,
+    "native_input_excludes_cached": 3132,
+    "cached_input_tokens": 2158,
+    "handoff": "AND275 in_review, lead owns next review; not done",
+    "next_work": "Superseded by four real parallel reviews on the 39-file snapshot; see swarm. Original35 pilot remains historical."
+  },
+  "landing": {
+    "observed_at": "2026-12-11T01:10:22+01:00",
+    "code_sha": "08227b5b959fa33e3adceae7f7d6e151e0d5991f",
+    "pr": 406,
+    "integration_head_last_reported": "67407685030f0e446e89c1ba5989643cf85c680b",
+    "integration_status": "OPEN_REQUIRED_CI_NOT_OBSERVED_ON_CURRENT_HEAD",
+    "files": 39,
+    "manifest_sha256": "1761137f3aab155975162c1a7d8e095f5a40f02e7b9a2c2ab3d0bbc22c973374",
+    "deployment_id": "dpl_2ixn7Uxp7xUAXMtjtAiqJLSorPJ1",
+    "target": "production",
+    "published_at": "2026-12-11T00:50:09+01:00",
+    "status": "PUBLIC_HTTP200_HASH_MATCH",
+    "url": "https://cric.studio/",
+    "previous_public_url": "https://ardesia-cric-medicina.vercel.app/",
+    "production_receipt": "landing-production.json",
+    "domain_receipt": "domain-cric-studio.json",
+    "local_browser": {
+      "result": "60/60 PASS plus 2 no-JS checks",
+      "viewports": [
+        "1440x1000",
+        "768x1024",
+        "390x844",
+        "320x720"
+      ],
+      "fixed_defect": "focus lost when last-page navigation disabled the focused button",
+      "limitations": [
+        "no screen-reader certification",
+        "no physical-device test"
+      ]
+    },
+    "hosted_smoke": {
+      "observed_at": "2026-12-11T00:53:58+01:00",
+      "checks": "5/5 PASS"
+    },
+    "full_manual_in_bundle": false,
+    "full_manual_other_origin": "HISTORIC_QUADERNI_ORIGIN_STILL_EXPOSED_NOT_SOLVED_GLOBALLY",
+    "next_increment": "Confirmed prices, six contextual samples, described book links, no narrated videos, restrained scroll motion; implementation in progress, not yet deployed",
+    "owner": "landing_implementation"
+  },
+  "content": {
+    "questions": 605,
+    "examples": 106,
+    "lessons": 56,
+    "one_block_solutions": 273,
+    "unique_family_ids": 605,
+    "full_scientific_review": "NOT_RUN",
+    "six_proposals": {
+      "status": "PATCH_AND_GENERATED_DERIVATIVES_PUSHED_CI_PENDING",
+      "pr": 407,
+      "head": "1dedaa2066c8cee253699797c3b63813dee109ad",
+      "question_count": 6,
+      "other_questions_unchanged": 599,
+      "adoption_to_initialized_copies": "EXISTING_AUTHOR_GATE_REQUIRED",
+      "human_acceptance": "NOT_RUN",
+      "ci_status": "No Actions run observed on this head; no transfer of old PASS",
+      "derivatives": "Original producers regenerated six PDFs: C1–C5 exercises and C6 simulations; stamps updated",
+      "browser_original": "Chrome+WebKit original suite exit0,335.25seconds,isolated temporary DB/accounts, reported by content_audit",
+      "owner": "content_audit"
+    },
+    "adaptivity_counterexample": "C4-Q003/Q007/Q009 yields stable lesson status without Coulomb calculation",
+    "notebook_reader_access": "NOT_RUN_SECOND_ACCOUNT",
+    "coordinator_reproduction": {
+      "observed_at": "2026-12-11T00:23:25+01:00",
+      "result": "PASS_COUNTS_AND_REAL_ASSESSMENT_COUNTEREXAMPLE",
+      "receipt": "content/coordinator-rerun.json"
+    },
+    "count_scope": "605 quesiti e767record nei6JSON principali; catalogo attuale991record/606quesiti (513studio+93simulazione), aggiunta C6-AQ01. Legacy4606DRAFT è distinto."
+  },
+  "book_visual_review": {
+    "observed_at": "2026-12-11T00:22:14+01:00",
+    "status": "PASS_SCOPED_NO_BLOCKING_LAYOUT_DEFECT",
+    "pages_observed": 16,
+    "pages_total": 233,
+    "pages_not_observed": 217,
+    "source_pr": 405,
+    "source_sha": "25965bf8da689883f7a1a4ac28bbf629ae65b52a",
+    "source_pdf_sha256": "a22be7e263fd68876513b7741323f7a20e56ceb65f77f39bcb2b20dde424da41",
+    "internal_pages_pixel_equal_to_archive": 15,
+    "tag_structure_present": false,
+    "mobile_browser": "NOT_RUN",
+    "scope": "copertina;72–74;38–39;87–88;114–115;146–147;182–183;206–207",
+    "receipt": "book/evidence.json"
+  },
+  "state_space": {
+    "convergence_page": "https://chatgpt.com/space/page_d508e072e97c8191adc5e8ce4573dd8a",
+    "convergence_sequence": 41,
+    "map_page": "https://chatgpt.com/space/page_fd335b009744819183a6b600bcdde880",
+    "map_sequence": 9,
+    "automation_updated_at": "2026-12-11T00:12:17+01:00",
+    "automation_id": "Automation_079c5a0f91c08191a68bdd37eb92b505",
+    "cadence": "hourly; next scheduled00:45CET",
+    "subsequent_automatic_run_observed": false,
+    "ticket_updates_receipt": "ticket-handoff.json",
+    "convergence_sequence_last_read": 43,
+    "current_page_update": "PENDING_THIS_CHECKPOINT_SYNC"
+  },
+  "human_acceptance": "NOT_RUN",
+  "new_documentation_integration": "PENDING_PR_CI",
+  "new_marketing_messages_sent": false,
+  "marketing": {
+    "observed_at": "2026-12-11T00:27:52+01:00",
+    "calendar_source": "https://www.mur.gov.it/it/news/lunedi-13072026/medicina-al-le-iscrizioni-al-semestre-aperto",
+    "first_exam": "2026-12-10",
+    "second_exam": "2027-01-11",
+    "positioning": "preparazione del secondo appello",
+    "drafts": "MARKETING-20261211.md",
+    "sent": false,
+    "ad_spend": false
+  },
+  "documentation_checks": {
+    "observed_at": "2026-12-11T01:12:00+01:00",
+    "nodes": 248,
+    "edges": 896,
+    "validate_build_generated": "PASS",
+    "memory_tests": 33,
+    "diff_check": "PASS",
+    "link_check": {
+      "destinations": 1057,
+      "verified": 688,
+      "known_errors": 0,
+      "unverified": 369,
+      "http_requests": 18,
+      "scope": "stato del grafo e Markdown prima delle ultime ricevute libro/marketing"
+    },
+    "scope": "All new owned files staged; memory test suite and generated graph checked"
+  },
+  "exam_format": {
+    "observed_at": "2026-12-11T00:27:00+01:00",
+    "status": "NO_CURRENT_DISCREPANCY_FOUND_SCOPED",
+    "files_verified_against_git": 14,
+    "papers": 3,
+    "questions_per_paper": 31,
+    "multiple_choice": 21,
+    "completion": 10,
+    "minutes": 50,
+    "wrong_penalty": 0.1,
+    "receipt": "exam-format/evidence.json"
+  },
+  "documentation_review": {
+    "observed_at": "2026-12-11T00:31:03+01:00",
+    "reviewer": "landing_implementation",
+    "findings_fixed": [
+      "Old current scope fields moved exclusively into preserved historical checkpoint",
+      "Open Graph wording corrected to references, not new assets",
+      "Italian spacing and concordance corrected"
+    ],
+    "history_preserved": "4 prior checkpoints compared exactly by reviewer",
+    "limits": "No rerun of memory tests by reviewer; runtime outcome still pending"
+  },
+  "prior_checkpoint": "history/checkpoint-004036.json",
+  "commercial_decision": {
+    "recorded_at": "2026-12-11T01:10:22+01:00",
+    "event_time": "NOT_EXPOSED_BY_CHAT",
+    "source": "explicit owner confirmation in current chat, repeated in newest user message",
+    "status": "OWNER_CONFIRMED",
+    "currency": "EUR",
+    "C1_C5": {
+      "price_each": 39,
+      "meetings": 4,
+      "minutes_each": 90,
+      "hours_total": 6,
+      "materials_included": true
+    },
+    "C6": {
+      "price": 55,
+      "meetings": 6,
+      "minutes_each": 90,
+      "hours_total": 9,
+      "materials_included": true
+    },
+    "cohort_dates": "NOT_DEFINED",
+    "seat_availability": "NOT_DEFINED",
+    "contact_action": "Chiedi le prossime date",
+    "book_links": "Describe destination, subject and access level; publish only verified public samples"
+  },
+  "swarm": {
+    "observed_at": "2026-12-11T01:10:22+01:00",
+    "status": "FIRST_FOUR_SUCCEEDED_REMAINING_FOUR_DISPATCH_DELEGATED",
+    "baseline_source": "08227b5b959fa33e3adceae7f7d6e151e0d5991f",
+    "first_wave": [
+      {
+        "role": "luna-links",
+        "run_id": "8ae579fc-ce93-420f-b42e-a966e6e5f83e",
+        "issue": "AND274",
+        "native_estimated_usd": "0.0021565"
+      },
+      {
+        "role": "luna-index",
+        "run_id": "811c3373-9cea-424d-8bd2-c8c6e6a973b0",
+        "issue": "AND279",
+        "native_estimated_usd": "0.0022732"
+      },
+      {
+        "role": "luna-negatives",
+        "run_id": "8d1949ba-f282-4086-bdd9-af5a298104d2",
+        "issue": "AND277",
+        "native_estimated_usd": "0.0028279"
+      },
+      {
+        "role": "luna-claims",
+        "run_id": "056ab8ec-78b1-4a2f-a425-26f1aa664f45",
+        "issue": "AND278",
+        "native_estimated_usd": "0.0027244"
+      }
+    ],
+    "overlap_observed": "2026-12-11 00:55:09–00:55:39 Europe/Rome",
+    "first_four_reports_read_by_root": true,
+    "first_four_disposition": "in_review, lead assigned after success; wake and timer disabled",
+    "first_four_cost_sum_usd": "0.0099820",
+    "cost_is_provider_invoice": false,
+    "remaining_roles": [
+      "luna-coverage/AND275",
+      "luna-memory/AND284",
+      "sol-oracle/AND285",
+      "sol-adversary/AND286"
+    ],
+    "astra_synthesis": "AND287; pending eight verified reports and selected verbatim excerpts",
+    "v2_hook_review": "Own-issue in_review before exit; transfer after success; rejects native mode; no policy/dependency edits",
+    "offline_tests": "42 distinct PASS, root unittest invocation70 includes repeated imported tests",
+    "final_gates": "AND280–283 unchanged; pre-review tasks do not pass final acceptance",
+    "next_increment_requires_new_review": true,
+    "receipt": "swarm/prepared-four-workers-v2.json",
+    "owner": "science_quality",
+    "followup_reported": {
+      "recorded_at": "2026-12-11T01:12:00+01:00",
+      "reporter": "science_quality",
+      "model_reports_complete": 8,
+      "native_succeeded": 4,
+      "native_failed_after_model_report": 4,
+      "cause": "commentClientRequestId required UUID; v2 sent prefixed string, native PATCH400",
+      "recovery": "Coordinator handoff in progress; no repeated model inference",
+      "root_remaining_report_read": "PENDING_EXPORT"
+    }
+  },
+  "ui_ux": {
+    "observed_at": "2026-12-11T00:53:40+01:00",
+    "document": "ui-ux/README.md",
+    "source_receipt": "ui-ux/source-receipt.json",
+    "decision": "Quaderno essenziale chosen9Dec",
+    "references": "Recovered historical design atlas/radar/standard; not all external products freshly tested",
+    "review": "6/6 relative links and two source hashes independently matched",
+    "scalability": "Contracts and separation specified; load capacity not measured"
+  }
+}

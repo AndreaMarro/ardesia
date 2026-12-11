@@ -1872,7 +1872,7 @@
       "id": "CRIC-PR-043",
       "type": "principle",
       "title": "Grafo di conoscenza con provenienza",
-      "summary": "Fornire una rete consultabile di idee, principi, decisioni, attività, file, implementazioni e prove, con identificativi stabili e rimandi espliciti. La relazione deve spiegare quale elemento attua, supporta, dipende da o supera un altro. Criterio operativo: Per ogni elemento rilevante: fonte, stato, versione/data, limiti, dipendenze e collegamenti. Il grafo è disponibile insieme alla descrizione testuale, non al suo posto.",
+      "summary": "Fornire una rete consultabile di idee, principi, decisioni, attività, file, implementazioni e prove, con identificativi stabili e rimandi espliciti. La relazione deve spiegare quale elemento attua, supporta, dipende da o supera un altro. Criterio operativo: Per ogni elemento rilevante: fonte, stato, versione/data, limiti, dipendenze e collegamenti. Il grafo è disponibile insieme alla descrizione testuale, non al suo posto. Precisazione dell'11 dicembre: ogni nuovo fatto, incarico, prova e decisione deve essere datato; la registrazione non sostituisce la data dell'evento, se ignota.",
       "work_status": "active",
       "evidence_status": "observed",
       "acceptance_status": "not_applicable",
@@ -1894,15 +1894,25 @@
           "path": "docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md",
           "observed_at": "2026-12-06",
           "method": "sintesi tracciata della conversazione e delle fonti effettivamente lette; autorità e limiti distinti"
+        },
+        {
+          "path": "docs/cric-memory/evidence/convergenza-20261211/MANDATO-20261211.md",
+          "observed_at": "2026-12-11T00:22:00+01:00",
+          "method": "Messaggio primario del proprietario letto nella conversazione attiva; data originale del messaggio non esposta."
         }
       ],
-      "observed_at": "2026-12-05",
+      "observed_at": "2026-12-11T00:22:00+01:00",
       "recorded_at": "2026-12-05",
       "scope": {
         "origin_class": "istruzione primaria di Andrea",
         "classification": "mandato",
         "validity": "vigente",
-        "implementation": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro."
+        "implementation": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+        "dated_refinement_20261211": {
+          "recorded_at": "2026-12-11T00:22:00+01:00",
+          "source": "docs/cric-memory/evidence/convergenza-20261211/MANDATO-20261211.md",
+          "instruction": "Ogni nuovo fatto, incarico, prova e decisione deve avere data, fonte/versione, owner, stato e limiti. Separare evento, osservazione e registrazione; dichiarare ignote le date storiche non disponibili."
+        }
       },
       "tags": [
         "memoria",
@@ -1915,7 +1925,7 @@
       "id": "CRIC-PR-044",
       "type": "principle",
       "title": "Aggiornamento incrementale per ogni agente",
-      "summary": "Ogni agente o nuova chat deve lasciare conoscenza collegata e utile al lavoro successivo: esiti, decisioni, parti incompiute, fonti, relazioni e prossimo passo. L’aggiornamento fa parte della consegna. Criterio operativo: Prima leggere l’ingresso e lo stato; durante e alla fine aggiornare i nodi pertinenti, collegare le prove e documentare il prossimo passo anche in caso di interruzione.",
+      "summary": "Ogni agente o nuova chat deve lasciare conoscenza collegata e utile al lavoro successivo: esiti, decisioni, parti incompiute, fonti, relazioni e prossimo passo. L’aggiornamento fa parte della consegna. Criterio operativo: Prima leggere l’ingresso e lo stato; durante e alla fine aggiornare i nodi pertinenti, collegare le prove e documentare il prossimo passo anche in caso di interruzione. Precisazione dell'11 dicembre: ogni nuovo fatto, incarico, prova e decisione deve essere datato; la registrazione non sostituisce la data dell'evento, se ignota.",
       "work_status": "active",
       "evidence_status": "observed",
       "acceptance_status": "not_applicable",
@@ -1937,15 +1947,25 @@
           "path": "docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md",
           "observed_at": "2026-12-06",
           "method": "sintesi tracciata della conversazione e delle fonti effettivamente lette; autorità e limiti distinti"
+        },
+        {
+          "path": "docs/cric-memory/evidence/convergenza-20261211/MANDATO-20261211.md",
+          "observed_at": "2026-12-11T00:22:00+01:00",
+          "method": "Messaggio primario del proprietario letto nella conversazione attiva; data originale del messaggio non esposta."
         }
       ],
-      "observed_at": "2026-12-05",
+      "observed_at": "2026-12-11T00:22:00+01:00",
       "recorded_at": "2026-12-05",
       "scope": {
         "origin_class": "istruzione primaria di Andrea",
         "classification": "mandato",
         "validity": "vigente",
-        "implementation": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro."
+        "implementation": "Non attestato dal catalogo: richiede un nodo di implementazione e prove con versione/perimetro.",
+        "dated_refinement_20261211": {
+          "recorded_at": "2026-12-11T00:22:00+01:00",
+          "source": "docs/cric-memory/evidence/convergenza-20261211/MANDATO-20261211.md",
+          "instruction": "Ogni nuovo fatto, incarico, prova e decisione deve avere data, fonte/versione, owner, stato e limiti. Separare evento, osservazione e registrazione; dichiarare ignote le date storiche non disponibili."
+        }
       },
       "tags": [
         "memoria",

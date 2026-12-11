@@ -1,5 +1,7 @@
 # CRIC — memoria del progetto e grafo delle prove
 
+**Aggiornamento dell'11 dicembre 2026.** [Convergenza, audit e rettifiche](evidence/convergenza-20261211/README.md) · [ricevuta corrente](evidence/convergenza-20261211/checkpoint.json) · [mandato primario](evidence/convergenza-20261211/MANDATO-20261211.md). Landing, Paperclip, libro, notebook e adattività hanno stati e prove distinti; le sezioni precedenti restano cronologia.
+
 **10 dicembre — Biblioteca scientifica, manuale e copertine C1–C6:** [dossier documentale, PDF, LaTeX/TikZ, due copertine blu/giallo e risultati delle ricerche](evidence/biblioteca-manuale-20261210/README.md) · [archivio integrale nello Space](https://chatgpt.com/space/page_b7dad1da3e748191aacb8c35f755c412). Manuale di 233 pagine e sei quaderni; bozza editoriale, non rilascio. Materiale riservato e collegamenti privati restano nello Space. La nuova copertina non è ancora incorporata nel PDF. La [correzione tecnica della PR #401](evidence/biblioteca-manuale-20261210/NORMALIZZAZIONE.json) conserva i 13 originali e aggiorna gli hash delle sole copie leggibili; nuova CI e integrazione da osservare.
 
 **9 dicembre — Quaderno essenziale:** [scelta, ramo prodotto e prove recuperate](evidence/quaderno-essenziale-20261209/README.md). Il consumer è pubblicato su ramo separato, non integrato; i risultati Mac hanno un perimetro sintetico. La memoria del recupero conserva SHA, manifest, screenshot, limiti e priorità.
