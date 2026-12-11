@@ -4,12 +4,12 @@
       "id": "EVIDENCE-CONVERGENZA-20261211",
       "type": "evidence",
       "title": "11 dicembre: rettifica Paperclip, landing e audit di qualità",
-      "summary": "La landing #432 e l’app #430 sono pubblicate. Health HTTPS del merge esatto `1c590f…` verificato alle 17:09:10 CET e alias `dpl_8GE…` riletto indipendentemente alle 17:09:37 CET. SQL006 e adozione canonica delle 18 versioni 2 più sette PDF sono concluse: archivio revisione 294/schema 6, 991 head e 1.009 versioni. Sono preservate 991 versioni precedenti, 45 tentativi, 13 PDF e 74 parti; 13 download correnti pronti. Intent e registrazione dopo readback sono distinti. Confine anonimo HTTP 401; nessun percorso autenticato reale ancora osservato. Negativo SQL006, rollback e correzione conservati. Restano misure di crescita, Paperclip isolato, Notebook autorizzato, percorso studente e libro.",
+      "summary": "La landing #432 e l’app #430 sono pubblicate. Health HTTPS del merge esatto `1c590f…` verificato alle 17:09:10 CET e alias `dpl_8GE…` riletto indipendentemente alle 17:09:37 CET. SQL006 e adozione canonica delle 18 versioni 2 più sette PDF sono concluse: archivio revisione 294/schema 6, 991 head e 1.009 versioni. Sono preservate 991 versioni precedenti, 45 tentativi, 13 PDF e 74 parti; 13 download correnti pronti. Intent e registrazione dopo readback sono distinti. Confine anonimo HTTP 401; nessun percorso autenticato reale ancora osservato. Negativo SQL006, rollback e correzione conservati. Restano misure di crescita, Paperclip isolato, Notebook autorizzato, percorso studente e libro. Il nuovo seguito del diario e dei materiali è una candidata verificata localmente: campione completo, nove strumenti visibili, sei profili browser e dodici controprove riusciti. Review indipendente finale e percorso di pubblicazione ancora da completare; nessun nuovo rilascio attestato.",
       "work_status": "in_progress",
       "evidence_status": "observed",
       "acceptance_status": "pending",
-      "recorded_at": "2026-12-11T17:16:42+01:00",
-      "observed_at": "2026-12-11T17:16:42+01:00",
+      "recorded_at": "2026-12-11T19:17:48+01:00",
+      "observed_at": "2026-12-11T19:17:48+01:00",
       "scope": {
         "repository": "AndreaMarro/ardesia",
         "event_window": "10–11 dicembre 2026 Europe/Rome",
@@ -120,6 +120,16 @@
             "summary": "La landing #432 è pubblicata; #431 conserva le prove funzionali complete e il rollback. Il recupero #430 ha superato le CI post merge, con prova distinta sul merge esatto: 958 test in 898,829 secondi, 36 controprove e 219 anteprime riusate. SQL006 è applicata e riletta: archivio da revisione 292/schema 5 a 293/schema 6, righe precedenti preservate e nessuna inizializzazione. Il primo tentativo annullato e la correzione sono conservati. La ricevuta è acquisita da root alle 17:07:29 CET; il tempo preciso della rilettura non è registrato separatamente dall’intent. Promozione esatta e adozione delle 18 soluzioni e dei sette PDF restano da attestare.",
             "observed_at": "2026-12-11T17:09:14+01:00",
             "superseded_at": "2026-12-11T17:13:15+01:00"
+          },
+          {
+            "summary": "La landing #432 e l’app #430 sono pubblicate. Health HTTPS del merge esatto `1c590f…` verificato alle 17:09:10 CET e alias `dpl_8GE…` riletto indipendentemente alle 17:09:37 CET. SQL006 e adozione canonica delle 18 versioni 2 più sette PDF sono concluse: archivio revisione 294/schema 6, 991 head e 1.009 versioni. Sono preservate 991 versioni precedenti, 45 tentativi, 13 PDF e 74 parti; 13 download correnti pronti. Intent e registrazione dopo readback sono distinti. Confine anonimo HTTP 401; nessun percorso autenticato reale ancora osservato. Negativo SQL006, rollback e correzione conservati. Restano misure di crescita, Paperclip isolato, Notebook autorizzato, percorso studente e libro.",
+            "observed_at": "2026-12-11T17:16:42+01:00",
+            "superseded_at": "2026-12-11T19:09:58+01:00"
+          },
+          {
+            "summary": "La landing #432 e l’app #430 sono pubblicate. Health HTTPS del merge esatto `1c590f…` verificato alle 17:09:10 CET e alias `dpl_8GE…` riletto indipendentemente alle 17:09:37 CET. SQL006 e adozione canonica delle 18 versioni 2 più sette PDF sono concluse: archivio revisione 294/schema 6, 991 head e 1.009 versioni. Sono preservate 991 versioni precedenti, 45 tentativi, 13 PDF e 74 parti; 13 download correnti pronti. Intent e registrazione dopo readback sono distinti. Confine anonimo HTTP 401; nessun percorso autenticato reale ancora osservato. Negativo SQL006, rollback e correzione conservati. Restano misure di crescita, Paperclip isolato, Notebook autorizzato, percorso studente e libro. Nuovo seguito: diario originale completo e materiali, viste 3D e quiz visibili; ricognizione della presentazione limitata e intervento in corso, senza nuove verifiche o rilascio attestati.",
+            "observed_at": "2026-12-11T19:09:58+01:00",
+            "superseded_at": "2026-12-11T19:17:48+01:00"
           }
         ],
         "current_three_checks": {
@@ -1451,6 +1461,127 @@
             "Authenticated student proof"
           ],
           "new_page_or_graph_created": false
+        },
+        "current_public_diary_visibility_work": {
+          "recorded_at": "2026-12-11T19:17:48+01:00",
+          "timezone": "Europe/Rome",
+          "user_event_at": null,
+          "source": "Current user feedback relayed by root and root actual discovery, acquired in native collaboration",
+          "user_feedback": [
+            "metti il diario bello!!",
+            "spiega meglio"
+          ],
+          "findings_reported_by_root": [
+            "Diary restricted to two dates",
+            "Diary controls hidden",
+            "Italic font absent",
+            "Other examples closed"
+          ],
+          "action_in_progress": "Locally verified full sample and visible public materials; complete independent final review and normal release path",
+          "branch": "fix/diario-materiali-visibili-20261211",
+          "base": "a3ff6d4d03fee015881963a632b9f07220f0a7bf",
+          "status": "CANDIDATE_LOCAL_VERIFIED_NOT_LIVE",
+          "product_owner": "root",
+          "memory_writer": "documentation_review",
+          "existing_published_release_observations": "Retained with their original dates; not proof of this new increment",
+          "next_evidence": "Independent final review, exact PR/CI/preview/merge/postmerge receipts, then public readback if released",
+          "limits": "Anonymous synthetic browser with emulated viewports; not physical-device,field-load or learner-autonomy certification",
+          "history": [
+            {
+              "recorded_at": "2026-12-11T19:09:58+01:00",
+              "timezone": "Europe/Rome",
+              "user_event_at": null,
+              "source": "Current user feedback relayed by root and root actual discovery, acquired in native collaboration",
+              "user_feedback": [
+                "metti il diario bello!!",
+                "spiega meglio"
+              ],
+              "findings_reported_by_root": [
+                "Diary restricted to two dates",
+                "Diary controls hidden",
+                "Italic font absent",
+                "Other examples closed"
+              ],
+              "action_in_progress": "Restore full original sample and visible public materials,3D views and quiz",
+              "branch": "fix/diario-materiali-visibili-20261211",
+              "base": "a3ff6d4d03fee015881963a632b9f07220f0a7bf",
+              "status": "IN_PROGRESS_NO_NEW_VALIDATION_OR_RELEASE_CLAIM",
+              "product_owner": "root",
+              "memory_writer": "documentation_review",
+              "existing_published_release_observations": "Retained with their original dates; not proof of this new increment",
+              "next_evidence": "Exact-candidate functional/visual/boundary checks and public readback if released",
+              "limits": "Synthetic public example; recorded help is not proof of learner autonomy"
+            }
+          ],
+          "verification_finished_at": "2026-12-11T19:15:50.311+01:00",
+          "dossier": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-materiali-visibili-20261211",
+          "manifest_sha256": "a93c880a1f30252d23245ef6ecce91040386a01a8c97d6e05508256e0903eef6",
+          "public_files": 34,
+          "public_bytes": 1185108,
+          "unchanged_files": 29,
+          "changed_files": 4,
+          "added_font": 1,
+          "full_sample": {
+            "topics": 4,
+            "days": 10,
+            "renderer_css_italic_byte_identical_to_app": "1c590f56c4977ca36c82d6da89afbb5a7c1e362d"
+          },
+          "visible_tools": 9,
+          "course_questions_visible": 6,
+          "course_answers_initially_closed": true,
+          "browser_profiles": [
+            {
+              "engine": "chromium",
+              "width": 1440,
+              "js": true,
+              "status": "PASS"
+            },
+            {
+              "engine": "chromium",
+              "width": 390,
+              "js": true,
+              "status": "PASS"
+            },
+            {
+              "engine": "chromium",
+              "width": 320,
+              "js": true,
+              "status": "PASS"
+            },
+            {
+              "engine": "chromium",
+              "width": 390,
+              "js": false,
+              "status": "PASS"
+            },
+            {
+              "engine": "firefox",
+              "width": 390,
+              "js": true,
+              "status": "PASS"
+            },
+            {
+              "engine": "webkit",
+              "width": 390,
+              "js": true,
+              "status": "PASS"
+            }
+          ],
+          "browser_errors": 0,
+          "egress_requests": 0,
+          "overflow_cases": 0,
+          "negative_rehashed_cases": 12,
+          "independent_final_review": "IN_PROGRESS",
+          "lazy_image_test_correction": "Wait for decode(); no product defect inferred from original wait issue",
+          "release_status": "NOT_RELEASED",
+          "next_steps": [
+            "PR",
+            "CI",
+            "preview",
+            "merge",
+            "postmergeCI",
+            "publication"
+          ]
         }
       },
       "sources": [
@@ -2129,6 +2260,31 @@
           "path": "docs/cric-memory/evidence/convergenza-20261211/missione-pomeriggio-20261211/space-update-108.json",
           "observed_at": "2026-12-11T17:16:42+01:00",
           "method": "Redacted final metadata; consumer proof on memory copy, not real authenticated journey; memory PR pending"
+        },
+        {
+          "path": "docs/ops/NEXT-SESSION-PROMPT.md",
+          "observed_at": "2026-12-11T19:09:58+01:00",
+          "method": "Dated feedback/discovery and ongoing work; no premature verification or release"
+        },
+        {
+          "path": "docs/ops/ARDESIA-RUNLOG.md",
+          "observed_at": "2026-12-11T19:09:58+01:00",
+          "method": "Dated feedback/discovery and ongoing work; no premature verification or release"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-materiali-visibili-20261211/manifest.json",
+          "observed_at": "2026-12-11T19:17:48+01:00",
+          "method": "Read local candidate evidence completed19:15:50CET; not live publication; independent final review still pending"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-materiali-visibili-20261211/qa/browser-report.json",
+          "observed_at": "2026-12-11T19:17:48+01:00",
+          "method": "Read local candidate evidence completed19:15:50CET; not live publication; independent final review still pending"
+        },
+        {
+          "path": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-materiali-visibili-20261211/qa/counterproof.json",
+          "observed_at": "2026-12-11T19:17:48+01:00",
+          "method": "Read local candidate evidence completed19:15:50CET; not live publication; independent final review still pending"
         }
       ],
       "tags": [
