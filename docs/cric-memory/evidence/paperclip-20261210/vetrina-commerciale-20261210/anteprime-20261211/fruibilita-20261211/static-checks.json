@@ -1,0 +1,43 @@
+{
+  "observedAt": "2026-12-11T00:07:21.677275+01:00",
+  "results": {
+    "index.html": {
+      "headings_h1": 1,
+      "details": 20,
+      "links": 68,
+      "missing_files": [],
+      "duplicate_ids": [],
+      "missing_anchors": [],
+      "image_errors": [],
+      "open_graph_image": "https://ardesia-cric-medicina.vercel.app/assets/copertina.webp"
+    },
+    "diario/index.html": {
+      "headings_h1": 1,
+      "details": 1,
+      "links": 23,
+      "missing_files": [],
+      "duplicate_ids": [],
+      "missing_anchors": [],
+      "image_errors": [],
+      "open_graph_image": "https://ardesia-cric-medicina.vercel.app/media/diario-desktop.webp"
+    }
+  },
+  "forbiddenPayloads": [],
+  "errors": [],
+  "staticPass": true,
+  "limitations": [
+    "Checks static source and referenced local files only.",
+    "Does not validate visual layout, focus behavior, screen-reader use or real user learning.",
+    "Does not change public app access policy or validate book/notebook corpus."
+  ],
+  "indexSha256": "482590fb02b45807eaa30df97fb65f833290931b5f858a6433a7cb6363bae125",
+  "syntaxCheck": {
+    "command": "node --check assets/anteprima.js",
+    "status": "PASS"
+  },
+  "assemblyCheck": {
+    "command": "python3 build.py fresh-output",
+    "status": "PASS",
+    "fileCount": 39
+  }
+}

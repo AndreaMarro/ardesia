@@ -1,0 +1,371 @@
+{
+  "observedAt": "2026-12-10T23:51:09.404Z",
+  "timezone": "Europe/Rome",
+  "sourceCommit": "08227b5b959fa33e3adceae7f7d6e151e0d5991f",
+  "sourcePR": 406,
+  "sourceManifestSha256": "1761137f3aab155975162c1a7d8e095f5a40f02e7b9a2c2ab3d0bbc22c973374",
+  "publicUrl": "https://ardesia-cric-medicina.vercel.app/",
+  "deployment": {
+    "id": "dpl_2ixn7Uxp7xUAXMtjtAiqJLSorPJ1",
+    "url": "ardesia-cric-medicina-btc1u51y1-andreas-projects-6d4e9791.vercel.app",
+    "readyState": "READY",
+    "target": "production",
+    "projectId": "prj_23ISOa4Bc636NBPK1IXwiGSUzl3o",
+    "alias": [
+      "ardesia-cric-medicina.vercel.app",
+      "ardesia-cric-medicina-andreas-projects-6d4e9791.vercel.app"
+    ],
+    "createdAt": 1796946606501,
+    "ready": 1796946609251,
+    "source": "cli",
+    "aliasError": null
+  },
+  "previousProduction": {
+    "observedAt": "2026-12-10T23:49:46.993Z",
+    "timezone": "Europe/Rome",
+    "candidateCommit": "08227b5b959fa33e3adceae7f7d6e151e0d5991f",
+    "manifestSha256": "1761137f3aab155975162c1a7d8e095f5a40f02e7b9a2c2ab3d0bbc22c973374",
+    "previousProduction": {
+      "alias": "ardesia-cric-medicina.vercel.app",
+      "projectId": "prj_23ISOa4Bc636NBPK1IXwiGSUzl3o",
+      "deploymentId": "dpl_CB2bQdELsNS1WDmD2h4cikuZciCh",
+      "deployment": {
+        "id": "dpl_CB2bQdELsNS1WDmD2h4cikuZciCh",
+        "url": "ardesia-cric-medicina-c5q5hkj78-andreas-projects-6d4e9791.vercel.app"
+      },
+      "updatedAt": 1796936124004
+    },
+    "project": {
+      "id": "prj_23ISOa4Bc636NBPK1IXwiGSUzl3o",
+      "name": "ardesia-cric-medicina",
+      "ssoProtection": {
+        "enabled": true,
+        "deploymentType": "all_except_custom_domains"
+      }
+    },
+    "authorization": "Root verified all 39 hashes and four viewport screenshots, then instructed normal publication of only the 39-file preview landing. No global protection changes authorized.",
+    "rollback": "Use normal Vercel rollback to the recorded previous deployment; do not delete the previous deployment.",
+    "anonymousBefore": {
+      "status": 200,
+      "sha256": "d41478c625662d74c28fb14ed3e1cd4b4d45c2f95cf07c4fca9584533596ebed",
+      "bytes": 9461,
+      "redirectFollowed": false
+    }
+  },
+  "providerFileTree": {
+    "files": [
+      {
+        "path": "src/assets/andrea-marro.webp",
+        "uid": "b8744678662fe70c10c951b895924c897d0f233c"
+      },
+      {
+        "path": "src/assets/anteprima.js",
+        "uid": "b08044d1ec350487ef0ecc7898ee5870e5b91fdf"
+      },
+      {
+        "path": "src/assets/banco-c1.webp",
+        "uid": "2dc8e181cddbda545b543cebd4e550096826d21b"
+      },
+      {
+        "path": "src/assets/baskervville-OFL.txt",
+        "uid": "e8192bc8debcea7ce57391305c5622e4ab7b11f0"
+      },
+      {
+        "path": "src/assets/baskervville1.woff2",
+        "uid": "bfd6ac4c1711b7dd124c61a5b58d5095b249f578"
+      },
+      {
+        "path": "src/assets/copertina.webp",
+        "uid": "fcb844a26a5d6cd1c62b4cb48b9e192743718b6a"
+      },
+      {
+        "path": "src/assets/edizione.css",
+        "uid": "13bff41f11d20f9863d9d97243c19748ffaedb55"
+      },
+      {
+        "path": "src/assets/estratto-1.png",
+        "uid": "3a6353b31673c14c0674d92fb2e0d71e031f9a5d"
+      },
+      {
+        "path": "src/assets/estratto-2.png",
+        "uid": "3d5a26ed70008dcb318a7c5ab85c6b2392da0295"
+      },
+      {
+        "path": "src/assets/estratto-3.png",
+        "uid": "a476565a1aaaa934f9081608501c4d6ed6b28812"
+      },
+      {
+        "path": "src/assets/estratto-pagina-73.webp",
+        "uid": "6b44927017d588abfae926011e9f921a40b98346"
+      },
+      {
+        "path": "src/assets/lezione-docente.webp",
+        "uid": "f9b6458e1463af3c08e17eef5d65a6ceefab96f5"
+      },
+      {
+        "path": "src/assets/pagina-libro.webp",
+        "uid": "52d5772c72f938b24cf2f1ccbd03affad0536bf0"
+      },
+      {
+        "path": "src/assets/percorsi.js",
+        "uid": "5d320d0958dbed6e12f2916556576a994a1c6db1"
+      },
+      {
+        "path": "src/assets/poster-manuale.jpg",
+        "uid": "b43d59e695f81b1803c94c60eeea98553caebcb8"
+      },
+      {
+        "path": "src/assets/poster-raccordo.jpg",
+        "uid": "f80846ef851b2265880b8e75e4cc237e9774e034"
+      },
+      {
+        "path": "src/assets/problema-raccordo.webp",
+        "uid": "2660aafff7d9402cbd6846f68e49579ef8ccf2b6"
+      },
+      {
+        "path": "src/assets/scopri.css",
+        "uid": "5080cadf83eacff372f64c7a09903285872b443f"
+      },
+      {
+        "path": "src/assets/segno.svg",
+        "uid": "a7d4ba0c302e9cb0bdb9c1de5dee860f81c71cb4"
+      },
+      {
+        "path": "src/assets/worksans-OFL.txt",
+        "uid": "747022ed0374fd218d193457a8748cae45b6093c"
+      },
+      {
+        "path": "src/assets/worksans2.woff2",
+        "uid": "37354b7587aaaa0d38d27e1b2f608d5559cbc2b7"
+      },
+      {
+        "path": "src/diario/index.html",
+        "uid": "b2ebb3c82cbcdf5881b943ff0562f4e7056065dd"
+      },
+      {
+        "path": "src/estratto-fluidi.pdf",
+        "uid": "4cc0ec3abb22a435aa8f68b63771f6ec403c8c98"
+      },
+      {
+        "path": "src/index.html",
+        "uid": "17ac759b2c689b01b234c08891e9d8bf6090109c"
+      },
+      {
+        "path": "src/media/demo-docente.mp4",
+        "uid": "658a069866a1df2d9e7a66bfee559482e5e68efb"
+      },
+      {
+        "path": "src/media/demo-docente.vtt",
+        "uid": "d73d5430da22cadcef863607d5043b1306aa61dd"
+      },
+      {
+        "path": "src/media/dentro-il-manuale.mp4",
+        "uid": "b8218352d06eed84a635cd39bc1a4f4c03c58988"
+      },
+      {
+        "path": "src/media/dentro-il-manuale.vtt",
+        "uid": "6a79ca464edbce69c6345fb6dd918babfffedc62"
+      },
+      {
+        "path": "src/media/diario-desktop.webp",
+        "uid": "a52c7f3530cb5e5457a971768b8d9a4e3803c32e"
+      },
+      {
+        "path": "src/media/diario-mobile.webp",
+        "uid": "0499c716a2dc1c2fd10348b410af78d2d3d447fa"
+      },
+      {
+        "path": "src/media/diario-percorso.mp4",
+        "uid": "b54bb7eb261cd15dc36b5847909246e267c251b2"
+      },
+      {
+        "path": "src/media/diario-percorso.vtt",
+        "uid": "5be9327f0e09901cdcf4a97b121272a80363fae8"
+      },
+      {
+        "path": "src/media/il-primo-passo.mp4",
+        "uid": "eec222516469729c64ce83d0b499b9919a5c26eb"
+      },
+      {
+        "path": "src/media/il-primo-passo.vtt",
+        "uid": "9f6fa1f0305b96ca556c2209b8e82edf738768f2"
+      },
+      {
+        "path": "src/presentazione.pdf",
+        "uid": "3084dae722c6b41ba77a27ff8a8fdaa59b523af2"
+      },
+      {
+        "path": "src/stampa/diario-a4.pdf",
+        "uid": "c5da820c01326ff90077effc4333795d37a46655"
+      },
+      {
+        "path": "src/stampa/diario-social.png",
+        "uid": "690227dd90896d785d276f9561c3c377c14a51cb"
+      },
+      {
+        "path": "src/stampa/manuale-a4.pdf",
+        "uid": "fbe8f837150700a04c399285b1978a8374942fa6"
+      },
+      {
+        "path": "src/stampa/manuale-social.png",
+        "uid": "4a430eabfaf467515ea818d0f7f7bac8f6eb3ab1"
+      }
+    ],
+    "context": {
+      "totalFiles": 39,
+      "returnedFiles": 39,
+      "truncated": false
+    }
+  },
+  "sourceTreeComparison": {
+    "observedAt": "2026-12-10T23:51:00.973Z",
+    "totalFiles": 39,
+    "returnedFiles": 39,
+    "truncated": false,
+    "localFiles": 39,
+    "mismatches": []
+  },
+  "anonymousHttp": {
+    "observedAt": "2026-12-11T00:50:26.212369+01:00",
+    "sourceCommit": "08227b5b959fa33e3adceae7f7d6e151e0d5991f",
+    "origin": "https://ardesia-cric-medicina.vercel.app",
+    "method": "Anonymous HTTPS GET, no cookies/auth/query bypass; redirects not followed",
+    "checks": [
+      {
+        "path": "/",
+        "status": 200,
+        "bytes": 29837,
+        "sha256": "482590fb02b45807eaa30df97fb65f833290931b5f858a6433a7cb6363bae125",
+        "expectedSha256": "482590fb02b45807eaa30df97fb65f833290931b5f858a6433a7cb6363bae125",
+        "pass": true,
+        "redirectFollowed": false
+      },
+      {
+        "path": "/diario/",
+        "status": 200,
+        "bytes": 5858,
+        "sha256": "6bfe257a3fd4d59c43aac276cc921938cca8435a180543b59c9e7c99dea288ff",
+        "expectedSha256": "6bfe257a3fd4d59c43aac276cc921938cca8435a180543b59c9e7c99dea288ff",
+        "pass": true,
+        "redirectFollowed": false
+      },
+      {
+        "path": "/assets/anteprima.js",
+        "status": 200,
+        "bytes": 3293,
+        "sha256": "676e1da56b2e42b52effed6888e38c3f65f201889f0f3730a78c50232796ca0c",
+        "expectedSha256": "676e1da56b2e42b52effed6888e38c3f65f201889f0f3730a78c50232796ca0c",
+        "pass": true,
+        "redirectFollowed": false
+      },
+      {
+        "path": "/estratto-fluidi.pdf",
+        "status": 200,
+        "bytes": 132342,
+        "sha256": "fad2978f55bdc5cf5951689511c70929e0046cdd874503a5b9fcefda4874a890",
+        "expectedSha256": "fad2978f55bdc5cf5951689511c70929e0046cdd874503a5b9fcefda4874a890",
+        "pass": true,
+        "redirectFollowed": false
+      },
+      {
+        "path": "/assets/copertina.webp",
+        "status": 200,
+        "bytes": 69912,
+        "sha256": "e8d4ae18e47a22903d85ce82c71a49369080754917c65b97b70436b5b04eb7ed",
+        "expectedSha256": "e8d4ae18e47a22903d85ce82c71a49369080754917c65b97b70436b5b04eb7ed",
+        "pass": true,
+        "redirectFollowed": false
+      },
+      {
+        "path": "/media/diario-desktop.webp",
+        "status": 200,
+        "bytes": 104350,
+        "sha256": "e8289400358dfdc21405b0d5989b5634ddc91913c768c08b1714d7ec84ccf4f7",
+        "expectedSha256": "e8289400358dfdc21405b0d5989b5634ddc91913c768c08b1714d7ec84ccf4f7",
+        "pass": true,
+        "redirectFollowed": false
+      },
+      {
+        "path": "/assets/estratto-1.png",
+        "status": 200,
+        "bytes": 148799,
+        "sha256": "cabca03172f40c8cc8dfdfd06a9723481cfd8e3c96543f5bd3ddb5c4b1c96145",
+        "expectedSha256": "cabca03172f40c8cc8dfdfd06a9723481cfd8e3c96543f5bd3ddb5c4b1c96145",
+        "pass": true,
+        "redirectFollowed": false
+      },
+      {
+        "path": "/assets/edizione.css",
+        "status": 200,
+        "bytes": 16478,
+        "sha256": "9bdd7932c9e85cff85c6fe5b2699291207203f61c4e0f63f33c17b7b3d4a4dd4",
+        "expectedSha256": "9bdd7932c9e85cff85c6fe5b2699291207203f61c4e0f63f33c17b7b3d4a4dd4",
+        "pass": true,
+        "redirectFollowed": false
+      },
+      {
+        "path": "/risorse/fisica-per-medicina.pdf",
+        "status": 404,
+        "bytes": 79,
+        "sha256": "3cacd414e8c762d0bb28180a19d6f0edc3d824d147d1193c6d72f1936791dd91",
+        "expectedSha256": null,
+        "pass": true,
+        "redirectFollowed": false
+      },
+      {
+        "path": "/manuale/fisica-per-medicina.pdf",
+        "status": 404,
+        "bytes": 79,
+        "sha256": "84b895bc67cc1e09ce9ecd0729d288fde30fd1f98b5aeabd30c703bf9bfc0a68",
+        "expectedSha256": null,
+        "pass": true,
+        "redirectFollowed": false
+      },
+      {
+        "path": "/fisica-per-medicina.pdf",
+        "status": 404,
+        "bytes": 79,
+        "sha256": "ee7e8a4d396b60697607a0bb5152148f5efacb47e7ef13e220bec7c469d8c7d6",
+        "expectedSha256": null,
+        "pass": true,
+        "redirectFollowed": false
+      }
+    ],
+    "pass": true,
+    "browserHosted": "NOT_RUN",
+    "completeManualAbsenceScope": "All39 manifest paths exclude full manual; three known public full-manual routes checked404"
+  },
+  "localServer3182": {
+    "observedAt": "2026-12-11T00:48:39.879653+01:00",
+    "sourceCommit": "08227b5b959fa33e3adceae7f7d6e151e0d5991f",
+    "port": 3182,
+    "changedFile": "assets/anteprima.js",
+    "oldSha256": "127d932f82b859f90c10002d55dfd47141c77dbc262d1578e28108e5fe205c03",
+    "newSha256": "676e1da56b2e42b52effed6888e38c3f65f201889f0f3730a78c50232796ca0c",
+    "backupRelative": "3182-focusfix-backup/anteprima.js",
+    "httpStatus": 200,
+    "files": 39,
+    "manifestMatch": true,
+    "publicDeployment": "NOT_RUN"
+  },
+  "sso": {
+    "before": {
+      "enabled": true,
+      "deploymentType": "all_except_custom_domains"
+    },
+    "after": {
+      "enabled": true,
+      "deploymentType": "all_except_custom_domains"
+    },
+    "changed": false
+  },
+  "passwordProtectionEnabled": false,
+  "localBrowser": "60/60 checks across four viewports plus 2 no-JavaScript checks; exact source hashes",
+  "hostedBrowser": "NOT_RUN",
+  "humanAcceptance": "NOT_RUN",
+  "limitations": [
+    "Anonymous HTTP byte checks are not a hosted browser or accessibility certification.",
+    "External notebook and student application unchanged and not tested by this landing release.",
+    "Production contains 39 preview-site files; report and screenshots remain only in the evidence dossier."
+  ]
+}

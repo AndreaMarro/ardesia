@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-10T21:48:14.450951+01:00",
+  "qr": [
+    {
+      "file": "manuale-a4.pdf",
+      "sha256": "d8d2edbbe18ea5f6d0b777996fd592f876f360dbbad4fb3100bdb0650dcb6f3c",
+      "sameBytes": true,
+      "codes": [
+        "https://ardesia-cric-medicina.vercel.app/"
+      ],
+      "expected": "https://ardesia-cric-medicina.vercel.app/",
+      "pdfLinks": [
+        "https://ardesia-cric-medicina.vercel.app/",
+        "https://ardesia-cric-medicina.vercel.app/"
+      ],
+      "pass": true
+    },
+    {
+      "file": "manuale-social.png",
+      "sha256": "123cc69c9bf52a3526c2377bd543d4baa5f767ee6ee0f413f5f92ea3c1eeab2e",
+      "sameBytes": true,
+      "codes": [
+        "https://ardesia-cric-medicina.vercel.app/"
+      ],
+      "expected": "https://ardesia-cric-medicina.vercel.app/",
+      "pdfLinks": [],
+      "pass": true
+    },
+    {
+      "file": "diario-a4.pdf",
+      "sha256": "80a05880cbe8299e491ceabeb37d1e1874eb1aa8adf023f253fb3146c3a06673",
+      "sameBytes": true,
+      "codes": [
+        "https://ardesia-cric-medicina.vercel.app/diario/"
+      ],
+      "expected": "https://ardesia-cric-medicina.vercel.app/diario/",
+      "pdfLinks": [
+        "https://ardesia-cric-medicina.vercel.app/diario/",
+        "https://ardesia-cric-medicina.vercel.app/diario/"
+      ],
+      "pass": true
+    },
+    {
+      "file": "diario-social.png",
+      "sha256": "6feb62bebb424fca6d2a2e0b072aaf4f4fe65217e5c61c3b872a9975a09c0f8d",
+      "sameBytes": true,
+      "codes": [
+        "https://ardesia-cric-medicina.vercel.app/diario/"
+      ],
+      "expected": "https://ardesia-cric-medicina.vercel.app/diario/",
+      "pdfLinks": [],
+      "pass": true
+    }
+  ],
+  "publicUrls": {
+    "https://ardesia-cric-medicina.vercel.app/": {
+      "status": 200,
+      "url": "https://ardesia-cric-medicina.vercel.app/"
+    },
+    "https://ardesia-cric-medicina.vercel.app/diario/": {
+      "status": 404
+    }
+  },
+  "manual": {
+    "pages": 233,
+    "sha256": "a22be7e263fd68876513b7741323f7a20e56ceb65f77f39bcb2b20dde424da41",
+    "coverRasterSha256": "de4f985fb8b0f42ccede111cabc414dde49bc16041847c34477d69edfe8fe438"
+  },
+  "notebook": {
+    "sha256": "d6a828c30b4261ba9a327572d3ece845eaf045b901d63891ea5f5e01989af98a",
+    "sourceCount": 49,
+    "fileCount": 55,
+    "manifestChecks": 54,
+    "manifestAllMatch": true,
+    "zipCrc": null,
+    "manualHashMatches": true,
+    "booklets": [
+      {
+        "file": "manuale/C1-strumenti-e-meccanica.pdf",
+        "pages": 69,
+        "coverRasterSha256": "de4f985fb8b0f42ccede111cabc414dde49bc16041847c34477d69edfe8fe438",
+        "coverRasterMatchesIntegral": true
+      },
+      {
+        "file": "manuale/C2-meccanica-dei-fluidi.pdf",
+        "pages": 36,
+        "coverRasterSha256": "de4f985fb8b0f42ccede111cabc414dde49bc16041847c34477d69edfe8fe438",
+        "coverRasterMatchesIntegral": true
+      },
+      {
+        "file": "manuale/C3-termodinamica.pdf",
+        "pages": 35,
+        "coverRasterSha256": "de4f985fb8b0f42ccede111cabc414dde49bc16041847c34477d69edfe8fe438",
+        "coverRasterMatchesIntegral": true
+      },
+      {
+        "file": "manuale/C4-elettricita-e-magnetismo.pdf",
+        "pages": 38,
+        "coverRasterSha256": "de4f985fb8b0f42ccede111cabc414dde49bc16041847c34477d69edfe8fe438",
+        "coverRasterMatchesIntegral": true
+      },
+      {
+        "file": "manuale/C5-onde-ottica-e-radiazioni.pdf",
+        "pages": 38,
+        "coverRasterSha256": "de4f985fb8b0f42ccede111cabc414dde49bc16041847c34477d69edfe8fe438",
+        "coverRasterMatchesIntegral": true
+      },
+      {
+        "file": "manuale/C6-ripasso-e-simulazione.pdf",
+        "pages": 83,
+        "coverRasterSha256": "de4f985fb8b0f42ccede111cabc414dde49bc16041847c34477d69edfe8fe438",
+        "coverRasterMatchesIntegral": true
+      }
+    ]
+  },
+  "limits": "No authenticated notebook test or publication. Public URLs reflect currently deployed landing, not local candidate."
+}
