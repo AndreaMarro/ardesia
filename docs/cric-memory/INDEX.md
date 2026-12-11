@@ -4,7 +4,7 @@ Generato da `python3 bin/cric_memory.py build`; modificare i record, non questo 
 
 Situazione dichiarata: **2026-12-11**. La validazione tecnica non attesta la verità delle affermazioni.
 
-Impronta degli input: `1b14b20113d44b226e39455d706c28aeeba858796a3751a423f0ad716e6fff5c`.
+Impronta degli input: `9f135ae91f8df5e9bb31f8664754a87042d022be42e68a81fe7b9630c4ad9ec6`.
 
 | Nodo | Tipo | Lavoro | Prove | Accettazione |
 | --- | --- | --- | --- | --- |
@@ -3245,7 +3245,7 @@ Collegamenti e rimandi inversi:
 
 ## EVIDENCE-CONVERGENZA-20261211 — 11 dicembre: rettifica Paperclip, landing e audit di qualità
 
-Sessione consolidata con le prove già canoniche e la chiusura della #426: merge 69d5089 e CI: tutti gli 8 job riusciti. 425 pubblicata, archivio ancora sei v1, recupero C2 e primo pilot Notebook conclusi nei rispettivi perimetri. DiagnosiPaperclip: servizio acceso ma nessun lavoro attivo nel campione; ripresa non avviata. OrariaChatGPT in pausa su richiesta, rapporto delle 10 completato; takeover richiesto ma login non osservato. Quattro chat pertinenti recuperate per estratti, con limiti e priorità conservati.
+Sessione consolidata con le prove già canoniche e la chiusura della #426: merge 69d5089 e CI: tutti gli 8 job riusciti. 425 pubblicata, archivio ancora sei v1, recupero C2 e primo pilot Notebook conclusi nei rispettivi perimetri. DiagnosiPaperclip: servizio acceso ma nessun lavoro attivo nel campione; ripresa non avviata. OrariaChatGPT in pausa su richiesta, rapporto delle 10 completato; takeover richiesto ma login non osservato. Ricerche mirate sui quattro fili: estratti parziali, attribuzione completa per titolo non certificata; limiti e priorità conservati.
 
 Fonti:
 
