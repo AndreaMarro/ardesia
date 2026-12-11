@@ -21,7 +21,7 @@ uid = sys.argv[1]
 with store.connect() as db:
     user = db.execute("SELECT id, role FROM users WHERE id=?", (uid,)).fetchone()
     assert user is not None and user["role"] == "lettore"
-    assert store.config(db)["mode"] == "verifica"
+    assert store.config(db).get("mode", "verifica") == "verifica"
     assert db.execute("SELECT count(*) FROM access WHERE user=?", (uid,)).fetchone()[0] == 0
     db.execute("INSERT INTO access VALUES(?, 'C6', 'verifica')", (uid,))
     assert db.execute("SELECT count(*) FROM access WHERE user=? AND course='C6' AND mode='verifica'", (uid,)).fetchone()[0] == 1

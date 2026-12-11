@@ -134,7 +134,7 @@ class ManualAccess(unittest.TestCase):
         status, headers, body = self.raw("/manuale/fisica-per-medicina.pdf", accept="text/html")
         self.assertEqual(status, 403)
         self.assertTrue(headers["Content-Type"].startswith("text/html"))
-        for target in [b"/studente.html#entra", b"https://cric.studio/materiali/", b"/manuale.html#indice"]:
+        for target in [b"/studente.html#accedi/entra/oggi", b"https://cric.studio/materiali/", b"/manuale.html#indice"]:
             self.assertIn(target, body)
         self.assertNotIn(b"%PDF-", body)
 
