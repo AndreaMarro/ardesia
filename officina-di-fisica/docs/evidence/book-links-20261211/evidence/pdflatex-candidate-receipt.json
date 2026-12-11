@@ -1,0 +1,73 @@
+{
+  "observed_at": "2026-12-11T01:23:52.128123+01:00",
+  "command": [
+    "/usr/bin/pdflatex",
+    "-no-shell-escape",
+    "-interaction=nonstopmode",
+    "-halt-on-error",
+    "-output-directory",
+    "/workspace/scratch/fa43ca10e3a4/work/book-links-20261211/pdflatex-candidate",
+    "/workspace/scratch/fa43ca10e3a4/work/book-links-20261211/candidate/manuale-link-descritti.tex"
+  ],
+  "source_sha256": "915ee1c6c695b2c9d0e698e3b97eebae6915c8880bffd7fea68b3daf3e88db27",
+  "font_maps": [
+    {
+      "path": "/usr/share/texlive/texmf-dist/fonts/map/dvips/amsfonts/cm.map",
+      "sha256": "fe2bdcbf7d33fd3e63443c3ee19d84abaaf2d9cff88593799b0f354e53c06df8"
+    },
+    {
+      "path": "/usr/share/texlive/texmf-dist/fonts/map/dvips/amsfonts/cmextra.map",
+      "sha256": "144a1ccfa5b819f9b81bcc40161626d1d1f10bb7f98e8b5d2e1f2cc32c48d2ad"
+    },
+    {
+      "path": "/usr/share/texlive/texmf-dist/fonts/map/dvips/amsfonts/cyrillic.map",
+      "sha256": "69ef1dad5a61dd2eb6928557997b550cbaadeaa4d19aaca800bf28911b443956"
+    },
+    {
+      "path": "/usr/share/texlive/texmf-dist/fonts/map/dvips/amsfonts/euler.map",
+      "sha256": "a02f57d10cdbca89199639ea6b3a07141f7383f79479a1bcebe5f3ef1362576e"
+    },
+    {
+      "path": "/usr/share/texlive/texmf-dist/fonts/map/dvips/amsfonts/latxfont.map",
+      "sha256": "09163cfc750c6d642465fdd138f7bd419ef17a22e9a18bf9b0b6029566854b7e"
+    },
+    {
+      "path": "/usr/share/texlive/texmf-dist/fonts/map/dvips/amsfonts/symbols.map",
+      "sha256": "203853b8cc06e4bcee749c5a4dda0fea91bfc35a701c7f3f477839ed234e6c66"
+    },
+    {
+      "path": "/usr/share/texlive/texmf-dist/fonts/map/dvips/tetex/ps2pk35.map",
+      "sha256": "5256b13f79e878970808fb4bb998df006e3d0725a3b668a1f6fcfe2be8535057"
+    },
+    {
+      "path": "/usr/share/texlive/texmf-dist/fonts/map/dvips/psnfss/pazo.map",
+      "sha256": "ea9fed356fff176e3db1bae1d6f4ddf138dfaa9b207307f82cf7ff0d2b39c9c9"
+    },
+    {
+      "path": "/usr/share/texmf/fonts/map/dvips/lm/lm.map",
+      "sha256": "d40c55f3e00607c98ae0d99112dcb56e18e9b9ea8febac443cfd6533469ac90d"
+    }
+  ],
+  "font_map_sha256": "6078dcf7529ae2a25f4e934d993da24911a9c15ce653db84924db252056cb979",
+  "format_sha256": "759422efbd3f280aebc3e7cac09443d74091f015203efb90467046ad2619bb04",
+  "system_files_written": false,
+  "source_modified_for_compiler": false,
+  "passes": [
+    {
+      "pass": 1,
+      "exit_code": 0,
+      "log_sha256": "b2991ff6008ad614e0fa748041609cbfe99d832adcea61a8e6d2726d15192a0d"
+    },
+    {
+      "pass": 2,
+      "exit_code": 0,
+      "log_sha256": "d62feac8e9f3cc9755e20558433a820e6379535892f8be16d50a54d953d53b90"
+    }
+  ],
+  "pdf": {
+    "path": "/workspace/scratch/fa43ca10e3a4/work/book-links-20261211/pdflatex-candidate/manuale-link-descritti.pdf",
+    "bytes": 839773,
+    "sha256": "daaaf53051429530eb7849e30d63f98748efb21478922c43fc60e2a0b4b063fe"
+  },
+  "status": "PASS"
+}

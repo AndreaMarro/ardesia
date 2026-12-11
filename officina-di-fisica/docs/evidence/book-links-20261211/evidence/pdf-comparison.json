@@ -1,0 +1,45 @@
+{
+  "observed_at": "2026-12-11T01:25:33.603973+01:00",
+  "results": [
+    {
+      "edition": "manuale",
+      "pages": 233,
+      "pdf_sha256": "daaaf53051429530eb7849e30d63f98748efb21478922c43fc60e2a0b4b063fe",
+      "text_changed_pages": [
+        2,
+        72,
+        73,
+        74
+      ],
+      "links_logically_unchanged": true,
+      "toc_unchanged": true,
+      "baseline_warnings": [
+        "Package epstopdf Warning: Shell escape feature is not enabled."
+      ],
+      "candidate_warnings": [
+        "Package epstopdf Warning: Shell escape feature is not enabled."
+      ],
+      "visual_review": "pending"
+    },
+    {
+      "edition": "C2",
+      "pages": 34,
+      "pdf_sha256": "8320cf79b09e09652974c8e1c62791de9fbb3395c072ff492ea30664d45b4ea9",
+      "text_changed_pages": [
+        5,
+        6,
+        7
+      ],
+      "links_logically_unchanged": true,
+      "toc_unchanged": true,
+      "baseline_warnings": [
+        "Package epstopdf Warning: Shell escape feature is not enabled."
+      ],
+      "candidate_warnings": [
+        "Package epstopdf Warning: Shell escape feature is not enabled."
+      ],
+      "visual_review": "pending"
+    }
+  ],
+  "scope": "Same-engine baseline/candidate comparison; not byte equality with the previously archived PDF or the #405 cover overlay."
+}
