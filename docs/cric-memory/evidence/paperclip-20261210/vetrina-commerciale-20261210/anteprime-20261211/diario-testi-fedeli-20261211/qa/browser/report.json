@@ -1,0 +1,109 @@
+{
+  "observedAt": "2026-12-11T18:55:25.062Z",
+  "scope": "Targeted Chromium320 JS days6/9 and Chromium390 no-JS fallback; synthetic public example, not learner evidence",
+  "results": [
+    {
+      "js": true,
+      "width": 320,
+      "checks": [
+        "Fixture interval66h and same run retained; no claim that events bind different exercises",
+        "Day6/day9 neutral text, dates and long label fit at320px",
+        "10days/4topics,9visibletools,6questions/closedanswers and ripasso controls unchanged"
+      ],
+      "errors": [],
+      "httpErrors": [],
+      "egress": [],
+      "fixture": {
+        "intervalHours": 66,
+        "run": "esempio-0",
+        "observed": {
+          "assistedCorrectAt": 1796392800,
+          "transferAt": 1796569200,
+          "delayedAt": 1796806800,
+          "due": 1796828400
+        },
+        "events": [
+          {
+            "kind": "attempt",
+            "t": 1796212800,
+            "run": "esempio-0"
+          },
+          {
+            "kind": "assisted",
+            "t": 1796392800,
+            "run": "esempio-0"
+          },
+          {
+            "kind": "independent",
+            "t": 1796569200,
+            "run": "esempio-0"
+          },
+          {
+            "kind": "delayed",
+            "t": 1796806800,
+            "run": "esempio-0"
+          }
+        ]
+      },
+      "day6": "Senza aiuti registrati\n\nRisposta corretta registrata in questa giornata, senza aiuti registrati.",
+      "day9": "Risposta registrata\n\nRisposta registrata il 9 dicembre.",
+      "label": {
+        "text": "Risposta registrata",
+        "width": 230,
+        "scrollWidth": 230,
+        "height": 28,
+        "scrollHeight": 28,
+        "overflow": "visible"
+      },
+      "shape": {
+        "timelineDays": 10,
+        "topics": 5,
+        "tools": 9,
+        "openCourseQuestions": 6,
+        "openCourseAnswers": 0,
+        "width": 320,
+        "scrollWidth": 320
+      },
+      "geometry": {
+        "width": 320,
+        "scrollWidth": 320
+      },
+      "status": "PASS"
+    },
+    {
+      "js": false,
+      "width": 390,
+      "checks": [
+        "No-JS6/9fallback factual,9tools/6questions/answersclosed and local choice preserved"
+      ],
+      "errors": [],
+      "httpErrors": [],
+      "egress": [],
+      "fallback": "LA PAGINA DEL GIORNO\n2 dicembre · il primo tentativo\n\n«Ho sottratto due portate espresse in unità diverse.»\n\nLa prima misura è in millilitri al secondo, la seconda in millilitri al minuto.\n\n840 mL/min ÷ 60 = 14 mL/s\n\nIL PERCORSO DELL’ESERCIZIO\nLa portata in un raccordo\n\n4 dicembre: il suggerimento aiuta a convertire le unità.\n\n6 dicembre: una risposta successiva è corretta, senza aiuti registrati.\n\n9 dicembre: una risposta è registrata.\n\nNel diario restano distinti il tentativo iniziale, gli aiuti e i passaggi successivi.",
+      "shape": {
+        "timelineDays": 0,
+        "topics": 0,
+        "tools": 9,
+        "openCourseQuestions": 6,
+        "openCourseAnswers": 0,
+        "width": 390,
+        "scrollWidth": 390
+      },
+      "geometry": {
+        "width": 390,
+        "scrollWidth": 390
+      },
+      "status": "PASS"
+    }
+  ],
+  "finishedAt": "2026-12-11T18:55:27.454Z",
+  "screenshotFramingCorrection": {
+    "receipt": "capture-correction.json",
+    "scope": "Book element captures only; original functional assertions and completion times retained",
+    "files": [
+      "js320-day6.png",
+      "js320-day9.png",
+      "nojs390-fallback.png"
+    ]
+  }
+}

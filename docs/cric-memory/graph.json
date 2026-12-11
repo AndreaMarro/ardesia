@@ -6155,7 +6155,7 @@
       "edges": 926,
       "nodes": 251,
       "record_files": 19,
-      "sources": 879
+      "sources": 887
     },
     "generator": "bin/cric_memory.py",
     "inputs": [
@@ -6229,7 +6229,7 @@
       },
       {
         "path": "docs/cric-memory/records/95-convergenza-20261211.json",
-        "sha256": "f2674bde1a30bdf9dbf01efeef4104e5e33d76273bad1c1a518eccccd8d5dc94"
+        "sha256": "72a7c4fe38eae2a3cc9a58016f9eb25d118fca7e6f896e980e0887754ab40c00"
       },
       {
         "path": "docs/cric-memory/records/96-principio-unificatore-20261211.json",
@@ -6248,7 +6248,7 @@
         "sha256": "537f28ebe91737c97df35edb3279dc06f556f841581fd2d0d1de7feee10db944"
       }
     ],
-    "source_hash": "8206fa09f9b53ecf6a4bcf150f6b2a3171d2409c3025e168437ecd51839a3002"
+    "source_hash": "77aadae0b6a63e10f2402565724f50e8eb770bb0c3f40b8f7f5b02e1790f425e"
   },
   "nodes": [
     {
@@ -10776,14 +10776,23 @@
       "acceptance_status": "pending",
       "evidence_status": "observed",
       "id": "EVIDENCE-CONVERGENZA-20261211",
-      "observed_at": "2026-12-11T19:42:31+01:00",
-      "recorded_at": "2026-12-11T19:42:31+01:00",
+      "observed_at": "2026-12-11T20:00:48+01:00",
+      "recorded_at": "2026-12-11T20:00:48+01:00",
       "scope": {
         "current_consolidation": {
-          "product_pr": 434,
-          "recorded_at": "2026-12-11T19:42:31+01:00",
-          "source": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-materiali-visibili-20261211/qa/release-receipt.json",
-          "status": "UNCOMMITTED_DOCUMENTATION_CLOSURE_NEW_PR_NOT_CREATED"
+          "head": "6f1a89e26a944de8ad3eb680860d6d5556d40e93",
+          "merge": "77a5ac5733dba740c3cf80046810bb45873856b5",
+          "postmerge_runs": [
+            48852274617,
+            48852274554,
+            48852274552
+          ],
+          "pr": 435,
+          "pr_checks": "5 workflows SUCCESS",
+          "public_payload_changed": false,
+          "recorded_at": "2026-12-11T19:55:37+01:00",
+          "status": "MERGED_POSTMERGE_CI_IN_PROGRESS",
+          "tree": "38ed3d478be3ec0c94b34132f816c3b846b66151"
         },
         "current_mission": {
           "credit": {
@@ -10938,13 +10947,19 @@
             "target": "production"
           },
           "memory_integration": {
-            "base": "a0afaa4f299430101e7fdc5c2adfb6a543354e7c",
-            "branch": "docs/diario-materiali-rilascio-20261211",
-            "pr": "NOT_CREATED",
-            "product_release_complete": true,
-            "recorded_at": "2026-12-11T19:42:31+01:00",
-            "scope": "Existing memory,evidence and harness-path portability only; public34file payload unchanged",
-            "status": "434RELEASE_DOCUMENTATION_UNCOMMITTED_NEW_PR_NOT_CREATED"
+            "head": "6f1a89e26a944de8ad3eb680860d6d5556d40e93",
+            "merge": "77a5ac5733dba740c3cf80046810bb45873856b5",
+            "postmerge_runs": [
+              48852274617,
+              48852274554,
+              48852274552
+            ],
+            "pr": 435,
+            "pr_checks": "5 workflows SUCCESS",
+            "public_payload_changed": false,
+            "recorded_at": "2026-12-11T19:55:37+01:00",
+            "status": "MERGED_POSTMERGE_CI_IN_PROGRESS",
+            "tree": "38ed3d478be3ec0c94b34132f816c3b846b66151"
           },
           "notebook": {
             "new_notebooklm_queries": 0,
@@ -11200,6 +11215,47 @@
             "timezone": "Europe/Rome",
             "url": "https://quaderni-ardesia-cric.vercel.app/studente.html#quaderno/esempio"
           }
+        },
+        "current_public_copy_correction": {
+          "base_merge": "77a5ac5733dba740c3cf80046810bb45873856b5",
+          "boundary_counterproof": 12,
+          "bytes": 1184984,
+          "changed_files": [
+            "index.html",
+            "assets/quaderno-esempio.js"
+          ],
+          "changes": "3 literal JS constants and 2 HTML sentences; neutral recorded-response wording",
+          "files": 34,
+          "implementation": "documentation_review",
+          "independent_review_at": "2026-12-11T19:59:53+01:00",
+          "independent_review_sha256": "6cf8f60ff72a1f26d596c1c20c2bc3e81c912c8c1f0b1dca6b8490a357810344",
+          "kept": "timestamps, classification logic, CSS, fonts, DOM, controls, API and personal diary",
+          "manifest_sha256": "42bad5a52a68a6c0f4762c8eab98a345710c2a8b668e01b5ab1feca34bc702f2",
+          "observation": "C2 transferAt 2026-12-06T15:00:00Z to delayedAt 2026-12-09T09:00:00Z equals 66 hours. Renderer states at least 3 days and another exercise family; sample has no distinct family identifier per event.",
+          "observed_at": "2026-12-11T19:55:37+01:00",
+          "owner": "root",
+          "preview_deployment": "dpl_29d3wy9doJA1qau7VF9cc4FLb7uW",
+          "preview_response": "Exact source prefix plus163characters of provider toolbar, not raw-byte-identical",
+          "preview_status": "READY_NO_PUBLIC_ALIASES",
+          "published_release_still": 434,
+          "recorded_at": "2026-12-11T20:00:48+01:00",
+          "release_path": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-testi-fedeli-20261211",
+          "reverse_patch": "recovers every frozen #434 file byte-for-byte",
+          "review": "independent_verification",
+          "review_scope": "Five literal replacements and all34reversed hashes independently checked;14negative cases pass; corrected captures inspected",
+          "scope": "Public example narration only; no finding about the real-data classifier",
+          "source_page": "https://chatgpt.com/space/page_d508e072e97c8191adc5e8ce4573dd8a",
+          "source_page_sequence": 115,
+          "source_renderer_sha256": "5c796a09b3ac6b09ca65abc9fa19978b3267e91d70f866bfb69162794df4625e",
+          "source_sha": "6f1a89e26a944de8ad3eb680860d6d5556d40e93",
+          "status": "VERIFIED_REVIEW_GO_NOT_PUBLISHED",
+          "symlink_counterproof": 2,
+          "targeted_browser_finished_at": "2026-12-11T19:55:27.454+01:00",
+          "targeted_browser_profiles": [
+            "Chromium JS 320 px days 6 and 9",
+            "Chromium no JS 390 px fallback"
+          ],
+          "unchanged_files": 32
         },
         "current_public_diary_visibility_work": {
           "action_in_progress": "Product434released; document evidence and harness-only closure through a new normal PR",
@@ -12508,6 +12564,21 @@
             "observed_at": "2026-12-11T19:17:48+01:00",
             "summary": "La landing #432 e l’app #430 sono pubblicate. Health HTTPS del merge esatto `1c590f…` verificato alle 17:09:10 CET e alias `dpl_8GE…` riletto indipendentemente alle 17:09:37 CET. SQL006 e adozione canonica delle 18 versioni 2 più sette PDF sono concluse: archivio revisione 294/schema 6, 991 head e 1.009 versioni. Sono preservate 991 versioni precedenti, 45 tentativi, 13 PDF e 74 parti; 13 download correnti pronti. Intent e registrazione dopo readback sono distinti. Confine anonimo HTTP 401; nessun percorso autenticato reale ancora osservato. Negativo SQL006, rollback e correzione conservati. Restano misure di crescita, Paperclip isolato, Notebook autorizzato, percorso studente e libro. Il nuovo seguito del diario e dei materiali è una candidata verificata localmente: campione completo, nove strumenti visibili, sei profili browser e dodici controprove riusciti. Review indipendente finale e percorso di pubblicazione ancora da completare; nessun nuovo rilascio attestato.",
             "superseded_at": "2026-12-11T19:42:31+01:00"
+          },
+          {
+            "observed_at": "2026-12-11T19:42:31+01:00",
+            "summary": "La landing #434 è pubblicata con quaderno originale completo, quattro argomenti e dieci giorni, nove strumenti visibili e domande dei sei corsi aperte con risposte chiuse. Tutte le CI PR e post merge sono riuscite. Produzione `dpl_A2jnmyZrLDQehUquVk9kb5FzLr6x`; alle 19:35:46 CET il controllo anonimo conferma 34 file identici nei byte e negli hash e otto percorsi riservati HTTP404. La prova live conferma quaderno, viste 3D e quiz. Un problema di selezione del radio nell’automazione è risolto cliccando l’etichetta, senza cambiare l’app. Chiusura documentale e correzione del solo harness ancora non committate, nuova PR senza ID. Restano valide le distinte prove e limitazioni dell’app430, dell’adozione18+7 e della scalabilità.",
+            "superseded_at": "2026-12-11T19:55:37+01:00"
+          }
+        ],
+        "timestamp_corrections": [
+          {
+            "event_at": "2026-12-11T19:28:08+01:00",
+            "field": "merged_at",
+            "note": "The GitHub event timestamp is one second later than the previous local record. Prior receipts retain their original bytes; this correction is explicit.",
+            "prior_recorded_value": "2026-12-11T19:28:07+01:00",
+            "recorded_at": "2026-12-11T19:55:37+01:00",
+            "source": "https://api.github.com/repos/AndreaMarro/ardesia/pulls/434"
           }
         ],
         "user_directives": {
@@ -13248,9 +13319,49 @@
           "method": "Read local final release/anonymous byte evidence and scoped harness review; no new native/browser retest by memory writer",
           "observed_at": "2026-12-11T19:42:31+01:00",
           "path": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-materiali-visibili-20261211/qa/canonical-path-check.json"
+        },
+        {
+          "method": "Read targeted candidate text delta and local evidence; not public release",
+          "observed_at": "2026-12-11T19:58:38+01:00",
+          "path": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-testi-fedeli-20261211/README.md"
+        },
+        {
+          "method": "Read targeted candidate text delta and local evidence; not public release",
+          "observed_at": "2026-12-11T19:58:38+01:00",
+          "path": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-testi-fedeli-20261211/manifest.json"
+        },
+        {
+          "method": "Read targeted candidate text delta and local evidence; not public release",
+          "observed_at": "2026-12-11T19:58:38+01:00",
+          "path": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-testi-fedeli-20261211/qa/text-delta-report.json"
+        },
+        {
+          "method": "Read targeted candidate text delta and local evidence; not public release",
+          "observed_at": "2026-12-11T19:58:38+01:00",
+          "path": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-testi-fedeli-20261211/qa/counterproof.json"
+        },
+        {
+          "method": "Read targeted candidate text delta and local evidence; not public release",
+          "observed_at": "2026-12-11T19:58:38+01:00",
+          "path": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-testi-fedeli-20261211/qa/browser/report.json"
+        },
+        {
+          "method": "Candidate review and preview readback; public deployment remains434",
+          "observed_at": "2026-12-11T20:00:48+01:00",
+          "path": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-testi-fedeli-20261211/qa/independent/review.md"
+        },
+        {
+          "method": "Candidate review and preview readback; public deployment remains434",
+          "observed_at": "2026-12-11T20:00:48+01:00",
+          "path": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-testi-fedeli-20261211/qa/preview-readback.json"
+        },
+        {
+          "method": "Candidate review and preview readback; public deployment remains434",
+          "observed_at": "2026-12-11T20:00:48+01:00",
+          "path": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/diario-testi-fedeli-20261211/qa/browser/capture-correction.json"
         }
       ],
-      "summary": "La landing #434 è pubblicata con quaderno originale completo, quattro argomenti e dieci giorni, nove strumenti visibili e domande dei sei corsi aperte con risposte chiuse. Tutte le CI PR e post merge sono riuscite. Produzione `dpl_A2jnmyZrLDQehUquVk9kb5FzLr6x`; alle 19:35:46 CET il controllo anonimo conferma 34 file identici nei byte e negli hash e otto percorsi riservati HTTP404. La prova live conferma quaderno, viste 3D e quiz. Un problema di selezione del radio nell’automazione è risolto cliccando l’etichetta, senza cambiare l’app. Chiusura documentale e correzione del solo harness ancora non committate, nuova PR senza ID. Restano valide le distinte prove e limitazioni dell’app430, dell’adozione18+7 e della scalabilità.",
+      "summary": "La landing #434 è pubblicata con quaderno completo, nove strumenti visibili e sei domande dei microcorsi aperte. La chiusura #435 è integrata in 77a5ac57, con CI post merge in corso e payload pubblico invariato. Un rilievo Dot acquisito alle 19:47 e confermato nel sorgente individua 66 ore fra due eventi C2, a fronte della frase almeno tre giorni e di famiglie distinte non documentate nel campione. Root coordina una correzione di cinque testi pubblici in due file, con cronologia, logica, stile e area personale invariati. Nuova candidata collaudata e recensita GO alle 19:59:53, non ancora pubblicata; prove e limiti dei rilasci precedenti conservati.",
       "tags": [
         "Paperclip",
         "Luna",

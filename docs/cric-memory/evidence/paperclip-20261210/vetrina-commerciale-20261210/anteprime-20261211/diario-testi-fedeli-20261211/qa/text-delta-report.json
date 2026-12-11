@@ -1,0 +1,55 @@
+{
+  "recorded_at": "2026-12-11T19:56:29+01:00",
+  "timezone": "Europe/Rome",
+  "status": "PASS_EXACT_TEXT_DELTA",
+  "baseline_release": 434,
+  "baseline_manifest_sha256": "a93c880a1f30252d23245ef6ecce91040386a01a8c97d6e05508256e0903eef6",
+  "candidate_manifest_sha256": "42bad5a52a68a6c0f4762c8eab98a345710c2a8b668e01b5ab1feca34bc702f2",
+  "files": 34,
+  "bytes": 1184984,
+  "unchanged_files": 32,
+  "changed_files": [
+    "assets/quaderno-esempio.js",
+    "index.html"
+  ],
+  "approved_edits": [
+    {
+      "file": "assets/quaderno-esempio.js",
+      "old": "delayed:'Riuscito a distanza'",
+      "new": "delayed:'Risposta registrata'",
+      "occurrences": 1
+    },
+    {
+      "file": "assets/quaderno-esempio.js",
+      "old": "independent:'Risulta una risposta corretta su un esercizio di un’altra famiglia, senza aiuti registrati.'",
+      "new": "independent:'Risposta corretta registrata in questa giornata, senza aiuti registrati.'",
+      "occurrences": 1
+    },
+    {
+      "file": "assets/quaderno-esempio.js",
+      "old": "delayed:'A distanza di almeno tre giorni risulta una risposta corretta su un’ulteriore famiglia di esercizi, senza aiuti registrati.'",
+      "new": "delayed:'Risposta registrata il 9 dicembre.'",
+      "occurrences": 1
+    },
+    {
+      "file": "index.html",
+      "old": "un altro caso è riuscito a distanza.",
+      "new": "una risposta è registrata.",
+      "occurrences": 1
+    },
+    {
+      "file": "index.html",
+      "old": "Il 6 e il 9 trovi le prove su casi diversi, con gli aiuti registrati sempre visibili.",
+      "new": "Il 6 e il 9 trovi le risposte successive, con gli aiuti registrati sempre visibili.",
+      "occurrences": 1
+    }
+  ],
+  "reverse_recovers_all_34_baseline_hashes": true,
+  "logic_dom_css_font_timestamps_status_unchanged": true,
+  "boundary_counterproofs": 12,
+  "additional_symlink_counterproofs": 2,
+  "targeted_browser_receipt": "browser/report.json",
+  "source_fixture_interval_hours": 66,
+  "release_action": "NONE",
+  "reproducible_build_path": "/workspace/scratch/9b9e7a9605c3/verification/diario-testi-fedeli/build"
+}
