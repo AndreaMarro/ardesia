@@ -114,7 +114,7 @@ async function journey(engine, base, width, height, scale = 1) {
     await details.press('Enter');
     await page.getByLabel('Tempo disponibile').selectOption('15');
     await page.getByRole('button', { name: 'Aggiorna diario' }).click();
-    const retry = card.locator('.diary-body > [data-diario-retest]');
+    const retry = card.locator('.diary-body [data-diario-retest]');
     await retry.waitFor();
     assert.match(await card.innerText(), /Hai scelto 15 minuti/);
     assert.match(await card.innerText(), /livello è lo stesso del primo quesito \(2 su 3\)/);

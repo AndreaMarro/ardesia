@@ -231,7 +231,7 @@ class ResourceCases(unittest.TestCase):
         self.assertEqual(self.call(["me"], user=self.alice)["totalCases"], 1)
         self.assertEqual(before, self.legacy())
         with store.connect() as db:
-            self.assertEqual(db.execute("PRAGMA user_version").fetchone()[0], 5)
+            self.assertEqual(db.execute("PRAGMA user_version").fetchone()[0], 6)
         with self.assertRaises(Problem) as problem:
             self.save(title="Richiesta riutilizzata male")
         self.assertEqual(problem.exception.status, 409)

@@ -396,7 +396,7 @@ class Handler(BaseHTTPRequestHandler):
         if not post and path == "api/v1/openapi.json":
             return json.loads((CONTRACTS / "openapi.json").read_text())
         if not post and p[:3] == ["api", "v1", "schemas"] and len(p) == 4:
-            names = {"engine-ref-v1", "engine-v1", "proposal-v1", "exam-v1", "pathway-v1", "library-v1", "catalog-search-v1", "error-diary-v1", "error-diary-v2", "reading-preferences-v1", "external-reports-v1"}
+            names = {"engine-ref-v1", "engine-v1", "proposal-v1", "exam-v1", "pathway-v1", "library-v1", "catalog-search-v1", "error-diary-v1", "error-diary-v2", "error-diary-v3", "reading-preferences-v1", "external-reports-v1"}
             name = p[3].removesuffix(".schema.json")
             require(p[3] == name + ".schema.json" and name in names, "Schema assente.", 404)
             return json.loads((CONTRACTS / p[3]).read_text())
@@ -523,10 +523,18 @@ class Handler(BaseHTTPRequestHandler):
                 require(post, "Metodo non disponibile.", 405)
                 return service.withdraw(p[5], d)
             raise Problem("Segnalazione assente.", 404)
-        if p[:3] == ["api", "v2", "courses"] and p[4:] == ["error-diary"]:
+        if len(p) == 5 and p[:2] in (["api", "v2"], ["api", "v3"]) and p[2] == "courses" and p[4] == "error-diary":
             need_user(u)
             require(not post, "Metodo non disponibile.", 405)
-            return ErrorDiary(SQLiteStudy(db), u, published(db), p[3]).page(self.query_params(), extended=True)
+            return ErrorDiary(SQLiteStudy(db), u, published(db), p[3]).page(
+                self.query_params(), extended=True, with_choices=p[1] == "v3")
+        if len(p) == 6 and p[:3] == ["api", "v1", "courses"] and p[4:] == ["error-diary", "choice"]:
+            need_user(u)
+            require(post, "Metodo non disponibile.", 405)
+            scope = self.headers.get("X-Officina-Session", "")
+            require(hmac.compare_digest(scope.encode(), draft_scope(token).encode()),
+                    "Il quaderno è cambiato. Riapri il diario prima di scegliere.", 409)
+            return ErrorDiary(SQLiteStudy(db), u, published(db), p[3]).choose(d)
         if p[:3] == ["api", "v1", "courses"] and p[4:] in (["error-diary"], ["error-diary", "retest"]):
             need_user(u)
             diary = ErrorDiary(SQLiteStudy(db), u, published(db), p[3])

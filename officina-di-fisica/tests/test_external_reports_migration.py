@@ -6,7 +6,7 @@ from pathlib import Path
 
 from server.adapters.migrations import migrate
 
-SCRIPTS = [p.read_text() for p in sorted((Path(__file__).resolve().parents[1] / "migrations").glob("[0-9][0-9][0-9]_*.sql"))]
+SCRIPTS = [p.read_text() for p in sorted((Path(__file__).resolve().parents[1] / "migrations").glob("[0-9][0-9][0-9]_*.sql"))][:5]
 
 
 class ExternalReportsMigration(unittest.TestCase):

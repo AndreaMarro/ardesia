@@ -112,7 +112,7 @@ class ErrorDiary:
                 "retryAvailable": bool(alternate), "retryFresh": bool(alternate and alternate["id"] not in self.seen),
                 "next": next_step}
 
-    def page(self, params, extended=False):
+    def page(self, params, extended=False, with_choices=False):
         require(set(params) <= {"page", "minutes"}, "Filtro del diario sconosciuto.")
         raw = params.get("page", "1")
         require(re.fullmatch(r"[1-9][0-9]{0,4}", raw), "Pagina del diario non valida.")
@@ -121,8 +121,29 @@ class ErrorDiary:
         page = int(raw)
         offset = (page - 1) * PAGE_SIZE
         latest = self.errors[::-1][offset:offset + PAGE_SIZE]
-        return {"course": self.course, "total": len(self.errors), "page": page, "pageSize": PAGE_SIZE,
-                "minutes": int(minutes), "now": self.now, "items": [self.entry(a, int(minutes), extended) for a in latest]}
+        items = [self.entry(a, int(minutes), extended) for a in latest]
+        result = {"course": self.course, "total": len(self.errors), "page": page, "pageSize": PAGE_SIZE,
+                  "minutes": int(minutes), "now": self.now, "items": items}
+        if with_choices:
+            choices = {(r["run"], r["idx"]): {"status": r["status"], "updatedAt": r["updated"]}
+                       for r in self.repo.recovery_choices(self.user["id"])}
+            for item in items:
+                item["recoveryChoice"] = choices.get((item["run"], item["index"]),
+                                                      {"status": "active", "updatedAt": None})
+            # Include older choices too: an unfinished source run must not become
+            # today's primary action merely because its error moved to page two.
+            result["deferredRuns"] = sorted({a["run"] for a in self.errors
+                if choices.get((a["run"], a["idx"]), {}).get("status") == "deferred"})
+        return result
+
+    def choose(self, data):
+        require(set(data) == {"run", "index", "status"} and isinstance(data["run"], str)
+                and type(data["index"]) is int and data["status"] in ("active", "deferred"),
+                "Scegli se riprendere adesso oppure più tardi.")
+        error = next((a for a in self.errors if a["run"] == data["run"] and a["idx"] == data["index"]), None)
+        require(error, "Errore non presente nel diario di questo percorso.", 404)
+        return self.repo.save_recovery_choice(self.user["id"], error["run"], error["idx"],
+                                             data["status"], self.now)
 
     def retry(self, data):
         require(set(data) == {"run", "index", "requestId"} and isinstance(data["run"], str) and type(data["index"]) is int,

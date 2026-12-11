@@ -48,6 +48,21 @@ test('Among pending recalls, the oldest due time wins, without reordering the no
   assert.equal(todaySuggestion([page('C6')]), null);
 });
 
+test('Explicitly postponed recovery stays in the diary but leaves today’s suggestions until resumed', () => {
+  const postponed = { ...assisted, recoveryChoice: { status: 'deferred', updatedAt: now } };
+  const ordinary = entry(now, now + 86400, {}, 'explanation');
+  const diary = page('C2', postponed, ordinary);
+  const evidence = evidenceLabel(postponed);
+  const snapshot = JSON.stringify(diary);
+  assert.equal(todaySuggestion([diary]).entry, ordinary);
+  assert.equal(JSON.stringify(diary), snapshot);
+  assert.equal(todaySuggestion([page('C2', postponed)]), null);
+  assert.deepEqual(evidenceLabel(postponed), evidence);
+  const resumed = { ...postponed, recoveryChoice: { status: 'active', updatedAt: now + 1 } };
+  assert.equal(todaySuggestion([page('C2', resumed, ordinary)]).entry, resumed);
+  assert.deepEqual(evidenceLabel(resumed), evidence);
+});
+
 test('A review without transfer is still active before future work and completed reviews', () => {
   const future = entry(225000, 311400, {}, 'prerequisite');
   const nextTry = { ...assisted, next: { step: 'retry' } };

@@ -11,7 +11,7 @@ export const courseProfiles = Object.freeze({
 export function evidenceLabel(entry) {
   const o = entry.observed || {};
   if (Number.isFinite(o.delayedAt)) return { key: 'delayed', label: 'Riuscito di nuovo a distanza' };
-  if (Number.isFinite(o.transferAt)) return { key: 'independent', label: 'Riuscito da solo su un caso diverso' };
+  if (Number.isFinite(o.transferAt)) return { key: 'independent', label: 'Riuscito su un caso diverso, senza aiuti registrati' };
   if (Number.isFinite(o.assistedCorrectAt)) return { key: 'assisted', label: 'Riuscito con un aiuto' };
   return { key: 'clarify', label: 'Da chiarire' };
 }
@@ -24,7 +24,10 @@ export function diaryCourses(courses) {
 
 /** Rank only the observed first pages. This is a transparent suggestion, not a mastery model. */
 export function todaySuggestion(pages) {
-  const candidates = pages.flatMap(page => page.items.map(entry => ({ entry, course: page.course, now: page.now })));
+  // A learner's explicit postponement changes today's suggestion, not the evidence or its score.
+  const candidates = pages.flatMap(page => page.items
+    .filter(entry => entry.recoveryChoice?.status !== 'deferred')
+    .map(entry => ({ entry, course: page.course, now: page.now })));
   const rank = ({ entry, now }) => {
     if (Number.isFinite(entry.observed?.delayedAt)) return 6;
     const transferred = Number.isFinite(entry.observed?.transferAt);

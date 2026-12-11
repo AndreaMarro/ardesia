@@ -54,9 +54,9 @@ def recommendation(observed, repetitions, weak_prerequisite, minutes, now, assis
     if observed["transferAt"] is not None:
         if now >= observed["due"]:
             return {"step": "retry", "reason": "È arrivato il giorno del richiamo. Prova a ricostruire il procedimento senza aprire gli aiuti."}
-        return {"step": "review", "reason": "Hai già risposto da solo su una famiglia diversa. Il diario conserva la data per un nuovo richiamo."}
+        return {"step": "review", "reason": "Hai già risposto a un quesito di una famiglia diversa senza aiuti registrati. Il diario conserva la data per un nuovo richiamo."}
     if weak_prerequisite:
-        return {"step": "prerequisite", "reason": "Anche il prerequisito ha più errori autonomi. Riparti da quella spiegazione."}
+        return {"step": "prerequisite", "reason": "Anche nel prerequisito risultano più errori in tentativi senza aiuti registrati. Riparti da quella spiegazione."}
     if repetitions > 1:
         return {"step": "representation", "reason": "Il passaggio è ricomparso in questa competenza. Confronta una previsione con il laboratorio."}
     if assisted or observed["assistedAfter"]:

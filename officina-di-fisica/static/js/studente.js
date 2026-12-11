@@ -42,7 +42,7 @@ function welcome(publicOnly = false) {
 }
 
 async function loadDiaries() {
-  return Promise.all(diaryCourses(state.courses).map(c => api('/v2/courses/' + encodeURIComponent(c.id) + '/error-diary?page=1&minutes=5')));
+  return Promise.all(diaryCourses(state.courses).map(c => api('/v3/courses/' + encodeURIComponent(c.id) + '/error-diary?page=1&minutes=5')));
 }
 
 function entryLink(entry, course, label = 'Riprendi questo passaggio', primary = false) {
@@ -63,7 +63,8 @@ async function today() {
   await refresh();
   if (!state.user) return welcome();
   const [study, pages] = await Promise.all([api('/studio'), loadDiaries()]);
-  const active = study.lastRuns.find(r => !r.finished);
+  const deferredRuns = new Set(pages.flatMap(p => p.deferredRuns || []));
+  const active = study.lastRuns.find(r => !r.finished && !deferredRuns.has(r.id));
   const suggestion = todaySuggestion(pages);
   let task;
   if (active) {
@@ -76,6 +77,10 @@ async function today() {
     task = `<section class="student-suggestion"><p class="student-kicker">Una ripresa dal tuo quaderno</p>${stateTag(entry)}<h2>${esc(entry.title)}</h2>
       <p>${retryAfterHelp ? 'Rileggi il passaggio, poi scegli «Prova un caso diverso». Prima di aprire un aiuto, prova a impostarlo da solo.' : esc(entry.next.reason)}</p>${entryLink(entry, course, retryAfterHelp ? 'Apri il passaggio nel quaderno' : 'Riprendi da qui', true)}
       <p class="student-note">Sessione orientativa: 5 minuti. Puoi cambiare attività o tempo nel diario.</p></section>`;
+  } else if (deferredRuns.size) {
+    task = `<section class="student-suggestion"><p class="student-kicker">Il tempo lo scegli tu</p><h2>I passaggi rimandati restano nel diario.</h2>
+      <p>Per ora puoi scegliere un altro argomento. Quando vuoi tornare su un tentativo, aprilo nel diario e scegli «Riprendi adesso».</p>
+      ${link('Ritrova i passaggi nel diario', 'studio/diario', true)}</section>`;
   } else {
     task = `<section class="student-suggestion"><p class="student-kicker">Cominciamo</p><h2>Parti da un esempio.</h2><p>Non ci sono ancora passaggi da riprendere nel diario. Scegli un argomento o prova il metodo: una prima risposta non diventa una diagnosi della tua preparazione.</p>${link('Prova un primo passo', 'metodo', true)}</section>`;
   }
@@ -119,7 +124,7 @@ async function notebook(parts = []) {
   const pending = ps => ps.filter(p=>p.page*p.pageSize<p.total);
   let earlier=pending(pages);
   const load=async()=>{
-    const older=await Promise.all(earlier.map(p=>api('/v2/courses/'+encodeURIComponent(p.course)+'/error-diary?page='+(p.page+1)+'&minutes=5')));
+    const older=await Promise.all(earlier.map(p=>api('/v3/courses/'+encodeURIComponent(p.course)+'/error-diary?page='+(p.page+1)+'&minutes=5')));
     if (!state.user || current!==state.draftSession) throw Error('Sessione cambiata');
     earlier=pending(older);
     return {rows:flatten(older),more:earlier.length?load:null};

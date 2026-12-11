@@ -64,19 +64,26 @@ function card(entry, index, course, selected) {
     (validStamp(evidence.reviewedAt) ||
       (validStamp(evidence.assistedCorrectAt) && evidence.transferAt === null));
   const familiar = entry.retryAvailable && !entry.retryFresh ? 'Hai già incontrato questo esercizio nel quaderno.' : '';
+  const choice = entry.recoveryChoice;
+  const deferred = choice?.status === 'deferred';
+  const choiceText = deferred
+    ? 'Hai scelto di riprendere più tardi. Il tentativo e gli aiuti restano nel diario.'
+    : 'Puoi riprendere adesso oppure più tardi. La scelta non cambia l’esito del tentativo.';
   return `<details class="diary-entry" name="diary-cases" data-diario-item="${index}" data-run="${esc(entry.run)}" data-index="${entry.index}"${selected ? ' open' : ''}>
     <summary><span class="diary-date">${esc(validStamp(entry.at) ? date(entry.at) : 'Data non disponibile')}</span><strong>${esc(entry.title)}</strong></summary>
     <div class="diary-body">${original}<h3>Passaggio da verificare · ${esc(entry.category)}</h3><p>${esc(entry.diagnosis)}</p>
       <p class="small">È un’indicazione associata al quesito, non una causa accertata del tuo errore.</p>
+      ${choice ? `<section class="diary-choice"><p class="small" data-choice-status role="status">${choiceText}</p><button type="button" data-diario-choice="${index}">${deferred ? 'Riprendi adesso' : 'Riprendi più tardi'}</button></section>` : ''}
+      <div data-recovery-actions${deferred ? ' hidden' : ''}>
       ${question?.id === 'C2-Q044' ? '<section class="c2-help" data-c2-diary-help></section>' : ''}
       <p class="diary-why">${esc(entry.next.reason)} ${entry.next.step === 'retry' ? familiar : ''}</p>${next}
       ${showRetry ? `<p class="small">Quando sei pronto, prova senza indizi. La risposta precedente resta nel quaderno. ${familiar}</p>${retry}` : ''}
-      ${submitted}<details class="diary-steps"><summary>Passaggi del recupero</summary>
+      <details class="diary-steps"><summary>Passaggi del recupero</summary>
         <ol>${resourceStep('prerequisite', 'Prerequisito')}${resourceStep('explanation', 'Spiegazione')}${resourceStep('representation', 'Rappresentazione')}
           <li><strong>Spiega il passaggio.</strong> A voce o su carta, indica quale grandezza controlli e perché.</li>
           <li><strong>Verifica autonoma.</strong> ${showRetry ? 'Usa «Prova un caso diverso» sopra.' : retry || 'In questa edizione manca un’altra famiglia disponibile.'}
           ${showRetry ? '' : familiar}</li></ol>
-      </details>
+      </details></div>${submitted}
       <details class="diary-steps"><summary>Tentativi e aiuti</summary><ul>${history.map(t => '<li>' + esc(t) + '</li>').join('')}</ul></details>
       <p class="diary-review">${esc(reviewSummary(evidence))}</p>
     </div></details>`;
@@ -96,7 +103,7 @@ export async function diaryPage(course, page = '1', minutes = '5') {
   }
   course ||= (owned.find(c => c.includes?.length) || owned[0]).id;
   const resourcePath = '/courses/' + encodeURIComponent(course) + '/error-diary';
-  const base = (studentShell ? '/v2' : '/v1') + resourcePath;
+  const base = (studentShell ? '/v3' : '/v1') + resourcePath;
   const result = await api(base + '?' + new URLSearchParams({ page, minutes }));
   const saved = history.state?.diary;
   const reopened = saved?.session === state.draftSession && result.items.findIndex(a => a.run === saved.run && a.index === saved.index);
@@ -146,6 +153,29 @@ export async function diaryPage(course, page = '1', minutes = '5') {
       const attempt = await api('/v1' + resourcePath + '/retest', { run:item.run, index:item.index, requestId:tokens.get(index) });
       go('prova/' + encodeURIComponent(attempt.id));
     });
+  }
+  for (const btn of main.querySelectorAll('[data-diario-choice]')) {
+    btn.onclick = async () => {
+      await runAction(btn, async () => {
+      const index = Number(btn.dataset.diarioChoice), item = result.items[index];
+      const session = state.draftSession;
+      const status = item.recoveryChoice.status === 'deferred' ? 'active' : 'deferred';
+      const choice = await api('/v1' + resourcePath + '/choice',
+        { run:item.run, index:item.index, status }, { 'X-Officina-Session': session });
+      // Do not paint a response into a different learner's page after navigation.
+      if (!btn.isConnected || state.draftSession !== session) return;
+      item.recoveryChoice = choice;
+      remember(index);
+      const card = btn.closest('[data-diario-item]');
+      const deferred = choice.status === 'deferred';
+      card.querySelector('[data-recovery-actions]').hidden = deferred;
+      card.querySelector('[data-choice-status]').textContent = deferred
+        ? 'Hai scelto di riprendere più tardi. Il tentativo e gli aiuti restano nel diario.'
+        : 'Puoi riprendere adesso oppure più tardi. La scelta non cambia l’esito del tentativo.';
+      btn.textContent = deferred ? 'Riprendi adesso' : 'Riprendi più tardi';
+      });
+      if (btn.isConnected) btn.focus({ preventScroll: true });
+    };
   }
   return Number.isInteger(reopened) && reopened >= 0 ? main.querySelector('[data-diario-item="' + reopened + '"] summary') : main.querySelector('#diary-total');
 }

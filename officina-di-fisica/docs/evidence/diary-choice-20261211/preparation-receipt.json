@@ -1,0 +1,34 @@
+{
+  "recordedAt": "2026-12-11T14:12:29.656155+01:00",
+  "status": "PREPARED_NOT_SCIENTIFIC_ACCEPTANCE",
+  "preparedParent": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+  "runtimeSha256": "fd7a3e6aee0ccf14e8e2ce4c67a913473be9bd1a9fdf86b83b696fb408c86639",
+  "priorRuntimeSha256": "2b0a5b1a2693d60846174d8c99eb2f65fa01a7be5aa3ac9bc49248ce4a491462",
+  "sourceDelta": [
+    "contracts/error-diary-v3.schema.json",
+    "migrations/006_diary_recovery_choices.sql",
+    "server/adapters/study_repository.py",
+    "server/application/error_diary.py",
+    "server/application/study_port.py",
+    "server/domain/error_diary.py",
+    "server/web.py",
+    "static/js/diario.js",
+    "static/js/giornale.js",
+    "static/js/studente-model.js",
+    "static/js/studente.js"
+  ],
+  "files": {
+    "officina-di-fisica/docs/evidence/diary-choice-20261211/current-observations/protocols-request.json": "7773a94d010a1d61d012d764d627248aaffa92c2e457c7070c388530a892c23e",
+    "officina-di-fisica/docs/evidence/diary-choice-20261211/current-observations/preview-request.json": "35f684e9f999610f1d159185ff53c81d90f23616d66c43ae4dda2c5258d5cd8c",
+    "officina-di-fisica/docs/evidence/diary-choice-20261211/current-observations/expected-runtime-manifest.json": "3c371a3442820fc91050c2cfc3131180c28e1308b9298dea235fbdff4b7c0b84",
+    "officina-di-fisica/docs/evidence/diary-choice-20261211/current-observations/layout-request.json": "43a4646e97e54a1d2d7e46a7c00900d033ae09bd1c120832431effd037066041",
+    ".github/workflows/cric-recovery-observations-20261211.yml": "b06b480b01b57b93b14e9d1b3810c55f18acfa11685e183f43e4255ea15975b0",
+    "officina-di-fisica/tools/corpus_engineering/collect_recovery_20261211.py": "845f59102d24e29e45019b7aa74580003c25420195a1a52f7500cc27960d9fe7"
+  },
+  "historicalReceiptsChanged": false,
+  "publicationAction": "NONE",
+  "humanApproval": "NOT_RUN",
+  "editorialAdoption": "NONE",
+  "requiredNext": "Root independent review of new request and manifest; real collectors and219 package terminal output; new scientific epoch adapter with historic2b0a preserved; native tests/checkpoint/coexistence/release and exact PR checks.",
+  "filePathsRelativeTo": "repository root"
+}
