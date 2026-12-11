@@ -1,0 +1,36 @@
+{
+  "observedAt": "2026-12-11T03:38:21.873759+01:00",
+  "failedRunId": 48699151552,
+  "head": "aee3316694d2aef1eb1312e2eea127fb00a78437",
+  "artifactId": 16480373602,
+  "artifactSha256": "240942813625a560e543cde39c5ab824c1fc9a054ba8c5a66798ba92dee6b200",
+  "observedProgress": {
+    "scientificFamilies": 9,
+    "positiveActivityRecords": 52,
+    "individualDisposableImports": 219,
+    "nativeLedgerIdentityChecks": "PASS",
+    "registryCoexistence": "NOT_RUN_NATIVE_SCHEMA_REFUSAL"
+  },
+  "reason": "New module names must end in _verifier; the writer incorrectly appended the date after that suffix. Existing native schema is retained.",
+  "moduleRenames": {
+    "bench_fields_optics_activity_verifier_20261211": "bench_fields_optics_activity_20261211_verifier",
+    "bench_mechanics_fluids_activity_verifier_20261211": "bench_mechanics_fluids_activity_20261211_verifier",
+    "experiments_accelerated_activity_verifier_20261211": "experiments_accelerated_activity_20261211_verifier",
+    "experiments_energy_momentum_corrected_049_verifier_20261211": "experiments_energy_momentum_corrected_049_20261211_verifier",
+    "experiments_force_work_corrected_048_verifier_20261211": "experiments_force_work_corrected_048_20261211_verifier",
+    "experiments_forces_revision_verifier_20261211": "experiments_forces_revision_20261211_verifier",
+    "experiments_foundations_revision_verifier_20261211": "experiments_foundations_revision_20261211_verifier",
+    "experiments_kinematics_activity_verifier_20261211": "experiments_kinematics_activity_20261211_verifier",
+    "experiments_vectors_revision_verifier_20261211": "experiments_vectors_revision_20261211_verifier"
+  },
+  "nativeRegistrySchema": "PASS_WITH_NINE_RENAMED_MODULES",
+  "exactOracleAST": "UNCHANGED_FOR_ALL_TEN_VERSIONED_MODULES",
+  "priorManifestSha256": "f8d87cfa7fe6565ebd6dbcc368114dd89b16653fd3d211cc69fea58b03cae60c",
+  "newManifestSha256": "b3fd48f9a1da6204737ac2442cee3cd6a2420c860057e561d53cad79b0c97d14",
+  "negativeTestFixtureCorrection": "The three revision wrappers delegate fingerprint checks to experiments_revision_review_20261211; patch that effective boundary for the wrong-runtime counterprobe, rather than their unused imported alias. Expected rejection assertion is unchanged.",
+  "guardAdded": "Run native load_registry immediately after constructing the current registry, before replaying the219 imports.",
+  "independentReviewScope": "Prior independent review still identifies its exact earlier common-module hash; the new common-module delta is one import target name. No new independent review is implied.",
+  "runtimeChanged": false,
+  "humanApproval": "NOT_RUN",
+  "publicationAction": "NONE"
+}

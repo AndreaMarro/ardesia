@@ -68,7 +68,7 @@ class InstalledPressureVisibility(unittest.TestCase):
 
         app = release_physics.APP
         request = json.loads((app.parent / '.github/cric-preview-request.json').read_bytes())
-        folder = app / 'editorial/reviews/experiments-pressure-hydrostatics-047-f7a1-20261210'
+        folder = app / 'editorial/reviews/current' / request['runtimeSha256'] / 'observations/protocols/047'
         read = lambda name: json.loads((folder / name).read_bytes())
         review = read('review.json')
         self.assertEqual(review['runtimeProfileSha256'], request['runtimeSha256'])
@@ -77,7 +77,8 @@ class InstalledPressureVisibility(unittest.TestCase):
         observed = read('browser-raw.json')
         self.assertEqual(observed['runtimeProfileBefore'], request['runtimeSha256'])
         self.assertEqual(observed['runtimeProfileAfter'], request['runtimeSha256'])
-        self.assertEqual(observed['protocolSha256'], review['files']['browser-047.mjs'])
+        from tools.corpus_engineering.observed_epoch_20261211 import observed_bytes
+        self.assertEqual(observed['protocolSha256'], sha(observed_bytes(folder / 'protocol-observed.mjs.b64')))
         self.assertEqual(observed['terminalStatus'], 'COMPLETED')
         self.assertEqual(observed['errors'], [])
         self.assertEqual(sum(r['kind'] == 'activity' for r in observed['cases']), 40)

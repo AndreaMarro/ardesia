@@ -1,0 +1,39 @@
+{
+  "observedAt": "2026-12-11T03:05:32.794156+01:00",
+  "reviewer": "science_quality, independent from content_audit author",
+  "scope": "Read-only review of revision contract delta and inert evidence decoder; no closure, release or source authoring",
+  "decision": "No blocking defect found in the reviewed delta",
+  "files": {
+    "candidate/officina-di-fisica/tools/corpus_engineering/experiments_revision_review_20261211.py": "8274349f092b68825d914b6d1b997a2c700b363694cd12b37de83cbacdfeb2d0",
+    "candidate/officina-di-fisica/tools/corpus_engineering/observed_epoch_20261211.py": "7da43b5a7104f6f469dd1dd1a80763dfdc69d4e557004094b351ddc5edd6aad9",
+    "reference/officina-di-fisica/tools/corpus_engineering/experiments_revision_review.py": "fb77af7a5c903041ac523865df8b462a96acb55b1014af2774e74a36991aa87f",
+    "observations-success/revisions/report.json": "5bce70944be9886700ae36eb37ea3bf193cbd370647aa9be08338f93db7b9665",
+    "observations-success/revisions/protocol-observed.mjs": "ba2ac9e8661af363767a2bbbed3d8955823d70eaef3967c32265b274b38e9f0f"
+  },
+  "observedChecks": {
+    "verify_family_AST_identical": true,
+    "math_isfinite_AST_identical": true,
+    "newProofHashMatchesObservedReport": true,
+    "newProtocolHashMatchesObservedBytes": true,
+    "terminalStatus": "PASS",
+    "caseCount": 58,
+    "runtimeSha256": "37f764f190399e4e1ce814528a948b1d164cad3d9f378d5850363a5c736e2aad",
+    "scientificApproval": false,
+    "humanApproval": "NOT_RUN",
+    "publicationAction": "NONE",
+    "epochReceiptPinMatches": true,
+    "visualReceiptPinMatches": true
+  },
+  "reasoning": [
+    "A separate dated module reads the newly observed report and protocol by independent content hashes. The historical verifier and consumer paths are not rewritten.",
+    "The existing verify_family body requires actual current runtime fingerprint equality before fresh engine execution and checks it after execution. Frozen mathematical oracles and original negative edition semantics are retained.",
+    "Protocol data are canonical base64 decoded for hashing only; this helper does not import or execute the archived observer.",
+    "The epoch receipt expressly limits historical figure-review prose to inherited source review and current visual review to the actually inspected subset. It does not claim human approval, student calibration, or renewed acceptance."
+  ],
+  "limits": [
+    "This review does not independently replay 58 cases or inspect every screenshot.",
+    "Expected repository evidence destinations are not materialized in this cloud candidate yet; hashes were checked against observations-success/revisions. Content owner must preserve those bytes at commit.",
+    "No registry or acceptance closure was examined or approved by this review.",
+    "The unchanged family body is accepted only with its inherited limitations; AST identity is not proof of mathematical completeness."
+  ]
+}

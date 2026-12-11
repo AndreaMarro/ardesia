@@ -8,6 +8,7 @@ def main():
     directory = Path(__file__).resolve().parents[2] / 'tests/corpus'
     sys.path.insert(0, str(directory))
     from archived_consumer import DATED_SUITES, bind_discovered_epochs
+    from archived_f7_consumer import DATED_SUITES as F7_SUITES, bind_discovered_epochs as bind_f7_epochs
 
     loader = unittest.defaultTestLoader
     # Named modules are supported for developer counterprobes. Both CI gates
@@ -16,10 +17,11 @@ def main():
         tests = loader.loadTestsFromNames(sys.argv[1:])
     else:
         tests = loader.discover(str(directory))
-        missing = DATED_SUITES.keys() - sys.modules.keys()
+        missing = (DATED_SUITES.keys() | F7_SUITES.keys()) - sys.modules.keys()
         if missing:
             raise RuntimeError('Missing historical suites: ' + ', '.join(sorted(missing)))
     bind_discovered_epochs(sys.modules)
+    bind_f7_epochs(sys.modules)
     return 0 if unittest.TextTestRunner(verbosity=2).run(tests).wasSuccessful() else 1
 
 

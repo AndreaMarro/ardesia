@@ -1,0 +1,94 @@
+{
+  "observedAt": "2026-12-11T03:40:57.774304+01:00",
+  "sourceRunId": 48699151552,
+  "sourceArtifactId": 16480373602,
+  "sourceArtifactSha256": "240942813625a560e543cde39c5ab824c1fc9a054ba8c5a66798ba92dee6b200",
+  "status": "LOCAL_NATIVE_CONTRACT_PREFLIGHT_PASS",
+  "gitInputsVerified": 8,
+  "nativeRegistrySchemaAndIdentity": "PASS",
+  "questionBatches": 206,
+  "nativeLedgerSchemaFilePinsDatesAndIds": "PASS",
+  "closureCount": 6,
+  "nativeActivityRecordIdentity": [
+    {
+      "batch": "bench-mechanics-fluids-035",
+      "records": 5,
+      "identity": "PASS",
+      "newModuleName": "bench_mechanics_fluids_activity_20261211_verifier",
+      "priorReportSha256": "bd6e040d3bb69a59a0fea07065e654571c76a40e09744751860cb787f0e39d96"
+    },
+    {
+      "batch": "bench-fields-optics-036",
+      "records": 5,
+      "identity": "PASS",
+      "newModuleName": "bench_fields_optics_activity_20261211_verifier",
+      "priorReportSha256": "fa2139ab51e01f900f58e259a5acc5613c3d23d8234bfc4f98f56f11cd77a66b"
+    },
+    {
+      "batch": "experiments-kinematics-039",
+      "records": 6,
+      "identity": "PASS",
+      "newModuleName": "experiments_kinematics_activity_20261211_verifier",
+      "priorReportSha256": "9180b7e92b72224f5d34f934d5075cb0109e5458ff2a478ca22efa923be58ac3"
+    },
+    {
+      "batch": "experiments-accelerated-040",
+      "records": 4,
+      "identity": "PASS",
+      "newModuleName": "experiments_accelerated_activity_20261211_verifier",
+      "priorReportSha256": "01b93482e7fcb890e53c35a106b8b95c68db98629ebd62a56784e527242f6ad2"
+    },
+    {
+      "batch": "experiments-foundations-revision-118",
+      "records": 6,
+      "identity": "PASS",
+      "newModuleName": "experiments_foundations_revision_20261211_verifier",
+      "priorReportSha256": "2d57764fdae02ef99bc30ada61b0a83c27854f0e5a698d2e000f6461cfdf67cd"
+    },
+    {
+      "batch": "experiments-vectors-revision-119",
+      "records": 4,
+      "identity": "PASS",
+      "newModuleName": "experiments_vectors_revision_20261211_verifier",
+      "priorReportSha256": "10df7cc666cc5f5f8cd63be1999b05ab25d0f670df5416e381ddbb845864b54f"
+    },
+    {
+      "batch": "experiments-forces-revision-140",
+      "records": 6,
+      "identity": "PASS",
+      "newModuleName": "experiments_forces_revision_20261211_verifier",
+      "priorReportSha256": "2dc1409be9b8b9f621756ffa4d9d6fd08637e50c9b381eaa67e80a7845f5fd59"
+    },
+    {
+      "batch": "experiments-force-work-corrected-048",
+      "records": 6,
+      "identity": "PASS",
+      "newModuleName": "experiments_force_work_corrected_048_20261211_verifier",
+      "priorReportSha256": "1cdd68cc37198d7d20a17dc42a78076210398d9d5085e17aea43ee88d5808498"
+    },
+    {
+      "batch": "experiments-energy-momentum-corrected-049",
+      "records": 10,
+      "identity": "PASS",
+      "newModuleName": "experiments_energy_momentum_corrected_049_20261211_verifier",
+      "priorReportSha256": "123c44579883889d97e9ed2c437a95fd8d3b1b859c3573cc5f09d4c222a285ea"
+    }
+  ],
+  "activityRecords": 52,
+  "revisionPackagesAssetsSignatures": 3,
+  "originalDisposableImportReportsChecked": 219,
+  "nativeContractFiles": {
+    "batches.py": "02d9d12198434e91c0a7d3bbef1b11118f3314bece849a059600edfe52141374",
+    "acceptance_withdrawals.py": "f435086a2cf0970545927ac4370c30f7e7d2a7f435871dffe0e23de582ea50fc",
+    "review_contract.py": "a410c96a54250969592294c9aa7755294ec970a6ffee0aed6374debd6b33fe60"
+  },
+  "schemas": {
+    "corpus-batches-v1.schema.json": "665b65b922acc807b438d89a2f038029b7c403e398c6c71be8ac52cc4c8e7bc5",
+    "corpus-acceptance-withdrawals-v1.schema.json": "b84c2c2d1de56bdab53bb6b12bc2e1afe3ac21f7edc6d5813fb885964f59edbf"
+  },
+  "limitations": "Validates native schemas, exact record/source/candidate identity, candidate asset signatures and observed import result structure using actual previous reports. Does not rerun a physical engine or browser, replace current report verifier hashes, renew closure credit, or claim the combined coexistence run passed. Renamed module bytes still require fresh report generation and ordinary corpus gates.",
+  "runtimeMutation": false,
+  "scientificApproval": false,
+  "humanApproval": "NOT_RUN",
+  "publicationAction": "NONE"
+}

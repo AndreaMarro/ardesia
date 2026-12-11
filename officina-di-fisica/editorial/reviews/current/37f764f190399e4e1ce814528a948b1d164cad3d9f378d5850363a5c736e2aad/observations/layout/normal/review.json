@@ -1,0 +1,36 @@
+{
+  "observedAt": "2026-12-11T03:03:49.870695+01:00",
+  "runtimeProfileSha256": "37f764f190399e4e1ce814528a948b1d164cad3d9f378d5850363a5c736e2aad",
+  "captureCommit": "b30df43ee7c7f8001ad1c54abea9ce96e3f0b259",
+  "reviewer": "Astra / content_audit; independent six-image review by landing_implementation is separately linked",
+  "scientificApproval": false,
+  "humanApproval": "NOT_RUN",
+  "publicationAction": "NONE",
+  "selectedVisualInspection": [
+    {
+      "path": "normal/draft-140-v2-320-native-75-stage.png",
+      "sha256": "dfb22d402796d6a50760c189598714fa116293fe7b8308d569e10eaac14375f9",
+      "finding": "Steep plane, mass and force arrows visible inside scene"
+    },
+    {
+      "path": "normal/draft-140-v2-320-fallback-75-instrument.png",
+      "sha256": "41b2b40901029d490a7cefabe207be476a58ec398555602a6621fcbb549fbd7d",
+      "finding": "Controls, explanation, legend and numerical readings fit at 320px; no clipped text seen"
+    }
+  ],
+  "visualReviewReceipt": "docs/evidence/content-quality-20261211/visual-observations.json",
+  "visualReviewReceiptSha256": "74731bd5998f62bd58b06a3e0c49ca91ecfa7dd6b6d49d186228f87aa1bbb23f",
+  "limits": "Only the fixed matrices, default camera and stated viewports/renderers. A scoped visual sample does not certify every image or every user camera. Known endpoint-label overlap and two narrow-text/focus issues remain documented.",
+  "terminalReview": "PASS_AI_BOUNDED_VISIBILITY",
+  "realConsumerCases": 128,
+  "geometry": {
+    "nativeConfigurations": 32,
+    "forceGlyphs": 64,
+    "allTipsUnoccluded": true,
+    "allHeadVerticesUnoccluded": true,
+    "allCenterlinesUnoccluded": true,
+    "allEntireGlyphMeshesInsideViewport": true,
+    "shaftRimOcclusions": [],
+    "method": "Actual declarative consumer elements, independent reconstruction with same documented Three mesh parameters and native base, camera rays toward all complete cone vertices and101 centerline points; own glyph excluded from self-occlusion, other force included. Width-specific native frusta. No production scene mutation."
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "observedAt": "2026-12-11T03:38:21.873759+01:00",
+  "runtimeSha256": "37f764f190399e4e1ce814528a948b1d164cad3d9f378d5850363a5c736e2aad",
+  "scope": "New module files only; original files remain byte-identical. Exact functions and constants retained except declared consumer paths, newly observed hashes and provenance fields.",
+  "modules": [
+    {
+      "original": "tools/corpus_engineering/bench_mechanics_fluids_activity_verifier.py",
+      "current": "tools/corpus_engineering/bench_mechanics_fluids_activity_20261211_verifier.py",
+      "originalSha256": "311d64f76637afde613597f1b0ac7472ec10cf02e747bfc2ed0649a64dacc166",
+      "currentSha256": "efb8c873e8338d56903d9956880d97b99337718095f6dddca09122f3d2119d15",
+      "changedFunctions": [
+        "browser_evidence",
+        "report"
+      ],
+      "unchangedFunctions": [
+        "check",
+        "exact_checks",
+        "runtime_inputs",
+        "runtime_values",
+        "_close",
+        "runtime_checks",
+        "independent_plane_visual_evidence",
+        "verify"
+      ],
+      "oracleBodiesUnchanged": true
+    },
+    {
+      "original": "tools/corpus_engineering/bench_fields_optics_activity_verifier.py",
+      "current": "tools/corpus_engineering/bench_fields_optics_activity_20261211_verifier.py",
+      "originalSha256": "17e8b33b84a0e97d95ffdf6f96c0e96ea5255f65063d1164efbde809a20275c4",
+      "currentSha256": "8d228f45d9abe72ff49cded6bf1ffad0a1fa7ddb3c8cf326b9c5d361d4d7ff22",
+      "changedFunctions": [
+        "consumer_evidence",
+        "report"
+      ],
+      "unchangedFunctions": [
+        "check",
+        "independent_checks",
+        "runtime_inputs",
+        "runtime_values",
+        "exact_runtime_expected",
+        "compare_value",
+        "compare_runtime",
+        "runtime_hashes",
+        "verify"
+      ],
+      "oracleBodiesUnchanged": true
+    },
+    {
+      "original": "tools/corpus_engineering/experiments_kinematics_activity_verifier.py",
+      "current": "tools/corpus_engineering/experiments_kinematics_activity_20261211_verifier.py",
+      "originalSha256": "5fd96401bcc295ae3a0aa4065b6883039a28efa8b6fa3fd1a1a4d1bf8de14547",
+      "currentSha256": "2a18813c0c87d26ea677641d4fde8d45e17ce469eba2a4e9828ea219c2964a6b",
+      "changedFunctions": [
+        "consumer_evidence",
+        "report"
+      ],
+      "unchangedFunctions": [
+        "exact_value",
+        "check",
+        "independent_checks",
+        "runtime_values",
+        "near",
+        "compare_runtime",
+        "runtime_hashes",
+        "verify"
+      ],
+      "oracleBodiesUnchanged": true
+    },
+    {
+      "original": "tools/corpus_engineering/experiments_accelerated_activity_verifier.py",
+      "current": "tools/corpus_engineering/experiments_accelerated_activity_20261211_verifier.py",
+      "originalSha256": "9644ef710a5c2b77e075d1d6dc48243d80e8f6b25e1b238ebcf7895a216ffb04",
+      "currentSha256": "d078653027a1861b243578d36eb6bdd5dee977e0206184e55265998f368ae328",
+      "changedFunctions": [
+        "consumer_evidence",
+        "report"
+      ],
+      "unchangedFunctions": [
+        "exact_value",
+        "check",
+        "independent_checks",
+        "runtime_values",
+        "near",
+        "compare_runtime",
+        "runtime_hashes",
+        "verify"
+      ],
+      "oracleBodiesUnchanged": true
+    },
+    {
+      "original": "tools/corpus_engineering/experiments_force_work_corrected_048_verifier.py",
+      "current": "tools/corpus_engineering/experiments_force_work_corrected_048_20261211_verifier.py",
+      "originalSha256": "6038072dc10abb43da5be8545b39a08602ae8503563ed4dea91567bd3ef5411c",
+      "currentSha256": "3310b22a945e32089605940f2dd9b897bc9a6a3c89a5f6ae7e499908c2877a53",
+      "changedFunctions": [
+        "consumer_evidence",
+        "report",
+        "current_layout_evidence"
+      ],
+      "unchangedFunctions": [
+        "exact_value",
+        "check",
+        "independent_checks",
+        "runtime_values",
+        "near",
+        "geometry",
+        "compare_runtime",
+        "runtime_hashes",
+        "verify",
+        "spring_exposure",
+        "corrected_scene_checks",
+        "mean_reading_ok",
+        "force_pair_front_clear"
+      ],
+      "oracleBodiesUnchanged": true
+    },
+    {
+      "original": "tools/corpus_engineering/experiments_energy_momentum_corrected_049_verifier.py",
+      "current": "tools/corpus_engineering/experiments_energy_momentum_corrected_049_20261211_verifier.py",
+      "originalSha256": "acbd9e371b1aa3cf6d377fc93351a66bdd0a41e7c3c07a6d404b8b20b0fd7a9a",
+      "currentSha256": "ec7ff35d49434dbb2b25ecf7c7ecbc49128b0483aab5621ddfefb30df980451b",
+      "changedFunctions": [
+        "report",
+        "consumer_evidence",
+        "clock_scene_evidence"
+      ],
+      "unchangedFunctions": [
+        "exact_value",
+        "check",
+        "near",
+        "runtime_hashes",
+        "runtime_values",
+        "independent_checks",
+        "geometry",
+        "compare_runtime",
+        "verify",
+        "corrected_scene_checks"
+      ],
+      "oracleBodiesUnchanged": true
+    },
+    {
+      "original": "tools/corpus_engineering/experiments_revision_review.py",
+      "current": "tools/corpus_engineering/experiments_revision_review_20261211.py",
+      "originalSha256": "fb77af7a5c903041ac523865df8b462a96acb55b1014af2774e74a36991aa87f",
+      "currentSha256": "4ce7776fcec2dd88ed0b5452f734fc2e00ee946084b8638c56abf3a7f69cad67",
+      "changedFunctions": [
+        "consumer_evidence",
+        "family_report"
+      ],
+      "unchangedFunctions": [
+        "verify_family",
+        "math_isfinite"
+      ],
+      "oracleBodiesUnchanged": true
+    },
+    {
+      "original": "tools/corpus_engineering/experiments_foundations_revision_verifier.py",
+      "current": "tools/corpus_engineering/experiments_foundations_revision_20261211_verifier.py",
+      "originalSha256": "5eab7c3526e9b23ab472979acdd6f2d1f9da4996e55be725225e8f330c91127e",
+      "currentSha256": "4689e83a6260c2d28de6622db75219da7ce7723c12789f5dc8949c38b43ac1f6",
+      "changedFunctions": [
+        "verify",
+        "report"
+      ],
+      "unchangedFunctions": [
+        "exact_value",
+        "check",
+        "independent_checks",
+        "runtime_values",
+        "near",
+        "compare_runtime"
+      ],
+      "oracleBodiesUnchanged": true
+    },
+    {
+      "original": "tools/corpus_engineering/experiments_vectors_revision_verifier.py",
+      "current": "tools/corpus_engineering/experiments_vectors_revision_20261211_verifier.py",
+      "originalSha256": "763e5442449327970d1d32c93e54e9ef9fe449cbd39a61099812fd5cf254cff7",
+      "currentSha256": "d5877612552a367efaf3ef70d4c4068818d7aa85cd8b153fe75f4adf6180c08f",
+      "changedFunctions": [
+        "verify",
+        "report"
+      ],
+      "unchangedFunctions": [
+        "exact_value",
+        "check",
+        "independent_checks",
+        "runtime_values",
+        "near",
+        "compare_runtime"
+      ],
+      "oracleBodiesUnchanged": true
+    },
+    {
+      "original": "tools/corpus_engineering/experiments_forces_revision_verifier.py",
+      "current": "tools/corpus_engineering/experiments_forces_revision_20261211_verifier.py",
+      "originalSha256": "48623d911c362363acb11485d771c6d4015889013758c0777e088081fa2d53ff",
+      "currentSha256": "b2702d605cad14a145bcf2642cbad2e66ff8eb87dc87b5bfb6b7158ed7f6aef8",
+      "changedFunctions": [
+        "verify",
+        "report",
+        "normal_visibility_evidence"
+      ],
+      "unchangedFunctions": [
+        "exact_value",
+        "check",
+        "independent_checks",
+        "runtime_values",
+        "near",
+        "compare_runtime",
+        "plane_support_clearance_observation",
+        "incline_force_visibility_checks",
+        "force_diagram_checks"
+      ],
+      "oracleBodiesUnchanged": true
+    }
+  ],
+  "newRegistryStatus": "LOCAL_PROPOSAL_NOT_YET_PUBLISHED",
+  "priorManifest": {
+    "path": "docs/evidence/content-quality-20261211/epoch-module-diff-initial-20261211.json",
+    "sha256": "f8d87cfa7fe6565ebd6dbcc368114dd89b16653fd3d211cc69fea58b03cae60c"
+  },
+  "followup": "Only the nine new module names and their imports now follow the native *_verifier schema. Original verifier files and all exact oracle function bodies are unchanged."
+}
