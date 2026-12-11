@@ -1,0 +1,104 @@
+{
+  "registeredAt": "2026-12-11T09:01:29.804761+01:00",
+  "eventDates": {
+    "liveStartUTC": "2026-12-11T07:51:32.879Z",
+    "liveFinishUTC": "2026-12-11T07:51:48.268Z",
+    "candidateStartUTC": "2026-12-11T07:56:24.356Z",
+    "candidateFinalFollowupFinishUTC": "2026-12-11T07:58:48.110Z"
+  },
+  "owner": "AndreaMarro",
+  "implementationAgent": "mobile_journey_test",
+  "integrationOwner": "root",
+  "baseCommit": "b15805900b869be44abea4a886c00eddae567343",
+  "basePublicRelease": "4e1102b246f793ec2f5bfe6250ffebd2dedb9335",
+  "branch": "fix/cric-book-return-20261211",
+  "status": "CANDIDATE_VERIFIED_NOT_MERGED_NOT_DEPLOYED",
+  "publicSite": "https://cric.studio/",
+  "publicFilesCompared": [
+    {
+      "path": "index.html",
+      "observedSHA256": "4e4824b4348eb7745d7919c3e2c866bd8ff4d067cf6ec4fe5a1d335cb81ea3d1",
+      "matchesBaseManifest": true
+    },
+    {
+      "path": "prove/c2/index.html",
+      "observedSHA256": "71aab1f013f8482882758e651bd6fd298123e747daad9b8666d13a037af054b4",
+      "matchesBaseManifest": true
+    },
+    {
+      "path": "assets/anteprima.js",
+      "observedSHA256": "1c195678b7f3368262bc773243673c02fabc4e09639fff98de5fbdea02a27340",
+      "matchesBaseManifest": true
+    }
+  ],
+  "manifestSHA256": "f2e0ff80f6589b897e8183fb9a7e67f2420df37a6b865ef960953ff7dff82e6d",
+  "publicFilesTotal": 27,
+  "publicFilesChanged": [
+    "assets/anteprima.js"
+  ],
+  "runtimeSHA256": "d9375b6c1c8a7297b3af3f419cdb4857716cfcf58a637264b5721b0ff28005bc",
+  "baselineRuntimeSHA256": "1c195678b7f3368262bc773243673c02fabc4e09639fff98de5fbdea02a27340",
+  "storage": {
+    "kind": "sessionStorage",
+    "key": "cric-book-preview:v1",
+    "fields": [
+      "opened",
+      "index"
+    ],
+    "initialWrite": false,
+    "personalData": false,
+    "answerStorage": false,
+    "fallback": "If storage is unavailable or invalid, the preview works from the cover."
+  },
+  "verification": {
+    "liveTwoEngines": "Completed 390x844 guest journey; return reset to cover in both. Public exercise explicitly stores no personal attempt.",
+    "firstExecution": {
+      "cases": 12,
+      "pass": 11,
+      "fail": 1,
+      "failedCase": "chromium/no-javascript",
+      "failure": "Harness scrollIntoViewIfNeeded could not settle while native images/anchor were moving; controller unchanged."
+    },
+    "followup": {
+      "cases": 1,
+      "pass": 1,
+      "case": "chromium/no-javascript",
+      "change": "Only native-image inspection now scrolls instantly; 11 successful cases not repeated."
+    },
+    "resolvedCases": 12,
+    "baselineCounterexamples": 2,
+    "candidateCases": 10,
+    "candidateErrors": 0,
+    "physicalPhone": false,
+    "humanAcceptance": false,
+    "authenticatedLearner": false,
+    "publicManualRead": false,
+    "noJS": "Native three-page preview, explanation disclosure and return checked in both engines."
+  },
+  "limits": [
+    "Automated mobile emulation, not an observed human or physical iPhone test.",
+    "Remembering a page is UI continuity only; no learner history, attempts, or scientific adoption.",
+    "A solution disclosure can close again after browser Back; this patch only remembers the book page.",
+    "The live publication is still baseline; the corrected candidate was tested on isolated local HTTP sites.",
+    "If sessionStorage is blocked, the book remains usable but its position cannot be remembered."
+  ],
+  "selectedLiveScreenshots": [
+    "chromium-03-page72.png",
+    "chromium-08-link-return-book.png",
+    "webkit-08-link-return-book.png"
+  ],
+  "historicalHarnessFailures": [
+    {
+      "kind": "local Python CA validation",
+      "resolution": "System curl with TLS verification read public files; no TLS bypass."
+    },
+    {
+      "kind": "accessible-name selectors",
+      "resolution": "Two initial harness attempts included aria-hidden arrows in exact names; corrected without application changes. Originals remain in private work directory."
+    },
+    {
+      "kind": "partial Git checkout",
+      "resolution": "Full checkout failed on unavailable unrelated blobs and rolled back; new worktree was populated with a bounded sparse index; no shared checkout changed."
+    }
+  ]
+}

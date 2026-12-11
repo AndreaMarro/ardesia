@@ -1,0 +1,61 @@
+{
+  "startedAt": "2026-12-11T07:58:46.529Z",
+  "baselineRuntimeSHA256": "1c195678b7f3368262bc773243673c02fabc4e09639fff98de5fbdea02a27340",
+  "candidateRuntimeSHA256": "d9375b6c1c8a7297b3af3f419cdb4857716cfcf58a637264b5721b0ff28005bc",
+  "profile": {
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 3,
+    "isPhysicalPhone": false
+  },
+  "scope": "Isolated static sites built from pinned manifests; public baseline independently observed.",
+  "noPersonalData": true,
+  "results": [
+    {
+      "engine": "chromium",
+      "name": "no-javascript",
+      "startedAt": "2026-12-11T07:58:46.786Z",
+      "observations": [
+        {
+          "label": "native-pages",
+          "at": "2026-12-11T07:58:47.762Z",
+          "url": "/#libro",
+          "bookOpen": "false",
+          "status": "Tre pagine da esplorare",
+          "pageTitles": [
+            "Pagina 72 · Stevino e la scelta dello zero",
+            "Pagina 73 · Due colonne per misurare la pressione",
+            "Pagina 74 · Pascal e il guadagno di forza"
+          ],
+          "overflow": false
+        },
+        {
+          "label": "native-return",
+          "at": "2026-12-11T07:58:48.085Z",
+          "url": "/#libro",
+          "bookOpen": "false",
+          "status": "Tre pagine da esplorare",
+          "pageTitles": [
+            "Pagina 72 · Stevino e la scelta dello zero",
+            "Pagina 73 · Due colonne per misurare la pressione",
+            "Pagina 74 · Pascal e il guadagno di forza"
+          ],
+          "overflow": false
+        }
+      ],
+      "errors": [],
+      "httpErrors": [],
+      "externalRequests": [],
+      "nonGetRequests": [],
+      "status": "PASS",
+      "finishedAt": "2026-12-11T07:58:48.086Z"
+    }
+  ],
+  "finishedAt": "2026-12-11T07:58:48.110Z",
+  "summary": {
+    "passed": 1,
+    "total": 1,
+    "baselineDefectsConfirmed": 0,
+    "candidateCasesPassed": 1
+  }
+}

@@ -1,0 +1,14 @@
+locator.scrollIntoViewIfNeeded: Timeout 9994.205999999998ms exceeded.
+Call log:
+[2m  - attempting scroll into view action[22m
+[2m    2 × waiting for element to be stable[22m
+[2m      - element is not stable[22m
+[2m    - retrying scroll into view action[22m
+[2m    - waiting 20ms[22m
+
+    at loadNativeImages (/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/mobile-journey-current/repo/docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/ripresa-libro-20261211/audit.cjs:22:116)
+    at async caseRun.javaScriptEnabled (/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/mobile-journey-current/repo/docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/ripresa-libro-20261211/audit.cjs:23:125)
+    at async caseRun (/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/mobile-journey-current/repo/docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/ripresa-libro-20261211/audit.cjs:14:5)
+    at async /Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/mobile-journey-current/repo/docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/ripresa-libro-20261211/audit.cjs:23:1 {
+  name: 'TimeoutError'
+}
