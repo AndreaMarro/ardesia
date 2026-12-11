@@ -12,11 +12,13 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 HERE = Path(__file__).resolve().parent.parent
-OUTPUT = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else HERE / "rebuild"
+if len(sys.argv) != 4:
+    raise SystemExit("Usage: build-candidate.py NEW_OUTPUT ORIGINAL_MANUAL_TEX ORIGINAL_C2_TEX")
+OUTPUT = Path(sys.argv[1]).resolve()
 if OUTPUT.exists():
     raise SystemExit("Use a new output directory; do not overwrite existing evidence")
 OUTPUT.mkdir(parents=True)
-SOURCE = HERE / "originals/manuale.tex"
+SOURCE = Path(sys.argv[2]).resolve()
 ARCHIVE = "docs/cric-memory/evidence/biblioteca-manuale-20261210/manuale/Fisica_per_Medicina_Semestre_Filtro_2026-27.tex"
 SOURCE_SHA256 = "4c072edcea72e466d35c01c44dfb6b3aa8cb389d99cda39f9bc1ff4b9218f1e8"
 raw = SOURCE.read_bytes()
@@ -109,7 +111,7 @@ candidate_path = OUTPUT / "candidate/manuale-link-descritti.tex"
 candidate_path.write_text(candidate, encoding="utf-8")
 patch = "".join(difflib.unified_diff(original.splitlines(True), candidate.splitlines(True), fromfile="a/"+ARCHIVE, tofile="b/"+ARCHIVE))
 # The original LEGGIMI requires that independent course editions stay aligned.
-c2_source = HERE / "originals/C2.tex"
+c2_source = Path(sys.argv[3]).resolve()
 c2_raw = c2_source.read_bytes()
 assert hashlib.sha256(c2_raw).hexdigest() == "b0ca526b295bd45838e650919121959ed4d4162a1adcc61afdeaccaa328dc26c"
 c2_original = c2_raw.decode("utf-8")

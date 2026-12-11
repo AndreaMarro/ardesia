@@ -12,4 +12,3 @@ Le figure sono nel sorgente, fra i comandi \fig. Il comando \matter regola corpo
 Le edizioni sono sorgenti autonomi. Se cambi una lezione, riporta la modifica anche nell'edizione separata. La bibliografia commentata è già composta in LaTeX. Il BibTeX allegato è un repertorio aggiuntivo delle risorse web e non richiede un passaggio BibTeX per compilare il volume. Alcune voci hanno titoli descrittivi o abbreviati. La mappa CSV riporta i numeri di pagina di questa edizione.
 
 Revisione: copertine tipografiche, metadati PDF e collegamenti della copertina; corpo didattico invariato.
-

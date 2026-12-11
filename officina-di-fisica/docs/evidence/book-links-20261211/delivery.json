@@ -1,22 +1,12 @@
 {
-  "recorded_at": "2026-12-11T02:16:07.582966+01:00",
+  "recorded_at": "2026-12-11T02:37:52.402991+01:00",
   "base_product_commit": "b9e34a00a3c29579478288dffd38ece37608d207",
-  "scope": "Separate source/build candidate, with no change to served PDF, #405 branch or historical archive.",
+  "scope": "Public proof dossier only; complete PDFs and duplicate full TeX excluded from current tree; prior public history retained",
   "files": [
     {
       "path": "README.md",
-      "bytes": 6775,
-      "sha256": "39cadb8dce3ecd80796d944901ec1d9cfb6a62005be5fdee7172bfae42437d54"
-    },
-    {
-      "path": "build/C2-link-descritti.pdf",
-      "bytes": 221132,
-      "sha256": "8320cf79b09e09652974c8e1c62791de9fbb3395c072ff492ea30664d45b4ea9"
-    },
-    {
-      "path": "build/manuale-link-descritti.pdf",
-      "bytes": 839773,
-      "sha256": "daaaf53051429530eb7849e30d63f98748efb21478922c43fc60e2a0b4b063fe"
+      "bytes": 8242,
+      "sha256": "770fa276da1a46f72cf09877a7f515cd685253a39920cf0558fb7f8f2de5553a"
     },
     {
       "path": "evidence/external-link-inventory.json",
@@ -49,6 +39,11 @@
       "sha256": "7e675bc93a5de348bfbde75feeab952b51dba08fd3d1fe9dd3ac9e94aa1a8246"
     },
     {
+      "path": "evidence/packaging-correction.json",
+      "bytes": 1521,
+      "sha256": "b7c7881c9416da94b923d3d022f73652933d617027016508abbd08400708bf6e"
+    },
+    {
       "path": "evidence/pdf-comparison.json",
       "bytes": 1310,
       "sha256": "319d91274ebdcdedb514e6e8824de1fae6d3061b267e42a92e76973bbff2afec"
@@ -74,29 +69,34 @@
       "sha256": "39b62b3ef0f77a1f5d8ae0a11ef76631614f51e04de4ec9bb53c28e14ecb589e"
     },
     {
+      "path": "evidence/reduced-public-scope.json",
+      "bytes": 2895,
+      "sha256": "cc36fe7b403895240da3b617fa4374afa2046d8bbb8ab7cb658e82c6e53290b3"
+    },
+    {
+      "path": "evidence/source-reproduction-packaging.json",
+      "bytes": 734,
+      "sha256": "7181f530c8c1d66249b31a3615c2d04d7aa5109dcaf9fdacdbfd008f50c58ee9"
+    },
+    {
+      "path": "evidence/source-reproduction-public-proof.json",
+      "bytes": 841,
+      "sha256": "75cb05ea50c66aa49ba8c6d3789833e8a368e7791f036d0c3ada1197fa1370f2"
+    },
+    {
       "path": "evidence/source-reproduction.json",
       "bytes": 734,
       "sha256": "d10deca29407650d1f754b404fdcb764890928d192f2d12606d1ffbdbc202476"
     },
     {
-      "path": "manuale-link-descritti.patch",
-      "bytes": 10527,
-      "sha256": "b64de2e355141091b8c4c6f885cd136bd2c3d795a848d248134da0f44e1f0d82"
-    },
-    {
-      "path": "originals/C2.tex",
-      "bytes": 75025,
-      "sha256": "b0ca526b295bd45838e650919121959ed4d4162a1adcc61afdeaccaa328dc26c"
+      "path": "manuale-link-descritti.patch.base64",
+      "bytes": 14221,
+      "sha256": "5c1cc4bdd96588d13fde9413a5043cfe85024fbdba18fd186e5a3ec5b83ec011"
     },
     {
       "path": "originals/LEGGIMI.md",
-      "bytes": 1510,
-      "sha256": "b5f37073bc941e0e775a39b817cc33e0362a397c5162e02cf73466f3cb902113"
-    },
-    {
-      "path": "originals/manuale.tex",
-      "bytes": 463180,
-      "sha256": "4c072edcea72e466d35c01c44dfb6b3aa8cb389d99cda39f9bc1ff4b9218f1e8"
+      "bytes": 1509,
+      "sha256": "c1f737851d7ff7ecd4c2c11db2795da9694737cc244983cd0b6f461fd54e346a"
     },
     {
       "path": "renders/C2-005.png",
@@ -135,8 +135,8 @@
     },
     {
       "path": "scripts/build-candidate.py",
-      "bytes": 8600,
-      "sha256": "57a3896f78ae33e69ca20acd71ce2bb3043e202edcf817ae5a4fcd911e7b9627"
+      "bytes": 8676,
+      "sha256": "e5594d59417c2f94548cb8fe44b5e3a4556996bdb2e3d8500c7d428e0ebaa6ac"
     },
     {
       "path": "scripts/compile-pdflatex.py",
@@ -150,18 +150,8 @@
     },
     {
       "path": "scripts/reproduce.py",
-      "bytes": 2186,
-      "sha256": "57bf500af4127f3556b6edbef646c6d0eedf3b39f6a28836f30a5ee6a164428b"
-    },
-    {
-      "path": "sources/C2-link-descritti.tex",
-      "bytes": 75730,
-      "sha256": "2c1a7b7d0b35f40a10aa758abe26f78ee265806dca052ca2254a953b2bc36f5e"
-    },
-    {
-      "path": "sources/manuale-link-descritti.tex",
-      "bytes": 464013,
-      "sha256": "915ee1c6c695b2c9d0e698e3b97eebae6915c8880bffd7fea68b3daf3e88db27"
+      "bytes": 2850,
+      "sha256": "362aafe9802199f2e52b8f1610edb1264ebb98997d2b290a373544749f349807"
     }
   ]
 }
