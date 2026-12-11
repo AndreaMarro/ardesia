@@ -1,0 +1,30 @@
+{
+  "recordedAt": "2026-12-11T04:34:37.940980+00:00",
+  "runId": 48713423232,
+  "commit": "11cc36c084918ea27e8434964f5b950ab46ec8d5",
+  "runConclusion": "cancelled",
+  "jobs": [
+    {
+      "id": 149742059041,
+      "kind": "layout",
+      "conclusion": "failure"
+    },
+    {
+      "id": 149742059165,
+      "kind": "protocols",
+      "conclusion": "failure"
+    },
+    {
+      "id": 149742058746,
+      "kind": "private-preview",
+      "conclusion": "cancelled"
+    }
+  ],
+  "cause": "The first remote file transfer wrote the workflow and driver, but the new request directory did not yet exist. Requests were not included in 11cc. The two bounded collectors refused missing requests. The not-yet-started private browser producer was cancelled to avoid wasted work.",
+  "correctionCommit": "51814019429f034dde54538a27ac2465396ad586",
+  "correctedRunId": 48713463112,
+  "exactStoredLogSha256": "395465f35312cb5b157348bce595a2b0c3ea482ebd681991b08ace9da6de1969",
+  "encoding": "canonical base64; original whitespace retained",
+  "scientificCredit": false,
+  "publicationAction": "NONE"
+}

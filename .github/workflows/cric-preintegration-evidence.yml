@@ -76,6 +76,7 @@ jobs:
           PYCODE
       - name: Fetch immutable source and historical fixture commits
         run: |
+          git fetch --depth=1 --filter=blob:none origin 010fb4a12284b849f28da57fc3ef9e0ea4084539
           git fetch --depth=1 --filter=blob:none origin b9e34a00a3c29579478288dffd38ece37608d207
           git fetch --depth=1 --filter=blob:none origin d5963c823bc063d060b67feb3fd9c380a35e6d83
           git fetch --depth=1 --filter=blob:none origin 1351da1aab8c2a557db37dcc406c89f52f7bf475
