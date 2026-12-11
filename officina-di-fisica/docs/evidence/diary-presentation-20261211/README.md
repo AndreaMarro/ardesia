@@ -51,7 +51,7 @@ La verifica iniziale di titolarità ha trovato AND-277 bloccato sul coordinatore
 
 ## File e riproduzione
 
-- `review.patch`: delta di prodotto e test leggibile rispetto alla base indicata.
+- `review.patch.b64`: byte originali della diff di prodotto e test, codificati per conservare gli spazi di contesto senza violare il controllo whitespace. Decodificare con base64; hash e dimensione originali sono nel manifest. Il manifest precedente resta in `manifest-original.json.b64`.
 - `evidence/after/counterproof.json`: risposte osservate, controlli, date e hash dei sei sorgenti coinvolti.
 - `evidence/native-regressions.json`: comando e risultato dei sei test nativi.
 - `evidence/browser-workflow/diario.json` e `result.json`: rapporto del consumer completo e ricevuta di processo.
