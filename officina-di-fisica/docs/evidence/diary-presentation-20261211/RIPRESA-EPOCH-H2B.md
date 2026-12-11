@@ -17,6 +17,8 @@ Il confronto è stato eseguito su archivi Git reali, con l'implementazione origi
 | Base integrata `010fb4a12284b849f28da57fc3ef9e0ea4084539` | `37f764f190399e4e1ce814528a948b1d164cad3d9f378d5850363a5c736e2aad` | 536 |
 | Diario H2b, prima di ogni nuova cattura | `2b0a5b1a2693d60846174d8c99eb2f65fa01a7be5aa3ac9bc49248ce4a491462` | 536 |
 
+Dopo il deposito, #421 è stata integrata con merge normale dalla base `e0e6c46727cc6caace40589841fd6cc545215620`. Il solo delta di prodotto è `vercel.json`, esterno ai 536 percorsi del fingerprint. La misura con il produttore originale conferma il manifest H2b completo e la conservazione di tutti i 1.409 blob nativi ispezionati; la ricevuta è `hosting-alignment-e0e6.json`.
+
 Il manifest completo riproduce le misure precedenti della candidata. La differenza fra H37 e H2b è soltanto `static/js/diario.js`. Le nuove prove conservano la SHA del proprio produttore `51814019429f034dde54538a27ac2465396ad586` e l'identità del runtime prima e dopo l'esecuzione.
 
 ## Recupero del lavoro lasciato incompleto
