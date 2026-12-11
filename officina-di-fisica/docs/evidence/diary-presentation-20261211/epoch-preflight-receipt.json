@@ -1,0 +1,103 @@
+{
+  "inspectedAt": "2026-12-11T05:00:12.721007+00:00",
+  "status": "NATIVE_PREFLIGHT_PASSED",
+  "runId": 48716182493,
+  "jobId": 149751179946,
+  "checkoutCommit": "12fa0ac7bd712c1facbf9effd2d5916bb29cd201",
+  "conclusion": "success",
+  "artifactId": 16488374463,
+  "archiveBytes": 951733,
+  "archiveSha256": "d86d6ccf0c989a3c7770517f3b4a96e3bfb7d2fe48070ed57c98677f9d4d2785",
+  "generationSha256": "d4cdef51e7b243e03342fc0ee451dc0bde2a53aff1f9e4bd46447ea6ab2a37bb",
+  "generatedFiles": 473,
+  "allGeneratedFileHashesMatch": true,
+  "runtimeSha256": "2b0a5b1a2693d60846174d8c99eb2f65fa01a7be5aa3ac9bc49248ce4a491462",
+  "science": [
+    {
+      "batch": "bench-mechanics-fluids-035",
+      "records": 5,
+      "sha256": "edfd40200c84d931fc4e5da157089cad0a82720f0b9ecdb729c7c1daef928697",
+      "failedCount": 0
+    },
+    {
+      "batch": "bench-fields-optics-036",
+      "records": 5,
+      "sha256": "f7734224eeae179501d149f4c15ec2a29de5a0c4ab523898c252be2ff0804412",
+      "failedCount": 0
+    },
+    {
+      "batch": "experiments-kinematics-039",
+      "records": 6,
+      "sha256": "382a8bf021ab3102d880a5a2743f2daa796c21410e27f493140b5e6b58c3ed6b",
+      "failedCount": 0
+    },
+    {
+      "batch": "experiments-accelerated-040",
+      "records": 4,
+      "sha256": "fa533f13aa94561512a07c51211f32c6eef2634ce632c6cdd7b293295c0de6f8",
+      "failedCount": 0
+    },
+    {
+      "batch": "experiments-foundations-revision-118",
+      "records": 6,
+      "sha256": "5e6d9b0026c8a31cd29e8b47378d7ea79d73bc3ce8c82942e979d83448e430a2",
+      "failedCount": 0
+    },
+    {
+      "batch": "experiments-vectors-revision-119",
+      "records": 4,
+      "sha256": "d905dfe8aebf813ce9fe87cae622598e3c414735d71a655d0fc4abccf472a8db",
+      "failedCount": 0
+    },
+    {
+      "batch": "experiments-forces-revision-140",
+      "records": 6,
+      "sha256": "c102a218136e0bee4c380e2966c72e4c1a53ada7f02a76e4f8c4d6ef3131cdb8",
+      "failedCount": 0
+    },
+    {
+      "batch": "experiments-force-work-corrected-048",
+      "records": 6,
+      "sha256": "1afcedc05265f787db6fdb9b708d33f645fb2de249a3f9acbfea2505ec655527",
+      "failedCount": 0
+    },
+    {
+      "batch": "experiments-energy-momentum-corrected-049",
+      "records": 10,
+      "sha256": "3c06341b6b662a41f7ee1d45eb6a94b35a823d5058d60776eb65cbbf3f81fa8d",
+      "failedCount": 0
+    }
+  ],
+  "sixClosures": [
+    "SIM-C1-L005-05",
+    "SIM-C1-L004-02",
+    "SIM-C1-L004-04",
+    "SIM-C1-L006-02",
+    "SIM-C1-L008-03",
+    "SIM-C1-L007-01"
+  ],
+  "disposableIntegrations": 219,
+  "combinedCoexistence": {
+    "packageCount": 219,
+    "beforePublishedCount": 991,
+    "afterPublishedCount": 991,
+    "newPublications": 0
+  },
+  "nativeCounterprobes": {
+    "total": 92,
+    "archivedH37": 6,
+    "newH2b": 6,
+    "conclusion": "PASS"
+  },
+  "jobLog": {
+    "path": "epoch-preflight-job.log.b64",
+    "encoding": "canonical_base64_plus_LF",
+    "decodedSha256": "b8a4028bf2f99caf27a280bd9376169cfe2ccbbccaf3e8abc31af927c6d307f8",
+    "decodedBytes": 61753,
+    "storedSha256": "04e961a5702a15a42af5e0dcf0dbbfb6566f50e2d2e287d8de0bcb32d6224fc8"
+  },
+  "completionGate": "SKIPPED_BY_EXPLICIT_PREFLIGHT_REQUEST",
+  "humanApproval": "NOT_RUN",
+  "publicationAction": "NONE",
+  "scope": "Original scientific comparators, exact IDs, six acceptance closures, disposable integrations and 92 native tests passed. This is not the full corpus/checkpoint/release gate. No generated output was deposited by this read-only run."
+}

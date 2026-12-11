@@ -1,0 +1,162 @@
+{
+  "schema": "cric.diary-epoch-independent-code-review/v1",
+  "recordedAt": "2026-12-11T05:36:58.414775+01:00",
+  "reviewer": "/root/runtime_reconstruction",
+  "status": "NO_BLOCKING_CODE_FINDING_BEFORE_NATIVE_EXECUTION",
+  "runtimeSha256": "2b0a5b1a2693d60846174d8c99eb2f65fa01a7be5aa3ac9bc49248ce4a491462",
+  "captureCommit": "51814019429f034dde54538a27ac2465396ad586",
+  "scope": "Read-only source/provenance review and in-memory exact inverse transformations. No producer execution, artifact acceptance, scientific approval, publish, merge or deployment.",
+  "sourceInverseCheck": {
+    "nineProtocols": 9,
+    "layoutProtocols": 6,
+    "allSourceSha256AndGitBlobsMatchGit518": true,
+    "allIndependentForwardHashesMatchRequests": true,
+    "allInverseBytesEqualOriginals": true,
+    "caseCountsFixtureMarkersTimeoutsUnchanged": true,
+    "changesAllowed": "Explicit runtime literals; declared synthetic-learner access fixture and its pinned helper; original matrices, assertions and oracles preserved.",
+    "protocols": [
+      {
+        "id": "035",
+        "sourceSha256": "945b2e6272f77c6a37dbef4954b3162eb464b8b9d60c0e416cc4c9942accd2bf",
+        "observedSha256": "a7e6f95a34dd54315cd1edd2729416f560036b8a530e8ec1181aa38bad03d2f5"
+      },
+      {
+        "id": "036",
+        "sourceSha256": "3d02d596ec8cc91fa993babcc905edfe27af07a945c781a3324e3302ea67c961",
+        "observedSha256": "0a536fb2c1d41da0d1f50bf1e1199bdf5f8f026b7ff27b5cf0b02321d213fcd2"
+      },
+      {
+        "id": "039",
+        "sourceSha256": "7ad7fd9bca467bfaf71b8b117ed117583152a8e273f7e0742f20b7abc0ecdc91",
+        "observedSha256": "234d98c9a92135a5436145f390494d145dd2c4f67efa8b6427a89640dd68c37f"
+      },
+      {
+        "id": "040",
+        "sourceSha256": "86ad949bf21c2c13e184b768d29ec30ad1beddaff09c73b3c70095d80655e5bc",
+        "observedSha256": "c86c4d82c1bbdb91442a1c1ffc251cdf928f7599620791764a97b2b707b12c77"
+      },
+      {
+        "id": "048",
+        "sourceSha256": "26c1b15684141218b23a86511f48c832e514f2de3d4b258a2aabc8e5a02cfa47",
+        "observedSha256": "75917d586f48e2211b9828b05cf7e1b40e5413f115b38ad81a53c935fe58f638"
+      },
+      {
+        "id": "049",
+        "sourceSha256": "4cd425721f0847a0402dbd909dca130d89e7a5e20d476adb43aed6f78c1228c3",
+        "observedSha256": "5be47d6dc3123d9eadcd970251d2bcd1c5fc4c3254b28ad8ece6aef7e0bc5745"
+      },
+      {
+        "id": "049-clock",
+        "sourceSha256": "f0881c395b5d4ee53073184bc0d0ca0e9763ff19eb5023a0f23954f9679781c6",
+        "observedSha256": "b7b742bd090162e9dadcf5f5c3edc3b57c36c95e5e15b6de0fbdbfdbfd430db4"
+      },
+      {
+        "id": "revisions",
+        "sourceSha256": "feb08c6d91ca1cb97c3b4c786176797b57df972b16b72fa8ab0a70749d8a7469",
+        "observedSha256": "881d865d86149aceefd8a37e670f372fe8b18b413dce5a3979222175dad19ad1"
+      },
+      {
+        "id": "047",
+        "sourceSha256": "8a5820e3c0b9995b8f7dee2fb5489ad6e75001de8f7e32060a6804b8b6bb19c5",
+        "observedSha256": "9a3f5b117c3708fa38e762f7a4a8ad246c1aa1d33cdb153766b896dc26208e2c"
+      }
+    ],
+    "layout": [
+      {
+        "id": "grouped/browser-canary.mjs",
+        "sourceSha256": "3056c0c7ba21d2efbf60908e98ad387dfdb2c493290c3a7909b141bed3cd4e55",
+        "observedSha256": "29d02638e13b864829e303beadc3984520cb14cda910cf822d0a25d50b186c4d"
+      },
+      {
+        "id": "grouped/census.mjs",
+        "sourceSha256": "db37d0bcfc47542095176f7a75fd44369d7a1caf2cd1023f0f8ae5dda63270a2",
+        "observedSha256": "1cfd42af8ff3c3307bf1853ff559b5d1651a9950898e582c8adf80540a654be6"
+      },
+      {
+        "id": "grouped/check-label-projection.mjs",
+        "sourceSha256": "0a81531fdb130a0a1be68e19ce9a38339c5c3740348b0edf27eda568da6341c3",
+        "observedSha256": "0a81531fdb130a0a1be68e19ce9a38339c5c3740348b0edf27eda568da6341c3"
+      },
+      {
+        "id": "grouped/check-viewport.mjs",
+        "sourceSha256": "5baf420190e1355a55af11cc1da27e961d1e36650a37b137f06e782bcdd7715d",
+        "observedSha256": "5baf420190e1355a55af11cc1da27e961d1e36650a37b137f06e782bcdd7715d"
+      },
+      {
+        "id": "normal/browser-normal-visibility.mjs",
+        "sourceSha256": "68c696c2ccc887191ea30c66d4c57aacc441c2e956b68ba1f23d789785c84b5a",
+        "observedSha256": "579c6391a1c8dd0faf34df2a87843f59831470969c3e655e3e154bb2b5954339"
+      },
+      {
+        "id": "normal/check-complete-glyphs.mjs",
+        "sourceSha256": "620bcaf7dcad73b1d449783a995ee43f6f34f86fba271a7fe45c00358f22c621",
+        "observedSha256": "620bcaf7dcad73b1d449783a995ee43f6f34f86fba271a7fe45c00358f22c621"
+      }
+    ]
+  },
+  "observerPackaging": {
+    "checkedDirectlyFromGit": true,
+    "helperOriginalSha256": "4149e2f82ce9ecfa10035f42671d85f3065ff36106a37e095f10ec460997a979",
+    "helperExecutableSha256": "4e42819daf9af534968d151ea24d9d1dbe2dfb6e9bbff281cf5e0d811746d0a4",
+    "adapterOriginalSha256": "65d81c4fb2b149d716729d5d7c130d812b4041168474bdb04fdaaf25d83153dc",
+    "adapterExecutableSha256": "1c22f2cc79e482dab61064a0210ea3f43b5430308353e33fcd8495d1c29c2858",
+    "relation": "Both executable files are exactly the decoded preserved original minus one final LF. Latest collectors enforce this relation, then pin the original bytes.",
+    "collectCurrentAndLayoutIdenticalAt010fbAnd518": true
+  },
+  "runtimeIdentity": {
+    "fileCount": 536,
+    "manifestSha256": "c0ae2e1f0244e0f937ae6ca85b193253087ca4443801d3d1a65fdd7ce2d1e5dd",
+    "differenceFromH37": [
+      "static/js/diario.js"
+    ],
+    "manifestEqualityCheckedAgainstPreparedCandidate": true
+  },
+  "pipelineReview": {
+    "originalCollectorGuardsPreserved": true,
+    "canonicalPrivatePreviewPinsUnchanged": true,
+    "privatePreviewOutputDirectoryCreatedBeforeReceipts": true,
+    "newVerifierNamesAreSeparate": true,
+    "generatorRequiresCompletedNewCapturesAndExactBeforeAfterRuntime": true,
+    "generatorPinsSelectedVisualBytes": true,
+    "generatorRetainsOriginalOracleASTGuards": true,
+    "historicalRegistryLedgerAndNineScienceReportsPreservedBeforeReplacingPointers": true,
+    "sixClosuresRequireExactPositiveCurrentRecords": true,
+    "depositPinsActivationParentCodeArtifactsDestinationAndOrdinaryPushParent": true,
+    "depositedScriptsRemainInertBase64": true,
+    "completionRequiresExactNativePreviewReuseAndFullNativeGates": true,
+    "currentTestsRemainOnH2b": true,
+    "archiveBindingScope": "Only test_current_epoch_20261211.CurrentEpoch20261211 binds to 010fb H37 fixture; test_release_science and all new DiaryEpoch tests remain current.",
+    "archiveNativeReplayStatus": "PENDING_OWNER_EXECUTION",
+    "newEpochGenerationStatusAtCodeReview": "NOT_EXECUTED_IN_THIS_REVIEW"
+  },
+  "workflowFinding": {
+    "finding": "The old full runner now needs immutable Git object 010fb. git_provenance discovers sourceCandidateCommit in review manifests and does not discover the adapter COMMIT constant.",
+    "ownerAction": "state_and_ci accepted adding the same explicit fetch to cric-corpus and cric-preintegration-evidence. The new diary epoch workflow already has it; old current-epoch workflow remains historical and is not used for H2b.",
+    "assertionsChanged": false
+  },
+  "remainingGates": [
+    "Inspect new observation images and retain scoped limitations.",
+    "Generate new epoch verifiers only from completed pinned captures and that visual receipt.",
+    "Run actual H37 class plus separate H2b tests, original scientific comparators, registry integration, checkpoint and release boundaries before claiming completion.",
+    "Reinspect final Git diff and exact generation request pins; this receipt covers only file hashes listed here."
+  ],
+  "files": {
+    "prepare-captures.py": "e84413925464a8f529f295a378a3299874d05d27b609d5dd61fb3ae3817f3568",
+    "prepare-diary-epoch.py": "c41aadcb8e6edf67f0bd3422422e42f7753b73ca4b8246e5eb98f72812d115b4",
+    "capture-overlay/officina-di-fisica/tools/corpus_engineering/collect_diary_20261211.py": "e4691ddb0035a7502faae1d4bcb782eb395e0dde7a5f997f5c658e0ddfd636f5",
+    "capture-overlay/.github/workflows/cric-diary-observations-20261211.yml": "b98f83fe5a28782e6f1e7c8d1a79394ec38e9d89f61a570e1bcb74482d9091f8",
+    "pipeline-overlay/officina-di-fisica/tools/corpus_engineering/complete_diary_epoch_20261211.py": "8220d909065d4b6472de0db61c06f587ff1696992334084f23d867440b52b072",
+    "pipeline-overlay/officina-di-fisica/tools/corpus_engineering/refresh_diary_epoch_20261211.py": "b67a1ac54c3a5a4038472a776c54902d7833a002c5b6d9769451fa7f41b1744e",
+    "pipeline-overlay/officina-di-fisica/tools/corpus_engineering/deposit_diary_observations_20261211.py": "6cfc9d00387ca3908ba85f0a6b1a49e5efbe54c2fe7ecf2f2b8a5f8b32e01829",
+    "pipeline-overlay/officina-di-fisica/tests/corpus/test_diary_epoch_20261211.py": "8cb4eab9432ba6770f24a6e6b826f72f9479f393c09f4f1e320fbe815527f9ce",
+    "pipeline-overlay/.github/workflows/cric-corpus.yml": "ebed5a08fe4b64f8db05456825ff6b1bd4f08a0251107a904c7b0ca4c8ada846",
+    "pipeline-overlay/.github/workflows/cric-preintegration-evidence.yml": "d6b1ef0689700887279a7f59f1c7687c41615e52ec7358da170e2f4a5713ade3",
+    "pipeline-overlay/.github/workflows/cric-diary-epoch-candidate-20261211.yml": "f46220b98903c8062efaf70c0bd38c122446d04a7bd497050f271967ad84874b",
+    "pipeline-overlay/.github/workflows/cric-diary-deposit-observations-20261211.yml": "c7dd1577bd05261bcbc6add0c044b774844ce2ba7f02a6af923873ed84e990e0",
+    "archived37-overlay/officina-di-fisica/tools/corpus_engineering/run_tests.py": "2cd8141a7b6a7ad1d62236dc2b19d2aadbb2d8d2f826fae09b9a9a8824b952f2",
+    "archived37-overlay/officina-di-fisica/tests/corpus/archived_37_consumer.py": "9a171416ada86f6c398fc768610c799c6fd72d55a99d024f9d3be0ff9d80b488"
+  },
+  "scientificApproval": false,
+  "humanApproval": "NOT_RUN",
+  "publicationAction": "NONE"
+}

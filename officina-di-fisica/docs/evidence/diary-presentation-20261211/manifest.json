@@ -1,0 +1,172 @@
+{
+  "schema": "cric.diary-presentation-next.v1",
+  "recordedAt": "2026-12-11T04:03:23+01:00",
+  "baseCommit": "a5863eda94381b11ddfb1f9ac002904c17cb6dff",
+  "codeCommit": "a4f67b7a8882fd3871efff0610acf553dbaf7272",
+  "branch": "fix/diary-evidence-20261211",
+  "state": "local_review_ready_not_integrated_or_published",
+  "runtimeModified": [
+    "officina-di-fisica/static/js/diario.js"
+  ],
+  "runtimeSHA256": "feb0d896b1babf7a9ed67a0d2fffa7f08adac6ce1e8276ec1462fbe6ce7988c6",
+  "providerRequests": 0,
+  "nativePolicyMutations": 0,
+  "tests": {
+    "nativeUnittests": 6,
+    "nativeCounterproofObservations": 18,
+    "schemaChecks": 10,
+    "browserCases": 26,
+    "nativeBrowserControls": 4,
+    "injectedBrowserCases": 22,
+    "workflowConfigurations": 5,
+    "axeScans": 15,
+    "axeViolations": 0
+  },
+  "priorCounterproofSHA256": "d2fd4cc9f43680ef8cdc860e80f455c85e1fc37f43aa3d2848d5cf4dab49ab5b",
+  "files": {
+    "README.md": {
+      "sha256": "5fd7dc2ea95d1784a64d66ebc7fabab82ce36da9da25363cecd67c8186123c5b",
+      "bytes": 8963
+    },
+    "verification/verify_diary.py": {
+      "sha256": "722d1014f439c9d72fd37dd75e1cd5a2a509a5ca4ff5df75915f8febef8ef87b",
+      "bytes": 6438
+    },
+    "verification/verify_diary.mjs": {
+      "sha256": "fdc3c181378c6cbeb0d32cf0b605e621c34a006adc7ccb583d2da5005cf7fa71",
+      "bytes": 3307
+    },
+    "evidence/after/counterproof.json": {
+      "sha256": "81f4a097e23298b955b53395c209eef188364ccdef49057f41abf2acf6745616",
+      "bytes": 13327
+    },
+    "evidence/baseline/counterproof.json": {
+      "sha256": "d2fd4cc9f43680ef8cdc860e80f455c85e1fc37f43aa3d2848d5cf4dab49ab5b",
+      "bytes": 8474
+    },
+    "evidence/baseline/manifest.json": {
+      "sha256": "f3c13988e53ebc78ae50fb636fe59a30e8b7a81c30118c4bcc02ea354f569f44",
+      "bytes": 808
+    },
+    "evidence/browser-workflow/chromium-320-errore-pagina.png": {
+      "sha256": "c271315a3ded98573646ac9336734d06624b43f0fab34943917782eabeb81a74",
+      "bytes": 111608
+    },
+    "evidence/browser-workflow/diario.json": {
+      "sha256": "f6c31a71a918620a5cdfd6294eb90db976ba0f745232304530cc730e8cbf5937",
+      "bytes": 6610
+    },
+    "evidence/browser-workflow/result.json": {
+      "sha256": "ff478559b832864fd904d51b1441e2fcfecce3fd9d4157f377e3eff1caec88d0",
+      "bytes": 966
+    },
+    "evidence/browser-workflow/screenshots.json": {
+      "sha256": "6512cc5d271fa7025e2a791a91fc0b42e92ed0cf507f9ed91003e349c81740f2",
+      "bytes": 2697
+    },
+    "evidence/failed-001-missing-migrations/verification-console.txt": {
+      "sha256": "61ce840c07a0312b9c0248b0d819bde6119e3aac2b66fd6617848ba24ae36b80",
+      "bytes": 2303
+    },
+    "evidence/failed-002-missing-chapter/result.json": {
+      "sha256": "0d70826626fdfb2571bb69b67d0adcfef761eb1fa2cff692d0900997c860bb91",
+      "bytes": 1799
+    },
+    "evidence/native-regressions.json": {
+      "sha256": "e70f4ce5d9b18bd9246e68a589abe2dcd34fcc0b4d92969acf471878535e8d83",
+      "bytes": 1570
+    },
+    "evidence/ownership.json": {
+      "sha256": "6776a087005d5bf0623ac9dcb8d574c4550ebc96ceb6fea92c7973e6596f8c97",
+      "bytes": 906
+    },
+    "review.patch.b64": {
+      "sha256": "9fc0ad43c560d1671953304ed55764ff51a7e9d829754b096b09658decfd61a2",
+      "bytes": 17277,
+      "decodedPath": "review.patch",
+      "decodedSha256": "32f4d72957a9f2eb2bf2bbc20ce09c00d189c4b37e0ee393d1df7e2be9943ef7",
+      "decodedBytes": 12956
+    }
+  },
+  "recordedScreenshots": {
+    "chromium-1440-errore.png": {
+      "sha256": "a142a6185b3c526dafe4aca3e1da15992f71f99268f3224a52e3781dabb47209",
+      "bytes": 110132
+    },
+    "chromium-1440-trasferimento.png": {
+      "sha256": "9df63ee1cf582e8b19cdbe66a457206600a8a3b400272976b7b9601b84b62dd7",
+      "bytes": 114837
+    },
+    "chromium-1440-vuoto.png": {
+      "sha256": "7e93b661c01e4bef6dcd43ed57414c1b8f00f1354582203957b9a9d190fc257e",
+      "bytes": 71157
+    },
+    "chromium-320-errore-pagina.png": {
+      "sha256": "c271315a3ded98573646ac9336734d06624b43f0fab34943917782eabeb81a74",
+      "bytes": 111608
+    },
+    "chromium-320-errore.png": {
+      "sha256": "08a38e9759d6ecb079605ed8a9c946f7b61bcff0218640f8f5322d94d906fb40",
+      "bytes": 61346
+    },
+    "chromium-320-trasferimento-pagina.png": {
+      "sha256": "671041ca283135544ef4127b0dde1b3a11dc71a46b491bbc0e5ae9b08a90d683",
+      "bytes": 113868
+    },
+    "chromium-320-trasferimento.png": {
+      "sha256": "d05f9c748e70bb9c58bcdd316052acfb69596ae7d7cfdb3f6660b3e6d022db32",
+      "bytes": 63826
+    },
+    "chromium-320-vuoto.png": {
+      "sha256": "7d2d283ee874c45cdfff55effa13e4ec16995bece371e3027b11b48f42009350",
+      "bytes": 51958
+    },
+    "chromium-640-zoom2-errore.png": {
+      "sha256": "19393a551db09f589c3b0bda54e0002f909f58864fd9dced5050283c4642697d",
+      "bytes": 102847
+    },
+    "chromium-640-zoom2-trasferimento.png": {
+      "sha256": "6132daf39761baf0267ec83c34bd98ee731bc65c8dfe0f2e299b922e51f5af2f",
+      "bytes": 102382
+    },
+    "chromium-640-zoom2-vuoto.png": {
+      "sha256": "50b93375a3b95d5fb88471a40f4173c3137acf90446a78cd6f42d15d9e17f263",
+      "bytes": 103581
+    },
+    "webkit-1440-errore.png": {
+      "sha256": "49ce8fdb80ba0a00c58c150a784bd0a4b3edc4a1e07995aa8f0f0755f777a279",
+      "bytes": 138776
+    },
+    "webkit-1440-trasferimento.png": {
+      "sha256": "24d1e58086484de3b9e2193cdc130b47f061d924b632dfe035fe6f08f953dcda",
+      "bytes": 144119
+    },
+    "webkit-1440-vuoto.png": {
+      "sha256": "efd0a0f32877d56f4b88a697197b7cebcb977153fe8fe00eb390291c48358227",
+      "bytes": 98626
+    },
+    "webkit-390-errore-pagina.png": {
+      "sha256": "a4a69e17841faacf00d97af8a5f5e12b5a25e9791f4c76aa1a76be10d42a4575",
+      "bytes": 133582
+    },
+    "webkit-390-errore.png": {
+      "sha256": "ae483229cb7b19162b9d45c8abd28cc9c92918991e089522f382e7392d5b905f",
+      "bytes": 84028
+    },
+    "webkit-390-trasferimento-pagina.png": {
+      "sha256": "72e63d8c7b0c6aaa61b2d37d03e6b6794656894e6e0b240e712f408e3e6480e4",
+      "bytes": 136937
+    },
+    "webkit-390-trasferimento.png": {
+      "sha256": "ba570b7827231328258cad13eb13bb1b065566c1a3815fdf4a2fb9971a18149e",
+      "bytes": 87160
+    },
+    "webkit-390-vuoto.png": {
+      "sha256": "703373c1e270dc88396c99c43e8e7231363c5d8f7646aab20ab717bfb7396a63",
+      "bytes": 74548
+    }
+  },
+  "screenshotCopies": "All 19 originals archived in the local Git branch dossier; cloud review folder has the single visually inspected 320 px full-page screenshot.",
+  "representationUpdatedAt": "2026-12-11T05:22:44.444379+01:00",
+  "originalManifestRepresentation": "manifest-original.json.b64"
+}

@@ -1,0 +1,49 @@
+{
+  "observedAt": "2026-12-11T05:08:31.782385+00:00",
+  "toolSha256": "c1dc724ef7bd220d5d0eb44bd0a7af824ba75e0450df9d2ef587c08c2a9a4c20",
+  "testSourceSha256": "6240d83f2648f196f23b471db1ecbab2ed1c3e31ceb5f3a000798d0790b0bedf",
+  "scope": "Only deposit boundary helpers; no product tests rerun, no artifact code executed and no Git or remote writes.",
+  "counterprobes": [
+    {
+      "name": "exact_ledger_reference",
+      "result": "PASS_ACCEPTED"
+    },
+    {
+      "name": "stale_ledger_reference",
+      "result": "PASS_REFUSED"
+    },
+    {
+      "name": "different_ledger_path",
+      "result": "PASS_REFUSED"
+    },
+    {
+      "name": "flat_distinct_logs",
+      "result": "PASS_ACCEPTED"
+    },
+    {
+      "name": "nested_basename_collision",
+      "result": "PASS_REFUSED"
+    },
+    {
+      "name": "nested_log_single",
+      "result": "PASS_REFUSED"
+    },
+    {
+      "name": "plain_new_target",
+      "result": "PASS_ACCEPTED"
+    },
+    {
+      "name": "inside_symlink_ancestor",
+      "result": "PASS_REFUSED"
+    },
+    {
+      "name": "outside_symlink_ancestor",
+      "result": "PASS_REFUSED"
+    },
+    {
+      "name": "symlink_final_target",
+      "result": "PASS_REFUSED"
+    }
+  ],
+  "count": 10
+}

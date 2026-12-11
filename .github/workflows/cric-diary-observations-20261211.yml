@@ -1,0 +1,138 @@
+name: Cric diary runtime observations 2026-12-11
+
+on:
+  push:
+    branches: ['fix/diary-evidence-20261211']
+    paths:
+      - 'officina-di-fisica/docs/evidence/diary-presentation-20261211/current-observations/*request.json'
+      - '.github/workflows/cric-diary-observations-20261211.yml'
+      - 'officina-di-fisica/tools/corpus_engineering/collect_diary_20261211.py'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cric-diary-observations-20261211-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  bounded-observations:
+    if: github.repository == 'AndreaMarro/ardesia'
+    strategy:
+      fail-fast: false
+      matrix:
+        kind: [protocols, layout]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    env:
+      ASTRA_CHROME: /usr/bin/google-chrome
+      ASTRA_HOSTED: '0'
+      PYTHONDONTWRITEBYTECODE: '1'
+    defaults:
+      run:
+        working-directory: officina-di-fisica
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+          sparse-checkout: |
+            officina-di-fisica
+            .github
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: '22'
+      - name: Prepare existing dependencies and original source
+        run: |
+          git fetch --filter=blob:none origin fd6fd624c3f3f3a3e1dc260573c76207c8c083f6
+          git fetch --filter=blob:none origin b9e34a00a3c29579478288dffd38ece37608d207
+          git fetch --filter=blob:none origin 1351da1aab8c2a557db37dcc406c89f52f7bf475
+          git fetch --filter=blob:none origin 5d1dc8dc7b601aef959d10d564c75462be74708d
+          test "$(git rev-parse --is-shallow-repository)" = false
+          python3 -m venv var/corpus-venv
+          var/corpus-venv/bin/pip install -r tools/corpus_engineering/requirements.txt
+          npm ci --no-audit --no-fund
+          printf '%s\n' "$PWD/var/corpus-venv/bin" >> "$GITHUB_PATH"
+          sudo install -d -m 1777 /private/tmp
+      - name: Collect exact diary runtime observations
+        run: var/corpus-venv/bin/python -m tools.corpus_engineering.collect_diary_20261211 ${{ matrix.kind }}
+      - name: Preserve actual reports and any failure receipts
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: cric-diary-${{ matrix.kind }}-${{ github.sha }}
+          path: officina-di-fisica/var/diary-${{ matrix.kind }}-2b0a-20261211/
+          if-no-files-found: warn
+          retention-days: 14
+
+  private-preview:
+    if: github.repository == 'AndreaMarro/ardesia'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    defaults:
+      run:
+        working-directory: officina-di-fisica
+    env:
+      ASTRA_CHROME: /usr/bin/google-chrome
+      ASTRA_HOSTED: '0'
+      ASTRA_RESULTS: var/diary-preview-2b0a-20261211
+      ASTRA_BROWSER_WORKERS: '4'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            officina-di-fisica
+            .github
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: '22'
+      - name: Install existing editorial dependencies
+        run: |
+          python3 -m venv var/corpus-venv
+          var/corpus-venv/bin/pip install -r tools/corpus_engineering/requirements.txt
+          npm ci --no-audit --no-fund
+          printf '%s\n' "$PWD/var/corpus-venv/bin" >> "$GITHUB_PATH"
+      - name: Require exact current runtime and unchanged canonical runner
+        run: |
+          var/corpus-venv/bin/python - <<'PYCODE'
+          import hashlib, json
+          from pathlib import Path
+          from tools.corpus_engineering.runtime_fingerprint import runtime_fingerprint
+          request = json.loads(Path('docs/evidence/diary-presentation-20261211/current-observations/preview-request.json').read_text())
+          digest = lambda path: hashlib.sha256(Path(path).read_bytes()).hexdigest()
+          if digest('editorial/batches/registry.json') != request['registrySha256']:
+              raise ValueError('The explicit registry snapshot changed')
+          for name, pin in request['protocolFiles'].items():
+              if digest(name) != pin:
+                  raise ValueError('Canonical preview code changed: ' + name)
+          actual = runtime_fingerprint(Path('.'))
+          if actual['sha256'] != request['runtimeSha256']:
+              raise ValueError('The fixed current runtime changed')
+          target = Path('var/diary-preview-2b0a-20261211')
+          target.mkdir(parents=True, exist_ok=True)
+          (target/'runtime-before.json').write_text(json.dumps(actual, indent=2)+'\n')
+          (target/'request.json').write_text(json.dumps(request, indent=2)+'\n')
+          PYCODE
+      - name: Run the original required private preview producer
+        run: node tests/corpus/browser-batches.mjs
+      - name: Recheck fixed runtime
+        run: |
+          python3 - <<'PYCODE'
+          import json
+          from pathlib import Path
+          from tools.corpus_engineering.runtime_fingerprint import runtime_fingerprint
+          actual = runtime_fingerprint(Path('.'))
+          target = Path('var/diary-preview-2b0a-20261211')
+          assert actual == json.loads((target/'runtime-before.json').read_bytes())
+          (target/'runtime-after.json').write_text(json.dumps(actual, indent=2)+'\n')
+          PYCODE
+      - name: Preserve producer reports, completion markers and images
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: cric-diary-private-preview-${{ github.sha }}
+          path: officina-di-fisica/var/diary-preview-2b0a-20261211/
+          if-no-files-found: warn
+          retention-days: 14

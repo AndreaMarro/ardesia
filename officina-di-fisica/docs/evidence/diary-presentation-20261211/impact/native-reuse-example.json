@@ -1,0 +1,121 @@
+{
+  "observedAt": "2026-12-11T03:18:10.517Z",
+  "sourceCommit": "3e80a78b2b4a78f9fe7c90a3b0a737d4d17a5bb8",
+  "sourceRunId": 48695112830,
+  "sourceArtifactId": 16480861328,
+  "originalHelperSHA256": "95742b52f29e8b94d18aedf49245e737badfdf00a20d70279a577a36b5a1bef9",
+  "baseRuntime": "37f764f190399e4e1ce814528a948b1d164cad3d9f378d5850363a5c736e2aad",
+  "candidateRuntime": "2b0a5b1a2693d60846174d8c99eb2f65fa01a7be5aa3ac9bc49248ce4a491462",
+  "testedBatch": "accelerated-final-speed-014",
+  "reportSHA256": "9781091bb589b3f3240b0a9f6cbf95bc219aad81efc6c6c5aa15e1fdd112225b",
+  "terminalMarkerSHA256": "b69f213c3216cda29cf7bfda793d52c067a8bf643b508ef69e2b804c7c063eab",
+  "baseAccepted": true,
+  "candidateRejected": [
+    {
+      "case": "unchanged marker",
+      "rejected": true,
+      "code": "ERR_ASSERTION",
+      "operator": "deepStrictEqual"
+    },
+    {
+      "case": "marker runtime relabeled alone",
+      "rejected": true,
+      "code": "ERR_ASSERTION",
+      "operator": "deepStrictEqual"
+    }
+  ],
+  "currentGitClosureLedgerSHA256": "25208cd045ea82c8ef9819fcbad5253f561d646a39ff416439b69fd05655daf8",
+  "currentGitClosurePins": [
+    {
+      "source": "Git source 3e80a78b2b4a78f9fe7c90a3b0a737d4d17a5bb8",
+      "recordId": "SIM-C1-L005-05",
+      "batchId": "experiments-forces-revision-140",
+      "runtimeSha256": "f7a1de4d30197d184f0ea4cd1efd1266f7c02cdc1eb565d5edc6e4337eae9744",
+      "candidateRuntimeMatches": false
+    },
+    {
+      "source": "Git source 3e80a78b2b4a78f9fe7c90a3b0a737d4d17a5bb8",
+      "recordId": "SIM-C1-L004-02",
+      "batchId": "experiments-accelerated-040",
+      "runtimeSha256": "f7a1de4d30197d184f0ea4cd1efd1266f7c02cdc1eb565d5edc6e4337eae9744",
+      "candidateRuntimeMatches": false
+    },
+    {
+      "source": "Git source 3e80a78b2b4a78f9fe7c90a3b0a737d4d17a5bb8",
+      "recordId": "SIM-C1-L004-04",
+      "batchId": "experiments-accelerated-040",
+      "runtimeSha256": "f7a1de4d30197d184f0ea4cd1efd1266f7c02cdc1eb565d5edc6e4337eae9744",
+      "candidateRuntimeMatches": false
+    },
+    {
+      "source": "Git source 3e80a78b2b4a78f9fe7c90a3b0a737d4d17a5bb8",
+      "recordId": "SIM-C1-L006-02",
+      "batchId": "experiments-force-work-corrected-048",
+      "runtimeSha256": "f7a1de4d30197d184f0ea4cd1efd1266f7c02cdc1eb565d5edc6e4337eae9744",
+      "candidateRuntimeMatches": false
+    },
+    {
+      "source": "Git source 3e80a78b2b4a78f9fe7c90a3b0a737d4d17a5bb8",
+      "recordId": "SIM-C1-L008-03",
+      "batchId": "experiments-energy-momentum-corrected-049",
+      "runtimeSha256": "f7a1de4d30197d184f0ea4cd1efd1266f7c02cdc1eb565d5edc6e4337eae9744",
+      "candidateRuntimeMatches": false
+    },
+    {
+      "source": "Git source 3e80a78b2b4a78f9fe7c90a3b0a737d4d17a5bb8",
+      "recordId": "SIM-C1-L007-01",
+      "batchId": "experiments-force-work-corrected-048",
+      "runtimeSha256": "f7a1de4d30197d184f0ea4cd1efd1266f7c02cdc1eb565d5edc6e4337eae9744",
+      "candidateRuntimeMatches": false
+    }
+  ],
+  "generatedClosureLedgerSHA256": "2ded6408531d513f423a9b0de36c567fca26edc0085c0c54b2688f075d053574",
+  "generatedCandidateClosurePins": [
+    {
+      "source": "Generated H37 candidate artifact 16480562839",
+      "recordId": "SIM-C1-L005-05",
+      "batchId": "experiments-forces-revision-140",
+      "runtimeSha256": "37f764f190399e4e1ce814528a948b1d164cad3d9f378d5850363a5c736e2aad",
+      "candidateRuntimeMatches": false
+    },
+    {
+      "source": "Generated H37 candidate artifact 16480562839",
+      "recordId": "SIM-C1-L004-02",
+      "batchId": "experiments-accelerated-040",
+      "runtimeSha256": "37f764f190399e4e1ce814528a948b1d164cad3d9f378d5850363a5c736e2aad",
+      "candidateRuntimeMatches": false
+    },
+    {
+      "source": "Generated H37 candidate artifact 16480562839",
+      "recordId": "SIM-C1-L004-04",
+      "batchId": "experiments-accelerated-040",
+      "runtimeSha256": "37f764f190399e4e1ce814528a948b1d164cad3d9f378d5850363a5c736e2aad",
+      "candidateRuntimeMatches": false
+    },
+    {
+      "source": "Generated H37 candidate artifact 16480562839",
+      "recordId": "SIM-C1-L006-02",
+      "batchId": "experiments-force-work-corrected-048",
+      "runtimeSha256": "37f764f190399e4e1ce814528a948b1d164cad3d9f378d5850363a5c736e2aad",
+      "candidateRuntimeMatches": false
+    },
+    {
+      "source": "Generated H37 candidate artifact 16480562839",
+      "recordId": "SIM-C1-L008-03",
+      "batchId": "experiments-energy-momentum-corrected-049",
+      "runtimeSha256": "37f764f190399e4e1ce814528a948b1d164cad3d9f378d5850363a5c736e2aad",
+      "candidateRuntimeMatches": false
+    },
+    {
+      "source": "Generated H37 candidate artifact 16480562839",
+      "recordId": "SIM-C1-L007-01",
+      "batchId": "experiments-force-work-corrected-048",
+      "runtimeSha256": "37f764f190399e4e1ce814528a948b1d164cad3d9f378d5850363a5c736e2aad",
+      "candidateRuntimeMatches": false
+    }
+  ],
+  "providerRequests": 0,
+  "browserProcessesStarted": 0,
+  "savedEvidenceChanged": false,
+  "limitation": "One authentic observation exercised the unchanged native validator. Generated H37 closure candidates are distinct from the older closures still in Git. No new browser observation or scientific acceptance."
+}
