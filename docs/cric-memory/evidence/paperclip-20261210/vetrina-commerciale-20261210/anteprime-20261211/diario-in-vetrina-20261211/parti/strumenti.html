@@ -1,0 +1,47 @@
+<section id="strumenti" class="wrap strumenti" aria-labelledby="titolo-strumenti">
+  <div class="strumenti-titolo"><p class="label">Durante e dopo la lezione</p><h2 id="titolo-strumenti">Cosa puoi fare<br><em>nel corso.</em></h2><p>Apri una voce e prova l’esempio. Tutto quello che vedi qui si esplora su questa pagina.</p></div>
+  <div class="azioni-studio">
+    <details open id="laboratorio"><summary><span>Laboratorio</span><strong>Varia il raggio di un tubo</strong></summary>
+      <p>Quanto liquido passa in un secondo? Cambia il raggio lasciando invariata la pressione. Nel laboratorio sui fluidi puoi isolare un parametro e osservare il suo effetto.</p>
+      <fieldset class="banco-fluido"><legend>Scegli il raggio</legend>
+        <input type="radio" name="raggio" id="raggio-piccolo"><label for="raggio-piccolo">0,5 mm</label>
+        <input type="radio" name="raggio" id="raggio-medio" checked><label for="raggio-medio">1 mm</label>
+        <input type="radio" name="raggio" id="raggio-grande"><label for="raggio-grande">2 mm</label>
+        <div class="esito-banco" aria-live="polite">
+          <div class="tubo-sim" aria-hidden="true"><i></i></div>
+          <div><span>Portata nel tubo</span><strong class="esito-piccolo">0,0049 mL/s</strong><strong class="esito-medio">0,0785 mL/s</strong><strong class="esito-grande">1,257 mL/s</strong></div>
+        </div>
+      </fieldset>
+      <p>Raddoppiando il raggio, la portata diventa 16 volte maggiore. Il modello considera un fluido newtoniano in moto laminare e stazionario, in un tubo lungo 25 cm, con differenza di pressione di 200 Pa e viscosità di 4 mPa·s.</p>
+    </details>
+    <details id="esercizi"><summary><span>Esercizi e quiz</span><strong>Rispondi e controlla i passaggi</strong></summary>
+      <p>Due sonde in acqua sono separate da 20 cm in verticale. La pressione è maggiore in alto o in basso? Prima di fare i conti, scegli quale altezza entra nella formula.</p>
+      <details class="risposta-corta"><summary>Mostra un indizio</summary><p>Usa il dislivello verticale, convertito in metri. Conta la profondità, anche se il recipiente è stretto.</p></details>
+      <details class="risposta-corta"><summary>Confronta la soluzione</summary><p>In basso la pressione è maggiore. Con l’acqua in quiete, densità di 1 000 kg/m³ e g ≈ 10 m/s², la differenza è 1 000 × 10 × 0,20 = 2 000 Pa, cioè 2 kPa.</p></details>
+      <a class="line" href="#programma">Scegli un altro esercizio fra i sei corsi ↓</a>
+    </details>
+    <details id="prova-esame"><summary><span>Preparazione all’esame</span><strong>Prova una domanda prima della correzione</strong></summary>
+      <p>In allenamento puoi chiedere un indizio; nelle verifiche confronti le risposte alla consegna. Prova con la domanda pubblica di C6: una pompa solleva 2 kg d’acqua di 3 m in 3 s. Con g ≈ 10 m/s², qual è la potenza utile?</p>
+      <fieldset class="scelta-quiz"><legend>La tua risposta</legend>
+        <input type="radio" name="watt" id="watt-due"><label for="watt-due">2 W</label>
+        <input type="radio" name="watt" id="watt-venti"><label for="watt-venti">20 W</label>
+        <input type="radio" name="watt" id="watt-sessanta"><label for="watt-sessanta">60 W</label>
+        <details class="risposta-corta"><summary>Confronta la risposta</summary><p class="quiz-generico">La potenza utile è 20 W.</p><p class="quiz-ok">20 W è il risultato corretto.</p><p class="quiz-rivedi">Controlla i due passaggi: prima l’energia in joule, poi la potenza in watt.</p><p>L’acqua acquista 2 × 10 × 3 = 60 J di energia potenziale. La potenza media è 60 J / 3 s = 20 W.</p></details>
+      </fieldset>
+    </details>
+    <details id="fonti-notebook"><summary><span>Notebook e fonti</span><strong>Segui una domanda fino alla fonte</strong></summary>
+      <p>I notebook raccolgono i materiali per argomento. Ecco un caso verificato nel notebook dei fluidi: con due tubi identici e la stessa differenza di pressione, passa più liquido in serie o in parallelo?</p>
+      <details class="risposta-corta"><summary>Leggi il ragionamento</summary><p>Nel modello laminare ogni tubo ha resistenza R. In serie le resistenze si sommano (2R); in parallelo l’equivalente è R/2. Poiché la portata totale è Δp diviso la resistenza, in parallelo è quattro volte quella in serie.</p></details>
+      <details class="risposta-corta"><summary>Che cosa sostiene la fonte?</summary><p>La dispensa C2 descrive la stessa portata e la somma delle cadute di pressione in serie. In parallelo la caduta è comune e le portate dei rami si sommano. Da queste regole si ricava il fattore quattro.</p></details>
+    </details>
+    <details id="letture"><summary><span>Libro, figure e PDF</span><strong>Sfoglia il manuale e segui i rimandi</strong></summary>
+      <p>A pagina 72 trovi la pressione in profondità; a pagina 73 confronti due colonne di liquido; a pagina 74 scopri come un pistone trasmette una variazione di pressione. Il PDF conserva figure e riferimenti per rileggere il passaggio.</p>
+      <details class="risposta-corta"><summary>Leggi il passaggio sul manometro</summary><p>Nel tubo a U la differenza di altezza del liquido permette di confrontare le pressioni. Lo schema di pagina 73 mostra quale dislivello misurare. Puoi leggerne la figura prima di passare a Pascal.</p></details>
+      <a class="line" href="#libro">Sfoglia le tre pagine qui sotto ↓</a> <a class="line download-excerpt" href="/estratto-fluidi.pdf" download="Fisica-per-Medicina-pagine-72-74.pdf">Scarica l’estratto PDF · 3 pagine</a>
+    </details>
+    <details id="diretta"><summary><span>Lezioni in diretta</span><strong>Scegli che cosa ripassare con Andrea</strong></summary>
+      <p>Con C2 lavori su pressione, portata e viscosità in quattro incontri online da 90 minuti a 39 €. Con C6 colleghi gli argomenti in sei incontri da 90 minuti a 55 €. I materiali sono inclusi.</p>
+      <a class="line" href="#programma">Confronta i sei programmi, i tempi e i prezzi ↓</a>
+    </details>
+  </div>
+</section>

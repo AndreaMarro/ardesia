@@ -1,0 +1,22 @@
+    <details id="onde-3d"><summary><span>Laboratorio 3D</span><strong>Guarda due onde dall’alto e di lato</strong></summary>
+      <p>Due sorgenti fanno oscillare la superficie dell’acqua. Cambia vista sullo stesso istante del banco delle onde. Dall’alto segui i due cammini fino alla sonda; di lato osservi l’altezza della superficie.</p>
+      <fieldset class="scena-onde"><legend>Da dove vuoi guardare?</legend>
+        <input type="radio" name="vista-onde" id="onde-alto" checked><label for="onde-alto">Dall’alto</label>
+        <input type="radio" name="vista-onde" id="onde-lato"><label for="onde-lato">In sezione</label>
+        <figure class="vista-alto"><img loading="lazy" src="/assets/onde-pianta.webp" width="645" height="395" alt="Dall’alto si vedono due sorgenti S₁ e S₂ e i due segmenti tratteggiati della stessa lunghezza che arrivano alla sonda P."><figcaption>I segmenti da S₁ e S₂ a P hanno la stessa lunghezza.</figcaption></figure>
+        <figure class="vista-lato"><img loading="lazy" src="/assets/onde-sezione.webp" width="645" height="395" alt="In sezione, la curva scende da una cresta a una valle e attraversa il livello medio all’altezza della sonda P."><figcaption>In questo istante P si trova al livello medio, fra una cresta e una valle.</figcaption></figure>
+      </fieldset>
+    </details>
+    <details id="formule-grafici"><summary><span>Formule e grafici</span><strong>Da una pressione ricava la profondità</strong></summary>
+      <p>Se una sonda in acqua misura 2 kPa in più, di quanto è scesa? Leggi i punti sul grafico, poi usa la formula per controllare.</p>
+      <figure class="grafico-pressione"><svg viewBox="0 0 310 150" role="img" aria-labelledby="titolo-curva desc-curva"><title id="titolo-curva">Come cresce la differenza di pressione con la profondità</title><desc id="desc-curva">A zero centimetri la differenza è zero, a dieci centimetri è un kilopascal e a venti centimetri è due kilopascal.</desc><g fill="none" stroke="currentColor"><path d="M37 18v96h245"/><path class="traccia" d="M37 114l108-43 108-43"/><path class="guida" d="M37 71h108v43M37 28h216v86"/></g><g class="punti"><circle cx="37" cy="114" r="4"/><circle cx="145" cy="71" r="4"/><circle cx="253" cy="28" r="4"/></g><g fill="currentColor" font-size="12"><text x="4" y="12">Δp (kPa)</text><text x="18" y="32">2</text><text x="18" y="75">1</text><text x="18" y="117">0</text><text x="33" y="131">0</text><text x="138" y="131">10</text><text x="246" y="131">20</text><text x="213" y="147">Dislivello (cm)</text></g></svg><figcaption>In acqua ferma, 10 cm di dislivello corrispondono a circa 1 kPa. Al raddoppiare del dislivello raddoppia la differenza di pressione.</figcaption></figure>
+      <details class="risposta-corta"><summary>Controlla con la formula inversa</summary><p>La legge di Stevino dà Δp = ρ g Δh. Per trovare il dislivello dividi la differenza di pressione per il prodotto della densità e di g.</p><p>Δp = 2 000 Pa, ρ = 1 000 kg/m³ e g ≈ 10 m/s². Ottieni Δh = 2 000 / (1 000 × 10) = 0,20 m, cioè 20 cm.</p></details>
+    </details>
+    <details id="lettura-guidata"><summary><span>Lettura guidata</span><strong>Rileggi o ascolta un passaggio alla volta</strong></summary>
+      <p>Prova sul manometro di pagina 73. Puoi distanziare le righe per seguire meglio il testo, poi aprire il secondo passaggio. Se sul dispositivo è disponibile una voce italiana locale, puoi anche ascoltare il primo.</p>
+      <div class="campione-lettura"><input type="checkbox" id="lettura-ampia"><label for="lettura-ampia">Ingrandisci il testo e distanzia le righe</label>
+        <div class="passaggi-lettura"><h4>1. Guarda le due superfici</h4><p id="brano-manometro">Nel manometro a U, individua le due superfici del liquido. Misura il loro dislivello in verticale.</p>
+        <details class="risposta-corta"><summary>2. Dal dislivello alla pressione</summary><p>Il dislivello consente di confrontare le pressioni applicate ai due rami. Con lo stesso liquido, a un dislivello maggiore corrisponde una differenza di pressione maggiore.</p></details></div>
+        <div class="ascolto" hidden><button type="button" class="line" data-voce-leggi disabled>Ascolta il primo passaggio</button><button type="button" class="line" data-voce-stop hidden>Interrompi</button><p role="status" data-voce-stato></p></div>
+      </div>
+    </details>
