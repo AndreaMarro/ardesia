@@ -1,0 +1,281 @@
+{
+  "run": {
+    "id": 48711950924,
+    "url": "https://github.com/AndreaMarro/ardesia/actions/runs/48711950924",
+    "name": "Officina HTTPS multipiattaforma",
+    "path": ".github/workflows/officina-https.yml",
+    "head_sha": "010fb4a12284b849f28da57fc3ef9e0ea4084539",
+    "event": "push",
+    "status": "completed",
+    "conclusion": "failure",
+    "created_at": "2026-12-11T04:16:11Z",
+    "updated_at": "2026-12-11T04:22:26Z"
+  },
+  "jobs": [
+    {
+      "jobId": 149737161215,
+      "jobName": "percorso (ubuntu-24.04, chromium, chromium)",
+      "jobUrl": "https://github.com/AndreaMarro/ardesia/actions/runs/48711950924/job/149737161215",
+      "report": {
+        "profile": "linux-chromium-1440-public-access",
+        "url": "https://quaderni-ardesia-cric.vercel.app",
+        "status": "FAIL",
+        "stage": "release",
+        "startedAt": "2026-12-11T04:17:38.628Z",
+        "trigger": "push",
+        "mode": "release",
+        "expectedCommit": "010fb4a12284b849f28da57fc3ef9e0ea4084539",
+        "testCommit": "010fb4a12284b849f28da57fc3ef9e0ea4084539",
+        "testSourcesSha256": {
+          "browser-pubblicazione.mjs": "092e3b8d49a8b9152643b049c856888460b29fce655a732974dc2a801a3c949a",
+          "https-release-contract.mjs": "5376d45f290cc793ae517b27e4d0b41e95a56d6592ff38cd0310c8b1c426eced",
+          "public-access-journey.mjs": "d27bf433df9e920393d1c709452adf4176f94ee148acc07c5d5e8bb33e03c9a7"
+        },
+        "observedCommits": {
+          "first": "194d0710532b583b89c3da008639741953efa427",
+          "beforePath": "194d0710532b583b89c3da008639741953efa427",
+          "afterPath": null
+        },
+        "verification": "PINNED_RELEASE",
+        "failure": "La distribuzione attesa deve precedere il collaudo HTTPS.\n+ actual - expected\n\n+ '194d0710532b583b89c3da008639741953efa427'\n- '010fb4a12284b849f28da57fc3ef9e0ea4084539'\n",
+        "state": {
+          "focus": ""
+        },
+        "errors": [],
+        "requests": [],
+        "recordedAt": "2026-12-11T04:21:42.473Z"
+      },
+      "artifactReportFile": "linux-chromium-1440-public-access.json",
+      "artifactReportSHA256": "af1de3425b94ef43e0643413d36768c248fbc768c34473c9bfe11163fab95d97"
+    },
+    {
+      "jobId": 149737161315,
+      "jobName": "percorso (windows-2025, firefox, firefox)",
+      "jobUrl": "https://github.com/AndreaMarro/ardesia/actions/runs/48711950924/job/149737161315",
+      "report": {
+        "profile": "win32-firefox-1440-public-access",
+        "url": "https://quaderni-ardesia-cric.vercel.app",
+        "status": "FAIL",
+        "stage": "release",
+        "startedAt": "2026-12-11T04:16:40.307Z",
+        "trigger": "push",
+        "mode": "release",
+        "expectedCommit": "010fb4a12284b849f28da57fc3ef9e0ea4084539",
+        "testCommit": "010fb4a12284b849f28da57fc3ef9e0ea4084539",
+        "testSourcesSha256": {
+          "browser-pubblicazione.mjs": "092e3b8d49a8b9152643b049c856888460b29fce655a732974dc2a801a3c949a",
+          "https-release-contract.mjs": "5376d45f290cc793ae517b27e4d0b41e95a56d6592ff38cd0310c8b1c426eced",
+          "public-access-journey.mjs": "d27bf433df9e920393d1c709452adf4176f94ee148acc07c5d5e8bb33e03c9a7"
+        },
+        "observedCommits": {
+          "first": "b9e34a00a3c29579478288dffd38ece37608d207",
+          "beforePath": "194d0710532b583b89c3da008639741953efa427",
+          "afterPath": null
+        },
+        "verification": "PINNED_RELEASE",
+        "failure": "La distribuzione attesa deve precedere il collaudo HTTPS.\n+ actual - expected\n\n+ '194d0710532b583b89c3da008639741953efa427'\n- '010fb4a12284b849f28da57fc3ef9e0ea4084539'\n",
+        "state": {
+          "focus": ""
+        },
+        "errors": [],
+        "requests": [],
+        "recordedAt": "2026-12-11T04:20:43.161Z"
+      },
+      "artifactReportFile": "win32-firefox-1440-public-access.json",
+      "artifactReportSHA256": "0f2916eff6da3ccfda074f56f2b92c318fc419e55aca1d38214673d655c04456"
+    },
+    {
+      "jobId": 149737161342,
+      "jobName": "percorso (windows-2025, edge, msedge)",
+      "jobUrl": "https://github.com/AndreaMarro/ardesia/actions/runs/48711950924/job/149737161342",
+      "report": {
+        "profile": "win32-edge-1440-public-access",
+        "url": "https://quaderni-ardesia-cric.vercel.app",
+        "status": "FAIL",
+        "stage": "release",
+        "startedAt": "2026-12-11T04:18:20.280Z",
+        "trigger": "push",
+        "mode": "release",
+        "expectedCommit": "010fb4a12284b849f28da57fc3ef9e0ea4084539",
+        "testCommit": "010fb4a12284b849f28da57fc3ef9e0ea4084539",
+        "testSourcesSha256": {
+          "browser-pubblicazione.mjs": "092e3b8d49a8b9152643b049c856888460b29fce655a732974dc2a801a3c949a",
+          "https-release-contract.mjs": "5376d45f290cc793ae517b27e4d0b41e95a56d6592ff38cd0310c8b1c426eced",
+          "public-access-journey.mjs": "d27bf433df9e920393d1c709452adf4176f94ee148acc07c5d5e8bb33e03c9a7"
+        },
+        "observedCommits": {
+          "first": "194d0710532b583b89c3da008639741953efa427",
+          "beforePath": "194d0710532b583b89c3da008639741953efa427",
+          "afterPath": null
+        },
+        "verification": "PINNED_RELEASE",
+        "failure": "La distribuzione attesa deve precedere il collaudo HTTPS.\n+ actual - expected\n\n+ '194d0710532b583b89c3da008639741953efa427'\n- '010fb4a12284b849f28da57fc3ef9e0ea4084539'\n",
+        "state": {
+          "focus": ""
+        },
+        "errors": [],
+        "requests": [],
+        "recordedAt": "2026-12-11T04:22:22.821Z"
+      },
+      "artifactReportFile": "win32-edge-1440-public-access.json",
+      "artifactReportSHA256": "02feb0635d2e9f7eec19e1d196f817fb38269ed82c3e7aed16a1e2402c17acd2"
+    },
+    {
+      "jobId": 149737161432,
+      "jobName": "percorso (macos-15, webkit, webkit)",
+      "jobUrl": "https://github.com/AndreaMarro/ardesia/actions/runs/48711950924/job/149737161432",
+      "report": {
+        "profile": "darwin-webkit-1440-public-access",
+        "url": "https://quaderni-ardesia-cric.vercel.app",
+        "status": "FAIL",
+        "stage": "release",
+        "startedAt": "2026-12-11T04:17:20.144Z",
+        "trigger": "push",
+        "mode": "release",
+        "expectedCommit": "010fb4a12284b849f28da57fc3ef9e0ea4084539",
+        "testCommit": "010fb4a12284b849f28da57fc3ef9e0ea4084539",
+        "testSourcesSha256": {
+          "browser-pubblicazione.mjs": "092e3b8d49a8b9152643b049c856888460b29fce655a732974dc2a801a3c949a",
+          "https-release-contract.mjs": "5376d45f290cc793ae517b27e4d0b41e95a56d6592ff38cd0310c8b1c426eced",
+          "public-access-journey.mjs": "d27bf433df9e920393d1c709452adf4176f94ee148acc07c5d5e8bb33e03c9a7"
+        },
+        "observedCommits": {
+          "first": "194d0710532b583b89c3da008639741953efa427",
+          "beforePath": "194d0710532b583b89c3da008639741953efa427",
+          "afterPath": null
+        },
+        "verification": "PINNED_RELEASE",
+        "failure": "La distribuzione attesa deve precedere il collaudo HTTPS.\n+ actual - expected\n\n+ '194d0710532b583b89c3da008639741953efa427'\n- '010fb4a12284b849f28da57fc3ef9e0ea4084539'\n",
+        "state": {
+          "focus": ""
+        },
+        "errors": [],
+        "requests": [],
+        "recordedAt": "2026-12-11T04:21:23.621Z"
+      },
+      "artifactReportFile": "darwin-webkit-1440-public-access.json",
+      "artifactReportSHA256": "94e29749c6d48413757e2b3ccafc14d6adc9ca93ef823a38f9f05f9e72cadbbb"
+    },
+    {
+      "jobId": 149737161459,
+      "jobName": "percorso (ubuntu-24.04, firefox, firefox)",
+      "jobUrl": "https://github.com/AndreaMarro/ardesia/actions/runs/48711950924/job/149737161459",
+      "report": {
+        "profile": "linux-firefox-1440-public-access",
+        "url": "https://quaderni-ardesia-cric.vercel.app",
+        "status": "FAIL",
+        "stage": "release",
+        "startedAt": "2026-12-11T04:17:16.269Z",
+        "trigger": "push",
+        "mode": "release",
+        "expectedCommit": "010fb4a12284b849f28da57fc3ef9e0ea4084539",
+        "testCommit": "010fb4a12284b849f28da57fc3ef9e0ea4084539",
+        "testSourcesSha256": {
+          "browser-pubblicazione.mjs": "092e3b8d49a8b9152643b049c856888460b29fce655a732974dc2a801a3c949a",
+          "https-release-contract.mjs": "5376d45f290cc793ae517b27e4d0b41e95a56d6592ff38cd0310c8b1c426eced",
+          "public-access-journey.mjs": "d27bf433df9e920393d1c709452adf4176f94ee148acc07c5d5e8bb33e03c9a7"
+        },
+        "observedCommits": {
+          "first": "194d0710532b583b89c3da008639741953efa427",
+          "beforePath": "194d0710532b583b89c3da008639741953efa427",
+          "afterPath": null
+        },
+        "verification": "PINNED_RELEASE",
+        "failure": "La distribuzione attesa deve precedere il collaudo HTTPS.\n+ actual - expected\n\n+ '194d0710532b583b89c3da008639741953efa427'\n- '010fb4a12284b849f28da57fc3ef9e0ea4084539'\n",
+        "state": {
+          "focus": ""
+        },
+        "errors": [],
+        "requests": [],
+        "recordedAt": "2026-12-11T04:21:18.160Z"
+      },
+      "artifactReportFile": "linux-firefox-1440-public-access.json",
+      "artifactReportSHA256": "9cd1768f97169bd12bafd22270bf85c0c780f0b3c012d7bb969be8d102c6af48"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 16486941005,
+      "name": "https-windows-2025-edge",
+      "bytes": 801,
+      "sha256": "41fe76d3451a6a7f896efb271c463571ee0f78c179f961bb5f3e31b0eff0db78",
+      "sourceURL": "https://api.github.com/repos/AndreaMarro/ardesia/actions/artifacts/16486941005"
+    },
+    {
+      "id": 16486732047,
+      "name": "https-ubuntu-24.04-chromium",
+      "bytes": 815,
+      "sha256": "d3cc0c1f0c79417601407f0d77a7665676655e2f97a322218ebfecc44462f2da",
+      "sourceURL": "https://api.github.com/repos/AndreaMarro/ardesia/actions/artifacts/16486732047"
+    },
+    {
+      "id": 16486489316,
+      "name": "https-ubuntu-24.04-firefox",
+      "bytes": 810,
+      "sha256": "bef2df8dfedc522fc97db58eb593cf3aac5abd325e0dc0f6c3c5d31935dee87e",
+      "sourceURL": "https://api.github.com/repos/AndreaMarro/ardesia/actions/artifacts/16486489316"
+    },
+    {
+      "id": 16485524022,
+      "name": "https-macos-15-webkit",
+      "bytes": 810,
+      "sha256": "f21371323fc7009a8812411781348fb862171b75dc2f3142420a9256c9def3a7",
+      "sourceURL": "https://api.github.com/repos/AndreaMarro/ardesia/actions/artifacts/16485524022"
+    },
+    {
+      "id": 16485429169,
+      "name": "https-windows-2025-firefox",
+      "bytes": 837,
+      "sha256": "e9786d50dcc3601de46d0336fd97881af776c75c872245b97f80ceafa56de922",
+      "sourceURL": "https://api.github.com/repos/AndreaMarro/ardesia/actions/artifacts/16485429169"
+    }
+  ],
+  "schema": "cric.https-release-failure-diagnosis/v1",
+  "recordedAt": "2026-12-11T05:40:04.250634+01:00",
+  "reviewer": "/root/runtime_reconstruction",
+  "status": "DIAGNOSED_ALL_FIVE_ORIGINAL_FAILURES_PRESERVED",
+  "finding": "All five native jobs refused the release identity before running the public access journey: push expected merge 010fb while live health identified deployed 194d.",
+  "assertion": "La distribuzione attesa deve precedere il collaudo HTTPS.",
+  "expectedCommit": "010fb4a12284b849f28da57fc3ef9e0ea4084539",
+  "observedBeforePathCommit": "194d0710532b583b89c3da008639741953efa427",
+  "pathExecuted": false,
+  "rerunPerformed": false,
+  "guardChanged": false,
+  "runtimeChanged": false,
+  "interpretation": [
+    "The workflow uses release mode on push and sets expectedCommit to github.sha. The original awaitRelease polls health for at most four minutes, then checks exact equality.",
+    "No job reached publicAccessJourney: stage release, afterPath null, page requests and page errors empty. These artifacts establish a release identity mismatch, not a passing or failing access-boundary journey.",
+    "Windows Firefox first observed b9 and later 194d during its wait. The remaining four jobs first observed 194d.",
+    "The separate earlier read-only audit measured the actual 194d deployment. It does not replace the full native five-platform journey, and its PASS does not change these original FAIL records."
+  ],
+  "supportedNextStep": {
+    "workflow": ".github/workflows/officina-https.yml",
+    "refAtReview": "officina-di-fisica",
+    "testCommitAtReview": "010fb4a12284b849f28da57fc3ef9e0ea4084539",
+    "expectedCommitInput": "194d0710532b583b89c3da008639741953efa427",
+    "mode": "release",
+    "newRunRequired": true,
+    "meaning": "An explicit workflow_dispatch can test the actual deployed release with unchanged assertions; it remains a separate run and does not rewrite the failed push run."
+  },
+  "syntheticJourneySourceReview": {
+    "sourceCommit": "194d0710532b583b89c3da008639741953efa427",
+    "testSourceCommit": "010fb4a12284b849f28da57fc3ef9e0ea4084539",
+    "explicitPosts": [
+      "POST /api/demo: random synthetic reader uid and uid@prova.invalid account plus login session",
+      "POST /api/runs: retest C2-Q049 expected to be refused 403 before curriculum work",
+      "POST /api/logout in finally: deletes only the current token session"
+    ],
+    "noCredentialsSubmitted": true,
+    "providerPagesOpened": false,
+    "syntheticAccountDeletion": "Not implemented by the journey; logout ends the session only.",
+    "extraGlobalWriteFound": "Handler.login executes DELETE FROM sessions WHERE expires<? before inserting the new session, without a user filter. This removes already expired sessions globally. It does not change active sessions or user records.",
+    "decision": "Dispatch withheld under root instruction to stop if the flow writes outside its own synthetic demo; exact scope finding sent to root. No code change proposed to bypass the native journey."
+  },
+  "sourceURLs": [
+    "https://github.com/AndreaMarro/ardesia/blob/010fb4a12284b849f28da57fc3ef9e0ea4084539/.github/workflows/officina-https.yml",
+    "https://github.com/AndreaMarro/ardesia/blob/010fb4a12284b849f28da57fc3ef9e0ea4084539/officina-di-fisica/tests/https-release-contract.mjs",
+    "https://github.com/AndreaMarro/ardesia/blob/010fb4a12284b849f28da57fc3ef9e0ea4084539/officina-di-fisica/tests/browser-pubblicazione.mjs",
+    "https://github.com/AndreaMarro/ardesia/blob/010fb4a12284b849f28da57fc3ef9e0ea4084539/officina-di-fisica/tests/public-access-journey.mjs",
+    "https://github.com/AndreaMarro/ardesia/blob/194d0710532b583b89c3da008639741953efa427/officina-di-fisica/server/web.py"
+  ]
+}

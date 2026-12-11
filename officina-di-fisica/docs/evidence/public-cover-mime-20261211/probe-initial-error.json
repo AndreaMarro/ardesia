@@ -1,0 +1,7 @@
+{
+  "recordedAt": "2026-12-11T06:00:00.861799+01:00",
+  "status": "ERROR_PRESERVED",
+  "error": "urllib.error.HTTPError: HTTP Error 501: Not Implemented",
+  "context": "The first read-only GET/HEAD collector aborted at a non-200 response, so it did not write the observation JSON.",
+  "correction": "Catch HTTPError as a response and persist its actual status; still return nonzero when any status is not200. No native assertion, release guard or product source changed."
+}

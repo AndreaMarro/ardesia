@@ -25,6 +25,18 @@
       "continue": true
     },
     {
+      "src": "^/manuale/copertina\\.webp$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "dest": "/manuale/copertina.webp",
+      "headers": {
+        "Content-Type": "image/webp",
+        "Cache-Control": "no-store"
+      }
+    },
+    {
       "src": "/(?:api|asset|download|figures|[mM][aA][nN][uU][aA][lL][eE])/.*",
       "dest": "/api/index.py"
     },

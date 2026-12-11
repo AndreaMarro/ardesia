@@ -1,0 +1,53 @@
+{
+  "schema": "cric.public-cover-http-observation/v1",
+  "recordedAt": "2026-12-11T06:00:01.584697+01:00",
+  "rows": [
+    {
+      "url": "https://quaderni-ardesia-cric.vercel.app/manuale/copertina.webp",
+      "method": "GET",
+      "status": 200,
+      "contentType": "application/octet-stream",
+      "cacheControl": "no-store",
+      "contentTypeOptions": "nosniff",
+      "bytes": 69912,
+      "bodySHA256": "e8d4ae18e47a22903d85ce82c71a49369080754917c65b97b70436b5b04eb7ed",
+      "webpMagic": true
+    },
+    {
+      "url": "https://quaderni-ardesia-cric.vercel.app/manuale/copertina.webp",
+      "method": "HEAD",
+      "status": 501,
+      "contentType": "text/html;charset=utf-8",
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "contentTypeOptions": "nosniff",
+      "bytes": 0,
+      "bodySHA256": null,
+      "webpMagic": null
+    },
+    {
+      "url": "https://cric.studio/assets/copertina.webp",
+      "method": "GET",
+      "status": 200,
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "contentTypeOptions": null,
+      "bytes": 69912,
+      "bodySHA256": "e8d4ae18e47a22903d85ce82c71a49369080754917c65b97b70436b5b04eb7ed",
+      "webpMagic": true
+    },
+    {
+      "url": "https://cric.studio/assets/copertina.webp",
+      "method": "HEAD",
+      "status": 200,
+      "contentType": "image/webp",
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "contentTypeOptions": null,
+      "bytes": 0,
+      "bodySHA256": null,
+      "webpMagic": null
+    }
+  ],
+  "sameExpectedCoverBytes": true,
+  "scope": "Two existing public deployments, GET/HEAD only, no cookies or credentials; no deployment action.",
+  "limits": "The landing is a separate static deployment. Its correct MIME demonstrates the same asset bytes can be served as image/webp; it is not an alternate endpoint inside Quaderni."
+}

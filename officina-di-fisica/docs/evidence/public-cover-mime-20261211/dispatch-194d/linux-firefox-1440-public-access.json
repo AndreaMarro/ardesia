@@ -1,0 +1,29 @@
+{
+  "profile": "linux-firefox-1440-public-access",
+  "url": "https://quaderni-ardesia-cric.vercel.app",
+  "status": "FAIL",
+  "stage": "path",
+  "startedAt": "2026-12-11T04:42:00.207Z",
+  "trigger": "workflow_dispatch",
+  "mode": "release",
+  "expectedCommit": "194d0710532b583b89c3da008639741953efa427",
+  "testCommit": "010fb4a12284b849f28da57fc3ef9e0ea4084539",
+  "testSourcesSha256": {
+    "browser-pubblicazione.mjs": "092e3b8d49a8b9152643b049c856888460b29fce655a732974dc2a801a3c949a",
+    "https-release-contract.mjs": "5376d45f290cc793ae517b27e4d0b41e95a56d6592ff38cd0310c8b1c426eced",
+    "public-access-journey.mjs": "d27bf433df9e920393d1c709452adf4176f94ee148acc07c5d5e8bb33e03c9a7"
+  },
+  "observedCommits": {
+    "first": "194d0710532b583b89c3da008639741953efa427",
+    "beforePath": "194d0710532b583b89c3da008639741953efa427",
+    "afterPath": null
+  },
+  "verification": "PINNED_RELEASE",
+  "failure": "The input did not match the regular expression /image\\/webp/. Input:\n\n'application/octet-stream'\n",
+  "state": {
+    "focus": ""
+  },
+  "errors": [],
+  "requests": [],
+  "recordedAt": "2026-12-11T04:42:03.881Z"
+}

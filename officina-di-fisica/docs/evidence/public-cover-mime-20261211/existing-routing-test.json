@@ -1,0 +1,23 @@
+{
+  "recordedAt": "2026-12-11T06:02:09.319164+01:00",
+  "sourceCommit": "010fb4a12284b849f28da57fc3ef9e0ea4084539",
+  "sourcePath": "officina-di-fisica/tests/test_manual_access.py",
+  "sourceSHA256": "a4593d823baad6c29a524ea428dfa401ce8e7a13e318f50d9d6c2b0bfee9de24",
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "officina-di-fisica/tests",
+    "-p",
+    "test_manual_access.py",
+    "-k",
+    "test_manual_requests_reach_the_function_before_static_fallback",
+    "-v"
+  ],
+  "exitCode": 0,
+  "assertionsChanged": false,
+  "scope": "One existing PublicationBoundary routing test; no ManualAccess setUp, database, network or full corpus tests executed.",
+  "logSHA256": "31631d4fab0f9767043d3a5183f33ffab1ab9362cd3f3ad3f8655c6e96f073ed"
+}

@@ -1,0 +1,259 @@
+{
+  "schema": "cric.native-https-result/v1",
+  "recordedAt": "2026-12-11T05:57:43.968712+01:00",
+  "run": {
+    "id": 48715069569,
+    "name": "Officina HTTPS multipiattaforma",
+    "head_sha": "010fb4a12284b849f28da57fc3ef9e0ea4084539",
+    "head_branch": "officina-di-fisica",
+    "event": "workflow_dispatch",
+    "path": ".github/workflows/officina-https.yml",
+    "status": "completed",
+    "conclusion": "failure",
+    "created_at": "2026-12-11T04:41:05Z",
+    "updated_at": "2026-12-11T04:43:17Z",
+    "html_url": "https://github.com/AndreaMarro/ardesia/actions/runs/48715069569",
+    "run_attempt": 1
+  },
+  "expectedCommit": "194d0710532b583b89c3da008639741953efa427",
+  "testCommit": "010fb4a12284b849f28da57fc3ef9e0ea4084539",
+  "status": "FAIL",
+  "matrixCount": 5,
+  "failureStage": "path",
+  "releaseGuardPassedForAllFive": true,
+  "finding": "All five native jobs reached the original cover assertion and received HTTP 200 with Content-Type application/octet-stream, not image/webp. No assertion was changed.",
+  "artifacts": [
+    {
+      "artifactId": 16488475857,
+      "archiveFile": "https-windows-2025-edge.zip",
+      "archiveSHA256": "2080163974451314945571dac960c743203d41d645e25d074ffd44a15f59c736",
+      "bytes": 814,
+      "files": [
+        {
+          "file": "win32-edge-1440-public-access.json",
+          "sha256": "08825c432704820dfdec538a8231a5fc152812b8eea5dfa84f273cdd796f7bba",
+          "report": {
+            "profile": "win32-edge-1440-public-access",
+            "url": "https://quaderni-ardesia-cric.vercel.app",
+            "status": "FAIL",
+            "stage": "path",
+            "startedAt": "2026-12-11T04:43:07.855Z",
+            "trigger": "workflow_dispatch",
+            "mode": "release",
+            "expectedCommit": "194d0710532b583b89c3da008639741953efa427",
+            "testCommit": "010fb4a12284b849f28da57fc3ef9e0ea4084539",
+            "testSourcesSha256": {
+              "browser-pubblicazione.mjs": "092e3b8d49a8b9152643b049c856888460b29fce655a732974dc2a801a3c949a",
+              "https-release-contract.mjs": "5376d45f290cc793ae517b27e4d0b41e95a56d6592ff38cd0310c8b1c426eced",
+              "public-access-journey.mjs": "d27bf433df9e920393d1c709452adf4176f94ee148acc07c5d5e8bb33e03c9a7"
+            },
+            "observedCommits": {
+              "first": "194d0710532b583b89c3da008639741953efa427",
+              "beforePath": "194d0710532b583b89c3da008639741953efa427",
+              "afterPath": null
+            },
+            "verification": "PINNED_RELEASE",
+            "failure": "The input did not match the regular expression /image\\/webp/. Input:\n\n'application/octet-stream'\n",
+            "state": {
+              "focus": ""
+            },
+            "errors": [],
+            "requests": [],
+            "recordedAt": "2026-12-11T04:43:13.040Z"
+          }
+        }
+      ]
+    },
+    {
+      "artifactId": 16488125536,
+      "archiveFile": "https-ubuntu-24.04-firefox.zip",
+      "archiveSHA256": "37c227028f100e73e45e32042137d0094f218c3f6f725f44682536aef7a5d27e",
+      "bytes": 822,
+      "files": [
+        {
+          "file": "linux-firefox-1440-public-access.json",
+          "sha256": "0a01c95480261cb56b037cabfc592ed2f08280f51adbc57018cea55136d8c121",
+          "report": {
+            "profile": "linux-firefox-1440-public-access",
+            "url": "https://quaderni-ardesia-cric.vercel.app",
+            "status": "FAIL",
+            "stage": "path",
+            "startedAt": "2026-12-11T04:42:00.207Z",
+            "trigger": "workflow_dispatch",
+            "mode": "release",
+            "expectedCommit": "194d0710532b583b89c3da008639741953efa427",
+            "testCommit": "010fb4a12284b849f28da57fc3ef9e0ea4084539",
+            "testSourcesSha256": {
+              "browser-pubblicazione.mjs": "092e3b8d49a8b9152643b049c856888460b29fce655a732974dc2a801a3c949a",
+              "https-release-contract.mjs": "5376d45f290cc793ae517b27e4d0b41e95a56d6592ff38cd0310c8b1c426eced",
+              "public-access-journey.mjs": "d27bf433df9e920393d1c709452adf4176f94ee148acc07c5d5e8bb33e03c9a7"
+            },
+            "observedCommits": {
+              "first": "194d0710532b583b89c3da008639741953efa427",
+              "beforePath": "194d0710532b583b89c3da008639741953efa427",
+              "afterPath": null
+            },
+            "verification": "PINNED_RELEASE",
+            "failure": "The input did not match the regular expression /image\\/webp/. Input:\n\n'application/octet-stream'\n",
+            "state": {
+              "focus": ""
+            },
+            "errors": [],
+            "requests": [],
+            "recordedAt": "2026-12-11T04:42:03.881Z"
+          }
+        }
+      ]
+    },
+    {
+      "artifactId": 16488015945,
+      "archiveFile": "https-macos-15-webkit.zip",
+      "archiveSHA256": "ba0cc0d1bcde3b71a8a6f5856a3adbdf78523bde4f49b514f2c7f0bba00c139c",
+      "bytes": 823,
+      "files": [
+        {
+          "file": "darwin-webkit-1440-public-access.json",
+          "sha256": "199598cf552d351912ef73477e123aec4bffc5ddc9ddc547552b58e3febf5896",
+          "report": {
+            "profile": "darwin-webkit-1440-public-access",
+            "url": "https://quaderni-ardesia-cric.vercel.app",
+            "status": "FAIL",
+            "stage": "path",
+            "startedAt": "2026-12-11T04:42:00.137Z",
+            "trigger": "workflow_dispatch",
+            "mode": "release",
+            "expectedCommit": "194d0710532b583b89c3da008639741953efa427",
+            "testCommit": "010fb4a12284b849f28da57fc3ef9e0ea4084539",
+            "testSourcesSha256": {
+              "browser-pubblicazione.mjs": "092e3b8d49a8b9152643b049c856888460b29fce655a732974dc2a801a3c949a",
+              "https-release-contract.mjs": "5376d45f290cc793ae517b27e4d0b41e95a56d6592ff38cd0310c8b1c426eced",
+              "public-access-journey.mjs": "d27bf433df9e920393d1c709452adf4176f94ee148acc07c5d5e8bb33e03c9a7"
+            },
+            "observedCommits": {
+              "first": "194d0710532b583b89c3da008639741953efa427",
+              "beforePath": "194d0710532b583b89c3da008639741953efa427",
+              "afterPath": null
+            },
+            "verification": "PINNED_RELEASE",
+            "failure": "The input did not match the regular expression /image\\/webp/. Input:\n\n'application/octet-stream'\n",
+            "state": {
+              "focus": ""
+            },
+            "errors": [],
+            "requests": [],
+            "recordedAt": "2026-12-11T04:42:05.719Z"
+          }
+        }
+      ]
+    },
+    {
+      "artifactId": 16487611902,
+      "archiveFile": "https-windows-2025-firefox.zip",
+      "archiveSHA256": "ac2281b1d39d4ca882f8ac842c9c330eef17fe8c283a10d561c0d18fd81e508d",
+      "bytes": 823,
+      "files": [
+        {
+          "file": "win32-firefox-1440-public-access.json",
+          "sha256": "d07f6fad73fcba9c4f5fad491acac78b5a74a1cb45dd833a323496b779bc1c51",
+          "report": {
+            "profile": "win32-firefox-1440-public-access",
+            "url": "https://quaderni-ardesia-cric.vercel.app",
+            "status": "FAIL",
+            "stage": "path",
+            "startedAt": "2026-12-11T04:41:37.552Z",
+            "trigger": "workflow_dispatch",
+            "mode": "release",
+            "expectedCommit": "194d0710532b583b89c3da008639741953efa427",
+            "testCommit": "010fb4a12284b849f28da57fc3ef9e0ea4084539",
+            "testSourcesSha256": {
+              "browser-pubblicazione.mjs": "092e3b8d49a8b9152643b049c856888460b29fce655a732974dc2a801a3c949a",
+              "https-release-contract.mjs": "5376d45f290cc793ae517b27e4d0b41e95a56d6592ff38cd0310c8b1c426eced",
+              "public-access-journey.mjs": "d27bf433df9e920393d1c709452adf4176f94ee148acc07c5d5e8bb33e03c9a7"
+            },
+            "observedCommits": {
+              "first": "194d0710532b583b89c3da008639741953efa427",
+              "beforePath": "194d0710532b583b89c3da008639741953efa427",
+              "afterPath": null
+            },
+            "verification": "PINNED_RELEASE",
+            "failure": "The input did not match the regular expression /image\\/webp/. Input:\n\n'application/octet-stream'\n",
+            "state": {
+              "focus": ""
+            },
+            "errors": [],
+            "requests": [],
+            "recordedAt": "2026-12-11T04:41:45.672Z"
+          }
+        }
+      ]
+    },
+    {
+      "artifactId": 16487112661,
+      "archiveFile": "https-ubuntu-24.04-chromium.zip",
+      "archiveSHA256": "5c050d394459e56430d5be651c2cd51e5300989e28576d347b345c042e97018b",
+      "bytes": 827,
+      "files": [
+        {
+          "file": "linux-chromium-1440-public-access.json",
+          "sha256": "0cef5de55a7c66c084a258254de68ad62f05928b0c50a8c9ac8234ae5c7eb910",
+          "report": {
+            "profile": "linux-chromium-1440-public-access",
+            "url": "https://quaderni-ardesia-cric.vercel.app",
+            "status": "FAIL",
+            "stage": "path",
+            "startedAt": "2026-12-11T04:42:37.628Z",
+            "trigger": "workflow_dispatch",
+            "mode": "release",
+            "expectedCommit": "194d0710532b583b89c3da008639741953efa427",
+            "testCommit": "010fb4a12284b849f28da57fc3ef9e0ea4084539",
+            "testSourcesSha256": {
+              "browser-pubblicazione.mjs": "092e3b8d49a8b9152643b049c856888460b29fce655a732974dc2a801a3c949a",
+              "https-release-contract.mjs": "5376d45f290cc793ae517b27e4d0b41e95a56d6592ff38cd0310c8b1c426eced",
+              "public-access-journey.mjs": "d27bf433df9e920393d1c709452adf4176f94ee148acc07c5d5e8bb33e03c9a7"
+            },
+            "observedCommits": {
+              "first": "194d0710532b583b89c3da008639741953efa427",
+              "beforePath": "194d0710532b583b89c3da008639741953efa427",
+              "afterPath": null
+            },
+            "verification": "PINNED_RELEASE",
+            "failure": "The input did not match the regular expression /image\\/webp/. Input:\n\n'application/octet-stream'\n",
+            "state": {
+              "focus": ""
+            },
+            "errors": [],
+            "requests": [],
+            "recordedAt": "2026-12-11T04:42:43.050Z"
+          }
+        }
+      ]
+    }
+  ],
+  "writeReachability": {
+    "basis": "Unchanged source control flow plus exact failure assertion, not a database audit or complete request trace. The report requests array records page traffic only.",
+    "publicAccessJourneyFailure": "officina-di-fisica/tests/public-access-journey.mjs:40, before the first POST /api/demo later in the function",
+    "demoPostReached": false,
+    "syntheticAccountCreationViaDemoReached": false,
+    "sessionExpiryCleanupViaDemoReached": false,
+    "curriculumRunPostReached": false,
+    "finallyCaveat": "browser-pubblicazione.mjs sets demoAttempted=true before calling publicAccessJourney, so finally may attempt POST /api/logout in the still-anonymous context. Its errors are ignored. This is not a claim that no POST of any kind occurred."
+  },
+  "previousRun": {
+    "id": 48711950924,
+    "status": "FAIL",
+    "fiveFailuresPreserved": true,
+    "failureStage": "release",
+    "meaning": "Expected push 010fb and observed live194d did not match; the new dispatch does not change those historical FAIL results."
+  },
+  "notPerformed": [
+    "No runtime or HTTPS test changes",
+    "No bypass of release guard or MIME assertion",
+    "No deployment or promotion by this reviewer",
+    "No real-user credentials",
+    "No direct production database inspection"
+  ],
+  "limits": [
+    "The access journey stops before page examples and synthetic account checks. Those later assertions are NOT_RUN.",
+    "Content-Type fallback cause is inferred from route, source and observed response; no diagnostic code was executed inside the Vercel function."
+  ]
+}
