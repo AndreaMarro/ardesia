@@ -1,23 +1,23 @@
 # Situazione osservata e prossimi incarichi
 
-## Stato corrente — 2026-12-11T11:16:33.143198+01:00
+## Stato corrente — 2026-12-11T11:47:14.422890+01:00
 
-**Responsabile del raccordo: root.** [Indice completo della sessione](evidence/convergenza-20261211/session-closure-20261211/README.md) · [checkpoint](evidence/convergenza-20261211/checkpoint.json) · [incarichi nello State Space](https://chatgpt.com/space/page_d508e072e97c8191adc5e8ce4573dd8a). Le date di riga indicano l’ultima prova, non una nuova interrogazione dei servizi.
+**Responsabile del raccordo: root.** [Indice completo della sessione](evidence/convergenza-20261211/session-closure-20261211/README.md) · [checkpoint](evidence/convergenza-20261211/checkpoint.json) · [incarichi nello State Space](https://chatgpt.com/space/page_d508e072e97c8191adc5e8ce4573dd8a). Ogni riga conserva la data dell’ultima prova.
 
 | Ambito | Stato osservato e prova | Responsabile / seguito |
 | --- | --- | --- |
-| Diario visto ieri | Segnalazione diretta dell’utente, registrata 2026-12-11T11:25:01.563291+01:00; artefatto e causa ancora da identificare. | Root coordina; confronto in sola lettura assegnato. [Perimetro](evidence/convergenza-20261211/session-closure-20261211/diary-user-report.json). |
-| Release pubbliche | Diario 416, demo 419, fonti 420/423 e ritorno mobile 425 conclusi nei rispettivi perimetri. Ultima prova mobile 09:20:49, emulata. | Consegne chiuse; nessun nuovo rilascio in questo consolidamento. |
-| Sei spiegazioni |08:49:07:v1 nell’archivio servito, v2 nei sorgenti; 991 heads, 991 versioni e 13 PDF invariati. | Adozione editoriale distinta; titolare da riconciliare. |
-| Vista da iscritto |NOT_RUN_AUTHENTICATED; takeover manuale richiesto nel turno terminato 10:49:33, istante esatto del tool non restituito. | Andrea: accesso richiesto. Root: riscontro dei PDF quando la sessione è disponibile. |
-| RecuperoC2 |Q044 → Q041 verificato 08:52:20 in ambiente isolato; persistenza e diverso ragionamento. Nessun rinvio persistito. | Caso richiesto concluso; eventuale rinvio esplicito e bozza #424 sono seguiti distinti. |
-| Notebook C2 |Primo pilot reale completato, ricevuta 08:52:01:9 fonti, domanda nuova, citazione pertinente. | Root: prova conclusa. Secondo lettore/18 domande/altri corsi non attestati. |
-| Memoria #426 |Merge 69d5089 alle 10:29:38; CI sul merge: tutti gli 8 job riusciti, osservata 10:36:17. | Root: chiusura acquisita. Nuovo consolidamento segue la propria PR. |
-| Paperclip |Diagnosi 10:40–10:44: servizio acceso, 27 idle/3 paused, nessun run attivo nel campione, contratti scaduti. | Diagnosi conclusa; ripresa da assegnare. AND-282 bozza non applicata; nessun avvio. |
-| Automazioni ChatGPT |Stop oraria richiesto 08:42:35, nativa paused aggiornata 08:43:44; rapporto delle 10 completato 10:06:30, consegna non attestata. | Nessuna riattivazione o nuovo calendario. |
-| Libro/cache |C3.12 privata pronta, adozione#405 aperta. Cache 50 test Python e 17 gruppi di test JavaScript offline, build/adozione aperti. | Titolari precedenti e gate conservati; riconciliare prima di scrivere. |
+| Diario a due pagine | Ritrovato funzionante; Andrea ha confermato che è quello desiderato. Prova live 11:30:17–11:30:31, desktop e mobile: freccia e date funzionano. Regressione di accesso localizzata in #409/#419. | Candidata locale verificata; writer e reviewer hanno concluso. Root segue CI, integrazione e rilascio. [Candidata](evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/accesso-diario-20261211/README.md): due collegamenti pubblici all’esempio inventato; nessun nuovo runtime o rilascio già dedotto. |
+| Release pubbliche | Diario #416, demo #419, fonti #420/#423 e ritorno mobile #425 conclusi nei rispettivi perimetri. Ultima prova mobile del libro 09:20:49, emulata. | La nuova correzione di accesso segue la propria PR, CI e prova pubblica. |
+| Sei spiegazioni | Alle 08:49:07: v1 nell’archivio servito, v2 nei sorgenti; 991 heads, 991 versioni e 13 PDF invariati. | Adozione editoriale distinta; titolare da riconciliare. |
+| Vista da iscritto | NOT_RUN_AUTHENTICATED; takeover manuale richiesto nel turno terminato alle 10:49:33, istante esatto del tool non restituito. | Andrea: accesso già richiesto. Root: riscontro dei PDF quando la sessione è disponibile. |
+| Recupero C2 | Q044 → Q041 verificato alle 08:52:20 in ambiente isolato; persistenza e diverso ragionamento. Nessun rinvio persistito. | Caso richiesto concluso; rinvio esplicito, etichette residue e bozza #424 restano seguiti distinti. |
+| Notebook C2 | Primo pilot reale completato, ricevuta alle 08:52:01: nove fonti, domanda nuova, citazione pertinente. | Prova conclusa. Secondo lettore, 18 domande e altri corsi non attestati. |
+| Memoria #427 | Integrata alle 11:36:27, merge fef2104e; CI post-merge 8/8 SUCCESS osservata alle 11:42:48.700. [Ricevute](evidence/convergenza-20261211/release-427/README.md). | Consolidamento concluso. Il raccordo della nuova segnalazione diario accompagna la sua candidata. |
+| Paperclip | Diagnosi 10:40–10:44: servizio acceso, 27 idle e 3 paused, nessun run attivo nel campione, contratti scaduti. | Ripresa da assegnare. AND-282: bozza non applicata; nessun avvio o nuovo consumo di modelli. |
+| Automazioni ChatGPT | Stop oraria richiesto alle 08:42:35, nativa paused aggiornata alle 08:43:44; rapporto delle 10 completato alle 10:06:30, consegna non attestata. | Nessuna riattivazione o nuovo calendario. |
+| Libro e cache | C3.12 privata pronta, adozione #405 aperta. Cache: 50 test Python e 17 gruppi JavaScript offline; build e adozione aperti. | Titolari precedenti e gate conservati; riconciliare prima di scrivere. |
 
-**Direttive rilette:** ricerche mirate sui quattro fili CRIC/Paperclip, con estratti parziali e attribuzione completa per titolo non certificata, con la precedente chat Paperclip come supplemento. Prezzi 39/55 EUR confermati, anteprime pubbliche, clip brevi mute ammesse; qualità e coordinamento restano prioritari. 50 EUR indicati dall’utente sono distinti dai cap nativi 10/12 USD e dal saldo del provider, non verificato. [Provenienza e limiti](evidence/convergenza-20261211/session-closure-20261211/chat-directives.json).
+**Direttive rilette:** ricerche mirate sui quattro fili CRIC/Paperclip, estratti parziali e attribuzione completa per titolo non certificata; precedente chat Paperclip come supplemento. Prezzi 39/55 EUR confermati, anteprime pubbliche, clip brevi mute ammesse. Qualità e coordinamento restano prioritari. I 50 EUR indicati dall’utente sono distinti dai cap nativi 10/12 USD e dal saldo del provider, non verificato. [Provenienza e limiti](evidence/convergenza-20261211/session-closure-20261211/chat-directives.json).
 
 ## Cronologia conservata
 

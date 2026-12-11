@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-11T11:58:41.961619+01:00",
+  "scope": "Candidate source, writer proofs, independent reviews and root memory validation; public release not yet observed.",
+  "baseCommit": "fef2104e9a3dfef3ef192777d3e720fdf36c0d46",
+  "candidateManifestSHA256": "07865987a195fd4c449f105abda70697998ddff658d801dc4c2407b2a56ff625",
+  "excluded": [
+    "artifact-manifest.json",
+    "__pycache__/**",
+    "*.pyc"
+  ],
+  "fileCount": 36,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 7574,
+      "sha256": "ad7f594c1d9737da78c5f75acf3d0b0ad8a3ce53521fc4921dddbdc6c8315a23"
+    },
+    {
+      "path": "build.py",
+      "bytes": 2190,
+      "sha256": "4882ab0911af2808600f0c51c76b891c95772a690b323c95b5bac6cbadeed958"
+    },
+    {
+      "path": "check_journey.cjs",
+      "bytes": 7843,
+      "sha256": "c16b2e9599418306f744b78533cee0ebcf1e26b9130093f512313e8514259bd2"
+    },
+    {
+      "path": "check_policy.py",
+      "bytes": 1876,
+      "sha256": "9d7895b06b06af04935aa1432ab9c6ed4469d0562c73f49401043a19f681cd34"
+    },
+    {
+      "path": "evidence/artifact-manifest-writer-original.json",
+      "bytes": 4724,
+      "sha256": "d4bd210c354844980abd7a0c17b94e9c0a009726ed077d4e476fec30e08e4230"
+    },
+    {
+      "path": "evidence/before/browser-receipt.json",
+      "bytes": 51724,
+      "sha256": "a973aa063d78bf41b1201e7bceb5e50a80fa3beee6a7fc85bdf44a75a194c6a6"
+    },
+    {
+      "path": "evidence/before/desktop-chromium-open-book.png",
+      "bytes": 170032,
+      "sha256": "465ca153dac557b8b7235e722aa80bf1e8797e08c1c9505fafdf677ff66a6477"
+    },
+    {
+      "path": "evidence/before/manifest.json",
+      "bytes": 697,
+      "sha256": "683c0d3a5c36a0e30cfc795ca7e1b7b3927d9bb317073e865ef19ba466d5dff4"
+    },
+    {
+      "path": "evidence/before/mobile-webkit-open-book.png",
+      "bytes": 633031,
+      "sha256": "22958de37dfb4e978977cc71adb0501b29fa6ea1fdfcba553c2d31c0e0af60e4"
+    },
+    {
+      "path": "evidence/before/protocol.json",
+      "bytes": 651,
+      "sha256": "de34a31b5e18f677bd470aa05db2107161a43ca91e9993de54189615b48f0284"
+    },
+    {
+      "path": "evidence/browser/desktop-chromium-diary-entry.png",
+      "bytes": 78391,
+      "sha256": "a696d611631cf59fde3baec1c824f53ec1c79695d256483987a23eb371e1f751"
+    },
+    {
+      "path": "evidence/browser/desktop-chromium-home-entry.png",
+      "bytes": 110716,
+      "sha256": "d010465d1edf5a707c99ae4be2cf8c4accb7dcac831d64ac674a5a6bac9637a9"
+    },
+    {
+      "path": "evidence/browser/manifest.json",
+      "bytes": 877,
+      "sha256": "1bace2874a6f1a5e4cefc05d54456bfcdb52ea7e08c7161bcb3352a3ff3a8a95"
+    },
+    {
+      "path": "evidence/browser/mobile-webkit-diary-entry.png",
+      "bytes": 207638,
+      "sha256": "c31700ffdd50aea377f4da0ef3a59d367816ce651c3c9faab3ca71fbdc128c9a"
+    },
+    {
+      "path": "evidence/browser/mobile-webkit-home-entry.png",
+      "bytes": 885799,
+      "sha256": "dc4bbbc97691b29d5a6a9c5a6b4fad22cd8e52b4632f80e587a43b160ee3eb0c"
+    },
+    {
+      "path": "evidence/browser/report.json",
+      "bytes": 36933,
+      "sha256": "86c2ce3b0d76e4070e36a1e75c465345ccbbb984f04e04c887e858a141baaa8c"
+    },
+    {
+      "path": "evidence/browser-console.txt",
+      "bytes": 3593,
+      "sha256": "a59001d415bb36f0c4aef39828022784ca590bc958f5a18b1324b610e56a2ee4"
+    },
+    {
+      "path": "evidence/build.log",
+      "bytes": 882,
+      "sha256": "7ac917d4adf90384fbfb407e05fbb248f167bb41fb9b4b5fbb96771697a314cd"
+    },
+    {
+      "path": "evidence/diagnosis.json",
+      "bytes": 4863,
+      "sha256": "834bc8fa57fe63e4020555ad77c175a6efed4d08289549a6d2907ac760ef0f26"
+    },
+    {
+      "path": "evidence/documentation-review.json",
+      "bytes": 1134,
+      "sha256": "a741b04f3cf1a9c7c1325476026eb6259253ca11cd8a6961a1fafca62ae8ea8d"
+    },
+    {
+      "path": "evidence/independent-review.json",
+      "bytes": 2146,
+      "sha256": "cc67d59163f61e88c5c785ebfb2e07fdde30c1c099b87e941bf59c63f2d3d129"
+    },
+    {
+      "path": "evidence/policy-counterexample.json",
+      "bytes": 992,
+      "sha256": "970e4a3d982c6a81022d014821dd00ab708dc82e11bc767c007fb97482977fe1"
+    },
+    {
+      "path": "evidence/root-validation/final/1-command.log",
+      "bytes": 115,
+      "sha256": "ba84b36d42a731fbf5957331a73bc5336d5f0f131b58bb62d43cac05931cbdca"
+    },
+    {
+      "path": "evidence/root-validation/final/2-command.log",
+      "bytes": 155,
+      "sha256": "9bb0b00803424f5200f4d6d154de6cc366e061e2f2409bec3de4bf0845b56a55"
+    },
+    {
+      "path": "evidence/root-validation/final/3-command.log",
+      "bytes": 155,
+      "sha256": "36b1282c80d0a51505a16fdecff2b0e37f5ca13d2b1fa4cc216fe5a7daec25d5"
+    },
+    {
+      "path": "evidence/root-validation/final/4-command.log",
+      "bytes": 94,
+      "sha256": "bb9059e6020a2ff4b94139944d685897d95130e21050c4a9508cb3dd43e7370d"
+    },
+    {
+      "path": "evidence/root-validation/final/5-command.log",
+      "bytes": 132,
+      "sha256": "a05b6b09a3774592cd17a9638072db7d455d6d9e32674e513182e2ab72887169"
+    },
+    {
+      "path": "evidence/root-validation/final/receipt.json",
+      "bytes": 1607,
+      "sha256": "0d27428f6dc44902278ff3c3f4a662b75f18b2a3999c585b31b31ed0d8ec905b"
+    },
+    {
+      "path": "evidence/root-validation/first-sparse-failure/1-command.log",
+      "bytes": 128,
+      "sha256": "2ad2a13084459e020f8980d19b42fdf73c2dd1b0477d68f965bd38e828a1e1db"
+    },
+    {
+      "path": "evidence/root-validation/first-sparse-failure/receipt.json",
+      "bytes": 516,
+      "sha256": "105bdb74dcbfd5366b1643c46ff95c4748cb5a7b4736835737e434fba7953c57"
+    },
+    {
+      "path": "evidence/state-space-found.json",
+      "bytes": 3429,
+      "sha256": "3db36379cb56d6bdd8d3dac68849185daf5dd73f1a1589cd00b7faab3377d79e"
+    },
+    {
+      "path": "evidence/static-report.json",
+      "bytes": 27393,
+      "sha256": "f2628ffcecf018140d3c13a77c81928b8cff0d1c575944e735a381892b9a639c"
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 4073,
+      "sha256": "07865987a195fd4c449f105abda70697998ddff658d801dc4c2407b2a56ff625"
+    },
+    {
+      "path": "overlay/diario/index.html",
+      "bytes": 7804,
+      "sha256": "4c66581ebeb21a90c38c2103d17e7b12462ab0f7faedc510fbd151347229d96b"
+    },
+    {
+      "path": "overlay/index.html",
+      "bytes": 27254,
+      "sha256": "75cf08971d5963bd63a95d22cbf2e3b38cfc9e8059638d6205258ffa3aa3f5d7"
+    },
+    {
+      "path": "verify_static.py",
+      "bytes": 10108,
+      "sha256": "e3b9c1cb44526c078b9b52f3f8d705ee9fa880502d54cb5f9854598229e1d5b1"
+    }
+  ],
+  "previousWriterManifest": {
+    "path": "evidence/artifact-manifest-writer-original.json",
+    "sha256": "d4bd210c354844980abd7a0c17b94e9c0a009726ed077d4e476fec30e08e4230",
+    "generatedAt": "2026-12-11T11:54:47.325516+01:00",
+    "verifiedMembers": 26
+  }
+}

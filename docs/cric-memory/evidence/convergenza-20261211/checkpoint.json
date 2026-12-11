@@ -1,9 +1,9 @@
 {
   "recorded_at": "2026-12-11T11:16:33.143198+01:00",
-  "observed_at": "2026-12-11T11:16:33.143198+01:00",
+  "observed_at": "2026-12-11T11:47:14.422890+01:00",
   "timezone": "Europe/Rome",
   "owner": "root / ripresa della conversazione",
-  "status": "SESSION_CONSOLIDATED_426_CLOSED_PAPERCLIP_DIAGNOSED_AUTH_AND_EDITORIAL_GATES_OPEN",
+  "status": "SESSION_CONSOLIDATED_427_CLOSED_DIARY_ACCESS_CANDIDATE_AUTH_AND_EDITORIAL_GATES_OPEN",
   "mandate_source": "MANDATO-20261211.md",
   "memory_base": "69d5089faa2e7e99f036762aa01fe871623e1bf5",
   "product_base": "bbcac2884df669871c2f19eaed1df1f004d672d0",
@@ -1081,10 +1081,10 @@
     }
   },
   "current_owners": {
-    "root": "Only documentation writer/integrator; coordinating new diary report.",
-    "subscriber_content_audit": "Documentation acquisition/privacy/packaging reviews complete; earlier archive/UI audit complete.",
-    "c2_choice_test": "Documentation coherence and Pages organization reviews complete; earlier C2/mobile work complete.",
-    "mobile_journey_test": "Earlier landing patch, Paperclip diagnosis and prose review complete; read-only investigation of newly reported missing diary assigned. No product writer active.",
+    "root": "Only canonical memory writer/integrator; owns review, integration and release of the diary entry correction.",
+    "subscriber_content_audit": "427 post-merge CI observation complete, 8/8 SUCCESS. Earlier archive and documentation reviews complete.",
+    "c2_choice_test": "Independent diary entry review concluded at 11:52:24 CET; no blocking findings, no duplicate browser or product test.",
+    "mobile_journey_test": "Two-entry implementation, local gate and browser proof complete; no product writer active.",
     "book_405_owner": "Previous ownership preserved; adoption still distinct",
     "scheduled_presidio": "Hourly ChatGPT automation paused on owner request; no reactivation",
     "paperclip_restart": "Unassigned"
@@ -1216,7 +1216,7 @@
     "new_dossier_412": "Reduced current tree to patches/recipe/hashes/scoped evidence; earlier public full source commit remains reachable",
     "visibility_or_history_mutations": "NONE"
   },
-  "last_updated_at": "2026-12-11T11:25:01.563291+01:00",
+  "last_updated_at": "2026-12-11T11:54:48.474049+01:00",
   "reconstruction": {
     "recorded_at": "2026-12-11T05:39:08.479858+01:00",
     "inputs": [
@@ -1571,7 +1571,7 @@
   },
   "session_consolidation": {
     "recorded_at": "2026-12-11T11:16:33.143198+01:00",
-    "status": "PREPARED_FOR_ORDINARY_PR_REVIEW_AND_CI",
+    "status": "MERGED_CI_SUCCESS",
     "source_base": "69d5089faa2e7e99f036762aa01fe871623e1bf5",
     "dossier": "session-closure-20261211/README.md",
     "source_manifest": "session-closure-20261211/source-manifest.json",
@@ -1580,15 +1580,41 @@
     "new_runtime_calls": 0,
     "new_model_calls": 0,
     "new_app_deployments": 0,
-    "disposition": "Read the ordinary PR and dated Pages; this source does not claim its own future integration."
+    "disposition": "Merged normally. No application deployment for427.",
+    "pr": 427,
+    "head": "08d3b6216062ef8c7cf5db3d10c0edc79b5d008c",
+    "merge_commit": "fef2104e9a3dfef3ef192777d3e720fdf36c0d46",
+    "merged_at": "2026-12-11T11:36:27+01:00",
+    "post_merge_ci_observed_at": "2026-12-11T11:42:48.700059+01:00",
+    "post_merge_ci": "8/8 SUCCESS",
+    "integration_receipt": "release-427/integration.json",
+    "post_merge_ci_receipt": "release-427/post-merge-ci.json"
   },
   "reported_regressions": [
     {
       "recorded_at": "2026-12-11T11:25:01.563291+01:00",
       "receipt": "session-closure-20261211/diary-user-report.json",
-      "status": "REPORTED_NOT_YET_LOCALIZED",
+      "status": "LOCALIZED_ORIGINAL_DIARY_FOUND_ENTRY_CORRECTION_PREPARED",
       "owner": "root",
-      "read_only_investigator": "mobile_journey_test"
+      "read_only_investigator": "mobile_journey_test",
+      "last_updated_at": "2026-12-11T11:54:48.474049+01:00",
+      "investigation_status": "COMPLETED",
+      "resolution": {
+        "owner_confirmation": "Sì, era quel diario a due pagine.",
+        "original_user_message_timestamp": null,
+        "confirmation_receipt": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/accesso-diario-20261211/evidence/diagnosis.json",
+        "diary_url": "https://quaderni-ardesia-cric.vercel.app/studente.html#quaderno/esempio",
+        "artifact": "Existing synthetic two-page diary, with ruled paper and date arrow; mobile pages stack vertically.",
+        "cause": "409 removed direct app/demo links;419 replaced public book preview with four semantic cards. Existing diary runtime stayed available.",
+        "candidate_dossier": "docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/accesso-diario-20261211/README.md",
+        "candidate_scope": [
+          "index.html",
+          "diario/index.html"
+        ],
+        "candidate_status": "LOCAL_GATE_BROWSER_AND_REVIEW_PASS_AWAITING_PR_CI_AND_PUBLIC_RELEASE",
+        "runtime_changed": false,
+        "personal_student_session_tested": false
+      }
     }
   ]
 }

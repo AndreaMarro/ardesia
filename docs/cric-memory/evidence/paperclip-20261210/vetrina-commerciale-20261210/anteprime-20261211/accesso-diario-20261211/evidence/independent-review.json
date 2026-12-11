@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "recorded_at_utc": "2026-12-11 10:53:04 UTC",
+  "recorded_by": "/root",
+  "reviewer": "/root/c2_choice_test",
+  "provenance": "Reviewer collaboration message; root records the scope without attributing a test rerun.",
+  "status": "PASS_NO_BLOCKING_FINDINGS",
+  "reviewed_manifest_sha256": "07865987a195fd4c449f105abda70697998ddff658d801dc4c2407b2a56ff625",
+  "reviewed_gate_sha256": "e3b9c1cb44526c078b9b52f3f8d705ee9fa880502d54cb5f9854598229e1d5b1",
+  "inspected": [
+    "two HTML overlays and baseline delta",
+    "build.py",
+    "verify_static.py",
+    "generic app-link negative counterexample",
+    "writer browser protocol and receipts"
+  ],
+  "findings": [
+    "Exactly one existing synthetic diary URL per permitted HTML; generic app links remain forbidden.",
+    "Both corrected four-attempt descriptions and their links retained; 25 of27 public files byte-identical.",
+    "Historical409 predicate retains FAIL for the two new links; the requirement evolution is explicit.",
+    "Generic app-link counterexample fails the specific policy, independently of the changed hash.",
+    "Writer reports both entries and Back on Chromium1280 and WebKit390; date2 to3 December per engine; zero recorded page errors or non-GET requests."
+  ],
+  "independent_browser_rerun": false,
+  "independent_product_tests": 0,
+  "publication_observed": false,
+  "limits": [
+    "Review of the local candidate toward the existing public synthetic diary; does not attest release of the changed landing.",
+    "No personal student session or learning-history writes.",
+    "Synthetic app labels and future server-copy changes remain separate."
+  ],
+  "root_visual_inspection": {
+    "reviewer": "/root",
+    "images": [
+      "evidence/browser/desktop-chromium-home-entry.png",
+      "evidence/browser/mobile-webkit-diary-entry.png"
+    ],
+    "observed": "Button text is legible and distinct; surrounding layout preserved. This is a visual inspection of captured local candidate images, not an extra browser execution."
+  },
+  "recorded_at": "2026-12-11T11:53:52.097948+01:00",
+  "review_completed_at": "2026-12-11T11:52:24+01:00"
+}

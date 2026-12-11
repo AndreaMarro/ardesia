@@ -1593,3 +1593,23 @@ Prossimi 5 passi: (1)Andrea/root: eventuale accesso ordinario e riscontro PDF se
 **2026-12-11T11:21:21.590568+01:00 — staging del consolidamento.** Schema, generati, 33 test e link locali riusciti; il primo controllo degli spazi ha rilevato spazi finali nei log nativi. Le copie leggibili sono normalizzate soltanto su questi caratteri; originali byte-identici in ZIP e ricevuta di derivazione. Il FAIL resta conservato; nessun gate modificato.
 
 **2026-12-11T11:25:01.563291+01:00 — nuova segnalazione del proprietario.** Andrea non ritrova il diario visto ieri. Avviato confronto in sola lettura tra diario temporale della#399, lettore autonomo e percorsi pubblici/personali; artefatto preciso e causa ancora da identificare. Nessuna modifica applicativa o nuova esecuzione Paperclip. La richiesta non cancella il consolidamento in corso.
+
+<a id="sessione-20261211-diario-ritrovato"></a>
+
+## Diario ritrovato e chiusura della memoria #427 — 2026-12-11T11:47:14.422890+01:00
+
+Responsabile: root. Writer della correzione: mobile_journey_test; review indipendente: c2_choice_test. Osservatore CI #427: subscriber_content_audit.
+
+La #427 è integrata ordinariamente alle 11:36:27 CET su fef2104e; dieci check della head SUCCESS e CodeRabbit SKIPPED. CI post-merge 8/8 SUCCESS, osservazione terminale alle 11:42:48.700 CET. [Ricevute](../cric-memory/evidence/convergenza-20261211/release-427/README.md). Nessun deployment applicativo della PR documentale.
+
+Andrea ha riconosciuto il diario a due pagine recuperato: carta rigata, segnalibro e freccia temporale; in mobile le pagine si dispongono in verticale. Le letture live 11:24–11:30 e la storia Git localizzano due cambiamenti: #409 elimina il collegamento diretto insieme ai link generici all’app; #419 sostituisce la vetrina con quattro schede per correggere affermazioni troppo forti. Il runtime del diario esiste ancora e la freccia funziona. La conferma dell’utente è conservata con il limite dell’ora originaria non esposta.
+
+La [candidata](../cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/accesso-diario-20261211/README.md) aggiunge un accesso chiaramente nominato alla demo sintetica nei soli index.html e diario/index.html. Restano le quattro schede corrette, il confine dei materiali e i 27 asset; il quaderno personale e lo storico non sono modificati. Il gate storico resta una prova della vecchia policy; il nuovo requisito ammette solo l’esatto URL della demo nei due file, conservando gli altri divieti. La vecchia immagine non è ripubblicata perché contiene le etichette corrette nella #419.
+
+Aggiornati il nodo EVIDENCE-CONVERGENZA-20261211, gli ingressi correnti e l’ownership; nessun nuovo nodo o registro concorrente. Il primo ampliamento locale dello sparse checkout ha intercettato oggetti non acquisiti di package estranei: corretto con pattern ancorati alle directory necessarie, senza cancellazioni o alterazioni del prodotto. CI/review e pubblicazione della candidata restano distinte; le ricevute successive e la Page riportano la disposizione effettiva.
+
+Prossimi incarichi: chiudere la candidata con prove e rilascio ordinari; poi riscontro da iscritto, ripresa Paperclip da riconciliare, adozione versionata delle sei v2, seguiti circoscritti di recupero/libro/cache secondo NEXT. Nessun nuovo modello, timer, budget o messaggio commerciale.
+
+Riscontro conclusivo della candidata locale: gate PASS, controprova del link generico respinta, entrambi gli ingressi e ritorno provati in Chromium 1280 / WebKit 390, data 2→3 dicembre; review indipendente conclusa alle 11:52:24 CET senza nuove esecuzioni. Le ricevute sono nel dossier della candidata, con le proprie date. La pubblicazione resta da osservare.
+
+Validazione della memoria conclusa: schema e viste generate PASS (251 nodi, 926 relazioni); 1.414 destinazioni, 978 verificate localmente, zero errori noti e 436 non verificate, zero richieste HTTP; 33 test esistenti PASS. Primo tentativo fermato dal generatore assente nella checkout sparse; materializzati i tre percorsi canonici mancanti e conservato il primo FAIL. Ricevute acquisite nel dossier alle 2026-12-11T11:58:41.961619+01:00.

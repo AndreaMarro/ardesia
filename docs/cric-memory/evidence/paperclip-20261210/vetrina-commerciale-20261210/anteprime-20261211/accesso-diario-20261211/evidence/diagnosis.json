@@ -1,0 +1,79 @@
+{
+  "recorded_at": "2026-12-11T11:39:11.650458+01:00",
+  "user_confirmation": {
+    "text": "Sì, era quel diario a due pagine.",
+    "source": "User confirmation relayed by /root to this writer",
+    "receipt_recorded_at": "2026-12-11T11:37:53+01:00",
+    "original_message_timestamp": null,
+    "timestamp_limit": "Clock read after relay receipt; not a claimed original message timestamp"
+  },
+  "cause": [
+    {
+      "pr": 409,
+      "head": "b97e5846b6f4bdb44d9d7a1f38c97a5cf3e6686f",
+      "commit_at": "2026-12-11T01:29:09+01:00",
+      "merge": "10e90f9747cf2f1ccf36495e4ffd600138f07dec",
+      "merge_at": "2026-12-11T01:39:32+01:00",
+      "finding": "The former direct diary-example link was removed with the generic student-app links. offerta README declares this policy. The book image remained.",
+      "source": "../offerta-20261211/README.md",
+      "previous_source": "../fruibilita-20261211/overlay/diario/index.html"
+    },
+    {
+      "pr": 419,
+      "head": "85f58533fc835a3d8583409aeac116781f94f7ef",
+      "merge": "dd440e0016c9de87be4947444d513a4e856f6558",
+      "public_verified_at": "2026-12-11T05:51:10.596402+01:00",
+      "finding": "The public page and two book screenshots were replaced with a semantic four-attempt demonstration to correct unsupported autonomy/transfer claims. The personal diary runtime was not changed.",
+      "source": "../diario-dimostrativo-20261211/README.md"
+    }
+  ],
+  "live_reads": {
+    "at": "2026-12-11T11:24:15+01:00",
+    "home_http": 200,
+    "home_sha256": "4e4824b4348eb7745d7919c3e2c866bd8ff4d067cf6ec4fe5a1d335cb81ea3d1",
+    "diary_http": 200,
+    "diary_sha256": "534a9ccc5239847bd2372d1d2d166f285f855d975b7d379a3aa105969389c450",
+    "finding": "Home and /diario/ offer only the four-attempt page; neither has the direct two-page example link."
+  },
+  "component_binding": {
+    "at": "2026-12-11T11:26:46+01:00",
+    "runtime_commit": "bbcac2884df669871c2f19eaed1df1f004d672d0",
+    "earlier_candidate": "1351da1aab8c2a557db37dcc406c89f52f7bf475",
+    "giornale_js_sha256": "e79ebe32a57344c6f6853ba479f180b94f3389bf20cf22ec729c030110bb372a",
+    "giornale_css_sha256": "0e3d38c6d9afcc0ebf2cb16b92e89b838b852102f8b0ff51672b0d6875f29473",
+    "finding": "HTML, studente.js, giornale.js and giornale.css live HTTP 200 and byte-identical to runtime416; journal JS/CSS unchanged from the earlier399 candidate."
+  },
+  "offline_reader": {
+    "external_path": "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/oggi/dist/Ardesia-CRIC.html",
+    "sha256": "4dfac58ba06e6535789707df1c9bdb040ec2ff5f657081ed3b491681197552a3",
+    "matches_historical_receipt": true,
+    "localhost_53339_at": "2026-12-11T11:26:46+01:00",
+    "localhost_53339_result": "CONNECTION_REFUSED",
+    "copied_or_restarted": false
+  },
+  "fix_scope": {
+    "public_files": [
+      "index.html",
+      "diario/index.html"
+    ],
+    "reuse_old_image": false,
+    "reason": "The old image contains stronger labels corrected in419; a clear direct link restores access without republishing it.",
+    "historical_gate": "../offerta-20261211/verify_static.py",
+    "gate_evolution": "Permit only the exact existing synthetic diary URL as an a[href] in these two pages; retain the prohibition on all other student-app links."
+  },
+  "changes": [
+    {
+      "path": "index.html",
+      "before_sha256": "4e4824b4348eb7745d7919c3e2c866bd8ff4d067cf6ec4fe5a1d335cb81ea3d1",
+      "after_sha256": "75cf08971d5963bd63a95d22cbf2e3b38cfc9e8059638d6205258ffa3aa3f5d7",
+      "delta": "<a class=\"btn\" data-diary-entry href=\"https://quaderni-ardesia-cric.vercel.app/studente.html#quaderno/esempio\" aria-describedby=\"diary-interactive-note\">Sfoglia il diario a due pagine <span aria-hidden=\"true\">→</span></a><p class=\"smallprint\" id=\"diary-interactive-note\">Esempio interattivo con dati inventati, senza account. Scegli una data lungo la freccia del tempo.</p> + existing four-attempt link restyled as secondary text link"
+    },
+    {
+      "path": "diario/index.html",
+      "before_sha256": "534a9ccc5239847bd2372d1d2d166f285f855d975b7d379a3aa105969389c450",
+      "after_sha256": "4c66581ebeb21a90c38c2103d17e7b12462ab0f7faedc510fbd151347229d96b",
+      "delta": "<a class=\"btn\" data-diary-entry href=\"https://quaderni-ardesia-cric.vercel.app/studente.html#quaderno/esempio\" aria-describedby=\"diary-interactive-note\">Sfoglia il diario a due pagine <span aria-hidden=\"true\">→</span></a><p class=\"smallprint\" id=\"diary-interactive-note\">Esempio interattivo con dati inventati, senza account. Scegli una data lungo la freccia del tempo.</p> + existing four-attempt link restyled as secondary text link"
+    }
+  ],
+  "browser_scope": "Fresh isolated anonymous contexts; synthetic route only; all non-GET/HEAD methods blocked before transmission; no authentication, attempts, or database writes."
+}
