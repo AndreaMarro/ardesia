@@ -1,0 +1,913 @@
+{
+  "watch_started_at": "2026-12-11T10:31:18.983432+01:00",
+  "observed_finished_at": "2026-12-11T10:36:17.638296+01:00",
+  "watch_exit": 0,
+  "ci": {
+    "conclusion": "success",
+    "databaseId": 48754586992,
+    "headSha": "69d5089faa2e7e99f036762aa01fe871623e1bf5",
+    "jobs": [
+      {
+        "completedAt": "2026-12-11T09:31:32Z",
+        "conclusion": "success",
+        "databaseId": 149878667859,
+        "name": "engine (pytest)",
+        "startedAt": "2026-12-11T09:29:44Z",
+        "status": "completed",
+        "steps": [
+          {
+            "completedAt": "2026-12-11T09:29:46Z",
+            "conclusion": "success",
+            "name": "Set up job",
+            "number": 1,
+            "startedAt": "2026-12-11T09:29:45Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:29:53Z",
+            "conclusion": "success",
+            "name": "Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+            "number": 2,
+            "startedAt": "2026-12-11T09:29:46Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:29:55Z",
+            "conclusion": "success",
+            "name": "Run astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86",
+            "number": 3,
+            "startedAt": "2026-12-11T09:29:53Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:31:29Z",
+            "conclusion": "success",
+            "name": "pytest (live models require explicit opt-in)",
+            "number": 4,
+            "startedAt": "2026-12-11T09:29:55Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:31:29Z",
+            "conclusion": "success",
+            "name": "Post Run astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86",
+            "number": 7,
+            "startedAt": "2026-12-11T09:31:29Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:31:30Z",
+            "conclusion": "success",
+            "name": "Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+            "number": 8,
+            "startedAt": "2026-12-11T09:31:29Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:31:30Z",
+            "conclusion": "success",
+            "name": "Complete job",
+            "number": 9,
+            "startedAt": "2026-12-11T09:31:30Z",
+            "status": "completed"
+          }
+        ],
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/48754586992/job/149878667859"
+      },
+      {
+        "completedAt": "2026-12-11T09:31:59Z",
+        "conclusion": "success",
+        "databaseId": 149878668154,
+        "name": "hygiene (NUL + secrets + boundary + whitespace)",
+        "startedAt": "2026-12-11T09:29:45Z",
+        "status": "completed",
+        "steps": [
+          {
+            "completedAt": "2026-12-11T09:29:47Z",
+            "conclusion": "success",
+            "name": "Set up job",
+            "number": 1,
+            "startedAt": "2026-12-11T09:29:46Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:31:35Z",
+            "conclusion": "success",
+            "name": "Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+            "number": 2,
+            "startedAt": "2026-12-11T09:29:47Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:31:36Z",
+            "conclusion": "success",
+            "name": "NUL scan (tracked text files)",
+            "number": 3,
+            "startedAt": "2026-12-11T09:31:35Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:31:48Z",
+            "conclusion": "success",
+            "name": "secret scan (high-confidence patterns)",
+            "number": 4,
+            "startedAt": "2026-12-11T09:31:36Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:31:49Z",
+            "conclusion": "success",
+            "name": "secret scan tests",
+            "number": 5,
+            "startedAt": "2026-12-11T09:31:48Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:31:49Z",
+            "conclusion": "success",
+            "name": "Removed plugin boundary (zero tolerance)",
+            "number": 6,
+            "startedAt": "2026-12-11T09:31:49Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:31:49Z",
+            "conclusion": "success",
+            "name": "workflow trigger gate (copertura indipendente dalla base)",
+            "number": 7,
+            "startedAt": "2026-12-11T09:31:49Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:31:49Z",
+            "conclusion": "success",
+            "name": "workflow trigger gate tests",
+            "number": 8,
+            "startedAt": "2026-12-11T09:31:49Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:31:50Z",
+            "conclusion": "success",
+            "name": "doc claims gate (un documento non afferma cio' che il repo smentisce)",
+            "number": 9,
+            "startedAt": "2026-12-11T09:31:49Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:31:50Z",
+            "conclusion": "success",
+            "name": "doc claims gate tests",
+            "number": 10,
+            "startedAt": "2026-12-11T09:31:50Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:31:52Z",
+            "conclusion": "success",
+            "name": "Adopted source and artifact inventory contracts",
+            "number": 11,
+            "startedAt": "2026-12-11T09:31:50Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:31:52Z",
+            "conclusion": "success",
+            "name": "Immutable question inbox QA contracts",
+            "number": 12,
+            "startedAt": "2026-12-11T09:31:52Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:31:54Z",
+            "conclusion": "success",
+            "name": "Public candidate integrity and static upload contracts",
+            "number": 13,
+            "startedAt": "2026-12-11T09:31:52Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:31:54Z",
+            "conclusion": "success",
+            "name": "project state — funzioni pure",
+            "number": 14,
+            "startedAt": "2026-12-11T09:31:54Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:31:54Z",
+            "conclusion": "success",
+            "name": "project state — test",
+            "number": 15,
+            "startedAt": "2026-12-11T09:31:54Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:31:55Z",
+            "conclusion": "success",
+            "name": "project state — legge il repo reale (offline)",
+            "number": 16,
+            "startedAt": "2026-12-11T09:31:54Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:31:55Z",
+            "conclusion": "success",
+            "name": "project state — genera lo stato di QUESTO SHA",
+            "number": 17,
+            "startedAt": "2026-12-11T09:31:55Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:31:57Z",
+            "conclusion": "success",
+            "name": "project state — pubblica l'artifact",
+            "number": 18,
+            "startedAt": "2026-12-11T09:31:55Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:31:57Z",
+            "conclusion": "skipped",
+            "name": "whitespace errors (git diff --check)",
+            "number": 19,
+            "startedAt": "2026-12-11T09:31:57Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:31:57Z",
+            "conclusion": "success",
+            "name": "Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+            "number": 38,
+            "startedAt": "2026-12-11T09:31:57Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:31:57Z",
+            "conclusion": "success",
+            "name": "Complete job",
+            "number": 39,
+            "startedAt": "2026-12-11T09:31:57Z",
+            "status": "completed"
+          }
+        ],
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/48754586992/job/149878668154"
+      },
+      {
+        "completedAt": "2026-12-11T09:32:51Z",
+        "conclusion": "success",
+        "databaseId": 149878668235,
+        "name": "studio (typecheck + test + build)",
+        "startedAt": "2026-12-11T09:29:45Z",
+        "status": "completed",
+        "steps": [
+          {
+            "completedAt": "2026-12-11T09:29:48Z",
+            "conclusion": "success",
+            "name": "Set up job",
+            "number": 1,
+            "startedAt": "2026-12-11T09:29:46Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:29:55Z",
+            "conclusion": "success",
+            "name": "Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+            "number": 2,
+            "startedAt": "2026-12-11T09:29:48Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:30:02Z",
+            "conclusion": "success",
+            "name": "Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+            "number": 3,
+            "startedAt": "2026-12-11T09:29:55Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:30:08Z",
+            "conclusion": "success",
+            "name": "Run npm ci --no-audit --no-fund",
+            "number": 4,
+            "startedAt": "2026-12-11T09:30:02Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:30:18Z",
+            "conclusion": "success",
+            "name": "Run npm run typecheck",
+            "number": 5,
+            "startedAt": "2026-12-11T09:30:08Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:32:00Z",
+            "conclusion": "success",
+            "name": "vitest (deterministic profile)",
+            "number": 6,
+            "startedAt": "2026-12-11T09:30:18Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:32:34Z",
+            "conclusion": "success",
+            "name": "Install Chromium for real cross-tab audio revocation",
+            "number": 7,
+            "startedAt": "2026-12-11T09:32:00Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:32:37Z",
+            "conclusion": "success",
+            "name": "Synthetic native audio — MediaRecorder, Web Locks and BroadcastChannel",
+            "number": 8,
+            "startedAt": "2026-12-11T09:32:34Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:32:47Z",
+            "conclusion": "success",
+            "name": "Run npm run build",
+            "number": 9,
+            "startedAt": "2026-12-11T09:32:37Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:32:47Z",
+            "conclusion": "success",
+            "name": "Post Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+            "number": 17,
+            "startedAt": "2026-12-11T09:32:47Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:32:48Z",
+            "conclusion": "success",
+            "name": "Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+            "number": 18,
+            "startedAt": "2026-12-11T09:32:47Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:32:48Z",
+            "conclusion": "success",
+            "name": "Complete job",
+            "number": 19,
+            "startedAt": "2026-12-11T09:32:48Z",
+            "status": "completed"
+          }
+        ],
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/48754586992/job/149878668235"
+      },
+      {
+        "completedAt": "2026-12-11T09:32:55Z",
+        "conclusion": "success",
+        "databaseId": 149878668333,
+        "name": "study-api (HTTP + shared Core)",
+        "startedAt": "2026-12-11T09:29:44Z",
+        "status": "completed",
+        "steps": [
+          {
+            "completedAt": "2026-12-11T09:29:46Z",
+            "conclusion": "success",
+            "name": "Set up job",
+            "number": 1,
+            "startedAt": "2026-12-11T09:29:45Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:29:59Z",
+            "conclusion": "success",
+            "name": "Initialize containers",
+            "number": 2,
+            "startedAt": "2026-12-11T09:29:46Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:30:04Z",
+            "conclusion": "success",
+            "name": "Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+            "number": 3,
+            "startedAt": "2026-12-11T09:29:59Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:30:06Z",
+            "conclusion": "success",
+            "name": "Run astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86",
+            "number": 4,
+            "startedAt": "2026-12-11T09:30:04Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:32:51Z",
+            "conclusion": "success",
+            "name": "HTTP and domain contracts (live Supabase skip explicit)",
+            "number": 5,
+            "startedAt": "2026-12-11T09:30:06Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:32:53Z",
+            "conclusion": "success",
+            "name": "Local teaching artifact routes and data isolation",
+            "number": 6,
+            "startedAt": "2026-12-11T09:32:51Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:32:53Z",
+            "conclusion": "success",
+            "name": "Post Run astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86",
+            "number": 10,
+            "startedAt": "2026-12-11T09:32:53Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:32:53Z",
+            "conclusion": "success",
+            "name": "Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+            "number": 11,
+            "startedAt": "2026-12-11T09:32:53Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:32:53Z",
+            "conclusion": "success",
+            "name": "Stop containers",
+            "number": 12,
+            "startedAt": "2026-12-11T09:32:53Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:32:53Z",
+            "conclusion": "success",
+            "name": "Complete job",
+            "number": 13,
+            "startedAt": "2026-12-11T09:32:53Z",
+            "status": "completed"
+          }
+        ],
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/48754586992/job/149878668333"
+      },
+      {
+        "completedAt": "2026-12-11T09:35:56Z",
+        "conclusion": "success",
+        "databaseId": 149878668356,
+        "name": "web (typecheck + test + build)",
+        "startedAt": "2026-12-11T09:29:45Z",
+        "status": "completed",
+        "steps": [
+          {
+            "completedAt": "2026-12-11T09:29:47Z",
+            "conclusion": "success",
+            "name": "Set up job",
+            "number": 1,
+            "startedAt": "2026-12-11T09:29:46Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:30:00Z",
+            "conclusion": "success",
+            "name": "Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+            "number": 2,
+            "startedAt": "2026-12-11T09:29:47Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:30:00Z",
+            "conclusion": "success",
+            "name": "E2E runner safety self-test (sentinel containers)",
+            "number": 3,
+            "startedAt": "2026-12-11T09:30:00Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:30:09Z",
+            "conclusion": "success",
+            "name": "Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+            "number": 4,
+            "startedAt": "2026-12-11T09:30:00Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:30:13Z",
+            "conclusion": "success",
+            "name": "Run npm ci --no-audit --no-fund",
+            "number": 5,
+            "startedAt": "2026-12-11T09:30:09Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:30:25Z",
+            "conclusion": "success",
+            "name": "Run npm run typecheck:web",
+            "number": 6,
+            "startedAt": "2026-12-11T09:30:13Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:31:44Z",
+            "conclusion": "success",
+            "name": "Run npm run test:web",
+            "number": 7,
+            "startedAt": "2026-12-11T09:30:25Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:31:58Z",
+            "conclusion": "success",
+            "name": "Run npm run build:web",
+            "number": 8,
+            "startedAt": "2026-12-11T09:31:44Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:32:12Z",
+            "conclusion": "success",
+            "name": "Public static build (all cases must match Core)",
+            "number": 9,
+            "startedAt": "2026-12-11T09:31:58Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:32:37Z",
+            "conclusion": "success",
+            "name": "Install browser for the backend-free public preview",
+            "number": 10,
+            "startedAt": "2026-12-11T09:32:12Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:32:51Z",
+            "conclusion": "success",
+            "name": "Public preview in a real browser, with no API",
+            "number": 11,
+            "startedAt": "2026-12-11T09:32:37Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:32:55Z",
+            "conclusion": "success",
+            "name": "Run astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86",
+            "number": 12,
+            "startedAt": "2026-12-11T09:32:51Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:32:56Z",
+            "conclusion": "success",
+            "name": "Install the disposable Study API environment",
+            "number": 13,
+            "startedAt": "2026-12-11T09:32:55Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:33:59Z",
+            "conclusion": "success",
+            "name": "Exact lesson, sources and student journey on the compiled merge tree",
+            "number": 14,
+            "startedAt": "2026-12-11T09:32:56Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:34:22Z",
+            "conclusion": "success",
+            "name": "Build the ordinary Studio paired with Aula for the unified G0",
+            "number": 15,
+            "startedAt": "2026-12-11T09:33:59Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:35:08Z",
+            "conclusion": "success",
+            "name": "Unified teacher and student G0, followed by PDF composition geometry",
+            "number": 16,
+            "startedAt": "2026-12-11T09:34:22Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:35:11Z",
+            "conclusion": "success",
+            "name": "Integrated journey evidence",
+            "number": 17,
+            "startedAt": "2026-12-11T09:35:08Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:35:27Z",
+            "conclusion": "success",
+            "name": "Teacher physics pathways in a real browser, on disposable SQLite",
+            "number": 18,
+            "startedAt": "2026-12-11T09:35:11Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:35:27Z",
+            "conclusion": "skipped",
+            "name": "Teacher-path evidence on failure",
+            "number": 19,
+            "startedAt": "2026-12-11T09:35:27Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:35:50Z",
+            "conclusion": "success",
+            "name": "Independent study and science library on the current merge tree",
+            "number": 20,
+            "startedAt": "2026-12-11T09:35:27Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:35:52Z",
+            "conclusion": "success",
+            "name": "Integrated consumer browser evidence",
+            "number": 21,
+            "startedAt": "2026-12-11T09:35:50Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:35:52Z",
+            "conclusion": "success",
+            "name": "Post Run astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86",
+            "number": 40,
+            "startedAt": "2026-12-11T09:35:52Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:35:53Z",
+            "conclusion": "success",
+            "name": "Post Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+            "number": 41,
+            "startedAt": "2026-12-11T09:35:52Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:35:53Z",
+            "conclusion": "success",
+            "name": "Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+            "number": 42,
+            "startedAt": "2026-12-11T09:35:53Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:35:53Z",
+            "conclusion": "success",
+            "name": "Complete job",
+            "number": 43,
+            "startedAt": "2026-12-11T09:35:53Z",
+            "status": "completed"
+          }
+        ],
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/48754586992/job/149878668356"
+      },
+      {
+        "completedAt": "2026-12-11T09:30:44Z",
+        "conclusion": "success",
+        "databaseId": 149878668422,
+        "name": "e2e golden path (advisory)",
+        "startedAt": "2026-12-11T09:29:44Z",
+        "status": "completed",
+        "steps": [
+          {
+            "completedAt": "2026-12-11T09:29:46Z",
+            "conclusion": "success",
+            "name": "Set up job",
+            "number": 1,
+            "startedAt": "2026-12-11T09:29:45Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:29:53Z",
+            "conclusion": "success",
+            "name": "Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+            "number": 2,
+            "startedAt": "2026-12-11T09:29:46Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:29:55Z",
+            "conclusion": "success",
+            "name": "Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+            "number": 3,
+            "startedAt": "2026-12-11T09:29:53Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:30:05Z",
+            "conclusion": "success",
+            "name": "Run npm ci --no-audit --no-fund",
+            "number": 4,
+            "startedAt": "2026-12-11T09:29:55Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:30:30Z",
+            "conclusion": "success",
+            "name": "Run npx playwright install --with-deps chromium",
+            "number": 5,
+            "startedAt": "2026-12-11T09:30:05Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:30:41Z",
+            "conclusion": "success",
+            "name": "golden path (l'obiettivo, come exit code)",
+            "number": 6,
+            "startedAt": "2026-12-11T09:30:30Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:30:42Z",
+            "conclusion": "success",
+            "name": "Run actions/upload-artifact@v4",
+            "number": 7,
+            "startedAt": "2026-12-11T09:30:41Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:30:42Z",
+            "conclusion": "success",
+            "name": "Post Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+            "number": 13,
+            "startedAt": "2026-12-11T09:30:42Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:30:42Z",
+            "conclusion": "success",
+            "name": "Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+            "number": 14,
+            "startedAt": "2026-12-11T09:30:42Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:30:42Z",
+            "conclusion": "success",
+            "name": "Complete job",
+            "number": 15,
+            "startedAt": "2026-12-11T09:30:42Z",
+            "status": "completed"
+          }
+        ],
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/48754586992/job/149878668422"
+      },
+      {
+        "completedAt": "2026-12-11T09:30:14Z",
+        "conclusion": "success",
+        "databaseId": 149878668435,
+        "name": "study-mcp (official SDK stdio + HTTP)",
+        "startedAt": "2026-12-11T09:29:44Z",
+        "status": "completed",
+        "steps": [
+          {
+            "completedAt": "2026-12-11T09:29:45Z",
+            "conclusion": "success",
+            "name": "Set up job",
+            "number": 1,
+            "startedAt": "2026-12-11T09:29:45Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:29:53Z",
+            "conclusion": "success",
+            "name": "Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+            "number": 2,
+            "startedAt": "2026-12-11T09:29:45Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:29:55Z",
+            "conclusion": "success",
+            "name": "Run astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86",
+            "number": 3,
+            "startedAt": "2026-12-11T09:29:53Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:29:56Z",
+            "conclusion": "success",
+            "name": "Install separate API and MCP environments",
+            "number": 4,
+            "startedAt": "2026-12-11T09:29:55Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:30:12Z",
+            "conclusion": "success",
+            "name": "Read-only boundaries and actual official stdio to disposable Core",
+            "number": 5,
+            "startedAt": "2026-12-11T09:29:56Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:30:12Z",
+            "conclusion": "success",
+            "name": "Post Run astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86",
+            "number": 9,
+            "startedAt": "2026-12-11T09:30:12Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:30:13Z",
+            "conclusion": "success",
+            "name": "Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+            "number": 10,
+            "startedAt": "2026-12-11T09:30:12Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:30:13Z",
+            "conclusion": "success",
+            "name": "Complete job",
+            "number": 11,
+            "startedAt": "2026-12-11T09:30:13Z",
+            "status": "completed"
+          }
+        ],
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/48754586992/job/149878668435"
+      }
+    ],
+    "status": "completed",
+    "updatedAt": "2026-12-11T09:35:57Z",
+    "url": "https://github.com/AndreaMarro/ardesia/actions/runs/48754586992"
+  },
+  "memory": {
+    "conclusion": "success",
+    "databaseId": 48754586932,
+    "headSha": "69d5089faa2e7e99f036762aa01fe871623e1bf5",
+    "jobs": [
+      {
+        "completedAt": "2026-12-11T09:30:01Z",
+        "conclusion": "success",
+        "databaseId": 149878666599,
+        "name": "CRIC memory (schema + links + generated views)",
+        "startedAt": "2026-12-11T09:29:44Z",
+        "status": "completed",
+        "steps": [
+          {
+            "completedAt": "2026-12-11T09:29:47Z",
+            "conclusion": "success",
+            "name": "Set up job",
+            "number": 1,
+            "startedAt": "2026-12-11T09:29:45Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:29:54Z",
+            "conclusion": "success",
+            "name": "Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+            "number": 2,
+            "startedAt": "2026-12-11T09:29:47Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:29:55Z",
+            "conclusion": "success",
+            "name": "Validate memory and deterministic projections",
+            "number": 3,
+            "startedAt": "2026-12-11T09:29:54Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:29:59Z",
+            "conclusion": "success",
+            "name": "Check local links and anchors",
+            "number": 4,
+            "startedAt": "2026-12-11T09:29:55Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:30:00Z",
+            "conclusion": "success",
+            "name": "Test failure cases and retrieval",
+            "number": 5,
+            "startedAt": "2026-12-11T09:29:59Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:30:00Z",
+            "conclusion": "success",
+            "name": "Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
+            "number": 10,
+            "startedAt": "2026-12-11T09:30:00Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-12-11T09:30:00Z",
+            "conclusion": "success",
+            "name": "Complete job",
+            "number": 11,
+            "startedAt": "2026-12-11T09:30:00Z",
+            "status": "completed"
+          }
+        ],
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/48754586932/job/149878666599"
+      }
+    ],
+    "status": "completed",
+    "updatedAt": "2026-12-11T09:30:02Z",
+    "url": "https://github.com/AndreaMarro/ardesia/actions/runs/48754586932"
+  }
+}

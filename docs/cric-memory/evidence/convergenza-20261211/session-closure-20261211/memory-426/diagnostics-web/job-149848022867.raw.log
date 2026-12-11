@@ -1,0 +1,926 @@
+web (typecheck + test + build)	Set up job	﻿2026-12-11T08:31:01.4264434Z Current runner version: '2.338.2'
+web (typecheck + test + build)	Set up job	2026-12-11T08:31:01.4290950Z ##[group]Runner Image Provisioner
+web (typecheck + test + build)	Set up job	2026-12-11T08:31:01.4291893Z Hosted Compute Agent
+web (typecheck + test + build)	Set up job	2026-12-11T08:31:01.4292503Z Version: 20261111.635
+web (typecheck + test + build)	Set up job	2026-12-11T08:31:01.4293152Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+web (typecheck + test + build)	Set up job	2026-12-11T08:31:01.4294187Z Build Date: 2026-11-11T01:49:01Z
+web (typecheck + test + build)	Set up job	2026-12-11T08:31:01.4294873Z Worker ID: {737e59c0-3b69-4dcf-ac14-caf55bc00205}
+web (typecheck + test + build)	Set up job	2026-12-11T08:31:01.4295569Z Region: us-east-1
+web (typecheck + test + build)	Set up job	2026-12-11T08:31:01.4296169Z Cloud: AWS
+web (typecheck + test + build)	Set up job	2026-12-11T08:31:01.4296679Z ##[endgroup]
+web (typecheck + test + build)	Set up job	2026-12-11T08:31:01.4298508Z ##[group]Operating System
+web (typecheck + test + build)	Set up job	2026-12-11T08:31:01.4299134Z Ubuntu
+web (typecheck + test + build)	Set up job	2026-12-11T08:31:01.4299664Z 24.04.5
+web (typecheck + test + build)	Set up job	2026-12-11T08:31:01.4300197Z LTS
+web (typecheck + test + build)	Set up job	2026-12-11T08:31:01.4300699Z ##[endgroup]
+web (typecheck + test + build)	Set up job	2026-12-11T08:31:01.4301247Z ##[group]Runner Image
+web (typecheck + test + build)	Set up job	2026-12-11T08:31:01.4301878Z Image: ubuntu-24.04
+web (typecheck + test + build)	Set up job	2026-12-11T08:31:01.4302393Z Version: 20261129.29.1
+web (typecheck + test + build)	Set up job	2026-12-11T08:31:01.4303507Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+web (typecheck + test + build)	Set up job	2026-12-11T08:31:01.4305504Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+web (typecheck + test + build)	Set up job	2026-12-11T08:31:01.4306438Z ##[endgroup]
+web (typecheck + test + build)	Set up job	2026-12-11T08:31:01.4307581Z ##[group]GITHUB_TOKEN Permissions
+web (typecheck + test + build)	Set up job	2026-12-11T08:31:01.4309931Z Contents: read
+web (typecheck + test + build)	Set up job	2026-12-11T08:31:01.4310519Z Metadata: read
+web (typecheck + test + build)	Set up job	2026-12-11T08:31:01.4311093Z ##[endgroup]
+web (typecheck + test + build)	Set up job	2026-12-11T08:31:01.4313542Z Secret source: Actions
+web (typecheck + test + build)	Set up job	2026-12-11T08:31:01.4314676Z Cache mode: write
+web (typecheck + test + build)	Set up job	2026-12-11T08:31:01.4315541Z Prepare workflow directory
+web (typecheck + test + build)	Set up job	2026-12-11T08:31:01.4651186Z Prepare all required actions
+web (typecheck + test + build)	Set up job	2026-12-11T08:31:01.4727309Z Getting action download info
+web (typecheck + test + build)	Set up job	2026-12-11T08:31:01.7692524Z Download action repository 'actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5' (SHA:34e114876b0b11c390a56381ad16ebd13914f8d5)
+web (typecheck + test + build)	Set up job	2026-12-11T08:31:03.1342416Z Download action repository 'actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020' (SHA:49933ea5288caeca8642d1e84afbd3f7d6820020)
+web (typecheck + test + build)	Set up job	2026-12-11T08:31:03.3146870Z Download action repository 'astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86' (SHA:d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86)
+web (typecheck + test + build)	Set up job	2026-12-11T08:31:03.4848439Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+web (typecheck + test + build)	Set up job	2026-12-11T08:31:03.8030327Z Complete job name: web (typecheck + test + build)
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	﻿2026-12-11T08:31:03.8962598Z ##[group]Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:03.8964311Z with:
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:03.8965058Z   persist-credentials: false
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:03.8966010Z   repository: AndreaMarro/ardesia
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:03.8972468Z   token: ***
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:03.8973204Z   ssh-strict: true
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:03.8974092Z   ssh-user: git
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:03.8974783Z   clean: true
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:03.8975554Z   sparse-checkout-cone-mode: true
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:03.8976446Z   fetch-depth: 1
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:03.8977188Z   fetch-tags: false
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:03.8977948Z   show-progress: true
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:03.8978726Z   lfs: false
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:03.8979450Z   submodules: false
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:03.8980195Z   set-safe-directory: true
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:03.8981181Z ##[endgroup]
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:06.8461151Z Syncing repository: AndreaMarro/ardesia
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:06.8462413Z ##[group]Getting Git version info
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:06.8462780Z Working directory is '/home/runner/work/ardesia/ardesia'
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:06.8463874Z [command]/usr/bin/git version
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:06.9970767Z git version 2.56.1
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:06.9985073Z ##[endgroup]
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:06.9997480Z Temporarily overriding HOME='/home/runner/work/_temp/ace1bab1-c06a-4819-aacf-c58761c2d11d' before making global git config changes
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:06.9998501Z Adding repository directory to the temporary git global config as a safe directory
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:07.0002040Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/ardesia/ardesia
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:07.0055168Z Deleting the contents of '/home/runner/work/ardesia/ardesia'
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:07.0058126Z ##[group]Initializing the repository
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:07.0061608Z [command]/usr/bin/git init /home/runner/work/ardesia/ardesia
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:07.0801471Z hint: Using 'master' as the name for the initial branch. This default branch name
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:07.0802100Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:07.0802602Z hint: to use in all of your new repositories, which will suppress this warning,
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:07.0802995Z hint: call:
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:07.0803219Z hint:
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:07.0803523Z hint: 	git config --global init.defaultBranch <name>
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:07.0804120Z hint:
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:07.0804440Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:07.0804893Z hint: 'development'. The just-created branch can be renamed via this command:
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:07.0805218Z hint:
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:07.0805434Z hint: 	git branch -m <name>
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:07.0805646Z hint:
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:07.0805951Z hint: Disable this message with "git config set advice.defaultBranchName false"
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:07.0809411Z Initialized empty Git repository in /home/runner/work/ardesia/ardesia/.git/
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:07.0820101Z [command]/usr/bin/git remote add origin https://github.com/AndreaMarro/ardesia
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:07.0882946Z ##[endgroup]
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:07.0883847Z ##[group]Disabling automatic garbage collection
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:07.0886928Z [command]/usr/bin/git config --local gc.auto 0
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:07.0919199Z ##[endgroup]
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:07.0919630Z ##[group]Setting up auth
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:07.0919993Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:07.0947825Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:07.3059794Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:07.3086996Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:07.3238028Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:07.3261276Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:07.3411826Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:07.3439885Z ##[endgroup]
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:07.3440511Z ##[group]Fetching the repository
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:07.3451817Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +e1a476a57556e5c838747ae50ddf7030f7ec9115:refs/remotes/pull/426/merge
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:09.3912045Z From https://github.com/AndreaMarro/ardesia
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:09.3912781Z  * [new ref]         e1a476a57556e5c838747ae50ddf7030f7ec9115 -> pull/426/merge
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:09.3935618Z ##[endgroup]
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:09.3936094Z ##[group]Determining the checkout info
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:09.3936591Z ##[endgroup]
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:09.3936924Z [command]/usr/bin/git sparse-checkout disable
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:09.4026817Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:09.4028207Z ##[group]Checking out the ref
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:09.4028793Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/426/merge
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:10.4063137Z Note: switching to 'refs/remotes/pull/426/merge'.
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:10.4063446Z
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:10.4063770Z You are in 'detached HEAD' state. You can look around, make experimental
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:10.4064224Z changes and commit them, and you can discard any commits you make in this
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:10.4064642Z state without impacting any branches by switching back to a branch.
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:10.4065220Z
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:10.4065404Z If you want to create a new branch to retain commits you create, you may
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:10.4065766Z do so (now or later) by using -c with the switch command. Example:
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:10.4065954Z
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:10.4066045Z   git switch -c <new-branch-name>
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:10.4066169Z
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:10.4066340Z Or undo this operation with:
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:10.4066490Z
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:10.4066579Z   git switch -
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:10.4066819Z
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:10.4066985Z Turn off this advice by setting config variable advice.detachedHead to false
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:10.4067207Z
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:10.4067456Z HEAD is now at e1a476a Merge 0763b961211861e5a3e3a8019f5d722a9a34e3b1 into b8dd41d8d1c19555565e5803d464a38cc6ccb47f
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:10.4107922Z ##[endgroup]
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:10.4150591Z [command]/usr/bin/git log -1 --format=%H
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:10.4171511Z e1a476a57556e5c838747ae50ddf7030f7ec9115
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:10.4178151Z ##[group]Removing auth
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:10.4181144Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:10.4203379Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:10.4362347Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:10.4384262Z http.https://github.com/.extraheader
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:10.4389293Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:10.4411659Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:10.4565288Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:10.4587835Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+web (typecheck + test + build)	Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:31:10.4738713Z ##[endgroup]
+web (typecheck + test + build)	E2E runner safety self-test (sentinel containers)	﻿2026-12-11T08:31:10.4897288Z ##[group]Run bin/ci/web-e2e-physics-pathways.sh --self-test
+web (typecheck + test + build)	E2E runner safety self-test (sentinel containers)	2026-12-11T08:31:10.4897709Z ^[[36;1mbin/ci/web-e2e-physics-pathways.sh --self-test^[[0m
+web (typecheck + test + build)	E2E runner safety self-test (sentinel containers)	2026-12-11T08:31:11.1666458Z shell: /usr/bin/bash -e {0}
+web (typecheck + test + build)	E2E runner safety self-test (sentinel containers)	2026-12-11T08:31:11.1666788Z ##[endgroup]
+web (typecheck + test + build)	E2E runner safety self-test (sentinel containers)	2026-12-11T08:31:11.1923195Z VERDE  contenitore artifact preesistente intatto, nuova sottodirectory univoca
+web (typecheck + test + build)	E2E runner safety self-test (sentinel containers)	2026-12-11T08:31:11.1958323Z VERDE  secondo run artifact distinto, primo run preservato
+web (typecheck + test + build)	E2E runner safety self-test (sentinel containers)	2026-12-11T08:31:11.2144527Z VERDE  database in directory nuova, sentinelle intatte, teardown isolato
+web (typecheck + test + build)	E2E runner safety self-test (sentinel containers)	2026-12-11T08:31:11.2147396Z BLOCCO  contenitore dati non e' una directory: /tmp/ardesia-runner-selftest.2CLc4O/missing
+web (typecheck + test + build)	E2E runner safety self-test (sentinel containers)	2026-12-11T08:31:11.2148245Z VERDE  contenitore dati mancante rifiutato senza crearlo
+web (typecheck + test + build)	E2E runner safety self-test (sentinel containers)	2026-12-11T08:31:11.2198543Z BLOCCO  dati dentro il repo ma non ignorati da git: /home/runner/work/ardesia/ardesia/apps/web/e2e/ardesia-physics-pathways.probe
+web (typecheck + test + build)	E2E runner safety self-test (sentinel containers)	2026-12-11T08:31:11.2209216Z VERDE  directory tracciata non ignorata rifiutata senza scriverci
+web (typecheck + test + build)	E2E runner safety self-test (sentinel containers)	2026-12-11T08:31:11.2250371Z BLOCCO  artifact dentro il repo ma non ignorati da git: /home/runner/work/ardesia/ardesia/apps/web/e2e/physics-pathways.probe
+web (typecheck + test + build)	E2E runner safety self-test (sentinel containers)	2026-12-11T08:31:11.2261003Z VERDE  artifact in directory tracciata rifiutati senza scriverci
+web (typecheck + test + build)	E2E runner safety self-test (sentinel containers)	2026-12-11T08:31:11.2564365Z VERDE  teardown dopo failure: dati rimossi, artifact e sentinelle preservati
+web (typecheck + test + build)	E2E runner safety self-test (sentinel containers)	2026-12-11T08:31:11.4078188Z VERDE  teardown dopo SIGTERM: dati rimossi, artifact e sentinelle preservati
+web (typecheck + test + build)	E2E runner safety self-test (sentinel containers)	2026-12-11T08:31:11.4134025Z VERDE  file estranei ai contenitori intatti
+web (typecheck + test + build)	E2E runner safety self-test (sentinel containers)	2026-12-11T08:31:11.4134559Z VERDE  self-test runner: contenitori, sentinelle, failure e interruzione
+web (typecheck + test + build)	Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020	﻿2026-12-11T08:31:11.4222394Z ##[group]Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+web (typecheck + test + build)	Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020	2026-12-11T08:31:11.4222729Z with:
+web (typecheck + test + build)	Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020	2026-12-11T08:31:11.4222954Z   node-version: 26.5.1
+web (typecheck + test + build)	Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020	2026-12-11T08:31:11.4223288Z   cache: npm
+web (typecheck + test + build)	Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020	2026-12-11T08:31:11.4223500Z   cache-dependency-path: package-lock.json
+web (typecheck + test + build)	Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020	2026-12-11T08:31:11.4223944Z   always-auth: false
+web (typecheck + test + build)	Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020	2026-12-11T08:31:11.4224125Z   check-latest: false
+web (typecheck + test + build)	Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020	2026-12-11T08:31:11.4225921Z   token: ***
+web (typecheck + test + build)	Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020	2026-12-11T08:31:11.4226079Z ##[endgroup]
+web (typecheck + test + build)	Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020	2026-12-11T08:31:11.6036746Z Attempting to download 26.5.1...
+web (typecheck + test + build)	Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020	2026-12-11T08:31:11.6618481Z (node:2378) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+web (typecheck + test + build)	Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020	2026-12-11T08:31:11.6619293Z (Use `node --trace-deprecation ...` to show where the warning was created)
+web (typecheck + test + build)	Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020	2026-12-11T08:31:12.2063746Z Acquiring 26.5.1 - x64 from https://github.com/actions/node-versions/releases/download/26.5.1-30508404249/node-26.5.1-linux-x64.tar.gz
+web (typecheck + test + build)	Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020	2026-12-11T08:31:12.6999989Z Extracting ...
+web (typecheck + test + build)	Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020	2026-12-11T08:31:12.7113897Z [command]/usr/bin/tar xz --strip 1 --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/f7ad5b5d-df82-4382-8ec7-6ee00b62c394 -f /home/runner/work/_temp/6caa416d-1b75-4bec-9a46-13830583e1f8
+web (typecheck + test + build)	Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020	2026-12-11T08:31:13.8309451Z Adding to the cache ...
+web (typecheck + test + build)	Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020	2026-12-11T08:31:14.7886802Z ##[group]Environment details
+web (typecheck + test + build)	Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020	2026-12-11T08:31:15.2375093Z node: v26.5.1
+web (typecheck + test + build)	Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020	2026-12-11T08:31:15.2375433Z npm: 11.17.0
+web (typecheck + test + build)	Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020	2026-12-11T08:31:15.2375637Z yarn: 1.22.22
+web (typecheck + test + build)	Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020	2026-12-11T08:31:15.2376129Z ##[endgroup]
+web (typecheck + test + build)	Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020	2026-12-11T08:31:15.2387125Z [command]/opt/hostedtoolcache/node/26.5.1/x64/bin/npm config get cache
+web (typecheck + test + build)	Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020	2026-12-11T08:31:15.3100990Z /home/runner/.npm
+web (typecheck + test + build)	Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020	2026-12-11T08:31:15.3838993Z Cache hit for: node-cache-Linux-x64-npm-e174f0c0e15966a3977fec34cfe23c088cca8182c690838be4e20dbb0ed7f0ee
+web (typecheck + test + build)	Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020	2026-12-11T08:31:15.3915303Z (node:2378) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+web (typecheck + test + build)	Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020	2026-12-11T08:31:16.2166128Z Received 238340762 of 238340762 (100.0%), 284.5 MBs/sec
+web (typecheck + test + build)	Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020	2026-12-11T08:31:16.2166582Z Cache Size: ~227 MB (238340762 B)
+web (typecheck + test + build)	Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020	2026-12-11T08:31:16.2188746Z [command]/usr/bin/tar -xf /home/runner/work/_temp/7bc4e7ec-c174-4895-ad4f-afbdaedb0ae8/cache.tzst -P -C /home/runner/work/ardesia/ardesia --use-compress-program unzstd
+web (typecheck + test + build)	Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020	2026-12-11T08:31:16.3983258Z Cache restored successfully
+web (typecheck + test + build)	Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020	2026-12-11T08:31:16.4061268Z Cache restored from key: node-cache-Linux-x64-npm-e174f0c0e15966a3977fec34cfe23c088cca8182c690838be4e20dbb0ed7f0ee
+web (typecheck + test + build)	Run npm ci --no-audit --no-fund	﻿2026-12-11T08:31:16.4272006Z ##[group]Run npm ci --no-audit --no-fund
+web (typecheck + test + build)	Run npm ci --no-audit --no-fund	2026-12-11T08:31:16.4272287Z ^[[36;1mnpm ci --no-audit --no-fund^[[0m
+web (typecheck + test + build)	Run npm ci --no-audit --no-fund	2026-12-11T08:31:16.4301283Z shell: /usr/bin/bash -e {0}
+web (typecheck + test + build)	Run npm ci --no-audit --no-fund	2026-12-11T08:31:16.4301538Z ##[endgroup]
+web (typecheck + test + build)	Run npm ci --no-audit --no-fund	2026-12-11T08:31:18.7411873Z
+web (typecheck + test + build)	Run npm ci --no-audit --no-fund	2026-12-11T08:31:18.7418036Z added 161 packages in 2s
+web (typecheck + test + build)	Run npm run typecheck:web	﻿2026-12-11T08:31:18.7734367Z ##[group]Run npm run typecheck:web
+web (typecheck + test + build)	Run npm run typecheck:web	2026-12-11T08:31:18.7734670Z ^[[36;1mnpm run typecheck:web^[[0m
+web (typecheck + test + build)	Run npm run typecheck:web	2026-12-11T08:31:18.7763221Z shell: /usr/bin/bash -e {0}
+web (typecheck + test + build)	Run npm run typecheck:web	2026-12-11T08:31:18.7763473Z ##[endgroup]
+web (typecheck + test + build)	Run npm run typecheck:web	2026-12-11T08:31:18.8513269Z
+web (typecheck + test + build)	Run npm run typecheck:web	2026-12-11T08:31:18.8514540Z > ardesia-monorepo@0.1.0 typecheck:web
+web (typecheck + test + build)	Run npm run typecheck:web	2026-12-11T08:31:18.8515222Z > npm run typecheck --workspace @ardesia/web
+web (typecheck + test + build)	Run npm run typecheck:web	2026-12-11T08:31:18.8515462Z
+web (typecheck + test + build)	Run npm run typecheck:web	2026-12-11T08:31:18.9382025Z
+web (typecheck + test + build)	Run npm run typecheck:web	2026-12-11T08:31:18.9382612Z > @ardesia/web@0.1.0 typecheck
+web (typecheck + test + build)	Run npm run typecheck:web	2026-12-11T08:31:18.9383056Z > tsc -b --noEmit
+web (typecheck + test + build)	Run npm run typecheck:web	2026-12-11T08:31:18.9383254Z
+web (typecheck + test + build)	Run npm run test:web	﻿2026-12-11T08:31:27.5038742Z ##[group]Run npm run test:web
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:27.5039000Z ^[[36;1mnpm run test:web^[[0m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:27.5069079Z shell: /usr/bin/bash -e {0}
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:27.5069338Z ##[endgroup]
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:27.5799016Z
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:27.5799807Z > ardesia-monorepo@0.1.0 test:web
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:27.5800154Z > npm run test --workspace @ardesia/web
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:27.5800306Z
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:27.6653078Z
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:27.6654291Z > @ardesia/web@0.1.0 test
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:27.6654728Z > vitest run
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:27.6654873Z
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:27.8852235Z
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:27.8854109Z ^[[1m^[[30m^[[46m RUN ^[[49m^[[39m^[[22m ^[[36mv4.1.12 ^[[39m^[[90m/home/runner/work/ardesia/ardesia/apps/web^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:27.8854480Z
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:29.3570843Z  ^[[32m✓^[[39m src/__tests__/course-workspace.test.tsx ^[[2m(^[[22m^[[2m17 tests^[[22m^[[2m)^[[22m^[[33m 538^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:29.7588663Z (node:2529) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:29.7589907Z (Use `node --trace-warnings ...` to show where the warning was created)
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:30.3045220Z  ^[[32m✓^[[39m src/__tests__/poiseuille-episode.test.tsx ^[[2m(^[[22m^[[2m10 tests^[[22m^[[2m)^[[22m^[[33m 764^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:30.3046948Z    ^[[33m^[[2m✓^[[22m^[[39m ordinary classroom records a prediction before revealing the model and offers constraint recovery ^[[33m 355^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:31.0558138Z  ^[[32m✓^[[39m src/__tests__/source-board.test.tsx ^[[2m(^[[22m^[[2m12 tests^[[22m^[[2m)^[[22m^[[33m 896^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:31.8778877Z  ^[[32m✓^[[39m src/__tests__/register-commands.test.tsx ^[[2m(^[[22m^[[2m11 tests^[[22m^[[2m)^[[22m^[[33m 734^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:32.7174414Z  ^[[32m✓^[[39m src/__tests__/course-save-index.test.tsx ^[[2m(^[[22m^[[2m19 tests^[[22m^[[2m)^[[22m^[[33m 3275^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:32.7175264Z    ^[[33m^[[2m✓^[[22m^[[39m an actual save ACK enters the workspace index before Work -> Lezione without reload ^[[33m 1390^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:32.7175999Z    ^[[33m^[[2m✓^[[22m^[[39m a delayed A ACK indexes confirmed A while preserving open B, then saving B revises A exactly ^[[33m 370^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:33.1392974Z  ^[[32m✓^[[39m src/__tests__/exam-simulations.test.tsx ^[[2m(^[[22m^[[2m12 tests^[[22m^[[2m)^[[22m^[[33m 1277^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:33.1394036Z    ^[[33m^[[2m✓^[[22m^[[39m keeps navigation guarded through autosave and ignores an older answer acknowledgement ^[[33m 802^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:33.6681642Z  ^[[32m✓^[[39m src/__tests__/pdf-reader.test.tsx ^[[2m(^[[22m^[[2m13 tests^[[22m^[[2m)^[[22m^[[33m 397^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:34.9406373Z  ^[[32m✓^[[39m src/features/learning-memory/MemoryView.test.tsx ^[[2m(^[[22m^[[2m12 tests^[[22m^[[2m)^[[22m^[[33m 895^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:34.9628891Z  ^[[32m✓^[[39m src/__tests__/course-support-ui.test.tsx ^[[2m(^[[22m^[[2m11 tests^[[22m^[[2m)^[[22m^[[33m 566^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:34.9630291Z    ^[[33m^[[2m✓^[[22m^[[39m uses the actual answer-free57+3safe projection and mounts each initial case before practice ^[[33m 342^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:35.9955967Z  ^[[32m✓^[[39m src/__tests__/scalar-experience.test.tsx ^[[2m(^[[22m^[[2m7 tests^[[22m^[[2m)^[[22m^[[33m 328^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:37.0949484Z  ^[[32m✓^[[39m src/__tests__/workflows.test.tsx ^[[2m(^[[22m^[[2m9 tests^[[22m^[[2m)^[[22m^[[33m 486^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:37.1403361Z  ^[[32m✓^[[39m src/features/science-library/__tests__/fluid-thermo-ui.test.tsx ^[[2m(^[[22m^[[2m43 tests^[[22m^[[2m)^[[22m^[[33m 1489^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:37.2406290Z  ^[[32m✓^[[39m src/__tests__/notebook-portable-model.test.ts ^[[2m(^[[22m^[[2m41 tests^[[22m^[[2m)^[[22m^[[32m 18^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:38.3320007Z  ^[[32m✓^[[39m src/__tests__/question-bank-review.test.tsx ^[[2m(^[[22m^[[2m4 tests^[[22m^[[2m)^[[22m^[[33m 589^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:38.3321209Z    ^[[33m^[[2m✓^[[22m^[[39m private save, scientific decision, deliberate publication and revocation remain distinct ^[[33m 406^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:38.8281371Z  ^[[32m✓^[[39m src/__tests__/course-lab-resume.test.tsx ^[[2m(^[[22m^[[2m10 tests^[[22m^[[2m)^[[22m^[[33m 915^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:38.8283568Z    ^[[33m^[[2m✓^[[22m^[[39m the real Core learner projection renders without reserved answers and commits manual reasoning ^[[33m 325^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:39.5607188Z  ^[[32m✓^[[39m src/features/science-library/__tests__/CoreFluidLab.test.tsx ^[[2m(^[[22m^[[2m7 tests^[[22m^[[2m)^[[22m^[[33m 615^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:40.2062230Z  ^[[32m✓^[[39m src/__tests__/course-learning.test.tsx ^[[2m(^[[22m^[[2m13 tests^[[22m^[[2m)^[[22m^[[33m 688^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:40.5026288Z  ^[[32m✓^[[39m src/__tests__/course-exit-guard.test.tsx ^[[2m(^[[22m^[[2m8 tests^[[22m^[[2m)^[[22m^[[32m 286^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:41.1204981Z  ^[[32m✓^[[39m src/__tests__/notebook-preview.test.tsx ^[[2m(^[[22m^[[2m19 tests^[[22m^[[2m)^[[22m^[[32m 271^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:42.3307209Z  ^[[32m✓^[[39m src/__tests__/classroom-course-boundary.test.tsx ^[[2m(^[[22m^[[2m7 tests^[[22m^[[2m)^[[22m^[[33m 541^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:42.3868689Z (node:2690) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:42.3875032Z (Use `node --trace-warnings ...` to show where the warning was created)
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:42.5310493Z  ^[[32m✓^[[39m src/__tests__/session-boundary.test.tsx ^[[2m(^[[22m^[[2m11 tests^[[22m^[[2m)^[[22m^[[33m 1369^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:42.5311586Z    ^[[33m^[[2m✓^[[22m^[[39m rejected clears independent-study device copies after leaving its view ^[[33m 413^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:43.7940024Z  ^[[32m✓^[[39m src/__tests__/curriculum-catalog.test.tsx ^[[2m(^[[22m^[[2m5 tests^[[22m^[[2m)^[[22m^[[33m 380^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:43.8237636Z  ^[[32m✓^[[39m src/features/learning-insights/LearningInsights.test.tsx ^[[2m(^[[22m^[[2m9 tests^[[22m^[[2m)^[[22m^[[33m 849^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:44.6055843Z  ^[[32m✓^[[39m src/__tests__/course-resume-reads.test.tsx ^[[2m(^[[22m^[[2m7 tests^[[22m^[[2m)^[[22m^[[32m 188^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:44.6586129Z (node:2729) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:44.6605839Z (Use `node --trace-warnings ...` to show where the warning was created)
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:45.2518518Z  ^[[32m✓^[[39m src/__tests__/public-experience.test.tsx ^[[2m(^[[22m^[[2m10 tests^[[22m^[[2m)^[[22m^[[33m 768^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:45.2519384Z    ^[[33m^[[2m✓^[[22m^[[39m public experience hides the solution and flow response until a prediction, then supports retry and a new constraint ^[[33m 326^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:45.6895385Z  ^[[32m✓^[[39m src/features/assessment-quality/CasWorkbench.test.tsx ^[[2m(^[[22m^[[2m4 tests^[[22m^[[2m)^[[22m^[[33m 367^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:46.1943362Z  ^[[32m✓^[[39m src/__tests__/exam-cas.test.tsx ^[[2m(^[[22m^[[2m13 tests^[[22m^[[2m)^[[22m^[[33m 13692^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:46.1962559Z    ^[[33m^[[2m✓^[[22m^[[39m a409 preserves local choices and guard, pauses autosave, then explicit replacement uses fresh CAS ^[[33m 1824^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:46.1964981Z    ^[[33m^[[2m✓^[[22m^[[39m server reload needs explicit discard confirmation and cancellation preserves the local draft ^[[33m 888^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:46.1965817Z    ^[[33m^[[2m✓^[[22m^[[39m a second409 keeps the draft and requires another confirmed retry at the newer revision ^[[33m 1667^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:46.1966766Z    ^[[33m^[[2m✓^[[22m^[[39m a failed conflict read keeps local answers guarded and offers no unchecked replacement ^[[33m 1620^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:46.1967598Z    ^[[33m^[[2m✓^[[22m^[[39m a different deadline or attempt identity cannot replace the current draft ^[[33m 765^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:46.1968373Z    ^[[33m^[[2m✓^[[22m^[[39m canonical server expiry preserves local choices and blocks replacement and submission ^[[33m 1617^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:46.1969294Z    ^[[33m^[[2m✓^[[22m^[[39m an explicit retry ACK cannot clear a newer local edit and its next save uses the acknowledged revision ^[[33m 772^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:46.1970597Z    ^[[33m^[[2m✓^[[22m^[[39m an edit while confirmed server reload is in flight requires a new discard decision ^[[33m 769^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:46.1971404Z    ^[[33m^[[2m✓^[[22m^[[39m expiry returned by a confirmed save keeps the local draft instead of claiming an ACK ^[[33m 769^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:46.1972431Z    ^[[33m^[[2m✓^[[22m^[[39m conflict data for 'another attempt' cannot change the frozen examination ^[[33m 741^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:46.1989402Z    ^[[33m^[[2m✓^[[22m^[[39m conflict data for 'another simulation reference' cannot change the frozen examination ^[[33m 751^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:46.1990902Z    ^[[33m^[[2m✓^[[22m^[[39m conflict data for 'another frozen question reference' cannot change the frozen examination ^[[33m 750^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:46.1993215Z    ^[[33m^[[2m✓^[[22m^[[39m a submission409 preserves saved local choices and restores the guard until an explicit resolution ^[[33m 756^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:46.3575851Z  ^[[32m✓^[[39m src/__tests__/notebook-draft.test.tsx ^[[2m(^[[22m^[[2m8 tests^[[22m^[[2m)^[[22m^[[32m 52^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:46.6776513Z  ^[[32m✓^[[39m src/features/learning-journey/mount.test.tsx ^[[2m(^[[22m^[[2m7 tests^[[22m^[[2m)^[[22m^[[33m 709^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:46.6796903Z    ^[[33m^[[2m✓^[[22m^[[39m the real Classroom opens the enrolled student's Core journey and keeps the existing classroom tools reachable ^[[33m 604^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:47.8735037Z  ^[[32m✓^[[39m src/__tests__/edition-management.test.tsx ^[[2m(^[[22m^[[2m5 tests^[[22m^[[2m)^[[22m^[[33m 684^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:47.8945619Z  ^[[32m✓^[[39m src/__tests__/public-spring.test.tsx ^[[2m(^[[22m^[[2m9 tests^[[22m^[[2m)^[[22m^[[33m 860^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:48.2277959Z  ^[[32m✓^[[39m src/__tests__/physics-question-bank.test.tsx ^[[2m(^[[22m^[[2m5 tests^[[22m^[[2m)^[[22m^[[33m 798^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:48.2285405Z    ^[[33m^[[2m✓^[[22m^[[39m bank loads only when opened and reveals the complete explanation after a pinned answer ^[[33m 360^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:48.2329597Z    ^[[33m^[[2m✓^[[22m^[[39m the training paper uses the pinned 2026 profile and returns to the filtered catalog ^[[33m 312^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:48.9762706Z  ^[[32m✓^[[39m src/features/independent-study/storage.test.ts ^[[2m(^[[22m^[[2m23 tests^[[22m^[[2m)^[[22m^[[32m 17^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:49.4276568Z  ^[[32m✓^[[39m src/features/science-library/__tests__/ScienceLibrary.test.tsx ^[[2m(^[[22m^[[2m7 tests^[[22m^[[2m)^[[22m^[[33m 625^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:49.5595426Z  ^[[32m✓^[[39m src/features/science-library/__tests__/CourseLaboratories-ack.test.tsx ^[[2m(^[[22m^[[2m6 tests^[[22m^[[2m)^[[22m^[[33m 751^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:50.1305175Z  ^[[32m✓^[[39m src/__tests__/scientific-models.test.tsx ^[[2m(^[[22m^[[2m17 tests^[[22m^[[2m)^[[22m^[[33m 342^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:50.6906234Z  ^[[32m✓^[[39m src/__tests__/notebook-portable-reader.test.tsx ^[[2m(^[[22m^[[2m5 tests^[[22m^[[2m)^[[22m^[[33m 440^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:50.6907386Z    ^[[33m^[[2m✓^[[22m^[[39m opening exact historical revisions mounts only one local reader; close and session switch release it ^[[33m 312^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:50.9215493Z  ^[[32m✓^[[39m src/__tests__/taylor-plot.test.tsx ^[[2m(^[[22m^[[2m12 tests^[[22m^[[2m)^[[22m^[[33m 621^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:51.7166073Z  ^[[32m✓^[[39m src/__tests__/register-payment-pin.test.tsx ^[[2m(^[[22m^[[2m8 tests^[[22m^[[2m)^[[22m^[[33m 715^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:52.0516114Z  ^[[32m✓^[[39m src/features/independent-study/IndependentStudy.test.tsx ^[[2m(^[[22m^[[2m9 tests^[[22m^[[2m)^[[22m^[[33m 512^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:52.7516350Z  ^[[32m✓^[[39m src/__tests__/app-availability.test.tsx ^[[2m(^[[22m^[[2m8 tests^[[22m^[[2m)^[[22m^[[33m 905^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:52.7521932Z    ^[[33m^[[2m✓^[[22m^[[39m an anonymous 401 initial preserves the public login boundary ^[[33m 408^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:53.0320802Z  ^[[32m✓^[[39m src/__tests__/register-reading.test.tsx ^[[2m(^[[22m^[[2m7 tests^[[22m^[[2m)^[[22m^[[33m 482^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:54.1347399Z Not implemented: navigation to another Document
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:54.1506090Z  ^[[32m✓^[[39m src/__tests__/course-exit-app.test.tsx ^[[2m(^[[22m^[[2m5 tests^[[22m^[[2m)^[[22m^[[33m 1177^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:54.1507750Z    ^[[33m^[[2m✓^[[22m^[[39m App cancellation preserves view, edition and raw response; accepting exits ^[[33m 916^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:54.3170428Z  ^[[32m✓^[[39m src/features/lesson-media/library.test.tsx ^[[2m(^[[22m^[[2m5 tests^[[22m^[[2m)^[[22m^[[33m 699^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:54.3171696Z    ^[[33m^[[2m✓^[[22m^[[39m search, edit, save and reopen retains recording identity and exact cue times ^[[33m 317^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:54.3577004Z  ^[[32m✓^[[39m src/features/product-shell/__tests__/shell.test.tsx ^[[2m(^[[22m^[[2m7 tests^[[22m^[[2m)^[[22m^[[33m 635^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:54.4030981Z  ^[[32m✓^[[39m src/__tests__/session-transport.test.ts ^[[2m(^[[22m^[[2m11 tests^[[22m^[[2m)^[[22m^[[32m 65^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:55.7342701Z  ^[[32m✓^[[39m src/features/lesson-media/caption-import.test.tsx ^[[2m(^[[22m^[[2m4 tests^[[22m^[[2m)^[[22m^[[33m 523^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:55.7343914Z    ^[[33m^[[2m✓^[[22m^[[39m preview does not write or replace the draft; explicit application and Core save preserve exact source/times ^[[33m 407^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:56.0974113Z  ^[[32m✓^[[39m src/__tests__/memory-insights-composition.test.tsx ^[[2m(^[[22m^[[2m8 tests^[[22m^[[2m)^[[22m^[[33m 1050^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:56.0978840Z    ^[[33m^[[2m✓^[[22m^[[39m canonical work mounts receipt insights without enabling optional collection ^[[33m 364^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:56.2095790Z  ^[[32m✓^[[39m src/__tests__/exam-bank.test.tsx ^[[2m(^[[22m^[[2m1 test^[[22m^[[2m)^[[22m^[[33m 1056^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:56.2182360Z    ^[[33m^[[2m✓^[[22m^[[39m a bank exam sends option ids, CAS revision and shows an invalid result ^[[33m 1055^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:56.8203249Z  ^[[32m✓^[[39m src/__tests__/course-lesson-context.test.tsx ^[[2m(^[[22m^[[2m8 tests^[[22m^[[2m)^[[22m^[[33m 382^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:57.1889033Z  ^[[32m✓^[[39m src/__tests__/course-drafts.test.tsx ^[[2m(^[[22m^[[2m3 tests^[[22m^[[2m)^[[22m^[[33m 302^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:57.2655031Z  ^[[32m✓^[[39m src/__tests__/course-editorial-materials.test.tsx ^[[2m(^[[22m^[[2m3 tests^[[22m^[[2m)^[[22m^[[32m 231^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:58.0104406Z  ^[[32m✓^[[39m src/__tests__/diary-activity-provenance.test.tsx ^[[2m(^[[22m^[[2m8 tests^[[22m^[[2m)^[[22m^[[33m 386^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:58.2775919Z  ^[[32m✓^[[39m src/__tests__/course-assessment-ui.test.tsx ^[[2m(^[[22m^[[2m8 tests^[[22m^[[2m)^[[22m^[[32m 252^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:58.8746813Z  ^[[32m✓^[[39m src/features/science-library/__tests__/MaterialsScience.test.tsx ^[[2m(^[[22m^[[2m5 tests^[[22m^[[2m)^[[22m^[[33m 678^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:58.8776055Z    ^[[33m^[[2m✓^[[22m^[[39m Materials exposes an explicit lazy entry for the four course views ^[[33m 556^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:59.2829433Z  ^[[32m✓^[[39m src/__tests__/notebook-submission.test.tsx ^[[2m(^[[22m^[[2m3 tests^[[22m^[[2m)^[[22m^[[32m 244^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:59.8027236Z  ^[[32m✓^[[39m src/__tests__/exam.test.tsx ^[[2m(^[[22m^[[2m1 test^[[22m^[[2m)^[[22m^[[33m 1032^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:59.8028601Z    ^[[33m^[[2m✓^[[22m^[[39m the exam hides explanations, autosaves answers, submits and reviews errors ^[[33m 1030^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:59.9046747Z (node:2996) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:59.9047666Z (Use `node --trace-warnings ...` to show where the warning was created)
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:31:59.9058396Z  ^[[32m✓^[[39m src/__tests__/course-lab-first.test.tsx ^[[2m(^[[22m^[[2m3 tests^[[22m^[[2m)^[[22m^[[33m 319^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:00.1056202Z  ^[[32m✓^[[39m src/features/learning-journey/model.test.ts ^[[2m(^[[22m^[[2m8 tests^[[22m^[[2m)^[[22m^[[32m 8^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:00.2038752Z  ^[[32m✓^[[39m src/__tests__/source-context-identity.test.tsx ^[[2m(^[[22m^[[2m4 tests^[[22m^[[2m)^[[22m^[[32m 256^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:00.3292272Z  ^[[32m✓^[[39m src/__tests__/original-asset.test.ts ^[[2m(^[[22m^[[2m18 tests^[[22m^[[2m)^[[22m^[[32m 62^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:00.5675739Z  ^[[32m✓^[[39m src/features/lesson-media/playback.test.ts ^[[2m(^[[22m^[[2m15 tests^[[22m^[[2m)^[[22m^[[32m 53^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:00.9457774Z  ^[[32m✓^[[39m src/features/tutor-operations/CalendarExport.test.tsx ^[[2m(^[[22m^[[2m5 tests^[[22m^[[2m)^[[22m^[[33m 328^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:01.2907744Z  ^[[32m✓^[[39m src/__tests__/course-review-boundary.test.tsx ^[[2m(^[[22m^[[2m4 tests^[[22m^[[2m)^[[22m^[[32m 284^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:01.6745968Z  ^[[32m✓^[[39m src/__tests__/course-submission.test.tsx ^[[2m(^[[22m^[[2m2 tests^[[22m^[[2m)^[[22m^[[33m 334^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:02.2118474Z  ^[[32m✓^[[39m src/__tests__/session-legacy.test.tsx ^[[2m(^[[22m^[[2m4 tests^[[22m^[[2m)^[[22m^[[33m 364^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:02.3985967Z  ^[[32m✓^[[39m src/__tests__/lesson-passage-presentation.test.tsx ^[[2m(^[[22m^[[2m4 tests^[[22m^[[2m)^[[22m^[[32m 276^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:02.8108299Z (node:3081) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:02.8112206Z (Use `node --trace-warnings ...` to show where the warning was created)
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:02.9676066Z  ^[[32m✓^[[39m src/__tests__/pdf-worker.test.ts ^[[2m(^[[22m^[[2m6 tests^[[22m^[[2m)^[[22m^[[32m 19^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:03.0548409Z  ^[[32m✓^[[39m src/__tests__/public-hydrostatic.test.tsx ^[[2m(^[[22m^[[2m3 tests^[[22m^[[2m)^[[22m^[[33m 527^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:03.0549917Z    ^[[33m^[[2m✓^[[22m^[[39m a second public physics model preserves the prediction on error, uses Core values and clears the old result when the reference changes ^[[33m 318^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:03.4196185Z  ^[[32m✓^[[39m src/features/independent-study/SourceProjection.test.tsx ^[[2m(^[[22m^[[2m12 tests^[[22m^[[2m)^[[22m^[[32m 220^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:04.0217270Z  ^[[32m✓^[[39m src/features/lesson-media/exact-navigation.test.tsx ^[[2m(^[[22m^[[2m8 tests^[[22m^[[2m)^[[22m^[[32m 268^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:04.4199650Z  ^[[32m✓^[[39m src/features/learning-memory/GraphExplorer.test.tsx ^[[2m(^[[22m^[[2m3 tests^[[22m^[[2m)^[[22m^[[33m 455^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:04.4200912Z    ^[[33m^[[2m✓^[[22m^[[39m real Cytoscape supports keyboard paths, neighborhoods and canonical save of restored coordinates ^[[33m 325^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:04.9485517Z  ^[[32m✓^[[39m src/__tests__/taylor-classroom.test.tsx ^[[2m(^[[22m^[[2m1 test^[[22m^[[2m)^[[22m^[[33m 761^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:04.9487315Z    ^[[33m^[[2m✓^[[22m^[[39m the authorized Taylor classroom commits prediction and procedure to its own course and displays the server receipt ^[[33m 760^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:05.1041323Z  ^[[32m✓^[[39m src/features/lesson-media/captions.test.ts ^[[2m(^[[22m^[[2m16 tests^[[22m^[[2m)^[[22m^[[32m 46^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:05.6097386Z  ^[[32m✓^[[39m src/features/living-sources/consumerIntegration.test.tsx ^[[2m(^[[22m^[[2m3 tests^[[22m^[[2m)^[[22m^[[33m 785^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:05.6098762Z    ^[[33m^[[2m✓^[[22m^[[39m Materials exposes typed PDF sources and annotations without legacy JSON editors ^[[33m 460^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:05.6100050Z    ^[[33m^[[2m✓^[[22m^[[39m SourceViewer dispatches the exact revision under the authenticated actor, never the source owner ^[[33m 316^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:05.6812002Z  ^[[32m✓^[[39m src/features/assessment-quality/AssessmentQuality.test.tsx ^[[2m(^[[22m^[[2m3 tests^[[22m^[[2m)^[[22m^[[33m 580^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:05.6814906Z    ^[[33m^[[2m✓^[[22m^[[39m selected-question launcher works without audit and preserves the open worksheet across selection changes ^[[33m 328^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:06.1049073Z  ^[[32m✓^[[39m src/__tests__/access-capabilities.test.tsx ^[[2m(^[[22m^[[2m5 tests^[[22m^[[2m)^[[22m^[[33m 333^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:06.6887735Z  ^[[32m✓^[[39m src/__tests__/curated-simulation-routing.test.tsx ^[[2m(^[[22m^[[2m3 tests^[[22m^[[2m)^[[22m^[[32m 261^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:06.7104332Z  ^[[32m✓^[[39m src/__tests__/scientific-kinematics.test.tsx ^[[2m(^[[22m^[[2m7 tests^[[22m^[[2m)^[[22m^[[32m 276^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:06.8546460Z  ^[[32m✓^[[39m src/features/learning-insights/explorer.test.ts ^[[2m(^[[22m^[[2m5 tests^[[22m^[[2m)^[[22m^[[32m 8^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:07.2791969Z  ^[[32m✓^[[39m src/features/tutor-operations/TutorOperations.test.tsx ^[[2m(^[[22m^[[2m4 tests^[[22m^[[2m)^[[22m^[[33m 359^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:07.8284374Z  ^[[32m✓^[[39m src/__tests__/edition-register.test.tsx ^[[2m(^[[22m^[[2m3 tests^[[22m^[[2m)^[[22m^[[32m 276^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:08.0326795Z  ^[[32m✓^[[39m src/__tests__/public-projection.test.ts ^[[2m(^[[22m^[[2m21 tests^[[22m^[[2m)^[[22m^[[32m 14^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:08.0695359Z  ^[[32m✓^[[39m src/__tests__/resource-composer.test.tsx ^[[2m(^[[22m^[[2m3 tests^[[22m^[[2m)^[[22m^[[33m 342^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:08.6761199Z  ^[[32m✓^[[39m src/__tests__/accessibility-semantics.test.tsx ^[[2m(^[[22m^[[2m4 tests^[[22m^[[2m)^[[22m^[[33m 406^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:09.0390403Z  ^[[32m✓^[[39m src/features/living-sources/revocation.test.tsx ^[[2m(^[[22m^[[2m1 test^[[22m^[[2m)^[[22m^[[32m 185^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:09.7026252Z  ^[[32m✓^[[39m src/features/tutor-operations/TutorCalendar.test.tsx ^[[2m(^[[22m^[[2m3 tests^[[22m^[[2m)^[[22m^[[33m 809^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:09.7027341Z    ^[[33m^[[2m✓^[[22m^[[39m real calendar keeps history, filters owner/cancelled and shows both Rome offsets ^[[33m 449^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:09.9199886Z  ^[[32m✓^[[39m src/__tests__/course-pack-disclosure.test.tsx ^[[2m(^[[22m^[[2m3 tests^[[22m^[[2m)^[[22m^[[33m 413^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:10.0777975Z  ^[[32m✓^[[39m src/features/tutor-operations/model.test.ts ^[[2m(^[[22m^[[2m7 tests^[[22m^[[2m)^[[22m^[[32m 22^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:10.1165228Z  ^[[32m✓^[[39m src/__tests__/public-lesson-audio-retry.test.tsx ^[[2m(^[[22m^[[2m3 tests^[[22m^[[2m)^[[22m^[[32m 238^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:10.7866334Z  ^[[32m✓^[[39m src/__tests__/lesson-studio-bridge.test.ts ^[[2m(^[[22m^[[2m2 tests^[[22m^[[2m)^[[22m^[[32m 16^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:10.9032238Z  ^[[32m✓^[[39m src/__tests__/course-learning-recovery.test.tsx ^[[2m(^[[22m^[[2m2 tests^[[22m^[[2m)^[[22m^[[32m 281^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:13.2290042Z  ^[[32m✓^[[39m src/__tests__/four-course-submission.test.tsx ^[[2m(^[[22m^[[2m1 test^[[22m^[[2m)^[[22m^[[33m 715^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:13.2291254Z    ^[[33m^[[2m✓^[[22m^[[39m retry selects the original model and changing lessons cannot carry its parent into another model ^[[33m 678^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:13.6407465Z  ^[[32m✓^[[39m src/__tests__/lesson-passage-authoring-bridge.test.tsx ^[[2m(^[[22m^[[2m1 test^[[22m^[[2m)^[[22m^[[32m 182^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:13.7663925Z  ^[[32m✓^[[39m src/features/learning-memory/graphAdapter.test.ts ^[[2m(^[[22m^[[2m5 tests^[[22m^[[2m)^[[22m^[[32m 22^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:14.5805706Z  ^[[32m✓^[[39m src/features/living-sources/notebookBridge.test.ts ^[[2m(^[[22m^[[2m2 tests^[[22m^[[2m)^[[22m^[[32m 5^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:14.9496739Z  ^[[32m✓^[[39m src/__tests__/review-refresh.test.tsx ^[[2m(^[[22m^[[2m2 tests^[[22m^[[2m)^[[22m^[[32m 291^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:15.4176784Z  ^[[32m✓^[[39m src/features/assessment-quality/cas.test.ts ^[[2m(^[[22m^[[2m8 tests^[[22m^[[2m)^[[22m^[[33m 751^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:15.6852677Z  ^[[32m✓^[[39m src/features/independent-study/SourceViewer.integration.test.tsx ^[[2m(^[[22m^[[2m7 tests^[[22m^[[2m)^[[22m^[[32m 244^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:15.9496880Z  ^[[32m✓^[[39m src/__tests__/circuit-source.test.tsx ^[[2m(^[[22m^[[2m4 tests^[[22m^[[2m)^[[22m^[[32m 227^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:16.4128877Z  ^[[32m✓^[[39m src/__tests__/notebook-math.test.ts ^[[2m(^[[22m^[[2m4 tests^[[22m^[[2m)^[[22m^[[32m 232^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:16.4915816Z  ^[[32m✓^[[39m src/__tests__/public-draft.test.ts ^[[2m(^[[22m^[[2m12 tests^[[22m^[[2m)^[[22m^[[32m 11^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:17.0396432Z  ^[[32m✓^[[39m src/features/learning-journey/sourceBridge.test.tsx ^[[2m(^[[22m^[[2m1 test^[[22m^[[2m)^[[22m^[[32m 216^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:17.1978191Z  ^[[32m✓^[[39m src/features/living-sources/model.test.ts ^[[2m(^[[22m^[[2m4 tests^[[22m^[[2m)^[[22m^[[32m 5^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:17.5385917Z  ^[[32m✓^[[39m src/__tests__/course-lesson-retry-error.test.tsx ^[[2m(^[[22m^[[2m2 tests^[[22m^[[2m)^[[22m^[[32m 254^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:17.5839970Z  ^[[32m✓^[[39m src/__tests__/public-preview.test.tsx ^[[2m(^[[22m^[[2m2 tests^[[22m^[[2m)^[[22m^[[33m 348^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:17.6941592Z  ^[[32m✓^[[39m src/features/lesson-media/model.test.ts ^[[2m(^[[22m^[[2m4 tests^[[22m^[[2m)^[[22m^[[32m 9^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:17.8698664Z  ^[[32m✓^[[39m src/features/learning-journey/receipt-source.test.ts ^[[2m(^[[22m^[[2m1 test^[[22m^[[2m)^[[22m^[[32m 34^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:18.3381111Z  ^[[32m✓^[[39m src/__tests__/insights-loading-boundary.test.tsx ^[[2m(^[[22m^[[2m1 test^[[22m^[[2m)^[[22m^[[32m 271^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:18.4873316Z  ^[[32m✓^[[39m src/features/science-library/__tests__/validateResult.test.ts ^[[2m(^[[22m^[[2m7 tests^[[22m^[[2m)^[[22m^[[32m 6^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:18.6594139Z  ^[[32m✓^[[39m src/features/assessment-quality/casClient.test.ts ^[[2m(^[[22m^[[2m1 test^[[22m^[[2m)^[[22m^[[32m 10^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:18.6848266Z  ^[[32m✓^[[39m src/features/learning-insights/EvidenceExplorer.test.tsx ^[[2m(^[[22m^[[2m3 tests^[[22m^[[2m)^[[22m^[[32m 270^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:19.2275790Z  ^[[32m✓^[[39m src/__tests__/classroom-loading.test.tsx ^[[2m(^[[22m^[[2m1 test^[[22m^[[2m)^[[22m^[[33m 514^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:19.2276899Z    ^[[33m^[[2m✓^[[22m^[[39m an authorized course can finish routing while its real Classroom module remains pending, then renders after that module resolves ^[[33m 509^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:19.5590506Z  ^[[32m✓^[[39m src/features/living-sources/workerFailure.test.tsx ^[[2m(^[[22m^[[2m1 test^[[22m^[[2m)^[[22m^[[32m 188^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:19.5802900Z  ^[[32m✓^[[39m src/features/product-shell/__tests__/states.test.tsx ^[[2m(^[[22m^[[2m3 tests^[[22m^[[2m)^[[22m^[[32m 202^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:19.6986567Z  ^[[32m✓^[[39m src/features/science-library/__tests__/resourceNavigation.test.ts ^[[2m(^[[22m^[[2m4 tests^[[22m^[[2m)^[[22m^[[32m 5^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:19.7292349Z  ^[[32m✓^[[39m src/__tests__/course-dispatch.test.ts ^[[2m(^[[22m^[[2m7 tests^[[22m^[[2m)^[[22m^[[32m 4^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:19.8935837Z  ^[[32m✓^[[39m src/features/living-sources/lessonBridge.test.ts ^[[2m(^[[22m^[[2m2 tests^[[22m^[[2m)^[[22m^[[32m 10^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:20.0958907Z  ^[[32m✓^[[39m src/__tests__/curated-course-practice.test.tsx ^[[2m(^[[22m^[[2m2 tests^[[22m^[[2m)^[[22m^[[32m 79^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:20.2495223Z  ^[[32m✓^[[39m src/features/product-shell/__tests__/navigation.test.ts ^[[2m(^[[22m^[[2m5 tests^[[22m^[[2m)^[[22m^[[32m 6^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:20.3938899Z  ^[[32m✓^[[39m src/__tests__/notebook-geometry.test.ts ^[[2m(^[[22m^[[2m2 tests^[[22m^[[2m)^[[22m^[[32m 4^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:20.5796091Z  ^[[32m✓^[[39m src/__tests__/curated-scope-label.test.tsx ^[[2m(^[[22m^[[2m1 test^[[22m^[[2m)^[[22m^[[32m 67^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:21.0236556Z  ^[[32m✓^[[39m src/__tests__/public-static.test.tsx ^[[2m(^[[22m^[[2m1 test^[[22m^[[2m)^[[22m^[[33m 337^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:21.0238638Z    ^[[33m^[[2m✓^[[22m^[[39m the static preview opens the course and both physical cases without a backend ^[[33m 335^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:21.1617344Z  ^[[32m✓^[[39m src/features/assessment-quality/worksheet.test.ts ^[[2m(^[[22m^[[2m1 test^[[22m^[[2m)^[[22m^[[32m 4^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:21.3567294Z  ^[[32m✓^[[39m src/__tests__/notebook-placement.test.tsx ^[[2m(^[[22m^[[2m1 test^[[22m^[[2m)^[[22m^[[32m 30^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:21.4251008Z  ^[[32m✓^[[39m src/__tests__/rea-interaction-transfer.test.tsx ^[[2m(^[[22m^[[2m1 test^[[22m^[[2m)^[[22m^[[32m 268^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:21.6022555Z  ^[[32m✓^[[39m src/features/science-library/__tests__/fluid-thermo-models.test.ts ^[[2m(^[[22m^[[2m30 tests^[[22m^[[2m)^[[22m^[[32m 50^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:21.8689789Z  ^[[32m✓^[[39m src/features/independent-study/StudyModel.test.tsx ^[[2m(^[[22m^[[2m1 test^[[22m^[[2m)^[[22m^[[32m 36^[[2mms^[[22m^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:21.8730573Z
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:21.8735227Z ^[[2m Test Files ^[[22m ^[[1m^[[32m128 passed^[[39m^[[22m^[[90m (128)^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:21.8737922Z ^[[2m      Tests ^[[22m ^[[1m^[[32m893 passed^[[39m^[[22m^[[90m (893)^[[39m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:21.8738536Z ^[[2m   Start at ^[[22m 08:31:27
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:21.8741112Z ^[[2m   Duration ^[[22m 53.97s^[[2m (transform 8.39s, setup 0ms, import 19.09s, tests 66.50s, environment 55.38s)^[[22m
+web (typecheck + test + build)	Run npm run test:web	2026-12-11T08:32:21.8741615Z
+web (typecheck + test + build)	Run npm run build:web	﻿2026-12-11T08:32:21.9272321Z ##[group]Run npm run build:web
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:21.9272614Z ^[[36;1mnpm run build:web^[[0m
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:21.9301645Z shell: /usr/bin/bash -e {0}
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:21.9301891Z env:
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:21.9302062Z   VITE_S20_LEARNING_JOURNEY: 1
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:21.9302249Z ##[endgroup]
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:22.0032846Z
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:22.0034026Z > ardesia-monorepo@0.1.0 build:web
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:22.0034627Z > npm run build --workspace @ardesia/web
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:22.0034849Z
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:22.0893204Z
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:22.0894089Z > @ardesia/web@0.1.0 build
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:22.0894499Z > tsc -b && vite build
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:22.0894665Z
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:30.3079761Z ^[[36mvite v8.1.6 ^[[32mbuilding client environment for production...^[[36m^[[39m
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:30.3151612Z ^[[2K
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:31.9962086Z transforming...✓ 431 modules transformed.
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.1339710Z rendering chunks...
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3574930Z computing gzip size...
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3852738Z dist/pdfjs/6.4.299/cmaps/CNS2-V.bcmap                                0.09 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3853358Z dist/pdfjs/6.4.299/cmaps/Roman.bcmap                                 0.09 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3853991Z dist/pdfjs/6.4.299/cmaps/Katakana.bcmap                              0.10 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3854409Z dist/pdfjs/6.4.299/cmaps/ETenms-B5-H.bcmap                           0.10 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3854829Z dist/pdfjs/6.4.299/cmaps/UniJIS-UCS2-HW-H.bcmap                      0.11 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3855236Z dist/pdfjs/6.4.299/cmaps/Hiragana.bcmap                              0.12 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3855627Z dist/pdfjs/6.4.299/cmaps/Hankaku.bcmap                               0.13 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3856006Z dist/pdfjs/6.4.299/cmaps/B5-V.bcmap                                  0.14 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3856400Z dist/pdfjs/6.4.299/cmaps/CNS1-V.bcmap                                0.14 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3856847Z dist/pdfjs/6.4.299/cmaps/B5pc-V.bcmap                                0.14 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3857253Z dist/pdfjs/6.4.299/cmaps/HKdla-B5-V.bcmap                            0.14 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3857670Z dist/pdfjs/6.4.299/cmaps/HKdlb-B5-V.bcmap                            0.14 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3858179Z dist/pdfjs/6.4.299/cmaps/HKgccs-B5-V.bcmap                           0.14 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3858671Z dist/pdfjs/6.4.299/cmaps/HKm314-B5-V.bcmap                           0.14 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3859169Z dist/pdfjs/6.4.299/cmaps/HKm471-B5-V.bcmap                           0.14 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3859695Z dist/pdfjs/6.4.299/cmaps/UniCNS-UCS2-V.bcmap                         0.15 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3860738Z dist/pdfjs/6.4.299/cmaps/UniCNS-UTF16-V.bcmap                        0.15 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3861401Z dist/pdfjs/6.4.299/cmaps/UniCNS-UTF8-V.bcmap                         0.15 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3862066Z dist/pdfjs/6.4.299/cmaps/ETHK-B5-V.bcmap                             0.15 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3862846Z dist/pdfjs/6.4.299/cmaps/ETen-B5-V.bcmap                             0.15 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3863566Z dist/pdfjs/6.4.299/cmaps/HKscs-B5-V.bcmap                            0.15 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3864496Z dist/pdfjs/6.4.299/cmaps/KSC-V.bcmap                                 0.16 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3865254Z dist/pdfjs/6.4.299/cmaps/UniCNS-UTF32-V.bcmap                        0.16 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3865910Z dist/pdfjs/6.4.299/cmaps/KSC-EUC-V.bcmap                             0.16 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3866581Z dist/pdfjs/6.4.299/cmaps/UniKS-UTF16-V.bcmap                         0.16 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3867243Z dist/pdfjs/6.4.299/cmaps/KSC-Johab-V.bcmap                           0.16 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3867890Z dist/pdfjs/6.4.299/cmaps/KSCms-UHC-V.bcmap                           0.16 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3868506Z dist/pdfjs/6.4.299/cmaps/KSCpc-EUC-V.bcmap                           0.16 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3869099Z dist/pdfjs/6.4.299/cmaps/V.bcmap                                     0.16 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3869738Z dist/pdfjs/6.4.299/cmaps/UniKS-UTF32-V.bcmap                         0.16 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3870915Z dist/pdfjs/6.4.299/cmaps/78-V.bcmap                                  0.16 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3871766Z dist/pdfjs/6.4.299/cmaps/KSCms-UHC-HW-V.bcmap                        0.16 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3872555Z dist/pdfjs/6.4.299/cmaps/UniKS-UTF8-V.bcmap                          0.16 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3873340Z dist/pdfjs/6.4.299/cmaps/EUC-V.bcmap                                 0.17 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3874257Z dist/pdfjs/6.4.299/cmaps/RKSJ-V.bcmap                                0.17 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3875083Z dist/pdfjs/6.4.299/cmaps/ETenms-B5-V.bcmap                           0.17 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3875646Z dist/pdfjs/6.4.299/cmaps/78-EUC-V.bcmap                              0.17 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3876320Z dist/pdfjs/6.4.299/cmaps/78-RKSJ-V.bcmap                             0.17 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3877059Z dist/pdfjs/6.4.299/cmaps/GB-V.bcmap                                  0.17 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3877723Z dist/pdfjs/6.4.299/cmaps/GBT-V.bcmap                                 0.17 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3878440Z dist/pdfjs/6.4.299/cmaps/UniGB-UTF16-V.bcmap                         0.17 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3879143Z dist/pdfjs/6.4.299/cmaps/UniKS-UCS2-V.bcmap                          0.17 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3879874Z dist/pdfjs/6.4.299/cmaps/GB-EUC-V.bcmap                              0.17 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3880619Z dist/pdfjs/6.4.299/cmaps/WP-Symbol.bcmap                             0.17 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3881343Z dist/pdfjs/6.4.299/cmaps/GBK-EUC-V.bcmap                             0.18 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3881961Z dist/pdfjs/6.4.299/cmaps/GBT-EUC-V.bcmap                             0.18 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3882612Z dist/pdfjs/6.4.299/cmaps/GBKp-EUC-V.bcmap                            0.18 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3883293Z dist/pdfjs/6.4.299/cmaps/GBpc-EUC-V.bcmap                            0.18 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3884207Z dist/pdfjs/6.4.299/cmaps/UniGB-UTF8-V.bcmap                          0.18 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3884984Z dist/pdfjs/6.4.299/cmaps/GBTpc-EUC-V.bcmap                           0.18 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3885674Z dist/pdfjs/6.4.299/cmaps/UniGB-UTF32-V.bcmap                         0.18 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3886406Z dist/pdfjs/6.4.299/cmaps/UniGB-UCS2-V.bcmap                          0.19 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3887133Z dist/pdfjs/6.4.299/cmaps/Ext-V.bcmap                                 0.21 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3887780Z dist/pdfjs/6.4.299/cmaps/Adobe-GB1-0.bcmap                           0.21 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3888333Z dist/pdfjs/6.4.299/cmaps/Ext-RKSJ-V.bcmap                            0.21 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3888974Z dist/pdfjs/6.4.299/cmaps/GBK2K-V.bcmap                               0.21 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3889661Z dist/pdfjs/6.4.299/cmaps/Adobe-Japan1-0.bcmap                        0.22 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3890274Z dist/pdfjs/6.4.299/cmaps/Adobe-Japan1-1.bcmap                        0.22 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3890962Z dist/pdfjs/6.4.299/cmaps/Adobe-Japan1-2.bcmap                        0.23 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3891563Z dist/pdfjs/6.4.299/cmaps/Adobe-Korea1-0.bcmap                        0.24 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3892136Z dist/pdfjs/6.4.299/cmaps/Adobe-Japan1-3.bcmap                        0.24 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3892806Z dist/pdfjs/6.4.299/cmaps/Adobe-GB1-1.bcmap                           0.25 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3893410Z dist/pdfjs/6.4.299/cmaps/NWP-V.bcmap                                 0.25 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3894219Z dist/pdfjs/6.4.299/cmaps/90pv-RKSJ-V.bcmap                           0.26 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3894830Z dist/pdfjs/6.4.299/cmaps/Add-V.bcmap                                 0.28 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3895412Z dist/pdfjs/6.4.299/cmaps/Add-RKSJ-V.bcmap                            0.28 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3895996Z dist/pdfjs/6.4.299/cmaps/78ms-RKSJ-V.bcmap                           0.29 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3896616Z dist/pdfjs/6.4.299/cmaps/90ms-RKSJ-V.bcmap                           0.29 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3897473Z dist/pdfjs/6.4.299/cmaps/90msp-RKSJ-V.bcmap                          0.29 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3898079Z dist/pdfjs/6.4.299/cmaps/Adobe-CNS1-0.bcmap                          0.31 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3898692Z dist/pdfjs/6.4.299/cmaps/Adobe-Japan1-4.bcmap                        0.33 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3899394Z dist/pdfjs/6.4.299/cmaps/Adobe-CNS1-1.bcmap                          0.37 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3900024Z dist/pdfjs/6.4.299/cmaps/Adobe-CNS1-2.bcmap                          0.37 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3900637Z dist/pdfjs/6.4.299/cmaps/Adobe-Korea1-1.bcmap                        0.38 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3901245Z dist/pdfjs/6.4.299/cmaps/Adobe-Korea1-2.bcmap                        0.39 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3901842Z dist/pdfjs/6.4.299/cmaps/Adobe-CNS1-3.bcmap                          0.40 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3902384Z dist/pdfjs/6.4.299/cmaps/Adobe-CNS1-4.bcmap                          0.40 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3903017Z dist/pdfjs/6.4.299/cmaps/Adobe-CNS1-5.bcmap                          0.40 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3904789Z dist/pdfjs/6.4.299/cmaps/Adobe-CNS1-6.bcmap                          0.40 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3905345Z dist/pdfjs/6.4.299/cmaps/Adobe-Japan1-5.bcmap                        0.43 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3905974Z dist/pdfjs/6.4.299/cmaps/Adobe-GB1-2.bcmap                           0.46 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3906559Z dist/pdfjs/6.4.299/cmaps/Adobe-GB1-3.bcmap                           0.47 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3907166Z dist/pdfjs/6.4.299/cmaps/Adobe-Japan1-6.bcmap                        0.48 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3907745Z dist/pdfjs/6.4.299/cmaps/CNS2-H.bcmap                                0.50 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3908352Z dist/pdfjs/6.4.299/cmaps/GB-H.bcmap                                  0.52 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3908943Z dist/pdfjs/6.4.299/cmaps/RKSJ-H.bcmap                                0.53 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3909506Z dist/pdfjs/6.4.299/cmaps/GB-EUC-H.bcmap                              0.54 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3910126Z dist/pdfjs/6.4.299/cmaps/H.bcmap                                     0.55 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3910712Z dist/pdfjs/6.4.299/wasm/LICENSE_PDFJS_JBIG2                          0.55 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3911314Z dist/pdfjs/6.4.299/cmaps/GBpc-EUC-H.bcmap                            0.55 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3911977Z dist/pdfjs/6.4.299/cmaps/EUC-H.bcmap                                 0.57 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3912523Z dist/pdfjs/6.4.299/cmaps/Adobe-GB1-4.bcmap                           0.60 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3913109Z dist/pdfjs/6.4.299/cmaps/Adobe-GB1-5.bcmap                           0.62 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3913947Z dist/pdfjs/6.4.299/cmaps/UniJIS-UTF16-V.bcmap                        0.64 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3914656Z dist/pdfjs/6.4.299/cmaps/UniJIS2004-UTF16-V.bcmap                    0.64 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3915327Z dist/pdfjs/6.4.299/cmaps/UniJIS-UCS2-V.bcmap                         0.66 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3915898Z dist/pdfjs/6.4.299/cmaps/UniJIS-UTF32-V.bcmap                        0.67 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3916513Z dist/pdfjs/6.4.299/cmaps/UniJIS-UTF8-V.bcmap                         0.67 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3917111Z dist/pdfjs/6.4.299/cmaps/UniJIS-UCS2-HW-V.bcmap                      0.68 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3917725Z dist/pdfjs/6.4.299/cmaps/UniJIS2004-UTF32-V.bcmap                    0.68 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3918332Z dist/pdfjs/6.4.299/cmaps/UniJIS2004-UTF8-V.bcmap                     0.68 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3919006Z dist/pdfjs/6.4.299/cmaps/UniJISX0213-UTF32-V.bcmap                   0.68 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3919608Z dist/pdfjs/6.4.299/cmaps/UniJISX02132004-UTF32-V.bcmap               0.68 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3920234Z dist/pdfjs/6.4.299/cmaps/UniJISPro-UCS2-V.bcmap                      0.68 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3920866Z dist/pdfjs/6.4.299/cmaps/UniJISPro-UCS2-HW-V.bcmap                   0.70 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3921486Z dist/pdfjs/6.4.299/cmaps/CNS1-H.bcmap                                0.70 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3922159Z dist/pdfjs/6.4.299/cmaps/90msp-RKSJ-H.bcmap                          0.71 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3922969Z dist/pdfjs/6.4.299/cmaps/90ms-RKSJ-H.bcmap                           0.72 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3923542Z dist/pdfjs/6.4.299/cmaps/UniJISPro-UTF8-V.bcmap                      0.72 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3924753Z dist/index.html                                                      0.77 kB │ gzip:   0.41 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3925461Z dist/pdfjs/6.4.299/cmaps/83pv-RKSJ-H.bcmap                           0.90 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3926069Z dist/pdfjs/6.4.299/cmaps/90pv-RKSJ-H.bcmap                           0.98 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3926656Z dist/pdfjs/6.4.299/wasm/LICENSE_PDFJS_QCMS                           1.03 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3927225Z dist/pdfjs/6.4.299/cmaps/B5-H.bcmap                                  1.08 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3927783Z dist/pdfjs/6.4.299/cmaps/B5pc-H.bcmap                                1.09 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3928530Z dist/mathlive/0.111.1/LICENSE.txt                                    1.09 kB │ gzip:   0.67 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3929165Z dist/pdfjs/6.4.299/wasm/LICENSE_QCMS                                 1.12 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3929746Z dist/pdfjs/6.4.299/cmaps/ETen-B5-H.bcmap                             1.12 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3930346Z dist/pdfjs/6.4.299/wasm/LICENSE_PDFJS_OPENJPEG                       1.28 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3930898Z dist/pdfjs/6.4.299/standard_fonts/LICENSE_FOXIT                      1.55 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3931453Z dist/pdfjs/6.4.299/cmaps/HKm314-B5-H.bcmap                           1.77 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3932052Z dist/pdfjs/6.4.299/cmaps/CNS-EUC-H.bcmap                             1.78 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3932662Z dist/pdfjs/6.4.299/cmaps/KSC-H.bcmap                                 1.83 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3933336Z dist/pdfjs/6.4.299/cmaps/KSC-EUC-H.bcmap                             1.84 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3934248Z dist/pdfjs/6.4.299/cmaps/CNS-EUC-V.bcmap                             1.92 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3934937Z dist/pdfjs/6.4.299/cmaps/KSCpc-EUC-H.bcmap                           2.02 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3935571Z dist/pdfjs/6.4.299/cmaps/LICENSE                                     2.08 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3936251Z dist/pdfjs/6.4.299/wasm/LICENSE_OPENJPEG                             2.11 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3936908Z dist/pdfjs/6.4.299/cmaps/HKm471-B5-H.bcmap                           2.17 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3937583Z dist/pdfjs/6.4.299/cmaps/HKgccs-B5-H.bcmap                           2.29 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3938275Z dist/pdfjs/6.4.299/cmaps/78-H.bcmap                                  2.37 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3938906Z dist/pdfjs/6.4.299/cmaps/78-RKSJ-H.bcmap                             2.39 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3939590Z dist/pdfjs/6.4.299/cmaps/78-EUC-H.bcmap                              2.40 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3940261Z dist/pdfjs/6.4.299/cmaps/Add-RKSJ-H.bcmap                            2.41 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3940894Z dist/pdfjs/6.4.299/cmaps/HKdlb-B5-H.bcmap                            2.41 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3941610Z dist/pdfjs/6.4.299/cmaps/Add-H.bcmap                                 2.41 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3942264Z dist/pdfjs/6.4.299/cmaps/Ext-H.bcmap                                 2.53 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3942922Z dist/pdfjs/6.4.299/cmaps/Ext-RKSJ-H.bcmap                            2.54 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3943807Z dist/pdfjs/6.4.299/cmaps/78ms-RKSJ-H.bcmap                           2.65 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3944480Z dist/pdfjs/6.4.299/cmaps/HKdla-B5-H.bcmap                            2.65 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3945142Z dist/pdfjs/6.4.299/cmaps/NWP-H.bcmap                                 2.76 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3945811Z dist/pdfjs/6.4.299/cmaps/KSCms-UHC-H.bcmap                           2.78 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3946492Z dist/pdfjs/6.4.299/cmaps/KSCms-UHC-HW-H.bcmap                        2.78 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3947443Z dist/assets/THIRD_PARTY_NOTICES-CEZiyn6M.txt                         2.92 kB │ gzip:   1.14 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3948218Z dist/mathlive/0.111.1/fonts/KaTeX_Size3-Regular.woff2                3.62 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3949143Z dist/assets/THIRD_PARTY_NOTICES-DNHdCKrh.txt                         3.66 kB │ gzip:   1.38 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3950111Z dist/mathlive/0.111.1/manifest.json                                  3.92 kB │ gzip:   1.17 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3951024Z dist/pdfjs/6.4.299/cmaps/ETHK-B5-H.bcmap                             4.42 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3951834Z dist/pdfjs/6.4.299/cmaps/HKscs-B5-H.bcmap                            4.43 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3952489Z dist/assets/KaTeX_Size4-Regular-Dl5lxZxV.woff2                       4.92 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3953184Z dist/mathlive/0.111.1/fonts/KaTeX_Size4-Regular.woff2                4.92 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3954109Z dist/assets/KaTeX_Size2-Regular-Dy4dx90m.woff2                       5.20 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3954923Z dist/mathlive/0.111.1/fonts/KaTeX_Size2-Regular.woff2                5.20 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3955876Z dist/assets/cursor-editorTextHighlight-kG3uUOwL.svg                  5.40 kB │ gzip:   2.20 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3956735Z dist/assets/KaTeX_Size1-Regular-mCD8mA8B.woff2                       5.46 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3957450Z dist/mathlive/0.111.1/fonts/KaTeX_Size1-Regular.woff2                5.46 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3958183Z dist/pdfjs/6.4.299/wasm/quickjs-eval.js                              6.23 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3958871Z dist/pdfjs/6.4.299/iccs/LICENSE                                      6.55 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3959760Z dist/assets/KaTeX_Caligraphic-Regular-Di6jR-x-.woff2                 6.90 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3960453Z dist/mathlive/0.111.1/fonts/KaTeX_Caligraphic-Regular.woff2          6.90 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3961146Z dist/assets/KaTeX_Caligraphic-Bold-Dq_IR9rO.woff2                    6.91 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3961949Z dist/mathlive/0.111.1/fonts/KaTeX_Caligraphic-Bold.woff2             6.91 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3962596Z dist/pdfjs/6.4.299/cmaps/GBT-H.bcmap                                 7.26 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3963269Z dist/pdfjs/6.4.299/cmaps/GBT-EUC-H.bcmap                             7.29 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3964228Z dist/pdfjs/6.4.299/cmaps/GBTpc-EUC-H.bcmap                           7.29 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3964921Z dist/pdfjs/6.4.299/iccs/CGATS001Compat-v2-micro.icc                  8.46 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3965652Z dist/assets/KaTeX_Script-Regular-D3wIWfF6.woff2                      9.64 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3966378Z dist/mathlive/0.111.1/fonts/KaTeX_Script-Regular.woff2               9.64 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3967059Z dist/pdfjs/6.4.299/LICENSE                                          10.17 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3967736Z dist/assets/KaTeX_SansSerif-Regular-DDBCnlJ7.woff2                  10.34 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3968505Z dist/mathlive/0.111.1/fonts/KaTeX_SansSerif-Regular.woff2           10.34 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3969209Z dist/assets/KaTeX_Fraktur-Regular-CTYiF6lA.woff2                    11.31 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3969905Z dist/mathlive/0.111.1/fonts/KaTeX_Fraktur-Regular.woff2             11.31 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3970664Z dist/assets/KaTeX_Fraktur-Bold-CL6g_b3V.woff2                       11.34 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3971356Z dist/mathlive/0.111.1/fonts/KaTeX_Fraktur-Bold.woff2                11.34 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3972074Z dist/assets/KaTeX_SansSerif-Italic-C3H0VqGB.woff2                   12.02 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3972808Z dist/mathlive/0.111.1/fonts/KaTeX_SansSerif-Italic.woff2            12.02 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3973424Z dist/assets/KaTeX_SansSerif-Bold-D1sUS0GD.woff2                     12.21 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3974543Z dist/mathlive/0.111.1/fonts/KaTeX_SansSerif-Bold.woff2              12.21 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3975240Z dist/pdfjs/6.4.299/wasm/LICENSE_JBIG2                               12.86 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3975840Z dist/assets/KaTeX_Typewriter-Regular-CO6r4hn1.woff2                 13.56 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3976477Z dist/mathlive/0.111.1/fonts/KaTeX_Typewriter-Regular.woff2          13.56 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3977064Z dist/pdfjs/6.4.299/cmaps/GBKp-EUC-H.bcmap                           14.68 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3977756Z dist/pdfjs/6.4.299/cmaps/GBK-EUC-H.bcmap                            14.69 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3978496Z dist/assets/KaTeX_Math-BoldItalic-CZnvNsCZ.woff2                    16.40 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3979096Z dist/mathlive/0.111.1/fonts/KaTeX_Math-BoldItalic.woff2             16.40 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3979751Z dist/assets/KaTeX_Math-Italic-t53AETM-.woff2                        16.44 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3980444Z dist/mathlive/0.111.1/fonts/KaTeX_Math-Italic.woff2                 16.44 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3981141Z dist/pdfjs/6.4.299/standard_fonts/FoxitSymbol.pfb                   16.72 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3981771Z dist/assets/KaTeX_Main-BoldItalic-DxDJ3AOS.woff2                    16.78 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3982433Z dist/mathlive/0.111.1/fonts/KaTeX_Main-BoldItalic.woff2             16.78 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3983058Z dist/pdfjs/6.4.299/cmaps/KSC-Johab-H.bcmap                          16.79 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3983861Z dist/assets/KaTeX_Main-Italic-NWA7e6Wa.woff2                        16.98 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3984566Z dist/mathlive/0.111.1/fonts/KaTeX_Main-Italic.woff2                 16.98 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3985172Z dist/pdfjs/6.4.299/standard_fonts/FoxitFixed.pfb                    17.59 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3985791Z dist/pdfjs/6.4.299/standard_fonts/FoxitFixedBold.pfb                18.05 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3986410Z dist/pdfjs/6.4.299/standard_fonts/FoxitFixedItalic.pfb              18.74 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3987055Z dist/pdfjs/6.4.299/standard_fonts/FoxitFixedBoldItalic.pfb          19.15 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3987641Z dist/pdfjs/6.4.299/standard_fonts/FoxitSerifBold.pfb                19.39 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3988258Z dist/pdfjs/6.4.299/standard_fonts/FoxitSerif.pfb                    19.46 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3988854Z dist/pdfjs/6.4.299/cmaps/GBK2K-H.bcmap                              19.66 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3989424Z dist/pdfjs/6.4.299/standard_fonts/FoxitSerifBoldItalic.pfb          20.73 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3990109Z dist/pdfjs/6.4.299/standard_fonts/FoxitSerifItalic.pfb              21.22 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3990677Z dist/pdfjs/6.4.299/standard_fonts/LICENSE_LIBERATION                22.15 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3991250Z dist/pdfjs/6.4.299/cmaps/Adobe-Korea1-UCS2.bcmap                    23.29 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3991851Z dist/assets/KaTeX_Main-Bold-Cx986IdX.woff2                          25.32 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3992448Z dist/mathlive/0.111.1/fonts/KaTeX_Main-Bold.woff2                   25.32 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3993158Z dist/pdfjs/6.4.299/cmaps/UniJIS-UCS2-H.bcmap                        25.43 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3994038Z dist/pdfjs/6.4.299/cmaps/UniKS-UCS2-H.bcmap                         25.78 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3994806Z dist/assets/KaTeX_Main-Regular-B22Nviop.woff2                       26.27 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3995495Z dist/mathlive/0.111.1/fonts/KaTeX_Main-Regular.woff2                26.27 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3996129Z dist/pdfjs/6.4.299/cmaps/UniKS-UTF16-H.bcmap                        26.32 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3996718Z dist/pdfjs/6.4.299/cmaps/UniKS-UTF32-H.bcmap                        26.45 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3997370Z dist/pdfjs/6.4.299/cmaps/UniKS-UTF8-H.bcmap                         27.79 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3997985Z dist/assets/KaTeX_AMS-Regular-BQhdFMY1.woff2                        28.07 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3998590Z dist/mathlive/0.111.1/fonts/KaTeX_AMS-Regular.woff2                 28.07 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3999261Z dist/assets/calibrated-vessel-CXk8sAsd.glb                          29.11 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.3999832Z dist/pdfjs/6.4.299/standard_fonts/FoxitDingbats.pfb                 29.51 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4000379Z dist/pdfjs/6.4.299/cmaps/Adobe-GB1-UCS2.bcmap                       33.97 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4001271Z dist/pdfjs/6.4.299/manifest.json                                    34.71 kB │ gzip:   9.50 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4001871Z dist/assets/piston-cylinder-D6luQHbv.glb                            39.24 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4002538Z dist/pdfjs/6.4.299/cmaps/UniJIS-UTF16-H.bcmap                       39.44 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4003328Z dist/pdfjs/6.4.299/cmaps/UniJIS2004-UTF16-H.bcmap                   39.53 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4004183Z dist/pdfjs/6.4.299/cmaps/UniJISX0213-UTF32-H.bcmap                  40.51 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4004881Z dist/pdfjs/6.4.299/cmaps/UniJIS-UTF32-H.bcmap                       40.53 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4005551Z dist/pdfjs/6.4.299/cmaps/UniJISX02132004-UTF32-H.bcmap              40.60 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4006202Z dist/pdfjs/6.4.299/cmaps/UniJIS2004-UTF32-H.bcmap                   40.63 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4006803Z dist/pdfjs/6.4.299/cmaps/Adobe-Japan1-UCS2.bcmap                    40.95 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4007374Z dist/pdfjs/6.4.299/cmaps/Adobe-CNS1-UCS2.bcmap                      41.19 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4008064Z dist/pdfjs/6.4.299/cmaps/UniJIS-UTF8-H.bcmap                        41.69 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4008671Z dist/pdfjs/6.4.299/cmaps/UniJIS2004-UTF8-H.bcmap                    41.77 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4009263Z dist/pdfjs/6.4.299/cmaps/UniGB-UCS2-H.bcmap                         43.36 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4009867Z dist/pdfjs/6.4.299/cmaps/UniGB-UTF16-H.bcmap                        44.08 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4010624Z dist/pdfjs/6.4.299/cmaps/UniGB-UTF32-H.bcmap                        45.73 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4011226Z dist/pdfjs/6.4.299/cmaps/UniGB-UTF8-H.bcmap                         46.83 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4011867Z dist/pdfjs/6.4.299/cmaps/UniCNS-UCS2-H.bcmap                        48.28 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4012456Z dist/pdfjs/6.4.299/cmaps/UniCNS-UTF16-H.bcmap                       50.41 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4013072Z dist/pdfjs/6.4.299/cmaps/UniCNS-UTF32-H.bcmap                       52.67 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4013902Z dist/pdfjs/6.4.299/cmaps/UniCNS-UTF8-H.bcmap                        53.62 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4014706Z dist/pdfjs/6.4.299/wasm/qcms_bg.wasm                                96.58 kB │ gzip:  36.09 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4015477Z dist/pdfjs/6.4.299/wasm/jbig2.wasm                                 103.67 kB │ gzip:  41.64 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4016119Z dist/pdfjs/6.4.299/standard_fonts/LiberationSans-BoldItalic.ttf    135.12 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4016744Z dist/pdfjs/6.4.299/standard_fonts/LiberationSans-Bold.ttf          137.05 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4017346Z dist/pdfjs/6.4.299/standard_fonts/LiberationSans-Regular.ttf       139.51 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4017965Z dist/pdfjs/6.4.299/wasm/jbig2_nowasm_fallback.js                   152.00 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4018568Z dist/pdfjs/6.4.299/standard_fonts/LiberationSans-Italic.ttf        162.03 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4019300Z dist/pdfjs/6.4.299/wasm/openjpeg.wasm                              251.13 kB │ gzip:  82.95 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4020011Z dist/pdfjs/6.4.299/wasm/openjpeg_nowasm_fallback.js                445.78 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4020740Z dist/pdfjs/6.4.299/wasm/quickjs-eval.wasm                          469.10 kB │ gzip: 220.69 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4021452Z dist/assets/pdf.worker.min-CjEcRF4W.mjs                          1,264.34 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4022055Z dist/assets/cas.worker-Dql8zB22.js                               4,129.31 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4022749Z dist/assets/TaylorPlot-C1YQfFMj.css                                  1.26 kB │ gzip:   0.53 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4024072Z dist/assets/PublicSpringModel-BW9d6oM9.css                           1.86 kB │ gzip:   0.64 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4024869Z dist/assets/Materials-DZUXOmgC.css                                   3.67 kB │ gzip:   1.15 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4025666Z dist/assets/LearningInsights-Dm7GDoXm.css                            4.17 kB │ gzip:   1.29 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4026478Z dist/assets/PublicCoursePlayer-Dk9UO5Uk.css                          4.32 kB │ gzip:   1.26 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4027244Z dist/assets/CoreFluidLab-uNxQFSMy.css                                4.67 kB │ gzip:   1.50 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4028042Z dist/assets/IndependentStudy-8wCg-GvA.css                            5.11 kB │ gzip:   1.60 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4028835Z dist/assets/ScienceLibrary-H6_WEv0Y.css                              5.91 kB │ gzip:   1.73 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4029774Z dist/assets/MemoryView-DwcyMicX.css                                  6.20 kB │ gzip:   1.66 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4030560Z dist/assets/LearningJourney-Bj-LWTEn.css                             6.93 kB │ gzip:   2.09 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4031491Z dist/assets/QuestionBankReview-pfn86wU_.css                          7.34 kB │ gzip:   1.80 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4032276Z dist/assets/SourceViewer-BVBSLj-P.css                                8.79 kB │ gzip:   2.28 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4033070Z dist/assets/Courses-DHEXbkhK.css                                    10.48 kB │ gzip:   2.40 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4033969Z dist/assets/TutorCalendar-Ds-bWLNq.css                              18.75 kB │ gzip:   4.29 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4034834Z dist/assets/mathField-BZGFzauE.css                                  26.11 kB │ gzip:   7.19 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4035485Z dist/assets/index-uXKA996c.css                                      71.42 kB │ gzip:  14.73 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4036197Z dist/assets/LivingSourceReader-DDibEi80.css                        234.99 kB │ gzip:  43.12 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4036937Z dist/assets/pdf.worker.min--Ao2iAXA.js                               0.06 kB │ gzip:   0.08 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4037724Z dist/assets/server-DKlUdxyP.js                                       0.09 kB │ gzip:   0.10 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4038428Z dist/assets/uploadOriginal-DHaW5JWf.js                               0.48 kB │ gzip:   0.38 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4039175Z dist/assets/srt-parser-CHi9gzae.js                                   0.56 kB │ gzip:   0.33 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4039956Z dist/assets/resourceNavigation-BedId7o5.js                           0.64 kB │ gzip:   0.33 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4040756Z dist/assets/LivingSourceReference-ElMvYLFG.js                        0.78 kB │ gzip:   0.47 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4041561Z dist/assets/errors-CnbmK-s3.js                                       1.27 kB │ gzip:   0.38 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4042317Z dist/assets/useResourceComposer-CzSMaNur.js                          1.44 kB │ gzip:   0.75 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4043076Z dist/assets/model-CVOl03b9.js                                        2.02 kB │ gzip:   1.04 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4043960Z dist/assets/AssetPreview-CQLxyY1o.js                                 2.76 kB │ gzip:   1.40 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4044724Z dist/assets/CircuitSource-Cs-Dn3xx.js                                2.79 kB │ gzip:   1.24 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4045526Z dist/assets/CourseLearningWorkspace-COTp6O8e.js                      3.19 kB │ gzip:   1.51 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4046397Z dist/assets/PredictionEvidence-Bd4QWSf1.js                           3.22 kB │ gzip:   1.06 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4047177Z dist/assets/Login-Cq53O75y.js                                        3.41 kB │ gzip:   1.42 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4047991Z dist/assets/ScientificNotebooks-fXjCukcE.js                          3.99 kB │ gzip:   1.80 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4048843Z dist/assets/ssa-parser-CpA5SMpj.js                                   5.33 kB │ gzip:   2.18 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4049575Z dist/assets/TaylorPlot-DnKrME12.js                                   5.41 kB │ gzip:   1.93 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4050309Z dist/assets/LivingSources-DByV5EAS.js                                5.44 kB │ gzip:   2.24 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4051055Z dist/assets/api-BsRIZdI_.js                                          5.53 kB │ gzip:   2.68 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4051938Z dist/assets/CoursePackDisclosure-NNOaZPQG.js                         6.45 kB │ gzip:   2.57 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4052870Z dist/assets/useRegisterRead-BKc3b247.js                              6.59 kB │ gzip:   2.66 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4054368Z dist/assets/LessonPassage-BKQoyUXE.js                                7.29 kB │ gzip:   3.08 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4055155Z dist/assets/server-BiFXXRWO.js                                       8.37 kB │ gzip:   3.37 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4055895Z dist/assets/jsx-runtime-DUXOgzKQ.js                                  8.53 kB │ gzip:   3.25 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4056818Z dist/assets/Review-BMvlUCqb.js                                      10.34 kB │ gzip:   3.68 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4057600Z dist/assets/ScalarExperienceEpisode-IGBc1uBx.js                     12.91 kB │ gzip:   4.94 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4058527Z dist/assets/CasWorkbench-uslWvNdo.js                                14.90 kB │ gzip:   5.29 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4059276Z dist/assets/PortableNotebook-C0HJm7IH.js                            14.90 kB │ gzip:   5.33 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4059983Z dist/assets/Work-Dd5mELWa.js                                        16.00 kB │ gzip:   5.22 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4060762Z dist/assets/IndependentStudy-Dqo3VaTa.js                            18.68 kB │ gzip:   6.12 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4061488Z dist/assets/MemoryView-D9xCf9Sz.js                                  19.05 kB │ gzip:   6.29 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4062252Z dist/assets/ScienceLibrary-Up6SJZ32.js                              21.65 kB │ gzip:   7.74 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4063013Z dist/assets/LearningInsights-DQReBPKH.js                            21.66 kB │ gzip:   7.18 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4063888Z dist/assets/RegisterContent-CxNN-_bM.js                             21.88 kB │ gzip:   6.17 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4064755Z dist/assets/PublicSpringModel-CFMKx8_F.js                           22.08 kB │ gzip:   5.57 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4065478Z dist/assets/Exam-COSlYQN7.js                                        22.62 kB │ gzip:   6.99 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4066207Z dist/assets/LivingSourceReader-BLTvN7L_.js                          28.19 kB │ gzip:   9.42 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4066990Z dist/assets/LearningJourney-Cfblpwsu.js                             28.98 kB │ gzip:   9.31 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4067737Z dist/assets/mathField-DCFdhGnt.js                                   31.08 kB │ gzip:  12.41 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4068480Z dist/assets/QuestionBankReview-BOgR9c0E.js                          32.62 kB │ gzip:   9.03 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4069233Z dist/assets/Materials-CHxjAIuS.js                                   38.53 kB │ gzip:  12.70 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4069972Z dist/assets/SourceViewer-CDjVBnts.js                                42.05 kB │ gzip:  13.78 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4070685Z dist/assets/Classroom-D7SNfqRD.js                                   47.94 kB │ gzip:  15.46 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4072108Z dist/assets/Courses-CE8k9soP.js                                     49.69 kB │ gzip:  13.67 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4072829Z dist/assets/CoreFluidLab-DOsFeFU4.js                                79.97 kB │ gzip:  25.43 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4073792Z dist/assets/publicPreview-DU6ic13E.js                               99.35 kB │ gzip:   5.97 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4074710Z dist/assets/pdf_viewer-ChpqOLMX.js                                 169.70 kB │ gzip:  51.64 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4075491Z dist/assets/plot-engine-CG4xfY_-.js                                244.05 kB │ gzip:  85.18 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4076350Z dist/assets/TutorCalendar-t31xgxLy.js                              276.09 kB │ gzip:  76.00 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4077112Z dist/assets/index-CpEPqC5X.js                                      293.99 kB │ gzip:  93.92 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4077919Z dist/assets/PublicCoursePlayer-BoRiFyM4.js                         376.10 kB │ gzip:  45.30 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4078768Z dist/assets/pdf-CsuT0oBj.js                                        431.11 kB │ gzip: 129.39 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4079525Z dist/assets/GraphExplorer-j1zLxs6f.js                              439.54 kB │ gzip: 140.19 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4080300Z dist/assets/LabScene3D-DQWSbq0Z.js                                 625.83 kB │ gzip: 158.75 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4081080Z dist/assets/mathlive.min-CrRn8lsa.js                               801.70 kB │ gzip: 220.16 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4081823Z dist/assets/src-1ioit_w-.js                                      1,036.40 kB │ gzip: 258.69 kB
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4082162Z
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4083146Z ^[[33m^[[33m[EVAL] ^[[0mUse of direct `eval` function is strongly discouraged as it poses security risks and may cause issues with minification.
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4084561Z      ^[[38;5;246m╭^[[0m^[[38;5;246m─^[[0m^[[38;5;246m[^[[0m ../../node_modules/jsxgraph/src/parser/jessiecode.js:674:27 ^[[38;5;246m]^[[0m
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4085244Z      ^[[38;5;246m│^[[0m
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4087249Z  ^[[38;5;246m674 │^[[0m ^[[38;5;249m ^[[0m^[[38;5;249m ^[[0m^[[38;5;249m ^[[0m^[[38;5;249m ^[[0m^[[38;5;249m ^[[0m^[[38;5;249m ^[[0m^[[38;5;249m ^[[0m^[[38;5;249m ^[[0m^[[38;5;249m ^[[0m^[[38;5;249m ^[[0m^[[38;5;249m ^[[0m^[[38;5;249m ^[[0m^[[38;5;249m ^[[0m^[[38;5;249m ^[[0m^[[38;5;249m ^[[0m^[[38;5;249m ^[[0m^[[38;5;249m ^[[0m^[[38;5;249m ^[[0m^[[38;5;249m ^[[0m^[[38;5;249m ^[[0m^[[38;5;249mf^[[0m^[[38;5;249mu^[[0m^[[38;5;249mn^[[0m^[[38;5;249m ^[[0m^[[38;5;249m=^[[0m^[[38;5;249m ^[[0meval^[[38;5;249m(^[[0m^[[38;5;249ms^[[0m^[[38;5;249mt^[[0m^[[38;5;249mr^[[0m^[[38;5;249m)^[[0m^[[38;5;249m(^[[0m^[[38;5;249mj^[[0m^[[38;5;249mc^[[0m^[[38;5;249m)^[[0m^[[38;5;249m;^[[0m
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4088867Z  ^[[38;5;240m    │^[[0m                           ──┬─
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4089402Z  ^[[38;5;240m    │^[[0m                             ╰─── Use of direct `eval` here.
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4089861Z  ^[[38;5;240m    │^[[0m
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4090812Z  ^[[38;5;240m    │^[[0m ^[[38;5;115mHelp^[[0m: Consider using indirect eval. For more information, check the documentation: https://rolldown.rs/guide/troubleshooting#avoiding-direct-eval
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4091647Z ^[[38;5;246m─────╯^[[0m
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4091967Z ^[[39m
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4092366Z ^[[33m[plugin builtin:vite-reporter]
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4092863Z (!) Some chunks are larger than 500 kB after minification. Consider:
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4093377Z - Using dynamic import() to code-split the application
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4094488Z - Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4095412Z - Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.^[[39m
+web (typecheck + test + build)	Run npm run build:web	2026-12-11T08:32:32.4095980Z ^[[32m✓ built in 2.08s^[[39m
+web (typecheck + test + build)	Public static build (all cases must match Core)	﻿2026-12-11T08:32:32.4231859Z ##[group]Run npm run build:web:public
+web (typecheck + test + build)	Public static build (all cases must match Core)	2026-12-11T08:32:32.4232265Z ^[[36;1mnpm run build:web:public^[[0m
+web (typecheck + test + build)	Public static build (all cases must match Core)	2026-12-11T08:32:32.4260537Z shell: /usr/bin/bash -e {0}
+web (typecheck + test + build)	Public static build (all cases must match Core)	2026-12-11T08:32:32.4260924Z ##[endgroup]
+web (typecheck + test + build)	Public static build (all cases must match Core)	2026-12-11T08:32:32.5004046Z
+web (typecheck + test + build)	Public static build (all cases must match Core)	2026-12-11T08:32:32.5005234Z > ardesia-monorepo@0.1.0 build:web:public
+web (typecheck + test + build)	Public static build (all cases must match Core)	2026-12-11T08:32:32.5006169Z > npm run build:public --workspace @ardesia/web
+web (typecheck + test + build)	Public static build (all cases must match Core)	2026-12-11T08:32:32.5006769Z
+web (typecheck + test + build)	Public static build (all cases must match Core)	2026-12-11T08:32:32.5847888Z
+web (typecheck + test + build)	Public static build (all cases must match Core)	2026-12-11T08:32:32.5848837Z > @ardesia/web@0.1.0 build:public
+web (typecheck + test + build)	Public static build (all cases must match Core)	2026-12-11T08:32:32.5849666Z > python3 ../../bin/web/export_public_preview.py --check && python3 ../../bin/web/export_course_learning.py --check && tsc -b && vite build --config vite.public.config.ts
+web (typecheck + test + build)	Public static build (all cases must match Core)	2026-12-11T08:32:32.5850113Z
+web (typecheck + test + build)	Public static build (all cases must match Core)	2026-12-11T08:32:32.6345318Z PASS: public course, 62 Poiseuille + 36 hydrostatic + 63 spring states and the distinct transfer match the current Core
+web (typecheck + test + build)	Public static build (all cases must match Core)	2026-12-11T08:32:32.7368880Z CoursePack projection checked
+web (typecheck + test + build)	Public static build (all cases must match Core)	2026-12-11T08:32:40.9376727Z ^[[36mvite v8.1.6 ^[[32mbuilding client environment for production...^[[36m^[[39m
+web (typecheck + test + build)	Public static build (all cases must match Core)	2026-12-11T08:32:40.9470325Z ^[[2K
+web (typecheck + test + build)	Public static build (all cases must match Core)	2026-12-11T08:32:42.4616215Z transforming...✓ 80 modules transformed.
+web (typecheck + test + build)	Public static build (all cases must match Core)	2026-12-11T08:32:42.5266323Z rendering chunks...
+web (typecheck + test + build)	Public static build (all cases must match Core)	2026-12-11T08:32:42.6207730Z computing gzip size...
+web (typecheck + test + build)	Public static build (all cases must match Core)	2026-12-11T08:32:42.6323010Z dist-public/index.html                                   0.58 kB │ gzip:   0.36 kB
+web (typecheck + test + build)	Public static build (all cases must match Core)	2026-12-11T08:32:42.6324199Z dist-public/assets/THIRD_PARTY_NOTICES-CEZiyn6M.txt      2.92 kB │ gzip:   1.14 kB
+web (typecheck + test + build)	Public static build (all cases must match Core)	2026-12-11T08:32:42.6325097Z dist-public/assets/calibrated-vessel-CXk8sAsd.glb       29.11 kB
+web (typecheck + test + build)	Public static build (all cases must match Core)	2026-12-11T08:32:42.6325727Z dist-public/assets/piston-cylinder-D6luQHbv.glb         39.24 kB
+web (typecheck + test + build)	Public static build (all cases must match Core)	2026-12-11T08:32:42.6326408Z dist-public/assets/cas.worker-Dql8zB22.js            4,129.31 kB
+web (typecheck + test + build)	Public static build (all cases must match Core)	2026-12-11T08:32:42.6327209Z dist-public/assets/PublicCoursePlayer-D9d-sgg3.css      18.21 kB │ gzip:   4.05 kB
+web (typecheck + test + build)	Public static build (all cases must match Core)	2026-12-11T08:32:42.6327995Z dist-public/assets/index-Cx9KCcyj.css                   65.10 kB │ gzip:  13.48 kB
+web (typecheck + test + build)	Public static build (all cases must match Core)	2026-12-11T08:32:42.6328953Z dist-public/assets/PublicCourseTeasers-Y8klS3s6.js       1.76 kB │ gzip:   0.73 kB
+web (typecheck + test + build)	Public static build (all cases must match Core)	2026-12-11T08:32:42.6329827Z dist-public/assets/CasWorkbench-CuBXh36d.js             14.85 kB │ gzip:   5.27 kB
+web (typecheck + test + build)	Public static build (all cases must match Core)	2026-12-11T08:32:42.6331402Z dist-public/assets/definitions-DUWOlMun.js              15.75 kB │ gzip:   6.39 kB
+web (typecheck + test + build)	Public static build (all cases must match Core)	2026-12-11T08:32:42.6332605Z dist-public/assets/PublicCoursePlayer-C7z_Ri7O.js      143.94 kB │ gzip:  41.92 kB
+web (typecheck + test + build)	Public static build (all cases must match Core)	2026-12-11T08:32:42.6333471Z dist-public/assets/index-CUbNQhhQ.js                   331.21 kB │ gzip:  79.84 kB
+web (typecheck + test + build)	Public static build (all cases must match Core)	2026-12-11T08:32:42.6334543Z dist-public/assets/courseLearning-CcIUs4tA.js          332.48 kB │ gzip:  31.72 kB
+web (typecheck + test + build)	Public static build (all cases must match Core)	2026-12-11T08:32:42.6335362Z dist-public/assets/LabScene3D-DzapHkMW.js              625.85 kB │ gzip: 158.75 kB
+web (typecheck + test + build)	Public static build (all cases must match Core)	2026-12-11T08:32:42.6336100Z dist-public/assets/mathlive.min-Dy5N9pQl.js            801.68 kB │ gzip: 220.14 kB
+web (typecheck + test + build)	Public static build (all cases must match Core)	2026-12-11T08:32:42.6341212Z
+web (typecheck + test + build)	Public static build (all cases must match Core)	2026-12-11T08:32:42.6341851Z ^[[33m[plugin builtin:vite-reporter]
+web (typecheck + test + build)	Public static build (all cases must match Core)	2026-12-11T08:32:42.6342445Z (!) Some chunks are larger than 500 kB after minification. Consider:
+web (typecheck + test + build)	Public static build (all cases must match Core)	2026-12-11T08:32:42.6342988Z - Using dynamic import() to code-split the application
+web (typecheck + test + build)	Public static build (all cases must match Core)	2026-12-11T08:32:42.6348886Z - Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+web (typecheck + test + build)	Public static build (all cases must match Core)	2026-12-11T08:32:42.6350086Z - Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.^[[39m
+web (typecheck + test + build)	Public static build (all cases must match Core)	2026-12-11T08:32:42.6350695Z ^[[32m✓ built in 1.69s^[[39m
+web (typecheck + test + build)	Install browser for the backend-free public preview	﻿2026-12-11T08:32:42.6573338Z ##[group]Run npx playwright install --with-deps chromium
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:42.6574041Z ^[[36;1mnpx playwright install --with-deps chromium^[[0m
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:42.6601596Z shell: /usr/bin/bash -e {0}
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:42.6602002Z ##[endgroup]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.1615801Z Installing dependencies...
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.1691272Z Switching to root user to install dependencies...
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.3155794Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [152 B]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.3391885Z Hit:2 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble InRelease
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.3431879Z Get:3 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.3486776Z Err:6 https://packages.microsoft.com/ubuntu/24.04/prod noble InRelease
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.3487282Z   403  Forbidden [IP: 13.107.246.40 443]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.3490376Z Get:4 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.3914021Z Get:5 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.4987335Z Get:7 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1550 kB]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.5344390Z Get:8 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-updates/main Translation-en [329 kB]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.5441664Z Get:9 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [1757 kB]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.5765467Z Get:10 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-updates/universe Translation-en [363 kB]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.5840085Z Get:11 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [2082 kB]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.6169423Z Get:12 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-updates/restricted Translation-en [471 kB]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.6277004Z Get:13 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Packages [50.7 kB]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.6318630Z Get:14 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-updates/multiverse Translation-en [14.9 kB]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.6353236Z Get:15 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-backports/universe amd64 Packages [31.2 kB]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.6393880Z Get:16 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-security/main amd64 Packages [1310 kB]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.6632239Z Get:17 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-security/main Translation-en [259 kB]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.6700967Z Get:18 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1289 kB]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.6915254Z Get:19 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-security/universe Translation-en [273 kB]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.6963953Z Get:20 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [1979 kB]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.7208529Z Get:21 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-security/restricted Translation-en [451 kB]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.7276921Z Get:22 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-security/multiverse amd64 Packages [54.3 kB]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:43.7303076Z Get:23 http://us-east-1.ec2.archive.ubuntu.com/ubuntu noble-security/multiverse Translation-en [13.5 kB]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:59.0728420Z Reading package lists...
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:59.0858814Z E: Failed to fetch https://packages.microsoft.com/ubuntu/24.04/prod/dists/noble/InRelease  403  Forbidden [IP: 13.107.246.40 443]
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:59.0859785Z E: The repository 'https://packages.microsoft.com/ubuntu/24.04/prod noble InRelease' is no longer signed.
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:59.0879397Z Failed to install browsers
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:59.0879827Z Error: Installation process exited with code: 100
+web (typecheck + test + build)	Install browser for the backend-free public preview	2026-12-11T08:32:59.1066954Z ##[error]Process completed with exit code 1.
+web (typecheck + test + build)	Integrated journey evidence	﻿2026-12-11T08:32:59.1159702Z ##[group]Run actions/upload-artifact@v4
+web (typecheck + test + build)	Integrated journey evidence	2026-12-11T08:32:59.1159935Z with:
+web (typecheck + test + build)	Integrated journey evidence	2026-12-11T08:32:59.1160177Z   name: g0-integrated-consumers-e1a476a57556e5c838747ae50ddf7030f7ec9115
+web (typecheck + test + build)	Integrated journey evidence	2026-12-11T08:32:59.1161310Z   path: /home/runner/work/_temp/g0-integrated-consumers/**/*.json
+web (typecheck + test + build)	Integrated journey evidence	/home/runner/work/_temp/g0-integrated-consumers/**/*.png
+web (typecheck + test + build)	Integrated journey evidence	/home/runner/work/_temp/g0-integrated-consumers/**/*.log
+web (typecheck + test + build)	Integrated journey evidence	/home/runner/work/_temp/g0-unified/result.json
+web (typecheck + test + build)	Integrated journey evidence	/home/runner/work/_temp/g0-unified/*.png
+web (typecheck + test + build)	Integrated journey evidence	/home/runner/work/_temp/g0-unified/core-server.log
+web (typecheck + test + build)	Integrated journey evidence	/home/runner/work/_temp/g0-unified-layout/layout.json
+web (typecheck + test + build)	Integrated journey evidence	/home/runner/work/_temp/g0-unified-layout/*.png
+web (typecheck + test + build)	Integrated journey evidence
+web (typecheck + test + build)	Integrated journey evidence	2026-12-11T08:32:59.1162354Z   if-no-files-found: warn
+web (typecheck + test + build)	Integrated journey evidence	2026-12-11T08:32:59.1162535Z   retention-days: 14
+web (typecheck + test + build)	Integrated journey evidence	2026-12-11T08:32:59.1162708Z   compression-level: 6
+web (typecheck + test + build)	Integrated journey evidence	2026-12-11T08:32:59.1162884Z   overwrite: false
+web (typecheck + test + build)	Integrated journey evidence	2026-12-11T08:32:59.1163054Z   include-hidden-files: false
+web (typecheck + test + build)	Integrated journey evidence	2026-12-11T08:32:59.1163240Z ##[endgroup]
+web (typecheck + test + build)	Integrated journey evidence	2026-12-11T08:32:59.2477589Z (node:4026) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+web (typecheck + test + build)	Integrated journey evidence	2026-12-11T08:32:59.2478401Z (Use `node --trace-deprecation ...` to show where the warning was created)
+web (typecheck + test + build)	Integrated journey evidence	2026-12-11T08:32:59.2497796Z Multiple search paths detected. Calculating the least common ancestor of all paths
+web (typecheck + test + build)	Integrated journey evidence	2026-12-11T08:32:59.2499627Z The least common ancestor is /home/runner/work/_temp. This will be the root directory of the artifact
+web (typecheck + test + build)	Integrated journey evidence	2026-12-11T08:32:59.2516354Z ##[warning]No files were found with the provided path: /home/runner/work/_temp/g0-integrated-consumers/**/*.json
+web (typecheck + test + build)	Integrated journey evidence	/home/runner/work/_temp/g0-integrated-consumers/**/*.png
+web (typecheck + test + build)	Integrated journey evidence	/home/runner/work/_temp/g0-integrated-consumers/**/*.log
+web (typecheck + test + build)	Integrated journey evidence	/home/runner/work/_temp/g0-unified/result.json
+web (typecheck + test + build)	Integrated journey evidence	/home/runner/work/_temp/g0-unified/*.png
+web (typecheck + test + build)	Integrated journey evidence	/home/runner/work/_temp/g0-unified/core-server.log
+web (typecheck + test + build)	Integrated journey evidence	/home/runner/work/_temp/g0-unified-layout/layout.json
+web (typecheck + test + build)	Integrated journey evidence	/home/runner/work/_temp/g0-unified-layout/*.png. No artifacts will be uploaded.
+web (typecheck + test + build)	Teacher-path evidence on failure	﻿2026-12-11T08:32:59.2630269Z ##[group]Run actions/upload-artifact@v4
+web (typecheck + test + build)	Teacher-path evidence on failure	2026-12-11T08:32:59.2630723Z with:
+web (typecheck + test + build)	Teacher-path evidence on failure	2026-12-11T08:32:59.2631203Z   name: web-physics-pathways-e1a476a57556e5c838747ae50ddf7030f7ec9115
+web (typecheck + test + build)	Teacher-path evidence on failure	2026-12-11T08:32:59.2631791Z   path: apps/web/test-results/physics-pathways.*
+web (typecheck + test + build)	Teacher-path evidence on failure	2026-12-11T08:32:59.2632261Z   if-no-files-found: warn
+web (typecheck + test + build)	Teacher-path evidence on failure	2026-12-11T08:32:59.2632631Z   retention-days: 14
+web (typecheck + test + build)	Teacher-path evidence on failure	2026-12-11T08:32:59.2632995Z   compression-level: 6
+web (typecheck + test + build)	Teacher-path evidence on failure	2026-12-11T08:32:59.2633321Z   overwrite: false
+web (typecheck + test + build)	Teacher-path evidence on failure	2026-12-11T08:32:59.2633916Z   include-hidden-files: false
+web (typecheck + test + build)	Teacher-path evidence on failure	2026-12-11T08:32:59.2634329Z ##[endgroup]
+web (typecheck + test + build)	Teacher-path evidence on failure	2026-12-11T08:32:59.3957882Z (node:4038) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+web (typecheck + test + build)	Teacher-path evidence on failure	2026-12-11T08:32:59.3958671Z (Use `node --trace-deprecation ...` to show where the warning was created)
+web (typecheck + test + build)	Teacher-path evidence on failure	2026-12-11T08:32:59.3970050Z ##[warning]No files were found with the provided path: apps/web/test-results/physics-pathways.*. No artifacts will be uploaded.
+web (typecheck + test + build)	Integrated consumer browser evidence	﻿2026-12-11T08:32:59.4127259Z ##[group]Run actions/upload-artifact@v4
+web (typecheck + test + build)	Integrated consumer browser evidence	2026-12-11T08:32:59.4127830Z with:
+web (typecheck + test + build)	Integrated consumer browser evidence	2026-12-11T08:32:59.4128174Z   name: integrated-consumers-e1a476a57556e5c838747ae50ddf7030f7ec9115
+web (typecheck + test + build)	Integrated consumer browser evidence	2026-12-11T08:32:59.4130097Z   path: /home/runner/work/_temp/study-composition/result.json
+web (typecheck + test + build)	Integrated consumer browser evidence	/home/runner/work/_temp/study-composition/*.png
+web (typecheck + test + build)	Integrated consumer browser evidence	/home/runner/work/_temp/study-composition/api.log
+web (typecheck + test + build)	Integrated consumer browser evidence	/home/runner/work/_temp/science-composition/consumer-report.json
+web (typecheck + test + build)	Integrated consumer browser evidence	/home/runner/work/_temp/science-composition/*.png
+web (typecheck + test + build)	Integrated consumer browser evidence	/home/runner/work/_temp/science-composition/api.log
+web (typecheck + test + build)	Integrated consumer browser evidence	/home/runner/work/_temp/study-source-manifest.json
+web (typecheck + test + build)	Integrated consumer browser evidence	/home/runner/work/_temp/consumer-source-commit.txt
+web (typecheck + test + build)	Integrated consumer browser evidence
+web (typecheck + test + build)	Integrated consumer browser evidence	2026-12-11T08:32:59.4131896Z   if-no-files-found: warn
+web (typecheck + test + build)	Integrated consumer browser evidence	2026-12-11T08:32:59.4132147Z   retention-days: 14
+web (typecheck + test + build)	Integrated consumer browser evidence	2026-12-11T08:32:59.4132380Z   compression-level: 6
+web (typecheck + test + build)	Integrated consumer browser evidence	2026-12-11T08:32:59.4132620Z   overwrite: false
+web (typecheck + test + build)	Integrated consumer browser evidence	2026-12-11T08:32:59.4132855Z   include-hidden-files: false
+web (typecheck + test + build)	Integrated consumer browser evidence	2026-12-11T08:32:59.4133118Z ##[endgroup]
+web (typecheck + test + build)	Integrated consumer browser evidence	2026-12-11T08:32:59.5643503Z (node:4050) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+web (typecheck + test + build)	Integrated consumer browser evidence	2026-12-11T08:32:59.5644713Z (Use `node --trace-deprecation ...` to show where the warning was created)
+web (typecheck + test + build)	Integrated consumer browser evidence	2026-12-11T08:32:59.5677992Z Multiple search paths detected. Calculating the least common ancestor of all paths
+web (typecheck + test + build)	Integrated consumer browser evidence	2026-12-11T08:32:59.5689288Z The least common ancestor is /home/runner/work/_temp. This will be the root directory of the artifact
+web (typecheck + test + build)	Integrated consumer browser evidence	2026-12-11T08:32:59.5694954Z ##[warning]No files were found with the provided path: /home/runner/work/_temp/study-composition/result.json
+web (typecheck + test + build)	Integrated consumer browser evidence	/home/runner/work/_temp/study-composition/*.png
+web (typecheck + test + build)	Integrated consumer browser evidence	/home/runner/work/_temp/study-composition/api.log
+web (typecheck + test + build)	Integrated consumer browser evidence	/home/runner/work/_temp/science-composition/consumer-report.json
+web (typecheck + test + build)	Integrated consumer browser evidence	/home/runner/work/_temp/science-composition/*.png
+web (typecheck + test + build)	Integrated consumer browser evidence	/home/runner/work/_temp/science-composition/api.log
+web (typecheck + test + build)	Integrated consumer browser evidence	/home/runner/work/_temp/study-source-manifest.json
+web (typecheck + test + build)	Integrated consumer browser evidence	/home/runner/work/_temp/consumer-source-commit.txt. No artifacts will be uploaded.
+web (typecheck + test + build)	Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	﻿2026-12-11T08:32:59.5837940Z Post job cleanup.
+web (typecheck + test + build)	Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:32:59.6559237Z [command]/usr/bin/git version
+web (typecheck + test + build)	Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:32:59.6599023Z git version 2.56.1
+web (typecheck + test + build)	Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:32:59.6625548Z Temporarily overriding HOME='/home/runner/work/_temp/d7fd25fb-c9c1-4658-9f93-42f74c4a17f5' before making global git config changes
+web (typecheck + test + build)	Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:32:59.6626755Z Adding repository directory to the temporary git global config as a safe directory
+web (typecheck + test + build)	Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:32:59.6629532Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/ardesia/ardesia
+web (typecheck + test + build)	Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:32:59.6665499Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+web (typecheck + test + build)	Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:32:59.6692734Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+web (typecheck + test + build)	Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:32:59.6882037Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+web (typecheck + test + build)	Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:32:59.6917328Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+web (typecheck + test + build)	Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:32:59.7156296Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+web (typecheck + test + build)	Post Run actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5	2026-12-11T08:32:59.7182680Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+web (typecheck + test + build)	Complete job	﻿2026-12-11T08:32:59.7486840Z Cleaning up orphan processes
+web (typecheck + test + build)	Complete job	2026-12-11T08:32:59.7757504Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5, actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

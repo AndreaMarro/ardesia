@@ -4,12 +4,12 @@
       "id": "EVIDENCE-HANDOFF-V4-20261211",
       "type": "evidence",
       "title": "11 dicembre: consegna nativa circoscritta v4",
-      "summary": "AND-289 prova la consegna deterministica; AND-290 prova modello, letture e consegna v4 nel run nativo succeeded. Report identico, solo ticket di rapporto done, gate invariato, configurazioni ripristinate. 3 richieste Luna; cache-write e stima nativa distinti. Nessun controller continuo generico o accettazione prodotto.",
+      "summary": "AND-289 e AND-290 conservano le prove di consegna nativa e il ripristino. La diagnosi 10:40–10:44 trova servizio acceso, 27 agenti idle/3 paused e nessun run attivo nel campione; timer disattivati e contratti scaduti. Non è installato un controller continuo. AND-282 senza owner ha una bozza non applicata; ripresa non avviata e contabilità non completamente riconciliata.",
       "work_status": "in_progress",
       "evidence_status": "observed",
       "acceptance_status": "pending",
-      "recorded_at": "2026-12-11T03:03:27+01:00",
-      "observed_at": "2026-12-11T03:53:54.089178+01:00",
+      "recorded_at": "2026-12-11T11:16:33.143198+01:00",
+      "observed_at": "2026-12-11T10:44:39.746396+01:00",
       "scope": {
         "bounded_delivery": "verified",
         "continuous_controller": "not_installed",
@@ -20,11 +20,63 @@
             "summary": "AND-289 conclude realmente un rapporto deterministico su Paperclip; run succeeded, documento identico, ticket done e gate invariato. AND-288 e retry falliti restano nella storia. Zero richieste provider; nessuna prova di ciclo continuo o accettazione prodotto.",
             "observed_at": "2026-12-11T02:49:55.175705+01:00",
             "superseded_at": "2026-12-11T04:03:15.026952+01:00"
+          },
+          {
+            "summary": "AND-289 prova la consegna deterministica; AND-290 prova modello, letture e consegna v4 nel run nativo succeeded. Report identico, solo ticket di rapporto done, gate invariato, configurazioni ripristinate. 3 richieste Luna; cache-write e stima nativa distinti. Nessun controller continuo generico o accettazione prodotto.",
+            "observed_at": "2026-12-11T03:53:54.089178+01:00",
+            "superseded_at": "2026-12-11T11:16:33.143198+01:00"
           }
         ],
         "deterministic_probe_model_requests": 0,
         "model_report": "verified_single_bounded_run",
-        "model_report_receipt": "docs/cric-memory/evidence/convergenza-20261211/model-report-v4/README.md"
+        "model_report_receipt": "docs/cric-memory/evidence/convergenza-20261211/model-report-v4/README.md",
+        "current_runtime_diagnosis": {
+          "recorded_at": "2026-12-11T11:16:33.143198+01:00",
+          "observed_from": "2026-12-11T10:40:32.803211+01:00",
+          "observed_to": "2026-12-11T10:44:39.746396+01:00",
+          "status": "DIAGNOSIS_COMPLETE_RESTART_NOT_STARTED",
+          "receipt": "session-closure-20261211/paperclip/receipt.json",
+          "manifest": "session-closure-20261211/paperclip/manifest.json",
+          "agents": {
+            "total": 30,
+            "idle": 27,
+            "paused": 3,
+            "running": 0,
+            "heartbeat_timer_enabled": 0
+          },
+          "runs_scope": {
+            "last_runs_returned": 100,
+            "active_or_queued": 0,
+            "last_success": "AND-290",
+            "last_success_at": "2026-12-11T03:52:35+01:00"
+          },
+          "issues_scope": {
+            "returned": 289,
+            "in_progress": 0,
+            "only_todo": "AND-282",
+            "assignee": null
+          },
+          "campaign_contracts": "Expired at2026-12-10T23:00:00+01:00",
+          "model_contract_expires_at": "2026-12-11T04:16:49.282077+01:00",
+          "cost": {
+            "native_ledger_usd": "3.88542348",
+            "runtime_project_cap_usd": 10,
+            "company_monthly_cap_usd": 12,
+            "provider_invoice_or_balance": false,
+            "quality_first_page_missing_price": 25,
+            "has_more_events": true,
+            "pending_receipt_runs": 3,
+            "pending_receipt_runs_all_terminal": true,
+            "reconciled": false
+          },
+          "and282_draft": "session-closure-20261211/paperclip/AND-282-reconciliation-draft.md",
+          "and282_applied": false,
+          "restart_owner": null,
+          "coordinator": "root",
+          "restarted": false,
+          "configuration_changed": false,
+          "limitation": "Observed API/process snapshot, not an exhaustive historic run census or a future liveness guarantee. Native ChatGPT collaborators are distinct from Paperclip agents."
+        }
       },
       "sources": [
         {
@@ -36,6 +88,21 @@
           "path": "docs/cric-memory/evidence/convergenza-20261211/model-report-v4/README.md",
           "observed_at": "2026-12-11T04:03:15.026952+01:00",
           "method": "Root native execution, exact report readback and restoration; independent scoped content review"
+        },
+        {
+          "path": "docs/cric-memory/evidence/convergenza-20261211/session-closure-20261211/paperclip/receipt.json",
+          "observed_at": "2026-12-11T10:44:39.746396+01:00",
+          "method": "Native read-only12GET and process observation; bounded sample"
+        },
+        {
+          "path": "docs/cric-memory/evidence/convergenza-20261211/session-closure-20261211/paperclip/manifest.json",
+          "observed_at": "2026-12-11T11:16:33.143198+01:00",
+          "method": "Native16member integrity manifest copied byte-identically"
+        },
+        {
+          "path": "docs/cric-memory/evidence/convergenza-20261211/session-closure-20261211/paperclip/AND-282-reconciliation-draft.md",
+          "observed_at": "2026-12-11T11:16:33.143198+01:00",
+          "method": "Prepared reconciliation draft; not applied"
         }
       ],
       "tags": [

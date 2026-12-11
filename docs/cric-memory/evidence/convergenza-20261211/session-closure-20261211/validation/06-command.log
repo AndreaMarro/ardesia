@@ -1,0 +1,252 @@
+{
+  "edges": [
+    {
+      "from": "WORK-CORPUS-RECONCILE",
+      "id": "E-PAPERCLIP-20261209-02",
+      "reason": "La diagnosi identifica una divergenza di byte; il seguito ottico resta separato dal profilo globale.",
+      "to": "EVIDENCE-PAPERCLIP-20261209",
+      "type": "supported_by"
+    },
+    {
+      "from": "EVIDENCE-PAPERCLIP-20261209",
+      "id": "E-PAPERCLIP-20261209-03",
+      "reason": "Supera il precedente blocco operativo nello stato corrente, conservando il riscontro storico.",
+      "to": "EVIDENCE-LOCAL-AGENTS-NOT-STARTED",
+      "type": "supersedes"
+    }
+  ],
+  "limit": 3,
+  "nodes": [
+    {
+      "acceptance_status": "not_applicable",
+      "evidence_status": "observed",
+      "id": "EVIDENCE-PAPERCLIP-20261209",
+      "observed_at": "2026-12-09",
+      "recorded_at": "2026-12-09",
+      "scope": {
+        "coordinator": "Esecuzioni/API Paperclip, input, contabilizzazione, chiusura AND-2 e collaudo browser mirato, chiusura AND-3 e verifica finale del worker",
+        "curator": "Ricevute sanitizzate, sorgenti GitHub immutabili, hash blob e coerenza memoria",
+        "excluded": [
+          "Esecuzione prodotto del curatore",
+          "Rivalidazione browser completa",
+          "Approvazione umana",
+          "Risoluzione AND-1"
+        ]
+      },
+      "sources": [
+        {
+          "observed_at": "2026-12-09",
+          "path": "docs/cric-memory/evidence/paperclip-optics-20261209/checkpoint.json"
+        },
+        {
+          "observed_at": "2026-12-09",
+          "path": "docs/cric-memory/evidence/paperclip-optics-20261209/run-receipts-initial.json"
+        },
+        {
+          "path": "docs/ops/ARDESIA-RUNLOG.md#sessione-20261209-paperclip-ottica"
+        },
+        {
+          "observed_at": "2026-12-09",
+          "path": "docs/cric-memory/evidence/paperclip-optics-20261209/and3/run-receipt.json"
+        },
+        {
+          "observed_at": "2026-12-09",
+          "path": "docs/cric-memory/evidence/paperclip-optics-20261209/and3/input-validation.json"
+        },
+        {
+          "observed_at": "2026-12-09",
+          "path": "docs/cric-memory/evidence/paperclip-optics-20261209/and3/report.md"
+        },
+        {
+          "method": "Undici osservazioni del coordinatore, due originali e nove candidate; ricevuta letta integralmente dal curatore",
+          "observed_at": "2026-12-09",
+          "path": "docs/cric-memory/evidence/paperclip-optics-20261209/browser-receipt.json"
+        },
+        {
+          "observed_at": "2026-12-09",
+          "path": "docs/cric-memory/evidence/paperclip-optics-20261209/closure-receipt.json"
+        },
+        {
+          "observed_at": "2026-12-09",
+          "path": "docs/cric-memory/evidence/paperclip-optics-20261209/code-pr-receipt.json"
+        }
+      ],
+      "summary": "AND-2 completato e consumo rettificato a due inferenze; AND-3 riuscito con riproduzione di 143 falsi stati a fuoco e candidata senza errori su 1.160.166 stati UI più 17 casi. Input invariati. Il tentativo 43ac ha inferenza avviata ma ricevuta unavailable, non consumo nullo. Difetto originale riprodotto nel browser; nove osservazioni candidate in 3D e Tavola 2D conformi. Nessun gate globale o approvazione scientifica impliciti. AND-3 done, worker idle; draft PR #397 aperta, integrazione pendente.",
+      "tags": [
+        "Paperclip",
+        "Codex",
+        "ottica",
+        "ricevuta",
+        "rettifica"
+      ],
+      "title": "Paperclip: incarico reale e rettifica delle inferenze",
+      "type": "evidence",
+      "work_status": "completed"
+    },
+    {
+      "acceptance_status": "not_applicable",
+      "evidence_status": "claimed",
+      "id": "EVIDENCE-LOCAL-AGENTS-NOT-STARTED",
+      "observed_at": "2026-12-06",
+      "recorded_at": "2026-12-06",
+      "scope": {
+        "excluded": [
+          "diagnosi certa",
+          "ispezione Mac",
+          "verifica adapter installati",
+          "consumo API"
+        ],
+        "not_repeated_by_graph_editor": true,
+        "source": "ricevuta e stato narrati nella conversazione dal coordinatore"
+      },
+      "sources": [
+        {
+          "method": "sintesi tracciata della conversazione e delle fonti effettivamente lette; autorità e limiti distinti",
+          "observed_at": "2026-12-06",
+          "path": "docs/cric-memory/sources/ARDESIA-SUMMA-20261206.md"
+        }
+      ],
+      "summary": "Nella parte finale della conversazione il MacBook ospita una configurazione Paperclip parziale riferita dall’utente. L’ultima lettura Desktop Commander riferita dal coordinatore il 6 dicembre, circa 02:07 Europe/Rome, non mostra dispositivi collegati. Mancano errore del Terminale e ispezione runtime: causa non accertata. Non sono attestati gerarchia configurata, worker esterni avviati o spesa eseguita. Il tentativo Work rifiutato non va riproposto come prerequisito.",
+      "tags": [
+        "Paperclip",
+        "Desktop Commander",
+        "blocco",
+        "stato reale"
+      ],
+      "title": "Avvio locale non verificato: Paperclip parziale e Desktop Commander senza dispositivi",
+      "type": "evidence",
+      "work_status": "historical"
+    },
+    {
+      "acceptance_status": "pending",
+      "evidence_status": "observed",
+      "id": "WORK-CORPUS-RECONCILE",
+      "observed_at": "2026-12-11T00:22:00+01:00",
+      "recorded_at": "2026-12-05",
+      "scope": {
+        "checkpoint_before_20261211": {
+          "observed_at": "2026-12-09",
+          "scope": {
+            "current_review": {
+              "activities": 302,
+              "all_83_individual_hosted_interactions_tested": false,
+              "branch": "review/cric-daiana-20261207",
+              "date": "2026-12-07",
+              "draft_records": 4913,
+              "historical_activity_ids": 385,
+              "historical_open_activity_ids": 83,
+              "new_test_results": "hosted six corpus samples PASS; no full scientific acceptance",
+              "open_activity_ids_present_in_native_candidate": 83,
+              "questions": 4606,
+              "receipt": "docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json",
+              "registered_activity_records": 302,
+              "sha": "76072e798031e168569f8437b6faaf5e963382e5",
+              "status": "candidate_published_under_review",
+              "supplemental_c6_cases": 5
+            },
+            "historical_checkpoint_20261207": {
+              "evidence_status": "observed",
+              "summary": "Patrimonio avanzato recuperato nella candidata 76072e79: manifest 4.606 quesiti, 302 schede di attività e cinque casi C6 supplementari; banca di review con 4.913 record DRAFT. Il collaudo hosted rende sei esempi, uno per corso: non è nuova revisione scientifica completa. Il run rosso storico e la diagnosi dei pin restano distinti; la CI corrente ha ancora due suite in corso allo snapshot. Approvazione editoriale e integrazione nel canone prodotto pendenti. La riconciliazione per ID trova tutte le 83 attività storiche non completamente revisionate nei sorgenti nativi: 385 totali = 302 schede registrate + 83 ulteriori. Le 83 interazioni individuali hosted non sono state collaudate."
+            },
+            "paperclip_20261209": {
+              "and2": "diagnostic_mismatch",
+              "and3": "succeeded",
+              "candidate_browser": "PASS_FOCUSED_9_CASES",
+              "candidate_browser_2d": 5,
+              "candidate_browser_3d": 4,
+              "candidate_failures": 0,
+              "candidate_sha256": "507968894afce56c49b0305e2c9719780f2b3987493ddd2aea3dc572bff51cf6",
+              "code_head": "d8c9b0cbb1c85478c4cffb61ddf0565034105772",
+              "code_pr": 397,
+              "discriminant_cases": 17,
+              "false_sharp_original_ui_states": 143,
+              "global_browser_revalidated": false,
+              "head": "4a35df2e6e7cd32c7a6435e7a90884842df827ca",
+              "humanApproval": "NOT_RUN",
+              "integration": "pending",
+              "publicationAction": "DRAFT_CODE_PR_ONLY",
+              "receipt": "docs/cric-memory/evidence/paperclip-optics-20261209/checkpoint.json",
+              "ui_grid_states": 1160166,
+              "webgl_loss_tested": false
+            },
+            "repository": "AndreaMarro/ardesia",
+            "subject": "Riconciliare il patrimonio avanzato senza importarlo ciecamente"
+          },
+          "summary": "AND-2 ha identificato un mismatch lente.js sulla head PR #395 4a35. AND-3 ha riprodotto 143 falsi stati a fuoco sul bordo della tolleranza e scritto una patch: la candidata passa 1.160.166 stati UI più 17 casi discriminanti; cinque test Node originali PASS. Equazioni C5 invariate. Il coordinatore ha riprodotto il difetto nella UI originale e verificato nove osservazioni candidate in 3D e Tavola 2D, tutte conformi; 1.320 file controllati, una sola modifica. Prova circoscritta: profilo globale, 22 casi storici, pin e accettazione scientifica separati. Patrimonio e prove precedenti restano nel proprio ambito, senza promozione DRAFT. Correzione pubblicata nella draft PR #397, head d8c9b0cb sopra #395; integrazione pendente.",
+          "work_status": "in_progress"
+        },
+        "current_checkpoint": {
+          "authority": "La ricevuta datata prevale sul riepilogo quando registra una consegna successiva.",
+          "human_acceptance": "NOT_RUN",
+          "observed_at": "2026-12-11T00:22:00+01:00",
+          "receipt": "docs/cric-memory/evidence/convergenza-20261211/checkpoint.json"
+        },
+        "repository": "AndreaMarro/ardesia",
+        "state_authority": "Solo current_checkpoint e la sua ricevuta descrivono lo stato attuale; i campi del checkpoint precedente sono storici.",
+        "subject": "Riconciliare il patrimonio avanzato senza importarlo ciecamente"
+      },
+      "sources": [
+        {
+          "method": "read",
+          "observed_at": "2026-12-05",
+          "path": "docs/cric-memory/STATUS.md"
+        },
+        {
+          "method": "read",
+          "observed_at": "2026-12-05",
+          "revision": "bd36dc0128874b0bd3a332f7565e4c87b70d831d",
+          "url": "https://github.com/AndreaMarro/ardesia/blob/bd36dc0128874b0bd3a332f7565e4c87b70d831d/officina-di-fisica/docs/evidence/corpus-reconciliation-20261204/README.md"
+        },
+        {
+          "method": "read",
+          "observed_at": "2026-12-05",
+          "url": "https://github.com/AndreaMarro/ardesia/actions/runs/47434119259"
+        },
+        {
+          "method": "checkpoint da comunicazione del coordinatore",
+          "observed_at": "2026-12-07",
+          "path": "docs/cric-memory/evidence/daiana-review-20261207/checkpoint.json"
+        },
+        {
+          "method": "Report finale del collaudo sintetico eseguito dal collega responsabile e letto integralmente dal curatore; SHA attesa/osservata/finale, hash e perimetro verificati; nessuna nuova esecuzione del curatore",
+          "observed_at": "2026-12-07",
+          "path": "docs/cric-memory/evidence/daiana-review-20261207/hosted/synthetic/runs/candidate-76072e79-proxy-trust/report.json"
+        },
+        {
+          "method": "Riconciliazione root per ID con fonte GitHub immutabile; curatore verifica 83 ID unici, conteggi per corso e hash dei quattro sorgenti nativi, non interazioni individuali hosted",
+          "observed_at": "2026-12-07",
+          "path": "docs/cric-memory/evidence/daiana-review-20261207/hosted/open-activity-reconciliation.json"
+        },
+        {
+          "method": "Raccordo della diagnosi Paperclip con lettura indipendente del codice e delle revisioni GitHub; nessuna nuova esecuzione del curatore",
+          "observed_at": "2026-12-09",
+          "path": "docs/cric-memory/evidence/paperclip-optics-20261209/README.md"
+        },
+        {
+          "method": "Metadati PR e due blob riletti direttamente via GitHub; byte confrontati con le copie verificate",
+          "observed_at": "2026-12-09",
+          "path": "docs/cric-memory/evidence/paperclip-optics-20261209/code-pr-receipt.json"
+        },
+        {
+          "method": "Raccordo del coordinatore: API/code letti direttamente, rapporti indipendenti letti con scope e limiti distinti.",
+          "observed_at": "2026-12-11T00:22:00+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/README.md"
+        }
+      ],
+      "summary": "11 dicembre 2026: il prodotto osservato è b9e34a00a3c29579478288dffd38ece37608d207. Audit strutturale dei sei JSON: 605 quesiti, 106 esempi, 56 lezioni; 273 soluzioni in un solo blocco e 605 family distinti. Un caso reale di assessment.trace assegna risultati stabili a C4-L01 dopo tre risposte facili, senza calcolo di Coulomb. Sei riscritture e una correzione di etichetta sono candidate separate; non è revisione completa del corpus. #405/AND-219 mantiene ownership della raccolta e dei fingerprint; non sostituire i pin per ereditare prove di un'altra revisione.",
+      "tags": [
+        "corpus",
+        "Sol",
+        "riconciliazione",
+        "aperto"
+      ],
+      "title": "Riconciliare il patrimonio avanzato senza importarlo ciecamente",
+      "type": "work",
+      "work_status": "in_progress"
+    }
+  ],
+  "query": "Paperclip",
+  "seed_ids": [
+    "EVIDENCE-PAPERCLIP-20261209"
+  ]
+}

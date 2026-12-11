@@ -1,5 +1,21 @@
 # Ripresa CRIC · 11 dicembre 2026
 
+## Ripresa dopo il consolidamento — 2026-12-11T11:16:33.143198+01:00
+
+[Stato corrente](../cric-memory/STATUS.md) · [checkpoint](../cric-memory/evidence/convergenza-20261211/checkpoint.json) · [indice dell’intera sessione](../cric-memory/evidence/convergenza-20261211/session-closure-20261211/README.md) · [Convergenza](https://chatgpt.com/space/page_d508e072e97c8191adc5e8ce4573dd8a). La #425 è pubblicata; la #426 è integrata e CI sul merge conclusa. L’adozione delle sei v2 rimane distinta. Il Piano V4 e il principio unificatore restano i riferimenti; leggere lo stato della nuova PR documentale, non dedurla da questo file.
+
+**Segnalazione prioritaria sopraggiunta — 2026-12-11T11:25:01.563291+01:00:** Andrea non ritrova il diario apprezzato ieri. Confronto in sola lettura assegnato; identificare prima l’artefatto e il punto di accesso, senza creare un diario sostitutivo o dedurre una cancellazione. [Richiesta](../cric-memory/evidence/convergenza-20261211/session-closure-20261211/diary-user-report.json).
+
+1. **Riscontro da iscritto.** Responsabili: Andrea per il passaggio manuale già richiesto; root per la verifica. Primo passo: osservare l’eventuale accesso ordinario già avvenuto e seguire Microcorsi→materiali → Fascicoli PDF. Accettazione: documenti effettivamente aperti e contenuto confrontato con gli ID, senza avviare/riprendere tentativi o marcare letture. Dipendenza: sessione abilitata. BrowserAuth indisponibile e takeover richiesto non provano il login.
+2. **Ripresa Paperclip da riconciliare.** Coordinamento root; esecutore da assegnare. Primo passo: leggere diagnosi 10:40–10:44 e bozza AND-282, verificare incarichi e scegliere un risultato libero ancora mancante. Accettazione per l’eventuale avvio: input e versione, owner unico, contratto/lease validi, costo/riserve, artefatto e criterio di uscita. I contratti osservati sono scaduti; nessun avvio o modifica dei cap in questo consolidamento. L’oraria ChatGPT resta ferma su richiesta e non è la causa dimostrata dell’inattività Paperclip.
+3. **Sei spiegazioni v2.** Responsabile editoriale da riconciliare con il titolare esistente. Primo passo: confronto dei sei ID/v1/v2 nel dossier dell’archivio. Accettazione: revisione e adozione mediante percorso versionato ordinario, v1 e tentativi conservati; niente initialize. Le 991 heads, 991 versioni e 13 fascicoli delle 08:49 sono una fotografia datata.
+4. **Recupero e #424.** Titolare del diario da verificare. Primo passo: separare le due frasi della bozza #424 dall’eventuale rinvio esplicito e dalle etichette residue. Accettazione: nuovi requisiti e prove sul nuovo runtime, senza trasferire iPASS precedenti. Il caso C2 Q044 → Q041 è già concluso nel proprio perimetro; non ripeterlo per descriverlo.
+5. **Libro e cache; estensione notebook.** Conservare i titolari #405/AND-219 e del build isolato. Primo passo: riconciliare candidata C3.12 e dipendenze shared→adapter-utils→codex-local prima di integrazioni. Accettazione: gate editoriali e build supportato separati, nessuna hotpatch. Il primo pilot Notebook C2 è completato; secondo lettore, altri cinque notebook e 18 domande sono coperture ulteriori, da assegnare come tali.
+
+Per mantenere la memoria: aggiornare la riga corrente e il record già esistente, aggiungere un evento breve al RUNLOG, collegare la ricevuta con data/versione e rigenerare le viste. Gli snapshot sotto sono conservati come storia e non assegnano nuovi lavori.
+
+## Istruzioni e checkpoint precedenti — cronologia conservata
+
 ## Priorità dopo le tre verifiche — 2026-12-11T09:26:42.169472+01:00
 
 La #425 è integrata e pubblicata; non rifare il rilascio. [Dossier](../cric-memory/evidence/convergenza-20261211/percorsi-20261211-0847/README.md) e [ricevuta](../cric-memory/evidence/convergenza-20261211/release-425/release-receipt.json) distinguono codice, archivio, test isolati e sito pubblico.

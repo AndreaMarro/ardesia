@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "reviewer": "/root/subscriber_content_audit",
+  "scope": "Solo integrità dei 50 target importati, omissione dei due ID privati e manifest interni. README, STATUS, NEXT e record non revisionati in questo controllo.",
+  "observed_from": "2026-12-11T11:19:40.329831+01:00",
+  "observed_until": "2026-12-11T11:19:40.350992+01:00",
+  "timezone": "Europe/Rome",
+  "target_root": "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/memory/docs/cric-memory/evidence/convergenza-20261211/session-closure-20261211",
+  "source_manifest": {
+    "path": "source-manifest.json",
+    "sha256": "6cda6404b778d3f08af699ba7fa522f59c2cff797d67c796b1f3c12bdca864f3",
+    "bytes": 27648,
+    "recorded_at": "2026-12-11T11:16:33.143198+01:00",
+    "unchanged_during_review": true
+  },
+  "file_integrity": {
+    "expected_targets": 50,
+    "observed_targets": 50,
+    "unique_targets": 50,
+    "all_source_and_target_sha256_and_sizes_match": true,
+    "byte_identical_originals": 49,
+    "derivations": 1,
+    "failures": []
+  },
+  "privacy": {
+    "derived_target": "memory-426/auth-and-automation-closure.json",
+    "source_sha256": "a2cb3550a8be3cc7388cfcac4563ac9c35ba9faf4559bb7ab2f5f5e87638bed0",
+    "target_sha256": "681fb23b6dfab8523a02224c937aa966872d60fb67dcea0d85671f8917c320df",
+    "private_ids_found_in_original": 2,
+    "private_ids_remaining_in_50targets_or_source_manifest": false,
+    "paths_with_remaining_ids": [],
+    "differences_after_expected_id_omissions": [
+      {
+        "path": "/hourly/last_run/chat_ref/identifier_omitted",
+        "operation": "added",
+        "new_type": "str"
+      },
+      {
+        "path": "/report10/last_run/chat_ref/identifier_omitted",
+        "operation": "added",
+        "new_type": "str"
+      }
+    ],
+    "private_values_printed": false
+  },
+  "internal_manifests": [
+    {
+      "manifest": "memory-426/diagnostics-web/manifest.json",
+      "entries": 7,
+      "sha256": "4c953ac80a8b6bcbb73980cee6e5e696a124e6326adcda13243e265e3dfb70f9",
+      "all_sha256_and_sizes_match": true,
+      "failures": []
+    },
+    {
+      "manifest": "memory-426/status-readonly-20261211-102934/manifest.json",
+      "entries": 11,
+      "sha256": "790706add5129c813774dc604222b9284b2cd4c0592d9da5dd88000bbb4aead0",
+      "all_sha256_and_sizes_match": true,
+      "failures": []
+    },
+    {
+      "manifest": "paperclip/manifest.json",
+      "entries": 16,
+      "sha256": "36305b027b01d604892e33e4ef0e8e8295f33b307c41bf1fe0e1a42a7014df90",
+      "all_sha256_and_sizes_match": true,
+      "failures": []
+    }
+  ],
+  "source_files_mutated_by_reviewer": false,
+  "target_files_mutated_by_reviewer": false,
+  "product_tests_run": false,
+  "review_stage": "ACQUISITION_BEFORE_LOG_WHITESPACE_PACKAGING",
+  "result": "PASS_SCOPED",
+  "conclusion": "50 target unici corrispondono agli hash e alle dimensioni dichiarate: 49 copie byte-identiche e una derivazione privacy. I due ID di chat sono assenti dai target e dal manifest sorgente; sole aggiunte rispetto alle omissioni attese sono i due marcatori identifier_omitted. Tutte le 34 voci dei tre manifest interni sono coerenti. La successiva normalizzazione/archiviazione dei log non è coperta da questa ricevuta.",
+  "excludes": [
+    "Gate whitespace e successivo packaging dei log",
+    "Revisione narrativa dei nuovi ingressi e record",
+    "Test prodotto, CI e nuove osservazioni HTTP/DB"
+  ]
+}

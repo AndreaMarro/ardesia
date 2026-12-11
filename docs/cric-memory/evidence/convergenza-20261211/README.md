@@ -1,5 +1,13 @@
 # Ardesia–CRIC: convergenza, qualità e lavoro verificabile
 
+## Ingresso e chiusura della sessione — 2026-12-11T11:16:33.143198+01:00
+
+[Indice completo, prove finali #426 e diagnosi Paperclip](session-closure-20261211/README.md) · [checkpoint corrente](checkpoint.json) · [stato e responsabilità](../../STATUS.md). L’indice collega tutte le consegne della sessione senza ricopiarne i dossier. Sono state eseguite ricerche mirate sui quattro fili pertinenti; gli estratti recuperati conservano limiti di completezza e attribuzione per titolo.
+
+## Fotografie storiche conservate
+
+I paragrafi seguenti conservano l’osservazione della propria data; non riassegnano incarichi o riaprono risultati conclusi.
+
 ## Esito corrente delle tre verifiche — 2026-12-11T09:26:42.169472+01:00
 
 La [correzione mobile #425](release-425/README.md) è pubblicata su cric.studio: ritornando dalla prova C2 si ritrova la pagina 73 del libro. Dieci check della PR e due workflow sul merge riusciti; 27 hash pubblici, otto esclusioni 404 e due percorsi reali WebKit/Chromium a 390 × 844 px conformi. È emulazione mobile, non prova su telefono fisico.

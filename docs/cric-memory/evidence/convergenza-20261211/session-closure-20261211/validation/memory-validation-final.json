@@ -1,0 +1,88 @@
+{
+  "recorded_at": "2026-12-11T11:25:41.792347+01:00",
+  "owner": "root",
+  "prior_validation": "validation/memory-validation.json",
+  "prior_33_tests": "PASS; unchanged test implementation/fixtures, not rerun for prose/packaging corrections",
+  "commands": [
+    {
+      "command": [
+        "python3",
+        "bin/cric_memory.py",
+        "validate"
+      ],
+      "started_at": "2026-12-11T11:25:41.792598+01:00",
+      "finished_at": "2026-12-11T11:25:42.078595+01:00",
+      "exit_code": 0,
+      "log": "validation/final-01.log",
+      "log_sha256": "ba84b36d42a731fbf5957331a73bc5336d5f0f131b58bb62d43cac05931cbdca"
+    },
+    {
+      "command": [
+        "python3",
+        "bin/cric_memory.py",
+        "build"
+      ],
+      "started_at": "2026-12-11T11:25:42.079761+01:00",
+      "finished_at": "2026-12-11T11:25:42.427976+01:00",
+      "exit_code": 0,
+      "log": "validation/final-02.log",
+      "log_sha256": "9bb0b00803424f5200f4d6d154de6cc366e061e2f2409bec3de4bf0845b56a55"
+    },
+    {
+      "command": [
+        "python3",
+        "bin/cric_memory.py",
+        "check",
+        "--generated"
+      ],
+      "started_at": "2026-12-11T11:25:42.428661+01:00",
+      "finished_at": "2026-12-11T11:25:42.746191+01:00",
+      "exit_code": 0,
+      "log": "validation/final-03.log",
+      "log_sha256": "36b1282c80d0a51505a16fdecff2b0e37f5ca13d2b1fa4cc216fe5a7daec25d5"
+    },
+    {
+      "command": [
+        "python3",
+        "bin/cric_memory_links.py",
+        "--output",
+        "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/memory/docs/cric-memory/evidence/convergenza-20261211/session-closure-20261211/validation/links-final.json"
+      ],
+      "started_at": "2026-12-11T11:25:42.746867+01:00",
+      "finished_at": "2026-12-11T11:26:11.956896+01:00",
+      "exit_code": 0,
+      "log": "validation/final-04.log",
+      "log_sha256": "1931da2f42d993d7b8246e1d0b0d44e6c2d17e070bb5c750b1336dfc33bc80a3"
+    },
+    {
+      "command": [
+        "git",
+        "add",
+        "docs/cric-memory",
+        "docs/ops/ARDESIA-RUNLOG.md",
+        "docs/ops/NEXT-SESSION-PROMPT.md"
+      ],
+      "started_at": "2026-12-11T11:26:11.958520+01:00",
+      "finished_at": "2026-12-11T11:26:12.163491+01:00",
+      "exit_code": 0,
+      "log": "validation/final-05.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--cached",
+        "--check"
+      ],
+      "started_at": "2026-12-11T11:26:12.164473+01:00",
+      "finished_at": "2026-12-11T11:26:12.260190+01:00",
+      "exit_code": 0,
+      "log": "validation/final-06.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "scope": "Changed records/generated views, links and staged whitespace after documented corrections; no product tests",
+  "status": "PASS",
+  "finished_at": "2026-12-11T11:26:12.260834+01:00"
+}

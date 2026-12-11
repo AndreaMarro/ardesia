@@ -1,0 +1,222 @@
+{
+  "recorded_at": "2026-12-11T10:30:45.205816+01:00",
+  "timezone": "Europe/Rome",
+  "reviewer": "/root/subscriber_content_audit",
+  "scope": "Verifica nativa in sola lettura della PR426, del secondo tentativo CI e del nuovo PR contract. Nessun rerun, edit, merge o nuova suite.",
+  "pre_merge_observation": {
+    "from": "2026-12-11T10:29:34.531192+01:00",
+    "until": "2026-12-11T10:29:37.076788+01:00",
+    "expected_head": "0763b961211861e5a3e3a8019f5d722a9a34e3b1",
+    "observed_head": "0763b961211861e5a3e3a8019f5d722a9a34e3b1",
+    "pr_state": "OPEN",
+    "draft": false,
+    "mergeable": "MERGEABLE",
+    "merge_state": "CLEAN",
+    "ci": {
+      "id": 48745517018,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "head": "0763b961211861e5a3e3a8019f5d722a9a34e3b1",
+      "web_job": 149850939970,
+      "web_completed_at": "2026-12-11T09:42:42+01:00"
+    },
+    "contract": {
+      "id": 48746383476,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "head": "0763b961211861e5a3e3a8019f5d722a9a34e3b1",
+      "job": 149850933808,
+      "completed_at": "2026-12-11T09:36:57+01:00"
+    },
+    "latest_by_name": {
+      "PR contract (owner + acceptance + evidence)": {
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/48746383476/job/149850933808",
+        "completed_at_utc": "2026-12-11T08:36:57Z"
+      },
+      "CRIC memory (schema + links + generated views)": {
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/48745517131/job/149848021626",
+        "completed_at_utc": "2026-12-11T08:31:17Z"
+      },
+      "study-mcp (official SDK stdio + HTTP)": {
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/48745517018/job/149850987859",
+        "completed_at_utc": "2026-12-11T08:31:29Z"
+      },
+      "hygiene (NUL + secrets + boundary + whitespace)": {
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/48745517018/job/149850942767",
+        "completed_at_utc": "2026-12-11T08:31:59Z"
+      },
+      "e2e golden path (advisory)": {
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/48745517018/job/149850942287",
+        "completed_at_utc": "2026-12-11T08:32:23Z"
+      },
+      "engine (pytest)": {
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/48745517018/job/149850994371",
+        "completed_at_utc": "2026-12-11T08:33:21Z"
+      },
+      "study-api (HTTP + shared Core)": {
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/48745517018/job/149851004263",
+        "completed_at_utc": "2026-12-11T08:33:37Z"
+      },
+      "marketing": {
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/48745517095/job/149848021907",
+        "completed_at_utc": "2026-12-11T08:33:39Z"
+      },
+      "CodeRabbit": {
+        "conclusion": "SKIPPED",
+        "url": "https://app.coderabbit.ai/change-stack/AndreaMarro/ardesia/pull/426",
+        "completed_at_utc": "2026-12-11T08:33:47Z"
+      },
+      "studio (typecheck + test + build)": {
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/48745517018/job/149850986660",
+        "completed_at_utc": "2026-12-11T08:34:45Z"
+      },
+      "web (typecheck + test + build)": {
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/AndreaMarro/ardesia/actions/runs/48745517018/job/149850939970",
+        "completed_at_utc": "2026-12-11T08:42:42Z"
+      }
+    },
+    "latest_counts": {
+      "success": 10,
+      "skipped": 1,
+      "failure": 0
+    },
+    "historical_duplicate_failure": [
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-11T08:31:12Z",
+        "conclusion": "FAILURE",
+        "detailsUrl": "https://github.com/AndreaMarro/ardesia/actions/runs/48745517029/job/149848022043",
+        "name": "PR contract (owner + acceptance + evidence)",
+        "startedAt": "2026-12-11T08:31:00Z",
+        "status": "COMPLETED",
+        "workflowName": "pr-contract"
+      }
+    ],
+    "conclusion": "CI corrente conclusa con successo e PR CLEAN/MERGEABLE sull’head atteso. Il vecchio PR contract FAILURE rimane nel rollup grezzo ma è seguito dal nuovo check omonimo SUCCESS; nessun ulteriore intervento CI indicato da questa lettura."
+  },
+  "additional_required_checks_observation": {
+    "from": "2026-12-11T10:29:58.694830+01:00",
+    "until": "2026-12-11T10:30:00.008441+01:00",
+    "exit_code": 0,
+    "checks": [
+      {
+        "bucket": "pass",
+        "link": "https://github.com/AndreaMarro/ardesia/actions/runs/48745517018/job/149850939970",
+        "name": "web (typecheck + test + build)",
+        "state": "SUCCESS",
+        "workflow": "ci"
+      },
+      {
+        "bucket": "pass",
+        "link": "https://github.com/AndreaMarro/ardesia/actions/runs/48746383476/job/149850933808",
+        "name": "PR contract (owner + acceptance + evidence)",
+        "state": "SUCCESS",
+        "workflow": "pr-contract"
+      },
+      {
+        "bucket": "pass",
+        "link": "https://github.com/AndreaMarro/ardesia/actions/runs/48745517018/job/149850986660",
+        "name": "studio (typecheck + test + build)",
+        "state": "SUCCESS",
+        "workflow": "ci"
+      },
+      {
+        "bucket": "pass",
+        "link": "https://github.com/AndreaMarro/ardesia/actions/runs/48745517018/job/149851004263",
+        "name": "study-api (HTTP + shared Core)",
+        "state": "SUCCESS",
+        "workflow": "ci"
+      },
+      {
+        "bucket": "pass",
+        "link": "https://github.com/AndreaMarro/ardesia/actions/runs/48745517018/job/149850987859",
+        "name": "study-mcp (official SDK stdio + HTTP)",
+        "state": "SUCCESS",
+        "workflow": "ci"
+      },
+      {
+        "bucket": "pass",
+        "link": "https://github.com/AndreaMarro/ardesia/actions/runs/48745517018/job/149850994371",
+        "name": "engine (pytest)",
+        "state": "SUCCESS",
+        "workflow": "ci"
+      },
+      {
+        "bucket": "pass",
+        "link": "https://github.com/AndreaMarro/ardesia/actions/runs/48745517018/job/149850942767",
+        "name": "hygiene (NUL + secrets + boundary + whitespace)",
+        "state": "SUCCESS",
+        "workflow": "ci"
+      }
+    ],
+    "temporal_limit": "Questa lettura è successiva al merge comunicato da root. Non è attribuita alla finestra pre-merge e non è stata usata per autorizzare il merge.",
+    "trigger": "Il comando era già in corso quando è arrivato il messaggio root di avvenuto merge; non sono seguiti altri controlli."
+  },
+  "parent_reported_merge": {
+    "source": "Messaggio del parent /root; non verificato indipendentemente da questo agente.",
+    "merged_at": "2026-12-11T10:29:38+01:00",
+    "merge_commit": "69d5089faa2e7e99f036762aa01fe871623e1bf5",
+    "method_reported": "Merge ordinario con --match-head-commit, senza bypass.",
+    "next_owner": "Root segue CI post-merge e Pages."
+  },
+  "action_required_from_this_review": false,
+  "evidence": [
+    {
+      "file": "acquisition.json",
+      "sha256": "0e84922c659f3f0c980f0312f9315024b1a14c79873354d05e0003f41e4d8405",
+      "bytes": 2287
+    },
+    {
+      "file": "pr426-native.json",
+      "sha256": "657af08f813d9bfa5eca4f7475d47250f4f8ba38405a6e78a33b0f970083a3c9",
+      "bytes": 3936
+    },
+    {
+      "file": "required-checks-acquisition.json",
+      "sha256": "22b4c6add45f0ec291fcaf1e43a2c022bbe797335ca34b85ad97bf6b1fa6723c",
+      "bytes": 441
+    },
+    {
+      "file": "required-checks.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "file": "required-checks.stdout.json",
+      "sha256": "8576875e04db8b390d862372d54a8f916af4d7d146d3efff61741e33547e532c",
+      "bytes": 1310
+    },
+    {
+      "file": "run48745517018-jobs-latest.json",
+      "sha256": "0cdbfcd5a9d9ec4ccc25b7a79bc6294204bf663d756aea680ba33e8e6595c31c",
+      "bytes": 23742
+    },
+    {
+      "file": "run48745517018-summary.json",
+      "sha256": "b341cc38e09f091c4937b5d8a9a087f42e0606eabe8bb1cbc01cb0de18a86647",
+      "bytes": 392
+    },
+    {
+      "file": "run48746383476-jobs.json",
+      "sha256": "f7425140ce726034fed21424fae7505fda1bb90c4a709cbf91c56ee4853f691a",
+      "bytes": 2070
+    },
+    {
+      "file": "run48746383476-summary.json",
+      "sha256": "ecd4718a9acb1e6d896ab7f8ea003576e7498d8b4a412d51e80c35402cd41ae9",
+      "bytes": 401
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "acquired_from": "2026-12-11T09:35:55.426350+01:00",
+  "acquired_until": "2026-12-11T09:35:57.696443+01:00",
+  "timezone": "Europe/Rome",
+  "commands": [
+    [
+      "job-149848022867.raw.log",
+      [
+        "gh",
+        "run",
+        "view",
+        "48745517018",
+        "--job",
+        "149848022867",
+        "--log"
+      ]
+    ],
+    [
+      "job-149848022867.json",
+      [
+        "gh",
+        "api",
+        "repos/{owner}/{repo}/actions/jobs/149848022867"
+      ]
+    ],
+    [
+      "run-48745517018-summary.json",
+      [
+        "gh",
+        "api",
+        "repos/{owner}/{repo}/actions/runs/48745517018",
+        "--jq",
+        "{id,run_attempt,event,status,conclusion,head_sha,head_branch,created_at,updated_at,html_url,path}"
+      ]
+    ]
+  ],
+  "files": [
+    {
+      "path": "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/three-checks-0847/memory-integration/diagnostics-web/job-149848022867.raw.log",
+      "sha256": "e2fb3eede144ffc938c5470daac21c4852cb43ca38474adb272afbad39badf33",
+      "bytes": 158527
+    },
+    {
+      "path": "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/three-checks-0847/memory-integration/diagnostics-web/job-149848022867.json",
+      "sha256": "26babdfc7bb5fc5f7057c27f538c9f8983e7974db08a7d7659580956151a9cbe",
+      "bytes": 5422
+    },
+    {
+      "path": "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/lancio-20261211/three-checks-0847/memory-integration/diagnostics-web/run-48745517018-summary.json",
+      "sha256": "d599fe9ce7432fd3876a17a5d4aff0e8df34deee8e1eea8679ab5d44aa6aa12a",
+      "bytes": 392
+    }
+  ],
+  "scope": "Solo lettura nativa GitHub di un job e del suo run; nessuna modifica o riesecuzione."
+}

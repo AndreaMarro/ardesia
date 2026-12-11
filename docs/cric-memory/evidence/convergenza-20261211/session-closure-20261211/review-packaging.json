@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "reviewer": "/root/subscriber_content_audit",
+  "review_stage": "AFTER_LOG_WHITESPACE_PACKAGING",
+  "observed_from": "2026-12-11T11:23:21.145092+01:00",
+  "observed_until": "2026-12-11T11:23:21.238470+01:00",
+  "timezone": "Europe/Rome",
+  "target_root": "/Users/andreamarro/Paperclip-Workspaces/ardesia-ops-20261210/memory/docs/cric-memory/evidence/convergenza-20261211/session-closure-20261211",
+  "source_manifest": {
+    "path": "source-manifest.json",
+    "sha256": "31b5ddd77872e67ceb240a91519cb74c16123a0b077ad1e00f6e7e2cff08cd5f",
+    "bytes": 28149,
+    "unchanged_during_review": true
+  },
+  "normalization_receipt": {
+    "path": "whitespace-normalization.json",
+    "sha256": "f298ae5972947209f57b758d3a9f389147e1db68ca46f0bd3055bba495a79fde",
+    "bytes": 1547,
+    "recorded_at": "2026-12-11T11:21:21.590568+01:00",
+    "unchanged_during_review": true
+  },
+  "file_integrity": {
+    "targets": 50,
+    "unique_targets": 50,
+    "source_and_target_sha256_and_sizes_all_match": true,
+    "byte_identical_originals": 48,
+    "whitespace_derivations": 1,
+    "privacy_derivations": 1,
+    "failures": []
+  },
+  "archive": {
+    "path": "source-originals.zip",
+    "sha256": "289e08ed5f76d1a4bb2a66a5a4e6011a24ef9dbc3c2bac322a5a3e72383e8f49",
+    "declared_sha256_matches": true,
+    "bytes": 23534,
+    "members": 2,
+    "declared_member_count_matches": true,
+    "member_paths": [
+      "memory-426/diagnostics-web/job-149848022867.raw.log",
+      "validation/08-command.log"
+    ],
+    "raw_log_matches_external_original_byte_for_byte": true,
+    "private_auth_original_archived": false
+  },
+  "normalization": [
+    {
+      "path": "memory-426/diagnostics-web/job-149848022867.raw.log",
+      "original_sha256": "e2fb3eede144ffc938c5470daac21c4852cb43ca38474adb272afbad39badf33",
+      "expanded_sha256": "4b7dcb268c26e8e086fedd18840334e8e488ed89dae759a80c3340d75b657286",
+      "original_bytes": 158527,
+      "expanded_bytes": 158490,
+      "original_matches_declared": true,
+      "expanded_matches_declared": true,
+      "only_line_end_ascii_whitespace_removed": true,
+      "removed_spaces": 35,
+      "removed_tabs": 2,
+      "removed_bytes": 37,
+      "lf_count_unchanged": true,
+      "cr_count_unchanged": true
+    },
+    {
+      "path": "validation/08-command.log",
+      "original_sha256": "28ba694d1a93d081040ea3480e8c20ea0cea616f1b05343caeea883591073076",
+      "expanded_sha256": "a81f2bd0dc88fdcffa8050a186171f17b170d4a06926a1e4570a13c8809e598f",
+      "original_bytes": 9007,
+      "expanded_bytes": 8970,
+      "original_matches_declared": true,
+      "expanded_matches_declared": true,
+      "only_line_end_ascii_whitespace_removed": true,
+      "removed_spaces": 35,
+      "removed_tabs": 2,
+      "removed_bytes": 37,
+      "lf_count_unchanged": true,
+      "cr_count_unchanged": true
+    }
+  ],
+  "native_manifests": [
+    {
+      "manifest": "memory-426/diagnostics-web/manifest.json",
+      "sha256": "4c953ac80a8b6bcbb73980cee6e5e696a124e6326adcda13243e265e3dfb70f9",
+      "entries": 7,
+      "direct_matches": 6,
+      "original_archive_matches": 1,
+      "failures": [],
+      "pass": true
+    },
+    {
+      "manifest": "memory-426/status-readonly-20261211-102934/manifest.json",
+      "sha256": "790706add5129c813774dc604222b9284b2cd4c0592d9da5dd88000bbb4aead0",
+      "entries": 11,
+      "direct_matches": 11,
+      "original_archive_matches": 0,
+      "failures": [],
+      "pass": true
+    },
+    {
+      "manifest": "paperclip/manifest.json",
+      "sha256": "36305b027b01d604892e33e4ef0e8e8295f33b307c41bf1fe0e1a42a7014df90",
+      "entries": 16,
+      "direct_matches": 16,
+      "original_archive_matches": 0,
+      "failures": [],
+      "pass": true
+    }
+  ],
+  "privacy": {
+    "private_ids_in_external_original": 2,
+    "residual_private_ids_found": false,
+    "affected_paths": [],
+    "scan_scope": "50 target, manifest sorgente, ricevuta normalizzazione, ZIP compresso, entrambi i membri decompressi e metadati ZIP",
+    "private_values_printed": false
+  },
+  "source_or_target_mutations_by_reviewer": false,
+  "product_tests_run": false,
+  "scope_limit": "Integrità, provenienza e due omissioni privacy soltanto. Prosa, nuove chat, CI e nuove funzionalità non riesaminate.",
+  "result": "PASS_SCOPED",
+  "conclusion": "PASS circoscritto. I 50 target sono coerenti con il manifest: 48 byte-identici, una derivazione whitespace e una privacy. Nei due log sono stati rimossi, per ciascuno, 37 byte finali: 35 spazi ASCII e 2 tab, senza altre differenze o variazioni dei terminatori di riga. I due membri ZIP corrispondono agli hash e alle dimensioni dichiarati; il log GH archiviato è identico anche all'originale operativo esterno. I manifest nativi risolvono 7/7, 11/11 e 16/16 voci, usando lo ZIP per il solo log GH normalizzato. I due ID privati sono assenti anche dai membri e dai metadati ZIP."
+}

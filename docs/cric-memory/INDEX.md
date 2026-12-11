@@ -4,7 +4,7 @@ Generato da `python3 bin/cric_memory.py build`; modificare i record, non questo 
 
 Situazione dichiarata: **2026-12-11**. La validazione tecnica non attesta la verità delle affermazioni.
 
-Impronta degli input: `8795cb9b0e96cb168019c0c21e55d9df52b606de9c11eb245f7fec75de765439`.
+Impronta degli input: `9f135ae91f8df5e9bb31f8664754a87042d022be42e68a81fe7b9630c4ad9ec6`.
 
 | Nodo | Tipo | Lavoro | Prove | Accettazione |
 | --- | --- | --- | --- | --- |
@@ -3245,7 +3245,7 @@ Collegamenti e rimandi inversi:
 
 ## EVIDENCE-CONVERGENZA-20261211 — 11 dicembre: rettifica Paperclip, landing e audit di qualità
 
-Tre verifiche: archivio corrente alle 08:49 con sei v1 e 991 versioni/13 PDF invariati; recupero C2 Q044→Q041 provato in browser isolati con scelta e persistenza; prima domanda reale Notebook C2 con citazione aperta nel profilo autorizzato Andrea. Ritorno mobile corretto nella #425, integrata e pubblicata: 27 hash, 8 esclusioni e 2 percorsi pubblici riusciti. La vista di uno studente autenticato e l’adozione delle sei v2 restano distinte; nessuna modifica allo storico o accettazione editoriale implicita.
+Sessione consolidata con le prove già canoniche e la chiusura della #426: merge 69d5089 e CI: tutti gli 8 job riusciti. 425 pubblicata, archivio ancora sei v1, recupero C2 e primo pilot Notebook conclusi nei rispettivi perimetri. DiagnosiPaperclip: servizio acceso ma nessun lavoro attivo nel campione; ripresa non avviata. OrariaChatGPT in pausa su richiesta, rapporto delle 10 completato; takeover richiesto ma login non osservato. Ricerche mirate sui quattro fili: estratti parziali, attribuzione completa per titolo non certificata; limiti e priorità conservati.
 
 Fonti:
 
@@ -3333,6 +3333,11 @@ Fonti:
 - [docs/cric-memory/evidence/convergenza-20261211/resume-20261211/final-indexed-manifest-verification.json](../../docs/cric-memory/evidence/convergenza-20261211/resume-20261211/final-indexed-manifest-verification.json)
 - [docs/cric-memory/evidence/convergenza-20261211/percorsi-20261211-0847/outcome.json](../../docs/cric-memory/evidence/convergenza-20261211/percorsi-20261211-0847/outcome.json)
 - [docs/cric-memory/evidence/convergenza-20261211/release-425/release-receipt.json](../../docs/cric-memory/evidence/convergenza-20261211/release-425/release-receipt.json)
+- [docs/cric-memory/evidence/convergenza-20261211/session-closure-20261211/README.md](../../docs/cric-memory/evidence/convergenza-20261211/session-closure-20261211/README.md)
+- [docs/cric-memory/evidence/convergenza-20261211/session-closure-20261211/source-manifest.json](../../docs/cric-memory/evidence/convergenza-20261211/session-closure-20261211/source-manifest.json)
+- [docs/cric-memory/evidence/convergenza-20261211/session-closure-20261211/chat-directives.json](../../docs/cric-memory/evidence/convergenza-20261211/session-closure-20261211/chat-directives.json)
+- [docs/cric-memory/evidence/convergenza-20261211/session-closure-20261211/auth-handoff.json](../../docs/cric-memory/evidence/convergenza-20261211/session-closure-20261211/auth-handoff.json)
+- [docs/cric-memory/evidence/convergenza-20261211/session-closure-20261211/diary-user-report.json](../../docs/cric-memory/evidence/convergenza-20261211/session-closure-20261211/diary-user-report.json)
 
 Collegamenti e rimandi inversi:
 
@@ -3482,12 +3487,15 @@ Collegamenti e rimandi inversi:
 
 ## EVIDENCE-HANDOFF-V4-20261211 — 11 dicembre: consegna nativa circoscritta v4
 
-AND-289 prova la consegna deterministica; AND-290 prova modello, letture e consegna v4 nel run nativo succeeded. Report identico, solo ticket di rapporto done, gate invariato, configurazioni ripristinate. 3 richieste Luna; cache-write e stima nativa distinti. Nessun controller continuo generico o accettazione prodotto.
+AND-289 e AND-290 conservano le prove di consegna nativa e il ripristino. La diagnosi 10:40–10:44 trova servizio acceso, 27 agenti idle/3 paused e nessun run attivo nel campione; timer disattivati e contratti scaduti. Non è installato un controller continuo. AND-282 senza owner ha una bozza non applicata; ripresa non avviata e contabilità non completamente riconciliata.
 
 Fonti:
 
 - [docs/cric-memory/evidence/convergenza-20261211/handoff-v4/OBSERVED-NATIVE.md](../../docs/cric-memory/evidence/convergenza-20261211/handoff-v4/OBSERVED-NATIVE.md)
 - [docs/cric-memory/evidence/convergenza-20261211/model-report-v4/README.md](../../docs/cric-memory/evidence/convergenza-20261211/model-report-v4/README.md)
+- [docs/cric-memory/evidence/convergenza-20261211/session-closure-20261211/paperclip/receipt.json](../../docs/cric-memory/evidence/convergenza-20261211/session-closure-20261211/paperclip/receipt.json)
+- [docs/cric-memory/evidence/convergenza-20261211/session-closure-20261211/paperclip/manifest.json](../../docs/cric-memory/evidence/convergenza-20261211/session-closure-20261211/paperclip/manifest.json)
+- [docs/cric-memory/evidence/convergenza-20261211/session-closure-20261211/paperclip/AND-282-reconciliation-draft.md](../../docs/cric-memory/evidence/convergenza-20261211/session-closure-20261211/paperclip/AND-282-reconciliation-draft.md)
 
 Collegamenti e rimandi inversi:
 
