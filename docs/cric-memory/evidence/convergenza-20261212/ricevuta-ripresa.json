@@ -1,0 +1,134 @@
+{
+  "osservazioni": {
+    "sogliaCodex": {
+      "richiestaResiduaPercento": 3,
+      "osservazioneResiduaPercento": 31,
+      "finestraMinuti": 10080,
+      "osservataAlle": "2026-12-12T08:40:00+01:00",
+      "primaCopiaAnticipata": true,
+      "letturaSuccessiva": {
+        "residuaPercento": 16,
+        "osservataAlle": "2026-12-12T09:01:00+01:00"
+      }
+    },
+    "vetrina": {
+      "promossaAlle": "2026-12-12T08:20:43+01:00",
+      "merge": "7d633385f6737d8ab497d38fbace45dbd7137268",
+      "rollback": "dpl_2fmWGxAiffMdrkUiMDiyUiX9L4tF",
+      "manifestSHA256": "a8a1a321d4f009bc54c6a11348be2b36c1ee297c590ff23cccd639656f095cee",
+      "letturaHTTPS": "2026-12-12T08:21:26+01:00",
+      "indirizzi": {
+        "https://cric.studio": {
+          "risorseConSHA256Coincidente": 36,
+          "percorsiEsclusiConHTTP404": 8
+        },
+        "https://ardesia-cric-medicina.vercel.app": {
+          "risorseConSHA256Coincidente": 36,
+          "percorsiEsclusiConHTTP404": 8
+        }
+      },
+      "percorsiMobili": [
+        {
+          "engine": "Chromium",
+          "width": 320,
+          "height": 568,
+          "javascript": true,
+          "ctaBottom": 550,
+          "solutionSteps": 4,
+          "keyboardToBook": true
+        },
+        {
+          "engine": "Chromium",
+          "width": 320,
+          "height": 568,
+          "javascript": false,
+          "ctaBottom": 550,
+          "solutionSteps": 4,
+          "keyboardToBook": true
+        },
+        {
+          "engine": "WebKit",
+          "width": 390,
+          "height": 844,
+          "javascript": true,
+          "ctaBottom": 517,
+          "solutionSteps": 4,
+          "keyboardToBook": true
+        },
+        {
+          "engine": "WebKit",
+          "width": 390,
+          "height": 844,
+          "javascript": false,
+          "ctaBottom": 517,
+          "solutionSteps": 4,
+          "keyboardToBook": true
+        }
+      ]
+    },
+    "archivioDiProduzione": {
+      "revisione": 294,
+      "contenutiCorrenti": 991,
+      "versioniTotali": 1009,
+      "pdfCorrenti": 13,
+      "pagineFascicoli": 448,
+      "sha256": "a624e923adc544d7af2cdc5ea8e225713217e2cb7fd422029ab7a7f45a87cc90"
+    },
+    "composizioneLocale": {
+      "osservataAlle": "2026-12-12T08:42:15+01:00",
+      "successori": 13,
+      "nuoviPDF": [
+        "C1-dispensa",
+        "C1-esercizi",
+        "C3-esercizi",
+        "C4-esercizi",
+        "C6-esercizi"
+      ],
+      "downloadAbilitati": 13,
+      "dinieghiSenzaCorsi": 13,
+      "tabelleVerificate": 23,
+      "versioniStoricheConservate": 1009,
+      "scrittureLive": 0
+    },
+    "paperclip": {
+      "osservazioneUTC": "2026-12-12T07:47:30.210729+00:00",
+      "modello": "gpt-6-luna",
+      "reasoningEffort": "max",
+      "conteggi": {
+        "rapportiFinali": 148,
+        "registrazioniRun": 156,
+        "idArchivio": 991,
+        "idConPrimaLettura": 423,
+        "quesitiConConfrontoChiave": 60,
+        "idConAlmenoUnPassaggioAperto": 645,
+        "pagineFisiche": 927,
+        "pagineConRiscontroIndividuale": 392,
+        "svgUnici": 166,
+        "svgConRenderChromiumConsegnato": 100
+      },
+      "pacchettoSHA256": "152f7028451c0fac39319e4491a60fe392903d81d626107b877a9396b85d15ec",
+      "ticketSenzaRicevuta": "AND-390",
+      "recuperoDidattico": "AND-413"
+    },
+    "manualeInPreview": {
+      "edizione": "R11",
+      "manifestSHA256": "66fdd4675f32630f31661d3e996fcda4e239695c33da51cc4c03395ad6e1d18f",
+      "pdfSHA256": "e4b12de1bccbbe28b7dc8a19cf4929df0dab73c54a1b4c524c9145f15709bc32",
+      "proveRemote": 36,
+      "risposteConDigest": 12,
+      "dinieghiHTTP403": 24,
+      "cache": "no-store",
+      "fonte": "https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7647611757"
+    },
+    "depositoPrivato": {
+      "url": "https://github.com/AndreaMarro/ardesia-knowledge/releases/tag/cric-editoriale-20261212-r1",
+      "depositatoUTC": "2026-12-12T07:55:19Z",
+      "fileNelManifest": 2572,
+      "sha256CMS": "91c33bcba9d61caffec0c4da1ad16b6e52ab37c89ae3f8d6f8163a67e9f67e21",
+      "sha256ZIPRipristinato": "14c269b156bd3fcc2c8746e90e37ef4160a1a4302a65a31ab693c6bd080e2e8d",
+      "byteZIPRipristinato": 161382814,
+      "manifestInternoSHA256": "d9b84587bee51d650283f6117b9d7efa1715fdccd17684a1dce5dcfb6fc3b38a",
+      "verifica": "Lettura e decifratura integrale indipendente dall’allegato GitHub"
+    }
+  }
+}
