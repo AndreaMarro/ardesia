@@ -129,6 +129,118 @@
       "byteZIPRipristinato": 161382814,
       "manifestInternoSHA256": "d9b84587bee51d650283f6117b9d7efa1715fdccd17684a1dce5dcfb6fc3b38a",
       "verifica": "Lettura e decifratura integrale indipendente dall’allegato GitHub"
+    },
+    "supplemento01": {
+      "membriVerificati": 154,
+      "manifestSHA256": "aef37463e0fa182fad32511403c4625de1e208718078aa63b226f58504d5ab8b",
+      "archivio": {
+        "file": "cric-editoriale-20261212-integrazione-01.zip",
+        "sha256": "ce8654d5e34f049df4a08063a29df3bc71b0232ab0b57cc411ff1942317d241b",
+        "bytes": 23611756
+      },
+      "capsula": {
+        "file": "cric-editoriale-20261212-integrazione-01.cms",
+        "sha256": "21035f8828ed76099a0d3c748a6be98e90e8f7702d53c4003aafe443a1ef1bfe",
+        "bytes": 23612317
+      },
+      "paperclipUTC": "2026-12-12T08:02:55Z",
+      "rilettura": "Scaricato per intero da GitHub e decifrato con verifica di byte e impronte da una seconda chat."
+    },
+    "simulazioniC6": {
+      "rilevataUTC": "2026-12-12T08:13:16.787682+00:00",
+      "runtime": "1c590f56c4977ca36c82d6da89afbb5a7c1e362d",
+      "revisione": 294,
+      "prova": "Servizio studente e archivio SQLite sintetico in memoria",
+      "durate": [
+        {
+          "fascicolo": 1,
+          "minutiRichiesti": null,
+          "minutiEffettivi": 50
+        },
+        {
+          "fascicolo": 1,
+          "minutiRichiesti": 65,
+          "minutiEffettivi": 65
+        },
+        {
+          "fascicolo": 1,
+          "minutiRichiesti": 75,
+          "minutiEffettivi": 75
+        },
+        {
+          "fascicolo": 2,
+          "minutiRichiesti": null,
+          "minutiEffettivi": 50
+        },
+        {
+          "fascicolo": 2,
+          "minutiRichiesti": 65,
+          "minutiEffettivi": 65
+        },
+        {
+          "fascicolo": 2,
+          "minutiRichiesti": 75,
+          "minutiEffettivi": 75
+        },
+        {
+          "fascicolo": 3,
+          "minutiRichiesti": null,
+          "minutiEffettivi": 50
+        },
+        {
+          "fascicolo": 3,
+          "minutiRichiesti": 65,
+          "minutiEffettivi": 65
+        },
+        {
+          "fascicolo": 3,
+          "minutiRichiesti": 75,
+          "minutiEffettivi": 75
+        }
+      ],
+      "tipiRisposte": {
+        "1": {
+          "choice": 21,
+          "text": 10
+        },
+        "2": {
+          "choice": 21,
+          "text": 10
+        },
+        "3": {
+          "choice": 21,
+          "text": 10
+        }
+      },
+      "pdfSHA256": "37e886320b95ef4cc5bcf57d3078febd51e683923d8b632fd4f46d7f17a1f866",
+      "dicitura50MinutiNelloStampato": 3,
+      "regola": "https://www.uniroma1.it/it/pagina/semestre-aperto-2026-2027-guida-alla-frequenza-dei-corsi"
+    },
+    "feedbackPubblicoC2": {
+      "oraUTC": "2026-12-12T08:13:20.560Z",
+      "profili": [
+        {
+          "browser": "Chromium",
+          "javascript": false,
+          "risposteVerificate": 9
+        },
+        {
+          "browser": "Chromium",
+          "javascript": true,
+          "risposteVerificate": 9
+        },
+        {
+          "browser": "WebKit",
+          "javascript": false,
+          "risposteVerificate": 9
+        },
+        {
+          "browser": "WebKit",
+          "javascript": true,
+          "risposteVerificate": 9
+        }
+      ],
+      "perimetro": "Nomi, scelta, focus, stato visibile e indizio leggibili nell’albero accessibile. L’annuncio vocale automatico richiede una prova con il lettore vocale."
     }
   }
 }
