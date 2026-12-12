@@ -1,0 +1,139 @@
+{
+  "id": "notebook-cta-stevino-20261212",
+  "recorded_at": "2026-12-12T09:13:12+01:00",
+  "observed_at": "2026-12-12T09:13:12+01:00",
+  "timezone": "Europe/Rome",
+  "owner": "fluidi_didattica",
+  "baseCommit": "7d633385f6737d8ab497d38fbace45dbd7137268",
+  "candidateCommits": [
+    "01203f85a",
+    "fb9dfd9a4"
+  ],
+  "branch": "ux/cric-notebooklm-cta-20261212",
+  "production": {
+    "origin": "https://cric.studio/",
+    "status": 200,
+    "previousCta": "Prova il notebook dei fluidi",
+    "previousTarget": "#fonti-notebook",
+    "targetWasStaticSummary": true,
+    "courseExampleIdsPresent": [
+      "prova-c1",
+      "prova-c2",
+      "prova-c3",
+      "prova-c4",
+      "prova-c5",
+      "prova-c6"
+    ],
+    "courseRouteStatuses": {
+      "C1": 200,
+      "C2": 200,
+      "C3": 200,
+      "C4": 200,
+      "C5": 200,
+      "C6": 200
+    },
+    "c2": {
+      "status": 200,
+      "modulePresent": true,
+      "modelConditionsVisible": [
+        "laminare",
+        "stazionario",
+        "newtoniano",
+        "incomprimibile"
+      ]
+    },
+    "c4": {
+      "status": 200,
+      "homeSamplePhysicalConditionsVisible": true,
+      "idealResistorsAndSourceSpecified": true,
+      "parallelBranchesSharePotentialDifference": true
+    },
+    "materials": {
+      "status": 200,
+      "threePublicCitationsAndThreeOpenStaxAlternatives": true
+    },
+    "privateNotebookDestinationPresent": false
+  },
+  "notebookAccess": {
+    "officialHelp": "https://support.google.com/gemininotebook/answer/16322204?hl=it",
+    "publicLinkRequiresGoogleAccount": true,
+    "privateStudentNotebookPath": "NOT_VERIFIED",
+    "secondReader": "NOT_RUN",
+    "quaderniSourcePath": "apps/web/src/integrations/notebook/ScientificNotebooks.tsx",
+    "sourceExposesNotebookLmLink": false,
+    "permissionsChanged": false,
+    "invitesSent": false,
+    "identitiesCreated": false
+  },
+  "candidate": {
+    "publicFiles": 36,
+    "manifestSha256": "658071c121e405b588f0fa894c5c5dca80c8acab5ead5118a7afae0b06d01512",
+    "ctaTarget": "/prove/c2/#tubi-c2",
+    "summaryExplicitlyStatic": true,
+    "googleAccessRequirementsExplained": true,
+    "privateNotebookLinksInHome": false,
+    "verificationCommand": "python3 apps/cric-vetrina/release.py --verify <site>",
+    "verificationResult": "PASS",
+    "counterproofCommand": "python3 apps/cric-vetrina/release.py --counterproof <site>",
+    "counterproofResult": "PASS",
+    "counterproofs": [
+      "false NotebookLM promise rejected",
+      "private NotebookLM destination rejected",
+      "mobile C2 destination, drawing scale, circuit shortcut, wave phase and excerpt regressions rejected"
+    ]
+  },
+  "chromium": {
+    "version": "158.0.8127.109",
+    "mode": "headless via DevTools Protocol; CUA browser surface unavailable",
+    "viewports": [
+      {
+        "width": 320,
+        "height": 800,
+        "homeHorizontalOverflow": false,
+        "tabEnterReachedC2": true,
+        "tabCount": 56,
+        "destination": "/prove/c2/#tubi-c2",
+        "horizontalOverflowAfterNavigation": false
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "homeHorizontalOverflow": false,
+        "tabEnterReachedC2": true,
+        "tabCount": 56,
+        "destination": "/prove/c2/#tubi-c2",
+        "horizontalOverflowAfterNavigation": false
+      },
+      {
+        "width": 1280,
+        "height": 900,
+        "homeHorizontalOverflow": false,
+        "tabEnterReachedC2": true,
+        "tabCount": 61,
+        "destination": "/prove/c2/#tubi-c2",
+        "horizontalOverflowAfterNavigation": false
+      }
+    ],
+    "outboundRequestsDuringStaticCandidatePath": []
+  },
+  "stevinoExcerpt": {
+    "sha256": "7a613188bf8316f0c6cd7f01c2836882c06fd9b0c541feef1e76282a9117c710",
+    "pages": 3,
+    "printedPages": [
+      72,
+      73,
+      74
+    ],
+    "internalPdfLinks": 6,
+    "publicExternalSources": 3,
+    "fullManualIncluded": false,
+    "page72StatementConfirmedInPdfText": true,
+    "page72PngSha256": "c6b104f5ff481b7a25e7e36f72d5461b5a7cef24185712a758b16fa446b9256a",
+    "otherPreviewImagesByteIdentical": true
+  },
+  "distribution": {
+    "merge": "NOT_DONE",
+    "deployment": "NOT_DONE",
+    "parentDecisionPending": true
+  }
+}

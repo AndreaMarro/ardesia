@@ -4,15 +4,15 @@
       "id": "EVIDENCE-NOTEBOOK-SOURCES-20261211",
       "type": "evidence",
       "title": "11 dicembre: fonti e prove dei sei notebook",
-      "summary": "Nuova controprova su 15 casi C1 e C3–C6 con fonti pubbliche: 19 occorrenze Git e sei gruppi razionali. Zero nuove interrogazioni NotebookLM e nessuna citazione privata osservata: apertura dell’origine bloccata dalla revisione automatica dell’autorizzazione, senza deduzioni sullo stato dell’account. Pilot C2 precedente conservato separatamente; altri accessi e secondo lettore restano da verificare.",
+      "summary": "Read-only public review: production home still routes “Prova il notebook dei fluidi” to static #fonti-notebook; no private NotebookLM link is present. C1–C6, C2, C4 and materials are reachable. Separate public-source PR corrects the CTA and page 72 excerpt; no authorized student NotebookLM route or second reader verified. Earlier authorized C2 pilot remains preserved.",
       "work_status": "in_progress",
       "evidence_status": "observed",
       "acceptance_status": "pending",
-      "recorded_at": "2026-12-11T15:14:19+01:00",
-      "observed_at": "2026-12-11T15:14:19+01:00",
+      "recorded_at": "2026-12-12T09:13:12+01:00",
+      "observed_at": "2026-12-12T09:13:12+01:00",
       "scope": {
-        "recorded_at": "2026-12-11T09:04:19.588931+01:00",
-        "status": "PUBLIC_SOURCE_COUNTERPROOF_COMPLETE_PRIVATE_NOTEBOOK_ACCESS_BLOCKED",
+        "recorded_at": "2026-12-12T09:13:12+01:00",
+        "status": "LIVE_PUBLIC_CTA_MISLEADING_LOCAL_FIX_PR_PENDING_NOTEBOOK_ACCESS_UNVERIFIED",
         "receipt": "notebook-audit/README.md",
         "review": "notebook-audit/review.md",
         "notebooks_identified": 6,
@@ -23,8 +23,8 @@
         "public_dossier_files": 20,
         "imported_source_inventory": "C2 nine selected entries observed; five others untested",
         "private_notebook_urls": "RETAINED_ONLY_IN_RESTRICTED_OPERATIONAL_DOSSIER",
-        "reader_access": "Authorized Andrea context; second reader NOT_RUN",
-        "notebook_responses": "Previous C2 pilot preserved; zero new queries in 15-case counterproof",
+        "reader_access": "Earlier authorized Andrea C2 pilot preserved; public Quaderni source exposes personal PDF annotation, no NotebookLM link found; student NotebookLM path NOT_VERIFIED; second reader NOT_RUN.",
+        "notebook_responses": "Previous authorized C2 pilot preserved; zero new NotebookLM queries in this follow-up.",
         "scheduled_followup": "Four-gap addendum completed; next gate is actual inventory, permissions and reader responses, not another rewrite.",
         "historical_partial_citations": [
           "C2-03",
@@ -57,7 +57,11 @@
           {
             "summary": "Pilot C2 reale nel profilo autorizzato Andrea: nove fonti selezionate, una nuova domanda serie/parallelo completata e citazione 6 aperta pertinente. Rapporti 4/2/2 verificati. Non secondo lettore, non 18 risposte preparate né inventario degli altri cinque notebook. Il blocco storico delle 06:18 dell’estensione resta conservato; nessun import o permesso cambiato.",
             "observed_at": "2026-12-11T09:04:19.588931+01:00",
-            "superseded_at": "2026-12-11T15:14:19+01:00"
+            "superseded_at": "2026-12-12T09:13:12+01:00"
+          },
+          {
+            "summary": "Read-only public review: production home still routes “Prova il notebook dei fluidi” to static #fonti-notebook; no private NotebookLM link is present. C1–C6, C2, C4 and materials are reachable. Separate public-source PR corrects the CTA and page 72 excerpt; no authorized student NotebookLM route or second reader verified. Earlier authorized C2 pilot remains preserved.",
+            "observed_at": "2026-12-12T09:13:12+01:00"
           }
         ],
         "latest_live_attempt": {
@@ -114,6 +118,23 @@
           "reason": "Automatic approval review blocked private account access",
           "previous_c2_pilot": "PRESERVED",
           "receipt": "notebook-audit/controprova-1411/README.md"
+        },
+        "public_path_followup": {
+          "observed_at": "2026-12-12T09:13:12+01:00",
+          "live_home_status": 200,
+          "live_cta": "Prova il notebook dei fluidi",
+          "live_target": "#fonti-notebook (static summary)",
+          "private_notebook_link_in_home": false,
+          "public_examples": "C1-C6 IDs present; routes returned HTTP 200",
+          "c2_and_c4_conditions": "Public examples state their model conditions; verified without NotebookLM",
+          "candidate_receipt": "docs/cric-memory/evidence/convergenza-20261212/notebook-cta/README.md",
+          "candidate_commits": [
+            "01203f85a",
+            "fb9dfd9a4"
+          ],
+          "pr_state": "NOT_OPENED_AT_RECEIPT_TIME",
+          "student_notebook_path": "NOT_VERIFIED",
+          "permissions_or_invites_changed": false
         }
       },
       "sources": [
@@ -166,6 +187,16 @@
           "path": "docs/cric-memory/evidence/convergenza-20261211/notebook-audit/controprova-1411/receipt.json",
           "observed_at": "2026-12-11T15:14:19+01:00",
           "method": "Local receipt read; scope and original observation times preserved"
+        },
+        {
+          "path": "docs/cric-memory/evidence/convergenza-20261212/notebook-cta/README.md",
+          "observed_at": "2026-12-12T09:13:12+01:00",
+          "method": "Read-only public HTTP review plus local 36-file release and Chromium 158 keyboard/viewport verification; no NotebookLM execution or account access inferred."
+        },
+        {
+          "path": "docs/cric-memory/evidence/convergenza-20261212/notebook-cta/receipt.json",
+          "observed_at": "2026-12-12T09:13:12+01:00",
+          "method": "Read-only public HTTP review plus local 36-file release and Chromium 158 keyboard/viewport verification; no NotebookLM execution or account access inferred."
         }
       ],
       "tags": [

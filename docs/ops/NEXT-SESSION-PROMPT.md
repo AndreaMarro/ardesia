@@ -4,9 +4,9 @@
 
 La regia coordina cinque chat attraverso la [memoria comune](https://github.com/AndreaMarro/ardesia/issues/367). I responsabili di vetrina, app, libro e laboratori vi registrano la candidata, la versione verificata e la prova sul servizio.
 
-1. Ricostruire la vetrina dal merge approvato. Confrontare i 35 file con il manifest e ripercorrere su entrambi gli alias diario, corsi, prova C2 e lettura del libro. Conservare il riferimento al deployment precedente.
-2. Completare le seconde letture del libro, dei quaderni e degli esercizi sulle versioni identificate dalla ricevuta del 12 dicembre. Consegnare le correzioni adottate agli owner dei materiali privati e riprovare il caso che le ha motivate.
-3. Verificare con uno studente consenziente l’accesso ordinario e il recupero del quaderno, osservando compito, risposta, ripresa e tempi. Il test tecnico su dati di prova documenta il funzionamento del percorso.
+1. Integrare la candidata pubblica derivata da #442 solo dopo review e CI; confrontare i 36 file con il manifest, poi ripercorrere su entrambi gli alias diario, sei esempi, C2, C4, materiali e il nuovo rimando pubblico. Conservare il riferimento al deployment precedente. La correzione della CTA e la p. 72 sono in due commit distinti nella ricevuta [Notebook e Stevino](../cric-memory/evidence/convergenza-20261212/notebook-cta/README.md).
+2. Completare le seconde letture del libro, dei quaderni e degli esercizi sulle versioni identificate dalla ricevuta del 12 dicembre. Consegnare le correzioni adottate agli owner dei materiali privati e riprovare il caso che le ha motivate. Il percorso NotebookLM di uno studente autorizzato resta NOT_VERIFIED; la sorgente Quaderni consultata non espone un collegamento NotebookLM.
+3. Verificare con uno studente consenziente l’accesso ordinario e il recupero del quaderno, osservando compito, risposta, ripresa e tempi, senza attribuire la verifica a un profilo sintetico. Il test tecnico su dati di prova documenta il funzionamento del percorso.
 
 [Prove e limiti della candidata](../cric-memory/evidence/convergenza-20261212/prima-edizione.md)
 
