@@ -4,7 +4,7 @@ Generato da `python3 bin/cric_memory.py build`; modificare i record, non questo 
 
 Situazione dichiarata: **2026-12-12**. La validazione tecnica non attesta la verità delle affermazioni.
 
-Impronta degli input: `1a9f37b96d325550f0a8b138a19661fd4437d194664b24626e1920390c7c9ad5`.
+Impronta degli input: `b70b87a0a5dad557709d1fb687a24726446ab456b8792314d94f17b17ef7beaa`.
 
 | Nodo | Tipo | Lavoro | Prove | Accettazione |
 | --- | --- | --- | --- | --- |
@@ -3610,7 +3610,7 @@ Collegamenti e rimandi inversi:
 
 ## EVIDENCE-NOTEBOOK-SOURCES-20261211 — 11 dicembre: fonti e prove dei sei notebook
 
-Nuova controprova su 15 casi C1 e C3–C6 con fonti pubbliche: 19 occorrenze Git e sei gruppi razionali. Zero nuove interrogazioni NotebookLM e nessuna citazione privata osservata: apertura dell’origine bloccata dalla revisione automatica dell’autorizzazione, senza deduzioni sullo stato dell’account. Pilot C2 precedente conservato separatamente; altri accessi e secondo lettore restano da verificare.
+Read-only public review: production home still routes “Prova il notebook dei fluidi” to static #fonti-notebook; no private NotebookLM link is present. C1–C6, C2, C4 and materials are reachable. Separate public-source PR corrects the CTA and page 72 excerpt; no authorized student NotebookLM route or second reader verified. Earlier authorized C2 pilot remains preserved.
 
 Fonti:
 
@@ -3624,6 +3624,8 @@ Fonti:
 - [docs/cric-memory/evidence/convergenza-20261211/percorsi-20261211-0847/outcome.json](../../docs/cric-memory/evidence/convergenza-20261211/percorsi-20261211-0847/outcome.json)
 - [docs/cric-memory/evidence/convergenza-20261211/notebook-audit/controprova-1411/README.md](../../docs/cric-memory/evidence/convergenza-20261211/notebook-audit/controprova-1411/README.md)
 - [docs/cric-memory/evidence/convergenza-20261211/notebook-audit/controprova-1411/receipt.json](../../docs/cric-memory/evidence/convergenza-20261211/notebook-audit/controprova-1411/receipt.json)
+- [docs/cric-memory/evidence/convergenza-20261212/notebook-cta/README.md](../../docs/cric-memory/evidence/convergenza-20261212/notebook-cta/README.md)
+- [docs/cric-memory/evidence/convergenza-20261212/notebook-cta/receipt.json](../../docs/cric-memory/evidence/convergenza-20261212/notebook-cta/receipt.json)
 
 Collegamenti e rimandi inversi:
 
