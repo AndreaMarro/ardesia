@@ -23,9 +23,9 @@ export function solve(p) {
   return { ...s, sharp: focusState === 'sharp', focusState };
 }
 const screenReadings = {
-  infinite: 'nessun fuoco a distanza finita',
+  infinite: 'raggi paralleli, immagine all’infinito',
   virtual: 'immagine virtuale, non proiettabile',
-  outside: 'fuoco oltre la corsa dello schermo',
+  outside: 'immagine reale oltre la corsa dello schermo',
   sharp: 'a fuoco',
   blur: 'fuori fuoco',
 };
