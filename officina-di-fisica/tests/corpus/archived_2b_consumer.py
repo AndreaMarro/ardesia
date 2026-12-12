@@ -1,7 +1,7 @@
 """Replay the dated H2B suite on its actual 11 December 2026 installation.
 
-Only the fixture of DiaryEpoch20261211 is selected. Its assertions, observer
-pins and original source bytes are retained. Recovery-epoch tests inspect the installed candidate and its current registries.
+Only the fixture of DiaryEpoch20261211 is selected here. The assertions,
+observer pins and original source bytes are retained.
 """
 import atexit
 from contextlib import ExitStack
@@ -66,19 +66,23 @@ def verify_dated_sources():
 @lru_cache(maxsize=1)
 def archived_app():
     verify_dated_sources()
+    return reconstruct_installation(COMMIT, RUNTIME, 536, FROZEN, 'archived-h2b-')
+
+
+def reconstruct_installation(commit, runtime, file_count, frozen, prefix):
     work = APP / 'var'
     work.mkdir(exist_ok=True)
-    scratch = TemporaryDirectory(prefix='archived-h2b-', dir=work)
+    scratch = TemporaryDirectory(prefix=prefix, dir=work)
     atexit.register(scratch.cleanup)
     dest = Path(scratch.name)
     paths = ('server', 'static', 'content', 'contracts', 'migrations', 'policies',
              'extensions', 'package.json', 'package-lock.json')
     present = subprocess.check_output(
-        ['git', 'ls-tree', '--name-only', COMMIT + ':officina-di-fisica'],
+        ['git', 'ls-tree', '--name-only', commit + ':officina-di-fisica'],
         cwd=APP.parent, text=True).splitlines()
     tracked = [name for name in paths if name in present]
     proc = subprocess.Popen(
-        ['git', 'archive', COMMIT + ':officina-di-fisica', '--', *tracked],
+        ['git', 'archive', commit + ':officina-di-fisica', '--', *tracked],
         cwd=APP.parent, stdout=subprocess.PIPE)
     try:
         with tarfile.open(fileobj=proc.stdout, mode='r|') as archive:
@@ -94,16 +98,19 @@ def archived_app():
     finally:
         proc.stdout.close()
         if proc.wait():
-            raise ValueError('Could not reconstruct immutable H2B installation')
+            raise ValueError('Could not reconstruct immutable historical installation')
     for name in ('tools', 'tests', 'node_modules'):
         (dest / name).symlink_to(APP / name, target_is_directory=True)
 
-    # Reconstruct the dated selectors and saved nine reports from immutable Git.
+    def pinned_bytes(relative):
+        return subprocess.check_output(['git', 'show', commit + ':officina-di-fisica/' + relative], cwd=APP.parent)
+
+    # Reconstruct the dated selectors and saved reports from immutable Git.
     # Other evidence is shared: its original hashes remain checked by the suite.
     def link_tree(source, target, relative):
-        if relative in FROZEN:
-            target.write_bytes(historical_bytes(relative))
-        elif any(name.startswith(relative + '/') for name in FROZEN):
+        if relative in frozen:
+            target.write_bytes(pinned_bytes(relative))
+        elif any(name.startswith(relative + '/') for name in frozen):
             target.mkdir()
             for child in source.iterdir():
                 link_tree(child, target / child.name, relative + '/' + child.name)
@@ -112,25 +119,25 @@ def archived_app():
 
     for name in ('editorial', 'docs'):
         link_tree(APP / name, dest / name, name)
-    for relative in FROZEN:
-        if (dest / relative).read_bytes() != historical_bytes(relative):
-            raise ValueError('Historical H2B fixture differs: ' + relative)
+    for relative in frozen:
+        if (dest / relative).read_bytes() != pinned_bytes(relative):
+            raise ValueError('Historical fixture differs: ' + relative)
     fingerprint = runtime_fingerprint(dest)
-    if fingerprint['sha256'] != RUNTIME or len(fingerprint['files']) != 536:
-        raise ValueError('Reconstructed H2B installation does not match its original bytes')
+    if fingerprint['sha256'] != runtime or len(fingerprint['files']) != file_count:
+        raise ValueError('Reconstructed historical installation does not match its original bytes')
     return dest
 
 
-def bind_epoch(test_module, cls):
+def bind_epoch(test_module, cls, installation=archived_app, modules=H2B_MODULES):
     prepare = cls.setUpClass
 
     @classmethod
     def start(case):
         scope = ExitStack()
         case.addClassCleanup(scope.close)
-        fixture = archived_app()
+        fixture = installation()
         scope.enter_context(patch.object(test_module, 'APP', fixture))
-        for name in H2B_MODULES:
+        for name in modules:
             module = importlib.import_module('tools.corpus_engineering.' + name)
             relative = Path(module.__file__).relative_to(APP)
             if hasattr(module, 'APP'):

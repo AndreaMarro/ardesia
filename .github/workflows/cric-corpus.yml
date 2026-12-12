@@ -44,6 +44,7 @@ jobs:
           git fetch --depth=1 --filter=blob:none origin 5d1dc8dc7b601aef959d10d564c75462be74708d
           git fetch --depth=1 --filter=blob:none origin 493df796527bdb31b71f223343384656258e8e3a
           git fetch --depth=1 --filter=blob:none origin da2d1ad10542c0d5054650aa8a8e6c46d9ca4f1b
+          git fetch --depth=1 --filter=blob:none origin 1c590f56c4977ca36c82d6da89afbb5a7c1e362d
           python3 -m venv var/corpus-venv
           var/corpus-venv/bin/pip install -r tools/corpus_engineering/requirements.txt
           npm ci --no-audit --no-fund
@@ -69,13 +70,25 @@ jobs:
         run: |
           python3 tools/package_release.py var/corpus-release.zip --verify
           var/corpus-venv/bin/python -m tools.corpus_engineering.release_check var/corpus-release.zip
-      - name: Evidenze tecniche delle anteprime editoriali DRAFT
+      - name: Cifra le evidenze delle anteprime riservate
+        if: always()
+        run: |
+          set -o pipefail
+          files=()
+          for item in corpus-browser corpus-coexistence.json; do
+            if test -e "var/$item"; then files+=("$item"); fi
+          done
+          if test "${#files[@]}" -gt 0; then
+            tar -C var -cf - "${files[@]}" | gzip -1 | \
+              openssl cms -encrypt -binary -aes-256-cbc -stream -outform DER \
+              -out var/cric-corpus-evidence.cms \
+              docs/evidence/quaderni-20261212/observations/archive-recipient.pem
+          fi
+      - name: Conserva le prove cifrate
         if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
           name: cric-corpus-${{ github.sha }}
-          path: |
-            officina-di-fisica/var/corpus-browser/
-            officina-di-fisica/var/corpus-coexistence.json
+          path: officina-di-fisica/var/cric-corpus-evidence.cms
           if-no-files-found: warn
           retention-days: 14
