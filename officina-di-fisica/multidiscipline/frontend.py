@@ -135,8 +135,8 @@ _APP = (
     else if (['risorse', 'strumento', 'caso', 'raccolte', 'raccolta', 'condivisione', 'assegnazione'].includes(page)) {
       closePage = await (await import('/multidiscipline/js/risorse.js')).resourcePage(page, ...parts);
     }"""),
-    (r"^(?:materiale\/|prova\/|studio\/diario(?:\/|$))",
-     r"^(?:disciplina\/|discipline$|acquisto\/|materiale\/|prova\/|studio(?:\/|$)|caso\/|raccolte$|raccolta\/|strumento\/|condivisione\/|assegnazione\/)"),
+    (r"^(?:materiale|prova)\/",
+     r"^(?:disciplina\/|discipline$|acquisto\/|materiale\/|prova\/|caso\/|raccolte$|raccolta\/|strumento\/|condivisione\/|assegnazione\/)"),
 )
 _PRACTICE = (
     ('diagnosis = `<div class="callout">', 'diagnosis = `<div class="callout" data-recovery-diagnosis>'),
