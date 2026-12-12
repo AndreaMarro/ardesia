@@ -361,20 +361,25 @@ try {
   assert.ok([403,404].includes(old.status()));
   record('Logout and a new session cannot read the previous learner’s work');
 
-
   const accountContext = await browser.newContext({ viewport:{ width:390, height:844 } });
   const account = await accountContext.newPage();
   const peer = await accountContext.newPage();
   for (const tab of [account, peer]) tab.on('pageerror', e => errors.push(e.message));
   const enrollment = { email:'lettore-ordinario@example.invalid', password:'Collaudo locale 2026' };
-  const completeForm = async (tab, submit) => {
-    await tab.getByLabel('Email', {exact:true}).fill(enrollment.email);
-    await tab.getByLabel('Password', {exact:true}).fill(enrollment.password);
-    await tab.getByRole('button', {name:submit, exact:true}).click();
+  const completeForm = async (passwordType, submit, endpoint) => {
+    const password = account.locator(`main #auth input[autocomplete="${passwordType}"]`);
+    await password.waitFor();
+    await account.getByLabel('Email', {exact:true}).fill(enrollment.email);
+    await password.fill(enrollment.password);
+    const [response] = await Promise.all([
+      account.waitForResponse(r => r.url() === origin + '/api/' + endpoint && r.request().method() === 'POST'),
+      account.getByRole('button', {name:submit, exact:true}).click(),
+    ]);
+    assert.equal(response.status(), 200, 'Ordinary account ' + endpoint + ' must succeed');
   };
   await account.goto(origin + '/studente.html#quaderno');
   await account.getByRole('link', {name:'Crea un account', exact:true}).click();
-  await completeForm(account, 'Crea account');
+  await completeForm('new-password', 'Crea account', 'register');
   await account.getByRole('heading', {name:'Il mio quaderno', exact:true}).waitFor();
   const session = await (await accountContext.request.get(origin + '/api/state')).json();
   assert.equal(session.user.role, 'studente');
@@ -389,7 +394,7 @@ try {
   await peer.locator('main .student-hero h1').waitFor();
   await account.goto(origin + '/studente.html#quaderno');
   await account.locator('main a[href="#accedi/nuovo/quaderno"]').waitFor();
-  await completeForm(account, 'Accedi');
+  await completeForm('current-password', 'Accedi', 'login');
   await account.getByRole('heading', {name:'Il mio quaderno', exact:true}).waitFor();
   await accountContext.close();
   record('Ordinary enrollment, cross-tab logout and password login return to Quaderni');
