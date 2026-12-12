@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { defaults, inRange, waveMillimetres } from '../static/js/banchi/misure.js';
+import { defaults, inRange, n, waveMillimetres } from '../static/js/banchi/misure.js';
 const benches = JSON.parse(readFileSync(new URL('../content/banchi.json', import.meta.url)));
 const models = Object.fromEntries(
   await Promise.all(
@@ -241,4 +241,13 @@ test('10 · la pianta mantiene le coordinate di P e distingue spostamento e ampi
       assert.ok(svg.includes('Ampiezza ' + waveMillimetres(1000 * state.envelope) + ' mm'));
     }
   }
+});
+
+
+test('Una forza esattamente nulla si legge senza segno anche sul piano orizzontale', () => {
+  const p = inputs('piano', {angle: 0, F: 0});
+  const state = models.piano.solve(p);
+  assert.equal(n(state.parallel), '0');
+  assert.equal(n(state.friction), '0');
+  assert.equal(n(-0.00001), '-0,00001');
 });

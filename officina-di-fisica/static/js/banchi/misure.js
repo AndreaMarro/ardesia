@@ -1,7 +1,8 @@
 export const g = 9.81;
 export const rad = (degrees) => (degrees * Math.PI) / 180;
 const numberFormat = new Intl.NumberFormat('it-IT', { maximumSignificantDigits: 4, useGrouping: false });
-export const n = (value) => (Number.isFinite(value) ? numberFormat.format(value) : '—');
+// An exactly vanishing component has no direction. Retain the sign of every nonzero measurement.
+export const n = (value) => (Number.isFinite(value) ? numberFormat.format(value === 0 ? 0 : value) : '—');
 // A ±4 mm wave probe displays millimetres to the nearest 0.001 mm.
 const waveFormat = new Intl.NumberFormat('it-IT', { maximumFractionDigits: 3, useGrouping: false });
 export const waveMillimetres = (value) => {
