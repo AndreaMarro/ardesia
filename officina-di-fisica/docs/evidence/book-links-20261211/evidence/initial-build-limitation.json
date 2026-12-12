@@ -1,0 +1,27 @@
+{
+  "observed_at": "2026-12-11T01:18:24.113131+01:00",
+  "status": "BLOCKED_TOOLCHAIN",
+  "source_candidate_unchanged": true,
+  "pdflatex": {
+    "exit_code": 1,
+    "reason": "Missing preloaded pdflatex.fmt; TeX Live format not installed"
+  },
+  "tectonic": {
+    "baseline_exit_code": 1,
+    "candidate_exit_code": 1,
+    "same_error": "Letterspacing currently doesn't work with xetex.",
+    "line": 63,
+    "location": "Unmodified cover macro before the first changed paragraph",
+    "baseline_log_sha256": "37e8ad5a48b0f425d2070db84fe5f9f95eef6b7f1d89d381c80da6f69e84c6bd",
+    "candidate_log_sha256": "9ca22502c1990b943353065bed39953965302f959dc0264ab33441c2e2ba942a"
+  },
+  "mac_read_only_probe": {
+    "pdflatex": null,
+    "xelatex": null,
+    "tectonic": "/opt/homebrew/bin/tectonic",
+    "candidate_not_copied_or_run_on_mac": true
+  },
+  "pdf_produced": false,
+  "visual_review_of_modified_pages": false,
+  "next_action": "Compile unchanged candidate with the editorial pdfLaTeX toolchain, then compare page count and inspect pages 2/72/73/74. Do not remove letterspacing or change the typography globally merely to obtain a build."
+}
