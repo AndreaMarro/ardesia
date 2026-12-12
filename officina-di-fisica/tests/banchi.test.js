@@ -192,3 +192,22 @@ for (const b of benches)
     assert.equal(m.steps(p, s).length, 4);
     assert.ok(m.graphs(p, s, t, 3).length);
   });
+
+test('10 · la scala della sezione e la sonda seguono le coordinate fisiche', async () => {
+  globalThis.document ??= { querySelector: () => null };
+  const { drawing } = await import('../static/js/banchi/tavola.js');
+  const model = models.onde;
+  for (const x of [-1.2, 0, 0.6, 1.2]) {
+    const p = inputs('onde', { x });
+    const s = model.solve(p);
+    for (const t of [0, 0.25, 0.5]) {
+      const instant = model.sample(s, t);
+      const svg = drawing('onde', p, { ...s, instant }, t, 2, 'Onde', 'section', model);
+      assert.match(svg, /Sonda P a x = /);
+      assert.match(svg, />−1,2<.*>0<.*>\+1,2</s);
+      const marker = svg.match(/<circle cx="([^"]+)" cy="([^"]+)"/);
+      near(Number(marker[1]), 30 + 369 * (x + 1.2) / 2.4);
+      near(Number(marker[2]), 102 - instant.y * 13000);
+    }
+  }
+});

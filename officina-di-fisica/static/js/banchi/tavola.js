@@ -9,6 +9,10 @@ const path = (d, c = dark, dash = false) =>
   `<path d="${d}" fill="none" stroke="${c}" stroke-width="2.9" ${dash ? 'stroke-dasharray="6 4"' : ''}/>`;
 const dot = (x, y, c = purple, r = 5) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/>`;
 const label = (x, y, t) => `<text x="${x}" y="${y}">${esc(t)}</text>`;
+// The wave tank uses an ivory probe with a surrounding ring in its 3D views.
+const waveProbe = (x, y) =>
+  `<circle cx="${x}" cy="${y}" r="5" fill="#fff4d5" stroke="${green}" stroke-width="2.5"/>` +
+  label(x + 7, y - 5, 'P');
 const box = (x, y, w, h, c) =>
   `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${c}" stroke="${dark}"/>`;
 function arrow(x, y, X, Y, c = dark) {
@@ -68,6 +72,7 @@ function capillaryPlate(p, s, t, stage, equations) {
 }
 export function drawing(model, p, s, t, stage, title, projection = 'top', equations) {
   let d = '';
+  let description = 'Schema di ' + title;
   const reveal = stage >= 0;
   if (model === 'piano') {
     const x = 295,
@@ -230,18 +235,24 @@ export function drawing(model, p, s, t, stage, title, projection = 'top', equati
     d =
       path('M30 40 V155 M30 102 H405') + label(8, 23, 'y (mm)') + label(4, 51, '+4') + label(6, 156, '−4');
     if (projection === 'section') {
-      const poly = (fn, color) =>
-        path(
-          Array.from({ length: 91 }, (_, i) => {
-            const x = -1.2 + (i * 2.4) / 90;
-            return (i ? 'L' : 'M') + (30 + i * 4.1) + ' ' + (baseline - 13000 * fn(x));
-          }).join(' '),
-          color,
-        );
-      d += poly((x) => equations.displacement(s, equations.coefficients(s, x, p.z), t), green);
-      d +=
-        dot(30 + ((p.x + 1.2) * 369) / 2.4, baseline - 13000 * s.instant.y, red) +
-        label(254, 181, 'x (m) · z = ' + n(p.z) + ' m');
+      const xMin = -1.2;
+      const xMax = 1.2;
+      const X = (x) => 30 + 369 * (x - xMin) / (xMax - xMin);
+      const Y = (metres) => baseline - 13000 * metres;
+      const profile = Array.from({ length: 91 }, (_, i) => {
+        const x = xMin + i * (xMax - xMin) / 90;
+        const height = equations.displacement(s, equations.coefficients(s, x, p.z), t);
+        return (i ? 'L' : 'M') + X(x) + ' ' + Y(height);
+      });
+      d += path(profile.join(' '), green);
+      d += path('M30 158 H399') + label(13, baseline + 4, '0');
+      for (const [x, text] of [[xMin, '−1,2'], [0, '0'], [xMax, '+1,2']]) {
+        d += path(`M${X(x)} 158 v4`) + label(X(x) - 8, 177, text);
+      }
+      description = `Profilo dell’onda a z = ${n(p.z)} m, da x = −1,2 m a +1,2 m. Sonda P a x = ${n(p.x)} m, spostamento ${n(1000 * s.instant.y)} mm.`;
+      const probeY = Y(s.instant.y);
+      d += waveProbe(X(p.x), probeY);
+      d += label(110, 195, 'x (m) · sezione a z = ' + n(p.z) + ' m');
     } else {
       for (const [i, value] of [s.instant.first, s.instant.second, s.instant.y].entries()) {
         const x = 100 + i * 100,
@@ -268,10 +279,10 @@ export function drawing(model, p, s, t, stage, title, projection = 'top', equati
         d += path(`M${x} 97 L${px} ${pz}`, green, true);
       }
     }
-    d += dot(px, pz, green) + label(px + 7, pz - 4, 'P');
+    d += waveProbe(px, pz);
     if (reveal) d += label(15, 185, 'Spostamento in P · ' + n(1000 * (s.instant?.y ?? 0)) + ' mm');
   }
-  return `<svg class="bench-diagram" viewBox="0 0 430 198" role="img" aria-label="${esc('Schema di ' + title)}">${d}</svg>`;
+  return `<svg class="bench-diagram" viewBox="0 0 430 198" role="img" aria-label="${esc(description)}">${d}</svg>`;
 }
 
 // Compact constructions beside the derivation. All distances and signed quantities follow the same sample as the main instrument.
