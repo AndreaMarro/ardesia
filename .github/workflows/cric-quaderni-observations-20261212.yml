@@ -1,0 +1,81 @@
+name: Cric Quaderni runtime observations 2026-12-12
+
+on:
+  push:
+    branches: ['fix/cric-quaderni-epoch-20261212']
+    paths:
+      - 'officina-di-fisica/docs/evidence/quaderni-20261212/observations/**'
+      - 'officina-di-fisica/tools/corpus_engineering/collect_release_observations.py'
+      - '.github/workflows/cric-quaderni-observations-20261212.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cric-quaderni-observations-20261212-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  observations:
+    if: github.repository == 'AndreaMarro/ardesia'
+    strategy:
+      fail-fast: false
+      matrix:
+        kind: [protocols, layout, preview]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    env:
+      ASTRA_CHROME: /usr/bin/google-chrome
+      ASTRA_HOSTED: '0'
+      PYTHONDONTWRITEBYTECODE: '1'
+    defaults:
+      run:
+        working-directory: officina-di-fisica
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+          sparse-checkout: |
+            officina-di-fisica
+            .github
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: '22'
+      - name: Install existing locked test dependencies
+        run: |
+          git fetch --filter=blob:none origin fd6fd624c3f3f3a3e1dc260573c76207c8c083f6
+          git fetch --filter=blob:none origin b9e34a00a3c29579478288dffd38ece37608d207
+          git fetch --filter=blob:none origin 1351da1aab8c2a557db37dcc406c89f52f7bf475
+          git fetch --filter=blob:none origin 5d1dc8dc7b601aef959d10d564c75462be74708d
+          test "$(git rev-parse --is-shallow-repository)" = false
+          test -x /opt/google/chrome/chrome
+          python3 -m venv var/corpus-venv
+          var/corpus-venv/bin/pip install -r tools/corpus_engineering/requirements.txt
+          npm ci --no-audit --no-fund
+          printf '%s\n' "$PWD/var/corpus-venv/bin" >> "$GITHUB_PATH"
+          sudo install -d -m 1777 /private/tmp
+      - name: Collect new observations with the existing producers
+        run: var/corpus-venv/bin/python -m tools.corpus_engineering.collect_release_observations ${{ matrix.kind }} docs/evidence/quaderni-20261212/observations
+      - name: Encrypt the observation archive for private review
+        if: always()
+        run: |
+          kind='${{ matrix.kind }}'
+          files=()
+          for item in "release-observations-$kind" "release-preflight-$kind.json"; do
+            if test -e "var/$item"; then files+=("$item"); fi
+          done
+          if test "${#files[@]}" -gt 0; then
+            tar -C var -cf - "${files[@]}" | gzip -1 | \
+              openssl cms -encrypt -binary -aes-256-cbc -stream -outform DER \
+              -out "var/release-observations-$kind.cms" \
+              docs/evidence/quaderni-20261212/observations/archive-recipient.pem
+          fi
+      - name: Preserve encrypted reports and receipts
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: cric-quaderni-${{ matrix.kind }}-${{ github.sha }}
+          path: officina-di-fisica/var/release-observations-${{ matrix.kind }}.cms
+          if-no-files-found: warn
+          retention-days: 14

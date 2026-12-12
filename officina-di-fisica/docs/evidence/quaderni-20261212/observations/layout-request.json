@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "1.0.0",
+  "preparedAt": "2026-12-12T07:27:45.669302+01:00",
+  "sourceCommit": "67cc9c0800ebb07f270ab426ce156a32086c63c1",
+  "runtimeSha256": "e052213cf2547f3b377eb1ea11332bdae7911de1f2c43fa660c242e59faca91c",
+  "priorRuntimeSha256": "f7a1de4d30197d184f0ea4cd1efd1266f7c02cdc1eb565d5edc6e4337eae9744",
+  "runtimeManifestPath": "docs/evidence/quaderni-20261212/observations/expected-runtime-manifest.json",
+  "helperPath": "tools/corpus_engineering/explicit_course_fixture_20261211.mjs",
+  "helperSha256": "4149e2f82ce9ecfa10035f42671d85f3065ff36106a37e095f10ec460997a979",
+  "groups": [
+    {
+      "id": "grouped",
+      "outputPath": "editorial/reviews/quaderni-e052213cf254-grouped-20261212",
+      "protocols": [
+        {
+          "sourcePath": "editorial/reviews/c1-grouped-visibility-independent-f7a1-20261210/browser-canary.mjs",
+          "sourceSha256": "3056c0c7ba21d2efbf60908e98ad387dfdb2c493290c3a7909b141bed3cd4e55",
+          "sourceGitBlob": "67ceef18fb08efd5291ae488d7b359e2bbd03aca",
+          "runtimeLiteralChanges": 1,
+          "timeoutSeconds": 900,
+          "fixture": {
+            "after": "assert.ok((await context.request.post(base+'/api/demo',{headers:{'X-Astra-Request':'1'},data:{}})).ok());",
+            "call": "await grantSyntheticCourse(context,base,app,db);"
+          },
+          "observedSha256": "5c789d8180c0fd8a18a92760f9c5b150cd59768c68ed7a2974e2907f6933634d"
+        },
+        {
+          "sourcePath": "editorial/reviews/c1-grouped-visibility-independent-f7a1-20261210/census.mjs",
+          "sourceSha256": "db37d0bcfc47542095176f7a75fd44369d7a1caf2cd1023f0f8ae5dda63270a2",
+          "sourceGitBlob": "95ac13e29c3e9bc5728aee707212bc2da3c1074d",
+          "runtimeLiteralChanges": 1,
+          "timeoutSeconds": 900,
+          "observedSha256": "f6fb4f499f4bdcab819e09b3d4e389e1a5b159eedbc690c169d811f283e11189"
+        },
+        {
+          "sourcePath": "editorial/reviews/c1-grouped-visibility-independent-f7a1-20261210/check-label-projection.mjs",
+          "sourceSha256": "0a81531fdb130a0a1be68e19ce9a38339c5c3740348b0edf27eda568da6341c3",
+          "sourceGitBlob": "98963dc0c49f73a167747a20f6c89adb1b93f02a",
+          "runtimeLiteralChanges": 0,
+          "timeoutSeconds": 900,
+          "observedSha256": "0a81531fdb130a0a1be68e19ce9a38339c5c3740348b0edf27eda568da6341c3"
+        },
+        {
+          "sourcePath": "editorial/reviews/c1-grouped-visibility-independent-f7a1-20261210/check-viewport.mjs",
+          "sourceSha256": "5baf420190e1355a55af11cc1da27e961d1e36650a37b137f06e782bcdd7715d",
+          "sourceGitBlob": "714f28f16446cf96406053cc1632ef430a2e8e3c",
+          "runtimeLiteralChanges": 0,
+          "timeoutSeconds": 900,
+          "observedSha256": "5baf420190e1355a55af11cc1da27e961d1e36650a37b137f06e782bcdd7715d"
+        }
+      ]
+    },
+    {
+      "id": "normal",
+      "outputPath": "editorial/reviews/quaderni-e052213cf254-normal-20261212",
+      "protocols": [
+        {
+          "sourcePath": "editorial/reviews/normal-visibility-independent-f7a1-20261210/browser-normal-visibility.mjs",
+          "sourceSha256": "68c696c2ccc887191ea30c66d4c57aacc441c2e956b68ba1f23d789785c84b5a",
+          "sourceGitBlob": "e63c60ec5102905c1cc83ad6f0918f8b10e1cb00",
+          "runtimeLiteralChanges": 1,
+          "timeoutSeconds": 900,
+          "observedSha256": "cc7e8c10e2ccf6a0b1a8c93cf6e82db68587713f2f6b077dc7b53505f2110eac"
+        },
+        {
+          "sourcePath": "editorial/reviews/normal-visibility-independent-f7a1-20261210/check-complete-glyphs.mjs",
+          "sourceSha256": "620bcaf7dcad73b1d449783a995ee43f6f34f86fba271a7fe45c00358f22c621",
+          "sourceGitBlob": "91fbc874d47d23074c497d58dd50477cca0d7b84",
+          "runtimeLiteralChanges": 0,
+          "timeoutSeconds": 900,
+          "observedSha256": "620bcaf7dcad73b1d449783a995ee43f6f34f86fba271a7fe45c00358f22c621"
+        }
+      ]
+    }
+  ],
+  "scope": "Stesse matrici geometriche sul runtime composto verificato. Nessun giudizio trasferito dalla raccolta precedente."
+}
