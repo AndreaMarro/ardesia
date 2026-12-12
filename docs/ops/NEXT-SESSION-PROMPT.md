@@ -1,6 +1,18 @@
 # Ripresa CRIC · 12 dicembre 2026
 
-## Lettura, prove e continuità del 12 dicembre
+**Consegna al 3% registrata il 12 dicembre alle 09:21 CET.** Aprire il [registro delle cinque chat](../cric-memory/evidence/convergenza-20261212/ripresa.md), ripristinare la prima capsula e le tre integrazioni dal vault e leggere la coda nativa Paperclip prima di assegnare nuovi lotti. La R12, le revisioni dei laboratori e le 26 nuove versioni della banca hanno prove separate. Prima di un rilascio rileggere il relativo ramo e il servizio effettivo.
+
+## Ripresa dal salvataggio del 12 dicembre alle 08:55 CET
+
+Aprire [stato e blocchi delle cinque chat](../cric-memory/evidence/convergenza-20261212/ripresa.md), [ricevuta verificata](../cric-memory/evidence/convergenza-20261212/ricevuta-ripresa.json) e [Convergenza nello State Space](https://chatgpt.com/space/page_d508e072e97c8191adc5e8ce4573dd8a). Andrea ha anticipato al **3% residuo** la soglia del salvataggio. La regia legge il limite Codex dell’account e registra la finestra effettivamente restituita. Al 3% o meno, confrontare con l’ultima capsula verificata, conservare i delta di tutte le chat e rileggere il deposito da GitHub. Registrare ramo, commit, esiti, idee, impedimenti e prima azione in questa memoria e nello State Space.
+
+1. **Regia e revisori.** Riaprire la medesima coda Paperclip. Controllare i run esistenti, i margini nativi, lo spazio e gli ID aperti. Conservare il costo irrisolto di AND-390 accanto alla copertura didattica ottenuta con AND-413. Chiudere ciascuna voce con rapporto finale, revisione di base e destinazione verificabili.
+2. **Banca e stampa.** Comporre i successori effettivamente scelti sulla revisione corrente. Verificare chiavi, equivalenti, figure per versione, PDF, accessi e storia prima dell’adozione. La prima capsula conserva 13 successori in prova locale e le tredici edizioni distribuite agli iscritti.
+3. **Manuale e laboratori.** Ripartire dalla preview R11 e dalle head documentate per onde e dieci banchi. Per ogni nuova composizione ripetere i permessi, la misura nelle due viste e il percorso dello studente. Conservare separatamente il kit dei sei quaderni destinati ai notebook.
+4. **Officina e percorsi pubblici.** Proseguire la verifica amministrativa del 403 storico. Rileggere la prossima candidata della vetrina, compresi il testo del collegamento NotebookLM e la condizione fisica nella pagina 72. La base pubblicata è #442.
+5. **Docente e primo lettore.** Eseguire il pilota concordato con uno studente consenziente, rilevando accesso, compito, aiuto, riapertura e tempo docente. Registrare le osservazioni commerciali quando provengono da richieste o iscrizioni effettive.
+
+## Primo collaudo del 12 dicembre, precedente alla pubblicazione
 
 La regia coordina cinque chat attraverso la [memoria comune](https://github.com/AndreaMarro/ardesia/issues/367). I responsabili di vetrina, app, libro e laboratori vi registrano la candidata, la versione verificata e la prova sul servizio.
 

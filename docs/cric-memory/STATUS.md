@@ -1,6 +1,12 @@
 # Situazione osservata e prossimi incarichi
 
-## Stato corrente — 2026-12-11T17:16:42+01:00
+## 12 dicembre 2026 · produzione e collaudo
+
+**Alle 09:21 CET è stato raggiunto il 3% residuo Codex.** Il [registro di ripresa](evidence/convergenza-20261212/ripresa.md) collega il deposito verificato, le correzioni editoriali da adottare, i rami #438/#439/#444 e la coda Paperclip. La prova remota del manuale è arrivata a R12. Prima dell’adozione verificare la curva di fusione nel successore.
+
+La vetrina #442 è pubblicata sui due indirizzi e offre da telefono la prima prova di fluidi senza registrazione. Quaderni serve il runtime #430 e l’archivio 294. La R11 del manuale ha superato la prova privata con zero, uno e sei corsi. La capsula editoriale di 2.572 file è stata scaricata dal vault privato e decifrata in una verifica indipendente. La coda Paperclip conserva lo stato autorevole dei lotti ancora in lavorazione. [Rilasci, blocchi e responsabili](evidence/convergenza-20261212/ripresa.md) · [Ricevute](evidence/convergenza-20261212/ricevuta-ripresa.json) · [Convergenza](https://chatgpt.com/space/page_d508e072e97c8191adc5e8ce4573dd8a)
+
+## Osservazione precedente — 2026-12-11T17:16:42+01:00
 
 La landing **#432 è pubblicata** su `cric.studio`, deployment `dpl_5nFqdWV6YD3whx67ULBAZn63x4Zm`. Cinque workflow della PR e tre sul merge sono riusciti. La verifica anonima delle 16:46:36 CET conferma 33 hash, otto destinazioni private o applicative escluse con HTTP 404 ed entrambe le scelte della demo a 320 px, senza overflow, errori o richieste esterne. Cambia una frase; gli altri 32 file coincidono con la #431. Le prove funzionali complete restano attribuite alla #431, conservata anche come rollback.
 

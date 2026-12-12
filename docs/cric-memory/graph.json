@@ -3882,6 +3882,13 @@
       "type": "supported_by"
     },
     {
+      "from": "WORK-PAPERCLIP-LOCAL-BOOTSTRAP",
+      "id": "EDGE-EDIZIONE-20261212-04",
+      "reason": "Il servizio ha ripreso le revisioni dei lotti sulla stessa istanza e il registro distingue consumi ricostruiti e intenzioni senza ricevuta.",
+      "to": "EVIDENCE-EDIZIONE-20261212",
+      "type": "supported_by"
+    },
+    {
       "from": "PRINCIPLE-ARDESIA-UNIFICATORE-20261211",
       "id": "EDGE-HANDOFF-V4-20261211-01",
       "reason": "Relazione registrata 2026-12-11T03:03:27+01:00: beneficio verificabile e limite operativo distinti; nessuna approvazione prodotto dedotta.",
@@ -6173,10 +6180,10 @@
   "entry_id": "PROJECT-CRIC",
   "manifest": {
     "counts": {
-      "edges": 929,
+      "edges": 930,
       "nodes": 252,
       "record_files": 20,
-      "sources": 890
+      "sources": 892
     },
     "generator": "bin/cric_memory.py",
     "inputs": [
@@ -6266,14 +6273,14 @@
       },
       {
         "path": "docs/cric-memory/records/99-edizione-20261212.json",
-        "sha256": "845ce89aabc4b0fcad56d2a15f2a0313e336c80da3529b23a6a5342906dfeaba"
+        "sha256": "7c34dc339a39e9c5970cdca731a2514305768485bf1a0763609f3d81513292a4"
       },
       {
         "path": "docs/cric-memory/viewer.template.html",
         "sha256": "537f28ebe91737c97df35edb3279dc06f556f841581fd2d0d1de7feee10db944"
       }
     ],
-    "source_hash": "1a9f37b96d325550f0a8b138a19661fd4437d194664b24626e1920390c7c9ad5"
+    "source_hash": "080d9f46ecee8d0503c29b44a1c2d2ed75c9f76fd3f7a323a2ecbca60d7ca2fe"
   },
   "nodes": [
     {
@@ -13753,18 +13760,22 @@
       "acceptance_status": "pending",
       "evidence_status": "observed",
       "id": "EVIDENCE-EDIZIONE-20261212",
-      "observed_at": "2026-12-12T07:26:36+01:00",
+      "observed_at": "2026-12-12T08:55:19+01:00",
       "recorded_at": "2026-12-12T07:26:36+01:00",
       "scope": {
         "archive_revision": 294,
         "book_and_workbook_pages": 479,
-        "observation": "Collaudo locale della candidata e metadati dell’archivio di produzione. La pubblicazione è verificata separatamente.",
+        "checked_public_aliases": 2,
+        "codex_checkpoint_remaining_percent": 3,
+        "distributed_pdf_pages": 448,
+        "distributed_pdfs": 13,
+        "observation": "Rilettura pubblica #442, prova privata del manuale e prova locale della banca. Le adozioni hanno ricevute distinte.",
         "printed_preview": [
           72,
           73,
           74
         ],
-        "public_files": 35
+        "public_files": 36
       },
       "sources": [
         {
@@ -13781,17 +13792,29 @@
           "method": "Confronto con la revisione e l’impronta rilevate in produzione il 12 dicembre",
           "observed_at": "2026-12-12T07:26:36+01:00",
           "path": "docs/cric-memory/evidence/convergenza-20261211/release-430/production-adoption-18-plus-7.json"
+        },
+        {
+          "method": "Stato dei cinque responsabili, collegamenti allo State Space e condizioni di ripresa.",
+          "observed_at": "2026-12-12T08:55:19+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261212/ripresa.md"
+        },
+        {
+          "method": "Confronto HTTPS, stampa e permessi, copertura Paperclip e ripristino indipendente della capsula privata.",
+          "observed_at": "2026-12-12T08:55:19+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261212/ricevuta-ripresa.json"
         }
       ],
-      "summary": "Candidata pubblica con figure ricalcolate, confronti risolti e alternativa HTML alle tre pagine. Il confronto della revisione e dell’impronta conferma il perimetro dei materiali privati di Quaderni. La revisione integrale procede per versione e per pagina.",
+      "summary": "La vetrina #442 è pubblicata su entrambi gli indirizzi. Il manuale R11 ha superato la prova privata con zero, uno e sei corsi. La capsula editoriale è stata recuperata da GitHub e decifrata. Il registro indica la copertura dei materiali, i blocchi di Paperclip e le prove ancora necessarie per distribuire le correzioni.",
       "tags": [
         "fisica",
         "manuale",
         "fluidi",
         "onde",
-        "vetrina"
+        "vetrina",
+        "paperclip",
+        "continuità"
       ],
-      "title": "C2, onde e tre pagine del manuale nella lettura del 12 dicembre",
+      "title": "CRIC Medicina, materiali, rilasci e continuità del 12 dicembre",
       "type": "evidence",
       "work_status": "in_progress"
     },

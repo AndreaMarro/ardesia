@@ -4,7 +4,7 @@ Generato da `python3 bin/cric_memory.py build`; modificare i record, non questo 
 
 Situazione dichiarata: **2026-12-12**. La validazione tecnica non attesta la verità delle affermazioni.
 
-Impronta degli input: `1a9f37b96d325550f0a8b138a19661fd4437d194664b24626e1920390c7c9ad5`.
+Impronta degli input: `080d9f46ecee8d0503c29b44a1c2d2ed75c9f76fd3f7a323a2ecbca60d7ca2fe`.
 
 | Nodo | Tipo | Lavoro | Prove | Accettazione |
 | --- | --- | --- | --- | --- |
@@ -143,7 +143,7 @@ Impronta degli input: `1a9f37b96d325550f0a8b138a19661fd4437d194664b24626e1920390
 | [EVIDENCE-CRIC-20261210-PRODOTTO-KIT — Manuale, sei guide docente e kit commerciale integrati](#node-EVIDENCE-CRIC-20261210-PRODOTTO-KIT) | evidence | implemented | verified | pending |
 | [EVIDENCE-DAIANA-HOSTED-20261207 — Candidata Daiana: quindici gruppi hosted PASS sulla SHA distribuita](#node-EVIDENCE-DAIANA-HOSTED-20261207) | evidence | completed | observed | not_applicable |
 | [EVIDENCE-DOTS-RECOVERY-20261207 — Recuperate sei Pages e undici artefatti Dots](#node-EVIDENCE-DOTS-RECOVERY-20261207) | evidence | completed | observed | not_applicable |
-| [EVIDENCE-EDIZIONE-20261212 — C2, onde e tre pagine del manuale nella lettura del 12 dicembre](#node-EVIDENCE-EDIZIONE-20261212) | evidence | in_progress | observed | pending |
+| [EVIDENCE-EDIZIONE-20261212 — CRIC Medicina, materiali, rilasci e continuità del 12 dicembre](#node-EVIDENCE-EDIZIONE-20261212) | evidence | in_progress | observed | pending |
 | [EVIDENCE-HANDOFF-V4-20261211 — 11 dicembre: consegna nativa circoscritta v4](#node-EVIDENCE-HANDOFF-V4-20261211) | evidence | in_progress | observed | pending |
 | [EVIDENCE-LOCAL-AGENTS-NOT-STARTED — Avvio locale non verificato: Paperclip parziale e Desktop Commander senza dispositivi](#node-EVIDENCE-LOCAL-AGENTS-NOT-STARTED) | evidence | historical | claimed | not_applicable |
 | [EVIDENCE-NOTEBOOK-SOURCES-20261211 — 11 dicembre: fonti e prove dei sei notebook](#node-EVIDENCE-NOTEBOOK-SOURCES-20261211) | evidence | in_progress | observed | pending |
@@ -3549,21 +3549,24 @@ Collegamenti e rimandi inversi:
 
 <a id="node-EVIDENCE-EDIZIONE-20261212"></a>
 
-## EVIDENCE-EDIZIONE-20261212 — C2, onde e tre pagine del manuale nella lettura del 12 dicembre
+## EVIDENCE-EDIZIONE-20261212 — CRIC Medicina, materiali, rilasci e continuità del 12 dicembre
 
-Candidata pubblica con figure ricalcolate, confronti risolti e alternativa HTML alle tre pagine. Il confronto della revisione e dell’impronta conferma il perimetro dei materiali privati di Quaderni. La revisione integrale procede per versione e per pagina.
+La vetrina #442 è pubblicata su entrambi gli indirizzi. Il manuale R11 ha superato la prova privata con zero, uno e sei corsi. La capsula editoriale è stata recuperata da GitHub e decifrata. Il registro indica la copertura dei materiali, i blocchi di Paperclip e le prove ancora necessarie per distribuire le correzioni.
 
 Fonti:
 
 - [docs/cric-memory/evidence/convergenza-20261212/prima-edizione.md](../../docs/cric-memory/evidence/convergenza-20261212/prima-edizione.md)
 - [apps/cric-vetrina/manifest.json](../../apps/cric-vetrina/manifest.json)
 - [docs/cric-memory/evidence/convergenza-20261211/release-430/production-adoption-18-plus-7.json](../../docs/cric-memory/evidence/convergenza-20261211/release-430/production-adoption-18-plus-7.json)
+- [docs/cric-memory/evidence/convergenza-20261212/ripresa.md](../../docs/cric-memory/evidence/convergenza-20261212/ripresa.md)
+- [docs/cric-memory/evidence/convergenza-20261212/ricevuta-ripresa.json](../../docs/cric-memory/evidence/convergenza-20261212/ricevuta-ripresa.json)
 
 Collegamenti e rimandi inversi:
 
 - ← `supported_by` [WORK-C1-C6-QUADERNI](#node-WORK-C1-C6-QUADERNI) — Il controllo identifica i materiali effettivamente serviti e la loro revisione.
 - ← `supported_by` [WORK-R11-FEEDBACK](#node-WORK-R11-FEEDBACK) — Le alternative su portata, area e raggio conducono a spiegazioni specifiche.
 - ← `supported_by` [WORK-CORPUS-RECONCILE](#node-WORK-CORPUS-RECONCILE) — La revisione e il digest confermano le 991 versioni correnti e i 13 fascicoli.
+- ← `supported_by` [WORK-PAPERCLIP-LOCAL-BOOTSTRAP](#node-WORK-PAPERCLIP-LOCAL-BOOTSTRAP) — Il servizio ha ripreso le revisioni dei lotti sulla stessa istanza e il registro distingue consumi ricostruiti e intenzioni senza ricevuta.
 
 <a id="node-EVIDENCE-HANDOFF-V4-20261211"></a>
 
@@ -5902,6 +5905,7 @@ Collegamenti e rimandi inversi:
 - → `supported_by` [EVIDENCE-PAPERCLIP-20261209](#node-EVIDENCE-PAPERCLIP-20261209) — Prima esecuzione osservata e conteggio corretto delle inferenze, con ambito circoscritto.
 - → `supported_by` [EVIDENCE-PAPERCLIP-20261210](#node-EVIDENCE-PAPERCLIP-20261210) — Configurazione locale e ricevute delle inferenze.
 - → `supported_by` [EVIDENCE-CONVERGENZA-20261211](#node-EVIDENCE-CONVERGENZA-20261211) — Relazione registrata 2026-12-11T00:22:00+01:00: fonte e perimetro nel dossier; nessuna data storica inferita.
+- → `supported_by` [EVIDENCE-EDIZIONE-20261212](#node-EVIDENCE-EDIZIONE-20261212) — Il servizio ha ripreso le revisioni dei lotti sulla stessa istanza e il registro distingue consumi ricostruiti e intenzioni senza ricevuta.
 - → `supported_by` [EVIDENCE-HANDOFF-V4-20261211](#node-EVIDENCE-HANDOFF-V4-20261211) — Relazione registrata 2026-12-11T03:03:27+01:00: beneficio verificabile e limite operativo distinti; nessuna approvazione prodotto dedotta.
 - → `related_to` [EVIDENCE-LOCAL-AGENTS-NOT-STARTED](#node-EVIDENCE-LOCAL-AGENTS-NOT-STARTED) — Riscontro storico del 6 dicembre, conservato; il blocco corrente di accesso/avvio è superato dalla prima esecuzione osservata del 9 dicembre.
 - → `related_to` [WORK-MEMORY-MAINTENANCE](#node-WORK-MEMORY-MAINTENANCE) — Ogni worker deve leggere contesto limitato e produrre una consegna tracciata.

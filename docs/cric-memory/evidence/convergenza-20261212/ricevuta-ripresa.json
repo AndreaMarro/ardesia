@@ -1,0 +1,328 @@
+{
+  "osservazioni": {
+    "sogliaCodex": {
+      "richiestaResiduaPercento": 3,
+      "osservazioneResiduaPercento": 31,
+      "finestraMinuti": 10080,
+      "osservataAlle": "2026-12-12T08:40:00+01:00",
+      "primaCopiaAnticipata": true,
+      "letturaSuccessiva": {
+        "residuaPercento": 16,
+        "osservataAlle": "2026-12-12T09:01:00+01:00"
+      },
+      "salvataggioAllaSoglia": {
+        "quotaUsataPercento": 97,
+        "finestraMinuti": 10080,
+        "residuoPercento": 3,
+        "osservataAlle": "2026-12-12T09:21:24+01:00",
+        "fonte": "Rilevazioni di uso delle sessioni Codex",
+        "stato": "depositato"
+      }
+    },
+    "vetrina": {
+      "promossaAlle": "2026-12-12T08:20:43+01:00",
+      "merge": "7d633385f6737d8ab497d38fbace45dbd7137268",
+      "rollback": "dpl_2fmWGxAiffMdrkUiMDiyUiX9L4tF",
+      "manifestSHA256": "a8a1a321d4f009bc54c6a11348be2b36c1ee297c590ff23cccd639656f095cee",
+      "letturaHTTPS": "2026-12-12T08:21:26+01:00",
+      "indirizzi": {
+        "https://cric.studio": {
+          "risorseConSHA256Coincidente": 36,
+          "percorsiEsclusiConHTTP404": 8
+        },
+        "https://ardesia-cric-medicina.vercel.app": {
+          "risorseConSHA256Coincidente": 36,
+          "percorsiEsclusiConHTTP404": 8
+        }
+      },
+      "percorsiMobili": [
+        {
+          "engine": "Chromium",
+          "width": 320,
+          "height": 568,
+          "javascript": true,
+          "ctaBottom": 550,
+          "solutionSteps": 4,
+          "keyboardToBook": true
+        },
+        {
+          "engine": "Chromium",
+          "width": 320,
+          "height": 568,
+          "javascript": false,
+          "ctaBottom": 550,
+          "solutionSteps": 4,
+          "keyboardToBook": true
+        },
+        {
+          "engine": "WebKit",
+          "width": 390,
+          "height": 844,
+          "javascript": true,
+          "ctaBottom": 517,
+          "solutionSteps": 4,
+          "keyboardToBook": true
+        },
+        {
+          "engine": "WebKit",
+          "width": 390,
+          "height": 844,
+          "javascript": false,
+          "ctaBottom": 517,
+          "solutionSteps": 4,
+          "keyboardToBook": true
+        }
+      ]
+    },
+    "archivioDiProduzione": {
+      "revisione": 294,
+      "contenutiCorrenti": 991,
+      "versioniTotali": 1009,
+      "pdfCorrenti": 13,
+      "pagineFascicoli": 448,
+      "sha256": "a624e923adc544d7af2cdc5ea8e225713217e2cb7fd422029ab7a7f45a87cc90"
+    },
+    "composizioneLocale": {
+      "osservataAlle": "2026-12-12T08:42:15+01:00",
+      "successori": 13,
+      "nuoviPDF": [
+        "C1-dispensa",
+        "C1-esercizi",
+        "C3-esercizi",
+        "C4-esercizi",
+        "C6-esercizi"
+      ],
+      "downloadAbilitati": 13,
+      "dinieghiSenzaCorsi": 13,
+      "tabelleVerificate": 23,
+      "versioniStoricheConservate": 1009,
+      "scrittureLive": 0
+    },
+    "paperclip": {
+      "osservazioneUTC": "2026-12-12T07:47:30.210729+00:00",
+      "modello": "gpt-6-luna",
+      "reasoningEffort": "max",
+      "conteggi": {
+        "rapportiFinali": 148,
+        "registrazioniRun": 156,
+        "idArchivio": 991,
+        "idConPrimaLettura": 423,
+        "quesitiConConfrontoChiave": 60,
+        "idConAlmenoUnPassaggioAperto": 645,
+        "pagineFisiche": 927,
+        "pagineConRiscontroIndividuale": 392,
+        "svgUnici": 166,
+        "svgConRenderChromiumConsegnato": 100
+      },
+      "pacchettoSHA256": "152f7028451c0fac39319e4491a60fe392903d81d626107b877a9396b85d15ec",
+      "ticketSenzaRicevuta": "AND-390",
+      "recuperoDidattico": "AND-413"
+    },
+    "manualeInPreview": {
+      "edizione": "R11",
+      "manifestSHA256": "66fdd4675f32630f31661d3e996fcda4e239695c33da51cc4c03395ad6e1d18f",
+      "pdfSHA256": "e4b12de1bccbbe28b7dc8a19cf4929df0dab73c54a1b4c524c9145f15709bc32",
+      "proveRemote": 36,
+      "risposteConDigest": 12,
+      "dinieghiHTTP403": 24,
+      "cache": "no-store",
+      "fonte": "https://github.com/AndreaMarro/ardesia/issues/367#issuecomment-7647611757"
+    },
+    "depositoPrivato": {
+      "url": "https://github.com/AndreaMarro/ardesia-knowledge/releases/tag/cric-editoriale-20261212-r1",
+      "depositatoUTC": "2026-12-12T07:55:19Z",
+      "fileNelManifest": 2572,
+      "sha256CMS": "91c33bcba9d61caffec0c4da1ad16b6e52ab37c89ae3f8d6f8163a67e9f67e21",
+      "sha256ZIPRipristinato": "14c269b156bd3fcc2c8746e90e37ef4160a1a4302a65a31ab693c6bd080e2e8d",
+      "byteZIPRipristinato": 161382814,
+      "manifestInternoSHA256": "d9b84587bee51d650283f6117b9d7efa1715fdccd17684a1dce5dcfb6fc3b38a",
+      "verifica": "Lettura e decifratura integrale indipendente dall’allegato GitHub"
+    },
+    "supplemento01": {
+      "membriVerificati": 154,
+      "manifestSHA256": "aef37463e0fa182fad32511403c4625de1e208718078aa63b226f58504d5ab8b",
+      "archivio": {
+        "file": "cric-editoriale-20261212-integrazione-01.zip",
+        "sha256": "ce8654d5e34f049df4a08063a29df3bc71b0232ab0b57cc411ff1942317d241b",
+        "bytes": 23611756
+      },
+      "capsula": {
+        "file": "cric-editoriale-20261212-integrazione-01.cms",
+        "sha256": "21035f8828ed76099a0d3c748a6be98e90e8f7702d53c4003aafe443a1ef1bfe",
+        "bytes": 23612317
+      },
+      "paperclipUTC": "2026-12-12T08:02:55Z",
+      "rilettura": "Scaricato per intero da GitHub e decifrato con verifica di byte e impronte da una seconda chat."
+    },
+    "simulazioniC6": {
+      "rilevataUTC": "2026-12-12T08:13:16.787682+00:00",
+      "runtime": "1c590f56c4977ca36c82d6da89afbb5a7c1e362d",
+      "revisione": 294,
+      "prova": "Servizio studente e archivio SQLite sintetico in memoria",
+      "durate": [
+        {
+          "fascicolo": 1,
+          "minutiRichiesti": null,
+          "minutiEffettivi": 50
+        },
+        {
+          "fascicolo": 1,
+          "minutiRichiesti": 65,
+          "minutiEffettivi": 65
+        },
+        {
+          "fascicolo": 1,
+          "minutiRichiesti": 75,
+          "minutiEffettivi": 75
+        },
+        {
+          "fascicolo": 2,
+          "minutiRichiesti": null,
+          "minutiEffettivi": 50
+        },
+        {
+          "fascicolo": 2,
+          "minutiRichiesti": 65,
+          "minutiEffettivi": 65
+        },
+        {
+          "fascicolo": 2,
+          "minutiRichiesti": 75,
+          "minutiEffettivi": 75
+        },
+        {
+          "fascicolo": 3,
+          "minutiRichiesti": null,
+          "minutiEffettivi": 50
+        },
+        {
+          "fascicolo": 3,
+          "minutiRichiesti": 65,
+          "minutiEffettivi": 65
+        },
+        {
+          "fascicolo": 3,
+          "minutiRichiesti": 75,
+          "minutiEffettivi": 75
+        }
+      ],
+      "tipiRisposte": {
+        "1": {
+          "choice": 21,
+          "text": 10
+        },
+        "2": {
+          "choice": 21,
+          "text": 10
+        },
+        "3": {
+          "choice": 21,
+          "text": 10
+        }
+      },
+      "pdfSHA256": "37e886320b95ef4cc5bcf57d3078febd51e683923d8b632fd4f46d7f17a1f866",
+      "dicitura50MinutiNelloStampato": 3,
+      "regola": "https://www.uniroma1.it/it/pagina/semestre-aperto-2026-2027-guida-alla-frequenza-dei-corsi"
+    },
+    "feedbackPubblicoC2": {
+      "oraUTC": "2026-12-12T08:13:20.560Z",
+      "profili": [
+        {
+          "browser": "Chromium",
+          "javascript": false,
+          "risposteVerificate": 9
+        },
+        {
+          "browser": "Chromium",
+          "javascript": true,
+          "risposteVerificate": 9
+        },
+        {
+          "browser": "WebKit",
+          "javascript": false,
+          "risposteVerificate": 9
+        },
+        {
+          "browser": "WebKit",
+          "javascript": true,
+          "risposteVerificate": 9
+        }
+      ],
+      "perimetro": "Nomi, scelta, focus, stato visibile e indizio leggibili nell’albero accessibile. L’annuncio vocale automatico richiede una prova con il lettore vocale."
+    },
+    "integrazioniAllaSoglia": [
+      {
+        "edizione": "cric-editoriale-20261212-integrazione-02",
+        "archivio": {
+          "file": "cric-editoriale-20261212-integrazione-02.zip",
+          "sha256": "8a6096d8dda9340101346c1be12c9e0b5882a3aa3566c013e458439db234c92e",
+          "bytes": 14932548
+        },
+        "capsula": {
+          "file": "cric-editoriale-20261212-integrazione-02.cms",
+          "sha256": "4776c700e37faafc3ab553fa909739b42e254932450e82fdfe12134ac998a0c0",
+          "bytes": 14933112
+        },
+        "manifestSHA256": "81b38e4086e24c0113d20ca7f68b882c5fbe553d6c5eaf0c45719456bc8f595f",
+        "fileNuovi": 131,
+        "giaRecuperabili": 225,
+        "assetGitHub": {
+          "cric-editoriale-20261212-integrazione-02.cms": 869230026,
+          "cric-editoriale-20261212-integrazione-02.json": 869230235
+        },
+        "paperclip": {
+          "utc": "2026-12-12T08:15:34.252570+00:00",
+          "tarSHA256": "ed926eba0d954960e3baf13a37f512b5d33c9c681f7b07bdbcdc473ef53bc260",
+          "conteggi": {
+            "rapportiFinali": 193,
+            "registrazioniRun": 196,
+            "idArchivio": 991,
+            "idConPrimaLettura": 586,
+            "quesitiConConfrontoChiave": 107,
+            "idConAlmenoUnPassaggioAperto": 521,
+            "pagineFisiche": 927,
+            "pagineConRiscontroIndividuale": 510,
+            "svgUnici": 166,
+            "svgConRenderChromiumConsegnato": 123
+          }
+        }
+      },
+      {
+        "edizione": "cric-editoriale-20261212-integrazione-03",
+        "archivio": {
+          "file": "cric-editoriale-20261212-integrazione-03.zip",
+          "sha256": "6ccced8c7200f70561258fbffe6b8520bb8bd87551e38c136defafe40091b7a6",
+          "bytes": 1105219
+        },
+        "capsula": {
+          "file": "cric-editoriale-20261212-integrazione-03.cms",
+          "sha256": "32fb151f3c33979077f08ecf6400ca256d712bd63cb1a23c2d1278c39d5c1a7a",
+          "bytes": 1105784
+        },
+        "manifestSHA256": "9b15d8f29c291dda5e457109d1494d00e6ccf2fcbbd9ee800a8b3181447d134c",
+        "fileNuovi": 17,
+        "giaRecuperabili": 355,
+        "assetGitHub": {
+          "cric-editoriale-20261212-integrazione-03.cms": 869244910,
+          "cric-editoriale-20261212-integrazione-03.json": 869245236
+        },
+        "paperclip": {
+          "utc": "2026-12-12T08:19:26.333529+00:00",
+          "tarSHA256": "91b87794a441dcb5838a7c555dcbcc5d445ced617d48b6754ec1ef5e4091e2e8",
+          "conteggi": {
+            "rapportiFinali": 195,
+            "registrazioniRun": 198,
+            "idArchivio": 991,
+            "idConPrimaLettura": 596,
+            "quesitiConConfrontoChiave": 117,
+            "idConAlmenoUnPassaggioAperto": 511,
+            "pagineFisiche": 927,
+            "pagineConRiscontroIndividuale": 510,
+            "svgUnici": 166,
+            "svgConRenderChromiumConsegnato": 123
+          }
+        }
+      }
+    ]
+  }
+}
