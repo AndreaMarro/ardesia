@@ -12,7 +12,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: cric-quaderni-observations-20261212-${{ github.ref }}
+  group: cric-quaderni-observations-20261212-${{ github.sha }}
   cancel-in-progress: false
 
 jobs:
@@ -21,7 +21,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        kind: [protocols, layout, preview]
+        kind: [protocols]
     runs-on: ubuntu-24.04
     timeout-minutes: 180
     env:

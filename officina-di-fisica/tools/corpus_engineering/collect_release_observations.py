@@ -5,12 +5,32 @@ import hashlib
 import json
 from datetime import datetime, timezone
 from pathlib import Path
+import re
 import subprocess
 import sys
 
 from .runtime_fingerprint import runtime_fingerprint
 
 APP = Path(__file__).resolve().parents[2]
+INDEPENDENT_RUNTIME = re.compile(r'^const reviewedRuntime=(\{[^\n]+\});$', re.MULTILINE)
+
+
+def pin_independent_runtime(source, spec, runtime_files):
+    """Set expected file digests without changing how the observer reads or tests them."""
+    matches = list(INDEPENDENT_RUNTIME.finditer(source))
+    expected = spec.get('independentFilePins', {})
+    if not matches and not expected:
+        return source
+    if len(matches) != 1:
+        raise ValueError('Independent file pin assignment is missing or ambiguous: ' + spec['id'])
+    literal = matches[0]
+    original = json.loads(literal[1])
+    observed = {path:runtime_files[path] for path in original}
+    changes = {path:{'before':digest, 'after':observed[path]} for path, digest in original.items()
+               if digest != observed[path]}
+    if changes != expected:
+        raise ValueError('Unexpected independent file pins: ' + spec['id'])
+    return source[:literal.start(1)] + json.dumps(observed, separators=(',', ':')) + source[literal.end(1):]
 
 
 def main():
@@ -41,7 +61,7 @@ def main():
             from . import collect_current_20261211 as collector
             collector.INPUT = root / 'protocols-request.json'
             collector.OUT = out
-            return collector.main()
+            return collector.main(pin_independent_runtime=pin_independent_runtime)
         if args.kind == 'layout':
             from . import collect_layout_20261211 as collector
             collector.REQUEST = root / 'layout-request.json'

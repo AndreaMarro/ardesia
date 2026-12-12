@@ -108,7 +108,7 @@ def observed_historical_manifest(commit, expected_sha):
         return result
 
 
-def main():
+def main(*, pin_independent_runtime=None):
     request = json.loads(INPUT.read_bytes())
     assert request["schemaVersion"] == "1.1.0"
     if OUT.exists():
@@ -161,7 +161,10 @@ def main():
             old = request["historicalRuntimeSha256"]
             if raw.decode().count(old) != spec["expectedProfileLiteralChanges"]:
                 raise ValueError("Unexpected collector profile-literal count")
-            generated = adapt_protocol(raw.decode(), spec, old, before["sha256"], helper.decode()).encode()
+            generated = adapt_protocol(raw.decode(), spec, old, before["sha256"], helper.decode())
+            if pin_independent_runtime is not None:
+                generated = pin_independent_runtime(generated, spec, before["files"])
+            generated = generated.encode()
             if sha(generated) != spec["observedProtocolSha256"]:
                 raise ValueError("Observed collector differs from the declared target and access-fixture changes")
             folder = OUT / spec["id"]
