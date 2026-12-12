@@ -1,3 +1,14 @@
+# Incarico acquisizione e studenti — 12 dicembre 2026
+
+Registrato 2026-12-12T10:57:41+01:00. Il mandato corrente richiede marketing, acquisizione e consolidamento in parallelo. Usare il [pacchetto operativo](../cric-memory/evidence/convergenza-20261212/acquisizione-studenti/README.md), riferito al Piano V4 e al nodo esistente `WORK-LEARNING-OBSERVATION`. È preparazione verificabile, non raccolta di risultati o lancio già eseguito.
+
+1. **Acquisizione, titolare/coordinamento.** Distribuire creatività e testo esistenti nel canale autorizzato; registrare richieste reali e provenienza senza attribuire conversioni ai clic. Dipendenza: calendario effettivo comunicabile. Prova: messaggio effettivamente distribuito e richieste ricevute, non la sola bozza.
+2. **Osservazione, docente/reviewer.** Concordare le prime sessioni con studenti; usare protocollo e registro privato. Dipendenza: partecipanti disponibili e artefatto/versione corretti. Prova: n/N, aiuto, fraintendimento, item nuovo e richiami mancanti dichiarati. Non è un gate per tutto il marketing.
+3. **Runtime/landing, owner delle PR esistenti.** Verificare stato corrente di #444, #438 e #439 e proseguire nelle rispettive ownership; nessuna duplicazione da questa consegna. Prova: CI/review/SHA e percorso pertinenti, poi eventuale rilascio distinto.
+4. **Review e memoria, root.** Rileggere la nuova bozza documentale, integrare col normale flusso quando i gate sono soddisfatti e aggiornare lo stesso nodo con risultati reali. Confrontare tempi di supporto e obiezioni, preservare dati degli studenti nel sistema privato.
+
+## Consegne precedenti conservate
+
 # Ripresa CRIC · 12 dicembre 2026
 
 ## Lettura, prove e continuità del 12 dicembre
