@@ -2,6 +2,8 @@
 
 ## 12 dicembre 2026 · produzione e collaudo
 
+**Alle 09:21 CET è stato raggiunto il 3% residuo Codex.** Il [registro di ripresa](evidence/convergenza-20261212/ripresa.md) collega il deposito verificato, le correzioni editoriali da adottare, i rami #438/#439/#444 e la coda Paperclip. La prova remota del manuale è arrivata a R12. Prima dell’adozione verificare la curva di fusione nel successore.
+
 La vetrina #442 è pubblicata sui due indirizzi e offre da telefono la prima prova di fluidi senza registrazione. Quaderni serve il runtime #430 e l’archivio 294. La R11 del manuale ha superato la prova privata con zero, uno e sei corsi. La capsula editoriale di 2.572 file è stata scaricata dal vault privato e decifrata in una verifica indipendente. La coda Paperclip conserva lo stato autorevole dei lotti ancora in lavorazione. [Rilasci, blocchi e responsabili](evidence/convergenza-20261212/ripresa.md) · [Ricevute](evidence/convergenza-20261212/ricevuta-ripresa.json) · [Convergenza](https://chatgpt.com/space/page_d508e072e97c8191adc5e8ce4573dd8a)
 
 ## Osservazione precedente — 2026-12-11T17:16:42+01:00

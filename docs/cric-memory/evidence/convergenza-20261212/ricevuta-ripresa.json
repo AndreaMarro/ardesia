@@ -9,6 +9,14 @@
       "letturaSuccessiva": {
         "residuaPercento": 16,
         "osservataAlle": "2026-12-12T09:01:00+01:00"
+      },
+      "salvataggioAllaSoglia": {
+        "quotaUsataPercento": 97,
+        "finestraMinuti": 10080,
+        "residuoPercento": 3,
+        "osservataAlle": "2026-12-12T09:21:24+01:00",
+        "fonte": "Rilevazioni di uso delle sessioni Codex",
+        "stato": "depositato"
       }
     },
     "vetrina": {
@@ -241,6 +249,80 @@
         }
       ],
       "perimetro": "Nomi, scelta, focus, stato visibile e indizio leggibili nell’albero accessibile. L’annuncio vocale automatico richiede una prova con il lettore vocale."
-    }
+    },
+    "integrazioniAllaSoglia": [
+      {
+        "edizione": "cric-editoriale-20261212-integrazione-02",
+        "archivio": {
+          "file": "cric-editoriale-20261212-integrazione-02.zip",
+          "sha256": "8a6096d8dda9340101346c1be12c9e0b5882a3aa3566c013e458439db234c92e",
+          "bytes": 14932548
+        },
+        "capsula": {
+          "file": "cric-editoriale-20261212-integrazione-02.cms",
+          "sha256": "4776c700e37faafc3ab553fa909739b42e254932450e82fdfe12134ac998a0c0",
+          "bytes": 14933112
+        },
+        "manifestSHA256": "81b38e4086e24c0113d20ca7f68b882c5fbe553d6c5eaf0c45719456bc8f595f",
+        "fileNuovi": 131,
+        "giaRecuperabili": 225,
+        "assetGitHub": {
+          "cric-editoriale-20261212-integrazione-02.cms": 869230026,
+          "cric-editoriale-20261212-integrazione-02.json": 869230235
+        },
+        "paperclip": {
+          "utc": "2026-12-12T08:15:34.252570+00:00",
+          "tarSHA256": "ed926eba0d954960e3baf13a37f512b5d33c9c681f7b07bdbcdc473ef53bc260",
+          "conteggi": {
+            "rapportiFinali": 193,
+            "registrazioniRun": 196,
+            "idArchivio": 991,
+            "idConPrimaLettura": 586,
+            "quesitiConConfrontoChiave": 107,
+            "idConAlmenoUnPassaggioAperto": 521,
+            "pagineFisiche": 927,
+            "pagineConRiscontroIndividuale": 510,
+            "svgUnici": 166,
+            "svgConRenderChromiumConsegnato": 123
+          }
+        }
+      },
+      {
+        "edizione": "cric-editoriale-20261212-integrazione-03",
+        "archivio": {
+          "file": "cric-editoriale-20261212-integrazione-03.zip",
+          "sha256": "6ccced8c7200f70561258fbffe6b8520bb8bd87551e38c136defafe40091b7a6",
+          "bytes": 1105219
+        },
+        "capsula": {
+          "file": "cric-editoriale-20261212-integrazione-03.cms",
+          "sha256": "32fb151f3c33979077f08ecf6400ca256d712bd63cb1a23c2d1278c39d5c1a7a",
+          "bytes": 1105784
+        },
+        "manifestSHA256": "9b15d8f29c291dda5e457109d1494d00e6ccf2fcbbd9ee800a8b3181447d134c",
+        "fileNuovi": 17,
+        "giaRecuperabili": 355,
+        "assetGitHub": {
+          "cric-editoriale-20261212-integrazione-03.cms": 869244910,
+          "cric-editoriale-20261212-integrazione-03.json": 869245236
+        },
+        "paperclip": {
+          "utc": "2026-12-12T08:19:26.333529+00:00",
+          "tarSHA256": "91b87794a441dcb5838a7c555dcbcc5d445ced617d48b6754ec1ef5e4091e2e8",
+          "conteggi": {
+            "rapportiFinali": 195,
+            "registrazioniRun": 198,
+            "idArchivio": 991,
+            "idConPrimaLettura": 596,
+            "quesitiConConfrontoChiave": 117,
+            "idConAlmenoUnPassaggioAperto": 511,
+            "pagineFisiche": 927,
+            "pagineConRiscontroIndividuale": 510,
+            "svgUnici": 166,
+            "svgConRenderChromiumConsegnato": 123
+          }
+        }
+      }
+    ]
   }
 }

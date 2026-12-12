@@ -1,5 +1,7 @@
 # Ripresa CRIC · 12 dicembre 2026
 
+**Consegna al 3% registrata il 12 dicembre alle 09:21 CET.** Aprire il [registro delle cinque chat](../cric-memory/evidence/convergenza-20261212/ripresa.md), ripristinare la prima capsula e le tre integrazioni dal vault e leggere la coda nativa Paperclip prima di assegnare nuovi lotti. La R12, le revisioni dei laboratori e le 26 nuove versioni della banca hanno prove separate. Prima di un rilascio rileggere il relativo ramo e il servizio effettivo.
+
 ## Ripresa dal salvataggio del 12 dicembre alle 08:55 CET
 
 Aprire [stato e blocchi delle cinque chat](../cric-memory/evidence/convergenza-20261212/ripresa.md), [ricevuta verificata](../cric-memory/evidence/convergenza-20261212/ricevuta-ripresa.json) e [Convergenza nello State Space](https://chatgpt.com/space/page_d508e072e97c8191adc5e8ce4573dd8a). Andrea ha anticipato al **3% residuo** la soglia del salvataggio. La regia legge il limite Codex dell’account e registra la finestra effettivamente restituita. Al 3% o meno, confrontare con l’ultima capsula verificata, conservare i delta di tutte le chat e rileggere il deposito da GitHub. Registrare ramo, commit, esiti, idee, impedimenti e prima azione in questa memoria e nello State Space.
