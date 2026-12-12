@@ -2,6 +2,7 @@
 import argparse
 import hashlib
 import json
+import re
 from pathlib import Path
 import shutil
 import subprocess
@@ -20,7 +21,9 @@ sys.path.insert(0, str(ARCHIVE / 'diario-in-vetrina-20261211'))
 from verify import Page
 sys.path.pop(0)
 
-STYLE = 'assets/tubi.css'
+FLOW_STYLE = 'assets/tubi.css'
+HOME_STYLE = 'assets/home-mobile.css'
+STYLES = (FLOW_STYLE, HOME_STYLE)
 BOOK = ('estratto-fluidi.pdf', 'assets/estratto-1.png', 'assets/estratto-2.png',
         'assets/estratto-3.png', 'assets/estratto-pagina-73.webp')
 BOOK_PREVIOUS = ARCHIVE / 'rimandi-libro-20261211' / 'overlay'
@@ -41,7 +44,17 @@ def original(*args):
     subprocess.run([sys.executable, '-B', str(BASE), *args], check=True)
 
 
-def replacements():
+def replacements(site):
+    home = (site / 'index.html').read_text(encoding='utf-8')
+    match = re.search(r'<nav aria-label="Navigazione principale">.*?</nav>', home, re.S)
+    require(match, 'Missing primary navigation')
+    nav = match.group()
+    drawer = '<details class="edition-menu"><summary>Indice</summary>' + nav + '</details>'
+    lead = '    <p class="editorial-lead">'
+    mobile_lead = '    <p class="phone-offer intro">Per il secondo appello, ripassa con quiz spiegati, laboratori 3D e un diario degli errori.</p>'
+    included = '    <p class="edition-included">Materiali inclusi in ogni microcorso.</p>'
+    actions = (ROOT / 'azioni-home.html').read_text(encoding='utf-8').rstrip()
+
     note = '<p class="diario-fonte">Qui la scelta vale soltanto per la dimostrazione.</p>'
     wave_end = '</fieldset>\n    </article>\n<article class="study-tool" id="prova-esame"'
     lab_end = 'e viscosità di 4 mPa·s.</p>'
@@ -54,6 +67,10 @@ def replacements():
     book_intro = 'Questa anteprima presenta la legge di Stevino, il manometro a U e il principio di Pascal.</p>'
     return {
         'index.html': [
+            (sheet, sheet + f'<link rel="stylesheet" href="/{HOME_STYLE}">', 1),
+            (nav, nav + drawer, 1),
+            (lead, mobile_lead + '\n' + lead, 1),
+            (included, included + '\n' + actions, 1),
             ('aria-label="Sfoglia le pagine 72–74 del manuale"', 'aria-labelledby="didascalia-manuale"', 1),
             ('<span class="specimen-caption">', '<span class="specimen-caption" id="didascalia-manuale">', 1),
             ('aria-label="Sfoglia le tre pagine di esempio del manuale"', 'aria-labelledby="didascalia-estratto"', 1),
@@ -78,7 +95,7 @@ def replacements():
         ],
         'prove/c2/index.html': [
             ('Prova un esercizio di Fluidi e leggi tutti i passaggi.', 'Confronta pressioni e portate. Prova gli esercizi e segui tutti i passaggi.', 2),
-            (sheet, sheet + f'<link rel="stylesheet" href="/{STYLE}">', 1),
+            (sheet, sheet + f'<link rel="stylesheet" href="/{FLOW_STYLE}">', 1),
             ('Questa prova mostra un solo esempio del microcorso. Puoi leggerla senza registrarti; qui non viene salvato un tentativo personale.',
              'Le due prove si possono svolgere senza registrazione. Le scelte valgono solo per questa anteprima.</p><p><a class="line" href="#tubi-c2">Passa al confronto tra i tubi →</a>', 1),
             (next_lesson, fragment + '\n' + next_lesson, 1),
@@ -87,7 +104,7 @@ def replacements():
 
 
 def transform(site, reverse=False):
-    for name, changes in replacements().items():
+    for name, changes in replacements(site).items():
         path = site / name
         value = path.read_bytes().decode('utf-8')
         for before, after, count in (reversed(changes) if reverse else changes):
@@ -134,14 +151,16 @@ def verify(site, negatives=False):
     require(site.is_dir() and not site.is_symlink() and not any(p.is_symlink() for p in site.rglob('*')),
             'Expected an ordinary public site directory with no symlinks')
     actual = check_pages(site)
-    css = (ROOT / 'tubi.css').read_bytes()
-    require((site / STYLE).read_bytes() == css, 'Unexpected fluid mechanics stylesheet')
-    require(b'@import' not in css.lower() and b'url(' not in css.lower(), 'Unexpected stylesheet resource')
+    for name in STYLES:
+        css = (ROOT / Path(name).name).read_bytes()
+        require((site / name).read_bytes() == css, f'{name}: unexpected stylesheet')
+        require(b'@import' not in css.lower() and b'url(' not in css.lower(), f'{name}: unexpected stylesheet resource')
     with tempfile.TemporaryDirectory() as temp:
         restored = Path(temp) / 'site'
         shutil.copytree(site, restored, symlinks=True)
         transform(restored, reverse=True)
-        (restored / STYLE).unlink()
+        for name in STYLES:
+            (restored / name).unlink()
         for name in BOOK:
             require((site / name).read_bytes() == (ROOT / 'estratto' / name).read_bytes(),
                     f'{name}: unexpected excerpt asset')
@@ -167,6 +186,8 @@ def verify_edition_changes(site):
         probe = Path(temp) / 'site'
         shutil.copytree(site, probe)
         cases = [
+            ('index.html', b'href="/prove/c2/#esercizio">Prova un esercizio sui fluidi',
+             b'href="/prove/c2/#assente">Prova un esercizio sui fluidi', 'mobile exercise destination'),
             ('prove/c2/index.html', b'r="57.6"', b'r="72"', 'drawing scale'),
             ('prove/c2/index.html', b'M90 55 H420 M220 215 H550',
              b'M90 55 H420 M220 215 H550 M90 55 V215 H220', 'unresisted inlet to outlet connection'),
@@ -196,7 +217,8 @@ def build(site, write_manifest=False):
         candidate = Path(temp) / 'site'
         original(candidate)
         transform(candidate)
-        shutil.copyfile(ROOT / 'tubi.css', candidate / STYLE)
+        for name in STYLES:
+            shutil.copyfile(ROOT / Path(name).name, candidate / name)
         for name in BOOK:
             shutil.copyfile(ROOT / 'estratto' / name, candidate / name)
         if write_manifest:

@@ -1,0 +1,70 @@
+/* The disclosure uses native HTML and remains usable without scripting. */
+.edition-menu, .phone-offer { display: none; }
+@media screen and (max-width: 640px) {
+  .mast:has(.edition-menu) {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0;
+    min-height: 60px;
+    padding-block: 6px;
+  }
+  .mast:has(.edition-menu) > nav { display: none; }
+  .mast .edition-menu { display: block; }
+  .edition-menu summary {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    min-height: 44px;
+    padding: 2px 6px;
+    color: var(--navy);
+    font-size: .88rem;
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;
+  }
+  .edition-menu summary::-webkit-details-marker { display: none; }
+  .edition-menu summary::after {
+    content: "";
+    width: 7px;
+    height: 7px;
+    border: solid currentColor;
+    border-width: 0 1.5px 1.5px 0;
+    transform: translateY(-2px) rotate(45deg);
+  }
+  .edition-menu[open] summary::after { transform: translateY(2px) rotate(225deg); }
+  .mast:has(.edition-menu[open]) { display: grid; grid-template-columns: 1fr auto; }
+  .mast:has(.edition-menu[open]) > .brand { grid-area: 1 / 1; align-self: start; z-index: 1; margin-top: 3px; justify-self: start; }
+  .mast .edition-menu[open] { grid-area: 1 / 1 / 2 / -1; }
+  .edition-menu[open] summary { justify-content: flex-end; width: max-content; margin-left: auto; }
+  .mast .edition-menu nav { display: grid; grid-template-columns: 1fr 1fr; gap: 0 15px; margin: 3px 0; border-top: 1px solid var(--line); }
+  .edition-menu nav a { border-bottom: 1px solid var(--line); }
+  .editorial-hero { padding-block: 23px 24px; gap: 20px; min-height: 0; }
+  .editorial-hero h1 { margin: 8px 0 13px; font-size: clamp(3.12rem, 13vw, 4.3rem); }
+  .editorial-hero .edition-label { margin: 0; font-size: .7rem; }
+  .editorial-byline { gap: 9px; }
+  .editorial-byline img { width: 36px; height: 36px; }
+  .editorial-byline p { font-size: .9rem; line-height: 1.33; }
+  .editorial-intro > .editorial-lead, .editorial-intro > .actions { display: none; }
+  .editorial-intro .phone-offer { display: block; }
+  .phone-offer.intro { margin: 13px 0 12px; line-height: 1.38; }
+  .edition-prices { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding-top: 11px; }
+  .edition-prices p { display: block; max-width: none; }
+  .edition-prices p + p { padding-left: 14px; border-left: 1px solid var(--line); }
+  .edition-prices strong { display: block; margin-bottom: 4px; font-size: 1.8rem; }
+  .edition-prices span { display: block; font-size: .8rem; line-height: 1.35; }
+  .edition-included { font-size: .77rem; margin-top: 8px; }
+  .phone-offer .btn { display: inline-flex; min-height: 46px; }
+  .phone-offer.actions { display: flex; flex-direction: row; flex-wrap: wrap; align-items: center; gap: 0 14px; margin: 14px 0 0; }
+  .phone-offer.actions .line { display: inline-flex; align-items: center; min-height: 44px; }
+  .editorial-hero .specimen a {
+    display: grid; grid-template-columns: minmax(74px,26%) 1fr; align-items: center;
+    gap: 16px; border-block: 1px solid var(--line); padding-block: 9px;
+  }
+  .editorial-hero .specimen-art { aspect-ratio: 1.27; border: 0; }
+  .editorial-hero .specimen-cover { left: 12%; }
+  .editorial-hero .specimen-page { right: 12%; }
+  .editorial-hero .specimen-caption { display: grid; justify-content: start; gap: 2px; padding: 0; }
+  .specimen-caption strong { font-size: .91rem; }
+}
