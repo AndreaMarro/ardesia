@@ -1,6 +1,6 @@
 import { api, esc, crumb, main, state, link, blocks, typeset } from '../ui.js';
 import { lettorePersonale } from '../lettura.js';
-import { defaults, inRange, n, nextTime } from './misure.js';
+import { defaults, inRange, n, nextTime, waveMillimetres } from './misure.js';
 import { confrontoMisure } from './voci/misure-affiancate.js';
 import { plot, moveCursor } from './grafici.js';
 import {
@@ -266,7 +266,10 @@ export async function benchPage(id, origin, topicIndex) {
     if (stage < 0 || !textToo) return;
     const explanation = reasoning();
     const html = letture(
-      model.readings(p, s, t).map(([label, v, unit]) => [label, typeof v === 'number' ? n(v) : v, unit]),
+      model.readings(p, s, t).map(([label, value, unit]) => {
+        const format = r.model === 'onde' && unit === 'mm' ? waveMillimetres : n;
+        return [label, typeof value === 'number' ? format(value) : value, unit];
+      }),
       explanation?.[3],
     );
     if (lastReadings !== html) {
@@ -467,7 +470,7 @@ export async function benchPage(id, origin, topicIndex) {
           induzione: s.closed
             ? 'Circuito chiuso · il segno di I indica il verso rispetto a +n.'
             : 'Circuito aperto · leggi la tensione ai capi della bobina.',
-          onde: 'S₁ e S₂ sono le sorgenti. La sonda P misura la somma delle due onde.',
+          onde: 'S₁ e S₂ sono le sorgenti. La sonda P misura la somma delle due onde. Le letture in millimetri sono arrotondate al millesimo.',
         }[pilot] || [activity.observe, clock?.setup].filter(Boolean).join(' ');
     if (authoredReading && authoredReading.hidden !== (stage < 2)) {
       authoredReading.hidden = stage < 2;

@@ -1,4 +1,4 @@
-import { n } from './misure.js';
+import { n, waveMillimetres } from './misure.js';
 
 // Each observation selects the corresponding construction in the scene and in its planar drawing.
 export const piloti = {
@@ -249,14 +249,14 @@ export function ragionamento(key, p, s, t, q) {
         [
           'Somma allo stesso istante',
           'Prendi le due ordinate sul grafico, entrambe alla tacca di tempo. Una cresta positiva può incontrare una valle negativa. La sonda segue la loro somma algebrica.',
-          'y₁ + y₂ = (' + n(1000 * q.first) + ') + (' + n(1000 * q.second) + ') = ' + n(1000 * q.y) + ' mm',
+          'y₁ + y₂ = (' + waveMillimetres(1000 * q.first) + ') + (' + waveMillimetres(1000 * q.second) + ') ≈ ' + waveMillimetres(1000 * q.y) + ' mm',
           'Spostamento istantaneo',
           2,
         ],
         [
           'Trova un nodo',
           'Nel punto medio i cammini sono uguali. Con sorgenti in fase le creste si rinforzano fino a 4 mm. Imposta 180° e le onde continuano a propagarsi ma P resta fermo per l’intero ciclo.',
-          'Aᵣ = 2A |cos(Δφ/2)| = ' + n(s.envelope * 1000) + ' mm · f = c/λ',
+          'Aᵣ = 2A |cos(Δφ/2)| = ' + waveMillimetres(s.envelope * 1000) + ' mm · f = c/λ',
           'Ampiezza alla sonda',
           2,
         ],
