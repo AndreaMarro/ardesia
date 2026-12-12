@@ -4,7 +4,7 @@ Generato da `python3 bin/cric_memory.py build`; modificare i record, non questo 
 
 Situazione dichiarata: **2026-12-12**. La validazione tecnica non attesta la verità delle affermazioni.
 
-Impronta degli input: `1a9f37b96d325550f0a8b138a19661fd4437d194664b24626e1920390c7c9ad5`.
+Impronta degli input: `3b8a7f0fab8932dc07f0e7d67c1d9700aff6d5940e01270a12670abdad0d8d52`.
 
 | Nodo | Tipo | Lavoro | Prove | Accettazione |
 | --- | --- | --- | --- | --- |
@@ -215,7 +215,7 @@ Impronta degli input: `1a9f37b96d325550f0a8b138a19661fd4437d194664b24626e1920390
 | [WORK-DAIANA-REVIEW-CANDIDATE — Consegnare la candidata unificata e revisionabile C1–C6](#node-WORK-DAIANA-REVIEW-CANDIDATE) | work | in_progress | observed | pending |
 | [WORK-F6-PAUSED — F6 commerciale e incassi sospesi](#node-WORK-F6-PAUSED) | work | blocked | observed | pending |
 | [WORK-HUMAN-ACCEPTANCE — Revisione di Daiana e decisioni esplicite di Andrea](#node-WORK-HUMAN-ACCEPTANCE) | work | blocked | observed | pending |
-| [WORK-LEARNING-OBSERVATION — Proposta: osservare comprensione e trasferimento con principianti](#node-WORK-LEARNING-OBSERVATION) | work | proposed | observed | not_requested |
+| [WORK-LEARNING-OBSERVATION — Osservare comprensione, uso e trasferimento con studenti reali](#node-WORK-LEARNING-OBSERVATION) | work | in_progress | observed | pending |
 | [WORK-MANDATE-01 — 01 · Valutazione aggiornata, critica e documentata di CRIC](#node-WORK-MANDATE-01) | work | unknown | claimed | pending |
 | [WORK-MANDATE-02 — 02 · Proposta motivata di riorganizzazione dei contenitori](#node-WORK-MANDATE-02) | work | unknown | claimed | pending |
 | [WORK-MANDATE-03 — 03 · Revisione dei flussi di navigazione e dell’esperienza utente](#node-WORK-MANDATE-03) | work | unknown | claimed | pending |
@@ -2087,6 +2087,7 @@ Collegamenti e rimandi inversi:
 - ← `documents` [DOC-PRINCIPLES](#node-DOC-PRINCIPLES)
 - ← `motivated_by` [WORK-MANDATE-05](#node-WORK-MANDATE-05) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
 - ← `motivated_by` [WORK-MANDATE-13](#node-WORK-MANDATE-13) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
+- ← `motivated_by` [WORK-LEARNING-OBSERVATION](#node-WORK-LEARNING-OBSERVATION) — Distinguere domanda, iscrizioni e supporto osservato per misurare sostenibilità commerciale.
 - ← `motivated_by` [DECISION-ARDESIA-UNIFIED-DIRECTION](#node-DECISION-ARDESIA-UNIFIED-DIRECTION) — Riusa il principio esistente senza duplicarne identità e storia.
 - ← `motivated_by` [DECISION-AGENTS-GRADUAL-250](#node-DECISION-AGENTS-GRADUAL-250) — Spesa e rientro dell’investimento sono ipotesi da misurare.
 - ← `motivated_by` [WORK-MANDATE-12](#node-WORK-MANDATE-12) — Principio pertinente all’oggetto del risultato atteso; nessuna inferenza di implementazione o di efficacia dal collegamento.
@@ -4854,6 +4855,7 @@ Collegamenti e rimandi inversi:
 - → `related_to` [WORK-CORPUS-RECONCILE](#node-WORK-CORPUS-RECONCILE) — Il manifest non sostituisce il registro del corpus.
 - → `part_of` [MILESTONE-C1-C6-DEC10](#node-MILESTONE-C1-C6-DEC10) — I quaderni sono parte della prontezza dei sei corsi.
 - ← `documents` [DOC-STUDENT-PHASES-20261208](#node-DOC-STUDENT-PHASES-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
+- ← `related_to` [WORK-LEARNING-OBSERVATION](#node-WORK-LEARNING-OBSERVATION) — La prova C2 e il diario sono osservati come percorso concreto, con versione e confini dichiarati.
 - ← `related_to` [DOC-ARDESIA-UNIFIED-PLAN](#node-DOC-ARDESIA-UNIFIED-PLAN) — Il piano ricongiunge gli artefatti Dots e le priorità già identificate.
 - ← `related_to` [PRINCIPLE-ARDESIA-UNIFICATORE-20261211](#node-PRINCIPLE-ARDESIA-UNIFICATORE-20261211) — Registrato 2026-12-11T02:04:26+01:00: criterio trasversale applicabile al nodo; non prova empirica né dipendenza tecnica nuova.
 - ← `depends_on` [WORK-DAIANA-REVIEW-CANDIDATE](#node-WORK-DAIANA-REVIEW-CANDIDATE)
@@ -4993,19 +4995,25 @@ Collegamenti e rimandi inversi:
 
 <a id="node-WORK-LEARNING-OBSERVATION"></a>
 
-## WORK-LEARNING-OBSERVATION — Proposta: osservare comprensione e trasferimento con principianti
+## WORK-LEARNING-OBSERVATION — Osservare comprensione, uso e trasferimento con studenti reali
 
-Proposta di verifica didattica separata: capire dove il principiante si blocca e se sa motivare il cambio di liquido prima della soluzione. Non è un esperimento svolto né un nuovo gate automaticamente imposto ad Andrea. Concordare partecipanti e condizioni prima di eseguirla.
+12 dicembre: avviato il pacchetto operativo del Piano V4 per osservazione C2 e acquisizione in parallelo al consolidamento. Protocollo di 18 minuti con tre item, rubrica separata dall’aiuto, richiamo concordato 48–72 ore e due registri vuoti; riusati clip muta e visual esistenti. Nessuna osservazione studente, conversione o efficacia raccolta da questa attività. Il pilot non è un gate preventivo al marketing; una prova su demo non attesta persistenza personale. Consegna preparata su ramo documentale, integrazione e osservazioni effettive restano distinte.
 
 Fonti:
 
 - [Prova didattica proposta, non eseguita](../../docs/cric-memory/evidence/r11-audit-20261205/VALUTAZIONE_DIDATTICA_R1_1.md)
+- [Mandato corrente e pacchetto operativo, nessuna distribuzione](../../docs/cric-memory/evidence/convergenza-20261212/acquisizione-studenti/README.md)
+- [Protocollo pronto, non esperimento svolto](../../docs/cric-memory/evidence/convergenza-20261212/acquisizione-studenti/PROTOCOLLO-OSSERVAZIONE-C2.md)
+- [Hash asset e template vuoti verificati](../../docs/cric-memory/evidence/convergenza-20261212/acquisizione-studenti/receipt.json)
+- [Variante mobile isolata e perimetro di prova riferito dal collega](../../docs/cric-memory/evidence/convergenza-20261212/acquisizione-studenti/mobile-prototype/README.md)
 
 Collegamenti e rimandi inversi:
 
 - → `part_of` [AREA-WORK](#node-AREA-WORK)
 - → `motivated_by` [CRIC-PR-057](#node-CRIC-PR-057)
 - → `related_to` [WORK-HUMAN-ACCEPTANCE](#node-WORK-HUMAN-ACCEPTANCE)
+- → `motivated_by` [CRIC-PR-048](#node-CRIC-PR-048) — Distinguere domanda, iscrizioni e supporto osservato per misurare sostenibilità commerciale.
+- → `related_to` [WORK-C1-C6-QUADERNI](#node-WORK-C1-C6-QUADERNI) — La prova C2 e il diario sono osservati come percorso concreto, con versione e confini dichiarati.
 - ← `documents` [DOC-STUDENT-EVIDENCE-20261208](#node-DOC-STUDENT-EVIDENCE-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
 - ← `documents` [DOC-STUDENT-JOURNEY-20261208](#node-DOC-STUDENT-JOURNEY-20261208) — Raccordo con requisito o lavoro esistente; nessun completamento implicito
 

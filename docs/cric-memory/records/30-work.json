@@ -727,28 +727,66 @@
     {
       "id": "WORK-LEARNING-OBSERVATION",
       "type": "work",
-      "title": "Proposta: osservare comprensione e trasferimento con principianti",
-      "summary": "Proposta di verifica didattica separata: capire dove il principiante si blocca e se sa motivare il cambio di liquido prima della soluzione. Non è un esperimento svolto né un nuovo gate automaticamente imposto ad Andrea. Concordare partecipanti e condizioni prima di eseguirla.",
-      "work_status": "proposed",
+      "title": "Osservare comprensione, uso e trasferimento con studenti reali",
+      "summary": "12 dicembre: avviato il pacchetto operativo del Piano V4 per osservazione C2 e acquisizione in parallelo al consolidamento. Protocollo di 18 minuti con tre item, rubrica separata dall’aiuto, richiamo concordato 48–72 ore e due registri vuoti; riusati clip muta e visual esistenti. Nessuna osservazione studente, conversione o efficacia raccolta da questa attività. Il pilot non è un gate preventivo al marketing; una prova su demo non attesta persistenza personale. Consegna preparata su ramo documentale, integrazione e osservazioni effettive restano distinte.",
+      "work_status": "in_progress",
       "evidence_status": "observed",
-      "acceptance_status": "not_requested",
+      "acceptance_status": "pending",
       "sources": [
         {
           "path": "docs/cric-memory/evidence/r11-audit-20261205/VALUTAZIONE_DIDATTICA_R1_1.md",
           "label": "Prova didattica proposta, non eseguita"
+        },
+        {
+          "path": "docs/cric-memory/evidence/convergenza-20261212/acquisizione-studenti/README.md",
+          "observed_at": "2026-12-12T11:01:59+01:00",
+          "label": "Mandato corrente e pacchetto operativo, nessuna distribuzione"
+        },
+        {
+          "path": "docs/cric-memory/evidence/convergenza-20261212/acquisizione-studenti/PROTOCOLLO-OSSERVAZIONE-C2.md",
+          "observed_at": "2026-12-12T11:01:59+01:00",
+          "label": "Protocollo pronto, non esperimento svolto"
+        },
+        {
+          "path": "docs/cric-memory/evidence/convergenza-20261212/acquisizione-studenti/receipt.json",
+          "observed_at": "2026-12-12T11:01:59+01:00",
+          "label": "Hash asset e template vuoti verificati"
+        },
+        {
+          "path": "docs/cric-memory/evidence/convergenza-20261212/acquisizione-studenti/mobile-prototype/README.md",
+          "observed_at": "2026-12-12T11:01:59+01:00",
+          "label": "Variante mobile isolata e perimetro di prova riferito dal collega"
         }
       ],
-      "observed_at": "2026-12-05",
-      "recorded_at": "2026-12-05",
+      "observed_at": "2026-12-12T11:01:59+01:00",
+      "recorded_at": "2026-12-12T11:01:59+01:00",
       "scope": {
         "repository": "AndreaMarro/ardesia",
-        "subject": "Proposta di osservazione con principianti; separata dall’accettazione del titolare e non istituita come nuovo gate obbligatorio."
+        "subject": "Preparazione concreta per osservazione e acquisizione parallela, senza nuova fase obbligatoria.",
+        "previous_snapshot_20261205": {
+          "title": "Proposta: osservare comprensione e trasferimento con principianti",
+          "summary": "Proposta di verifica didattica separata: capire dove il principiante si blocca e se sa motivare il cambio di liquido prima della soluzione. Non è un esperimento svolto né un nuovo gate automaticamente imposto ad Andrea. Concordare partecipanti e condizioni prima di eseguirla.",
+          "work_status": "proposed",
+          "evidence_status": "observed",
+          "acceptance_status": "not_requested",
+          "observed_at": "2026-12-05",
+          "recorded_at": "2026-12-05"
+        },
+        "owner": "technical_execution; learning_evidence for protocol; root for coordination",
+        "student_observations_this_activity": 0,
+        "efficacy": "not_measured",
+        "conversion": "not_measured",
+        "integration": "prepared_on_branch"
       },
       "tags": [
         "R1.1",
         "studenti",
         "proposta",
-        "apprendimento"
+        "apprendimento",
+        "C2",
+        "acquisizione",
+        "Piano V4",
+        "marketing parallelo"
       ]
     },
     {
@@ -1456,6 +1494,20 @@
       "to": "EVIDENCE-C6-PDF-EXAM-OVERLAP",
       "type": "related_to",
       "reason": "Scelta fra pratica e misura di prima esposizione da non confondere."
+    },
+    {
+      "id": "EDGE-OBSERVATION-ACQUISITION-20261212",
+      "from": "WORK-LEARNING-OBSERVATION",
+      "to": "CRIC-PR-048",
+      "type": "motivated_by",
+      "reason": "Distinguere domanda, iscrizioni e supporto osservato per misurare sostenibilità commerciale."
+    },
+    {
+      "id": "EDGE-OBSERVATION-COURSES-20261212",
+      "from": "WORK-LEARNING-OBSERVATION",
+      "to": "WORK-C1-C6-QUADERNI",
+      "type": "related_to",
+      "reason": "La prova C2 e il diario sono osservati come percorso concreto, con versione e confini dichiarati."
     }
   ]
 }
