@@ -230,13 +230,23 @@ try {
       }));
       let animatedFps = null;
       if (timed) {
+        // The short flight may finish while the test runner waits for the click to return.
+        // Sample inside the page, starting at the same click that starts the clock.
+        const playback = await canvas.evaluateHandle((el) => ({
+          fps: new Promise((resolve) => {
+            document.querySelector('[data-play]').addEventListener('click', () => {
+              const start = performance.now();
+              const base = Number(el.dataset.frames);
+              setTimeout(() => {
+                const elapsed = performance.now() - start;
+                resolve(Math.round((Number(el.dataset.frames) - base) * 1000 / elapsed));
+              }, 220);
+            }, { once: true });
+          }),
+        }));
         await page.locator('[data-play]').click();
-        animatedFps = await canvas.evaluate(async (el) => {
-          const start = performance.now(),
-            base = Number(el.dataset.frames);
-          await new Promise((resolve) => setTimeout(resolve, 220));
-          return Math.round(((Number(el.dataset.frames) - base) * 1000) / (performance.now() - start));
-        });
+        animatedFps = await playback.evaluate(sample => sample.fps);
+        await playback.dispose();
         assert.ok(animatedFps > 0);
         if ((await page.locator('[data-play]').innerText()) === 'Pausa')
           await page.locator('[data-play]').click();
