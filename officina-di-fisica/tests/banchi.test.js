@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { defaults, inRange } from '../static/js/banchi/misure.js';
+import { defaults, inRange, waveMillimetres } from '../static/js/banchi/misure.js';
 const benches = JSON.parse(readFileSync(new URL('../content/banchi.json', import.meta.url)));
 const models = Object.fromEntries(
   await Promise.all(
@@ -210,4 +210,13 @@ test('10 · la scala della sezione e la sonda seguono le coordinate fisiche', as
       near(Number(marker[2]), 102 - instant.y * 13000);
     }
   }
+});
+
+
+test('10 · il display in millimetri arrotonda senza mostrare uno zero negativo', () => {
+  for (const value of [-0, 0, -Number.EPSILON, Number.EPSILON, -0.00049, 0.00049])
+    assert.equal(waveMillimetres(value), '0');
+  assert.equal(waveMillimetres(-0.0005), '-0,001');
+  assert.equal(waveMillimetres(0.0005), '0,001');
+  assert.equal(waveMillimetres(3.6521), '3,652');
 });

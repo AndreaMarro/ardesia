@@ -1,5 +1,5 @@
 import { esc } from '../ui.js';
-import { n } from './misure.js';
+import { n, waveMillimetres } from './misure.js';
 const purple = '#623eaa',
   green = '#157474',
   red = '#ae4745',
@@ -249,7 +249,7 @@ export function drawing(model, p, s, t, stage, title, projection = 'top', equati
       for (const [x, text] of [[xMin, '−1,2'], [0, '0'], [xMax, '+1,2']]) {
         d += path(`M${X(x)} 158 v4`) + label(X(x) - 8, 177, text);
       }
-      description = `Profilo dell’onda a z = ${n(p.z)} m, da x = −1,2 m a +1,2 m. Sonda P a x = ${n(p.x)} m, spostamento ${n(1000 * s.instant.y)} mm.`;
+      description = `Profilo dell’onda a z = ${n(p.z)} m, da x = −1,2 m a +1,2 m. Sonda P a x = ${n(p.x)} m, spostamento ${waveMillimetres(1000 * s.instant.y)} mm.`;
       const probeY = Y(s.instant.y);
       d += waveProbe(X(p.x), probeY);
       d += label(110, 195, 'x (m) · sezione a z = ' + n(p.z) + ' m');
@@ -280,7 +280,7 @@ export function drawing(model, p, s, t, stage, title, projection = 'top', equati
       }
     }
     d += waveProbe(px, pz);
-    if (reveal) d += label(15, 185, 'Spostamento in P · ' + n(1000 * (s.instant?.y ?? 0)) + ' mm');
+    if (reveal) d += label(15, 185, 'Spostamento in P · ' + waveMillimetres(1000 * (s.instant?.y ?? 0)) + ' mm');
   }
   return `<svg class="bench-diagram" viewBox="0 0 430 198" role="img" aria-label="${esc(description)}">${d}</svg>`;
 }
@@ -530,7 +530,7 @@ function ondeDisegno(i, p, s, t, q, equations) {
     label(3, 17, 'y (mm)') +
     label(194, 114, '1 periodo') +
     label(280, 49, 'Ampiezza') +
-    label(280, 79, n(1000 * s.envelope) + ' mm')
+    label(280, 79, waveMillimetres(1000 * s.envelope) + ' mm')
   );
 }
 const disegni = {
