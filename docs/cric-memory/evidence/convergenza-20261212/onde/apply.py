@@ -24,7 +24,7 @@ def chart(opposition):
 def experiment():
     return f'''
       <div id="onde-previsione"><h4>Quando P è un nodo?</h4>
-        <p>Un fotogramma mostra l’altezza in un istante. Ora segui soltanto P per un secondo. Le due onde arrivano lungo cammini uguali, ciascuna con ampiezza 2 mm e frequenza 1 Hz.</p>
+        <p>Un fotogramma mostra l’altezza in un istante. Ora segui soltanto P per un secondo. Le due onde arrivano lungo cammini uguali, ciascuna con ampiezza 2 mm e frequenza 1 Hz. Nel grafico scegliamo t = 0 quando la prima onda raggiunge +2 mm in P.</p>
         <p>Prevedi che cosa succede se la seconda sorgente parte con mezzo ciclo di scarto. P attraverserà il livello medio o vi resterà per tutto il ciclo?</p>
       </div>
       <div aria-label="Confronto fra due sfasamenti" role="group">
