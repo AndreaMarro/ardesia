@@ -71,3 +71,39 @@ class BanchiEditoriali(TestCase):
                     self.assertEqual(db.execute("SELECT count(*) FROM versions WHERE id=?",
                                                 (b["id"],)).fetchone()[0], 1)
                 self.assertEqual(len([r for r in rows if r["kind"] == "lab"]), 5)
+
+    def test_seconda_edizione_calore_conserva_osservazioni_e_bozze(self):
+        key = "LAB3D-06"
+        current = self.rows[key]
+        previous = dict(current, version=1, prediction=dict(
+            current["prediction"],
+            question="Le temperature delle due facce restano fisse. Se raddoppi lo spessore della stessa parete a parità di area, la potenza termica…",
+            why="La stessa differenza di temperatura si distribuisce su una distanza doppia. Gradiente e potenza si dimezzano.",
+        ))
+        for scenario in ("originale", "personalizzata", "bozza"):
+            with self.subTest(scenario=scenario), TemporaryDirectory() as tmp, patch.object(store, "DATA", Path(tmp)):
+                first = dict(previous, title="Titolo dell’autore") if scenario == "personalizzata" else dict(previous)
+                with patch.object(store, "catalog_seed", return_value=[first]):
+                    store.initialize()
+                with store.connect() as db:
+                    historic = store.record(db, key, 1)
+                    db.execute("INSERT INTO lab_events VALUES(1,'studente',?,'osservazione storica',1)", (key,))
+                    if scenario == "bozza":
+                        draft = dict(historic, version=2, title="Titolo in bozza")
+                        db.execute("INSERT INTO versions VALUES(?,2,?,'autore',1)", (key, store.encode(draft)))
+                        db.execute("UPDATE heads SET draft=2 WHERE id=?", (key,))
+                with patch.object(store, "catalog_seed", return_value=[current]):
+                    store.initialize()
+                    store.initialize()
+                with store.connect() as db:
+                    self.assertEqual(store.record(db, key, 1), historic)
+                    self.assertEqual(db.execute("SELECT observation FROM lab_events WHERE lab=?", (key,)).fetchone()[0],
+                                     "osservazione storica")
+                    if scenario == "originale":
+                        self.assertEqual(store.record(db, key)["version"], 2)
+                        self.assertEqual(store.record(db, key)["prediction"], current["prediction"])
+                    else:
+                        self.assertEqual(store.record(db, key), historic)
+                    if scenario == "bozza":
+                        self.assertEqual(db.execute("SELECT draft FROM heads WHERE id=?", (key,)).fetchone()[0], 2)
+                        self.assertEqual(store.record(db, key, 2), draft)
