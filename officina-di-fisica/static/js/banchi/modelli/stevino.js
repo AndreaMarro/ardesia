@@ -1,22 +1,28 @@
 import { g, n, param, chart, curve } from '../misure.js';
 export const params = [
   param('h', 'Profondità della sonda h', 'm', 0, 2, 0.05, 1.2),
+  param('gap', 'Distanza orizzontale A–B', 'm', 0.4, 2, 0.1, 1.5),
   param('rho', 'Densità ρ', 'kg/m³', 600, 1400, 25, 1000),
   param('p0', 'Pressione superficiale p₀', 'kPa', 60, 130, 1, 100),
 ];
 export function solve(p) {
   const relative = (p.rho * g * p.h) / 1000;
-  return { relative, absolute: p.p0 + relative, bottom: p.p0 + (p.rho * g * 2) / 1000 };
+  // Coordinates use metres, with positive depth measured from the surface.
+  const A = { x: -0.95, depth: p.h };
+  const B = { x: A.x + (p.gap ?? 1.5), depth: p.h };
+  const pressureAt = ({ depth }) => p.p0 + (p.rho * g * depth) / 1000;
+  return { A, B, relative, absolute: pressureAt(A), pressureB: pressureAt(B), bottom: pressureAt({ depth: 2 }) };
 }
 export const readings = (p, s) => [
   ['Sonda A', s.absolute, 'kPa'],
-  ['Sonda B, stessa quota', s.absolute, 'kPa'],
+  ['Sonda B, stessa quota', s.pressureB, 'kPa'],
+  ['Differenza pᴮ − pᴬ', s.pressureB - s.absolute, 'kPa'],
   ['Fondo, h = 2 m', s.bottom, 'kPa'],
 ];
 export const steps = (p, s) => [
   [
     'Misura dalla superficie',
-    'Il pelo libero è lo zero del profondimetro. Scendi con la sonda A nel liquido omogeneo in quiete. B si trova alla stessa profondità su una parete diversa.',
+    'Il pelo libero è lo zero del profondimetro. Imposta h = 1,2 m nel liquido omogeneo in quiete. Porta la distanza orizzontale A–B da 0,4 m a 2 m. Confronta i manometri. Poi porta entrambe le sonde a 2 m e ripeti la misura.',
     'h = ' + n(p.h) + ' m · ρ = ' + n(p.rho) + ' kg/m³ · g = 9,81 m/s²',
   ],
   [

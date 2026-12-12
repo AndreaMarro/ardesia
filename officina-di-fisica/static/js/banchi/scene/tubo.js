@@ -1,3 +1,4 @@
+import { n } from '../misure.js';
 import { tracerFraction, velocity } from '../modelli/tubo.js';
 import { ink, metal, ivory, violet, brass, teal, red, glass } from '../scena.js';
 export const spec = { target: [0, 0.98, 0], width: 8.6, height: 4.5, eye: [3, 2.1, 6], bg: 0xe9f0e3 };
@@ -50,6 +51,8 @@ export function build(b, p, s, stage) {
     tracers.push({ bead, fraction: (i * 0.381966) % 1, h });
   }
   const h = p.probe ?? 0.5;
+  b.label([sectionX, y + R + 0.47, 0], 'v/v(0) · 0–1', ink);
+  b.label([lo + 0.8, y + h * R, 0], 'Sonda ξ/R = ' + n(h), ink);
   const reading = b.ball([lo, y + R * h, 0], 0.09, red);
   b.line(
     [

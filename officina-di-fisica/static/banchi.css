@@ -81,6 +81,9 @@
 .bench-diagram { height: 100%; padding: .5rem; }
 .bench-diagram text, .bench-plot text { font: 14px var(--sans); fill: var(--ink); }
 @media (max-width: 640px) {
+  [data-bench="LAB3D-06"] .bench-diagram text { font-size: 19px; }
+  .wave-plan text { font-size: 18px; }
+  .bench-diagram .incline-forces text { font-size: 18px; }
   .plot-large-labels svg text { font-size: 23px; }
 }
 .bg-grid { stroke: #d9d5c8; fill: none; }

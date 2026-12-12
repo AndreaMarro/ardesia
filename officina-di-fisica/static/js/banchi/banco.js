@@ -23,16 +23,16 @@ const areas = {
 };
 const legends = {
   piano: [
-    'Peso · rosso / Normale · verde',
-    'P∥ · viola / P⊥ · ocra',
-    'Attrito · grafite / F · verde / a · lime',
+    'P · peso / N · normale / P∥ · peso lungo il piano / fₛ o fₖ · attrito statico o dinamico / F · forza applicata. Il verso positivo sale lungo la guida.',
+    'P⊥ · peso perpendicolare al piano (3D)',
+    'a · verso dell’accelerazione (3D)',
   ],
   volo: [
     'Proiezione orizzontale · verde',
     'v · verde / g · rosso',
     'vx · viola / vy · ocra / vz · grafite',
   ],
-  stevino: ['A · sonda mobile', 'B · presa alla stessa quota', 'Fondo · presa a 2 m'],
+  stevino: ['A e B · sonde alla stessa profondità', 'A–B · distanza orizzontale regolabile', 'Fondo · presa a 2 m'],
   tubo: [
     'Ingresso → uscita',
     'Frecce · velocità rispetto al centro, v(r)/v(0). Punti · traccianti',
@@ -44,9 +44,9 @@ const legends = {
     'Curva p–V · isoterma dello stato',
   ],
   calore: [
-    'T₁ · faccia sinistra / T₂ · faccia destra',
-    'Dal blu al rosso · temperatura crescente',
-    'Freccia verde · flusso termico',
+    'L’asse +x va da T₁ a T₂',
+    'Dal blu al rosso la temperatura cresce. La freccia Flusso punta verso la faccia più fredda',
+    'jₓ è il flusso per unità di area lungo x. P = jₓA è la potenza attraverso la sezione',
   ],
   campo: [
     'Rosso · carica positiva / viola · negativa',
@@ -55,7 +55,7 @@ const legends = {
   ],
   circuito: [
     'R₁ · viola / R₂ · ocra',
-    'Frecce rosse · corrente convenzionale',
+    'Frecce rosse · verso della corrente convenzionale. I valori si leggono in ampere',
     'A e B · nodi del circuito',
   ],
   lente: [
@@ -65,7 +65,7 @@ const legends = {
   ],
   onde: [
     'S₁ e S₂ · sorgenti / P · sonda',
-    'Segmenti · cammini fino a P',
+    'Segmenti tratteggiati · cammini fino a P. In pianta le circonferenze seguono le creste.',
     'Chiaro · cresta / scuro · valle',
   ],
 };
@@ -466,11 +466,11 @@ export async function benchPage(id, origin, topicIndex) {
             p.mode === 'flow'
               ? 'Portata imposta · la pompa adatta la pressione quando cambia il raggio.'
               : 'Pressione imposta · la portata risponde alle variazioni del raggio.',
-          gas: 'La tacca verde indica il volume iniziale, la viola il volume finale.',
+          gas: 'Vᵢ e Vf segnano i volumi iniziale e finale. La freccia verso l’alto indica la forza del gas sul pistone, anche durante la compressione.',
           induzione: s.closed
             ? 'Circuito chiuso · il segno di I indica il verso rispetto a +n.'
             : 'Circuito aperto · leggi la tensione ai capi della bobina.',
-          onde: 'S₁ e S₂ sono le sorgenti. La sonda P misura la somma delle due onde. Le letture in millimetri sono arrotondate al millesimo.',
+          onde: 'P misura lo spostamento istantaneo. L’ampiezza è il massimo scostamento in un periodo. Nel 3D l’altezza è ingrandita circa 38 volte rispetto alle distanze orizzontali. Letture al millesimo di millimetro.',
         }[pilot] || [activity.observe, clock?.setup].filter(Boolean).join(' ');
     if (authoredReading && authoredReading.hidden !== (stage < 2)) {
       authoredReading.hidden = stage < 2;

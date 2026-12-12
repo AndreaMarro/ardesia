@@ -36,6 +36,8 @@ export const readings = (p, s) => [
   ['Intensità |E|', s.reading?.magnitude, 'N/C'],
   ['Potenziale V', s.reading?.V, 'V'],
   ['Componente Ex', s.reading?.E[0], 'N/C'],
+  ['Componente Ey', s.reading?.E[1], 'N/C'],
+  ['Componente Ez', s.reading?.E[2], 'N/C'],
 ];
 export const warning = (p, s) =>
   s.reading

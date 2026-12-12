@@ -86,7 +86,9 @@ test('06 · segno, potenza conservata tra facce, area, isolamento e inversa', ()
   near(a.power, 1.92);
   near(a.gradient, -600);
   near(run('calore', { left: 20, right: 80 }).power, -a.power);
-  near(run('calore', { left: 20, right: 20 }).power, 0);
+  const equilibrio = run('calore', { left: 20, right: 20 });
+  assert.equal(equilibrio.flux, 0);
+  assert.equal(equilibrio.power, 0);
   near(run('calore', { L: 20 }).power, 0.96);
   near((2 * 0.0016 * 60) / a.power, 0.1);
   near(run('calore', { A: 32 }).flux, a.flux);
@@ -219,4 +221,24 @@ test('10 · il display in millimetri arrotonda senza mostrare uno zero negativo'
   assert.equal(waveMillimetres(-0.0005), '-0,001');
   assert.equal(waveMillimetres(0.0005), '0,001');
   assert.equal(waveMillimetres(3.6521), '3,652');
+});
+
+
+test('10 · la pianta mantiene le coordinate di P e distingue spostamento e ampiezza', async () => {
+  globalThis.document = { querySelector: () => null };
+  const { drawing } = await import('../static/js/banchi/tavola.js');
+  const model = models.onde;
+  for (const [x, z, phase] of [[-1.2, -0.8, 0], [1.2, 0.8, 180], [0, 0.5, 0], [0, 0.5, 180]]) {
+    const p = inputs('onde', {x, z, phase});
+    const state = model.solve(p);
+    for (const time of [0, 0.25]) {
+      const instant = model.sample(state, time);
+      const svg = drawing('onde', p, {...state, instant}, time, 2, 'Onde', 'top', model);
+      const marker = svg.match(/<circle cx="([^"]+)" cy="([^"]+)" r="5" fill="#fff4d5"/);
+      near(Number(marker[1]), 212 + 105 * x);
+      near(Number(marker[2]), 97 + 105 * z);
+      assert.ok(svg.includes('Spostamento ' + waveMillimetres(1000 * instant.y) + ' mm'));
+      assert.ok(svg.includes('Ampiezza ' + waveMillimetres(1000 * state.envelope) + ' mm'));
+    }
+  }
 });

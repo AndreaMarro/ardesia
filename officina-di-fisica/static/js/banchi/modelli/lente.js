@@ -31,7 +31,7 @@ const screenReadings = {
 };
 export const readings = (p, s) => [
   ['Distanza immagine q', Number.isFinite(s.q) ? s.q : '∞', 'cm'],
-  ['Ingrandimento', s.m, '×'],
+  ['Ingrandimento', s.m ?? 'non definito a distanza finita', s.m === null ? '' : '×'],
   ['Schermo', screenReadings[s.focusState], ''],
 ];
 export const steps = (p, s) => [
@@ -52,7 +52,9 @@ export const steps = (p, s) => [
       : s.q < 0
         ? 'I raggi emergono divergenti. Le linee tratteggiate prolungano i raggi a sinistra fino all’immagine virtuale.'
         : 'I raggi convergono sul lato di uscita. Porta lo schermo alla quota q per raccogliere la punta capovolta.',
-    '1/q = 1/f − 1/p · q = fp/(p − f) = ' + (s.q === Infinity ? '∞' : n(s.q) + ' cm'),
+    s.q === Infinity
+      ? 'p = f ⇒ 1/q = 0 · nessuna immagine a distanza finita'
+      : '1/q = 1/f − 1/p · q = fp/(p − f) = ' + n(s.q) + ' cm',
   ],
   [
     'Verifica il segno',

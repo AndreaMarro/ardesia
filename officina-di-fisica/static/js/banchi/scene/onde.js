@@ -9,6 +9,20 @@ export function build(b, p, s, stage, view) {
     Nx = 64,
     Nz = section ? 1 : 42;
   b.base(5.65, 3.91);
+  if (stage >= 0 && view !== 'probe') {
+    // Same axes as the plate, with height amplified by gain / scale.
+    const edge = [-1.24 * scale, level, -0.84 * scale];
+    b.arrow(edge, [edge[0] + 0.5 * scale, level, edge[2]], ink);
+    b.label([edge[0] + 0.5 * scale, level + 0.07, edge[2]], '+x · 0,5 m', ink);
+    if (!section) {
+      b.arrow(edge, [edge[0], level, edge[2] + 0.5 * scale], ink);
+      b.label([edge[0], level + 0.07, edge[2] + 0.5 * scale], '+z · 0,5 m', ink);
+    }
+    if (view !== 'top') {
+      b.arrow(edge, [edge[0], level + gain * 0.004, edge[2]], teal);
+      b.label([edge[0], level + gain * 0.004 + 0.1, edge[2]], '+y · 4 mm', ink);
+    }
+  }
   const positions = [],
     colors = [],
     indices = [],

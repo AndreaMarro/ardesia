@@ -39,6 +39,8 @@ export function build(b, p, s, stage) {
   for (const z of [-0.72, 0.72])
     b.rod([X(p.screen), axis - 0.84, z], [X(p.screen), axis + 0.84, z], 0.025, teal);
   if (stage < 0) return;
+  b.label([0, axis + 0.99, 0], 'O · 0 cm', ink);
+  b.label([X(p.screen), axis + 0.97, 0], 'S · +' + p.screen + ' cm', teal);
   for (const f of [-p.f, p.f]) {
     b.ball([X(f), axis, 0], 0.045, violet);
     b.label([X(f), axis - 0.28, 0.04], f < 0 ? 'F' : 'F′', violet);

@@ -19,7 +19,8 @@ export function solve(p) {
 }
 export function sample(s, time) {
   const t = Math.max(0, Math.min(time, s.duration));
-  return { x: s.vx * t, y: Math.max(0, s.u * t - (g * t * t) / 2), z: s.vz * t, vy: s.u - g * t };
+  // Factor about the known flight times so height at landing and vertical speed at the apex are exactly zero.
+  return { x: s.vx * t, y: (g / 2) * t * (s.duration - t), z: s.vz * t, vy: g * (s.duration / 2 - t) };
 }
 export const readings = (p, s, t) => [
   ['Tempo t', t, 's'],

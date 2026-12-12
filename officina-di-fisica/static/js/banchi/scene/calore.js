@@ -1,4 +1,4 @@
-import { ink, metal, ivory, brass, teal, red } from '../scena.js';
+import { ink, metal, ivory, brass, teal } from '../scena.js';
 export const spec = {
   target: [0, 0.83, 0],
   width: 7.8,
@@ -31,12 +31,16 @@ export function build(b, p, s, stage) {
       stage < 1 ? ivory : tint(p.left + ((p.right - p.left) * (i + 0.5)) / 28),
     );
   if (stage >= 0) {
-    b.label([lo - 0.22, y + 1.45, 0], 'T₁', ink);
-    b.label([hi + 0.22, y + 1.45, 0], 'T₂', ink);
+    b.label([lo - 0.22, y + 1.45, 0], 'T₁ = ' + p.left + ' °C', ink);
+    b.label([hi + 0.22, y + 1.45, 0], 'T₂ = ' + p.right + ' °C', ink);
+    b.arrow([lo, 0.16, 1.05], [hi, 0.16, 1.05], ink);
+    b.label([hi + 0.14, 0.2, 1.05], '+x', ink);
   }
-  if (stage >= 2 && s.power) {
-    const d = Math.sign(s.power) * Math.max(0.25, len * 0.35);
+  if (stage >= 1 && s.flux) {
+    const d = Math.sign(s.flux) * Math.max(0.25, len * 0.35);
     b.arrow([-d, y + 0.12, side * 0.58], [d, y + 0.12, side * 0.58], teal);
-    b.label([0, y + 0.52, side * 0.58], 'P', teal);
+    b.label([0, y + 0.8, side * 0.58], 'Flusso', teal);
+  } else if (stage >= 1) {
+    b.label([0, y + 0.8, side * 0.58], 'Flusso nullo', ink);
   }
 }

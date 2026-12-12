@@ -29,9 +29,15 @@ export function solve(p) {
     duration: rest ? 0 : Math.sqrt((2 * 0.8) / Math.abs(a)),
   };
 }
+// Distance measured along the rail from the release point, positive uphill.
+export function displacement(s, t) {
+  const time = Math.min(t, s.duration);
+  return 0.5 * s.a * time * time;
+}
 export const readings = (p, s) => [
   ['Normale N', s.normal, 'N'],
-  ['Attrito', s.friction, 'N'],
+  [s.rest ? 'Attrito statico fₛ' : 'Attrito dinamico fₖ', s.friction, 'N'],
+  ['Peso lungo il piano P∥', s.parallel, 'N'],
   ['Accelerazione a', s.a, 'm/s²'],
 ];
 export const steps = (p, s) => [

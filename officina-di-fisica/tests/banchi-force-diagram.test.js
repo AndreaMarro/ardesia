@@ -55,3 +55,34 @@ test('Il bordo del piano segue la tangente fisica e vettori restano nel viewport
   }
  }
 });
+
+test('Piano · attrito e componente del peso hanno verso, scala e regime corretti', () => {
+  for (const [ms, F] of [[.4, 0], [.3, 0], [.4, 23], [.4, -23], [.4, 6]]) {
+    const p = { ...defaults(params), ms, F };
+    const s = solve(p);
+    const svg = drawing('piano', p, s, 0, 0, 'Piano');
+    const horizontalForce = y => {
+      const match = svg.match(new RegExp('<path d="M181 ' + y + ' L([\\d.e+\\-]+) ' + y + ' m'));
+      return match ? Number(match[1]) - 181 : 0;
+    };
+    const scale = 42 / Math.max(s.weight, Math.abs(F));
+    close(horizontalForce(54), s.parallel * scale);
+    close(horizontalForce(83), s.friction * scale);
+    close(horizontalForce(112), F * scale);
+    assert.ok(svg.includes(s.rest ? 'Attrito statico' : 'Attrito dinamico'));
+  }
+});
+
+test('Piano · il punto avanza o arretra di 0,8 m alla fine della misura', async () => {
+  const { displacement } = await import(new URL('static/js/banchi/modelli/piano.js', root));
+  for (const F of [-25, 0, 25]) {
+    const p = { ...defaults(params), F };
+    const s = solve(p);
+    close(displacement(s, 0), 0);
+    close(displacement(s, s.duration), Math.sign(s.a) * .8);
+    const svg = drawing('piano', p, s, s.duration, 1, 'Piano');
+    const [, x, y] = svg.match(/<circle cx="([^"]+)" cy="([^"]+)"/);
+    close(Number(x), 303 + 32 * .8 * Math.sign(s.a) * Math.cos(s.theta));
+    close(Number(y), 95 - 32 * .8 * Math.sign(s.a) * Math.sin(s.theta));
+  }
+});

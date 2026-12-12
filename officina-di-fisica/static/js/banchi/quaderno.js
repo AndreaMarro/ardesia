@@ -30,12 +30,12 @@ export function guidaPilota(key, phase) {
     tubo: [
       [
         'Segui due traccianti',
-        'Mentre il fluido scorre, confronta un punto vicino alla parete con uno in asse. Il puntino rosso segue la quota della sonda. I punti che escono vengono reintrodotti all’ingresso per mostrare un flusso continuo.',
+        'Mentre il fluido scorre, confronta un punto vicino alla parete con uno in asse. Il tracciante rosso segue la sonda. Sul diametro, ξ è positivo sopra l’asse e negativo sotto. Alla stessa distanza r = |ξ| le velocità coincidono. I punti che escono vengono reintrodotti all’ingresso per mostrare un flusso continuo.',
         'v(0) = 2v̄ · v(R) = 0',
       ],
       [
         'Scegli che cosa fissa la pompa',
-        'Apri i parametri. Cambia il raggio a pressione fissata, poi ripeti a portata fissata. Leggi quale grandezza resta costante e quale risponde. Sposta la sonda lungo il raggio per campionare il profilo.',
+        'Con Δp = 80 Pa, μ = 4 mPa·s e L = 20 cm imposta R = 1,6 mm. Annota Q. Porta R a 0,8 mm e confronta le portate. A portata fissata ripeti il confronto leggendo Δp.',
         'Q = πR⁴Δp/(8μL)',
       ],
       [
@@ -136,7 +136,7 @@ export function ragionamento(key, p, s, t, q) {
         [
           'Isola due traccianti',
           'La parete trattiene il fluido a contatto. Al centro il fluido avanza più rapidamente. Confronta i punti dopo lo stesso intervallo. Le dimensioni assiale e radiale del disegno hanno scale diverse.',
-          'r = (r/R) × R = ' + n((p.probe ?? 0.5) * p.r) + ' mm',
+          'r = |ξ| = |ξ/R| × R = ' + n(Math.abs(p.probe ?? 0.5) * p.r) + ' mm',
           'Velocità locale',
           1,
         ],

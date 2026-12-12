@@ -10,7 +10,7 @@ export const params = [
     'pressure',
   ),
   param('r', 'Raggio interno R', 'mm', 0.5, 4, 0.1, 1.5),
-  param('probe', 'Posizione della sonda r/R', '', 0, 1, 0.05, 0.5),
+  param('probe', 'Sonda sul diametro ξ/R', '', -1, 1, 0.05, 0.5),
   param('mu', 'Viscosità μ', 'mPa·s', 1, 12, 0.5, 4),
   param('length', 'Lunghezza L', 'cm', 5, 50, 1, 20),
   { ...param('dp', 'Caduta di pressione Δp', 'Pa', 5, 500, 5, 80), when: ['mode', 'pressure'] },
@@ -46,6 +46,7 @@ export function solve(p) {
 export const readings = (p, s) => [
   ['Portata del modello', 1e6 * s.Q, 'mL/s'],
   ['Caduta Δp', s.dp, 'Pa'],
+  ['Velocità al centro', s.laminar ? velocity(s, 0) : '—', 'm/s'],
   ['Velocità locale', s.laminar ? velocity(s, p.probe ?? 0.5) : '—', 'm/s'],
   ['Reynolds', s.re, ''],
 ];
@@ -83,7 +84,7 @@ export const graphs = (p, s, t = 0) =>
     ? [
         chart(
           'Taglio lungo il diametro',
-          'r (mm)',
+          'ξ sul diametro (mm)',
           'v (m/s)',
           [curve('Velocità assiale', -p.r, p.r, (r) => velocity(s, r / p.r))],
           p.r * (p.probe ?? 0.5),

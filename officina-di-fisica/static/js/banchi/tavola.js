@@ -1,3 +1,4 @@
+import { posizionaEtichetta } from './etichette.js';
 import { esc } from '../ui.js';
 import { n, waveMillimetres } from './misure.js';
 const purple = '#623eaa',
@@ -12,7 +13,7 @@ const label = (x, y, t) => `<text x="${x}" y="${y}">${esc(t)}</text>`;
 // The wave tank uses an ivory probe with a surrounding ring in its 3D views.
 const waveProbe = (x, y) =>
   `<circle cx="${x}" cy="${y}" r="5" fill="#fff4d5" stroke="${green}" stroke-width="2.5"/>` +
-  label(x + 7, y - 5, 'P');
+  label(x + 7, y < 28 ? y + 18 : y - 5, 'P');
 const box = (x, y, w, h, c) =>
   `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${c}" stroke="${dark}"/>`;
 function arrow(x, y, X, Y, c = dark) {
@@ -45,7 +46,7 @@ function capillaryPlate(p, s, t, stage, equations) {
 
   const vmax = equations.velocity(s, 0);
   const profileX = (ratio) => 215 + (82 * equations.velocity(s, ratio)) / vmax;
-  plate += label(144, 19, 'Profilo v(r)/v(0)');
+  plate += label(135, 19, 'v/v(0) · da 0 a 1') + label(9, 64, '+ξ ↑');
   plate += path(
     Array.from({ length: 33 }, (_, i) => {
       const h = i / 16 - 1;
@@ -54,7 +55,7 @@ function capillaryPlate(p, s, t, stage, equations) {
     purple,
   );
   for (const h of [-0.75, 0, 0.75]) plate += arrow(215, y(h), profileX(h), y(h), purple);
-  const probe = p.probe;
+  const probe = p.probe ?? 0.5;
   plate += path(`M${left} ${y(probe)} H${right}`, red, true);
   for (const h of [-1, -0.5, 0, 0.8, 1]) {
     for (const initial of [0.12, 0.46, 0.79]) {
@@ -66,7 +67,7 @@ function capillaryPlate(p, s, t, stage, equations) {
     '<g aria-label="Tracciante della sonda">' +
     dot(x(probe), y(probe), red, 5) +
     '</g>' +
-    label(25, 188, 'Sonda · r/R = ' + n(probe) + ' · v = ' + n(equations.velocity(s, probe)) + ' m/s') +
+    label(25, 188, 'Sonda · ξ/R = ' + n(probe) + ' · v = ' + n(equations.velocity(s, probe)) + ' m/s') +
     label(313, 188, 'v(R) = 0 m/s')
   );
 }
@@ -75,84 +76,116 @@ export function drawing(model, p, s, t, stage, title, projection = 'top', equati
   let description = 'Schema di ' + title;
   const reveal = stage >= 0;
   if (model === 'piano') {
-    const x = 295,
-      y = 100,
-      dx = 75 * Math.cos(s.theta),
-      dy = 75 * Math.sin(s.theta),
-      left = [x - dx, y + dy],
-      right = [x + dx, y - dy],
-      base = left[1] + 10;
-    // The rail and vectors share one tangent/normal basis; the left column is reserved for labels.
-    d = path(`M${left[0]} ${left[1]} L${right[0]} ${right[1]} V${base} H${left[0]} Z`) + dot(x, y, green, 10);
+    const cos = Math.cos(s.theta), sin = Math.sin(s.theta);
+    const center = 303, midY = 95, pixelsPerMetre = 32;
+    const at = (metres) => [center + pixelsPerMetre * metres * cos, midY - pixelsPerMetre * metres * sin];
+    const left = at(-2.4), right = at(2.4), base = left[1] + 10;
+    const [x, y] = at(0.5 * s.a * Math.min(t, s.duration) ** 2);
+    d = path(`M${left[0]} ${left[1]} L${right[0]} ${right[1]} V${base} H${left[0]} Z`);
+    for (const mark of [-1, 0, 1]) {
+      const [u, v] = at(mark);
+      d += path(`M${u} ${v} l${4 * sin} ${4 * cos}`);
+    }
+    d += dot(x, y, green, 5);
     if (reveal) {
-      // A common normalized force scale preserves N/P and both weight components.
-      const forceScale = 42 / s.weight;
-      d +=
-        arrow(x, y, x, y + forceScale * s.weight, red) +
-        arrow(x, y, x - forceScale * s.normal * Math.sin(s.theta), y - forceScale * s.normal * Math.cos(s.theta), green) +
-        label(12, 27, 'Peso ↓') +
-        label(12, 49, 'Normale ⟂ al piano') +
-        label(12, 87, 'Lunghezze riferite') +
-        label(12, 107, 'al peso') +
-        label(12, 127, '(scala comune)');
-      if (stage >= 1)
-        d += arrow(
-          x,
-          y,
-          x + forceScale * s.parallel * Math.cos(s.theta),
-          y - forceScale * s.parallel * Math.sin(s.theta),
-          purple,
-        );
+      const scale = 42 / Math.max(s.weight, Math.abs(p.F));
+      const normalX = x - scale * s.normal * sin, normalY = y - scale * s.normal * cos;
+      const friction = s.rest ? 'Attrito statico' : 'Attrito dinamico';
+      description += '. Verso monte positivo. ' + friction + ' ' + n(s.friction) +
+        ' N; componente del peso ' + n(s.parallel) + ' N.';
+      d += arrow(x, y, x, y + scale * s.weight, red) + label(x + 5, y + scale * s.weight + 9, 'P') +
+        arrow(x, y, normalX, normalY, green) + label(normalX + 4, normalY - 5, 'N') +
+        arrow(x, y, x + scale * s.parallel * cos, y - scale * s.parallel * sin, purple);
+      // Signed horizontal rows are projections on the uphill axis. Their lengths
+      // use the same force scale as P and N in the rail view.
+      const row = (height, name, value, color) =>
+        label(12, height + 5, name) + path(`M181 ${height - 5} v10`, dark) +
+        arrow(181, height, 181 + scale * value, height, color);
+      d += label(12, 24, 'Lungo il piano · monte →') +
+        row(54, 'Peso P∥', s.parallel, dark) +
+        row(83, friction, s.friction, dark) +
+        row(112, 'Applicata F', p.F, gold) +
+        label(12, 151, 'Forze in scala comune') +
+        label(12, 177, 'Guida: 1 m fra tacche');
+      d = '<g class="incline-forces">' + d + '</g>';
     }
   } else if (model === 'volo') {
-    d = path('M56 25 V157 H399') + label(18, 29, 'y (m)') + label(288, 184, 'orizzontale (m)');
-    const k = Math.min(314 / Math.max(0.001, s.range), 114 / Math.max(0.001, s.peak)),
-      pt = (u) => [
-        60 + k * s.range * (s.duration ? u / s.duration : 0),
-        154 - k * (s.u * u - (9.81 * u * u) / 2),
-      ];
-    if (reveal) {
-      d +=
-        path(
-          Array.from({ length: 55 }, (_, i) => (i ? 'L' : 'M') + pt((s.duration * i) / 54).join(' ')).join(
-            '',
-          ),
-          purple,
-        ) + dot(...pt(t), gold, 7);
-      const [x, y] = pt(t),
-        vh = Math.hypot(s.vx, s.vz),
-        vv = s.u - 9.81 * t,
-        gain = 35 / p.speed;
-      if (stage >= 1) d += arrow(x, y, x + vh * gain, y - vv * gain, green) + arrow(x, y, x, y + 24, red);
-      if (stage >= 2) d += path('M' + x + ' ' + y + ' h' + vh * gain + ' v' + -vv * gain, purple, true);
-      d += label(105, 24, 't = ' + n(t) + ' s');
+    // Orthogonal section through the launch direction. Both axes have the same metres-per-pixel scale.
+    const left = 60,
+      ground = 143,
+      scale = s.duration ? Math.min(s.range > 0 ? 296 / s.range : Infinity, 93 / s.peak) : 90,
+      h = (distance) => left + scale * distance,
+      v = (height) => ground - scale * height;
+    const target = 78 / scale,
+      decade = 10 ** Math.floor(Math.log10(target)),
+      tick = decade * (target >= 5 * decade ? 5 : target >= 2 * decade ? 2 : 1);
+    d = arrow(left, ground, 405, ground) + arrow(left, ground, left, 24) +
+      label(7, 30, 'y (m)') + label(42, 159, '0') +
+      label(9, 185, 'd (m) · distanza sul piano xz dalla partenza') +
+      label(9, 207, 'd = √(x² + z²) · x = d cos β · z = d sen β');
+    for (let i = 1; h(i * tick) < 389; i++) {
+      const x = h(i * tick);
+      d += path(`M${x} ${ground} v5`) +
+        `<text x="${x}" y="163" text-anchor="middle">${esc(n(i * tick))}</text>`;
     }
+    for (let i = 1; v(i * tick) > 40; i++) {
+      const y = v(i * tick);
+      d += path(`M${left} ${y} h-5`) +
+        `<text x="${left - 8}" y="${y + 4}" text-anchor="end">${esc(n(i * tick))}</text>`;
+    }
+    description = 'Moto parabolico nel piano del lancio. La quota y e la distanza sul piano xz dalla partenza, d = √(x² + z²), sono espresse in metri.';
+    if (reveal) {
+      const q = equations.sample(s, t),
+        distance = Math.hypot(q.x, q.z),
+        x = h(distance),
+        y = v(q.y),
+        gain = 35 / p.speed,
+        horizontal = Math.hypot(s.vx, s.vz) * gain,
+        vertical = -q.vy * gain;
+      // The midpoint of this quadratic Bézier has height s.peak at half the flight time.
+      d += path(`M${left} ${ground} Q${h(s.range / 2)} ${v(2 * s.peak)} ${h(s.range)} ${ground}`, purple);
+      if (stage >= 2) d += path(`M${x} ${y} h${horizontal} v${vertical}`, purple, true);
+      if (stage >= 1) d += arrow(x, y, x + horizontal, y + vertical, green) + arrow(x, y, x, y + 24, red);
+      d += dot(x, y, gold, 5) +
+        label(84, 19, 'Curva del volo · pallina a t = ' + n(t) + ' s');
+      description += ' All’istante ' + n(t) + ' s la pallina è a d = ' + n(distance) + ' m e y = ' + n(q.y) + ' m.';
+    }
+    return `<svg class="bench-diagram" viewBox="0 0 430 218" role="img" aria-label="${esc(description)}">${d}</svg>`;
   } else if (model === 'stevino') {
-    const y = 45 + (105 * p.h) / 2;
-    d = box(79, 45, 250, 105, '#afd9d7') + path('M79 31 V150 H329 V31') + label(84, 34, 'superficie');
+    const metres = 59, surface = 39, bottom = surface + 2 * metres;
+    const ax = 226 + metres * s.A.x, bx = 226 + metres * s.B.x;
+    const y = surface + metres * s.A.depth;
+    d = box(147, surface, 170, bottom - surface, '#afd9d7') +
+      path(`M147 28 V${bottom} H317 V28`) + label(190, 18, 'superficie · h = 0');
     if (reveal)
       d +=
-        dot(151, y, gold) +
-        label(132, y - 7, 'A') +
-        dot(279, y, purple) +
-        label(286, y - 5, 'B') +
-        path(`M151 ${y} H279`, green, true) +
-        label(82, 179, 'h = ' + n(p.h) + ' m');
+        path(`M137 ${surface} h-10 M132 ${surface} V${y} M137 ${y} h-10`, dark) +
+        label(30, (surface + y) / 2 + 5, 'h = ' + n(s.A.depth) + ' m') +
+        path(`M${ax} ${y} H${bx}`, green, true) + dot(ax, y, gold) + dot(bx, y, purple) +
+        label(ax - 12, y - 6, 'A') + label(bx + 7, y - 6, 'B') +
+        label(147, 183, 'Distanza A–B = ' + n(s.B.x - s.A.x) + ' m');
+    description += '. Profondità ' + n(s.A.depth) + ' m, distanza orizzontale A–B ' + n(s.B.x-s.A.x) + ' m.';
+    return `<svg class="bench-diagram" viewBox="15 0 315 198" role="img" aria-label="${esc(description)}">${d}</svg>`;
   } else if (model === 'tubo') {
     d = capillaryPlate(p, s, t, stage, equations);
   } else if (model === 'gas') {
     const volume = s.instant?.V ?? p.V;
-    const y = 150 - 18 * volume;
+    const Y = (litres) => 155 - 20 * litres;
+    const y = Y(volume);
     d =
       path('M124 28 V156 H299 V28') +
       box(126, y, 171, 155 - y, '#ebcf99') +
       box(123, y - 6, 177, 7, '#897693') +
-      path(`M211 ${y - 6} V20`);
-    if (reveal)
-      d +=
-        path('M102 ' + (150 - 18 * s.start) + ' H124', green) +
-        path('M299 ' + (150 - 18 * s.end) + ' H324', purple) +
-        label(158, 145, 'V = ' + n(volume) + ' L');
+      path(`M211 ${y - 6} V18`);
+    if (reveal) {
+      description = `Cilindro a sezione costante. Volume iniziale ${n(s.start)} L, finale ${n(s.end)} L e attuale ${n(volume)} L.`;
+      d += path(`M104 ${Y(s.start)} H124`, green) +
+        label(12, Y(s.start) + 4, 'Vᵢ = ' + n(s.start) + ' L') +
+        path(`M299 ${Y(s.end)} H320`, purple) +
+        label(325, Y(s.end) + 4, 'Vf = ' + n(s.end) + ' L') +
+        label(139, 181, 'V(t) = ' + n(volume) + ' L');
+      if (stage >= 1) d += arrow(247, y + 18, 247, y + 1, purple);
+    }
   } else if (model === 'induzione') {
     const q = s.instant,
       gap = s.closed ? 0 : 13;
@@ -168,35 +201,62 @@ export function drawing(model, p, s, t, stage, title, projection = 'top', equati
       d += label(307, 59, 'ε = ' + n(q.emf) + ' V');
     }
   } else if (model === 'calore') {
-    const temp = (v) => 'hsl(' + Math.round(210 - 2.1 * v) + ' 45% 67%)';
+    const tint = (v) => `color-mix(in srgb-linear, #4378a0, #e66c42 ${v}%)`;
     d =
-      box(68, 64, 38, 69, temp(p.left)) +
+      box(68, 64, 38, 69, tint(p.left)) +
       box(106, 75, 210, 48, '#e4d6b6') +
-      box(316, 64, 38, 69, temp(p.right)) +
-      label(46, 48, 'T₁ ' + p.left + ' °C') +
-      label(292, 48, 'T₂ ' + p.right + ' °C');
-    if (reveal && s.power) d += arrow(s.power > 0 ? 146 : 274, 99, s.power > 0 ? 274 : 146, 99, green);
-    d += label(133, 165, 'L = ' + n(p.L) + ' cm');
-  } else if (model === 'campo') {
-    const map = ([x, y]) => [212 + 54 * x, 98 - 32 * y];
-    d = path('M62 98 H368 M212 22 V174', '#a49ba5');
-    for (const [i, a] of s.sources.entries())
-      if (a.q) {
-        const [x, y] = map(a.pos);
-        d += dot(x, y, a.q > 0 ? red : purple, 9) + label(x + 9, y - 10, 'q' + (i + 1));
-      }
-    const [x, y] = map(s.probe);
-    d += dot(x, y, gold) + label(x - 9, y - 11, 'P');
-    if (reveal && s.reading?.magnitude) {
-      const E = s.reading.E;
-      d += arrow(x, y, x + (50 * E[0]) / s.reading.magnitude, y - (50 * E[1]) / s.reading.magnitude, green);
+      box(316, 64, 38, 69, tint(p.right)) +
+      label(45, 28, 'T₁ = ' + p.left + ' °C') +
+      label(285, 28, 'T₂ = ' + p.right + ' °C') +
+      arrow(106, 151, 316, 151) + label(323, 155, '+x') +
+      label(117, 177, 'L = ' + n(p.L) + ' cm');
+    if (reveal) {
+      description = `L’asse x va da T₁ (${n(p.left)} °C) a T₂ (${n(p.right)} °C). Gradiente ${n(s.gradient)} K/m. Densità di flusso ${n(s.flux)} W/m².`;
+      d += label(222, 177, 'dT/dx = ' + n(s.gradient) + ' K/m');
     }
-    d += label(43, 185, 'Proiezione x–y · Ez si legge nei passaggi');
+    if (stage >= 1) {
+      d += label(160, 61, s.flux ? 'Flusso' : 'Flusso nullo');
+      if (s.flux) d += arrow(s.flux > 0 ? 146 : 274, 99, s.flux > 0 ? 274 : 146, 99, green);
+    }
+  } else if (model === 'campo') {
+    // The positions share a spatial scale. The vectors in P use their own common field scale.
+    const map = ([x, y]) => [103 + 29 * x, 96 - 29 * y];
+    d = arrow(23, 96, 182, 96, '#9b939e') + arrow(103, 166, 103, 28, '#9b939e') +
+      label(184, 99, 'x') + label(110, 30, 'y') +
+      path('M17 163 v5 h29 v-5') + label(18, 185, '1 m');
+    const markers = s.sources.flatMap((source, i) => source.q ? [{
+      xy: map(source.pos), name: (source.q > 0 ? '+' : '−') + (i ? 'q₂' : 'q₁'),
+      color: source.q > 0 ? red : purple, radius: 7,
+    }] : []);
+    markers.push({ xy: map(s.probe), name: 'P', color: gold, radius: 4 });
+    const occupied = markers.map(({xy: [x, y], radius}) => ({x, y, w: 2 * radius, h: 2 * radius}));
+    for (const {xy: [x, y], color, radius} of markers) d += dot(x, y, color, radius);
+    for (const {xy: [x, y], name} of markers) {
+      const box = posizionaEtichetta(x, y - 16, name === 'P' ? 12 : 28, 17, 194, 158, occupied);
+      d += `<text x="${box.x}" y="${box.y + 5}" text-anchor="middle">${esc(name)}</text>`;
+    }
+    description = 'Proiezione delle posizioni sul piano x–y. La sonda P misura il campo in tre dimensioni.';
+    if (reveal && s.reading) {
+      const vectors = [...s.reading.contributions, s.reading.E],
+        scale = 18 / Math.max(1, ...vectors.map(e => Math.hypot(...e)));
+      d += label(207, 20, 'Campo in P · proiezione x–y');
+      for (const [i, v] of vectors.entries()) {
+        if (i === 2 && stage < 1) continue;
+        const cy = 44 + i * 40, magnitude = Math.hypot(...v), name = ['E₁', 'E₂', 'E'][i];
+        d += dot(236, cy, dark, 2) +
+          arrow(236, cy, 236 + scale * v[0], cy - scale * v[1], [gold, purple, green][i]) +
+          label(270, cy + 5, '|' + name + '| = ' + n(magnitude) + ' N/C');
+        if (v[0] === 0 && v[1] === 0 && v[2] !== 0) d += label(229, cy + 5, v[2] > 0 ? '⊙' : '⊗');
+        description += ' ' + name + ' ha componenti x, y e z di ' + v.map(n).join(' / ') + ' N/C.';
+      }
+      if (stage >= 1) d += label(209, 157, 'Fuori piano · E𝓏 = ' + n(s.reading.E[2]) + ' N/C');
+      d += label(209, 181, '⊙ esce dal piano · ⊗ entra');
+    } else if (reveal) d += label(207, 76, 'Campo indefinito in P');
   } else if (model === 'circuito') {
     d =
       path('M188 154 H61 V48 H135 M294 48 H357 V154 H235') +
       path('M201 135 V172 M222 144 V165 M188 154 H201 M222 154 H235') +
-      label(170, 184, '+     −');
+      label(195, 188, '+') + label(216, 188, '−');
     if (p.mode === 'Serie')
       d +=
         box(135, 37, 64, 21, '#c6b5e4') +
@@ -211,25 +271,54 @@ export function drawing(model, p, s, t, stage, title, projection = 'top', equati
         box(177, 88, 69, 21, '#eccb95') +
         label(184, 30, 'R₁') +
         label(185, 82, 'R₂');
-    if (reveal && p.U) d += arrow(84, 48, 120, 48, red);
-  } else if (model === 'lente') {
-    const k = 2.7,
-      O = 188,
-      y = 103,
-      H = 22;
-    d =
-      path('M30 103 H407', '#998b95') +
-      path('M188 37 Q174 103 188 158 Q202 103 188 37', purple) +
-      arrow(O - p.p * k, y, O - p.p * k, y - H, gold) +
-      path(`M${O + p.screen * k} 37 V165`, green);
-    d += dot(O + p.f * k, y, purple, 3) + label(O + p.f * k, y + 22, 'F′');
     if (stage >= 1) {
-      d +=
-        path(`M${O - p.p * k} ${y - H} H${O} l${p.screen * k} ${(H * p.screen) / p.f}`, gold) +
-        path(`M${O - p.p * k} ${y - H} L${O + p.screen * k} ${y + (H * p.screen) / p.p}`, green);
+      d += label(79, 35, n(s.I1) + ' A');
+      if (p.U) d += arrow(84, 48, 120, 48, red);
+      if (p.mode === 'Parallelo') {
+        d += label(79, 86, n(s.I2) + ' A');
+        if (p.U) d += arrow(84, 99, 120, 99, red);
+      }
     }
-    if (stage >= 2 && s.q < 0)
-      d += path(`M${O} ${y - H} L${O + s.q * k} ${y - s.m * H} L${O} ${y}`, purple, true);
+    if (stage >= 2 && p.mode === 'Parallelo')
+      d += dot(61, 99, dark, 4) + label(42, 105, 'A') + dot(357, 99, dark, 4) + label(368, 105, 'B');
+    description = 'Schema in ' + p.mode.toLowerCase() + ' con il polo positivo a sinistra e il negativo a destra.';
+    if (stage >= 1)
+      description += ' Corrente convenzionale in R₁ di ' + n(s.I1) + ' A e in R₂ di ' + n(s.I2) + ' A.';
+  } else if (model === 'lente') {
+    const k = 2.7, O = 188, y = 93;
+    // The 3D bench uses 0.46 vertical units and 0.06 horizontal units per cm.
+    const H = k * 0.46 / 0.06;
+    const X = (cm) => O + k * cm;
+    const finite = Number.isFinite(s.q);
+    const imageVisible = finite && X(s.q) >= 12 && X(s.q) <= 406 &&
+      y - s.m * H > 24 && y - s.m * H < 139 && (s.q < 0 || s.q <= p.screen + 0.05);
+    const status = !finite ? 'Raggi paralleli · q = ∞' :
+      (s.q < 0 ? 'Virtuale' : 'Reale') + ' · q = ' + n(s.q) + ' cm';
+    description = `Lente a x = 0. Luce verso +x. Focale ${n(p.f)} cm, oggetto a −${n(p.p)} cm e schermo a +${n(p.screen)} cm.`;
+    d = arrow(12, y, 407, y, '#998b95') +
+      path('M188 29 Q174 93 188 139 Q202 93 188 29', purple) +
+      arrow(X(-p.p), y, X(-p.p), y - H, gold) +
+      path(`M${X(p.screen)} 31 V139`, green);
+    if (reveal) {
+      for (const [pos, name] of [[-p.f, 'F'], [p.f, 'F′']]) {
+        d += dot(X(pos), y, purple, 3) + label(X(pos) - 5, y + 20, name);
+      }
+      d += label(O - 13, 23, 'O') + label(X(p.screen) + 5, 43, 'S');
+      if (stage >= 1) {
+        let rays = path(`M${X(-p.p)} ${y-H} H${O} L${X(p.screen)} ${y-H+H*p.screen/p.f}`, gold) +
+          path(`M${X(-p.p)} ${y-H} L${X(p.screen)} ${y+H*p.screen/p.p}`, green);
+        if (stage >= 2 && s.q < 0) {
+          rays += path(`M${O} ${y-H} L${X(s.q)} ${y-s.m*H} L${O} ${y}`, purple, true);
+        }
+        if (stage >= 2 && imageVisible) rays += arrow(X(s.q), y, X(s.q), y-s.m*H, red);
+        d += '<svg x="12" y="24" width="395" height="115" viewBox="12 24 395 115" overflow="hidden">' + rays + '</svg>';
+      }
+      d += label(12, 160, 'O = 0 · F′ = +' + n(p.f) + ' cm') +
+        label(230, 160, 'Schermo S = +' + n(p.screen) + ' cm');
+      d += label(12, 186, stage >= 2 ? status : '+x verso destra') +
+        label(230, 186, 'Verticale ×7,7');
+      if (stage >= 2) description += ' ' + status + '.';
+    }
   } else if (model === 'onde' && projection !== 'top') {
     const baseline = 102;
     d =
@@ -264,23 +353,41 @@ export function drawing(model, p, s, t, stage, title, projection = 'top', equati
       }
     }
   } else {
-    const k = 105,
-      px = 212 + p.x * k,
-      pz = 97 + p.z * k;
-    for (const [i, x] of [212 - (p.d * k) / 2, 212 + (p.d * k) / 2].entries()) {
-      d += dot(x, 97, i ? purple : gold) + label(x - 10, 81, 'S' + (i + 1));
+    const scale = 105, centerX = 212, centerZ = 97;
+    const px = centerX + p.x * scale, pz = centerZ + p.z * scale;
+    const xmin = centerX - 1.2 * scale, xmax = centerX + 1.2 * scale;
+    const zmin = centerZ - 0.8 * scale, zmax = centerZ + 0.8 * scale;
+    // The top camera looks towards the origin with +z down and +x right.
+    let fronts = '', paths = '', markers = '';
+    for (const [i, x] of [centerX - p.d * scale / 2, centerX + p.d * scale / 2].entries()) {
       if (reveal) {
         const phase = (((t * p.f - (i ? p.phase / 360 : 0)) % 1) + 1) % 1;
-        const corner = Math.hypot(Math.max(x, 430 - x), 101);
-        for (let j = 0; (j + phase) * s.lambda * k <= corner; j++) {
-          const r = (j + phase) * s.lambda * k;
-          d += `<circle cx="${x}" cy="97" r="${r}" fill="none" stroke="${i ? purple : gold}" opacity=".48"/>`;
+        const corner = Math.hypot(Math.max(x - xmin, xmax - x), zmax - centerZ);
+        for (let j = 0; (j + phase) * s.lambda * scale <= corner; j++) {
+          const r = (j + phase) * s.lambda * scale;
+          fronts += `<circle cx="${x}" cy="${centerZ}" r="${r}" fill="none" stroke="${i ? purple : gold}" stroke-width="1.5" ${i ? 'stroke-dasharray="2 2"' : ''} opacity=".7"/>`;
         }
-        d += path(`M${x} 97 L${px} ${pz}`, green, true);
+        paths += path(`M${x} ${centerZ} L${px} ${pz}`, green, true);
       }
+      markers += dot(x, centerZ, i ? purple : gold) + label(x - 10, centerZ - 12, i ? 'S₂' : 'S₁');
     }
-    d += waveProbe(px, pz);
-    if (reveal) d += label(15, 185, 'Spostamento in P · ' + waveMillimetres(1000 * (s.instant?.y ?? 0)) + ' mm');
+    d = `<svg x="${xmin}" y="${zmin}" width="${xmax-xmin}" height="${zmax-zmin}" viewBox="${xmin} ${zmin} ${xmax-xmin} ${zmax-zmin}" overflow="hidden">${fronts}</svg>`;
+    d += path(`M${xmin} ${zmin} V${zmax} H${xmax}`,dark);
+    for (const [x, text] of [[xmin,'−1,2'],[centerX,'0'],[xmax,'+1,2']]) {
+      d += path(`M${x} ${zmax} v4`) + `<text x="${x}" y="202" text-anchor="middle">${text}</text>`;
+    }
+    for (const [z, text] of [[zmin,'−0,8'],[centerZ,'0'],[zmax,'+0,8']]) {
+      d += path(`M${xmin} ${z} h-4`) + `<text x="${xmin-9}" y="${z+5}" text-anchor="end">${text}</text>`;
+    }
+    d += label(350,202,'x (m)') + label(7,70,'z (m)') + paths + markers + waveProbe(px,pz);
+    description = `Pianta delle onde. Sonda P a x = ${n(p.x)} m e z = ${n(p.z)} m.`;
+    if (reveal) {
+      const reading = 'Spostamento ' + waveMillimetres(1000 * s.instant.y) + ' mm';
+      const amplitude = 'Ampiezza ' + waveMillimetres(1000 * s.envelope) + ' mm';
+      d += label(18,230,reading) + label(234,230,amplitude);
+      description += ' ' + reading + '. ' + amplitude + '.';
+    }
+    return `<svg class="bench-diagram wave-plan" viewBox="0 0 430 243" role="img" aria-label="${esc(description)}">${d}</svg>`;
   }
   return `<svg class="bench-diagram" viewBox="0 0 430 198" role="img" aria-label="${esc(description)}">${d}</svg>`;
 }
@@ -355,7 +462,7 @@ function flussoDisegno(i, p, s, t, q, equations) {
       dot(distance(0), 63, green) +
       dot(distance(p.probe), 63 - 39 * p.probe, red) +
       label(277, 54, 'asse') +
-      label(277, 80, 'r/R = ' + n(p.probe))
+      label(277, 80, 'ξ/R = ' + n(p.probe))
     );
   }
   if (i === 1) {
@@ -364,7 +471,7 @@ function flussoDisegno(i, p, s, t, q, equations) {
     return (
       path('M42 15 V90 H265') +
       trace(X, Y, purple) +
-      dot(X(p.probe), Y(p.probe), red) +
+      dot(X(Math.abs(p.probe)), Y(p.probe), red) +
       label(4, 18, 'v') +
       label(42, 113, '0') +
       label(218, 113, 'r/R = 1') +
