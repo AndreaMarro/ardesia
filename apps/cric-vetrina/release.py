@@ -31,6 +31,7 @@ OLD_HERO = ARCHIVE / 'offerta-20261211' / 'site'
 TEXT_LINK = '<a class="line" href="/materiali/#esempi-fluidi">Leggi i tre esempi e le figure in formato testo →</a>'
 PROGRAM = '<a class="line" href="#programma">Confronta i microcorsi e i prezzi <span aria-hidden="true">→</span></a>'
 FLUIDS_SOURCE = 'https://openstax.org/books/college-physics-2e/pages/12-4-viscosity-and-laminar-flow-poiseuilles-law'
+NOTEBOOK_HELP = 'https://support.google.com/gemininotebook/answer/16322204?hl=it'
 FLOW_PATH = '/prove/c2/#tubi-c2'
 FLOW_LINK = f'<a class="line" href="{FLOW_PATH}">Confronta la portata in due tubi <span aria-hidden="true">→</span></a>'
 
@@ -65,6 +66,21 @@ def replacements(site):
     reader = (ROOT / 'esempi-fluidi.html').read_text(encoding='utf-8').strip()
     sources = '<section class="wrap source-preview" id="fonti"'
     book_intro = 'Questa anteprima presenta la legge di Stevino, il manometro a U e il principio di Pascal.</p>'
+    notebook_claim = ('<p>I notebook raccolgono i materiali per argomento. Ecco un caso verificato nel notebook dei fluidi: '
+                      'con due tubi identici e la stessa differenza di pressione, passa più liquido in serie o in parallelo?</p>')
+    notebook_note = ('<p>Questa anteprima contiene un riepilogo statico di un confronto sui tubi. Non apre NotebookLM e non dà '
+                     'accesso alle fonti complete dei quaderni. La prova pubblica C2 presenta dati, ipotesi e passaggi in italiano.</p>')
+    notebook_source = ('<details class="risposta-corta"><summary>Che cosa sostiene la fonte?</summary><p>La dispensa C2 descrive la stessa '
+                       'portata e la somma delle cadute di pressione in serie. In parallelo la caduta è comune e le portate dei rami si '
+                       'sommano. Da queste regole si ricava il fattore quattro.</p></details>')
+    public_source = (f'<details class="risposta-corta"><summary>Quale fonte pubblica leggere?</summary><p>La legge di Poiseuille e il '
+                     f'moto laminare sono spiegati in College Physics 2e, sezione 12.4 (in inglese): <a href="{FLUIDS_SOURCE}" '
+                     'rel="noopener">Apri la fonte pubblica OpenStax</a>.</p></details>')
+    access_note = (f'<p>Per i notebook resi pubblici tramite link, Google richiede un account Google; quelli con accesso limitato richiedono '
+                   f'i permessi impostati dal proprietario. Qui non è fornito alcun link personale. <a href="{NOTEBOOK_HELP}" rel="noopener">'
+                   'Leggi la guida ufficiale alla condivisione</a>.</p>')
+    public_cta = (f'<a class="line" href="{FLOW_PATH}">Leggi la prova pubblica C2 sui tubi '
+                  '<span aria-hidden="true">→</span></a>')
     return {
         'index.html': [
             (sheet, sheet + f'<link rel="stylesheet" href="/{HOME_STYLE}">', 1),
@@ -82,6 +98,14 @@ def replacements(site):
             ('Il dislivello consente di confrontare le pressioni applicate ai due rami. Con lo stesso liquido, a un dislivello maggiore corrisponde una differenza di pressione maggiore.',
              'Leggi la freccia verticale fra le due superfici. Il ramo con il livello più basso è quello a pressione maggiore. Invertendo i livelli cambia il segno della differenza fra la pressione del gas e quella dell’aria.', 1),
             (book_intro, book_intro + '<p>' + TEXT_LINK + '</p>', 1),
+            ('<p class="label">Notebook e fonti</p><h3 id="titolo-fonti-notebook">Segui una domanda fino alla fonte</h3>',
+             '<p class="label">Notebook e fonti</p><h3 id="titolo-fonti-notebook">Un riepilogo pubblico sui tubi</h3>', 1),
+            (notebook_claim, notebook_note, 1),
+            (notebook_source, public_source, 1),
+            ('\n    </article>\n<article class="study-tool" id="letture"',
+             '\n    ' + access_note + '\n    ' + public_cta + '\n    </article>\n<article class="study-tool" id="letture"', 1),
+            ('<a class="btn" href="#fonti-notebook">Prova il notebook dei fluidi <span aria-hidden="true">→</span></a>',
+             f'<a class="btn" href="{FLOW_PATH}">Leggi la prova pubblica C2 sui tubi <span aria-hidden="true">→</span></a>', 1),
             (note, note + '\n        ' + PROGRAM, 1),
             (wave_end, '</fieldset>' + experiment() + '\n    </article>\n<article class="study-tool" id="prova-esame"', 1),
             ('Cambia il raggio lasciando invariata la pressione.', 'Cambia il raggio mantenendo la stessa differenza di pressione fra le estremità del tubo.', 1),
@@ -151,6 +175,16 @@ def verify(site, negatives=False):
     require(site.is_dir() and not site.is_symlink() and not any(p.is_symlink() for p in site.rglob('*')),
             'Expected an ordinary public site directory with no symlinks')
     actual = check_pages(site)
+    home_html = (site / 'index.html').read_text(encoding='utf-8')
+    require(all(f'id="prova-c{course}"' in home_html for course in range(1, 7)),
+            'Home must retain all six public course examples')
+    cta = (f'<a class="btn" href="{FLOW_PATH}">Leggi la prova pubblica C2 sui tubi '
+           '<span aria-hidden="true">→</span></a>')
+    require(cta in home_html and 'Prova il notebook dei fluidi' not in home_html,
+            'Notebook CTA must lead to the public C2 example')
+    require('notebooklm.google.com' not in home_html.lower(), 'Private NotebookLM URL in home')
+    require('non apre notebooklm' in home_html.lower() and NOTEBOOK_HELP in home_html,
+            'NotebookLM preview and access requirements are unclear')
     for name in STYLES:
         css = (ROOT / Path(name).name).read_bytes()
         require((site / name).read_bytes() == css, f'{name}: unexpected stylesheet')
@@ -172,6 +206,8 @@ def verify(site, negatives=False):
             expected = external(Page(restored / name))
             if name == 'prove/c2/index.html':
                 expected.append(('a', 'href', FLUIDS_SOURCE))
+            if name == 'index.html':
+                expected.extend([('a', 'href', FLUIDS_SOURCE), ('a', 'href', NOTEBOOK_HELP)])
             require(external(actual[name]) == sorted(expected), f'{name}: unexpected external destination')
         original('--counterproof' if negatives else '--verify', restored)
     hashes = file_hashes(site)
@@ -186,6 +222,9 @@ def verify_edition_changes(site):
         probe = Path(temp) / 'site'
         shutil.copytree(site, probe)
         cases = [
+            ('index.html', '<a class="btn" href="/prove/c2/#tubi-c2">Leggi la prova pubblica C2 sui tubi <span aria-hidden="true">→</span></a>'.encode(),
+             '<a class="btn" href="#fonti-notebook">Prova il notebook dei fluidi</a>'.encode(), 'false NotebookLM promise'),
+            ('index.html', NOTEBOOK_HELP.encode(), b'https://notebooklm.google.com/notebook/example', 'private NotebookLM destination'),
             ('index.html', b'href="/prove/c2/#esercizio">Prova un esercizio sui fluidi',
              b'href="/prove/c2/#assente">Prova un esercizio sui fluidi', 'mobile exercise destination'),
             ('prove/c2/index.html', b'r="57.6"', b'r="72"', 'drawing scale'),
