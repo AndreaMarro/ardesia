@@ -2,9 +2,9 @@
 
 Generato da `python3 bin/cric_memory.py build`; modificare i record, non questo file.
 
-Situazione dichiarata: **2026-12-11**. La validazione tecnica non attesta la verità delle affermazioni.
+Situazione dichiarata: **2026-12-12**. La validazione tecnica non attesta la verità delle affermazioni.
 
-Impronta degli input: `77aadae0b6a63e10f2402565724f50e8eb770bb0c3f40b8f7f5b02e1790f425e`.
+Impronta degli input: `1a9f37b96d325550f0a8b138a19661fd4437d194664b24626e1920390c7c9ad5`.
 
 | Nodo | Tipo | Lavoro | Prove | Accettazione |
 | --- | --- | --- | --- | --- |
@@ -143,6 +143,7 @@ Impronta degli input: `77aadae0b6a63e10f2402565724f50e8eb770bb0c3f40b8f7f5b02e17
 | [EVIDENCE-CRIC-20261210-PRODOTTO-KIT — Manuale, sei guide docente e kit commerciale integrati](#node-EVIDENCE-CRIC-20261210-PRODOTTO-KIT) | evidence | implemented | verified | pending |
 | [EVIDENCE-DAIANA-HOSTED-20261207 — Candidata Daiana: quindici gruppi hosted PASS sulla SHA distribuita](#node-EVIDENCE-DAIANA-HOSTED-20261207) | evidence | completed | observed | not_applicable |
 | [EVIDENCE-DOTS-RECOVERY-20261207 — Recuperate sei Pages e undici artefatti Dots](#node-EVIDENCE-DOTS-RECOVERY-20261207) | evidence | completed | observed | not_applicable |
+| [EVIDENCE-EDIZIONE-20261212 — C2, onde e tre pagine del manuale nella lettura del 12 dicembre](#node-EVIDENCE-EDIZIONE-20261212) | evidence | in_progress | observed | pending |
 | [EVIDENCE-HANDOFF-V4-20261211 — 11 dicembre: consegna nativa circoscritta v4](#node-EVIDENCE-HANDOFF-V4-20261211) | evidence | in_progress | observed | pending |
 | [EVIDENCE-LOCAL-AGENTS-NOT-STARTED — Avvio locale non verificato: Paperclip parziale e Desktop Commander senza dispositivi](#node-EVIDENCE-LOCAL-AGENTS-NOT-STARTED) | evidence | historical | claimed | not_applicable |
 | [EVIDENCE-NOTEBOOK-SOURCES-20261211 — 11 dicembre: fonti e prove dei sei notebook](#node-EVIDENCE-NOTEBOOK-SOURCES-20261211) | evidence | in_progress | observed | pending |
@@ -3546,6 +3547,24 @@ Collegamenti e rimandi inversi:
 - ← `documents` [SESSION-20261207-DAIANA](#node-SESSION-20261207-DAIANA)
 - ← `supported_by` [EVIDENCE-C5-PDF-20261207](#node-EVIDENCE-C5-PDF-20261207)
 
+<a id="node-EVIDENCE-EDIZIONE-20261212"></a>
+
+## EVIDENCE-EDIZIONE-20261212 — C2, onde e tre pagine del manuale nella lettura del 12 dicembre
+
+Candidata pubblica con figure ricalcolate, confronti risolti e alternativa HTML alle tre pagine. Il confronto della revisione e dell’impronta conferma il perimetro dei materiali privati di Quaderni. La revisione integrale procede per versione e per pagina.
+
+Fonti:
+
+- [docs/cric-memory/evidence/convergenza-20261212/prima-edizione.md](../../docs/cric-memory/evidence/convergenza-20261212/prima-edizione.md)
+- [apps/cric-vetrina/manifest.json](../../apps/cric-vetrina/manifest.json)
+- [docs/cric-memory/evidence/convergenza-20261211/release-430/production-adoption-18-plus-7.json](../../docs/cric-memory/evidence/convergenza-20261211/release-430/production-adoption-18-plus-7.json)
+
+Collegamenti e rimandi inversi:
+
+- ← `supported_by` [WORK-C1-C6-QUADERNI](#node-WORK-C1-C6-QUADERNI) — Il controllo identifica i materiali effettivamente serviti e la loro revisione.
+- ← `supported_by` [WORK-R11-FEEDBACK](#node-WORK-R11-FEEDBACK) — Le alternative su portata, area e raggio conducono a spiegazioni specifiche.
+- ← `supported_by` [WORK-CORPUS-RECONCILE](#node-WORK-CORPUS-RECONCILE) — La revisione e il digest confermano le 991 versioni correnti e i 13 fascicoli.
+
 <a id="node-EVIDENCE-HANDOFF-V4-20261211"></a>
 
 ## EVIDENCE-HANDOFF-V4-20261211 — 11 dicembre: consegna nativa circoscritta v4
@@ -4830,6 +4849,7 @@ Collegamenti e rimandi inversi:
 - → `supported_by` [EVIDENCE-DAIANA-HOSTED-20261207](#node-EVIDENCE-DAIANA-HOSTED-20261207)
 - → `supported_by` [EVIDENCE-C5-ACCESS-20261206](#node-EVIDENCE-C5-ACCESS-20261206)
 - → `supported_by` [EVIDENCE-CONVERGENZA-20261211](#node-EVIDENCE-CONVERGENZA-20261211) — Relazione registrata 2026-12-11T00:22:00+01:00: fonte e perimetro nel dossier; nessuna data storica inferita.
+- → `supported_by` [EVIDENCE-EDIZIONE-20261212](#node-EVIDENCE-EDIZIONE-20261212) — Il controllo identifica i materiali effettivamente serviti e la loro revisione.
 - → `supported_by` [EVIDENCE-NOTEBOOK-SOURCES-20261211](#node-EVIDENCE-NOTEBOOK-SOURCES-20261211) — Relazione registrata 2026-12-11T04:03:15.026952+01:00: citazioni, accessi e risultati sperimentali hanno prove e limiti distinti.
 - → `related_to` [WORK-CORPUS-RECONCILE](#node-WORK-CORPUS-RECONCILE) — Il manifest non sostituisce il registro del corpus.
 - → `part_of` [MILESTONE-C1-C6-DEC10](#node-MILESTONE-C1-C6-DEC10) — I quaderni sono parte della prontezza dei sei corsi.
@@ -4866,6 +4886,7 @@ Collegamenti e rimandi inversi:
 - → `blocked_by` [EVIDENCE-CORPUS-FAILURE](#node-EVIDENCE-CORPUS-FAILURE)
 - → `supported_by` [EVIDENCE-CORPUS-PAIRED-PINS-20261206](#node-EVIDENCE-CORPUS-PAIRED-PINS-20261206)
 - → `supported_by` [EVIDENCE-CONVERGENZA-20261211](#node-EVIDENCE-CONVERGENZA-20261211) — Relazione registrata 2026-12-11T00:22:00+01:00: fonte e perimetro nel dossier; nessuna data storica inferita.
+- → `supported_by` [EVIDENCE-EDIZIONE-20261212](#node-EVIDENCE-EDIZIONE-20261212) — La revisione e il digest confermano le 991 versioni correnti e i 13 fascicoli.
 - → `supported_by` [CLAIM-CORPUS-ADVANCED](#node-CLAIM-CORPUS-ADVANCED)
 - → `part_of` [AREA-WORK](#node-AREA-WORK)
 - → `supported_by` [EVIDENCE-DAIANA-HOSTED-20261207](#node-EVIDENCE-DAIANA-HOSTED-20261207)
@@ -5980,6 +6001,7 @@ Collegamenti e rimandi inversi:
 - → `supported_by` [EVIDENCE-DAIANA-HOSTED-20261207](#node-EVIDENCE-DAIANA-HOSTED-20261207)
 - → `located_at` [CODE-R11-APP](#node-CODE-R11-APP)
 - → `part_of` [AREA-WORK](#node-AREA-WORK)
+- → `supported_by` [EVIDENCE-EDIZIONE-20261212](#node-EVIDENCE-EDIZIONE-20261212) — Le alternative su portata, area e raggio conducono a spiegazioni specifiche.
 - ← `depends_on` [WORK-DAIANA-REVIEW-CANDIDATE](#node-WORK-DAIANA-REVIEW-CANDIDATE)
 - ← `depends_on` [WORK-HUMAN-ACCEPTANCE](#node-WORK-HUMAN-ACCEPTANCE)
 - ← `related_to` [WORK-MANDATE-07](#node-WORK-MANDATE-07) — Attività della revisione corrente pertinente al risultato riaperto; il suo completamento non approva automaticamente l’intero risultato.

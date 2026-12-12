@@ -1,0 +1,66 @@
+{
+  "startUTC": "2026-12-12T06:37:53.088Z",
+  "endUTC": "2026-12-12T06:39:33.007Z",
+  "state": "local candidate",
+  "manifestSHA256": "40c2b8be9daae92c55d1a9ba4b195ef1827592bbdd31ec02c144d9f065eca35f",
+  "publicFiles": 35,
+  "profiles": [
+    {
+      "engine": "Chromium",
+      "width": 320,
+      "js": false,
+      "pageErrors": [],
+      "httpErrors": [],
+      "consoleErrors": [],
+      "requestsToOtherOrigins": [],
+      "radiusRatio": 0.8,
+      "wavePoints": 61,
+      "accessibleExamples": true,
+      "result": "pass"
+    },
+    {
+      "engine": "WebKit",
+      "width": 390,
+      "js": true,
+      "pageErrors": [],
+      "httpErrors": [],
+      "consoleErrors": [],
+      "requestsToOtherOrigins": [],
+      "radiusRatio": 0.8,
+      "wavePoints": 61,
+      "accessibleExamples": true,
+      "result": "pass"
+    },
+    {
+      "engine": "Chromium",
+      "width": 1280,
+      "js": true,
+      "pageErrors": [],
+      "httpErrors": [],
+      "consoleErrors": [],
+      "requestsToOtherOrigins": [],
+      "radiusRatio": 0.8,
+      "wavePoints": 61,
+      "accessibleExamples": true,
+      "result": "pass"
+    }
+  ],
+  "negativeChecks": [
+    "scala di B modificata",
+    "fase in opposizione rinominata",
+    "byte del PDF sostituiti",
+    "collegamento aggiuntivo fra ingresso e uscita che aggira le resistenze"
+  ],
+  "archiveMetadataCompared": [
+    "revision",
+    "size_bytes",
+    "digest"
+  ],
+  "schemaParallelo": {
+    "candidatePageSHA256": "cf1fa170f966c37d644d67edad353627f65b07f2b524a2f8d97fe8f9656eea40",
+    "directInletToOutletPaths": 0,
+    "resistiveBranches": 2,
+    "directionArrows": 2,
+    "readerWidth": 390
+  }
+}

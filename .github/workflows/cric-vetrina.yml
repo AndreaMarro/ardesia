@@ -4,11 +4,13 @@ on:
   pull_request:
     paths:
       - 'docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/**'
+      - 'apps/cric-vetrina/**'
       - '.github/workflows/cric-vetrina.yml'
   push:
     branches: [main]
     paths:
       - 'docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/**'
+      - 'apps/cric-vetrina/**'
       - '.github/workflows/cric-vetrina.yml'
   workflow_dispatch:
 
@@ -20,14 +22,14 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     env:
-      CRIC_VETRINA_RELEASE: docs/cric-memory/evidence/paperclip-20261210/vetrina-commerciale-20261210/anteprime-20261211/orientamento-appelli-20261212
+      CRIC_VETRINA_RELEASE: apps/cric-vetrina
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
-      - name: Ricostruisci i 34 file dalla cronologia verificata
-        run: python3 "$CRIC_VETRINA_RELEASE/build.py" "$RUNNER_TEMP/cric-vetrina"
+      - name: Ricostruisci la vetrina e i materiali pubblici
+        run: python3 "$CRIC_VETRINA_RELEASE/release.py" "$RUNNER_TEMP/cric-vetrina"
       - name: Verifica manifest, destinazioni e confine pubblico
-        run: python3 "$CRIC_VETRINA_RELEASE/build.py" --verify "$RUNNER_TEMP/cric-vetrina"
+        run: python3 "$CRIC_VETRINA_RELEASE/release.py" --verify "$RUNNER_TEMP/cric-vetrina"
       - name: Rifiuta materiali e richieste fuori perimetro
-        run: python3 "$CRIC_VETRINA_RELEASE/build.py" --counterproof "$RUNNER_TEMP/cric-vetrina"
+        run: python3 "$CRIC_VETRINA_RELEASE/release.py" --counterproof "$RUNNER_TEMP/cric-vetrina"

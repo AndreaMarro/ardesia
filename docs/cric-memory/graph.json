@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "edges": [
     {
       "from": "SESSION-20261209-QUADERNO",
@@ -3861,6 +3861,27 @@
       "type": "related_to"
     },
     {
+      "from": "WORK-C1-C6-QUADERNI",
+      "id": "EDGE-EDIZIONE-20261212-01",
+      "reason": "Il controllo identifica i materiali effettivamente serviti e la loro revisione.",
+      "to": "EVIDENCE-EDIZIONE-20261212",
+      "type": "supported_by"
+    },
+    {
+      "from": "WORK-R11-FEEDBACK",
+      "id": "EDGE-EDIZIONE-20261212-02",
+      "reason": "Le alternative su portata, area e raggio conducono a spiegazioni specifiche.",
+      "to": "EVIDENCE-EDIZIONE-20261212",
+      "type": "supported_by"
+    },
+    {
+      "from": "WORK-CORPUS-RECONCILE",
+      "id": "EDGE-EDIZIONE-20261212-03",
+      "reason": "La revisione e il digest confermano le 991 versioni correnti e i 13 fascicoli.",
+      "to": "EVIDENCE-EDIZIONE-20261212",
+      "type": "supported_by"
+    },
+    {
       "from": "PRINCIPLE-ARDESIA-UNIFICATORE-20261211",
       "id": "EDGE-HANDOFF-V4-20261211-01",
       "reason": "Relazione registrata 2026-12-11T03:03:27+01:00: beneficio verificabile e limite operativo distinti; nessuna approvazione prodotto dedotta.",
@@ -6152,10 +6173,10 @@
   "entry_id": "PROJECT-CRIC",
   "manifest": {
     "counts": {
-      "edges": 926,
-      "nodes": 251,
-      "record_files": 19,
-      "sources": 887
+      "edges": 929,
+      "nodes": 252,
+      "record_files": 20,
+      "sources": 890
     },
     "generator": "bin/cric_memory.py",
     "inputs": [
@@ -6165,7 +6186,7 @@
       },
       {
         "path": "docs/cric-memory/meta.json",
-        "sha256": "c425002480b4d37f55c69fa4b3ca0de08160b0c7e4876c98af58f2211f947aea"
+        "sha256": "58065f51c72e1f754243d4d22b1524db190a4e41e7ae036b3f347ec9efe732c5"
       },
       {
         "path": "docs/cric-memory/records/00-navigation.json",
@@ -6244,11 +6265,15 @@
         "sha256": "047795d3c54ce34ccfd8c4f67d3ee56eff4b058a041fdb61293494fb3d1ab0f8"
       },
       {
+        "path": "docs/cric-memory/records/99-edizione-20261212.json",
+        "sha256": "845ce89aabc4b0fcad56d2a15f2a0313e336c80da3529b23a6a5342906dfeaba"
+      },
+      {
         "path": "docs/cric-memory/viewer.template.html",
         "sha256": "537f28ebe91737c97df35edb3279dc06f556f841581fd2d0d1de7feee10db944"
       }
     ],
-    "source_hash": "77aadae0b6a63e10f2402565724f50e8eb770bb0c3f40b8f7f5b02e1790f425e"
+    "source_hash": "1a9f37b96d325550f0a8b138a19661fd4437d194664b24626e1920390c7c9ad5"
   },
   "nodes": [
     {
@@ -13723,6 +13748,52 @@
       "title": "Recuperate sei Pages e undici artefatti Dots",
       "type": "evidence",
       "work_status": "completed"
+    },
+    {
+      "acceptance_status": "pending",
+      "evidence_status": "observed",
+      "id": "EVIDENCE-EDIZIONE-20261212",
+      "observed_at": "2026-12-12T07:26:36+01:00",
+      "recorded_at": "2026-12-12T07:26:36+01:00",
+      "scope": {
+        "archive_revision": 294,
+        "book_and_workbook_pages": 479,
+        "observation": "Collaudo locale della candidata e metadati dell’archivio di produzione. La pubblicazione è verificata separatamente.",
+        "printed_preview": [
+          72,
+          73,
+          74
+        ],
+        "public_files": 35
+      },
+      "sources": [
+        {
+          "method": "Risultati di lettura, fisica, collaudo browser e identificazione delle versioni",
+          "observed_at": "2026-12-12T07:26:36+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261212/prima-edizione.md"
+        },
+        {
+          "method": "Impronte del pacchetto pubblico",
+          "observed_at": "2026-12-12T07:26:36+01:00",
+          "path": "apps/cric-vetrina/manifest.json"
+        },
+        {
+          "method": "Confronto con la revisione e l’impronta rilevate in produzione il 12 dicembre",
+          "observed_at": "2026-12-12T07:26:36+01:00",
+          "path": "docs/cric-memory/evidence/convergenza-20261211/release-430/production-adoption-18-plus-7.json"
+        }
+      ],
+      "summary": "Candidata pubblica con figure ricalcolate, confronti risolti e alternativa HTML alle tre pagine. Il confronto della revisione e dell’impronta conferma il perimetro dei materiali privati di Quaderni. La revisione integrale procede per versione e per pagina.",
+      "tags": [
+        "fisica",
+        "manuale",
+        "fluidi",
+        "onde",
+        "vetrina"
+      ],
+      "title": "C2, onde e tre pagine del manuale nella lettura del 12 dicembre",
+      "type": "evidence",
+      "work_status": "in_progress"
     },
     {
       "acceptance_status": "pending",
