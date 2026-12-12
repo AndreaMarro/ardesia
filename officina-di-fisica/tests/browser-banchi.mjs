@@ -424,6 +424,16 @@ try {
     await advance(page);
     await advance(page);
     await answers(page, r);
+    const zoom = page.getByRole('button', { name: 'Ingrandisci tavola' });
+    const plate = page.locator('[data-drawing]');
+    const beforeZoom = await page.locator('[data-readings]').innerText();
+    await zoom.press('Enter');
+    assert.ok(await plate.evaluate(el => document.activeElement === el && el.scrollWidth > el.clientWidth));
+    await plate.press('ArrowRight');
+    await page.waitForFunction(() => document.querySelector('[data-enlarged]').scrollLeft > 0);
+    await page.getByRole('button', { name: 'Riduci tavola' }).press('Enter');
+    assert.equal(await plate.evaluate(el => el.scrollLeft), 0);
+    assert.equal(await page.locator('[data-readings]').innerText(), beforeZoom);
     console.log('Tavola', r.id);
     assert.ok((await page.locator('[data-graphs] svg').count()) >= 1);
     assert.equal(await page.locator('[data-view=orbit]').isEnabled(), false);

@@ -87,6 +87,7 @@ function exercises(record) {
     .join('');
 }
 function bancoMarkup(r, activity, focus, returnLink, model, pilot, logged, initialParameters, bookPage) {
+  const zoom = activity ? '' : '<button type="button" data-plate-zoom aria-controls="tavola-banco" hidden>Ingrandisci tavola</button>';
   const kind = activity ? 'Simulazione di lezione' : 'Banco ' + r.id.slice(-2);
   return (
     crumb([['Simulazioni 3D', 'laboratori'], [r.course + ' · ' + (areas[r.course] || state.courses.find(c => c.id === r.course)?.title || r.course)]]) +
@@ -96,10 +97,10 @@ function bancoMarkup(r, activity, focus, returnLink, model, pilot, logged, initi
     ${sequenza()}<div class="bench-work">
     <section class="bench-instrument" aria-label="Strumento di osservazione">
       <div class="bench-strip"><span data-display role="status">Preparazione della vista…</span><button type="button" data-focus aria-pressed="false">Concentrazione</button></div>
-      <div class="bench-stage"><canvas tabindex="0" aria-label="${esc(r.title)}. Frecce per ruotare, Maiusc e frecce per spostare, più e meno per lo zoom, Home per raddrizzare la vista scelta."></canvas><div data-drawing hidden></div></div>
+      <div class="bench-stage"><canvas tabindex="0" aria-label="${esc(r.title)}. Frecce per ruotare, Maiusc e frecce per spostare, più e meno per lo zoom, Home per raddrizzare la vista scelta."></canvas><div data-drawing ${zoom ? 'id="tavola-banco"' : ''} hidden></div></div>
       <p class="scene-caption" data-caption hidden></p><p class="bench-warning" role="status" hidden></p>
       ${barraTempo()}
-      <div class="bench-views" role="group" aria-label="Inquadratura"><button data-view="orbit">Obliqua</button><button data-view="top">Alto</button><button data-view="side">Laterale</button>${pilot === 'onde' ? '<button data-view="section">Sezione</button>' : ''}<button data-view="diagram">Tavola 2D</button><button data-touch hidden aria-pressed="false">Ruota col dito</button><button data-reset-view aria-label="Ripristina vista">↺ Ripristina vista</button></div>
+      <div class="bench-views" role="group" aria-label="Inquadratura"><button data-view="orbit">Obliqua</button><button data-view="top">Alto</button><button data-view="side">Laterale</button>${pilot === 'onde' ? '<button data-view="section">Sezione</button>' : ''}<button data-view="diagram">Tavola 2D</button>${zoom}<button data-touch hidden aria-pressed="false">Ruota col dito</button><button data-reset-view aria-label="Ripristina vista">↺ Ripristina vista</button></div>
       <label class="flat-projection" hidden>Proiezione della tavola <select data-projection><option value="top">Dall’alto</option><option value="section">Sezione passante per P</option><option value="probe">Spostamenti in P</option></select></label><details class="scene-key"><summary>Legenda e gesti</summary><p data-legend></p><p data-help></p></details>
       <div data-readings class="bench-readings"></div>
     </section><div class="bench-side"><aside class="bench-desk">
@@ -169,6 +170,23 @@ export async function benchPage(id, origin, topicIndex) {
     canvas = get('canvas'),
     stageBox = get('.bench-stage');
   const leaveFocus = concentrazione(get('.bench-instrument'));
+  const zoomControl = get('[data-plate-zoom]');
+  function setPlateZoom(enlarged) {
+    diagram.toggleAttribute('data-enlarged', enlarged);
+    zoomControl.textContent = enlarged ? 'Riduci tavola' : 'Ingrandisci tavola';
+    if (enlarged) {
+      diagram.tabIndex = 0;
+      diagram.setAttribute('role', 'region');
+      diagram.setAttribute('aria-label', 'Tavola ingrandita. Scorri con le frecce.');
+      diagram.focus({ preventScroll: true });
+    } else {
+      diagram.removeAttribute('tabindex');
+      diagram.removeAttribute('role');
+      diagram.removeAttribute('aria-label');
+      diagram.scrollTo(0, 0);
+    }
+  }
+  if (zoomControl) zoomControl.onclick = () => setPlateZoom(!diagram.hasAttribute('data-enlarged'));
   const settings = get('[data-controls]'),
     plots = get('[data-plots]');
   const pairNode = get('[data-comparison]');
@@ -225,6 +243,15 @@ export async function benchPage(id, origin, topicIndex) {
   const media = matchMedia('(prefers-reduced-motion: reduce)'),
     graphBox = get('[data-graphs]'),
     diagram = get('[data-drawing]');
+  if (zoomControl) diagram.addEventListener('keydown', (event) => {
+    if (!diagram.hasAttribute('data-enlarged') || event.target !== diagram ||
+        event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+    const offsets = { ArrowLeft: [-40, 0], ArrowRight: [40, 0], ArrowUp: [0, -40], ArrowDown: [0, 40] };
+    const delta = offsets[event.key];
+    if (!delta) return;
+    event.preventDefault();
+    diagram.scrollBy(...delta);
+  });
   let diagramWidth = 460;
   const active = () => inViewport && !document.hidden && root.isConnected && !disposed;
   const duration = () => (clock ? clock.duration(s.x, s.y) : s.duration);
@@ -537,6 +564,10 @@ export async function benchPage(id, origin, topicIndex) {
     const flat = next === 'diagram';
     canvas.hidden = flat;
     diagram.hidden = !flat;
+    if (zoomControl) {
+      zoomControl.hidden = !flat;
+      if (!flat && diagram.hasAttribute('data-enlarged')) setPlateZoom(false);
+    }
     const temporary = flat && !available && (gpu || startingContext);
     const display = flat
       ? temporary ? 'Tavola di misura · 3D interrotto' : 'Tavola di misura'

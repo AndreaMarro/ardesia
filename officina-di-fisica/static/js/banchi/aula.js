@@ -83,35 +83,49 @@ export function concentrazione(instrument) {
   dialog.setAttribute('aria-label', 'Scena in concentrazione');
   const anchor = document.createComment('posizione dello strumento');
   instrument.before(anchor, dialog);
+  // Reparenting the instrument resets native scroll offsets.
+  function rememberPlate() {
+    const plate = instrument.querySelector('[data-enlarged]');
+    if (!plate) return;
+    const { scrollLeft, scrollTop } = plate;
+    return () => plate.scrollTo(scrollLeft, scrollTop);
+  }
+  let returnToDetail;
   function restore() {
     if (dialog.open || !dialog.contains(instrument)) return;
     anchor.after(instrument);
+    returnToDetail?.();
+    returnToDetail = undefined;
     opener.textContent = 'Concentrazione';
     opener.setAttribute('aria-pressed', 'false');
     if (opener.isConnected) opener.focus({ preventScroll: true });
   }
+  function close() {
+    returnToDetail = rememberPlate();
+    dialog.close();
+    restore();
+  }
   dialog.addEventListener('close', restore);
   dialog.addEventListener('cancel', (e) => {
     e.preventDefault();
-    dialog.close();
-    restore();
+    close();
   });
   opener.onclick = () => {
     if (dialog.open) {
-      dialog.close();
-      restore();
+      close();
       return;
     }
+    const showDetail = rememberPlate();
     dialog.append(instrument);
     dialog.showModal();
+    showDetail?.();
     opener.textContent = 'Esci dalla concentrazione';
     opener.setAttribute('aria-pressed', 'true');
     opener.focus({ preventScroll: true });
   };
   return () => {
     if (dialog.open) {
-      dialog.close();
-      restore();
+      close();
     }
   };
 }
