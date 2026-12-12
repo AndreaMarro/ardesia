@@ -348,7 +348,7 @@ try {
   await page.locator('[data-message]').filter({hasText:'Preferenza salvata nel quaderno.'}).waitFor();
   record('Loaded typography, primary control sizes and local high-contrast reader remain available');
   await visit('studio'); await page.getByRole('button',{name:'Esci',exact:true}).click();
-  await page.waitForURL(/#home$/);
+  await page.waitForURL(/#oggi$/);
   assert.equal((await api('/state')).user,null);
   await visit('quaderno');
   await page.locator('#auth').waitFor();
@@ -360,6 +360,39 @@ try {
   const old=await context.request.get(origin+'/api/run/'+original.id);
   assert.ok([403,404].includes(old.status()));
   record('Logout and a new session cannot read the previous learner’s work');
+
+
+  const accountContext = await browser.newContext({ viewport:{ width:390, height:844 } });
+  const account = await accountContext.newPage();
+  const peer = await accountContext.newPage();
+  for (const tab of [account, peer]) tab.on('pageerror', e => errors.push(e.message));
+  const enrollment = { email:'lettore-ordinario@example.invalid', password:'Collaudo locale 2026' };
+  const completeForm = async (tab, submit) => {
+    await tab.getByLabel('Email', {exact:true}).fill(enrollment.email);
+    await tab.getByLabel('Password', {exact:true}).fill(enrollment.password);
+    await tab.getByRole('button', {name:submit, exact:true}).click();
+  };
+  await account.goto(origin + '/studente.html#quaderno');
+  await account.getByRole('link', {name:'Crea un account', exact:true}).click();
+  await completeForm(account, 'Crea account');
+  await account.getByRole('heading', {name:'Il mio quaderno', exact:true}).waitFor();
+  const session = await (await accountContext.request.get(origin + '/api/state')).json();
+  assert.equal(session.user.role, 'studente');
+  assert.equal(session.courses.some(course => course.owned), false);
+  await account.goto(origin + '/studente.html#studio');
+  await peer.goto(origin + '/studente.html#studio');
+  for (const tab of [account, peer]) await tab.getByText(enrollment.email, {exact:true}).waitFor();
+  await peer.getByRole('button', {name:'Esci', exact:true}).click();
+  await account.getByRole('button', {name:'Accedi', exact:true}).waitFor();
+  assert.equal(await account.getByText(enrollment.email, {exact:true}).count(), 0);
+  await peer.waitForURL('**/studente.html#oggi');
+  await peer.locator('main .student-hero h1').waitFor();
+  await account.goto(origin + '/studente.html#quaderno');
+  await account.locator('main a[href="#accedi/nuovo/quaderno"]').waitFor();
+  await completeForm(account, 'Accedi');
+  await account.getByRole('heading', {name:'Il mio quaderno', exact:true}).waitFor();
+  await accountContext.close();
+  record('Ordinary enrollment, cross-tab logout and password login return to Quaderni');
   const legacy=await api('/runs',{course:'C2',mode:'retest',item:'C2-Q049',requestId:'student-browser-legacy'});
   await page.goto(origin+'/#prova/'+legacy.id);
   await page.locator('#response').waitFor();

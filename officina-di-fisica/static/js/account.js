@@ -95,7 +95,7 @@ export async function study() {
   on('#logout', 'click', async () => {
     await api('/logout', {});
     await refresh();
-    go('home');
+    go(document.body.hasAttribute('data-student-shell') ? 'oggi' : 'home');
   });
   s.recommendations.forEach((r, i) =>
     on('#advice-' + i, 'click', () =>

@@ -506,8 +506,9 @@ window.addEventListener('hashchange', schedule);
 window.addEventListener('pagehide', () => segnaleLettori(main, 'lettura:sospendi'));
 let leavingSession = false;
 function privateActivity(route = '') {
-  return /^(?:materiale\/|prova\/|studio\/diario(?:\/|$))/.test(route.replace(/^#/, '')) ||
-    /^(?:oggi|quaderno|autore|amministrazione|edizioni)(?:\/|$)/.test(route.replace(/^#/, ''));
+  const path = route.replace(/^#/, '');
+  return /^(?:materiale|prova)\//.test(path) ||
+    /^(?:oggi|quaderno|studio|autore|amministrazione|edizioni)(?:\/|$)/.test(path);
 }
 function changedSession() {
   segnaleLettori(main, 'lettura:sospendi');
