@@ -121,23 +121,24 @@
         <figure class="flow-network-figure">
         <svg viewBox="0 0 640 270" role="img" aria-labelledby="flow-network-title flow-network-desc">
           <title id="flow-network-title">Due tubi A in parallelo</title>
-          <desc id="flow-network-desc">Due rami identici collegano lo stesso nodo di ingresso a pressione maggiore e lo stesso nodo di uscita a pressione minore. Ogni ramo ha resistenza R_A e porta 2,5 millilitri al minuto; la portata totale è 5,0 millilitri al minuto. La resistenza equivalente è R_A diviso 2.</desc>
+          <desc id="flow-network-desc">Due rami identici collegano lo stesso nodo di ingresso a pressione maggiore e lo stesso nodo di uscita a pressione minore. Ogni ramo ha resistenza R_A e porta 2,5 millilitri al minuto. La portata totale è 5,0 millilitri al minuto. La resistenza equivalente è R_A diviso 2.</desc>
           <defs>
             <marker id="flow-arrow-c2" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse">
               <path d="M0 0 L10 5 L0 10 Z" class="flow-arrow-head" />
             </marker>
           </defs>
-          <path class="flow-rail" d="M90 55 H550 M90 215 H550 M90 55 V215 M550 55 V215" />
-          <circle class="flow-node" cx="90" cy="55" r="7" /><circle class="flow-node" cx="90" cy="215" r="7" />
-          <circle class="flow-node" cx="550" cy="55" r="7" /><circle class="flow-node" cx="550" cy="215" r="7" />
-          <text class="flow-svg-label" x="90" y="34">ingresso · p alta</text>
-          <text class="flow-svg-label" x="90" y="253">uscita · p bassa</text>
+          <path class="flow-rail" d="M90 55 H420 M220 215 H550" />
+          <circle class="flow-node" cx="90" cy="55" r="7" />
+          <circle class="flow-node" cx="550" cy="215" r="7" />
+          <text class="flow-svg-label" x="90" y="34">ingresso · pressione alta</text>
+          <text class="flow-svg-label" x="550" y="253" text-anchor="end">uscita · pressione bassa</text>
           <rect class="flow-resistor" x="170" y="102" width="100" height="48" rx="8" />
           <rect class="flow-resistor" x="370" y="102" width="100" height="48" rx="8" />
-          <text class="flow-resistor-text" x="220" y="133" text-anchor="middle">R_A</text>
-          <text class="flow-resistor-text" x="420" y="133" text-anchor="middle">R_A</text>
+          <text class="flow-resistor-text" x="220" y="133" text-anchor="middle">R<tspan dy="6" font-size="21">A</tspan></text>
+          <text class="flow-resistor-text" x="420" y="133" text-anchor="middle">R<tspan dy="6" font-size="21">A</tspan></text>
           <path class="flow-branch-line" d="M220 55 V102 M220 150 V215 M420 55 V102 M420 150 V215" />
-          <path class="flow-direction" d="M220 70 V89 M420 70 V89" marker-end="url(#flow-arrow-c2)" />
+          <path class="flow-direction" d="M220 70 V89" marker-end="url(#flow-arrow-c2)" />
+          <path class="flow-direction" d="M420 70 V89" marker-end="url(#flow-arrow-c2)" />
         </svg>
         <figcaption>La stessa differenza di pressione agisce sui due rami. Ciascuno trasporta la metà del totale, <var>Q</var><sub>1</sub> = <var>Q</var><sub>2</sub> = 2,5 mL/min e la somma è <var>Q</var><sub>tot</sub> = 5,0 mL/min. L’equivalente del parallelo è <var>R</var><sub>eq</sub> = <var>R</var><sub>A</sub>/2. A portata totale fissata, la nuova differenza di pressione vale metà del riferimento.</figcaption>
         </figure>

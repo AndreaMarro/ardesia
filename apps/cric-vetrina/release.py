@@ -168,6 +168,8 @@ def verify_edition_changes(site):
         shutil.copytree(site, probe)
         cases = [
             ('prove/c2/index.html', b'r="57.6"', b'r="72"', 'drawing scale'),
+            ('prove/c2/index.html', b'M90 55 H420 M220 215 H550',
+             b'M90 55 H420 M220 215 H550 M90 55 V215 H220', 'unresisted inlet to outlet connection'),
             ('index.html', 'Prova in opposizione · 180°'.encode(), 'Prova in opposizione · 90°'.encode(), 'wave phase'),
             ('estratto-fluidi.pdf', None, b'changed excerpt', 'reviewed excerpt'),
         ]
