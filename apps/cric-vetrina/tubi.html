@@ -1,0 +1,180 @@
+<section class="flow-lesson" id="tubi-c2" aria-labelledby="flow-title">
+  <div class="flow-lesson__inner">
+    <header class="flow-lesson__header">
+      <p class="flow-kicker">C2 · Fluidi <span aria-hidden="true">/</span> Portata e resistenza</p>
+      <h2 id="flow-title">Quanto cambia la portata<br><em>se restringiamo il tubo?</em></h2>
+      <p class="flow-deck">Nell’esercizio precedente l’acqua era ferma. Ora scorre in due tubi. Tra le estremità di ciascun tubo c’è la stessa differenza di pressione. Quanta acqua passa in un minuto se il raggio si riduce di un quinto?</p>
+    </header>
+
+    <div class="flow-model-note">
+      <p><strong>Le grandezze.</strong> Immagina di tagliare il tubo perpendicolarmente al suo asse. L’area interna del cerchio che vedi vale <var>A</var> = π<var>r</var><sup>2</sup>. La portata <var>Q</var> è il volume che attraversa la sezione nell’unità di tempo (qui in mL/min). La differenza di pressione <var>Δp</var> = <var>p</var><sub>ingresso</sub> − <var>p</var><sub>uscita</sub> misura di quanto la pressione all’ingresso supera quella all’uscita. Questa differenza mantiene il flusso.</p>
+      <p><strong>Il modello.</strong> Usiamo la legge di Hagen–Poiseuille per un fluido newtoniano, incomprimibile, in moto laminare e stazionario dentro tubi circolari, rigidi, rettilinei e uniformi. I due tubi hanno uguale lunghezza <var>L</var>. Li attraversa lo stesso fluido, di viscosità <var>η</var>. Teniamo fissa <var>Δp</var> e variamo il raggio.</p>
+    </div>
+
+    <figure class="flow-radius-figure" aria-labelledby="flow-radius-caption">
+      <div class="flow-radius-compare">
+        <figure class="flow-cross-section">
+          <svg viewBox="0 0 320 190" role="img" aria-labelledby="flow-a-title flow-a-desc">
+            <title id="flow-a-title">Sezione del tubo A</title>
+            <desc id="flow-a-desc">Cerchio in scala con raggio di 1,0 millimetri. Il raggio è indicato dal centro al bordo.</desc>
+            <circle class="flow-circle flow-circle--a" cx="160" cy="96" r="72" />
+            <circle class="flow-center" cx="160" cy="96" r="4" />
+            <path class="flow-radius-line flow-radius-line--a" d="M160 96 H232" />
+          </svg>
+          <figcaption><strong>Tubo A</strong><span>r<sub>A</sub> = 1,0 mm</span></figcaption>
+        </figure>
+        <figure class="flow-cross-section">
+          <svg viewBox="0 0 320 190" role="img" aria-labelledby="flow-b-title flow-b-desc">
+            <title id="flow-b-title">Sezione del tubo B</title>
+            <desc id="flow-b-desc">Cerchio in scala con raggio di 0,80 millimetri, pari all’80 per cento del raggio di A. Il raggio è indicato dal centro al bordo.</desc>
+            <circle class="flow-circle flow-circle--b" cx="160" cy="96" r="57.6" />
+            <circle class="flow-center" cx="160" cy="96" r="4" />
+            <path class="flow-radius-line flow-radius-line--b" d="M160 96 H217.6" />
+          </svg>
+          <figcaption><strong>Tubo B</strong><span>r<sub>B</sub> = 0,80 mm</span></figcaption>
+        </figure>
+      </div>
+      <figcaption id="flow-radius-caption" class="flow-figure-caption">Le due sezioni sono disegnate nella stessa scala. Il raggio di B è quattro quinti di quello di A.</figcaption>
+    </figure>
+
+    <section class="flow-step" aria-labelledby="flow-predict-title">
+      <p class="flow-step-number">01 <span>·</span> Prevedi</p>
+      <h3 id="flow-predict-title">Quanto passa nel tubo più stretto?</h3>
+      <p>Per il tubo A la portata è <var>Q</var><sub>A</sub> = 5,0 mL/min. A parità di <var>Δp</var>, lunghezza e viscosità, quale portata prevedi nel tubo B? Scegli prima di aprire il calcolo. Dopo la scelta puoi cambiare risposta con i tasti freccia.</p>
+      <fieldset class="flow-choices" aria-describedby="flow-qb-help">
+        <legend>La portata Q<sub>B</sub> è…</legend>
+        <p class="flow-help" id="flow-qb-help">Seleziona una risposta. Sotto la risposta trovi il calcolo corrispondente. Puoi cambiare scelta.</p>
+
+        <div class="flow-choice">
+          <input id="flow-qb-20" name="flow-qb" type="radio" value="2.0">
+          <label for="flow-qb-20"><strong>2,0 mL/min</strong><span>circa 0,41 volte la portata di A</span></label>
+          <div class="flow-feedback flow-feedback--ok" role="status" aria-live="polite" aria-atomic="true"><p><strong>La previsione è coerente.</strong> Nel rapporto fra le portate il raggio compare alla quarta potenza.</p><details><summary>Vedi un indizio</summary><p>Confronta <var>Q</var><sub>B</sub>/<var>Q</var><sub>A</sub> e semplifica i fattori comuni. Quanto vale (0,80)<sup>4</sup>?</p></details></div>
+        </div>
+
+        <div class="flow-choice">
+          <input id="flow-qb-32" name="flow-qb" type="radio" value="3.2">
+          <label for="flow-qb-32"><strong>3,2 mL/min</strong><span>0,64 volte la portata di A</span></label>
+          <div class="flow-feedback flow-feedback--retry" role="status" aria-live="polite" aria-atomic="true"><p><strong>3,2 mL/min è il valore che si ottiene confrontando solo le aree.</strong> 5,0 × (0,80)<sup>2</sup> = 3,2. Al restringersi del tubo diminuisce anche la velocità media. La portata è il prodotto dei due fattori. Riprova con (0,80)<sup>4</sup>.</p><details><summary>Un indizio mirato</summary><p>L’area cambia come <var>r</var><sup>2</sup>. Dalla relazione di Poiseuille, a parità di lunghezza, viscosità e differenza di pressione, anche la velocità media cambia come <var>r</var><sup>2</sup>.</p></details></div>
+        </div>
+
+        <div class="flow-choice">
+          <input id="flow-qb-40" name="flow-qb" type="radio" value="4.0">
+          <label for="flow-qb-40"><strong>4,0 mL/min</strong><span>0,80 volte la portata di A</span></label>
+          <div class="flow-feedback flow-feedback--retry" role="status" aria-live="polite" aria-atomic="true"><p><strong>4,0 mL/min si ottiene assumendo che la portata sia proporzionale al raggio.</strong> 5,0 × 0,80. Nel modello, invece, la portata dipende dalla quarta potenza del raggio. Riprova elevando il rapporto alla quarta.</p><details><summary>Un indizio mirato</summary><p>La portata cresce con <var>r</var><sup>4</sup> quando lunghezza, viscosità e differenza di pressione restano fisse.</p></details></div>
+        </div>
+      </fieldset>
+    </section>
+
+    <section class="flow-step flow-step--second" aria-labelledby="flow-parallel-title">
+      <p class="flow-step-number">02 <span>·</span> Trasferisci</p>
+      <h3 id="flow-parallel-title">E se due tubi A fossero in parallelo?</h3>
+      <p>Colleghiamo due tubi identici ad A fra gli stessi due punti. La portata totale è imposta e vale ancora 5,0 mL/min, cioè la portata che attraversava un solo A nel caso di riferimento. Prevedi come si divide la portata e quale differenza di pressione occorre per mantenerla.</p>
+
+      <fieldset class="flow-choices" aria-describedby="flow-branch-help">
+        <legend>Quanta portata passa in ciascun ramo?</legend>
+        <p class="flow-help" id="flow-branch-help">I due rami hanno la stessa resistenza. Ricorda che la somma delle portate dei rami deve dare la portata totale imposta.</p>
+
+        <div class="flow-choice">
+          <input id="flow-branch-125" name="flow-branch" type="radio" value="1.25">
+          <label for="flow-branch-125"><strong>1,25 mL/min per ramo</strong><span>un quarto della portata di riferimento</span></label>
+          <div class="flow-feedback flow-feedback--retry" role="status" aria-live="polite" aria-atomic="true"><p><strong>1,25 mL/min per ramo darebbe una somma di 2,5 mL/min.</strong> Resterebbe da spiegare dove passa l’altra metà della portata totale. I due percorsi sono identici e il bilancio impone che la somma sia 5,0 mL/min.</p><details><summary>Un indizio mirato</summary><p>Scrivi prima il bilancio <var>Q</var><sub>tot</sub> = <var>Q</var><sub>1</sub> + <var>Q</var><sub>2</sub>, poi usa <var>Q</var><sub>1</sub> = <var>Q</var><sub>2</sub>.</p></details></div>
+        </div>
+
+        <div class="flow-choice">
+          <input id="flow-branch-250" name="flow-branch" type="radio" value="2.5">
+          <label for="flow-branch-250"><strong>2,5 mL/min per ramo</strong><span>le due portate sommano 5,0 mL/min</span></label>
+          <div class="flow-feedback flow-feedback--ok" role="status" aria-live="polite" aria-atomic="true"><p><strong>Esatto.</strong> La stessa differenza di pressione agisce su due resistenze uguali. La portata si divide quindi in parti uguali. Metà di 5,0 mL/min è 2,5 mL/min.</p><details><summary>Controlla il bilancio</summary><p>La portata in ingresso coincide con la somma delle portate nei rami, (2,5 + 2,5) mL/min = 5,0 mL/min.</p></details></div>
+        </div>
+
+        <div class="flow-choice">
+          <input id="flow-branch-500" name="flow-branch" type="radio" value="5.0">
+          <label for="flow-branch-500"><strong>5,0 mL/min per ramo</strong><span>ogni ramo riceve tutta la portata</span></label>
+          <div class="flow-feedback flow-feedback--retry" role="status" aria-live="polite" aria-atomic="true"><p>Due rami con 5,0 mL/min ciascuno darebbero un totale di 10,0 mL/min, mentre il totale imposto è 5,0 mL/min. Il bilancio delle portate non tornerebbe.</p><details><summary>Un indizio mirato</summary><p>La portata totale è la somma delle due portate di ramo. Per rami uguali, ciascuna è la metà.</p></details></div>
+        </div>
+      </fieldset>
+
+      <fieldset class="flow-choices flow-choices--pressure" aria-describedby="flow-pressure-help">
+        <legend>Quanto vale la nuova differenza di pressione?</legend>
+        <p class="flow-help" id="flow-pressure-help">Confrontala con <var>Δp</var><sub>rif</sub>, la differenza di pressione che spingeva 5,0 mL/min in un solo tubo A.</p>
+
+        <div class="flow-choice">
+          <input id="flow-dp-double" name="flow-dp" type="radio" value="double">
+          <label for="flow-dp-double"><strong>2 Δp<sub>rif</sub></strong><span>il doppio della differenza di pressione di riferimento</span></label>
+          <div class="flow-feedback flow-feedback--retry" role="status" aria-live="polite" aria-atomic="true"><p>Un valore doppio richiederebbe una resistenza equivalente doppia. Due tubi uguali in parallelo hanno invece una resistenza equivalente minore, pari a <var>R</var><sub>A</sub>/2.</p><details><summary>Un indizio mirato</summary><p>Usa <var>Δp</var> = <var>R</var><sub>eq</sub><var>Q</var><sub>tot</sub> e mantieni fissa la portata totale.</p></details></div>
+        </div>
+
+        <div class="flow-choice">
+          <input id="flow-dp-same" name="flow-dp" type="radio" value="same">
+          <label for="flow-dp-same"><strong>Δp<sub>rif</sub></strong><span>uguale alla differenza di pressione di riferimento</span></label>
+          <div class="flow-feedback flow-feedback--retry" role="status" aria-live="polite" aria-atomic="true"><p>Con la stessa differenza di pressione, ogni ramo identico porterebbe 5,0 mL/min e il totale sarebbe 10,0 mL/min. Qui il totale è fissato a 5,0 mL/min, quindi la nuova differenza deve essere più bassa.</p><details><summary>Un indizio mirato</summary><p>Due resistenze uguali <var>R</var><sub>A</sub> in parallelo hanno <var>R</var><sub>eq</sub> = <var>R</var><sub>A</sub>/2.</p></details></div>
+        </div>
+
+        <div class="flow-choice">
+          <input id="flow-dp-half" name="flow-dp" type="radio" value="half">
+          <label for="flow-dp-half"><strong>0,50 Δp<sub>rif</sub></strong><span>la metà del valore di riferimento</span></label>
+          <div class="flow-feedback flow-feedback--ok" role="status" aria-live="polite" aria-atomic="true"><p><strong>Esatto.</strong> Due resistenze uguali in parallelo equivalgono a metà resistenza. A parità di portata totale, basta metà della differenza di pressione.</p><details><summary>Controlla l’equivalente</summary><p><var>R</var><sub>eq</sub> = <var>R</var><sub>A</sub>/2, dunque <var>Δp</var><sub>nuova</sub> = (<var>R</var><sub>A</sub>/2) × <var>Q</var><sub>A</sub> = <var>Δp</var><sub>rif</sub>/2.</p></details></div>
+        </div>
+      </fieldset>
+
+      <details class="flow-network-reveal">
+        <summary>Apri lo schema del parallelo e i risultati quantitativi</summary>
+        <figure class="flow-network-figure">
+        <svg viewBox="0 0 640 270" role="img" aria-labelledby="flow-network-title flow-network-desc">
+          <title id="flow-network-title">Due tubi A in parallelo</title>
+          <desc id="flow-network-desc">Due rami identici collegano lo stesso nodo di ingresso a pressione maggiore e lo stesso nodo di uscita a pressione minore. Ogni ramo ha resistenza R_A e porta 2,5 millilitri al minuto; la portata totale è 5,0 millilitri al minuto. La resistenza equivalente è R_A diviso 2.</desc>
+          <defs>
+            <marker id="flow-arrow-c2" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+              <path d="M0 0 L10 5 L0 10 Z" class="flow-arrow-head" />
+            </marker>
+          </defs>
+          <path class="flow-rail" d="M90 55 H550 M90 215 H550 M90 55 V215 M550 55 V215" />
+          <circle class="flow-node" cx="90" cy="55" r="7" /><circle class="flow-node" cx="90" cy="215" r="7" />
+          <circle class="flow-node" cx="550" cy="55" r="7" /><circle class="flow-node" cx="550" cy="215" r="7" />
+          <text class="flow-svg-label" x="90" y="34">ingresso · p alta</text>
+          <text class="flow-svg-label" x="90" y="253">uscita · p bassa</text>
+          <rect class="flow-resistor" x="170" y="102" width="100" height="48" rx="8" />
+          <rect class="flow-resistor" x="370" y="102" width="100" height="48" rx="8" />
+          <text class="flow-resistor-text" x="220" y="133" text-anchor="middle">R_A</text>
+          <text class="flow-resistor-text" x="420" y="133" text-anchor="middle">R_A</text>
+          <path class="flow-branch-line" d="M220 55 V102 M220 150 V215 M420 55 V102 M420 150 V215" />
+          <path class="flow-direction" d="M220 70 V89 M420 70 V89" marker-end="url(#flow-arrow-c2)" />
+        </svg>
+        <figcaption>La stessa differenza di pressione agisce sui due rami. Ciascuno trasporta la metà del totale, <var>Q</var><sub>1</sub> = <var>Q</var><sub>2</sub> = 2,5 mL/min e la somma è <var>Q</var><sub>tot</sub> = 5,0 mL/min. L’equivalente del parallelo è <var>R</var><sub>eq</sub> = <var>R</var><sub>A</sub>/2. A portata totale fissata, la nuova differenza di pressione vale metà del riferimento.</figcaption>
+        </figure>
+      </details>
+    </section>
+
+    <details class="flow-worked-solution">
+      <summary>Apri il confronto completo, con tutti i passaggi</summary>
+      <ol class="flow-solution-steps">
+        <li>
+          <h4>Scrivi la relazione che lega portata e pressione.</h4>
+          <p>Per un tubo circolare nel modello di Hagen–Poiseuille, <var>Q</var> = π<var>r</var><sup>4</sup><var>Δp</var>/(8<var>ηL</var>). In forma equivalente, la resistenza idraulica è <var>R</var> = 8<var>ηL</var>/(π<var>r</var><sup>4</sup>) e <var>Q</var> = <var>Δp</var>/<var>R</var>. Dividendo la portata per l’area <var>A</var> = π<var>r</var><sup>2</sup> ottieni la velocità media, <var>v</var><sub>media</sub> = <var>Q</var>/<var>A</var> = <var>r</var><sup>2</sup><var>Δp</var>/(8<var>ηL</var>). A parità di differenza di pressione, viscosità e lunghezza, <var>v</var><sub>media</sub> è proporzionale a <var>r</var><sup>2</sup>. Anche l’area è proporzionale a <var>r</var><sup>2</sup>. Poiché <var>Q</var> = <var>A v</var><sub>media</sub>, i due fattori si moltiplicano e la portata è proporzionale a <var>r</var><sup>4</sup>.</p>
+        </li>
+        <li>
+          <h4>Confronta i due tubi separati, a pari differenza di pressione.</h4>
+          <p>Nel rapporto fra le portate si semplificano i fattori comuni. Rimane <var>Q</var><sub>B</sub>/<var>Q</var><sub>A</sub> = (<var>r</var><sub>B</sub>/<var>r</var><sub>A</sub>)<sup>4</sup> = (0,80 mm / 1,0 mm)<sup>4</sup> = 0,4096. Il rapporto è senza unità. Quindi <var>Q</var><sub>B</sub> = 0,4096 × 5,0 mL/min = 2,048 mL/min, circa 2,0 mL/min con le due cifre significative dei dati.</p>
+          <p>Se guardassi soltanto all’area, useresti il rapporto (0,80)<sup>2</sup> = 0,64 e otterresti 3,2 mL/min. Ma, a pari lunghezza, viscosità e differenza di pressione, anche la velocità media nel tubo B è 0,64 volte quella in A, perché <var>v</var><sub>media</sub> ∝ <var>r</var><sup>2</sup>. Moltiplicando il rapporto tra le aree per quello tra le velocità ottieni 0,64 × 0,64 = 0,4096. Il rapporto tra le resistenze vale <var>R</var><sub>B</sub>/<var>R</var><sub>A</sub> = (1,0/0,80)<sup>4</sup> = 2,44140625. A parità di portata, B richiede una differenza di pressione circa 2,4 volte maggiore.</p>
+        </li>
+        <li>
+          <h4>Dividi la portata nel parallelo senza perderne il totale.</h4>
+          <p>I due tubi A hanno la stessa resistenza e collegano la stessa coppia di nodi, quindi su ciascuno agisce la stessa <var>Δp</var>. La loro identità impone <var>Q</var><sub>1</sub> = <var>Q</var><sub>2</sub>. Dal bilancio <var>Q</var><sub>tot</sub> = <var>Q</var><sub>1</sub> + <var>Q</var><sub>2</sub> = 5,0 mL/min segue che <var>Q</var><sub>1</sub> = <var>Q</var><sub>2</sub> = 2,5 mL/min.</p>
+          <p>Poiché per ogni ramo <var>Q</var> = <var>Δp</var>/<var>R</var><sub>A</sub>, due rami identici in parallelo danno <var>Q</var><sub>tot</sub> = 2<var>Δp</var>/<var>R</var><sub>A</sub>. La resistenza equivalente, definita da <var>Q</var><sub>tot</sub> = <var>Δp</var>/<var>R</var><sub>eq</sub>, è dunque <var>R</var><sub>eq</sub> = <var>R</var><sub>A</sub>/2.</p>
+        </li>
+        <li>
+          <h4>Confronta la nuova differenza di pressione con il riferimento.</h4>
+          <p>Nel caso iniziale <var>Δp</var><sub>rif</sub> = <var>R</var><sub>A</sub><var>Q</var><sub>A</sub>. Nel parallelo la portata totale imposta è ancora <var>Q</var><sub>A</sub>, quindi <var>Δp</var><sub>nuova</sub> = <var>R</var><sub>eq</sub><var>Q</var><sub>tot</sub> = (<var>R</var><sub>A</sub>/2)<var>Q</var><sub>A</sub> = 0,50 <var>Δp</var><sub>rif</sub>. Con i dati disponibili possiamo calcolare il rapporto. Per ricavare anche la differenza di pressione in pascal servirebbero la lunghezza <var>L</var> e la viscosità <var>η</var>.</p>
+        </li>
+      </ol>
+      <p class="flow-unit-check"><strong>Controllo delle unità.</strong> Un millilitro equivale a 10<sup>−6</sup> m³ e un minuto a 60 s. Per convertire 5,0 mL/min moltiplica 5,0 per 10<sup>−6</sup> e dividi per 60. Ottieni circa 8,3 × 10<sup>−8</sup> m³/s. Allo stesso modo, 2,0 mL/min corrispondono a circa 3,3 × 10<sup>−8</sup> m³/s e 2,5 mL/min a circa 4,2 × 10<sup>−8</sup> m³/s. Nel rapporto <var>Δp</var><sub>nuova</sub>/<var>Δp</var><sub>rif</sub> le unità di pressione si semplificano.</p>
+      <p class="flow-source">Per approfondire la legge e le sue ipotesi, leggi <a href="https://openstax.org/books/college-physics-2e/pages/12-4-viscosity-and-laminar-flow-poiseuilles-law">OpenStax, <cite>College Physics 2e</cite>, § 12.4 “Viscosity and Laminar Flow; Poiseuille’s Law”</a>.</p>
+    </details>
+
+    <div class="flow-takeaway">
+      <p class="flow-step-number">03 <span>·</span> Riprendi</p>
+      <h3>Un criterio da portare al prossimo esercizio</h3>
+      <p>Quale grandezza mantieni fissa? Nel primo confronto la differenza di pressione resta uguale e il rapporto fra i raggi determina quello fra le portate. Nel secondo resta uguale la portata totale. Per risalire alla differenza di pressione occorrono il bilancio delle portate e la resistenza equivalente dei rami.</p>
+      <p class="flow-scope">Questo confronto descrive due tubi rigidi di sezione uniforme. In un vaso con parete elastica anche una variazione di pressione può modificare il raggio. In quel caso occorre considerare insieme le due variazioni.</p>
+    </div>
+  </div>
+</section>

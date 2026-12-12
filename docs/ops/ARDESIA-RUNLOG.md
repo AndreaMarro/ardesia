@@ -1718,3 +1718,10 @@ Root ha registrato il **GO live alle 17:00:35 CET**. Al momento di questa acquis
 
 
 2026-12-11T20:00:48+01:00 — GO indipendente mirato alle 19:59:53 CET, review SHA256 6cf8f60ff72a1f26d596c1c20c2bc3e81c912c8c1f0b1dca6b8490a357810344. Inversione separata delle cinque sostituzioni: tutti i 34 hash della #434 recuperati; quattordici negativi PASS. Catture corrette sul quaderno reale e viste da root/reviewer; nessun ulteriore collaudo funzionale attribuito a questo ritaglio. Preview READY senza alias, sorgente esatto con toolbar provider in coda, non raw identica. Freeze per PR ordinaria; la produzione resta #434 finché CI, merge, CI post merge e readback finale non sono conclusi.
+
+
+## 12 dicembre 2026 · Manuale, portata e interferenza
+
+Le cinque chat hanno ricostruito la pubblicazione sulla base #437. Nelle onde la prima versione cambiava origine dei tempi fra due figure. La candidata ora dichiara l’istante iniziale. Il banco ha fornito i valori di controllo. Nel testo del manometro la somma dei due spostamenti specifica la condizione iniziale. Le tre pagine hanno una lettura in HTML. Una prova in tre configurazioni di browser ha percorso diario, prezzi, esercizio e materiali. La ricevuta del 12 dicembre fissa l’edizione dell’archivio. La promozione degli alias e la lettura di uno studente richiedono prove distinte. [Risultati e perimetro](../cric-memory/evidence/convergenza-20261212/prima-edizione.md)
+
+Ordine di ripresa e criteri di verifica sono nel [passaggio di consegne](NEXT-SESSION-PROMPT.md).

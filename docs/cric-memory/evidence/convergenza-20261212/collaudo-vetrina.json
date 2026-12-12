@@ -1,0 +1,58 @@
+{
+  "startUTC": "2026-12-12T06:33:38.033Z",
+  "endUTC": "2026-12-12T06:35:01.498Z",
+  "state": "local candidate",
+  "manifestSHA256": "d47774fc6457d12289510f49e9d5aa02631cc025ceb0323b69162f0fdf2f4ec0",
+  "publicFiles": 35,
+  "profiles": [
+    {
+      "engine": "Chromium",
+      "width": 320,
+      "js": false,
+      "pageErrors": [],
+      "httpErrors": [],
+      "consoleErrors": [],
+      "requestsToOtherOrigins": [],
+      "radiusRatio": 0.8,
+      "wavePoints": 61,
+      "accessibleExamples": true,
+      "result": "pass"
+    },
+    {
+      "engine": "WebKit",
+      "width": 390,
+      "js": true,
+      "pageErrors": [],
+      "httpErrors": [],
+      "consoleErrors": [],
+      "requestsToOtherOrigins": [],
+      "radiusRatio": 0.8,
+      "wavePoints": 61,
+      "accessibleExamples": true,
+      "result": "pass"
+    },
+    {
+      "engine": "Chromium",
+      "width": 1280,
+      "js": true,
+      "pageErrors": [],
+      "httpErrors": [],
+      "consoleErrors": [],
+      "requestsToOtherOrigins": [],
+      "radiusRatio": 0.8,
+      "wavePoints": 61,
+      "accessibleExamples": true,
+      "result": "pass"
+    }
+  ],
+  "negativeChecks": [
+    "scala di B modificata",
+    "fase in opposizione rinominata",
+    "byte del PDF sostituiti"
+  ],
+  "archiveMetadataCompared": [
+    "revision",
+    "size_bytes",
+    "digest"
+  ]
+}

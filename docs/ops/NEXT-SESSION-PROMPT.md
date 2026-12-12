@@ -1,4 +1,14 @@
-# Ripresa CRIC · 11 dicembre 2026
+# Ripresa CRIC · 12 dicembre 2026
+
+## Lettura, prove e continuità del 12 dicembre
+
+La regia coordina cinque chat attraverso la [memoria comune](https://github.com/AndreaMarro/ardesia/issues/367). I responsabili di vetrina, app, libro e laboratori vi registrano la candidata, la versione verificata e la prova sul servizio.
+
+1. Ricostruire la vetrina dal merge approvato. Confrontare i 35 file con il manifest e ripercorrere su entrambi gli alias diario, corsi, prova C2 e lettura del libro. Conservare il riferimento al deployment precedente.
+2. Completare le seconde letture del libro, dei quaderni e degli esercizi sulle versioni identificate dalla ricevuta del 12 dicembre. Consegnare le correzioni adottate agli owner dei materiali privati e riprovare il caso che le ha motivate.
+3. Verificare con uno studente consenziente l’accesso ordinario e il recupero del quaderno, osservando compito, risposta, ripresa e tempi. Il test tecnico su dati di prova documenta il funzionamento del percorso.
+
+[Prove e limiti della candidata](../cric-memory/evidence/convergenza-20261212/prima-edizione.md)
 
 ## Ripresa corrente — 2026-12-11T19:55:37+01:00
 
